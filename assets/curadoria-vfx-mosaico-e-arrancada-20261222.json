@@ -1,0 +1,140 @@
+[
+  {
+    "slug": "vfx-ritmo-orbita-mosaico",
+    "author": "PixelForge Labs",
+    "source": {
+      "author": "PixelForge Labs",
+      "url": "https://wkased.itch.io/free-cc0-12-pixel-vfx-pack",
+      "archive": "12 Free CC0 Pixel VFX Pack",
+      "process": "Procedural por código no PixelFX Studio v1.2; autor declara não empregar IA.",
+      "licenseStatement": "Ficha e README_CC0_LICENSE.txt do pacote indicam CC0 1.0 Universal.",
+      "packageLicenseSha256": "30d79042a8c07e7b3fa2eacd09df624ac31c39a095b888774b19350b78d23b8e",
+      "archiveSha256": "1bb0362288cdab5d46cb78454c1d318dc0f0d1e8a6b43067de008d0cd8163130",
+      "archiveBytes": 386316
+    },
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sourceUrl": "https://wkased.itch.io/free-cc0-12-pixel-vfx-pack",
+    "kind": "pixel",
+    "file": "/assets/files/vfx-mosaico-e-arrancada-cc0/vfx-ritmo-orbita-mosaico.zip",
+    "sha256": "cd4405c686a95c8342fbffdca90ac0a653125ce757d4d94d3fcdfe6f131b3094",
+    "bytes": 22420,
+    "preview": "/assets/files/vfx-mosaico-e-arrancada-cc0/vfx-ritmo-orbita-mosaico.webp",
+    "previewSha256": "6a841ed3c2380cf64f325d8dd6e4ad19350f2344d62e75cb683e52993a9ad91a",
+    "sourcePngs": [
+      {
+        "path": "sheets/arcane_portal_sheet.png",
+        "member": "atlas.png",
+        "sha256": "5515cc1961e5e1fcac1f36f1b675c104a859c8a4c09c07aacd7e3b1a77f341c6",
+        "pixelsSha256": "08cad8dfbc63b90f73539715fd562675f4398e6e93ec7e500bb0a45e9c58e516",
+        "bytes": 17128,
+        "width": 768,
+        "height": 48
+      }
+    ],
+    "clip": {
+      "frames": 16,
+      "cellWidth": 48,
+      "cellHeight": 48,
+      "columns": 16,
+      "rows": 1,
+      "fps": 14,
+      "timingSource": "cadência informada pelo autor no README",
+      "atlasSha256": "5515cc1961e5e1fcac1f36f1b675c104a859c8a4c09c07aacd7e3b1a77f341c6",
+      "framesSha256": [
+        "5ead747901dec924f393798381cdbf0c65fa20882539f671eeb1cf64942c9c93",
+        "6e402950207f51a68f7c3ca1136e736d14783aade257daa7198d2a8f64933e3b",
+        "3ab16014606398ba5e51949b0a439235859b30dd6790b4be7f8510e07caf2893",
+        "6c9705e2879a9d0a39fc58d21348d4debd430bf7fde76caf054006a0de595751",
+        "4e74028a4b998ab30dcb39ddbab88b3c39d078bd0cb5126d6ee2b2352aaa09fa",
+        "1f508003b64401d9650e4ecac1f143a06b7e9db0b6601ff5d473a852011e8bbf",
+        "634d633c357ea69c42ec4ef0df143a0f08e5e8128b09a15168d9ebb01f2bb42a",
+        "5986269de340df545de518e936ffe1658ee57f612157b62ab0fe1060a4bf860c",
+        "1edbbf44a7a1312032f77b73d72cff3bb37b3073cee6018cb55a40a96116b1e6",
+        "f32a536354a88686ba75f978b09653c8d7a66ef259bca74cc1682f509a7489d1",
+        "c835497de966a322cbd4669174f36b00352b2f876b283473856d866bf2ced933",
+        "829ce83bdc3b0ab8e643054bd6f2d1e7b974acde12317613c3eaba671edffe72",
+        "d3004eef08bca80be54f7c003402020582d40a5e6ae11775d7726ad945dfa380",
+        "c5d8f08dbc4d18ce140feaf7878f7c4bd0f50ba373863f3d55f3f95b95709587",
+        "d179aff249d4d9e8006512df5d1be59c1632eafd859780a7e21fa8567872b05b",
+        "7e03f4bbea2b665ffbdf46ef6e3e216c0e6cd3d7043765e2bea52c3dad25d9da"
+      ]
+    },
+    "membersSha256": {
+      "atlas.png": "5515cc1961e5e1fcac1f36f1b675c104a859c8a4c09c07aacd7e3b1a77f341c6",
+      "manifesto.json": "ec74f7aee66a73ff2a73dc77d49d29a767b067515606678ccbeb6d7e4138e44e",
+      "LICENSE.txt": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "CREDITOS.txt": "91bf7c3e7735fcdf53f4cc1b0c5ff6229565c51f9371878aa5b1da4c1b3ea887",
+      "LEIA-ME.txt": "daf425aceeaa738007cd777290aac42681b18073727421678caa2eb97aeddcad"
+    }
+  },
+  {
+    "slug": "vfx-ritmo-rastro-arrancada",
+    "author": "PixelForge Labs",
+    "source": {
+      "author": "PixelForge Labs",
+      "url": "https://wkased.itch.io/free-cc0-12-pixel-vfx-pack",
+      "archive": "12 Free CC0 Pixel VFX Pack",
+      "process": "Procedural por código no PixelFX Studio v1.2; autor declara não empregar IA.",
+      "licenseStatement": "Ficha e README_CC0_LICENSE.txt do pacote indicam CC0 1.0 Universal.",
+      "packageLicenseSha256": "30d79042a8c07e7b3fa2eacd09df624ac31c39a095b888774b19350b78d23b8e",
+      "archiveSha256": "1bb0362288cdab5d46cb78454c1d318dc0f0d1e8a6b43067de008d0cd8163130",
+      "archiveBytes": 386316
+    },
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sourceUrl": "https://wkased.itch.io/free-cc0-12-pixel-vfx-pack",
+    "kind": "pixel",
+    "file": "/assets/files/vfx-mosaico-e-arrancada-cc0/vfx-ritmo-rastro-arrancada.zip",
+    "sha256": "87f98df3e3baa1e0cc88333956af6e6a9dc777ee3234e90baee5188361dfc115",
+    "bytes": 9152,
+    "preview": "/assets/files/vfx-mosaico-e-arrancada-cc0/vfx-ritmo-rastro-arrancada.webp",
+    "previewSha256": "e325687e662e63d19a9fc8160cd06b7016927ee080d8f6d2b7c18e9503a1c04a",
+    "sourcePngs": [
+      {
+        "path": "sheets/dash_dust_sheet.png",
+        "member": "atlas.png",
+        "sha256": "d01d7a8a5dcf181abf7407b8a38ed03165be709da9d16ff0b9b856d382c08b53",
+        "pixelsSha256": "fc40e53dce1f78969a465552493c468e426fda9b1d04e24267b2a8c2b32a6f0c",
+        "bytes": 4078,
+        "width": 768,
+        "height": 48
+      }
+    ],
+    "clip": {
+      "frames": 16,
+      "cellWidth": 48,
+      "cellHeight": 48,
+      "columns": 16,
+      "rows": 1,
+      "fps": 14,
+      "timingSource": "cadência informada pelo autor no README",
+      "atlasSha256": "d01d7a8a5dcf181abf7407b8a38ed03165be709da9d16ff0b9b856d382c08b53",
+      "framesSha256": [
+        "43dae55e690b95c2b1a7cc1faf7539e851b4eefdcda44c43c4524ac00d78c294",
+        "2a8016adb4cc78de6913a7f0d804e002e63ffeeb5eb3120439836914b99a5157",
+        "b94bab5527757f96c98b1d281618ddfaa8b3b524fc60b4565a6be864b2b8ce97",
+        "49ab81cd939de1000019ee2aff291c19a836b65d83529b2969618c37977533bd",
+        "cdcfeda0286819fec5060cf37dbca51f35ba9acf4d0ebcafe41cb4590ec67209",
+        "a11841d01f6357080d278c0c44bd1bd9f8fc244050176d845c3c9796febd4994",
+        "3ed30e94d729f3fbb2285f811ef3097372d7b640d375bf3e20f2f00345a62c0e",
+        "70f6fed90e0bae8ecc746c9f9b67a15a1ad5053e0582608dd27310dce060b812",
+        "bace032807e51a41b8ed891a3b189939cd17feaa1b60f5333833c909da7067a3",
+        "7ed3786b8457b341e581cededb8152caf32a4cdea3a2532ba59da7ba1348ff4f",
+        "d05774cd911bab420a508ce9bbd561ecf85200940fb3a40c8d63e78d2382291f",
+        "3270d7f0caa6142c1b0d1df5da9f147244ef6149014fcef16660e251d9ca1478",
+        "555afb958b65b29a114d12d0a76562a16c873955077a84cd857db1327e8e61df",
+        "67583846196a1a57862c5c556c466447451a4696de4de38d5c34beb090182d32",
+        "2d07a41ae992770085117e9815300bfd0730745883e60b24aaad5e69dfc087ae",
+        "2d07a41ae992770085117e9815300bfd0730745883e60b24aaad5e69dfc087ae"
+      ]
+    },
+    "membersSha256": {
+      "atlas.png": "d01d7a8a5dcf181abf7407b8a38ed03165be709da9d16ff0b9b856d382c08b53",
+      "manifesto.json": "26830f4f9000ef6d0d9e991ae1e49406fdc7687617786d8e393f94f980a23655",
+      "LICENSE.txt": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "CREDITOS.txt": "116e15ee1d3c820483ff310039d8dd17c9a4def173a58b5beaea5f0d8239252d",
+      "LEIA-ME.txt": "29255513bc2d76d91130f1fe82a9958449d23af8d5a5190b7b30f6d1c4b64a64"
+    }
+  }
+]

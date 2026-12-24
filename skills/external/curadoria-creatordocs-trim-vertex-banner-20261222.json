@@ -1,0 +1,285 @@
+{
+  "schemaVersion": 1,
+  "catalogProfiles": [
+    {
+      "slug": "creatordocs-blender-trim-quads-orientacao",
+      "kind": "skill",
+      "title": "Mapear uma faixa de textura numa marquise curva do Roblox",
+      "description": "Escolha uma quadra guia no Blender, preserve o sentido da faixa UV e valide as junções com um padrão de diagnóstico no Studio.",
+      "tags": [
+        "roblox-studio",
+        "blender",
+        "uv",
+        "trim-sheet"
+      ],
+      "category": "Produção Roblox Studio",
+      "license": "CC-BY-4.0",
+      "author": "Roforge / Roblox Creator Documentation Contributors",
+      "authorUrl": "https://github.com/Roblox/creator-docs",
+      "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/art/blender.md#L739-L743",
+      "curatedMarkdown": true,
+      "sourceRevision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+      "references": [
+        {
+          "path": "content/en-us/art/blender.md",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "4249275a6c6d93887745adc31a2bbbb6cc48b81a",
+          "sha256": "a3cd89074351a72ddfb58f54dfc732904581e03f7bfa37e377066ff1c37d9f0e",
+          "lineStart": 739,
+          "lineEnd": 743,
+          "sectionSha256": "2f67f21b8de976d56a0a0e6020eb781c7da631e5f681b7e634c48053ef5f280c",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/art/blender.md#L739-L743",
+          "officialUrl": "https://create.roblox.com/docs/art/blender"
+        },
+        {
+          "path": "content/en-us/art/blender.md",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "4249275a6c6d93887745adc31a2bbbb6cc48b81a",
+          "sha256": "a3cd89074351a72ddfb58f54dfc732904581e03f7bfa37e377066ff1c37d9f0e",
+          "lineStart": 747,
+          "lineEnd": 756,
+          "sectionSha256": "68d7d1d1dbb82ed32522468578c0f99569e3416da63281275f227b0b43dbd253",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/art/blender.md#L747-L756",
+          "officialUrl": "https://create.roblox.com/docs/art/blender"
+        },
+        {
+          "path": "content/en-us/art/blender.md",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "4249275a6c6d93887745adc31a2bbbb6cc48b81a",
+          "sha256": "a3cd89074351a72ddfb58f54dfc732904581e03f7bfa37e377066ff1c37d9f0e",
+          "lineStart": 670,
+          "lineEnd": 674,
+          "sectionSha256": "84d0c94df2687a5603dbb8bdf7cc5cc3d423dda9f482324fddba09ef9c8aaf45",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/art/blender.md#L670-L674",
+          "officialUrl": "https://create.roblox.com/docs/art/blender"
+        }
+      ],
+      "rightsNoticeUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/README.md#licenses",
+      "licenseUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/LICENSE",
+      "licenseSha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "differentFrom": {
+        "roblox-grade-pecas-modulares-encaixes": "Resolve encaixe geométrico de módulos; aqui o encaixe é da faixa de textura ao longo de uma única superfície.",
+        "roblox-blender-normalmap-y-uv-tangentes": "Trata a orientação tangente de um mapa normal; este procedimento trabalha primeiro com cor e UV de uma faixa.",
+        "open-game-sprite-atlas": "Organiza uma folha de sprites 2D; aqui os quads de uma malha Blender recebem uma região de um trim sheet."
+      },
+      "markers": [
+        "Follow Active Quads",
+        "quadra guia",
+        "152 a 216 px"
+      ],
+      "dedup": {
+        "method": "Jaccard de sequências de 4 palavras contra dossiês disponíveis; revisada a finalidade dos três vizinhos temáticos. Registro histórico roblox-tools inclui metadados quando não há corpo no diretório de produção.",
+        "skill": 142,
+        "agent": 111,
+        "ownCompared": 20,
+        "legacyProfiles": 28,
+        "nearest": [
+          {
+            "slug": "rodesigner-roblox-hud-touch-keyboard",
+            "score": 0.001399
+          },
+          {
+            "slug": "roblox-paralaxe-tile-imagem-sem-lacuna",
+            "score": 0.001325
+          },
+          {
+            "slug": "yamazaki-revisor-aparencia-interativa",
+            "score": 0.0
+          }
+        ]
+      },
+      "files": {
+        "LICENSE.txt": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+        "SKILL.md": "3dc702e14062c6c2deb022bc97a5489f4617d1d135281bc84c778f0108c32494",
+        "SOURCE.md": "2ef4faea593c7288dd8d4336f6d50652b491797eadfb47315eb7e8dc1382c2dd"
+      },
+      "executedInStudio": false
+    },
+    {
+      "slug": "creatordocs-blender-vertex-paint-gradiente-ceramica",
+      "kind": "skill",
+      "title": "Pintar uma família de vasos por vértice para o Roblox",
+      "description": "Valide Color Attributes com uma amostra neutra e compare se a topologia dá resolução suficiente antes de usar textura de imagem.",
+      "tags": [
+        "roblox-studio",
+        "blender",
+        "vertex-paint",
+        "arte-3d"
+      ],
+      "category": "Produção Roblox Studio",
+      "license": "CC-BY-4.0",
+      "author": "Roforge / Roblox Creator Documentation Contributors",
+      "authorUrl": "https://github.com/Roblox/creator-docs",
+      "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/art/blender.md#L805-L809",
+      "curatedMarkdown": true,
+      "sourceRevision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+      "references": [
+        {
+          "path": "content/en-us/art/blender.md",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "4249275a6c6d93887745adc31a2bbbb6cc48b81a",
+          "sha256": "a3cd89074351a72ddfb58f54dfc732904581e03f7bfa37e377066ff1c37d9f0e",
+          "lineStart": 805,
+          "lineEnd": 809,
+          "sectionSha256": "46b6d84b6216f09777408f2e52ac26dbaf28ba3a1d137860e75b1181897503b1",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/art/blender.md#L805-L809",
+          "officialUrl": "https://create.roblox.com/docs/art/blender"
+        },
+        {
+          "path": "content/en-us/art/blender.md",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "4249275a6c6d93887745adc31a2bbbb6cc48b81a",
+          "sha256": "a3cd89074351a72ddfb58f54dfc732904581e03f7bfa37e377066ff1c37d9f0e",
+          "lineStart": 826,
+          "lineEnd": 844,
+          "sectionSha256": "24f1d858aa6d2dc1247fcc07ff3e5dfce43420f44ecd0ac41cafb8653dcefc6b",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/art/blender.md#L826-L844",
+          "officialUrl": "https://create.roblox.com/docs/art/blender"
+        }
+      ],
+      "rightsNoticeUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/README.md#licenses",
+      "licenseUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/LICENSE",
+      "licenseSha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "differentFrom": {
+        "roblox-gimp-tintmask-rgb-oculto": "Edita dados RGBA de uma imagem para máscara de tingimento; aqui a variação fica em atributos da malha e começa sem textura.",
+        "rgblox-revisor-leitura-material-pbr": "Avalia resultados PBR já fornecidos; nesta bancada cria-se uma paleta por vértice e isola-se sua interpolação.",
+        "open-game-model-pipeline": "Explica pipeline de modelos amplo; este caso exige validar exatamente o atributo de cor e grade de topologia."
+      },
+      "markers": [
+        "Color Attributes",
+        "mesma malha sem pintura",
+        "faixas de vértices"
+      ],
+      "dedup": {
+        "method": "Jaccard de sequências de 4 palavras contra dossiês disponíveis; revisada a finalidade dos três vizinhos temáticos. Registro histórico roblox-tools inclui metadados quando não há corpo no diretório de produção.",
+        "skill": 142,
+        "agent": 111,
+        "ownCompared": 20,
+        "legacyProfiles": 28,
+        "nearest": [
+          {
+            "slug": "aronov-npc-navegacao-recuperacao-review",
+            "score": 0.001484
+          },
+          {
+            "slug": "creatordocs-guincho-cenografico-folga-alvo",
+            "score": 0.001344
+          },
+          {
+            "slug": "emilian-roblox-device-testing",
+            "score": 0.001033
+          }
+        ]
+      },
+      "files": {
+        "LICENSE.txt": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+        "SKILL.md": "efdfad1819a280a99b1eeabcb6ded870cf233e37ffc7fb872466ecdb271df1a6",
+        "SOURCE.md": "e2405e8f9ee85f9c2c825acb845e57d468e861d3bcb19d8c3b6e57ca4b2b71f1"
+      },
+      "executedInStudio": false
+    },
+    {
+      "slug": "creatordocs-figma-banner-zona-segura-fit-crop",
+      "kind": "skill",
+      "title": "Desenhar um banner responsivo com zona segura no Figma e Roblox",
+      "description": "Use uma moldura de recorte de teste para preservar o motivo principal quando o ImageLabel preenche um card alto.",
+      "tags": [
+        "roblox-studio",
+        "figma",
+        "banner",
+        "responsive"
+      ],
+      "category": "Produção Roblox Studio",
+      "license": "CC-BY-4.0",
+      "author": "Roforge / Roblox Creator Documentation Contributors",
+      "authorUrl": "https://github.com/Roblox/creator-docs",
+      "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/enums/ScaleType.yaml#L11-L17",
+      "curatedMarkdown": true,
+      "sourceRevision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+      "references": [
+        {
+          "path": "content/en-us/reference/engine/enums/ScaleType.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "46edaeaedb015aa269aa32bbfcfd51e7f2ddbabe",
+          "sha256": "f4eb88185e5e8c565cd740943ef804eaf96ef6fd420edcd882e949276e9c0e5d",
+          "lineStart": 11,
+          "lineEnd": 17,
+          "sectionSha256": "370ee96a577415750d90ea589ea231fc0fcc0aa0bb3bab15d75f3a57e68609c8",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/enums/ScaleType.yaml#L11-L17",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/enums/ScaleType"
+        },
+        {
+          "path": "content/en-us/reference/engine/enums/ScaleType.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "46edaeaedb015aa269aa32bbfcfd51e7f2ddbabe",
+          "sha256": "f4eb88185e5e8c565cd740943ef804eaf96ef6fd420edcd882e949276e9c0e5d",
+          "lineStart": 45,
+          "lineEnd": 55,
+          "sectionSha256": "0529ea65e52bba44518c076e1f2eaea29ee16258aed71fa74c60b309e03e282a",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/enums/ScaleType.yaml#L45-L55",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/enums/ScaleType"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/ImageLabel.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "c06ccb4773771a926f132195db16b5c983ef49ae",
+          "sha256": "c6d304503c990788624a92f8a2f389e2133a1b573748bbb8fa4a894aa43f33c5",
+          "lineStart": 232,
+          "lineEnd": 244,
+          "sectionSha256": "847953ef349075a85f6db14cf4b7ebe52fe9b7b3f636a64f3c10f7dc96312cd3",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/ImageLabel.yaml#L232-L244",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/ImageLabel"
+        }
+      ],
+      "rightsNoticeUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/README.md#licenses",
+      "licenseUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/LICENSE",
+      "licenseSha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "differentFrom": {
+        "roblox-blender-icones-ortograficos-inventario": "Entrega miniaturas quadradas inteiras; aqui o assunto é usar parte de uma ilustração larga numa moldura de proporção diferente.",
+        "creatordocs-revisor-imagelabel-atlas-celula-offset": "Audita coordenadas de célula de atlas; o banner é arquivo único exibido inteiro ou recortado pelo ScaleType, sem ImageRectOffset.",
+        "roblox-figma-contorno-proporcional-degrade": "Converte traço e degradê de UI; aqui o artefato é uma ilustração raster com motivo importante dentro de área segura."
+      },
+      "markers": [
+        "x = 360 a 840",
+        "360 × 450",
+        "texto nativo separado"
+      ],
+      "supplementalReference": {
+        "url": "https://help.figma.com/hc/en-us/articles/360040028114-Export-static-designs-from-Figma",
+        "use": "Referência funcional de exportação, só consultada e vinculada; nenhum conteúdo do Figma empacotado ou incluído na licença."
+      },
+      "dedup": {
+        "method": "Jaccard de sequências de 4 palavras contra dossiês disponíveis; revisada a finalidade dos três vizinhos temáticos. Registro histórico roblox-tools inclui metadados quando não há corpo no diretório de produção.",
+        "skill": 142,
+        "agent": 111,
+        "ownCompared": 20,
+        "legacyProfiles": 28,
+        "nearest": [
+          {
+            "slug": "creatordocs-uiflexitem-barra-acoes-centro-elastico",
+            "score": 0.001376
+          },
+          {
+            "slug": "yamazaki-revisor-aparencia-interativa",
+            "score": 0.0
+          },
+          {
+            "slug": "ui-reverse-engineering",
+            "score": 0.0
+          }
+        ]
+      },
+      "files": {
+        "LICENSE.txt": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+        "SKILL.md": "2318b4845e4fc6660d29e732c06bf4f15b6ae443eb90f2aa4389d3ed84c60e2d",
+        "SOURCE.md": "b9105c8bfb7a8f0df07797ec703bbf28c554bedea7e25d71e5de25bb7a1b66da"
+      },
+      "executedInStudio": false
+    }
+  ],
+  "newConceptualSkills": 3,
+  "exclusions": [
+    "Nenhum material visual de terceiros, código ou automação. Figma Help consultado por link, não redistribuído."
+  ],
+  "note": "Roteiros originais do Roforge com prosa Roblox Creator Docs CC BY 4.0 por seção. Não executados no Blender, no Figma ou no Roblox Studio durante esta curadoria."
+}

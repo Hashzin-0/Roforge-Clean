@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "sourceEvidence": "https://ragnarrandom.itch.io/orchestral-and-world-music-for-games",
+  "filter": {
+    "referenceFingerprints": 79,
+    "referenceCatalogFiles": 86,
+    "threshold": 0.82,
+    "betweenNewTracks": 0.53263
+  },
+  "items": [
+    {
+      "slug": "ragnar-trilha-aldeia-garrafa-magica",
+      "title": "The Town Where I Got the Magic Bottle",
+      "author": "Ragnar Random",
+      "sourcePage": "https://ragnarrandom.itch.io/orchestral-and-world-music-for-games",
+      "sourceFile": "02 - the town where i got the magic bottle.ogg",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceRuleSha256": "a2a339cac3859e93fb9e3fa23dc8a7d9abd9d5c6dabd8ec75c1035b75f98f837",
+      "sourceSha256": "712c1d908c4c08ede51362483de48a3b709367adcd2c99cd6dafe9b9dd227ce0",
+      "sourceBytes": 4634046,
+      "channels": 2,
+      "sampleRate": 44100,
+      "durationSeconds": 104.72725624,
+      "peak": 0.31018868,
+      "oggSHA256": "82935bf51cb5fb88e60699a3f18a0dde1e2a66e3c29ebee308be8cd7d77223c5",
+      "bytes": 1281349,
+      "uri": "/assets/files/ragnar-trilhas-autorais/ragnar-trilha-aldeia-garrafa-magica.ogg",
+      "preservationFingerprintScore": 0.996549,
+      "nearest": [
+        {
+          "slug": "comigo-bugmintide",
+          "similarity": 0.610822,
+          "offsetFrames": 77,
+          "comparedFrames": 108
+        },
+        {
+          "slug": "comigo-thedivineelf",
+          "similarity": 0.597565,
+          "offsetFrames": 127,
+          "comparedFrames": 172
+        },
+        {
+          "slug": "oga-musica-magician-village-loop",
+          "similarity": 0.589933,
+          "offsetFrames": 167,
+          "comparedFrames": 131
+        },
+        {
+          "slug": "fma-temas-john-bartmann-happy-african-village",
+          "similarity": 0.587152,
+          "offsetFrames": 33,
+          "comparedFrames": 791
+        }
+      ],
+      "processing": "Full decode, chronological timestamps from sample count, encode Vorbis q3 (stereo 44.1 kHz), fixed -1 dB gain; no cuts or arrangements."
+    },
+    {
+      "slug": "ragnar-trilha-entreato-calmo",
+      "title": "The Tribe Is Mellow",
+      "author": "Ragnar Random",
+      "sourcePage": "https://ragnarrandom.itch.io/orchestral-and-world-music-for-games",
+      "sourceFile": "09 - the tribe is mellow.ogg",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceRuleSha256": "731c5f9953b6b7d5f6fe37098980517e9320629784a225c168d75411becc3e49",
+      "sourceSha256": "8d51840d9c010bb9865cdc47dc74302869a37429ef5e3883878370e8ff58de43",
+      "sourceBytes": 2649388,
+      "channels": 2,
+      "sampleRate": 44100,
+      "durationSeconds": 130.90907029,
+      "peak": 0.2703374,
+      "oggSHA256": "fc493b8792c29d10316d90fe56097739aa70136071bae059af006c2d2daded29",
+      "bytes": 1295566,
+      "uri": "/assets/files/ragnar-trilhas-autorais/ragnar-trilha-entreato-calmo.ogg",
+      "preservationFingerprintScore": 0.989563,
+      "nearest": [
+        {
+          "slug": "comigo-suspended",
+          "similarity": 0.631981,
+          "offsetFrames": -4,
+          "comparedFrames": 94
+        },
+        {
+          "slug": "comigo-spacerangers",
+          "similarity": 0.625833,
+          "offsetFrames": 0,
+          "comparedFrames": 75
+        },
+        {
+          "slug": "comigo-europaice",
+          "similarity": 0.622083,
+          "offsetFrames": 1,
+          "comparedFrames": 75
+        },
+        {
+          "slug": "comigo-bugmintide",
+          "similarity": 0.595775,
+          "offsetFrames": 57,
+          "comparedFrames": 108
+        }
+      ],
+      "processing": "Full decode, chronological timestamps from sample count, encode Vorbis q3 (stereo 44.1 kHz), fixed -1 dB gain; no cuts or arrangements."
+    }
+  ]
+}

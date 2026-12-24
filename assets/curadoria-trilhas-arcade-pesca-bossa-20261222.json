@@ -1,0 +1,162 @@
+{
+  "schemaVersion": 1,
+  "items": [
+    {
+      "slug": "oga-musica-8bit-bossa",
+      "title": "Bossa Nova",
+      "author": "Joth",
+      "credit": "Joth",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourcePage": "https://opengameart.org/content/bossa-nova",
+      "sourceUrl": "https://opengameart.org/sites/default/files/8bit%20Bossa.mp3",
+      "sourceFile": "8bit Bossa.mp3",
+      "sourcePageSha256": "e8acc5746789b4cdb805de2ece6cb0c7b86b8f6415746fc2f6eb0d26b53e7a86",
+      "sourceSha256": "0ee835fd279ac5fa15f9346744cbafc2ba800c1c0671b78ca9abe2b4353402f7",
+      "sourceBytes": 1196325,
+      "processing": "Decodificação integral e reencodificação Vorbis estéreo a 44,1 kHz; ganho -1,5 dB, sem cortes, fade ou arranjo.",
+      "channels": 2,
+      "sampleRate": 44100,
+      "durationSeconds": 59.611429,
+      "minPostResamplingPeak": 0.75191927,
+      "rms": 0.09623527,
+      "uri": "/assets/files/oga-musica-arcade-pesca-bossa/oga-musica-8bit-bossa.ogg",
+      "oggSHA256": "5d033f8e12fca926d301a5b7ec4c93c04423cc6fa70d255903bb59ec41ec05bd",
+      "bytes": 695151,
+      "preservationFingerprintScore": 0.99375,
+      "nearest": [
+        {
+          "reference": "fma-musica-it-takes-a-hero",
+          "similarity": 0.564606,
+          "offsetFrames": -50,
+          "comparedFrames": 460
+        },
+        {
+          "reference": "fma-musica-post-adventure-tea-party",
+          "similarity": 0.560759,
+          "offsetFrames": 65,
+          "comparedFrames": 395
+        },
+        {
+          "reference": "fma-temas-john-bartmann-gameshow-brazz",
+          "similarity": 0.556046,
+          "offsetFrames": -72,
+          "comparedFrames": 460
+        },
+        {
+          "reference": "abstraction-trilha-56b67c93c59d",
+          "similarity": 0.552715,
+          "offsetFrames": -35,
+          "comparedFrames": 297
+        }
+      ]
+    },
+    {
+      "slug": "oga-musica-fig-time",
+      "title": "Fig Time",
+      "author": "Cal McEachern (Trex0n)",
+      "credit": "Attribute to Cal McEachern",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourcePage": "https://opengameart.org/content/jazz-arcade-theme-loops",
+      "sourceUrl": "https://opengameart.org/sites/default/files/ogg_figtime.ogg",
+      "sourceFile": "ogg_figtime.ogg",
+      "sourcePageSha256": "19a754b19d2461bd73a988dd7deee35f79b685de3099e959074779507f487853",
+      "sourceSha256": "dc6de338dc5faf97625da4dde1c77a4f1519d4a430be65f75bdfbaa0df7e4046",
+      "sourceBytes": 661994,
+      "processing": "Remux Vorbis sem perda de amostras, acrescentando crédito e licença.",
+      "channels": 2,
+      "sampleRate": 44100,
+      "durationSeconds": 36.0,
+      "minPostResamplingPeak": 0.50017679,
+      "rms": 0.10548716,
+      "uri": "/assets/files/oga-musica-arcade-pesca-bossa/oga-musica-fig-time.ogg",
+      "oggSHA256": "6d34353ae3bcf49bfa20a837f82f62d53262d449b47a26e8669ba5431330b8e6",
+      "bytes": 659077,
+      "preservationFingerprintScore": 1.0,
+      "nearest": [
+        {
+          "reference": "fma-temas-peter-gresser-countdown-to-myocardial-infarction",
+          "similarity": 0.613731,
+          "offsetFrames": -72,
+          "comparedFrames": 269
+        },
+        {
+          "reference": "abstraction-trilha-19820782cc03",
+          "similarity": 0.608183,
+          "offsetFrames": -240,
+          "comparedFrames": 236
+        },
+        {
+          "reference": "oga-trilha-unsolved-investigation",
+          "similarity": 0.587421,
+          "offsetFrames": -129,
+          "comparedFrames": 237
+        },
+        {
+          "reference": "fma-temas-john-bartmann-gameshow-brazz",
+          "similarity": 0.583647,
+          "offsetFrames": 3,
+          "comparedFrames": 266
+        }
+      ]
+    },
+    {
+      "slug": "oga-musica-gone-fishin",
+      "title": "Gone Fishin'",
+      "author": "Memoraphile",
+      "credit": "Memoraphile @ You're Perfect Studio",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourcePage": "https://opengameart.org/content/gone-fishin",
+      "sourceUrl": "https://opengameart.org/sites/default/files/gone_fishin_by_memoraphile_CC0_0.mp3",
+      "sourceFile": "gone_fishin_by_memoraphile_CC0_0.mp3",
+      "sourcePageSha256": "e52da76276eb69eba38bd90836456a00a04275bdf8955c93a3a43a73ace5a490",
+      "sourceSha256": "421347e2b46a5a58ff1de666a477eb99ee3cd34a649d23eebfa0cc47cd86106d",
+      "sourceBytes": 3450880,
+      "processing": "Decodificação integral e reencodificação Vorbis estéreo a 44,1 kHz; ganho -1,5 dB, sem cortes, fade ou arranjo.",
+      "channels": 2,
+      "sampleRate": 44100,
+      "durationSeconds": 107.712018,
+      "minPostResamplingPeak": 0.84440178,
+      "rms": 0.14968359,
+      "uri": "/assets/files/oga-musica-arcade-pesca-bossa/oga-musica-gone-fishin.ogg",
+      "oggSHA256": "2d34ffce949712c86497b44ea39c4f8234a3dd5ab46ffa2ea607717debf95d80",
+      "bytes": 1425937,
+      "preservationFingerprintScore": 0.993993,
+      "nearest": [
+        {
+          "reference": "comigo-suspended",
+          "similarity": 0.58227,
+          "offsetFrames": 104,
+          "comparedFrames": 98
+        },
+        {
+          "reference": "abstraction-trilha-11f4db37c180",
+          "similarity": 0.566757,
+          "offsetFrames": -1,
+          "comparedFrames": 301
+        },
+        {
+          "reference": "comigo-bugmintide",
+          "similarity": 0.563079,
+          "offsetFrames": 91,
+          "comparedFrames": 108
+        },
+        {
+          "reference": "comigo-thedivineelf",
+          "similarity": 0.560138,
+          "offsetFrames": 119,
+          "comparedFrames": 172
+        }
+      ]
+    }
+  ],
+  "filter": {
+    "referenceFingerprints": 81,
+    "referenceCatalogFiles": 88,
+    "threshold": 0.82,
+    "scope": "Hashes de 88 originais/entregas históricas, fingerprints para faixas elegíveis; correlação Chromaprint 83% de sobreposição, até 180s por faixa, não comprova exaustividade; músicas completas, sem contabilizar arranjos ou cortes."
+  },
+  "mediaPolicy": "Sem upload nem teste real em Studio. A plataforma modera o envio. Verifique que sua conta tem permissões de publicação de áudio; a atribuição acompanha o catálogo, o manifesto e o arquivo CC BY."
+}

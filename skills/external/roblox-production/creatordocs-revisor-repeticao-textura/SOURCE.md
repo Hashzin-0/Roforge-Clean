@@ -1,0 +1,15 @@
+# Fonte e licença
+
+Roblox Creator Documentation Contributors. Papel e procedimento em pt-BR redigidos pelo Roforge a partir das referências pinadas. Não contém código upstream, exemplos executáveis, figuras ou tradução literal.
+
+- [Creator Hub](https://create.roblox.com/docs/reference/engine/classes/Texture/StudsPerTileU) · [Referência pinada](https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/Texture.yaml#L90-L123) · SHA-256 `a7fc421828c1e7f2a6379ab31d66ad4d0309fd01ca1da09991ca005ef363d29a` · Git blob SHA-1 `dfdf5bd3ead0eb88e3edef01ee35f19c2112c4f0` · SHA-256 do fragmento `2bd64808ccbf9e6dff04b29e5a37a17d1420b479d0e26f2e52caea36f0fa3642`.
+
+- [Creator Hub](https://create.roblox.com/docs/reference/engine/classes/Texture/StudsPerTileV) · [Referência pinada](https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/Texture.yaml#L124-L157) · SHA-256 `a7fc421828c1e7f2a6379ab31d66ad4d0309fd01ca1da09991ca005ef363d29a` · Git blob SHA-1 `dfdf5bd3ead0eb88e3edef01ee35f19c2112c4f0` · SHA-256 do fragmento `118fc7e1f7fe6f2d8f857cd421ef89fb483cf97e2ebc18ce3da862ef4b72158a`.
+
+- [Creator Hub](https://create.roblox.com/docs/reference/engine/classes/Texture/OffsetStudsU) · [Referência pinada](https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/Texture.yaml#L42-L65) · SHA-256 `a7fc421828c1e7f2a6379ab31d66ad4d0309fd01ca1da09991ca005ef363d29a` · Git blob SHA-1 `dfdf5bd3ead0eb88e3edef01ee35f19c2112c4f0` · SHA-256 do fragmento `e886e3c5003d96c0569c99f30b109410b3256446e328785df2bc813852c29e32`.
+
+- [Creator Hub](https://create.roblox.com/docs/reference/engine/classes/Texture/OffsetStudsV) · [Referência pinada](https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/Texture.yaml#L66-L89) · SHA-256 `a7fc421828c1e7f2a6379ab31d66ad4d0309fd01ca1da09991ca005ef363d29a` · Git blob SHA-1 `dfdf5bd3ead0eb88e3edef01ee35f19c2112c4f0` · SHA-256 do fragmento `96f17b41be485f2cde8f628da8957b2b2000ba26e156fd301c11eedc80101e7c`.
+
+- [Creator Hub](https://create.roblox.com/docs/reference/engine/classes/Texture) · [Referência pinada](https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/Texture.yaml#L10-L34) · SHA-256 `a7fc421828c1e7f2a6379ab31d66ad4d0309fd01ca1da09991ca005ef363d29a` · Git blob SHA-1 `dfdf5bd3ead0eb88e3edef01ee35f19c2112c4f0` · SHA-256 do fragmento `c0048fed41a44328d25f61068d9550449de7f028b3b702b2cfe1204757a5976e`.
+
+[CC BY 4.0 da prosa](https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/LICENSE), integralmente incluída. O [README upstream](https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/README.md#license) separa prosa, figuras e amostras de código. Não houve execução ou ensaio no Roblox Studio.

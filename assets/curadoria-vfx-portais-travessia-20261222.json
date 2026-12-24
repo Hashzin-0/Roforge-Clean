@@ -1,0 +1,4737 @@
+[
+  {
+    "slug": "vfx-travessia-portao-de-engrenagens",
+    "title": "Portal de engrenagens com dupla corrente",
+    "category": "vfx",
+    "kind": "portrait-atlas",
+    "author": "hlemrawash",
+    "authorUrl": "https://handpress.itch.io/",
+    "sourceUrl": "https://handpress.itch.io/rift-garden-20-animated-pixel-portals",
+    "sourceTitle": "Rift Garden — 20 Animated Pixel Portals",
+    "sourceFilename": "Rift-Garden-20-Animated-Portals.zip",
+    "sourceSha256": "f3c34ed724b2ca3385ac1ca73e01e941efa6d9f157cb5aba54a3cfae0e1f9f98",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "authorNoGenerativeAI": true,
+    "studioTested": false,
+    "authorNotes": [
+      "Tempos originais: abertura 12 × 60 ms, ativo 24 × 80 ms e fechamento 12 × 60 ms. Abrir termina em Ativo[0]; começar o fechamento no limite do ciclo evita salto visual.",
+      "A obra fonte é arte original CC0 publicada por HandPress (hlemrawash), com receita procedural opcional e declaração de que não usou IA generativa. O pacote Roblox não usa receitas, códigos, GIFs ou HTML upstream."
+    ],
+    "changes": "Quadros originais preservados pixel a pixel; reempacotamento em grade com margens transparentes.",
+    "mediaFilename": "atlas.png",
+    "mediaSha256": "0559b527caed7b122046a143e3d084485092e493c29f9f28e8cbd7e9fc98fb28",
+    "media": {
+      "width": 1024,
+      "height": 768,
+      "cell": [
+        128,
+        128
+      ],
+      "gutter": 16,
+      "columns": 8,
+      "rows": 6,
+      "frames": [
+        {
+          "index": 0,
+          "rect": [
+            0,
+            0,
+            128,
+            128
+          ],
+          "artRect": [
+            16,
+            16,
+            96,
+            96
+          ],
+          "origin": [
+            64,
+            104
+          ],
+          "source": {
+            "member": "Rift Garden/Spritesheets/07-clockwork-door-open.png",
+            "rect": [
+              0,
+              0,
+              96,
+              96
+            ]
+          },
+          "sourceRgbaSha256": "1f525fc76687bc31eed98e3560fa8ac60df50c8fd4c1c08a49b71e413db2085c",
+          "transparent": false
+        },
+        {
+          "index": 1,
+          "rect": [
+            128,
+            0,
+            128,
+            128
+          ],
+          "artRect": [
+            144,
+            16,
+            96,
+            96
+          ],
+          "origin": [
+            64,
+            104
+          ],
+          "source": {
+            "member": "Rift Garden/Spritesheets/07-clockwork-door-open.png",
+            "rect": [
+              96,
+              0,
+              96,
+              96
+            ]
+          },
+          "sourceRgbaSha256": "0c1b4f6fbf60e6c613b9fa2add678a34a03863b72bce71a4598c0c0ed5dea924",
+          "transparent": false
+        },
+        {
+          "index": 2,
+          "rect": [
+            256,
+            0,
+            128,
+            128
+          ],
+          "artRect": [
+            272,
+            16,
+            96,
+            96
+          ],
+          "origin": [
+            64,
+            104
+          ],
+          "source": {
+            "member": "Rift Garden/Spritesheets/07-clockwork-door-open.png",
+            "rect": [
+              192,
+              0,
+              96,
+              96
+            ]
+          },
+          "sourceRgbaSha256": "989d5533bdd19dc0befefc5ae5bfd690c022b8cbd59318c95268823d77b3785f",
+          "transparent": false
+        },
+        {
+          "index": 3,
+          "rect": [
+            384,
+            0,
+            128,
+            128
+          ],
+          "artRect": [
+            400,
+            16,
+            96,
+            96
+          ],
+          "origin": [
+            64,
+            104
+          ],
+          "source": {
+            "member": "Rift Garden/Spritesheets/07-clockwork-door-open.png",
+            "rect": [
+              288,
+              0,
+              96,
+              96
+            ]
+          },
+          "sourceRgbaSha256": "b967dbf487d350040a244968b00fbb12c94db121608210e7613dab8e06e580e3",
+          "transparent": false
+        },
+        {
+          "index": 4,
+          "rect": [
+            512,
+            0,
+            128,
+            128
+          ],
+          "artRect": [
+            528,
+            16,
+            96,
+            96
+          ],
+          "origin": [
+            64,
+            104
+          ],
+          "source": {
+            "member": "Rift Garden/Spritesheets/07-clockwork-door-open.png",
+            "rect": [
+              384,
+              0,
+              96,
+              96
+            ]
+          },
+          "sourceRgbaSha256": "5932414a486888c7b4f5571df34926167e8389e86e05c1cba5705bd5065e1ed6",
+          "transparent": false
+        },
+        {
+          "index": 5,
+          "rect": [
+            640,
+            0,
+            128,
+            128
+          ],
+          "artRect": [
+            656,
+            16,
+            96,
+            96
+          ],
+          "origin": [
+            64,
+            104
+          ],
+          "source": {
+            "member": "Rift Garden/Spritesheets/07-clockwork-door-open.png",
+            "rect": [
+              480,
+              0,
+              96,
+              96
+            ]
+          },
+          "sourceRgbaSha256": "4b56da6eed61fa232ca8024dad5d378d39ed82f524f68d9b387f1d7c4c67c8c4",
+          "transparent": false
+        },
+        {
+          "index": 6,
+          "rect": [
+            768,
+            0,
+            128,
+            128
+          ],
+          "artRect": [
+            784,
+            16,
+            96,
+            96
+          ],
+          "origin": [
+            64,
+            104
+          ],
+          "source": {
+            "member": "Rift Garden/Spritesheets/07-clockwork-door-open.png",
+            "rect": [
+              576,
+              0,
+              96,
+              96
+            ]
+          },
+          "sourceRgbaSha256": "ff3286741e1283e662bea4d2a666dd3a3046141d3d47f29ca5e1324004d062d2",
+          "transparent": false
+        },
+        {
+          "index": 7,
+          "rect": [
+            896,
+            0,
+            128,
+            128
+          ],
+          "artRect": [
+            912,
+            16,
+            96,
+            96
+          ],
+          "origin": [
+            64,
+            104
+          ],
+          "source": {
+            "member": "Rift Garden/Spritesheets/07-clockwork-door-open.png",
+            "rect": [
+              672,
+              0,
+              96,
+              96
+            ]
+          },
+          "sourceRgbaSha256": "11d7b83a5298a7f761f71dbe5de18a33d965f2a6c57e0801f2dd902350e6dd5a",
+          "transparent": false
+        },
+        {
+          "index": 8,
+          "rect": [
+            0,
+            128,
+            128,
+            128
+          ],
+          "artRect": [
+            16,
+            144,
+            96,
+            96
+          ],
+          "origin": [
+            64,
+            104
+          ],
+          "source": {
+            "member": "Rift Garden/Spritesheets/07-clockwork-door-open.png",
+            "rect": [
+              768,
+              0,
+              96,
+              96
+            ]
+          },
+          "sourceRgbaSha256": "636d5a2272e3a96ded2b4c8906aa6687d56d1f06d3bf60397254c83265cb2b8c",
+          "transparent": false
+        },
+        {
+          "index": 9,
+          "rect": [
+            128,
+            128,
+            128,
+            128
+          ],
+          "artRect": [
+            144,
+            144,
+            96,
+            96
+          ],
+          "origin": [
+            64,
+            104
+          ],
+          "source": {
+            "member": "Rift Garden/Spritesheets/07-clockwork-door-open.png",
+            "rect": [
+              864,
+              0,
+              96,
+              96
+            ]
+          },
+          "sourceRgbaSha256": "6f784d4d89d17287c9c8ba8da1d20046e18e2b0644d963c16926a5413cc9664e",
+          "transparent": false
+        },
+        {
+          "index": 10,
+          "rect": [
+            256,
+            128,
+            128,
+            128
+          ],
+          "artRect": [
+            272,
+            144,
+            96,
+            96
+          ],
+          "origin": [
+            64,
+            104
+          ],
+          "source": {
+            "member": "Rift Garden/Spritesheets/07-clockwork-door-open.png",
+            "rect": [
+              960,
+              0,
+              96,
+              96
+            ]
+          },
+          "sourceRgbaSha256": "596257bfe37108ae16416ee0c1b3341888b451160422a1bebfa5429c6617fcce",
+          "transparent": false
+        },
+        {
+          "index": 11,
+          "rect": [
+            384,
+            128,
+            128,
+            128
+          ],
+          "artRect": [
+            400,
+            144,
+            96,
+            96
+          ],
+          "origin": [
+            64,
+            104
+          ],
+          "source": {
+            "member": "Rift Garden/Spritesheets/07-clockwork-door-open.png",
+            "rect": [
+              1056,
+              0,
+              96,
+              96
+            ]
+          },
+          "sourceRgbaSha256": "20414c21d5a2e83138857e0561a2409e7112fda2b9dea13f2e0f5f9c9955356a",
+          "transparent": false
+        },
+        {
+          "index": 12,
+          "rect": [
+            512,
+            128,
+            128,
+            128
+          ],
+          "artRect": [
+            528,
+            144,
+            96,
+            96
+          ],
+          "origin": [
+            64,
+            104
+          ],
+          "source": {
+            "member": "Rift Garden/Spritesheets/07-clockwork-door-loop.png",
+            "rect": [
+              0,
+              0,
+              96,
+              96
+            ]
+          },
+          "sourceRgbaSha256": "20414c21d5a2e83138857e0561a2409e7112fda2b9dea13f2e0f5f9c9955356a",
+          "transparent": false
+        },
+        {
+          "index": 13,
+          "rect": [
+            640,
+            128,
+            128,
+            128
+          ],
+          "artRect": [
+            656,
+            144,
+            96,
+            96
+          ],
+          "origin": [
+            64,
+            104
+          ],
+          "source": {
+            "member": "Rift Garden/Spritesheets/07-clockwork-door-loop.png",
+            "rect": [
+              96,
+              0,
+              96,
+              96
+            ]
+          },
+          "sourceRgbaSha256": "ddfb712157ec9ff62f8fdab19b019fcded6e5c5d22f82bb2e647cf22788b0047",
+          "transparent": false
+        },
+        {
+          "index": 14,
+          "rect": [
+            768,
+            128,
+            128,
+            128
+          ],
+          "artRect": [
+            784,
+            144,
+            96,
+            96
+          ],
+          "origin": [
+            64,
+            104
+          ],
+          "source": {
+            "member": "Rift Garden/Spritesheets/07-clockwork-door-loop.png",
+            "rect": [
+              192,
+              0,
+              96,
+              96
+            ]
+          },
+          "sourceRgbaSha256": "b8d213765db3edd1d82f0600acc7bfb20e59c4baf18496e2440001d842fc41c0",
+          "transparent": false
+        },
+        {
+          "index": 15,
+          "rect": [
+            896,
+            128,
+            128,
+            128
+          ],
+          "artRect": [
+            912,
+            144,
+            96,
+            96
+          ],
+          "origin": [
+            64,
+            104
+          ],
+          "source": {
+            "member": "Rift Garden/Spritesheets/07-clockwork-door-loop.png",
+            "rect": [
+              288,
+              0,
+              96,
+              96
+            ]
+          },
+          "sourceRgbaSha256": "9c8c53618f294bf49ec106023509f7ef756a220c02b1a9515fd7be0c6396c412",
+          "transparent": false
+        },
+        {
+          "index": 16,
+          "rect": [
+            0,
+            256,
+            128,
+            128
+          ],
+          "artRect": [
+            16,
+            272,
+            96,
+            96
+          ],
+          "origin": [
+            64,
+            104
+          ],
+          "source": {
+            "member": "Rift Garden/Spritesheets/07-clockwork-door-loop.png",
+            "rect": [
+              384,
+              0,
+              96,
+              96
+            ]
+          },
+          "sourceRgbaSha256": "7be88c33b8d9a757878aa93a919e22c481c80a7402f50736a5757af690983436",
+          "transparent": false
+        },
+        {
+          "index": 17,
+          "rect": [
+            128,
+            256,
+            128,
+            128
+          ],
+          "artRect": [
+            144,
+            272,
+            96,
+            96
+          ],
+          "origin": [
+            64,
+            104
+          ],
+          "source": {
+            "member": "Rift Garden/Spritesheets/07-clockwork-door-loop.png",
+            "rect": [
+              480,
+              0,
+              96,
+              96
+            ]
+          },
+          "sourceRgbaSha256": "f4d0b0437afc5e319e73797f51525570b783eca25273f27f0a697197f50d734d",
+          "transparent": false
+        },
+        {
+          "index": 18,
+          "rect": [
+            256,
+            256,
+            128,
+            128
+          ],
+          "artRect": [
+            272,
+            272,
+            96,
+            96
+          ],
+          "origin": [
+            64,
+            104
+          ],
+          "source": {
+            "member": "Rift Garden/Spritesheets/07-clockwork-door-loop.png",
+            "rect": [
+              576,
+              0,
+              96,
+              96
+            ]
+          },
+          "sourceRgbaSha256": "ed0c4fb4696c6f95ffe3d28ff72cd4b17994468ab0b076c57d98fa5e2cb2b575",
+          "transparent": false
+        },
+        {
+          "index": 19,
+          "rect": [
+            384,
+            256,
+            128,
+            128
+          ],
+          "artRect": [
+            400,
+            272,
+            96,
+            96
+          ],
+          "origin": [
+            64,
+            104
+          ],
+          "source": {
+            "member": "Rift Garden/Spritesheets/07-clockwork-door-loop.png",
+            "rect": [
+              672,
+              0,
+              96,
+              96
+            ]
+          },
+          "sourceRgbaSha256": "35affe1304b65c0f5a58df213b4165a8aadb73f04102ade8ea820fda6a653a88",
+          "transparent": false
+        },
+        {
+          "index": 20,
+          "rect": [
+            512,
+            256,
+            128,
+            128
+          ],
+          "artRect": [
+            528,
+            272,
+            96,
+            96
+          ],
+          "origin": [
+            64,
+            104
+          ],
+          "source": {
+            "member": "Rift Garden/Spritesheets/07-clockwork-door-loop.png",
+            "rect": [
+              768,
+              0,
+              96,
+              96
+            ]
+          },
+          "sourceRgbaSha256": "eeebbd480a4a4de548878df4cca3f8f341cb5fa8b13160dff6862dfcbe2d2259",
+          "transparent": false
+        },
+        {
+          "index": 21,
+          "rect": [
+            640,
+            256,
+            128,
+            128
+          ],
+          "artRect": [
+            656,
+            272,
+            96,
+            96
+          ],
+          "origin": [
+            64,
+            104
+          ],
+          "source": {
+            "member": "Rift Garden/Spritesheets/07-clockwork-door-loop.png",
+            "rect": [
+              864,
+              0,
+              96,
+              96
+            ]
+          },
+          "sourceRgbaSha256": "16c4e329e9773a6b2050c6116d577169d7b3a2b429ac5a9748d27ca324e5d2cb",
+          "transparent": false
+        },
+        {
+          "index": 22,
+          "rect": [
+            768,
+            256,
+            128,
+            128
+          ],
+          "artRect": [
+            784,
+            272,
+            96,
+            96
+          ],
+          "origin": [
+            64,
+            104
+          ],
+          "source": {
+            "member": "Rift Garden/Spritesheets/07-clockwork-door-loop.png",
+            "rect": [
+              960,
+              0,
+              96,
+              96
+            ]
+          },
+          "sourceRgbaSha256": "f54e9a36fc2071cf27983bdc866ab7bb88d8fa751b4e37f72eb6dbb74a8c001f",
+          "transparent": false
+        },
+        {
+          "index": 23,
+          "rect": [
+            896,
+            256,
+            128,
+            128
+          ],
+          "artRect": [
+            912,
+            272,
+            96,
+            96
+          ],
+          "origin": [
+            64,
+            104
+          ],
+          "source": {
+            "member": "Rift Garden/Spritesheets/07-clockwork-door-loop.png",
+            "rect": [
+              1056,
+              0,
+              96,
+              96
+            ]
+          },
+          "sourceRgbaSha256": "962c75cadc76f22a3a0c8d956f583a4c5ebe3d8f0ba126aa665cd7aa835a3e40",
+          "transparent": false
+        },
+        {
+          "index": 24,
+          "rect": [
+            0,
+            384,
+            128,
+            128
+          ],
+          "artRect": [
+            16,
+            400,
+            96,
+            96
+          ],
+          "origin": [
+            64,
+            104
+          ],
+          "source": {
+            "member": "Rift Garden/Spritesheets/07-clockwork-door-loop.png",
+            "rect": [
+              1152,
+              0,
+              96,
+              96
+            ]
+          },
+          "sourceRgbaSha256": "cb6738fde591d430ed8b1ede24c6653f942d446e59779f641a3706bf84815359",
+          "transparent": false
+        },
+        {
+          "index": 25,
+          "rect": [
+            128,
+            384,
+            128,
+            128
+          ],
+          "artRect": [
+            144,
+            400,
+            96,
+            96
+          ],
+          "origin": [
+            64,
+            104
+          ],
+          "source": {
+            "member": "Rift Garden/Spritesheets/07-clockwork-door-loop.png",
+            "rect": [
+              1248,
+              0,
+              96,
+              96
+            ]
+          },
+          "sourceRgbaSha256": "2ea7fc2f67a9f5f36818977b707bd9201a57aac34687ad3db94686826c1e5c18",
+          "transparent": false
+        },
+        {
+          "index": 26,
+          "rect": [
+            256,
+            384,
+            128,
+            128
+          ],
+          "artRect": [
+            272,
+            400,
+            96,
+            96
+          ],
+          "origin": [
+            64,
+            104
+          ],
+          "source": {
+            "member": "Rift Garden/Spritesheets/07-clockwork-door-loop.png",
+            "rect": [
+              1344,
+              0,
+              96,
+              96
+            ]
+          },
+          "sourceRgbaSha256": "3e0e47bf315dde5f972c2c0e0085c069f2892504fafea975eeaab99986c91912",
+          "transparent": false
+        },
+        {
+          "index": 27,
+          "rect": [
+            384,
+            384,
+            128,
+            128
+          ],
+          "artRect": [
+            400,
+            400,
+            96,
+            96
+          ],
+          "origin": [
+            64,
+            104
+          ],
+          "source": {
+            "member": "Rift Garden/Spritesheets/07-clockwork-door-loop.png",
+            "rect": [
+              1440,
+              0,
+              96,
+              96
+            ]
+          },
+          "sourceRgbaSha256": "6d7a641b30470b867d26bf2725681f89826bf96a1405c917e4b374a6ac559f00",
+          "transparent": false
+        },
+        {
+          "index": 28,
+          "rect": [
+            512,
+            384,
+            128,
+            128
+          ],
+          "artRect": [
+            528,
+            400,
+            96,
+            96
+          ],
+          "origin": [
+            64,
+            104
+          ],
+          "source": {
+            "member": "Rift Garden/Spritesheets/07-clockwork-door-loop.png",
+            "rect": [
+              1536,
+              0,
+              96,
+              96
+            ]
+          },
+          "sourceRgbaSha256": "9b8ae0104736ad8412b2f49e829144ec6eb45c1ec6cc543bf3d247ec66eb75bd",
+          "transparent": false
+        },
+        {
+          "index": 29,
+          "rect": [
+            640,
+            384,
+            128,
+            128
+          ],
+          "artRect": [
+            656,
+            400,
+            96,
+            96
+          ],
+          "origin": [
+            64,
+            104
+          ],
+          "source": {
+            "member": "Rift Garden/Spritesheets/07-clockwork-door-loop.png",
+            "rect": [
+              1632,
+              0,
+              96,
+              96
+            ]
+          },
+          "sourceRgbaSha256": "57f95dff0d9fa98415dc1627c64f8d5625e8eafb7722fc98d1e13726d3bda88c",
+          "transparent": false
+        },
+        {
+          "index": 30,
+          "rect": [
+            768,
+            384,
+            128,
+            128
+          ],
+          "artRect": [
+            784,
+            400,
+            96,
+            96
+          ],
+          "origin": [
+            64,
+            104
+          ],
+          "source": {
+            "member": "Rift Garden/Spritesheets/07-clockwork-door-loop.png",
+            "rect": [
+              1728,
+              0,
+              96,
+              96
+            ]
+          },
+          "sourceRgbaSha256": "449aace7e1b4174341841e46f1baa28b803f0bbf40ffb4323686f51030376afe",
+          "transparent": false
+        },
+        {
+          "index": 31,
+          "rect": [
+            896,
+            384,
+            128,
+            128
+          ],
+          "artRect": [
+            912,
+            400,
+            96,
+            96
+          ],
+          "origin": [
+            64,
+            104
+          ],
+          "source": {
+            "member": "Rift Garden/Spritesheets/07-clockwork-door-loop.png",
+            "rect": [
+              1824,
+              0,
+              96,
+              96
+            ]
+          },
+          "sourceRgbaSha256": "7967cc94aec94fbb62a993db5f57499901ae399bf7ba2c0c0bf233ce79e1c46a",
+          "transparent": false
+        },
+        {
+          "index": 32,
+          "rect": [
+            0,
+            512,
+            128,
+            128
+          ],
+          "artRect": [
+            16,
+            528,
+            96,
+            96
+          ],
+          "origin": [
+            64,
+            104
+          ],
+          "source": {
+            "member": "Rift Garden/Spritesheets/07-clockwork-door-loop.png",
+            "rect": [
+              1920,
+              0,
+              96,
+              96
+            ]
+          },
+          "sourceRgbaSha256": "11d7b83a5298a7f761f71dbe5de18a33d965f2a6c57e0801f2dd902350e6dd5a",
+          "transparent": false
+        },
+        {
+          "index": 33,
+          "rect": [
+            128,
+            512,
+            128,
+            128
+          ],
+          "artRect": [
+            144,
+            528,
+            96,
+            96
+          ],
+          "origin": [
+            64,
+            104
+          ],
+          "source": {
+            "member": "Rift Garden/Spritesheets/07-clockwork-door-loop.png",
+            "rect": [
+              2016,
+              0,
+              96,
+              96
+            ]
+          },
+          "sourceRgbaSha256": "636d5a2272e3a96ded2b4c8906aa6687d56d1f06d3bf60397254c83265cb2b8c",
+          "transparent": false
+        },
+        {
+          "index": 34,
+          "rect": [
+            256,
+            512,
+            128,
+            128
+          ],
+          "artRect": [
+            272,
+            528,
+            96,
+            96
+          ],
+          "origin": [
+            64,
+            104
+          ],
+          "source": {
+            "member": "Rift Garden/Spritesheets/07-clockwork-door-loop.png",
+            "rect": [
+              2112,
+              0,
+              96,
+              96
+            ]
+          },
+          "sourceRgbaSha256": "6f784d4d89d17287c9c8ba8da1d20046e18e2b0644d963c16926a5413cc9664e",
+          "transparent": false
+        },
+        {
+          "index": 35,
+          "rect": [
+            384,
+            512,
+            128,
+            128
+          ],
+          "artRect": [
+            400,
+            528,
+            96,
+            96
+          ],
+          "origin": [
+            64,
+            104
+          ],
+          "source": {
+            "member": "Rift Garden/Spritesheets/07-clockwork-door-loop.png",
+            "rect": [
+              2208,
+              0,
+              96,
+              96
+            ]
+          },
+          "sourceRgbaSha256": "596257bfe37108ae16416ee0c1b3341888b451160422a1bebfa5429c6617fcce",
+          "transparent": false
+        },
+        {
+          "index": 36,
+          "rect": [
+            512,
+            512,
+            128,
+            128
+          ],
+          "artRect": [
+            528,
+            528,
+            96,
+            96
+          ],
+          "origin": [
+            64,
+            104
+          ],
+          "source": {
+            "member": "Rift Garden/Spritesheets/07-clockwork-door-close.png",
+            "rect": [
+              0,
+              0,
+              96,
+              96
+            ]
+          },
+          "sourceRgbaSha256": "20414c21d5a2e83138857e0561a2409e7112fda2b9dea13f2e0f5f9c9955356a",
+          "transparent": false
+        },
+        {
+          "index": 37,
+          "rect": [
+            640,
+            512,
+            128,
+            128
+          ],
+          "artRect": [
+            656,
+            528,
+            96,
+            96
+          ],
+          "origin": [
+            64,
+            104
+          ],
+          "source": {
+            "member": "Rift Garden/Spritesheets/07-clockwork-door-close.png",
+            "rect": [
+              96,
+              0,
+              96,
+              96
+            ]
+          },
+          "sourceRgbaSha256": "ddfb712157ec9ff62f8fdab19b019fcded6e5c5d22f82bb2e647cf22788b0047",
+          "transparent": false
+        },
+        {
+          "index": 38,
+          "rect": [
+            768,
+            512,
+            128,
+            128
+          ],
+          "artRect": [
+            784,
+            528,
+            96,
+            96
+          ],
+          "origin": [
+            64,
+            104
+          ],
+          "source": {
+            "member": "Rift Garden/Spritesheets/07-clockwork-door-close.png",
+            "rect": [
+              192,
+              0,
+              96,
+              96
+            ]
+          },
+          "sourceRgbaSha256": "b8d213765db3edd1d82f0600acc7bfb20e59c4baf18496e2440001d842fc41c0",
+          "transparent": false
+        },
+        {
+          "index": 39,
+          "rect": [
+            896,
+            512,
+            128,
+            128
+          ],
+          "artRect": [
+            912,
+            528,
+            96,
+            96
+          ],
+          "origin": [
+            64,
+            104
+          ],
+          "source": {
+            "member": "Rift Garden/Spritesheets/07-clockwork-door-close.png",
+            "rect": [
+              288,
+              0,
+              96,
+              96
+            ]
+          },
+          "sourceRgbaSha256": "757afc904d0a8cf311bf41ae25f1e044a1a748462bad3b69088a7acf11ae30b4",
+          "transparent": false
+        },
+        {
+          "index": 40,
+          "rect": [
+            0,
+            640,
+            128,
+            128
+          ],
+          "artRect": [
+            16,
+            656,
+            96,
+            96
+          ],
+          "origin": [
+            64,
+            104
+          ],
+          "source": {
+            "member": "Rift Garden/Spritesheets/07-clockwork-door-close.png",
+            "rect": [
+              384,
+              0,
+              96,
+              96
+            ]
+          },
+          "sourceRgbaSha256": "01e229240047ff0236e0fef451a85b0f9020382ffbac1c6283791b35bbf7f252",
+          "transparent": false
+        },
+        {
+          "index": 41,
+          "rect": [
+            128,
+            640,
+            128,
+            128
+          ],
+          "artRect": [
+            144,
+            656,
+            96,
+            96
+          ],
+          "origin": [
+            64,
+            104
+          ],
+          "source": {
+            "member": "Rift Garden/Spritesheets/07-clockwork-door-close.png",
+            "rect": [
+              480,
+              0,
+              96,
+              96
+            ]
+          },
+          "sourceRgbaSha256": "7a4d7fe653d299b6f891ab964a3ffecca821c5d5024389bc4aea44be18d001da",
+          "transparent": false
+        },
+        {
+          "index": 42,
+          "rect": [
+            256,
+            640,
+            128,
+            128
+          ],
+          "artRect": [
+            272,
+            656,
+            96,
+            96
+          ],
+          "origin": [
+            64,
+            104
+          ],
+          "source": {
+            "member": "Rift Garden/Spritesheets/07-clockwork-door-close.png",
+            "rect": [
+              576,
+              0,
+              96,
+              96
+            ]
+          },
+          "sourceRgbaSha256": "432f2cf7c8a0789f1d035d78163be4673f2ada672a417744b98b5d7d82831a47",
+          "transparent": false
+        },
+        {
+          "index": 43,
+          "rect": [
+            384,
+            640,
+            128,
+            128
+          ],
+          "artRect": [
+            400,
+            656,
+            96,
+            96
+          ],
+          "origin": [
+            64,
+            104
+          ],
+          "source": {
+            "member": "Rift Garden/Spritesheets/07-clockwork-door-close.png",
+            "rect": [
+              672,
+              0,
+              96,
+              96
+            ]
+          },
+          "sourceRgbaSha256": "88c6bee2a94a21b8faa133fac9802f70ec3b2586fc15d2e0ad5d5b4b1565e1ad",
+          "transparent": false
+        },
+        {
+          "index": 44,
+          "rect": [
+            512,
+            640,
+            128,
+            128
+          ],
+          "artRect": [
+            528,
+            656,
+            96,
+            96
+          ],
+          "origin": [
+            64,
+            104
+          ],
+          "source": {
+            "member": "Rift Garden/Spritesheets/07-clockwork-door-close.png",
+            "rect": [
+              768,
+              0,
+              96,
+              96
+            ]
+          },
+          "sourceRgbaSha256": "853ba76f24303223543e037ee1b19b9974c909c9816e78eb38cad7e94ccab05c",
+          "transparent": false
+        },
+        {
+          "index": 45,
+          "rect": [
+            640,
+            640,
+            128,
+            128
+          ],
+          "artRect": [
+            656,
+            656,
+            96,
+            96
+          ],
+          "origin": [
+            64,
+            104
+          ],
+          "source": {
+            "member": "Rift Garden/Spritesheets/07-clockwork-door-close.png",
+            "rect": [
+              864,
+              0,
+              96,
+              96
+            ]
+          },
+          "sourceRgbaSha256": "a44a62b1ff2a338d9b3797bbf7060bc693ed26b06351d3f7164074ad86aaca7b",
+          "transparent": false
+        },
+        {
+          "index": 46,
+          "rect": [
+            768,
+            640,
+            128,
+            128
+          ],
+          "artRect": [
+            784,
+            656,
+            96,
+            96
+          ],
+          "origin": [
+            64,
+            104
+          ],
+          "source": {
+            "member": "Rift Garden/Spritesheets/07-clockwork-door-close.png",
+            "rect": [
+              960,
+              0,
+              96,
+              96
+            ]
+          },
+          "sourceRgbaSha256": "bca62a7c2f70e8d71da3f3dcdce7ca5f832180a54687c12f2fc90a8b015acdc4",
+          "transparent": false
+        },
+        {
+          "index": 47,
+          "rect": [
+            896,
+            640,
+            128,
+            128
+          ],
+          "artRect": [
+            912,
+            656,
+            96,
+            96
+          ],
+          "origin": [
+            64,
+            104
+          ],
+          "source": {
+            "member": "Rift Garden/Spritesheets/07-clockwork-door-close.png",
+            "rect": [
+              1056,
+              0,
+              96,
+              96
+            ]
+          },
+          "sourceRgbaSha256": "1f525fc76687bc31eed98e3560fa8ac60df50c8fd4c1c08a49b71e413db2085c",
+          "transparent": false
+        }
+      ],
+      "clips": [
+        {
+          "name": "Abertura",
+          "firstFrame": 0,
+          "count": 12,
+          "loop": false,
+          "durationsMs": [
+            60,
+            60,
+            60,
+            60,
+            60,
+            60,
+            60,
+            60,
+            60,
+            60,
+            60,
+            60
+          ],
+          "representative": 0
+        },
+        {
+          "name": "Ativo",
+          "firstFrame": 12,
+          "count": 24,
+          "loop": true,
+          "durationsMs": [
+            80,
+            80,
+            80,
+            80,
+            80,
+            80,
+            80,
+            80,
+            80,
+            80,
+            80,
+            80,
+            80,
+            80,
+            80,
+            80,
+            80,
+            80,
+            80,
+            80,
+            80,
+            80,
+            80,
+            80
+          ],
+          "representative": 0
+        },
+        {
+          "name": "Fechamento",
+          "firstFrame": 36,
+          "count": 12,
+          "loop": false,
+          "durationsMs": [
+            60,
+            60,
+            60,
+            60,
+            60,
+            60,
+            60,
+            60,
+            60,
+            60,
+            60,
+            60
+          ],
+          "representative": 0
+        }
+      ]
+    },
+    "file": "/assets/files/vfx-portais-travessia/vfx-travessia-portao-de-engrenagens.zip",
+    "preview": "/assets/files/vfx-portais-travessia/vfx-travessia-portao-de-engrenagens.webp",
+    "bytes": 80234,
+    "sha256": "66cbd124888281c58c47a9edb37e83f60298b74c3946524ae914aaf9227b16bb",
+    "previewSha256": "e5ceca1a795bbc11b17ad774457290a51f06d585832fcd56a8406b5206e8bee5",
+    "membersSha256": {
+      "atlas.png": "0559b527caed7b122046a143e3d084485092e493c29f9f28e8cbd7e9fc98fb28",
+      "manifesto.json": "0b0200cff09815435a931516fb86315cbe6b11aba2f3353357e3b5f9f2286fbb",
+      "CREDITOS.txt": "c879dddbb0202e15f6e1eda65e5c9bb337378251175d5adb57317c0a09f3589c",
+      "LICENSE.txt": "086f16798c5ee064a8afeffe9728db3d6f3e8eac1f4ca9ee04c795988f1267e7",
+      "LEIA-ME.txt": "8214e1c88e1d5dea7e868c71f47df8dce70956e8a0a5f2953da1355566a1ef8a"
+    }
+  },
+  {
+    "slug": "vfx-travessia-passagem-de-coral",
+    "title": "Passagem de coral com bolhas",
+    "category": "vfx",
+    "kind": "portrait-atlas",
+    "author": "hlemrawash",
+    "authorUrl": "https://handpress.itch.io/",
+    "sourceUrl": "https://handpress.itch.io/rift-garden-20-animated-pixel-portals",
+    "sourceTitle": "Rift Garden — 20 Animated Pixel Portals",
+    "sourceFilename": "Rift-Garden-20-Animated-Portals.zip",
+    "sourceSha256": "f3c34ed724b2ca3385ac1ca73e01e941efa6d9f157cb5aba54a3cfae0e1f9f98",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "authorNoGenerativeAI": true,
+    "studioTested": false,
+    "authorNotes": [
+      "Tempos originais: abertura 12 × 60 ms, ativo 24 × 80 ms e fechamento 12 × 60 ms. Abrir termina em Ativo[0]; começar o fechamento no limite do ciclo evita salto visual.",
+      "A obra fonte é arte original CC0 publicada por HandPress (hlemrawash), com receita procedural opcional e declaração de que não usou IA generativa. O pacote Roblox não usa receitas, códigos, GIFs ou HTML upstream."
+    ],
+    "changes": "Quadros originais preservados pixel a pixel; reempacotamento em grade com margens transparentes.",
+    "mediaFilename": "atlas.png",
+    "mediaSha256": "3f5339c116631e0cb88f47d9c87adec8aeda7a979afc0c5b117cc61fd3c6a609",
+    "media": {
+      "width": 1024,
+      "height": 768,
+      "cell": [
+        128,
+        128
+      ],
+      "gutter": 16,
+      "columns": 8,
+      "rows": 6,
+      "frames": [
+        {
+          "index": 0,
+          "rect": [
+            0,
+            0,
+            128,
+            128
+          ],
+          "artRect": [
+            16,
+            16,
+            96,
+            96
+          ],
+          "origin": [
+            64,
+            104
+          ],
+          "source": {
+            "member": "Rift Garden/Spritesheets/15-coral-passage-open.png",
+            "rect": [
+              0,
+              0,
+              96,
+              96
+            ]
+          },
+          "sourceRgbaSha256": "917dbe7a7c802365a4d1b3c60a50ae7ffc56944e4a98562bdbf88052e0dec55c",
+          "transparent": false
+        },
+        {
+          "index": 1,
+          "rect": [
+            128,
+            0,
+            128,
+            128
+          ],
+          "artRect": [
+            144,
+            16,
+            96,
+            96
+          ],
+          "origin": [
+            64,
+            104
+          ],
+          "source": {
+            "member": "Rift Garden/Spritesheets/15-coral-passage-open.png",
+            "rect": [
+              96,
+              0,
+              96,
+              96
+            ]
+          },
+          "sourceRgbaSha256": "e5beb76112d4b4b33c379080b199370354d6ce85571398c2cf6ece923743a1b1",
+          "transparent": false
+        },
+        {
+          "index": 2,
+          "rect": [
+            256,
+            0,
+            128,
+            128
+          ],
+          "artRect": [
+            272,
+            16,
+            96,
+            96
+          ],
+          "origin": [
+            64,
+            104
+          ],
+          "source": {
+            "member": "Rift Garden/Spritesheets/15-coral-passage-open.png",
+            "rect": [
+              192,
+              0,
+              96,
+              96
+            ]
+          },
+          "sourceRgbaSha256": "d7a8c338d0e08947b2cee42643000d187e6dac1354e149a06efede944a594c9f",
+          "transparent": false
+        },
+        {
+          "index": 3,
+          "rect": [
+            384,
+            0,
+            128,
+            128
+          ],
+          "artRect": [
+            400,
+            16,
+            96,
+            96
+          ],
+          "origin": [
+            64,
+            104
+          ],
+          "source": {
+            "member": "Rift Garden/Spritesheets/15-coral-passage-open.png",
+            "rect": [
+              288,
+              0,
+              96,
+              96
+            ]
+          },
+          "sourceRgbaSha256": "21e0c6f3aa12ba07b30c9fc14d66fc8c58a4d3972b21b903a7620e39559c1519",
+          "transparent": false
+        },
+        {
+          "index": 4,
+          "rect": [
+            512,
+            0,
+            128,
+            128
+          ],
+          "artRect": [
+            528,
+            16,
+            96,
+            96
+          ],
+          "origin": [
+            64,
+            104
+          ],
+          "source": {
+            "member": "Rift Garden/Spritesheets/15-coral-passage-open.png",
+            "rect": [
+              384,
+              0,
+              96,
+              96
+            ]
+          },
+          "sourceRgbaSha256": "179a24bc9cd150ee952cbb5bea47836318daab95c379e7212ee549989d9a00c6",
+          "transparent": false
+        },
+        {
+          "index": 5,
+          "rect": [
+            640,
+            0,
+            128,
+            128
+          ],
+          "artRect": [
+            656,
+            16,
+            96,
+            96
+          ],
+          "origin": [
+            64,
+            104
+          ],
+          "source": {
+            "member": "Rift Garden/Spritesheets/15-coral-passage-open.png",
+            "rect": [
+              480,
+              0,
+              96,
+              96
+            ]
+          },
+          "sourceRgbaSha256": "8f6dda59eecc6fc5e651bdf89a53348952188966f19f17a4e98b04ec0e8c1665",
+          "transparent": false
+        },
+        {
+          "index": 6,
+          "rect": [
+            768,
+            0,
+            128,
+            128
+          ],
+          "artRect": [
+            784,
+            16,
+            96,
+            96
+          ],
+          "origin": [
+            64,
+            104
+          ],
+          "source": {
+            "member": "Rift Garden/Spritesheets/15-coral-passage-open.png",
+            "rect": [
+              576,
+              0,
+              96,
+              96
+            ]
+          },
+          "sourceRgbaSha256": "69135a125e3fbb80a967624f134e1d65f0c9b877c0f7f1410722567f3f6899a6",
+          "transparent": false
+        },
+        {
+          "index": 7,
+          "rect": [
+            896,
+            0,
+            128,
+            128
+          ],
+          "artRect": [
+            912,
+            16,
+            96,
+            96
+          ],
+          "origin": [
+            64,
+            104
+          ],
+          "source": {
+            "member": "Rift Garden/Spritesheets/15-coral-passage-open.png",
+            "rect": [
+              672,
+              0,
+              96,
+              96
+            ]
+          },
+          "sourceRgbaSha256": "eb65cdd501a96ac95cc0f968465d2ed107c55e57ccd913fbd7900e461fe0b6f8",
+          "transparent": false
+        },
+        {
+          "index": 8,
+          "rect": [
+            0,
+            128,
+            128,
+            128
+          ],
+          "artRect": [
+            16,
+            144,
+            96,
+            96
+          ],
+          "origin": [
+            64,
+            104
+          ],
+          "source": {
+            "member": "Rift Garden/Spritesheets/15-coral-passage-open.png",
+            "rect": [
+              768,
+              0,
+              96,
+              96
+            ]
+          },
+          "sourceRgbaSha256": "eab00bf1385f373584c45116aee67073a13ff6f7064862e158a030b70e843cb6",
+          "transparent": false
+        },
+        {
+          "index": 9,
+          "rect": [
+            128,
+            128,
+            128,
+            128
+          ],
+          "artRect": [
+            144,
+            144,
+            96,
+            96
+          ],
+          "origin": [
+            64,
+            104
+          ],
+          "source": {
+            "member": "Rift Garden/Spritesheets/15-coral-passage-open.png",
+            "rect": [
+              864,
+              0,
+              96,
+              96
+            ]
+          },
+          "sourceRgbaSha256": "73cf744ba2cea11dd71e86a62830fd20715d3b3ac01d6a424feb29de4bc7c7aa",
+          "transparent": false
+        },
+        {
+          "index": 10,
+          "rect": [
+            256,
+            128,
+            128,
+            128
+          ],
+          "artRect": [
+            272,
+            144,
+            96,
+            96
+          ],
+          "origin": [
+            64,
+            104
+          ],
+          "source": {
+            "member": "Rift Garden/Spritesheets/15-coral-passage-open.png",
+            "rect": [
+              960,
+              0,
+              96,
+              96
+            ]
+          },
+          "sourceRgbaSha256": "a542d99df611f72b8f61e4015ac8bc48ed9646b90ccba44f0602d2d9f7a51030",
+          "transparent": false
+        },
+        {
+          "index": 11,
+          "rect": [
+            384,
+            128,
+            128,
+            128
+          ],
+          "artRect": [
+            400,
+            144,
+            96,
+            96
+          ],
+          "origin": [
+            64,
+            104
+          ],
+          "source": {
+            "member": "Rift Garden/Spritesheets/15-coral-passage-open.png",
+            "rect": [
+              1056,
+              0,
+              96,
+              96
+            ]
+          },
+          "sourceRgbaSha256": "73a40a0d52434b44b7372f8aa7e30fd652790e21f5fc8750a6ddca65bc38bab2",
+          "transparent": false
+        },
+        {
+          "index": 12,
+          "rect": [
+            512,
+            128,
+            128,
+            128
+          ],
+          "artRect": [
+            528,
+            144,
+            96,
+            96
+          ],
+          "origin": [
+            64,
+            104
+          ],
+          "source": {
+            "member": "Rift Garden/Spritesheets/15-coral-passage-loop.png",
+            "rect": [
+              0,
+              0,
+              96,
+              96
+            ]
+          },
+          "sourceRgbaSha256": "73a40a0d52434b44b7372f8aa7e30fd652790e21f5fc8750a6ddca65bc38bab2",
+          "transparent": false
+        },
+        {
+          "index": 13,
+          "rect": [
+            640,
+            128,
+            128,
+            128
+          ],
+          "artRect": [
+            656,
+            144,
+            96,
+            96
+          ],
+          "origin": [
+            64,
+            104
+          ],
+          "source": {
+            "member": "Rift Garden/Spritesheets/15-coral-passage-loop.png",
+            "rect": [
+              96,
+              0,
+              96,
+              96
+            ]
+          },
+          "sourceRgbaSha256": "8dc194ec17a5981a7fa65469d4887e9593f21c5830db7b12c0a8c351871c837d",
+          "transparent": false
+        },
+        {
+          "index": 14,
+          "rect": [
+            768,
+            128,
+            128,
+            128
+          ],
+          "artRect": [
+            784,
+            144,
+            96,
+            96
+          ],
+          "origin": [
+            64,
+            104
+          ],
+          "source": {
+            "member": "Rift Garden/Spritesheets/15-coral-passage-loop.png",
+            "rect": [
+              192,
+              0,
+              96,
+              96
+            ]
+          },
+          "sourceRgbaSha256": "b9d81969ab30501d7f9d89c9e4acfc5a82206c633837c0f6ce10078a61de6503",
+          "transparent": false
+        },
+        {
+          "index": 15,
+          "rect": [
+            896,
+            128,
+            128,
+            128
+          ],
+          "artRect": [
+            912,
+            144,
+            96,
+            96
+          ],
+          "origin": [
+            64,
+            104
+          ],
+          "source": {
+            "member": "Rift Garden/Spritesheets/15-coral-passage-loop.png",
+            "rect": [
+              288,
+              0,
+              96,
+              96
+            ]
+          },
+          "sourceRgbaSha256": "a8825451ec805832e6967122672d738fc197b9ca3a0fb48892b5765158f6d800",
+          "transparent": false
+        },
+        {
+          "index": 16,
+          "rect": [
+            0,
+            256,
+            128,
+            128
+          ],
+          "artRect": [
+            16,
+            272,
+            96,
+            96
+          ],
+          "origin": [
+            64,
+            104
+          ],
+          "source": {
+            "member": "Rift Garden/Spritesheets/15-coral-passage-loop.png",
+            "rect": [
+              384,
+              0,
+              96,
+              96
+            ]
+          },
+          "sourceRgbaSha256": "b594dc9b1bcf1f19a460cec3dcc186efd2efaa13a53ac80641333aadeb9d0241",
+          "transparent": false
+        },
+        {
+          "index": 17,
+          "rect": [
+            128,
+            256,
+            128,
+            128
+          ],
+          "artRect": [
+            144,
+            272,
+            96,
+            96
+          ],
+          "origin": [
+            64,
+            104
+          ],
+          "source": {
+            "member": "Rift Garden/Spritesheets/15-coral-passage-loop.png",
+            "rect": [
+              480,
+              0,
+              96,
+              96
+            ]
+          },
+          "sourceRgbaSha256": "529ab839988ba2899e5ad7d687d2b0e53835a74f1d0c691116bf3b0199530e70",
+          "transparent": false
+        },
+        {
+          "index": 18,
+          "rect": [
+            256,
+            256,
+            128,
+            128
+          ],
+          "artRect": [
+            272,
+            272,
+            96,
+            96
+          ],
+          "origin": [
+            64,
+            104
+          ],
+          "source": {
+            "member": "Rift Garden/Spritesheets/15-coral-passage-loop.png",
+            "rect": [
+              576,
+              0,
+              96,
+              96
+            ]
+          },
+          "sourceRgbaSha256": "6cbf0728885d58d869ee7ca50e25a6689bd0e4fa964240a6ccb2ccc4173004f0",
+          "transparent": false
+        },
+        {
+          "index": 19,
+          "rect": [
+            384,
+            256,
+            128,
+            128
+          ],
+          "artRect": [
+            400,
+            272,
+            96,
+            96
+          ],
+          "origin": [
+            64,
+            104
+          ],
+          "source": {
+            "member": "Rift Garden/Spritesheets/15-coral-passage-loop.png",
+            "rect": [
+              672,
+              0,
+              96,
+              96
+            ]
+          },
+          "sourceRgbaSha256": "41688432a5c6e312a40124fd0d477a6e872f8c43e3e73e51fb5d8dbedeeed0f0",
+          "transparent": false
+        },
+        {
+          "index": 20,
+          "rect": [
+            512,
+            256,
+            128,
+            128
+          ],
+          "artRect": [
+            528,
+            272,
+            96,
+            96
+          ],
+          "origin": [
+            64,
+            104
+          ],
+          "source": {
+            "member": "Rift Garden/Spritesheets/15-coral-passage-loop.png",
+            "rect": [
+              768,
+              0,
+              96,
+              96
+            ]
+          },
+          "sourceRgbaSha256": "b9d648cb7b74fbd28766a688bfca9c3676dcedd6e418364dcea583cc79d088b9",
+          "transparent": false
+        },
+        {
+          "index": 21,
+          "rect": [
+            640,
+            256,
+            128,
+            128
+          ],
+          "artRect": [
+            656,
+            272,
+            96,
+            96
+          ],
+          "origin": [
+            64,
+            104
+          ],
+          "source": {
+            "member": "Rift Garden/Spritesheets/15-coral-passage-loop.png",
+            "rect": [
+              864,
+              0,
+              96,
+              96
+            ]
+          },
+          "sourceRgbaSha256": "e761343d5207e5b1509701e4b3d498e29db5681cf3b353187399c8fe12e8f76e",
+          "transparent": false
+        },
+        {
+          "index": 22,
+          "rect": [
+            768,
+            256,
+            128,
+            128
+          ],
+          "artRect": [
+            784,
+            272,
+            96,
+            96
+          ],
+          "origin": [
+            64,
+            104
+          ],
+          "source": {
+            "member": "Rift Garden/Spritesheets/15-coral-passage-loop.png",
+            "rect": [
+              960,
+              0,
+              96,
+              96
+            ]
+          },
+          "sourceRgbaSha256": "c6b2fd5de448d94e3c1b5416990262486c0a11995fe10c842f5ca38671d13a01",
+          "transparent": false
+        },
+        {
+          "index": 23,
+          "rect": [
+            896,
+            256,
+            128,
+            128
+          ],
+          "artRect": [
+            912,
+            272,
+            96,
+            96
+          ],
+          "origin": [
+            64,
+            104
+          ],
+          "source": {
+            "member": "Rift Garden/Spritesheets/15-coral-passage-loop.png",
+            "rect": [
+              1056,
+              0,
+              96,
+              96
+            ]
+          },
+          "sourceRgbaSha256": "50a49c20c90b33ef6fc9d792ff4f01cbf3e614af1fc011d70c1239c2db46eeed",
+          "transparent": false
+        },
+        {
+          "index": 24,
+          "rect": [
+            0,
+            384,
+            128,
+            128
+          ],
+          "artRect": [
+            16,
+            400,
+            96,
+            96
+          ],
+          "origin": [
+            64,
+            104
+          ],
+          "source": {
+            "member": "Rift Garden/Spritesheets/15-coral-passage-loop.png",
+            "rect": [
+              1152,
+              0,
+              96,
+              96
+            ]
+          },
+          "sourceRgbaSha256": "fef0cbb78a39a508c2bce1134ed4806481a62d5b198ab0f1c3cb5560b01fbb95",
+          "transparent": false
+        },
+        {
+          "index": 25,
+          "rect": [
+            128,
+            384,
+            128,
+            128
+          ],
+          "artRect": [
+            144,
+            400,
+            96,
+            96
+          ],
+          "origin": [
+            64,
+            104
+          ],
+          "source": {
+            "member": "Rift Garden/Spritesheets/15-coral-passage-loop.png",
+            "rect": [
+              1248,
+              0,
+              96,
+              96
+            ]
+          },
+          "sourceRgbaSha256": "5ffce11a0d43b15c1eebfa57c8bdb5b9cbc9ec1ecc4a3b25a37aee12f1baa14c",
+          "transparent": false
+        },
+        {
+          "index": 26,
+          "rect": [
+            256,
+            384,
+            128,
+            128
+          ],
+          "artRect": [
+            272,
+            400,
+            96,
+            96
+          ],
+          "origin": [
+            64,
+            104
+          ],
+          "source": {
+            "member": "Rift Garden/Spritesheets/15-coral-passage-loop.png",
+            "rect": [
+              1344,
+              0,
+              96,
+              96
+            ]
+          },
+          "sourceRgbaSha256": "e7f6e83296d2016288a5af63733fc85e67c3b1d9f8b7fac288f156f89d5df7cd",
+          "transparent": false
+        },
+        {
+          "index": 27,
+          "rect": [
+            384,
+            384,
+            128,
+            128
+          ],
+          "artRect": [
+            400,
+            400,
+            96,
+            96
+          ],
+          "origin": [
+            64,
+            104
+          ],
+          "source": {
+            "member": "Rift Garden/Spritesheets/15-coral-passage-loop.png",
+            "rect": [
+              1440,
+              0,
+              96,
+              96
+            ]
+          },
+          "sourceRgbaSha256": "038fc20193ad394f211c2a0c2e497b5d26c6bdedcce7990f671731befcd504c8",
+          "transparent": false
+        },
+        {
+          "index": 28,
+          "rect": [
+            512,
+            384,
+            128,
+            128
+          ],
+          "artRect": [
+            528,
+            400,
+            96,
+            96
+          ],
+          "origin": [
+            64,
+            104
+          ],
+          "source": {
+            "member": "Rift Garden/Spritesheets/15-coral-passage-loop.png",
+            "rect": [
+              1536,
+              0,
+              96,
+              96
+            ]
+          },
+          "sourceRgbaSha256": "6c3e3d4c597bf991a78d5824c16cc08e14b3c65fc4f0660666e69b4d69f2d90b",
+          "transparent": false
+        },
+        {
+          "index": 29,
+          "rect": [
+            640,
+            384,
+            128,
+            128
+          ],
+          "artRect": [
+            656,
+            400,
+            96,
+            96
+          ],
+          "origin": [
+            64,
+            104
+          ],
+          "source": {
+            "member": "Rift Garden/Spritesheets/15-coral-passage-loop.png",
+            "rect": [
+              1632,
+              0,
+              96,
+              96
+            ]
+          },
+          "sourceRgbaSha256": "ea63e5b8ba541c39663e5b0ec3db11befd4dd97215905ebbe762a484fed54dac",
+          "transparent": false
+        },
+        {
+          "index": 30,
+          "rect": [
+            768,
+            384,
+            128,
+            128
+          ],
+          "artRect": [
+            784,
+            400,
+            96,
+            96
+          ],
+          "origin": [
+            64,
+            104
+          ],
+          "source": {
+            "member": "Rift Garden/Spritesheets/15-coral-passage-loop.png",
+            "rect": [
+              1728,
+              0,
+              96,
+              96
+            ]
+          },
+          "sourceRgbaSha256": "9ea9ce0ee6d6c3d4970534906a9ac84d705883994d02d33ad3c3a38abf2309aa",
+          "transparent": false
+        },
+        {
+          "index": 31,
+          "rect": [
+            896,
+            384,
+            128,
+            128
+          ],
+          "artRect": [
+            912,
+            400,
+            96,
+            96
+          ],
+          "origin": [
+            64,
+            104
+          ],
+          "source": {
+            "member": "Rift Garden/Spritesheets/15-coral-passage-loop.png",
+            "rect": [
+              1824,
+              0,
+              96,
+              96
+            ]
+          },
+          "sourceRgbaSha256": "f3f7b7512e237799c0ae93a0b040f43eeff1cb7f5a8fcdc2ceb8a1602a2135e5",
+          "transparent": false
+        },
+        {
+          "index": 32,
+          "rect": [
+            0,
+            512,
+            128,
+            128
+          ],
+          "artRect": [
+            16,
+            528,
+            96,
+            96
+          ],
+          "origin": [
+            64,
+            104
+          ],
+          "source": {
+            "member": "Rift Garden/Spritesheets/15-coral-passage-loop.png",
+            "rect": [
+              1920,
+              0,
+              96,
+              96
+            ]
+          },
+          "sourceRgbaSha256": "eb65cdd501a96ac95cc0f968465d2ed107c55e57ccd913fbd7900e461fe0b6f8",
+          "transparent": false
+        },
+        {
+          "index": 33,
+          "rect": [
+            128,
+            512,
+            128,
+            128
+          ],
+          "artRect": [
+            144,
+            528,
+            96,
+            96
+          ],
+          "origin": [
+            64,
+            104
+          ],
+          "source": {
+            "member": "Rift Garden/Spritesheets/15-coral-passage-loop.png",
+            "rect": [
+              2016,
+              0,
+              96,
+              96
+            ]
+          },
+          "sourceRgbaSha256": "eab00bf1385f373584c45116aee67073a13ff6f7064862e158a030b70e843cb6",
+          "transparent": false
+        },
+        {
+          "index": 34,
+          "rect": [
+            256,
+            512,
+            128,
+            128
+          ],
+          "artRect": [
+            272,
+            528,
+            96,
+            96
+          ],
+          "origin": [
+            64,
+            104
+          ],
+          "source": {
+            "member": "Rift Garden/Spritesheets/15-coral-passage-loop.png",
+            "rect": [
+              2112,
+              0,
+              96,
+              96
+            ]
+          },
+          "sourceRgbaSha256": "73cf744ba2cea11dd71e86a62830fd20715d3b3ac01d6a424feb29de4bc7c7aa",
+          "transparent": false
+        },
+        {
+          "index": 35,
+          "rect": [
+            384,
+            512,
+            128,
+            128
+          ],
+          "artRect": [
+            400,
+            528,
+            96,
+            96
+          ],
+          "origin": [
+            64,
+            104
+          ],
+          "source": {
+            "member": "Rift Garden/Spritesheets/15-coral-passage-loop.png",
+            "rect": [
+              2208,
+              0,
+              96,
+              96
+            ]
+          },
+          "sourceRgbaSha256": "a542d99df611f72b8f61e4015ac8bc48ed9646b90ccba44f0602d2d9f7a51030",
+          "transparent": false
+        },
+        {
+          "index": 36,
+          "rect": [
+            512,
+            512,
+            128,
+            128
+          ],
+          "artRect": [
+            528,
+            528,
+            96,
+            96
+          ],
+          "origin": [
+            64,
+            104
+          ],
+          "source": {
+            "member": "Rift Garden/Spritesheets/15-coral-passage-close.png",
+            "rect": [
+              0,
+              0,
+              96,
+              96
+            ]
+          },
+          "sourceRgbaSha256": "73a40a0d52434b44b7372f8aa7e30fd652790e21f5fc8750a6ddca65bc38bab2",
+          "transparent": false
+        },
+        {
+          "index": 37,
+          "rect": [
+            640,
+            512,
+            128,
+            128
+          ],
+          "artRect": [
+            656,
+            528,
+            96,
+            96
+          ],
+          "origin": [
+            64,
+            104
+          ],
+          "source": {
+            "member": "Rift Garden/Spritesheets/15-coral-passage-close.png",
+            "rect": [
+              96,
+              0,
+              96,
+              96
+            ]
+          },
+          "sourceRgbaSha256": "8dc194ec17a5981a7fa65469d4887e9593f21c5830db7b12c0a8c351871c837d",
+          "transparent": false
+        },
+        {
+          "index": 38,
+          "rect": [
+            768,
+            512,
+            128,
+            128
+          ],
+          "artRect": [
+            784,
+            528,
+            96,
+            96
+          ],
+          "origin": [
+            64,
+            104
+          ],
+          "source": {
+            "member": "Rift Garden/Spritesheets/15-coral-passage-close.png",
+            "rect": [
+              192,
+              0,
+              96,
+              96
+            ]
+          },
+          "sourceRgbaSha256": "c96d80bd4937190f4dc38c1d1ec47b6f91c4bca219731a7e9283ff4f46ea3805",
+          "transparent": false
+        },
+        {
+          "index": 39,
+          "rect": [
+            896,
+            512,
+            128,
+            128
+          ],
+          "artRect": [
+            912,
+            528,
+            96,
+            96
+          ],
+          "origin": [
+            64,
+            104
+          ],
+          "source": {
+            "member": "Rift Garden/Spritesheets/15-coral-passage-close.png",
+            "rect": [
+              288,
+              0,
+              96,
+              96
+            ]
+          },
+          "sourceRgbaSha256": "a6da035cc0566d1b75fd422c5ba367c8b6b8ec91bad20b15d3eaf2361498a344",
+          "transparent": false
+        },
+        {
+          "index": 40,
+          "rect": [
+            0,
+            640,
+            128,
+            128
+          ],
+          "artRect": [
+            16,
+            656,
+            96,
+            96
+          ],
+          "origin": [
+            64,
+            104
+          ],
+          "source": {
+            "member": "Rift Garden/Spritesheets/15-coral-passage-close.png",
+            "rect": [
+              384,
+              0,
+              96,
+              96
+            ]
+          },
+          "sourceRgbaSha256": "5ff8c783213b4a93ec2ac705f2fa368228bccd05e6537fc3a4de0f76f1378487",
+          "transparent": false
+        },
+        {
+          "index": 41,
+          "rect": [
+            128,
+            640,
+            128,
+            128
+          ],
+          "artRect": [
+            144,
+            656,
+            96,
+            96
+          ],
+          "origin": [
+            64,
+            104
+          ],
+          "source": {
+            "member": "Rift Garden/Spritesheets/15-coral-passage-close.png",
+            "rect": [
+              480,
+              0,
+              96,
+              96
+            ]
+          },
+          "sourceRgbaSha256": "a0880f07fadec61ca459102bd1f3cfe6da0c77364a6c9177459af4aaa96e6e43",
+          "transparent": false
+        },
+        {
+          "index": 42,
+          "rect": [
+            256,
+            640,
+            128,
+            128
+          ],
+          "artRect": [
+            272,
+            656,
+            96,
+            96
+          ],
+          "origin": [
+            64,
+            104
+          ],
+          "source": {
+            "member": "Rift Garden/Spritesheets/15-coral-passage-close.png",
+            "rect": [
+              576,
+              0,
+              96,
+              96
+            ]
+          },
+          "sourceRgbaSha256": "27735ff376113c0a049d4b3b6ace56e6b8e5800e31a922404b4fdfd03d29ad7a",
+          "transparent": false
+        },
+        {
+          "index": 43,
+          "rect": [
+            384,
+            640,
+            128,
+            128
+          ],
+          "artRect": [
+            400,
+            656,
+            96,
+            96
+          ],
+          "origin": [
+            64,
+            104
+          ],
+          "source": {
+            "member": "Rift Garden/Spritesheets/15-coral-passage-close.png",
+            "rect": [
+              672,
+              0,
+              96,
+              96
+            ]
+          },
+          "sourceRgbaSha256": "98d03706b0e9c75442685aa46aa1f528d9025b0aa84b3909cf0d970ab0729fd9",
+          "transparent": false
+        },
+        {
+          "index": 44,
+          "rect": [
+            512,
+            640,
+            128,
+            128
+          ],
+          "artRect": [
+            528,
+            656,
+            96,
+            96
+          ],
+          "origin": [
+            64,
+            104
+          ],
+          "source": {
+            "member": "Rift Garden/Spritesheets/15-coral-passage-close.png",
+            "rect": [
+              768,
+              0,
+              96,
+              96
+            ]
+          },
+          "sourceRgbaSha256": "afd9b3f24d7c24ae769cfc8dfc18a577803fdfc0ec50a3332d4b13f4af483e6b",
+          "transparent": false
+        },
+        {
+          "index": 45,
+          "rect": [
+            640,
+            640,
+            128,
+            128
+          ],
+          "artRect": [
+            656,
+            656,
+            96,
+            96
+          ],
+          "origin": [
+            64,
+            104
+          ],
+          "source": {
+            "member": "Rift Garden/Spritesheets/15-coral-passage-close.png",
+            "rect": [
+              864,
+              0,
+              96,
+              96
+            ]
+          },
+          "sourceRgbaSha256": "9477d1cdf956022a16603f243d5787a4a12fa994cf63bdc648dfc78fd173d2db",
+          "transparent": false
+        },
+        {
+          "index": 46,
+          "rect": [
+            768,
+            640,
+            128,
+            128
+          ],
+          "artRect": [
+            784,
+            656,
+            96,
+            96
+          ],
+          "origin": [
+            64,
+            104
+          ],
+          "source": {
+            "member": "Rift Garden/Spritesheets/15-coral-passage-close.png",
+            "rect": [
+              960,
+              0,
+              96,
+              96
+            ]
+          },
+          "sourceRgbaSha256": "2c4541d2d9877e144078e0addcddb7d24b0c697671c5db364d6669063cd985ae",
+          "transparent": false
+        },
+        {
+          "index": 47,
+          "rect": [
+            896,
+            640,
+            128,
+            128
+          ],
+          "artRect": [
+            912,
+            656,
+            96,
+            96
+          ],
+          "origin": [
+            64,
+            104
+          ],
+          "source": {
+            "member": "Rift Garden/Spritesheets/15-coral-passage-close.png",
+            "rect": [
+              1056,
+              0,
+              96,
+              96
+            ]
+          },
+          "sourceRgbaSha256": "917dbe7a7c802365a4d1b3c60a50ae7ffc56944e4a98562bdbf88052e0dec55c",
+          "transparent": false
+        }
+      ],
+      "clips": [
+        {
+          "name": "Abertura",
+          "firstFrame": 0,
+          "count": 12,
+          "loop": false,
+          "durationsMs": [
+            60,
+            60,
+            60,
+            60,
+            60,
+            60,
+            60,
+            60,
+            60,
+            60,
+            60,
+            60
+          ],
+          "representative": 0
+        },
+        {
+          "name": "Ativo",
+          "firstFrame": 12,
+          "count": 24,
+          "loop": true,
+          "durationsMs": [
+            80,
+            80,
+            80,
+            80,
+            80,
+            80,
+            80,
+            80,
+            80,
+            80,
+            80,
+            80,
+            80,
+            80,
+            80,
+            80,
+            80,
+            80,
+            80,
+            80,
+            80,
+            80,
+            80,
+            80
+          ],
+          "representative": 0
+        },
+        {
+          "name": "Fechamento",
+          "firstFrame": 36,
+          "count": 12,
+          "loop": false,
+          "durationsMs": [
+            60,
+            60,
+            60,
+            60,
+            60,
+            60,
+            60,
+            60,
+            60,
+            60,
+            60,
+            60
+          ],
+          "representative": 0
+        }
+      ]
+    },
+    "file": "/assets/files/vfx-portais-travessia/vfx-travessia-passagem-de-coral.zip",
+    "preview": "/assets/files/vfx-portais-travessia/vfx-travessia-passagem-de-coral.webp",
+    "bytes": 88215,
+    "sha256": "f3af0a5a39519d276c9f61580f6cbcd76ac80e2346e55f1f67ed3c69bed9ca54",
+    "previewSha256": "5aa634692669e2b3b072e8d75f24c3acaf222d53731622eeaf31df371b5805b6",
+    "membersSha256": {
+      "atlas.png": "3f5339c116631e0cb88f47d9c87adec8aeda7a979afc0c5b117cc61fd3c6a609",
+      "manifesto.json": "346b14863c160098a9608ace630072a0145c87483def0d3bed4c3fa492f911b5",
+      "CREDITOS.txt": "76e9b42c1ea378c8bf158b1207219a4dfdce69a4a780a6a268be055a39454ff9",
+      "LICENSE.txt": "086f16798c5ee064a8afeffe9728db3d6f3e8eac1f4ca9ee04c795988f1267e7",
+      "LEIA-ME.txt": "b6a6c0fa7cfcb61a5ec91ba806433393c882841f33554ff68f2612281002d3f5"
+    }
+  },
+  {
+    "slug": "vfx-travessia-vareta-limiar",
+    "title": "Limiar dimensional lateral",
+    "category": "vfx",
+    "kind": "portrait-atlas",
+    "author": "Pixelnauta",
+    "authorUrl": "https://pixelnauta.itch.io/",
+    "sourceUrl": "https://pixelnauta.itch.io/pixel-dimensional-portal-32x32",
+    "sourceTitle": "Pixel Dimensional Portal 32x32",
+    "sourceFilename": "Dimensional_Portal.png",
+    "sourceSha256": "2d5bbf207cfe5be57caec8bed43de1da12e14e1b9e172993f54e2b33d37f2be3",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "authorNoGenerativeAI": true,
+    "studioTested": false,
+    "authorNotes": [
+      "O tempo por quadro é uma sugestão de curadoria, não um valor informado pelo autor."
+    ],
+    "changes": "Quadros originais preservados pixel a pixel; reempacotamento em grade com margens transparentes.",
+    "mediaFilename": "atlas.png",
+    "mediaSha256": "97dbd3b9bf2b42605b4185a1381f40227ba6b5b9616d8e198373bb4cd505aac9",
+    "media": {
+      "width": 192,
+      "height": 128,
+      "cell": [
+        64,
+        64
+      ],
+      "gutter": 16,
+      "columns": 3,
+      "rows": 2,
+      "frames": [
+        {
+          "index": 0,
+          "rect": [
+            0,
+            0,
+            64,
+            64
+          ],
+          "artRect": [
+            16,
+            16,
+            32,
+            32
+          ],
+          "origin": [
+            32,
+            32
+          ],
+          "source": {
+            "member": "Dimensional_Portal.png",
+            "rect": [
+              0,
+              0,
+              32,
+              32
+            ]
+          },
+          "sourceRgbaSha256": "097c22630987b31503e1780bb68fe76c20760f57d944b1367dd5c3db6a224fb0",
+          "transparent": false
+        },
+        {
+          "index": 1,
+          "rect": [
+            64,
+            0,
+            64,
+            64
+          ],
+          "artRect": [
+            80,
+            16,
+            32,
+            32
+          ],
+          "origin": [
+            32,
+            32
+          ],
+          "source": {
+            "member": "Dimensional_Portal.png",
+            "rect": [
+              32,
+              0,
+              32,
+              32
+            ]
+          },
+          "sourceRgbaSha256": "c9e8e5a6b915cdad9a4b921620e4405d380bb615b6c7b3195c6da4be009a3098",
+          "transparent": false
+        },
+        {
+          "index": 2,
+          "rect": [
+            128,
+            0,
+            64,
+            64
+          ],
+          "artRect": [
+            144,
+            16,
+            32,
+            32
+          ],
+          "origin": [
+            32,
+            32
+          ],
+          "source": {
+            "member": "Dimensional_Portal.png",
+            "rect": [
+              64,
+              0,
+              32,
+              32
+            ]
+          },
+          "sourceRgbaSha256": "4da2d6d595261a78e8ebd2c61b38f0c61083951030699ec4de67ab35806ccb92",
+          "transparent": false
+        },
+        {
+          "index": 3,
+          "rect": [
+            0,
+            64,
+            64,
+            64
+          ],
+          "artRect": [
+            16,
+            80,
+            32,
+            32
+          ],
+          "origin": [
+            32,
+            32
+          ],
+          "source": {
+            "member": "Dimensional_Portal.png",
+            "rect": [
+              0,
+              32,
+              32,
+              32
+            ]
+          },
+          "sourceRgbaSha256": "d438ecb3519d16fee7e7d6906b72daf90b0317c333bdcd25944cf8e8fdc7b332",
+          "transparent": false
+        },
+        {
+          "index": 4,
+          "rect": [
+            64,
+            64,
+            64,
+            64
+          ],
+          "artRect": [
+            80,
+            80,
+            32,
+            32
+          ],
+          "origin": [
+            32,
+            32
+          ],
+          "source": {
+            "member": "Dimensional_Portal.png",
+            "rect": [
+              32,
+              32,
+              32,
+              32
+            ]
+          },
+          "sourceRgbaSha256": "5c726bc20af583f55ae5f7b1a93a5410db8d05f5ce9eb306fbadb484ef8c2a78",
+          "transparent": false
+        },
+        {
+          "index": 5,
+          "rect": [
+            128,
+            64,
+            64,
+            64
+          ],
+          "artRect": [
+            144,
+            80,
+            32,
+            32
+          ],
+          "origin": [
+            32,
+            32
+          ],
+          "source": {
+            "member": "Dimensional_Portal.png",
+            "rect": [
+              64,
+              32,
+              32,
+              32
+            ]
+          },
+          "sourceRgbaSha256": "3a85c4f4934dda504139f95254780a168f83231fec555ef01ed2b59425a7e29c",
+          "transparent": false
+        }
+      ],
+      "clips": [
+        {
+          "name": "Ciclo",
+          "firstFrame": 0,
+          "count": 6,
+          "loop": true,
+          "durationsMs": [
+            100,
+            100,
+            100,
+            100,
+            100,
+            100
+          ],
+          "representative": 3
+        }
+      ]
+    },
+    "file": "/assets/files/vfx-portais-travessia/vfx-travessia-vareta-limiar.zip",
+    "preview": "/assets/files/vfx-portais-travessia/vfx-travessia-vareta-limiar.webp",
+    "bytes": 5119,
+    "sha256": "bdba12512f91157dce5131b4d1f42190227501590342a7178b1574f23716b253",
+    "previewSha256": "cda4a1b46df9f0427dcbe764872f587ff2716d1560718f962fb9a378b9c9275a",
+    "membersSha256": {
+      "atlas.png": "97dbd3b9bf2b42605b4185a1381f40227ba6b5b9616d8e198373bb4cd505aac9",
+      "manifesto.json": "e035c5b038fc006f547329f3af9daaa134d103c2062726c4c7f2139992dffba1",
+      "CREDITOS.txt": "2e3f05ef4826b8b3df409e4e7f2a56479dc309c4793be14cff1f31f35d2edaac",
+      "LICENSE.txt": "cefab2b22b65cec8a3169da77d670dc7b6a6cdf340f8072cd84a314765eadec7",
+      "LEIA-ME.txt": "e9fed3f7bd488d296a1343b1df6aa6632198df7944c969a7667a6bc34602f910"
+    }
+  },
+  {
+    "slug": "vfx-travessia-anel-baliza",
+    "title": "Anel de baliza com núcleo pulsante",
+    "category": "vfx",
+    "kind": "portrait-atlas",
+    "author": "Virusystem",
+    "authorUrl": "https://virusystem.itch.io/",
+    "sourceUrl": "https://virusystem.itch.io/animation-portal",
+    "sourceTitle": "Animation-32x32 Portal",
+    "sourceFilename": "Portal_32x32.png",
+    "sourceSha256": "e6cbd2088fd0a3abf597b424a9b75a7f32ea47e551e47bd0c36c46419d17baf3",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "authorNoGenerativeAI": true,
+    "studioTested": false,
+    "authorNotes": [
+      "O tempo por quadro é uma sugestão de curadoria, não um valor informado pelo autor."
+    ],
+    "changes": "Quadros originais preservados pixel a pixel; reempacotamento em grade com margens transparentes.",
+    "mediaFilename": "atlas.png",
+    "mediaSha256": "8530f23a403a26626affaf7fc8a8701322b6adccb95d984a2d2910bab71bf13f",
+    "media": {
+      "width": 256,
+      "height": 128,
+      "cell": [
+        64,
+        64
+      ],
+      "gutter": 16,
+      "columns": 4,
+      "rows": 2,
+      "frames": [
+        {
+          "index": 0,
+          "rect": [
+            0,
+            0,
+            64,
+            64
+          ],
+          "artRect": [
+            16,
+            16,
+            32,
+            32
+          ],
+          "origin": [
+            32,
+            32
+          ],
+          "source": {
+            "member": "Portal_32x32.png",
+            "rect": [
+              0,
+              0,
+              32,
+              32
+            ]
+          },
+          "sourceRgbaSha256": "48e3ee6d6021a34c442cf0bd62381302c26a51470fd668a62073cd6fa06a3071",
+          "transparent": false
+        },
+        {
+          "index": 1,
+          "rect": [
+            64,
+            0,
+            64,
+            64
+          ],
+          "artRect": [
+            80,
+            16,
+            32,
+            32
+          ],
+          "origin": [
+            32,
+            32
+          ],
+          "source": {
+            "member": "Portal_32x32.png",
+            "rect": [
+              32,
+              0,
+              32,
+              32
+            ]
+          },
+          "sourceRgbaSha256": "bdbe41b671156cdfd8fac2869066215518fd1438ab862895b56de84ca3d246e8",
+          "transparent": false
+        },
+        {
+          "index": 2,
+          "rect": [
+            128,
+            0,
+            64,
+            64
+          ],
+          "artRect": [
+            144,
+            16,
+            32,
+            32
+          ],
+          "origin": [
+            32,
+            32
+          ],
+          "source": {
+            "member": "Portal_32x32.png",
+            "rect": [
+              64,
+              0,
+              32,
+              32
+            ]
+          },
+          "sourceRgbaSha256": "8aae398f3a4d946978537b5b3529027e2e005a99b1c1ed9107c8b107486ef831",
+          "transparent": false
+        },
+        {
+          "index": 3,
+          "rect": [
+            192,
+            0,
+            64,
+            64
+          ],
+          "artRect": [
+            208,
+            16,
+            32,
+            32
+          ],
+          "origin": [
+            32,
+            32
+          ],
+          "source": {
+            "member": "Portal_32x32.png",
+            "rect": [
+              96,
+              0,
+              32,
+              32
+            ]
+          },
+          "sourceRgbaSha256": "0bb02a0ac22471602b41f2a8e869fd6f2fd1167da084716f13393667b1201b43",
+          "transparent": false
+        },
+        {
+          "index": 4,
+          "rect": [
+            0,
+            64,
+            64,
+            64
+          ],
+          "artRect": [
+            16,
+            80,
+            32,
+            32
+          ],
+          "origin": [
+            32,
+            32
+          ],
+          "source": {
+            "member": "Portal_32x32.png",
+            "rect": [
+              128,
+              0,
+              32,
+              32
+            ]
+          },
+          "sourceRgbaSha256": "a1e0f8d807ba95f391a724b26260d8554304fcd699a613fc587b42e046e51ce3",
+          "transparent": false
+        },
+        {
+          "index": 5,
+          "rect": [
+            64,
+            64,
+            64,
+            64
+          ],
+          "artRect": [
+            80,
+            80,
+            32,
+            32
+          ],
+          "origin": [
+            32,
+            32
+          ],
+          "source": {
+            "member": "Portal_32x32.png",
+            "rect": [
+              160,
+              0,
+              32,
+              32
+            ]
+          },
+          "sourceRgbaSha256": "a672ff9f5978794f51bc9292c064bf593d6b7dc68e99b7adfb87e10eea0f2d55",
+          "transparent": false
+        },
+        {
+          "index": 6,
+          "rect": [
+            128,
+            64,
+            64,
+            64
+          ],
+          "artRect": [
+            144,
+            80,
+            32,
+            32
+          ],
+          "origin": [
+            32,
+            32
+          ],
+          "source": {
+            "member": "Portal_32x32.png",
+            "rect": [
+              192,
+              0,
+              32,
+              32
+            ]
+          },
+          "sourceRgbaSha256": "58abf71b371a1f9d0190e0ab52e39c248d2161652a4a6bb69804f9f0655f51c7",
+          "transparent": false
+        },
+        {
+          "index": 7,
+          "rect": [
+            192,
+            64,
+            64,
+            64
+          ],
+          "artRect": [
+            208,
+            80,
+            32,
+            32
+          ],
+          "origin": [
+            32,
+            32
+          ],
+          "source": {
+            "member": "Portal_32x32.png",
+            "rect": [
+              224,
+              0,
+              32,
+              32
+            ]
+          },
+          "sourceRgbaSha256": "488c075157d1f7cd19709f7b6433dd114fe3cace6ce280d3396cedafec9dcf94",
+          "transparent": false
+        }
+      ],
+      "clips": [
+        {
+          "name": "Ciclo",
+          "firstFrame": 0,
+          "count": 8,
+          "loop": true,
+          "durationsMs": [
+            83,
+            83,
+            83,
+            83,
+            83,
+            83,
+            83,
+            83
+          ],
+          "representative": 2
+        }
+      ]
+    },
+    "file": "/assets/files/vfx-portais-travessia/vfx-travessia-anel-baliza.zip",
+    "preview": "/assets/files/vfx-portais-travessia/vfx-travessia-anel-baliza.webp",
+    "bytes": 8399,
+    "sha256": "678cd2aa7874ae1186ad0f8ab1376496359916b863adc8f8d9a7ffb6cde28ea7",
+    "previewSha256": "ad5746b3ff4a35e1c7a907969a3e96fa8897716a910edcb6494d28a5a38ecc67",
+    "membersSha256": {
+      "atlas.png": "8530f23a403a26626affaf7fc8a8701322b6adccb95d984a2d2910bab71bf13f",
+      "manifesto.json": "68ba2b658e844d3c011fcdea435a2c3b55c9c518ad31fde2a57aad0c8f194583",
+      "CREDITOS.txt": "d475a6582d58cd73e89e8c37b90c758ab2530995742b35a77a1a8d9f5ea454d1",
+      "LICENSE.txt": "6878ec4e309c9030b0a32c45d4587373273f2ebe7731fcd91f6563d67b7b6fd0",
+      "LEIA-ME.txt": "ae43a6e4203ad644affef5b8bce7cd650e369d5ef690a58626b8995b78593f61"
+    }
+  },
+  {
+    "slug": "vfx-travessia-torvelinho-de-penumbra",
+    "title": "Torvelinho de penumbra em sequência",
+    "category": "vfx",
+    "kind": "portrait-atlas",
+    "author": "lordfitoi (encomenda/distribuição Foozle)",
+    "authorUrl": "https://www.fiverr.com/lordfitoi",
+    "sourceUrl": "https://foozlecc.itch.io/pixel-magic-sprite-effects",
+    "sourceTitle": "Pixel Magic Effects 1.0 — Portal",
+    "sourceFilename": "Foozle_2DE0001_Pixel_Magic_Effects.zip",
+    "sourceSha256": "0c04ab8ee856988b55885a92305d5382459cc855b2a6361c417bb11606f41e9a",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "authorNoGenerativeAI": true,
+    "studioTested": false,
+    "authorNotes": [
+      "O",
+      "r",
+      "d",
+      "e",
+      "m",
+      " ",
+      "e",
+      " ",
+      "n",
+      "u",
+      "m",
+      "e",
+      "r",
+      "a",
+      "ç",
+      "ã",
+      "o",
+      " ",
+      "d",
+      "o",
+      " ",
+      "a",
+      "u",
+      "t",
+      "o",
+      "r",
+      " ",
+      "p",
+      "r",
+      "e",
+      "s",
+      "e",
+      "r",
+      "v",
+      "a",
+      "d",
+      "a",
+      "s",
+      ".",
+      " ",
+      "E",
+      "x",
+      "e",
+      "m",
+      "p",
+      "l",
+      "o",
+      " ",
+      "s",
+      "u",
+      "g",
+      "e",
+      "r",
+      "i",
+      "d",
+      "o",
+      ":",
+      " ",
+      "u",
+      "m",
+      "a",
+      " ",
+      "ú",
+      "n",
+      "i",
+      "c",
+      "a",
+      " ",
+      "r",
+      "e",
+      "p",
+      "r",
+      "o",
+      "d",
+      "u",
+      "ç",
+      "ã",
+      "o",
+      ",",
+      " ",
+      "s",
+      "e",
+      "m",
+      " ",
+      "p",
+      "r",
+      "e",
+      "s",
+      "u",
+      "m",
+      "i",
+      "r",
+      " ",
+      "o",
+      " ",
+      "F",
+      "P",
+      "S",
+      " ",
+      "d",
+      "e",
+      " ",
+      "a",
+      "u",
+      "t",
+      "o",
+      "r",
+      "i",
+      "a",
+      ".",
+      " ",
+      "A",
+      " ",
+      "e",
+      "n",
+      "c",
+      "o",
+      "m",
+      "e",
+      "n",
+      "d",
+      "a",
+      " ",
+      "f",
+      "o",
+      "i",
+      " ",
+      "c",
+      "r",
+      "i",
+      "a",
+      "d",
+      "a",
+      " ",
+      "p",
+      "o",
+      "r",
+      " ",
+      "l",
+      "o",
+      "r",
+      "d",
+      "f",
+      "i",
+      "t",
+      "o",
+      "i",
+      " ",
+      "e",
+      " ",
+      "d",
+      "i",
+      "s",
+      "t",
+      "r",
+      "i",
+      "b",
+      "u",
+      "í",
+      "d",
+      "a",
+      " ",
+      "p",
+      "o",
+      "r",
+      " ",
+      "F",
+      "o",
+      "o",
+      "z",
+      "l",
+      "e",
+      ";",
+      " ",
+      "n",
+      "ã",
+      "o",
+      " ",
+      "i",
+      "n",
+      "c",
+      "l",
+      "u",
+      "i",
+      " ",
+      "e",
+      "f",
+      "e",
+      "i",
+      "t",
+      "o",
+      "s",
+      " ",
+      "d",
+      "e",
+      " ",
+      "c",
+      "o",
+      "m",
+      "b",
+      "a",
+      "t",
+      "e",
+      " ",
+      "d",
+      "o",
+      " ",
+      "p",
+      "a",
+      "c",
+      "o",
+      "t",
+      "e",
+      "."
+    ],
+    "changes": "Quadros originais preservados pixel a pixel; reempacotamento em grade com margens transparentes.",
+    "mediaFilename": "atlas.png",
+    "mediaSha256": "8a70e7ecc42aea26eaebe1de0a151b63d2bebf36c9045a7db360cde1cd350431",
+    "media": {
+      "width": 480,
+      "height": 192,
+      "cell": [
+        96,
+        96
+      ],
+      "gutter": 16,
+      "columns": 5,
+      "rows": 2,
+      "frames": [
+        {
+          "index": 0,
+          "rect": [
+            0,
+            0,
+            96,
+            96
+          ],
+          "artRect": [
+            16,
+            16,
+            64,
+            64
+          ],
+          "origin": [
+            48,
+            48
+          ],
+          "source": {
+            "member": "Foozle_2DE0001_Pixel_Magic_Effects/Portal/001.png",
+            "rect": [
+              0,
+              0,
+              64,
+              64
+            ]
+          },
+          "sourceRgbaSha256": "abea189cd46ea9d4223d54d20a98f63beb4cce9d138fb7ca4e2d526e1c540bae",
+          "transparent": false
+        },
+        {
+          "index": 1,
+          "rect": [
+            96,
+            0,
+            96,
+            96
+          ],
+          "artRect": [
+            112,
+            16,
+            64,
+            64
+          ],
+          "origin": [
+            48,
+            48
+          ],
+          "source": {
+            "member": "Foozle_2DE0001_Pixel_Magic_Effects/Portal/002.png",
+            "rect": [
+              0,
+              0,
+              64,
+              64
+            ]
+          },
+          "sourceRgbaSha256": "3716edfcf617ecc2e198d740fd4cf7f63adbf064f0f38c576520bf1bf8a1db72",
+          "transparent": false
+        },
+        {
+          "index": 2,
+          "rect": [
+            192,
+            0,
+            96,
+            96
+          ],
+          "artRect": [
+            208,
+            16,
+            64,
+            64
+          ],
+          "origin": [
+            48,
+            48
+          ],
+          "source": {
+            "member": "Foozle_2DE0001_Pixel_Magic_Effects/Portal/003.png",
+            "rect": [
+              0,
+              0,
+              64,
+              64
+            ]
+          },
+          "sourceRgbaSha256": "935fe11e3e9eb9906417a25a5d66eda4c51912a65c8a7671de1de841ed8b69a4",
+          "transparent": false
+        },
+        {
+          "index": 3,
+          "rect": [
+            288,
+            0,
+            96,
+            96
+          ],
+          "artRect": [
+            304,
+            16,
+            64,
+            64
+          ],
+          "origin": [
+            48,
+            48
+          ],
+          "source": {
+            "member": "Foozle_2DE0001_Pixel_Magic_Effects/Portal/004.png",
+            "rect": [
+              0,
+              0,
+              64,
+              64
+            ]
+          },
+          "sourceRgbaSha256": "1a6e507c9080f27484d09d267d5041c99d53b8d5e005a734240c4df3a654f743",
+          "transparent": false
+        },
+        {
+          "index": 4,
+          "rect": [
+            384,
+            0,
+            96,
+            96
+          ],
+          "artRect": [
+            400,
+            16,
+            64,
+            64
+          ],
+          "origin": [
+            48,
+            48
+          ],
+          "source": {
+            "member": "Foozle_2DE0001_Pixel_Magic_Effects/Portal/005.png",
+            "rect": [
+              0,
+              0,
+              64,
+              64
+            ]
+          },
+          "sourceRgbaSha256": "6274933192b4fd8e8659ad78828c6750a8fab0f46d1c35405db904f9a44914ea",
+          "transparent": false
+        },
+        {
+          "index": 5,
+          "rect": [
+            0,
+            96,
+            96,
+            96
+          ],
+          "artRect": [
+            16,
+            112,
+            64,
+            64
+          ],
+          "origin": [
+            48,
+            48
+          ],
+          "source": {
+            "member": "Foozle_2DE0001_Pixel_Magic_Effects/Portal/006.png",
+            "rect": [
+              0,
+              0,
+              64,
+              64
+            ]
+          },
+          "sourceRgbaSha256": "831c049b293548195a50c002fda4bd09ec5e323d376451ec2333a0684724ee3c",
+          "transparent": true
+        },
+        {
+          "index": 6,
+          "rect": [
+            96,
+            96,
+            96,
+            96
+          ],
+          "artRect": [
+            112,
+            112,
+            64,
+            64
+          ],
+          "origin": [
+            48,
+            48
+          ],
+          "source": {
+            "member": "Foozle_2DE0001_Pixel_Magic_Effects/Portal/007.png",
+            "rect": [
+              0,
+              0,
+              64,
+              64
+            ]
+          },
+          "sourceRgbaSha256": "15b30932decb1773b0e7aadc204528351660ce5b71269f6f9fa567fee6026476",
+          "transparent": false
+        },
+        {
+          "index": 7,
+          "rect": [
+            192,
+            96,
+            96,
+            96
+          ],
+          "artRect": [
+            208,
+            112,
+            64,
+            64
+          ],
+          "origin": [
+            48,
+            48
+          ],
+          "source": {
+            "member": "Foozle_2DE0001_Pixel_Magic_Effects/Portal/008.png",
+            "rect": [
+              0,
+              0,
+              64,
+              64
+            ]
+          },
+          "sourceRgbaSha256": "aba74afe99560efb82238881e2c1bf53e7b4d4950a6093b5f49a9eec691b7931",
+          "transparent": false
+        },
+        {
+          "index": 8,
+          "rect": [
+            288,
+            96,
+            96,
+            96
+          ],
+          "artRect": [
+            304,
+            112,
+            64,
+            64
+          ],
+          "origin": [
+            48,
+            48
+          ],
+          "source": {
+            "member": "Foozle_2DE0001_Pixel_Magic_Effects/Portal/009.png",
+            "rect": [
+              0,
+              0,
+              64,
+              64
+            ]
+          },
+          "sourceRgbaSha256": "3ae1b7b89503e34822eb4c4c8acbf130ffbf8a0450f10dc1f4754607188343fc",
+          "transparent": false
+        },
+        {
+          "index": 9,
+          "rect": [
+            384,
+            96,
+            96,
+            96
+          ],
+          "artRect": [
+            400,
+            112,
+            64,
+            64
+          ],
+          "origin": [
+            48,
+            48
+          ],
+          "source": {
+            "member": "Foozle_2DE0001_Pixel_Magic_Effects/Portal/010.png",
+            "rect": [
+              0,
+              0,
+              64,
+              64
+            ]
+          },
+          "sourceRgbaSha256": "5e6767b7fd1772694547a7bd38f152cc8dd7611a3a52b6c3105d35efd174bbb7",
+          "transparent": false
+        }
+      ],
+      "clips": [
+        {
+          "name": "Sequência",
+          "firstFrame": 0,
+          "count": 10,
+          "loop": false,
+          "durationsMs": [
+            83,
+            83,
+            83,
+            83,
+            83,
+            83,
+            83,
+            83,
+            83,
+            83
+          ],
+          "representative": 0
+        }
+      ]
+    },
+    "file": "/assets/files/vfx-portais-travessia/vfx-travessia-torvelinho-de-penumbra.zip",
+    "preview": "/assets/files/vfx-portais-travessia/vfx-travessia-torvelinho-de-penumbra.webp",
+    "bytes": 8408,
+    "sha256": "1d5348c4fbf2eedc47b794a00fe814069ea158c986bf3b525a9f45339bf8c1b5",
+    "previewSha256": "4fa845f421b21538a951f212dc9c2c3bdc5798a93efdefcbf25132c1154885c4",
+    "membersSha256": {
+      "atlas.png": "8a70e7ecc42aea26eaebe1de0a151b63d2bebf36c9045a7db360cde1cd350431",
+      "manifesto.json": "a58ea784b54cfd712de64fd26fbec96f0c661075be0739203e54f5e89095029b",
+      "CREDITOS.txt": "4c50ac0aed079d36075fd56acf73683851f04177f0257dc77bf93e43d47e7dda",
+      "LICENSE.txt": "f24ff7f519f781445f832bb817dd291bef029820c7081f329f2c14f81c2c3554",
+      "LEIA-ME.txt": "56908de47b3a41098b476a37e3c125e14c2ec24a91112edac06f4888b28ff6a8"
+    }
+  },
+  {
+    "slug": "vfx-travessia-runa-em-segmentos",
+    "title": "Rastro místico de runas segmentadas",
+    "category": "vfx",
+    "kind": "trail-texture",
+    "author": "VEXED",
+    "authorUrl": "https://v3x3d.itch.io/",
+    "sourceUrl": "https://v3x3d.itch.io/pattern-panic",
+    "sourceTitle": "Pattern Panic — Trails (no-background)",
+    "sourceFilename": "Pattern-Panic-10x10.zip",
+    "sourceSha256": "202df6861f96af9d32b8ba6310da5cb2369d1885f56fb0b9720d2c154c83a93a",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "authorNoGenerativeAI": true,
+    "studioTested": false,
+    "authorNotes": [
+      "O",
+      "s",
+      " ",
+      "d",
+      "o",
+      "i",
+      "s",
+      " ",
+      "d",
+      "e",
+      "s",
+      "e",
+      "n",
+      "h",
+      "o",
+      "s",
+      " ",
+      "s",
+      "ã",
+      "o",
+      " ",
+      "f",
+      "a",
+      "m",
+      "í",
+      "l",
+      "i",
+      "a",
+      "s",
+      " ",
+      "d",
+      "i",
+      "s",
+      "t",
+      "i",
+      "n",
+      "t",
+      "a",
+      "s",
+      ",",
+      " ",
+      "n",
+      "ã",
+      "o",
+      " ",
+      "v",
+      "e",
+      "r",
+      "s",
+      "õ",
+      "e",
+      "s",
+      " ",
+      "r",
+      "o",
+      "t",
+      "a",
+      "c",
+      "i",
+      "o",
+      "n",
+      "a",
+      "d",
+      "a",
+      "s",
+      ",",
+      " ",
+      "c",
+      "o",
+      "l",
+      "o",
+      "r",
+      "i",
+      "d",
+      "a",
+      "s",
+      " ",
+      "o",
+      "u",
+      " ",
+      "e",
+      "s",
+      "c",
+      "a",
+      "l",
+      "a",
+      "d",
+      "a",
+      "s",
+      " ",
+      "d",
+      "o",
+      " ",
+      "m",
+      "e",
+      "s",
+      "m",
+      "o",
+      " ",
+      "m",
+      "o",
+      "t",
+      "i",
+      "v",
+      "o",
+      ".",
+      " ",
+      "A",
+      " ",
+      "p",
+      "á",
+      "g",
+      "i",
+      "n",
+      "a",
+      " ",
+      "d",
+      "o",
+      " ",
+      "a",
+      "u",
+      "t",
+      "o",
+      "r",
+      " ",
+      "s",
+      "u",
+      "g",
+      "e",
+      "r",
+      "e",
+      " ",
+      "o",
+      "s",
+      " ",
+      "p",
+      "a",
+      "d",
+      "r",
+      "õ",
+      "e",
+      "s",
+      " ",
+      "p",
+      "a",
+      "r",
+      "a",
+      " ",
+      "t",
+      "r",
+      "i",
+      "l",
+      "h",
+      "a",
+      "s",
+      ",",
+      " ",
+      "d",
+      "e",
+      "c",
+      "o",
+      "r",
+      "a",
+      "t",
+      "i",
+      "v",
+      "o",
+      "s",
+      " ",
+      "e",
+      " ",
+      "s",
+      "o",
+      "b",
+      "r",
+      "e",
+      "p",
+      "o",
+      "s",
+      "i",
+      "ç",
+      "õ",
+      "e",
+      "s",
+      "."
+    ],
+    "changes": "Recorte da folha sem fundo no retângulo indicado, ampliação inteira 6× sem interpolação e margem transparente de 2 pixels para importação como textura; versão nativa 10×10 também incluída.",
+    "mediaFilename": "textura.png",
+    "mediaSha256": "df11284b2e4490f44c3498a244ee5a9e44d97f735f3b1560920dba60dde15ea7",
+    "media": {
+      "width": 64,
+      "height": 64,
+      "margin": 2,
+      "scale": 6,
+      "sourceSize": [
+        10,
+        10
+      ],
+      "sourceRect": [
+        70,
+        20,
+        10,
+        10
+      ],
+      "sourceMember": "Pattern-Panic-10x10/no-background/Trails.png",
+      "sourceRgbaSha256": "884a23e452b1766c751854c33a41a5a2284247afcd0fb7bf550edfb65240d2f4"
+    },
+    "file": "/assets/files/vfx-portais-travessia/vfx-travessia-runa-em-segmentos.zip",
+    "preview": "/assets/files/vfx-portais-travessia/vfx-travessia-runa-em-segmentos.webp",
+    "bytes": 3142,
+    "sha256": "9065d769ad68643c2e75964cb9d6605883d7a1e3f0415b6c7b0755d3bc845322",
+    "previewSha256": "23fa948be9867cde5089621891db0c295b89a5bba314b889bd0ab08a5e4053e9",
+    "membersSha256": {
+      "textura.png": "df11284b2e4490f44c3498a244ee5a9e44d97f735f3b1560920dba60dde15ea7",
+      "manifesto.json": "72870257ddb2f462055cf6733356e3e60c00e1309a8840e7dece4c11ac831c59",
+      "CREDITOS.txt": "d4c2ee0bf2b9adf9b37a62d0e72687e054a38b5599d705f074aed921a36999d1",
+      "LICENSE.txt": "868fcfd822b0508d6514ec84f9eee7b370073af3ec16726ebaadefada2aaadb3",
+      "LEIA-ME.txt": "c23b106ea117803e114432d2a6ccc0d75674465d6313cddece434910bc7fa266",
+      "motivo-origem.png": "514ce1fb45350e3075cd00f5f44d6793394912f7f7621802a0544afd996a09f3"
+    }
+  },
+  {
+    "slug": "vfx-travessia-trama-dupla",
+    "title": "Rastro místico de trama dupla",
+    "category": "vfx",
+    "kind": "trail-texture",
+    "author": "VEXED",
+    "authorUrl": "https://v3x3d.itch.io/",
+    "sourceUrl": "https://v3x3d.itch.io/pattern-panic",
+    "sourceTitle": "Pattern Panic — Trails (no-background)",
+    "sourceFilename": "Pattern-Panic-10x10.zip",
+    "sourceSha256": "202df6861f96af9d32b8ba6310da5cb2369d1885f56fb0b9720d2c154c83a93a",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "authorNoGenerativeAI": true,
+    "studioTested": false,
+    "authorNotes": [
+      "O",
+      "s",
+      " ",
+      "d",
+      "o",
+      "i",
+      "s",
+      " ",
+      "d",
+      "e",
+      "s",
+      "e",
+      "n",
+      "h",
+      "o",
+      "s",
+      " ",
+      "s",
+      "ã",
+      "o",
+      " ",
+      "f",
+      "a",
+      "m",
+      "í",
+      "l",
+      "i",
+      "a",
+      "s",
+      " ",
+      "d",
+      "i",
+      "s",
+      "t",
+      "i",
+      "n",
+      "t",
+      "a",
+      "s",
+      ",",
+      " ",
+      "n",
+      "ã",
+      "o",
+      " ",
+      "v",
+      "e",
+      "r",
+      "s",
+      "õ",
+      "e",
+      "s",
+      " ",
+      "r",
+      "o",
+      "t",
+      "a",
+      "c",
+      "i",
+      "o",
+      "n",
+      "a",
+      "d",
+      "a",
+      "s",
+      ",",
+      " ",
+      "c",
+      "o",
+      "l",
+      "o",
+      "r",
+      "i",
+      "d",
+      "a",
+      "s",
+      " ",
+      "o",
+      "u",
+      " ",
+      "e",
+      "s",
+      "c",
+      "a",
+      "l",
+      "a",
+      "d",
+      "a",
+      "s",
+      " ",
+      "d",
+      "o",
+      " ",
+      "m",
+      "e",
+      "s",
+      "m",
+      "o",
+      " ",
+      "m",
+      "o",
+      "t",
+      "i",
+      "v",
+      "o",
+      ".",
+      " ",
+      "A",
+      " ",
+      "p",
+      "á",
+      "g",
+      "i",
+      "n",
+      "a",
+      " ",
+      "d",
+      "o",
+      " ",
+      "a",
+      "u",
+      "t",
+      "o",
+      "r",
+      " ",
+      "s",
+      "u",
+      "g",
+      "e",
+      "r",
+      "e",
+      " ",
+      "o",
+      "s",
+      " ",
+      "p",
+      "a",
+      "d",
+      "r",
+      "õ",
+      "e",
+      "s",
+      " ",
+      "p",
+      "a",
+      "r",
+      "a",
+      " ",
+      "t",
+      "r",
+      "i",
+      "l",
+      "h",
+      "a",
+      "s",
+      ",",
+      " ",
+      "d",
+      "e",
+      "c",
+      "o",
+      "r",
+      "a",
+      "t",
+      "i",
+      "v",
+      "o",
+      "s",
+      " ",
+      "e",
+      " ",
+      "s",
+      "o",
+      "b",
+      "r",
+      "e",
+      "p",
+      "o",
+      "s",
+      "i",
+      "ç",
+      "õ",
+      "e",
+      "s",
+      "."
+    ],
+    "changes": "Recorte da folha sem fundo no retângulo indicado, ampliação inteira 6× sem interpolação e margem transparente de 2 pixels para importação como textura; versão nativa 10×10 também incluída.",
+    "mediaFilename": "textura.png",
+    "mediaSha256": "443b493d08b792b9df984521e00b7fa918b6b58774d64c6d23b854d07bca9711",
+    "media": {
+      "width": 64,
+      "height": 64,
+      "margin": 2,
+      "scale": 6,
+      "sourceSize": [
+        10,
+        10
+      ],
+      "sourceRect": [
+        10,
+        90,
+        10,
+        10
+      ],
+      "sourceMember": "Pattern-Panic-10x10/no-background/Trails.png",
+      "sourceRgbaSha256": "6d3c8bbb3c4376cc7badbc210ec5cdbc006722504ae3a0612781fc94f963cbeb"
+    },
+    "file": "/assets/files/vfx-portais-travessia/vfx-travessia-trama-dupla.zip",
+    "preview": "/assets/files/vfx-portais-travessia/vfx-travessia-trama-dupla.webp",
+    "bytes": 3105,
+    "sha256": "c0ad8e7b47e1f69095aa875e36b06367fd060def65a453adb9ebd7b5b18e8c7c",
+    "previewSha256": "c9a68ca5ada5fb9272029774169d281bc57c3dc2a4339291e7d6165c221a511e",
+    "membersSha256": {
+      "textura.png": "443b493d08b792b9df984521e00b7fa918b6b58774d64c6d23b854d07bca9711",
+      "manifesto.json": "679899b9ea120e007995398fbeaebe494d061fd47536c03036ee44c1ab76fd48",
+      "CREDITOS.txt": "1e32eafb8b122e415bae7b23e1d43d6f5f6e826857727b3ce74ea9d11e84a6ca",
+      "LICENSE.txt": "868fcfd822b0508d6514ec84f9eee7b370073af3ec16726ebaadefada2aaadb3",
+      "LEIA-ME.txt": "ab9b171306aaab525cd7efcd4c2d6ab94811cdf616cc254ea59ef5cafad99b2e",
+      "motivo-origem.png": "aec0571c1052376f7280c4c40ec87c6ad85d03ff2d2ca4ddee0ea82f12adcdfc"
+    }
+  }
+]

@@ -1,0 +1,13 @@
+# A frase traduzida diz o que mudou sem adivinhar o ruído?
+
+Trate a legenda não verbal como texto de produto, não como nome do arquivo de áudio. Em uma ficha, separe identidade do evento, frase de origem, idioma de revisão, escopo e nota para tradução. No exercício, a mensagem “Passagem do viveiro liberada” permite a tradução espanhola sugerida “Paso al vivero habilitado”. “Portão fechando” expressa outro momento; não reaproveite a mesma entrada ou timer apenas por terem a mesma fonte sonora. Quando dois objetos produzem um ruído parecido, coloque na frase a distinção que já é conhecida pelo visitante, não um identificador interno ou o nome do WAV.
+
+Na tabela de localização do Roblox, Source guarda a frase de origem; Context ajuda quando a mesma frase precisa de interpretação diferente em objetos distintos; Example pode contextualizar a tradução; e Key é opcional se o projeto faz procura explícita por chave. Não conte com a coleta automática para preencher Context. Num inventário de legendas, registre a abertura, o fechamento e a ventilação opcional como decisões separadas. Nos exemplos, a ventilação pode ficar fora da camada de avisos operacionais, sem apagar a descrição quando o modo de descrições ambientais estiver ligado.
+
+Revise dois idiomas com as frases mais longas na menor tela suportada. Verifique se o texto ainda cabe e permite ler a identidade e o verbo quando a ação acontece, inclusive sem cor ou áudio. Na falta de tradução publicada, a pessoa não deve ver a chave crua como CAP_PASSAGEM_01 nem perder a indicação; confirme uma frase de reserva no idioma base do projeto. Peça que quem testa aponte a ação apoiando-se apenas na legenda. A tabela de produção, a prova no projeto e os resultados de teste não são entregáveis deste cofre.
+
+## Origem e licença desta nota
+
+Adaptação editorial em português, com exercício original do Roforge. Fonte: **Roblox Creator Documentation Contributors**, [documentação oficial](https://create.roblox.com/docs/production/localization/manual-translations) e [fonte fixada em 09adc49c0](https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/production/localization/manual-translations.md); seções: Cloud localization table. [Prosa e edição sob CC BY 4.0](https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/LICENSE). Texto integral da licença em LICENCA-CC-BY-4.0.txt. A nota não reproduz exemplos de código nem comprova testes no Roblox Studio.
+
+[[00 Start Here/Home|Índice da coleção]] · Próxima leitura: [[01 Pistas audíveis/estado-nao-e-volume|Que pistas precisam de legenda quando o som não chega?]]

@@ -1,0 +1,153 @@
+[
+  {
+    "slug": "roblox-ux-requisito-visivel",
+    "key": "requisito-visivel",
+    "title": "Requisito visível no diálogo",
+    "author": "Arako",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/arakoDev/MrDialogue/blob/72bc9f18b88b101b0d09599a7c3b216a3fee14ec/LICENSE",
+    "sourceUrl": "https://github.com/arakoDev/MrDialogue/blob/72bc9f18b88b101b0d09599a7c3b216a3fee14ec/docs/guides/conditions-actions.md",
+    "sourceCommit": "72bc9f18b88b101b0d09599a7c3b216a3fee14ec",
+    "sourceSha256": "bc1bcfe09f5f2a28d59e1b1129787ff6a94ad9fbdb34ab70a189a9fa897815f6",
+    "file": "/assets/files/roblox-ux-escolhas-e-feedback-mit/roblox-ux-requisito-visivel.zip",
+    "bytes": 3848,
+    "sha256": "c3dd4533cae713bfa6e2147bb8a5e564a293866864b262e7a2f1c610d9091ba4",
+    "preview": "/assets/files/roblox-ux-escolhas-e-feedback-mit/roblox-ux-requisito-visivel.webp",
+    "previewSha256": "bcedbdc67929377fc2d54ee18590e71335f5c635638539b473a67557e5192916",
+    "modelMembers": {
+      "modelo.rbxmx": {
+        "classes": {
+          "ScreenGui": 1,
+          "Frame": 1,
+          "UICorner": 4,
+          "TextLabel": 4,
+          "TextButton": 3
+        },
+        "links": 2
+      }
+    },
+    "membersSha256": {
+      "modelo.rbxmx": "6965e0ac689a91b88c4dae966d39a31983857a03549077a6a33e7b646ad2d31c",
+      "teste-de-ux.json": "00bfbc63bf0dd37439598717e0ec96021bcf5c2d856785466b435ed9f04ddc29",
+      "CREDITOS.txt": "932dad08c229b8189c44c450647f1bcaf076e81aad375cc06c2741a8b667401b",
+      "LICENSE.txt": "53cebf14f2275ccf888a1575a154749b4217f39e3bf2d660ea0f29ed239aaae9",
+      "LEIA-ME.txt": "f6ff593c98b637874d420ff717071ed53e20fa1c96719483be60f306e18a2b03"
+    }
+  },
+  {
+    "slug": "roblox-ux-conclusao-confirmada",
+    "key": "conclusao-confirmada",
+    "title": "Encerramento de conversa com resultado",
+    "author": "Arako",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/arakoDev/MrDialogue/blob/72bc9f18b88b101b0d09599a7c3b216a3fee14ec/LICENSE",
+    "sourceUrl": "https://github.com/arakoDev/MrDialogue/blob/72bc9f18b88b101b0d09599a7c3b216a3fee14ec/docs/guides/nodes.md",
+    "sourceCommit": "72bc9f18b88b101b0d09599a7c3b216a3fee14ec",
+    "sourceSha256": "fa4c40ad216fe79376026539a94a99a449fce8d6cd11edd71da53325905675cc",
+    "file": "/assets/files/roblox-ux-escolhas-e-feedback-mit/roblox-ux-conclusao-confirmada.zip",
+    "bytes": 3777,
+    "sha256": "43085db7414693c6625b680e04b670256236e85850757758285568e640ca9f09",
+    "preview": "/assets/files/roblox-ux-escolhas-e-feedback-mit/roblox-ux-conclusao-confirmada.webp",
+    "previewSha256": "e8a7957ed7eefcc7f94b0482ba9710fd428e87f1e4e00c01b839e4da4138ee05",
+    "modelMembers": {
+      "modelo.rbxmx": {
+        "classes": {
+          "ScreenGui": 1,
+          "Frame": 2,
+          "UICorner": 3,
+          "TextLabel": 6,
+          "TextButton": 1
+        },
+        "links": 0
+      }
+    },
+    "membersSha256": {
+      "modelo.rbxmx": "81226cfcde67c052da81b62d8e46b690c73ec93480efc5292c72a3e78cf78820",
+      "teste-de-ux.json": "5a7f3cf3abc8c5b91808ebe8a7e7f025d4d27fa8f9fc256f43ab061802671088",
+      "CREDITOS.txt": "f790d9d276dcc4ef5719d774181f4fdbf8af3adc2727dcc11e07a33056d3b74f",
+      "LICENSE.txt": "53cebf14f2275ccf888a1575a154749b4217f39e3bf2d660ea0f29ed239aaae9",
+      "LEIA-ME.txt": "569e42df1865c11363344a3e1d298a0304844ec0913750de6708f733678ab527"
+    }
+  },
+  {
+    "slug": "roblox-ux-recuperacao-sem-duplicar",
+    "key": "recuperacao-sem-duplicar",
+    "title": "Recuperação sem repetir o envio",
+    "author": "astra-void",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/astra-void/lattice-ui/blob/46f246fde665dd185b22c4f4d784479a8b684783/LICENSE",
+    "sourceUrl": "https://github.com/astra-void/lattice-ui/blob/46f246fde665dd185b22c4f4d784479a8b684783/packages/react/toast/README.md",
+    "sourceCommit": "46f246fde665dd185b22c4f4d784479a8b684783",
+    "sourceSha256": "d8248bce33dbb05bb241c2ab35eca2c8d5308e077db455bb3baace851a211660",
+    "file": "/assets/files/roblox-ux-escolhas-e-feedback-mit/roblox-ux-recuperacao-sem-duplicar.zip",
+    "bytes": 5084,
+    "sha256": "fbf5ca42eab8515e3742e807dfaeecfe293cfc6e293921d18df404aba60df6f2",
+    "preview": "/assets/files/roblox-ux-escolhas-e-feedback-mit/roblox-ux-recuperacao-sem-duplicar.webp",
+    "previewSha256": "4f28242fef5f1f5f22734620eef91db4b8e357d646660b2319acbe8e2fee96c0",
+    "modelMembers": {
+      "erro.rbxmx": {
+        "classes": {
+          "ScreenGui": 1,
+          "Frame": 2,
+          "UICorner": 3,
+          "TextLabel": 4,
+          "TextButton": 1
+        },
+        "links": 0
+      },
+      "tentando.rbxmx": {
+        "classes": {
+          "ScreenGui": 1,
+          "Frame": 2,
+          "UICorner": 3,
+          "TextLabel": 4,
+          "TextButton": 1
+        },
+        "links": 0
+      }
+    },
+    "membersSha256": {
+      "erro.rbxmx": "4934c121d8e4e59c4813b733eb467487ad8909aee66d55dc8a75d6cde54cd8ff",
+      "tentando.rbxmx": "4fa697deb021dcc45fc7f1bc04143ea74dd4d043a2706d0b5917d337d0852b8c",
+      "teste-de-ux.json": "9e32b1d08383643bb6e7bbe5c5627606c0949c77d6844398e5f31cdd90d321ec",
+      "CREDITOS.txt": "1578a0e419e044353edae48baae3148b4907230439da9be83ab6e00c950914e6",
+      "LICENSE.txt": "75d167aaecd3c564e139cc4e90fcc5a33e5813c72151d3133c49cc6668eea843",
+      "LEIA-ME.txt": "0b397f7c2b385dc5c39089e4eb7a24e990ac5af97654e47e6fb5628ad47c4bd1"
+    }
+  },
+  {
+    "slug": "roblox-ux-confirmacao-com-escopo",
+    "key": "confirmacao-com-escopo",
+    "title": "Confirmação com impacto explícito",
+    "author": "astra-void",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/astra-void/lattice-ui/blob/46f246fde665dd185b22c4f4d784479a8b684783/LICENSE",
+    "sourceUrl": "https://github.com/astra-void/lattice-ui/blob/46f246fde665dd185b22c4f4d784479a8b684783/packages/react/dialog/README.md",
+    "sourceCommit": "46f246fde665dd185b22c4f4d784479a8b684783",
+    "sourceSha256": "ba31522c18413dd6ed620aeece5530d25b13324f97c45c0b15f888ae37f388eb",
+    "file": "/assets/files/roblox-ux-escolhas-e-feedback-mit/roblox-ux-confirmacao-com-escopo.zip",
+    "bytes": 4052,
+    "sha256": "50031bce73f6a31c0b502d66a0542db7c31635957bd958ed7a804a486d506e3a",
+    "preview": "/assets/files/roblox-ux-escolhas-e-feedback-mit/roblox-ux-confirmacao-com-escopo.webp",
+    "previewSha256": "cdb8fd7fdc3e5f2d185c9d8e00f564b322c90249fba4b11f0c328d4ca186291f",
+    "modelMembers": {
+      "modelo.rbxmx": {
+        "classes": {
+          "ScreenGui": 1,
+          "Frame": 3,
+          "UICorner": 5,
+          "TextLabel": 7,
+          "TextButton": 2
+        },
+        "links": 2
+      }
+    },
+    "membersSha256": {
+      "modelo.rbxmx": "68a3c5c7d6203d53a008bbd92e58ad31469f96b7d8ed9d47ce360f44e9474115",
+      "teste-de-ux.json": "323410d4462c57deb79e6f74d4bab7a25c1edc5a8d88a7f51e1dd817ba9cd66a",
+      "CREDITOS.txt": "d4807c963690f9c59989198b2d34cf8009772163bc9e435adf24fc3fdbc1e25d",
+      "LICENSE.txt": "75d167aaecd3c564e139cc4e90fcc5a33e5813c72151d3133c49cc6668eea843",
+      "LEIA-ME.txt": "7075f06fd27a26981beb3fc76f22a39eae7043f841414b9d543425219b6550f6"
+    }
+  }
+]

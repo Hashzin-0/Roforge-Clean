@@ -1,0 +1,140 @@
+{
+  "positive": [
+    {
+      "id": "button-contract",
+      "prompt": "Build a reusable Roblox button behavior controller with disabled, focused, pending and error states; prevent duplicate activation and clean up connections.",
+      "mustContain": [
+        "Activated",
+        "pending",
+        "Destroy",
+        "duplicate"
+      ]
+    },
+    {
+      "id": "input-routing",
+      "prompt": "Configure contextual keyboard, gamepad and touch actions for a Roblox menu using InputContext and InputAction, without conflicting with gameplay controls.",
+      "mustContain": [
+        "InputContext",
+        "InputAction",
+        "Sink",
+        "Input Action Manager"
+      ]
+    },
+    {
+      "id": "focus-navigation",
+      "prompt": "Fix gamepad focus when a modal opens and restore the previous selected GuiObject when it closes.",
+      "mustContain": [
+        "SelectedObject",
+        "Selectable",
+        "focus",
+        "restore"
+      ]
+    },
+    {
+      "id": "drag-slider",
+      "prompt": "Create a draggable volume slider using UIDragDetector with clamping, commit-on-release and keyboard/gamepad alternatives.",
+      "mustContain": [
+        "UIDragDetector",
+        "DragStart",
+        "DragContinue",
+        "DragEnd"
+      ]
+    },
+    {
+      "id": "gesture-cancel",
+      "prompt": "Implement a press-and-hold interaction that cancels safely if the UI closes or the pointer is released outside.",
+      "mustContain": [
+        "cancel",
+        "lifecycle",
+        "InputBegan",
+        "InputEnded"
+      ]
+    },
+    {
+      "id": "async-feedback",
+      "prompt": "Make a confirm button show pending and recoverable error feedback while ignoring stale async responses and preventing duplicate requests.",
+      "mustContain": [
+        "requestId",
+        "pending",
+        "stale",
+        "server"
+      ]
+    },
+    {
+      "id": "control-bug",
+      "prompt": "A Roblox button fires twice after reopening a menu. Find the duplicate connection and define an idempotent cleanup lifecycle.",
+      "mustContain": [
+        "connection",
+        "Destroy",
+        "re-entry",
+        "Activated"
+      ]
+    }
+  ],
+  "negative": [
+    {
+      "id": "motion-only",
+      "prompt": "Create a cinematic TweenService animation sequence for a reward reveal.",
+      "mustNotContainSkill": true
+    },
+    {
+      "id": "responsive-only",
+      "prompt": "Reflow the HUD for phone portrait and desktop landscape using responsive constraints.",
+      "mustNotContainSkill": true
+    },
+    {
+      "id": "inventory-domain",
+      "prompt": "Design inventory item ownership, DataStore persistence, equipment and secure item trading.",
+      "mustNotContainSkill": true
+    },
+    {
+      "id": "shop-domain",
+      "prompt": "Build a Robux shop with prices, purchase confirmation and server-authoritative receipts.",
+      "mustNotContainSkill": true
+    },
+    {
+      "id": "quest-domain",
+      "prompt": "Create branching quest dialogue, quest progression and NPC narrative state.",
+      "mustNotContainSkill": true
+    },
+    {
+      "id": "gacha-domain",
+      "prompt": "Design pity counters, weighted gacha rolls and reward grant persistence.",
+      "mustNotContainSkill": true
+    },
+    {
+      "id": "spatial-ui",
+      "prompt": "Build a SurfaceGui terminal in a 3D hub with a Scriptable camera and movement lock.",
+      "mustNotContainSkill": true
+    },
+    {
+      "id": "architecture",
+      "prompt": "Design the overall module graph, screen manager, navigation stack and UI bootstrap architecture.",
+      "mustNotContainSkill": true
+    },
+    {
+      "id": "visual-design",
+      "prompt": "Create a futuristic HUD visual style with neon panels and typography.",
+      "mustNotContainSkill": true
+    },
+    {
+      "id": "reverse-engineering",
+      "prompt": "Reconstruct this UI from a screenshot and infer its Roblox hierarchy.",
+      "mustNotContainSkill": true
+    }
+  ],
+  "requiredConcepts": [
+    "GuiButton.Activated",
+    "SecondaryActivated",
+    "UIDragDetector",
+    "InputContext",
+    "InputAction",
+    "GuiService.SelectedObject",
+    "Interactable",
+    "Selectable",
+    "requestId",
+    "cancellation",
+    "Destroy",
+    "server-authoritative"
+  ]
+}

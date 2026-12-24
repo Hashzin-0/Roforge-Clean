@@ -1,0 +1,276 @@
+{
+  "schemaVersion": 1,
+  "licenseSha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+  "historicalVfx": 223,
+  "historicalLocalPng": 19,
+  "historicalManifests": 282,
+  "pairwiseAtlasOpacity": [
+    {
+      "i": 1,
+      "j": 0,
+      "alphaIoU": 0.06515
+    },
+    {
+      "i": 2,
+      "j": 0,
+      "alphaIoU": 0.08635
+    },
+    {
+      "i": 2,
+      "j": 1,
+      "alphaIoU": 0.08286
+    },
+    {
+      "i": 3,
+      "j": 0,
+      "alphaIoU": 0.07445
+    },
+    {
+      "i": 3,
+      "j": 1,
+      "alphaIoU": 1e-05
+    },
+    {
+      "i": 3,
+      "j": 2,
+      "alphaIoU": 0.0
+    },
+    {
+      "i": 4,
+      "j": 0,
+      "alphaIoU": 0.08237
+    },
+    {
+      "i": 4,
+      "j": 1,
+      "alphaIoU": 0.00069
+    },
+    {
+      "i": 4,
+      "j": 2,
+      "alphaIoU": 0.0
+    },
+    {
+      "i": 4,
+      "j": 3,
+      "alphaIoU": 0.24402
+    }
+  ],
+  "items": [
+    {
+      "slug": "vinish-vfx-esteira-barco",
+      "category": "vfx",
+      "sourceDataUrl": "https://vinish-vfx.pages.dev/water-splashes-and-ripples/boat_wake_loop_sheet_512.png",
+      "sourceMetadataUrl": "https://vinish-vfx.pages.dev/water-splashes-and-ripples/boat_wake_loop.json",
+      "sourceUrl": "https://vinish.dev/free-vfx/water-splashes-and-ripples",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "vinish.dev",
+      "assetTitle": "Boat Wake Loop",
+      "credits": "Boat Wake Loop — vinish.dev (https://vinish.dev/free-vfx/water-splashes-and-ripples), CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Atlas e preset originais, sem recolorir ou redimensionar. Capa é um recorte do quadro 45. Embalagem e instruções Roblox: Roforge.",
+      "sourceHtmlSha256": "0bbbbc7c656c549bb3e91356132fb097909f699a02e71b2a326b5c1175652dc4",
+      "sheetFile": "boat_wake_loop_sheet_512.png",
+      "presetFile": "boat_wake_loop.json",
+      "frameSize": 64,
+      "imageSize": 512,
+      "fps": 30,
+      "frames": 64,
+      "columns": 8,
+      "rows": 8,
+      "loop": true,
+      "studioTested": false,
+      "sourceSheetSha256": "0f9c75211fefa02dd818ba9c2b6a4608a75bbcce4773a1646a5341b15e81f161",
+      "sourceMetadataSha256": "8758a780d579ead9ae348f578f15db3c48a3185263b66d96f716b6157cd09f90",
+      "file": "/assets/files/vinish-vfx-navegacao-corrida/vinish-vfx-esteira-barco.zip",
+      "preview": "/assets/files/vinish-vfx-navegacao-corrida/vinish-vfx-esteira-barco.webp",
+      "bytes": 333929,
+      "sha256": "c0b058ad980ce4d879cef9486187b7e400e75a5f05092d8b08307c6ae7be1017",
+      "previewSha256": "ebebf1ba23465f3843e479c0cfbffaa1709b4418b025b57fb792842cca00591d",
+      "qa": {
+        "blankFrames": 0,
+        "uniqueAlphaFrames": 64,
+        "seamMeanAbsoluteAlpha": 0.0062385,
+        "maxInternalMeanAbsoluteAlpha": 0.00715
+      },
+      "members": {
+        "boat_wake_loop_sheet_512.png": "0f9c75211fefa02dd818ba9c2b6a4608a75bbcce4773a1646a5341b15e81f161",
+        "boat_wake_loop.json": "8758a780d579ead9ae348f578f15db3c48a3185263b66d96f716b6157cd09f90",
+        "LICENSE.txt": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+        "CREDITOS.txt": "3a639e3f2ff0d24de3a87564a7643b34a74f611b3c02c8cd4e66673ce6e42c23",
+        "LEIA-ME.md": "3991fcc97705864490566bec93be914ee255e070437a5f4efbc45a988862437d"
+      }
+    },
+    {
+      "slug": "vinish-vfx-fluxo-agua-arco",
+      "category": "vfx",
+      "sourceDataUrl": "https://vinish-vfx.pages.dev/water-splashes-and-ripples/water_stream_loop_sheet_512.png",
+      "sourceMetadataUrl": "https://vinish-vfx.pages.dev/water-splashes-and-ripples/water_stream_loop.json",
+      "sourceUrl": "https://vinish.dev/free-vfx/water-splashes-and-ripples",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "vinish.dev",
+      "assetTitle": "Water Stream Loop",
+      "credits": "Water Stream Loop — vinish.dev (https://vinish.dev/free-vfx/water-splashes-and-ripples), CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Atlas e preset originais, sem recolorir ou redimensionar. Capa é um recorte do quadro 57. Embalagem e instruções Roblox: Roforge.",
+      "sourceHtmlSha256": "0bbbbc7c656c549bb3e91356132fb097909f699a02e71b2a326b5c1175652dc4",
+      "sheetFile": "water_stream_loop_sheet_512.png",
+      "presetFile": "water_stream_loop.json",
+      "frameSize": 64,
+      "imageSize": 512,
+      "fps": 30,
+      "frames": 64,
+      "columns": 8,
+      "rows": 8,
+      "loop": true,
+      "studioTested": false,
+      "sourceSheetSha256": "28d106bccfd8665b0eafd87381f0fa06b85cddb29a95eb4d872f741dd2e05fc7",
+      "sourceMetadataSha256": "53d1cc779e2f9182c78c0885b0b2478ad15da9c6ed7a660ea21acf1a16167566",
+      "file": "/assets/files/vinish-vfx-navegacao-corrida/vinish-vfx-fluxo-agua-arco.zip",
+      "preview": "/assets/files/vinish-vfx-navegacao-corrida/vinish-vfx-fluxo-agua-arco.webp",
+      "bytes": 171243,
+      "sha256": "c7ade4d7a760489f067bbea2022d81181d3ecd5c25c0ccab20350fe7f1e8b9a4",
+      "previewSha256": "af287c6277958d472d1c77d259117a170a88bbbd84ddb86a80fc28158d4c1ae7",
+      "qa": {
+        "blankFrames": 0,
+        "uniqueAlphaFrames": 64,
+        "seamMeanAbsoluteAlpha": 0.0017463,
+        "maxInternalMeanAbsoluteAlpha": 0.0019838
+      },
+      "members": {
+        "water_stream_loop_sheet_512.png": "28d106bccfd8665b0eafd87381f0fa06b85cddb29a95eb4d872f741dd2e05fc7",
+        "water_stream_loop.json": "53d1cc779e2f9182c78c0885b0b2478ad15da9c6ed7a660ea21acf1a16167566",
+        "LICENSE.txt": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+        "CREDITOS.txt": "c1b6e66709fd1c46a633e837ddca8ccda042724b4d71a3b278b2b1e464381caa",
+        "LEIA-ME.md": "3991fcc97705864490566bec93be914ee255e070437a5f4efbc45a988862437d"
+      }
+    },
+    {
+      "slug": "vinish-vfx-rastro-lanternas",
+      "category": "vfx",
+      "sourceDataUrl": "https://vinish-vfx.pages.dev/vehicle-fx/taillight_trails_loop_sheet_512.png",
+      "sourceMetadataUrl": "https://vinish-vfx.pages.dev/vehicle-fx/taillight_trails_loop.json",
+      "sourceUrl": "https://vinish.dev/free-vfx/vehicle-fx",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "vinish.dev",
+      "assetTitle": "Tail-Light Trails Loop",
+      "credits": "Tail-Light Trails Loop — vinish.dev (https://vinish.dev/free-vfx/vehicle-fx), CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Atlas e preset originais, sem recolorir ou redimensionar. Capa é um recorte do quadro 51. Embalagem e instruções Roblox: Roforge.",
+      "sourceHtmlSha256": "4108c0c9e60814856e96fc55ff3a50f2e073a916f318f77db412946d3fb99979",
+      "sheetFile": "taillight_trails_loop_sheet_512.png",
+      "presetFile": "taillight_trails_loop.json",
+      "frameSize": 64,
+      "imageSize": 512,
+      "fps": 30,
+      "frames": 64,
+      "columns": 8,
+      "rows": 8,
+      "loop": true,
+      "studioTested": false,
+      "sourceSheetSha256": "71042eaa163339ed491bb41d18c4dd4664f656650863f27c261b2d0ee79b960d",
+      "sourceMetadataSha256": "34c3a6d838e1944e68b1a19df9be7f5d49ccf069e6fe63b221c26facd307e15c",
+      "file": "/assets/files/vinish-vfx-navegacao-corrida/vinish-vfx-rastro-lanternas.zip",
+      "preview": "/assets/files/vinish-vfx-navegacao-corrida/vinish-vfx-rastro-lanternas.webp",
+      "bytes": 96278,
+      "sha256": "8fe2c9971e57bc2adee4a45d31ca85137afed885ff2d5f6cc46b393bd7486294",
+      "previewSha256": "60d5b1133ad8e991a9ca01ceccac960b60e7ece41956bb17c2b7d9cbce2bee38",
+      "qa": {
+        "blankFrames": 0,
+        "uniqueAlphaFrames": 64,
+        "seamMeanAbsoluteAlpha": 0.0009392,
+        "maxInternalMeanAbsoluteAlpha": 0.0010149
+      },
+      "members": {
+        "taillight_trails_loop_sheet_512.png": "71042eaa163339ed491bb41d18c4dd4664f656650863f27c261b2d0ee79b960d",
+        "taillight_trails_loop.json": "34c3a6d838e1944e68b1a19df9be7f5d49ccf069e6fe63b221c26facd307e15c",
+        "LICENSE.txt": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+        "CREDITOS.txt": "175ebfd871808c9e9b3a9a8e67111e094db0eecf2ba066c646b2c54858416d13",
+        "LEIA-ME.md": "3991fcc97705864490566bec93be914ee255e070437a5f4efbc45a988862437d"
+      }
+    },
+    {
+      "slug": "vinish-vfx-faiscas-chassi",
+      "category": "vfx",
+      "sourceDataUrl": "https://vinish-vfx.pages.dev/vehicle-fx/drift_sparks_loop_sheet_512.png",
+      "sourceMetadataUrl": "https://vinish-vfx.pages.dev/vehicle-fx/drift_sparks_loop.json",
+      "sourceUrl": "https://vinish.dev/free-vfx/vehicle-fx",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "vinish.dev",
+      "assetTitle": "Scraping Sparks Loop",
+      "credits": "Scraping Sparks Loop — vinish.dev (https://vinish.dev/free-vfx/vehicle-fx), CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Atlas e preset originais, sem recolorir ou redimensionar. Capa é um recorte do quadro 40. Embalagem e instruções Roblox: Roforge.",
+      "sourceHtmlSha256": "4108c0c9e60814856e96fc55ff3a50f2e073a916f318f77db412946d3fb99979",
+      "sheetFile": "drift_sparks_loop_sheet_512.png",
+      "presetFile": "drift_sparks_loop.json",
+      "frameSize": 64,
+      "imageSize": 512,
+      "fps": 30,
+      "frames": 64,
+      "columns": 8,
+      "rows": 8,
+      "loop": true,
+      "studioTested": false,
+      "sourceSheetSha256": "1aa3cc509d4aa477f0e3d2d6ec521b0d470a0c3a9d39106e9cc86c6993ff6159",
+      "sourceMetadataSha256": "1f3f153f52317d46014ecf7822ac6dd93725b37da70d164a8ee4222676226433",
+      "file": "/assets/files/vinish-vfx-navegacao-corrida/vinish-vfx-faiscas-chassi.zip",
+      "preview": "/assets/files/vinish-vfx-navegacao-corrida/vinish-vfx-faiscas-chassi.webp",
+      "bytes": 216415,
+      "sha256": "e98334609cfff8643cc4fff9d09833f53f00ec596af2915a92161d760ecfd1f4",
+      "previewSha256": "d43a61e66b1f42afcc9db07f21ce06f64559d5d174fb060131e8b2ffed9b24e0",
+      "qa": {
+        "blankFrames": 0,
+        "uniqueAlphaFrames": 64,
+        "seamMeanAbsoluteAlpha": 0.0051882,
+        "maxInternalMeanAbsoluteAlpha": 0.006206
+      },
+      "members": {
+        "drift_sparks_loop_sheet_512.png": "1aa3cc509d4aa477f0e3d2d6ec521b0d470a0c3a9d39106e9cc86c6993ff6159",
+        "drift_sparks_loop.json": "1f3f153f52317d46014ecf7822ac6dd93725b37da70d164a8ee4222676226433",
+        "LICENSE.txt": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+        "CREDITOS.txt": "19438c3a876f3b7900745b726a06e7176a8d7fd5b07506ce082ffe30fa0b1888",
+        "LEIA-ME.md": "3991fcc97705864490566bec93be914ee255e070437a5f4efbc45a988862437d"
+      }
+    },
+    {
+      "slug": "vinish-vfx-poeira-duplo-apoio",
+      "category": "vfx",
+      "sourceDataUrl": "https://vinish-vfx.pages.dev/vehicle-fx/car_landing_dust_sheet_512.png",
+      "sourceMetadataUrl": "https://vinish-vfx.pages.dev/vehicle-fx/car_landing_dust.json",
+      "sourceUrl": "https://vinish.dev/free-vfx/vehicle-fx",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "vinish.dev",
+      "assetTitle": "Car Landing Dust",
+      "credits": "Car Landing Dust — vinish.dev (https://vinish.dev/free-vfx/vehicle-fx), CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Atlas e preset originais, sem recolorir ou redimensionar. Capa é um recorte do quadro 22. Embalagem e instruções Roblox: Roforge.",
+      "sourceHtmlSha256": "4108c0c9e60814856e96fc55ff3a50f2e073a916f318f77db412946d3fb99979",
+      "sheetFile": "car_landing_dust_sheet_512.png",
+      "presetFile": "car_landing_dust.json",
+      "frameSize": 64,
+      "imageSize": 512,
+      "fps": 30,
+      "frames": 64,
+      "columns": 8,
+      "rows": 8,
+      "loop": false,
+      "studioTested": false,
+      "sourceSheetSha256": "d1bc8f032d22c54269383b95193462ffd8f5436318dab0104530c57098e23784",
+      "sourceMetadataSha256": "c9a64affd344da46c289539a1182cf48276aacfc23aaf8d7865e4a4dbc8a91ed",
+      "file": "/assets/files/vinish-vfx-navegacao-corrida/vinish-vfx-poeira-duplo-apoio.zip",
+      "preview": "/assets/files/vinish-vfx-navegacao-corrida/vinish-vfx-poeira-duplo-apoio.webp",
+      "bytes": 178249,
+      "sha256": "8b16501ad988a5a30317928a13751c945b8a9d745edb60973ffbc39072ca8ce8",
+      "previewSha256": "1dc6f448a34085937d3fecbc7398969f609179a10e31361645898d39fd2bd97f",
+      "qa": {
+        "blankFrames": 4,
+        "uniqueAlphaFrames": 61,
+        "seamMeanAbsoluteAlpha": 0.0025094,
+        "maxInternalMeanAbsoluteAlpha": 0.0044759
+      },
+      "members": {
+        "car_landing_dust_sheet_512.png": "d1bc8f032d22c54269383b95193462ffd8f5436318dab0104530c57098e23784",
+        "car_landing_dust.json": "c9a64affd344da46c289539a1182cf48276aacfc23aaf8d7865e4a4dbc8a91ed",
+        "LICENSE.txt": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+        "CREDITOS.txt": "ac7319e5a353497d9aa1d91ad66c8748a339cb193d00cb65481c9a99cf7add64",
+        "LEIA-ME.md": "07d41d0a061550bbda9b0d0ae68f858d8aa9caad2363c318d6281083745bdc18"
+      }
+    }
+  ]
+}

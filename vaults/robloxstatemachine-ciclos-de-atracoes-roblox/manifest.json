@@ -1,0 +1,87 @@
+{
+  "slug": "robloxstatemachine-ciclos-de-atracoes-roblox",
+  "title": "RobloxStateMachine: ciclos e transições de jogo no Roblox",
+  "author": "prooheckcp e colaboradores de RobloxStateMachine",
+  "license": "MIT",
+  "licenseEvidence": "https://github.com/prooheckcp/RobloxStateMachine/blob/2f7113a1e7741c4ad55ce59990203c4c54d21392/license",
+  "sourceCommit": "2f7113a1e7741c4ad55ce59990203c4c54d21392",
+  "sourceTree": "https://github.com/prooheckcp/RobloxStateMachine/tree/2f7113a1e7741c4ad55ce59990203c4c54d21392",
+  "notice": "3 capítulos editoriais em português com autoria, licença e revisão da fonte em cada nota. Conteúdo somente textual; não é um vault publicado pelo autor original, não instala ferramentas e não teve playtest no Studio.",
+  "licenseSha256": "920a998143968db57758b72b756b1f10fd83a788132b3b17fff65afa445cf14e",
+  "sourceLicenseEvidence": [
+    "https://github.com/prooheckcp/RobloxStateMachine/blob/2f7113a1e7741c4ad55ce59990203c4c54d21392/license",
+    "https://github.com/prooheckcp/RobloxStateMachine/blob/2f7113a1e7741c4ad55ce59990203c4c54d21392/README.md"
+  ],
+  "sourceNoteCount": 3,
+  "documentFileCount": 5,
+  "accessoryFiles": 3,
+  "fileCount": 6,
+  "totalBytes": 9205,
+  "isTextOnly": true,
+  "draftVerificationZipSha256": "cc62fb8d80bf70b5f9d7062d4ecb7c43ce6ea4935a77ecd2d0353f3d01ce4155",
+  "draftVerificationZipBytes": 6424,
+  "notes": [
+    {
+      "path": "01 Vida de um estado/entrada-saida-e-primeira-criacao.md",
+      "section": "01 Vida de um estado",
+      "title": "Reabrir a atração não é montar a atração pela primeira vez",
+      "author": "prooheckcp e colaboradores de RobloxStateMachine",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/prooheckcp/RobloxStateMachine/blob/2f7113a1e7741c4ad55ce59990203c4c54d21392/license",
+      "sourceUrl": "https://github.com/prooheckcp/RobloxStateMachine/blob/2f7113a1e7741c4ad55ce59990203c4c54d21392/docs/tutorial/States.md",
+      "sourceCommit": "2f7113a1e7741c4ad55ce59990203c4c54d21392",
+      "sourceBlobGitSha": "9bdff8e31e50bb7ce0e78a4d632090c70530812f",
+      "sourceSha256": "e4f8b37a9daf1fa6a4de117c0e56b8303f890869a11ac0ca66198002121669b5",
+      "sha256": "da5a076150dafd2cc782947b0286d8728cb0b0ed36b9971bb8b4fade0aca2d13",
+      "bytes": 1972,
+      "contentKind": "editorial-adaptation-of-author-documentation",
+      "language": "pt-BR",
+      "selectedSections": [
+        "States / OnInit",
+        "States / OnEnter",
+        "States / OnHeartbeat e OnLeave"
+      ]
+    },
+    {
+      "path": "01 Vida de um estado/tempo-do-ciclo-nao-do-servidor.md",
+      "section": "01 Vida de um estado",
+      "title": "O cronômetro representa a volta atual ou tudo desde que o servidor abriu?",
+      "author": "prooheckcp e colaboradores de RobloxStateMachine",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/prooheckcp/RobloxStateMachine/blob/2f7113a1e7741c4ad55ce59990203c4c54d21392/license",
+      "sourceUrl": "https://github.com/prooheckcp/RobloxStateMachine/blob/2f7113a1e7741c4ad55ce59990203c4c54d21392/docs/tutorial/ChangeData.md",
+      "sourceCommit": "2f7113a1e7741c4ad55ce59990203c4c54d21392",
+      "sourceBlobGitSha": "738e1f1691582ee05f1573b4e472edd5659f02c2",
+      "sourceSha256": "2bf189f95b82bab892ddec7bfb8adca662ea1e22f63ab104f50ca68f75e299b6",
+      "sha256": "4d5ef362c0fa536cad93381e313bba07b51f95de916dcaac21f821c438c5aec5",
+      "bytes": 1923,
+      "contentKind": "editorial-adaptation-of-author-documentation",
+      "language": "pt-BR",
+      "selectedSections": [
+        "Sending Data / reinício em OnEnter",
+        "Sending Data / deltatime em OnHeartbeat"
+      ]
+    },
+    {
+      "path": "02 Mudanças permitidas/regra-de-saida-da-manutencao.md",
+      "section": "02 Mudanças permitidas",
+      "title": "O temporizador liberou a mudança, mas a atração pode sair deste estado?",
+      "author": "prooheckcp e colaboradores de RobloxStateMachine",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/prooheckcp/RobloxStateMachine/blob/2f7113a1e7741c4ad55ce59990203c4c54d21392/license",
+      "sourceUrl": "https://github.com/prooheckcp/RobloxStateMachine/blob/2f7113a1e7741c4ad55ce59990203c4c54d21392/docs/AdvancedConcepts/stopStateTransition.md",
+      "sourceCommit": "2f7113a1e7741c4ad55ce59990203c4c54d21392",
+      "sourceBlobGitSha": "1779c60d34868dd4eba618549b7cdd46603a8211",
+      "sourceSha256": "4010cd6d1ab3ac903cd14e18d2f0a0b29199ddcdba82eb12d982bb75d3daa85e",
+      "sha256": "98ece24968f1bf41f319c9bb57e398ff485bf0bbf5b3910e06b3974ded888a63",
+      "bytes": 2008,
+      "contentKind": "editorial-adaptation-of-author-documentation",
+      "language": "pt-BR",
+      "selectedSections": [
+        "Stop State Transition / CanChangeState",
+        "Destino permitido",
+        "Comportamento padrão"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,204 @@
+{
+  "schemaVersion": 1,
+  "license": "CC0-1.0",
+  "legal": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "category": "materials",
+  "catalogFamiliesCompared": 302,
+  "accessiblePreviewsCompared": 25,
+  "screenedEightPNGs": 8,
+  "dedupMethod": "URLs, autor, slug, metadados, leitura visual de miniaturas e correlação circular de luminância 32² nas oito orientações para as prévias disponíveis; sem garantia para prévias ausentes.",
+  "excluded": {
+    "grate.png": "grade perfurada já representada",
+    "treadplate1.png": "próximo da chapa xadrez ambientCG",
+    "metalwall.png": "papel visual próximo a ventilação existente; agrupamento conservador; excluído",
+    "wood-dark.png": "variação tonal da mesma madeira",
+    "brickfloor2.png": "segunda variante do mesmo conjunto; não contada"
+  },
+  "items": [
+    {
+      "slug": "oga-tile-folheado-veios-em-leque",
+      "title": "Folheado com veios em leque",
+      "author": "Teh_Bucket",
+      "authorUrl": "https://opengameart.org/users/tehbucket",
+      "sourcePage": "https://opengameart.org/content/wood-grain-tileable",
+      "sourceFile": "https://opengameart.org/sites/default/files/wood_7.png",
+      "originalFilename": "wood.png",
+      "sourceSHA256": "298baad88a246cefc3c3345cff81a6f4c6f7fd83fcc42f7272ec5879cc2cd42f",
+      "sourceBytes": 109730,
+      "width": 256,
+      "height": 256,
+      "edgeMeanAbsRgbXY": [
+        3.0104,
+        8.401
+      ],
+      "closestAccessiblePrior": [
+        [
+          0.1947,
+          "kenney-retro-textures-liminal-carpet-green"
+        ],
+        [
+          0.1694,
+          "ambientcg-bamboo002c"
+        ],
+        [
+          0.1626,
+          "ambientcg-tiles140"
+        ]
+      ],
+      "distinction": "Não é a foto de topo serrado do LazyTextures; o desenho forma leques assimétricos sem anéis concêntricos.",
+      "zipSha256": "12f8ce639db069d92464e055e7c6b571e9fd4b99360472eb0705eec26cad9ffe",
+      "zipBytes": 113597,
+      "previewSha256": "1926b3e0266b0ddf58fe5f7b8f8eb138488acdb9f5b7b300dc9bff9ebb84ef3c",
+      "preview": "/assets/files/oga-tiles-oficina-alvenaria/oga-tile-folheado-veios-em-leque.webp",
+      "download": "/assets/files/oga-tiles-oficina-alvenaria/oga-tile-folheado-veios-em-leque.zip"
+    },
+    {
+      "slug": "oga-tile-cantaria-azul-pintada",
+      "title": "Cantaria pintada à mão",
+      "author": "Gabottles",
+      "authorUrl": "https://opengameart.org/users/gabottles",
+      "sourcePage": "https://opengameart.org/content/handpainted-tileable-wall",
+      "sourceFile": "https://opengameart.org/sites/default/files/TileableWall_1.png",
+      "originalFilename": "TileableWall.png",
+      "sourceSHA256": "bfd472ce117ca6ccd09ee2acb587cc2c4c6d75a5d022adf38f0a22ab652598f7",
+      "sourceBytes": 669092,
+      "width": 2048,
+      "height": 2048,
+      "edgeMeanAbsRgbXY": [
+        0.0236,
+        0.0278
+      ],
+      "closestAccessiblePrior": [
+        [
+          0.2868,
+          "ambientcg-bark005"
+        ],
+        [
+          0.2771,
+          "kenney-retro-textures-liminal-door-elevator"
+        ],
+        [
+          0.2754,
+          "kenney-retro-textures-liminal-metal-structure-bolts"
+        ]
+      ],
+      "distinction": "Acabamento pintado em baixa luz, não uma foto de tijolos nem um padrão de diagramas.",
+      "zipSha256": "7afa54afdb6b29faa760f8be62016a895ab1260040345f133da567756f1ba68f",
+      "zipBytes": 670749,
+      "previewSha256": "a7f06bd34c3232524a996d94911db48f6869f55eac1103dd2e3bd33fbae7acd6",
+      "preview": "/assets/files/oga-tiles-oficina-alvenaria/oga-tile-cantaria-azul-pintada.webp",
+      "download": "/assets/files/oga-tiles-oficina-alvenaria/oga-tile-cantaria-azul-pintada.zip"
+    },
+    {
+      "slug": "oga-tile-chapa-dobras-em-x",
+      "title": "Chapa dobrada em quatro águas",
+      "author": "nublet",
+      "authorUrl": "https://opengameart.org/users/nublet",
+      "sourcePage": "https://opengameart.org/content/tileable-metal-textures",
+      "sourceFile": "https://opengameart.org/sites/default/files/vent.png",
+      "originalFilename": "vent.png",
+      "sourceSHA256": "010c728358168482ce409af2652096e80552d05f68ff748cd837e9c71a3aabc7",
+      "sourceBytes": 93684,
+      "width": 256,
+      "height": 256,
+      "edgeMeanAbsRgbXY": [
+        5.5586,
+        7.3216
+      ],
+      "closestAccessiblePrior": [
+        [
+          0.608,
+          "ambientcg-bark005"
+        ],
+        [
+          0.5358,
+          "kenney-retro-textures-liminal-doorway-emergency-exit"
+        ],
+        [
+          0.511,
+          "kenney-retro-textures-liminal-pool-side"
+        ]
+      ],
+      "distinction": "As dobras convergem no centro, sem ripas, furos nem xadrez de chapa antiderrapante.",
+      "zipSha256": "ad880c183693a1e383decbc7f1e8b80936bfc2c168e0d6148ffe783cc9f37ca5",
+      "zipBytes": 97553,
+      "previewSha256": "fa90e03461a4c963a0f8d231ec6754fcbc58a1890e62c10347d00f20e5325b9f",
+      "preview": "/assets/files/oga-tiles-oficina-alvenaria/oga-tile-chapa-dobras-em-x.webp",
+      "download": "/assets/files/oga-tiles-oficina-alvenaria/oga-tile-chapa-dobras-em-x.zip"
+    },
+    {
+      "slug": "oga-tile-revestimento-portland-descascado",
+      "title": "Concreto claro com revestimento descascado",
+      "author": "nublet",
+      "authorUrl": "https://opengameart.org/users/nublet",
+      "sourcePage": "https://opengameart.org/content/tileable-concrete-texture",
+      "sourceFile": "https://opengameart.org/sites/default/files/concrete2_diffuse.png",
+      "originalFilename": "concrete2_diffuse.png",
+      "sourceSHA256": "3e852c690bc7b7eb23f473f85e613bbd5eb7c83df092ec93079d43e95a851b05",
+      "sourceBytes": 2104109,
+      "width": 1024,
+      "height": 1024,
+      "edgeMeanAbsRgbXY": [
+        7.0013,
+        6.9567
+      ],
+      "closestAccessiblePrior": [
+        [
+          0.2959,
+          "ambientcg-cardboard003"
+        ],
+        [
+          0.2162,
+          "ambientcg-ground107"
+        ],
+        [
+          0.2088,
+          "ambientcg-bark016"
+        ]
+      ],
+      "distinction": "Acabamento irregular claro sobre substrato; não é o agregado exposto nem a junta de pavimento do catálogo.",
+      "zipSha256": "8f10a65d787a88948651ba51129312dcaefc89a31680ccb3427073a5c1d2ea3d",
+      "zipBytes": 2108596,
+      "previewSha256": "0d0fc32f5143635a3970f5715b2b0cdb5586027653bd5c7055d5dee64c0623e1",
+      "preview": "/assets/files/oga-tiles-oficina-alvenaria/oga-tile-revestimento-portland-descascado.webp",
+      "download": "/assets/files/oga-tiles-oficina-alvenaria/oga-tile-revestimento-portland-descascado.zip"
+    },
+    {
+      "slug": "oga-tile-piso-trama-retangular-musgosa",
+      "title": "Piso de peças retangulares com musgo",
+      "author": "nublet",
+      "authorUrl": "https://opengameart.org/users/nublet",
+      "sourcePage": "https://opengameart.org/content/tileable-brick-floor-textures",
+      "sourceFile": "https://opengameart.org/sites/default/files/brickfloor_lrg.png",
+      "originalFilename": "brickfloor_lrg.png",
+      "sourceSHA256": "3a0f7e0dc9b21821ced5e16d460916ac206dd2cd03356e9301b5770bdf4daa05",
+      "sourceBytes": 149364,
+      "width": 256,
+      "height": 256,
+      "edgeMeanAbsRgbXY": [
+        5.9792,
+        8.8333
+      ],
+      "closestAccessiblePrior": [
+        [
+          0.1423,
+          "ambientcg-scatteredleaves009"
+        ],
+        [
+          0.1362,
+          "ambientcg-fabric073"
+        ],
+        [
+          0.1217,
+          "ambientcg-clay008"
+        ]
+      ],
+      "distinction": "Pavimento entrelaçado com musgo; a forma difere das fiadas horizontais de tijolos e da terracota decorativa.",
+      "zipSha256": "064f64ac795c1408df58c849578166d74e5fbbbbd5dfce5754cedc5af9918d0b",
+      "zipBytes": 153262,
+      "previewSha256": "62768d46df3429ad5cd152ca7817ad1fdffebc4c4117b68fea50c8e32130085e",
+      "preview": "/assets/files/oga-tiles-oficina-alvenaria/oga-tile-piso-trama-retangular-musgosa.webp",
+      "download": "/assets/files/oga-tiles-oficina-alvenaria/oga-tile-piso-trama-retangular-musgosa.zip"
+    }
+  ]
+}

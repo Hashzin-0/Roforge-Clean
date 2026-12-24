@@ -1,0 +1,155 @@
+{
+  "schemaVersion": 1,
+  "baseHead": "ad26cd1e0930d445c080d267476c49531f80b622",
+  "date": "2026-12-22",
+  "upstreamCommit": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+  "proseLicense": "CC-BY-4.0",
+  "licenseSha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+  "readmeSha256": "028c87b6046bead468b7b8d51ca3aa671694fc84e8a0994fd4904d30ebfc4cb7",
+  "catalogProfiles": [
+    {
+      "slug": "creatordocs-revisor-particulas-plataforma",
+      "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/ParticleEmitter.yaml#L541-L567",
+      "license": "CC-BY-4.0",
+      "copyright": "Roblox Creator Documentation Contributors",
+      "sourceGitBlobSha1": "518780d4c671e2b6847a887ed6b8925a3583600f",
+      "sourceSha256": "264728c6bf21c548bb0bf01b9b462def46352b1570555b4b97200f557f2d608c",
+      "sourceFragmentSha256": "818170d91898c485960eb4efbcc7d8fbe679fd37dd12cc99ba8900222f0706c2",
+      "qualityMarker": "LockedToPart",
+      "markers": [
+        "LockedToPart",
+        "VelocityInheritance",
+        "Lifetime",
+        "Clear",
+        "Enabled"
+      ],
+      "reference": {
+        "path": "content/en-us/reference/engine/classes/ParticleEmitter.yaml",
+        "full": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/ParticleEmitter.yaml",
+        "url": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/ParticleEmitter.yaml#L541-L567",
+        "hub": "https://create.roblox.com/docs/reference/engine/classes/ParticleEmitter",
+        "sourceSha256": "264728c6bf21c548bb0bf01b9b462def46352b1570555b4b97200f557f2d608c",
+        "gitBlobSha1": "518780d4c671e2b6847a887ed6b8925a3583600f",
+        "fragmentSha256": "818170d91898c485960eb4efbcc7d8fbe679fd37dd12cc99ba8900222f0706c2"
+      },
+      "references": [
+        {
+          "path": "content/en-us/effects/particle-emitters.md",
+          "full": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/effects/particle-emitters.md",
+          "url": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/effects/particle-emitters.md",
+          "hub": "https://create.roblox.com/docs/pt-br/effects/particle-emitters",
+          "sourceSha256": "124ee290a15c9dd47fa87e98de4a9a9855369ca2fc3b817796aaa9cee0164fbf",
+          "gitBlobSha1": "43ac3502fa6977e93689889b85871304d7470944",
+          "fragmentSha256": "124ee290a15c9dd47fa87e98de4a9a9855369ca2fc3b817796aaa9cee0164fbf"
+        }
+      ],
+      "lexicalDedup": {
+        "legacyAgentFilesChecked": 89,
+        "closest": "yamazaki-revisor-aparencia-interativa",
+        "score": 0.0
+      },
+      "functionalDedup": {
+        "previous": [
+          "fog-roblox-technical-artist: orçamento e catálogo de VFX, não estado espacial após pulso",
+          "Luks 41: visão geral de ParticleEmitter, Beam e Trail, sem rastreio pulso/curva",
+          "W13 Beam: curva geométrica entre Attachments, não emissão de partículas"
+        ],
+        "different": "distinguir fonte presa, velocidade no nascimento e resíduo no espaço"
+      },
+      "files": {
+        "AGENT.md": "cdda0b2eca5f94323558902cc8ff29f524750d94f280a48444170c0dfac98c1c",
+        "LICENSE.txt": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+        "SOURCE.md": "104d96c5aedaed477b60bfa8e440934bf26436b837b2413ef97d16ecd64b57a2"
+      }
+    },
+    {
+      "slug": "creatordocs-revisor-densidade-surfacegui",
+      "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/SurfaceGui.yaml#L245-L271",
+      "license": "CC-BY-4.0",
+      "copyright": "Roblox Creator Documentation Contributors",
+      "sourceGitBlobSha1": "e63b63963c85974aa9cbd5bae077d38399a4b749",
+      "sourceSha256": "f81867f935a2f332b8688372ff6e6217ba85bd025c5b0868bd4072e7de2a7d6e",
+      "sourceFragmentSha256": "1f6160b18ec3dcc0b94936aba6a29cff04a71e1945ddebfa394568f7b08ad3f6",
+      "qualityMarker": "SizingMode",
+      "markers": [
+        "CanvasSize",
+        "PixelsPerStud",
+        "FixedSize",
+        "Adornee",
+        "Offset"
+      ],
+      "reference": {
+        "path": "content/en-us/reference/engine/classes/SurfaceGui.yaml",
+        "full": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/SurfaceGui.yaml",
+        "url": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/SurfaceGui.yaml#L245-L271",
+        "hub": "https://create.roblox.com/docs/reference/engine/classes/SurfaceGui",
+        "sourceSha256": "f81867f935a2f332b8688372ff6e6217ba85bd025c5b0868bd4072e7de2a7d6e",
+        "gitBlobSha1": "e63b63963c85974aa9cbd5bae077d38399a4b749",
+        "fragmentSha256": "1f6160b18ec3dcc0b94936aba6a29cff04a71e1945ddebfa394568f7b08ad3f6"
+      },
+      "references": [
+        {
+          "path": "content/en-us/reference/engine/enums/SurfaceGuiSizingMode.yaml",
+          "full": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/enums/SurfaceGuiSizingMode.yaml",
+          "url": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/enums/SurfaceGuiSizingMode.yaml",
+          "hub": "https://create.roblox.com/docs/reference/engine/enums/SurfaceGuiSizingMode",
+          "sourceSha256": "9b1cb569e1e22fdec41d058191054e196da28c50461e6cffc6f0be0b863f192a",
+          "gitBlobSha1": "1d4a34fdabf022eefb71515debe4744f13f380d8",
+          "fragmentSha256": "9b1cb569e1e22fdec41d058191054e196da28c50461e6cffc6f0be0b863f192a"
+        },
+        {
+          "path": "content/en-us/ui/in-experience-containers.md",
+          "full": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/ui/in-experience-containers.md",
+          "url": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/ui/in-experience-containers.md",
+          "hub": "https://create.roblox.com/docs/pt-br/ui/in-experience-containers",
+          "sourceSha256": "b7ec0bca17e22deceaca72993b1dd70ea7015e47db81fb092dbb1c98ff32e3b4",
+          "gitBlobSha1": "7f94ca00acf66a1099b810888af18e3fa980b590",
+          "fragmentSha256": "b7ec0bca17e22deceaca72993b1dd70ea7015e47db81fb092dbb1c98ff32e3b4"
+        }
+      ],
+      "lexicalDedup": {
+        "legacyAgentFilesChecked": 89,
+        "closest": "yamazaki-revisor-aparencia-interativa",
+        "score": 0.0
+      },
+      "functionalDedup": {
+        "previous": [
+          "3d-interactive-ui: seleção de container e configuração de estação, sem prova de densidade",
+          "rodesigner-roblox-ui-typography: recomendações de texto, não autoridade do canvas e proporção física",
+          "creatordocs-revisor-tamanho-texto: truncamento e acessibilidade de texto, não tamanho físico ou modo de canvas"
+        ],
+        "different": "separar proporção de face, densidade e política de filhos em painel 3D"
+      },
+      "files": {
+        "AGENT.md": "8bcd5882f17eb825e2c8836a8092ea62d9fefba74e63cec058171ca91bbc40de",
+        "LICENSE.txt": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+        "SOURCE.md": "5fba504e11e523ea567c491c1709d1a33f4e963da0cb2f2f7028119286c82c62"
+      }
+    }
+  ],
+  "surfaceControls": {
+    "firstStuds": [
+      8,
+      4
+    ],
+    "nextStuds": [
+      12,
+      4
+    ],
+    "pixelsPerStud": 32,
+    "fixedCanvas": [
+      512,
+      256
+    ],
+    "expectedFirst": [
+      256,
+      128
+    ],
+    "expectedNext": [
+      384,
+      128
+    ],
+    "offset": 32,
+    "nextPixelsPerStud": 64
+  }
+}

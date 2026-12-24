@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "sourceRepository": "https://github.com/KhronosGroup/glTF",
+  "sourceCommit": "5fee79829eb718a9a62c5913de82ef0b02f81f05",
+  "license": "CC-BY-4.0",
+  "sourceLanguage": "en",
+  "adaptationLanguage": "pt-BR",
+  "supplementalLanguages": [
+    "ja-JP",
+    "zh-CN"
+  ],
+  "sourceFiles": {
+    "COPYING.adoc": {
+      "bytes": 3311,
+      "sha256": "23d9dab505f0b9f39e7cbce802d464dad5718ff7a8bc78eac79f65615059bf69",
+      "gitBlob": "52078f826bd2b302bf26773bcc020f82cb033016"
+    },
+    "LICENSE.adoc": {
+      "bytes": 1604,
+      "sha256": "efd59d5f9985278541bdf06a5128dbad614c3eafdf8bcf82311f3de5d272e47f",
+      "gitBlob": "6ed5b1020ed6e7e640dee06aa80d42d2584da79b"
+    },
+    "LICENSES/CC-BY-4.0.txt": {
+      "bytes": 16814,
+      "sha256": "b89aeb7c2a164a0576786dd2a8b57f2fb628b23981f0a06bd77e2f99a9befa0f",
+      "gitBlob": "3f92dfc5fdda05635f28da16a47fa1a5c99c0dc6"
+    },
+    "specification/2.0/Specification.adoc": {
+      "bytes": 209518,
+      "sha256": "f0337220fb50db9bc520f12fe0bd6052c2ff718010edf4721bdabadfec44653e",
+      "gitBlob": "ed3685c1b41fa3e02dfcfb109a9f801c6e63cf4a"
+    }
+  },
+  "items": [
+    {
+      "slug": "gltf20-glb-pacote-texturas-autocontido",
+      "marker": "bufferView",
+      "sourcePath": "specification/2.0/Specification.adoc#binary-gltf-layout",
+      "filesSha256": {
+        "LICENSE.txt": "b89aeb7c2a164a0576786dd2a8b57f2fb628b23981f0a06bd77e2f99a9befa0f",
+        "SKILL.md": "7859d57d2d8eeea54692a97f53b1d866cb66cbaf61fe366fb2ba5a849c461e47",
+        "SOURCE.md": "5e24077a5431e54d0c9453af8d188e8f3d3349c56e7b36aa07f70b01692b5fdb"
+      }
+    },
+    {
+      "slug": "gltf20-cena-transformacoes-pivo",
+      "marker": "T × R × S",
+      "sourcePath": "specification/2.0/Specification.adoc#nodes-and-hierarchy",
+      "filesSha256": {
+        "LICENSE.txt": "b89aeb7c2a164a0576786dd2a8b57f2fb628b23981f0a06bd77e2f99a9befa0f",
+        "SKILL.md": "8c9c056df7a2c223ed2cc2d5877e63bd2546f5c0324545d27d3e925bc9d5e589",
+        "SOURCE.md": "f8f7d1342b45c1a8bc4eac43498c932ed221c1b4817736cd6f0ee843f7265ee8"
+      }
+    },
+    {
+      "slug": "gltf20-orcamento-triangulos-e-instancias",
+      "marker": "TRIANGLES",
+      "sourcePath": "specification/2.0/Specification.adoc#meshes",
+      "filesSha256": {
+        "LICENSE.txt": "b89aeb7c2a164a0576786dd2a8b57f2fb628b23981f0a06bd77e2f99a9befa0f",
+        "SKILL.md": "7f11116bc644a14a7c17be942a375027fd9932fbdb6686ac32b543de07cd61c7",
+        "SOURCE.md": "d65a49f87300c96b9f49202d32e2db61110326dcadc96dc6b13e663806747c7b"
+      }
+    },
+    {
+      "slug": "gltf20-extensoes-obrigatorias-compatibilidade",
+      "marker": "extensionsRequired",
+      "sourcePath": "specification/2.0/Specification.adoc#specifying-extensions",
+      "filesSha256": {
+        "LICENSE.txt": "b89aeb7c2a164a0576786dd2a8b57f2fb628b23981f0a06bd77e2f99a9befa0f",
+        "SKILL.md": "9e5b114af28a4833a393d1963914f420cd411b1f859dd0835d32701d58f7ec07",
+        "SOURCE.md": "f804343f2bfa95b2e780d01f35c73520b7c280e9fe58856a7d9d18e44b841fb9"
+      }
+    }
+  ]
+}

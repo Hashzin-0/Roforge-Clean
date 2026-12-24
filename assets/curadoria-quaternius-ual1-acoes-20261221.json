@@ -1,0 +1,160 @@
+{
+  "schemaVersion": 1,
+  "source": {
+    "url": "https://quaternius.com/packs/universalanimationlibrary.html",
+    "verifiedMirror": "https://github.com/J-Ponzo/gltf-universal-animation-library/tree/e24c23cf2a1323488a3faa226ea7ea21f644b73e",
+    "commit": "e24c23cf2a1323488a3faa226ea7ea21f644b73e",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "files": {
+      "glTF/AnimationLibrary_Godot_Standard.gltf": {
+        "sha256": "0ff075c7ad6855c5c2c37a171592ee8f0d6ab2f58259e2be77a9b63dd8027765",
+        "gitBlob": "d9e132ad1d41089f8f96488775829d220a4beb05",
+        "bytes": 2459987
+      },
+      "glTF/AnimationLibrary_Godot_Standard.bin": {
+        "sha256": "6e65377d81558333c4093dbb144a48fd19019343d82b1a3a7992a98ec0e0543c",
+        "gitBlob": "481652b8b1571b15c254b44f4d9b9f702498f948",
+        "bytes": 1587224
+      },
+      "LICENSE": {
+        "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+        "gitBlob": "0e259d42c996742e9e3cba14c677129b2c1b6311",
+        "bytes": 7048
+      },
+      "README.md": {
+        "sha256": "370e6ff244ef43b269f936be7d630a77a3eb7ed8bbc3315ffcae5b327b814fcb",
+        "gitBlob": "a3f34ff7c0cc8ea89e18287188daea504ec3c696",
+        "bytes": 1051
+      }
+    }
+  },
+  "items": [
+    {
+      "slug": "quaternius-ual1-dirigir",
+      "category": "animations",
+      "sourceUrl": "https://quaternius.com/packs/universalanimationlibrary.html",
+      "file": "/assets/files/quaternius-ual1-acoes-cc0/quaternius-ual1-dirigir.zip",
+      "bytes": 230642,
+      "sha256": "33e9e15511f41368426a6ec601349082248c4a7c49187149ad1e9f04f0f18b31",
+      "glbSha256": "0e824f1f698c6e548865dd9cacae3a5c2b14b21b443fe330ba292b2dc18223cb",
+      "glbBytes": 661056,
+      "bones": 53,
+      "clips": [
+        {
+          "name": "Driving_Loop",
+          "motionSha256": "5634991fbffe76254157b736c5b8d70661688c742c07a3b450262b8abcb3f11f",
+          "seconds": 1.666667,
+          "animatedChannels": 10,
+          "channels": 159
+        }
+      ]
+    },
+    {
+      "slug": "quaternius-ual1-manutencao-ajoelhada",
+      "category": "animations",
+      "sourceUrl": "https://quaternius.com/packs/universalanimationlibrary.html",
+      "file": "/assets/files/quaternius-ual1-acoes-cc0/quaternius-ual1-manutencao-ajoelhada.zip",
+      "bytes": 300200,
+      "sha256": "d3e3f0880ef50a08daec403ac2866aef03b70bc71287486a18107b9f4e25e1b0",
+      "glbSha256": "46f17256608cfd967e068323166405cd48a463fa809fc43ef652b2782750cfd9",
+      "glbBytes": 754856,
+      "bones": 53,
+      "clips": [
+        {
+          "name": "Fixing_Kneeling",
+          "motionSha256": "a057b07faabf8bd65f11b795e4cf8f9b81b49678516dbdc6d34a66a7fe9ece0f",
+          "seconds": 5.166667,
+          "animatedChannels": 51,
+          "channels": 159
+        }
+      ]
+    },
+    {
+      "slug": "quaternius-ual1-colapso",
+      "category": "animations",
+      "sourceUrl": "https://quaternius.com/packs/universalanimationlibrary.html",
+      "file": "/assets/files/quaternius-ual1-acoes-cc0/quaternius-ual1-colapso.zip",
+      "bytes": 258046,
+      "sha256": "b3c98ec4572a45788ac583a6809dbc18cac5272f2b35db1480af8a42ae82b42e",
+      "glbSha256": "f32c14ca4fee8b748a57bb35996c1e3a8e7b08ed8a8f6271df9b33ff535ff13d",
+      "glbBytes": 700064,
+      "bones": 53,
+      "clips": [
+        {
+          "name": "Death01",
+          "motionSha256": "199ce3b0328b8518c30cd7d655279c28cd20dabdab79cbcda428bb3e4d777a2a",
+          "seconds": 2.375,
+          "animatedChannels": 51,
+          "channels": 159
+        }
+      ]
+    },
+    {
+      "slug": "quaternius-ual1-segurar-tocha",
+      "category": "animations",
+      "sourceUrl": "https://quaternius.com/packs/universalanimationlibrary.html",
+      "file": "/assets/files/quaternius-ual1-acoes-cc0/quaternius-ual1-segurar-tocha.zip",
+      "bytes": 233631,
+      "sha256": "b2e499291f53d15cc556da5e1e5cb2612def16102154d5a6d9cefed1039d1cf8",
+      "glbSha256": "d30f83568daf827ca6f442394a13db61d73edcc4780f02743196890a1f12baea",
+      "glbBytes": 663096,
+      "bones": 53,
+      "clips": [
+        {
+          "name": "Idle_Torch_Loop",
+          "motionSha256": "384ee500b2d46da198b9d2ffe77f33a3c8e27a055ff0afd1bfa1d89086ef7dd7",
+          "seconds": 1.25,
+          "animatedChannels": 19,
+          "channels": 159
+        }
+      ]
+    },
+    {
+      "slug": "quaternius-ual1-empurrar-objeto",
+      "category": "animations",
+      "sourceUrl": "https://quaternius.com/packs/universalanimationlibrary.html",
+      "file": "/assets/files/quaternius-ual1-acoes-cc0/quaternius-ual1-empurrar-objeto.zip",
+      "bytes": 241873,
+      "sha256": "de7e48e121278c1fed3a269fedcb1905973b5ce4ca6dd1cfcc376debf171ccd8",
+      "glbSha256": "f8ee849ac639065191c004ca9097145d659a95a418d277dc913ccef8545da4d5",
+      "glbBytes": 673236,
+      "bones": 53,
+      "clips": [
+        {
+          "name": "Push_Loop",
+          "motionSha256": "a9536bb747f650d4bdc65497895653ae85ee9420586e445e159c95f756e664d1",
+          "seconds": 2.666667,
+          "animatedChannels": 17,
+          "channels": 159
+        }
+      ]
+    },
+    {
+      "slug": "quaternius-ual1-nado",
+      "category": "animations",
+      "sourceUrl": "https://quaternius.com/packs/universalanimationlibrary.html",
+      "file": "/assets/files/quaternius-ual1-acoes-cc0/quaternius-ual1-nado.zip",
+      "bytes": 287121,
+      "sha256": "28fa7ce9ecb0ca819da6e8e666a7e41ae2f8d20ef53ae17f6920ef1b3585f790",
+      "glbSha256": "a6d86c1aaadc57230537306d4c6e93fa5904dba8f584bc4d871db6659a272ac4",
+      "glbBytes": 758964,
+      "bones": 53,
+      "clips": [
+        {
+          "name": "Swim_Fwd_Loop",
+          "motionSha256": "c721575badbaabdf9b2c24dad1cd23395540eb971204cf918beb5f37c60c0d21",
+          "seconds": 1.333333,
+          "animatedChannels": 20,
+          "channels": 159
+        },
+        {
+          "name": "Swim_Idle_Loop",
+          "motionSha256": "b9d2fd0863d0f040f296f3085e93960d92cb52c3bdd74c2ea0875889c6f045b3",
+          "seconds": 3.333333,
+          "animatedChannels": 41,
+          "channels": 159
+        }
+      ]
+    }
+  ]
+}

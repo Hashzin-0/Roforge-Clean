@@ -1,0 +1,328 @@
+[
+  {
+    "slug": "rof-r15-civil-virar-uma-pagina",
+    "title": "Virar página de um livro",
+    "rig": "R15",
+    "rigTypeEvidence": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/enums/BodyPartR15.yaml",
+    "instancia": "KeyframeSequence",
+    "loop": false,
+    "priority": "Action",
+    "rootTranslation": false,
+    "authoredHipHeight": 1.35,
+    "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/KeyframeSequence.yaml",
+    "sourceKind": "procedimental-original-rof",
+    "assetId": null,
+    "studioTested": false,
+    "duration": 1.8,
+    "markers": [
+      {
+        "name": "PAGINA_PINCADA",
+        "value": "contact-intent",
+        "time": 0.63
+      },
+      {
+        "name": "PAGINA_SOLTA",
+        "value": "release-intent",
+        "time": 1.18
+      }
+    ],
+    "times": [
+      0.0,
+      0.2,
+      0.43,
+      0.63,
+      0.93,
+      1.18,
+      1.54,
+      1.8
+    ],
+    "poseHierarchy": [
+      {
+        "pose": "HumanoidRootPart",
+        "parent": null,
+        "joint": null
+      },
+      {
+        "pose": "LowerTorso",
+        "parent": "HumanoidRootPart",
+        "joint": "Root"
+      },
+      {
+        "pose": "UpperTorso",
+        "parent": "LowerTorso",
+        "joint": "Waist"
+      },
+      {
+        "pose": "Head",
+        "parent": "UpperTorso",
+        "joint": "Neck"
+      },
+      {
+        "pose": "LeftUpperArm",
+        "parent": "UpperTorso",
+        "joint": "LeftShoulder"
+      },
+      {
+        "pose": "LeftLowerArm",
+        "parent": "LeftUpperArm",
+        "joint": "LeftElbow"
+      },
+      {
+        "pose": "RightUpperArm",
+        "parent": "UpperTorso",
+        "joint": "RightShoulder"
+      },
+      {
+        "pose": "RightLowerArm",
+        "parent": "RightUpperArm",
+        "joint": "RightElbow"
+      },
+      {
+        "pose": "RightHand",
+        "parent": "RightLowerArm",
+        "joint": "RightWrist"
+      }
+    ],
+    "activeChannels": [
+      "Head",
+      "LeftLowerArm",
+      "LeftUpperArm",
+      "RightHand",
+      "RightLowerArm",
+      "RightUpperArm"
+    ],
+    "originalKeyframeSha256": "53a85f6903f538229b00995d2e72681416003e4d5c02104b6648bc05ccd37b01",
+    "category": "r15",
+    "author": "Roforge — estudos procedimentais R15",
+    "license": "CC0-1.0",
+    "sha256": "8dc260c45332c49c69e060258452bd7b11b2a32deb9ca5c8fbbb935c544baf81",
+    "bytes": 8449,
+    "file": "/assets/files/r15-estudos-gestos-civis/rof-r15-civil-virar-uma-pagina.zip",
+    "membersSha256": {
+      "animacao.rbxmx": "53a85f6903f538229b00995d2e72681416003e4d5c02104b6648bc05ccd37b01",
+      "manifesto.json": "0a0b9c47cb309a1179a1f8192a10362045fc1d570f8d4f55cc634f1091d9bbbf",
+      "LICENSE.txt": "5537d4d10b76b81b6e8dfd8b644480a4b1efa332fbb0cdb61126c5be781ef7b4",
+      "CREDITOS.txt": "64de1eb304fbbef16f84fdcf021df0c26dee1e38b60bec3d3be096c2af8173c4",
+      "LEIA-ME.txt": "8ca85d0c77ea4bb56ee029a5757f9b069c2a454da3a22c8955e322c550556c24"
+    },
+    "comparedR15": 19
+  },
+  {
+    "slug": "rof-r15-civil-ajustar-fone-esquerdo",
+    "title": "Ajustar um fone no lado esquerdo",
+    "rig": "R15",
+    "rigTypeEvidence": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/enums/BodyPartR15.yaml",
+    "instancia": "KeyframeSequence",
+    "loop": false,
+    "priority": "Action",
+    "rootTranslation": false,
+    "authoredHipHeight": 1.35,
+    "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/KeyframeSequence.yaml",
+    "sourceKind": "procedimental-original-rof",
+    "assetId": null,
+    "studioTested": false,
+    "duration": 1.47,
+    "markers": [
+      {
+        "name": "FONE_AJUSTE",
+        "value": "near-ear-intent",
+        "time": 0.6
+      },
+      {
+        "name": "FONE_LIBERADO",
+        "value": "release-intent",
+        "time": 1.12
+      }
+    ],
+    "times": [
+      0.0,
+      0.18,
+      0.42,
+      0.6,
+      0.83,
+      1.12,
+      1.47
+    ],
+    "poseHierarchy": [
+      {
+        "pose": "HumanoidRootPart",
+        "parent": null,
+        "joint": null
+      },
+      {
+        "pose": "LowerTorso",
+        "parent": "HumanoidRootPart",
+        "joint": "Root"
+      },
+      {
+        "pose": "UpperTorso",
+        "parent": "LowerTorso",
+        "joint": "Waist"
+      },
+      {
+        "pose": "Head",
+        "parent": "UpperTorso",
+        "joint": "Neck"
+      },
+      {
+        "pose": "LeftUpperArm",
+        "parent": "UpperTorso",
+        "joint": "LeftShoulder"
+      },
+      {
+        "pose": "LeftLowerArm",
+        "parent": "LeftUpperArm",
+        "joint": "LeftElbow"
+      },
+      {
+        "pose": "LeftHand",
+        "parent": "LeftLowerArm",
+        "joint": "LeftWrist"
+      }
+    ],
+    "activeChannels": [
+      "Head",
+      "LeftHand",
+      "LeftLowerArm",
+      "LeftUpperArm",
+      "UpperTorso"
+    ],
+    "originalKeyframeSha256": "b7a5b5477d4e6c71032378e3d3eda275315cf3161a824785c541d100f008259b",
+    "category": "r15",
+    "author": "Roforge — estudos procedimentais R15",
+    "license": "CC0-1.0",
+    "sha256": "9d93861d186da9280fc94b66078a7b791329f3922af77f5360450d3ba409ff27",
+    "bytes": 7864,
+    "file": "/assets/files/r15-estudos-gestos-civis/rof-r15-civil-ajustar-fone-esquerdo.zip",
+    "membersSha256": {
+      "animacao.rbxmx": "b7a5b5477d4e6c71032378e3d3eda275315cf3161a824785c541d100f008259b",
+      "manifesto.json": "8ed5a73c1554c2a41f0d5e1d09fa934ecdd2b2246c0a912af372dc3f21be5f8e",
+      "LICENSE.txt": "5537d4d10b76b81b6e8dfd8b644480a4b1efa332fbb0cdb61126c5be781ef7b4",
+      "CREDITOS.txt": "40f6566fae99888849f5b2eafcc613447eb3cc10d06fecbd5b5264b98a142e2c",
+      "LEIA-ME.txt": "7f5b123a86bf1f08f2283734e135bd6eb0638e9123d8a9d5bf5f35061d38f679"
+    },
+    "comparedR15": 19
+  },
+  {
+    "slug": "rof-r15-civil-conferir-placa-baixa",
+    "title": "Conferir uma placa baixa",
+    "rig": "R15",
+    "rigTypeEvidence": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/enums/BodyPartR15.yaml",
+    "instancia": "KeyframeSequence",
+    "loop": false,
+    "priority": "Action",
+    "rootTranslation": false,
+    "authoredHipHeight": 1.35,
+    "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/KeyframeSequence.yaml",
+    "sourceKind": "procedimental-original-rof",
+    "assetId": null,
+    "studioTested": false,
+    "duration": 1.66,
+    "markers": [
+      {
+        "name": "PLACA_LIDA",
+        "value": "readability-intent",
+        "time": 0.73
+      }
+    ],
+    "times": [
+      0.0,
+      0.22,
+      0.52,
+      0.73,
+      1.09,
+      1.33,
+      1.66
+    ],
+    "poseHierarchy": [
+      {
+        "pose": "HumanoidRootPart",
+        "parent": null,
+        "joint": null
+      },
+      {
+        "pose": "LowerTorso",
+        "parent": "HumanoidRootPart",
+        "joint": "Root"
+      },
+      {
+        "pose": "UpperTorso",
+        "parent": "LowerTorso",
+        "joint": "Waist"
+      },
+      {
+        "pose": "Head",
+        "parent": "UpperTorso",
+        "joint": "Neck"
+      },
+      {
+        "pose": "LeftUpperArm",
+        "parent": "UpperTorso",
+        "joint": "LeftShoulder"
+      },
+      {
+        "pose": "RightUpperArm",
+        "parent": "UpperTorso",
+        "joint": "RightShoulder"
+      },
+      {
+        "pose": "LeftUpperLeg",
+        "parent": "LowerTorso",
+        "joint": "LeftHip"
+      },
+      {
+        "pose": "LeftLowerLeg",
+        "parent": "LeftUpperLeg",
+        "joint": "LeftKnee"
+      },
+      {
+        "pose": "LeftFoot",
+        "parent": "LeftLowerLeg",
+        "joint": "LeftAnkle"
+      },
+      {
+        "pose": "RightUpperLeg",
+        "parent": "LowerTorso",
+        "joint": "RightHip"
+      },
+      {
+        "pose": "RightLowerLeg",
+        "parent": "RightUpperLeg",
+        "joint": "RightKnee"
+      },
+      {
+        "pose": "RightFoot",
+        "parent": "RightLowerLeg",
+        "joint": "RightAnkle"
+      }
+    ],
+    "activeChannels": [
+      "Head",
+      "LeftFoot",
+      "LeftLowerLeg",
+      "LeftUpperArm",
+      "LeftUpperLeg",
+      "LowerTorso",
+      "RightFoot",
+      "RightLowerLeg",
+      "RightUpperArm",
+      "RightUpperLeg",
+      "UpperTorso"
+    ],
+    "originalKeyframeSha256": "6b54b802c123c367f3f05bcc3d1004c9b9804c160e51747fb30b2d0ebba91a13",
+    "category": "r15",
+    "author": "Roforge — estudos procedimentais R15",
+    "license": "CC0-1.0",
+    "sha256": "843fb9cae611755e8924a706ae255d66346cb16009f5e6340e4019c19bf4b9d1",
+    "bytes": 8899,
+    "file": "/assets/files/r15-estudos-gestos-civis/rof-r15-civil-conferir-placa-baixa.zip",
+    "membersSha256": {
+      "animacao.rbxmx": "6b54b802c123c367f3f05bcc3d1004c9b9804c160e51747fb30b2d0ebba91a13",
+      "manifesto.json": "a1d296977c95a47dbd6f7ce66c4a55409eb56254677dad55629a8071fd48ee52",
+      "LICENSE.txt": "5537d4d10b76b81b6e8dfd8b644480a4b1efa332fbb0cdb61126c5be781ef7b4",
+      "CREDITOS.txt": "400f75a0e5968855dd6dc3315b16aa6849e3e49991e41e7a0fee797811fef273",
+      "LEIA-ME.txt": "1ef88501f92040f9b499bd1fb8128ddbb0c27ecc5f65c09d834f1485160e83e4"
+    },
+    "comparedR15": 19
+  }
+]

@@ -1,0 +1,336 @@
+{
+  "schemaVersion": 1,
+  "catalogProfiles": [
+    {
+      "slug": "creatordocs-vfx-particula-fade-orcamento-vivo",
+      "kind": "skill",
+      "title": "Suavizar névoa de jardim sem dobrar as partículas vivas",
+      "description": "Dimensione emissão contínua, duração e pontos do fade separadamente em uma bancada de ParticleEmitter com textura estática.",
+      "tags": [
+        "roblox-studio",
+        "vfx",
+        "particulas",
+        "nevoa"
+      ],
+      "category": "Produção Roblox Studio",
+      "license": "CC-BY-4.0",
+      "author": "Roforge / Roblox Creator Documentation Contributors",
+      "authorUrl": "https://github.com/Roblox/creator-docs",
+      "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/datatypes/NumberSequenceKeypoint.yaml#L17-L36",
+      "curatedMarkdown": true,
+      "sourceRevision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+      "references": [
+        {
+          "path": "content/en-us/reference/engine/datatypes/NumberSequenceKeypoint.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "901d7d325db45c5db0057736904ab31271099004",
+          "sha256": "0b4792ea564079bbfd9694e7d2d21bcc08c5538130cdcb587a4cf5d67b305137",
+          "lineStart": 17,
+          "lineEnd": 36,
+          "sectionSha256": "67e16315441a6dc591dd67308ea46d8fb4d0554e678f9d2cbea6c3244bf09557",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/datatypes/NumberSequenceKeypoint.yaml#L17-L36",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/datatypes/NumberSequenceKeypoint"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/ParticleEmitter.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "518780d4c671e2b6847a887ed6b8925a3583600f",
+          "sha256": "264728c6bf21c548bb0bf01b9b462def46352b1570555b4b97200f557f2d608c",
+          "lineStart": 424,
+          "lineEnd": 432,
+          "sectionSha256": "d9be9b0676cd2dd772d765c192478ea303b101a665837ed3847034a58d020587",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/ParticleEmitter.yaml#L424-L432",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/ParticleEmitter"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/ParticleEmitter.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "518780d4c671e2b6847a887ed6b8925a3583600f",
+          "sha256": "264728c6bf21c548bb0bf01b9b462def46352b1570555b4b97200f557f2d608c",
+          "lineStart": 615,
+          "lineEnd": 623,
+          "sectionSha256": "5f108bfe9c528f15a5a1ff33cae162717c1ff2b2ea2a50b9488a7e785aab4aae",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/ParticleEmitter.yaml#L615-L623",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/ParticleEmitter"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/ParticleEmitter.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "518780d4c671e2b6847a887ed6b8925a3583600f",
+          "sha256": "264728c6bf21c548bb0bf01b9b462def46352b1570555b4b97200f557f2d608c",
+          "lineStart": 799,
+          "lineEnd": 815,
+          "sectionSha256": "cfa70c41d0c4e2a4dd9ee385e9f6420adc8a7ebe415ea31ec9f6fcb6de840541",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/ParticleEmitter.yaml#L799-L815",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/ParticleEmitter"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/ParticleEmitter.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "518780d4c671e2b6847a887ed6b8925a3583600f",
+          "sha256": "264728c6bf21c548bb0bf01b9b462def46352b1570555b4b97200f557f2d608c",
+          "lineStart": 986,
+          "lineEnd": 999,
+          "sectionSha256": "6991ec46c1119802b11aa0a2f7fba0b9bd1521ba1b0cb6474070ac13b23f6ea3",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/ParticleEmitter.yaml#L986-L999",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/ParticleEmitter"
+        }
+      ],
+      "rightsNoticeUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/README.md#licenses",
+      "licenseUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/LICENSE",
+      "licenseSha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "differentFrom": {
+        "creatordocs-flipbook-duracao-pulso-oneshot": "Calibra relógio de quadros de uma textura; esta bancada usa uma imagem estática e dimensiona partículas independentes em emissão contínua.",
+        "creatordocs-revisor-particulas-origem-volume-direcao": "Analisa forma e direção inicial; a origem aqui permanece fixa e o objetivo é o fade e a quantidade viva.",
+        "creatordocs-revisor-particulas-plataforma": "Distingue movimento herdado; nesta névoa a planta, o emissor e a câmera permanecem parados."
+      },
+      "markers": [
+        "24 partículas",
+        "0,12 s",
+        "visível não é igual a viva"
+      ],
+      "dedup": {
+        "method": "Jaccard de sequências de 4 palavras contra dossiês disponíveis; revisada a finalidade dos três vizinhos temáticos. Registro histórico roblox-tools inclui metadados quando não há corpo no diretório de produção.",
+        "skill": 145,
+        "agent": 111,
+        "ownCompared": 20,
+        "legacyProfiles": 28,
+        "nearest": [
+          {
+            "slug": "roagent-revisor-contextos-edicao-sessao",
+            "score": 0.001531
+          },
+          {
+            "slug": "creatordocs-revisor-segmentos-fita",
+            "score": 0.001393
+          },
+          {
+            "slug": "creatordocs-animacao-adaptativa-rig",
+            "score": 0.001387
+          }
+        ]
+      },
+      "files": {
+        "LICENSE.txt": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+        "SKILL.md": "752b33d9995fe9c4d0d799b45541900ba8b2ef21cf0d0f303e2c702170e23530",
+        "SOURCE.md": "eebed94278715a172fc6e4878e9cbf8412fe9044e547f79f7a8794be122291a5"
+      },
+      "executedInStudio": false
+    },
+    {
+      "slug": "creatordocs-vfx-trail-afunilamento-largura-contra-fade",
+      "kind": "skill",
+      "title": "Afunilar o rastro de uma lanterna cenográfica",
+      "description": "Diferencie largura medida por Attachments, desenho de WidthScale e desaparecimento por transparência ao atravessar uma passarela.",
+      "tags": [
+        "roblox-studio",
+        "vfx",
+        "trail",
+        "afunilamento"
+      ],
+      "category": "Produção Roblox Studio",
+      "license": "CC-BY-4.0",
+      "author": "Roforge / Roblox Creator Documentation Contributors",
+      "authorUrl": "https://github.com/Roblox/creator-docs",
+      "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/Trail.yaml#L186-L199",
+      "curatedMarkdown": true,
+      "sourceRevision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+      "references": [
+        {
+          "path": "content/en-us/reference/engine/classes/Trail.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "213ed53916415280b846eb5e589356a4ee2a60a6",
+          "sha256": "ab793ac5eec5ddb20b1a08e4cdbd599e1a7d30146794c3064d2a37542ef161d9",
+          "lineStart": 186,
+          "lineEnd": 199,
+          "sectionSha256": "378be4c89c23f1841dba45c1e808c0b48002f1eb941aa5ed2bd3f0be8ef7f8dc",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/Trail.yaml#L186-L199",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/Trail"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/Trail.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "213ed53916415280b846eb5e589356a4ee2a60a6",
+          "sha256": "ab793ac5eec5ddb20b1a08e4cdbd599e1a7d30146794c3064d2a37542ef161d9",
+          "lineStart": 515,
+          "lineEnd": 523,
+          "sectionSha256": "8ea77bc17b18c5cc71ca6a5b2dcc3ef7a133ccdffcc5bc989d83bad099593aad",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/Trail.yaml#L515-L523",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/Trail"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/Trail.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "213ed53916415280b846eb5e589356a4ee2a60a6",
+          "sha256": "ab793ac5eec5ddb20b1a08e4cdbd599e1a7d30146794c3064d2a37542ef161d9",
+          "lineStart": 538,
+          "lineEnd": 547,
+          "sectionSha256": "4a217381f2251a220ccad6b4b1924a55baa383da72ba7f46511cba46a844816a",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/Trail.yaml#L538-L547",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/Trail"
+        }
+      ],
+      "rightsNoticeUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/README.md#licenses",
+      "licenseUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/LICENSE",
+      "licenseSha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "differentFrom": {
+        "creatordocs-revisor-segmentos-fita": "Revisa nascimento, vencimento e teto do histórico; nossa bancada mantém este histórico fixo e estiliza sua seção transversal.",
+        "creatordocs-trail-teleporte-limpo": "Trata descontinuidade de posição e limpeza, não o afunilamento de um trajeto contínuo.",
+        "creatordocs-beam-densidade-textura-sinalizacao": "Mede repetição de textura em Beam; este roteiro usa um Trail sem textura e idade de segmentos."
+      },
+      "markers": [
+        "WidthScale de 0,5",
+        "1 stud",
+        "Transparência não muda a largura"
+      ],
+      "dedup": {
+        "method": "Jaccard de sequências de 4 palavras contra dossiês disponíveis; revisada a finalidade dos três vizinhos temáticos. Registro histórico roblox-tools inclui metadados quando não há corpo no diretório de produção.",
+        "skill": 145,
+        "agent": 111,
+        "ownCompared": 20,
+        "legacyProfiles": 28,
+        "nearest": [
+          {
+            "slug": "creatordocs-revisor-atmosfera-silhuetas",
+            "score": 0.001704
+          },
+          {
+            "slug": "creatordocs-avatar-diagnostico-camadas",
+            "score": 0.001543
+          },
+          {
+            "slug": "creatordocs-camera-angulo-invariante-proporcao",
+            "score": 0.001437
+          }
+        ]
+      },
+      "files": {
+        "LICENSE.txt": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+        "SKILL.md": "1a91af05309be642112734c8da48830e55ee0a7fc56f1240e61388af76dea90d",
+        "SOURCE.md": "48796bdd034ff0dc6ecf233d073a4cfea19980e59cbafb346e3214aa16b02c91"
+      },
+      "executedInStudio": false
+    },
+    {
+      "slug": "creatordocs-vfx-bloom-limiar-raio-farol",
+      "kind": "skill",
+      "title": "Criar halo seletivo para um farol cenográfico no Roblox",
+      "description": "Escolha o que brilha, quanto brilha e qual é o raio do halo sem estourar o ambiente nem depender do Bloom para comunicar estado.",
+      "tags": [
+        "roblox-studio",
+        "vfx",
+        "bloom",
+        "cenografia"
+      ],
+      "category": "Produção Roblox Studio",
+      "license": "CC-BY-4.0",
+      "author": "Roforge / Roblox Creator Documentation Contributors",
+      "authorUrl": "https://github.com/Roblox/creator-docs",
+      "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/BloomEffect.yaml#L10-L21",
+      "curatedMarkdown": true,
+      "sourceRevision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+      "references": [
+        {
+          "path": "content/en-us/reference/engine/classes/BloomEffect.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "1acd8cc54eb147633b3152cbabfdd1ede7d69514",
+          "sha256": "bfe23d9f049240edfffc94329b3951f921377efc554da38381b6eaf6fe499270",
+          "lineStart": 10,
+          "lineEnd": 21,
+          "sectionSha256": "6900208a7a2ed2a9b22efb875d2edf8c1e677ccd937d6c9b802e3dff64239c49",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/BloomEffect.yaml#L10-L21",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/BloomEffect"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/BloomEffect.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "1acd8cc54eb147633b3152cbabfdd1ede7d69514",
+          "sha256": "bfe23d9f049240edfffc94329b3951f921377efc554da38381b6eaf6fe499270",
+          "lineStart": 32,
+          "lineEnd": 38,
+          "sectionSha256": "031f814a2525321de78abcbb3c451bf473d4de7f28058f079c224f3f17d03eca",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/BloomEffect.yaml#L32-L38",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/BloomEffect"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/BloomEffect.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "1acd8cc54eb147633b3152cbabfdd1ede7d69514",
+          "sha256": "bfe23d9f049240edfffc94329b3951f921377efc554da38381b6eaf6fe499270",
+          "lineStart": 53,
+          "lineEnd": 60,
+          "sectionSha256": "3909ef2645ad1114f6640698ba8667f51be59f86ac461c7fdb2bd71ade16a2b1",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/BloomEffect.yaml#L53-L60",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/BloomEffect"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/BloomEffect.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "1acd8cc54eb147633b3152cbabfdd1ede7d69514",
+          "sha256": "bfe23d9f049240edfffc94329b3951f921377efc554da38381b6eaf6fe499270",
+          "lineStart": 75,
+          "lineEnd": 80,
+          "sectionSha256": "e733436c34c4824073138e93aa1a1247e0f4ba54ba579408b5e1fa6179210017",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/BloomEffect.yaml#L75-L80",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/BloomEffect"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/PostEffect.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "2a3463bc8cd5407b4c0d12f240f8f6fcb9d1ffb1",
+          "sha256": "7f3d5ee32e582857a45ea23969360a845d94de12ad2ddb793688f8e33cddce62",
+          "lineStart": 10,
+          "lineEnd": 24,
+          "sectionSha256": "cb330068d1d124f1e48a862713a130b1decac66f45a9527611a8638403738d53",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/PostEffect.yaml#L10-L24",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/PostEffect"
+        }
+      ],
+      "rightsNoticeUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/README.md#licenses",
+      "licenseUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/LICENSE",
+      "licenseSha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "differentFrom": {
+        "creatordocs-camera-posprocessamento-local": "Trata ciclo de vida da câmera por jogador e Blur/DOF; esta bancada calibra Bloom estático por limiar, raio e intensidade.",
+        "creatordocs-highlight-escultura-contorno-oclusao": "Realça uma silhueta específica; Bloom atua sobre pixels claros da cena e não tem Adornee.",
+        "creatordocs-luminaria-face-alcance-abertura": "Ilumina superfícies no mundo; Bloom altera a imagem renderizada e não substitui uma luminária."
+      },
+      "markers": [
+        "Threshold",
+        "Size = 0",
+        "não substitui iluminação"
+      ],
+      "dedup": {
+        "method": "Jaccard de sequências de 4 palavras contra dossiês disponíveis; revisada a finalidade dos três vizinhos temáticos. Registro histórico roblox-tools inclui metadados quando não há corpo no diretório de produção.",
+        "skill": 145,
+        "agent": 111,
+        "ownCompared": 20,
+        "legacyProfiles": 28,
+        "nearest": [
+          {
+            "slug": "creatordocs-luminaria-face-alcance-abertura",
+            "score": 0.002801
+          },
+          {
+            "slug": "creatordocs-ikcontrol-contato-mao-alvo",
+            "score": 0.001499
+          },
+          {
+            "slug": "creatordocs-uiflexitem-barra-acoes-centro-elastico",
+            "score": 0.001387
+          }
+        ]
+      },
+      "files": {
+        "LICENSE.txt": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+        "SKILL.md": "6b7b35257f58eb897762016e996b1946cbb428d876f55d06e32d8de6ec47c3fb",
+        "SOURCE.md": "87762e5db615b2167df745f4ddd1c54ef1e77bed33632a6eac5ba3dfc6036067"
+      },
+      "executedInStudio": false
+    }
+  ],
+  "newConceptualSkills": 3,
+  "exclusions": [
+    "Sem scripts, plugins, mídia, execução no Studio ou arte incorporada."
+  ],
+  "note": "Skills de criação VFX para o próprio cenário Roblox. Prosa Roblox Creator Docs CC BY 4.0 por seção; bancadas inéditas e não executadas."
+}

@@ -1,0 +1,43 @@
+{
+  "item": {
+    "slug": "roforge-fichas-procedencia-playtest-vault",
+    "title": "Fichas de produção Roblox: procedência, aceitação e revisão",
+    "description": "Um kit Markdown para Obsidian ou GitHub, com três fichas editáveis e um exemplo preenchido de canal R6. Vínculos internos checados, nenhuma configuração ou complemento, sem execução de testes ou sync automático.",
+    "origin": "own",
+    "author": "Roforge",
+    "license": "CC0-1.0",
+    "sourceUrl": "https://create.roblox.com/docs/reference/engine/classes/Pose",
+    "categories": [
+      "ux"
+    ],
+    "tags": [
+      "documentação Roblox",
+      "Obsidian",
+      "procedência",
+      "revisão",
+      "formulários Markdown"
+    ],
+    "format": "ZIP",
+    "sizeBytes": 6435,
+    "downloadUrl": "/assets/files/roforge-documentacao-roblox/roforge-fichas-procedencia-playtest-vault.zip",
+    "previewKind": "none"
+  },
+  "fileCount": 6,
+  "templateCount": 3,
+  "exampleCount": 1,
+  "linksVerified": 16,
+  "embeddedCode": false,
+  "pluginRequired": false,
+  "catalogRowsCompared": 3212,
+  "zipSha256": "47526647c09ebeb2119e40a3e8608e6387b666a5501a2b3a71a554ac118212cb",
+  "members": {
+    "00-indice.md": "32b359ddfdfac9e0193132670fa4f5b4ea68b09045c8f09f802d54c062d49492",
+    "01-origem.md": "e4ebb915c850060a1f28818bd4db23bf439d06af26951ca2fc99203fac53ed8d",
+    "02-aceitacao.md": "6b3f5ed17f462c594829ca3e16398e9293bede4de39ff17ce856552a2d3de008",
+    "03-revisao.md": "d249bf22454427d953cc13239af4711353ef6743429c1b828246c7828954e327",
+    "04-exemplo-r6.md": "ab5af52783782b8951e7cbfe97d5cf538c3391ea83865be1f81b8d2f55921303",
+    "LICENSE.txt": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+  },
+  "technicalReference": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/Pose.yaml#L53-L66",
+  "studioTested": false
+}

@@ -1,0 +1,45 @@
+{
+  "slug": "roforge-ux-storyboard-confirmacao-busca",
+  "prototype": {
+    "sourceRevision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+    "references": [
+      "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/TextBox.yaml#L993-L1014",
+      "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/TextBox.yaml#L1026-L1032",
+      "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/production/game-design/ui-ux-design.md#L226-L237"
+    ],
+    "license": "CC-BY-4.0",
+    "licenseSha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+    "states": [
+      "01_Rascunho",
+      "02_Confirmada",
+      "03_SemResultados"
+    ],
+    "classSet": [
+      "Folder",
+      "Frame",
+      "ScreenGui",
+      "TextBox",
+      "TextButton",
+      "TextLabel"
+    ],
+    "itemCount": 25,
+    "containsScripts": false,
+    "studioTested": false,
+    "worksheet": "agregado.csv",
+    "syntheticContent": true
+  },
+  "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/production/game-design/ui-ux-design.md#L226-L237",
+  "bytes": 9821,
+  "sha256": "676f5cf4d9d69b09e9377c84c70a19b6bf4dabb2594f71c3b98430fa139e23f5",
+  "file": "/assets/files/ux-worksheet-busca/ux-confirmacao-busca.zip",
+  "preview": "/assets/files/ux-worksheet-busca/esquema.png",
+  "previewSha256": "74a150e4b023b730b905c8cebb43b1b07dd9b9873094f4d7443c46ea5c00b033",
+  "membersSha256": {
+    "storyboard.rbxmx": "288dca4bf13e428f5b58480919cbd3e2a89eb27ecfab026422433450c55eb307",
+    "roteiro.md": "32c8970a1ab402fc306c71c5bd05045eabf1679ad31d829244c5aed7717f11ea",
+    "agregado.csv": "613f3cf0f22d5772e518f364166c2975a222f5a765c9226adf42754316993a29",
+    "SOURCE.txt": "d1f03e8b129a2ba2caba8dd04a6493433b0953c9983e79a1cefc2f37c3c92c91",
+    "LICENSE.txt": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+    "manifesto.json": "2b5cf7c5015335714bb838680d97feec290607eafeef283153c26a298f5a0686"
+  }
+}

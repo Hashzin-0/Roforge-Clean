@@ -1,0 +1,370 @@
+{
+  "schemaVersion": 1,
+  "baseline": "35f4223d00dc069a6b424e7f9aa352bc78e55e1b",
+  "authorArchive": "https://www.saturalabs.com/downloads/growth-workflow-kits/game-jam-sounds/saturalabs-game-jam-sounds-cc0.zip",
+  "authorArchiveSha256": "0e19ec01229d809a6f5a8dedad4482f03f1507386016d90ecca293f869674624",
+  "authorManifest": "https://www.saturalabs.com/downloads/growth-workflow-kits/game-jam-sounds/manifest.json",
+  "authorManifestSha256": "7d731dcd4cde894a292787646da505136de3aa7f1d81ecaa33f2ed62dfc44bb2",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "sourceLicenseSha256": "811a890b11d6fee25fd84d3c7a4d7747099271ff6d4d1c2df9f455280f399ecd",
+  "historicalDecoded": 64,
+  "comparisonMethod": "SHA-256 e triagem por envelope temporal, energias espectrais e razão de duração em recortes ativos; comparação somente contra áudios históricos obtidos e famílias deste lote.",
+  "items": [
+    {
+      "slug": "saturalabs-sfx-passo-madeira",
+      "title": "Passo suave sobre madeira",
+      "author": "Saturalabs",
+      "source": "https://www.saturalabs.com/audio-workflow-kits/game-jam-sounds#soft-wooden-step",
+      "license": "CC0-1.0",
+      "sourceMedia": [
+        {
+          "name": "wood-step-1.wav",
+          "sha256": "1a723cf9099c2d86384157a24775f3dd6c225afb06e831f0444adbfed0362b53",
+          "bytes": 29804,
+          "samples": 14880,
+          "peak": 13045
+        },
+        {
+          "name": "wood-step-2.wav",
+          "sha256": "8c85036624fe45382f7482ced0c24513098595c82c7a09e1972b2f42387214fb",
+          "bytes": 35564,
+          "samples": 17760,
+          "peak": 13045
+        }
+      ],
+      "suggestedUse": "Movimento sobre piso de madeira",
+      "file": "/assets/files/saturalabs-gamejam-audio-cc0/saturalabs-sfx-passo-madeira.zip",
+      "preview": "/assets/files/saturalabs-gamejam-audio-cc0/saturalabs-sfx-passo-madeira.wav",
+      "bytes": 53024,
+      "sha256": "28bd5569ffd76e38f9a8c5474658490f55108c15eaf72c4bd5e743a5b34c49b3",
+      "nearestMatches": [
+        {
+          "slug": "dustyroom-39",
+          "envelope": 0.7906,
+          "spectrum": 0.7689,
+          "durationRatio": 0.8807
+        },
+        {
+          "slug": "warsong-foley-impacto-crocante",
+          "envelope": 0.9401,
+          "spectrum": 0.7102,
+          "durationRatio": 0.7514
+        },
+        {
+          "slug": "dustyroom-07",
+          "envelope": 0.9729,
+          "spectrum": 0.4017,
+          "durationRatio": 0.7963
+        }
+      ]
+    },
+    {
+      "slug": "saturalabs-sfx-passo-pedra",
+      "title": "Passo seco sobre pedra",
+      "author": "Saturalabs",
+      "source": "https://www.saturalabs.com/audio-workflow-kits/game-jam-sounds#short-stone-step",
+      "license": "CC0-1.0",
+      "sourceMedia": [
+        {
+          "name": "stone-step-1.wav",
+          "sha256": "70e9c10ecbdc06a5b3ae17ed9ce2add31f8cd62685e13a8829761e9678c27d29",
+          "bytes": 22124,
+          "samples": 11040,
+          "peak": 13045
+        },
+        {
+          "name": "stone-step-2.wav",
+          "sha256": "6f584bfbfd6552771abe02c23e614658a15fc5b59dfc3d709926173033452c4b",
+          "bytes": 26924,
+          "samples": 13440,
+          "peak": 13045
+        }
+      ],
+      "suggestedUse": "Movimento em área pavimentada",
+      "file": "/assets/files/saturalabs-gamejam-audio-cc0/saturalabs-sfx-passo-pedra.zip",
+      "preview": "/assets/files/saturalabs-gamejam-audio-cc0/saturalabs-sfx-passo-pedra.wav",
+      "bytes": 40850,
+      "sha256": "2a594104889c186010fbcc64c4d5a8602cfd8eed55ae37f71f566e87ffc37111",
+      "nearestMatches": [
+        {
+          "slug": "dustyroom-07",
+          "envelope": 0.9802,
+          "spectrum": 0.4461,
+          "durationRatio": 0.9878
+        },
+        {
+          "slug": "warsong-foley-impacto-crocante",
+          "envelope": 0.943,
+          "spectrum": 0.7377,
+          "durationRatio": 0.591
+        },
+        {
+          "slug": "saturalabs-sfx-passo-madeira",
+          "envelope": 0.9967,
+          "spectrum": 0.4883,
+          "durationRatio": 0.7866
+        }
+      ]
+    },
+    {
+      "slug": "saturalabs-sfx-impacto-madeira",
+      "title": "Impacto encorpado de madeira",
+      "author": "Saturalabs",
+      "source": "https://www.saturalabs.com/audio-workflow-kits/game-jam-sounds#wooden-impact",
+      "license": "CC0-1.0",
+      "sourceMedia": [
+        {
+          "name": "wood-impact.wav",
+          "sha256": "ecf696005a84c39fb1d0d56a5e4d91d93781d2a11d25fb937cffeb380d09217b",
+          "bytes": 49004,
+          "samples": 24480,
+          "peak": 13045
+        }
+      ],
+      "suggestedUse": "Interação com móvel ou caixa",
+      "file": "/assets/files/saturalabs-gamejam-audio-cc0/saturalabs-sfx-impacto-madeira.wav",
+      "preview": "/assets/files/saturalabs-gamejam-audio-cc0/saturalabs-sfx-impacto-madeira.wav",
+      "bytes": 49004,
+      "sha256": "ecf696005a84c39fb1d0d56a5e4d91d93781d2a11d25fb937cffeb380d09217b",
+      "nearestMatches": [
+        {
+          "slug": "warsong-foley-impacto-crocante",
+          "envelope": 0.9357,
+          "spectrum": 0.8741,
+          "durationRatio": 0.9827
+        },
+        {
+          "slug": "saturalabs-sfx-passo-madeira",
+          "envelope": 0.9909,
+          "spectrum": 0.84,
+          "durationRatio": 0.7646
+        },
+        {
+          "slug": "dustyroom-39",
+          "envelope": 0.7491,
+          "spectrum": 0.8516,
+          "durationRatio": 0.8682
+        }
+      ]
+    },
+    {
+      "slug": "saturalabs-sfx-impacto-pedra",
+      "title": "Impacto curto de pedra",
+      "author": "Saturalabs",
+      "source": "https://www.saturalabs.com/audio-workflow-kits/game-jam-sounds#stone-impact",
+      "license": "CC0-1.0",
+      "sourceMedia": [
+        {
+          "name": "stone-impact.wav",
+          "sha256": "a4a955265faa5baffce361ade0ee4c574c6868a1d38d957460fcac1382cdd795",
+          "bytes": 52844,
+          "samples": 26400,
+          "peak": 13045
+        }
+      ],
+      "suggestedUse": "Contato sólido com superfície mineral",
+      "file": "/assets/files/saturalabs-gamejam-audio-cc0/saturalabs-sfx-impacto-pedra.wav",
+      "preview": "/assets/files/saturalabs-gamejam-audio-cc0/saturalabs-sfx-impacto-pedra.wav",
+      "bytes": 52844,
+      "sha256": "a4a955265faa5baffce361ade0ee4c574c6868a1d38d957460fcac1382cdd795",
+      "nearestMatches": [
+        {
+          "slug": "warsong-foley-impacto-crocante",
+          "envelope": 0.9389,
+          "spectrum": 0.8657,
+          "durationRatio": 0.9741
+        },
+        {
+          "slug": "saturalabs-sfx-impacto-madeira",
+          "envelope": 0.9986,
+          "spectrum": 0.7347,
+          "durationRatio": 0.9572
+        },
+        {
+          "slug": "warsong-foley-encaixe-metalico",
+          "envelope": 0.8909,
+          "spectrum": 0.6442,
+          "durationRatio": 0.9085
+        }
+      ]
+    },
+    {
+      "slug": "saturalabs-sfx-coleta",
+      "title": "Sinal tonal de coleta",
+      "author": "Saturalabs",
+      "source": "https://www.saturalabs.com/audio-workflow-kits/game-jam-sounds#lower-pickup-cue",
+      "license": "CC0-1.0",
+      "sourceMedia": [
+        {
+          "name": "pickup-1.wav",
+          "sha256": "3d5841309eb6380e7bd41dbef4fb79c4b8b3602ba1a527321b4b3c5a4af0c35f",
+          "bytes": 36524,
+          "samples": 18240,
+          "peak": 13045
+        },
+        {
+          "name": "pickup-2.wav",
+          "sha256": "72b588d8b86be1f8db0fe29ae82711a8e16e80d031f0ebf682ae3a691a2db187",
+          "bytes": 39404,
+          "samples": 19680,
+          "peak": 13045
+        }
+      ],
+      "suggestedUse": "Resposta de inventário a item recolhido",
+      "file": "/assets/files/saturalabs-gamejam-audio-cc0/saturalabs-sfx-coleta.zip",
+      "preview": "/assets/files/saturalabs-gamejam-audio-cc0/saturalabs-sfx-coleta.wav",
+      "bytes": 70984,
+      "sha256": "12674304f7a345724871615fc6cdbbf469510c6c4d940863c82f2d7881e03f4b",
+      "nearestMatches": [
+        {
+          "slug": "foleykit-ui-glass-notify",
+          "envelope": 0.7612,
+          "spectrum": 0.6376,
+          "durationRatio": 0.6233
+        },
+        {
+          "slug": "warsong-foley-criatura-gorgolejo",
+          "envelope": 0.8785,
+          "spectrum": 0.3544,
+          "durationRatio": 0.8715
+        },
+        {
+          "slug": "foley-multifonte-percussao-fm",
+          "envelope": 0.8294,
+          "spectrum": 0.3228,
+          "durationRatio": 0.9747
+        }
+      ]
+    },
+    {
+      "slug": "saturalabs-sfx-confirmacao",
+      "title": "Sinal de confirmação da interface",
+      "author": "Saturalabs",
+      "source": "https://www.saturalabs.com/audio-workflow-kits/game-jam-sounds#confirmation-cue",
+      "license": "CC0-1.0",
+      "sourceMedia": [
+        {
+          "name": "confirm.wav",
+          "sha256": "adad74c1b65680a16d516010ea2d6e4c74c0c498180fb97f9e2c989cac63175a",
+          "bytes": 33644,
+          "samples": 16800,
+          "peak": 13045
+        }
+      ],
+      "suggestedUse": "Feedback positivo para confirmação",
+      "file": "/assets/files/saturalabs-gamejam-audio-cc0/saturalabs-sfx-confirmacao.wav",
+      "preview": "/assets/files/saturalabs-gamejam-audio-cc0/saturalabs-sfx-confirmacao.wav",
+      "bytes": 33644,
+      "sha256": "adad74c1b65680a16d516010ea2d6e4c74c0c498180fb97f9e2c989cac63175a",
+      "nearestMatches": [
+        {
+          "slug": "dustyroom-28",
+          "envelope": 0.8748,
+          "spectrum": 0.5638,
+          "durationRatio": 0.9998
+        },
+        {
+          "slug": "foley-multifonte-percussao-fm",
+          "envelope": 0.8285,
+          "spectrum": 0.446,
+          "durationRatio": 0.8969
+        },
+        {
+          "slug": "warsong-foley-beber-pocao",
+          "envelope": 0.7788,
+          "spectrum": 0.4435,
+          "durationRatio": 0.8073
+        }
+      ]
+    },
+    {
+      "slug": "saturalabs-sfx-erro",
+      "title": "Sinal de ação indisponível",
+      "author": "Saturalabs",
+      "source": "https://www.saturalabs.com/audio-workflow-kits/game-jam-sounds#error-cue",
+      "license": "CC0-1.0",
+      "sourceMedia": [
+        {
+          "name": "error.wav",
+          "sha256": "9e7c88b84f6dea1a9f2f388835ea8232ad819bfd9d46fe9ce6f32d1a921bcf8e",
+          "bytes": 40364,
+          "samples": 20160,
+          "peak": 13045
+        }
+      ],
+      "suggestedUse": "Feedback de erro distinto do sucesso",
+      "file": "/assets/files/saturalabs-gamejam-audio-cc0/saturalabs-sfx-erro.wav",
+      "preview": "/assets/files/saturalabs-gamejam-audio-cc0/saturalabs-sfx-erro.wav",
+      "bytes": 40364,
+      "sha256": "9e7c88b84f6dea1a9f2f388835ea8232ad819bfd9d46fe9ce6f32d1a921bcf8e",
+      "nearestMatches": [
+        {
+          "slug": "warsong-foley-criatura-gorgolejo",
+          "envelope": 0.8771,
+          "spectrum": 0.383,
+          "durationRatio": 0.9588
+        },
+        {
+          "slug": "saturalabs-sfx-passo-madeira",
+          "envelope": 0.7573,
+          "spectrum": 0.7931,
+          "durationRatio": 0.5089
+        },
+        {
+          "slug": "saturalabs-sfx-impacto-madeira",
+          "envelope": 0.7596,
+          "spectrum": 0.5773,
+          "durationRatio": 0.6655
+        }
+      ]
+    },
+    {
+      "slug": "saturalabs-sfx-movimento",
+      "title": "Sopro de transição",
+      "author": "Saturalabs",
+      "source": "https://www.saturalabs.com/audio-workflow-kits/game-jam-sounds#short-motion-cue",
+      "license": "CC0-1.0",
+      "sourceMedia": [
+        {
+          "name": "short-whoosh.wav",
+          "sha256": "b9c3d683f00a2807ce606a63b8fb620dca460b71d67a496cbccd8cc8dce54802",
+          "bytes": 41324,
+          "samples": 20640,
+          "peak": 13045
+        },
+        {
+          "name": "long-whoosh.wav",
+          "sha256": "5d62ede835b44fb6ac1df66a2220c6ad9a25053de1355d8172272ae614cddcb5",
+          "bytes": 76844,
+          "samples": 38400,
+          "peak": 13045
+        }
+      ],
+      "suggestedUse": "Passagem ou transição visual, duas durações",
+      "file": "/assets/files/saturalabs-gamejam-audio-cc0/saturalabs-sfx-movimento.zip",
+      "preview": "/assets/files/saturalabs-gamejam-audio-cc0/saturalabs-sfx-movimento.wav",
+      "bytes": 106533,
+      "sha256": "d8b87fa3437a0eb3854e28bdc8d46031eec3be4f256a1e0c4e65da280a401df6",
+      "nearestMatches": [
+        {
+          "slug": "warsong-foley-beber-pocao",
+          "envelope": 0.7536,
+          "spectrum": 0.9356,
+          "durationRatio": 0.8865
+        },
+        {
+          "slug": "dustyroom-28",
+          "envelope": 0.8008,
+          "spectrum": 0.8568,
+          "durationRatio": 0.9109
+        },
+        {
+          "slug": "foleykit-trailer-swish",
+          "envelope": 0.9954,
+          "spectrum": 0.6583,
+          "durationRatio": 0.7058
+        }
+      ]
+    }
+  ]
+}

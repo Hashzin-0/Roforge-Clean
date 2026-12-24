@@ -1,0 +1,317 @@
+{
+  "schemaVersion": 1,
+  "items": [
+    {
+      "slug": "atmosfera-cc0-volume-nuvem",
+      "title": "Volume de nuvem em evolução",
+      "category": "vfx",
+      "author": "Thomas Iché",
+      "authorUrl": "https://brackeysgames.itch.io/brackeys-vfx-bundle",
+      "license": "CC0-1.0",
+      "sourceUrl": "https://github.com/Brackeys/vfx-in-godot/blob/23b58f272b828b0a894ed7ef72fbf9033ee9d177/vfx/brackeys_particle_bundle/flipbooks/cloud_01_8x8.tga",
+      "sourceDataUrl": "https://github.com/Brackeys/vfx-in-godot/blob/23b58f272b828b0a894ed7ef72fbf9033ee9d177/vfx/brackeys_particle_bundle/flipbooks/cloud_01_8x8.tga",
+      "sourceLicenseEvidence": "https://brackeysgames.itch.io/brackeys-vfx-bundle",
+      "sourceFile": "cloud_01_8x8.tga",
+      "sourceSha256": "29081e19dc2d50ae69c019259f8dba3fb2795292a970b95ba49b03b79f125edd",
+      "sourceBytes": 4194322,
+      "sourceImageSize": [
+        1024,
+        1024
+      ],
+      "sourceMetadata": {
+        "type": "TGA RGBA",
+        "sourceGitBlobSha1": "4e749650b4972a55ebf9486c4203bbce5560ddbe",
+        "sourceGrid": [
+          8,
+          8
+        ],
+        "sourceAttribution": "Flipbooks por Thomas Iché; organização do bundle por Brackeys"
+      },
+      "resultImageSize": [
+        768,
+        768
+      ],
+      "layout": {
+        "layout": "Grid8x8",
+        "columns": 8,
+        "rows": 8,
+        "frames": 64,
+        "cell": [
+          96,
+          96
+        ],
+        "transparentPadding": 4,
+        "orientation": "left-to-right then top-to-bottom",
+        "fpsSuggested": 24,
+        "modeSuggested": "Loop",
+        "meanAlphaSeam": 1.1822916666666667,
+        "medianAdjacentAlpha": 1.2315538194444444,
+        "sourceCell": [
+          128,
+          128
+        ],
+        "durationSuggestedSeconds": 2.6666666666666665
+      },
+      "distinctness": "Mantida após revisão visual apesar dos escores altos de silhueta: as referências mais próximas são estrelas de recompensa pixeladas e uma coroa de poeira radial; o ativo novo apresenta volume contínuo de nuvem, sem impacto. Também difere do sprite planar de nuvem em deriva e das máscaras estáticas Kenney.",
+      "dedup": {
+        "candidateNearest": [
+          [
+            0.9116,
+            "cloud_02_8x8.tga"
+          ],
+          [
+            0.8929,
+            "wispy_smoke_01_8x8.tga"
+          ],
+          [
+            0.845,
+            "wispy_smoke_02_8x8.tga"
+          ],
+          [
+            0.4755,
+            "wispy_smoke_03_8x8.tga"
+          ]
+        ],
+        "historicalNearest": [
+          [
+            0.8826,
+            "codemanu-vfx-estrelas-recompensa"
+          ],
+          [
+            0.8762,
+            "oga-vfx-historico-coroa-poeira"
+          ],
+          [
+            0.8009,
+            "kenney-particula-anel-fumaca"
+          ],
+          [
+            0.7498,
+            "kenney-particula-fumaca-densa"
+          ]
+        ],
+        "historicalItemsCompared": 25,
+        "publicPreviewsFound": 28,
+        "themedHistoricalEntries": 28
+      },
+      "file": "/assets/files/atmosferas-cc0-roblox/atmosfera-cc0-volume-nuvem.zip",
+      "preview": "/assets/files/atmosferas-cc0-roblox/atmosfera-cc0-volume-nuvem.webp",
+      "sourceScope": "Somente quadros atmosféricos CC0 ou uma máscara de névoa, sem rodar código do upstream",
+      "bytes": 527806,
+      "sha256": "1b49a3a0dfe0095657e8600b39ae2609bfba523e41e6d46a46862321ab149040",
+      "previewSha256": "61797011ed277e538b245442f8bec6c26123b710a248bd80df5647a2762699cb",
+      "memberSha256": {
+        "Textura.png": "544a4896eb9c8255217c4a0e2f6f9d0bb2bcd2f4e89674316ffebe524b6bae5b",
+        "Layout.json": "94d30eed2d1c29cf5334911f17d2e8600fd5779b672c7e53bd3649df27f6fb94",
+        "CC0-1.0.txt": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+        "ORIGEM-E-USO.md": "c037610a8a903fe9975a2b274fa9b21b6a2c489c01325ff090982f006dedc942"
+      }
+    },
+    {
+      "slug": "atmosfera-cc0-condensacao-filamentos",
+      "title": "Condensação em filamentos",
+      "category": "vfx",
+      "author": "Thomas Iché",
+      "authorUrl": "https://brackeysgames.itch.io/brackeys-vfx-bundle",
+      "license": "CC0-1.0",
+      "sourceUrl": "https://github.com/Brackeys/vfx-in-godot/blob/23b58f272b828b0a894ed7ef72fbf9033ee9d177/vfx/brackeys_particle_bundle/flipbooks/wispy_smoke_03_8x8.tga",
+      "sourceDataUrl": "https://github.com/Brackeys/vfx-in-godot/blob/23b58f272b828b0a894ed7ef72fbf9033ee9d177/vfx/brackeys_particle_bundle/flipbooks/wispy_smoke_03_8x8.tga",
+      "sourceLicenseEvidence": "https://brackeysgames.itch.io/brackeys-vfx-bundle",
+      "sourceFile": "wispy_smoke_03_8x8.tga",
+      "sourceSha256": "dcffe39ab9ee615e315891bd1a301287ef88f0c81379590b8f985b49a0fd8679",
+      "sourceBytes": 4194322,
+      "sourceImageSize": [
+        1024,
+        1024
+      ],
+      "sourceMetadata": {
+        "type": "TGA RGBA",
+        "sourceGitBlobSha1": "60e0c27b63ded11c32858b6a64e7822029f8f973",
+        "sourceGrid": [
+          8,
+          8
+        ],
+        "sourceAttribution": "Flipbooks por Thomas Iché; organização do bundle por Brackeys"
+      },
+      "resultImageSize": [
+        768,
+        768
+      ],
+      "layout": {
+        "layout": "Grid8x8",
+        "columns": 8,
+        "rows": 8,
+        "frames": 64,
+        "cell": [
+          96,
+          96
+        ],
+        "transparentPadding": 4,
+        "orientation": "left-to-right then top-to-bottom",
+        "fpsSuggested": 24,
+        "modeSuggested": "Loop",
+        "meanAlphaSeam": 3.0784505208333335,
+        "medianAdjacentAlpha": 2.2466362847222223,
+        "sourceCell": [
+          128,
+          128
+        ],
+        "durationSuggestedSeconds": 2.6666666666666665
+      },
+      "distinctness": "Diferente da máscara sinuosa estática e das plumas históricas de calor: a trama é esparsa e a animação é cíclica, sem impacto ou fogo.",
+      "dedup": {
+        "candidateNearest": [
+          [
+            0.5149,
+            "wispy_smoke_02_8x8.tga"
+          ],
+          [
+            0.505,
+            "wispy_smoke_01_8x8.tga"
+          ],
+          [
+            0.4755,
+            "cloud_01_8x8.tga"
+          ],
+          [
+            0.4618,
+            "cloud_02_8x8.tga"
+          ]
+        ],
+        "historicalNearest": [
+          [
+            0.4776,
+            "kenney-particula-fumaca-sinuosa"
+          ],
+          [
+            0.475,
+            "kenney-particula-anel-fumaca"
+          ],
+          [
+            0.4681,
+            "codemanu-vfx-estrelas-recompensa"
+          ],
+          [
+            0.4653,
+            "pixor-flipbook-torvelinho-poeira"
+          ]
+        ],
+        "historicalItemsCompared": 25,
+        "publicPreviewsFound": 28,
+        "themedHistoricalEntries": 28
+      },
+      "file": "/assets/files/atmosferas-cc0-roblox/atmosfera-cc0-condensacao-filamentos.zip",
+      "preview": "/assets/files/atmosferas-cc0-roblox/atmosfera-cc0-condensacao-filamentos.webp",
+      "sourceScope": "Somente quadros atmosféricos CC0 ou uma máscara de névoa, sem rodar código do upstream",
+      "bytes": 541174,
+      "sha256": "e5cfb1a90e41f0107a15caf5093d066411cad7a5d183daaa840691205d9fe9e9",
+      "previewSha256": "5ba109d0fc59d50e6b2f8116767c69d4dcfe41c865ed53c1db28106f2e709d7c",
+      "memberSha256": {
+        "Textura.png": "a9fb05b44290b0fc5975dcfd405601575993c487a56a60d428126c320fe62cf5",
+        "Layout.json": "eff2e28de8b327134aac7fe0291c9338cd5d4e9448ea705b01a2c21b4bf19ebe",
+        "CC0-1.0.txt": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+        "ORIGEM-E-USO.md": "23587bdb2daf7e8345e7d32a62a76d59820c8425bb98100530340eccea60a151"
+      }
+    },
+    {
+      "slug": "atmosfera-cc0-nevoa-faixa-horizontal",
+      "title": "Faixa horizontal de névoa densa",
+      "category": "vfx",
+      "author": "LFA",
+      "authorUrl": "https://opengameart.org/users/lfa",
+      "license": "CC0-1.0",
+      "sourceUrl": "https://opengameart.org/content/thick-fog",
+      "sourceDataUrl": "https://opengameart.org/sites/default/files/fog01.png",
+      "sourceLicenseEvidence": "https://opengameart.org/content/thick-fog",
+      "sourceFile": "lfa-fog.png",
+      "sourceSha256": "cccd0dc60fde4a6511bd54dde2ffa57f24823fc489be5388d41077e09f8ce84e",
+      "sourceBytes": 203481,
+      "sourceImageSize": [
+        1024,
+        512
+      ],
+      "sourceMetadata": {
+        "type": "PNG RGBA",
+        "sourceAttribution": "Publicado pelo autor LFA no OpenGameArt, CC0 da própria ficha"
+      },
+      "resultImageSize": [
+        1024,
+        512
+      ],
+      "layout": {
+        "layout": "None",
+        "frames": 1,
+        "columns": 1,
+        "rows": 1,
+        "repeatX": true,
+        "repeatY": false,
+        "meanAlphaSeam": 0.810546875,
+        "medianAdjacentAlpha": 0.970703125,
+        "cell": [
+          1024,
+          512
+        ]
+      },
+      "distinctness": "Diferente das nuvens pontuais e flipbooks quadrados. A faixa 2:1 foi criada para repetição no eixo X, e seu conteúdo ocupa uma ampla camada vertical.",
+      "dedup": {
+        "candidateNearest": [
+          [
+            0.3393,
+            "wispy_smoke_02_8x8.tga"
+          ],
+          [
+            0.333,
+            "cloud_01_8x8.tga"
+          ],
+          [
+            0.3126,
+            "cloud_02_8x8.tga"
+          ],
+          [
+            0.2982,
+            "wispy_smoke_01_8x8.tga"
+          ]
+        ],
+        "historicalNearest": [
+          [
+            0.5344,
+            "oga-vfx-historico-onda-fria-fumaca"
+          ],
+          [
+            0.4289,
+            "spritepilot-vfx-nuvem"
+          ],
+          [
+            0.3725,
+            "codemanu-vfx-estrelas-recompensa"
+          ],
+          [
+            0.3554,
+            "spritepilot-vfx-estandarte"
+          ]
+        ],
+        "historicalItemsCompared": 25,
+        "publicPreviewsFound": 28,
+        "themedHistoricalEntries": 28
+      },
+      "file": "/assets/files/atmosferas-cc0-roblox/atmosfera-cc0-nevoa-faixa-horizontal.zip",
+      "preview": "/assets/files/atmosferas-cc0-roblox/atmosfera-cc0-nevoa-faixa-horizontal.webp",
+      "sourceScope": "Somente quadros atmosféricos CC0 ou uma máscara de névoa, sem rodar código do upstream",
+      "bytes": 206686,
+      "sha256": "9ca69b5dd8aaa3804b457d81536260ec6014d6a01e98e1d764adbbbd8dd23f80",
+      "previewSha256": "6af87ed47e5068dac9ee6dad4504aa0c1b9b7e196b0532999bb01dc963586bc8",
+      "memberSha256": {
+        "Textura.png": "4d9e0ce3043d58f8f01eddb81e125419713a4bc0d3cf053dc592bea6e5193ef6",
+        "Layout.json": "00423de94fb193154d9859d3828fe5b1e6223cc28e0c1f9d9acf28e24aeecd52",
+        "CC0-1.0.txt": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+        "ORIGEM-E-USO.md": "c722eebde0ef1ce09fea89e4f57ae8525d7cde0ba50fa5bc120b6670dfde6c9f"
+      }
+    }
+  ],
+  "excluded": [
+    "cloud_02: volume muito próximo da nuvem selecionada",
+    "wispy_smoke_01 e 02: variações da mesma família de filamentos",
+    "fogo, explosões e impactos foram excluídos da seleção",
+    "pacotes sem acesso de download verificável ou com tema restrito não foram utilizados"
+  ]
+}

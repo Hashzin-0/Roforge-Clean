@@ -1,0 +1,53 @@
+{
+  "schemaVersion": "1.0",
+  "name": "ui-reverse-engineering",
+  "displayName": "UI Reverse Engineering",
+  "version": "1.0.0",
+  "description": "Evidence-driven reconstruction of Roblox interfaces from screenshots, videos and visual references, including measurement, hierarchy inference, native/image mapping and visual QA.",
+  "entrypoint": "SKILL.md",
+  "license": "MIT",
+  "compatibility": [
+    "Roblox Studio",
+    "Luau",
+    "ScreenGui",
+    "SurfaceGui",
+    "BillboardGui",
+    "Roforge UI schema 1.0 (partial preview support)"
+  ],
+  "tags": [
+    "roblox",
+    "ui",
+    "reverse-engineering",
+    "screenshot-reconstruction",
+    "visual-analysis",
+    "gui-hierarchy",
+    "pixel-measurement",
+    "asset-audit",
+    "visual-qa"
+  ],
+  "references": [
+    "references/reconstruction-workflow.md",
+    "references/measurement-and-coordinate-model.md",
+    "references/hierarchy-and-layout-inference.md",
+    "references/roblox-rendering-mapping.md",
+    "references/typography-color-and-assets.md",
+    "references/visual-validation-and-diagnostics.md",
+    "references/tools-and-inspiration.md",
+    "examples/README.md",
+    "examples/hud-reconstruction.md",
+    "examples/shop-card-reconstruction.md",
+    "examples/uncertain-reference-reconstruction.md",
+    "checklist.md",
+    "SOURCES.md",
+    "evals/README.md",
+    "references/curated-references.md",
+    "references/curated-references.json"
+  ],
+  "evaluation": {
+    "cases": "evals/cases.json",
+    "runner": "scripts/evaluate.mjs"
+  },
+  "validation": {
+    "runner": "scripts/validate.mjs"
+  }
+}

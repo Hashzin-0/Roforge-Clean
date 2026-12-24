@@ -1,0 +1,668 @@
+{
+  "schemaVersion": 1,
+  "sources": [
+    {
+      "author": "Orvakoz",
+      "sourceUrl": "https://orvakoz.itch.io/saltwind-harbor-low-poly-fishing-village",
+      "pack": "Saltwind Harbor",
+      "archiveSha256": "7210e72d30d4b03cec9ed49f56a5e2dd7def8d6e3a2f9e0698e2d0570140a1ae",
+      "archiveBytes": 3391708,
+      "licensePath": "SaltwindHarbor_GLB/LICENSE.txt",
+      "license": "CC0-1.0",
+      "licenseSha256": "2f1617dd12468545451f11c6f6ccb9d91c49858e6ae3094518e208d801e6f35a",
+      "disclosure": "Modelos construídos proceduralmente com código assistido por IA, conforme autor."
+    },
+    {
+      "author": "Avramania",
+      "sourceUrl": "https://avramania.itch.io/food-market",
+      "pack": "Food & Market (Free)",
+      "archiveSha256": "24e4b34fda7b4d336aba956d8fc419b03119e9dd45d3df3e8f1d5a8e1cce875a",
+      "archiveBytes": 619257,
+      "licensePath": "Food_Market/License.txt",
+      "license": "CC0-1.0",
+      "licenseSha256": "1019566ee96485b25a1cb8b57df4408cfcd834d94c3bc3e5d41036db7e35730a",
+      "disclosure": "Modelos construídos proceduralmente com código assistido por IA, conforme autor."
+    }
+  ],
+  "items": [
+    {
+      "slug": "cc0-litoral-e-oficios-galpao-barcos",
+      "title": "Galpão de barcos costeiro",
+      "category": "3d",
+      "author": "Orvakoz",
+      "sourceUrl": "https://orvakoz.itch.io/saltwind-harbor-low-poly-fishing-village",
+      "license": "CC0-1.0",
+      "file": "/assets/files/cc0-litoral-e-oficios/cc0-litoral-e-oficios-galpao-barcos.zip",
+      "bytes": 108004,
+      "sha256": "eaf672cd9181216d1e8efeab000455f5812d1f3b61de279eb3636f4a115b220c",
+      "preview": "/assets/files/cc0-litoral-e-oficios/cc0-litoral-e-oficios-galpao-barcos.webp",
+      "previewSha256": "ac01d61729d07e3e0c47bdd3ebd15e22f46fa29601fcc7e1a74161560dc102e4",
+      "source": {
+        "pack": "Saltwind Harbor",
+        "sourceUrl": "https://orvakoz.itch.io/saltwind-harbor-low-poly-fishing-village",
+        "sourcePath": "SaltwindHarbor_GLB/models/SW_Bld_Boathouse.glb",
+        "originalGlbSha256": "6b2041f45644fb44af1627c8b2353d3a6caaa15e57242be78431cfeb43f15e7b",
+        "glbSha256": "108a8cb7d352d4cd3cc37459aac01796ed44b080d28c35aa2acb973fc606baac",
+        "glbBytes": 661688,
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "licenseSha256": "2f1617dd12468545451f11c6f6ccb9d91c49858e6ae3094518e208d801e6f35a",
+        "textureHashes": [
+          "58915fbb44151549162cfa1f66f75093bbad88bbc416bdf0aca49b7998b179d4",
+          "6969968c906af6a162cb86023791936454a42ad3804028c269df9964c76b95cf"
+        ],
+        "removedLodOrCollisionNodes": [
+          "SW_Bld_Boathouse_COL",
+          "SW_Bld_Boathouse_LOD1"
+        ],
+        "archiveSha256": "7210e72d30d4b03cec9ed49f56a5e2dd7def8d6e3a2f9e0698e2d0570140a1ae",
+        "licenseWithinArchive": "SaltwindHarbor_GLB/LICENSE.txt",
+        "positionSha256": "8c72c48ff65a2e1e00b5ae7aabe2f48c5efad807491e094d784addae35259e0a",
+        "canonicalTriangleSha256": "2aa3e43b299c62d0d7cba85445fcd9fff206c26a2792437b3c66e56e2473d31e",
+        "triangles": 8750,
+        "meshes": 1,
+        "instances": 1,
+        "boundingBoxSize": [
+          5.00339,
+          4.92882,
+          7.32413
+        ]
+      },
+      "membersSha256": {
+        "modelo.glb": "108a8cb7d352d4cd3cc37459aac01796ed44b080d28c35aa2acb973fc606baac",
+        "LICENSE.txt": "2f1617dd12468545451f11c6f6ccb9d91c49858e6ae3094518e208d801e6f35a",
+        "CREDITOS.txt": "a858b554213ec387b4078e3aa91d80144f04d079d8dc1267a97f498ec240cccc",
+        "LEIA-ME.txt": "a243d9498e2deff49fd3e60bb7e05a6a5aee35d592cd5fa9283d312dad5108bc",
+        "manifesto.json": "469842943c4b30a6c8b3bff8352524b5b89595c64330c476efb886cb15708364"
+      }
+    },
+    {
+      "slug": "cc0-litoral-e-oficios-casa-de-turfa",
+      "title": "Cabana revestida de turfa",
+      "category": "3d",
+      "author": "Orvakoz",
+      "sourceUrl": "https://orvakoz.itch.io/saltwind-harbor-low-poly-fishing-village",
+      "license": "CC0-1.0",
+      "file": "/assets/files/cc0-litoral-e-oficios/cc0-litoral-e-oficios-casa-de-turfa.zip",
+      "bytes": 127992,
+      "sha256": "a77533425659b2f0be0217196608cf1ec64ec94aee638d26d8760169dea30f76",
+      "preview": "/assets/files/cc0-litoral-e-oficios/cc0-litoral-e-oficios-casa-de-turfa.webp",
+      "previewSha256": "6a39642e1bcf8313b055027b3d1dbf025a70d61058ad74db4d870fd3f3132d53",
+      "source": {
+        "pack": "Saltwind Harbor",
+        "sourceUrl": "https://orvakoz.itch.io/saltwind-harbor-low-poly-fishing-village",
+        "sourcePath": "SaltwindHarbor_GLB/models/SW_Bld_Cottage_Turf.glb",
+        "originalGlbSha256": "ac84392513c5db2535bcac9b6dcf9f2889670fec9ec7e1da419f80890eb52a1b",
+        "glbSha256": "56797b78f51ecaa535971e4c2451669807065840adc3222fc62dc5c845fd52b2",
+        "glbBytes": 590956,
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "licenseSha256": "2f1617dd12468545451f11c6f6ccb9d91c49858e6ae3094518e208d801e6f35a",
+        "textureHashes": [
+          "58915fbb44151549162cfa1f66f75093bbad88bbc416bdf0aca49b7998b179d4",
+          "6969968c906af6a162cb86023791936454a42ad3804028c269df9964c76b95cf"
+        ],
+        "removedLodOrCollisionNodes": [
+          "SW_Bld_Cottage_Turf_COL",
+          "SW_Bld_Cottage_Turf_LOD1"
+        ],
+        "archiveSha256": "7210e72d30d4b03cec9ed49f56a5e2dd7def8d6e3a2f9e0698e2d0570140a1ae",
+        "licenseWithinArchive": "SaltwindHarbor_GLB/LICENSE.txt",
+        "positionSha256": "3ba1d3cdbfe55abbe5729632a012394291723293db3326daeec6b187ec1f1c56",
+        "canonicalTriangleSha256": "5054362cc991a4ca9485ae34b5d6a8c441aec33a5afa162f7c32bdf1b1566c43",
+        "triangles": 10122,
+        "meshes": 1,
+        "instances": 1,
+        "boundingBoxSize": [
+          4.81149,
+          4.89989,
+          5.405
+        ]
+      },
+      "membersSha256": {
+        "modelo.glb": "56797b78f51ecaa535971e4c2451669807065840adc3222fc62dc5c845fd52b2",
+        "LICENSE.txt": "2f1617dd12468545451f11c6f6ccb9d91c49858e6ae3094518e208d801e6f35a",
+        "CREDITOS.txt": "84ce87df083726ba021e99d694d74f2684b361f48a6bc90918438c1133fa7a2a",
+        "LEIA-ME.txt": "8ff7a92a788858f8282d168c35968e2e19061b1e38917d97d714d6126ad8468c",
+        "manifesto.json": "548633d8f198db14c5729719e78ad02ee393e1e90a1079507ec8be4af1af87bf"
+      }
+    },
+    {
+      "slug": "cc0-litoral-e-oficios-muralha-cais-curva",
+      "title": "Canto modular de muro de cais",
+      "category": "3d",
+      "author": "Orvakoz",
+      "sourceUrl": "https://orvakoz.itch.io/saltwind-harbor-low-poly-fishing-village",
+      "license": "CC0-1.0",
+      "file": "/assets/files/cc0-litoral-e-oficios/cc0-litoral-e-oficios-muralha-cais-curva.zip",
+      "bytes": 122147,
+      "sha256": "d7ee46484d241072cbfb97c6c7b828b8799f8a8d674d46f103300a899b64e511",
+      "preview": "/assets/files/cc0-litoral-e-oficios/cc0-litoral-e-oficios-muralha-cais-curva.webp",
+      "previewSha256": "ce68eab60b7174778316edc939f0009cd5da3e2fb0c8d0ac72c0f01464d69271",
+      "source": {
+        "pack": "Saltwind Harbor",
+        "sourceUrl": "https://orvakoz.itch.io/saltwind-harbor-low-poly-fishing-village",
+        "sourcePath": "SaltwindHarbor_GLB/models/SW_Quay_Corner_2m.glb",
+        "originalGlbSha256": "5dfd597c21c12f9755ee47f1bbd2956ee7db8bdcea83565086bb11abb7981532",
+        "glbSha256": "50e8eab83fce81e4963626d7a5ad859070fecf40f9c8902a6e6734f67a0c0c38",
+        "glbBytes": 238468,
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "licenseSha256": "2f1617dd12468545451f11c6f6ccb9d91c49858e6ae3094518e208d801e6f35a",
+        "textureHashes": [
+          "58915fbb44151549162cfa1f66f75093bbad88bbc416bdf0aca49b7998b179d4",
+          "6969968c906af6a162cb86023791936454a42ad3804028c269df9964c76b95cf"
+        ],
+        "removedLodOrCollisionNodes": [
+          "SW_Quay_Corner_2m_COL",
+          "SW_Quay_Corner_2m_LOD1"
+        ],
+        "archiveSha256": "7210e72d30d4b03cec9ed49f56a5e2dd7def8d6e3a2f9e0698e2d0570140a1ae",
+        "licenseWithinArchive": "SaltwindHarbor_GLB/LICENSE.txt",
+        "positionSha256": "d438ccaaa9d579414fb4eb26c61a98b8703a5d1e106e6d1172c85e1aa026cba3",
+        "canonicalTriangleSha256": "fe208a2f7aaf698e137093feb7197bb50608dca5c62c80b65a6eb3557471bcad",
+        "triangles": 5654,
+        "meshes": 1,
+        "instances": 1,
+        "boundingBoxSize": [
+          2.1103,
+          2.21228,
+          2.11916
+        ]
+      },
+      "membersSha256": {
+        "modelo.glb": "50e8eab83fce81e4963626d7a5ad859070fecf40f9c8902a6e6734f67a0c0c38",
+        "LICENSE.txt": "2f1617dd12468545451f11c6f6ccb9d91c49858e6ae3094518e208d801e6f35a",
+        "CREDITOS.txt": "cf89ebaf28af9125e33ada05868fce7653eb36d3ff2b4a3c6eb4e8bd07444ee3",
+        "LEIA-ME.txt": "bf59e8a80aacc37ff5a71e2fe39dfe2b5f04af03acf6e1b31d52933973c15be9",
+        "manifesto.json": "2f5fe81136bfb292dac777df82d88b0f87715e4a69c22d75f1b0b21954772ef9"
+      }
+    },
+    {
+      "slug": "cc0-litoral-e-oficios-secagem-pescado",
+      "title": "Varal de secagem de pescado",
+      "category": "3d",
+      "author": "Orvakoz",
+      "sourceUrl": "https://orvakoz.itch.io/saltwind-harbor-low-poly-fishing-village",
+      "license": "CC0-1.0",
+      "file": "/assets/files/cc0-litoral-e-oficios/cc0-litoral-e-oficios-secagem-pescado.zip",
+      "bytes": 54245,
+      "sha256": "dcad60e486f5031af7beaec59cd69bef0c018f861759ba239f29fd6d1e50c554",
+      "preview": "/assets/files/cc0-litoral-e-oficios/cc0-litoral-e-oficios-secagem-pescado.webp",
+      "previewSha256": "27a3ae3f4294cbcae8d3c5d2d670f49a5099e9067f4ca68675ca9e79cc52b603",
+      "source": {
+        "pack": "Saltwind Harbor",
+        "sourceUrl": "https://orvakoz.itch.io/saltwind-harbor-low-poly-fishing-village",
+        "sourcePath": "SaltwindHarbor_GLB/models/SW_Prop_Drying_Rack.glb",
+        "originalGlbSha256": "9fcf6241790d3b61002311c7bfbd05389c82bca93056d1aca344733e64784ec3",
+        "glbSha256": "8c5d238c21de457b647c02470fbf1431f4e341eeee348e38cafbb21d0f2e1836",
+        "glbBytes": 157868,
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "licenseSha256": "2f1617dd12468545451f11c6f6ccb9d91c49858e6ae3094518e208d801e6f35a",
+        "textureHashes": [
+          "58915fbb44151549162cfa1f66f75093bbad88bbc416bdf0aca49b7998b179d4",
+          "6969968c906af6a162cb86023791936454a42ad3804028c269df9964c76b95cf"
+        ],
+        "removedLodOrCollisionNodes": [
+          "SW_Prop_Drying_Rack_COL",
+          "SW_Prop_Drying_Rack_LOD1"
+        ],
+        "archiveSha256": "7210e72d30d4b03cec9ed49f56a5e2dd7def8d6e3a2f9e0698e2d0570140a1ae",
+        "licenseWithinArchive": "SaltwindHarbor_GLB/LICENSE.txt",
+        "positionSha256": "a346bc0a78068ddf2b19d846590e141eac8cd5ee627567f7b9992b1669d53ea5",
+        "canonicalTriangleSha256": "5544072cfa95eeb4537d73438259cae5a3fe7140288d5c5e094deef47236a084",
+        "triangles": 3088,
+        "meshes": 1,
+        "instances": 1,
+        "boundingBoxSize": [
+          3.0,
+          2.02355,
+          1.28161
+        ]
+      },
+      "membersSha256": {
+        "modelo.glb": "8c5d238c21de457b647c02470fbf1431f4e341eeee348e38cafbb21d0f2e1836",
+        "LICENSE.txt": "2f1617dd12468545451f11c6f6ccb9d91c49858e6ae3094518e208d801e6f35a",
+        "CREDITOS.txt": "0aeee5ee41b59d3add19b4ceaca8aca03feffd96039d689e38620cdb9a040625",
+        "LEIA-ME.txt": "f8786d27d0dac96764df84d89f51335130b5dfd484464a4b258bc9a72597e677",
+        "manifesto.json": "674ee039ebe27df7f53a2b468cbd10fe132842b23e2d9b60f73b6efacc91b585"
+      }
+    },
+    {
+      "slug": "cc0-litoral-e-oficios-carrinho-peixaria",
+      "title": "Carrinho de mão da peixaria",
+      "category": "3d",
+      "author": "Orvakoz",
+      "sourceUrl": "https://orvakoz.itch.io/saltwind-harbor-low-poly-fishing-village",
+      "license": "CC0-1.0",
+      "file": "/assets/files/cc0-litoral-e-oficios/cc0-litoral-e-oficios-carrinho-peixaria.zip",
+      "bytes": 28964,
+      "sha256": "9f99298000ba64557502c0986b120e72b28210077dbcda09ab65c3bbac3b4a35",
+      "preview": "/assets/files/cc0-litoral-e-oficios/cc0-litoral-e-oficios-carrinho-peixaria.webp",
+      "previewSha256": "664860f8abd50bff761f59fcb36cd0f99f9307bf9a8d1e4f729bc9cbd3b34396",
+      "source": {
+        "pack": "Saltwind Harbor",
+        "sourceUrl": "https://orvakoz.itch.io/saltwind-harbor-low-poly-fishing-village",
+        "sourcePath": "SaltwindHarbor_GLB/models/SW_Prop_Hand_Cart.glb",
+        "originalGlbSha256": "0634bae866b159aeca0bbd47b76367eea8a94f33cdca5b44b3523c7dab60ad35",
+        "glbSha256": "de6eef9eefb888c811d0882055be17397b19040baa749b982b85e7ed93d75031",
+        "glbBytes": 130008,
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "licenseSha256": "2f1617dd12468545451f11c6f6ccb9d91c49858e6ae3094518e208d801e6f35a",
+        "textureHashes": [
+          "58915fbb44151549162cfa1f66f75093bbad88bbc416bdf0aca49b7998b179d4",
+          "6969968c906af6a162cb86023791936454a42ad3804028c269df9964c76b95cf"
+        ],
+        "removedLodOrCollisionNodes": [
+          "SW_Prop_Hand_Cart_COL",
+          "SW_Prop_Hand_Cart_LOD1"
+        ],
+        "archiveSha256": "7210e72d30d4b03cec9ed49f56a5e2dd7def8d6e3a2f9e0698e2d0570140a1ae",
+        "licenseWithinArchive": "SaltwindHarbor_GLB/LICENSE.txt",
+        "positionSha256": "3b8fec939bdfa0138bff591125b69c3e8f87dc1edf074f90836b833bbf329999",
+        "canonicalTriangleSha256": "afbac00c496233cdc665364fe29bc9e6ccc8061b9e46c59d989846b6e17b56f8",
+        "triangles": 3244,
+        "meshes": 1,
+        "instances": 1,
+        "boundingBoxSize": [
+          1.97998,
+          0.99122,
+          1.04
+        ]
+      },
+      "membersSha256": {
+        "modelo.glb": "de6eef9eefb888c811d0882055be17397b19040baa749b982b85e7ed93d75031",
+        "LICENSE.txt": "2f1617dd12468545451f11c6f6ccb9d91c49858e6ae3094518e208d801e6f35a",
+        "CREDITOS.txt": "0e915b14407d9296e5db5fc40ed009681c0729c1bdf26aae6584378651d55291",
+        "LEIA-ME.txt": "e10b90479f1e067790a084e8bcb0f3901e73e313115f2519d5287bf35b3a1c2d",
+        "manifesto.json": "37b583cd72c47d6013e6c085f88608643e068e596b6e4f0e218ebc0f046e79f3"
+      }
+    },
+    {
+      "slug": "cc0-litoral-e-oficios-posto-salva-vidas",
+      "title": "Poste com boia circular de resgate",
+      "category": "3d",
+      "author": "Orvakoz",
+      "sourceUrl": "https://orvakoz.itch.io/saltwind-harbor-low-poly-fishing-village",
+      "license": "CC0-1.0",
+      "file": "/assets/files/cc0-litoral-e-oficios/cc0-litoral-e-oficios-posto-salva-vidas.zip",
+      "bytes": 8341,
+      "sha256": "bb096807233e0d9fb5f6c285ef069ab3aca5cc9620ea9f72c9827fc88b94ceae",
+      "preview": "/assets/files/cc0-litoral-e-oficios/cc0-litoral-e-oficios-posto-salva-vidas.webp",
+      "previewSha256": "b22fe396e2e82f78799a8054d27aad1b5f79aabca0cf30f2344ad526f1301920",
+      "source": {
+        "pack": "Saltwind Harbor",
+        "sourceUrl": "https://orvakoz.itch.io/saltwind-harbor-low-poly-fishing-village",
+        "sourcePath": "SaltwindHarbor_GLB/models/SW_Prop_LifeRing_Post.glb",
+        "originalGlbSha256": "409fadc3d0b7ba6f8ec284fd5813004f05a6efe32555481a7196b3996acaa497",
+        "glbSha256": "ef1ebde73f197559f03eaee3f0061828585c5fa714acda806c28bd4d2be87b4e",
+        "glbBytes": 16536,
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "licenseSha256": "2f1617dd12468545451f11c6f6ccb9d91c49858e6ae3094518e208d801e6f35a",
+        "textureHashes": [
+          "58915fbb44151549162cfa1f66f75093bbad88bbc416bdf0aca49b7998b179d4",
+          "6969968c906af6a162cb86023791936454a42ad3804028c269df9964c76b95cf"
+        ],
+        "removedLodOrCollisionNodes": [
+          "SW_Prop_LifeRing_Post_COL"
+        ],
+        "archiveSha256": "7210e72d30d4b03cec9ed49f56a5e2dd7def8d6e3a2f9e0698e2d0570140a1ae",
+        "licenseWithinArchive": "SaltwindHarbor_GLB/LICENSE.txt",
+        "positionSha256": "7e53bdf56c21784773f03529df2e30c33b9ac87eb2949ce8b956f78255e8f028",
+        "canonicalTriangleSha256": "37f6c8f3160e8ca203ab283b8b75cdd261297fa86e4e262695798eb71599e062",
+        "triangles": 468,
+        "meshes": 1,
+        "instances": 1,
+        "boundingBoxSize": [
+          0.59068,
+          1.545,
+          0.2375
+        ]
+      },
+      "membersSha256": {
+        "modelo.glb": "ef1ebde73f197559f03eaee3f0061828585c5fa714acda806c28bd4d2be87b4e",
+        "LICENSE.txt": "2f1617dd12468545451f11c6f6ccb9d91c49858e6ae3094518e208d801e6f35a",
+        "CREDITOS.txt": "1aff536105b474cf388921069885b0f399c72d9ef4261139e2807a8773d577c1",
+        "LEIA-ME.txt": "dc8f9f88a3f693f4729897937fb34344558df5536bcd3ac3f21ede9865fae821",
+        "manifesto.json": "87d08b8a7dce5f34edcc08bdb98ef474992562cf97ad8252b0d5da68f456d837"
+      }
+    },
+    {
+      "slug": "cc0-litoral-e-oficios-gaivota-pousada",
+      "title": "Gaivota pousada",
+      "category": "3d",
+      "author": "Orvakoz",
+      "sourceUrl": "https://orvakoz.itch.io/saltwind-harbor-low-poly-fishing-village",
+      "license": "CC0-1.0",
+      "file": "/assets/files/cc0-litoral-e-oficios/cc0-litoral-e-oficios-gaivota-pousada.zip",
+      "bytes": 6732,
+      "sha256": "793768143ce3fd437245955617ccc42457d83dd716347500c306da4fdb8173ee",
+      "preview": "/assets/files/cc0-litoral-e-oficios/cc0-litoral-e-oficios-gaivota-pousada.webp",
+      "previewSha256": "8ba3ac1017939deab933ce74a33db10025cc6cf3e2d9bf49a998e2b9a953eb3e",
+      "source": {
+        "pack": "Saltwind Harbor",
+        "sourceUrl": "https://orvakoz.itch.io/saltwind-harbor-low-poly-fishing-village",
+        "sourcePath": "SaltwindHarbor_GLB/models/SW_Prop_Seagull.glb",
+        "originalGlbSha256": "ef4f7b45b48f7e8cc2277a1d59b3eef4b5f158f1dc5b795a3a2188634457c637",
+        "glbSha256": "f28a7537a34974ede565d1b5dd1d071455f3a4a5fae94e29681c0612cd2a4e12",
+        "glbBytes": 13792,
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "licenseSha256": "2f1617dd12468545451f11c6f6ccb9d91c49858e6ae3094518e208d801e6f35a",
+        "textureHashes": [
+          "58915fbb44151549162cfa1f66f75093bbad88bbc416bdf0aca49b7998b179d4",
+          "6969968c906af6a162cb86023791936454a42ad3804028c269df9964c76b95cf"
+        ],
+        "removedLodOrCollisionNodes": [
+          "SW_Prop_Seagull_COL"
+        ],
+        "archiveSha256": "7210e72d30d4b03cec9ed49f56a5e2dd7def8d6e3a2f9e0698e2d0570140a1ae",
+        "licenseWithinArchive": "SaltwindHarbor_GLB/LICENSE.txt",
+        "positionSha256": "2aadd855dabbaf1a9528d982bf08363787f8cb6a221b671bfbb5757215b1579c",
+        "canonicalTriangleSha256": "5903b981a640eab7d43d061ad3b7314a5bafe67a409f3b6d30ef5c200ab78459",
+        "triangles": 276,
+        "meshes": 1,
+        "instances": 1,
+        "boundingBoxSize": [
+          0.63,
+          0.345,
+          0.21954
+        ]
+      },
+      "membersSha256": {
+        "modelo.glb": "f28a7537a34974ede565d1b5dd1d071455f3a4a5fae94e29681c0612cd2a4e12",
+        "LICENSE.txt": "2f1617dd12468545451f11c6f6ccb9d91c49858e6ae3094518e208d801e6f35a",
+        "CREDITOS.txt": "bec53021360355416c7e9e4183002fdee98c6c585a42d6478fc491f9b41c9eb2",
+        "LEIA-ME.txt": "fc4a70073b01380136be84ccadd33e4d5f1a88a88210cb399930ae59c5f0e210",
+        "manifesto.json": "7aaad1ca80582c0de651ad50e2cb84fcfb316bb171966a0a805f9d7fa47b43b2"
+      }
+    },
+    {
+      "slug": "cc0-litoral-e-oficios-rede-pesca-recolhida",
+      "title": "Rede de pesca recolhida",
+      "category": "3d",
+      "author": "Orvakoz",
+      "sourceUrl": "https://orvakoz.itch.io/saltwind-harbor-low-poly-fishing-village",
+      "license": "CC0-1.0",
+      "file": "/assets/files/cc0-litoral-e-oficios/cc0-litoral-e-oficios-rede-pesca-recolhida.zip",
+      "bytes": 14568,
+      "sha256": "cb4b891cfcd5bd17c7cf8d8cbeabfd47682d5efbca81bc2db57704dcac4ccdfc",
+      "preview": "/assets/files/cc0-litoral-e-oficios/cc0-litoral-e-oficios-rede-pesca-recolhida.webp",
+      "previewSha256": "08c45adb601253aceb5d772abf981613d2efaa5a2b8c4504a9e878297f62938b",
+      "source": {
+        "pack": "Saltwind Harbor",
+        "sourceUrl": "https://orvakoz.itch.io/saltwind-harbor-low-poly-fishing-village",
+        "sourcePath": "SaltwindHarbor_GLB/models/SW_Prop_Net_Pile.glb",
+        "originalGlbSha256": "b86cac5cc156bca097bfb1930b65403982bfcfebf39ce83e1f34c2e880e064ca",
+        "glbSha256": "0aa0136a81829ea1907c7c1062cebec25bd7d281992d6761c3b317014f7e7f28",
+        "glbBytes": 36932,
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "licenseSha256": "2f1617dd12468545451f11c6f6ccb9d91c49858e6ae3094518e208d801e6f35a",
+        "textureHashes": [
+          "58915fbb44151549162cfa1f66f75093bbad88bbc416bdf0aca49b7998b179d4",
+          "6969968c906af6a162cb86023791936454a42ad3804028c269df9964c76b95cf"
+        ],
+        "removedLodOrCollisionNodes": [
+          "SW_Prop_Net_Pile_COL",
+          "SW_Prop_Net_Pile_LOD1"
+        ],
+        "archiveSha256": "7210e72d30d4b03cec9ed49f56a5e2dd7def8d6e3a2f9e0698e2d0570140a1ae",
+        "licenseWithinArchive": "SaltwindHarbor_GLB/LICENSE.txt",
+        "positionSha256": "a73c3b046d708cd4291176e211f56b17d1cfcf2587cfd180323ead2a02a997f3",
+        "canonicalTriangleSha256": "3b8fce7d6e3dd4f61ced5cdc232b18f4ddbea60fbef5ac260a1812f8e595de80",
+        "triangles": 952,
+        "meshes": 1,
+        "instances": 1,
+        "boundingBoxSize": [
+          1.96491,
+          0.4031,
+          1.04615
+        ]
+      },
+      "membersSha256": {
+        "modelo.glb": "0aa0136a81829ea1907c7c1062cebec25bd7d281992d6761c3b317014f7e7f28",
+        "LICENSE.txt": "2f1617dd12468545451f11c6f6ccb9d91c49858e6ae3094518e208d801e6f35a",
+        "CREDITOS.txt": "21accca12d24895a2d57207f18d7e466557aaff68181fd444eccf4bb00299e9d",
+        "LEIA-ME.txt": "cfd83f73740336718e53fee484088f8defaed06c6d81927321a983a395b12a9d",
+        "manifesto.json": "5ba5ebd4d318b8c8cd9f94ab8396699b27f9b315c43255eb8fb6e6eabe440530"
+      }
+    },
+    {
+      "slug": "cc0-litoral-e-oficios-balanca-pratos",
+      "title": "Balança de pratos para feira",
+      "category": "3d",
+      "author": "Avramania",
+      "sourceUrl": "https://avramania.itch.io/food-market",
+      "license": "CC0-1.0",
+      "file": "/assets/files/cc0-litoral-e-oficios/cc0-litoral-e-oficios-balanca-pratos.zip",
+      "bytes": 11881,
+      "sha256": "ac22eec6554e393ce65f358d99e1cb91c11965fa39bb227892e28c40c031a12d",
+      "preview": "/assets/files/cc0-litoral-e-oficios/cc0-litoral-e-oficios-balanca-pratos.webp",
+      "previewSha256": "8701107756ce6e128412536c6dd0e1e8fd59c908f33d1623d3dad9d71380c367",
+      "source": {
+        "pack": "Food & Market (Free)",
+        "sourceUrl": "https://avramania.itch.io/food-market",
+        "sourcePath": "Food_Market/glTF/mdvl_food_scales_01.glb",
+        "originalGlbSha256": "501c311c30fc87d8c0fb26e3b7135024513ce6352d32f3f0aaf3d322170d7352",
+        "glbSha256": "501c311c30fc87d8c0fb26e3b7135024513ce6352d32f3f0aaf3d322170d7352",
+        "glbBytes": 46476,
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "licenseSha256": "1019566ee96485b25a1cb8b57df4408cfcd834d94c3bc3e5d41036db7e35730a",
+        "textureHashes": [
+          "92a7a5031aed5f69274a5268709d368a0468d132f1c93bb9110c1e8f2e0cc05e"
+        ],
+        "removedLodOrCollisionNodes": [],
+        "archiveSha256": "24e4b34fda7b4d336aba956d8fc419b03119e9dd45d3df3e8f1d5a8e1cce875a",
+        "licenseWithinArchive": "Food_Market/License.txt",
+        "positionSha256": "8b457a3e37d2dfeb1554313411525ba48698ee2ac63167ab17d0a6e5ad7abcb8",
+        "canonicalTriangleSha256": "b7bceac24e73af04377a22770773bb53d482a525c532ce975448fcfc1d614a82",
+        "triangles": 686,
+        "meshes": 1,
+        "instances": 1,
+        "boundingBoxSize": [
+          0.52456,
+          0.56276,
+          0.2
+        ]
+      },
+      "membersSha256": {
+        "modelo.glb": "501c311c30fc87d8c0fb26e3b7135024513ce6352d32f3f0aaf3d322170d7352",
+        "LICENSE.txt": "1019566ee96485b25a1cb8b57df4408cfcd834d94c3bc3e5d41036db7e35730a",
+        "CREDITOS.txt": "f6d40d0b4aad4ca8e4e0040d316ac59222070e1ac8639bde6681338cb576eb1f",
+        "LEIA-ME.txt": "1b8fb46f04217ec226e7f52b4b50599214a8e5bf2d72842c0977438bddd1a257",
+        "manifesto.json": "a42bee932098868b305cb1f77fb59c6e6c62f96148f24d79e52fa17455ce608d"
+      }
+    },
+    {
+      "slug": "cc0-litoral-e-oficios-talheres-cena",
+      "title": "Jogo de talheres rústicos",
+      "category": "3d",
+      "author": "Avramania",
+      "sourceUrl": "https://avramania.itch.io/food-market",
+      "license": "CC0-1.0",
+      "file": "/assets/files/cc0-litoral-e-oficios/cc0-litoral-e-oficios-talheres-cena.zip",
+      "bytes": 16077,
+      "sha256": "ec9001bf27b3e2df2306501789bcf1c777f56b7b1696c625c5a47bf16a554c89",
+      "preview": "/assets/files/cc0-litoral-e-oficios/cc0-litoral-e-oficios-talheres-cena.webp",
+      "previewSha256": "964fc823645ea3d3568c8a812b8bc4fe1b0beb07dad084ad36f1b3007786040b",
+      "source": {
+        "pack": "Food & Market (Free)",
+        "sourceUrl": "https://avramania.itch.io/food-market",
+        "sourcePath": "Food_Market/glTF/mdvl_food_cutlery_01.glb",
+        "originalGlbSha256": "9b3e03ecca600077cf2e1ad43c89abf3ae92d4b305ef7e421e10b25eab993338",
+        "glbSha256": "9b3e03ecca600077cf2e1ad43c89abf3ae92d4b305ef7e421e10b25eab993338",
+        "glbBytes": 69700,
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "licenseSha256": "1019566ee96485b25a1cb8b57df4408cfcd834d94c3bc3e5d41036db7e35730a",
+        "textureHashes": [
+          "92a7a5031aed5f69274a5268709d368a0468d132f1c93bb9110c1e8f2e0cc05e"
+        ],
+        "removedLodOrCollisionNodes": [],
+        "archiveSha256": "24e4b34fda7b4d336aba956d8fc419b03119e9dd45d3df3e8f1d5a8e1cce875a",
+        "licenseWithinArchive": "Food_Market/License.txt",
+        "positionSha256": "bb1a976b234b9efe48c40706507cb76b40bc18761463c8e20dc267327b6ecc6c",
+        "canonicalTriangleSha256": "c21943b858bcb0bdbea9199e7855fbab20cf87feb4d199a1beb53ce37ca7fd1e",
+        "triangles": 1004,
+        "meshes": 1,
+        "instances": 1,
+        "boundingBoxSize": [
+          0.27803,
+          0.0318,
+          0.154
+        ]
+      },
+      "membersSha256": {
+        "modelo.glb": "9b3e03ecca600077cf2e1ad43c89abf3ae92d4b305ef7e421e10b25eab993338",
+        "LICENSE.txt": "1019566ee96485b25a1cb8b57df4408cfcd834d94c3bc3e5d41036db7e35730a",
+        "CREDITOS.txt": "fadf519ff906e5edbf2d2dc07af5322b260f7aec0b4b92ce71ffac72a35c1c09",
+        "LEIA-ME.txt": "8b4940033503a0ebc1173c6bcda88b2c53bb69276dbef9b4413966f324bf6f35",
+        "manifesto.json": "9c15c73326474db6db6e709bd5d0ee5eda378bdbd7f338b596551ba04cfc34ee"
+      }
+    },
+    {
+      "slug": "cc0-litoral-e-oficios-ervas-amarradas",
+      "title": "Feixe de ervas amarradas",
+      "category": "3d",
+      "author": "Avramania",
+      "sourceUrl": "https://avramania.itch.io/food-market",
+      "license": "CC0-1.0",
+      "file": "/assets/files/cc0-litoral-e-oficios/cc0-litoral-e-oficios-ervas-amarradas.zip",
+      "bytes": 15777,
+      "sha256": "5f2c96c7ddbe7c39a0cd48e58876c1aae78996fcb91421b537a4ee07f0d0765d",
+      "preview": "/assets/files/cc0-litoral-e-oficios/cc0-litoral-e-oficios-ervas-amarradas.webp",
+      "previewSha256": "1ff37301812bed5264ed1e17c4fda30daf2aa9cb7ef3ee52fd24b71992731b82",
+      "source": {
+        "pack": "Food & Market (Free)",
+        "sourceUrl": "https://avramania.itch.io/food-market",
+        "sourcePath": "Food_Market/glTF/mdvl_food_herb_bundle_01.glb",
+        "originalGlbSha256": "edafea021a6f8c9e8047354760e25468c1502fcf54bb9d2bc7bcf14d2afb46cd",
+        "glbSha256": "edafea021a6f8c9e8047354760e25468c1502fcf54bb9d2bc7bcf14d2afb46cd",
+        "glbBytes": 49968,
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "licenseSha256": "1019566ee96485b25a1cb8b57df4408cfcd834d94c3bc3e5d41036db7e35730a",
+        "textureHashes": [
+          "92a7a5031aed5f69274a5268709d368a0468d132f1c93bb9110c1e8f2e0cc05e"
+        ],
+        "removedLodOrCollisionNodes": [],
+        "archiveSha256": "24e4b34fda7b4d336aba956d8fc419b03119e9dd45d3df3e8f1d5a8e1cce875a",
+        "licenseWithinArchive": "Food_Market/License.txt",
+        "positionSha256": "2863feb50a74908c1ce26776811aef2063ab28f876965307c7d36ca63ba30eb9",
+        "canonicalTriangleSha256": "f523792900efade06aeec03a8a0f84762f6398b6b3f9e152497349963ddcd524",
+        "triangles": 666,
+        "meshes": 1,
+        "instances": 1,
+        "boundingBoxSize": [
+          0.34306,
+          0.28488,
+          0.34429
+        ]
+      },
+      "membersSha256": {
+        "modelo.glb": "edafea021a6f8c9e8047354760e25468c1502fcf54bb9d2bc7bcf14d2afb46cd",
+        "LICENSE.txt": "1019566ee96485b25a1cb8b57df4408cfcd834d94c3bc3e5d41036db7e35730a",
+        "CREDITOS.txt": "7916c84dd54077ec1a9a56ec97741a7c0fbe03c156e4cd807f74cd52484197be",
+        "LEIA-ME.txt": "ad255691e02ff669f5d576797d1f033d9ffcf90be13f2c37041fbecfeeb35f04",
+        "manifesto.json": "f6c531f44e7422c47cf8acc288ac6f3f2ce0452ff25c028273a1b239fb5c482e"
+      }
+    },
+    {
+      "slug": "cc0-litoral-e-oficios-concha-capacete",
+      "title": "Concha-capacete Cypraecassis rufa",
+      "category": "3d",
+      "author": "Smithsonian Institution",
+      "sourceUrl": "https://3d.si.edu/object/3d/cypraecassis-rufa:8cd81303-17b2-413e-8804-93810f80b5a8",
+      "license": "CC0-1.0",
+      "file": "/assets/files/cc0-litoral-e-oficios/cc0-litoral-e-oficios-concha-capacete.zip",
+      "bytes": 436876,
+      "sha256": "8600189e5979292efdd23a92a720d89b07ad0706536c3cb12ce267067a11d631",
+      "preview": "/assets/files/cc0-litoral-e-oficios/cc0-litoral-e-oficios-concha-capacete.webp",
+      "previewSha256": "a2e0ee55d8c9f911b0b44525e7ad589608f5b0c85bd7c467e484a6870f1afe50",
+      "source": {
+        "pack": "Corals · NMNH e The Hydrous",
+        "sourceUrl": "https://3d.si.edu/object/3d/cypraecassis-rufa:8cd81303-17b2-413e-8804-93810f80b5a8",
+        "sourcePath": "USNM_1127926-20k-thumb.glb",
+        "originalGlbSha256": "0a46efb76a36c1bcf74b02284bb8cd0fa1231783a1c487b8cd0fe4ecac5d056a",
+        "glbSha256": "9ada608623e94a87c7861098a1998e56f7acca5e0d870529fe42d7539f9152f3",
+        "glbBytes": 711604,
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "licenseSha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+        "textureHashes": [
+          "ca61ae7147c69c6cf228909b941b30cc42a5a32aa3dfbd5b9fdc6e26d878b141",
+          "468b6c8f47cbbec56ac2691c354fcb5759e7eb07af42f41fb9dd05547d11bad0"
+        ],
+        "removedLodOrCollisionNodes": [],
+        "sourceFile": "https://3d-api.si.edu/content/document/3d_package:8cd81303-17b2-413e-8804-93810f80b5a8/USNM_1127926-20k-thumb.glb",
+        "sourceSearch": "https://3d-api.si.edu/api/v1.0/content/file/search?model_url=8cd81303-17b2-413e-8804-93810f80b5a8&file_type=glb&rows=55",
+        "licenseBasis": "Domínio público indicado ao lado da mídia 3D na ficha do Smithsonian.",
+        "organization": "National Museum of Natural History / The Hydrous",
+        "positionSha256": "7de46c8a1dd9c2ad8fff52308e57617a18dd2eaf9c2986ce5d2f4c9b0c4fabc1",
+        "canonicalTriangleSha256": "622641c183692814d8262ee6f5652a656b0c2caca24e0680cc098081444bd1a7",
+        "triangles": 19996,
+        "meshes": 1,
+        "instances": 1,
+        "boundingBoxSize": [
+          0.84521,
+          0.65855,
+          1.0
+        ]
+      },
+      "membersSha256": {
+        "modelo.glb": "9ada608623e94a87c7861098a1998e56f7acca5e0d870529fe42d7539f9152f3",
+        "LICENSE.txt": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+        "CREDITOS.txt": "c68fdd8d65f482826c9e7ca9d91ac2f6924785b3d294e1bcab6e2248313ff7ce",
+        "LEIA-ME.txt": "9c81b5d211b847f9502adf459f28e1ba99c00064bc67a5c16d0cb7ec9cdb4ae7",
+        "manifesto.json": "c8088ebf9a5f395381d073a60f9996211ef64b4848490b54746f871687408edd"
+      }
+    },
+    {
+      "slug": "cc0-litoral-e-oficios-coral-labirinto",
+      "title": "Coral-cérebro com sulcos sinuosos",
+      "category": "3d",
+      "author": "Smithsonian Institution",
+      "sourceUrl": "https://3d.si.edu/object/3d/meandrina-meandrites:74dc5709-1808-4de3-bce5-bb9be8573d42",
+      "license": "CC0-1.0",
+      "file": "/assets/files/cc0-litoral-e-oficios/cc0-litoral-e-oficios-coral-labirinto.zip",
+      "bytes": 546142,
+      "sha256": "afde4861804c28302e6fb1cfd6ac5e315e23f7e2d62acf1dedf22978e32842b8",
+      "preview": "/assets/files/cc0-litoral-e-oficios/cc0-litoral-e-oficios-coral-labirinto.webp",
+      "previewSha256": "f687055dc4508fea28572079d46b048b8933e04e922fc975b7eee327cd438f59",
+      "source": {
+        "pack": "Corals · NMNH e The Hydrous",
+        "sourceUrl": "https://3d.si.edu/object/3d/meandrina-meandrites:74dc5709-1808-4de3-bce5-bb9be8573d42",
+        "sourcePath": "USNM_1174917-20k-thumb.glb",
+        "originalGlbSha256": "78a344f5b2015cb3519c8b94a95c4b1501f2ea32471edc1a0fe9be5444020df3",
+        "glbSha256": "eb0557d5890c2778dc5980757d0e5627d96f6d77745f7087f7d29000356a5405",
+        "glbBytes": 840928,
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "licenseSha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+        "textureHashes": [
+          "a5aa92ec4010e2ee3edfdc540ffdec9ff0264646657fcdbec8bda4d4101ef7be",
+          "feac0164bf8ba5c85b3d028ff53d95c332d19fe9fee3ce1439de06efddb7e4fa"
+        ],
+        "removedLodOrCollisionNodes": [],
+        "sourceFile": "https://3d-api.si.edu/content/document/3d_package:74dc5709-1808-4de3-bce5-bb9be8573d42/USNM_1174917-20k-thumb.glb",
+        "sourceSearch": "https://3d-api.si.edu/api/v1.0/content/file/search?model_url=74dc5709-1808-4de3-bce5-bb9be8573d42&file_type=glb&rows=55",
+        "licenseBasis": "Domínio público indicado ao lado da mídia 3D na ficha do Smithsonian.",
+        "organization": "National Museum of Natural History / The Hydrous",
+        "positionSha256": "a5d71df1f5669fbfa1bd57c3f09f01aea3a1053679f36b5c9718a76973325c18",
+        "canonicalTriangleSha256": "88b824d1dcda9fd1c79e4d73a1763bccd2c5acbcfc41464674e10858765525cc",
+        "triangles": 20000,
+        "meshes": 1,
+        "instances": 1,
+        "boundingBoxSize": [
+          1.0,
+          0.85235,
+          0.6359
+        ]
+      },
+      "membersSha256": {
+        "modelo.glb": "eb0557d5890c2778dc5980757d0e5627d96f6d77745f7087f7d29000356a5405",
+        "LICENSE.txt": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+        "CREDITOS.txt": "845ef83e09c4d68daf4c58f00d448e1cbd717637f8245679a7d5317f09bcba4b",
+        "LEIA-ME.txt": "b56aeeb18e190dc202370b1c5da9c980d8e453d057c9916f22b5aff0337489c9",
+        "manifesto.json": "c3480d4ddddcc02044300f7ebb1fdea875c598ff797ff5f9b7b65ad1edb3c6cc"
+      }
+    }
+  ],
+  "exclusions": {
+    "Saltwind": "Farol, embarcações, boias flutuantes, âncora, armadilhas e LODs não contados por variantes ou função já representada.",
+    "Food & Market": "Só a edição Free CC0. Não foram contados produtos semelhantes a comida e louça já representadas.",
+    "Smithsonian": "Wright Flyer não entrou; adiada a validação da malha completa. Sem duplicar coral de galhos, espécie distinta e forma maciça."
+  }
+}

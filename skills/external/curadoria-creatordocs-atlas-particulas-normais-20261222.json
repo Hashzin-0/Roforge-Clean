@@ -1,0 +1,314 @@
+{
+  "schemaVersion": 1,
+  "catalogProfiles": [
+    {
+      "slug": "creatordocs-revisor-imagelabel-atlas-celula-offset",
+      "kind": "agent",
+      "title": "Revisor de célula incorreta em atlas de UI Roblox",
+      "description": "Audita o retângulo de origem de um ícone, separando erro de índice, vazamento entre células e aparência na escala de destino.",
+      "tags": [
+        "roblox-studio",
+        "imagelabel",
+        "atlas",
+        "pixel-art"
+      ],
+      "category": "Produção Roblox Studio",
+      "license": "CC-BY-4.0",
+      "author": "Roforge / Roblox Creator Documentation Contributors",
+      "authorUrl": "https://github.com/Roblox/creator-docs",
+      "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/ImageLabel.yaml#L120-L126",
+      "curatedMarkdown": true,
+      "sourceRevision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+      "references": [
+        {
+          "path": "content/en-us/reference/engine/classes/ImageLabel.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "c06ccb4773771a926f132195db16b5c983ef49ae",
+          "sha256": "c6d304503c990788624a92f8a2f389e2133a1b573748bbb8fa4a894aa43f33c5",
+          "lineStart": 120,
+          "lineEnd": 126,
+          "sectionSha256": "2236d029054368638aefda03e283a0d93f58bc9835e25473780c42515497c43e",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/ImageLabel.yaml#L120-L126",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/ImageLabel"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/ImageLabel.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "c06ccb4773771a926f132195db16b5c983ef49ae",
+          "sha256": "c6d304503c990788624a92f8a2f389e2133a1b573748bbb8fa4a894aa43f33c5",
+          "lineStart": 141,
+          "lineEnd": 148,
+          "sectionSha256": "dbe9512d6c7c0d7f1dbf5a14f308584e4eb554203661a51bd87016cb4b3123fd",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/ImageLabel.yaml#L141-L148",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/ImageLabel"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/ImageLabel.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "c06ccb4773771a926f132195db16b5c983ef49ae",
+          "sha256": "c6d304503c990788624a92f8a2f389e2133a1b573748bbb8fa4a894aa43f33c5",
+          "lineStart": 209,
+          "lineEnd": 217,
+          "sectionSha256": "c58edfe3281ef7f604172beed4c27b69ffa00ec24d34c35b0db5ae9db3663f39",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/ImageLabel.yaml#L209-L217",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/ImageLabel"
+        }
+      ],
+      "rightsNoticeUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/README.md#licenses",
+      "licenseUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/LICENSE",
+      "licenseSha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "differentFrom": {
+        "roblox-blender-icones-ortograficos-inventario": "Prepara PNGs separados e exibe cada imagem inteira; este parecer revisa um subretângulo de uma folha já existente.",
+        "open-game-sprite-atlas": "Desenha folha, padding e condições de exportação; este agente audita a seleção no ImageLabel, sem produzir atlas.",
+        "arcade-revisor-contorno-alpha": "Distingue halos pela borda transparente de um sprite; esta revisão primeiro verifica se o recorte seleciona uma célula ou invade outra."
+      },
+      "markers": [
+        "82, 54",
+        "ImageRectSize",
+        "não corrige o índice"
+      ],
+      "dedup": {
+        "method": "Jaccard de sequências de 4 palavras contra textos disponíveis e metadados do catálogo; três vizinhos funcionais revisados por perfil. Registro histórico roblox-tools inclui metadados quando não há corpo no diretório de produção.",
+        "skill": 142,
+        "agent": 108,
+        "ownCompared": 20,
+        "legacyProfiles": 28,
+        "nearest": [
+          {
+            "slug": "creatordocs-revisor-tweenbase-conclusao-obsoleta-painel",
+            "score": 0.004167
+          },
+          {
+            "slug": "creatordocs-revisor-uigradient-costura-filhos-responsiva",
+            "score": 0.002628
+          },
+          {
+            "slug": "creatordocs-revisor-tool-regador-punho-encaixe",
+            "score": 0.001337
+          }
+        ]
+      },
+      "files": {
+        "AGENT.md": "5179f0a5571ded191709ad0a6f9fc26f0f8dc2046f11568514c7cf4f63bc2b61",
+        "LICENSE.txt": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+        "SOURCE.md": "f5e1dc1d78577db022dd0b44f824c0e6248215085d26a0c970c9a748fcb11562"
+      },
+      "executedInStudio": false
+    },
+    {
+      "slug": "creatordocs-revisor-particulas-origem-volume-direcao",
+      "kind": "agent",
+      "title": "Revisor de origem e direção de partículas em um jardim Roblox",
+      "description": "Distingue nascimentos no volume, sobre a superfície e em ponto fixo; julga a direção inicial sem confundi-la com a distribuição.",
+      "tags": [
+        "roblox-studio",
+        "particulas",
+        "emissor",
+        "forma"
+      ],
+      "category": "Produção Roblox Studio",
+      "license": "CC-BY-4.0",
+      "author": "Roforge / Roblox Creator Documentation Contributors",
+      "authorUrl": "https://github.com/Roblox/creator-docs",
+      "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/ParticleEmitter.yaml#L11-L24",
+      "curatedMarkdown": true,
+      "sourceRevision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+      "references": [
+        {
+          "path": "content/en-us/reference/engine/classes/ParticleEmitter.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "518780d4c671e2b6847a887ed6b8925a3583600f",
+          "sha256": "264728c6bf21c548bb0bf01b9b462def46352b1570555b4b97200f557f2d608c",
+          "lineStart": 11,
+          "lineEnd": 24,
+          "sectionSha256": "f31547b8275bad6cfcfbc4d5af2af66e1e070dff7fa5c1953d178696773178ce",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/ParticleEmitter.yaml#L11-L24",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/ParticleEmitter"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/ParticleEmitter.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "518780d4c671e2b6847a887ed6b8925a3583600f",
+          "sha256": "264728c6bf21c548bb0bf01b9b462def46352b1570555b4b97200f557f2d608c",
+          "lineStart": 695,
+          "lineEnd": 705,
+          "sectionSha256": "08885494df84e460703bed27701fe33eb7b31446b5178ceacbc52b96e99cfa85",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/ParticleEmitter.yaml#L695-L705",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/ParticleEmitter"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/ParticleEmitter.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "518780d4c671e2b6847a887ed6b8925a3583600f",
+          "sha256": "264728c6bf21c548bb0bf01b9b462def46352b1570555b4b97200f557f2d608c",
+          "lineStart": 720,
+          "lineEnd": 727,
+          "sectionSha256": "b51c53f88024a471a76d51e1729393641f0bc3cff4d54ad65cb570c568cd6ecd",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/ParticleEmitter.yaml#L720-L727",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/ParticleEmitter"
+        },
+        {
+          "path": "content/en-us/reference/engine/enums/ParticleEmitterShapeStyle.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "9859b6193118dc1f0996bdfa76188f5f1b130dfc",
+          "sha256": "85cde5d75dd7b300555a832bfd3aa422ed894efc29edbe7b354bbb9c477cef6c",
+          "lineStart": 19,
+          "lineEnd": 28,
+          "sectionSha256": "c5aabf5499b6fc8ef781b13f404bdf4c978ba221335812b7b6d9bafd1d57ce8f",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/enums/ParticleEmitterShapeStyle.yaml#L19-L28",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/enums/ParticleEmitterShapeStyle"
+        },
+        {
+          "path": "content/en-us/reference/engine/enums/ParticleEmitterShapeInOut.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "f2ea5587b6718c1db15c390e932838bae3adcaf7",
+          "sha256": "5277781a24e3041e1eac28047561e9392bbaa6296135934345621a667401bc26",
+          "lineStart": 19,
+          "lineEnd": 35,
+          "sectionSha256": "a9d18174986924f01335e88e71b6a2aba54d71ed342725483667e64ded058e7f",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/enums/ParticleEmitterShapeInOut.yaml#L19-L35",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/enums/ParticleEmitterShapeInOut"
+        }
+      ],
+      "rightsNoticeUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/README.md#licenses",
+      "licenseUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/LICENSE",
+      "licenseSha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "differentFrom": {
+        "creatordocs-flipbook-duracao-pulso-oneshot": "Calibra o tempo de quadros; o agente olha a posição inicial e o vetor, sem atlas ou mudança de duração.",
+        "creatordocs-revisor-particulas-plataforma": "Compara plataforma em movimento e referencial; aqui a bancada é parada e a forma é a variável.",
+        "claudeblox-vfx-ambientais-revisao": "Revisão mais ampla de VFX ambientais; aqui o parecer classifica origem e direção separadamente em uma forma conhecida."
+      },
+      "markers": [
+        "Surface não significa Outward",
+        "Attachment",
+        "posição de nascimento"
+      ],
+      "dedup": {
+        "method": "Jaccard de sequências de 4 palavras contra textos disponíveis e metadados do catálogo; três vizinhos funcionais revisados por perfil. Registro histórico roblox-tools inclui metadados quando não há corpo no diretório de produção.",
+        "skill": 142,
+        "agent": 108,
+        "ownCompared": 20,
+        "legacyProfiles": 28,
+        "nearest": [
+          {
+            "slug": "aronov-streaming-vinculo-componente-review",
+            "score": 0.004438
+          },
+          {
+            "slug": "alterlab-web3d-render-review",
+            "score": 0.001656
+          },
+          {
+            "slug": "rodesigner-roblox-hud-touch-keyboard",
+            "score": 0.001475
+          }
+        ]
+      },
+      "files": {
+        "AGENT.md": "0700005af7a689552b30b414ac0ccbe95f76d49139f85a1aa4ee7a1e43d43e3a",
+        "LICENSE.txt": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+        "SOURCE.md": "9aadea45d96f9d852dd9978f5a7b7766e58cb7e18011bcdb23ae16fb013a65bb"
+      },
+      "executedInStudio": false
+    },
+    {
+      "slug": "creatordocs-revisor-editablemesh-costura-normal-topologia",
+      "kind": "agent",
+      "title": "Revisor de aresta dura e normais por canto em EditableMesh",
+      "description": "Distingue vértices de topologia, IDs de normais por face e UV para explicar uma emenda de sombreamento sem pedir recomposição da malha.",
+      "tags": [
+        "roblox-studio",
+        "editablemesh",
+        "normais",
+        "malha"
+      ],
+      "category": "Produção Roblox Studio",
+      "license": "CC-BY-4.0",
+      "author": "Roforge / Roblox Creator Documentation Contributors",
+      "authorUrl": "https://github.com/Roblox/creator-docs",
+      "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/EditableMesh.yaml#L169-L182",
+      "curatedMarkdown": true,
+      "sourceRevision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+      "references": [
+        {
+          "path": "content/en-us/reference/engine/classes/EditableMesh.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "07247fc957eda5085bf5bc669a264e3415dc88ca",
+          "sha256": "b2c87b9cf775b06e4c4998442da16805bb7ac4ffa42894d36fbc50726b1d081f",
+          "lineStart": 169,
+          "lineEnd": 182,
+          "sectionSha256": "a7a13dffa488ebb81ed7a9575d780b11759a53c5855d7618486a00c663f51bc0",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/EditableMesh.yaml#L169-L182",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/EditableMesh"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/EditableMesh.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "07247fc957eda5085bf5bc669a264e3415dc88ca",
+          "sha256": "b2c87b9cf775b06e4c4998442da16805bb7ac4ffa42894d36fbc50726b1d081f",
+          "lineStart": 1415,
+          "lineEnd": 1423,
+          "sectionSha256": "a1e0ecea3288188c7e989ef6af448418439823688e23a6ade38521f7fe713be6",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/EditableMesh.yaml#L1415-L1423",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/EditableMesh"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/EditableMesh.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "07247fc957eda5085bf5bc669a264e3415dc88ca",
+          "sha256": "b2c87b9cf775b06e4c4998442da16805bb7ac4ffa42894d36fbc50726b1d081f",
+          "lineStart": 2575,
+          "lineEnd": 2584,
+          "sectionSha256": "efe71637f0e72dbdce5cd8c76f242cec45ab49a1b6daac4e8f22d8e997d6c4d1",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/EditableMesh.yaml#L2575-L2584",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/EditableMesh"
+        }
+      ],
+      "rightsNoticeUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/README.md#licenses",
+      "licenseUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/LICENSE",
+      "licenseSha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "differentFrom": {
+        "creatordocs-editablemesh-colisao-commit": "Discute aplicar malha de colisão após editar geometria; este perfil não modifica colisão e verifica sombreamento por canto.",
+        "rgblox-revisor-leitura-material-pbr": "Revisa leitura e materiais no render; esta comparação isola a malha por IDs de face/vértice/normal e material neutro.",
+        "roblox-blender-export-motor6d-skinned": "Audita pipeline de rig animado; este parecer se restringe a uma emenda estática e não toca em ossos ou pesos."
+      },
+      "markers": [
+        "IDs de vértice",
+        "ordem dos cantos",
+        "vetores diferentes"
+      ],
+      "dedup": {
+        "method": "Jaccard de sequências de 4 palavras contra textos disponíveis e metadados do catálogo; três vizinhos funcionais revisados por perfil. Registro histórico roblox-tools inclui metadados quando não há corpo no diretório de produção.",
+        "skill": 142,
+        "agent": 108,
+        "ownCompared": 20,
+        "legacyProfiles": 28,
+        "nearest": [
+          {
+            "slug": "creatordocs-revisor-dobradica-referencial",
+            "score": 0.001433
+          },
+          {
+            "slug": "creatordocs-revisor-tweenbase-conclusao-obsoleta-painel",
+            "score": 0.001381
+          },
+          {
+            "slug": "creatordocs-revisor-tool-regador-punho-encaixe",
+            "score": 0.001333
+          }
+        ]
+      },
+      "files": {
+        "AGENT.md": "f57e2f08e0642fffd8eb1f81f6bc4faa4163289e187990cbd5f9a1ca4b88946e",
+        "LICENSE.txt": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+        "SOURCE.md": "a01288f483ab03333f0954455d605f14e8eeb96dca6f668925549d8b3469f703"
+      },
+      "executedInStudio": false
+    }
+  ],
+  "newConceptualAgents": 3,
+  "exclusions": [
+    "Sem scripts, ferramentas, hooks, execução automática ou evidência fabricada de Studio."
+  ],
+  "note": "Três definições editoriais CC BY 4.0, distintas por objeto de revisão. Não são agentes oficiais da Roblox."
+}

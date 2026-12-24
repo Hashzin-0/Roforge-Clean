@@ -1,0 +1,125 @@
+{
+  "schemaVersion": 1,
+  "items": [
+    {
+      "slug": "oga-trilha-piano-melody",
+      "title": "Piano melody",
+      "author": "bramd",
+      "authorUrl": "https://opengameart.org/users/bramd",
+      "style": "piano e cordas",
+      "usage": "Use o piano com cordas em um tycoon, para acompanhar intervalos de planejamento, gestão e construção.",
+      "source": "https://opengameart.org/content/piano-melody",
+      "sourceMedia": "https://opengameart.org/sites/default/files/piano_24-11-2022_0.mp3",
+      "license": "CC0-1.0",
+      "licenseEvidence": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sha256": "1f2b3a976e4221742714d60a0b06b2b594af428a93c639710fb5c064ab9fb8a1",
+      "pageSha256": "35b04e2a10b5c8812afbabee3c618d143e44bb75555ed94a8427969397ff4aa7",
+      "channels": 2,
+      "rate": 44100,
+      "format": "MP3",
+      "codec": "mp3",
+      "duration": 54.622025,
+      "bytes": 2184951,
+      "fingerprintFrames": 420,
+      "fingerprintSha256": "668f5884cee1ddbf50faddb32387b1dbdad5d7dccd6f82e965ed32edaceeaacb",
+      "nearest": [
+        {
+          "slug": "beatscribe-flauta",
+          "similarity": 0.61875,
+          "frameOffset": -90,
+          "frames": 40
+        },
+        {
+          "slug": "comigo-suspended",
+          "similarity": 0.58929,
+          "frameOffset": -206,
+          "frames": 98
+        },
+        {
+          "slug": "oga-musica-land-on-noobus",
+          "similarity": 0.58464,
+          "frameOffset": 1970,
+          "frames": 216
+        },
+        {
+          "slug": "comigo-thedivineelf",
+          "similarity": 0.5802,
+          "frameOffset": -61,
+          "frames": 173
+        }
+      ],
+      "path": "/assets/files/oga-trilhas-game-gestao-passeio/oga-trilha-piano-melody.mp3"
+    },
+    {
+      "slug": "oga-trilha-komiku-bicycle",
+      "title": "Bicycle",
+      "author": "Komiku (Loyalty Freak Music)",
+      "authorUrl": "https://opengameart.org/users/loyalty-freak-music",
+      "style": "folk eletrônico",
+      "usage": "Use a faixa curta da trilha imaginária de Poupi para o passeio de bicicleta em mapas de exploração.",
+      "source": "https://opengameart.org/content/poupis-incredible-adventures-full-album",
+      "sourceMedia": "https://opengameart.org/sites/default/files/Komiku%20-%20Poupi%27s%20incredible%20adventures%20%21%20-%2012%20Bicycle_0.mp3",
+      "license": "CC0-1.0",
+      "licenseEvidence": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sha256": "97ed7aa9918118dbe4a0b98b04ece883eabc3148f78fd4a061c22a4cf65c0f59",
+      "pageSha256": "d7bd2d43307252dde6a521c1510fde2cddcde4db1a45b5f2c40d491ec81591d2",
+      "channels": 2,
+      "rate": 44100,
+      "format": "MP3",
+      "codec": "mp3",
+      "duration": 25.626122,
+      "bytes": 1026304,
+      "sourceSha256": "4e8e184517d1335d61e9ac29e7e3e77b0b9445e8f111cdcc3d44c626b2f8a08d",
+      "sourceBytes": 1137714,
+      "processing": "Cópia integral do fluxo MP3 sem recodificação; remoção da capa JPEG incorporada. Pacotes de áudio e PCM integral idênticos.",
+      "sourcePcmSHA256": "2f2afae039ef179472332637e8923ee3265828030d136d1ff1a85fd158844374",
+      "fingerprintFrames": 185,
+      "fingerprintSha256": "0338b491dfc0d62303187fa211b2049d98d1a003d8c49d34f1adac96756a9e58",
+      "nearest": [
+        {
+          "slug": "oga-musica-8bit-bossa",
+          "similarity": 0.57669,
+          "frameOffset": 73,
+          "frames": 185
+        },
+        {
+          "slug": "fma-musica-post-adventure-tea-party",
+          "similarity": 0.57601,
+          "frameOffset": 772,
+          "frames": 185
+        },
+        {
+          "slug": "abstraction-trilha-56b67c93c59d",
+          "similarity": 0.57441,
+          "frameOffset": 151,
+          "frames": 181
+        },
+        {
+          "slug": "fma-temas-john-bartmann-happy-african-village",
+          "similarity": 0.57365,
+          "frameOffset": 583,
+          "frames": 185
+        }
+      ],
+      "path": "/assets/files/oga-trilhas-game-gestao-passeio/oga-trilha-komiku-bicycle.mp3",
+      "secondaryRightsEvidence": "https://freemusicarchive.org/music/Komiku/Poupis_incredible_adventures_/Komiku_-_Poupis_incredible_adventures__-_12_Bicycle/",
+      "originalAlbum": "Poupi's incredible adventures !"
+    }
+  ],
+  "dedup": {
+    "catalogHead": "e0654b6af08ae2e4af9a744993b4ea5e164e059a",
+    "catalogMusicRows": 103,
+    "fingerprintedRows": 95,
+    "referenceFingerprints": 95,
+    "checkedNewTracks": 5,
+    "sameSource": false,
+    "method": "Fonte, título, compositor e composição conferidos. SHA-256 integral e Chromaprint/FFmpeg, alinhamento com busca de deslocamento e janelas de coincidência de pelo menos 32 frames; compara gravações disponíveis, não todo arranjo, remix ou reinterpretação.",
+    "threshold": 0.82
+  },
+  "roblox": {
+    "documentation": "https://create.roblox.com/docs/pt-br/audio/assets",
+    "upload": false,
+    "studioPlaytest": false,
+    "media": "Faixas originais em OGG/MP3; em Bicycle removemos apenas a capa embutida, sem modificar o áudio. Validação de faixas inteiras e downloads."
+  }
+}

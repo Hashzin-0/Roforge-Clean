@@ -1,0 +1,89 @@
+{
+  "slug": "orchestra-mixagem-e-som-espacial-roblox",
+  "title": "Orchestra: mixagem e efeitos de áudio em experiências Roblox",
+  "author": "Juriaan G. e colaboradores de Orchestra",
+  "license": "MIT",
+  "licenseEvidence": "https://github.com/JuriaanGregor/Orchestra/blob/34dd063b154f381dd302689275950a476d38a675/LICENSE",
+  "sourceCommit": "34dd063b154f381dd302689275950a476d38a675",
+  "sourceTree": "https://github.com/JuriaanGregor/Orchestra/tree/34dd063b154f381dd302689275950a476d38a675",
+  "notice": "3 capítulos editoriais em português com autoria, licença e revisão da fonte em cada nota. Conteúdo somente textual; não é um vault publicado pelo autor original, não instala ferramentas e não teve playtest no Studio.",
+  "licenseSha256": "7f7777419cf8e00ba8152a703130a667a3b435e9c276c09aad8eb4d2cb69add7",
+  "sourceLicenseEvidence": [
+    "https://github.com/JuriaanGregor/Orchestra/blob/34dd063b154f381dd302689275950a476d38a675/LICENSE",
+    "https://github.com/JuriaanGregor/Orchestra/blob/34dd063b154f381dd302689275950a476d38a675/README.md"
+  ],
+  "sourceNoteCount": 3,
+  "documentFileCount": 5,
+  "accessoryFiles": 3,
+  "fileCount": 6,
+  "totalBytes": 9048,
+  "isTextOnly": true,
+  "draftVerificationZipSha256": "cd0181eca2b3f5598b9de14fed42cb7bd4618aa5942282d826e06592edb24147",
+  "draftVerificationZipBytes": 6314,
+  "notes": [
+    {
+      "path": "01 Camadas da mixagem/preset-e-preferencia.md",
+      "section": "01 Camadas da mixagem",
+      "title": "Pausa altera o equilíbrio do jogo, não o volume escolhido pela pessoa",
+      "author": "Juriaan G. e colaboradores de Orchestra",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/JuriaanGregor/Orchestra/blob/34dd063b154f381dd302689275950a476d38a675/LICENSE",
+      "sourceUrl": "https://github.com/JuriaanGregor/Orchestra/blob/34dd063b154f381dd302689275950a476d38a675/README.md",
+      "sourceCommit": "34dd063b154f381dd302689275950a476d38a675",
+      "sourceBlobGitSha": "0f8b9365c2ebe3ab7b9e185680835bd196db52e1",
+      "sourceSha256": "d65d0dba1cd725261c1dbf6dc9061c8a99b20f65a9e239be64537570de2ab819",
+      "sha256": "a49e672f6ee8c810b7a0ca439c7ff308af5d09496c7fd65ab8f502320bc25c25",
+      "bytes": 1896,
+      "contentKind": "editorial-adaptation-of-author-documentation",
+      "language": "pt-BR",
+      "selectedSections": [
+        "Getting started",
+        "Presets / trims",
+        "Presets / snapshots"
+      ]
+    },
+    {
+      "path": "01 Camadas da mixagem/copias-da-mesma-fonte.md",
+      "section": "01 Camadas da mixagem",
+      "title": "Dois ventiladores da mesma sala precisam de duas mixagens?",
+      "author": "Juriaan G. e colaboradores de Orchestra",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/JuriaanGregor/Orchestra/blob/34dd063b154f381dd302689275950a476d38a675/LICENSE",
+      "sourceUrl": "https://github.com/JuriaanGregor/Orchestra/blob/34dd063b154f381dd302689275950a476d38a675/docs/design/source-ids.md",
+      "sourceCommit": "34dd063b154f381dd302689275950a476d38a675",
+      "sourceBlobGitSha": "cac6102e0e6570e6177c91b825e4f6da0299e4f0",
+      "sourceSha256": "1e9e35a83691e0cc03a9632a57a898a2e75d5d8eb48ef913d4701cd7f2d528cd",
+      "sha256": "e7f2f501a4c08dd0a315f84e86b547be178ead083e0bc5cd9b4cc4e5fdeebe38",
+      "bytes": 1931,
+      "contentKind": "editorial-adaptation-of-author-documentation",
+      "language": "pt-BR",
+      "selectedSections": [
+        "Where the ID lives",
+        "The mix per ID",
+        "Many copies, one mix"
+      ]
+    },
+    {
+      "path": "02 Efeitos e revisão/efeito-nao-e-saida.md",
+      "section": "02 Efeitos e revisão",
+      "title": "Tirar o eco não deve interromper toda a rota de som",
+      "author": "Juriaan G. e colaboradores de Orchestra",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/JuriaanGregor/Orchestra/blob/34dd063b154f381dd302689275950a476d38a675/LICENSE",
+      "sourceUrl": "https://github.com/JuriaanGregor/Orchestra/blob/34dd063b154f381dd302689275950a476d38a675/src/Orchestra/Components/InsertChain.luau",
+      "sourceCommit": "34dd063b154f381dd302689275950a476d38a675",
+      "sourceBlobGitSha": "5be539f78737269b1101568cb5fffc4a871f565d",
+      "sourceSha256": "b35b1f4804523a87996f7f7f3788f91b3a5a51035b7edbb4e7f1234e2b626498",
+      "sha256": "6fb0fdfebc615afeb3fa63c7ff57f42d99d6ed7d398f0edd18a76a1c814820e1",
+      "bytes": 2042,
+      "contentKind": "editorial-adaptation-of-author-documentation",
+      "language": "pt-BR",
+      "selectedSections": [
+        "Comentário de InsertChain / entrada, saída e ciclo de vida",
+        "Add",
+        "SetInserts",
+        "Remove"
+      ]
+    }
+  ]
+}

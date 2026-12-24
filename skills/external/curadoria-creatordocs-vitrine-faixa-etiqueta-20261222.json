@@ -1,0 +1,369 @@
+{
+  "schemaVersion": 1,
+  "catalogProfiles": [
+    {
+      "slug": "creatordocs-highlight-escultura-contorno-oclusao",
+      "kind": "skill",
+      "title": "Realçar uma escultura sem desenhar por cima da vitrine",
+      "description": "Limite o Highlight ao elemento de curadoria desejado e confira preenchimento, contorno e oclusão em três vistas.",
+      "tags": [
+        "roblox-studio",
+        "highlight",
+        "vitrine",
+        "oclusao"
+      ],
+      "category": "Produção Roblox Studio",
+      "license": "CC-BY-4.0",
+      "author": "Roforge / Roblox Creator Documentation Contributors",
+      "authorUrl": "https://github.com/Roblox/creator-docs",
+      "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/Highlight.yaml#L11-L16",
+      "curatedMarkdown": true,
+      "sourceRevision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+      "references": [
+        {
+          "path": "content/en-us/reference/engine/classes/Highlight.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "ae41ab8255a8f6b278f09636f865578f95c6b213",
+          "sha256": "f97a847a1b1b7fd00eb04efe486dd4a44b2649ab512862fa98f186c29a63461c",
+          "lineStart": 11,
+          "lineEnd": 16,
+          "sectionSha256": "bec08bf38b6c7fdc61b06619a1c6401129f126bd1db687b1945bf40fc399ab44",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/Highlight.yaml#L11-L16",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/Highlight"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/Highlight.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "ae41ab8255a8f6b278f09636f865578f95c6b213",
+          "sha256": "f97a847a1b1b7fd00eb04efe486dd4a44b2649ab512862fa98f186c29a63461c",
+          "lineStart": 65,
+          "lineEnd": 73,
+          "sectionSha256": "30b45ae212809619e6665efbbac65a2ecf3cb7595ef262b0978aa7efb1e6430f",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/Highlight.yaml#L65-L73",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/Highlight"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/Highlight.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "ae41ab8255a8f6b278f09636f865578f95c6b213",
+          "sha256": "f97a847a1b1b7fd00eb04efe486dd4a44b2649ab512862fa98f186c29a63461c",
+          "lineStart": 205,
+          "lineEnd": 212,
+          "sectionSha256": "b455cefe8ca8744e9a48717366d46473caecb0ca8de6a88c424790ff097e9ce8",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/Highlight.yaml#L205-L212",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/Highlight"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/Highlight.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "ae41ab8255a8f6b278f09636f865578f95c6b213",
+          "sha256": "f97a847a1b1b7fd00eb04efe486dd4a44b2649ab512862fa98f186c29a63461c",
+          "lineStart": 296,
+          "lineEnd": 304,
+          "sectionSha256": "9ada2ae9a6f68686a4f5e37b90876ef1b83144481d15905ca8b1a0f6fab03c9b",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/Highlight.yaml#L296-L304",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/Highlight"
+        },
+        {
+          "path": "content/en-us/reference/engine/enums/HighlightDepthMode.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "e4209f3f154452e834470e1a9dd6b0f03edc2d7d",
+          "sha256": "038d2b081ff142f2135761740edffa000fcc5871e1dcb2f3cd299642aa2076f0",
+          "lineStart": 28,
+          "lineEnd": 33,
+          "sectionSha256": "b6a703d91b8bd30fbd9163bbed008e7553f9340c4d9ba1be8dd17afbd8242178",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/enums/HighlightDepthMode.yaml#L28-L33",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/enums/HighlightDepthMode"
+        }
+      ],
+      "rightsNoticeUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/README.md#licenses",
+      "licenseUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/LICENSE",
+      "licenseSha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "differentFrom": {
+        "roagent-revisor-captura-e-oclusao": "Classifica fotos já existentes e não configura um efeito; esta bancada cria e calibra um Highlight de produção.",
+        "creatordocs-revisor-atmosfera-silhuetas": "Avalia legibilidade na névoa do ambiente; aqui mantém-se o ambiente fixo e modifica-se uma seleção de objeto.",
+        "roblox-surfacegui-camadas-oclusao": "Trata ordem e visibilidade de SurfaceGui; o realce aqui usa a própria silhueta de uma escultura e não emprega painel em face ou ZIndex."
+      },
+      "markers": [
+        "FillTransparency = 1",
+        "perto do canto do anteparo",
+        "DepthMode = Occluded"
+      ],
+      "dedup": {
+        "method": "Jaccard de sequências de 4 palavras contra dossiês disponíveis; revisada a finalidade dos três vizinhos temáticos. Registro histórico roblox-tools inclui metadados quando não há corpo no diretório de produção.",
+        "skill": 136,
+        "agent": 105,
+        "ownCompared": 20,
+        "legacyProfiles": 28,
+        "nearest": [
+          {
+            "slug": "roblox-surfacegui-camadas-oclusao",
+            "score": 0.001192
+          },
+          {
+            "slug": "yamazaki-revisor-aparencia-interativa",
+            "score": 0.0
+          },
+          {
+            "slug": "ui-reverse-engineering",
+            "score": 0.0
+          }
+        ]
+      },
+      "files": {
+        "LICENSE.txt": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+        "SKILL.md": "f13a31996ea419dd546e2f5851e60d88889915ac035b9e9c77fa1db6098b4d88",
+        "SOURCE.md": "a2ece962c500b0e9f8b8d3294a94422e18575cddca083b1ab4a8ee3c543ffa37"
+      },
+      "executedInStudio": false
+    },
+    {
+      "slug": "creatordocs-beam-densidade-textura-sinalizacao",
+      "kind": "skill",
+      "title": "Ajustar o padrão de uma faixa ao mudar a distância entre postes",
+      "description": "Escolha passo constante ou quantidade constante de marcas em um Beam; calibre com duas distâncias e uma textura própria.",
+      "tags": [
+        "roblox-studio",
+        "beam",
+        "texturemode",
+        "sinalizacao"
+      ],
+      "category": "Produção Roblox Studio",
+      "license": "CC-BY-4.0",
+      "author": "Roforge / Roblox Creator Documentation Contributors",
+      "authorUrl": "https://github.com/Roblox/creator-docs",
+      "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/Beam.yaml#L11-L17",
+      "curatedMarkdown": true,
+      "sourceRevision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+      "references": [
+        {
+          "path": "content/en-us/reference/engine/classes/Beam.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "be957b55d1dc38bf776fdc169e300fac5c8a13f7",
+          "sha256": "03ce2fcd3a4333a6cc0163551f9cfed3b4a4b51d66721d88c79e3416ce066296",
+          "lineStart": 11,
+          "lineEnd": 17,
+          "sectionSha256": "5d5f6ba4484115016fb47b09909e22714231ea69206b815f5e59932d8380cb77",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/Beam.yaml#L11-L17",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/Beam"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/Beam.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "be957b55d1dc38bf776fdc169e300fac5c8a13f7",
+          "sha256": "03ce2fcd3a4333a6cc0163551f9cfed3b4a4b51d66721d88c79e3416ce066296",
+          "lineStart": 247,
+          "lineEnd": 256,
+          "sectionSha256": "bc236215ec2574d2eec24f755d93354df2313ba5f230a30a5540f8f941a09262",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/Beam.yaml#L247-L256",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/Beam"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/Beam.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "be957b55d1dc38bf776fdc169e300fac5c8a13f7",
+          "sha256": "03ce2fcd3a4333a6cc0163551f9cfed3b4a4b51d66721d88c79e3416ce066296",
+          "lineStart": 467,
+          "lineEnd": 483,
+          "sectionSha256": "02c3d7ad4b41a95c25ee28c636729ad7ac2628e0227cf4be29f0454742f71c17",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/Beam.yaml#L467-L483",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/Beam"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/Beam.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "be957b55d1dc38bf776fdc169e300fac5c8a13f7",
+          "sha256": "03ce2fcd3a4333a6cc0163551f9cfed3b4a4b51d66721d88c79e3416ce066296",
+          "lineStart": 500,
+          "lineEnd": 515,
+          "sectionSha256": "3275aed40df6652b8b61d9edfb72f67adfc387316bb2c1c67305a61b8065dc48",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/Beam.yaml#L500-L515",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/Beam"
+        },
+        {
+          "path": "content/en-us/reference/engine/enums/TextureMode.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "4da577a81085053741700f583f959561966808e2",
+          "sha256": "66ba73c17b5b5c2b3eb50a923bc34c2b1939596dcc0f9c2b82ccf61238576f7b",
+          "lineStart": 15,
+          "lineEnd": 37,
+          "sectionSha256": "643695196c3b3a3ca6428ff1d678c0cee376028353c1cd5aa203c598f6879f4a",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/enums/TextureMode.yaml#L15-L37",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/enums/TextureMode"
+        },
+        {
+          "path": "content/en-us/reference/engine/enums/TextureMode.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "4da577a81085053741700f583f959561966808e2",
+          "sha256": "66ba73c17b5b5c2b3eb50a923bc34c2b1939596dcc0f9c2b82ccf61238576f7b",
+          "lineStart": 40,
+          "lineEnd": 49,
+          "sectionSha256": "0f7c9390f5d1fbb2a55be477d0c7f981e13d97dbb754a6826492422e80a651e8",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/enums/TextureMode.yaml#L40-L49",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/enums/TextureMode"
+        }
+      ],
+      "rightsNoticeUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/README.md#licenses",
+      "licenseUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/LICENSE",
+      "licenseSha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "differentFrom": {
+        "creatordocs-revisor-segmentos-fita": "Investiga nascimento e expiração de segmentos de um Trail; o Beam é estável entre dois pontos, com textura parametrizada por distância.",
+        "creatordocs-revisor-repeticao-textura": "Trata Textures sobre faces de peças; esta comparação muda a extensão de um Beam entre Attachments.",
+        "open-game-sprite-atlas": "Prepara folhas de sprites; aqui usa-se uma única célula repetível para medir extensão, não frames de sprite."
+      },
+      "markers": [
+        "8 e 12 studs",
+        "TextureLength = 2",
+        "Static não cria estampa"
+      ],
+      "dedup": {
+        "method": "Jaccard de sequências de 4 palavras contra dossiês disponíveis; revisada a finalidade dos três vizinhos temáticos. Registro histórico roblox-tools inclui metadados quando não há corpo no diretório de produção.",
+        "skill": 136,
+        "agent": 105,
+        "ownCompared": 20,
+        "legacyProfiles": 28,
+        "nearest": [
+          {
+            "slug": "creatordocs-prompts-concorrentes-revisao",
+            "score": 0.001497
+          },
+          {
+            "slug": "yamazaki-revisor-aparencia-interativa",
+            "score": 0.0
+          },
+          {
+            "slug": "ui-reverse-engineering",
+            "score": 0.0
+          }
+        ]
+      },
+      "files": {
+        "LICENSE.txt": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+        "SKILL.md": "140ef5b9997141d290bb2e3d224b0a027fe7a4384dc53e1cabc9801aa404cc3c",
+        "SOURCE.md": "5cb4637f34b51bd883b60f14f493ee0373f4dd77cda105b524711ce86738c9fd"
+      },
+      "executedInStudio": false
+    },
+    {
+      "slug": "creatordocs-hud-truncamento-nome-descricao",
+      "kind": "skill",
+      "title": "Encurtar nomes longos de itens sem sumir com a informação essencial",
+      "description": "Monte uma etiqueta de uma linha com modos explícitos de truncamento e mantenha o valor e o nome inteiro acessíveis em outros campos.",
+      "tags": [
+        "roblox-studio",
+        "textlabel",
+        "truncamento",
+        "hud"
+      ],
+      "category": "Produção Roblox Studio",
+      "license": "CC-BY-4.0",
+      "author": "Roforge / Roblox Creator Documentation Contributors",
+      "authorUrl": "https://github.com/Roblox/creator-docs",
+      "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/enums/TextTruncate.yaml#L15-L25",
+      "curatedMarkdown": true,
+      "sourceRevision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+      "references": [
+        {
+          "path": "content/en-us/reference/engine/enums/TextTruncate.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "a280aa0457279165d8e4ebdc1c450f9bf30e2fcb",
+          "sha256": "d87995122553e970fcf6488d758c42c06c64705575539d10904524d88bed6678",
+          "lineStart": 15,
+          "lineEnd": 25,
+          "sectionSha256": "9d2af19a457496fd792476da58a9205783b057f4a9173ee152944b82de5630b4",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/enums/TextTruncate.yaml#L15-L25",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/enums/TextTruncate"
+        },
+        {
+          "path": "content/en-us/reference/engine/enums/TextTruncate.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "a280aa0457279165d8e4ebdc1c450f9bf30e2fcb",
+          "sha256": "d87995122553e970fcf6488d758c42c06c64705575539d10904524d88bed6678",
+          "lineStart": 37,
+          "lineEnd": 49,
+          "sectionSha256": "eab6376386dc5e878391e9a534cc41f0ecb82c4c98e91b5f7939c8f137878dfc",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/enums/TextTruncate.yaml#L37-L49",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/enums/TextTruncate"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/TextLabel.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "35de9d73175e5d8c40a934ca5233979a222cdb6b",
+          "sha256": "2591bdc586ffd70b3792fa6705e26b5a64867446d9a155fed0c4b8e78d468991",
+          "lineStart": 481,
+          "lineEnd": 494,
+          "sectionSha256": "51da00b02ca95017738648522e1a23090b8368caca9856547eed661560c255c6",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/TextLabel.yaml#L481-L494",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/TextLabel"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/TextLabel.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "35de9d73175e5d8c40a934ca5233979a222cdb6b",
+          "sha256": "2591bdc586ffd70b3792fa6705e26b5a64867446d9a155fed0c4b8e78d468991",
+          "lineStart": 511,
+          "lineEnd": 521,
+          "sectionSha256": "c9852e2356c93a5bcefb4e3519a4c3a1507a065dc7412fc78a0f77c688ff5aea",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/TextLabel.yaml#L511-L521",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/TextLabel"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/TextLabel.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "35de9d73175e5d8c40a934ca5233979a222cdb6b",
+          "sha256": "2591bdc586ffd70b3792fa6705e26b5a64867446d9a155fed0c4b8e78d468991",
+          "lineStart": 660,
+          "lineEnd": 671,
+          "sectionSha256": "5bbd9ad50cef72ba8869ac89bab3cd1b114d84053e4d8b2d52669eba829a741a",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/TextLabel.yaml#L660-L671",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/TextLabel"
+        }
+      ],
+      "rightsNoticeUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/README.md#licenses",
+      "licenseUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/LICENSE",
+      "licenseSha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "differentFrom": {
+        "creatordocs-revisor-tamanho-texto": "Verifica ampliação de texto; esta ficha define o tratamento de excedentes sem encolher a tipografia.",
+        "creatordocs-revisor-selecao-utf8": "Audita seleção e substituição em TextBox; aqui se trata de exibição estática de nome em TextLabel.",
+        "rodesigner-roblox-ui-typography": "Cobre princípios tipográficos amplos; a bancada nova força uma fronteira dentro de uma palavra para escolher uma política concreta."
+      },
+      "markers": [
+        "AtEnd e SplitWord",
+        "detalhes com nome integral",
+        "TextScaled desligado"
+      ],
+      "dedup": {
+        "method": "Jaccard de sequências de 4 palavras contra dossiês disponíveis; revisada a finalidade dos três vizinhos temáticos. Registro histórico roblox-tools inclui metadados quando não há corpo no diretório de produção.",
+        "skill": 136,
+        "agent": 105,
+        "ownCompared": 20,
+        "legacyProfiles": 28,
+        "nearest": [
+          {
+            "slug": "creatordocs-revisor-chave-materialvariant",
+            "score": 0.001529
+          },
+          {
+            "slug": "creatordocs-animacao-cancelamento-revisao",
+            "score": 0.001524
+          },
+          {
+            "slug": "fusion03-inventario-reconciliar-linhas",
+            "score": 0.00141
+          }
+        ]
+      },
+      "files": {
+        "LICENSE.txt": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+        "SKILL.md": "f4d3bb5d10ed43759947b6b04c61dd21ca49affda4f4402d612733240cd4a8cf",
+        "SOURCE.md": "9deee647b1eac9fcba42ca47b616f7c2bf88bc584a70300475ae072a928b669f"
+      },
+      "executedInStudio": false
+    }
+  ],
+  "newConceptualSkills": 3,
+  "exclusions": [
+    "Sem plugins, mídia, clipes do jogo, scripts ou execução de Studio."
+  ],
+  "note": "Procedimentos editoriais CC BY 4.0. Uma unidade por fluxo distinto, não por arquivo ou variante."
+}

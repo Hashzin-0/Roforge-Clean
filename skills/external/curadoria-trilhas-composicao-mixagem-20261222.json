@@ -1,0 +1,235 @@
+{
+  "schemaVersion": 1,
+  "profiles": [
+    {
+      "slug": "bosca-roblox-trilha-motivo-resposta",
+      "kind": "skill",
+      "title": "Composição de motivos e camadas para trilhas Roblox",
+      "description": "Desenhe oito compassos originais, teste motivo e resposta, exporte um WAV de ciclo e confirme a medição no asset Studio.",
+      "author": "Roforge / Yuri Sizov e Roblox Creator Documentation Contributors",
+      "authorUrl": "https://github.com/YuriSizov/boscaceoil-blue",
+      "sourceUrl": "https://github.com/YuriSizov/boscaceoil-blue/blob/edaec6f0b551480a82e2b622d46fa2957d578537/docs/src/notes_and_patterns.md",
+      "tags": [
+        "roblox-studio",
+        "trilha-sonora",
+        "música",
+        "composição"
+      ],
+      "license": "CC-BY-4.0",
+      "category": "Produção Roblox Studio",
+      "curatedMarkdown": true,
+      "studioTested": false,
+      "markers": [
+        "960.000",
+        "contracanto",
+        "WAV",
+        "três voltas"
+      ],
+      "sources": [
+        {
+          "path": "docs/src/notes_and_patterns.md",
+          "commit": "edaec6f0b551480a82e2b622d46fa2957d578537",
+          "source": "https://github.com/YuriSizov/boscaceoil-blue/blob/edaec6f0b551480a82e2b622d46fa2957d578537/docs/src/notes_and_patterns.md",
+          "official": "https://humnom.net/apps/boscaceoil/docs/notes_and_patterns.html",
+          "sha256": "1a7c9149519f912b4820ad6b3b61793c2e063ad80a4720dd5e38a2d9da6c18c7"
+        },
+        {
+          "path": "docs/src/export_import.md",
+          "commit": "edaec6f0b551480a82e2b622d46fa2957d578537",
+          "source": "https://github.com/YuriSizov/boscaceoil-blue/blob/edaec6f0b551480a82e2b622d46fa2957d578537/docs/src/export_import.md",
+          "official": "https://humnom.net/apps/boscaceoil/docs/export_import.html",
+          "sha256": "68ac2f33a0624cbdba21742a2b080f3e7e891859e8f3f7dfb00e76f4bfc3248a"
+        },
+        {
+          "path": "content/en-us/audio/assets.md",
+          "commit": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "source": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/audio/assets.md",
+          "official": "https://create.roblox.com/docs/audio/assets",
+          "sha256": "4f4eb6c02a1723ad48ad1b3fbd21d45d90f7320e9a1315e27f02a25bfd407644"
+        }
+      ],
+      "comparison": {
+        "catalogProfilesCompared": 290,
+        "nearest": [
+          {
+            "slug": "creatordocs-curve-editor-comparacao-clipes",
+            "score": 0.001302
+          },
+          {
+            "slug": "yamazaki-revisor-aparencia-interativa",
+            "score": 0.0
+          },
+          {
+            "slug": "toilanguyen-game-technical-director",
+            "score": 0.0
+          },
+          {
+            "slug": "toilanguyen-game-creative-director",
+            "score": 0.0
+          },
+          {
+            "slug": "thiago-game-optimize",
+            "score": 0.0
+          }
+        ],
+        "method": "4-gram Jaccard e revisão manual do objetivo: distinto de feedback AV, janela de acerto, balanço genérico, medição e sidechain de diálogo."
+      },
+      "files": {
+        "LICENSE-BOSCA.txt": "5774ea2f8a4613319c5242b34e76a1d47fc823531d987ddaf6becf6ad02319bd",
+        "LICENSE.txt": "9e5f1b3c610b9c2da5c313bf81d577a7d1acec686bdb0384edefa6df0f90cd94",
+        "SKILL.md": "90c7b9c0d5f57187e6c054870e533eeb5b5de34d252e53aca83e1ec7ce791e8a",
+        "SOURCE.md": "242dbd098139af079e8d2247e1fbfdff531d22e7094e43b975b07704c42df2af"
+      }
+    },
+    {
+      "slug": "creatordocs-mixagem-trilhas-duplo-audiofader",
+      "kind": "skill",
+      "title": "Mixagem por frase com dois AudioFaders no Roblox",
+      "description": "Passe entre trilhas musicais sem reiniciar o tema errado; compare a rampa, a margem e a região de repetição.",
+      "author": "Roforge / Roblox Creator Documentation Contributors",
+      "authorUrl": "https://github.com/Roblox/creator-docs",
+      "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/AudioFader.yaml",
+      "tags": [
+        "roblox-studio",
+        "trilha-sonora",
+        "música",
+        "mixagem"
+      ],
+      "license": "CC-BY-4.0",
+      "category": "Produção Roblox Studio",
+      "curatedMarkdown": true,
+      "studioTested": false,
+      "markers": [
+        "AudioFader",
+        "LoopRegion",
+        "IsReady",
+        "fase",
+        "volumes 0"
+      ],
+      "sources": [
+        {
+          "path": "content/en-us/reference/engine/classes/AudioFader.yaml",
+          "commit": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "source": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/AudioFader.yaml",
+          "official": "https://create.roblox.com/docs/reference/engine/classes/AudioFader",
+          "sha256": "82253395a1cef5d799fb926e4bfa606f7ff2bdc463698f27da137682a2491551"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/AudioPlayer.yaml",
+          "commit": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "source": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/AudioPlayer.yaml",
+          "official": "https://create.roblox.com/docs/reference/engine/classes/AudioPlayer",
+          "sha256": "e3b7fdc00659287e2b981dae28530403a5a02fb610739e5f32d0847fd63cd1de"
+        }
+      ],
+      "comparison": {
+        "catalogProfilesCompared": 290,
+        "nearest": [
+          {
+            "slug": "creatordocs-feedback-av-mesmo-evento-e-estado",
+            "score": 0.002086
+          },
+          {
+            "slug": "creatordocs-soundgroup-restauracao-revisao",
+            "score": 0.001212
+          },
+          {
+            "slug": "yamazaki-revisor-aparencia-interativa",
+            "score": 0.0
+          },
+          {
+            "slug": "toilanguyen-game-technical-director",
+            "score": 0.0
+          },
+          {
+            "slug": "toilanguyen-game-creative-director",
+            "score": 0.0
+          }
+        ],
+        "method": "4-gram Jaccard e revisão manual do objetivo: distinto de feedback AV, janela de acerto, balanço genérico, medição e sidechain de diálogo."
+      },
+      "files": {
+        "LICENSE.txt": "9e5f1b3c610b9c2da5c313bf81d577a7d1acec686bdb0384edefa6df0f90cd94",
+        "SKILL.md": "a89c03e89696b6f76e34e2e39dfe1cec33a3af47b3503c1cc5d00b126dc5dc9f",
+        "SOURCE.md": "0852855afcdb2c27f3dd998964968a1fc7d2be9b6db3cc9befef4a5c1db9b517"
+      }
+    },
+    {
+      "slug": "roforge-revisor-licenca-e-emenda-de-trilhas",
+      "kind": "agent",
+      "title": "Revisor documental de licenças e emendas de trilhas Roblox",
+      "description": "Revise composição, fonograma, samples, direitos de corte, download e provas de emenda antes de aceitar a ficha da trilha.",
+      "author": "Roforge / Roblox Creator Documentation Contributors",
+      "authorUrl": "https://github.com/Roblox/creator-docs",
+      "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/audio/assets.md",
+      "tags": [
+        "roblox-studio",
+        "trilha-sonora",
+        "música",
+        "licenças"
+      ],
+      "license": "CC-BY-4.0",
+      "category": "Produção Roblox Studio",
+      "curatedMarkdown": true,
+      "studioTested": false,
+      "markers": [
+        "fonograma",
+        "disponibilizar o arquivo separadamente",
+        "não demonstrado",
+        "três voltas"
+      ],
+      "sources": [
+        {
+          "path": "content/en-us/audio/assets.md",
+          "commit": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "source": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/audio/assets.md",
+          "official": "https://create.roblox.com/docs/audio/assets",
+          "sha256": "4f4eb6c02a1723ad48ad1b3fbd21d45d90f7320e9a1315e27f02a25bfd407644"
+        },
+        {
+          "official": "https://creativecommons.org/licenses/by/4.0/",
+          "sha256": "d86513515c844d8ce02f00930137a703da585ca5062f6386701dd9fc2a4bdf7e",
+          "source": "https://creativecommons.org/licenses/by/4.0/legalcode"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/AudioPlayer.yaml",
+          "commit": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "source": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/AudioPlayer.yaml",
+          "official": "https://create.roblox.com/docs/reference/engine/classes/AudioPlayer",
+          "sha256": "e3b7fdc00659287e2b981dae28530403a5a02fb610739e5f32d0847fd63cd1de"
+        }
+      ],
+      "comparison": {
+        "catalogProfilesCompared": 290,
+        "nearest": [
+          {
+            "slug": "arcade-revisor-retomada-progresso",
+            "score": 0.001527
+          },
+          {
+            "slug": "gltf20-extensoes-obrigatorias-compatibilidade",
+            "score": 0.00133
+          },
+          {
+            "slug": "gltf20-orcamento-triangulos-e-instancias",
+            "score": 0.001297
+          },
+          {
+            "slug": "gltf20-glb-pacote-texturas-autocontido",
+            "score": 0.001284
+          },
+          {
+            "slug": "gltf20-cena-transformacoes-pivo",
+            "score": 0.001272
+          }
+        ],
+        "method": "4-gram Jaccard e revisão manual do objetivo: distinto de feedback AV, janela de acerto, balanço genérico, medição e sidechain de diálogo."
+      },
+      "files": {
+        "AGENT.md": "cba35424f20e7438fb93c4c544d04a2c44d5875e812e349904410e91837cfb8c",
+        "LICENSE.txt": "9e5f1b3c610b9c2da5c313bf81d577a7d1acec686bdb0384edefa6df0f90cd94",
+        "SOURCE.md": "2b881d5bcf79237a651c15e7e5e4d0eb0a6d12f84feb7ca062dbf6581ea5adae"
+      }
+    }
+  ]
+}

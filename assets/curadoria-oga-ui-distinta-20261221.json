@@ -1,0 +1,188 @@
+{
+  "schemaVersion": 1,
+  "sources": [
+    {
+      "sourceUrl": "https://opengameart.org/content/golden-ui",
+      "fileUrl": "https://opengameart.org/sites/default/files/ui_split.png",
+      "author": "Buch",
+      "authorUrl": "https://opengameart.org/users/buch",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalBytes": 21699,
+      "originalSha256": "1b5422a4d66121f6727be855055fa23f0b21fe620bc52da0a117d480f8c7dd75"
+    },
+    {
+      "sourceUrl": "https://opengameart.org/content/gui-pack",
+      "fileUrl": "https://opengameart.org/sites/default/files/gui_pack_Black.zip",
+      "author": "trezegames",
+      "authorUrl": "https://opengameart.org/users/trezegames",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalBytes": 45263,
+      "originalSha256": "2ff2ade60189cd9de1edb4a95662a128f87c1a4e87736ee2283b296b0a117a47"
+    },
+    {
+      "sourceUrl": "https://opengameart.org/content/ui-buttons",
+      "fileUrl": "https://opengameart.org/sites/default/files/ui_ic.zip",
+      "author": "Cookie",
+      "authorUrl": "https://opengameart.org/users/cookie",
+      "license": "CC-BY-3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "originalBytes": 23663,
+      "originalSha256": "1dac160493ee1b8907dc21fe7a920652e29cce607cbc030316ff57a55c4dbac7"
+    }
+  ],
+  "items": [
+    {
+      "slug": "buch-doca-equipamento",
+      "category": "ui",
+      "sourceUrl": "https://opengameart.org/content/golden-ui",
+      "license": "CC0-1.0",
+      "change": "Recorte retangular de arte original sem texto, sem recolorir.",
+      "path": "public/assets/files/oga-ui-distinta/buch-doca-equipamento.zip",
+      "bytes": 4424,
+      "sha256": "ff09e2b0be52d31a072878809c954803b53c8407e42dd7be8a059a5f69acd4a4",
+      "previewPath": "public/assets/files/oga-ui-distinta/buch-doca-equipamento.png",
+      "previewSha256": "532ac8da14f5f81ce056f7d2c660c19598456093c0579bbb2320bb3470e0705a",
+      "bitmaps": [
+        {
+          "path": "arte/doca.png",
+          "sha256": "d373c94641f01ad79d9cbce80cb30fbb51e7b1a7e52c08ab85e8bb06dedaef99",
+          "width": 102,
+          "height": 33,
+          "sourceRect": [
+            5,
+            238,
+            107,
+            271
+          ]
+        }
+      ],
+      "sliceCenter": null
+    },
+    {
+      "slug": "buch-placa-legenda-dourada",
+      "category": "ui",
+      "sourceUrl": "https://opengameart.org/content/golden-ui",
+      "license": "CC0-1.0",
+      "change": "Recorte retangular de arte original sem texto, sem recolorir.",
+      "path": "public/assets/files/oga-ui-distinta/buch-placa-legenda-dourada.zip",
+      "bytes": 4185,
+      "sha256": "6a8b8f4dcf52432b5cbaf15337551572590e05fb7f36bd2aeec648a592ddae75",
+      "previewPath": "public/assets/files/oga-ui-distinta/buch-placa-legenda-dourada.png",
+      "previewSha256": "e7b555bbbc31d9583d3788d01b3bd7e3a0ed807545d7e9b4d8f9c61780401aac",
+      "bitmaps": [
+        {
+          "path": "arte/placa.png",
+          "sha256": "d478a899b5995d47dbe87af5a2050d00fb2432f1e888c811732ac1cbdb38c9c9",
+          "width": 102,
+          "height": 31,
+          "sourceRect": [
+            176,
+            183,
+            278,
+            214
+          ]
+        }
+      ],
+      "sliceCenter": [
+        9,
+        8,
+        93,
+        23
+      ]
+    },
+    {
+      "slug": "buch-cartao-perfil-pixel",
+      "category": "ui",
+      "sourceUrl": "https://opengameart.org/content/golden-ui",
+      "license": "CC0-1.0",
+      "change": "Recorte retangular de arte original sem texto, sem recolorir.",
+      "path": "public/assets/files/oga-ui-distinta/buch-cartao-perfil-pixel.zip",
+      "bytes": 4283,
+      "sha256": "4f12f4d8cd42fd3bc4dee6c75024c9729f7755db684291da737f0a701f56780e",
+      "previewPath": "public/assets/files/oga-ui-distinta/buch-cartao-perfil-pixel.png",
+      "previewSha256": "b4a158d314c84574efb885cf73e03a39ee8545a7c998c789a15ab2310a47ec12",
+      "bitmaps": [
+        {
+          "path": "arte/cartao.png",
+          "sha256": "cfbecb0210321be59e901d4cc7549d040ecad3da94892fb1b3ab580a11a5a585",
+          "width": 102,
+          "height": 39,
+          "sourceRect": [
+            176,
+            133,
+            278,
+            172
+          ]
+        }
+      ],
+      "sliceCenter": null
+    },
+    {
+      "slug": "treze-mixagem-duas-categorias",
+      "category": "ui",
+      "sourceUrl": "https://opengameart.org/content/gui-pack",
+      "license": "CC0-1.0",
+      "change": "Arquivo original preservado; prévia de catálogo montada a partir dele.",
+      "path": "public/assets/files/oga-ui-distinta/treze-mixagem-duas-categorias.zip",
+      "bytes": 21439,
+      "sha256": "abe3fe5b4aa7fd4aa4cb3c6db088290ae6ce1dcd09c698b31b1afb070c6b0424",
+      "previewPath": "public/assets/files/oga-ui-distinta/treze-mixagem-duas-categorias.png",
+      "previewSha256": "e3750ebf5962e208952c49cbc002084338fe721cd6cbc11e839377db9ac7ebb4",
+      "bitmaps": [
+        {
+          "path": "arte/black_musicOn.png",
+          "sha256": "b531d7fe1ba9bcdf0ad4deebacef78644b1ed835776f5be7ff77aadb6e95f5b3",
+          "width": 100,
+          "height": 100,
+          "sourceRect": null
+        },
+        {
+          "path": "arte/black_MusicOff.png",
+          "sha256": "ad9b1bc6ec7575a4fda3943aea9478bc7c1a7c16286057d4ca4c1af1f71c6dfc",
+          "width": 100,
+          "height": 100,
+          "sourceRect": null
+        },
+        {
+          "path": "arte/black_soundOn.png",
+          "sha256": "c476b6c87ce0e2bd341b73f0e0dbb0d02705a71d6359a38e162a05ad00c8a33c",
+          "width": 100,
+          "height": 100,
+          "sourceRect": null
+        },
+        {
+          "path": "arte/black_soundOff.png",
+          "sha256": "a314c47d4c23fd23337458b414852b3680df830617aa97d1e25d7036a1ddeb24",
+          "width": 100,
+          "height": 100,
+          "sourceRect": null
+        }
+      ],
+      "sliceCenter": null
+    },
+    {
+      "slug": "cookie-seletor-fases-arcade",
+      "category": "ui",
+      "sourceUrl": "https://opengameart.org/content/ui-buttons",
+      "license": "CC-BY-3.0",
+      "change": "Arquivo original preservado; prévia de catálogo montada a partir dele.",
+      "path": "public/assets/files/oga-ui-distinta/cookie-seletor-fases-arcade.zip",
+      "bytes": 4548,
+      "sha256": "d369fc4500fcbd6cb9732831f2c5a9a4a9742d117af2719aceffefb62d80e635",
+      "previewPath": "public/assets/files/oga-ui-distinta/cookie-seletor-fases-arcade.png",
+      "previewSha256": "0588fae7adef43bfbfa22682b2710364e6e25a014cc848cc42f52abb7564083b",
+      "bitmaps": [
+        {
+          "path": "arte/levelsel.png",
+          "sha256": "5cbee67835069eec5912a807d7e0046126d4dac9ce2e4ef7252bb9f20c28bcbd",
+          "width": 102,
+          "height": 102,
+          "sourceRect": null
+        }
+      ],
+      "sliceCenter": null
+    }
+  ]
+}

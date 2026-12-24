@@ -1,0 +1,86 @@
+{
+  "slug": "viewportstroke-contorno-3d-em-hud-roblox",
+  "title": "viewportStroke: contornos de modelos em HUD 3D no Roblox",
+  "author": "walroo e colaboradores do viewportStroke",
+  "license": "MIT",
+  "licenseEvidence": "https://github.com/walroo/viewportStroke/blob/2c9a080f8ed2b6f6c0175caa398ed3c37c772bdc/LICENSE",
+  "sourceCommit": "2c9a080f8ed2b6f6c0175caa398ed3c37c772bdc",
+  "sourceTree": "https://github.com/walroo/viewportStroke/tree/2c9a080f8ed2b6f6c0175caa398ed3c37c772bdc",
+  "notice": "3 capítulos editoriais em português com autoria, licença e revisão da fonte em cada nota. Conteúdo somente textual; não é um vault publicado pelo autor original, não instala ferramentas e não teve playtest no Studio.",
+  "licenseSha256": "6650a6e27431c13522b316489df0059205fb8c7c9c0056c56fd1ac4eb228cb0d",
+  "sourceLicenseEvidence": [
+    "https://github.com/walroo/viewportStroke/blob/2c9a080f8ed2b6f6c0175caa398ed3c37c772bdc/LICENSE",
+    "https://github.com/walroo/viewportStroke/blob/2c9a080f8ed2b6f6c0175caa398ed3c37c772bdc/README.md"
+  ],
+  "sourceNoteCount": 3,
+  "documentFileCount": 5,
+  "accessoryFiles": 3,
+  "fileCount": 6,
+  "totalBytes": 8944,
+  "isTextOnly": true,
+  "draftVerificationZipSha256": "9d59a2c26c6288c26b9e448798f4bd5e3a67b75a05f74461987fda4caa8f3443",
+  "draftVerificationZipBytes": 6343,
+  "notes": [
+    {
+      "path": "01 Leitura do contorno/contorno-nao-e-realce-do-mundo.md",
+      "section": "01 Leitura do contorno",
+      "title": "O contorno deve acompanhar a silhueta ou só dar contraste?",
+      "author": "walroo e colaboradores do viewportStroke",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/walroo/viewportStroke/blob/2c9a080f8ed2b6f6c0175caa398ed3c37c772bdc/LICENSE",
+      "sourceUrl": "https://github.com/walroo/viewportStroke/blob/2c9a080f8ed2b6f6c0175caa398ed3c37c772bdc/README.md",
+      "sourceCommit": "2c9a080f8ed2b6f6c0175caa398ed3c37c772bdc",
+      "sourceBlobGitSha": "2faff86a41bbcb706bec2a85f36e618a25109899",
+      "sourceSha256": "1c60ad0feffa177d17b9bb94e872b7eaa877370c82595d438b0ac89e881d3fd4",
+      "sha256": "29b8b7ed83f6a1444736f06607e9fb7676103bd6d7e78a534f08ebeac0f27468",
+      "bytes": 1912,
+      "contentKind": "editorial-adaptation-of-author-documentation",
+      "language": "pt-BR",
+      "selectedSections": [
+        "How it works",
+        "Performance",
+        "Limits"
+      ]
+    },
+    {
+      "path": "02 Enquadramento e ciclo de vida/cabe-um-contorno-no-cartao.md",
+      "section": "02 Enquadramento e ciclo de vida",
+      "title": "Enquadrar a malha não basta se a margem do contorno fica de fora",
+      "author": "walroo e colaboradores do viewportStroke",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/walroo/viewportStroke/blob/2c9a080f8ed2b6f6c0175caa398ed3c37c772bdc/LICENSE",
+      "sourceUrl": "https://github.com/walroo/viewportStroke/blob/2c9a080f8ed2b6f6c0175caa398ed3c37c772bdc/src/init.luau",
+      "sourceCommit": "2c9a080f8ed2b6f6c0175caa398ed3c37c772bdc",
+      "sourceBlobGitSha": "1c66378b7a10c5313a88f23b26693fe3724e9d40",
+      "sourceSha256": "82b584746bb60dd3ab2e676ef77ef4e883ac4b3bce8a33832a09d031d847a841",
+      "sha256": "0598b4b6723bf30969c93da57797afb3d7071b5995b224ae320035c49d1eda70",
+      "bytes": 1847,
+      "contentKind": "editorial-adaptation-of-author-documentation",
+      "language": "pt-BR",
+      "selectedSections": [
+        "Comentários do módulo / fitCamera",
+        "fitCamera",
+        "StrokeSizingMode"
+      ]
+    },
+    {
+      "path": "02 Enquadramento e ciclo de vida/atualizacao-de-pose.md",
+      "section": "02 Enquadramento e ciclo de vida",
+      "title": "O contorno acompanha uma nova pose ou só a câmera?",
+      "author": "walroo e colaboradores do viewportStroke",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/walroo/viewportStroke/blob/2c9a080f8ed2b6f6c0175caa398ed3c37c772bdc/LICENSE",
+      "sourceUrl": "https://github.com/walroo/viewportStroke/blob/2c9a080f8ed2b6f6c0175caa398ed3c37c772bdc/CHANGELOG.md",
+      "sourceCommit": "2c9a080f8ed2b6f6c0175caa398ed3c37c772bdc",
+      "sourceBlobGitSha": "eae63d79a8120f52b53ebcd73c762393367ef330",
+      "sourceSha256": "fce209a44887f4c7b83b10fba636f475158410ac6b18438e1706033716f43294",
+      "sha256": "486c3fb038f0abc16eb6801a9c13b44bf1da4387ee3920d2f0f1e598018b866c",
+      "bytes": 1939,
+      "contentKind": "editorial-adaptation-of-author-documentation",
+      "language": "pt-BR",
+      "selectedSections": [
+        "v1.0.0-beta.1 / câmera, Refresh e Destroy"
+      ]
+    }
+  ]
+}

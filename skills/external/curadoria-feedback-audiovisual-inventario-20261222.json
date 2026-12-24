@@ -1,0 +1,60 @@
+{
+  "catalogProfiles": [
+    {
+      "slug": "creatordocs-feedback-av-mesmo-evento-e-estado",
+      "kind": "skill",
+      "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/tutorials/use-case-tutorials/audio/add-2D-audio.md",
+      "sourceRevision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+      "files": {
+        "SKILL.md": "53d64222172a829e5315f13b7f6e127bb9c88087372e8370f7a3c10c75a16411",
+        "SOURCE.md": "2432037b17194c9714c3d708912fe2934dcbe4482b213ded06e511de78671c6e",
+        "LICENSE.txt": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+      }
+    },
+    {
+      "slug": "creatordocs-revisor-feedback-audiovisual-e-fallback",
+      "kind": "agent",
+      "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/production/publishing/accessibility.md",
+      "sourceRevision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+      "files": {
+        "AGENT.md": "72bca08312259e0c27ea22f53811d720c3e7f98787c96c83ad4af026f851a9b9",
+        "SOURCE.md": "2432037b17194c9714c3d708912fe2934dcbe4482b213ded06e511de78671c6e",
+        "LICENSE.txt": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+      }
+    }
+  ],
+  "vault": "laboratorio-feedback-audiovisual-roblox",
+  "notes": [
+    {
+      "path": "01 Estados/Evento e significado.md",
+      "title": "Evento e significado",
+      "author": "Roforge / Roblox Creator Documentation Contributors",
+      "license": "CC-BY-4.0",
+      "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/tutorials/use-case-tutorials/audio/add-2D-audio.md",
+      "sourceCommit": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+      "sha256": "dc42baa9220bf1fea5966c55ec5455b54a19f5dfb3895f3c3434e580130ed146"
+    },
+    {
+      "path": "02 Temporizacao/Envelope e quadro visivel.md",
+      "title": "Envelope e quadro visível",
+      "author": "Roforge / Roblox Creator Documentation Contributors",
+      "license": "CC-BY-4.0",
+      "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/AudioPlayer.yaml",
+      "sourceCommit": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+      "sha256": "de9011bf1b951f354a1177d93941d75c7148a7d152244691249cc5c85194a404"
+    },
+    {
+      "path": "03 Acessibilidade/Foco, mudo e movimento reduzido.md",
+      "title": "Foco, mudo e movimento reduzido",
+      "author": "Roforge / Roblox Creator Documentation Contributors",
+      "license": "CC-BY-4.0",
+      "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/production/publishing/accessibility.md",
+      "sourceCommit": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+      "sha256": "30c01d855b95737763e45061de3bfaabebd306f1402c45b3999d23c8675ff5eb"
+    }
+  ],
+  "toolReferences": [
+    "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/tutorials/use-case-tutorials/audio/add-2D-audio.md",
+    "https://github.com/mastedore/Pretty"
+  ]
+}

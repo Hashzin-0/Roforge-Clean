@@ -1,0 +1,2 @@
+import { NextResponse } from "next/server";
+export function GET() { return NextResponse.json({ data: { product: "Roforge", namespace: "v1", domain: "users", public: true, profiles: "/api/v1/community/profiles/{username}", self: "/api/v1/community/profiles/me", follows: "/api/v1/community/follows", notifications: "/api/v1/community/notifications", wishlist: "/api/v1/wishlist", releases: { endpoint: "/api/v1/releases", authorization: "staff-admin" }, engines: "/api/v1/engines" } }, { headers: { "Cache-Control": "no-store", "X-Content-Type-Options": "nosniff" } }); }

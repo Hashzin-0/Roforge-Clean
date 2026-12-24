@@ -1,0 +1,1861 @@
+{
+  "schemaVersion": 1,
+  "comparisonHead": "141c2c18041bca4ce6b973b2273395e6dbad95c8",
+  "similarityMethod": "IoU médio de máscaras rasterizadas em cinco direções após centragem e normalização isotrópica. Triagem no lote; não se afirma deduplicação geométrica global.",
+  "sources": [
+    {
+      "key": "fauna",
+      "author": "Kayque Rotondo",
+      "url": "https://github.com/kayquer/kit-fauna-ameacada-lowpoly",
+      "commit": "0089a7014da7c9a1f2d2867328cc1aeb24c37145",
+      "distributionPage": "https://kkyqr.itch.io/threatened-brazilian-fauna-low-poly-kit",
+      "uploadId": 21353995,
+      "sourceArchiveBytes": 4773706,
+      "sourceArchiveSha256": "0de46742e0379ffd24790c08becb146ca46b5a06bd702fc7943c4ba216460f7d",
+      "licenseUrl": "https://github.com/kayquer/kit-fauna-ameacada-lowpoly/blob/0089a7014da7c9a1f2d2867328cc1aeb24c37145/LICENSE",
+      "licenseSha256": "f4e7f373b9b996950337e8d41a4a2939c2d90b7725e9baf3d5084a22717ad328",
+      "upstreamCatalogEntries": 450
+    },
+    {
+      "key": "props",
+      "author": "Kayque Rotondo",
+      "url": "https://github.com/kayquer/kit-props-brasil-lowpoly",
+      "commit": "8a819120681844b09b3793d311037156669e93f8",
+      "distributionPage": "https://kkyqr.itch.io/low-poly-brazil-props-kit",
+      "uploadId": 21353757,
+      "sourceArchiveBytes": 2203524,
+      "sourceArchiveSha256": "244f217939538c105f879cc908db22c8d1aa4b8fb40cbd789b2fe682cc940832",
+      "licenseUrl": "https://github.com/kayquer/kit-props-brasil-lowpoly/blob/8a819120681844b09b3793d311037156669e93f8/LICENSE",
+      "licenseSha256": "f4e7f373b9b996950337e8d41a4a2939c2d90b7725e9baf3d5084a22717ad328",
+      "upstreamCatalogEntries": 121
+    }
+  ],
+  "packs": [
+    {
+      "path": "public/assets/files/fauna-e-props-brasil-cc0/fauna.zip",
+      "bytes": 403031,
+      "sha256": "df58a5ce848d8e18800f3a7342ede590147a6f15fe9235a6ae58e74efb26af61",
+      "models": 40,
+      "licenseSha256": "f4e7f373b9b996950337e8d41a4a2939c2d90b7725e9baf3d5084a22717ad328"
+    },
+    {
+      "path": "public/assets/files/fauna-e-props-brasil-cc0/props.zip",
+      "bytes": 74005,
+      "sha256": "625798e63b4099ed831a8b2c5cc1b65dcbe3cd26874b89712924ce692ea63598",
+      "models": 19,
+      "licenseSha256": "f4e7f373b9b996950337e8d41a4a2939c2d90b7725e9baf3d5084a22717ad328"
+    }
+  ],
+  "items": [
+    {
+      "slug": "brasil-fauna-perereca-de-capacete",
+      "title": "Perereca-de-capacete",
+      "category": "3d",
+      "group": "fauna",
+      "author": "Kayque Rotondo",
+      "sourceUrl": "https://github.com/kayquer/kit-fauna-ameacada-lowpoly/blob/0089a7014da7c9a1f2d2867328cc1aeb24c37145/models/anfibios/perereca_de_capacete.glb",
+      "sourceAsset": "models/anfibios/perereca_de_capacete.glb",
+      "sourceGitBlob": "6f4b061d8c259280908913d1cc610d018ecf9b1e",
+      "sourceSha256": "bf08188d3c43dc872e4cc7da35eb877d965dd39faae42386e37755effa0ef608",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "upstreamLicenseUrl": "https://github.com/kayquer/kit-fauna-ameacada-lowpoly/blob/0089a7014da7c9a1f2d2867328cc1aeb24c37145/LICENSE",
+      "triangleCount": 740,
+      "geometrySha256": "23c096e245b1a416f03ae73f3decca8abcd51632e2f3f785444c33ce0698fc18",
+      "normalizedShapeSha256": "a6b581070b8cab2b5530f68c65841ee75da32913b0e9a21865dc3cb077c1561c",
+      "nearestSilhouette": {
+        "similarity": 0.649,
+        "key": "fauna/invertebrados/ourico_lilas"
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/fauna-e-props-brasil-cc0/fauna.zip",
+        "offset": 67,
+        "compressed": 13730,
+        "method": 8,
+        "bytes": 55864,
+        "sha256": "bf08188d3c43dc872e4cc7da35eb877d965dd39faae42386e37755effa0ef608"
+      },
+      "authorSpeciesLabel": "Aparasphenodon pomba"
+    },
+    {
+      "slug": "brasil-fauna-salamandra",
+      "title": "Salamandra",
+      "category": "3d",
+      "group": "fauna",
+      "author": "Kayque Rotondo",
+      "sourceUrl": "https://github.com/kayquer/kit-fauna-ameacada-lowpoly/blob/0089a7014da7c9a1f2d2867328cc1aeb24c37145/models/anfibios/salamandra.glb",
+      "sourceAsset": "models/anfibios/salamandra.glb",
+      "sourceGitBlob": "f3f9de0c3bdc40461072b054da5f57343e7f1bc6",
+      "sourceSha256": "d78cbc5a87b014df03c09aba5df2971fea0abd4f763c3c56acd3c99bd592670a",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "upstreamLicenseUrl": "https://github.com/kayquer/kit-fauna-ameacada-lowpoly/blob/0089a7014da7c9a1f2d2867328cc1aeb24c37145/LICENSE",
+      "triangleCount": 564,
+      "geometrySha256": "c5a8e2caabb086d4670146d9e50f4e08c4ba78589116cc73aa4b440c58043e7f",
+      "normalizedShapeSha256": "8ff5be7f8d946c70713b51970e89f6e213f3315684b555d87bd555b18b8c5801",
+      "nearestSilhouette": {
+        "similarity": 0.4652,
+        "key": "fauna/peixes/surubim_do_iguacu"
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/fauna-e-props-brasil-cc0/fauna.zip",
+        "offset": 13854,
+        "compressed": 11326,
+        "method": 8,
+        "bytes": 39416,
+        "sha256": "d78cbc5a87b014df03c09aba5df2971fea0abd4f763c3c56acd3c99bd592670a"
+      },
+      "authorSpeciesLabel": "Bolitoglossa paraensis"
+    },
+    {
+      "slug": "brasil-fauna-arara-azul-de-lear",
+      "title": "Arara-azul-de-lear",
+      "category": "3d",
+      "group": "fauna",
+      "author": "Kayque Rotondo",
+      "sourceUrl": "https://github.com/kayquer/kit-fauna-ameacada-lowpoly/blob/0089a7014da7c9a1f2d2867328cc1aeb24c37145/models/aves/arara_azul_de_lear.glb",
+      "sourceAsset": "models/aves/arara_azul_de_lear.glb",
+      "sourceGitBlob": "e967e1414ddddb27d05ddcb2e140fedae42b82b3",
+      "sourceSha256": "321b3cf9d14cc12b185eae36b23daa47d95375468ad9dab07107e57cb1dd3e9d",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "upstreamLicenseUrl": "https://github.com/kayquer/kit-fauna-ameacada-lowpoly/blob/0089a7014da7c9a1f2d2867328cc1aeb24c37145/LICENSE",
+      "triangleCount": 372,
+      "geometrySha256": "157aa1a8b18b1bb075e3217c0ced840ccef9983364fe9d929b53a3889477522d",
+      "normalizedShapeSha256": "168b0f2510e3c9512c93d4a3aea5e63102ca4933b52455c58d50d3924cf2c548",
+      "nearestSilhouette": {
+        "similarity": 0.5806,
+        "key": "fauna/aves/gaviao_real"
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/fauna-e-props-brasil-cc0/fauna.zip",
+        "offset": 25245,
+        "compressed": 7938,
+        "method": 8,
+        "bytes": 29260,
+        "sha256": "321b3cf9d14cc12b185eae36b23daa47d95375468ad9dab07107e57cb1dd3e9d"
+      },
+      "authorSpeciesLabel": "Anodorhynchus leari"
+    },
+    {
+      "slug": "brasil-fauna-atoba-de-pe-vermelho",
+      "title": "Atobá-de-pé-vermelho",
+      "category": "3d",
+      "group": "fauna",
+      "author": "Kayque Rotondo",
+      "sourceUrl": "https://github.com/kayquer/kit-fauna-ameacada-lowpoly/blob/0089a7014da7c9a1f2d2867328cc1aeb24c37145/models/aves/atoba_de_pe_vermelho.glb",
+      "sourceAsset": "models/aves/atoba_de_pe_vermelho.glb",
+      "sourceGitBlob": "8c22ba9701ac71fb7c17c3040f6ba9bdd76adab7",
+      "sourceSha256": "52573956416323e5c9a64891f3197df152b7d367eb15c6b2e63d50d6e3413bc0",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "upstreamLicenseUrl": "https://github.com/kayquer/kit-fauna-ameacada-lowpoly/blob/0089a7014da7c9a1f2d2867328cc1aeb24c37145/LICENSE",
+      "triangleCount": 406,
+      "geometrySha256": "0ddf5daa43c8a34230102007ab75e16cd477c10dd7244d041002db35af1ae600",
+      "normalizedShapeSha256": "5bc1cc970f2b2d66940376025c5baa8183809f2345997c6cd98ec94bd041f208",
+      "nearestSilhouette": {
+        "similarity": 0.6342,
+        "key": "fauna/aves/beija_flor_de_gravata_vermelha"
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/fauna-e-props-brasil-cc0/fauna.zip",
+        "offset": 33250,
+        "compressed": 8335,
+        "method": 8,
+        "bytes": 30700,
+        "sha256": "52573956416323e5c9a64891f3197df152b7d367eb15c6b2e63d50d6e3413bc0"
+      },
+      "authorSpeciesLabel": "Sula sula"
+    },
+    {
+      "slug": "brasil-fauna-beija-flor-de-gravata-vermelha",
+      "title": "Beija-flor-de-gravata-vermelha",
+      "category": "3d",
+      "group": "fauna",
+      "author": "Kayque Rotondo",
+      "sourceUrl": "https://github.com/kayquer/kit-fauna-ameacada-lowpoly/blob/0089a7014da7c9a1f2d2867328cc1aeb24c37145/models/aves/beija_flor_de_gravata_vermelha.glb",
+      "sourceAsset": "models/aves/beija_flor_de_gravata_vermelha.glb",
+      "sourceGitBlob": "8f034797494852c46465f25d47a31176096bf53d",
+      "sourceSha256": "177a484f735a13e33c167580013129b0e7e1275d1ea201cbe940c5d2011dde42",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "upstreamLicenseUrl": "https://github.com/kayquer/kit-fauna-ameacada-lowpoly/blob/0089a7014da7c9a1f2d2867328cc1aeb24c37145/LICENSE",
+      "triangleCount": 450,
+      "geometrySha256": "148f2b80ffb4aed7c17ffcd077f77180cfdc9986218cca7a04b52f25fe357d95",
+      "normalizedShapeSha256": "4e0260557652083353b0d80167eb1b272a44a3f8cf1dce0f3b11f80df22bcaf7",
+      "nearestSilhouette": {
+        "similarity": 0.6342,
+        "key": "fauna/aves/atoba_de_pe_vermelho"
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/fauna-e-props-brasil-cc0/fauna.zip",
+        "offset": 41662,
+        "compressed": 9317,
+        "method": 8,
+        "bytes": 34904,
+        "sha256": "177a484f735a13e33c167580013129b0e7e1275d1ea201cbe940c5d2011dde42"
+      },
+      "authorSpeciesLabel": "Augastes lumachella"
+    },
+    {
+      "slug": "brasil-fauna-gaviao-real",
+      "title": "Gavião-real",
+      "category": "3d",
+      "group": "fauna",
+      "author": "Kayque Rotondo",
+      "sourceUrl": "https://github.com/kayquer/kit-fauna-ameacada-lowpoly/blob/0089a7014da7c9a1f2d2867328cc1aeb24c37145/models/aves/gaviao_real.glb",
+      "sourceAsset": "models/aves/gaviao_real.glb",
+      "sourceGitBlob": "9df9b14d7c006ba5faad05b4b543f7c234426e1f",
+      "sourceSha256": "e91521b4c3f087e98d8f1be2f2106122601a5b6caa4909fe503587c74125c8e7",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "upstreamLicenseUrl": "https://github.com/kayquer/kit-fauna-ameacada-lowpoly/blob/0089a7014da7c9a1f2d2867328cc1aeb24c37145/LICENSE",
+      "triangleCount": 554,
+      "geometrySha256": "1897b1c667b42ce2e6f07f45a9881272152aebc2a4327e6a36d6c38b2f92819d",
+      "normalizedShapeSha256": "1b9af4f21a7838ceaaa0e66c8643a9fbb17d5fb0465510b609af042ceb8aadd0",
+      "nearestSilhouette": {
+        "similarity": 0.6696,
+        "key": "fauna/aves/pica_pau_de_cara_canela"
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/fauna-e-props-brasil-cc0/fauna.zip",
+        "offset": 51037,
+        "compressed": 10099,
+        "method": 8,
+        "bytes": 37804,
+        "sha256": "e91521b4c3f087e98d8f1be2f2106122601a5b6caa4909fe503587c74125c8e7"
+      },
+      "authorSpeciesLabel": "Harpia harpyja"
+    },
+    {
+      "slug": "brasil-fauna-pato-mergulhao",
+      "title": "Pato-mergulhão",
+      "category": "3d",
+      "group": "fauna",
+      "author": "Kayque Rotondo",
+      "sourceUrl": "https://github.com/kayquer/kit-fauna-ameacada-lowpoly/blob/0089a7014da7c9a1f2d2867328cc1aeb24c37145/models/aves/pato_mergulhao.glb",
+      "sourceAsset": "models/aves/pato_mergulhao.glb",
+      "sourceGitBlob": "6d0d020b8a6b5b4920ebf23d31d3f1394c696188",
+      "sourceSha256": "bfe53b5a5f575da9c818f16d16671ea8ff265449cd62f4291893c0bdd840d418",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "upstreamLicenseUrl": "https://github.com/kayquer/kit-fauna-ameacada-lowpoly/blob/0089a7014da7c9a1f2d2867328cc1aeb24c37145/LICENSE",
+      "triangleCount": 504,
+      "geometrySha256": "ea3e41ce5ef65aa5a1659da346392b7d3797bae739735dc2e2528dfe9829c80b",
+      "normalizedShapeSha256": "f939d68114d0ec09d60a60b8c66962a071ca7271e3d2a1f3e28dce6cf342ca1b",
+      "nearestSilhouette": {
+        "similarity": 0.6172,
+        "key": "fauna/aves/atoba_de_pe_vermelho"
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/fauna-e-props-brasil-cc0/fauna.zip",
+        "offset": 61197,
+        "compressed": 9727,
+        "method": 8,
+        "bytes": 35572,
+        "sha256": "bfe53b5a5f575da9c818f16d16671ea8ff265449cd62f4291893c0bdd840d418"
+      },
+      "authorSpeciesLabel": "Mergus octosetaceus"
+    },
+    {
+      "slug": "brasil-fauna-pica-pau-de-cara-canela",
+      "title": "Pica-pau-de-cara-canela",
+      "category": "3d",
+      "group": "fauna",
+      "author": "Kayque Rotondo",
+      "sourceUrl": "https://github.com/kayquer/kit-fauna-ameacada-lowpoly/blob/0089a7014da7c9a1f2d2867328cc1aeb24c37145/models/aves/pica_pau_de_cara_canela.glb",
+      "sourceAsset": "models/aves/pica_pau_de_cara_canela.glb",
+      "sourceGitBlob": "6ee1834ba911f5775716a4957afeece89ecdb3f9",
+      "sourceSha256": "0ed38f4a760c5b368818e863070362d2685e53b52c02f49496b29ee4fdf87c71",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "upstreamLicenseUrl": "https://github.com/kayquer/kit-fauna-ameacada-lowpoly/blob/0089a7014da7c9a1f2d2867328cc1aeb24c37145/LICENSE",
+      "triangleCount": 542,
+      "geometrySha256": "9b418373377f26c1cd46dde458d67ff57ace6bea7b6d9a2e1aac49ef5b1b4d5a",
+      "normalizedShapeSha256": "93237a9c3d246219e608b785edc6bd33ceca8bfac2fa50ac28e3090f15a2e01c",
+      "nearestSilhouette": {
+        "similarity": 0.6696,
+        "key": "fauna/aves/gaviao_real"
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/fauna-e-props-brasil-cc0/fauna.zip",
+        "offset": 70994,
+        "compressed": 10613,
+        "method": 8,
+        "bytes": 41468,
+        "sha256": "0ed38f4a760c5b368818e863070362d2685e53b52c02f49496b29ee4fdf87c71"
+      },
+      "authorSpeciesLabel": "Celeus galeatus"
+    },
+    {
+      "slug": "brasil-fauna-urutau-de-asa-branca",
+      "title": "Urutau-de-asa-branca",
+      "category": "3d",
+      "group": "fauna",
+      "author": "Kayque Rotondo",
+      "sourceUrl": "https://github.com/kayquer/kit-fauna-ameacada-lowpoly/blob/0089a7014da7c9a1f2d2867328cc1aeb24c37145/models/aves/urutau_de_asa_branca.glb",
+      "sourceAsset": "models/aves/urutau_de_asa_branca.glb",
+      "sourceGitBlob": "d15884a7a68e85cf168e3fed96f70486c5ff1f9b",
+      "sourceSha256": "a531ed2db2d5420a55e903eece63e01bd1b0da4ecf1f869d47d20e71a96ae3d2",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "upstreamLicenseUrl": "https://github.com/kayquer/kit-fauna-ameacada-lowpoly/blob/0089a7014da7c9a1f2d2867328cc1aeb24c37145/LICENSE",
+      "triangleCount": 562,
+      "geometrySha256": "174dbd5496d4b205358be963056376170708c22d1f7ec504b69df2b5bb1d983d",
+      "normalizedShapeSha256": "5009acc36cec78cbf9ed4438f9c7ee04b7769a52c95eac4aae628224c7afdb27",
+      "nearestSilhouette": {
+        "similarity": 0.5672,
+        "key": "props/fauna/ninho_joao_de_barro"
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/fauna-e-props-brasil-cc0/fauna.zip",
+        "offset": 81674,
+        "compressed": 10328,
+        "method": 8,
+        "bytes": 38268,
+        "sha256": "a531ed2db2d5420a55e903eece63e01bd1b0da4ecf1f869d47d20e71a96ae3d2"
+      },
+      "authorSpeciesLabel": "Nyctibius leucopterus"
+    },
+    {
+      "slug": "brasil-fauna-anemona-gigante",
+      "title": "Anêmona-gigante",
+      "category": "3d",
+      "group": "fauna",
+      "author": "Kayque Rotondo",
+      "sourceUrl": "https://github.com/kayquer/kit-fauna-ameacada-lowpoly/blob/0089a7014da7c9a1f2d2867328cc1aeb24c37145/models/invertebrados/anemona_gigante.glb",
+      "sourceAsset": "models/invertebrados/anemona_gigante.glb",
+      "sourceGitBlob": "3b01714b15fb8973e1405ad0de796890d1de52e8",
+      "sourceSha256": "c55267ccce24d24d045d3aaebf0f24afd9b25afaefd1a24ddc9d6781a113ec01",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "upstreamLicenseUrl": "https://github.com/kayquer/kit-fauna-ameacada-lowpoly/blob/0089a7014da7c9a1f2d2867328cc1aeb24c37145/LICENSE",
+      "triangleCount": 736,
+      "geometrySha256": "dc10e1941a40e2c638db334b24d172c70a5ce6bcae336afdd8d88a05de201527",
+      "normalizedShapeSha256": "299849069742597144b93ad61295f1f9d75f6ba8ab82be96815df8097dc90cc8",
+      "nearestSilhouette": {
+        "similarity": 0.4998,
+        "key": "fauna/mamiferos/tatu_canastra"
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/fauna-e-props-brasil-cc0/fauna.zip",
+        "offset": 92064,
+        "compressed": 15033,
+        "method": 8,
+        "bytes": 42916,
+        "sha256": "c55267ccce24d24d045d3aaebf0f24afd9b25afaefd1a24ddc9d6781a113ec01"
+      },
+      "authorSpeciesLabel": "Condylactis gigantea"
+    },
+    {
+      "slug": "brasil-fauna-asa-de-vidro",
+      "title": "Asa-de-vidro",
+      "category": "3d",
+      "group": "fauna",
+      "author": "Kayque Rotondo",
+      "sourceUrl": "https://github.com/kayquer/kit-fauna-ameacada-lowpoly/blob/0089a7014da7c9a1f2d2867328cc1aeb24c37145/models/invertebrados/asa_de_vidro.glb",
+      "sourceAsset": "models/invertebrados/asa_de_vidro.glb",
+      "sourceGitBlob": "e9d7328bc3e2ec0c5cf9028789a5ee3f108bd5d0",
+      "sourceSha256": "6245ad58ea417768004a87b9d685b4987da9b873c5ba573b5ffd3f0594b05dba",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "upstreamLicenseUrl": "https://github.com/kayquer/kit-fauna-ameacada-lowpoly/blob/0089a7014da7c9a1f2d2867328cc1aeb24c37145/LICENSE",
+      "triangleCount": 404,
+      "geometrySha256": "dbd34494143402aa703ac2179facb7ed5d9f727db780ded18429c58b4fa28c93",
+      "normalizedShapeSha256": "5f1e5e78b9039ae4d2c8e564ea9f70fc8aa6a67e24750bd90fe96a77ec954f4f",
+      "nearestSilhouette": {
+        "similarity": 0.4267,
+        "key": "props/poluicao/espuma_rio"
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/fauna-e-props-brasil-cc0/fauna.zip",
+        "offset": 107156,
+        "compressed": 8093,
+        "method": 8,
+        "bytes": 24284,
+        "sha256": "6245ad58ea417768004a87b9d685b4987da9b873c5ba573b5ffd3f0594b05dba"
+      },
+      "authorSpeciesLabel": "Episcada vitrea"
+    },
+    {
+      "slug": "brasil-fauna-besouro-tesoura-rotundatus",
+      "title": "Besouro-tesoura",
+      "category": "3d",
+      "group": "fauna",
+      "author": "Kayque Rotondo",
+      "sourceUrl": "https://github.com/kayquer/kit-fauna-ameacada-lowpoly/blob/0089a7014da7c9a1f2d2867328cc1aeb24c37145/models/invertebrados/besouro_tesoura_rotundatus.glb",
+      "sourceAsset": "models/invertebrados/besouro_tesoura_rotundatus.glb",
+      "sourceGitBlob": "a7280dc2c4df914cee20b4adf8c5cc88e5955c03",
+      "sourceSha256": "4e2b0a2ef70034f22bd84d6debb647b13902f0b504ac723dc85e49c4c12250e5",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "upstreamLicenseUrl": "https://github.com/kayquer/kit-fauna-ameacada-lowpoly/blob/0089a7014da7c9a1f2d2867328cc1aeb24c37145/LICENSE",
+      "triangleCount": 386,
+      "geometrySha256": "76103606e45aea8fd81c66ea4344183ee857d04c1e3ec7cc08cb8b135616b67d",
+      "normalizedShapeSha256": "5ea800a7a952fce7dec71cb9695675f521f0f61b78c2a266763b63411b02251a",
+      "nearestSilhouette": {
+        "similarity": 0.5422,
+        "key": "fauna/invertebrados/caranguejeira_azul"
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/fauna-e-props-brasil-cc0/fauna.zip",
+        "offset": 115322,
+        "compressed": 7822,
+        "method": 8,
+        "bytes": 26172,
+        "sha256": "4e2b0a2ef70034f22bd84d6debb647b13902f0b504ac723dc85e49c4c12250e5"
+      },
+      "authorSpeciesLabel": "Altitatiayus rotundatus"
+    },
+    {
+      "slug": "brasil-fauna-caranguejeira-azul",
+      "title": "Caranguejeira-azul",
+      "category": "3d",
+      "group": "fauna",
+      "author": "Kayque Rotondo",
+      "sourceUrl": "https://github.com/kayquer/kit-fauna-ameacada-lowpoly/blob/0089a7014da7c9a1f2d2867328cc1aeb24c37145/models/invertebrados/caranguejeira_azul.glb",
+      "sourceAsset": "models/invertebrados/caranguejeira_azul.glb",
+      "sourceGitBlob": "21601c7a41eb8e1b78880c82d02a7c11ff68df12",
+      "sourceSha256": "762a989b62072f98588f7ec38c88d1ee5c907b25e60f39bed5dffbe38a98900e",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "upstreamLicenseUrl": "https://github.com/kayquer/kit-fauna-ameacada-lowpoly/blob/0089a7014da7c9a1f2d2867328cc1aeb24c37145/LICENSE",
+      "triangleCount": 532,
+      "geometrySha256": "cf3aa9ea81cff7779ef1f2f608fb9d496d9e645289a6334775dbe91ed2e58a12",
+      "normalizedShapeSha256": "947dd5f0bfca4ea9737bea6671a93222dd0121e9a74705d578ac3d63d1239778",
+      "nearestSilhouette": {
+        "similarity": 0.5422,
+        "key": "fauna/invertebrados/besouro_tesoura_rotundatus"
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/fauna-e-props-brasil-cc0/fauna.zip",
+        "offset": 123209,
+        "compressed": 9603,
+        "method": 8,
+        "bytes": 31208,
+        "sha256": "762a989b62072f98588f7ec38c88d1ee5c907b25e60f39bed5dffbe38a98900e"
+      },
+      "authorSpeciesLabel": "Pterinopelma sazimai"
+    },
+    {
+      "slug": "brasil-fauna-coral-cerebro-da-bahia",
+      "title": "Coral-cérebro-da-bahia",
+      "category": "3d",
+      "group": "fauna",
+      "author": "Kayque Rotondo",
+      "sourceUrl": "https://github.com/kayquer/kit-fauna-ameacada-lowpoly/blob/0089a7014da7c9a1f2d2867328cc1aeb24c37145/models/invertebrados/coral_cerebro_da_bahia.glb",
+      "sourceAsset": "models/invertebrados/coral_cerebro_da_bahia.glb",
+      "sourceGitBlob": "a502dfa7cc62bfa051c45c829fef15f5c44efff0",
+      "sourceSha256": "a9a091af8f0eb14e2c16b4d65712ca1bbe25c5c3ed79613a7ee5fca5986615bb",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "upstreamLicenseUrl": "https://github.com/kayquer/kit-fauna-ameacada-lowpoly/blob/0089a7014da7c9a1f2d2867328cc1aeb24c37145/LICENSE",
+      "triangleCount": 474,
+      "geometrySha256": "38cd145305ca345acb304e4da450fa684257255d82d9a2f09f1992cdb9f776e7",
+      "normalizedShapeSha256": "365ab05169d9c530f7e05ed807db7112138da9b4f5f79953627fa1fa43fef66a",
+      "nearestSilhouette": {
+        "similarity": 0.7673,
+        "key": "fauna/invertebrados/ourico_lilas"
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/fauna-e-props-brasil-cc0/fauna.zip",
+        "offset": 132881,
+        "compressed": 11516,
+        "method": 8,
+        "bytes": 35948,
+        "sha256": "a9a091af8f0eb14e2c16b4d65712ca1bbe25c5c3ed79613a7ee5fca5986615bb"
+      },
+      "authorSpeciesLabel": "Mussismilia braziliensis"
+    },
+    {
+      "slug": "brasil-fauna-estrela-de-nove-bracos",
+      "title": "Estrela-de-nove-braços",
+      "category": "3d",
+      "group": "fauna",
+      "author": "Kayque Rotondo",
+      "sourceUrl": "https://github.com/kayquer/kit-fauna-ameacada-lowpoly/blob/0089a7014da7c9a1f2d2867328cc1aeb24c37145/models/invertebrados/estrela_de_nove_bracos.glb",
+      "sourceAsset": "models/invertebrados/estrela_de_nove_bracos.glb",
+      "sourceGitBlob": "ac92e2ca157c1a211126b5e6954f998c30d09cc4",
+      "sourceSha256": "3b8acfc3557a18e31c562facee111675a25a88b8410bbcb3d5013ad717574d4a",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "upstreamLicenseUrl": "https://github.com/kayquer/kit-fauna-ameacada-lowpoly/blob/0089a7014da7c9a1f2d2867328cc1aeb24c37145/LICENSE",
+      "triangleCount": 502,
+      "geometrySha256": "ebdb964efc1a3dd831d8d49fe4e171e1f9a67b070819634a60d209da539a5990",
+      "normalizedShapeSha256": "b619b4f593e5e953093349294c6098fb2bf814a07e263d219d53edbe8699cee5",
+      "nearestSilhouette": {
+        "similarity": 0.4143,
+        "key": "props/poluicao/espuma_rio"
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/fauna-e-props-brasil-cc0/fauna.zip",
+        "offset": 144466,
+        "compressed": 8204,
+        "method": 8,
+        "bytes": 36724,
+        "sha256": "3b8acfc3557a18e31c562facee111675a25a88b8410bbcb3d5013ad717574d4a"
+      },
+      "authorSpeciesLabel": "Luidia senegalensis"
+    },
+    {
+      "slug": "brasil-fauna-formiga-lucida",
+      "title": "Formiga",
+      "category": "3d",
+      "group": "fauna",
+      "author": "Kayque Rotondo",
+      "sourceUrl": "https://github.com/kayquer/kit-fauna-ameacada-lowpoly/blob/0089a7014da7c9a1f2d2867328cc1aeb24c37145/models/invertebrados/formiga_lucida.glb",
+      "sourceAsset": "models/invertebrados/formiga_lucida.glb",
+      "sourceGitBlob": "aa9e4cd2a849f05c4d428927ec41d25ace5b93ab",
+      "sourceSha256": "d6e061b70fae99abd6c3323cd55d0cf7901be03c64b4c97c102cfe4c5410f3ea",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "upstreamLicenseUrl": "https://github.com/kayquer/kit-fauna-ameacada-lowpoly/blob/0089a7014da7c9a1f2d2867328cc1aeb24c37145/LICENSE",
+      "triangleCount": 350,
+      "geometrySha256": "3a3b44c038372c0f480d3f138aa08b745c6a62b0495a4830b18eaa6fe8bf17d4",
+      "normalizedShapeSha256": "56214f4eceb5223df9e51c684d0bdaaf487100f20f970cd03c63e18f2faf7726",
+      "nearestSilhouette": {
+        "similarity": 0.447,
+        "key": "fauna/invertebrados/lesma_renschi"
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/fauna-e-props-brasil-cc0/fauna.zip",
+        "offset": 152731,
+        "compressed": 7316,
+        "method": 8,
+        "bytes": 23048,
+        "sha256": "d6e061b70fae99abd6c3323cd55d0cf7901be03c64b4c97c102cfe4c5410f3ea"
+      },
+      "authorSpeciesLabel": "Dinoponera lucida"
+    },
+    {
+      "slug": "brasil-fauna-guaiamum",
+      "title": "Guaiamum",
+      "category": "3d",
+      "group": "fauna",
+      "author": "Kayque Rotondo",
+      "sourceUrl": "https://github.com/kayquer/kit-fauna-ameacada-lowpoly/blob/0089a7014da7c9a1f2d2867328cc1aeb24c37145/models/invertebrados/guaiamum.glb",
+      "sourceAsset": "models/invertebrados/guaiamum.glb",
+      "sourceGitBlob": "52384f0a77be7077806e421b6217a57cef52f93c",
+      "sourceSha256": "d7310f4e259e635e9a8c0fed030a71d43ba86a46a6e63ee6e735aad0cdbde79e",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "upstreamLicenseUrl": "https://github.com/kayquer/kit-fauna-ameacada-lowpoly/blob/0089a7014da7c9a1f2d2867328cc1aeb24c37145/LICENSE",
+      "triangleCount": 468,
+      "geometrySha256": "27d5bc3ba9735a10ec405580265318b1bd1b61116bee69f09231454d8f7b67c9",
+      "normalizedShapeSha256": "f6c26eb8c0be1deedf18b97959a5eeabd349003b6711352cedee51ac0b54e90d",
+      "nearestSilhouette": {
+        "similarity": 0.4644,
+        "key": "fauna/invertebrados/caranguejeira_azul"
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/fauna-e-props-brasil-cc0/fauna.zip",
+        "offset": 160102,
+        "compressed": 9340,
+        "method": 8,
+        "bytes": 28480,
+        "sha256": "d7310f4e259e635e9a8c0fed030a71d43ba86a46a6e63ee6e735aad0cdbde79e"
+      },
+      "authorSpeciesLabel": "Cardisoma guanhumi"
+    },
+    {
+      "slug": "brasil-fauna-lesma-renschi",
+      "title": "Lesma",
+      "category": "3d",
+      "group": "fauna",
+      "author": "Kayque Rotondo",
+      "sourceUrl": "https://github.com/kayquer/kit-fauna-ameacada-lowpoly/blob/0089a7014da7c9a1f2d2867328cc1aeb24c37145/models/invertebrados/lesma_renschi.glb",
+      "sourceAsset": "models/invertebrados/lesma_renschi.glb",
+      "sourceGitBlob": "b53c9b149660123cfb5c4e65bb0c035434ea7ed5",
+      "sourceSha256": "989afa7ca050ae490b0811e8dfe00e519cc7950d2a5726022579d5daaeac188f",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "upstreamLicenseUrl": "https://github.com/kayquer/kit-fauna-ameacada-lowpoly/blob/0089a7014da7c9a1f2d2867328cc1aeb24c37145/LICENSE",
+      "triangleCount": 348,
+      "geometrySha256": "b213851c4e3a2369931d9891d997f792aaefa49efc65ba49631c40850c2d7517",
+      "normalizedShapeSha256": "f433f5f5e0c63647eee319988e24386f21dce7f68b596d05f05236b887aa1488",
+      "nearestSilhouette": {
+        "similarity": 0.6217,
+        "key": "fauna/mamiferos/baleia_franca_austral"
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/fauna-e-props-brasil-cc0/fauna.zip",
+        "offset": 169502,
+        "compressed": 7105,
+        "method": 8,
+        "bytes": 25776,
+        "sha256": "989afa7ca050ae490b0811e8dfe00e519cc7950d2a5726022579d5daaeac188f"
+      },
+      "authorSpeciesLabel": "Phyllocaulis renschi"
+    },
+    {
+      "slug": "brasil-fauna-libelula-lucia",
+      "title": "Libélula",
+      "category": "3d",
+      "group": "fauna",
+      "author": "Kayque Rotondo",
+      "sourceUrl": "https://github.com/kayquer/kit-fauna-ameacada-lowpoly/blob/0089a7014da7c9a1f2d2867328cc1aeb24c37145/models/invertebrados/libelula_lucia.glb",
+      "sourceAsset": "models/invertebrados/libelula_lucia.glb",
+      "sourceGitBlob": "9638d459ae5e2b1ad12e573c7975cb271f2fa4c2",
+      "sourceSha256": "3c75e1281a09bffb58b35c21a9d48a90d030292da06b3c19a1dc56c2e8ba2601",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "upstreamLicenseUrl": "https://github.com/kayquer/kit-fauna-ameacada-lowpoly/blob/0089a7014da7c9a1f2d2867328cc1aeb24c37145/LICENSE",
+      "triangleCount": 284,
+      "geometrySha256": "2b6a4c793987a8ae0e64c016a5d0b695809d847c455c145c57b90b43b8c581d6",
+      "normalizedShapeSha256": "b58fc3ce05976892b9531a96c8ca4bc3a3dbb83c98783c0c8dab99e62980074a",
+      "nearestSilhouette": {
+        "similarity": 0.4002,
+        "key": "fauna/anfibios/salamandra"
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/fauna-e-props-brasil-cc0/fauna.zip",
+        "offset": 176668,
+        "compressed": 5529,
+        "method": 8,
+        "bytes": 19596,
+        "sha256": "3c75e1281a09bffb58b35c21a9d48a90d030292da06b3c19a1dc56c2e8ba2601"
+      },
+      "authorSpeciesLabel": "Forcepsioneura lucia"
+    },
+    {
+      "slug": "brasil-fauna-ourico-lilas",
+      "title": "Ouriço-lilás",
+      "category": "3d",
+      "group": "fauna",
+      "author": "Kayque Rotondo",
+      "sourceUrl": "https://github.com/kayquer/kit-fauna-ameacada-lowpoly/blob/0089a7014da7c9a1f2d2867328cc1aeb24c37145/models/invertebrados/ourico_lilas.glb",
+      "sourceAsset": "models/invertebrados/ourico_lilas.glb",
+      "sourceGitBlob": "568ccd00a69d0c8367c18dee8e02426e8c8cb1fb",
+      "sourceSha256": "ada91d0b2358b33106b76208dd80a1ba1f04ee90d17879ae50ebda3b837a8fe3",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "upstreamLicenseUrl": "https://github.com/kayquer/kit-fauna-ameacada-lowpoly/blob/0089a7014da7c9a1f2d2867328cc1aeb24c37145/LICENSE",
+      "triangleCount": 602,
+      "geometrySha256": "1e25f0882a8b22314c06bca69717cb88078d9cad445cd1ea4aa2f2745b6d1b9f",
+      "normalizedShapeSha256": "8f18bae8d71eeac7f6fb2d6951e1f621e78ba2e80bb9bad7993a735f85ec17ae",
+      "nearestSilhouette": {
+        "similarity": 0.7673,
+        "key": "fauna/invertebrados/coral_cerebro_da_bahia"
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/fauna-e-props-brasil-cc0/fauna.zip",
+        "offset": 182256,
+        "compressed": 18091,
+        "method": 8,
+        "bytes": 47060,
+        "sha256": "ada91d0b2358b33106b76208dd80a1ba1f04ee90d17879ae50ebda3b837a8fe3"
+      },
+      "authorSpeciesLabel": "Lytechinus variegatus"
+    },
+    {
+      "slug": "brasil-fauna-vieira-ziczac",
+      "title": "Vieira",
+      "category": "3d",
+      "group": "fauna",
+      "author": "Kayque Rotondo",
+      "sourceUrl": "https://github.com/kayquer/kit-fauna-ameacada-lowpoly/blob/0089a7014da7c9a1f2d2867328cc1aeb24c37145/models/invertebrados/vieira_ziczac.glb",
+      "sourceAsset": "models/invertebrados/vieira_ziczac.glb",
+      "sourceGitBlob": "8b5440ac6f8531118f38e77a424e952a620bb46f",
+      "sourceSha256": "9497a9c7743671109f945701653193a9a5e7ed498886a08ff448a54d657a86dd",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "upstreamLicenseUrl": "https://github.com/kayquer/kit-fauna-ameacada-lowpoly/blob/0089a7014da7c9a1f2d2867328cc1aeb24c37145/LICENSE",
+      "triangleCount": 528,
+      "geometrySha256": "1b579861da825bfb790d40150dc1413523d1cdc1b488e2b448d1d79512cc3d98",
+      "normalizedShapeSha256": "fa538c17eda6fca740022d405d9be2a33d28fb171b2e16b23ec9f55b125ad1b7",
+      "nearestSilhouette": {
+        "similarity": 0.4844,
+        "key": "fauna/invertebrados/anemona_gigante"
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/fauna-e-props-brasil-cc0/fauna.zip",
+        "offset": 200407,
+        "compressed": 10178,
+        "method": 8,
+        "bytes": 32536,
+        "sha256": "9497a9c7743671109f945701653193a9a5e7ed498886a08ff448a54d657a86dd"
+      },
+      "authorSpeciesLabel": "Euvola ziczac"
+    },
+    {
+      "slug": "brasil-fauna-anta",
+      "title": "Anta",
+      "category": "3d",
+      "group": "fauna",
+      "author": "Kayque Rotondo",
+      "sourceUrl": "https://github.com/kayquer/kit-fauna-ameacada-lowpoly/blob/0089a7014da7c9a1f2d2867328cc1aeb24c37145/models/mamiferos/anta.glb",
+      "sourceAsset": "models/mamiferos/anta.glb",
+      "sourceGitBlob": "d8ad5e219415184993542f2240f90c666110c94d",
+      "sourceSha256": "de8da478c8eecbd3b849dd51b484b978fde900ff139d0b03ea8fe67257a96a66",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "upstreamLicenseUrl": "https://github.com/kayquer/kit-fauna-ameacada-lowpoly/blob/0089a7014da7c9a1f2d2867328cc1aeb24c37145/LICENSE",
+      "triangleCount": 512,
+      "geometrySha256": "43e64c63dcedec1b21c8bc7acc63d44e420497f4822641ef3b1a4d0154c15e82",
+      "normalizedShapeSha256": "b6e4ad90c5c4d2ab933650f298fb2a30c9d24475fc2e29a7951e18819656f5c9",
+      "nearestSilhouette": {
+        "similarity": 0.5538,
+        "key": "fauna/mamiferos/onca_pintada"
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/fauna-e-props-brasil-cc0/fauna.zip",
+        "offset": 210636,
+        "compressed": 8109,
+        "method": 8,
+        "bytes": 30340,
+        "sha256": "de8da478c8eecbd3b849dd51b484b978fde900ff139d0b03ea8fe67257a96a66"
+      },
+      "authorSpeciesLabel": "Tapirus terrestris"
+    },
+    {
+      "slug": "brasil-fauna-ariranha",
+      "title": "Ariranha",
+      "category": "3d",
+      "group": "fauna",
+      "author": "Kayque Rotondo",
+      "sourceUrl": "https://github.com/kayquer/kit-fauna-ameacada-lowpoly/blob/0089a7014da7c9a1f2d2867328cc1aeb24c37145/models/mamiferos/ariranha.glb",
+      "sourceAsset": "models/mamiferos/ariranha.glb",
+      "sourceGitBlob": "54c156c8513d23d564edf4491addd3e3b28abe17",
+      "sourceSha256": "5da50f3a32107358f65b8d445ff17286ae706c1e121d6a4a53bd56289866d475",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "upstreamLicenseUrl": "https://github.com/kayquer/kit-fauna-ameacada-lowpoly/blob/0089a7014da7c9a1f2d2867328cc1aeb24c37145/LICENSE",
+      "triangleCount": 478,
+      "geometrySha256": "445a990842625cf2bc164b08c2d5dd9185be17a751d4179b9ebf5cb013c5d5d6",
+      "normalizedShapeSha256": "52ca8d7e90a705e2c39ab56a8b21945080acf8d873e78e903dbc29583f4fecf1",
+      "nearestSilhouette": {
+        "similarity": 0.5756,
+        "key": "fauna/peixes/surubim_do_iguacu"
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/fauna-e-props-brasil-cc0/fauna.zip",
+        "offset": 218800,
+        "compressed": 8224,
+        "method": 8,
+        "bytes": 30176,
+        "sha256": "5da50f3a32107358f65b8d445ff17286ae706c1e121d6a4a53bd56289866d475"
+      },
+      "authorSpeciesLabel": "Pteronura brasiliensis"
+    },
+    {
+      "slug": "brasil-fauna-baleia-franca-austral",
+      "title": "Baleia-franca-austral",
+      "category": "3d",
+      "group": "fauna",
+      "author": "Kayque Rotondo",
+      "sourceUrl": "https://github.com/kayquer/kit-fauna-ameacada-lowpoly/blob/0089a7014da7c9a1f2d2867328cc1aeb24c37145/models/mamiferos/baleia_franca_austral.glb",
+      "sourceAsset": "models/mamiferos/baleia_franca_austral.glb",
+      "sourceGitBlob": "b77c1518597efc7781218ca2d5c54187099455be",
+      "sourceSha256": "0b1eda80faa272a9dcd99d16d9492a72b83d1baf478d2d78d27dbe38e777c78e",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "upstreamLicenseUrl": "https://github.com/kayquer/kit-fauna-ameacada-lowpoly/blob/0089a7014da7c9a1f2d2867328cc1aeb24c37145/LICENSE",
+      "triangleCount": 352,
+      "geometrySha256": "788bfcc3f6a346c98bf71a5d54a6aa94ebb4178cd9b8a200c95a4bf7156cece7",
+      "normalizedShapeSha256": "2b37b43ffb6595708db953a41a70691f519e656ddfa846d987f959ed52a97348",
+      "nearestSilhouette": {
+        "similarity": 0.6463,
+        "key": "fauna/mamiferos/tatu_canastra"
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/fauna-e-props-brasil-cc0/fauna.zip",
+        "offset": 227092,
+        "compressed": 6631,
+        "method": 8,
+        "bytes": 22816,
+        "sha256": "0b1eda80faa272a9dcd99d16d9492a72b83d1baf478d2d78d27dbe38e777c78e"
+      },
+      "authorSpeciesLabel": "Eubalaena australis"
+    },
+    {
+      "slug": "brasil-fauna-cervo-do-pantanal",
+      "title": "Cervo-do-Pantanal",
+      "category": "3d",
+      "group": "fauna",
+      "author": "Kayque Rotondo",
+      "sourceUrl": "https://github.com/kayquer/kit-fauna-ameacada-lowpoly/blob/0089a7014da7c9a1f2d2867328cc1aeb24c37145/models/mamiferos/cervo_do_pantanal.glb",
+      "sourceAsset": "models/mamiferos/cervo_do_pantanal.glb",
+      "sourceGitBlob": "832ae954624fe8a763c6aa6c6c7424e92245cf59",
+      "sourceSha256": "ea7144f129e10648f13c1b65f3afb32724f4210e718a80a90d78277c9c2021e3",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "upstreamLicenseUrl": "https://github.com/kayquer/kit-fauna-ameacada-lowpoly/blob/0089a7014da7c9a1f2d2867328cc1aeb24c37145/LICENSE",
+      "triangleCount": 540,
+      "geometrySha256": "f84ce5b956fff64adcd81d1366a0ee8af89868f8c347ef10616ba854327286d0",
+      "normalizedShapeSha256": "48a0862adbc97333ca66e9398ac0f5721082cf9b515d6caf94a09fada7def52c",
+      "nearestSilhouette": {
+        "similarity": 0.5828,
+        "key": "fauna/mamiferos/lobo_guara"
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/fauna-e-props-brasil-cc0/fauna.zip",
+        "offset": 233787,
+        "compressed": 9248,
+        "method": 8,
+        "bytes": 35012,
+        "sha256": "ea7144f129e10648f13c1b65f3afb32724f4210e718a80a90d78277c9c2021e3"
+      },
+      "authorSpeciesLabel": "Blastocerus dichotomus"
+    },
+    {
+      "slug": "brasil-fauna-lobo-guara",
+      "title": "Lobo-guará",
+      "category": "3d",
+      "group": "fauna",
+      "author": "Kayque Rotondo",
+      "sourceUrl": "https://github.com/kayquer/kit-fauna-ameacada-lowpoly/blob/0089a7014da7c9a1f2d2867328cc1aeb24c37145/models/mamiferos/lobo_guara.glb",
+      "sourceAsset": "models/mamiferos/lobo_guara.glb",
+      "sourceGitBlob": "9b80e11111786eb04236e7db1c4776d3f8791b25",
+      "sourceSha256": "1736a92b3875319c298f9b680a45cef2380e3657727c0af5aff6757bada47b1d",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "upstreamLicenseUrl": "https://github.com/kayquer/kit-fauna-ameacada-lowpoly/blob/0089a7014da7c9a1f2d2867328cc1aeb24c37145/LICENSE",
+      "triangleCount": 496,
+      "geometrySha256": "b389869355a4fb6aee644b42a095947ad470cd5afb6f41534da2137507cef503",
+      "normalizedShapeSha256": "319b4d9fefd57ae3eed07dfc3fe38c41bc8545091aeb945bf2ad5a1b57d39fcc",
+      "nearestSilhouette": {
+        "similarity": 0.5828,
+        "key": "fauna/mamiferos/cervo_do_pantanal"
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/fauna-e-props-brasil-cc0/fauna.zip",
+        "offset": 243092,
+        "compressed": 8412,
+        "method": 8,
+        "bytes": 31060,
+        "sha256": "1736a92b3875319c298f9b680a45cef2380e3657727c0af5aff6757bada47b1d"
+      },
+      "authorSpeciesLabel": "Chrysocyon brachyurus"
+    },
+    {
+      "slug": "brasil-fauna-mico-leao-dourado",
+      "title": "Mico-leão-dourado",
+      "category": "3d",
+      "group": "fauna",
+      "author": "Kayque Rotondo",
+      "sourceUrl": "https://github.com/kayquer/kit-fauna-ameacada-lowpoly/blob/0089a7014da7c9a1f2d2867328cc1aeb24c37145/models/mamiferos/mico_leao_dourado.glb",
+      "sourceAsset": "models/mamiferos/mico_leao_dourado.glb",
+      "sourceGitBlob": "4fe3701507d3eda0ce15cfb44514698371f0557a",
+      "sourceSha256": "29e581f3ddaff9aa2d541182a2d8e41992da077fd1dcfa735c33cfeb4bf32b02",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "upstreamLicenseUrl": "https://github.com/kayquer/kit-fauna-ameacada-lowpoly/blob/0089a7014da7c9a1f2d2867328cc1aeb24c37145/LICENSE",
+      "triangleCount": 388,
+      "geometrySha256": "7190136cef441244d822821e1267e6af24a1e7405998b27ee0055c2974b71a2f",
+      "normalizedShapeSha256": "1256c3e323b1e687faf9cf585f0ecd4cb1e2e3673be2883c610a171b3a99be4b",
+      "nearestSilhouette": {
+        "similarity": 0.5311,
+        "key": "fauna/mamiferos/ariranha"
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/fauna-e-props-brasil-cc0/fauna.zip",
+        "offset": 251568,
+        "compressed": 7406,
+        "method": 8,
+        "bytes": 24476,
+        "sha256": "29e581f3ddaff9aa2d541182a2d8e41992da077fd1dcfa735c33cfeb4bf32b02"
+      },
+      "authorSpeciesLabel": "Leontopithecus rosalia"
+    },
+    {
+      "slug": "brasil-fauna-onca-pintada",
+      "title": "Onça-pintada",
+      "category": "3d",
+      "group": "fauna",
+      "author": "Kayque Rotondo",
+      "sourceUrl": "https://github.com/kayquer/kit-fauna-ameacada-lowpoly/blob/0089a7014da7c9a1f2d2867328cc1aeb24c37145/models/mamiferos/onca_pintada.glb",
+      "sourceAsset": "models/mamiferos/onca_pintada.glb",
+      "sourceGitBlob": "a1994f1b3235f57d398b24e41d4e8105d5c58ac5",
+      "sourceSha256": "b8a6bf2f280357b1c1218b3487be07e2c2217ebbb6fe8706144d99ad745dbedd",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "upstreamLicenseUrl": "https://github.com/kayquer/kit-fauna-ameacada-lowpoly/blob/0089a7014da7c9a1f2d2867328cc1aeb24c37145/LICENSE",
+      "triangleCount": 646,
+      "geometrySha256": "6b1619afe0feb4be47f22bd214270e487e3b1bfef8baf8e99cd273e5a2725b9d",
+      "normalizedShapeSha256": "aa5925cd5df24293b5a1b735c8ada3ae9228e8010123944b4ad10c78d78f9805",
+      "nearestSilhouette": {
+        "similarity": 0.5538,
+        "key": "fauna/mamiferos/anta"
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/fauna-e-props-brasil-cc0/fauna.zip",
+        "offset": 259033,
+        "compressed": 12609,
+        "method": 8,
+        "bytes": 45796,
+        "sha256": "b8a6bf2f280357b1c1218b3487be07e2c2217ebbb6fe8706144d99ad745dbedd"
+      },
+      "authorSpeciesLabel": "Panthera onca"
+    },
+    {
+      "slug": "brasil-fauna-preguica-de-coleira",
+      "title": "Preguiça-de-coleira",
+      "category": "3d",
+      "group": "fauna",
+      "author": "Kayque Rotondo",
+      "sourceUrl": "https://github.com/kayquer/kit-fauna-ameacada-lowpoly/blob/0089a7014da7c9a1f2d2867328cc1aeb24c37145/models/mamiferos/preguica_de_coleira.glb",
+      "sourceAsset": "models/mamiferos/preguica_de_coleira.glb",
+      "sourceGitBlob": "04a8225aef78ad26af83d2c1499a0073a44d5ab3",
+      "sourceSha256": "c382c1cedaa265155bc2a5f5bf579a7aed21d42a1c58823f4bbdfeda7b10f153",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "upstreamLicenseUrl": "https://github.com/kayquer/kit-fauna-ameacada-lowpoly/blob/0089a7014da7c9a1f2d2867328cc1aeb24c37145/LICENSE",
+      "triangleCount": 480,
+      "geometrySha256": "14a6714199507ef356ab0302a5847749e099140b03eba2115040a48fda3b9361",
+      "normalizedShapeSha256": "6c3f355887beafd838899a51563301fd2b47d765aa7a8e3beffee3bd675d36a8",
+      "nearestSilhouette": {
+        "similarity": 0.5413,
+        "key": "fauna/mamiferos/tatu_canastra"
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/fauna-e-props-brasil-cc0/fauna.zip",
+        "offset": 271708,
+        "compressed": 8720,
+        "method": 8,
+        "bytes": 34024,
+        "sha256": "c382c1cedaa265155bc2a5f5bf579a7aed21d42a1c58823f4bbdfeda7b10f153"
+      },
+      "authorSpeciesLabel": "Bradypus torquatus"
+    },
+    {
+      "slug": "brasil-fauna-tamandua-bandeira",
+      "title": "Tamanduá-bandeira",
+      "category": "3d",
+      "group": "fauna",
+      "author": "Kayque Rotondo",
+      "sourceUrl": "https://github.com/kayquer/kit-fauna-ameacada-lowpoly/blob/0089a7014da7c9a1f2d2867328cc1aeb24c37145/models/mamiferos/tamandua_bandeira.glb",
+      "sourceAsset": "models/mamiferos/tamandua_bandeira.glb",
+      "sourceGitBlob": "5804b9c4c5dbffc738c1f8988cdd2877105e31d1",
+      "sourceSha256": "b1606b4076d37bfdc824eef01bb889d0538fa68cca6bc32f0c6175e3a5c36838",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "upstreamLicenseUrl": "https://github.com/kayquer/kit-fauna-ameacada-lowpoly/blob/0089a7014da7c9a1f2d2867328cc1aeb24c37145/LICENSE",
+      "triangleCount": 596,
+      "geometrySha256": "89d4190299d075551235dbeb04c7924eaeacb145a7a09dd76862a063094ce72a",
+      "normalizedShapeSha256": "949dd04fcbe952650a994ca133d866e53c0957a694cc6ebe244a33297c450f6c",
+      "nearestSilhouette": {
+        "similarity": 0.5679,
+        "key": "fauna/mamiferos/ariranha"
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/fauna-e-props-brasil-cc0/fauna.zip",
+        "offset": 280492,
+        "compressed": 9676,
+        "method": 8,
+        "bytes": 35940,
+        "sha256": "b1606b4076d37bfdc824eef01bb889d0538fa68cca6bc32f0c6175e3a5c36838"
+      },
+      "authorSpeciesLabel": "Myrmecophaga tridactyla"
+    },
+    {
+      "slug": "brasil-fauna-tatu-canastra",
+      "title": "Tatu-canastra",
+      "category": "3d",
+      "group": "fauna",
+      "author": "Kayque Rotondo",
+      "sourceUrl": "https://github.com/kayquer/kit-fauna-ameacada-lowpoly/blob/0089a7014da7c9a1f2d2867328cc1aeb24c37145/models/mamiferos/tatu_canastra.glb",
+      "sourceAsset": "models/mamiferos/tatu_canastra.glb",
+      "sourceGitBlob": "0d6fc56a246d9cf009ec2fa32a2d12c577bfed0d",
+      "sourceSha256": "a99212d8fec2f2f830060e3369cf5c0af356d0d825fc7b866f6135081b290a0c",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "upstreamLicenseUrl": "https://github.com/kayquer/kit-fauna-ameacada-lowpoly/blob/0089a7014da7c9a1f2d2867328cc1aeb24c37145/LICENSE",
+      "triangleCount": 506,
+      "geometrySha256": "9039e690f9aa1c34849f3dbfdc689784c470daea85f4ec3ff2b60af447f50878",
+      "normalizedShapeSha256": "7e38ff9afc83cf3668342304488d96193bd341ced1c09950e77c99083c653679",
+      "nearestSilhouette": {
+        "similarity": 0.6463,
+        "key": "fauna/mamiferos/baleia_franca_austral"
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/fauna-e-props-brasil-cc0/fauna.zip",
+        "offset": 290228,
+        "compressed": 8457,
+        "method": 8,
+        "bytes": 32848,
+        "sha256": "a99212d8fec2f2f830060e3369cf5c0af356d0d825fc7b866f6135081b290a0c"
+      },
+      "authorSpeciesLabel": "Priodontes maximus"
+    },
+    {
+      "slug": "brasil-fauna-cavalo-marinho-reidi",
+      "title": "Cavalo-marinho",
+      "category": "3d",
+      "group": "fauna",
+      "author": "Kayque Rotondo",
+      "sourceUrl": "https://github.com/kayquer/kit-fauna-ameacada-lowpoly/blob/0089a7014da7c9a1f2d2867328cc1aeb24c37145/models/peixes/cavalo_marinho_reidi.glb",
+      "sourceAsset": "models/peixes/cavalo_marinho_reidi.glb",
+      "sourceGitBlob": "8b752b126af05c89a298c5c32cff246aa1b80a0a",
+      "sourceSha256": "bdd9f535f0b5bbf475db44e88d10b05e36e40f55af2029a3b5f99db48a1bfd93",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "upstreamLicenseUrl": "https://github.com/kayquer/kit-fauna-ameacada-lowpoly/blob/0089a7014da7c9a1f2d2867328cc1aeb24c37145/LICENSE",
+      "triangleCount": 486,
+      "geometrySha256": "be718ac786ba65964d941b5015c29408e5a3ee7466b0ae396d19684b305cea01",
+      "normalizedShapeSha256": "45cd3fc23543c32d3de343e532863a1d22c6da2d4c755f02532960b2ee671210",
+      "nearestSilhouette": {
+        "similarity": 0.5533,
+        "key": "props/tecnologia/pluviometro"
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/fauna-e-props-brasil-cc0/fauna.zip",
+        "offset": 298752,
+        "compressed": 10038,
+        "method": 8,
+        "bytes": 35404,
+        "sha256": "bdd9f535f0b5bbf475db44e88d10b05e36e40f55af2029a3b5f99db48a1bfd93"
+      },
+      "authorSpeciesLabel": "Hippocampus reidi"
+    },
+    {
+      "slug": "brasil-fauna-marlin-azul",
+      "title": "Marlin-azul",
+      "category": "3d",
+      "group": "fauna",
+      "author": "Kayque Rotondo",
+      "sourceUrl": "https://github.com/kayquer/kit-fauna-ameacada-lowpoly/blob/0089a7014da7c9a1f2d2867328cc1aeb24c37145/models/peixes/marlin_azul.glb",
+      "sourceAsset": "models/peixes/marlin_azul.glb",
+      "sourceGitBlob": "83591244f8317b37ca9a2f852547cda56063fae2",
+      "sourceSha256": "0d79f67ef1ddac9d4dc48d068c19baaa7a7eca1470639412a4786101ffedca6b",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "upstreamLicenseUrl": "https://github.com/kayquer/kit-fauna-ameacada-lowpoly/blob/0089a7014da7c9a1f2d2867328cc1aeb24c37145/LICENSE",
+      "triangleCount": 798,
+      "geometrySha256": "e6b26388ceb858c8b9deb59cdddf4d05e25ed29b1c0d9ebca56740efcc6d9b6a",
+      "normalizedShapeSha256": "5e0ff0fd9b03ecde2f1f24bd13a1f28dd34a842d89a2a3ab3e38a24dca37e262",
+      "nearestSilhouette": {
+        "similarity": 0.552,
+        "key": "fauna/peixes/peixe_serra"
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/fauna-e-props-brasil-cc0/fauna.zip",
+        "offset": 308848,
+        "compressed": 14431,
+        "method": 8,
+        "bytes": 57152,
+        "sha256": "0d79f67ef1ddac9d4dc48d068c19baaa7a7eca1470639412a4786101ffedca6b"
+      },
+      "authorSpeciesLabel": "Makaira nigricans"
+    },
+    {
+      "slug": "brasil-fauna-peixe-serra",
+      "title": "Peixe-serra",
+      "category": "3d",
+      "group": "fauna",
+      "author": "Kayque Rotondo",
+      "sourceUrl": "https://github.com/kayquer/kit-fauna-ameacada-lowpoly/blob/0089a7014da7c9a1f2d2867328cc1aeb24c37145/models/peixes/peixe_serra.glb",
+      "sourceAsset": "models/peixes/peixe_serra.glb",
+      "sourceGitBlob": "2b5b6f8cad790680d4ebc121048bdf09f462b96a",
+      "sourceSha256": "2b0c9133edc97e11584479e4259473732fa771c6da3bc9ba365a9de16bfa5337",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "upstreamLicenseUrl": "https://github.com/kayquer/kit-fauna-ameacada-lowpoly/blob/0089a7014da7c9a1f2d2867328cc1aeb24c37145/LICENSE",
+      "triangleCount": 428,
+      "geometrySha256": "22ff9dc983fbba5c3585cd0e268ef43ca74b08af7e0d2573a23403bd2b43744d",
+      "normalizedShapeSha256": "22ef1b8f6006caf4bc8a87ddb24ca45cc3d84428f5d62d57f17bc995aa8a8e3e",
+      "nearestSilhouette": {
+        "similarity": 0.552,
+        "key": "fauna/peixes/marlin_azul"
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/fauna-e-props-brasil-cc0/fauna.zip",
+        "offset": 323337,
+        "compressed": 6732,
+        "method": 8,
+        "bytes": 26488,
+        "sha256": "2b0c9133edc97e11584479e4259473732fa771c6da3bc9ba365a9de16bfa5337"
+      },
+      "authorSpeciesLabel": "Pristis pectinata"
+    },
+    {
+      "slug": "brasil-fauna-raia-manta-birostris",
+      "title": "Raia-manta",
+      "category": "3d",
+      "group": "fauna",
+      "author": "Kayque Rotondo",
+      "sourceUrl": "https://github.com/kayquer/kit-fauna-ameacada-lowpoly/blob/0089a7014da7c9a1f2d2867328cc1aeb24c37145/models/peixes/raia_manta_birostris.glb",
+      "sourceAsset": "models/peixes/raia_manta_birostris.glb",
+      "sourceGitBlob": "cb99d64dd9824dc09f2a22ef5c2090e4a8d057dd",
+      "sourceSha256": "52bf9ef220ec2df6e50cd5f5a0a68293c374562d9c10494153cd2ad07d2c93a1",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "upstreamLicenseUrl": "https://github.com/kayquer/kit-fauna-ameacada-lowpoly/blob/0089a7014da7c9a1f2d2867328cc1aeb24c37145/LICENSE",
+      "triangleCount": 290,
+      "geometrySha256": "480c64d591f82495fe48b67c94b80accfdebe3218c74b5de5c7054fadfb7cf56",
+      "normalizedShapeSha256": "20a2a79a1f33761afbec803774b2a289065b61167971f96256168ac9450df618",
+      "nearestSilhouette": {
+        "similarity": 0.5257,
+        "key": "fauna/repteis/tartaruga_de_couro"
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/fauna-e-props-brasil-cc0/fauna.zip",
+        "offset": 330136,
+        "compressed": 5770,
+        "method": 8,
+        "bytes": 19424,
+        "sha256": "52bf9ef220ec2df6e50cd5f5a0a68293c374562d9c10494153cd2ad07d2c93a1"
+      },
+      "authorSpeciesLabel": "Mobula birostris"
+    },
+    {
+      "slug": "brasil-fauna-surubim-do-iguacu",
+      "title": "Surubim-do-iguaçu",
+      "category": "3d",
+      "group": "fauna",
+      "author": "Kayque Rotondo",
+      "sourceUrl": "https://github.com/kayquer/kit-fauna-ameacada-lowpoly/blob/0089a7014da7c9a1f2d2867328cc1aeb24c37145/models/peixes/surubim_do_iguacu.glb",
+      "sourceAsset": "models/peixes/surubim_do_iguacu.glb",
+      "sourceGitBlob": "1ac58ddd8ab08e0e124467507e0eb4e14fe2c91e",
+      "sourceSha256": "7d936016004e43692b47e2a6d839565fb37f12ae20b71393027ffecf6e245060",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "upstreamLicenseUrl": "https://github.com/kayquer/kit-fauna-ameacada-lowpoly/blob/0089a7014da7c9a1f2d2867328cc1aeb24c37145/LICENSE",
+      "triangleCount": 508,
+      "geometrySha256": "2c78b81f08845f591bb63a9fbccdbe0e6847e2e8c1dac3677315c38678176fbd",
+      "normalizedShapeSha256": "204ecc353c70c88daf22251913608a323fff9e189e55cc867df9de0f2d68aa2a",
+      "nearestSilhouette": {
+        "similarity": 0.5756,
+        "key": "fauna/mamiferos/ariranha"
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/fauna-e-props-brasil-cc0/fauna.zip",
+        "offset": 335970,
+        "compressed": 9138,
+        "method": 8,
+        "bytes": 33308,
+        "sha256": "7d936016004e43692b47e2a6d839565fb37f12ae20b71393027ffecf6e245060"
+      },
+      "authorSpeciesLabel": "Steindachneridion melanodermatum"
+    },
+    {
+      "slug": "brasil-fauna-tubarao-martelo-grande",
+      "title": "Tubarão-martelo-grande",
+      "category": "3d",
+      "group": "fauna",
+      "author": "Kayque Rotondo",
+      "sourceUrl": "https://github.com/kayquer/kit-fauna-ameacada-lowpoly/blob/0089a7014da7c9a1f2d2867328cc1aeb24c37145/models/peixes/tubarao_martelo_grande.glb",
+      "sourceAsset": "models/peixes/tubarao_martelo_grande.glb",
+      "sourceGitBlob": "69360e95560836dfb67d7699969589e27b740fd4",
+      "sourceSha256": "263962cc196f51d9e0a5bd609a37c4719e9bdac2bb8748dacbb264887472dd9a",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "upstreamLicenseUrl": "https://github.com/kayquer/kit-fauna-ameacada-lowpoly/blob/0089a7014da7c9a1f2d2867328cc1aeb24c37145/LICENSE",
+      "triangleCount": 420,
+      "geometrySha256": "a9a20ba25ce6de066e8bedfe687078ed0b024968a8a8f81e210a70a23ec4456d",
+      "normalizedShapeSha256": "1df29605d5cd239e3b24259d3a1bb6ad660d8860598e5f8efdb4b4974b12587c",
+      "nearestSilhouette": {
+        "similarity": 0.4694,
+        "key": "fauna/peixes/surubim_do_iguacu"
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/fauna-e-props-brasil-cc0/fauna.zip",
+        "offset": 345177,
+        "compressed": 7036,
+        "method": 8,
+        "bytes": 26288,
+        "sha256": "263962cc196f51d9e0a5bd609a37c4719e9bdac2bb8748dacbb264887472dd9a"
+      },
+      "authorSpeciesLabel": "Sphyrna mokarran"
+    },
+    {
+      "slug": "brasil-fauna-iguaninha-azul",
+      "title": "Iguaninha-azul",
+      "category": "3d",
+      "group": "fauna",
+      "author": "Kayque Rotondo",
+      "sourceUrl": "https://github.com/kayquer/kit-fauna-ameacada-lowpoly/blob/0089a7014da7c9a1f2d2867328cc1aeb24c37145/models/repteis/iguaninha_azul.glb",
+      "sourceAsset": "models/repteis/iguaninha_azul.glb",
+      "sourceGitBlob": "5f6839f0a1aded73a2afead6734a673d820d99a9",
+      "sourceSha256": "e73c1770d64dd0443252362c67a8c2a871a7b3b6a02fa9c015f519d96e214d60",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "upstreamLicenseUrl": "https://github.com/kayquer/kit-fauna-ameacada-lowpoly/blob/0089a7014da7c9a1f2d2867328cc1aeb24c37145/LICENSE",
+      "triangleCount": 654,
+      "geometrySha256": "72f7d59d22ed3a0c7c3c68b1f18a391f63ef9ada15d103ded56f174bfd2c15b1",
+      "normalizedShapeSha256": "7dcf25a0374a607af6c2dde9f8ec469f3013313817ee230b99c77fb887f88c4d",
+      "nearestSilhouette": {
+        "similarity": 0.4263,
+        "key": "fauna/anfibios/salamandra"
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/fauna-e-props-brasil-cc0/fauna.zip",
+        "offset": 352274,
+        "compressed": 14132,
+        "method": 8,
+        "bytes": 50032,
+        "sha256": "e73c1770d64dd0443252362c67a8c2a871a7b3b6a02fa9c015f519d96e214d60"
+      },
+      "authorSpeciesLabel": "Stenocercus azureus"
+    },
+    {
+      "slug": "brasil-fauna-jiboia-amarela",
+      "title": "Jiboia-amarela",
+      "category": "3d",
+      "group": "fauna",
+      "author": "Kayque Rotondo",
+      "sourceUrl": "https://github.com/kayquer/kit-fauna-ameacada-lowpoly/blob/0089a7014da7c9a1f2d2867328cc1aeb24c37145/models/repteis/jiboia_amarela.glb",
+      "sourceAsset": "models/repteis/jiboia_amarela.glb",
+      "sourceGitBlob": "360160a2aab0458472b20e9786050853ce2c7661",
+      "sourceSha256": "08412007383ba24282196c2b0a947252f1424cffab82f398e35a75ccce168406",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "upstreamLicenseUrl": "https://github.com/kayquer/kit-fauna-ameacada-lowpoly/blob/0089a7014da7c9a1f2d2867328cc1aeb24c37145/LICENSE",
+      "triangleCount": 778,
+      "geometrySha256": "9184628d62d27ee4f9fc6911088fd0a6c1a0eff5e669d3a48631899632b968a5",
+      "normalizedShapeSha256": "9606266ee460ea7f3a68cd4c36e022dea6ea95597200a65fe0263b910cbaded6",
+      "nearestSilhouette": {
+        "similarity": 0.6365,
+        "key": "fauna/invertebrados/coral_cerebro_da_bahia"
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/fauna-e-props-brasil-cc0/fauna.zip",
+        "offset": 366467,
+        "compressed": 15768,
+        "method": 8,
+        "bytes": 54028,
+        "sha256": "08412007383ba24282196c2b0a947252f1424cffab82f398e35a75ccce168406"
+      },
+      "authorSpeciesLabel": "Corallus cropanii"
+    },
+    {
+      "slug": "brasil-fauna-tartaruga-de-couro",
+      "title": "Tartaruga-de-couro",
+      "category": "3d",
+      "group": "fauna",
+      "author": "Kayque Rotondo",
+      "sourceUrl": "https://github.com/kayquer/kit-fauna-ameacada-lowpoly/blob/0089a7014da7c9a1f2d2867328cc1aeb24c37145/models/repteis/tartaruga_de_couro.glb",
+      "sourceAsset": "models/repteis/tartaruga_de_couro.glb",
+      "sourceGitBlob": "66a6cc7aaba3f963d37081595a72a188df774bec",
+      "sourceSha256": "b4ed19d363757fcb05711c3e9c877093a1619a29f9e1891d3652226610f51a78",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "upstreamLicenseUrl": "https://github.com/kayquer/kit-fauna-ameacada-lowpoly/blob/0089a7014da7c9a1f2d2867328cc1aeb24c37145/LICENSE",
+      "triangleCount": 680,
+      "geometrySha256": "898af59433361d004a863384f0a65c1c086de939848b3f2a3724b5146ebb171d",
+      "normalizedShapeSha256": "916287d149711a3f038ce21f80dd62f629c8ab5cc51ee4fe69c5e2f52be8ad9b",
+      "nearestSilhouette": {
+        "similarity": 0.5257,
+        "key": "fauna/peixes/raia_manta_birostris"
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/fauna-e-props-brasil-cc0/fauna.zip",
+        "offset": 382300,
+        "compressed": 14609,
+        "method": 8,
+        "bytes": 45428,
+        "sha256": "b4ed19d363757fcb05711c3e9c877093a1619a29f9e1891d3652226610f51a78"
+      },
+      "authorSpeciesLabel": "Dermochelys coriacea"
+    },
+    {
+      "slug": "brasil-props-carrinho-caldo-cana",
+      "title": "Carrinho de caldo de cana",
+      "category": "3d",
+      "group": "props",
+      "author": "Kayque Rotondo",
+      "sourceUrl": "https://github.com/kayquer/kit-props-brasil-lowpoly/blob/8a819120681844b09b3793d311037156669e93f8/models/detalhados/carrinho_caldo_cana.glb",
+      "sourceAsset": "models/detalhados/carrinho_caldo_cana.glb",
+      "sourceGitBlob": "914151b958e810d0a9e7a389d98d937743ae60e3",
+      "sourceSha256": "997f72b8dac04d3e7c7809029b03c198d416036a66f4298ec28417c0b8d265ee",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "upstreamLicenseUrl": "https://github.com/kayquer/kit-props-brasil-lowpoly/blob/8a819120681844b09b3793d311037156669e93f8/LICENSE",
+      "triangleCount": 800,
+      "geometrySha256": "4e9ac1f0e155187bee4d080a63055b71127a4671357c0ecf92a5acf287c72b6a",
+      "normalizedShapeSha256": "262bde176c2006c4b7a543e582b77e5de3d0241b009812bfa6c96d9efb6990c3",
+      "nearestSilhouette": {
+        "similarity": 0.4902,
+        "key": "props/rua/tanque_lavar"
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/fauna-e-props-brasil-cc0/props.zip",
+        "offset": 66,
+        "compressed": 11448,
+        "method": 8,
+        "bytes": 50840,
+        "sha256": "997f72b8dac04d3e7c7809029b03c198d416036a66f4298ec28417c0b8d265ee"
+      }
+    },
+    {
+      "slug": "brasil-props-composteira",
+      "title": "Composteira de caixas empilhadas",
+      "category": "3d",
+      "group": "props",
+      "author": "Kayque Rotondo",
+      "sourceUrl": "https://github.com/kayquer/kit-props-brasil-lowpoly/blob/8a819120681844b09b3793d311037156669e93f8/models/detalhados/composteira.glb",
+      "sourceAsset": "models/detalhados/composteira.glb",
+      "sourceGitBlob": "5cb5cfcea1ff88c3931083acf548b78c3c7345ad",
+      "sourceSha256": "fe96374acb967fe80d149da44b2462a4a6d3898a0f7d59848296882b40ce860a",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "upstreamLicenseUrl": "https://github.com/kayquer/kit-props-brasil-lowpoly/blob/8a819120681844b09b3793d311037156669e93f8/LICENSE",
+      "triangleCount": 1332,
+      "geometrySha256": "e3a5dd2f81b4503fa846b9a609bd531c0ea6cdc343160c90cff26543f8da39ee",
+      "normalizedShapeSha256": "5d93f452133fab8c6d6fedc1667b910d0409876b6c98189853ff4ceb4860133f",
+      "nearestSilhouette": {
+        "similarity": 0.5893,
+        "key": "fauna/invertebrados/ourico_lilas"
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/fauna-e-props-brasil-cc0/props.zip",
+        "offset": 11572,
+        "compressed": 14270,
+        "method": 8,
+        "bytes": 85152,
+        "sha256": "fe96374acb967fe80d149da44b2462a4a6d3898a0f7d59848296882b40ce860a"
+      }
+    },
+    {
+      "slug": "brasil-props-ninho-joao-de-barro",
+      "title": "Ninho de joão-de-barro",
+      "category": "3d",
+      "group": "props",
+      "author": "Kayque Rotondo",
+      "sourceUrl": "https://github.com/kayquer/kit-props-brasil-lowpoly/blob/8a819120681844b09b3793d311037156669e93f8/models/fauna/ninho_joao_de_barro.glb",
+      "sourceAsset": "models/fauna/ninho_joao_de_barro.glb",
+      "sourceGitBlob": "9839c961f56d8844959a00d3c626d050d234aa38",
+      "sourceSha256": "04d16c321956c386d634f067c9ba850f1d57cf4656223f10039c9ca853b065ad",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "upstreamLicenseUrl": "https://github.com/kayquer/kit-props-brasil-lowpoly/blob/8a819120681844b09b3793d311037156669e93f8/LICENSE",
+      "triangleCount": 72,
+      "geometrySha256": "d9220093bd1ceb72a3f5400e99ec6f4c7f663e58b2d41c65ef691cc4edd92a92",
+      "normalizedShapeSha256": "21f2109056bbb82be9185d2f19223e635fcb80fe1898a0dbb0d197566185deaf",
+      "nearestSilhouette": {
+        "similarity": 0.6312,
+        "key": "props/rua/orelhao"
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/fauna-e-props-brasil-cc0/props.zip",
+        "offset": 25908,
+        "compressed": 2418,
+        "method": 8,
+        "bytes": 8836,
+        "sha256": "04d16c321956c386d634f067c9ba850f1d57cf4656223f10039c9ca853b065ad"
+      }
+    },
+    {
+      "slug": "brasil-props-aguape",
+      "title": "Aguapé flutuante",
+      "category": "3d",
+      "group": "props",
+      "author": "Kayque Rotondo",
+      "sourceUrl": "https://github.com/kayquer/kit-props-brasil-lowpoly/blob/8a819120681844b09b3793d311037156669e93f8/models/natureza/aguape.glb",
+      "sourceAsset": "models/natureza/aguape.glb",
+      "sourceGitBlob": "a99259a7a604024051500051d0aea5e5cf1a9ddc",
+      "sourceSha256": "37df4042551bb9538e5243778329b099861e07c7542d55e611ba8f644204a9cb",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "upstreamLicenseUrl": "https://github.com/kayquer/kit-props-brasil-lowpoly/blob/8a819120681844b09b3793d311037156669e93f8/LICENSE",
+      "triangleCount": 132,
+      "geometrySha256": "8c9b494de1acd76f3eba01a2ac3eb6e0e339a2f5098df5143ca51cd257a260cb",
+      "normalizedShapeSha256": "24a0441e1c36502a70f83c5a119bce2eab036d63de83b34fc807c0835b36f292",
+      "nearestSilhouette": {
+        "similarity": 0.574,
+        "key": "fauna/invertebrados/ourico_lilas"
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/fauna-e-props-brasil-cc0/props.zip",
+        "offset": 28379,
+        "compressed": 2624,
+        "method": 8,
+        "bytes": 12504,
+        "sha256": "37df4042551bb9538e5243778329b099861e07c7542d55e611ba8f644204a9cb"
+      }
+    },
+    {
+      "slug": "brasil-props-bromelia",
+      "title": "Bromélia em roseta",
+      "category": "3d",
+      "group": "props",
+      "author": "Kayque Rotondo",
+      "sourceUrl": "https://github.com/kayquer/kit-props-brasil-lowpoly/blob/8a819120681844b09b3793d311037156669e93f8/models/natureza/bromelia.glb",
+      "sourceAsset": "models/natureza/bromelia.glb",
+      "sourceGitBlob": "42419b6296a93bbcac505fbdd124eeac50807c7d",
+      "sourceSha256": "304dfdca35135f81f469a227aef2905a45607836e17c23b3370f92bd8a80e8eb",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "upstreamLicenseUrl": "https://github.com/kayquer/kit-props-brasil-lowpoly/blob/8a819120681844b09b3793d311037156669e93f8/LICENSE",
+      "triangleCount": 116,
+      "geometrySha256": "9326771d41a97e6e204610d71889adcbe125308df49d7e394887d8da56df17d2",
+      "normalizedShapeSha256": "781dfbec8aa8248f81d53a343632a8facc5106177f1b9c243d26125421e76077",
+      "nearestSilhouette": {
+        "similarity": 0.5974,
+        "key": "fauna/invertebrados/coral_cerebro_da_bahia"
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/fauna-e-props-brasil-cc0/props.zip",
+        "offset": 31058,
+        "compressed": 2703,
+        "method": 8,
+        "bytes": 9804,
+        "sha256": "304dfdca35135f81f469a227aef2905a45607836e17c23b3370f92bd8a80e8eb"
+      }
+    },
+    {
+      "slug": "brasil-props-mandacaru",
+      "title": "Mandacaru ramificado",
+      "category": "3d",
+      "group": "props",
+      "author": "Kayque Rotondo",
+      "sourceUrl": "https://github.com/kayquer/kit-props-brasil-lowpoly/blob/8a819120681844b09b3793d311037156669e93f8/models/natureza/mandacaru.glb",
+      "sourceAsset": "models/natureza/mandacaru.glb",
+      "sourceGitBlob": "a351fad81689dc182960f726fa312190e26fced9",
+      "sourceSha256": "45969ecb91e7d6b5144b40df51cfe2fb7290603fe62b4f0f67c25195b7b4a1b2",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "upstreamLicenseUrl": "https://github.com/kayquer/kit-props-brasil-lowpoly/blob/8a819120681844b09b3793d311037156669e93f8/LICENSE",
+      "triangleCount": 88,
+      "geometrySha256": "74ae1cf7bd1383498c7eb58c879fdbb0594ad0bd6a4f89b6142c8e5232b9c1b5",
+      "normalizedShapeSha256": "a83f05633c9b40732d7469bfc53396dab08ace1d5d50c4066c7651d7358ac2d5",
+      "nearestSilhouette": {
+        "similarity": 0.47,
+        "key": "props/fauna/ninho_joao_de_barro"
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/fauna-e-props-brasil-cc0/props.zip",
+        "offset": 33817,
+        "compressed": 2065,
+        "method": 8,
+        "bytes": 6440,
+        "sha256": "45969ecb91e7d6b5144b40df51cfe2fb7290603fe62b4f0f67c25195b7b4a1b2"
+      }
+    },
+    {
+      "slug": "brasil-props-taboa",
+      "title": "Taboa de brejo",
+      "category": "3d",
+      "group": "props",
+      "author": "Kayque Rotondo",
+      "sourceUrl": "https://github.com/kayquer/kit-props-brasil-lowpoly/blob/8a819120681844b09b3793d311037156669e93f8/models/natureza/taboa.glb",
+      "sourceAsset": "models/natureza/taboa.glb",
+      "sourceGitBlob": "47d465357cebf53a36b40f29345ec0f0cb33b454",
+      "sourceSha256": "eb00dea01b2c22eb3c9a60df5eb776168d9dab4c38fa181fe5af1dfb5e5fd677",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "upstreamLicenseUrl": "https://github.com/kayquer/kit-props-brasil-lowpoly/blob/8a819120681844b09b3793d311037156669e93f8/LICENSE",
+      "triangleCount": 136,
+      "geometrySha256": "5ea2efc63549792c1c0e5733ddd4da341572c842bd051440fa6b1f302be5a99b",
+      "normalizedShapeSha256": "667811d6403c6c36e8447ab64c4150b56e7dfc9a51d19d5a0f8958df99428110",
+      "nearestSilhouette": {
+        "similarity": 0.3948,
+        "key": "props/natureza/mandacaru"
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/fauna-e-props-brasil-cc0/props.zip",
+        "offset": 35934,
+        "compressed": 3404,
+        "method": 8,
+        "bytes": 10992,
+        "sha256": "eb00dea01b2c22eb3c9a60df5eb776168d9dab4c38fa181fe5af1dfb5e5fd677"
+      }
+    },
+    {
+      "slug": "brasil-props-vitoria-regia",
+      "title": "Vitória-régia",
+      "category": "3d",
+      "group": "props",
+      "author": "Kayque Rotondo",
+      "sourceUrl": "https://github.com/kayquer/kit-props-brasil-lowpoly/blob/8a819120681844b09b3793d311037156669e93f8/models/natureza/vitoria_regia.glb",
+      "sourceAsset": "models/natureza/vitoria_regia.glb",
+      "sourceGitBlob": "a96a2c57a2fe175a0d70ec4cb111c91413e62cf2",
+      "sourceSha256": "fb18172012bacca780ca0b1dfcff2f381faf59566f5ecbe21bce68f613ed83b8",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "upstreamLicenseUrl": "https://github.com/kayquer/kit-props-brasil-lowpoly/blob/8a819120681844b09b3793d311037156669e93f8/LICENSE",
+      "triangleCount": 148,
+      "geometrySha256": "3cbdd859a469e42d2164559b7bd9319eeee331aea77ef98abf2ca6434af4819f",
+      "normalizedShapeSha256": "19596aa8349eeab7bb4d4b3af7acb9526e34236a2f1e972901371d11f08cbe9b",
+      "nearestSilhouette": {
+        "similarity": 0.4441,
+        "key": "props/poluicao/espuma_rio"
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/fauna-e-props-brasil-cc0/props.zip",
+        "offset": 39398,
+        "compressed": 2086,
+        "method": 8,
+        "bytes": 10100,
+        "sha256": "fb18172012bacca780ca0b1dfcff2f381faf59566f5ecbe21bce68f613ed83b8"
+      }
+    },
+    {
+      "slug": "brasil-props-barranco-erodido",
+      "title": "Barranco erodido",
+      "category": "3d",
+      "group": "props",
+      "author": "Kayque Rotondo",
+      "sourceUrl": "https://github.com/kayquer/kit-props-brasil-lowpoly/blob/8a819120681844b09b3793d311037156669e93f8/models/poluicao/barranco_erodido.glb",
+      "sourceAsset": "models/poluicao/barranco_erodido.glb",
+      "sourceGitBlob": "6161a419a6badc95decd347dcfc9aa00d3d84976",
+      "sourceSha256": "0045aea6ef6253e023d8907db3f21498801506b63b5f4dabc863273ad1d120cf",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "upstreamLicenseUrl": "https://github.com/kayquer/kit-props-brasil-lowpoly/blob/8a819120681844b09b3793d311037156669e93f8/LICENSE",
+      "triangleCount": 140,
+      "geometrySha256": "0dab04c6a5cefea64622a9527482241bac20e0cb20f8c77ad1052f19b165b0f1",
+      "normalizedShapeSha256": "af16ee8f37a4ea543a30422e3a316ae2fb2bb6c076f91e3fcf802ed529d6aabd",
+      "nearestSilhouette": {
+        "similarity": 0.6812,
+        "key": "fauna/invertebrados/coral_cerebro_da_bahia"
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/fauna-e-props-brasil-cc0/props.zip",
+        "offset": 41547,
+        "compressed": 3511,
+        "method": 8,
+        "bytes": 12940,
+        "sha256": "0045aea6ef6253e023d8907db3f21498801506b63b5f4dabc863273ad1d120cf"
+      }
+    },
+    {
+      "slug": "brasil-props-espuma-rio",
+      "title": "Espuma superficial de rio",
+      "category": "3d",
+      "group": "props",
+      "author": "Kayque Rotondo",
+      "sourceUrl": "https://github.com/kayquer/kit-props-brasil-lowpoly/blob/8a819120681844b09b3793d311037156669e93f8/models/poluicao/espuma_rio.glb",
+      "sourceAsset": "models/poluicao/espuma_rio.glb",
+      "sourceGitBlob": "7f2d9165a755d929dd4c259475fec88d0b222638",
+      "sourceSha256": "204beb179d191931af83eadd4d0539abcfebee12dae576a2a4a9231744636eee",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "upstreamLicenseUrl": "https://github.com/kayquer/kit-props-brasil-lowpoly/blob/8a819120681844b09b3793d311037156669e93f8/LICENSE",
+      "triangleCount": 100,
+      "geometrySha256": "f6b7d61d781763772dd1e4344f27b5b371685c15a14941bd2b4009efbd9e3ee2",
+      "normalizedShapeSha256": "4cbf2e9c7b0b9c92e6af5ee63f7150aa6a80d14757b80d3759a20435fc688459",
+      "nearestSilhouette": {
+        "similarity": 0.4994,
+        "key": "fauna/peixes/raia_manta_birostris"
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/fauna-e-props-brasil-cc0/props.zip",
+        "offset": 45115,
+        "compressed": 1883,
+        "method": 8,
+        "bytes": 8884,
+        "sha256": "204beb179d191931af83eadd4d0539abcfebee12dae576a2a4a9231744636eee"
+      }
+    },
+    {
+      "slug": "brasil-props-manilha-esgoto",
+      "title": "Saída cenográfica de drenagem",
+      "category": "3d",
+      "group": "props",
+      "author": "Kayque Rotondo",
+      "sourceUrl": "https://github.com/kayquer/kit-props-brasil-lowpoly/blob/8a819120681844b09b3793d311037156669e93f8/models/poluicao/manilha_esgoto.glb",
+      "sourceAsset": "models/poluicao/manilha_esgoto.glb",
+      "sourceGitBlob": "c12a37f49951fe3d32a6abcb3cc3d4a2be43e6b3",
+      "sourceSha256": "b66121d613d89aa42bd9ec9db9c53bc1c6a71cb652a2d053275c6eec4975e962",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "upstreamLicenseUrl": "https://github.com/kayquer/kit-props-brasil-lowpoly/blob/8a819120681844b09b3793d311037156669e93f8/LICENSE",
+      "triangleCount": 128,
+      "geometrySha256": "3b70a550af3fbfa7b5d896b8202242486a8742e56116000750fc56538e3e8c97",
+      "normalizedShapeSha256": "db47010939f64127842f403763e678f276676a259436797f16f6716c12c9f3a2",
+      "nearestSilhouette": {
+        "similarity": 0.6691,
+        "key": "props/rio/bica_bambu"
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/fauna-e-props-brasil-cc0/props.zip",
+        "offset": 47059,
+        "compressed": 3127,
+        "method": 8,
+        "bytes": 11896,
+        "sha256": "b66121d613d89aa42bd9ec9db9c53bc1c6a71cb652a2d053275c6eec4975e962"
+      }
+    },
+    {
+      "slug": "brasil-props-bica-bambu",
+      "title": "Bica de bambu",
+      "category": "3d",
+      "group": "props",
+      "author": "Kayque Rotondo",
+      "sourceUrl": "https://github.com/kayquer/kit-props-brasil-lowpoly/blob/8a819120681844b09b3793d311037156669e93f8/models/rio/bica_bambu.glb",
+      "sourceAsset": "models/rio/bica_bambu.glb",
+      "sourceGitBlob": "f5c98762ae7b82a52f92df4a97fe28ed0452ff11",
+      "sourceSha256": "c3d20476e21a700c6900d6d24346b51c0c31250679698e5bfed706c684a6a4af",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "upstreamLicenseUrl": "https://github.com/kayquer/kit-props-brasil-lowpoly/blob/8a819120681844b09b3793d311037156669e93f8/LICENSE",
+      "triangleCount": 134,
+      "geometrySha256": "db229167ccb20b4bdbd79292901479e66571c3585fc02a3080aa07daeb04abee",
+      "normalizedShapeSha256": "6b0404e57f28e279b4562674479ca7c8d580b378b5f049732a6cc059e81c912a",
+      "nearestSilhouette": {
+        "similarity": 0.6691,
+        "key": "props/poluicao/manilha_esgoto"
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/fauna-e-props-brasil-cc0/props.zip",
+        "offset": 50243,
+        "compressed": 3507,
+        "method": 8,
+        "bytes": 12924,
+        "sha256": "c3d20476e21a700c6900d6d24346b51c0c31250679698e5bfed706c684a6a4af"
+      }
+    },
+    {
+      "slug": "brasil-props-covo",
+      "title": "Covo artesanal de pesca",
+      "category": "3d",
+      "group": "props",
+      "author": "Kayque Rotondo",
+      "sourceUrl": "https://github.com/kayquer/kit-props-brasil-lowpoly/blob/8a819120681844b09b3793d311037156669e93f8/models/rio/covo.glb",
+      "sourceAsset": "models/rio/covo.glb",
+      "sourceGitBlob": "2d8b38ac6b876774121ff95d9fe1dbe003d2663a",
+      "sourceSha256": "53d4dea3aee29cfa159bafa5ed9023f09b1b8c5c356b239d46e9c738ef9c9cc4",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "upstreamLicenseUrl": "https://github.com/kayquer/kit-props-brasil-lowpoly/blob/8a819120681844b09b3793d311037156669e93f8/LICENSE",
+      "triangleCount": 100,
+      "geometrySha256": "9b741e6b28646e0db4ba52a656340de147db43bc7593ef32a0b5af130d44dd0b",
+      "normalizedShapeSha256": "04b0ecee62245c51f766c6bdb8fbb7814dd46bc86a22c196103236562e9b8874",
+      "nearestSilhouette": {
+        "similarity": 0.4991,
+        "key": "fauna/invertebrados/ourico_lilas"
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/fauna-e-props-brasil-cc0/props.zip",
+        "offset": 53801,
+        "compressed": 2079,
+        "method": 8,
+        "bytes": 7708,
+        "sha256": "53d4dea3aee29cfa159bafa5ed9023f09b1b8c5c356b239d46e9c738ef9c9cc4"
+      }
+    },
+    {
+      "slug": "brasil-props-orelhao",
+      "title": "Orelhão em forma de concha",
+      "category": "3d",
+      "group": "props",
+      "author": "Kayque Rotondo",
+      "sourceUrl": "https://github.com/kayquer/kit-props-brasil-lowpoly/blob/8a819120681844b09b3793d311037156669e93f8/models/rua/orelhao.glb",
+      "sourceAsset": "models/rua/orelhao.glb",
+      "sourceGitBlob": "80b3c4458747b6784f63e7e1231b686fe2926555",
+      "sourceSha256": "4b1a948a6177cde9981f3d3da32b0028a6af50c72c64e11a6cd4c2dc09c56aa2",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "upstreamLicenseUrl": "https://github.com/kayquer/kit-props-brasil-lowpoly/blob/8a819120681844b09b3793d311037156669e93f8/LICENSE",
+      "triangleCount": 84,
+      "geometrySha256": "6d8628f66a6baad32ea1708f9801bf339ffbfe3c4ea6f316bd02067fcb976f92",
+      "normalizedShapeSha256": "fba24771825d00588ca2a2094d1c05c8766325d48eb3ea6511058db6479db646",
+      "nearestSilhouette": {
+        "similarity": 0.6312,
+        "key": "props/fauna/ninho_joao_de_barro"
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/fauna-e-props-brasil-cc0/props.zip",
+        "offset": 55934,
+        "compressed": 2479,
+        "method": 8,
+        "bytes": 9584,
+        "sha256": "4b1a948a6177cde9981f3d3da32b0028a6af50c72c64e11a6cd4c2dc09c56aa2"
+      }
+    },
+    {
+      "slug": "brasil-props-tanque-lavar",
+      "title": "Tanque de lavar de quintal",
+      "category": "3d",
+      "group": "props",
+      "author": "Kayque Rotondo",
+      "sourceUrl": "https://github.com/kayquer/kit-props-brasil-lowpoly/blob/8a819120681844b09b3793d311037156669e93f8/models/rua/tanque_lavar.glb",
+      "sourceAsset": "models/rua/tanque_lavar.glb",
+      "sourceGitBlob": "c34237db2f929cd0128a2459764da6837b3d69b5",
+      "sourceSha256": "b674fb83667f33a3fdf5ecbdc3047ea84a0f4fdf0897ccfffa4402bca02b81a8",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "upstreamLicenseUrl": "https://github.com/kayquer/kit-props-brasil-lowpoly/blob/8a819120681844b09b3793d311037156669e93f8/LICENSE",
+      "triangleCount": 84,
+      "geometrySha256": "abbdb8db2e85f5b8713ae1d9751ef9318e26973aa0d941d9221b7bad3f4e0825",
+      "normalizedShapeSha256": "a8d01e7fee7c0845c5b5826622ae3e5d7af074df6b24fd8e35a458b048c2fb08",
+      "nearestSilhouette": {
+        "similarity": 0.5098,
+        "key": "props/natureza/bromelia"
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/fauna-e-props-brasil-cc0/props.zip",
+        "offset": 58472,
+        "compressed": 1986,
+        "method": 8,
+        "bytes": 8332,
+        "sha256": "b674fb83667f33a3fdf5ecbdc3047ea84a0f4fdf0897ccfffa4402bca02b81a8"
+      }
+    },
+    {
+      "slug": "brasil-props-varal",
+      "title": "Varal de quintal",
+      "category": "3d",
+      "group": "props",
+      "author": "Kayque Rotondo",
+      "sourceUrl": "https://github.com/kayquer/kit-props-brasil-lowpoly/blob/8a819120681844b09b3793d311037156669e93f8/models/rua/varal.glb",
+      "sourceAsset": "models/rua/varal.glb",
+      "sourceGitBlob": "f8c407e5c2e1e45be8ccb145ce5f2ea301f9ddae",
+      "sourceSha256": "3c4dc8357321cb75356bf2d7b896bb9dce15952e0e53a67e34c211c1226cef5e",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "upstreamLicenseUrl": "https://github.com/kayquer/kit-props-brasil-lowpoly/blob/8a819120681844b09b3793d311037156669e93f8/LICENSE",
+      "triangleCount": 84,
+      "geometrySha256": "dd40cc08660672971f20017ce3c0176308d68abdbd9d4cc7c48d7a8ea4892b2f",
+      "normalizedShapeSha256": "12a4cc06d0f46ddc8880747bcf418925e5a4fdad1400490d47ff1fb1f69e3dd9",
+      "nearestSilhouette": {
+        "similarity": 0.1734,
+        "key": "props/tecnologia/hidrometro"
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/fauna-e-props-brasil-cc0/props.zip",
+        "offset": 60510,
+        "compressed": 2037,
+        "method": 8,
+        "bytes": 8432,
+        "sha256": "3c4dc8357321cb75356bf2d7b896bb9dce15952e0e53a67e34c211c1226cef5e"
+      }
+    },
+    {
+      "slug": "brasil-props-fogao-lenha",
+      "title": "Fogão a lenha cenográfico",
+      "category": "3d",
+      "group": "props",
+      "author": "Kayque Rotondo",
+      "sourceUrl": "https://github.com/kayquer/kit-props-brasil-lowpoly/blob/8a819120681844b09b3793d311037156669e93f8/models/rural/fogao_lenha.glb",
+      "sourceAsset": "models/rural/fogao_lenha.glb",
+      "sourceGitBlob": "80ead8d28e14c239eb02f3d6d700eb7c6bd1aa8c",
+      "sourceSha256": "d2b63bcf4f1b756bfe1d699e82c8c54f0497662899d7f91dfa8eac1308ef4da2",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "upstreamLicenseUrl": "https://github.com/kayquer/kit-props-brasil-lowpoly/blob/8a819120681844b09b3793d311037156669e93f8/LICENSE",
+      "triangleCount": 132,
+      "geometrySha256": "a1f9d1ca1912cefa05d06936ef816d91e946fd532f6e424d13e2ea7f6983ddf6",
+      "normalizedShapeSha256": "c9a6b518ef2371bf95ea6df724b79863311e9327369b7ccb72787fee8bb5661a",
+      "nearestSilhouette": {
+        "similarity": 0.3711,
+        "key": "props/detalhados/carrinho_caldo_cana"
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/fauna-e-props-brasil-cc0/props.zip",
+        "offset": 62605,
+        "compressed": 3034,
+        "method": 8,
+        "bytes": 12560,
+        "sha256": "d2b63bcf4f1b756bfe1d699e82c8c54f0497662899d7f91dfa8eac1308ef4da2"
+      }
+    },
+    {
+      "slug": "brasil-props-hidrometro",
+      "title": "Cavalete de hidrômetro",
+      "category": "3d",
+      "group": "props",
+      "author": "Kayque Rotondo",
+      "sourceUrl": "https://github.com/kayquer/kit-props-brasil-lowpoly/blob/8a819120681844b09b3793d311037156669e93f8/models/tecnologia/hidrometro.glb",
+      "sourceAsset": "models/tecnologia/hidrometro.glb",
+      "sourceGitBlob": "5b5adeb270450334261c8a3c6adcebfd60a31df8",
+      "sourceSha256": "a52c00162d50133e0559936ec7267fafcb6d10dcefb108a50263b94666677d1e",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "upstreamLicenseUrl": "https://github.com/kayquer/kit-props-brasil-lowpoly/blob/8a819120681844b09b3793d311037156669e93f8/LICENSE",
+      "triangleCount": 80,
+      "geometrySha256": "93e7bde7c1b7cb92204b77119917a7261eb25082576d10a592492a0ff7da99e6",
+      "normalizedShapeSha256": "eb4bce69d2da8cdc2d569bc8756b059c7c0c92591223237758a78ede3e347f63",
+      "nearestSilhouette": {
+        "similarity": 0.4822,
+        "key": "props/rua/tanque_lavar"
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/fauna-e-props-brasil-cc0/props.zip",
+        "offset": 65696,
+        "compressed": 1933,
+        "method": 8,
+        "bytes": 8020,
+        "sha256": "a52c00162d50133e0559936ec7267fafcb6d10dcefb108a50263b94666677d1e"
+      }
+    },
+    {
+      "slug": "brasil-props-pluviometro",
+      "title": "Pluviômetro de poste",
+      "category": "3d",
+      "group": "props",
+      "author": "Kayque Rotondo",
+      "sourceUrl": "https://github.com/kayquer/kit-props-brasil-lowpoly/blob/8a819120681844b09b3793d311037156669e93f8/models/tecnologia/pluviometro.glb",
+      "sourceAsset": "models/tecnologia/pluviometro.glb",
+      "sourceGitBlob": "89b986d97a437c9902fa0efc23cf8e467eee0354",
+      "sourceSha256": "5b19e22fc15b6be1483a6900b6e101f7d79e03d1620da351b42881933b1c2cb9",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "upstreamLicenseUrl": "https://github.com/kayquer/kit-props-brasil-lowpoly/blob/8a819120681844b09b3793d311037156669e93f8/LICENSE",
+      "triangleCount": 88,
+      "geometrySha256": "ce02fb40c7a80c6c76cb36b69bcfe0578b2cd48e4ca8ecbf3561a781ce43ec18",
+      "normalizedShapeSha256": "8122f75de726a604e64caffb4024be6062a159c4b396d9f0afca115360de3831",
+      "nearestSilhouette": {
+        "similarity": 0.5736,
+        "key": "props/fauna/ninho_joao_de_barro"
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/fauna-e-props-brasil-cc0/props.zip",
+        "offset": 67687,
+        "compressed": 1959,
+        "method": 8,
+        "bytes": 8676,
+        "sha256": "5b19e22fc15b6be1483a6900b6e101f7d79e03d1620da351b42881933b1c2cb9"
+      }
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+[
+  {
+    "slug": "blueice-mapa-galeria-anelar-atrios-roblox",
+    "category": "maps",
+    "mapStyle": "Arquitetura expositiva anelar em três níveis",
+    "author": "blueice9191",
+    "license": "MIT",
+    "sourceUrl": "https://github.com/blueice9191/virtual-gallery/blob/5da301f8d8ffcc0e0832c89732c901d8c0823a99/src/building.js",
+    "licenseEvidence": "https://github.com/blueice9191/virtual-gallery/blob/5da301f8d8ffcc0e0832c89732c901d8c0823a99/LICENSE",
+    "sourceCredits": "https://github.com/blueice9191/virtual-gallery/blob/5da301f8d8ffcc0e0832c89732c901d8c0823a99/README.md#architecture",
+    "sourceFiles": [
+      {
+        "path": "src/building.js",
+        "url": "https://github.com/blueice9191/virtual-gallery/blob/5da301f8d8ffcc0e0832c89732c901d8c0823a99/src/building.js",
+        "commit": "5da301f8d8ffcc0e0832c89732c901d8c0823a99",
+        "sha256": "9872ea189238d3ddcceb7548493f7febe61330f25c27eac33c6cf5872a035167",
+        "gitBlobSha1": "9fd1828851954c5e753435e00add80acb8bca797",
+        "bytes": 8493
+      },
+      {
+        "path": "src/fixtures.js",
+        "url": "https://github.com/blueice9191/virtual-gallery/blob/5da301f8d8ffcc0e0832c89732c901d8c0823a99/src/fixtures.js",
+        "commit": "5da301f8d8ffcc0e0832c89732c901d8c0823a99",
+        "sha256": "47656ba9a01f6c9e4c047c23af0448c4bedac4805d4216a1ea4a72b32711f5f9",
+        "gitBlobSha1": "b1b0b3299959953bd399b1477bed1574440b71dd",
+        "bytes": 4223
+      },
+      {
+        "path": "src/world.js",
+        "url": "https://github.com/blueice9191/virtual-gallery/blob/5da301f8d8ffcc0e0832c89732c901d8c0823a99/src/world.js",
+        "commit": "5da301f8d8ffcc0e0832c89732c901d8c0823a99",
+        "sha256": "3c6b9427e2f14441c6bd838c516ae3fe349b6080b86e4a12d7de45a8e3a1e1c6",
+        "gitBlobSha1": "82ff434b102be21faef408256c75702382c0dbff",
+        "bytes": 9319
+      },
+      {
+        "path": "LICENSE",
+        "url": "https://github.com/blueice9191/virtual-gallery/blob/5da301f8d8ffcc0e0832c89732c901d8c0823a99/LICENSE",
+        "commit": "5da301f8d8ffcc0e0832c89732c901d8c0823a99",
+        "sha256": "53e7dccb083bf27288a6dea03054fb172ec4fc29641ebbaa57eb579246d0abfe",
+        "gitBlobSha1": "f9737ea22240a0a5f72f689bcfe05cf5c48eed66",
+        "bytes": 1068
+      },
+      {
+        "path": "README.md",
+        "url": "https://github.com/blueice9191/virtual-gallery/blob/5da301f8d8ffcc0e0832c89732c901d8c0823a99/README.md",
+        "commit": "5da301f8d8ffcc0e0832c89732c901d8c0823a99",
+        "sha256": "958342879def8e3e6770fd9e1c9aa228127331880c23d9d65e422688c289e19f",
+        "gitBlobSha1": "a4ea6da6b1a9ae7373e8c3bcb8b0f8cb9c39e512",
+        "bytes": 11763
+      }
+    ],
+    "roomCounts": [
+      12,
+      12,
+      6
+    ],
+    "floorCount": 3,
+    "sourceCentralSides": 12,
+    "doorCount": 66,
+    "stairs": 64,
+    "scaleStudsPerUnit": 4,
+    "partCount": 1408,
+    "bounds": [
+      [
+        -92.4250063,
+        92.4250063
+      ],
+      [
+        -1.04,
+        72.0
+      ],
+      [
+        -92.4250063,
+        92.4250063
+      ]
+    ],
+    "geometrySha256": "0b10a3794106bb0cf9a94664b10ec7bf5ff00c9542d8db298ba9b4eadf5f027c",
+    "sourceScope": "Conversão geométrica da planta e dados analíticos da galeria MIT, não do site executável. Pisos aproximados em faixas, parede e escadas em Parts. Sem decoração externa, sem playtest.",
+    "file": "/assets/files/galeria-anelar-blueice/blueice-mapa-galeria-anelar-atrios-roblox.zip",
+    "preview": "/assets/files/galeria-anelar-blueice/blueice-mapa-galeria-anelar-atrios-roblox.png",
+    "bytes": 41631,
+    "sha256": "a90c05ed67054a225bcdfad8a5f293c93a515eafcf290c23c45a7f5a199e5b54",
+    "previewSha256": "82d91c2897c49a61b67cd22b996f79dd9742d577e1df1aa0b13b65838990efbf",
+    "memberSha256": {
+      "Mapa.rbxmx": "0b10a3794106bb0cf9a94664b10ec7bf5ff00c9542d8db298ba9b4eadf5f027c",
+      "Planta.json": "ab97a66b09b53793eb22207e81c94804a7162e6f154219c3b17599c76e323f67",
+      "LICENSE.txt": "53e7dccb083bf27288a6dea03054fb172ec4fc29641ebbaa57eb579246d0abfe",
+      "ORIGEM-E-USO.md": "b85a389e8a9abe2ee83ff96632aa178d226756ae6ab4b019c5c0255f6a1121a9"
+    }
+  }
+]

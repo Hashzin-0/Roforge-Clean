@@ -1,0 +1,259 @@
+{
+  "schemaVersion": 1,
+  "verification": {
+    "baseline": "6f92145040d91c7ffc2b305118ea9905300afc8f",
+    "sfxCatalogRows": 261,
+    "historyTitlesDecoded": 187,
+    "historyFilesDecoded": 242,
+    "method": "Fonte, evento e tomada conferidos no catálogo; confronto de SHA-256 dos originais, PCM mono a 16 kHz, envelope RMS em 45 janelas e bandas de energia espectral. Só compara os arquivos recuperados; nenhum arquivo foi executado.",
+    "studio": "OGG Vorbis mono ou estéreo <=48 kHz, decodificação integral, API e integridade verificadas. Sem AssetId, upload ou playtest."
+  },
+  "items": [
+    {
+      "slug": "foley-oficios-transporte-tabua-lavar",
+      "title": "Tábua de lavar roupa",
+      "tag": "lavanderia",
+      "usage": "Acione o atrito repetido quando o personagem esfrega roupa em uma lavanderia de época.",
+      "originalTitle": "WWS_Washboard.ogg",
+      "author": "Work With Sounds / Konrad Gutkowski",
+      "recordist": "Konrad Gutkowski; Claudia Bluck",
+      "authorUrl": "https://commons.wikimedia.org/wiki/Category:Audio_files_from_Work_With_Sounds",
+      "source": "https://commons.wikimedia.org/wiki/File:WWS_Washboard.ogg",
+      "sourceMedia": "https://upload.wikimedia.org/wikipedia/commons/f/f8/WWS_Washboard.ogg",
+      "originPage": "http://www.workwithsounds.eu/sound/konrad-gutkowski-52/",
+      "license": "CC-BY-4.0",
+      "licenseEvidence": "https://creativecommons.org/licenses/by/4.0/",
+      "pageSha256": "b78ceb6359fe99b3777971ab9bd79df53cd006c180551ac056fd2f832cacb684",
+      "sha256": "bf3d6ebfba4cb76c077afc2e77a88a79348b15ef8d58c33073faeb4f5ee7fd47",
+      "bytes": 423473,
+      "path": "/assets/files/foley-oficios-transporte/foley-oficios-transporte-tabua-lavar.ogg",
+      "rate": 44100,
+      "channels": 2,
+      "duration": 30.3455625,
+      "pcm16kSha256": "0fa81750ba08249d59dc203056bcd8c068cc698e239a4b101bf55df0c097648a",
+      "nearest": [
+        {
+          "similarity": 0.8488,
+          "slug": "garsipal-cidade-futurista"
+        },
+        {
+          "similarity": 0.83794,
+          "slug": "oga-audio-lareira-lenha"
+        },
+        {
+          "similarity": 0.80286,
+          "slug": "foley-oficios-transporte-prensa-calcados"
+        },
+        {
+          "similarity": 0.77811,
+          "slug": "garsipal-mundo-alienigena"
+        }
+      ]
+    },
+    {
+      "slug": "foley-oficios-transporte-prensa-calcados",
+      "title": "Prensa de sapateiro",
+      "tag": "oficina",
+      "usage": "Associe os acionamentos da prensa à fixação da sola em um simulador de sapataria.",
+      "originalTitle": "WWS_Shoemakerspress.ogg",
+      "author": "Work With Sounds / Werstas",
+      "recordist": "Sami Laaksonen",
+      "authorUrl": "https://commons.wikimedia.org/wiki/Category:Audio_files_from_Work_With_Sounds",
+      "source": "https://commons.wikimedia.org/wiki/File:WWS_Shoemakerspress.ogg",
+      "sourceMedia": "https://upload.wikimedia.org/wikipedia/commons/4/42/WWS_Shoemakerspress.ogg",
+      "originPage": "http://www.workwithsounds.eu/sound/shoemakers-press/",
+      "license": "CC-BY-4.0",
+      "licenseEvidence": "https://creativecommons.org/licenses/by/4.0/",
+      "pageSha256": "d0f66c3b642624a3441535f69530925445b9efa28733c1eed93b1dc348e4b16b",
+      "sha256": "d1af625221c5b8cf0b4b9f58405e364a1427b7116b734cb28b9853f9b31c0651",
+      "bytes": 307735,
+      "path": "/assets/files/foley-oficios-transporte/foley-oficios-transporte-prensa-calcados.ogg",
+      "rate": 44100,
+      "channels": 2,
+      "duration": 31.751875,
+      "pcm16kSha256": "0701686f0ca7ee83fa0a2202f860492b8119df903cebe60c61a3dfae0bad8e5e",
+      "nearest": [
+        {
+          "similarity": 0.83385,
+          "slug": "garsipal-cidade-futurista"
+        },
+        {
+          "similarity": 0.80286,
+          "slug": "foley-oficios-transporte-tabua-lavar"
+        },
+        {
+          "similarity": 0.80193,
+          "slug": "oga-audio-lareira-lenha"
+        },
+        {
+          "similarity": 0.78117,
+          "slug": "garsipal-mundo-alienigena"
+        }
+      ]
+    },
+    {
+      "slug": "foley-oficios-transporte-cancela-ferroviaria",
+      "title": "Cancela ferroviária subindo",
+      "tag": "ferrovia",
+      "usage": "Sincronize o mecanismo de manivela com a abertura da passagem de nível, não com a chegada do trem.",
+      "originalTitle": "WWS_Level-crossingbarrier8211Lifting.ogg",
+      "author": "Work With Sounds / Technical Museum of Slovenia",
+      "recordist": "Boštjan Troha",
+      "authorUrl": "https://commons.wikimedia.org/wiki/Category:Audio_files_from_Work_With_Sounds",
+      "source": "https://commons.wikimedia.org/wiki/File:WWS_Level-crossingbarrier8211Lifting.ogg",
+      "sourceMedia": "https://upload.wikimedia.org/wikipedia/commons/3/3b/WWS_Level-crossingbarrier8211Lifting.ogg",
+      "originPage": "http://www.workwithsounds.eu/sound/level-crossing-barrier-lifting/",
+      "license": "CC-BY-4.0",
+      "licenseEvidence": "https://creativecommons.org/licenses/by/4.0/",
+      "pageSha256": "d3ff163ea2155346c419b209597dbcb8fe58d3f62379f4111dc353d988ea80fe",
+      "sha256": "d2f11a89725e77902783e5d2edfab741acd73f1952785597fb3fd68b052f5e02",
+      "bytes": 303527,
+      "path": "/assets/files/foley-oficios-transporte/foley-oficios-transporte-cancela-ferroviaria.ogg",
+      "rate": 48000,
+      "channels": 2,
+      "duration": 24.344,
+      "pcm16kSha256": "ae3b9e04cc67cd958fe97865f836bfd7fe8c5a1670c5711c54309bbf98ee3105",
+      "nearest": [
+        {
+          "similarity": 0.77111,
+          "slug": "bigsoundbank-sfx-talha-corrente"
+        },
+        {
+          "similarity": 0.66572,
+          "slug": "oga-audio-chuva-janela"
+        },
+        {
+          "similarity": 0.6617,
+          "slug": "foley-lazer-moedor-cafe"
+        },
+        {
+          "similarity": 0.62951,
+          "slug": "garsipal-insetos-alienigenas"
+        }
+      ]
+    },
+    {
+      "slug": "foley-oficios-transporte-ordenha-manual",
+      "title": "Ordenha manual em balde",
+      "tag": "fazenda",
+      "usage": "Acompanhe a coleta de leite em um minijogo de fazenda usando o som do líquido atingindo o balde.",
+      "originalTitle": "WWS_Handmilking.ogg",
+      "author": "Work With Sounds / Technical Museum of Slovenia",
+      "recordist": "Boštjan Troha",
+      "authorUrl": "https://commons.wikimedia.org/wiki/Category:Audio_files_from_Work_With_Sounds",
+      "source": "https://commons.wikimedia.org/wiki/File:WWS_Handmilking.ogg",
+      "sourceMedia": "https://upload.wikimedia.org/wikipedia/commons/9/91/WWS_Handmilking.ogg",
+      "originPage": "http://www.workwithsounds.eu/sound/hand-milking/",
+      "license": "CC-BY-4.0",
+      "licenseEvidence": "https://creativecommons.org/licenses/by/4.0/",
+      "pageSha256": "fa1e717743cced729e9626db44927e7a6c8b268163a41a764fe38553de0a7a21",
+      "sha256": "46d87726c0f333e8db46c5ccd792a1e5960b5edbd627db4bfa2739842fa8311c",
+      "bytes": 1008007,
+      "path": "/assets/files/foley-oficios-transporte/foley-oficios-transporte-ordenha-manual.ogg",
+      "rate": 48000,
+      "channels": 2,
+      "duration": 75.1506875,
+      "pcm16kSha256": "a761972dc213713f61bbe09ffd8b5e15c285edf99412c17a475d2035b0015610",
+      "nearest": [
+        {
+          "similarity": 0.75368,
+          "slug": "foley-oficios-transporte-fole-manual"
+        },
+        {
+          "similarity": 0.71076,
+          "slug": "foley-registros-cascalho-submerso"
+        },
+        {
+          "similarity": 0.55757,
+          "slug": "foley-cotidiano-filme-35mm"
+        },
+        {
+          "similarity": 0.55594,
+          "slug": "oga-audio-vento-puredata"
+        }
+      ]
+    },
+    {
+      "slug": "foley-oficios-transporte-fole-manual",
+      "title": "Fole manual de oficina",
+      "tag": "forja",
+      "usage": "Use o ruído do ar como retorno ao movimentar o fole de uma forja decorativa ou artesanal.",
+      "originalTitle": "WWS_Smithyblacksmithbellows1.ogg",
+      "author": "Work With Sounds / Museum of Municipal Engineering",
+      "recordist": "Monika Widzicka",
+      "authorUrl": "https://commons.wikimedia.org/wiki/Category:Audio_files_from_Work_With_Sounds",
+      "source": "https://commons.wikimedia.org/wiki/File:WWS_Smithyblacksmithbellows1.ogg",
+      "sourceMedia": "https://upload.wikimedia.org/wikipedia/commons/c/c4/WWS_Smithyblacksmithbellows1.ogg",
+      "originPage": "http://www.workwithsounds.eu/sound/smithy-blacksmith-bellows-1/",
+      "license": "CC-BY-4.0",
+      "licenseEvidence": "https://creativecommons.org/licenses/by/4.0/",
+      "pageSha256": "14bb81852872616299c7fcd064ea418787043aaff1afa12f6475acc5c6e04f29",
+      "sha256": "f0cb38fea086a2f7c9cc6404b14b99513db6dafae573e05fb6d80a8a946fc7c4",
+      "bytes": 597043,
+      "path": "/assets/files/foley-oficios-transporte/foley-oficios-transporte-fole-manual.ogg",
+      "rate": 44100,
+      "channels": 1,
+      "duration": 70.9268125,
+      "pcm16kSha256": "dbe2bd1da718673989bf5c6fb053d94f05fd7aded798ab1929c8de93cb2d5e18",
+      "nearest": [
+        {
+          "similarity": 0.75368,
+          "slug": "foley-oficios-transporte-ordenha-manual"
+        },
+        {
+          "similarity": 0.75329,
+          "slug": "oga-audio-vento-puredata"
+        },
+        {
+          "similarity": 0.63992,
+          "slug": "foley-cotidiano-filme-35mm"
+        },
+        {
+          "similarity": 0.62344,
+          "slug": "foley-registros-cascalho-submerso"
+        }
+      ]
+    },
+    {
+      "slug": "foley-oficios-transporte-buzina-ferroviaria",
+      "title": "Buzina de locomotiva a diesel",
+      "tag": "ferrovia",
+      "usage": "Use o aviso sonoro num mapa ferroviário quando a composição se aproxima de uma passagem.",
+      "originalTitle": "Prime_PM-920.ogg",
+      "author": "HarveyHenkelmann",
+      "recordist": "HarveyHenkelmann",
+      "authorUrl": "https://commons.wikimedia.org/wiki/User:HarveyHenkelmann",
+      "source": "https://commons.wikimedia.org/wiki/File:Prime_PM-920.ogg",
+      "sourceMedia": "https://upload.wikimedia.org/wikipedia/commons/7/74/Prime_PM-920.ogg",
+      "originPage": "https://commons.wikimedia.org/wiki/File:Prime_PM-920.ogg",
+      "license": "CC0-1.0",
+      "licenseEvidence": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "pageSha256": "89e4d23d32ab254a8e811391f3d0c4827958204ac0f21614b0fcff8aceea0265",
+      "sha256": "fabcf8aa4605dcf7ce2f8aafc266700f0556019b7a2869b645b01c52b9c1f4c2",
+      "bytes": 319194,
+      "path": "/assets/files/foley-oficios-transporte/foley-oficios-transporte-buzina-ferroviaria.ogg",
+      "rate": 44100,
+      "channels": 2,
+      "duration": 20.1085,
+      "pcm16kSha256": "00f5c1ba3c0ac327d6f46c25ff53c3af83c7073f66e672e731bdaad0790bc426",
+      "nearest": [
+        {
+          "similarity": 0.62261,
+          "slug": "foley-cotidiano-impressora"
+        },
+        {
+          "similarity": 0.62168,
+          "slug": "foleykit-nature-beach-night"
+        },
+        {
+          "similarity": 0.61698,
+          "slug": "foley-oficios-transporte-cancela-ferroviaria"
+        },
+        {
+          "similarity": 0.54452,
+          "slug": "garsipal-insetos-alienigenas"
+        }
+      ]
+    }
+  ]
+}

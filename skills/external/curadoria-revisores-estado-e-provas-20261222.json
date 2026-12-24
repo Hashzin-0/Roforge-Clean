@@ -1,0 +1,214 @@
+{
+  "schemaVersion": 1,
+  "reviewedAt": "2026-12-22",
+  "language": "pt-BR",
+  "artifactType": "text-only-curated-agent-profiles",
+  "basis": "PR #78, 6b461cd",
+  "catalogProfiles": [
+    {
+      "slug": "ivar-revisor-referencias-funcoes-luau",
+      "license": "MIT",
+      "scope": "roblox",
+      "sourceLanguage": "en",
+      "upstreamRepo": "ivar-anon/roblox-dev",
+      "upstreamCommit": "f598f4cd62cc7ead1599d24301e90b6a8ea4b807",
+      "sourceUrl": "https://github.com/ivar-anon/roblox-dev/blob/f598f4cd62cc7ead1599d24301e90b6a8ea4b807/agents/roblox-reviewer.md#L51-L56",
+      "sourcePath": "agents/roblox-reviewer.md#L51-L56",
+      "licenseUrl": "https://github.com/ivar-anon/roblox-dev/blob/f598f4cd62cc7ead1599d24301e90b6a8ea4b807/LICENSE",
+      "sourceGitBlobSha1": "eb518824a945ee43e9f56181807b22ce34c75dab",
+      "sourceSha256": "cbbe683644ed003922e3ce9b36408d1b815ffd863d0efbf46791e81878494013",
+      "sourceFragmentSha256": "497c5881de13a6909ad8e816f8de2e9aadf79e7081d40383ed228071f6d80fa9",
+      "copyright": "Copyright (c) 2026 Ivar",
+      "qualityMarker": "Tabela de vínculo léxico",
+      "functionalDedup": {
+        "compared": [
+          "jashan-revisor-ausencia-valores-ui",
+          "roagent-revisor-contextos-edicao-sessao",
+          "fog-roblox-luau-gameplay-programmer"
+        ],
+        "uniqueContract": "Revisa identidade léxica e ordem da inicialização; não trata valores da tela, contextos de execução ou implementação genérica de gameplay."
+      },
+      "lexicalDedup": {
+        "legacyAgentFilesChecked": 86,
+        "legacyTrigramJaccard": 0.0039,
+        "closestLexical": "stahura-revisor-jornadas-alcancaveis"
+      },
+      "files": {
+        "AGENT.md": "16b84dd0d05a0860c71ab788067bf5b095494c7eb4fe3b2fd0d9f10456a4e9b6",
+        "LICENSE.txt": "d27129eee3dcd5fa7079162810fd133ecb669c1aab287c8245ee0d42e0052c8f",
+        "SOURCE.md": "388511c82eba6e4d645a89f79573178aed8cf0d6f33aa008c2238e22d3acffd9"
+      }
+    },
+    {
+      "slug": "ivar-revisor-persistencia-falha-ausencia",
+      "license": "MIT",
+      "scope": "roblox",
+      "sourceLanguage": "en",
+      "upstreamRepo": "ivar-anon/roblox-dev",
+      "upstreamCommit": "f598f4cd62cc7ead1599d24301e90b6a8ea4b807",
+      "sourceUrl": "https://github.com/ivar-anon/roblox-dev/blob/f598f4cd62cc7ead1599d24301e90b6a8ea4b807/agents/roblox-reviewer.md#L29-L38",
+      "sourcePath": "agents/roblox-reviewer.md#L29-L38",
+      "licenseUrl": "https://github.com/ivar-anon/roblox-dev/blob/f598f4cd62cc7ead1599d24301e90b6a8ea4b807/LICENSE",
+      "sourceGitBlobSha1": "eb518824a945ee43e9f56181807b22ce34c75dab",
+      "sourceSha256": "cbbe683644ed003922e3ce9b36408d1b815ffd863d0efbf46791e81878494013",
+      "sourceFragmentSha256": "0161f76551ecd1e73cee94cf26666ef264b861b2652810123ca0b101edc33dfa",
+      "copyright": "Copyright (c) 2026 Ivar",
+      "qualityMarker": "Matriz de autorização de gravação",
+      "functionalDedup": {
+        "compared": [
+          "fog-roblox-datastore-architect",
+          "arcade-revisor-retomada-progresso",
+          "jashan-revisor-ausencia-valores-ui"
+        ],
+        "uniqueContract": "Prova a condição de gravação em cada estado de leitura de dados; não projeta a arquitetura, nem avalia a aparência da retomada ou ausências na UI."
+      },
+      "lexicalDedup": {
+        "legacyAgentFilesChecked": 86,
+        "legacyTrigramJaccard": 0.0039,
+        "closestLexical": "stahura-revisor-jornadas-alcancaveis"
+      },
+      "files": {
+        "AGENT.md": "1a1045550ebe22965d514b1900ec53a5f48adc401491478355273c5072882063",
+        "LICENSE.txt": "d27129eee3dcd5fa7079162810fd133ecb669c1aab287c8245ee0d42e0052c8f",
+        "SOURCE.md": "0e61663bd9c629d577c1fbc5ca4fd4ba8978ae7f676a518bd5b5ea23f0984f65"
+      }
+    },
+    {
+      "slug": "playtester-revisor-bases-tempo",
+      "license": "MIT",
+      "scope": "jogos",
+      "sourceLanguage": "en",
+      "upstreamRepo": "Preponderous-Software/playtester",
+      "upstreamCommit": "408a4342211207346341c8ac64b82362abd8287c",
+      "sourceUrl": "https://github.com/Preponderous-Software/playtester/blob/408a4342211207346341c8ac64b82362abd8287c/src/playtester/agents/aggregate.py#L78-L116",
+      "sourcePath": "src/playtester/agents/aggregate.py#L78-L116",
+      "licenseUrl": "https://github.com/Preponderous-Software/playtester/blob/408a4342211207346341c8ac64b82362abd8287c/LICENSE",
+      "sourceGitBlobSha1": "8dabd6541215d09cd1cea49a3b3a1376a0d3d63b",
+      "sourceSha256": "f841ba93a13e0dfbf33ac6a13f0ed06f3cb509d4010b4e5aada80c1c65dc23c9",
+      "sourceFragmentSha256": "5284b53c150fbefb6c98d24158e82c3b25627dcfdde4711bd9e3dcbc69c5dba4",
+      "copyright": "Copyright (c) 2025-2026 Daniel McCoy Stephenson",
+      "qualityMarker": "Quadro de bases de tempo",
+      "functionalDedup": {
+        "compared": [
+          "mrcalderon-telemetry-analyst",
+          "nixera-revisor-cobertura-contagem",
+          "tencent-revisor-frescor-evidencias"
+        ],
+        "uniqueContract": "Normaliza explicitamente relógios e marcos, não coleta telemetria, não mede cobertura de casos e não decide validade só pelo SHA."
+      },
+      "lexicalDedup": {
+        "legacyAgentFilesChecked": 86,
+        "legacyTrigramJaccard": 0.00231,
+        "closestLexical": "nixera-revisor-cobertura-contagem"
+      },
+      "files": {
+        "AGENT.md": "d3753c0e42f56da85f916c606de1c11c64d79972f483a0dfcefde235633fb656",
+        "LICENSE.txt": "4b3369408c35f2f311e519c0fbba4c42c9b50404de4f2ace158019b91c8da4d0",
+        "SOURCE.md": "2d95e9daf6ee3be60494b73ca461cedeb69c5be9a105bd0c30dccd0dd8cc75ec"
+      }
+    },
+    {
+      "slug": "hessel-revisor-ensino-item-chave",
+      "license": "MIT",
+      "scope": "jogos",
+      "sourceLanguage": "en",
+      "upstreamRepo": "Hessel-It-Solutions/claude-game-factory",
+      "upstreamCommit": "30c173096ceec9c6e6c1da7aff813e604e7f361f",
+      "sourceUrl": "https://github.com/Hessel-It-Solutions/claude-game-factory/blob/30c173096ceec9c6e6c1da7aff813e604e7f361f/plugins/game-factory/skills/gf-rpg-review/SKILL.md#L44-L54",
+      "sourcePath": "plugins/game-factory/skills/gf-rpg-review/SKILL.md#L44-L54",
+      "licenseUrl": "https://github.com/Hessel-It-Solutions/claude-game-factory/blob/30c173096ceec9c6e6c1da7aff813e604e7f361f/LICENSE",
+      "sourceGitBlobSha1": "63bcfc7e51670871d09be7bf625451095a599680",
+      "sourceSha256": "077add1d3aec2a9e33bc6949a40217eeb9a2530f91540d9cbcd30e8acb1f9810",
+      "sourceFragmentSha256": "34a786212619acf730ee6d5afb36bddba93208a5b317e3b874f5bed0cddf18dd",
+      "copyright": "Copyright (c) 2026 Hessel IT Solutions and the claude-game-factory contributors",
+      "qualityMarker": "Cadeia de aprendizagem do item",
+      "functionalDedup": {
+        "compared": [
+          "fog-roblox-level-designer",
+          "stahura-revisor-jornadas-alcancaveis",
+          "arcade-revisor-hipotese-diversao"
+        ],
+        "uniqueContract": "Rastreia aprendizagem de uma função específica entre salas; um trajeto mecanicamente alcançável ou uma hipótese testável não prova que a ação foi ensinada."
+      },
+      "lexicalDedup": {
+        "legacyAgentFilesChecked": 86,
+        "legacyTrigramJaccard": 0.00238,
+        "closestLexical": "mrcalderon-reconciliacao-movimento-review"
+      },
+      "files": {
+        "AGENT.md": "77335a9a10ec687641a5c5e5098929aca0b463536c0296b3399761793067c0fb",
+        "LICENSE.txt": "1e8230769ddf6bf64554dc1721400ea8e8fca3a185c8532924a1c32e772b7a9c",
+        "SOURCE.md": "205da001eb6f55641ea2b506d1d141bee725e7b43a7d8a3f8140d95ea3b6a920"
+      }
+    },
+    {
+      "slug": "gamestudio-revisor-consequencias-escolhas",
+      "license": "Apache-2.0",
+      "scope": "jogos",
+      "sourceLanguage": "en",
+      "upstreamRepo": "schmoenraad/godot-gamestudio",
+      "upstreamCommit": "9cab0e3b2ab3934e29d5735070657d78e91c253d",
+      "sourceUrl": "https://github.com/schmoenraad/godot-gamestudio/blob/9cab0e3b2ab3934e29d5735070657d78e91c253d/agents/godot-narrative-editor.md#L7-L10",
+      "sourcePath": "agents/godot-narrative-editor.md#L7-L10",
+      "licenseUrl": "https://github.com/schmoenraad/godot-gamestudio/blob/9cab0e3b2ab3934e29d5735070657d78e91c253d/LICENSE",
+      "sourceGitBlobSha1": "945c7862107143b3f014cf959393ae278db63782",
+      "sourceSha256": "d8c703481691012ddd62f1472843591a3008d90dd038ed8cc2af2b7c8a9829bb",
+      "sourceFragmentSha256": "82876853ad025818b90c8b5d1666cf681fd45b62792745b413260b3ce4e62045",
+      "copyright": "Copyright 2026 Godot Gamestudio contributors",
+      "qualityMarker": "Tabela de promessa e consequência",
+      "functionalDedup": {
+        "compared": [
+          "donchitos-writer",
+          "fog-revisor-canone-regioes",
+          "freakling-revisor-desvio-jogo-entregue"
+        ],
+        "uniqueContract": "Não escreve falas ou edita o cânone; acompanha a consequência específica que duas opções oferecem e distingue reconvergência legítima de falsa promessa."
+      },
+      "lexicalDedup": {
+        "legacyAgentFilesChecked": 86,
+        "legacyTrigramJaccard": 0.00377,
+        "closestLexical": "rgblox-revisor-leitura-material-pbr"
+      },
+      "files": {
+        "AGENT.md": "371b36c2b1e9d5f0bdd964f578825657c22835222df8c9a65de06f05ca3c59ad",
+        "LICENSE.txt": "4a45d351e96edd5bd5e08326075d8d78b5e60cc97e129cdce48d3d17041a3bc4",
+        "SOURCE.md": "d5f27ce470fda718e6192df07011f9954bd656266d6918e4cd471e1518863cbd",
+        "NOTICE.txt": "fbf8e7fd9d79c1ad2e645ce888f54ed68c37a74733cfbe75988f0f82814d5961"
+      }
+    },
+    {
+      "slug": "yamazaki-revisor-aparencia-interativa",
+      "license": "MIT",
+      "scope": "jogos",
+      "sourceLanguage": "en (com seção de entrada em ja-JP)",
+      "upstreamRepo": "kotaroyamazaki/godot-agent-kit",
+      "upstreamCommit": "7d2c791d36b010284d7b1df64e53207175e4b85c",
+      "sourceUrl": "https://github.com/kotaroyamazaki/godot-agent-kit/blob/7d2c791d36b010284d7b1df64e53207175e4b85c/skills/playtest/SKILL.md#L46-L69",
+      "sourcePath": "skills/playtest/SKILL.md#L46-L69",
+      "licenseUrl": "https://github.com/kotaroyamazaki/godot-agent-kit/blob/7d2c791d36b010284d7b1df64e53207175e4b85c/LICENSE",
+      "sourceGitBlobSha1": "163d14d764ac586e919720e586d79f8a36d1a681",
+      "sourceSha256": "2dcab8ba39b8144e39dee23e78983b5abb99784b047a0aeeadde3a266385a722",
+      "sourceFragmentSha256": "57ceae972f9b3774382b130d5a1465f68e55936edd24aa96ef8ab658788ab6a2",
+      "copyright": "Copyright (c) 2026 Kotaro Yamazaki",
+      "qualityMarker": "Triângulo de pista, ação e resposta",
+      "functionalDedup": {
+        "compared": [
+          "izzy-revisor-estados-interativos",
+          "stahura-revisor-calibracao-visual-cega",
+          "gatekeeper-revisor-observaveis-qa"
+        ],
+        "uniqueContract": "Distingue pista visual que convida ao primeiro toque de feedback após o toque; não pontua estilo ou revisa cobertura geral do teste."
+      },
+      "lexicalDedup": {
+        "legacyAgentFilesChecked": 86,
+        "legacyTrigramJaccard": 0.00396,
+        "closestLexical": "andrian-revisor-montagem-interface"
+      },
+      "files": {
+        "AGENT.md": "3f07dae58ddf12d54f38f34d6313582936b56bb342d80b36a780b710ce7fddac",
+        "LICENSE.txt": "fd1db93bb03ad32e608995431e310531d9715ba7ab52645a74934c5faed78075",
+        "SOURCE.md": "bd810fb52fc63f05c3f2c266a3ae8f587daba34a7b41009f7f01d1cb9c36de4d"
+      }
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "slug": "nexus-vr-interfaces-imersivas-roblox",
+  "title": "Nexus VR: interfaces imersivas e controle no Roblox",
+  "author": "TheNexusAvenger",
+  "license": "MIT",
+  "licenseEvidence": "https://github.com/TheNexusAvenger/Nexus-VR-Core/blob/c547d32102194475bffcf10b0dc539d7bfbe991a/LICENSE",
+  "sourceCommit": "c547d32102194475bffcf10b0dc539d7bfbe991a",
+  "sourceTree": "https://github.com/TheNexusAvenger/Nexus-VR-Core/tree/c547d32102194475bffcf10b0dc539d7bfbe991a/docs",
+  "notice": "Documentação do autor de Nexus VR sobre UI de tela para jogadores com e sem headset, separação da API de controle e contratos públicos de personagem/metadados. Este cofre reúne três documentos dos dois repositórios da suíte sob a mesma licença MIT, sem plugin, passo de instalação ou runtime.",
+  "evidenceOfScope": "https://github.com/TheNexusAvenger/Nexus-VR-Core/blob/c547d32102194475bffcf10b0dc539d7bfbe991a/LICENSE",
+  "sourceLicenseEvidence": [
+    "https://github.com/TheNexusAvenger/Nexus-VR-Character-Model/blob/c6e3ad0a2213539460d14f00282f1ad0160e957a/LICENSE",
+    "https://github.com/TheNexusAvenger/Nexus-VR-Core/blob/c547d32102194475bffcf10b0dc539d7bfbe991a/LICENSE"
+  ],
+  "sourceNoteCount": 3,
+  "documentFileCount": 5,
+  "accessoryFiles": 3,
+  "fileCount": 6,
+  "totalBytes": 20990,
+  "isTextOnly": true,
+  "draftVerificationZipSha256": "f178bda1abf4d9c404931504c6cb3929e6a83ee04b5f11bbfc8b5eead33dba59",
+  "draftVerificationZipBytes": 10219,
+  "notes": [
+    {
+      "path": "01 Interface espacial/screenguis.md",
+      "section": "01 Interface espacial",
+      "title": "ScreenGuis",
+      "author": "TheNexusAvenger",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/TheNexusAvenger/Nexus-VR-Core/blob/c547d32102194475bffcf10b0dc539d7bfbe991a/LICENSE",
+      "sourceUrl": "https://github.com/TheNexusAvenger/Nexus-VR-Core/blob/c547d32102194475bffcf10b0dc539d7bfbe991a/docs/screenguis.md",
+      "sourceCommit": "c547d32102194475bffcf10b0dc539d7bfbe991a",
+      "sourceBlobGitSha": "e1b1d84394e02824766d67e22c1ec9eca0990a95",
+      "sourceSha256": "f27c98268791008cbaa980b2e63b4f4bb07c9a175ae6d813a5098ffc3b28981e",
+      "sha256": "512c59a6892e38407ca36c8cf38046d8f154acb88f84ac5adf4907d75de7009e",
+      "bytes": 4429,
+      "contentKind": "official-library-documentation",
+      "language": "en",
+      "navigationalEdits": {
+        "exemplos preservados como texto": 2
+      },
+      "originalMetadata": {},
+      "referencesDeclared": [],
+      "creditedAuthor": null,
+      "originalOrigin": "official-library-documentation"
+    },
+    {
+      "path": "02 Contratos de personagem e input/api-design.md",
+      "section": "02 Contratos de personagem e input",
+      "title": "API Design",
+      "author": "TheNexusAvenger",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/TheNexusAvenger/Nexus-VR-Character-Model/blob/c6e3ad0a2213539460d14f00282f1ad0160e957a/LICENSE",
+      "sourceUrl": "https://github.com/TheNexusAvenger/Nexus-VR-Character-Model/blob/c6e3ad0a2213539460d14f00282f1ad0160e957a/docs/api-design.md",
+      "sourceCommit": "c6e3ad0a2213539460d14f00282f1ad0160e957a",
+      "sourceBlobGitSha": "d95779612430936567e0f08477f7aeeb8c3d17f7",
+      "sourceSha256": "fc4af7b3cdf2ef192e14bfcf9b20ff1cfd0917aa843f8ecf02976be370a38749",
+      "sha256": "3f9f99811e834b7ababa9d5b53d20457c4964517d9c3a86aed29b520b7bc06d4",
+      "bytes": 5188,
+      "contentKind": "official-library-documentation",
+      "language": "en",
+      "navigationalEdits": {
+        "links internos resolvidos": 2,
+        "embeds omitidos": 2
+      },
+      "originalMetadata": {},
+      "referencesDeclared": [],
+      "creditedAuthor": null,
+      "originalOrigin": "official-library-documentation"
+    },
+    {
+      "path": "02 Contratos de personagem e input/included-apis.md",
+      "section": "02 Contratos de personagem e input",
+      "title": "Included APIs",
+      "author": "TheNexusAvenger",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/TheNexusAvenger/Nexus-VR-Character-Model/blob/c6e3ad0a2213539460d14f00282f1ad0160e957a/LICENSE",
+      "sourceUrl": "https://github.com/TheNexusAvenger/Nexus-VR-Character-Model/blob/c6e3ad0a2213539460d14f00282f1ad0160e957a/docs/included-apis.md",
+      "sourceCommit": "c6e3ad0a2213539460d14f00282f1ad0160e957a",
+      "sourceBlobGitSha": "832a2218cf986bd04e406d7df0aec338bdbd4b43",
+      "sourceSha256": "b4fe41d61b043197baa198f2c3a171dfe9d2b03802bd9c89c9c80e8912f19c18",
+      "sha256": "8db1f631bd9de6c4a9184729b12c3e9c420be2b6a3eae335ec1e41d6a6c1f165",
+      "bytes": 6045,
+      "contentKind": "official-library-documentation",
+      "language": "en",
+      "navigationalEdits": {
+        "exemplos preservados como texto": 1
+      },
+      "originalMetadata": {},
+      "referencesDeclared": [],
+      "creditedAuthor": null,
+      "originalOrigin": "official-library-documentation"
+    }
+  ]
+}

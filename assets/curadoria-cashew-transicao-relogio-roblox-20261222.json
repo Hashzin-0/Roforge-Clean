@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "items": [
+    {
+      "slug": "cashew-transicao-relogio-quatro-setores-roblox",
+      "portOf": "gds-transicao-mascara-formas",
+      "category": "ui",
+      "author": "Cashew OldDew",
+      "authorUrl": "https://github.com/cashew-olddew",
+      "sourceUrl": "https://github.com/cashew-olddew/Universal-Transition-Shader/blob/b779db695690b6883ba31f0b285e57f76b209b00/transition.gdshader",
+      "sourceLicenseEvidence": "https://github.com/cashew-olddew/Universal-Transition-Shader/blob/b779db695690b6883ba31f0b285e57f76b209b00/LICENSE",
+      "authorPublication": "https://godotshaders.com/shader/universal-transition-shader/",
+      "sourceCommit": "b779db695690b6883ba31f0b285e57f76b209b00",
+      "historicalFork": "https://github.com/Chris-Baker/universal-transition-shader/blob/b779db695690b6883ba31f0b285e57f76b209b00/transition.gdshader",
+      "attributionBasis": "Original upstream repo + post by Cashew OldDew; pin source and license byte-identical to legacy fork.",
+      "license": "CC0-1.0",
+      "sourceSha256": "184bd2ed7fa92a0f2cbea0bb35ad5b1cb3d0e7c99cc252679317a063cadcbfe1",
+      "sourceLicenseSha256": "6d489af6292662d9e36d34ce49423784984a5f6e41d7b58f49b01264df59fa03",
+      "sourceGitBlob": "abc8431bde9fe80765ae9fd3a17643d12cd58991",
+      "sourceLicenseGitBlob": "1625c1793607996fcfc46420e8aa2f3d2b7efd1e",
+      "layout": {
+        "rows": 8,
+        "columns": 8,
+        "states": 64,
+        "width": 1024,
+        "height": 576,
+        "imageRectSize": [
+          112,
+          63
+        ],
+        "alphaProgress": "nondecreasing from fully clear to fully opaque"
+      },
+      "portability": {
+        "historicalEngine": "Godot 4",
+        "deliverable": "PNG alpha atlas for native Roblox ImageLabel",
+        "legacyRobloxCompatible": false,
+        "noUpstreamCode": true,
+        "StudioRuntimeTested": false,
+        "compatibleDeliverablesAdded": 1,
+        "newFamilyCount": 0,
+        "limits": [
+          "No automatic animation",
+          "Fixed four-sector geometry",
+          "Overlay, not modulating the underlying scene"
+        ]
+      },
+      "parameters": {
+        "sourceMode": "Clock",
+        "sourceTransitionType": 3,
+        "fromCenter": true,
+        "sectors": 4,
+        "sectorAngleRadians": 1.5707963267948966,
+        "rotationDegrees": 30,
+        "rotationConvention": "Godot original 2D matrix, UV y cresce para baixo",
+        "featherRadians": 0.06981317007977318,
+        "invert": false,
+        "gridSize": [
+          1,
+          1
+        ],
+        "progressBias": [
+          0,
+          0
+        ],
+        "sourceTexture": "opaque white",
+        "useTransitionTexture": false,
+        "sourceProgressReach": 1.0444444444444445,
+        "variant": "tintable overlay, reversed selection reveals",
+        "supersample": 4
+      },
+      "file": "/assets/files/cashew-relogio-quatro-setores-roblox/cashew-transicao-relogio-quatro-setores-roblox.zip",
+      "preview": "/assets/files/cashew-relogio-quatro-setores-roblox/cashew-transicao-relogio-quatro-setores-roblox.webp",
+      "sha256": "a5513d96411aac46c8ed0bafde4241e1eb4be1d2a040b3da9db5dc946da69ea8",
+      "bytes": 85181,
+      "previewSha256": "ae78fb01dad8b82589ffe53f478e7a088a0fdc139d9c516d29a26717e6e8744d",
+      "memberSha256": {
+        "AtlasRelogio.png": "1b61e380b68669142de793706925b3303d7504aeca1a1272b2c64796220170a4",
+        "Quadros.json": "6d815a079951dbf3a90fef0666760a68643f8bedcfae169f2cecb227bfb1200b",
+        "CC0-1.0.txt": "6d489af6292662d9e36d34ce49423784984a5f6e41d7b58f49b01264df59fa03",
+        "ORIGEM-E-USO.md": "772bcb813d5e64e2d370524c7261f14bbb84683bbea89c0d34eadb6409e360ff"
+      }
+    }
+  ]
+}

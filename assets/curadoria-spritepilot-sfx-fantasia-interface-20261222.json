@@ -1,0 +1,1114 @@
+{
+  "schemaVersion": 1,
+  "sourceInformation": {
+    "spritepilot": {
+      "author": "SpritePilot",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceIndex": "https://spritepilot.com/free-game-assets/sound-effects",
+      "sourceIndexSHA256": "cb899e9c6c310d493564da729f84146fcb1b52b86d5a46ac0fa226f65f435b94",
+      "rule": "AudioObject por efeito, licença CC0 explícita e link direto para OGG publicado na ficha.",
+      "creatorClaimUrl": "https://spritepilot.com/about",
+      "creatorClaimPageSHA256": "40d566d76cf9572c3818d5f48c181c1062591634e20ff6f122c06815572e5fc1",
+      "producerStatement": "A página About atribui ao próprio SpritePilot a produção da coleção de 150 efeitos. Cada AudioObject individual credita e indica SpritePilot como criador/licenciante e aponta CC0 1.0.",
+      "productionDisclosure": "Não encontrei declaração específica do autor sobre uso de IA, síntese, gravações ou bancos de amostras neste conjunto de 150 efeitos. As declarações sobre síntese dos Game Kits e do gerador 8-bit têm outros escopos, não foram inferidas para estas faixas.",
+      "exclusivity": "Atribuição declarada pela fonte. Não é verificação independente de autoria exclusiva, stems ou materiais amostrados."
+    },
+    "pulselite": {
+      "author": "Bigshadex",
+      "commit": "22f9583cda4b84774707ff6a2f219212df3befe8",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceIndex": "https://github.com/BigShadex/pulselite-ui-godot",
+      "sourceDl": "https://bigshadex.itch.io/pulselite-ui-sfx-free",
+      "licenseEvidenceUrl": "https://github.com/BigShadex/pulselite-ui-godot/blob/22f9583cda4b84774707ff6a2f219212df3befe8/LICENSE-SOUNDS",
+      "licenseEvidenceSHA256": "fcf730057974c545906535751fb3c4bc7e629b610ad2d9da4a4f2348d6e0e024",
+      "rule": "Dois arquivos do diretório sounds da amostra de 20. Os arquivos de script não foram incluídos; nenhuma dependência Godot.",
+      "productionDisclosure": "O README do autor declara síntese DSP por código para os sons: sem áudio gerado por IA, gravações ou bancos de amostras. O autor menciona IA na escrita de GDScript e documentação; esses arquivos não entram na distribuição.",
+      "sourceReadmeUrl": "https://github.com/BigShadex/pulselite-ui-godot/blob/22f9583cda4b84774707ff6a2f219212df3befe8/README.md",
+      "readmeSHA256": "f4b27f83e7ecd7d5e7eaf29ef1201e31add46a08fd327127390ee8ace5e83e9c",
+      "authorizedMediaScope": "O arquivo LICENSE-SOUNDS no mesmo commit cobre os 20 sons da amostra na pasta sounds. Somente toggle_01.wav e toggle_02.wav dessa pasta foram redistribuídos, não os pagos, scripts ou add-on."
+    }
+  },
+  "studioAudioDocumentation": "https://create.roblox.com/docs/pt-br/audio/assets",
+  "verification": {
+    "baseline": "993da253a1232688337c3dd65a791052401acfdb",
+    "historicalRows": 222,
+    "historicalAudioDecoded": 141,
+    "issues": {
+      "dungeon": "Ambiência de masmorra omitida em favor de recortes de paisagem mais distintos; o catálogo já cobre ambientes de caverna e ruína.",
+      "toggle": "Versão SpritePilot omitida se o par on/off CC BY 4.0 do PulseLite estiver disponível.",
+      "portal-transition": "Já existem efeitos de travessia/teleporte; aqui só se aceita uma camada sonora permanente para um objeto de cena."
+    },
+    "filters": "SHA-256 original/PCM mono16 kHz, duração ativa, envelope RMS, bandas de espectro e waveform reamostrada/alinhada, até 25 s. Limiar de variante forte: duração >=0,86/envelope >=0,964/espectro >=0,971/forma de onda >0,78 em conjunto. Sem igualdade de direitos por mutação automática.",
+    "studio": "Um fluxo de áudio, até 48 kHz, menos de 7 min e 20 MB, decodificação integral confirmada. Sem AssetId ou teste em Studio.",
+    "counting": "On/off, menu abrir/fechar e mudança positiva/negativa são pares de uma família apenas."
+  },
+  "items": [
+    {
+      "slug": "fantasia-interface-sfx-cura-tilintar",
+      "title": "Cura com sinos sobre ressonância",
+      "domain": "fantasia",
+      "usage": "Sinal de cura realizado em altar de recuperação ou NPC curandeiro",
+      "license": "CC0-1.0",
+      "source": "https://spritepilot.com/free-game-assets/sound-effects/magic",
+      "author": "SpritePilot",
+      "bytes": 16830,
+      "sha256": "a6ec7c40b766db49d274144f6cbbd602b775226e217d37df4dca90c680f23d2a",
+      "delivery": "/assets/files/spritepilot-pulselite-sfx/fantasia-interface-sfx-cura-tilintar.ogg",
+      "preview": "/assets/files/spritepilot-pulselite-sfx/fantasia-interface-sfx-cura-tilintar.ogg",
+      "previewSha256": "a6ec7c40b766db49d274144f6cbbd602b775226e217d37df4dca90c680f23d2a",
+      "items": [
+        {
+          "key": "heal",
+          "pageUrl": "https://spritepilot.com/free-game-assets/sound-effects/magic",
+          "pageSHA256": "d5e69cf08132e892f5154171e0faa88cc77350446f79bbb55d2d259f2f74170c",
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "sourceSoundTitle": "Heal",
+          "description": "Soft bright chimes over a warm hum.",
+          "dur": 1.9,
+          "author": "SpritePilot",
+          "oggSource": "https://spritepilot.com/free-assets/sound-effects/magic/heal.ogg",
+          "sourceMedia": "https://spritepilot.com/free-assets/sound-effects/magic/heal.ogg",
+          "sourceFileSHA256": "a6ec7c40b766db49d274144f6cbbd602b775226e217d37df4dca90c680f23d2a",
+          "pcm25sSHA256": "0cfc1dc959129ec3d3c39645732d74913ee4d772e98684509cc08cedb4a28a28",
+          "fileName": "heal.ogg",
+          "durationSeconds": 1.897417,
+          "rate": 48000,
+          "channels": 1,
+          "bytes": 16830,
+          "peak": 0.50759423,
+          "rms": 0.08225755,
+          "loop": false,
+          "nearest": [
+            {
+              "slug": "dustyroom-11",
+              "envelope": 0.75546,
+              "spectrum": 0.41709,
+              "durationRatio": 0.8469,
+              "waveform": 0.05522
+            },
+            {
+              "slug": "soundkit-radio-chiado",
+              "envelope": 0.75653,
+              "spectrum": 0.37757,
+              "durationRatio": 0.90847,
+              "waveform": 0.01038
+            },
+            {
+              "slug": "wyzowl-sfx-writing-chalk-write",
+              "envelope": 0.7212,
+              "spectrum": 0.39634,
+              "durationRatio": 0.85329,
+              "waveform": 0.01849
+            },
+            {
+              "slug": "dustyroom-18",
+              "envelope": 0.87003,
+              "spectrum": 0.49698,
+              "durationRatio": 0.5543,
+              "waveform": 0.0
+            },
+            {
+              "slug": "garsipal-escape-vapor",
+              "envelope": 0.75456,
+              "spectrum": 0.37029,
+              "durationRatio": 0.8181,
+              "waveform": 0.03757
+            },
+            {
+              "slug": "dustyroom-33",
+              "envelope": 0.9451,
+              "spectrum": 0.42201,
+              "durationRatio": 0.59119,
+              "waveform": 0.0
+            }
+          ],
+          "attributionEvidence": "AudioObject.creator aponta SpritePilot Organization; creditText=SpritePilot e license=CC0 1.0. A ficha vincula o mesmo efeito em OGG.",
+          "creationMethodDisclosure": "Não declarado especificamente para esta faixa por quem publicou; não há confirmação independente de autoria exclusiva, uso de IA ou uso de amostras."
+        }
+      ]
+    },
+    {
+      "slug": "fantasia-interface-sfx-portal-rumor-continuo",
+      "title": "Ressonância contínua de portal",
+      "domain": "fantasia",
+      "usage": "Fonte persistente e localizada de um portal, não som instantâneo de travessia",
+      "license": "CC0-1.0",
+      "source": "https://spritepilot.com/free-game-assets/sound-effects/magic",
+      "author": "SpritePilot",
+      "bytes": 34599,
+      "sha256": "741edc3e3cf5586a23511ca3dc72d720968a9180d757a4ac7f7f7f108b280c7f",
+      "delivery": "/assets/files/spritepilot-pulselite-sfx/fantasia-interface-sfx-portal-rumor-continuo.ogg",
+      "preview": "/assets/files/spritepilot-pulselite-sfx/fantasia-interface-sfx-portal-rumor-continuo.ogg",
+      "previewSha256": "741edc3e3cf5586a23511ca3dc72d720968a9180d757a4ac7f7f7f108b280c7f",
+      "items": [
+        {
+          "key": "portal",
+          "pageUrl": "https://spritepilot.com/free-game-assets/sound-effects/magic",
+          "pageSHA256": "d5e69cf08132e892f5154171e0faa88cc77350446f79bbb55d2d259f2f74170c",
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "sourceSoundTitle": "Portal",
+          "description": "A deep, swirling magical hum.",
+          "dur": 3.53,
+          "author": "SpritePilot",
+          "oggSource": "https://spritepilot.com/free-assets/sound-effects/magic/portal.ogg",
+          "sourceMedia": "https://spritepilot.com/free-assets/sound-effects/magic/portal.ogg",
+          "sourceFileSHA256": "741edc3e3cf5586a23511ca3dc72d720968a9180d757a4ac7f7f7f108b280c7f",
+          "pcm25sSHA256": "195cf819799799a07136903260149b77a01aa882095af87bed32776e96e30816",
+          "fileName": "portal.ogg",
+          "durationSeconds": 3.525,
+          "rate": 48000,
+          "channels": 1,
+          "bytes": 34599,
+          "peak": 0.16194753,
+          "rms": 0.05941936,
+          "loop": true,
+          "nearest": [
+            {
+              "slug": "foleykit-mecha-car-start",
+              "envelope": 0.92564,
+              "spectrum": 0.77479,
+              "durationRatio": 0.71216,
+              "waveform": 0.03578
+            },
+            {
+              "slug": "garsipal-ciclo-maquina",
+              "envelope": 0.9877,
+              "spectrum": 0.74937,
+              "durationRatio": 0.68559,
+              "waveform": 0.0
+            },
+            {
+              "slug": "subspace-retro-dispersao-retro",
+              "envelope": 0.93383,
+              "spectrum": 0.73273,
+              "durationRatio": 0.69112,
+              "waveform": 0.0
+            },
+            {
+              "slug": "foley-multifonte-raspagem-cordas",
+              "envelope": 0.98935,
+              "spectrum": 0.54592,
+              "durationRatio": 0.83609,
+              "waveform": 0.07952
+            },
+            {
+              "slug": "foleykit-mecha-airlock",
+              "envelope": 0.813,
+              "spectrum": 0.543,
+              "durationRatio": 0.96516,
+              "waveform": 0.04181
+            },
+            {
+              "slug": "foleykit-trailer-sub-drop",
+              "envelope": 0.91648,
+              "spectrum": 0.52331,
+              "durationRatio": 0.83803,
+              "waveform": 0.01871
+            }
+          ],
+          "attributionEvidence": "AudioObject.creator aponta SpritePilot Organization; creditText=SpritePilot e license=CC0 1.0. A ficha vincula o mesmo efeito em OGG.",
+          "creationMethodDisclosure": "Não declarado especificamente para esta faixa por quem publicou; não há confirmação independente de autoria exclusiva, uso de IA ou uso de amostras."
+        }
+      ]
+    },
+    {
+      "slug": "fantasia-interface-sfx-familiar-aparecer",
+      "title": "Surgimento de familiar",
+      "domain": "fantasia",
+      "usage": "Crescendo grave que marca um companheiro aparecendo em cena",
+      "license": "CC0-1.0",
+      "source": "https://spritepilot.com/free-game-assets/sound-effects/magic",
+      "author": "SpritePilot",
+      "bytes": 21619,
+      "sha256": "d80fe31716010e01721624d69fd0a5e09f539ffb37f15424466901d5c0a32fcb",
+      "delivery": "/assets/files/spritepilot-pulselite-sfx/fantasia-interface-sfx-familiar-aparecer.ogg",
+      "preview": "/assets/files/spritepilot-pulselite-sfx/fantasia-interface-sfx-familiar-aparecer.ogg",
+      "previewSha256": "d80fe31716010e01721624d69fd0a5e09f539ffb37f15424466901d5c0a32fcb",
+      "items": [
+        {
+          "key": "summon",
+          "pageUrl": "https://spritepilot.com/free-game-assets/sound-effects/magic",
+          "pageSHA256": "d5e69cf08132e892f5154171e0faa88cc77350446f79bbb55d2d259f2f74170c",
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "sourceSoundTitle": "Summon",
+          "description": "A deep magical swell and burst.",
+          "dur": 1.93,
+          "author": "SpritePilot",
+          "oggSource": "https://spritepilot.com/free-assets/sound-effects/magic/summon.ogg",
+          "sourceMedia": "https://spritepilot.com/free-assets/sound-effects/magic/summon.ogg",
+          "sourceFileSHA256": "d80fe31716010e01721624d69fd0a5e09f539ffb37f15424466901d5c0a32fcb",
+          "pcm25sSHA256": "6fb2f24621823f9bd1badaed7151250ce7de306c553c0bb4a4aa4e9d807fc14d",
+          "fileName": "summon.ogg",
+          "durationSeconds": 1.930688,
+          "rate": 48000,
+          "channels": 1,
+          "bytes": 21619,
+          "peak": 0.66709763,
+          "rms": 0.16350418,
+          "loop": false,
+          "nearest": [
+            {
+              "slug": "garsipal-ciclo-maquina",
+              "envelope": 0.87511,
+              "spectrum": 0.81132,
+              "durationRatio": 0.73649,
+              "waveform": 0.05317
+            },
+            {
+              "slug": "subspace-retro-dispersao-retro",
+              "envelope": 0.77541,
+              "spectrum": 0.86013,
+              "durationRatio": 0.7306,
+              "waveform": 0.08227
+            },
+            {
+              "slug": "soundkit-radio-chiado",
+              "envelope": 0.87031,
+              "spectrum": 0.5564,
+              "durationRatio": 0.98483,
+              "waveform": 0.02154
+            },
+            {
+              "slug": "foley-multifonte-mergulho-guitarra",
+              "envelope": 0.87639,
+              "spectrum": 0.57162,
+              "durationRatio": 0.87067,
+              "waveform": 0.05867
+            },
+            {
+              "slug": "foleykit-trailer-sub-drop",
+              "envelope": 0.80984,
+              "spectrum": 0.84856,
+              "durationRatio": 0.60252,
+              "waveform": 0.0
+            },
+            {
+              "slug": "garsipal-escape-vapor",
+              "envelope": 0.86366,
+              "spectrum": 0.50221,
+              "durationRatio": 0.9144,
+              "waveform": 0.05057
+            }
+          ],
+          "attributionEvidence": "AudioObject.creator aponta SpritePilot Organization; creditText=SpritePilot e license=CC0 1.0. A ficha vincula o mesmo efeito em OGG.",
+          "creationMethodDisclosure": "Não declarado especificamente para esta faixa por quem publicou; não há confirmação independente de autoria exclusiva, uso de IA ou uso de amostras."
+        }
+      ]
+    },
+    {
+      "slug": "fantasia-interface-sfx-escudo-vitrificado",
+      "title": "Barreira cristalina se formando",
+      "domain": "fantasia",
+      "usage": "Nascimento de uma barreira de vidro mágica; não é som de impacto",
+      "license": "CC0-1.0",
+      "source": "https://spritepilot.com/free-game-assets/sound-effects/magic",
+      "author": "SpritePilot",
+      "bytes": 24161,
+      "sha256": "3483ec8e3d85c75892a42314c1232bd2486877937176ee53f6adae9cbf5ae486",
+      "delivery": "/assets/files/spritepilot-pulselite-sfx/fantasia-interface-sfx-escudo-vitrificado.ogg",
+      "preview": "/assets/files/spritepilot-pulselite-sfx/fantasia-interface-sfx-escudo-vitrificado.ogg",
+      "previewSha256": "3483ec8e3d85c75892a42314c1232bd2486877937176ee53f6adae9cbf5ae486",
+      "items": [
+        {
+          "key": "magic-shield",
+          "pageUrl": "https://spritepilot.com/free-game-assets/sound-effects/magic",
+          "pageSHA256": "d5e69cf08132e892f5154171e0faa88cc77350446f79bbb55d2d259f2f74170c",
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "sourceSoundTitle": "Magic shield",
+          "description": "A glassy magic barrier forming.",
+          "dur": 1.86,
+          "author": "SpritePilot",
+          "oggSource": "https://spritepilot.com/free-assets/sound-effects/magic/magic-shield.ogg",
+          "sourceMedia": "https://spritepilot.com/free-assets/sound-effects/magic/magic-shield.ogg",
+          "sourceFileSHA256": "3483ec8e3d85c75892a42314c1232bd2486877937176ee53f6adae9cbf5ae486",
+          "pcm25sSHA256": "68a569bb203bcfa17dba0ac832f9c75aa1d7e1f2a9e09b561ad87c28459615b0",
+          "fileName": "magic-shield.ogg",
+          "durationSeconds": 1.857229,
+          "rate": 48000,
+          "channels": 1,
+          "bytes": 24161,
+          "peak": 0.60243905,
+          "rms": 0.07360618,
+          "loop": false,
+          "nearest": [
+            {
+              "slug": "foleykit-mecha-teleport",
+              "envelope": 0.95668,
+              "spectrum": 0.55305,
+              "durationRatio": 0.80003,
+              "waveform": 0.05637
+            },
+            {
+              "slug": "wyzowl-sfx-celebration-confetti",
+              "envelope": 0.6511,
+              "spectrum": 0.67275,
+              "durationRatio": 0.90128,
+              "waveform": 0.05462
+            },
+            {
+              "slug": "garsipal-escape-vapor",
+              "envelope": 0.86141,
+              "spectrum": 0.44085,
+              "durationRatio": 0.89757,
+              "waveform": 0.0822
+            },
+            {
+              "slug": "soundkit-prato-raspado",
+              "envelope": 0.93733,
+              "spectrum": 0.34208,
+              "durationRatio": 0.76088,
+              "waveform": 0.05696
+            },
+            {
+              "slug": "wyzowl-sfx-appear-materialise",
+              "envelope": 0.84571,
+              "spectrum": 0.4748,
+              "durationRatio": 0.63959,
+              "waveform": 0.0
+            },
+            {
+              "slug": "soundkit-microondas-pronto",
+              "envelope": 0.47025,
+              "spectrum": 0.5084,
+              "durationRatio": 0.97878,
+              "waveform": 0.05491
+            }
+          ],
+          "attributionEvidence": "AudioObject.creator aponta SpritePilot Organization; creditText=SpritePilot e license=CC0 1.0. A ficha vincula o mesmo efeito em OGG.",
+          "creationMethodDisclosure": "Não declarado especificamente para esta faixa por quem publicou; não há confirmação independente de autoria exclusiva, uso de IA ou uso de amostras."
+        }
+      ]
+    },
+    {
+      "slug": "fantasia-interface-sfx-estado-temporario",
+      "title": "Mudança de condição temporária",
+      "domain": "fantasia",
+      "usage": "Par casado para condição benéfica e sua oposta: brilho ascendente e aviso descendente",
+      "license": "CC0-1.0",
+      "source": "https://spritepilot.com/free-game-assets/sound-effects/magic",
+      "author": "SpritePilot",
+      "bytes": 39573,
+      "sha256": "4da65981ff0459e7f3fe88fafe7fc80aaaee7230e332f37f94c8ec63ac93aae6",
+      "delivery": "/assets/files/spritepilot-pulselite-sfx/fantasia-interface-sfx-estado-temporario.zip",
+      "preview": "/assets/files/spritepilot-pulselite-sfx/fantasia-interface-sfx-estado-temporario.ogg",
+      "previewSha256": "5493f14784dc029ca3f6629c60df3636f1239e111b2baa522078cc0b3fd1c316",
+      "items": [
+        {
+          "key": "buff",
+          "pageUrl": "https://spritepilot.com/free-game-assets/sound-effects/magic",
+          "pageSHA256": "d5e69cf08132e892f5154171e0faa88cc77350446f79bbb55d2d259f2f74170c",
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "sourceSoundTitle": "Buff",
+          "description": "A bright rising shimmer.",
+          "dur": 1.49,
+          "author": "SpritePilot",
+          "oggSource": "https://spritepilot.com/free-assets/sound-effects/magic/buff.ogg",
+          "sourceMedia": "https://spritepilot.com/free-assets/sound-effects/magic/buff.ogg",
+          "sourceFileSHA256": "5493f14784dc029ca3f6629c60df3636f1239e111b2baa522078cc0b3fd1c316",
+          "pcm25sSHA256": "aea0a5a8ca98538e6157249ceee05c243bc7aea820e40fb308c32c3fb8f16381",
+          "fileName": "buff.ogg",
+          "durationSeconds": 1.491333,
+          "rate": 48000,
+          "channels": 1,
+          "bytes": 19994,
+          "peak": 0.47458953,
+          "rms": 0.07423136,
+          "loop": false,
+          "nearest": [
+            {
+              "slug": "fantasia-interface-sfx-escudo-vitrificado-1",
+              "envelope": 0.94953,
+              "spectrum": 0.8654,
+              "durationRatio": 0.82496,
+              "waveform": 0.09248
+            },
+            {
+              "slug": "wyzowl-sfx-appear-materialise",
+              "envelope": 0.89986,
+              "spectrum": 0.62566,
+              "durationRatio": 0.77529,
+              "waveform": 0.06145
+            },
+            {
+              "slug": "foleykit-mecha-teleport",
+              "envelope": 0.93917,
+              "spectrum": 0.69416,
+              "durationRatio": 0.66,
+              "waveform": 0.0
+            },
+            {
+              "slug": "garsipal-escape-vapor",
+              "envelope": 0.91111,
+              "spectrum": 0.5436,
+              "durationRatio": 0.74046,
+              "waveform": 0.05512
+            },
+            {
+              "slug": "wyzowl-sfx-celebration-confetti",
+              "envelope": 0.59096,
+              "spectrum": 0.84653,
+              "durationRatio": 0.74352,
+              "waveform": 0.03259
+            },
+            {
+              "slug": "soundkit-palma-reversa",
+              "envelope": 0.82959,
+              "spectrum": 0.72562,
+              "durationRatio": 0.56962,
+              "waveform": 0.0
+            }
+          ],
+          "attributionEvidence": "AudioObject.creator aponta SpritePilot Organization; creditText=SpritePilot e license=CC0 1.0. A ficha vincula o mesmo efeito em OGG.",
+          "creationMethodDisclosure": "Não declarado especificamente para esta faixa por quem publicou; não há confirmação independente de autoria exclusiva, uso de IA ou uso de amostras."
+        },
+        {
+          "key": "debuff",
+          "pageUrl": "https://spritepilot.com/free-game-assets/sound-effects/magic",
+          "pageSHA256": "d5e69cf08132e892f5154171e0faa88cc77350446f79bbb55d2d259f2f74170c",
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "sourceSoundTitle": "Debuff",
+          "description": "A dark falling shimmer.",
+          "dur": 1.5,
+          "author": "SpritePilot",
+          "oggSource": "https://spritepilot.com/free-assets/sound-effects/magic/debuff.ogg",
+          "sourceMedia": "https://spritepilot.com/free-assets/sound-effects/magic/debuff.ogg",
+          "sourceFileSHA256": "de91508163aa7e69fd10d841ac66a0bb4d00179bdc0d6669b562601655626306",
+          "pcm25sSHA256": "0bdabee3a28cb9b1911e8a8916de504c8a994b689e0322d116959a10ec8264ed",
+          "fileName": "debuff.ogg",
+          "durationSeconds": 1.5,
+          "rate": 48000,
+          "channels": 1,
+          "bytes": 20596,
+          "peak": 0.70183694,
+          "rms": 0.04747902,
+          "loop": false,
+          "nearest": [
+            {
+              "slug": "wyzowl-sfx-celebration-confetti",
+              "envelope": 0.97437,
+              "spectrum": 0.9086,
+              "durationRatio": 0.76528,
+              "waveform": 0.14057
+            },
+            {
+              "slug": "foleykit-mecha-chain-drop",
+              "envelope": 0.97379,
+              "spectrum": 0.78289,
+              "durationRatio": 0.75838,
+              "waveform": 0.09684
+            },
+            {
+              "slug": "wyzowl-sfx-writing-chalk-write",
+              "envelope": 0.72727,
+              "spectrum": 0.8386,
+              "durationRatio": 0.91595,
+              "waveform": 0.07126
+            },
+            {
+              "slug": "garsipal-escape-vapor",
+              "envelope": 0.76069,
+              "spectrum": 0.87071,
+              "durationRatio": 0.76214,
+              "waveform": 0.07562
+            },
+            {
+              "slug": "subspace-retro-queda-recuo",
+              "envelope": 0.91396,
+              "spectrum": 0.8443,
+              "durationRatio": 0.64084,
+              "waveform": 0.0
+            },
+            {
+              "slug": "dustyroom-33",
+              "envelope": 0.95014,
+              "spectrum": 0.81247,
+              "durationRatio": 0.63461,
+              "waveform": 0.0
+            }
+          ],
+          "attributionEvidence": "AudioObject.creator aponta SpritePilot Organization; creditText=SpritePilot e license=CC0 1.0. A ficha vincula o mesmo efeito em OGG.",
+          "creationMethodDisclosure": "Não declarado especificamente para esta faixa por quem publicou; não há confirmação independente de autoria exclusiva, uso de IA ou uso de amostras."
+        }
+      ]
+    },
+    {
+      "slug": "fantasia-interface-sfx-vento-areal",
+      "title": "Vento seco de areal",
+      "domain": "ambiente",
+      "usage": "Paisagem sonora contínua para dunas e terreno árido",
+      "license": "CC0-1.0",
+      "source": "https://spritepilot.com/free-game-assets/sound-effects/ambient",
+      "author": "SpritePilot",
+      "bytes": 135984,
+      "sha256": "300bc00a1f0a3b116e5a8856fa0e1c41615abee676fa8714ff7f10895f9e6182",
+      "delivery": "/assets/files/spritepilot-pulselite-sfx/fantasia-interface-sfx-vento-areal.ogg",
+      "preview": "/assets/files/spritepilot-pulselite-sfx/fantasia-interface-sfx-vento-areal.ogg",
+      "previewSha256": "300bc00a1f0a3b116e5a8856fa0e1c41615abee676fa8714ff7f10895f9e6182",
+      "items": [
+        {
+          "key": "desert-wind",
+          "pageUrl": "https://spritepilot.com/free-game-assets/sound-effects/ambient",
+          "pageSHA256": "b6401fc54cb23b13a2ca8eca3a1ada7fa9cb87c00fa4f6dc054ef2c4ab5c42fe",
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "sourceSoundTitle": "Desert wind",
+          "description": "Dry wind blowing over sand.",
+          "dur": 13.2,
+          "author": "SpritePilot",
+          "oggSource": "https://spritepilot.com/free-assets/sound-effects/ambient/desert-wind.ogg",
+          "sourceMedia": "https://spritepilot.com/free-assets/sound-effects/ambient/desert-wind.ogg",
+          "sourceFileSHA256": "300bc00a1f0a3b116e5a8856fa0e1c41615abee676fa8714ff7f10895f9e6182",
+          "pcm25sSHA256": "8f0bace8ec2b7be76e9d009b4408b39d0e2cc98019147de9c01ef7214e383f8d",
+          "fileName": "desert-wind.ogg",
+          "durationSeconds": 13.2,
+          "rate": 48000,
+          "channels": 1,
+          "bytes": 135984,
+          "peak": 0.75590736,
+          "rms": 0.16671848,
+          "loop": true,
+          "nearest": [
+            {
+              "slug": "foleykit-mecha-assembly-line",
+              "envelope": 0.88068,
+              "spectrum": 0.78895,
+              "durationRatio": 0.75762,
+              "waveform": 0.05149
+            },
+            {
+              "slug": "foleykit-nature-bonfire",
+              "envelope": 0.86568,
+              "spectrum": 0.70536,
+              "durationRatio": 0.75762,
+              "waveform": 0.06028
+            },
+            {
+              "slug": "garsipal-camara-fria",
+              "envelope": 0.8648,
+              "spectrum": 0.60215,
+              "durationRatio": 0.8516,
+              "waveform": 0.07996
+            },
+            {
+              "slug": "bigsoundbank-sfx-gato-ronrona",
+              "envelope": 0.82525,
+              "spectrum": 0.68109,
+              "durationRatio": 0.75238,
+              "waveform": 0.03572
+            },
+            {
+              "slug": "oga-audio-lareira-lenha",
+              "envelope": 0.8651,
+              "spectrum": 0.9198,
+              "durationRatio": 0.52798,
+              "waveform": 0.0
+            },
+            {
+              "slug": "garsipal-insetos-alienigenas",
+              "envelope": 0.87125,
+              "spectrum": 0.73096,
+              "durationRatio": 0.6557,
+              "waveform": 0.0
+            }
+          ],
+          "attributionEvidence": "AudioObject.creator aponta SpritePilot Organization; creditText=SpritePilot e license=CC0 1.0. A ficha vincula o mesmo efeito em OGG.",
+          "creationMethodDisclosure": "Não declarado especificamente para esta faixa por quem publicou; não há confirmação independente de autoria exclusiva, uso de IA ou uso de amostras."
+        }
+      ]
+    },
+    {
+      "slug": "fantasia-interface-sfx-rio-corrente",
+      "title": "Correnteza de rio de fantasia",
+      "domain": "ambiente",
+      "usage": "Textura de água corrente num canal ou rio em cena, sem sons mecânicos de moinho",
+      "license": "CC0-1.0",
+      "source": "https://spritepilot.com/free-game-assets/sound-effects/ambient",
+      "author": "SpritePilot",
+      "bytes": 145282,
+      "sha256": "8c4f2d8aa835981ce77b16f55fe2d334aef69d20561fac56789938699849ce7e",
+      "delivery": "/assets/files/spritepilot-pulselite-sfx/fantasia-interface-sfx-rio-corrente.ogg",
+      "preview": "/assets/files/spritepilot-pulselite-sfx/fantasia-interface-sfx-rio-corrente.ogg",
+      "previewSha256": "8c4f2d8aa835981ce77b16f55fe2d334aef69d20561fac56789938699849ce7e",
+      "items": [
+        {
+          "key": "river",
+          "pageUrl": "https://spritepilot.com/free-game-assets/sound-effects/ambient",
+          "pageSHA256": "b6401fc54cb23b13a2ca8eca3a1ada7fa9cb87c00fa4f6dc054ef2c4ab5c42fe",
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "sourceSoundTitle": "River",
+          "description": "A stream flowing over rocks.",
+          "dur": 13.2,
+          "author": "SpritePilot",
+          "oggSource": "https://spritepilot.com/free-assets/sound-effects/ambient/river.ogg",
+          "sourceMedia": "https://spritepilot.com/free-assets/sound-effects/ambient/river.ogg",
+          "sourceFileSHA256": "8c4f2d8aa835981ce77b16f55fe2d334aef69d20561fac56789938699849ce7e",
+          "pcm25sSHA256": "339945aa09cbc3befa91b9226dfba213cbf178e832ec81feb475aabdac1215d5",
+          "fileName": "river.ogg",
+          "durationSeconds": 13.2,
+          "rate": 48000,
+          "channels": 1,
+          "bytes": 145282,
+          "peak": 0.34100771,
+          "rms": 0.04067224,
+          "loop": true,
+          "nearest": [
+            {
+              "slug": "foleykit-nature-blizzard",
+              "envelope": 0.99537,
+              "spectrum": 0.95349,
+              "durationRatio": 0.75758,
+              "waveform": 0.04411
+            },
+            {
+              "slug": "bigsoundbank-sfx-serrote-madeira",
+              "envelope": 0.78764,
+              "spectrum": 0.95179,
+              "durationRatio": 0.93494,
+              "waveform": 0.05397
+            },
+            {
+              "slug": "foleykit-nature-forest-dawn",
+              "envelope": 0.93862,
+              "spectrum": 0.80287,
+              "durationRatio": 0.90909,
+              "waveform": 0.04922
+            },
+            {
+              "slug": "bigsoundbank-sfx-maquina-costura",
+              "envelope": 0.9565,
+              "spectrum": 0.89897,
+              "durationRatio": 0.77929,
+              "waveform": 0.05973
+            },
+            {
+              "slug": "foleykit-nature-beach-night",
+              "envelope": 0.94651,
+              "spectrum": 0.83832,
+              "durationRatio": 0.825,
+              "waveform": 0.06423
+            },
+            {
+              "slug": "foleykit-nature-bonfire",
+              "envelope": 0.98738,
+              "spectrum": 0.67423,
+              "durationRatio": 0.75758,
+              "waveform": 0.05257
+            }
+          ],
+          "attributionEvidence": "AudioObject.creator aponta SpritePilot Organization; creditText=SpritePilot e license=CC0 1.0. A ficha vincula o mesmo efeito em OGG.",
+          "creationMethodDisclosure": "Não declarado especificamente para esta faixa por quem publicou; não há confirmação independente de autoria exclusiva, uso de IA ou uso de amostras."
+        }
+      ]
+    },
+    {
+      "slug": "fantasia-interface-sfx-abas-painel",
+      "title": "Painel deslizando ao abrir e fechar",
+      "domain": "interface",
+      "usage": "Par de abrir e fechar painel; envelope ascendente/sopro e regressão para estados opostos",
+      "license": "CC0-1.0",
+      "source": "https://spritepilot.com/free-game-assets/sound-effects/interface",
+      "author": "SpritePilot",
+      "bytes": 14901,
+      "sha256": "d6c1feca27644048394e4541d39e4d71d521735d016ab61092cebf131727cb09",
+      "delivery": "/assets/files/spritepilot-pulselite-sfx/fantasia-interface-sfx-abas-painel.zip",
+      "preview": "/assets/files/spritepilot-pulselite-sfx/fantasia-interface-sfx-abas-painel.ogg",
+      "previewSha256": "0b0aa0fcf199f8404890218b00d09753b4fd70183dcb46e8026f7025acfbd998",
+      "items": [
+        {
+          "key": "menu-open",
+          "pageUrl": "https://spritepilot.com/free-game-assets/sound-effects/interface",
+          "pageSHA256": "01a8b455a56a44ece6832fc3c73561e1122cf0253ad051037335646d7aafc3ec",
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "sourceSoundTitle": "Menu open",
+          "description": "A soft swoosh.",
+          "dur": 0.46,
+          "author": "SpritePilot",
+          "oggSource": "https://spritepilot.com/free-assets/sound-effects/interface/menu-open.ogg",
+          "sourceMedia": "https://spritepilot.com/free-assets/sound-effects/interface/menu-open.ogg",
+          "sourceFileSHA256": "0b0aa0fcf199f8404890218b00d09753b4fd70183dcb46e8026f7025acfbd998",
+          "pcm25sSHA256": "c87bc00ec5ae4e7f4e5bcd21946115ea1b949e2ca7cd4f4df4706c00399276c3",
+          "fileName": "menu-open.ogg",
+          "durationSeconds": 0.456208,
+          "rate": 48000,
+          "channels": 1,
+          "bytes": 8113,
+          "peak": 0.37124485,
+          "rms": 0.07394423,
+          "loop": false,
+          "nearest": [
+            {
+              "slug": "dustyroom-39",
+              "envelope": 0.90283,
+              "spectrum": 0.5592,
+              "durationRatio": 0.65163,
+              "waveform": 0.0
+            },
+            {
+              "slug": "saturalabs-sfx-erro",
+              "envelope": 0.63848,
+              "spectrum": 0.55037,
+              "durationRatio": 0.89533,
+              "waveform": 0.03153
+            },
+            {
+              "slug": "subspace-retro-pane-robo",
+              "envelope": 0.82088,
+              "spectrum": 0.60636,
+              "durationRatio": 0.61814,
+              "waveform": 0.0
+            },
+            {
+              "slug": "soundkit-maquina-escrever-fim-linha",
+              "envelope": 0.57348,
+              "spectrum": 0.5642,
+              "durationRatio": 0.74702,
+              "waveform": 0.0996
+            },
+            {
+              "slug": "saturalabs-sfx-passo-madeira",
+              "envelope": 0.73959,
+              "spectrum": 0.55845,
+              "durationRatio": 0.57397,
+              "waveform": 0.0
+            },
+            {
+              "slug": "warsong-foley-criatura-gorgolejo",
+              "envelope": 0.78433,
+              "spectrum": 0.31185,
+              "durationRatio": 0.8434,
+              "waveform": 0.01993
+            }
+          ],
+          "attributionEvidence": "AudioObject.creator aponta SpritePilot Organization; creditText=SpritePilot e license=CC0 1.0. A ficha vincula o mesmo efeito em OGG.",
+          "creationMethodDisclosure": "Não declarado especificamente para esta faixa por quem publicou; não há confirmação independente de autoria exclusiva, uso de IA ou uso de amostras."
+        },
+        {
+          "key": "menu-close",
+          "pageUrl": "https://spritepilot.com/free-game-assets/sound-effects/interface",
+          "pageSHA256": "01a8b455a56a44ece6832fc3c73561e1122cf0253ad051037335646d7aafc3ec",
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "sourceSoundTitle": "Menu close",
+          "description": "A soft swoosh falling in pitch.",
+          "dur": 0.47,
+          "author": "SpritePilot",
+          "oggSource": "https://spritepilot.com/free-assets/sound-effects/interface/menu-close.ogg",
+          "sourceMedia": "https://spritepilot.com/free-assets/sound-effects/interface/menu-close.ogg",
+          "sourceFileSHA256": "f56534be0175002a1e06bbe1fa308634f6e783cda2a5346715ff470ce72528da",
+          "pcm25sSHA256": "c4322f27e84cfce63b232a6de36ea47afeab2beb42021a20806cc9ba1c432465",
+          "fileName": "menu-close.ogg",
+          "durationSeconds": 0.4705,
+          "rate": 48000,
+          "channels": 1,
+          "bytes": 7852,
+          "peak": 0.73293686,
+          "rms": 0.24234982,
+          "loop": false,
+          "nearest": [
+            {
+              "slug": "warsong-foley-criatura-gorgolejo",
+              "envelope": 0.80743,
+              "spectrum": 0.68797,
+              "durationRatio": 0.85726,
+              "waveform": 0.0155
+            },
+            {
+              "slug": "saturalabs-sfx-movimento",
+              "envelope": 0.88649,
+              "spectrum": 0.42628,
+              "durationRatio": 0.98569,
+              "waveform": 0.05673
+            },
+            {
+              "slug": "subspace-retro-vida-critica",
+              "envelope": 0.64718,
+              "spectrum": 0.52376,
+              "durationRatio": 0.95248,
+              "waveform": 0.21166
+            },
+            {
+              "slug": "subspace-retro-pane-robo",
+              "envelope": 0.74924,
+              "spectrum": 0.70544,
+              "durationRatio": 0.6283,
+              "waveform": 0.0
+            },
+            {
+              "slug": "subspace-retro-fanfarra-fase",
+              "envelope": 0.74023,
+              "spectrum": 0.57121,
+              "durationRatio": 0.73499,
+              "waveform": 0.01852
+            },
+            {
+              "slug": "saturalabs-sfx-coleta",
+              "envelope": 0.72107,
+              "spectrum": 0.40055,
+              "durationRatio": 0.99884,
+              "waveform": 0.00633
+            }
+          ],
+          "attributionEvidence": "AudioObject.creator aponta SpritePilot Organization; creditText=SpritePilot e license=CC0 1.0. A ficha vincula o mesmo efeito em OGG.",
+          "creationMethodDisclosure": "Não declarado especificamente para esta faixa por quem publicou; não há confirmação independente de autoria exclusiva, uso de IA ou uso de amostras."
+        }
+      ]
+    },
+    {
+      "slug": "fantasia-interface-sfx-trilho-passo",
+      "title": "Microcliques do controle deslizante",
+      "domain": "interface",
+      "usage": "Feedback discreto ao passar por passos de brilho e volume, não confirmação de menu",
+      "license": "CC0-1.0",
+      "source": "https://spritepilot.com/free-game-assets/sound-effects/interface",
+      "author": "SpritePilot",
+      "bytes": 12284,
+      "sha256": "36d745795654ec87ee5c349c5dae3075d2ae31578d6155f41df346e70038716c",
+      "delivery": "/assets/files/spritepilot-pulselite-sfx/fantasia-interface-sfx-trilho-passo.ogg",
+      "preview": "/assets/files/spritepilot-pulselite-sfx/fantasia-interface-sfx-trilho-passo.ogg",
+      "previewSha256": "36d745795654ec87ee5c349c5dae3075d2ae31578d6155f41df346e70038716c",
+      "items": [
+        {
+          "key": "slider-tick",
+          "pageUrl": "https://spritepilot.com/free-game-assets/sound-effects/interface",
+          "pageSHA256": "01a8b455a56a44ece6832fc3c73561e1122cf0253ad051037335646d7aafc3ec",
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "sourceSoundTitle": "Slider tick",
+          "description": "Small ticks like a dial turning.",
+          "dur": 0.85,
+          "author": "SpritePilot",
+          "oggSource": "https://spritepilot.com/free-assets/sound-effects/interface/slider-tick.ogg",
+          "sourceMedia": "https://spritepilot.com/free-assets/sound-effects/interface/slider-tick.ogg",
+          "sourceFileSHA256": "36d745795654ec87ee5c349c5dae3075d2ae31578d6155f41df346e70038716c",
+          "pcm25sSHA256": "0ef5f7fa5fd3c65400139596084728fa851f6d31e34326f4f5b08ce1739db02a",
+          "fileName": "slider-tick.ogg",
+          "durationSeconds": 0.854417,
+          "rate": 48000,
+          "channels": 1,
+          "bytes": 12284,
+          "peak": 0.75115943,
+          "rms": 0.01637062,
+          "loop": false,
+          "nearest": [
+            {
+              "slug": "dustyroom-04",
+              "envelope": 0.49932,
+              "spectrum": 0.76401,
+              "durationRatio": 0.93057,
+              "waveform": 0.1753
+            },
+            {
+              "slug": "subspace-retro-queda-recuo",
+              "envelope": 0.47044,
+              "spectrum": 0.72267,
+              "durationRatio": 0.87016,
+              "waveform": 0.12075
+            },
+            {
+              "slug": "soundkit-vinil-arranhado",
+              "envelope": 0.37591,
+              "spectrum": 0.80906,
+              "durationRatio": 0.97182,
+              "waveform": 0.0467
+            },
+            {
+              "slug": "wyzowl-sfx-keyboard-typing-steady-short",
+              "envelope": 0.43522,
+              "spectrum": 0.58041,
+              "durationRatio": 0.93948,
+              "waveform": 0.15512
+            },
+            {
+              "slug": "foley-multifonte-panela-aco",
+              "envelope": 0.5752,
+              "spectrum": 0.47347,
+              "durationRatio": 0.85101,
+              "waveform": 0.14417
+            },
+            {
+              "slug": "dustyroom-50",
+              "envelope": 0.40419,
+              "spectrum": 0.68056,
+              "durationRatio": 0.83021,
+              "waveform": 0.10405
+            }
+          ],
+          "attributionEvidence": "AudioObject.creator aponta SpritePilot Organization; creditText=SpritePilot e license=CC0 1.0. A ficha vincula o mesmo efeito em OGG.",
+          "creationMethodDisclosure": "Não declarado especificamente para esta faixa por quem publicou; não há confirmação independente de autoria exclusiva, uso de IA ou uso de amostras."
+        }
+      ]
+    },
+    {
+      "slug": "fantasia-interface-sfx-interruptor-estados",
+      "title": "Chave liga/desliga com dois estados",
+      "domain": "interface",
+      "usage": "Alternar caixas e chaves sem confundir estado ativo e inativo",
+      "license": "CC-BY-4.0",
+      "source": "https://github.com/BigShadex/pulselite-ui-godot/blob/22f9583cda4b84774707ff6a2f219212df3befe8/addons/pulselite_ui/sounds/toggle/toggle_01.wav",
+      "author": "Bigshadex",
+      "bytes": 31312,
+      "sha256": "bb872bcdb2bc7dab2c9ace0e2d35d47c8f18edacc2c48eecf094b78a92c21078",
+      "delivery": "/assets/files/spritepilot-pulselite-sfx/fantasia-interface-sfx-interruptor-estados.zip",
+      "preview": "/assets/files/spritepilot-pulselite-sfx/fantasia-interface-sfx-interruptor-estados.wav",
+      "previewSha256": "95683d00d71488bf2966e0cf607b8ba2ab4659ac2f240b65ea75dbfba2ed387f",
+      "items": [
+        {
+          "key": "pulse-toggle-01",
+          "pageUrl": "https://github.com/BigShadex/pulselite-ui-godot/blob/22f9583cda4b84774707ff6a2f219212df3befe8/addons/pulselite_ui/sounds/toggle/toggle_01.wav",
+          "pageSHA256": "6b40fa30a68255f011e1453eda45e22636b0854eda44a45ff62703291656cd62",
+          "license": "CC-BY-4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "sourceSoundTitle": "PulseLite Toggle 01",
+          "description": "Matched toggle pair, native audio from the free sample.",
+          "dur": 0.14737,
+          "author": "Bigshadex",
+          "oggSource": "https://raw.githubusercontent.com/BigShadex/pulselite-ui-godot/22f9583cda4b84774707ff6a2f219212df3befe8/addons/pulselite_ui/sounds/toggle/toggle_01.wav",
+          "sourceMedia": "https://raw.githubusercontent.com/BigShadex/pulselite-ui-godot/22f9583cda4b84774707ff6a2f219212df3befe8/addons/pulselite_ui/sounds/toggle/toggle_01.wav",
+          "extension": ".wav",
+          "licenseEvidence": "https://github.com/BigShadex/pulselite-ui-godot/blob/22f9583cda4b84774707ff6a2f219212df3befe8/LICENSE-SOUNDS",
+          "sourceFileSHA256": "95683d00d71488bf2966e0cf607b8ba2ab4659ac2f240b65ea75dbfba2ed387f",
+          "pcm25sSHA256": "7df0ac3930017ca9c6ae90ad4ff20c4da01250d10f2f76656f9b4843332408fd",
+          "fileName": "pulse-toggle-01.wav",
+          "durationSeconds": 0.14737,
+          "rate": 44100,
+          "channels": 1,
+          "bytes": 13042,
+          "peak": 0.51730347,
+          "rms": 0.12426931,
+          "loop": false,
+          "nearest": [
+            {
+              "slug": "subspace-retro-dano-jogador",
+              "envelope": 0.84143,
+              "spectrum": 0.64241,
+              "durationRatio": 0.86336,
+              "waveform": 0.05757
+            },
+            {
+              "slug": "dustyroom-07",
+              "envelope": 0.64751,
+              "spectrum": 0.77792,
+              "durationRatio": 0.83364,
+              "waveform": 0.03958
+            },
+            {
+              "slug": "warsong-foley-madeira-rolando",
+              "envelope": 0.56588,
+              "spectrum": 0.65958,
+              "durationRatio": 0.95041,
+              "waveform": 0.09222
+            },
+            {
+              "slug": "subspace-retro-entrada-pausa",
+              "envelope": 0.86291,
+              "spectrum": 0.75002,
+              "durationRatio": 0.57486,
+              "waveform": 0.0
+            },
+            {
+              "slug": "subspace-retro-ganho-poder",
+              "envelope": 0.87436,
+              "spectrum": 0.73312,
+              "durationRatio": 0.56567,
+              "waveform": 0.0
+            },
+            {
+              "slug": "subspace-retro-subida-escada",
+              "envelope": 0.55145,
+              "spectrum": 0.82346,
+              "durationRatio": 0.68616,
+              "waveform": 0.0
+            }
+          ],
+          "gitBlobSha1": "ad16c4d5cc2f10824dcf4936dc8152ea19e631a3",
+          "commit": "22f9583cda4b84774707ff6a2f219212df3befe8",
+          "attributionEvidence": "Bigshadex, LICENSE-SOUNDS pinado; bytes correspondem ao blob do caminho sounds nessa revisão.",
+          "creationMethodDisclosure": "Síntese DSP do próprio produtor. Segundo o README pinado, sem gravações, amostras externas ou áudio gerado por IA."
+        },
+        {
+          "key": "pulse-toggle-02",
+          "pageUrl": "https://github.com/BigShadex/pulselite-ui-godot/blob/22f9583cda4b84774707ff6a2f219212df3befe8/addons/pulselite_ui/sounds/toggle/toggle_02.wav",
+          "pageSHA256": "6b40fa30a68255f011e1453eda45e22636b0854eda44a45ff62703291656cd62",
+          "license": "CC-BY-4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "sourceSoundTitle": "PulseLite Toggle 02",
+          "description": "Matched toggle pair, native audio from the free sample.",
+          "dur": 0.14737,
+          "author": "Bigshadex",
+          "oggSource": "https://raw.githubusercontent.com/BigShadex/pulselite-ui-godot/22f9583cda4b84774707ff6a2f219212df3befe8/addons/pulselite_ui/sounds/toggle/toggle_02.wav",
+          "sourceMedia": "https://raw.githubusercontent.com/BigShadex/pulselite-ui-godot/22f9583cda4b84774707ff6a2f219212df3befe8/addons/pulselite_ui/sounds/toggle/toggle_02.wav",
+          "extension": ".wav",
+          "licenseEvidence": "https://github.com/BigShadex/pulselite-ui-godot/blob/22f9583cda4b84774707ff6a2f219212df3befe8/LICENSE-SOUNDS",
+          "sourceFileSHA256": "3019f464fed771e72650087473ac85f8bfb7cfb7abce29b39192f4e826d1c2f8",
+          "pcm25sSHA256": "355f569037de9c7318ed8f8c0c53179898df4a8a1ab9778dd3b7cc698f644b1b",
+          "fileName": "pulse-toggle-02.wav",
+          "durationSeconds": 0.14737,
+          "rate": 44100,
+          "channels": 1,
+          "bytes": 13042,
+          "peak": 0.49484253,
+          "rms": 0.12487265,
+          "loop": false,
+          "nearest": [
+            {
+              "slug": "subspace-retro-dano-jogador",
+              "envelope": 0.84292,
+              "spectrum": 0.62799,
+              "durationRatio": 0.86224,
+              "waveform": 0.11866
+            },
+            {
+              "slug": "subspace-retro-salto-arcade",
+              "envelope": 0.87033,
+              "spectrum": 0.62383,
+              "durationRatio": 0.77288,
+              "waveform": 0.04033
+            },
+            {
+              "slug": "dustyroom-07",
+              "envelope": 0.65009,
+              "spectrum": 0.62641,
+              "durationRatio": 0.83255,
+              "waveform": 0.15056
+            },
+            {
+              "slug": "subspace-retro-ganho-poder",
+              "envelope": 0.87709,
+              "spectrum": 0.72484,
+              "durationRatio": 0.56493,
+              "waveform": 0.0
+            },
+            {
+              "slug": "subspace-retro-subida-escada",
+              "envelope": 0.55534,
+              "spectrum": 0.87506,
+              "durationRatio": 0.68526,
+              "waveform": 0.0
+            },
+            {
+              "slug": "warsong-foley-madeira-rolando",
+              "envelope": 0.56693,
+              "spectrum": 0.57704,
+              "durationRatio": 0.94917,
+              "waveform": 0.04328
+            }
+          ],
+          "gitBlobSha1": "fcb2f11f1a02c6b998a35f63a5f4d01bf44d1c42",
+          "commit": "22f9583cda4b84774707ff6a2f219212df3befe8",
+          "attributionEvidence": "Bigshadex, LICENSE-SOUNDS pinado; bytes correspondem ao blob do caminho sounds nessa revisão.",
+          "creationMethodDisclosure": "Síntese DSP do próprio produtor. Segundo o README pinado, sem gravações, amostras externas ou áudio gerado por IA."
+        }
+      ]
+    }
+  ]
+}

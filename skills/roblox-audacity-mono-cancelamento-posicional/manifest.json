@@ -1,0 +1,24 @@
+{
+  "schemaVersion": "1.0",
+  "name": "roblox-audacity-mono-cancelamento-posicional",
+  "displayName": "Corrigir cancelamento em efeitos mono no Roblox com Audacity",
+  "version": "1.0.0",
+  "description": "Compare a média dos canais e o ataque isolado no Audacity antes de validar um efeito audível em AudioEmitter no Studio.",
+  "entrypoint": "SKILL.md",
+  "license": "MIT",
+  "compatibility": [
+    "Roblox Studio",
+    "Audacity"
+  ],
+  "tags": [
+    "roblox",
+    "audio-posicional",
+    "audacity",
+    "mono",
+    "qa"
+  ],
+  "references": [
+    "SOURCE.md",
+    "references/curated-references.json"
+  ]
+}

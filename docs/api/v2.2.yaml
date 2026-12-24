@@ -1,0 +1,474 @@
+openapi: 3.1.0
+info:
+  title: Roforge Editor3D API
+  version: 1.0.0
+  description: Contrato stateless e público, com validação estrita e limite de 8 MB por body. Engine 3d.
+servers:
+  - url: /api/v2.2
+paths:
+  /ui/convert:
+    post:
+      summary: Converte documentos estruturados entre ScreenGui 2D e SurfaceGui 3D.
+      operationId: v2_2_ui_convert_post
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: "#/components/schemas/DimensionalConversion" }
+      responses:
+        "200":
+          description: Documento transformado com metadados e avisos
+          content:
+            application/json:
+              schema: { type: object, required: [data, meta], properties: { data: { $ref: '/api/v0.5/docs/openapi/v0.5#/components/schemas/UiDocument' }, meta: { type: object, required: [engine, preserved, warnings], properties: { engine: { type: string }, preserved: { type: array, items: { type: string } }, warnings: { type: array, items: { type: string } } } } } }
+        "400": { description: Entrada invalida }
+        "415": { description: Imagem ainda nao inspecionada }
+        "422": { description: Conversao nao representavel sem perda }
+        "429": { description: Limite de uso }
+  /ui/transfer-style:
+    post:
+      summary: Transfere aparencia da UI origem para a UI destino sem alterar layout ou motion.
+      operationId: v2_2_ui_transfer_style_post
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: "#/components/schemas/StyleTransfer" }
+      responses:
+        "200":
+          description: Documento destino com estilo transferido
+          content:
+            application/json:
+              schema: { type: object, required: [data, meta], properties: { data: { $ref: '/api/v0.5/docs/openapi/v0.5#/components/schemas/UiDocument' }, meta: { type: object, properties: { engine: { type: string }, warnings: { type: array, items: { type: string } } } } } }
+        "400": { description: Entrada invalida }
+        "422": { description: Mapeamento ou estilo incompatível }
+        "429": { description: Limite de uso }
+  /ui/transfer-motion:
+    post:
+      summary: Porta apenas motion mantendo estilo, hierarquia e funcionalidades do destino.
+      operationId: v2_2_ui_transfer_motion_post
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: "#/components/schemas/MotionTransfer" }
+      responses:
+        "200":
+          description: Documento destino com animações portadas
+          content:
+            application/json:
+              schema: { type: object, required: [data, meta], properties: { data: { $ref: '/api/v0.5/docs/openapi/v0.5#/components/schemas/UiDocument' }, meta: { type: object, properties: { engine: { type: string }, warnings: { type: array, items: { type: string } } } } } }
+        "400": { description: Entrada invalida }
+        "422": { description: Propriedade animada incompatível }
+        "429": { description: Limite de uso }
+  /ui/create:
+    post:
+      summary: Cria documento completo por JSON ou inicializa um modelo vazio; não salva dados.
+      operationId: v2_2_ui_create_post
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              description: Corpo estrito UiApiCreate; campos aceitos são name, document, root, motion, responsive, interactions, tokens e componentDefinitions. As opções espaciais são aceitas apenas pela engine 3D.
+      responses:
+        "200":
+          description: Operação concluída
+          content:
+            application/json:
+              schema: { type: object, properties: { data: {}, meta: { type: object } } }
+        "400": { description: Validação rejeitada }
+        "413": { description: Corpo acima de 8 MB }
+        "415": { description: Imagem não inspecionada }
+        "429": { description: Limite de uso }
+  /ui/import:
+    post:
+      summary: Importa e valida um UiDocument existente sem persistência.
+      operationId: v2_2_ui_import_post
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              oneOf: [{ $ref: '/api/v0.5/docs/openapi/v0.5#/components/schemas/UiDocument' }, { type: object, additionalProperties: false, required: [document], properties: { document: { $ref: '/api/v0.5/docs/openapi/v0.5#/components/schemas/UiDocument' } } }]
+      responses:
+        "200":
+          description: Operação concluída
+          content:
+            application/json:
+              schema: { type: object, properties: { data: {}, meta: { type: object } } }
+        "400": { description: Validação rejeitada }
+        "413": { description: Corpo acima de 8 MB }
+        "415": { description: Imagem não inspecionada }
+        "429": { description: Limite de uso }
+  /ui/operations:
+    post:
+      summary: Aplica lote atômico de 1 a 100 operações, com dryRun opcional.
+      operationId: v2_2_ui_operations_post
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              description: "Corpo estrito UiApiBatch: document, de 1 a 100 operations discriminadas por op e dryRun opcional (padrão false). Cada operação admite somente seus campos documentados no schema da engine em /schemas."
+      responses:
+        "200":
+          description: Operação concluída
+          content:
+            application/json:
+              schema: { type: object, properties: { data: {}, meta: { type: object } } }
+        "400": { description: Validação rejeitada }
+        "413": { description: Corpo acima de 8 MB }
+        "415": { description: Imagem não inspecionada }
+        "429": { description: Limite de uso }
+  /ui/validate:
+    post:
+      summary: Valida schema, propriedades, relações e limites.
+      operationId: v2_2_ui_validate_post
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              oneOf: [{ $ref: '/api/v0.5/docs/openapi/v0.5#/components/schemas/UiDocument' }, { type: object, additionalProperties: false, required: [document], properties: { document: { $ref: '/api/v0.5/docs/openapi/v0.5#/components/schemas/UiDocument' } } }]
+      responses:
+        "200":
+          description: Operação concluída
+          content:
+            application/json:
+              schema: { type: object, properties: { data: {}, meta: { type: object } } }
+        "400": { description: Validação rejeitada }
+        "413": { description: Corpo acima de 8 MB }
+        "415": { description: Imagem não inspecionada }
+        "429": { description: Limite de uso }
+  /ui/export:
+    post:
+      summary: Exporta JSON, Luau, RBXMX ou manifesto de arquivos.
+      operationId: v2_2_ui_export_post
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              oneOf: [{ $ref: '/api/v0.5/docs/openapi/v0.5#/components/schemas/UiDocument' }, { type: object, additionalProperties: false, required: [document], properties: { document: { $ref: '/api/v0.5/docs/openapi/v0.5#/components/schemas/UiDocument' } } }]
+      responses:
+        "200":
+          description: Operação concluída
+          content:
+            application/json:
+              schema: { type: object, properties: { data: {}, meta: { type: object } } }
+        "400": { description: Validação rejeitada }
+        "413": { description: Corpo acima de 8 MB }
+        "415": { description: Imagem não inspecionada }
+        "429": { description: Limite de uso }
+  /ui/render:
+    post:
+      summary: Devolve uma descrição estruturada da cena, sem rasterização.
+      operationId: v2_2_ui_render_post
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              oneOf: [{ $ref: '/api/v0.5/docs/openapi/v0.5#/components/schemas/UiDocument' }, { type: object, additionalProperties: false, required: [document], properties: { document: { $ref: '/api/v0.5/docs/openapi/v0.5#/components/schemas/UiDocument' } } }]
+      responses:
+        "200":
+          description: Operação concluída
+          content:
+            application/json:
+              schema: { type: object, properties: { data: {}, meta: { type: object } } }
+        "400": { description: Validação rejeitada }
+        "413": { description: Corpo acima de 8 MB }
+        "415": { description: Imagem não inspecionada }
+        "429": { description: Limite de uso }
+  /ui/test:
+    post:
+      summary: Verificação estática; não certifica runtime Roblox.
+      operationId: v2_2_ui_test_post
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              oneOf: [{ $ref: '/api/v0.5/docs/openapi/v0.5#/components/schemas/UiDocument' }, { type: object, additionalProperties: false, required: [document], properties: { document: { $ref: '/api/v0.5/docs/openapi/v0.5#/components/schemas/UiDocument' } } }]
+      responses:
+        "200":
+          description: Operação concluída
+          content:
+            application/json:
+              schema: { type: object, properties: { data: {}, meta: { type: object } } }
+        "400": { description: Validação rejeitada }
+        "413": { description: Corpo acima de 8 MB }
+        "415": { description: Imagem não inspecionada }
+        "429": { description: Limite de uso }
+  /ui/optimize:
+    post:
+      summary: Diagnóstico não destrutivo, sem modificação automática.
+      operationId: v2_2_ui_optimize_post
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              oneOf: [{ $ref: '/api/v0.5/docs/openapi/v0.5#/components/schemas/UiDocument' }, { type: object, additionalProperties: false, required: [document], properties: { document: { $ref: '/api/v0.5/docs/openapi/v0.5#/components/schemas/UiDocument' } } }]
+      responses:
+        "200":
+          description: Operação concluída
+          content:
+            application/json:
+              schema: { type: object, properties: { data: {}, meta: { type: object } } }
+        "400": { description: Validação rejeitada }
+        "413": { description: Corpo acima de 8 MB }
+        "415": { description: Imagem não inspecionada }
+        "429": { description: Limite de uso }
+  /components:
+    get:
+      summary: Descobre classes Roblox do registry parcial.
+      operationId: v2_2_components_get
+      responses:
+        "200":
+          description: Operação concluída
+          content:
+            application/json:
+              schema: { type: object, properties: { data: {}, meta: { type: object } } }
+        "400": { description: Validação rejeitada }
+        "413": { description: Corpo acima de 8 MB }
+        "415": { description: Imagem não inspecionada }
+        "429": { description: Limite de uso }
+  /properties:
+    get:
+      summary: Lista propriedades conhecidas por classe.
+      operationId: v2_2_properties_get
+      responses:
+        "200":
+          description: Operação concluída
+          content:
+            application/json:
+              schema: { type: object, properties: { data: {}, meta: { type: object } } }
+        "400": { description: Validação rejeitada }
+        "413": { description: Corpo acima de 8 MB }
+        "415": { description: Imagem não inspecionada }
+        "429": { description: Limite de uso }
+  /motion/presets:
+    get:
+      summary: Lista os presets existentes no Motion Engine.
+      operationId: v2_2_motion_presets_get
+      responses:
+        "200":
+          description: Operação concluída
+          content:
+            application/json:
+              schema: { type: object, properties: { data: {}, meta: { type: object } } }
+        "400": { description: Validação rejeitada }
+        "413": { description: Corpo acima de 8 MB }
+        "415": { description: Imagem não inspecionada }
+        "429": { description: Limite de uso }
+  /templates:
+    get:
+      summary: Lista templates disponíveis atualmente.
+      operationId: v2_2_templates_get
+      responses:
+        "200":
+          description: Operação concluída
+          content:
+            application/json:
+              schema: { type: object, properties: { data: {}, meta: { type: object } } }
+        "400": { description: Validação rejeitada }
+        "413": { description: Corpo acima de 8 MB }
+        "415": { description: Imagem não inspecionada }
+        "429": { description: Limite de uso }
+  /schemas:
+    get:
+      summary: Descobre operações e capacidade da engine.
+      operationId: v2_2_schemas_get
+      responses:
+        "200":
+          description: Operação concluída
+          content:
+            application/json:
+              schema: { type: object, properties: { data: {}, meta: { type: object } } }
+        "400": { description: Validação rejeitada }
+        "413": { description: Corpo acima de 8 MB }
+        "415": { description: Imagem não inspecionada }
+        "429": { description: Limite de uso }
+  /ui/convert/2d:
+    post:
+      summary: Converte documento entre os motores. Conversão destrutiva requer autorização.
+      operationId: v2_2_ui_convert_2d_post
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              oneOf: [{ $ref: '/api/v0.5/docs/openapi/v0.5#/components/schemas/UiDocument' }, { type: object, additionalProperties: false, required: [document], properties: { document: { $ref: '/api/v0.5/docs/openapi/v0.5#/components/schemas/UiDocument' } } }]
+      responses:
+        "200":
+          description: Operação concluída
+          content:
+            application/json:
+              schema: { type: object, properties: { data: {}, meta: { type: object } } }
+        "400": { description: Validação rejeitada }
+        "413": { description: Corpo acima de 8 MB }
+        "415": { description: Imagem não inspecionada }
+        "429": { description: Limite de uso }
+  /components/{className}:
+    get:
+      summary: Consulta os metadados de uma classe Roblox.
+      operationId: v2_2_components__className__get
+      responses:
+        "200":
+          description: Operação concluída
+          content:
+            application/json:
+              schema: { type: object, properties: { data: {}, meta: { type: object } } }
+        "400": { description: Validação rejeitada }
+        "413": { description: Corpo acima de 8 MB }
+        "415": { description: Imagem não inspecionada }
+        "429": { description: Limite de uso }
+  /camera/presets:
+    get:
+      summary: Descoberta de recursos espaciais do editor.
+      operationId: v2_2_camera_presets_get
+      responses:
+        "200":
+          description: Operação concluída
+          content:
+            application/json:
+              schema: { type: object, properties: { data: {}, meta: { type: object } } }
+        "400": { description: Validação rejeitada }
+        "413": { description: Corpo acima de 8 MB }
+        "415": { description: Imagem não inspecionada }
+        "429": { description: Limite de uso }
+  /parts/types:
+    get:
+      summary: Descoberta de recursos espaciais do editor.
+      operationId: v2_2_parts_types_get
+      responses:
+        "200":
+          description: Operação concluída
+          content:
+            application/json:
+              schema: { type: object, properties: { data: {}, meta: { type: object } } }
+        "400": { description: Validação rejeitada }
+        "413": { description: Corpo acima de 8 MB }
+        "415": { description: Imagem não inspecionada }
+        "429": { description: Limite de uso }
+  /interaction/types:
+    get:
+      summary: Descoberta de recursos espaciais do editor.
+      operationId: v2_2_interaction_types_get
+      responses:
+        "200":
+          description: Operação concluída
+          content:
+            application/json:
+              schema: { type: object, properties: { data: {}, meta: { type: object } } }
+        "400": { description: Validação rejeitada }
+        "413": { description: Corpo acima de 8 MB }
+        "415": { description: Imagem não inspecionada }
+        "429": { description: Limite de uso }
+components:
+  schemas:
+    DimensionalConversion:
+      type: object
+      additionalProperties: false
+      required: [document, target]
+      properties:
+        document: { $ref: "#/components/schemas/UiDocument" }
+        target: { type: string, enum: ["2d", "3d"] }
+        placement: { type: string, enum: [hud, world], description: Destino espacial para conversões 3D }
+        hudDistance: { type: number, minimum: 2, maximum: 60, default: 10 }
+        mode: { type: string, enum: [normal, advanced, hybrid] }
+        nodeIds: { type: array, minItems: 1, maxItems: 32, items: { type: string } }
+        orientation: { type: string, enum: [front, perspective], default: front }
+        depthStep: { type: number, minimum: 0.05, maximum: 2, default: 0.22 }
+        viewport:
+          type: object
+          required: [width, height]
+          properties:
+            width: { type: integer, minimum: 320, maximum: 4096 }
+            height: { type: integer, minimum: 240, maximum: 4096 }
+        spatial3d: { type: object, description: Configuracao opcional de Part/SurfaceGui quando target=3d }
+        flattenParts: { type: boolean, default: false }
+    StyleTransfer:
+      type: object
+      additionalProperties: false
+      required: [source, destination]
+      properties:
+        source: { $ref: "#/components/schemas/UiDocument" }
+        destination: { $ref: "#/components/schemas/UiDocument" }
+        mapping: { type: object, additionalProperties: { type: string } }
+        strict: { type: boolean, default: false }
+        includeDecorators: { type: boolean, default: true }
+    MotionTransfer:
+      type: object
+      additionalProperties: false
+      required: [source, destination]
+      properties:
+        source: { $ref: "#/components/schemas/UiDocument" }
+        destination: { $ref: "#/components/schemas/UiDocument" }
+        mapping: { type: object, additionalProperties: { type: string } }
+        strict: { type: boolean, default: false }
+        mode: { type: string, enum: [replace-mapped, append], default: replace-mapped }
+    UiDocument:
+      $ref: '/api/v0.5/docs/openapi/v0.5#/components/schemas/UiDocument'
+    EngineOperation:
+      type: object
+      required: [op]
+      properties:
+        stroke: { $ref: "#/components/schemas/GraphicStroke" }
+        op:
+          type: string
+          enum: [addNode, removeNode, replaceNode, renameNode, setProperty, removeProperty, setVectorShape, setVectorPoint, removeVectorShape, setGraphicStroke, removeGraphicStroke, setGraphicAppearance, removeGraphicAppearance, booleanVector, addMotionPreset, moveNode, setName, setMotion, setResponsive, setInteractions, setTokens, setComponents, setSpatial3d, addPart, replacePart, removePart, setCamera]
+    GraphicStroke:
+      type: object
+      additionalProperties: false
+      required: [style, color, width]
+      properties:
+        style: { type: string, enum: [solid, dashed, dotted] }
+        color: { type: string, pattern: '^#[0-9a-fA-F]{6}$' }
+        width: { type: number, minimum: 0, maximum: 32 }
+        dash: { type: number, minimum: 1, maximum: 128, default: 12 }
+        gap: { type: number, minimum: 1, maximum: 128, default: 6 }
+        sizing: { type: string, enum: [scaled, fixed], description: "Ausente preserva pixels fixos." }
+        referenceSize: { type: number, minimum: 1, maximum: 16384, description: "Menor lado em pixels na referência. Obrigatório para scaled." }
+        gradient:
+          type: object
+          additionalProperties: false
+          description: "Gradiente linear disponível no estilo solid. Os pontos começam em 0 e terminam em 1."
+          required: [angle, stops]
+          properties:
+            angle: { type: number, minimum: -360, maximum: 360 }
+            stops:
+              type: array
+              minItems: 2
+              maxItems: 12
+              items:
+                type: object
+                additionalProperties: false
+                required: [at, color]
+                properties:
+                  at: { type: number, minimum: 0, maximum: 1 }
+                  color: { type: string, pattern: '^#[0-9a-fA-F]{6}$' }
+                  opacity: { type: number, minimum: 0, maximum: 1, default: 1 }
+    EngineBatch:
+      type: object
+      additionalProperties: false
+      required: [document, operations]
+      properties:
+        document: { $ref: '#/components/schemas/UiDocument' }
+        operations:
+          type: array
+          minItems: 1
+          maxItems: 100
+          items: { $ref: '#/components/schemas/EngineOperation' }
+        dryRun: { type: boolean, default: false }

@@ -1,0 +1,34 @@
+name: Studio Luau syntax
+
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'plugins/roforge-studio/**'
+      - '.github/workflows/studio-luau.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'plugins/roforge-studio/**'
+      - '.github/workflows/studio-luau.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  compile:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: luau-lang/luau
+          ref: '0.750'
+          path: .tools/luau
+          persist-credentials: false
+      - name: Build Luau compiler
+        run: |
+          cmake -S .tools/luau -B .tools/luau-build -DLUAU_BUILD_TESTS=OFF -DCMAKE_BUILD_TYPE=Release
+          cmake --build .tools/luau-build --target Luau.Compile.CLI -j 2
+      - name: Compile Studio plugin
+        run: .tools/luau-build/luau-compile plugins/roforge-studio/RoforgeStudio.plugin.lua > /dev/null

@@ -1,0 +1,240 @@
+{
+  "category": "maps",
+  "studioTested": false,
+  "comparison": "Comparação dos mapas de altura amostrados em 64×64 (orientações/reflexões e valor absoluto). Os quatro terrenos históricos identificados por formato e pelo catálogo foram comparados, não fotos nem mapas de blocos.",
+  "comparisons": [
+    {
+      "a": "nesogen-yamato-cadeia-de-ilhas-terrain-roblox",
+      "b": "usgs-3dep-cinder-cone-terreno-studio",
+      "maxAbsCorrelation64": 0.53654
+    },
+    {
+      "a": "nesogen-yamato-cadeia-de-ilhas-terrain-roblox",
+      "b": "usgs-3dep-white-river-terreno-studio",
+      "maxAbsCorrelation64": 0.69089
+    },
+    {
+      "a": "nesogen-yamato-cadeia-de-ilhas-terrain-roblox",
+      "b": "usgs-3dep-great-sand-dunes-terreno-studio",
+      "maxAbsCorrelation64": 0.43559
+    },
+    {
+      "a": "nesogen-albion-estreitos-e-costa-terrain-roblox",
+      "b": "usgs-3dep-cinder-cone-terreno-studio",
+      "maxAbsCorrelation64": 0.44969
+    },
+    {
+      "a": "nesogen-albion-estreitos-e-costa-terrain-roblox",
+      "b": "usgs-3dep-white-river-terreno-studio",
+      "maxAbsCorrelation64": 0.5004
+    },
+    {
+      "a": "nesogen-albion-estreitos-e-costa-terrain-roblox",
+      "b": "usgs-3dep-great-sand-dunes-terreno-studio",
+      "maxAbsCorrelation64": 0.47947
+    },
+    {
+      "a": "drummyfish-relevo-bacia-e-cristas",
+      "b": "usgs-3dep-cinder-cone-terreno-studio",
+      "maxAbsCorrelation64": 0.2135
+    },
+    {
+      "a": "drummyfish-relevo-bacia-e-cristas",
+      "b": "usgs-3dep-white-river-terreno-studio",
+      "maxAbsCorrelation64": 0.32082
+    },
+    {
+      "a": "drummyfish-relevo-bacia-e-cristas",
+      "b": "usgs-3dep-great-sand-dunes-terreno-studio",
+      "maxAbsCorrelation64": 0.38836
+    },
+    {
+      "a": "arnklit-mapa-planalto-arido-heightmap",
+      "b": "usgs-3dep-cinder-cone-terreno-studio",
+      "maxAbsCorrelation64": 0.52927
+    },
+    {
+      "a": "arnklit-mapa-planalto-arido-heightmap",
+      "b": "usgs-3dep-white-river-terreno-studio",
+      "maxAbsCorrelation64": 0.75562
+    },
+    {
+      "a": "arnklit-mapa-planalto-arido-heightmap",
+      "b": "usgs-3dep-great-sand-dunes-terreno-studio",
+      "maxAbsCorrelation64": 0.50491
+    },
+    {
+      "a": "usgs-3dep-cinder-cone-terreno-studio",
+      "b": "usgs-3dep-white-river-terreno-studio",
+      "maxAbsCorrelation64": 0.6601
+    },
+    {
+      "a": "usgs-3dep-cinder-cone-terreno-studio",
+      "b": "usgs-3dep-great-sand-dunes-terreno-studio",
+      "maxAbsCorrelation64": 0.66434
+    },
+    {
+      "a": "usgs-3dep-white-river-terreno-studio",
+      "b": "usgs-3dep-great-sand-dunes-terreno-studio",
+      "maxAbsCorrelation64": 0.46052
+    }
+  ],
+  "assets": [
+    {
+      "slug": "usgs-3dep-cinder-cone-terreno-studio",
+      "file": "/assets/files/usgs-tres-paisagens-terrain/usgs-3dep-cinder-cone-terreno-studio.zip",
+      "preview": "/assets/files/usgs-tres-paisagens-terrain/usgs-3dep-cinder-cone-terreno-studio.webp",
+      "source": {
+        "author": "U.S. Geological Survey (USGS)",
+        "title": "Cinder Cone: cratera e cone vulcânico",
+        "region": "Lassen, Califórnia",
+        "dataset": "USGS 3DEP Bare Earth DEM Dynamic Service",
+        "service": "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer",
+        "exportUrl": "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer/exportImage?bbox=-13507977.44%2C4942944.59%2C-13502450.22%2C4948471.8&bboxSR=3857&imageSR=3857&size=384%2C384&format=tiff&pixelType=F32&interpolation=RSP_BilinearInterpolation&renderingRule=%7B%22rasterFunction%22%3A%22None%22%7D&f=image",
+        "license": "Domínio público (USGS 3DEP)",
+        "rights": [
+          "https://www.usgs.gov/3d-elevation-program/about-3dep-products-services",
+          "https://data.usgs.gov/datacatalog/data/USGS%3A77ae0551-c61e-4979-aedd-d797abdcde0e"
+        ],
+        "bboxEPSG3857": [
+          -13507977.44,
+          4942944.59,
+          -13502450.22,
+          4948471.8
+        ],
+        "pixelType": "F32",
+        "sideMetersApprox": 4200,
+        "latitude": 40.5467,
+        "longitude": -121.3194,
+        "size": [
+          384,
+          384
+        ],
+        "nativeDocs": "https://create.roblox.com/docs/parts/terrain#heightmaps-and-colormaps",
+        "originalFile": "elevacao-3dep.tif",
+        "originalSha256": "f9e3f5bb6afaf9a65f12d3dbc487032b50dd064273181d505b8305af04cd0804",
+        "minMeters": 1841.79004,
+        "maxMeters": 2380.52368,
+        "maxQuantizationErrorMeters": 1.056339,
+        "regionStuds": [
+          1536,
+          160,
+          1536
+        ],
+        "adaptation": "Reamostragem bilinear pelo serviço, depois normalização linear entre mínimo e máximo locais e arredondamento para PNG cinza 8-bit. Norte para cima. Prévia colorida separada; não é colormap de materiais.",
+        "studioTested": false
+      },
+      "sizeBytes": 478751,
+      "zipSha256": "a94486be93374e8cdbeb6779a2f9205864b6edf9d262fdc6aa8522292604c8aa",
+      "previewSha256": "cb11653a26ed07d6f8c2a87cb57a7ccda5a06c122d56b69a09e33dac136f817c",
+      "heightmapSha256": "10b72e9427e64eab03496c8fd51c6a161138f7a5197ecdb336e0e5145e244d74",
+      "originalBytes": 591042,
+      "distinctHeights": 256,
+      "rasterCorrelation": 0.99998605
+    },
+    {
+      "slug": "usgs-3dep-white-river-terreno-studio",
+      "file": "/assets/files/usgs-tres-paisagens-terrain/usgs-3dep-white-river-terreno-studio.zip",
+      "preview": "/assets/files/usgs-tres-paisagens-terrain/usgs-3dep-white-river-terreno-studio.webp",
+      "source": {
+        "author": "U.S. Geological Survey (USGS)",
+        "title": "White River Badlands: espigões e ravinas",
+        "region": "Badlands, Dakota do Sul",
+        "dataset": "USGS 3DEP Bare Earth DEM Dynamic Service",
+        "service": "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer",
+        "exportUrl": "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer/exportImage?bbox=-11351914.64%2C5424952.99%2C-11345684.26%2C5431183.37&bboxSR=3857&imageSR=3857&size=384%2C384&format=tiff&pixelType=F32&interpolation=RSP_BilinearInterpolation&renderingRule=%7B%22rasterFunction%22%3A%22None%22%7D&f=image",
+        "license": "Domínio público (USGS 3DEP)",
+        "rights": [
+          "https://www.usgs.gov/3d-elevation-program/about-3dep-products-services",
+          "https://data.usgs.gov/datacatalog/data/USGS%3A77ae0551-c61e-4979-aedd-d797abdcde0e"
+        ],
+        "bboxEPSG3857": [
+          -11351914.64,
+          5424952.99,
+          -11345684.26,
+          5431183.37
+        ],
+        "pixelType": "F32",
+        "sideMetersApprox": 4500,
+        "latitude": 43.758,
+        "longitude": -101.948,
+        "size": [
+          384,
+          384
+        ],
+        "nativeDocs": "https://create.roblox.com/docs/parts/terrain#heightmaps-and-colormaps",
+        "originalFile": "elevacao-3dep.tif",
+        "originalSha256": "3a5dcfac3272d47df23646172f82d96b98bd3f52081c276d670bb53cd25402fa",
+        "minMeters": 719.69128,
+        "maxMeters": 881.17108,
+        "maxQuantizationErrorMeters": 0.316625,
+        "regionStuds": [
+          1536,
+          84,
+          1536
+        ],
+        "adaptation": "Reamostragem bilinear pelo serviço, depois normalização linear entre mínimo e máximo locais e arredondamento para PNG cinza 8-bit. Norte para cima. Prévia colorida separada; não é colormap de materiais.",
+        "studioTested": false
+      },
+      "sizeBytes": 485634,
+      "zipSha256": "8c52c2a723d535dc0eba9d4b949eeec6dfdbe42a104a767a68b27e9f23916719",
+      "previewSha256": "da1e9be9fdf8664e2f730cfcb0ffdad98d3ef24cea3df8e0b3d02f4c09a4d5e4",
+      "heightmapSha256": "8fcf0cba6697aa5567ed173505f01fc1d6d3f4c386112a4c637505e7e91adba5",
+      "originalBytes": 591042,
+      "distinctHeights": 256,
+      "rasterCorrelation": 0.99998393
+    },
+    {
+      "slug": "usgs-3dep-great-sand-dunes-terreno-studio",
+      "file": "/assets/files/usgs-tres-paisagens-terrain/usgs-3dep-great-sand-dunes-terreno-studio.zip",
+      "preview": "/assets/files/usgs-tres-paisagens-terrain/usgs-3dep-great-sand-dunes-terreno-studio.webp",
+      "source": {
+        "author": "U.S. Geological Survey (USGS)",
+        "title": "Great Sand Dunes: mar de dunas",
+        "region": "San Luis Valley, Colorado",
+        "dataset": "USGS 3DEP Bare Earth DEM Dynamic Service",
+        "service": "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer",
+        "exportUrl": "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer/exportImage?bbox=-11751836.54%2C4542569.94%2C-11745258.94%2C4549147.54&bboxSR=3857&imageSR=3857&size=384%2C384&format=tiff&pixelType=F32&interpolation=RSP_BilinearInterpolation&renderingRule=%7B%22rasterFunction%22%3A%22None%22%7D&f=image",
+        "license": "Domínio público (USGS 3DEP)",
+        "rights": [
+          "https://www.usgs.gov/3d-elevation-program/about-3dep-products-services",
+          "https://data.usgs.gov/datacatalog/data/USGS%3A77ae0551-c61e-4979-aedd-d797abdcde0e"
+        ],
+        "bboxEPSG3857": [
+          -11751836.54,
+          4542569.94,
+          -11745258.94,
+          4549147.54
+        ],
+        "pixelType": "F32",
+        "sideMetersApprox": 5200,
+        "latitude": 37.762,
+        "longitude": -105.539,
+        "size": [
+          384,
+          384
+        ],
+        "nativeDocs": "https://create.roblox.com/docs/parts/terrain#heightmaps-and-colormaps",
+        "originalFile": "elevacao-3dep.tif",
+        "originalSha256": "70aac1a33a9edbb76f664fe7b02206fb626d20398c046bee2e079a7cf1fe8fa9",
+        "minMeters": 2413.20117,
+        "maxMeters": 2685.07349,
+        "maxQuantizationErrorMeters": 0.53308,
+        "regionStuds": [
+          1536,
+          100,
+          1536
+        ],
+        "adaptation": "Reamostragem bilinear pelo serviço, depois normalização linear entre mínimo e máximo locais e arredondamento para PNG cinza 8-bit. Norte para cima. Prévia colorida separada; não é colormap de materiais.",
+        "studioTested": false
+      },
+      "sizeBytes": 490611,
+      "zipSha256": "a7125a168325a4c95105d7a4135ee850498ff1da9177a65362d12522df2a2515",
+      "previewSha256": "1462a9fb73f6b5ef4814de1fda623c7903779e5929c62ded9f66f4e835a59527",
+      "heightmapSha256": "55ade2d25b5f6b430504c792b1433e15b32181c8875082668b22407c500c89b1",
+      "originalBytes": 591042,
+      "distinctHeights": 256,
+      "rasterCorrelation": 0.99997963
+    }
+  ]
+}

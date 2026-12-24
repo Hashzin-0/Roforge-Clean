@@ -1,0 +1,139 @@
+{
+  "schemaVersion": 1,
+  "collection": "https://www.hypergridbusiness.com/free-seamless-textures/",
+  "legal": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "sourcePageSha256": "b7d79daa2744ac4bbcd47259c6b85be0b76c9f0049349925d00003b88f945bb9",
+  "catalogMaterialFamiliesCompared": 298,
+  "historicManifestCount": 195,
+  "accessiblePreviewsCompared": 57,
+  "decodedOriginSamples": 16,
+  "dedupMethod": "Comparação de fontes e hashes, revisão dos títulos e função das 298 famílias históricas de materiais; correlação circular em luminância normalizada 48x48 com 8 orientações apenas no subconjunto de imagens disponível localmente. Não é comparação visual de todo o acervo.",
+  "rejected": {
+    "asphalt1": "Link JPEG 512 indisponível; não contado.",
+    "bricks1/3/4": "Fiadas genéricas ou variantes de tijolo já cobertas; manteve-se só o embasamento composto.",
+    "stone2/rocks1": "Alvenaria irregular já bem representada no acervo.",
+    "planks1/siding1": "Revestimento de tábuas e ripas já representado (WoodSiding008/013).",
+    "wood1/2/3": "Amostras de veios similares ao uso de madeira existente.",
+    "mulch1": "Próximo demais do uso de WoodChips003; costuras acima de 3× o contraste interno.",
+    "concrete1/rocks2": "Concreto cinza e cascalho comuns já representados.",
+    "tile1": "Paginação de ladrilhos já coberta; borda vertical marcada."
+  },
+  "items": [
+    {
+      "slug": "hypergrid-foto-tarta-classico-grade-composta",
+      "title": "Tartã de faixas compostas",
+      "author": "Maria Korolov / Hypergrid Business",
+      "category": "materials",
+      "sourceUrl": "https://www.hypergridbusiness.com/wp-content/uploads/2012/12/Plaid1-MK-CC0.jpg",
+      "sourceDownload": "https://www.hypergridbusiness.com/wp-content/uploads/2012/12/plaid1-512.jpg",
+      "license": "CC0-1.0",
+      "licenseEvidence": "https://www.hypergridbusiness.com/free-seamless-textures/",
+      "sourcePhotoSHA256": "efb9c67e5d59232d0691cbaac8ee98ef4d5fb4b4605545792d0ef131630c7345",
+      "sourcePhotoPx": [
+        3264,
+        2448
+      ],
+      "sourceSHA256": "42d4507d3061df049412ecd2d0bf03ef64cbaa5d7b95f01cdeb445843ed13888",
+      "sourceBytes": 140422,
+      "width": 512,
+      "height": 512,
+      "filter": "JPEG RGB original; fonte fotografica com iluminacao, sem PBR",
+      "differentiation": "Tecido xadrez composto: não é grade de medição nem chapa metálica em relevo. As riscas desiguais e o entrecruzamento distinguem a família.",
+      "edgeRatiosXY": [
+        1.837,
+        1.645
+      ],
+      "closestPrior": [
+        [
+          0.30124,
+          "ambientcg-tactilepaving007"
+        ],
+        [
+          0.2652,
+          "kenney-retro-textures-liminal-metal-structure-bolts"
+        ],
+        [
+          0.2151,
+          "polyhaven-pbr-terracota-geometrica"
+        ]
+      ],
+      "closestSourceFamily": [
+        [
+          0.24623,
+          "tile1"
+        ],
+        [
+          0.24493,
+          "wood3"
+        ],
+        [
+          0.20627,
+          "siding1"
+        ]
+      ],
+      "zipSha256": "1d395047a43a5ce060062b8860f585bc5e7b8819affd115f3c4dd53f12b1f3e2",
+      "zipBytes": 144455,
+      "previewSha256": "8f54e99f5cf22a91b4cd7bfb08cc38946ecd3f3a10c49be122f9ba78883cd9c7",
+      "download": "/assets/files/hypergrid-cor-superficies/hypergrid-foto-tarta-classico-grade-composta.zip",
+      "preview": "/assets/files/hypergrid-cor-superficies/hypergrid-foto-tarta-classico-grade-composta.webp"
+    },
+    {
+      "slug": "hypergrid-foto-fiada-tijolos-com-embasamento",
+      "title": "Alvenaria com faixa de embasamento",
+      "author": "Maria Korolov / Hypergrid Business",
+      "category": "materials",
+      "sourceUrl": "https://www.hypergridbusiness.com/wp-content/uploads/2012/12/bricks2-MK-CC0.jpg",
+      "sourceDownload": "https://www.hypergridbusiness.com/wp-content/uploads/2012/12/bricks2-512.jpg",
+      "license": "CC0-1.0",
+      "licenseEvidence": "https://www.hypergridbusiness.com/free-seamless-textures/",
+      "sourcePhotoSHA256": "d46a4279f4658e70ad1d819e5add711201a77b492c1b3311ee9d1100dfa30de9",
+      "sourcePhotoPx": [
+        3264,
+        2448
+      ],
+      "sourceSHA256": "2ffe02eb3873a701338ae32ee7b60e75430097924778c5259a835c35cc4f4c62",
+      "sourceBytes": 110824,
+      "width": 512,
+      "height": 512,
+      "filter": "JPEG RGB original; fonte fotografica com iluminacao, sem PBR",
+      "differentiation": "A própria imagem inclui uma transição arquitetônica de tijolo para base clara. Não são duas texturas, variante de cor nem tijolo genérico; as demais três amostras de tijolos foram descartadas.",
+      "edgeRatiosXY": [
+        1.744,
+        1.26
+      ],
+      "closestPrior": [
+        [
+          0.60378,
+          "ambientcg-bark005"
+        ],
+        [
+          0.53513,
+          "polyhaven-material-couro-costurado"
+        ],
+        [
+          0.4555,
+          "lazy-pbr-asphalt01"
+        ]
+      ],
+      "closestSourceFamily": [
+        [
+          0.54266,
+          "wood3"
+        ],
+        [
+          0.49401,
+          "planks1"
+        ],
+        [
+          0.46389,
+          "tile1"
+        ]
+      ],
+      "zipSha256": "29f9941a48431dd81e8f9afdf01ae0a5d239ac4b4e198af69c88700677f706cd",
+      "zipBytes": 114819,
+      "previewSha256": "bc93c72bf8062c8853852a1960d5c9c83c6524cc588b021f6efd1525996ae7e5",
+      "download": "/assets/files/hypergrid-cor-superficies/hypergrid-foto-fiada-tijolos-com-embasamento.zip",
+      "preview": "/assets/files/hypergrid-cor-superficies/hypergrid-foto-fiada-tijolos-com-embasamento.webp"
+    }
+  ]
+}

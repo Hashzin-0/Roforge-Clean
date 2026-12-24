@@ -1,0 +1,85 @@
+{
+  "slug": "janitor-vida-util-recursos-roblox",
+  "title": "Janitor: vida útil de interfaces e recursos temporários no Roblox",
+  "author": "Validark, howmanysmall e colaboradores do Janitor",
+  "license": "MIT",
+  "licenseEvidence": "https://github.com/howmanysmall/Janitor/blob/47acf39d7b265fad409e438e976affa9468ff0a2/LICENSE",
+  "sourceCommit": "47acf39d7b265fad409e438e976affa9468ff0a2",
+  "sourceTree": "https://github.com/howmanysmall/Janitor/tree/47acf39d7b265fad409e438e976affa9468ff0a2",
+  "notice": "3 capítulos editoriais em português com autoria, licença e revisão da fonte em cada nota. Conteúdo somente textual; não é um vault publicado pelo autor original, não instala ferramentas e não teve playtest no Studio.",
+  "sourceLicenseEvidence": [
+    "https://github.com/howmanysmall/Janitor/blob/47acf39d7b265fad409e438e976affa9468ff0a2/LICENSE",
+    "https://github.com/howmanysmall/Janitor/blob/47acf39d7b265fad409e438e976affa9468ff0a2/README.md"
+  ],
+  "sourceNoteCount": 3,
+  "documentFileCount": 5,
+  "accessoryFiles": 3,
+  "fileCount": 6,
+  "totalBytes": 9358,
+  "isTextOnly": true,
+  "draftVerificationZipSha256": "730979816762bddf660075d3e72b841e93a2c587cbcb93a20101bd9613910765",
+  "draftVerificationZipBytes": 6367,
+  "notes": [
+    {
+      "path": "01 Responsabilidade/recursos-da-tela.md",
+      "section": "01 Responsabilidade",
+      "title": "Fechar uma janela não basta para encerrar tudo o que ela iniciou",
+      "author": "Validark, howmanysmall e colaboradores do Janitor",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/howmanysmall/Janitor/blob/47acf39d7b265fad409e438e976affa9468ff0a2/LICENSE",
+      "sourceUrl": "https://github.com/howmanysmall/Janitor/blob/47acf39d7b265fad409e438e976affa9468ff0a2/docs/why-use-janitor.md",
+      "sourceCommit": "47acf39d7b265fad409e438e976affa9468ff0a2",
+      "sourceBlobGitSha": "391f1e589aa986c60c2d93d34c083bedfe150ec9",
+      "sourceSha256": "20e09dfabca7c6410f79b63044f49af1a8cbbe1a4039424e396549d2c078c150",
+      "sha256": "d9f5dc0e0ede9c5ad8019749e6d0200b34c649177679f7b039c8e7dc1500c186",
+      "bytes": 2057,
+      "contentKind": "editorial-adaptation-of-author-documentation",
+      "language": "pt-BR",
+      "selectedSections": [
+        "Custom Cleanup Methods",
+        "LinkToInstance"
+      ]
+    },
+    {
+      "path": "01 Responsabilidade/remover-ou-transferir.md",
+      "section": "01 Responsabilidade",
+      "title": "Remover do registro não significa necessariamente executar a limpeza",
+      "author": "Validark, howmanysmall e colaboradores do Janitor",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/howmanysmall/Janitor/blob/47acf39d7b265fad409e438e976affa9468ff0a2/LICENSE",
+      "sourceUrl": "https://github.com/howmanysmall/Janitor/blob/47acf39d7b265fad409e438e976affa9468ff0a2/src/init.luau",
+      "sourceCommit": "47acf39d7b265fad409e438e976affa9468ff0a2",
+      "sourceBlobGitSha": "f28261f85b327ee9d0130f90e10f6a8c0630c741",
+      "sourceSha256": "0ce62b83af5bd461b6d3695d565e4a07488b7d0e4d343bb0c6022290131d187f",
+      "sha256": "6ce1e30ee9b33abaca4944866731079da4c0eafaa125d20530d72edbacff3e38",
+      "bytes": 2059,
+      "contentKind": "editorial-adaptation-of-author-documentation",
+      "language": "pt-BR",
+      "selectedSections": [
+        "Documentação de Add",
+        "Documentação de Remove",
+        "Documentação de RemoveNoClean"
+      ]
+    },
+    {
+      "path": "02 Revisão de versão/contrato-das-versoes.md",
+      "section": "02 Revisão de versão",
+      "title": "Quando duas cópias do projeto fazem promessas diferentes",
+      "author": "Validark, howmanysmall e colaboradores do Janitor",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/howmanysmall/Janitor/blob/47acf39d7b265fad409e438e976affa9468ff0a2/LICENSE",
+      "sourceUrl": "https://github.com/howmanysmall/Janitor/blob/47acf39d7b265fad409e438e976affa9468ff0a2/changelog.md",
+      "sourceCommit": "47acf39d7b265fad409e438e976affa9468ff0a2",
+      "sourceBlobGitSha": "7442c1d6556bf70f662c4b349b625a07546296ed",
+      "sourceSha256": "0b2991d3920a9d216c709b8f04e0f81a573558a8cb02fffd820cb2bd6b8f425f",
+      "sha256": "4a86fd58b6e20279614734d01b125a9fa22284d270301ee5d946a1cfbd1691fe",
+      "bytes": 2025,
+      "contentKind": "editorial-adaptation-of-author-documentation",
+      "language": "pt-BR",
+      "selectedSections": [
+        "1.17.0",
+        "1.18.0"
+      ]
+    }
+  ]
+}

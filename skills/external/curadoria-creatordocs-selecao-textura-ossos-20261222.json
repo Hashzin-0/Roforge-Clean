@@ -1,0 +1,324 @@
+{
+  "schemaVersion": 1,
+  "catalogProfiles": [
+    {
+      "slug": "creatordocs-revisor-selecao-utf8",
+      "kind": "agent",
+      "title": "Revisor de seleção Unicode em TextBox",
+      "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/TextBox.yaml#L144-L174",
+      "author": "Roforge / Roblox Creator Documentation Contributors",
+      "license": "CC-BY-4.0",
+      "sourceRevision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+      "licenseUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/LICENSE",
+      "licenseSha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "reference": {
+        "path": "content/en-us/reference/engine/classes/TextBox.yaml",
+        "range": [
+          144,
+          174
+        ],
+        "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/TextBox.yaml#L144-L174",
+        "primaryUrl": "https://create.roblox.com/docs/reference/engine/classes/TextBox/CursorPosition",
+        "sha256": "e6397a7a79a5c19b410e14132381523c7414d30522977899c982816ad457e842",
+        "blobSha1": "553f06ce8caf26de34b2f5abd76643e07f37784e",
+        "fragmentSha256": "fed76fc6138858f42492c9073f9abde4a9d32aec870c1cde97b4f4bbf78c4090"
+      },
+      "references": [
+        {
+          "path": "content/en-us/reference/engine/classes/TextBox.yaml",
+          "range": [
+            144,
+            174
+          ],
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/TextBox.yaml#L144-L174",
+          "primaryUrl": "https://create.roblox.com/docs/reference/engine/classes/TextBox/CursorPosition",
+          "sha256": "e6397a7a79a5c19b410e14132381523c7414d30522977899c982816ad457e842",
+          "blobSha1": "553f06ce8caf26de34b2f5abd76643e07f37784e",
+          "fragmentSha256": "fed76fc6138858f42492c9073f9abde4a9d32aec870c1cde97b4f4bbf78c4090"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/TextBox.yaml",
+          "range": [
+            454,
+            479
+          ],
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/TextBox.yaml#L454-L479",
+          "primaryUrl": "https://create.roblox.com/docs/reference/engine/classes/TextBox/SelectionStart",
+          "sha256": "e6397a7a79a5c19b410e14132381523c7414d30522977899c982816ad457e842",
+          "blobSha1": "553f06ce8caf26de34b2f5abd76643e07f37784e",
+          "fragmentSha256": "4972c5a34785aea3ef8fbcf0224920ca4fda1edbe64da58aac081050da42f057"
+        }
+      ],
+      "markers": [
+        "CursorPosition",
+        "SelectionStart",
+        "[4, 8)",
+        "âncora"
+      ],
+      "differentFrom": {
+        "creatordocs-revisor-label-rtl-misto": "Direção visual de um rótulo não determina as fronteiras UTF-8 de uma seleção editável.",
+        "donchitos-localization-lead": "Planejamento de uma tradução não reconstrói os limites da edição.",
+        "creatordocs-revisor-tamanho-texto": "Medir o espaço ocupado pelo rótulo não mede um intervalo de bytes."
+      },
+      "lexicalDedup": {
+        "metric": "jaccard-word-4grams-ptbr",
+        "inventoryAgentsChecked": 96,
+        "nearest": [
+          {
+            "slug": "creatordocs-revisor-entrega-haptica",
+            "score": 0.001389
+          },
+          {
+            "slug": "sayee-revisor-fronteiras-terreno",
+            "score": 0.001368
+          },
+          {
+            "slug": "creatordocs-revisor-composicao-canvasgroup",
+            "score": 0.001355
+          }
+        ]
+      },
+      "files": {
+        "AGENT.md": "8f9967fad5bacc4966700a63690e9c4675d5b711bdd031492c11b9484a39b866",
+        "SOURCE.md": "2c04292c82e0ef9e58759e73d70bdfb801254e6b516259a443038e61a71db311",
+        "LICENSE.txt": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+      },
+      "runtimeInStudio": false,
+      "embeddedTools": false
+    },
+    {
+      "slug": "creatordocs-revisor-repeticao-textura",
+      "kind": "agent",
+      "title": "Revisor de escala e encaixe de textura em peças",
+      "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/Texture.yaml#L90-L123",
+      "author": "Roforge / Roblox Creator Documentation Contributors",
+      "license": "CC-BY-4.0",
+      "sourceRevision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+      "licenseUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/LICENSE",
+      "licenseSha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "reference": {
+        "path": "content/en-us/reference/engine/classes/Texture.yaml",
+        "range": [
+          90,
+          123
+        ],
+        "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/Texture.yaml#L90-L123",
+        "primaryUrl": "https://create.roblox.com/docs/reference/engine/classes/Texture/StudsPerTileU",
+        "sha256": "a7fc421828c1e7f2a6379ab31d66ad4d0309fd01ca1da09991ca005ef363d29a",
+        "blobSha1": "dfdf5bd3ead0eb88e3edef01ee35f19c2112c4f0",
+        "fragmentSha256": "2bd64808ccbf9e6dff04b29e5a37a17d1420b479d0e26f2e52caea36f0fa3642"
+      },
+      "references": [
+        {
+          "path": "content/en-us/reference/engine/classes/Texture.yaml",
+          "range": [
+            90,
+            123
+          ],
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/Texture.yaml#L90-L123",
+          "primaryUrl": "https://create.roblox.com/docs/reference/engine/classes/Texture/StudsPerTileU",
+          "sha256": "a7fc421828c1e7f2a6379ab31d66ad4d0309fd01ca1da09991ca005ef363d29a",
+          "blobSha1": "dfdf5bd3ead0eb88e3edef01ee35f19c2112c4f0",
+          "fragmentSha256": "2bd64808ccbf9e6dff04b29e5a37a17d1420b479d0e26f2e52caea36f0fa3642"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/Texture.yaml",
+          "range": [
+            124,
+            157
+          ],
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/Texture.yaml#L124-L157",
+          "primaryUrl": "https://create.roblox.com/docs/reference/engine/classes/Texture/StudsPerTileV",
+          "sha256": "a7fc421828c1e7f2a6379ab31d66ad4d0309fd01ca1da09991ca005ef363d29a",
+          "blobSha1": "dfdf5bd3ead0eb88e3edef01ee35f19c2112c4f0",
+          "fragmentSha256": "118fc7e1f7fe6f2d8f857cd421ef89fb483cf97e2ebc18ce3da862ef4b72158a"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/Texture.yaml",
+          "range": [
+            42,
+            65
+          ],
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/Texture.yaml#L42-L65",
+          "primaryUrl": "https://create.roblox.com/docs/reference/engine/classes/Texture/OffsetStudsU",
+          "sha256": "a7fc421828c1e7f2a6379ab31d66ad4d0309fd01ca1da09991ca005ef363d29a",
+          "blobSha1": "dfdf5bd3ead0eb88e3edef01ee35f19c2112c4f0",
+          "fragmentSha256": "e886e3c5003d96c0569c99f30b109410b3256446e328785df2bc813852c29e32"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/Texture.yaml",
+          "range": [
+            66,
+            89
+          ],
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/Texture.yaml#L66-L89",
+          "primaryUrl": "https://create.roblox.com/docs/reference/engine/classes/Texture/OffsetStudsV",
+          "sha256": "a7fc421828c1e7f2a6379ab31d66ad4d0309fd01ca1da09991ca005ef363d29a",
+          "blobSha1": "dfdf5bd3ead0eb88e3edef01ee35f19c2112c4f0",
+          "fragmentSha256": "96f17b41be485f2cde8f628da8957b2b2000ba26e156fd301c11eedc80101e7c"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/Texture.yaml",
+          "range": [
+            10,
+            34
+          ],
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/Texture.yaml#L10-L34",
+          "primaryUrl": "https://create.roblox.com/docs/reference/engine/classes/Texture",
+          "sha256": "a7fc421828c1e7f2a6379ab31d66ad4d0309fd01ca1da09991ca005ef363d29a",
+          "blobSha1": "dfdf5bd3ead0eb88e3edef01ee35f19c2112c4f0",
+          "fragmentSha256": "c0048fed41a44328d25f61068d9550449de7f028b3b702b2cfe1204757a5976e"
+        }
+      ],
+      "markers": [
+        "StudsPerTileU",
+        "OffsetStudsV",
+        "6 × 4",
+        "fase"
+      ],
+      "differentFrom": {
+        "rgblox-revisor-leitura-material-pbr": "Leitura de material PBR sob luz não determina escala de repetição da classe Texture.",
+        "creatordocs-revisor-chave-materialvariant": "Escolher a variante certa não mede o passo da imagem projetada em uma face.",
+        "creatordocs-revisor-densidade-surfacegui": "Pixels de uma SurfaceGui não medem a distância real entre repetições de uma Texture."
+      },
+      "lexicalDedup": {
+        "metric": "jaccard-word-4grams-ptbr",
+        "inventoryAgentsChecked": 96,
+        "nearest": [
+          {
+            "slug": "jashan-revisor-ausencia-valores-ui",
+            "score": 0.001721
+          },
+          {
+            "slug": "gatekeeper-revisor-paleta-entre-ambientes",
+            "score": 0.001608
+          },
+          {
+            "slug": "yamazaki-revisor-aparencia-interativa",
+            "score": 0.0
+          }
+        ]
+      },
+      "files": {
+        "AGENT.md": "f359e2342075bdd2b92576a17154f140d7b661d499a6551e2b7ebebb16628066",
+        "SOURCE.md": "e447e8ff687b17ad6ebd05e57058d1075021a4e0748f09bbd4594223fa5b6c7b",
+        "LICENSE.txt": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+      },
+      "runtimeInStudio": false,
+      "embeddedTools": false
+    },
+    {
+      "slug": "creatordocs-revisor-osso-pose-mundial",
+      "kind": "agent",
+      "title": "Revisor de marcadores em ossos animados",
+      "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/Bone.yaml#L118-L148",
+      "author": "Roforge / Roblox Creator Documentation Contributors",
+      "license": "CC-BY-4.0",
+      "sourceRevision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+      "licenseUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/LICENSE",
+      "licenseSha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "reference": {
+        "path": "content/en-us/reference/engine/classes/Bone.yaml",
+        "range": [
+          118,
+          148
+        ],
+        "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/Bone.yaml#L118-L148",
+        "primaryUrl": "https://create.roblox.com/docs/reference/engine/classes/Bone/TransformedWorldCFrame",
+        "sha256": "9fe3c4fd8c1e5fd402313b384a2b43d262e9288f8c30bcfce0ccdd748274dc73",
+        "blobSha1": "04518892da999fd5ae88fca3a743918726d75498",
+        "fragmentSha256": "4169fcc86bcb78cc3b30aab11fe91be3b26476e13bfa3450f960e54306105e7d"
+      },
+      "references": [
+        {
+          "path": "content/en-us/reference/engine/classes/Bone.yaml",
+          "range": [
+            118,
+            148
+          ],
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/Bone.yaml#L118-L148",
+          "primaryUrl": "https://create.roblox.com/docs/reference/engine/classes/Bone/TransformedWorldCFrame",
+          "sha256": "9fe3c4fd8c1e5fd402313b384a2b43d262e9288f8c30bcfce0ccdd748274dc73",
+          "blobSha1": "04518892da999fd5ae88fca3a743918726d75498",
+          "fragmentSha256": "4169fcc86bcb78cc3b30aab11fe91be3b26476e13bfa3450f960e54306105e7d"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/Bone.yaml",
+          "range": [
+            84,
+            117
+          ],
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/Bone.yaml#L84-L117",
+          "primaryUrl": "https://create.roblox.com/docs/reference/engine/classes/Bone/TransformedCFrame",
+          "sha256": "9fe3c4fd8c1e5fd402313b384a2b43d262e9288f8c30bcfce0ccdd748274dc73",
+          "blobSha1": "04518892da999fd5ae88fca3a743918726d75498",
+          "fragmentSha256": "11f924a2759c6cbee4648ccb5ebea88a53e7a0d03379df3720f203a0a1dea8e5"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/Bone.yaml",
+          "range": [
+            51,
+            83
+          ],
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/Bone.yaml#L51-L83",
+          "primaryUrl": "https://create.roblox.com/docs/reference/engine/classes/Bone/Transform",
+          "sha256": "9fe3c4fd8c1e5fd402313b384a2b43d262e9288f8c30bcfce0ccdd748274dc73",
+          "blobSha1": "04518892da999fd5ae88fca3a743918726d75498",
+          "fragmentSha256": "1c1c5460eec0ec0e583763dd368c13c3b9c76d33251c542d052f10d82f65da74"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/Bone.yaml",
+          "range": [
+            11,
+            43
+          ],
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/Bone.yaml#L11-L43",
+          "primaryUrl": "https://create.roblox.com/docs/reference/engine/classes/Bone",
+          "sha256": "9fe3c4fd8c1e5fd402313b384a2b43d262e9288f8c30bcfce0ccdd748274dc73",
+          "blobSha1": "04518892da999fd5ae88fca3a743918726d75498",
+          "fragmentSha256": "09383912118d3011a7ae32c629873a405d207c2560a3fda20c954cc0e7898de7"
+        }
+      ],
+      "markers": [
+        "TransformedWorldCFrame",
+        "TransformedCFrame",
+        "(12, 2, 0)",
+        "mesmo quadro"
+      ],
+      "differentFrom": {
+        "creatordocs-revisor-pivo-modelo": "O diagnóstico do pivô de um modelo estático não avalia pose animada de um osso descendente.",
+        "rgblox-revisor-contato-marcadores": "Sincronia de eventos de contato não distingue a leitura mundial de repouso da leitura deformada.",
+        "creatordocs-animacao-cancelamento-revisao": "Analisar o fim de um AnimationTrack não testa se a leitura de um osso inclui a pose."
+      },
+      "lexicalDedup": {
+        "metric": "jaccard-word-4grams-ptbr",
+        "inventoryAgentsChecked": 96,
+        "nearest": [
+          {
+            "slug": "tencent-revisor-projecao-niveis",
+            "score": 0.001468
+          },
+          {
+            "slug": "creatordocs-revisor-composicao-canvasgroup",
+            "score": 0.00133
+          },
+          {
+            "slug": "yamazaki-revisor-aparencia-interativa",
+            "score": 0.0
+          }
+        ]
+      },
+      "files": {
+        "AGENT.md": "f14a7bcc7fe69d9e7840e522ede2a56da842c9ea7eb8669f302d829aeb4ee590",
+        "SOURCE.md": "e6be954babc791a033801af6633fa72b89281c2808740151a365d0068e12a95e",
+        "LICENSE.txt": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+      },
+      "runtimeInStudio": false,
+      "embeddedTools": false
+    }
+  ],
+  "exclusions": [
+    "Paginação UIPageLayout já tratada por skill; não incluída.",
+    "Medições e exemplos numéricos são comparações editoriais controladas, não representam ensaio no Studio."
+  ]
+}

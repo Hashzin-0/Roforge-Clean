@@ -1,0 +1,158 @@
+{
+  "schemaVersion": 1,
+  "catalogProfiles": [
+    {
+      "slug": "creatordocs-aura-hud-foco-sem-cauda",
+      "kind": "skill",
+      "title": "Aura de foco do HUD sem sobras ao trocar de cartão",
+      "description": "Monte um realce persistente e uma aura 2D decorativa; faça a transferência do foco entre cartões sem partículas antigas no destino.",
+      "tags": [
+        "roblox-studio",
+        "vfx",
+        "aura",
+        "hud",
+        "foco",
+        "acessibilidade"
+      ],
+      "category": "Produção Roblox Studio",
+      "license": "CC-BY-4.0",
+      "author": "Roforge / Roblox Creator Documentation Contributors",
+      "authorUrl": "https://github.com/Roblox/creator-docs",
+      "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/ui/2D-particle-emitters.md",
+      "curatedMarkdown": true,
+      "executedInStudio": false,
+      "references": [
+        {
+          "path": "content/en-us/ui/2D-particle-emitters.md",
+          "commit": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "source": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/ui/2D-particle-emitters.md",
+          "official": "https://create.roblox.com/docs/ui/2D-particle-emitters",
+          "sha256": "7f4a0faf6521e8d67cc65f6caaaf4285d1053363eef5292cdae8d132e7a0a07d"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/ParticleEmitter2D.yaml",
+          "commit": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "source": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/ParticleEmitter2D.yaml",
+          "official": "https://create.roblox.com/docs/reference/engine/classes/ParticleEmitter2D",
+          "sha256": "6b267506f3a5956c007266247b72840d365b232f8877916079fcb7d545b2df23"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/GuiService.yaml",
+          "commit": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "source": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/GuiService.yaml",
+          "official": "https://create.roblox.com/docs/reference/engine/classes/GuiService",
+          "sha256": "18f796a94cedf61d46ca3d843df500000f2d883471087b45f5f32943bb5d9fe1"
+        },
+        {
+          "path": "content/en-us/production/publishing/accessibility.md",
+          "commit": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "source": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/production/publishing/accessibility.md",
+          "official": "https://create.roblox.com/docs/production/publishing/accessibility",
+          "sha256": "d9959cdb508bb87efa467fd6a4ab14a8385d73ed83ad817eba5ee1278e2a4799"
+        }
+      ],
+      "markers": [
+        "GuiService.SelectedObject",
+        "Clear()",
+        "ReducedMotionEnabled",
+        "Erro que o teste revela"
+      ],
+      "files": {
+        "SKILL.md": "7d5efca095a9454a8f35f831f498ed333295241c542703380ec6d93a6d32d709",
+        "SOURCE.md": "fcef793099b4228e58549fafa602292c3b5c64e40b5fe59c5bdd0abcb55f402e",
+        "LICENSE.txt": "9e5f1b3c610b9c2da5c313bf81d577a7d1acec686bdb0384edefa6df0f90cd94"
+      },
+      "dedup": {
+        "catalogProfilesCompared": 262,
+        "nearest": [
+          {
+            "slug": "gatekeeper-revisor-custo-sombras",
+            "score": 0.001513
+          },
+          {
+            "slug": "jest-roblox-assertiva-assincrona-comprovada",
+            "score": 0.001466
+          },
+          {
+            "slug": "roblox-config-compartilhada-estado-estacoes",
+            "score": 0.001393
+          }
+        ],
+        "method": "Nome e propósito conferidos. Jaccard de sequências de quatro palavras em títulos e documentos disponíveis; revisão de vizinhos por função."
+      }
+    },
+    {
+      "slug": "creatordocs-revisor-aura-hud-foco-e-progresso",
+      "kind": "agent",
+      "title": "Revisor de foco e progressão em auras do HUD",
+      "description": "Audite capturas e eventos fornecidos, distinguindo realces meramente decorativos de confirmações de progresso que não podem duplicar.",
+      "tags": [
+        "roblox-studio",
+        "vfx",
+        "aura",
+        "hud",
+        "foco",
+        "acessibilidade"
+      ],
+      "category": "Produção Roblox Studio",
+      "license": "CC-BY-4.0",
+      "author": "Roforge / Roblox Creator Documentation Contributors",
+      "authorUrl": "https://github.com/Roblox/creator-docs",
+      "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/production/publishing/accessibility.md",
+      "curatedMarkdown": true,
+      "executedInStudio": false,
+      "references": [
+        {
+          "path": "content/en-us/production/publishing/accessibility.md",
+          "commit": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "source": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/production/publishing/accessibility.md",
+          "official": "https://create.roblox.com/docs/production/publishing/accessibility",
+          "sha256": "d9959cdb508bb87efa467fd6a4ab14a8385d73ed83ad817eba5ee1278e2a4799"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/GuiService.yaml",
+          "commit": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "source": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/GuiService.yaml",
+          "official": "https://create.roblox.com/docs/reference/engine/classes/GuiService",
+          "sha256": "18f796a94cedf61d46ca3d843df500000f2d883471087b45f5f32943bb5d9fe1"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/ParticleEmitter2D.yaml",
+          "commit": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "source": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/ParticleEmitter2D.yaml",
+          "official": "https://create.roblox.com/docs/reference/engine/classes/ParticleEmitter2D",
+          "sha256": "6b267506f3a5956c007266247b72840d365b232f8877916079fcb7d545b2df23"
+        }
+      ],
+      "markers": [
+        "mesma revisão",
+        "troca de foco",
+        "conquista já confirmada",
+        "não contou duas vezes"
+      ],
+      "files": {
+        "AGENT.md": "52461a223288630963945d2fd21469725ec0378c941b33a825278727b2432491",
+        "SOURCE.md": "7c3178b02ee7cec48f0b8310b48083b5f4d9ec34bb347befb0b4f13f4f8a49d8",
+        "LICENSE.txt": "9e5f1b3c610b9c2da5c313bf81d577a7d1acec686bdb0384edefa6df0f90cd94"
+      },
+      "dedup": {
+        "catalogProfilesCompared": 262,
+        "nearest": [
+          {
+            "slug": "creatordocs-animacao-cancelamento-revisao",
+            "score": 0.001437
+          },
+          {
+            "slug": "donchitos-revisor-modificadores-sobrepostos",
+            "score": 0.001435
+          },
+          {
+            "slug": "creatordocs-highlight-escultura-contorno-oclusao",
+            "score": 0.001404
+          }
+        ],
+        "method": "Nome e propósito conferidos. Jaccard de sequências de quatro palavras em títulos e documentos disponíveis; revisão de vizinhos por função."
+      }
+    }
+  ]
+}

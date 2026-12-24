@@ -1,0 +1,8 @@
+# Origem e transformações
+
+Prosa-base: Roblox Creator Documentation Contributors. Roforge adaptou em português os conceitos e criou um procedimento editorial, exemplos e critérios próprios para o Roblox Studio. Não é uma skill oficial da Roblox; não inclui código, imagens ou exemplos executáveis da fonte.
+
+- [Creator Hub](https://create.roblox.com/docs/reference/engine/classes/Terrain/ReadVoxelChannels) · [linhas da fonte fixada](https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/Terrain.yaml#L823-L837); objeto Git `596faa8a36e0a195be247d51555ce9a8db7deb88`, SHA-256 integral `ee402c05ba24a33db2e8168246485bce34bd0f5747ac5a4eae6ebd813c6ee9ef`, SHA-256 da seleção `1207026722336705451aee63a08aaffb1c2581c1e7e534214545265c785cd882`.
+- [Creator Hub](https://create.roblox.com/docs/reference/engine/classes/Terrain/ReadVoxelChannels) · [linhas da fonte fixada](https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/Terrain.yaml#L863-L885); objeto Git `596faa8a36e0a195be247d51555ce9a8db7deb88`, SHA-256 integral `ee402c05ba24a33db2e8168246485bce34bd0f5747ac5a4eae6ebd813c6ee9ef`, SHA-256 da seleção `725724b8ee4d89b0c31727f2e5665dab1d975d89688b370c15447baf45969be8`.
+
+A prosa upstream e esta adaptação usam [CC BY 4.0](https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/LICENSE); veja também [a declaração de escopo](https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/README.md#licenses) e o texto integral em LICENSE.txt. Não houve teste no Studio.

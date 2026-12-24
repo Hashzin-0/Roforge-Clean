@@ -1,0 +1,17 @@
+{
+  "positive": [
+    {"id":"rebuild-screenshot","prompt":"Reconstruct this Roblox interface from a reference screenshot and infer the Explorer hierarchy.","mustContain":["evidence ledger","parent-relative","Explorer hierarchy","confidence"]},
+    {"id":"analyze-reference-video","prompt":"Reverse engineer the shop UI from this reference video, including measurements, text and image layers.","mustContain":["Observed","Measured","Inferred","Unverified"]},
+    {"id":"compare-studio-capture","prompt":"Compare my Roblox Studio UI screenshot with the reference and list the visual mismatches.","mustContain":["same viewport","mismatch log","Studio"]},
+    {"id":"native-or-image","prompt":"Analyze this UI mockup and decide which regions should be native GuiObjects and which should be ImageLabels.","mustContain":["Native vs image","ImageLabel","editability"]},
+    {"id":"pixel-measurement","prompt":"Measure this screenshot and convert the panel and buttons into parent-relative UDim2 candidates.","mustContain":["UDim2","direct parent","AnchorPoint"]}
+  ],
+  "negative": [
+    {"id":"responsive-layout","prompt":"Make this HUD reflow for mobile, tablet and desktop with StyleQuery.","mustNotContainSkill":true},
+    {"id":"ui-motion","prompt":"Create a spring-based TweenService transition for the menu.","mustNotContainSkill":true},
+    {"id":"inventory-domain","prompt":"Implement server-authoritative inventory ownership and item trading.","mustNotContainSkill":true},
+    {"id":"viewport-creature","prompt":"Build a rotating 3D creature preview using ViewportFrame and WorldModel.","mustNotContainSkill":true},
+    {"id":"worldspace-terminal","prompt":"Create a physical SurfaceGui terminal with camera lock and player movement control.","mustNotContainSkill":true}
+  ],
+  "requiredConcepts": ["evidence ledger","observed","measured","inferred","unverified","parent-relative","native vs image","ImageLabel","Explorer hierarchy","mismatch log","provenance","same viewport","confidence"]
+}

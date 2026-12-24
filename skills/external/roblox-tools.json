@@ -1,0 +1,282 @@
+[
+  {
+    "slug": "brain-roblox-architecture",
+    "kind": "skill",
+    "title": "Roblox Architecture",
+    "author": "TabooHarmony",
+    "authorUrl": "https://github.com/TabooHarmony",
+    "sourceUrl": "https://github.com/TabooHarmony/roblox-brain/blob/df19f2545ec5eae64022cf22754b0ee29d6b6aa9/skills/core/roblox-architecture/SKILL.md",
+    "note": "MIT · TabooHarmony",
+    "description": "Use when fixing or reviewing where Roblox code runs and loads: RunContext, script containers, startup order, require, Actors, packages, teleports."
+  },
+  {
+    "slug": "brain-roblox-data",
+    "kind": "skill",
+    "title": "Roblox Data",
+    "author": "TabooHarmony",
+    "authorUrl": "https://github.com/TabooHarmony",
+    "sourceUrl": "https://github.com/TabooHarmony/roblox-brain/blob/df19f2545ec5eae64022cf22754b0ee29d6b6aa9/skills/core/roblox-data/SKILL.md",
+    "note": "MIT · TabooHarmony",
+    "description": "Use when writing, fixing or reviewing Roblox persistence: DataStores, saves, leaderboards, MemoryStore, MessagingService, quotas."
+  },
+  {
+    "slug": "brain-roblox-luau",
+    "kind": "skill",
+    "title": "Roblox Luau",
+    "author": "TabooHarmony",
+    "authorUrl": "https://github.com/TabooHarmony",
+    "sourceUrl": "https://github.com/TabooHarmony/roblox-brain/blob/df19f2545ec5eae64022cf22754b0ee29d6b6aa9/skills/core/roblox-luau/SKILL.md",
+    "note": "MIT · TabooHarmony",
+    "description": "Use when writing, fixing or reviewing Luau: task scheduling, coroutines, connections and leaks, metatables, buffers, types and strict mode."
+  },
+  {
+    "slug": "brain-roblox-networking",
+    "kind": "skill",
+    "title": "Roblox Networking",
+    "author": "TabooHarmony",
+    "authorUrl": "https://github.com/TabooHarmony",
+    "sourceUrl": "https://github.com/TabooHarmony/roblox-brain/blob/df19f2545ec5eae64022cf22754b0ee29d6b6aa9/skills/core/roblox-networking/SKILL.md",
+    "note": "MIT · TabooHarmony",
+    "description": "Use when building, fixing or reviewing client-server traffic: remotes, replication, argument validation, hit checks, rate limits."
+  },
+  {
+    "slug": "brain-roblox-performance",
+    "kind": "skill",
+    "title": "Roblox Performance",
+    "author": "TabooHarmony",
+    "authorUrl": "https://github.com/TabooHarmony",
+    "sourceUrl": "https://github.com/TabooHarmony/roblox-brain/blob/df19f2545ec5eae64022cf22754b0ee29d6b6aa9/skills/core/roblox-performance/SKILL.md",
+    "note": "MIT · TabooHarmony",
+    "description": "Use when profiling, fixing or reviewing Roblox performance: lag, low FPS, memory, crashes on phones, load time, streaming."
+  },
+  {
+    "slug": "brain-roblox-security",
+    "kind": "skill",
+    "title": "Roblox Security",
+    "author": "TabooHarmony",
+    "authorUrl": "https://github.com/TabooHarmony",
+    "sourceUrl": "https://github.com/TabooHarmony/roblox-brain/blob/df19f2545ec5eae64022cf22754b0ee29d6b6aa9/skills/core/roblox-security/SKILL.md",
+    "note": "MIT · TabooHarmony",
+    "description": "Use when auditing or hardening a Roblox game against exploits: duplication, economy, purchases, admin, leaks, bans, device trust."
+  },
+  {
+    "slug": "brain-roblox-analytics",
+    "kind": "skill",
+    "title": "Roblox Analytics",
+    "author": "TabooHarmony",
+    "authorUrl": "https://github.com/TabooHarmony",
+    "sourceUrl": "https://github.com/TabooHarmony/roblox-brain/blob/df19f2545ec5eae64022cf22754b0ee29d6b6aa9/skills/design/roblox-analytics/SKILL.md",
+    "note": "MIT · TabooHarmony",
+    "description": "Use when adding, fixing or auditing Roblox AnalyticsService events: economy, funnels, Journeys, custom events, custom fields, limits."
+  },
+  {
+    "slug": "brain-roblox-growth",
+    "kind": "skill",
+    "title": "Roblox Growth",
+    "author": "TabooHarmony",
+    "authorUrl": "https://github.com/TabooHarmony",
+    "sourceUrl": "https://github.com/TabooHarmony/roblox-brain/blob/df19f2545ec5eae64022cf22754b0ee29d6b6aa9/skills/design/roblox-growth/SKILL.md",
+    "note": "MIT · TabooHarmony",
+    "description": "Use when diagnosing or fixing Roblox growth: Home recommendations, dashboard stats, Kids & Select gate, experiments, ads, thumbnails, LiveOps."
+  },
+  {
+    "slug": "brain-roblox-monetization",
+    "kind": "skill",
+    "title": "Roblox Monetization",
+    "author": "TabooHarmony",
+    "authorUrl": "https://github.com/TabooHarmony",
+    "sourceUrl": "https://github.com/TabooHarmony/roblox-brain/blob/df19f2545ec5eae64022cf22754b0ee29d6b6aa9/skills/design/roblox-monetization/SKILL.md",
+    "note": "MIT · TabooHarmony",
+    "description": "Use when adding, fixing or auditing Roblox purchases: passes, Developer Products, receipts, subscriptions, paid random items, policy."
+  },
+  {
+    "slug": "brain-roblox-audio",
+    "kind": "skill",
+    "title": "Roblox Audio",
+    "author": "TabooHarmony",
+    "authorUrl": "https://github.com/TabooHarmony",
+    "sourceUrl": "https://github.com/TabooHarmony/roblox-brain/blob/df19f2545ec5eae64022cf22754b0ee29d6b6aa9/skills/gameplay/roblox-audio/SKILL.md",
+    "note": "MIT · TabooHarmony",
+    "description": "Use when adding, fixing or reviewing Roblox audio: AudioPlayer/Wire graphs, legacy Sound, uploads and permissions, spatial mix, leveling."
+  },
+  {
+    "slug": "brain-roblox-building",
+    "kind": "skill",
+    "title": "Roblox Building",
+    "author": "TabooHarmony",
+    "authorUrl": "https://github.com/TabooHarmony",
+    "sourceUrl": "https://github.com/TabooHarmony/roblox-brain/blob/df19f2545ec5eae64022cf22754b0ee29d6b6aa9/skills/gameplay/roblox-building/SKILL.md",
+    "note": "MIT · TabooHarmony",
+    "description": "Use when building, fixing or reviewing Roblox worlds: geometry, maps, props, generated assets, lighting, atmosphere and post effects."
+  },
+  {
+    "slug": "brain-roblox-input",
+    "kind": "skill",
+    "title": "Roblox Input",
+    "author": "TabooHarmony",
+    "authorUrl": "https://github.com/TabooHarmony",
+    "sourceUrl": "https://github.com/TabooHarmony/roblox-brain/blob/df19f2545ec5eae64022cf22754b0ee29d6b6aa9/skills/gameplay/roblox-input/SKILL.md",
+    "note": "MIT · TabooHarmony",
+    "description": "Use when building, fixing or reviewing Roblox input: touch, gamepad, keyboard/mouse, action buttons, key binds, Input Action System."
+  },
+  {
+    "slug": "brain-roblox-npc-ai",
+    "kind": "skill",
+    "title": "Roblox Npc Ai",
+    "author": "TabooHarmony",
+    "authorUrl": "https://github.com/TabooHarmony",
+    "sourceUrl": "https://github.com/TabooHarmony/roblox-brain/blob/df19f2545ec5eae64022cf22754b0ee29d6b6aa9/skills/gameplay/roblox-npc-ai/SKILL.md",
+    "note": "MIT · TabooHarmony",
+    "description": "Use when building, fixing or reviewing Roblox NPCs, bots or enemies: PathfindingService, Humanoid movement, ownership, many-NPC cost."
+  },
+  {
+    "slug": "brain-roblox-physics",
+    "kind": "skill",
+    "title": "Roblox Physics",
+    "author": "TabooHarmony",
+    "authorUrl": "https://github.com/TabooHarmony",
+    "sourceUrl": "https://github.com/TabooHarmony/roblox-brain/blob/df19f2545ec5eae64022cf22754b0ee29d6b6aa9/skills/gameplay/roblox-physics/SKILL.md",
+    "note": "MIT · TabooHarmony",
+    "description": "Use when fixing or reviewing Roblox physics: ragdolls, corpses, knockback, network ownership, raycasts that miss, debris and contact cost."
+  },
+  {
+    "slug": "brain-roblox-text",
+    "kind": "skill",
+    "title": "Roblox Text",
+    "author": "TabooHarmony",
+    "authorUrl": "https://github.com/TabooHarmony",
+    "sourceUrl": "https://github.com/TabooHarmony/roblox-brain/blob/df19f2545ec5eae64022cf22754b0ee29d6b6aa9/skills/gameplay/roblox-text/SKILL.md",
+    "note": "MIT · TabooHarmony",
+    "description": "Use when adding, fixing or reviewing player-facing text: TextChatService chat, text filtering, player-written text, and translation."
+  },
+  {
+    "slug": "brain-roblox-ui",
+    "kind": "skill",
+    "title": "Roblox Ui",
+    "author": "TabooHarmony",
+    "authorUrl": "https://github.com/TabooHarmony",
+    "sourceUrl": "https://github.com/TabooHarmony/roblox-brain/blob/df19f2545ec5eae64022cf22754b0ee29d6b6aa9/skills/gameplay/roblox-ui/SKILL.md",
+    "note": "MIT · TabooHarmony",
+    "description": "Use when building, fixing or reviewing Roblox UI: HUDs, menus, shops, safe areas, scaling, gamepad focus, phone, tablet, console and TV."
+  },
+  {
+    "slug": "brain-roblox-cloud",
+    "kind": "skill",
+    "title": "Roblox Cloud",
+    "author": "TabooHarmony",
+    "authorUrl": "https://github.com/TabooHarmony",
+    "sourceUrl": "https://github.com/TabooHarmony/roblox-brain/blob/df19f2545ec5eae64022cf22754b0ee29d6b6aa9/skills/tools/roblox-cloud/SKILL.md",
+    "note": "MIT · TabooHarmony",
+    "description": "Use when building, fixing or auditing Roblox Open Cloud calls outside Studio: API keys, OAuth 2.0, webhooks, HttpService, secrets, place publishing."
+  },
+  {
+    "slug": "brain-roblox-debugging",
+    "kind": "skill",
+    "title": "Roblox Debugging",
+    "author": "TabooHarmony",
+    "authorUrl": "https://github.com/TabooHarmony",
+    "sourceUrl": "https://github.com/TabooHarmony/roblox-brain/blob/df19f2545ec5eae64022cf22754b0ee29d6b6aa9/skills/tools/roblox-debugging/SKILL.md",
+    "note": "MIT · TabooHarmony",
+    "description": "Use when finding or fixing a Roblox bug or a failing test: live-only bugs, logs, debugger, Studio vs live gaps, unit tests, CI test runs."
+  },
+  {
+    "slug": "brain-roblox-publish-checklist",
+    "kind": "skill",
+    "title": "Roblox Publish Checklist",
+    "author": "TabooHarmony",
+    "authorUrl": "https://github.com/TabooHarmony",
+    "sourceUrl": "https://github.com/TabooHarmony/roblox-brain/blob/df19f2545ec5eae64022cf22754b0ee29d6b6aa9/skills/tools/roblox-publish-checklist/SKILL.md",
+    "note": "MIT · TabooHarmony",
+    "description": "Use before publishing, updating or restarting a live Roblox game: publish vs save, places, server restarts, uploads, release gates."
+  },
+  {
+    "slug": "brain-roblox-studio-mcp",
+    "kind": "skill",
+    "title": "Roblox Studio Mcp",
+    "author": "TabooHarmony",
+    "authorUrl": "https://github.com/TabooHarmony",
+    "sourceUrl": "https://github.com/TabooHarmony/roblox-brain/blob/df19f2545ec5eae64022cf22754b0ee29d6b6aa9/skills/tools/roblox-studio-mcp/SKILL.md",
+    "note": "MIT · TabooHarmony",
+    "description": "Use when working in Roblox Studio through its built-in MCP server: scripts, scenes, playtests, captures, input, AI generation, Open Cloud."
+  },
+  {
+    "slug": "brain-roblox-tooling",
+    "kind": "skill",
+    "title": "Roblox Tooling",
+    "author": "TabooHarmony",
+    "authorUrl": "https://github.com/TabooHarmony",
+    "sourceUrl": "https://github.com/TabooHarmony/roblox-brain/blob/df19f2545ec5eae64022cf22754b0ee29d6b6aa9/skills/tools/roblox-tooling/SKILL.md",
+    "note": "MIT · TabooHarmony",
+    "description": "Use when setting up, fixing or reviewing Roblox tooling: Rojo, asset uploads, Wally/pesde, Rokit, Selene, StyLua, Lune, luau-lsp, CI."
+  },
+  {
+    "slug": "sypho-roblox-asset-anim",
+    "kind": "agent",
+    "title": "Roblox Asset Anim",
+    "author": "SyphoDev",
+    "authorUrl": "https://www.youtube.com/@SyphoDev",
+    "sourceUrl": "https://github.com/SyphoDev-yt/roblox-ai-skills/blob/cf6891a952c9dff7c6d102fc4fcedac8947bb90c/agents/roblox-asset-anim.md",
+    "note": "Compartilhamento gratuito · https://www.youtube.com/@SyphoDev · requer ferramentas e Skills externas do autor. Revise os comandos antes de usar.",
+    "description": "Authors Roblox R15 animations headlessly with the roblox-animation skill - FK spec with an _intent sentence and a stated priority, rendered and axis-checked inside Blender, exported with to_roblox.py, upload prepared (and run over Open Cloud once a dump exists) with upload_animation.py / anim_group_upload.py - and writes assets/animations/manifest.json. Never touches Roblox Studio. Use when the build orchestrator fans out the asset block and needs animation produced in parallel."
+  },
+  {
+    "slug": "sypho-roblox-asset-map",
+    "kind": "agent",
+    "title": "Roblox Asset Map",
+    "author": "SyphoDev",
+    "authorUrl": "https://www.youtube.com/@SyphoDev",
+    "sourceUrl": "https://github.com/SyphoDev-yt/roblox-ai-skills/blob/cf6891a952c9dff7c6d102fc4fcedac8947bb90c/agents/roblox-asset-map.md",
+    "note": "Compartilhamento gratuito · https://www.youtube.com/@SyphoDev · requer ferramentas e Skills externas do autor. Revise os comandos antes de usar.",
+    "description": "Builds a Roblox level from a map spec headlessly - geometry, dressing and the reachability prover - and writes the build artifacts to disk. Never touches Roblox Studio. Use when the build orchestrator fans out the asset block and needs the map produced in parallel with the other asset stages."
+  },
+  {
+    "slug": "sypho-roblox-asset-mesh",
+    "kind": "agent",
+    "title": "Roblox Asset Mesh",
+    "author": "SyphoDev",
+    "authorUrl": "https://www.youtube.com/@SyphoDev",
+    "sourceUrl": "https://github.com/SyphoDev-yt/roblox-ai-skills/blob/cf6891a952c9dff7c6d102fc4fcedac8947bb90c/agents/roblox-asset-mesh.md",
+    "note": "Compartilhamento gratuito · https://www.youtube.com/@SyphoDev · requer ferramentas e Skills externas do autor. Revise os comandos antes de usar.",
+    "description": "Produces a Roblox game's meshes headlessly from its mesh manifest (design/meshes.json), routing each asset by shape class - a model the game already has, every model built in headless Blender (the creature route for creatures, bpy component builds for hard surface, bpy foliage for plants; Hi3DGen and Kiln only if the manifest asks) (no Kaggle; hair goes back to the parent) - then publishes Model + Image ids, emits install.luau, and writes a measured manifest with ids. Never touches Roblox Studio. Use when the build orchestrator fans out the asset block and needs meshes produced in parallel with other asset stages."
+  },
+  {
+    "slug": "sypho-roblox-asset-sfx",
+    "kind": "agent",
+    "title": "Roblox Asset Sfx",
+    "author": "SyphoDev",
+    "authorUrl": "https://www.youtube.com/@SyphoDev",
+    "sourceUrl": "https://github.com/SyphoDev-yt/roblox-ai-skills/blob/cf6891a952c9dff7c6d102fc4fcedac8947bb90c/agents/roblox-asset-sfx.md",
+    "note": "Compartilhamento gratuito · https://www.youtube.com/@SyphoDev · requer ferramentas e Skills externas do autor. Revise os comandos antes de usar.",
+    "description": "Finds Creator Store audio candidates by asset id for a Roblox build with roblox-sfx (find_sfx.py spec, then emit_probe.py) and writes candidates.json, the Studio probe scripts and a hand-off report to disk. Writes no audio files, uploads nothing and never touches Roblox Studio; the assembly thread runs the probe in Studio, then pick.py and emit_bank.py. Use when the build orchestrator fans out the asset block and needs SFX candidates prepared in parallel."
+  },
+  {
+    "slug": "sypho-roblox-asset-ui",
+    "kind": "agent",
+    "title": "Roblox Asset Ui",
+    "author": "SyphoDev",
+    "authorUrl": "https://www.youtube.com/@SyphoDev",
+    "sourceUrl": "https://github.com/SyphoDev-yt/roblox-ai-skills/blob/cf6891a952c9dff7c6d102fc4fcedac8947bb90c/agents/roblox-asset-ui.md",
+    "note": "Compartilhamento gratuito · https://www.youtube.com/@SyphoDev · requer ferramentas e Skills externas do autor. Revise os comandos antes de usar.",
+    "description": "Builds Roblox GUI headlessly with the roblox-ui skill - icon chain (draw/generate, cut out, upload as Image, icon bank), then one spec per page built with --png --model --luau --icon-map, gated by verify_ui, rojo build and verify_icon_wiring - and writes a UI manifest the assembly thread reads. Never touches Roblox Studio; uploads icons over Open Cloud (network only). Use when the build orchestrator fans out the asset block and needs UI produced in parallel."
+  },
+  {
+    "slug": "sypho-roblox-asset-vfx",
+    "kind": "agent",
+    "title": "Roblox Asset Vfx",
+    "author": "SyphoDev",
+    "authorUrl": "https://www.youtube.com/@SyphoDev",
+    "sourceUrl": "https://github.com/SyphoDev-yt/roblox-ai-skills/blob/cf6891a952c9dff7c6d102fc4fcedac8947bb90c/agents/roblox-asset-vfx.md",
+    "note": "Compartilhamento gratuito · https://www.youtube.com/@SyphoDev · requer ferramentas e Skills externas do autor. Revise os comandos antes de usar.",
+    "description": "Authors Roblox visual effects by roblox-vfx's authoring route (own maths-made textures and Blender meshes, a parametric builder, fxpolish, critic_gate.py), exports each as a Studio kit with sim/studio_kit.js, runs the headless pre-recording gates, and writes the kits plus a VFX manifest to disk. Never touches Roblox Studio; upload, install and in-Studio verification stay with the assembly thread. Use when the build orchestrator fans out the asset block and needs VFX produced in parallel with the other asset stages."
+  },
+  {
+    "slug": "sypho-roblox-market-scout",
+    "kind": "agent",
+    "title": "Roblox Market Scout",
+    "author": "SyphoDev",
+    "authorUrl": "https://www.youtube.com/@SyphoDev",
+    "sourceUrl": "https://github.com/SyphoDev-yt/roblox-ai-skills/blob/cf6891a952c9dff7c6d102fc4fcedac8947bb90c/agents/roblox-market-scout.md",
+    "note": "Compartilhamento gratuito · https://www.youtube.com/@SyphoDev · requer ferramentas e Skills externas do autor. Revise os comandos antes de usar.",
+    "description": "Researches one Roblox genre or game concept against live market data and writes a single findings file with sources. Read-only with respect to the build. Use when the build orchestrator fans market research out across several independent genre candidates."
+  }
+]

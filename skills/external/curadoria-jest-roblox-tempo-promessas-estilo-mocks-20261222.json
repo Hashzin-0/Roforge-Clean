@@ -1,0 +1,130 @@
+{
+  "schemaVersion": 1,
+  "sourceRepository": "https://github.com/Roblox/jest-roblox",
+  "sourceCommit": "df0268b05a3bc0e929ecd25f0e3619023fbc3f52",
+  "sourceLanguage": "en",
+  "adaptationLanguage": "pt-BR",
+  "supplementalLanguages": [
+    "ja-JP",
+    "zh-CN",
+    "pt-BR"
+  ],
+  "license": "MIT",
+  "sourceFiles": {
+    "CHANGELOG.md": {
+      "bytes": 36541,
+      "sha256": "c3f30753393e4404fb5fd7ecd10ce61fa68f72748f469de78e5ef9b7360a6fab",
+      "gitBlob": "03a38995c28720509eb654da97753763d6a0dd95"
+    },
+    "LICENSE": {
+      "bytes": 1080,
+      "sha256": "9736ecff08db9ebb31e9010479c90c66bd9c6073fddf8ff80f8e9b8f9e33e0f4",
+      "gitBlob": "0695fe7462fb2f89f85b4a4e7524d0131253747b"
+    },
+    "README.md": {
+      "bytes": 3093,
+      "sha256": "eb0b0d96331f76585f6ed147c0a36c6535a0987d473689f702a001455d6dc9c8",
+      "gitBlob": "89b1384cfbc053a47693d1e26b19ca37e00b2fa6"
+    },
+    "docs/docs/Configuration.md": {
+      "bytes": 19188,
+      "sha256": "e40746f9f281586eab2a5cb46159b4940078f5bc475e4d0d979957b968157edd",
+      "gitBlob": "f9bd88af803388ffa08e87382980f17e2bf02aff"
+    },
+    "docs/docs/ExpectAPI.md": {
+      "bytes": 47336,
+      "sha256": "6d893b7e61eedcac55ae8a9f9e1b9b9ea8886b31ed4ce4017d74eda45e160375",
+      "gitBlob": "a98b027db5e95e5afe69775b5c8dfd01af05548a"
+    },
+    "docs/docs/JestObjectAPI.md": {
+      "bytes": 12912,
+      "sha256": "ce62dc1cc60b4b874f9ba16ded1c971f2089d08155e27e645fb3058d27ca2a63",
+      "gitBlob": "1595a61f0f37c89e4e7ddfae9712e30fd01b1f58"
+    },
+    "docs/docs/MockFunctionAPI.md": {
+      "bytes": 8114,
+      "sha256": "a1690702e9f6c978edabc96183dce2a2218b56f48d04c7b0bc910abe6c53c80d",
+      "gitBlob": "4dcc6ce36ebb71527c9123bb2c9ecb6264718d0d"
+    },
+    "docs/docs/SnapshotTesting.md": {
+      "bytes": 10279,
+      "sha256": "cbd573a64af975d708cc5badd83d013d1426d584fe1310508bb3360a3744a72e",
+      "gitBlob": "aa13c09044c809348a584917cc5d6316fe22a220"
+    },
+    "docs/docs/TestingAsyncCode.md": {
+      "bytes": 2759,
+      "sha256": "3ab79d5ea834ce079897cd4cd3e75f420a8d37f1a560331a03f2ebc6766e73fd",
+      "gitBlob": "350fd86bdf5bf158e34b2fadfe07c324bf7271c8"
+    },
+    "docs/docs/TimerMocks.md": {
+      "bytes": 6396,
+      "sha256": "061f5fe4aa2db115a61c5b1ecd1e0d2184a769926234d7e84e39f9e6ae9ae880",
+      "gitBlob": "d74c936fdfc2c6e3754d7e29514efead33a6594e"
+    },
+    "src/pretty-format/src/plugins/RobloxInstance.lua": {
+      "bytes": 5015,
+      "sha256": "2f0edb5beb074b771ae1e4fcf2c79789d949cdbca418205dae684dd3cb0ec35b",
+      "gitBlob": "bb912160977dcee14e9eaacdb40c04b8694db8dc"
+    }
+  },
+  "items": [
+    {
+      "slug": "jest-roblox-alerta-tempo-por-quadro",
+      "marker": "setEngineFrameTime",
+      "sourcePath": "docs/docs/TimerMocks.md#setting-engine-frame-time",
+      "sourcePaths": [
+        "docs/docs/TimerMocks.md",
+        "docs/docs/JestObjectAPI.md"
+      ],
+      "filesSha256": {
+        "LICENSE.txt": "9736ecff08db9ebb31e9010479c90c66bd9c6073fddf8ff80f8e9b8f9e33e0f4",
+        "SKILL.md": "d0fa555f5257b136647a25a0423188f9f0046ce08c59e5c424aea7ec2e084374",
+        "SOURCE.md": "afd52b92b446bfc53203acba1cea3fc3fec87cc66d3116b933dce87e0b31f9e2"
+      }
+    },
+    {
+      "slug": "jest-roblox-assertiva-assincrona-comprovada",
+      "marker": "expect.assertions",
+      "sourcePath": "docs/docs/TestingAsyncCode.md#promises",
+      "sourcePaths": [
+        "docs/docs/TestingAsyncCode.md",
+        "docs/docs/ExpectAPI.md"
+      ],
+      "filesSha256": {
+        "LICENSE.txt": "9736ecff08db9ebb31e9010479c90c66bd9c6073fddf8ff80f8e9b8f9e33e0f4",
+        "SKILL.md": "4a4709bba5c40769797530e0751f98137440f30f8e858f10e37158ff331269d6",
+        "SOURCE.md": "2ea7ddc2a27f021529d371a67d67e92624aa3a2f2f662888fefe54ebc1d7c278"
+      }
+    },
+    {
+      "slug": "jest-roblox-snapshot-estilo-efetivo",
+      "marker": "useStyledProperties",
+      "sourcePath": "docs/docs/SnapshotTesting.md#snapshot-testing-with-jest",
+      "sourcePaths": [
+        "docs/docs/SnapshotTesting.md",
+        "docs/docs/Configuration.md",
+        "CHANGELOG.md",
+        "src/pretty-format/src/plugins/RobloxInstance.lua"
+      ],
+      "filesSha256": {
+        "LICENSE.txt": "9736ecff08db9ebb31e9010479c90c66bd9c6073fddf8ff80f8e9b8f9e33e0f4",
+        "SKILL.md": "17eedc1f49b423ae6df011eb7ebc06655d7d4b8624cf57e18bf58c41680e82d3",
+        "SOURCE.md": "bbbe0333d3f8c527144bbd017eb781e0dfc37501600ecd43c0bee831eab1d78a"
+      }
+    },
+    {
+      "slug": "jest-roblox-isolar-ciclo-de-mocks",
+      "marker": "mockRestore",
+      "sourcePath": "docs/docs/MockFunctionAPI.md#reference",
+      "sourcePaths": [
+        "docs/docs/MockFunctionAPI.md",
+        "docs/docs/Configuration.md"
+      ],
+      "filesSha256": {
+        "LICENSE.txt": "9736ecff08db9ebb31e9010479c90c66bd9c6073fddf8ff80f8e9b8f9e33e0f4",
+        "SKILL.md": "1ba5409d7331dc8f2ee3d206f7701fd0c87af9ca48954210c02b9cbfb36679db",
+        "SOURCE.md": "f7060f368194617a585e2f4a3259d63242d40e4bf4defcca08bf265f82d9a34c"
+      }
+    }
+  ]
+}

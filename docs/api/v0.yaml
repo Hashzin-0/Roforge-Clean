@@ -1,0 +1,569 @@
+openapi: 3.1.0
+info:
+  title: Roforge System
+  version: 1.0.0
+  description: Contratos da API v0 derivados dos handlers. JSON salvo quando a resposta declara formato textual ou XML; limites de corpo e rate limit são aplicados pelo servidor.
+servers:
+  - url: /api/v0
+paths:
+  /:
+    get:
+      summary: Identidade, namespaces e estado da API
+      responses:
+        "200":
+          description: Namespace e documentação pública
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [data]
+                properties:
+                  data:
+                    type: object
+                    required: [product, namespace, domain, apiStatus, namespaces, documentation, public]
+                    properties:
+                      product: { const: Roforge }
+                      namespace: { const: v0 }
+                      domain: { const: system }
+                      apiStatus: { const: operational }
+                      namespaces: { type: array, items: { type: string } }
+                      documentation: { const: /api/v0.5/docs }
+                      public: { const: true }
+  /health:
+    get:
+      summary: Verifica disponibilidade do processo
+      responses:
+        "200":
+          description: Processo disponível
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [status, service, domain]
+                properties:
+                  status: { const: ok }
+                  service: { const: roforge-api }
+                  domain: { const: core }
+  /config:
+    get:
+      summary: Configuração pública e namespaces de capacidade
+      responses:
+        "200":
+          description: Configuração atual
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [data]
+                properties:
+                  data:
+                    type: object
+                    required: [schemaVersion, projectType, publicApi, capabilities]
+                    properties:
+                      schemaVersion: { const: "1.0" }
+                      projectType: { const: stateless-editor }
+                      publicApi: { const: true }
+                      capabilities:
+                        type: object
+                        required: [engine2d, engine3d, gameEditor, generation3d, catalog, assets, documentation]
+                        properties:
+                          engine2d: { const: /api/v2 }
+                          engine3d: { const: /api/v2.2 }
+                          gameEditor: { const: /api/v2.5 }
+                          generation3d: { const: /api/v2.7 }
+                          catalog: { const: /api/v3 }
+                          assets: { const: /api/v3.5 }
+                          documentation: { const: /api/v0.5/docs }
+  /capabilities/audit:
+    post:
+      summary: Audita arquivos textuais ou base64 sem executá-los
+      parameters:
+        - in: query
+          name: fix
+          required: false
+          description: Sobrescreve o campo fix do corpo; único valor permitido é true ou false.
+          schema: { type: boolean }
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              additionalProperties: false
+              required: [files]
+              properties:
+                fix: { type: boolean, default: false }
+                files:
+                  type: array
+                  minItems: 1
+                  maxItems: 80
+                  items:
+                    type: object
+                    additionalProperties: false
+                    required: [path, content]
+                    properties:
+                      path: { type: string, minLength: 1, maxLength: 300 }
+                      content: { type: string, maxLength: 2000000 }
+                      encoding: { const: base64 }
+                      mediaType: { type: string, maxLength: 100 }
+      responses:
+        "200":
+          description: Resultado de auditoria ou remediação estática
+          content:
+            application/json:
+              schema:
+                type: object
+                description: Resultado serializado pelo auditor; campos variam por achados e modo de remediação.
+        "400": { $ref: "#/components/responses/ApiError" }
+        "415": { $ref: "#/components/responses/ApiError" }
+        "429": { $ref: "#/components/responses/ApiError" }
+  /capabilities/convert:
+    post:
+      summary: Converte pacote revisado para plataforma de destino
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              additionalProperties: false
+              required: [name, description, artifactType, targetPlatform, scope, files]
+              properties:
+                name: { type: string, minLength: 1, maxLength: 64 }
+                description: { type: string, minLength: 1, maxLength: 1024 }
+                artifactType: { type: string, enum: [skill, agent, plugin] }
+                targetPlatform: { type: string, enum: [codex, claude-code, vscode-copilot, gemini-cli, opencode] }
+                scope: { type: string, enum: [project, user] }
+                files: { $ref: "#/components/schemas/PackageFiles" }
+                approveReviewFindings: { type: boolean, default: false }
+                approveMetadataLoss: { type: boolean, default: false }
+      responses:
+        "200":
+          description: Resultado de conversão retornado por convertCapability, incluindo arquivos e avisos específicos do adaptador
+          content:
+            application/json:
+              schema: { type: object, description: O formato depende da plataforma selecionada. }
+        "400": { $ref: "#/components/responses/ApiError" }
+        "415": { $ref: "#/components/responses/ApiError" }
+        "429": { $ref: "#/components/responses/ApiError" }
+  /capabilities/install:
+    post:
+      summary: Prepara pacote para instalação na plataforma indicada
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              additionalProperties: false
+              required: [files]
+              properties:
+                name: { type: string, minLength: 1, maxLength: 64 }
+                description: { type: string, minLength: 1, maxLength: 1024 }
+                artifactType: { type: string, enum: [skill, agent, plugin], default: skill }
+                ide: { type: string, enum: [codex, claude-code, vscode-copilot, gemini-cli, opencode] }
+                scope: { type: string, enum: [project, user], default: project }
+                files: { $ref: "#/components/schemas/PackageFiles" }
+                approveReviewFindings: { type: boolean, default: false }
+                approveMetadataLoss: { type: boolean, default: false }
+      responses:
+        "200":
+          description: Resultado de instalação retornado pelo adaptador da plataforma
+          content:
+            application/json:
+              schema: { type: object, description: O formato depende da plataforma selecionada. }
+        "400": { $ref: "#/components/responses/ApiError" }
+        "415": { $ref: "#/components/responses/ApiError" }
+        "429": { $ref: "#/components/responses/ApiError" }
+  /capabilities/platforms:
+    get:
+      summary: Lista adaptadores e destinos de instalação
+      responses:
+        "200":
+          description: Plataformas configuradas
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [platforms]
+                properties:
+                  platforms:
+                    type: array
+                    items:
+                      type: object
+                      required: [id, label, docsUrl, verifiedOn, supportedArtifacts, destinations]
+                      properties:
+                        id: { type: string }
+                        label: { type: string }
+                        docsUrl: { type: string, format: uri }
+                        verifiedOn: { type: string }
+                        supportedArtifacts: { type: array, items: { type: string, enum: [skill, agent] } }
+                        destinations: { type: object }
+        "429": { $ref: "#/components/responses/ApiError" }
+  /components:
+    get:
+      summary: Lista componentes Roblox com filtros opcionais
+      parameters:
+        - in: query
+          name: category
+          required: false
+          description: Categoria existente no catálogo.
+          schema: { type: string, maxLength: 40, enum: [container, text, image, layout, modifier] }
+        - in: query
+          name: q
+          required: false
+          description: Busca por nome da classe ou descrição.
+          schema: { type: string, maxLength: 80 }
+      responses:
+        "200":
+          description: Componentes filtrados e total retornado
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [data, meta]
+                properties:
+                  data: { type: array, items: { $ref: "#/components/schemas/RobloxComponent" } }
+                  meta:
+                    type: object
+                    required: [count, catalogStatus]
+                    properties:
+                      count: { type: integer, minimum: 0 }
+                      catalogStatus: { const: initial-curated-subset }
+        "400": { $ref: "#/components/responses/ApiError" }
+        "429": { $ref: "#/components/responses/ApiError" }
+  /components/{className}:
+    get:
+      summary: Obtém componente por nome da classe Roblox
+      parameters:
+        - in: path
+          name: className
+          required: true
+          schema: { type: string, pattern: "^[A-Za-z][A-Za-z0-9_]{0,79}$" }
+      responses:
+        "200":
+          description: Componente correspondente
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [data]
+                properties:
+                  data: { $ref: "#/components/schemas/RobloxComponent" }
+        "400": { $ref: "#/components/responses/ApiError" }
+        "404": { $ref: "#/components/responses/ApiError" }
+        "429": { $ref: "#/components/responses/ApiError" }
+  /directives:
+    get:
+      summary: Lista diretrizes filtradas
+      parameters:
+        - in: query
+          name: origin
+          required: false
+          schema: { type: string, enum: [own, external, partner] }
+        - in: query
+          name: scope
+          required: false
+          schema: { type: string, enum: [geral, projeto] }
+        - in: query
+          name: q
+          required: false
+          schema: { type: string, maxLength: 80 }
+      responses:
+        "200":
+          description: Diretrizes do índice com metadados e contagem
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [data, meta]
+                properties:
+                  data: { type: array, items: { $ref: "#/components/schemas/Directive" } }
+                  meta:
+                    type: object
+                    required: [count, catalogStatus]
+                    properties:
+                      count: { type: integer, minimum: 0 }
+                      catalogStatus: { const: curated }
+        "400": { $ref: "#/components/responses/ApiError" }
+        "429": { $ref: "#/components/responses/ApiError" }
+  /directives/{slug}:
+    get:
+      summary: Obtém diretriz completa por slug
+      parameters:
+        - in: path
+          name: slug
+          required: true
+          schema: { type: string, pattern: "^[a-z0-9]+(?:-[a-z0-9]+)*$" }
+      responses:
+        "200":
+          description: Diretriz incluindo o conteúdo textual integral
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [data]
+                properties:
+                  data: { allOf: [ { $ref: "#/components/schemas/Directive" }, { type: object, required: [content], properties: { content: { type: string } } } ] }
+        "400": { $ref: "#/components/responses/ApiError" }
+        "404": { $ref: "#/components/responses/ApiError" }
+        "429": { $ref: "#/components/responses/ApiError" }
+  /ui/export/luau:
+    post:
+      summary: Valida e exporta documento de interface como arquivo Luau
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: "#/components/schemas/UiDocument" }
+      responses:
+        "200":
+          description: Texto Luau; download roforge-ui.lua
+          headers:
+            Content-Disposition: { schema: { type: string } }
+          content:
+            text/plain:
+              schema: { type: string }
+        "400": { $ref: "#/components/responses/ApiError" }
+        "415": { $ref: "#/components/responses/ApiError" }
+        "429": { $ref: "#/components/responses/ApiError" }
+  /ui/export/rbxmx:
+    post:
+      summary: Valida e exporta modelo Roblox em RBXMX ou manifesto JSON
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              additionalProperties: false
+              required: [document]
+              properties:
+                document: { $ref: "#/components/schemas/UiDocument" }
+                mode: { type: string, enum: [static, scripted], default: static }
+                format: { type: string, enum: [rbxmx, manifest], default: rbxmx }
+      responses:
+        "200":
+          description: XML RBXMX para download ou manifesto JSON conforme format
+          content:
+            application/xml:
+              schema: { type: string }
+            application/json:
+              schema:
+                type: object
+                required: [format, mode, files, warnings, importInstructions]
+                properties:
+                  format: { const: rbxmx }
+                  mode: { type: string, enum: [static, scripted] }
+                  files: { type: array, items: { type: object } }
+                  warnings: { type: array, items: { type: string } }
+                  importInstructions: { type: string }
+        "400": { $ref: "#/components/responses/ApiError" }
+        "415": { $ref: "#/components/responses/ApiError" }
+        "429": { $ref: "#/components/responses/ApiError" }
+  /ui/validate:
+    post:
+      summary: Valida documento de interface sem exportá-lo
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: "#/components/schemas/UiDocument" }
+      responses:
+        "200":
+          description: Documento válido
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [valid, data]
+                properties:
+                  valid: { const: true }
+                  data: { $ref: "#/components/schemas/UiDocument" }
+        "400":
+          description: Documento inválido; contém valid false e erros com caminho e mensagem
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [valid, errors]
+                properties:
+                  valid: { const: false }
+                  errors:
+                    type: array
+                    items:
+                      type: object
+                      required: [path, message]
+                      properties:
+                        path: { type: string }
+                        message: { type: string }
+        "415": { $ref: "#/components/responses/ApiError" }
+        "429": { $ref: "#/components/responses/ApiError" }
+components:
+  schemas:
+    ApiError:
+      type: object
+      required: [error]
+      properties:
+        error:
+          type: object
+          required: [code]
+          properties:
+            code: { type: string }
+            message: { type: string }
+            details: { type: array, items: { type: object } }
+        meta:
+          type: object
+          properties:
+            retryAfterSeconds: { type: integer }
+    PackageFiles:
+      type: array
+      minItems: 1
+      maxItems: 80
+      items:
+        type: object
+        additionalProperties: false
+        required: [path, content]
+        properties:
+          path: { type: string, minLength: 1, maxLength: 300 }
+          content: { type: string, maxLength: 250000 }
+    RobloxComponent:
+      type: object
+      required: [className, category, description, parentClasses, properties, events, sourceUrl]
+      properties:
+        className: { type: string }
+        category: { type: string, enum: [container, text, image, layout, modifier] }
+        description: { type: string }
+        parentClasses: { type: array, items: { type: string } }
+        inherits: { type: array, items: { type: string } }
+        properties:
+          type: array
+          items:
+            type: object
+            required: [name, type, description]
+            properties:
+              name: { type: string }
+              type: { type: string }
+              description: { type: string }
+              defaultValue: {}
+              enumOptions: { type: array, items: { type: string } }
+        events: { type: array, items: { type: string } }
+        sourceUrl: { type: string, format: uri }
+    Directive:
+      type: object
+      required: [slug, title, description, scope, origin, author, sourceUrl, sourceLabel, tags, characters, downloadUrl]
+      properties:
+        slug: { type: string }
+        title: { type: string }
+        description: { type: string }
+        scope: { type: string, enum: [geral, projeto] }
+        origin: { type: string, enum: [own, external, partner] }
+        author: { type: string }
+        authorUrl: { type: string, format: uri }
+        sourceUrl: { type: string, format: uri }
+        sourceLabel: { type: string }
+        license: { type: string }
+        tags: { type: array, items: { type: string } }
+        characters: { type: integer, minimum: 0 }
+        downloadUrl: { type: string, format: uri-reference }
+    UiDocument:
+      type: object
+      additionalProperties: false
+      required: [schemaVersion, name, root]
+      properties:
+        schemaVersion: { const: "1.0" }
+        name: { type: string, minLength: 1, maxLength: 100 }
+        root: { $ref: "#/components/schemas/UiNode" }
+        spatial3d: { type: object, description: "SurfaceGui e configuração de parte conforme UiSpatial3D." }
+        spatialMode: { type: string, enum: [normal, advanced, hybrid] }
+        spatialTarget: { type: string, enum: [hud, world] }
+        hudDistance: { type: number, minimum: 2, maximum: 60 }
+        spatialParts: { type: array, maxItems: 32, items: { type: object } }
+        gameplayCamera: { type: object }
+        motion: { type: array, maxItems: 250, items: { type: object } }
+        responsive: { type: array, maxItems: 250, items: { type: object } }
+        interactions: { type: array, maxItems: 250, items: { type: object } }
+        tokens: { type: array, maxItems: 100, items: { type: object } }
+        componentDefinitions: { type: array, maxItems: 25, items: { type: object } }
+    UiNode:
+      type: object
+      additionalProperties: false
+      required: [id, className, name]
+      properties:
+        id: { type: string, minLength: 1, maxLength: 100 }
+        className: { type: string, minLength: 1, maxLength: 80 }
+        name: { type: string, minLength: 1, maxLength: 100 }
+        properties: { type: object, description: "Mapa de propriedades Roblox validadas pelo tipo de classe." }
+        children: { type: array, maxItems: 250, items: { $ref: "#/components/schemas/UiNode" } }
+        editorData: { type: object }
+    PackageFile:
+      type: object
+      additionalProperties: false
+      required: [path, content]
+      properties:
+        path: { type: string, minLength: 1, maxLength: 300 }
+        content: { type: string, maxLength: 250000 }
+    AuditFile:
+      type: object
+      additionalProperties: false
+      required: [path, content]
+      properties:
+        path: { type: string, minLength: 1, maxLength: 300 }
+        content: { type: string, maxLength: 2000000 }
+        encoding: { type: string, enum: [base64] }
+        mediaType:
+          type: string
+          enum: [image/png, image/jpeg, application/zip, application/pdf, application/octet-stream]
+    AuditRequest:
+      type: object
+      additionalProperties: false
+      required: [files]
+      properties:
+        fix: { type: boolean, default: false, description: "When true, return a remediated text package and a second audit if complete; binary files are excluded." }
+        files:
+          type: array
+          minItems: 1
+          maxItems: 80
+          items: { $ref: "#/components/schemas/AuditFile" }
+    Package:
+      type: object
+      required: [files]
+      properties:
+        files:
+          type: array
+          minItems: 1
+          maxItems: 80
+          items: { $ref: "#/components/schemas/PackageFile" }
+    ConvertRequest:
+      allOf:
+        - $ref: "#/components/schemas/Package"
+        - type: object
+          required: [name, description, artifactType, targetPlatform, scope]
+          properties:
+            name: { type: string, minLength: 1, maxLength: 64 }
+            description: { type: string, minLength: 1, maxLength: 1024 }
+            artifactType: { type: string, enum: [skill, agent, plugin] }
+            targetPlatform: { type: string, enum: [codex, claude-code, vscode-copilot, gemini-cli, opencode] }
+            scope: { type: string, enum: [project, user] }
+            approveReviewFindings: { type: boolean, default: false }
+            approveMetadataLoss: { type: boolean, default: false }
+      unevaluatedProperties: false
+    InstallRequest:
+      allOf:
+        - $ref: "#/components/schemas/Package"
+        - type: object
+          properties:
+            name: { type: string, minLength: 1, maxLength: 64 }
+            description: { type: string, minLength: 1, maxLength: 1024 }
+            artifactType: { type: string, enum: [skill, agent, plugin], default: skill }
+            ide: { type: string, enum: [codex, claude-code, vscode-copilot, gemini-cli, opencode] }
+            scope: { type: string, enum: [project, user], default: project }
+            approveReviewFindings: { type: boolean, default: false }
+            approveMetadataLoss: { type: boolean, default: false }
+      unevaluatedProperties: false
+  responses:
+    ApiError:
+      description: Erro de validação, acesso, limite ou conteúdo não inspecionado
+      content:
+        application/json:
+          schema: { $ref: "#/components/schemas/ApiError" }

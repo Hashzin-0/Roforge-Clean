@@ -1,0 +1,13 @@
+interface:
+  display_name: "Roblox Asset Library"
+  short_description: "Source, validate, and organize Roblox assets"
+  default_prompt: "Use $roblox-asset-library to find, validate, import, and catalog the assets needed for this Roblox feature."
+
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "Roblox_Studio"
+      description: "Roblox Studio MCP server for asset search, generation, insertion, inspection, and runtime verification"
+
+policy:
+  allow_implicit_invocation: true

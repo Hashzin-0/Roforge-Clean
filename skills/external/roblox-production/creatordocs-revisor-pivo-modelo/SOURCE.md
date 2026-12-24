@@ -1,0 +1,15 @@
+# Fonte e licença
+
+Roblox Creator Documentation Contributors. Papel e procedimento em pt-BR redigidos pelo Roforge a partir das referências pinadas. Não contém código upstream, exemplos executáveis, figuras ou tradução literal.
+
+- [Creator Hub](https://create.roblox.com/docs/reference/engine/classes/Model/WorldPivot) · [Referência pinada](https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/Model.yaml#L209-L249) · SHA-256 `6ea8ce0636606aae5a5e8f11f0f746d5d2f9e5fce3c932fce63469f8ce601dee` · Git blob SHA-1 `481fda41450f035bb3fed9e68a82d059d2b3e622` · SHA-256 do fragmento `d46b48faa4f181cfddb7088049fa0c2a57fc990da4a21a295724cd4f4d1f63fd`.
+
+- [Creator Hub](https://create.roblox.com/docs/reference/engine/classes/Model/PrimaryPart) · [Referência pinada](https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/Model.yaml#L131-L178) · SHA-256 `6ea8ce0636606aae5a5e8f11f0f746d5d2f9e5fce3c932fce63469f8ce601dee` · Git blob SHA-1 `481fda41450f035bb3fed9e68a82d059d2b3e622` · SHA-256 do fragmento `651cf1dc97fb13f2f0def8b0d616ed2b7d658b4eea2005dab7f61d0e2ef80ad8`.
+
+- [Creator Hub](https://create.roblox.com/docs/reference/engine/classes/BasePart/PivotOffset) · [Referência pinada](https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/BasePart.yaml#L1482-L1509) · SHA-256 `db65bde126508eb6291759400824f72836c2070b7609cc44145556d5d1bcc15d` · Git blob SHA-1 `bb506c1de4df5cedc6fd641070cefbf236f3c548` · SHA-256 do fragmento `05d79890740a5e4c5535acb20a818021ea3525b42c4bdb68245e8bb8d980af85`.
+
+- [Creator Hub](https://create.roblox.com/docs/reference/engine/classes/PVInstance/GetPivot) · [Referência pinada](https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/PVInstance.yaml#L97-L119) · SHA-256 `b185af51e4554fd56cd25968c160248123330fed488d4a602901d78d9de30687` · Git blob SHA-1 `fb12ade8e18d799ea8c6601282c75c29149986ac` · SHA-256 do fragmento `2f3a212a06c8ce356eb3ec8fd1e6746915721c4bb9c186d3e6d02afb17b2cdba`.
+
+- [Creator Hub](https://create.roblox.com/docs/reference/engine/classes/PVInstance/PivotTo) · [Referência pinada](https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/PVInstance.yaml#L120-L167) · SHA-256 `b185af51e4554fd56cd25968c160248123330fed488d4a602901d78d9de30687` · Git blob SHA-1 `fb12ade8e18d799ea8c6601282c75c29149986ac` · SHA-256 do fragmento `8caabe2dd2c58b3fa77b630d426e04286a63e12943288b8db4e7ab2fdb2cb6c2`.
+
+[CC BY 4.0 da prosa](https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/LICENSE), integralmente incluída. O [README upstream](https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/README.md#license) separa prosa, figuras e amostras de código. Não houve execução ou ensaio no Roblox Studio.

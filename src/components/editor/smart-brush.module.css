@@ -1,0 +1,50 @@
+.panel { display: grid; gap: 10px; padding: 12px; color: #e8e5df; }
+.panel header, .field span { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.panel button, .import { border: 1px solid #625044; background: #25211e; color: inherit; padding: 7px 9px; border-radius: 7px; cursor: pointer; }
+.panel button[aria-pressed="true"] { border-color: #ff8738; background: #4a2c19; box-shadow: 0 0 12px #ff873833; }
+.panel button:disabled { opacity: .45; cursor: default; }
+.presets { display: grid; grid-template-columns: repeat(2, 1fr); gap: 6px; }
+.presets button { display: grid; justify-items: center; gap: 5px; transition: transform .15s; }
+.presets button:hover { transform: translateY(-2px); }
+.presets i { width: 30px; height: 30px; border-radius: 50%; }
+.soft { background: radial-gradient(#ff8738, transparent 70%); }
+.round { background: radial-gradient(#ff8738 55%, transparent 57%); }
+.splatter { background: radial-gradient(circle at 30% 30%, #ff8738 10%, transparent 12%), radial-gradient(circle at 65% 55%, #ff8738 17%, transparent 20%), radial-gradient(circle at 20% 75%, #ff8738 9%, transparent 12%); }
+.custom { background: repeating-conic-gradient(#ff8738 0 20deg, transparent 20deg 45deg); }
+.field, .advanced { display: grid; gap: 6px; font-size: 13px; }
+.field input[type="range"] { width: 100%; accent-color: #ff8738; }
+.import input { display: block; max-width: 100%; margin-top: 5px; }
+.variants { display: flex; flex-wrap: wrap; gap: 4px; align-items: center; }
+.variants img { width: 32px; height: 32px; object-fit: contain; background: #38332e; border-radius: 4px; }
+.status { font-size: 12px; color: #ffb47f; margin: 0; }
+.status:empty { display: none; }
+.advanced input[type="number"] { width: 55px; color: #111; }
+.surface { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 1000; touch-action: none; cursor: crosshair; }
+.categories { display: flex; gap: 4px; overflow-x: auto; padding-bottom: 3px; }
+.categories button { white-space: nowrap; font-size: 11px; }
+.presets { max-height: 280px; overflow-y: auto; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.presets button { font-size: 12px; min-width: 0; }
+.presets canvas, .variantChoices canvas { width: 38px; height: 38px; }
+.variantHeader, .variantChoices { display: flex; gap: 5px; align-items: center; justify-content: space-between; }
+.variantChoices { flex-wrap: wrap; justify-content: flex-start; max-height: 160px; overflow-y: auto; }
+.variantChoices button { display: grid; justify-items: center; padding: 3px; }
+.variantChoices img { width: 38px; height: 38px; object-fit: contain; }
+.quick { display: flex; align-items: center; justify-content: center; gap: 5px; padding: 5px; color: #f5e9df; }
+.quick button { min-width: 34px; min-height: 34px; border: 1px solid #625044; background: #25211e; color: inherit; border-radius: 8px; cursor: pointer; }
+.quick button[aria-pressed="true"] { background: #66391d; border-color: #ff8738; }
+.quick span { min-width: 38px; text-align: center; font-size: 12px; }
+@media (max-width: 767px) {
+  .quick { position: relative; }
+  .quick:has(button[aria-label="Variação anterior"]) { gap: 6px; }
+  .quick button { min-width: 44px; min-height: 44px; }
+}
+.selectionActions { display: flex; gap: 3px; }
+.selectionActions button { padding: 4px 6px; font-size: 11px; }
+@media (max-width: 767px) {
+  .floating {
+    position: fixed; z-index: 1200; bottom: max(12px, env(safe-area-inset-bottom));
+    left: 50%; transform: translateX(-50%); padding: 6px 9px;
+    background: #211b17ed; border: 1px solid #805332; border-radius: 14px;
+    box-shadow: 0 4px 18px #0008; backdrop-filter: blur(8px);
+  }
+}

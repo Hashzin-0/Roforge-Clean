@@ -1,0 +1,8 @@
+# Origem e licença
+
+Adaptação editorial em português por Roforge de conceitos descritos em inglês pelos colaboradores da Roblox Creator Documentation. Novos: bancada, controles, valores ilustrativos e diagnóstico. Não é um agente oficial da Roblox. Não são incluídos mídia, código da Roblox ou componentes executáveis.
+
+- [Referência oficial](https://create.roblox.com/docs/reference/engine/classes/SurfaceGui) · [linhas utilizadas](https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/SurfaceGui.yaml#L50-L67) · objeto Git: `e63b63963c85974aa9cbd5bae077d38399a4b749` · SHA-256 do arquivo: `f81867f935a2f332b8688372ff6e6217ba85bd025c5b0868bd4072e7de2a7d6e` · SHA-256 das linhas: `bb10aa3d1f49e92c201b9039fb9f5e61b7af3488ac6270a55303a7086a71b98c`.
+- [Referência oficial](https://create.roblox.com/docs/reference/engine/classes/SurfaceGuiBase) · [linhas utilizadas](https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/SurfaceGuiBase.yaml#L62-L89) · objeto Git: `f1e476b7739cab693e34b2e448f8c2c5d708dcd4` · SHA-256 do arquivo: `7c76b8ca6e4daf85d67a976643f27f56d887fd5e841fe99ed3eb947397438b90` · SHA-256 das linhas: `0ccfea6a69346741ef7d62df58dff91e2f5d69801b74a55acce775237afcb4ab`.
+
+[Declaração da licença da prosa](https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/README.md#licenses) · [Texto CC BY 4.0](https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/LICENSE); cópia integral em LICENSE.txt. O procedimento e os exemplos também usam CC BY 4.0. Não houve execução no Roblox Studio.

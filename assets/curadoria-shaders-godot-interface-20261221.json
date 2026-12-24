@@ -1,0 +1,148 @@
+{
+  "schemaVersion": 1,
+  "items": [
+    {
+      "slug": "kiln-preenchimento-angular",
+      "category": "shaders",
+      "sourceUrl": "https://github.com/jamespadgett/kiln-godot-shaders/blob/cc588b911ebed180a0642f30279cdd8f78107275/shaders/2d/radial_fill.gdshader",
+      "sourceCommit": "cc588b911ebed180a0642f30279cdd8f78107275",
+      "sourceGitBlob": "4d08e8e82b80aea7e143a0a5257c153cc2f3e9fb",
+      "sourceSha256": "3daa0883104cc9e0f954b0c5a362326943b465bb8c5680f8493caead2ff939a1",
+      "sourcePath": "shaders/2d/radial_fill.gdshader",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/jamespadgett/kiln-godot-shaders/blob/cc588b911ebed180a0642f30279cdd8f78107275/LICENSE",
+      "licenseSha256": "9e82c2ac9b6c26ef38454c24f00a7ff5f8b886d21f678d08e14e9f383f795a65",
+      "shaderType": "canvas_item",
+      "requiresScreenTexture": false,
+      "manualInputs": [],
+      "file": "/assets/files/shaders-godot-interface-mit/kiln-preenchimento-angular.zip",
+      "bytes": 2213,
+      "sha256": "a97d96b52905b6ec55596d82f127362127e4f7ee53a612f942f88e9335b60cf2",
+      "memberSha256": {
+        "radial_fill.gdshader": "3daa0883104cc9e0f954b0c5a362326943b465bb8c5680f8493caead2ff939a1",
+        "LICENSE.txt": "9e82c2ac9b6c26ef38454c24f00a7ff5f8b886d21f678d08e14e9f383f795a65",
+        "ORIGEM-E-USO.md": "477ffddad2d420b04547c87fffa2caa71ad5e4a66ad9f7a36c0efbf4edf5a164"
+      }
+    },
+    {
+      "slug": "kiln-pulso-de-dano-2d",
+      "category": "shaders",
+      "sourceUrl": "https://github.com/jamespadgett/kiln-godot-shaders/blob/cc588b911ebed180a0642f30279cdd8f78107275/shaders/2d/hit_flash.gdshader",
+      "sourceCommit": "cc588b911ebed180a0642f30279cdd8f78107275",
+      "sourceGitBlob": "e546295ff2035bff46443ec32c73cad9351b2d6c",
+      "sourceSha256": "b2cf2bd358aab2bdc59db5a49c6ad45cf87ebdc208f8b24c42c50a69790abbf5",
+      "sourcePath": "shaders/2d/hit_flash.gdshader",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/jamespadgett/kiln-godot-shaders/blob/cc588b911ebed180a0642f30279cdd8f78107275/LICENSE",
+      "licenseSha256": "9e82c2ac9b6c26ef38454c24f00a7ff5f8b886d21f678d08e14e9f383f795a65",
+      "shaderType": "canvas_item",
+      "requiresScreenTexture": false,
+      "manualInputs": [],
+      "file": "/assets/files/shaders-godot-interface-mit/kiln-pulso-de-dano-2d.zip",
+      "bytes": 2037,
+      "sha256": "9037cf8004e3a0017dba7e0d63b15d0edff1084384085957ff29dbfa0575b000",
+      "memberSha256": {
+        "hit_flash.gdshader": "b2cf2bd358aab2bdc59db5a49c6ad45cf87ebdc208f8b24c42c50a69790abbf5",
+        "LICENSE.txt": "9e82c2ac9b6c26ef38454c24f00a7ff5f8b886d21f678d08e14e9f383f795a65",
+        "ORIGEM-E-USO.md": "ad79e3aff7fd949241f9e1e5ded21e62c985b6e1c5c52039aaab68891f3f05db"
+      }
+    },
+    {
+      "slug": "kiln-projecao-holografica-2d",
+      "category": "shaders",
+      "sourceUrl": "https://github.com/jamespadgett/kiln-godot-shaders/blob/cc588b911ebed180a0642f30279cdd8f78107275/shaders/2d/hologram.gdshader",
+      "sourceCommit": "cc588b911ebed180a0642f30279cdd8f78107275",
+      "sourceGitBlob": "dc489d0f2af68412dce755d799244601cf7b974e",
+      "sourceSha256": "9165571b1f7253f8724ab0bd814da03821064f41a548d1bf87ea2d665dc13706",
+      "sourcePath": "shaders/2d/hologram.gdshader",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/jamespadgett/kiln-godot-shaders/blob/cc588b911ebed180a0642f30279cdd8f78107275/LICENSE",
+      "licenseSha256": "9e82c2ac9b6c26ef38454c24f00a7ff5f8b886d21f678d08e14e9f383f795a65",
+      "shaderType": "canvas_item",
+      "requiresScreenTexture": false,
+      "manualInputs": [],
+      "file": "/assets/files/shaders-godot-interface-mit/kiln-projecao-holografica-2d.zip",
+      "bytes": 2250,
+      "sha256": "3dfe12e9040fce22aa95e884ee52b40cc58fb07dbfa190c11524bbc9720afe5b",
+      "memberSha256": {
+        "hologram.gdshader": "9165571b1f7253f8724ab0bd814da03821064f41a548d1bf87ea2d665dc13706",
+        "LICENSE.txt": "9e82c2ac9b6c26ef38454c24f00a7ff5f8b886d21f678d08e14e9f383f795a65",
+        "ORIGEM-E-USO.md": "013dbc46146d9b1ff9fe4908cc3ea1c85747a3f5a42da0df511c81136bd5c66f"
+      }
+    },
+    {
+      "slug": "kiln-pulso-refracao-radial",
+      "category": "shaders",
+      "sourceUrl": "https://github.com/jamespadgett/kiln-godot-shaders/blob/cc588b911ebed180a0642f30279cdd8f78107275/shaders/screen/shockwave.gdshader",
+      "sourceCommit": "cc588b911ebed180a0642f30279cdd8f78107275",
+      "sourceGitBlob": "04cb2f6dd3512cd1b70937188ab24572683d82c2",
+      "sourceSha256": "7eac1e8c6d9dfa17d6489d4589453bb295cc1e2afa9d1fe8eb177da7a1bd25bf",
+      "sourcePath": "shaders/screen/shockwave.gdshader",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/jamespadgett/kiln-godot-shaders/blob/cc588b911ebed180a0642f30279cdd8f78107275/LICENSE",
+      "licenseSha256": "9e82c2ac9b6c26ef38454c24f00a7ff5f8b886d21f678d08e14e9f383f795a65",
+      "shaderType": "canvas_item",
+      "requiresScreenTexture": true,
+      "manualInputs": [],
+      "file": "/assets/files/shaders-godot-interface-mit/kiln-pulso-refracao-radial.zip",
+      "bytes": 2308,
+      "sha256": "99dcde63283b44c40e45e923668925f83d0d2b585b9a639a7871465f90125f8f",
+      "memberSha256": {
+        "shockwave.gdshader": "7eac1e8c6d9dfa17d6489d4589453bb295cc1e2afa9d1fe8eb177da7a1bd25bf",
+        "LICENSE.txt": "9e82c2ac9b6c26ef38454c24f00a7ff5f8b886d21f678d08e14e9f383f795a65",
+        "ORIGEM-E-USO.md": "87f92ffd5f505a2523a1631f4c4d1480c224a641564b4b4b1541a987394b8023"
+      }
+    },
+    {
+      "slug": "kiln-separacao-cromatica-tela",
+      "category": "shaders",
+      "sourceUrl": "https://github.com/jamespadgett/kiln-godot-shaders/blob/cc588b911ebed180a0642f30279cdd8f78107275/shaders/screen/chromatic_aberration.gdshader",
+      "sourceCommit": "cc588b911ebed180a0642f30279cdd8f78107275",
+      "sourceGitBlob": "c1a0694ad21a0d623dfb9f46690e427f3a40d19b",
+      "sourceSha256": "7c57e31ad3f78318b9e63f2b44aa466e95c935afe319647e7fb86a8316c53486",
+      "sourcePath": "shaders/screen/chromatic_aberration.gdshader",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/jamespadgett/kiln-godot-shaders/blob/cc588b911ebed180a0642f30279cdd8f78107275/LICENSE",
+      "licenseSha256": "9e82c2ac9b6c26ef38454c24f00a7ff5f8b886d21f678d08e14e9f383f795a65",
+      "shaderType": "canvas_item",
+      "requiresScreenTexture": true,
+      "manualInputs": [],
+      "file": "/assets/files/shaders-godot-interface-mit/kiln-separacao-cromatica-tela.zip",
+      "bytes": 2141,
+      "sha256": "50086e33980c65fb4d02d7946223e7c749faaa08e7e77d4ca982f41af98dac52",
+      "memberSha256": {
+        "chromatic_aberration.gdshader": "7c57e31ad3f78318b9e63f2b44aa466e95c935afe319647e7fb86a8316c53486",
+        "LICENSE.txt": "9e82c2ac9b6c26ef38454c24f00a7ff5f8b886d21f678d08e14e9f383f795a65",
+        "ORIGEM-E-USO.md": "51711b0d90d85015db59bf91f935253fbfc818b1590e1d675b607918b92d48e4"
+      }
+    },
+    {
+      "slug": "retrotv-crt-curvatura-mascara",
+      "category": "shaders",
+      "sourceUrl": "https://github.com/GlaireDaggers/Godot-RetroTV/blob/a5472a46738e292f766f7d765c2df7bddfebc12e/addons/godot_crt/Shaders/crt_screen.gdshader",
+      "sourceCommit": "a5472a46738e292f766f7d765c2df7bddfebc12e",
+      "sourceGitBlob": "a593cd0ac25d72bf54341d3d21e233064b55bcd6",
+      "sourceSha256": "caa97cdfc8cda117f0e9b6f2de8830624f7fa5faf0b39c1e8cca160512b86cea",
+      "sourcePath": "addons/godot_crt/Shaders/crt_screen.gdshader",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/GlaireDaggers/Godot-RetroTV/blob/a5472a46738e292f766f7d765c2df7bddfebc12e/LICENSE",
+      "licenseSha256": "e94ef010b0be6f505a8de405bc7817025924dc9cfd7d57004d933e7ea18160cb",
+      "shaderType": "canvas_item",
+      "requiresScreenTexture": true,
+      "manualInputs": [
+        "border_transparente.png",
+        "mascara_rgb.png"
+      ],
+      "file": "/assets/files/shaders-godot-interface-mit/retrotv-crt-curvatura-mascara.zip",
+      "bytes": 2696,
+      "sha256": "fc9288ee8cc871511e8a16619b8301a2456aadc198b3db1c3a9ede9cf749b6c6",
+      "memberSha256": {
+        "crt_screen.gdshader": "caa97cdfc8cda117f0e9b6f2de8830624f7fa5faf0b39c1e8cca160512b86cea",
+        "LICENSE.txt": "e94ef010b0be6f505a8de405bc7817025924dc9cfd7d57004d933e7ea18160cb",
+        "ORIGEM-E-USO.md": "6a9ce6f8545857c7566d08f679a15ad4419db8d1d2b72076e7f309e28c581d30",
+        "border_transparente.png": "a901afae7bdb66678f08a39b32f8a46da9864c8a64fabc0e77a7f12b93df12ba",
+        "mascara_rgb.png": "9d50dd12fb7315fbd41717ede9f7c457fd5f4a5ae2d87bbc2e50325c36a2b239"
+      }
+    }
+  ]
+}

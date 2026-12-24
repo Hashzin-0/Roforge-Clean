@@ -1,0 +1,112 @@
+{
+  "catalogProfiles": [
+    {
+      "slug": "creatordocs-cutscene-marcador-luz-entrega",
+      "kind": "skill",
+      "title": "Sincronizar a revelação de uma vitrine com o gesto do personagem",
+      "description": "Use marcadores de animação para alinhar luz e som à abertura da vitrine, sem prendê-los ao horário inicial da cutscene.",
+      "tags": [
+        "roblox-studio",
+        "cutscenes",
+        "timeline",
+        "camera"
+      ],
+      "category": "Produção Roblox Studio",
+      "license": "CC-BY-4.0",
+      "author": "Roforge / Roblox Creator Documentation Contributors",
+      "authorUrl": "https://github.com/Roblox/creator-docs",
+      "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/animation/events.md#L28-L76",
+      "curatedMarkdown": true,
+      "sourceRevision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+      "rightsUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/LICENSE",
+      "startLine": 28,
+      "endLine": 76,
+      "sourceGitBlob": "c8b057854c4052607f4d3ff2fe3abd07486ba06c",
+      "sourceSha256": "f788a63de5bd6149fa9c76d964d9ab73d1aac1147ad6e9e70db4ffc4404f76f7",
+      "sourceSectionSha256": "55edb8d3043c1512a9377943a3ef2d26c95fd6b3ee158eb1fd58fcb12ae01fcb",
+      "licenseSha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "files": {
+        "SKILL.md": "b15182e2b4a592bc2fee85160ba2ead3ec7a215376b4b29a9c88d946f8cd4fdd",
+        "SOURCE.md": "74dd10bec5ac6eafc9bb0c359d617f6c05665daf1e571aa8bae89f0ddc89b958",
+        "LICENSE.txt": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+      },
+      "markers": [
+        "Quadro 18:",
+        "0,9 s",
+        "Marcador não é estado"
+      ],
+      "executedInStudio": false,
+      "dedup": {
+        "compared": 310,
+        "nearest": [
+          [
+            0.0029940119760479044,
+            "creatordocs-streaming-ciclo-cliente"
+          ],
+          [
+            0.002902757619738752,
+            "creatordocs-uiflexitem-barra-acoes-centro-elastico"
+          ],
+          [
+            0.0016806722689075631,
+            "ivar-revisor-referencias-funcoes-luau"
+          ]
+        ]
+      }
+    },
+    {
+      "slug": "easycutscenes-revisor-controle-pos-cena",
+      "kind": "agent",
+      "title": "Revisor de devolução de controle após cutscenes Roblox",
+      "description": "Compare fim natural, interrupção e reinício para descobrir quem ainda controla a câmera ou mantém o HUD escondido depois da cena.",
+      "tags": [
+        "roblox-studio",
+        "cutscenes",
+        "timeline",
+        "camera"
+      ],
+      "category": "Produção Roblox Studio",
+      "license": "MIT",
+      "author": "Roforge / timoursfoil",
+      "authorUrl": "https://github.com/timoursfoil/Easy-Roblox-Cutscenes",
+      "sourceUrl": "https://github.com/timoursfoil/Easy-Roblox-Cutscenes/blob/95b4d5e726ea8456147e2cda8b8eef890925998c/CutsceneScript.lua#L157-L232",
+      "curatedMarkdown": true,
+      "sourceRevision": "95b4d5e726ea8456147e2cda8b8eef890925998c",
+      "rightsUrl": "https://github.com/timoursfoil/Easy-Roblox-Cutscenes/blob/95b4d5e726ea8456147e2cda8b8eef890925998c/LICENSE",
+      "startLine": 157,
+      "endLine": 232,
+      "sourceGitBlob": "ec9718a3756f93c149eb32aba91e9e307c3f07a7",
+      "sourceSha256": "4623f6cbb39e2ce78fd0ef66eb288f67aa5f3d1f660695c9b54c70758145a1a7",
+      "sourceSectionSha256": "da8e240a9cbe10b57bdd4a56762e0c63636b0e3cad197c9b4c87f9de0543f805",
+      "licenseSha256": "95b8f12c637e4caae2b89cb4ee23dd8c2f8a8ffb11f2216317b8a58cc2664fbe",
+      "files": {
+        "AGENT.md": "4f12697e26c22545dafe4dc99520f2d51a9f64010951054bd744d45c61791174",
+        "SOURCE.md": "4fe8b7c3c801432a511d9091fab2a485a9b7590f4514d127e2b103488e68b94c",
+        "LICENSE.txt": "95b8f12c637e4caae2b89cb4ee23dd8c2f8a8ffb11f2216317b8a58cc2664fbe"
+      },
+      "markers": [
+        "Saída natural",
+        "Interrupção antes da revelação",
+        "Câmera de jogo não prova controle de jogo"
+      ],
+      "executedInStudio": false,
+      "dedup": {
+        "compared": 310,
+        "nearest": [
+          [
+            0.0055248618784530384,
+            "arcade-revisor-retomada-progresso"
+          ],
+          [
+            0.004838709677419355,
+            "fog-revisor-canone-regioes"
+          ],
+          [
+            0.0018867924528301887,
+            "alterlab-posmortem-marcos-jogos"
+          ]
+        ]
+      }
+    }
+  ]
+}

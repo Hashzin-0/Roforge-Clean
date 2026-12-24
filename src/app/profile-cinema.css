@@ -1,0 +1,105 @@
+/* Profile surfaces share the home and catalogue's layered lighting and motion. */
+.profile-workspace,.profile-stage{--profile-accent:#b2dc86;--profile-line:rgba(174,207,148,.25);--profile-muted:#b6c4ae;color:#eaf2e2}
+.profile-workspace{max-width:1240px;margin:30px auto 80px;padding:0 clamp(14px,3vw,36px)}
+.profile-workspace-heading{padding:22px 0 12px}
+.profile-workspace-heading h1{font-size:clamp(34px,6vw,72px);line-height:1.02;letter-spacing:-.055em;margin:10px 0}
+.profile-workspace-heading p,.profile-stage p{color:var(--profile-muted);line-height:1.6}
+.profile-kicker{color:var(--profile-accent);font-size:12px;font-weight:750;letter-spacing:.13em;text-transform:uppercase;display:inline-flex;align-items:center;gap:7px}
+.profile-workspace-nav,.profile-tabs{display:flex;align-items:center;gap:6px;overflow-x:auto;scrollbar-width:thin}
+.profile-workspace-nav{border-bottom:1px solid var(--profile-line);padding:10px 0;margin:8px 0 20px}
+.profile-workspace-nav button,.profile-tabs button{display:inline-flex;align-items:center;justify-content:center;gap:8px;white-space:nowrap;border:1px solid transparent;background:transparent;color:#bbcbb1;padding:11px 15px;border-radius:10px;cursor:pointer;transition:background .2s,border-color .2s,transform .2s}
+.profile-workspace-nav button[aria-current=page],.profile-tabs button[aria-pressed=true]{color:#e9f6dd;background:linear-gradient(135deg,#324b2b,#20331e);border-color:#759b58;box-shadow:inset 0 1px #c6ed9a30,0 5px 20px #111b1240}
+.profile-workspace-nav button:hover,.profile-tabs button:hover{border-color:var(--profile-line);transform:translateY(-2px)}
+.profile-workspace-content{animation:profile-reveal .38s cubic-bezier(.2,.7,.2,1) both}
+.profile-stage.community-section{max-width:none;margin:0 auto;padding:0;min-width:0}
+.profile-hero{overflow:hidden;position:relative;border:1px solid var(--profile-line);border-radius:22px;background:#18231a;isolation:isolate}
+.profile-art{height:clamp(145px,23vw,290px);position:relative;overflow:hidden;background:radial-gradient(ellipse at 75% 10%,#729a55 0%,transparent 42%),linear-gradient(125deg,#17271c,#384f30 55%,#19271c)}
+.profile-art:before,.profile-art:after{content:"";position:absolute;inset:0;pointer-events:none}
+.profile-art:before{background:repeating-linear-gradient(115deg,transparent 0 32px,#b5da9720 33px 34px,transparent 35px 64px);mask-image:linear-gradient(90deg,transparent,#000);animation:profile-light 12s ease-in-out infinite alternate}
+.profile-art:after{background:linear-gradient(0deg,#18231a,transparent 55%)}
+.profile-art img{width:100%;height:100%;object-fit:cover}
+.profile-identity{display:flex;align-items:center;gap:20px;padding:0 clamp(16px,3vw,36px) 22px;margin-top:-25px;position:relative}
+.profile-avatar{width:clamp(66px,12vw,112px);aspect-ratio:1;border-radius:24%;display:grid;place-items:center;background:linear-gradient(140deg,#526c44,#213323);border:3px solid #a4c887;box-shadow:0 8px 24px #0c170c88;overflow:hidden;flex-shrink:0;color:#d4eabf}
+.profile-avatar img{width:100%;height:100%;object-fit:cover}
+.profile-name{min-width:0;padding-top:22px;overflow-wrap:anywhere}
+.profile-name h1{font-size:clamp(25px,4vw,48px);letter-spacing:-.045em;line-height:1.1;margin:5px 0}
+.profile-name p{margin:0}
+.profile-toolbar{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;border-bottom:1px solid var(--profile-line);padding:12px 0}
+.profile-tabs button span{font-size:12px;padding:2px 7px;border-radius:20px;background:#78966433}
+.profile-public-link,.profile-links a{border:1px solid var(--profile-line);border-radius:9px;padding:9px 12px;text-decoration:none;display:inline-flex;align-items:center;gap:7px}
+.profile-panel{animation:profile-reveal .35s ease both}
+.profile-overview{display:flex;justify-content:space-between;gap:24px;align-items:flex-start;padding:24px 0;border-bottom:1px solid var(--profile-line)}
+.profile-overview>div:first-child{max-width:70ch}
+.profile-stage h2{font-size:clamp(22px,3vw,34px);letter-spacing:-.035em;margin:6px 0 10px}
+.profile-links,.profile-social{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.profile-social{flex-direction:column;align-items:flex-start}
+.profile-edit.community-form{display:block;background:transparent;border:1px solid var(--profile-line);border-radius:14px;padding:15px;margin:18px 0;max-width:none}
+.profile-edit summary{cursor:pointer;font-weight:650;color:var(--profile-accent)}
+.profile-edit form{display:grid;gap:14px;margin-top:16px;max-width:760px}
+.profile-publications{padding:24px 0}
+.profile-state{border:1px solid var(--profile-line);background:linear-gradient(125deg,#253523,#18231a);padding:20px;border-radius:15px}
+.profile-workspace .account-hub-identity{font-size:14px;color:var(--profile-muted)}
+@keyframes profile-reveal{from{opacity:0;transform:translateY(9px)}to{opacity:1;transform:translateY(0)}}
+@keyframes profile-light{from{transform:translateX(-12px)}to{transform:translateX(12px)}}
+@media(max-width:650px){.profile-overview{flex-direction:column;gap:14px}.profile-identity{gap:12px}.profile-workspace-nav button,.profile-tabs button{padding:9px 10px}.profile-toolbar{align-items:flex-start}.profile-social{flex-direction:row}}
+@media(prefers-reduced-motion:reduce){.profile-art:before,.profile-panel,.profile-workspace-content{animation:none}.profile-workspace-nav button,.profile-tabs button{transition:none}}
+[data-motion="off"] .profile-art:before,[data-motion="off"] .profile-panel,[data-motion="off"] .profile-workspace-content{animation:none}
+
+/* Home palette */
+.profile-workspace,.profile-stage{--profile-accent:#ffc15a;--profile-line:#ffffff22;--profile-muted:#b7a99b;color:#f1e9de}
+.profile-art{background:radial-gradient(ellipse at 75% 10%,#a84e20,transparent 45%),linear-gradient(125deg,#1c1410,#542b18 55%,#20140e)}
+.profile-art:before{background:repeating-linear-gradient(115deg,transparent 0 32px,#ffc15a20 33px 34px,transparent 35px 64px)}
+.profile-art:after{background:linear-gradient(0deg,#211710,transparent 55%)}
+.profile-hero{background:#211710}
+.profile-avatar{background:linear-gradient(140deg,#79401e,#2d1a10);border-color:#ff8a3a;color:#ffc15a}
+.profile-follow-seal{position:absolute;top:0;right:0;z-index:2;padding:10px 13px 13px 22px;background:#ff6a1f;clip-path:polygon(14px 0,100% 0,100% 100%,12px 100%,0 65%);color:#1b110b}
+.profile-follow-seal button{background:#1c130e!important;color:#ffc15a!important;border:1px solid #ffc15a66!important;border-radius:5px!important;padding:7px 12px!important}
+.profile-workspace-nav button[aria-current=page],.profile-tabs button[aria-pressed=true]{background:linear-gradient(135deg,#61331c,#321d12);border-color:#ff6a1f;color:#ffe6cd}
+.profile-state,.profile-roadmap article{background:#241810;border-color:#ffffff22}
+.profile-card-track{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:12px 4px 22px}
+.profile-card-track>.rf-showcase-wrap{flex:0 0 min(360px,88vw);scroll-snap-align:start;min-width:0}
+.profile-roadmap{padding:22px 0}.profile-roadmap article{border:1px solid #ffffff22;border-radius:12px;padding:14px;margin:8px 0;display:grid;gap:8px}.profile-roadmap progress{width:100%;accent-color:#ff6a1f}
+.profile-management form button{justify-self:start}.profile-management>label{display:grid;gap:8px;margin-bottom:16px}
+
+/* Apply the homepage palette throughout the profile workspace. */
+.profile-workspace,.profile-stage{--profile-accent:#ffc15a;--profile-muted:#b7a99b;--profile-line:#ffffff22;background:#0c0a09;color:#f1e9de}
+.profile-workspace{background:radial-gradient(ellipse at top right,#412010 0,transparent 38%),#0c0a09}
+.profile-workspace-heading h1,.profile-name h1,.profile-stage h2{color:#f1e9de}
+.profile-workspace-nav button,.profile-tabs button{color:#b7a99b}
+.profile-stage .community-form,.profile-stage input,.profile-stage textarea,.profile-stage select,.profile-management button:not(.community-primary){background:#201610;color:#f1e9de;border-color:#69432c}
+.profile-stage .community-primary{background:#ff6a1f!important;color:#1b110b!important}
+.profile-public-link,.profile-links a{color:#ffc15a;border-color:#69432c}
+.profile-workspace-nav button[aria-current=page],.profile-tabs button[aria-pressed=true]{background:linear-gradient(135deg,#61331c,#321d12);border-color:#ff6a1f;color:#ffe6cd}
+.profile-stage .profile-publication-carousels header{display:flex;align-items:center;gap:8px}
+.profile-stage .profile-publication-carousels header h3{flex:1}
+.profile-stage .profile-publication-carousels header button{background:#321d12;color:#ffc15a;border:1px solid #69432c}
+
+/* Profile surfaces and catalogue cards retain native focus outlines. */
+.profile-hero,.profile-state,.profile-edit,.profile-roadmap article{corner-shape:bevel;border-radius:20px 20px 10px 20px}
+@supports (border-shape:polygon(0 0,100% 0,100% 100%,0 100%)){
+ .profile-hero{border-shape:polygon(18px 0,100% 0,100% calc(100% - 18px),calc(100% - 18px) 100%,0 100%,0 18px)}
+}
+.profile-stage .rf-showcase-card,.profile-stage .rf-showcase-base,.profile-stage .rf-showcase-art{corner-shape:bevel}
+.profile-stage .rf-showcase-wrap{min-width:0}
+.profile-stage .profile-card-track{perspective:1000px}
+.profile-stage button,.profile-stage .profile-public-link,.profile-workspace-nav button{
+ transition:transform .23s cubic-bezier(.16,1,.3,1),box-shadow .23s,border-color .23s;
+}
+.profile-stage button:hover,.profile-stage .profile-public-link:hover,.profile-workspace-nav button:hover{
+ transform:perspective(700px) translateY(-2px) rotateX(4deg);
+ box-shadow:0 5px 22px #ff6a1f35;
+}
+.profile-stage button:active,.profile-workspace-nav button:active{transform:perspective(700px) scale(.96) rotateX(-5deg)}
+.profile-stage .profile-impact:not(.rf-showcase-card),.profile-workspace-nav .profile-impact{animation:profile-hit .42s ease-out}
+.profile-stage .profile-tabs button[aria-pressed=true]{position:relative;overflow:hidden}
+.profile-stage .profile-tabs button[aria-pressed=true]::after{
+ content:"";position:absolute;inset:-50%;pointer-events:none;
+ background:linear-gradient(110deg,transparent 42%,#ffc15a55 50%,transparent 58%);
+ animation:profile-beam 2.8s ease-in-out infinite;
+}
+@keyframes profile-beam{0%,25%{transform:translateX(-85%);opacity:0}40%{opacity:1}65%,100%{transform:translateX(85%);opacity:0}}
+@keyframes profile-hit{0%{filter:brightness(1.7);box-shadow:0 0 22px #ffc15a88}100%{filter:brightness(1);box-shadow:0 0 0 transparent}}
+.profile-panel{animation:profile-panel-enter .48s cubic-bezier(.16,1,.3,1) both;transform-origin:top center}
+@keyframes profile-panel-enter{from{opacity:0;transform:perspective(1200px) translateY(14px) rotateX(5deg);filter:blur(3px)}to{opacity:1;transform:perspective(1200px) translateY(0) rotateX(0);filter:blur(0)}}
+@media(prefers-reduced-motion:reduce){.profile-stage *, .profile-workspace-nav *{animation-duration:.01ms!important;animation-iteration-count:1!important;transition:none!important}}
+[data-motion=off] .profile-stage *,[data-motion=off] .profile-workspace-nav *{animation:none!important;transition:none!important}

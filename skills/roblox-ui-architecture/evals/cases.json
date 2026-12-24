@@ -1,0 +1,21 @@
+{
+  "positive": [
+    {"id":"modularize-ui","prompt":"Design a modular Roblox UI architecture with clear feature boundaries and ModuleScript dependencies.","mustContain":["dependency direction","feature modules","ModuleScript","lifecycle"]},
+    {"id":"navigation-stack","prompt":"Create a UIManager architecture with UI layers, screen routing, a navigation stack and modal priority.","mustContain":["UI layers","navigation policy","modal","HUD"]},
+    {"id":"state-ownership","prompt":"Define UI state ownership and client-server data flow for a Roblox UI architecture.","mustContain":["state ownership","server-authoritative","RemoteEvent","client"]},
+    {"id":"framework-decision","prompt":"Compare imperative Studio-authored UI with declarative frameworks and recommend a Roblox UI architecture.","mustContain":["imperative","declarative","Fusion","Vide"]},
+    {"id":"lifecycle","prompt":"Refactor UI bootstrap, initialization order and cleanup to avoid leaked event connections.","mustContain":["bootstrap","Destroy","connections","require"]},
+    {"id":"migration","prompt":"Plan an incremental migration from button scripts to a component-based Roblox UI architecture.","mustContain":["view adapter","feature controller","migration","Studio"]}
+  ],
+  "negative": [
+    {"id":"responsive","prompt":"Make the HUD responsive for mobile, tablet and desktop using StyleQuery.","mustNotContainSkill":true},
+    {"id":"motion","prompt":"Build spring animations and TweenService choreography for menu transitions.","mustNotContainSkill":true},
+    {"id":"inventory","prompt":"Implement inventory persistence, item trading and server-authoritative equipment.","mustNotContainSkill":true},
+    {"id":"reverse-engineering","prompt":"Reconstruct this interface from a screenshot and infer UDim2 measurements.","mustNotContainSkill":true},
+    {"id":"3d-viewer","prompt":"Build a 3D creature preview with ViewportFrame and WorldModel.","mustNotContainSkill":true},
+    {"id":"worldspace","prompt":"Create a physical SurfaceGui terminal with camera lock and player movement control.","mustNotContainSkill":true},
+    {"id":"anime-system","prompt":"Create a complete anime game UI screen map and design system.","mustNotContainSkill":true},
+    {"id":"anime-panel","prompt":"Design a trapezoid anime panel with a diagonal banner header.","mustNotContainSkill":true}
+  ],
+  "requiredConcepts": ["dependency direction","feature modules","ModuleScript","lifecycle","UI layers","navigation policy","modal","HUD","state ownership","server-authoritative","RemoteEvent","client","imperative","declarative","Fusion","Vide","bootstrap","Destroy","connections","require","view adapter","feature controller","migration","Studio"]
+}

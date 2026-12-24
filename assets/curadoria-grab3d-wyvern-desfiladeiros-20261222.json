@@ -1,0 +1,107 @@
+{
+  "slug": "grab3d-wyvern-dos-desfiladeiros",
+  "author": "Grab3D",
+  "sourceUrl": "https://grab3d.com/models/creatures/wyvern/",
+  "file": "/assets/files/grab3d-wyvern-desfiladeiros/wyvern-desfiladeiros.zip",
+  "preview": "/assets/files/grab3d-wyvern-desfiladeiros/wyvern-desfiladeiros.webp",
+  "previewSha256": "657117d0b6203726d6f9de88e51e33ca0116bc86557590945c5303ebaebf9353",
+  "bytes": 1775437,
+  "sha256": "acfa27bb1806c3eeceadb639c5c6bc7c73350973c61850c300bb924da67afc12",
+  "membersSha256": {
+    "modelo.glb": "d842c730e541df1a9a2c18b533f9ee14cfccc9931122e3d73911b92a3dbe4b45",
+    "CREDITOS.txt": "a1d55d3943962bc99aabdc60dbc5c8542d34900f89e1e5c87ca823287d185d8d",
+    "LEIA-ME.md": "b93b513e37d64a4c398d16673b0fe170e26b270235b8382510faa009abd1810f",
+    "LICENSE.txt": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+    "manifesto.json": "cf5f08cedffdd8f46593a32fda2bf5f1cb17dd8f5027fec86a77e19778c1d3d5"
+  },
+  "source": {
+    "triangles": 17600,
+    "rawTriangles": 400000,
+    "voxelStepMeters": 0.032,
+    "rawBoundsMeters": [
+      5.357775688171387,
+      5.49599552154541,
+      6.004031658172607
+    ],
+    "dimensionsGLBMeters": [
+      12.082313519221302,
+      12.362606595373133,
+      13.5
+    ],
+    "topologyBeforeDecimation": {
+      "boundary": 0,
+      "nonManifold": 0,
+      "shellSizes": [
+        98998,
+        12,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8
+      ],
+      "vertex": 98998,
+      "degenerate": 0
+    },
+    "topology": {
+      "boundary": 0,
+      "nonManifold": 0,
+      "shellSizes": [
+        8792
+      ],
+      "vertex": 8792,
+      "degenerate": 0
+    },
+    "paintedColorAndRoughnessBaked": true,
+    "scaleFactor": 2.256591200541935,
+    "slug": "grab3d-wyvern-dos-desfiladeiros",
+    "author": "Grab3D",
+    "adaptedBy": "Roforge",
+    "origin": "Grab3D High Detail — Light source",
+    "sourceUrl": "https://grab3d.com/models/creatures/wyvern/",
+    "downloadSource": "https://grab3d.com/dl/wyvern/wyvern-light.glb",
+    "license": "CC0-1.0",
+    "legalCode": "https://creativecommons.org/publicdomain/zero/1.0/legalcode.txt",
+    "licenseSha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+    "originalBytes": 12975092,
+    "originalSha256": "cc0a7657857079ca89060cfda16e558ef2ff04ab4c1fcdb091bed7950d38f5c0",
+    "glbBytes": 2061188,
+    "glbSha256": "d842c730e541df1a9a2c18b533f9ee14cfccc9931122e3d73911b92a3dbe4b45",
+    "embeddedMaps": [
+      {
+        "role": "baseColor",
+        "imageBytes": 922416,
+        "resolution": [
+          1024,
+          1024
+        ],
+        "sha256": "2510ec3d809d664acaf553c2787de97ea10670ad2ec3f995528b5c55d3ef2a52"
+      },
+      {
+        "role": "roughness",
+        "imageBytes": 427835,
+        "resolution": [
+          1024,
+          1024
+        ],
+        "sha256": "af7916321f3b4180a39a56adde2cfc9d39ebe673a48b96cfd903a60eceb259e4"
+      }
+    ],
+    "intersectionOverUnionAtOnePreviewAngle": 0.976825,
+    "edgeCount": 26400,
+    "signedVolumeCubicMeters": 46.202789,
+    "sourceAiDisclosed": "Grab3D declares Meshy-generated base meshes in High Detail, followed by rework in Blender",
+    "studioImported": false,
+    "existingOpenModelSourceDedup": true,
+    "unitAxis": "metres, +Y up, origin ground centered",
+    "primaryRobloxReferences": [
+      "https://create.roblox.com/docs/studio/importer",
+      "https://create.roblox.com/docs/art/modeling/specifications"
+    ]
+  }
+}

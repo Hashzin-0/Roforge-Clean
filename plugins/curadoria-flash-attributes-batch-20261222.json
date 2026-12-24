@@ -1,0 +1,55 @@
+[
+  {
+    "slug": "flash-attributes-studio",
+    "revision": "6fa0f31154f1558814d5b598bee00897c7a5ee56",
+    "originalXmlSha256": "8edac5f2c166fbc9eac19698e4749ba21b9d03030685084814429069c1761724",
+    "artifactUrl": "https://github.com/flshmodels/flash-attributes/blob/6fa0f31154f1558814d5b598bee00897c7a5ee56/FlashAttributes.rbxmx",
+    "pinnedSourceUrl": "https://github.com/flshmodels/flash-attributes/blob/6fa0f31154f1558814d5b598bee00897c7a5ee56/src/Plugin.server.luau",
+    "rights": [
+      {
+        "component": "flshmodels/flash-attributes",
+        "revision": "6fa0f31154f1558814d5b598bee00897c7a5ee56",
+        "source": "https://github.com/flshmodels/flash-attributes/blob/6fa0f31154f1558814d5b598bee00897c7a5ee56/LICENSE",
+        "license": "MIT",
+        "notice": "LICENSE.txt",
+        "noticeSha256": "9ced3df7057435e775e14300040c17c3446766993e56d7a30a5a662ad42116ba",
+        "files": [
+          "FlashAttributes.rbxmx"
+        ]
+      }
+    ],
+    "sourceHashes": [
+      {
+        "path": "src/Plugin.server.luau",
+        "sha256": "f26cf72b79b9da6e642f0e359329f28788c38bfab3ff6899a771552a76c1f1e4",
+        "companionRawSha256": "083f99fe9b0ba21a4d84e11d21842a98d1f16ad7622bcfee53317d9d821f0351"
+      },
+      {
+        "path": "src/Adapter.luau",
+        "sha256": "a7bb0c05f919b46ffdaecbd810c28d0948d9763f9251a9fab462bba37f394227",
+        "companionRawSha256": "1356472d447e4ba370798ee060590d161a10cbd516dc5926ba414e6094d1a595"
+      },
+      {
+        "path": "src/Rules.luau",
+        "sha256": "d727a4ebc5f201db8fdbcba6fbcdcf8c94f34f1f029a9662da4d6a95aeec1c1b",
+        "companionRawSha256": "5f4205be57900ca3090842ab431da4436f86983e7a2e043f5bf24a34787fe965"
+      },
+      {
+        "path": "src/Transaction.luau",
+        "sha256": "1ae22677a9b63f5a6099eab88e378eb007ff165b7f584324dbf90e135bb41251",
+        "companionRawSha256": "15d3855af5a26f32ee411a2d18caf14e7b16a6170beab37c14fb7def62cd1fc6"
+      },
+      {
+        "path": "src/Ui.luau",
+        "sha256": "263c680ec3aac576c215bf87a7737fdea45df2e986bd028b34098f02d5b66af3",
+        "companionRawSha256": "4d260a2f50acedd38b84c5270c66c16988bc709927afcaab20e5460975c0651f"
+      }
+    ],
+    "includedZipContents": [
+      "FlashAttributes.rbxmx",
+      "LICENSE.txt",
+      "ORIGEM.txt"
+    ],
+    "inspectedLines": 306
+  }
+]

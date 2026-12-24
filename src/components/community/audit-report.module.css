@@ -1,0 +1,16 @@
+.report {
+  margin-block: 1rem;
+  padding: 1rem;
+  border: 1px solid color-mix(in srgb, currentColor 22%, transparent);
+  border-radius: 0.8rem;
+  overflow-wrap: anywhere;
+}
+.report h3 { margin: 0 0 0.75rem; }
+.report p { margin: 0.35rem 0; }
+.report ul { margin: 0.8rem 0; padding: 0; list-style: none; }
+.report li {
+  padding: 0.75rem 0;
+  border-top: 1px solid color-mix(in srgb, currentColor 16%, transparent);
+}
+.report summary { cursor: pointer; padding-block: 0.5rem; }
+.report pre { padding: 0.75rem; background: color-mix(in srgb, currentColor 6%, transparent); }

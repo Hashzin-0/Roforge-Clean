@@ -1,0 +1,889 @@
+{
+  "items": [
+    {
+      "slug": "infra-costa-civil-cc0-comporta-de-salina",
+      "author": "3DAssets.dev",
+      "sourceUrl": "https://3dassets.dev/assets/coastal-saltworks-and-trade-port-coastal-saltworks-and-d03875a7",
+      "file": "/assets/files/infra-costa-civil-cc0/infra-costa-civil-cc0-comporta-de-salina.zip",
+      "preview": "/assets/files/infra-costa-civil-cc0/infra-costa-civil-cc0-comporta-de-salina.webp",
+      "previewSha256": "7d06daceef6334f3c542a2913a6810994f4585d803c7316374ad58124f242905",
+      "bytes": 42818,
+      "sha256": "54cac33a9b1997c21e2abc30e92018c0e4c2864d28cbbd1a3ba818ffa13fb863",
+      "members": {
+        "modelo.glb": "8f13f676f98f6561cb1989a2876d671834bbb1567aba947ebf314ee64bdcee48",
+        "LEIA-ME.md": "415aa6c8a27388b8da060180ce5b6df386828bc5b97ca46e3b7e23b2a53b929c",
+        "CREDITOS.txt": "2eb4d22a1970aa5d58cac724b1533e1a3d6ab014c802edcc669f3ade062753b2",
+        "LICENSE.txt": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+        "manifesto.json": "962312931b60b55659920013d34d4af60e1649e8d8aafc43bb9707d81c87eed9"
+      },
+      "source": {
+        "key": "comporta-de-salina",
+        "title": "Comporta de salina em madeira",
+        "description": "Estrutura cenográfica de comporta para uma salina, sem mecanismo ou simulação de maré.",
+        "author": "3DAssets.dev",
+        "authorUrl": "https://3dassets.dev/",
+        "sourceUrl": "https://3dassets.dev/assets/coastal-saltworks-and-trade-port-coastal-saltworks-and-d03875a7",
+        "downloadUrl": "https://cdn.3dassets.dev/assets/31370/v1/model.glb",
+        "licenseId": "CC0-1.0",
+        "group": "3dassets",
+        "pack": "coastal-saltworks-and-trade-port",
+        "rawPath": "raw/comporta-de-salina.glb",
+        "rawBytes": 57552,
+        "rawSha256": "bbe7226ef3c063a072a2d1f34f2552737db41c5521d1452a390f5cb162eca41b",
+        "upstreamTriangleCount": 2328,
+        "originalClips": [],
+        "disclosure": "Geração declarada pela origem: GPT-6.",
+        "input": "selected/comporta-de-salina.glb",
+        "triangles": 2316,
+        "canonicalTriangleSha256": "9e4a3dc6582c266392a2f5ce87571cecd17916146e6d2c5aa850f08716339ebf",
+        "topology": {
+          "openEdges": 0,
+          "nonManifold": 0,
+          "degenerate": 0,
+          "signedVolumeM3": 0.10533369819232304
+        },
+        "sizeGLBMetres": [
+          0.75,
+          1.149984,
+          0.400052
+        ],
+        "uvTrianglesWithDegenerateCoordinates": 0,
+        "materialSlots": 4,
+        "images": [],
+        "license": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "licenseSha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+        "modelBytes": 100384,
+        "modelSha256": "8f13f676f98f6561cb1989a2876d671834bbb1567aba947ebf314ee64bdcee48",
+        "imagesEmbedded": [],
+        "adaptation": {
+          "sourceNodes": [
+            "coastal-saltworks-and-trade-port-timber-sluice-gate_0",
+            "coastal-saltworks-and-trade-port-timber-sluice-gate_1",
+            "coastal-saltworks-and-trade-port-timber-sluice-gate_2",
+            "coastal-saltworks-and-trade-port-timber-sluice-gate_3"
+          ],
+          "blenderSourceTriangles": 2328,
+          "upstreamTriangles": 2328,
+          "source": {
+            "openEdges": 0,
+            "nonManifold": 12,
+            "branched": 12,
+            "degenerate": 0,
+            "signedVolume": 0.10533329280999597
+          },
+          "dimensionsBefore": [
+            0.75,
+            1.149984,
+            0.400052
+          ],
+          "largestCapSquareMeters": 0.0013841,
+          "capFaces": 12,
+          "closureAttempt": {
+            "openEdges": 0,
+            "nonManifold": 0,
+            "branched": 0,
+            "degenerate": 0,
+            "signedVolume": 0.1053558805365893
+          },
+          "deliveredTriangles": 2316,
+          "target": {
+            "openEdges": 0,
+            "nonManifold": 0,
+            "branched": 0,
+            "degenerate": 0,
+            "signedVolume": 0.10533369819232304
+          }
+        },
+        "addedUvUnwrap": true,
+        "studioTested": false,
+        "collisionPrepared": false,
+        "scriptsIncluded": false,
+        "vfxIncluded": false,
+        "firstPartyDocs": [
+          "https://create.roblox.com/docs/studio/importer",
+          "https://create.roblox.com/docs/art/modeling/specifications"
+        ]
+      }
+    },
+    {
+      "slug": "infra-costa-civil-cc0-conjunto-otico-farol",
+      "author": "3DAssets.dev",
+      "sourceUrl": "https://3dassets.dev/assets/lighthouse-and-rocky-coast-lighthouse-lamp-and-lens-330fc144",
+      "file": "/assets/files/infra-costa-civil-cc0/infra-costa-civil-cc0-conjunto-otico-farol.zip",
+      "preview": "/assets/files/infra-costa-civil-cc0/infra-costa-civil-cc0-conjunto-otico-farol.webp",
+      "previewSha256": "9f02c3cd0cff283d50e9ab1b30c4721145d93da3c6102f40efd9fdc9bcd7a23c",
+      "bytes": 33649,
+      "sha256": "898d63e963f4ec2878e70bd8acf189412f2cbc72879d387ab8def18aab683ff9",
+      "members": {
+        "modelo.glb": "f617571dad3b5a3888fab05af0b52b12d85a64432244ecdcacabe18f36150b5b",
+        "LEIA-ME.md": "a555a507fae982b2990892d05ced5b2e0c5d19907c093c4752268384c1cddc50",
+        "CREDITOS.txt": "acd31170fdeb19a52e250a43e2a69ae51812b06c76d31da0366e825d0f6dc737",
+        "LICENSE.txt": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+        "manifesto.json": "999b51ff4449f89bdb5cae6d56b69e8d8950cc4d2b554db86b82def4f167ec4d"
+      },
+      "source": {
+        "key": "conjunto-otico-farol",
+        "title": "Conjunto óptico de farol",
+        "description": "Lâmpada e lente como conjunto estático de infraestrutura costeira; sem feixe, emissão, movimento ou iluminação.",
+        "author": "3DAssets.dev",
+        "authorUrl": "https://3dassets.dev/",
+        "sourceUrl": "https://3dassets.dev/assets/lighthouse-and-rocky-coast-lighthouse-lamp-and-lens-330fc144",
+        "downloadUrl": "https://cdn.3dassets.dev/assets/36589/v1/model.glb",
+        "licenseId": "CC0-1.0",
+        "group": "3dassets",
+        "pack": "lighthouse-and-rocky-coast",
+        "rawPath": "raw/conjunto-otico-farol.glb",
+        "rawBytes": 60776,
+        "rawSha256": "1ee33d19f38f10d38825e22717c2f4c1bbc4bc55a19f2334f61c31cd47d120d7",
+        "upstreamTriangleCount": 1192,
+        "originalClips": [
+          "spin"
+        ],
+        "disclosure": "Geração declarada pela origem: Claude Opus 5.",
+        "input": "selected/conjunto-otico-farol.glb",
+        "triangles": 1192,
+        "canonicalTriangleSha256": "40ba5c0732a3249760ed2b2e6f9693210e135195882d6d29a741f1ecb5d67d0b",
+        "topology": {
+          "openEdges": 0,
+          "nonManifold": 0,
+          "degenerate": 0,
+          "signedVolumeM3": 1.287093292751117
+        },
+        "sizeGLBMetres": [
+          1.789625,
+          1.960096,
+          1.789625
+        ],
+        "uvTrianglesWithDegenerateCoordinates": 0,
+        "materialSlots": 3,
+        "images": [],
+        "license": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "licenseSha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+        "modelBytes": 88696,
+        "modelSha256": "f617571dad3b5a3888fab05af0b52b12d85a64432244ecdcacabe18f36150b5b",
+        "imagesEmbedded": [],
+        "adaptation": {
+          "sourceNodes": [
+            "lighthouse-lamp-and-lens_0",
+            "lighthouse-lamp-and-lens_1",
+            "lens/iron",
+            "lens/sea"
+          ],
+          "blenderSourceTriangles": 1192,
+          "upstreamTriangles": 1192,
+          "source": {
+            "openEdges": 0,
+            "nonManifold": 0,
+            "branched": 0,
+            "degenerate": 0,
+            "signedVolume": 1.2870932927511178
+          },
+          "dimensionsBefore": [
+            1.789625,
+            1.960096,
+            1.789625
+          ],
+          "largestCapSquareMeters": 0,
+          "capFaces": 0,
+          "closureAttempt": {
+            "openEdges": 0,
+            "nonManifold": 0,
+            "branched": 0,
+            "degenerate": 0,
+            "signedVolume": 1.2870932927511178
+          },
+          "deliveredTriangles": 1192,
+          "target": {
+            "openEdges": 0,
+            "nonManifold": 0,
+            "branched": 0,
+            "degenerate": 0,
+            "signedVolume": 1.2870932927511178
+          }
+        },
+        "addedUvUnwrap": true,
+        "studioTested": false,
+        "collisionPrepared": false,
+        "scriptsIncluded": false,
+        "vfxIncluded": false,
+        "firstPartyDocs": [
+          "https://create.roblox.com/docs/studio/importer",
+          "https://create.roblox.com/docs/art/modeling/specifications"
+        ]
+      }
+    },
+    {
+      "slug": "infra-costa-civil-cc0-corneta-nevoeiro-estatica",
+      "author": "3DAssets.dev",
+      "sourceUrl": "https://3dassets.dev/assets/lighthouse-and-rocky-coast-foghorn-on-mounting-4abd54cd",
+      "file": "/assets/files/infra-costa-civil-cc0/infra-costa-civil-cc0-corneta-nevoeiro-estatica.zip",
+      "preview": "/assets/files/infra-costa-civil-cc0/infra-costa-civil-cc0-corneta-nevoeiro-estatica.webp",
+      "previewSha256": "c4c1923abced90b981c9f5c152842f390d1a1e05356431914c94a76b39e84ce1",
+      "bytes": 14080,
+      "sha256": "664aa09698456e30c1752f5827414ba6d11310ae960199668e16a64b754c14ed",
+      "members": {
+        "modelo.glb": "4bef0c57e19a59831ac231403f9489b0165a89054bad2aec33f11777d431f13d",
+        "LEIA-ME.md": "8760ba16e21bd5baba7270bd4188f1d22e3a8a7e9b027118b8ae3e61c83ab6f7",
+        "CREDITOS.txt": "8d39b8b94275de79c379946ef29abfa566c54be58dd7a352b61c1af3e08d374a",
+        "LICENSE.txt": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+        "manifesto.json": "3164d059aa237327150fde1e7d526c2986543d1cdbd4f336b82b5712507fddf9"
+      },
+      "source": {
+        "key": "corneta-nevoeiro-estatica",
+        "title": "Corneta de nevoeiro de cais",
+        "description": "Objeto civil estático de sinalização montado em suporte. Não inclui som, partículas ou scripts.",
+        "author": "3DAssets.dev",
+        "authorUrl": "https://3dassets.dev/",
+        "sourceUrl": "https://3dassets.dev/assets/lighthouse-and-rocky-coast-foghorn-on-mounting-4abd54cd",
+        "downloadUrl": "https://cdn.3dassets.dev/assets/36630/v1/model.glb",
+        "licenseId": "CC0-1.0",
+        "group": "3dassets",
+        "pack": "lighthouse-and-rocky-coast",
+        "rawPath": "raw/corneta-nevoeiro-estatica.glb",
+        "rawBytes": 17236,
+        "rawSha256": "7cbd6cb5d3281301528a6f76cf7886a3ee4cf7fac1f4dc404c3ac3ea137fbb5d",
+        "upstreamTriangleCount": 300,
+        "originalClips": [],
+        "disclosure": "Geração declarada pela origem: Claude Opus 5.",
+        "input": "selected/corneta-nevoeiro-estatica.glb",
+        "triangles": 300,
+        "canonicalTriangleSha256": "9348064043cd2e743f9bb787511f3fa7c48967073686fbf48791ee3ebddca3cb",
+        "topology": {
+          "openEdges": 0,
+          "nonManifold": 0,
+          "degenerate": 0,
+          "signedVolumeM3": 3.7984790814009393
+        },
+        "sizeGLBMetres": [
+          2.309943,
+          2.850596,
+          2.214514
+        ],
+        "uvTrianglesWithDegenerateCoordinates": 0,
+        "materialSlots": 4,
+        "images": [],
+        "license": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "licenseSha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+        "modelBytes": 22328,
+        "modelSha256": "4bef0c57e19a59831ac231403f9489b0165a89054bad2aec33f11777d431f13d",
+        "imagesEmbedded": [],
+        "adaptation": {
+          "sourceNodes": [
+            "foghorn-on-mounting_0",
+            "foghorn-on-mounting_1",
+            "foghorn-on-mounting_2",
+            "foghorn-on-mounting_3"
+          ],
+          "blenderSourceTriangles": 300,
+          "upstreamTriangles": 300,
+          "source": {
+            "openEdges": 0,
+            "nonManifold": 0,
+            "branched": 0,
+            "degenerate": 0,
+            "signedVolume": 3.7984790814009393
+          },
+          "dimensionsBefore": [
+            2.309943,
+            2.850596,
+            2.214514
+          ],
+          "largestCapSquareMeters": 0,
+          "capFaces": 0,
+          "closureAttempt": {
+            "openEdges": 0,
+            "nonManifold": 0,
+            "branched": 0,
+            "degenerate": 0,
+            "signedVolume": 3.7984790814009393
+          },
+          "deliveredTriangles": 300,
+          "target": {
+            "openEdges": 0,
+            "nonManifold": 0,
+            "branched": 0,
+            "degenerate": 0,
+            "signedVolume": 3.7984790814009393
+          }
+        },
+        "addedUvUnwrap": true,
+        "studioTested": false,
+        "collisionPrepared": false,
+        "scriptsIncluded": false,
+        "vfxIncluded": false,
+        "firstPartyDocs": [
+          "https://create.roblox.com/docs/studio/importer",
+          "https://create.roblox.com/docs/art/modeling/specifications"
+        ]
+      }
+    },
+    {
+      "slug": "infra-costa-civil-cc0-passarela-inclinada-cais",
+      "author": "3DAssets.dev",
+      "sourceUrl": "https://3dassets.dev/assets/harbor-and-tackle-gangway-21730bd6",
+      "file": "/assets/files/infra-costa-civil-cc0/infra-costa-civil-cc0-passarela-inclinada-cais.zip",
+      "preview": "/assets/files/infra-costa-civil-cc0/infra-costa-civil-cc0-passarela-inclinada-cais.webp",
+      "previewSha256": "3e3aeb605ebc950dbfc5706cade3049ed0deb941c566a0a767642bfd8a03dd0e",
+      "bytes": 17130,
+      "sha256": "d545469553d02b774d8dcfaa6eb96b0e8e3e4080581c84ef1ed5942e7f0e83b9",
+      "members": {
+        "modelo.glb": "012b23dad396b0c52d30837a55aba4545e285a6b95f1b0d8a7a4e1d141cadcff",
+        "LEIA-ME.md": "5acd59e451dc1a4786fcf12f0c09c56e12f133dd59a6c28be96506c7f006226c",
+        "CREDITOS.txt": "d77fe06d782da83511793656458581e66f8b58285f756b6cf1d364e24d67d302",
+        "LICENSE.txt": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+        "manifesto.json": "8c8251fcd4d9084ec60e61cb6c5dd0404d9ee3bbd55068b8c8669b870d002923"
+      },
+      "source": {
+        "key": "passarela-inclinada-cais",
+        "title": "Passarela inclinada de cais",
+        "description": "Passarela estreita com corrimãos para unir níveis de cais. Decoração estática, sem colisão preparada.",
+        "author": "3DAssets.dev",
+        "authorUrl": "https://3dassets.dev/",
+        "sourceUrl": "https://3dassets.dev/assets/harbor-and-tackle-gangway-21730bd6",
+        "downloadUrl": "https://cdn.3dassets.dev/assets/19554/v1/model.glb",
+        "licenseId": "CC0-1.0",
+        "group": "3dassets",
+        "pack": "harbor-and-tackle",
+        "rawPath": "raw/passarela-inclinada-cais.glb",
+        "rawBytes": 29296,
+        "rawSha256": "b246b2e78faaec2a8b5cd5450a6e105543f22006743941dbfd2c7040350bc57d",
+        "upstreamTriangleCount": 560,
+        "originalClips": [],
+        "disclosure": "Geração declarada pela origem: Claude Fable 5.1.",
+        "input": "selected/passarela-inclinada-cais.glb",
+        "triangles": 560,
+        "canonicalTriangleSha256": "60ddd1dda2c691290bdac0581a93efb90a0b61c6efcfc6d81c85a5858c5ac71c",
+        "topology": {
+          "openEdges": 0,
+          "nonManifold": 0,
+          "degenerate": 0,
+          "signedVolumeM3": 0.39782964817949246
+        },
+        "sizeGLBMetres": [
+          1.566601,
+          1.703939,
+          2.995
+        ],
+        "uvTrianglesWithDegenerateCoordinates": 0,
+        "materialSlots": 3,
+        "images": [],
+        "license": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "licenseSha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+        "modelBytes": 38024,
+        "modelSha256": "012b23dad396b0c52d30837a55aba4545e285a6b95f1b0d8a7a4e1d141cadcff",
+        "imagesEmbedded": [],
+        "adaptation": {
+          "sourceNodes": [
+            "ivory",
+            "cedar",
+            "metal"
+          ],
+          "blenderSourceTriangles": 560,
+          "upstreamTriangles": 560,
+          "source": {
+            "openEdges": 0,
+            "nonManifold": 0,
+            "branched": 0,
+            "degenerate": 0,
+            "signedVolume": 0.39782964817949246
+          },
+          "dimensionsBefore": [
+            1.566601,
+            1.703939,
+            2.995
+          ],
+          "largestCapSquareMeters": 0,
+          "capFaces": 0,
+          "closureAttempt": {
+            "openEdges": 0,
+            "nonManifold": 0,
+            "branched": 0,
+            "degenerate": 0,
+            "signedVolume": 0.39782964817949246
+          },
+          "deliveredTriangles": 560,
+          "target": {
+            "openEdges": 0,
+            "nonManifold": 0,
+            "branched": 0,
+            "degenerate": 0,
+            "signedVolume": 0.39782964817949246
+          }
+        },
+        "addedUvUnwrap": true,
+        "studioTested": false,
+        "collisionPrepared": false,
+        "scriptsIncluded": false,
+        "vfxIncluded": false,
+        "firstPartyDocs": [
+          "https://create.roblox.com/docs/studio/importer",
+          "https://create.roblox.com/docs/art/modeling/specifications"
+        ]
+      }
+    },
+    {
+      "slug": "infra-costa-civil-cc0-cais-modular-tabua-fotografica",
+      "author": "Rico Cilliers",
+      "sourceUrl": "https://polyhaven.com/a/modular_wooden_pier",
+      "file": "/assets/files/infra-costa-civil-cc0/infra-costa-civil-cc0-cais-modular-tabua-fotografica.zip",
+      "preview": "/assets/files/infra-costa-civil-cc0/infra-costa-civil-cc0-cais-modular-tabua-fotografica.webp",
+      "previewSha256": "5ae76cedcb87da67fc202366d20239d093d88b3f019310be034019d67ee08542",
+      "bytes": 783954,
+      "sha256": "65edbbee032646c9e4eb5cdc30ae4e10e1ae05785df6676c73c99fa4607925c4",
+      "members": {
+        "modelo.glb": "5a42c09487c174250cc388f9b28f003d8fe927872878e88878bfff468f03f025",
+        "LEIA-ME.md": "7755d6ad0d42b39b78a20000c0d8e220ec192378e39cd14d077e1b40af451094",
+        "CREDITOS.txt": "47080490e35e5d894538f546c220b8f933617e70fdd8e6bb2c7b51235ce30bd5",
+        "LICENSE.txt": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+        "manifesto.json": "f8b36f96a06b4b6a802b3b37bb0f61f85cbe44456530fcadddcf2d32f16146d3"
+      },
+      "source": {
+        "key": "cais-modular-tabua-fotografica",
+        "title": "Módulo de cais em madeira",
+        "description": "Um módulo de passadiço portuário retirado do kit original, com textura fotográfica. Sem navios ou cena completa.",
+        "author": "Rico Cilliers",
+        "authorUrl": "https://polyhaven.com/",
+        "sourceUrl": "https://polyhaven.com/a/modular_wooden_pier",
+        "downloadUrl": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/modular_wooden_pier/modular_wooden_pier_1k.gltf",
+        "licenseId": "CC0-1.0",
+        "group": "polyhaven",
+        "rawPath": "raw/polyhaven/modular_wooden_pier.gltf",
+        "rawBytes": 21127,
+        "rawSha256": "eeea9853deb63e43510f8d9d6af21963c88adab77e17ccac9f9b8d3a7d34a923",
+        "upstreamTriangleCount": null,
+        "originalClips": [],
+        "files": [
+          {
+            "path": "modular_wooden_pier.gltf",
+            "bytes": 21127,
+            "md5": "5a5c75c7711b8804c680970a60bd382f",
+            "sha256": "eeea9853deb63e43510f8d9d6af21963c88adab77e17ccac9f9b8d3a7d34a923",
+            "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/modular_wooden_pier/modular_wooden_pier_1k.gltf"
+          },
+          {
+            "path": "textures/modular_wooden_pier_poles_arm_1k.jpg",
+            "bytes": 813524,
+            "md5": "feb305e6fc0f59f48c57e0e5e591b637",
+            "sha256": "dacaff86f936bef10220aa60843efadae53039f064ad1a6fad735b912f1ba285",
+            "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modular_wooden_pier/modular_wooden_pier_poles_arm_1k.jpg"
+          },
+          {
+            "path": "modular_wooden_pier.bin",
+            "bytes": 2651092,
+            "md5": "dbdbeca4676a3012a64b4daa75d1f97c",
+            "sha256": "6ec10b84aaaa02800b095850fc92cf850632e5becd76698dc6609f40f05e1b60",
+            "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/modular_wooden_pier/modular_wooden_pier.bin"
+          },
+          {
+            "path": "textures/modular_wooden_pier_planks_arm_1k.jpg",
+            "bytes": 722511,
+            "md5": "e6ffdf7314cc015aaa5c0899326b42a7",
+            "sha256": "4c03bcee7d0fb9708be5e5ebc4dd5fd73789f4eb24b6391dff6167f11c3ce95d",
+            "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modular_wooden_pier/modular_wooden_pier_planks_arm_1k.jpg"
+          },
+          {
+            "path": "textures/modular_wooden_pier_planks_diff_1k.jpg",
+            "bytes": 764066,
+            "md5": "f3fef39b0ec16e4006678c846d3601ab",
+            "sha256": "2670a7eae2a3104e8537e61d90a8d8b169c7eb0f69b51622bec10e9472dc4573",
+            "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modular_wooden_pier/modular_wooden_pier_planks_diff_1k.jpg"
+          },
+          {
+            "path": "textures/modular_wooden_pier_poles_diff_1k.jpg",
+            "bytes": 836152,
+            "md5": "7aade157e5892017ee86a6e13074b727",
+            "sha256": "da9e017b41e052d5e47558bb98e61b577f66e9d44eb2d26dc9b085e317bede9e",
+            "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modular_wooden_pier/modular_wooden_pier_poles_diff_1k.jpg"
+          },
+          {
+            "path": "textures/modular_wooden_pier_poles_nor_gl_1k.jpg",
+            "bytes": 978238,
+            "md5": "2a6f536ed9057bb8e2a813b7755cc534",
+            "sha256": "9b2d7ca04642e249428969fa32189f36fcea8577a282dbccca1ac15d59dce18e",
+            "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modular_wooden_pier/modular_wooden_pier_poles_nor_gl_1k.jpg"
+          },
+          {
+            "path": "textures/modular_wooden_pier_planks_nor_gl_1k.jpg",
+            "bytes": 1055218,
+            "md5": "b752108fe7504d5dd4ae0f4701b1218b",
+            "sha256": "b23d7b0c23c9a41d50b7e1691e183902765aa4c21ac6ca6da678e874c4ddfb04",
+            "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modular_wooden_pier/modular_wooden_pier_planks_nor_gl_1k.jpg"
+          }
+        ],
+        "disclosure": "Rico Cilliers por Poly Haven. Fonte com licença CC0 e arquivos 1K conferidos por item.",
+        "input": "raw/polyhaven/modular_wooden_pier.gltf",
+        "triangles": 11822,
+        "canonicalTriangleSha256": "3f7afb4d51eba5758590bb7ecfc4c4598067b1e396979bd80caa051be2a8acf2",
+        "topology": {
+          "openEdges": 0,
+          "nonManifold": 0,
+          "degenerate": 0,
+          "signedVolumeM3": 0.8222825185886911
+        },
+        "sizeGLBMetres": [
+          2.507031,
+          3.837678,
+          3.392315
+        ],
+        "uvTrianglesWithDegenerateCoordinates": 0,
+        "materialSlots": 2,
+        "images": [
+          [
+            768,
+            768
+          ],
+          [
+            768,
+            768
+          ],
+          [
+            768,
+            768
+          ],
+          [
+            768,
+            768
+          ],
+          [
+            768,
+            768
+          ],
+          [
+            768,
+            768
+          ]
+        ],
+        "license": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "licenseSha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+        "modelBytes": 959368,
+        "modelSha256": "5a42c09487c174250cc388f9b28f003d8fe927872878e88878bfff468f03f025",
+        "imagesEmbedded": [
+          {
+            "mimeType": "image/jpeg",
+            "dimensions": [
+              768,
+              768
+            ],
+            "sha256": "9e846fed1af08e145f30f1e231b6a035a4233fbe9fb5d29d21106f99f0262701"
+          },
+          {
+            "mimeType": "image/jpeg",
+            "dimensions": [
+              768,
+              768
+            ],
+            "sha256": "276ad70518dcb3dcc4f296a92a5a6cc4ea3019aff865f7cdd14bd2af485dce61"
+          },
+          {
+            "mimeType": "image/jpeg",
+            "dimensions": [
+              768,
+              768
+            ],
+            "sha256": "e4e177b84e82dc8f2228c396980d082653a4cc517f286c58009ff92922a53cc3"
+          },
+          {
+            "mimeType": "image/jpeg",
+            "dimensions": [
+              768,
+              768
+            ],
+            "sha256": "1d12c4e1dd3e0a975f2286f045245763d251a36814c181f0b2b3f83ca21e494e"
+          },
+          {
+            "mimeType": "image/jpeg",
+            "dimensions": [
+              768,
+              768
+            ],
+            "sha256": "89dbf8d9e043a88fb5927625bd6cbc8d9ec4f18881642573a9155e7e34762456"
+          },
+          {
+            "mimeType": "image/jpeg",
+            "dimensions": [
+              768,
+              768
+            ],
+            "sha256": "be93081fbd6bad763c0bf35b344df8cd70f5be797c380253caa2bf2493df0aa9"
+          }
+        ],
+        "adaptation": {
+          "sourceNodes": [
+            "modular_wooden_pier_section_02"
+          ],
+          "blenderSourceTriangles": 11758,
+          "upstreamTriangles": null,
+          "source": {
+            "openEdges": 72,
+            "nonManifold": 72,
+            "branched": 0,
+            "degenerate": 0,
+            "signedVolume": 0.823058982811231
+          },
+          "dimensionsBefore": [
+            2.507031,
+            3.837678,
+            3.392315
+          ],
+          "largestCapSquareMeters": 0.0094922,
+          "capFaces": 4,
+          "closureAttempt": {
+            "openEdges": 0,
+            "nonManifold": 0,
+            "branched": 0,
+            "degenerate": 0,
+            "signedVolume": 0.8222825195914311
+          },
+          "deliveredTriangles": 11822,
+          "target": {
+            "openEdges": 0,
+            "nonManifold": 0,
+            "branched": 0,
+            "degenerate": 0,
+            "signedVolume": 0.8222825185886911
+          }
+        },
+        "addedUvUnwrap": false,
+        "studioTested": false,
+        "collisionPrepared": false,
+        "scriptsIncluded": false,
+        "vfxIncluded": false,
+        "firstPartyDocs": [
+          "https://create.roblox.com/docs/studio/importer",
+          "https://create.roblox.com/docs/art/modeling/specifications"
+        ]
+      }
+    },
+    {
+      "slug": "infra-costa-civil-cc0-farol-modular-oceano",
+      "author": "3DAssets.dev",
+      "sourceUrl": "https://3dassets.dev/assets/lighthouse-and-rocky-coast-light-station-944f3072-starter-scene",
+      "file": "/assets/files/infra-costa-civil-cc0/infra-costa-civil-cc0-farol-modular-oceano.zip",
+      "preview": "/assets/files/infra-costa-civil-cc0/infra-costa-civil-cc0-farol-modular-oceano.webp",
+      "previewSha256": "06004aff3fa846a82fcf9a8cbd69b7420854b20aadb03b6bda43359fd82e86ba",
+      "bytes": 64698,
+      "sha256": "fa737968c70440d704d93eb46613ca156ef76b6d1cd7a880b04e742c9ea61668",
+      "members": {
+        "modelo.glb": "62419ce3e33838592e99771dd2857e0a8f9de985094b6c24e1fb35de4a335d54",
+        "LEIA-ME.md": "36f97a218962ccd3ebb6e01cd1fdb0dfd6829ba5a1bd33d80838183a54c3e875",
+        "CREDITOS.txt": "295dcd94d7a6c968973fe36a897bab8f7b857bcf8d05b37c962f8eb7453283ed",
+        "LICENSE.txt": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+        "manifesto.json": "07dc32f8311316fee5cf29bcc9e8cca2d132249b0dad10a57b4ac33f86bb3e74"
+      },
+      "source": {
+        "key": "farol-modular-oceano",
+        "title": "Farol marítimo em alvenaria",
+        "description": "Torre costeira montada a partir de nove seções originais, com base, galeria, cabine e cúpula. Separada da cena costeira original, sem navios, efeitos ou luz.",
+        "author": "3DAssets.dev",
+        "authorUrl": "https://3dassets.dev/",
+        "sourceUrl": "https://3dassets.dev/assets/lighthouse-and-rocky-coast-light-station-944f3072-starter-scene",
+        "downloadUrl": "https://cdn.3dassets.dev/assets/36636/v1/model.glb",
+        "licenseId": "CC0-1.0",
+        "group": "3dassets",
+        "pack": "lighthouse-and-rocky-coast",
+        "rawPath": "raw/light-station-reference.glb",
+        "rawBytes": 949436,
+        "rawSha256": "00c749a83b363a0e160ef1ac478f96958a32ebdde2756d26dc95afe7373a2d0d",
+        "upstreamTriangleCount": 2560,
+        "originalClips": [],
+        "disclosure": "Geração declarada pela origem: Claude Opus 5.",
+        "input": "selected/farol-modular-oceano.glb",
+        "selectedSourceNodes": [
+          "071-lighthouse-base-plinth",
+          "072-lighthouse-tower-stage",
+          "073-lighthouse-tower-stage-window",
+          "074-lighthouse-tower-stage",
+          "075-lighthouse-tower-stage-banded",
+          "076-lighthouse-tower-stage",
+          "077-lighthouse-gallery-and-railing",
+          "078-lighthouse-lantern-room",
+          "079-lighthouse-dome-and-vane"
+        ],
+        "minorOverlapPerStackedStageM": 0.00018,
+        "triangles": 2560,
+        "canonicalTriangleSha256": "6a85a3b4af600bc8b00a6a53fd5cd2d0e44517de19a79d8511e4bb13a41e6bcf",
+        "topology": {
+          "openEdges": 0,
+          "nonManifold": 0,
+          "degenerate": 0,
+          "signedVolumeM3": 204.53536936828934
+        },
+        "sizeGLBMetres": [
+          5.099999,
+          26.479776,
+          5.680001
+        ],
+        "uvTrianglesWithDegenerateCoordinates": 0,
+        "materialSlots": 7,
+        "images": [],
+        "license": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "licenseSha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+        "modelBytes": 180676,
+        "modelSha256": "62419ce3e33838592e99771dd2857e0a8f9de985094b6c24e1fb35de4a335d54",
+        "imagesEmbedded": [],
+        "adaptation": {
+          "sourceNodes": [
+            "071-lighthouse-base-plinth/0",
+            "071-lighthouse-base-plinth/1",
+            "071-lighthouse-base-plinth/door/timber",
+            "071-lighthouse-base-plinth/door/iron",
+            "072-lighthouse-tower-stage/0",
+            "072-lighthouse-tower-stage/1",
+            "073-lighthouse-tower-stage-window/0",
+            "073-lighthouse-tower-stage-window/1",
+            "073-lighthouse-tower-stage-window/2",
+            "073-lighthouse-tower-stage-window/3",
+            "074-lighthouse-tower-stage/0",
+            "074-lighthouse-tower-stage/1",
+            "075-lighthouse-tower-stage-banded/0",
+            "075-lighthouse-tower-stage-banded/1",
+            "075-lighthouse-tower-stage-banded/2",
+            "076-lighthouse-tower-stage/0",
+            "076-lighthouse-tower-stage/1",
+            "077-lighthouse-gallery-and-railing/0",
+            "077-lighthouse-gallery-and-railing/1",
+            "078-lighthouse-lantern-room/0",
+            "078-lighthouse-lantern-room/1",
+            "079-lighthouse-dome-and-vane/0",
+            "079-lighthouse-dome-and-vane/vent",
+            "079-lighthouse-dome-and-vane/2",
+            "079-lighthouse-dome-and-vane/vane"
+          ],
+          "blenderSourceTriangles": 2560,
+          "upstreamTriangles": 2560,
+          "source": {
+            "openEdges": 0,
+            "nonManifold": 0,
+            "branched": 0,
+            "degenerate": 0,
+            "signedVolume": 204.5353693682897
+          },
+          "dimensionsBefore": [
+            5.099999,
+            26.479776,
+            5.680001
+          ],
+          "largestCapSquareMeters": 0,
+          "capFaces": 0,
+          "closureAttempt": {
+            "openEdges": 0,
+            "nonManifold": 0,
+            "branched": 0,
+            "degenerate": 0,
+            "signedVolume": 204.5353693682897
+          },
+          "deliveredTriangles": 2560,
+          "target": {
+            "openEdges": 0,
+            "nonManifold": 0,
+            "branched": 0,
+            "degenerate": 0,
+            "signedVolume": 204.5353693682897
+          }
+        },
+        "addedUvUnwrap": true,
+        "studioTested": false,
+        "collisionPrepared": false,
+        "scriptsIncluded": false,
+        "vfxIncluded": false,
+        "firstPartyDocs": [
+          "https://create.roblox.com/docs/studio/importer",
+          "https://create.roblox.com/docs/art/modeling/specifications"
+        ]
+      }
+    }
+  ],
+  "visualDedup": {
+    "method": "Dois renders ortográficos, recorte de alfa preservando aspecto, máximo da média de IoU sob D4 comum",
+    "pairs": [
+      {
+        "a": "cais-modular-tabua-fotografica",
+        "b": "comporta-de-salina",
+        "match": 0.495188
+      },
+      {
+        "a": "cais-modular-tabua-fotografica",
+        "b": "conjunto-otico-farol",
+        "match": 0.543522
+      },
+      {
+        "a": "cais-modular-tabua-fotografica",
+        "b": "corneta-nevoeiro-estatica",
+        "match": 0.501478
+      },
+      {
+        "a": "cais-modular-tabua-fotografica",
+        "b": "farol-modular-oceano",
+        "match": 0.241467
+      },
+      {
+        "a": "cais-modular-tabua-fotografica",
+        "b": "passarela-inclinada-cais",
+        "match": 0.448684
+      },
+      {
+        "a": "comporta-de-salina",
+        "b": "conjunto-otico-farol",
+        "match": 0.712437
+      },
+      {
+        "a": "comporta-de-salina",
+        "b": "corneta-nevoeiro-estatica",
+        "match": 0.602174
+      },
+      {
+        "a": "comporta-de-salina",
+        "b": "farol-modular-oceano",
+        "match": 0.270135
+      },
+      {
+        "a": "comporta-de-salina",
+        "b": "passarela-inclinada-cais",
+        "match": 0.50612
+      },
+      {
+        "a": "conjunto-otico-farol",
+        "b": "corneta-nevoeiro-estatica",
+        "match": 0.625656
+      },
+      {
+        "a": "conjunto-otico-farol",
+        "b": "farol-modular-oceano",
+        "match": 0.26723
+      },
+      {
+        "a": "conjunto-otico-farol",
+        "b": "passarela-inclinada-cais",
+        "match": 0.462551
+      },
+      {
+        "a": "corneta-nevoeiro-estatica",
+        "b": "farol-modular-oceano",
+        "match": 0.290357
+      },
+      {
+        "a": "corneta-nevoeiro-estatica",
+        "b": "passarela-inclinada-cais",
+        "match": 0.417742
+      },
+      {
+        "a": "farol-modular-oceano",
+        "b": "passarela-inclinada-cais",
+        "match": 0.267195
+      }
+    ],
+    "maxBatch": 0.712437,
+    "historicalLighthouseHolokat": 0.369326
+  },
+  "excluded": [
+    "posto-administracao-portuaria",
+    "rampa-de-mare-cais",
+    "torre-farol-costeira"
+  ]
+}

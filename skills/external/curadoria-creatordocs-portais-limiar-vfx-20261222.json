@@ -1,0 +1,204 @@
+{
+  "schemaVersion": 1,
+  "catalogProfiles": [
+    {
+      "slug": "creatordocs-portal-limiar-dupla-face-estados",
+      "kind": "skill",
+      "title": "Montar a leitura de um portal de duas faces no Roblox",
+      "description": "Monta o plano visual de duas direções de passagem, com moldura, miolo animado e sinal independente para cada lado do vão.",
+      "tags": [
+        "roblox-studio",
+        "portal",
+        "surfacegui",
+        "vfx",
+        "camadas"
+      ],
+      "category": "Produção Roblox Studio",
+      "license": "CC-BY-4.0",
+      "author": "Roforge / Roblox Creator Documentation Contributors",
+      "authorUrl": "https://github.com/Roblox/creator-docs",
+      "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/SurfaceGui.yaml#L50-L67",
+      "curatedMarkdown": true,
+      "sourceRevision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+      "references": [
+        {
+          "path": "content/en-us/reference/engine/classes/SurfaceGui.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "e63b63963c85974aa9cbd5bae077d38399a4b749",
+          "sha256": "f81867f935a2f332b8688372ff6e6217ba85bd025c5b0868bd4072e7de2a7d6e",
+          "lineStart": 50,
+          "lineEnd": 67,
+          "sectionSha256": "bb10aa3d1f49e92c201b9039fb9f5e61b7af3488ac6270a55303a7086a71b98c",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/SurfaceGui.yaml#L50-L67",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/SurfaceGui"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/SurfaceGuiBase.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "f1e476b7739cab693e34b2e448f8c2c5d708dcd4",
+          "sha256": "7c76b8ca6e4daf85d67a976643f27f56d887fd5e841fe99ed3eb947397438b90",
+          "lineStart": 62,
+          "lineEnd": 89,
+          "sectionSha256": "0ccfea6a69346741ef7d62df58dff91e2f5d69801b74a55acce775237afcb4ab",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/SurfaceGuiBase.yaml#L62-L89",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/SurfaceGuiBase"
+        }
+      ],
+      "rightsNoticeUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/README.md#licenses",
+      "licenseUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/LICENSE",
+      "licenseSha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "differentFrom": {
+        "roblox-surfacegui-camadas-oclusao": "Ordena camadas num único painel. Esta skill monta a leitura em sentidos opostos, com placas de destino e transição de estado; não ensina ZIndex ou ZOffset.",
+        "creatordocs-flipbook-duracao-pulso-oneshot": "Dimensiona quadros de um pulso; aqui a folha animada pode ser trocada por arte estática sem mudar a montagem.",
+        "fog-roblox-ui-programmer": "Função ampla de UI; este é um procedimento manual de cenário para uma abertura localizada."
+      },
+      "markers": [
+        "Adornee",
+        "Face",
+        "lado A",
+        "lado B",
+        "AlwaysOnTop desligado",
+        "moldura, miolo e confirmação"
+      ],
+      "dedup": {
+        "method": "Jaccard de sequências de 4 palavras contra textos disponíveis e metadados do catálogo; três vizinhos funcionais revisados por perfil. Registro histórico roblox-tools inclui metadados quando não há corpo no diretório de produção.",
+        "skill": 148,
+        "agent": 114,
+        "ownCompared": 20,
+        "legacyProfiles": 28,
+        "nearest": [
+          {
+            "slug": "yamazaki-revisor-aparencia-interativa",
+            "score": 0.0
+          },
+          {
+            "slug": "ui-reverse-engineering",
+            "score": 0.0
+          },
+          {
+            "slug": "ui-motion-engine",
+            "score": 0.0
+          }
+        ]
+      },
+      "files": {
+        "LICENSE.txt": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+        "SKILL.md": "5a62f2f46c223b1774a9977f43190875e451dbb88476f407e38518cb867b15ac",
+        "SOURCE.md": "b3b5fc420714c8bfcc24c76362b5d0e5f016da300e99b46e1894e017d7b84120"
+      },
+      "executedInStudio": false
+    },
+    {
+      "slug": "creatordocs-revisor-portal-intencao-contato-passagem",
+      "kind": "agent",
+      "title": "Revisor de feedback de passagem em portais Roblox",
+      "description": "Confronta chegada, intenção, contato e passagem confirmada para identificar brilhos de confirmação antes da travessia.",
+      "tags": [
+        "roblox-studio",
+        "portal",
+        "vfx",
+        "feedback",
+        "limiar"
+      ],
+      "category": "Produção Roblox Studio",
+      "license": "CC-BY-4.0",
+      "author": "Roforge / Roblox Creator Documentation Contributors",
+      "authorUrl": "https://github.com/Roblox/creator-docs",
+      "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/ProximityPrompt.yaml#L582-L587",
+      "curatedMarkdown": true,
+      "sourceRevision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+      "references": [
+        {
+          "path": "content/en-us/reference/engine/classes/ProximityPrompt.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "cf44d1073b2c65aa0ee8e25f6db23be2297edc50",
+          "sha256": "09c62ad4ba5cb22a8e8bbf23d6bc4e632a0a4221652e52d1a025788c46208fe0",
+          "lineStart": 582,
+          "lineEnd": 587,
+          "sectionSha256": "12e933d6901e7863e0a230bfd3a072790b9e90e3fa3ee74a78f716eec87b7b14",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/ProximityPrompt.yaml#L582-L587",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/ProximityPrompt"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/ProximityPrompt.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "cf44d1073b2c65aa0ee8e25f6db23be2297edc50",
+          "sha256": "09c62ad4ba5cb22a8e8bbf23d6bc4e632a0a4221652e52d1a025788c46208fe0",
+          "lineStart": 601,
+          "lineEnd": 618,
+          "sectionSha256": "3d24cf1f6937b3f1483aeef246a0a876aa88d720bf02e50a0670d62ecbbfece0",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/ProximityPrompt.yaml#L601-L618",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/ProximityPrompt"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/BasePart.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "bb506c1de4df5cedc6fd641070cefbf236f3c548",
+          "sha256": "db65bde126508eb6291759400824f72836c2070b7609cc44145556d5d1bcc15d",
+          "lineStart": 613,
+          "lineEnd": 630,
+          "sectionSha256": "7d4dd102b1751e724dda159d41d56fb13c1a698a17fe27c5f79e5ce7cd984119",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/BasePart.yaml#L613-L630",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/BasePart"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/BasePart.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "bb506c1de4df5cedc6fd641070cefbf236f3c548",
+          "sha256": "db65bde126508eb6291759400824f72836c2070b7609cc44145556d5d1bcc15d",
+          "lineStart": 3377,
+          "lineEnd": 3395,
+          "sectionSha256": "38d172476b338edcb7c397cc4a2ababd612a12582cfc54c8a0cf2db6d5e80639",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/BasePart.yaml#L3377-L3395",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/BasePart"
+        }
+      ],
+      "rightsNoticeUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/README.md#licenses",
+      "licenseUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/LICENSE",
+      "licenseSha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "differentFrom": {
+        "creatordocs-prompts-concorrentes-revisao": "Compara prompts concorrentes e limpeza da interação; este agente confronta um único limiar com a confirmação do percurso.",
+        "creatordocs-revisor-vfx-janelas-caudas-emissao-manual": "Estuda janelas e contagem residual de partículas; aqui classifica o evento que autorizava mostrar cada feedback.",
+        "gatekeeper-revisor-contato-transicoes": "Analisa apoio corporal entre rampa e plataforma; aqui o contato não prova a travessia de uma entrada."
+      },
+      "markers": [
+        "intenção não é travessia",
+        "contato lateral",
+        "sinal de espera",
+        "confirmação de passagem"
+      ],
+      "dedup": {
+        "method": "Jaccard de sequências de 4 palavras contra textos disponíveis e metadados do catálogo; três vizinhos funcionais revisados por perfil. Registro histórico roblox-tools inclui metadados quando não há corpo no diretório de produção.",
+        "skill": 148,
+        "agent": 114,
+        "ownCompared": 20,
+        "legacyProfiles": 28,
+        "nearest": [
+          {
+            "slug": "creatordocs-vfx-trail-afunilamento-largura-contra-fade",
+            "score": 0.001387
+          },
+          {
+            "slug": "yamazaki-revisor-aparencia-interativa",
+            "score": 0.0
+          },
+          {
+            "slug": "ui-reverse-engineering",
+            "score": 0.0
+          }
+        ]
+      },
+      "files": {
+        "AGENT.md": "c8183f57134c0a1a40eb44f1b8812bd90067f6a8ecde9056f0b6272890b5e0b9",
+        "LICENSE.txt": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+        "SOURCE.md": "74c4996631e50fb208175167a001e990cc19ab73b26fe1db2b668ccf939d2e09"
+      },
+      "executedInStudio": false
+    }
+  ],
+  "newConceptualAgents": 1,
+  "newConceptualSkills": 1,
+  "exclusions": [
+    "Somente Markdown e licença. Sem scripts de passagem, teleporte, redefinição de colisão ou plugins."
+  ]
+}

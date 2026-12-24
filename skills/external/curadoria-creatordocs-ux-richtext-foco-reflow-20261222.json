@@ -1,0 +1,281 @@
+{
+  "schemaVersion": 1,
+  "catalogProfiles": [
+    {
+      "slug": "creatordocs-ux-richtext-orcamento-legenda-tamanho",
+      "kind": "skill",
+      "title": "Medir legenda com RichText sem espremer a ação do jogador",
+      "description": "Use largura interna, marcação e fonte reais para escolher entre uma linha, duas linhas ou corpo expandido mantendo a ação visível.",
+      "tags": [
+        "roblox-studio",
+        "ux-design",
+        "richtext",
+        "medicao"
+      ],
+      "category": "Produção Roblox Studio",
+      "license": "CC-BY-4.0",
+      "author": "Roforge / Roblox Creator Documentation Contributors",
+      "authorUrl": "https://github.com/Roblox/creator-docs",
+      "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/GetTextBoundsParams.yaml#L22-L33",
+      "curatedMarkdown": true,
+      "sourceRevision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+      "references": [
+        {
+          "path": "content/en-us/reference/engine/classes/GetTextBoundsParams.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "d00680af88315501caad597b828c237ed7b79f1c",
+          "sha256": "c8372e3dc0da0bee0011694415748c92b5bcc398ac238de589fbdae5eb9a2f99",
+          "lineStart": 22,
+          "lineEnd": 33,
+          "sectionSha256": "f317f4d612d87248ba4f905687245bc7d61b4fa30b2cb0b307abcb6cbce394a1",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/GetTextBoundsParams.yaml#L22-L33",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/GetTextBoundsParams"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/GetTextBoundsParams.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "d00680af88315501caad597b828c237ed7b79f1c",
+          "sha256": "c8372e3dc0da0bee0011694415748c92b5bcc398ac238de589fbdae5eb9a2f99",
+          "lineStart": 45,
+          "lineEnd": 58,
+          "sectionSha256": "93f7395f340de85ce7cc4673d92f0b273cb18981f201ded46af91834bf0dd181",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/GetTextBoundsParams.yaml#L45-L58",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/GetTextBoundsParams"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/GetTextBoundsParams.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "d00680af88315501caad597b828c237ed7b79f1c",
+          "sha256": "c8372e3dc0da0bee0011694415748c92b5bcc398ac238de589fbdae5eb9a2f99",
+          "lineStart": 73,
+          "lineEnd": 84,
+          "sectionSha256": "037d7d079c354ea4a266f9e50c2b2a60468f40ce372a31277754efc6ea388b1a",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/GetTextBoundsParams.yaml#L73-L84",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/GetTextBoundsParams"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/GetTextBoundsParams.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "d00680af88315501caad597b828c237ed7b79f1c",
+          "sha256": "c8372e3dc0da0bee0011694415748c92b5bcc398ac238de589fbdae5eb9a2f99",
+          "lineStart": 112,
+          "lineEnd": 118,
+          "sectionSha256": "0e62a3d56eb40f0bb91c6ec79f470bd2b2294ecb1a367c4d83202b362cb68eb1",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/GetTextBoundsParams.yaml#L112-L118",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/GetTextBoundsParams"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/TextService.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "d43177b521a68938002ae3f58ebb15272929d910",
+          "sha256": "6d7aa67576fad2457fdadca720d5bffe3c6d1932548f6fc029b60dacccf844ae",
+          "lineStart": 151,
+          "lineEnd": 172,
+          "sectionSha256": "fc24427cbf951b578e5f7f1aa882998078cd846aab950f47ba6cb0b525c50d24",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/TextService.yaml#L151-L172",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/TextService"
+        }
+      ],
+      "rightsNoticeUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/README.md#licenses",
+      "licenseUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/LICENSE",
+      "licenseSha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "differentFrom": {
+        "creatordocs-revisor-tamanho-texto": "Identifica onde a preferência de tamanho não se aplica; esta bancada trabalha orçamento horizontal/vertical e comparação de markup da mesma legenda.",
+        "creatordocs-hud-truncamento-nome-descricao": "Escolhe política AtEnd/SplitWord para etiquetas; aqui quebramos linhas e evitamos truncar a informação essencial.",
+        "rodesigner-roblox-ui-typography": "Perfil amplo de hierarquia tipográfica; aqui há contrato de medição explícito com largura e altura de três estados."
+      },
+      "markers": [
+        "208 px",
+        "Width = 0",
+        "texto formatado"
+      ],
+      "dedup": {
+        "method": "Jaccard de sequências de 4 palavras contra dossiês disponíveis; revisada a finalidade dos três vizinhos temáticos. Registro histórico roblox-tools inclui metadados quando não há corpo no diretório de produção.",
+        "skill": 164,
+        "agent": 128,
+        "ownCompared": 20,
+        "legacyProfiles": 28,
+        "nearest": [
+          {
+            "slug": "creatordocs-hud-truncamento-nome-descricao",
+            "score": 0.001427
+          },
+          {
+            "slug": "creatordocs-grade-quebra-medida",
+            "score": 0.001377
+          },
+          {
+            "slug": "roblox-gimp-tintmask-rgb-oculto",
+            "score": 0.001199
+          }
+        ]
+      },
+      "files": {
+        "LICENSE.txt": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+        "SKILL.md": "b7a3147896b57095d1b248a4a76fa3ca0fd7f987f1502d87d41f2f9ba0faa399",
+        "SOURCE.md": "eac3388889e745eca0cfaf2ea58461986eb5f107b5a6a3a391717a38ad8a813b"
+      },
+      "executedInStudio": false
+    },
+    {
+      "slug": "creatordocs-ux-foco-direcional-reflow-grade-coluna",
+      "kind": "skill",
+      "title": "Remapear teclado e controle quando um painel muda de 2×2 para 1×4",
+      "description": "Planeje e teste a malha de seleção por direção, conferindo destinos válidos e a saída da UI nos dois formatos.",
+      "tags": [
+        "roblox-studio",
+        "ux-design",
+        "gamepad",
+        "navegacao-direcional"
+      ],
+      "category": "Produção Roblox Studio",
+      "license": "CC-BY-4.0",
+      "author": "Roforge / Roblox Creator Documentation Contributors",
+      "authorUrl": "https://github.com/Roblox/creator-docs",
+      "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/GuiObject.yaml#L531-L545",
+      "curatedMarkdown": true,
+      "sourceRevision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+      "references": [
+        {
+          "path": "content/en-us/reference/engine/classes/GuiObject.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "ba25a398e8bcd90529e36751fe49f0379473b9fe",
+          "sha256": "54ffd4e91648397d402c5153890c5a89e750ed15f77993bd793aac7212a77430",
+          "lineStart": 531,
+          "lineEnd": 545,
+          "sectionSha256": "a80f5867af0b238d8900700fce36986151f46edf8db06247dc979782a003435f",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/GuiObject.yaml#L531-L545",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/GuiObject"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/GuiObject.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "ba25a398e8bcd90529e36751fe49f0379473b9fe",
+          "sha256": "54ffd4e91648397d402c5153890c5a89e750ed15f77993bd793aac7212a77430",
+          "lineStart": 600,
+          "lineEnd": 615,
+          "sectionSha256": "6f289877b8de8611f149bac9eda6061abe14c5dc2ed00af9accdc052ec375c5b",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/GuiObject.yaml#L600-L615",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/GuiObject"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/GuiObject.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "ba25a398e8bcd90529e36751fe49f0379473b9fe",
+          "sha256": "54ffd4e91648397d402c5153890c5a89e750ed15f77993bd793aac7212a77430",
+          "lineStart": 722,
+          "lineEnd": 738,
+          "sectionSha256": "84aadde06c48a1fa88d9c75573dbf1a5aadff39bae7683df3c992eed5dc98701",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/GuiObject.yaml#L722-L738",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/GuiObject"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/GuiBase2d.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "1647146a8d3ecf04462f74027582be461c683c37",
+          "sha256": "5da436ca6688fe84c75b8858c08252049e0bff4a96f0c23b5c0bf60add711b28",
+          "lineStart": 343,
+          "lineEnd": 371,
+          "sectionSha256": "9a0d1f6c0b364c9b0135f7e47dae354652771921640199c84d39f1ee96555791",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/GuiBase2d.yaml#L343-L371",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/GuiBase2d"
+        },
+        {
+          "path": "content/en-us/reference/engine/enums/SelectionBehavior.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "f2bf89c5ceff5e7f3c73be81de3bed3dcd787e87",
+          "sha256": "e9e2cba39218bb9fb9f9fb72175ba889919c0651c31a02fc011e541f26c0f6f2",
+          "lineStart": 17,
+          "lineEnd": 28,
+          "sectionSha256": "ffc55775ab819bdf45ad83addd068689d5c3b1d566649397be580c13b39e5950",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/enums/SelectionBehavior.yaml#L17-L28",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/enums/SelectionBehavior"
+        },
+        {
+          "path": "content/en-us/input/gamepad.md",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "1c71fc15ada56213d4d78a9126187216ab250630",
+          "sha256": "1e6ee5e9f3ba5013bea7edaf7832ea90e8e7d4d89db0c1a77fc76658fd0667a9",
+          "lineStart": 24,
+          "lineEnd": 42,
+          "sectionSha256": "b76f8585a959e14d3ca4509e0e0762f6928525f19984f1e4d9080cbc08b447aa",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/input/gamepad.md#L24-L42",
+          "officialUrl": "https://create.roblox.com/docs/input/gamepad"
+        }
+      ],
+      "rightsNoticeUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/README.md#licenses",
+      "licenseUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/LICENSE",
+      "licenseSha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "differentFrom": {
+        "focusnav-propagacao-editor-da-grade": "Resolve propagação quando a edição de um valor também navega; esta bancada não tem editor e mede posições/destinos após reflow.",
+        "focusnav-candidatos-retorno-apos-desmontagem": "Repara retorno de foco após fechar uma camada; aqui o painel permanece montado e só a geometria e as ligações mudam.",
+        "creatordocs-uidrag-limites-redimensionamento": "Testa arrasto responsivo; não determina malha de seleção de teclado/gamepad."
+      },
+      "markers": [
+        "2×2",
+        "1×4",
+        "SelectedObject"
+      ],
+      "dedup": {
+        "method": "Jaccard de sequências de 4 palavras contra dossiês disponíveis; revisada a finalidade dos três vizinhos temáticos. Registro histórico roblox-tools inclui metadados quando não há corpo no diretório de produção.",
+        "skill": 164,
+        "agent": 128,
+        "ownCompared": 20,
+        "legacyProfiles": 28,
+        "nearest": [
+          {
+            "slug": "creatordocs-nuvens-lookdev-contraste",
+            "score": 0.00177
+          },
+          {
+            "slug": "creatordocs-avatar-diagnostico-camadas",
+            "score": 0.001567
+          },
+          {
+            "slug": "nevermore-camera-cinematografica-retorno",
+            "score": 0.001486
+          }
+        ]
+      },
+      "files": {
+        "LICENSE.txt": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+        "SKILL.md": "fbb20ce7a6447c10b24b9becd78a1f93ebb9c8fdadc527a81713bdc980ed004a",
+        "SOURCE.md": "1cd5bb77af76680df4237903716f0b17631102fffb830d475ead0f4a2a76513f"
+      },
+      "executedInStudio": false
+    }
+  ],
+  "newConceptualSkills": 2,
+  "researchScope": [
+    {
+      "kind": "skills",
+      "count": 2,
+      "basis": "Medição de RichText e mapa direcional após mudança de formato."
+    },
+    {
+      "kind": "agentes",
+      "count": 0,
+      "basis": "Perfis existentes de texto ampliado, navegação e UX não foram recontados."
+    },
+    {
+      "kind": "assets",
+      "count": 0,
+      "basis": "Worksheet de navegação é avaliado em pacote separado; o storyboard de busca anterior não é repetido."
+    },
+    {
+      "kind": "vaults",
+      "count": 0,
+      "basis": "Cofre UX anterior já cobre plano por dispositivo. Este pacote acrescenta somente nota Doom."
+    },
+    {
+      "kind": "plugins",
+      "count": 0,
+      "basis": "RoUI foi excluído da contagem desta frente. FocusFlow e SmartSelect foram triados, sem licença de redistribuição de artefato confirmada. Nenhuma instalação.",
+      "sources": [
+        "https://create.roblox.com/store/asset/133771848938879/FocusFlow-Gamepad-UI-Builder-Auditor",
+        "https://devforum.roblox.com/t/smartselect-the-future-of-console-friendly-ui-development/3033679"
+      ]
+    }
+  ],
+  "note": "Prosa oficial CC BY 4.0 por fragmento. Exemplos originais, sem execução de Studio, runtime ou coleta de dados."
+}

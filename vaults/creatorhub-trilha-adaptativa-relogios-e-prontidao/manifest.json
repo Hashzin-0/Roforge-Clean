@@ -1,0 +1,86 @@
+{
+  "slug": "creatorhub-trilha-adaptativa-relogios-e-prontidao",
+  "title": "Trilhas adaptativas: relógios, fase e prontidão no Roblox",
+  "author": "Roblox Creator Documentation Contributors",
+  "license": "CC-BY-4.0",
+  "licenseEvidence": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/LICENSE",
+  "sourceCommit": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+  "sourceTree": "https://github.com/Roblox/creator-docs/tree/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us",
+  "sourceTrees": [
+    "https://github.com/Roblox/creator-docs/tree/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes"
+  ],
+  "notice": "3 capítulos editoriais em português com autoria, licença e revisão da fonte em cada nota. Conteúdo somente textual; não é um vault publicado pelo autor original, não instala ferramentas e não teve playtest no Studio.",
+  "licenseSha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+  "sourceLicenseEvidence": [
+    "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/LICENSE",
+    "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/README.md#licenses"
+  ],
+  "sourceNoteCount": 3,
+  "documentFileCount": 5,
+  "accessoryFiles": 3,
+  "fileCount": 6,
+  "totalBytes": 28914,
+  "isTextOnly": true,
+  "draftVerificationZipSha256": "c218ed056079b5d20b6a48d2dd67eecf36a148e52f1e02a76412c0b768c3e04f",
+  "draftVerificationZipBytes": 12904,
+  "notes": [
+    {
+      "path": "01 Relógio local/mixador-nao-e-o-quadro.md",
+      "section": "01 Relógio local",
+      "title": "O pedido chegou em um quadro; quando deve ser ouvido?",
+      "author": "Roblox Creator Documentation Contributors",
+      "license": "CC-BY-4.0",
+      "licenseEvidence": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/LICENSE",
+      "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/SoundService.yaml",
+      "sourceCommit": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+      "sourceBlobGitSha": "ce24425b6e118f952df760383f8f7dbd5596a21d",
+      "sourceSha256": "7413b1d44b2c213bc88b1354a50d08a49d9504f900e5af33d37cb6fe5647f660",
+      "sha256": "18930076593930a51ae528ceefd7a619dbb83b694aed38f9a3476becbe7bf342",
+      "bytes": 2568,
+      "contentKind": "editorial-adaptation-of-author-documentation",
+      "language": "pt-BR",
+      "selectedSections": [
+        "SoundService:GetMixerTime"
+      ]
+    },
+    {
+      "path": "02 Chegada tardia/ancora-de-fase-do-estado.md",
+      "section": "02 Chegada tardia",
+      "title": "Quem entrou depois ouve o início ou o progresso do estado?",
+      "author": "Roblox Creator Documentation Contributors",
+      "license": "CC-BY-4.0",
+      "licenseEvidence": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/LICENSE",
+      "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/Workspace.yaml",
+      "sourceCommit": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+      "sourceBlobGitSha": "e5785f8fd6f0f069da76e7e05246a3e28dbb4747",
+      "sourceSha256": "4e5c5b05628321ae85a17e0b1aa47efdbbc658fc17a59bd427b0e62699791feb",
+      "sha256": "c4128b820a101c76714a09c2433fc2f320dde6439da6759bfee5753128f4fc42",
+      "bytes": 2739,
+      "contentKind": "editorial-adaptation-of-author-documentation",
+      "language": "pt-BR",
+      "selectedSections": [
+        "Workspace:GetServerTimeNow"
+      ]
+    },
+    {
+      "path": "03 Prontidão e obsolescência/carregou-mas-ja-mudou.md",
+      "section": "03 Prontidão e obsolescência",
+      "title": "Um arranjo antigo acabou de carregar; ele ainda vale?",
+      "author": "Roblox Creator Documentation Contributors",
+      "license": "CC-BY-4.0",
+      "licenseEvidence": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/LICENSE",
+      "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/ContentProvider.yaml",
+      "sourceCommit": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+      "sourceBlobGitSha": "0a0064bb42abd231ada51871096f63742ea5a43a",
+      "sourceSha256": "e01c5c828f597c51ab6053589abf6668ea3e43f455770793297e3ea44740bf25",
+      "sha256": "958d03c25d8f7d92602f06c23b9d694243605c98c5cdab4667b6107e84190305",
+      "bytes": 2808,
+      "contentKind": "editorial-adaptation-of-author-documentation",
+      "language": "pt-BR",
+      "selectedSections": [
+        "ContentProvider:PreloadAsync",
+        "ContentProvider:GetAssetFetchStatus"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,175 @@
+{
+  "schemaVersion": 1,
+  "source": {
+    "artist": "vinish.dev",
+    "page": "https://vinish.dev/free-3d-models/character-animations",
+    "pageSHA256": "6208cf51764d0fedce8425b9e4494db5412904093ef5f76f474b5346b467a46d",
+    "glb": "https://models.vinish.dev/animations/mannequin-man.glb",
+    "glbSHA256": "489823cc4c25c07cc4a83b9c1b460e70e26e7492fbed7fc423dfc9f459b1d204",
+    "bytes": 3316172,
+    "embeddedCopyright": "\"Mannequin Man\" by vinish.dev (https://vinish.dev/free-3d-models/), CC BY 4.0",
+    "declaredLicense": "https://creativecommons.org/licenses/by/4.0/",
+    "provenance": "Animações autorais procedurais segundo a página do criador; nomes de bone seguem convenção Mixamo, não são clipes nem mesh da Adobe. Não foi incluída a geometria."
+  },
+  "verification": {
+    "baseline": "9f73f5e0106eaffdfb9262eeab83a9efee4036c2",
+    "historyMetadataReviewed": 271,
+    "pairwisePoseDistances": [
+      {
+        "a": "vinish-r15-mesura",
+        "b": "vinish-r15-agachamento",
+        "averageAngleDegrees": 23.377266225198223,
+        "activeJointAverageAngleDegrees": 31.206835508627748
+      },
+      {
+        "a": "vinish-r15-mesura",
+        "b": "vinish-r15-polichinelo",
+        "averageAngleDegrees": 18.171938386427485,
+        "activeJointAverageAngleDegrees": 22.315866393913495
+      },
+      {
+        "a": "vinish-r15-mesura",
+        "b": "vinish-r15-alongamento",
+        "averageAngleDegrees": 27.139606970993828,
+        "activeJointAverageAngleDegrees": 28.9184586191816
+      },
+      {
+        "a": "vinish-r15-agachamento",
+        "b": "vinish-r15-polichinelo",
+        "averageAngleDegrees": 29.024486787835485,
+        "activeJointAverageAngleDegrees": 37.25478786104686
+      },
+      {
+        "a": "vinish-r15-agachamento",
+        "b": "vinish-r15-alongamento",
+        "averageAngleDegrees": 36.464596038214154,
+        "activeJointAverageAngleDegrees": 39.95066447451998
+      },
+      {
+        "a": "vinish-r15-polichinelo",
+        "b": "vinish-r15-alongamento",
+        "averageAngleDegrees": 12.988884213538975,
+        "activeJointAverageAngleDegrees": 14.61703234198615
+      }
+    ],
+    "sampledRig": "R15 padrão com eixos de junta alinhados; proxy de proporções nominais sem contato físico.",
+    "studioStatus": "Não executado.",
+    "omitted": [
+      "Telefone, dança e reflexão por sobreposição funcional no catálogo.",
+      "Aplausos por encaixe de mãos não confirmado, celebração por semelhança de postura com outros gestos.",
+      "Flexão e prancha por contato com piso não conferido.",
+      "Clipes de combate e queda sob impacto não foram processados."
+    ]
+  },
+  "rbxDocumentation": [
+    "https://create.roblox.com/docs/reference/engine/classes/Pose",
+    "https://create.roblox.com/docs/animation/editor",
+    "https://create.roblox.com/docs/avatar/emotes/specifications"
+  ],
+  "items": [
+    {
+      "slug": "vinish-r15-mesura",
+      "sourceClip": "Bow",
+      "sourceUrl": "https://vinish.dev/free-3d-models/character-animations#bow",
+      "author": "vinish.dev",
+      "license": "CC-BY-4.0",
+      "displayTitle": "Mesura de agradecimento",
+      "usage": "Inclinação formal de tronco e cabeça com retorno; para receber jogadores ou agradecer após apresentação",
+      "duration": 3.0,
+      "frames": 91,
+      "loop": false,
+      "channelsOnOriginal": 53,
+      "sourceSampleDigest": "76dac94f67858d69ab22b14936306a9afa9e4e0e6a69fa8bfc0f00122b5b3638",
+      "distinctDrivenJoints": 5,
+      "poseCountPerFrame": 16,
+      "file": "bow-r15.rbxmx",
+      "rbxmxSHA256": "6f056d5f818e4d50d79430cbdb97d11240db2331f552ce28c991d1f88c6f1d12",
+      "rbxmxBytes": 707576,
+      "verifiedMaximumScalarDifference": 4.996691949088472e-11,
+      "retargetSHA256": "5c022b178e1f6d8b674ee4444259b1be5b00e53a7f92993007aad08a7db61981",
+      "archiveSHA256": "24a5245a60a7918f5049f380c5f19f5e04f177ae246b174ba76f9bee1c46ad58",
+      "download": "/assets/files/vinish-r15-civil/vinish-r15-mesura.zip",
+      "preview": "/assets/files/vinish-r15-civil/vinish-r15-mesura.webp",
+      "previewSHA256": "f14272cc6918e37c6ed04a355a8185713adaa33cf301a6603423a275bb557c2f",
+      "bytes": 30668
+    },
+    {
+      "slug": "vinish-r15-agachamento",
+      "sourceClip": "Squat",
+      "sourceUrl": "https://vinish.dev/free-3d-models/character-animations#squat",
+      "author": "vinish.dev",
+      "license": "CC-BY-4.0",
+      "displayTitle": "Agachamento de treino",
+      "usage": "Ciclo de agachar e levantar com joelhos, quadris e braços sincronizados; para simulador de academia",
+      "duration": 2.4,
+      "frames": 73,
+      "loop": true,
+      "channelsOnOriginal": 53,
+      "sourceSampleDigest": "160634a3f6bfed74002436987a89c4242fa83249d2eefe2cc6321fbb159dabe8",
+      "distinctDrivenJoints": 13,
+      "poseCountPerFrame": 16,
+      "file": "squat-r15.rbxmx",
+      "rbxmxSHA256": "fff4308211e87bf774d8351112553d4b442f154ce735e4c4d29fb32f14ec61e8",
+      "rbxmxBytes": 568754,
+      "verifiedMaximumScalarDifference": 8.324887090446764e-11,
+      "retargetSHA256": "910c78e59b362a7a34d1486c42e89bb12f627e48b2276b79d6b08df52d88ccdd",
+      "archiveSHA256": "3990735343a857bcc56d3cd4a047262c258bac41de109aa083febe7a9b6e275f",
+      "download": "/assets/files/vinish-r15-civil/vinish-r15-agachamento.zip",
+      "preview": "/assets/files/vinish-r15-civil/vinish-r15-agachamento.webp",
+      "previewSHA256": "cf98fce1791c415df518c8edb12222927a95826cf682c4273051c6297fc5ffe2",
+      "bytes": 35361
+    },
+    {
+      "slug": "vinish-r15-polichinelo",
+      "sourceClip": "Jumping Jacks",
+      "sourceUrl": "https://vinish.dev/free-3d-models/character-animations#jumping-jacks",
+      "author": "vinish.dev",
+      "license": "CC-BY-4.0",
+      "displayTitle": "Polichinelo coordenado",
+      "usage": "Abre pernas e eleva braços em conjunto e volta ao início; para treino ou brincadeira rítmica",
+      "duration": 1.0,
+      "frames": 31,
+      "loop": true,
+      "channelsOnOriginal": 53,
+      "sourceSampleDigest": "0e94e37a0c9c8fc20f7a4f43ec522145ad73ce13a0d0da32369a07ab89ae650a",
+      "distinctDrivenJoints": 11,
+      "poseCountPerFrame": 16,
+      "file": "jumping-jacks-r15.rbxmx",
+      "rbxmxSHA256": "7652bb3a334defb8ddf6e98e8d79a8c01ee7533b63b51d336446213eef6e0cd1",
+      "rbxmxBytes": 239791,
+      "verifiedMaximumScalarDifference": 9.85415451494609e-11,
+      "retargetSHA256": "7486c955b48f0f5432e8fa349aea5734e1efa19450b8748b5781b15ae28815a2",
+      "archiveSHA256": "b46d1308db9978a018f7f75dd5192a9cba2940b5a562e73a3d5de6c2146e65fc",
+      "download": "/assets/files/vinish-r15-civil/vinish-r15-polichinelo.zip",
+      "preview": "/assets/files/vinish-r15-civil/vinish-r15-polichinelo.webp",
+      "previewSHA256": "69117b32fb049c177c7569d06b1b92a34490cd7abca6d351c745f6dbaab4f1fc",
+      "bytes": 14125
+    },
+    {
+      "slug": "vinish-r15-alongamento",
+      "sourceClip": "Stretch",
+      "sourceUrl": "https://vinish.dev/free-3d-models/character-animations#stretch",
+      "author": "vinish.dev",
+      "license": "CC-BY-4.0",
+      "displayTitle": "Alongamento vertical e lateral",
+      "usage": "Estende os braços acima da cabeça, inclina o tronco e retorna à postura neutra; para aquecimento ou preparação",
+      "duration": 5.0,
+      "frames": 151,
+      "loop": false,
+      "channelsOnOriginal": 53,
+      "sourceSampleDigest": "dee95a183dc84afc0d3ffccd8dc82c594eeab313b1a257627be82f394a5ebb5b",
+      "distinctDrivenJoints": 9,
+      "poseCountPerFrame": 16,
+      "file": "stretch-r15.rbxmx",
+      "rbxmxSHA256": "cbf0562c143af431019485045b4e96b38888e799b2e56d38912ac68a972f231b",
+      "rbxmxBytes": 1192026,
+      "verifiedMaximumScalarDifference": 8.873507834802421e-11,
+      "retargetSHA256": "3da476ae782ab447e60db57f0534c37e501082744b2fb0823ac4e7d9cba9f6eb",
+      "archiveSHA256": "5ba05618361705b08b20da6c154c4281f8cb7b31768ba8a72a879fe12e56894f",
+      "download": "/assets/files/vinish-r15-civil/vinish-r15-alongamento.zip",
+      "preview": "/assets/files/vinish-r15-civil/vinish-r15-alongamento.webp",
+      "previewSHA256": "d2a668d01e9609d3b5f8974510ad8a23e38db84628cbb05af0bbc7b6902a7212",
+      "bytes": 58892
+    }
+  ]
+}

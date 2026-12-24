@@ -1,0 +1,166 @@
+[
+  {
+    "slug": "flash-collision-studio",
+    "revision": "c147a1e3c706b8ee242ed61ab38fc948a8db49e0",
+    "originalXmlSha256": "fa8dc84604fe7cb18f6e1e44a325b4777d2beeeab53ca05c82c655fcfb724fa2",
+    "artifactUrl": "https://github.com/flshmodels/flash-collision/blob/c147a1e3c706b8ee242ed61ab38fc948a8db49e0/FlashCollision.rbxmx",
+    "pinnedSourceUrl": "https://github.com/flshmodels/flash-collision/blob/c147a1e3c706b8ee242ed61ab38fc948a8db49e0/src/Plugin.server.luau",
+    "rights": [
+      {
+        "component": "flshmodels/flash-collision",
+        "revision": "c147a1e3c706b8ee242ed61ab38fc948a8db49e0",
+        "source": "https://github.com/flshmodels/flash-collision/blob/c147a1e3c706b8ee242ed61ab38fc948a8db49e0/LICENSE",
+        "license": "MIT",
+        "notice": "LICENSE.txt",
+        "noticeSha256": "9ced3df7057435e775e14300040c17c3446766993e56d7a30a5a662ad42116ba",
+        "files": [
+          "FlashCollision.rbxmx"
+        ]
+      }
+    ],
+    "sourceHashes": [
+      {
+        "path": "src/Plugin.server.luau",
+        "sha256": "82210fd6c66d125fdf9750a8cc89ee7234165caa79aaf6b266e51ad70275ccd6",
+        "companionRawSha256": "dfd9549400a35c3a8be3394e69ada42aa0b6776fe062716349e5e4a8508e8d36"
+      },
+      {
+        "path": "src/Adapter.luau",
+        "sha256": "605ededd48ffa1fe41889372e4aa53b284058b8922957fd7b0492bac66e76056",
+        "companionRawSha256": "b67a88ff6a3ead9cef6229d3fc2f45429e78a91590771c494d8fef37776333a5"
+      },
+      {
+        "path": "src/Rules.luau",
+        "sha256": "7e5229249467f3a03c3778b8411cdfaf7af3c549ea62b8beaebe09400a479f12",
+        "companionRawSha256": "546608c47770d6ad32ff00d69b3eb7abcf6182b8447fc901c6a39bd4e72a3aa5"
+      },
+      {
+        "path": "src/Scope.luau",
+        "sha256": "35019ba83894a92470f5f955e0879257e66703b3f5e0f74db25e5a6a1e998012",
+        "companionRawSha256": "7a549659b20af382c2cef5bc44e226b181dad1b6ee38c9e63a2f00a7c14f11ea"
+      },
+      {
+        "path": "src/Transaction.luau",
+        "sha256": "1ae22677a9b63f5a6099eab88e378eb007ff165b7f584324dbf90e135bb41251",
+        "companionRawSha256": "15d3855af5a26f32ee411a2d18caf14e7b16a6170beab37c14fb7def62cd1fc6"
+      },
+      {
+        "path": "src/Ui.luau",
+        "sha256": "263c680ec3aac576c215bf87a7737fdea45df2e986bd028b34098f02d5b66af3",
+        "companionRawSha256": "4d260a2f50acedd38b84c5270c66c16988bc709927afcaab20e5460975c0651f"
+      }
+    ],
+    "includedZipContents": [
+      "FlashCollision.rbxmx",
+      "LICENSE.txt",
+      "ORIGEM.txt"
+    ],
+    "inspectedLines": 341
+  },
+  {
+    "slug": "flash-tags-studio",
+    "revision": "c04271eebd5bd2b19e0a5cc5a092784fed2a5263",
+    "originalXmlSha256": "ff0515cfe4bedcbe6a8950c5201b05d78cee981eaf71b6b0b3ede2e6cf6b7568",
+    "artifactUrl": "https://github.com/flshmodels/flash-tags/blob/c04271eebd5bd2b19e0a5cc5a092784fed2a5263/FlashTags.rbxmx",
+    "pinnedSourceUrl": "https://github.com/flshmodels/flash-tags/blob/c04271eebd5bd2b19e0a5cc5a092784fed2a5263/src/Plugin.server.luau",
+    "rights": [
+      {
+        "component": "flshmodels/flash-tags",
+        "revision": "c04271eebd5bd2b19e0a5cc5a092784fed2a5263",
+        "source": "https://github.com/flshmodels/flash-tags/blob/c04271eebd5bd2b19e0a5cc5a092784fed2a5263/LICENSE",
+        "license": "MIT",
+        "notice": "LICENSE.txt",
+        "noticeSha256": "9ced3df7057435e775e14300040c17c3446766993e56d7a30a5a662ad42116ba",
+        "files": [
+          "FlashTags.rbxmx"
+        ]
+      }
+    ],
+    "sourceHashes": [
+      {
+        "path": "src/Plugin.server.luau",
+        "sha256": "1145a50c29cbeda2a5e78a081a31ded9d8a523a3780787a0fd0f22c9ea322384",
+        "companionRawSha256": "d754f79e6c093dae477dd15888512b83188ff83f609475a7bfb80f2872d345a3"
+      },
+      {
+        "path": "src/Adapter.luau",
+        "sha256": "2e2ed5b6694a36b7d93831e4004dfaa2b26976b5d23feae30a6ea9087b3b1422",
+        "companionRawSha256": "622bfafbd62678f8658b36f60a010f266f6507e705c53a8860cb523ba3c4d6a9"
+      },
+      {
+        "path": "src/Rules.luau",
+        "sha256": "23fc13956d7f4536cd509cb68b762d72d46204b9d7e850bb48c6d1a8a88ba0d4",
+        "companionRawSha256": "9d3cb6847ce1874b2a9834b2d35ec82b59ff066790d4dd8bde6819c397728afe"
+      },
+      {
+        "path": "src/Scope.luau",
+        "sha256": "35019ba83894a92470f5f955e0879257e66703b3f5e0f74db25e5a6a1e998012",
+        "companionRawSha256": "7a549659b20af382c2cef5bc44e226b181dad1b6ee38c9e63a2f00a7c14f11ea"
+      },
+      {
+        "path": "src/Transaction.luau",
+        "sha256": "1ae22677a9b63f5a6099eab88e378eb007ff165b7f584324dbf90e135bb41251",
+        "companionRawSha256": "15d3855af5a26f32ee411a2d18caf14e7b16a6170beab37c14fb7def62cd1fc6"
+      },
+      {
+        "path": "src/Ui.luau",
+        "sha256": "263c680ec3aac576c215bf87a7737fdea45df2e986bd028b34098f02d5b66af3",
+        "companionRawSha256": "4d260a2f50acedd38b84c5270c66c16988bc709927afcaab20e5460975c0651f"
+      }
+    ],
+    "includedZipContents": [
+      "FlashTags.rbxmx",
+      "LICENSE.txt",
+      "ORIGEM.txt"
+    ],
+    "inspectedLines": 345
+  },
+  {
+    "slug": "flash-inspect-studio",
+    "revision": "9f4102275f7e1e6fe37ed34d50f6572e7e39201b",
+    "originalXmlSha256": "f6372efaba15b0a9823c066c11e265bf4bc295a31e456508fcd315df4101ef2b",
+    "artifactUrl": "https://github.com/flshmodels/flash-inspect/blob/9f4102275f7e1e6fe37ed34d50f6572e7e39201b/FlashInspect.rbxmx",
+    "pinnedSourceUrl": "https://github.com/flshmodels/flash-inspect/blob/9f4102275f7e1e6fe37ed34d50f6572e7e39201b/src/Plugin.server.luau",
+    "rights": [
+      {
+        "component": "flshmodels/flash-inspect",
+        "revision": "9f4102275f7e1e6fe37ed34d50f6572e7e39201b",
+        "source": "https://github.com/flshmodels/flash-inspect/blob/9f4102275f7e1e6fe37ed34d50f6572e7e39201b/LICENSE",
+        "license": "MIT",
+        "notice": "LICENSE.txt",
+        "noticeSha256": "9ced3df7057435e775e14300040c17c3446766993e56d7a30a5a662ad42116ba",
+        "files": [
+          "FlashInspect.rbxmx"
+        ]
+      }
+    ],
+    "sourceHashes": [
+      {
+        "path": "src/Plugin.server.luau",
+        "sha256": "33c4077a2c9d7b41ef13da2212386079e6141560af48599d43d1dc9fdb2c7d9c",
+        "companionRawSha256": "7554b71523c470cca9ece8d84c050e0a095a8eaa3ab916b612b33aaa0f2d17dd"
+      },
+      {
+        "path": "src/Config.luau",
+        "sha256": "3cb0b9b317f029dd7eb26fe5a84cf985f4d5b24b2899e9a91c93ec3e8c22d184",
+        "companionRawSha256": "dff702e220f5586037ecacbb44ce21fbcef42c80b09aa8609fad8d2588b38010"
+      },
+      {
+        "path": "src/Rules.luau",
+        "sha256": "bfb38332e5cdd360941c3401c073833e7e525d1a03b84d674c319e7a52c69b29",
+        "companionRawSha256": "c26767fd189fffe6748c89ad35e8646edd20634d3f844c9705d2be5516ac8c85"
+      },
+      {
+        "path": "src/Scanner.luau",
+        "sha256": "b0b796c7e444469deac07b8ad73ecbc05e75f8b0e5e134d7c96281f3d76b53b2",
+        "companionRawSha256": "fe2b2543d969f0c465fd26531b0bc96b87b08676db292c196ecdaa66a6af5359"
+      }
+    ],
+    "includedZipContents": [
+      "FlashInspect.rbxmx",
+      "LICENSE.txt",
+      "ORIGEM.txt"
+    ],
+    "inspectedLines": 247
+  }
+]

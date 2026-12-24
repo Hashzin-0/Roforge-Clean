@@ -1,0 +1,168 @@
+{
+  "schemaVersion": 1,
+  "verification": {
+    "baseline": "5d0aeb565655f33bbd9f37ad5395592b38b3b174",
+    "sfxCatalogRows": 286,
+    "relevantSfxRows": 15,
+    "itemsWithReferenceAudio": 15,
+    "uniqueReferencesDecoded": 27,
+    "unavailableRelevantSlugs": [],
+    "nearestScoreThreshold": 0.84,
+    "method": "Fonte e tema no catálogo; SHA-256 do arquivo e PCM mono 8 kHz recuperados; correlação passa-altas em janelas de até 450 ms, com variação perto de ±10%, ponderada por duração ativa, envelope e espectro. Recorte de clima e geologia, não todo o acervo por bytes.",
+    "additionalAudioShard": {
+      "count": 519,
+      "method": "source URLs and byte hashes only",
+      "referenceVersion": "fixture shard verified previously at #412"
+    }
+  },
+  "items": [
+    {
+      "key": "longe",
+      "slug": "clima-trovao-no-horizonte",
+      "title": "Trovão no horizonte",
+      "sourceTitle": "Extremely distant thunder",
+      "author": "supercell10",
+      "authorUrl": "https://freesound.org/people/supercell10/",
+      "tag": "trovão remoto",
+      "desc": "Ronco distante captado com Zoom H4n durante tempestade sobre o Mar da Irlanda. Use bem abaixo da chuva local, como evento raro e sem repetição automática.",
+      "source": "https://freesound.org/people/supercell10/sounds/393634/",
+      "sourceMedia": "https://cdn.freesound.org/previews/393/393634_2660518-hq.mp3",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "pageSha256": "208d8604eef989011b022258c318d25411bbd7f85157193938b775e487aedf58",
+      "sha256": "39ca2ce4df13186780796eacadaec3ac6fa374a2d560149e7fcb4658f9407a24",
+      "bytes": 476175,
+      "sampleRate": 44100,
+      "channels": 2,
+      "sourceListedSeconds": 22.3966,
+      "durationSeconds": 22.396576,
+      "edgeWindowRmsDbfs": [
+        -64.487,
+        -47.284
+      ],
+      "fullRmsDbfs": -48.626,
+      "peakDbfs": -30.273,
+      "edgeDeltaVsLocalP98": 23.8847,
+      "sourceDeclaredLoop": false,
+      "loopCertified": false,
+      "notes": "MP3 HQ público da ficha, integral e sem alterações; o master não foi baixado.",
+      "nearest": [
+        {
+          "slug": "ambiente-sombrio-agua-sumidouro",
+          "member": "/assets/files/ambiente-sombrio-gravacoes/ambiente-sombrio-agua-sumidouro.mp3",
+          "wavePeak": 0.16044,
+          "combinedScore": 0.12461,
+          "activeDurationRatio": 0.98154,
+          "envelope": 0.74743,
+          "spectrum": 0.83769
+        },
+        {
+          "slug": "foley-oficios-transporte-tabua-lavar",
+          "member": "/assets/files/foley-oficios-transporte/foley-oficios-transporte-tabua-lavar.ogg",
+          "wavePeak": 0.20395,
+          "combinedScore": 0.1108,
+          "activeDurationRatio": 0.74454,
+          "envelope": 0.69594,
+          "spectrum": 0.7651
+        },
+        {
+          "slug": "clima-chuva-interna-carro-teto",
+          "member": "evidence/carro.mp3",
+          "wavePeak": 0.10238,
+          "combinedScore": 0.06945,
+          "activeDurationRatio": 0.97662,
+          "envelope": 0.74343,
+          "spectrum": 0.64895
+        },
+        {
+          "slug": "foley-multifonte-trovao-gravado",
+          "member": "/assets/files/foley-multifonte-cc0/foley-multifonte-trovao-gravado.ogg",
+          "wavePeak": 0.14394,
+          "combinedScore": 0.06496,
+          "activeDurationRatio": 0.6785,
+          "envelope": 0.63676,
+          "spectrum": 0.69469
+        }
+      ],
+      "pcmMono8kSHA256": "08c52e185c06a19936d8ab41c18e7677650a076547b6541cc747af6cfdf65145",
+      "path": "/assets/files/clima-temporal-cc0/clima-trovao-no-horizonte.mp3"
+    },
+    {
+      "key": "granizo",
+      "slug": "clima-temporal-granizo-jardim",
+      "title": "Temporal com granizo e trovoada",
+      "sourceTitle": "Heavy hailstorm with thunder",
+      "author": "Cinetony",
+      "authorUrl": "https://freesound.org/people/Cinetony/",
+      "tag": "granizo localizado",
+      "desc": "Registro real de granizo com trovão ao fundo. Use como fase distinta de uma tempestade, sem empilhar outro efeito de trovão sobre a mesma gravação.",
+      "source": "https://freesound.org/people/Cinetony/sounds/620489/",
+      "sourceMedia": "https://cdn.freesound.org/previews/620/620489_5985747-hq.mp3",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "pageSha256": "d8e18e2a24f6a051f5b30201660eae6f494547744a612eeb1486bab7e3e2d361",
+      "sha256": "5d9fb6f3cd84a176bbf55418bd7dc84d97b4d41a15341225d061a5eddfb583be",
+      "bytes": 757632,
+      "sampleRate": 48000,
+      "channels": 2,
+      "sourceListedSeconds": 32.0,
+      "durationSeconds": 32.0,
+      "edgeWindowRmsDbfs": [
+        -109.427,
+        -97.895
+      ],
+      "fullRmsDbfs": -37.742,
+      "peakDbfs": -6.819,
+      "edgeDeltaVsLocalP98": 0.0,
+      "sourceDeclaredLoop": false,
+      "loopCertified": false,
+      "notes": "MP3 HQ público da ficha, integral e sem alterações; o master não foi baixado.",
+      "nearest": [
+        {
+          "slug": "bigsoundbank-sfx-locomotiva-vapor",
+          "member": "/assets/files/bigsoundbank-foley-cc0/bigsoundbank-sfx-locomotiva-vapor.ogg",
+          "wavePeak": 0.2774,
+          "combinedScore": 0.16428,
+          "activeDurationRatio": 0.82257,
+          "envelope": 0.61118,
+          "spectrum": 0.84812
+        },
+        {
+          "slug": "foley-registros-lago-lava",
+          "member": "/assets/files/foley-registros-originais/foley-registros-lago-lava.mp3",
+          "wavePeak": 0.23121,
+          "combinedScore": 0.16025,
+          "activeDurationRatio": 0.87974,
+          "envelope": 0.7503,
+          "spectrum": 0.8273
+        },
+        {
+          "slug": "foley-oficios-transporte-tabua-lavar",
+          "member": "/assets/files/foley-oficios-transporte/foley-oficios-transporte-tabua-lavar.ogg",
+          "wavePeak": 0.19967,
+          "combinedScore": 0.15938,
+          "activeDurationRatio": 0.99745,
+          "envelope": 0.8059,
+          "spectrum": 0.79462
+        },
+        {
+          "slug": "oga-audio-chuva-janela",
+          "member": "/assets/files/oga-ambientes-trilhas-cc0/oga-audio-chuva-janela.ogg",
+          "wavePeak": 0.20246,
+          "combinedScore": 0.15753,
+          "activeDurationRatio": 0.86145,
+          "envelope": 0.95537,
+          "spectrum": 0.8539
+        }
+      ],
+      "pcmMono8kSHA256": "d3333cfe15f374f1743728d0ca82e67fb9bc60799363ce3cbe91f1e709bbc2b7",
+      "path": "/assets/files/clima-temporal-cc0/clima-temporal-granizo-jardim.mp3"
+    }
+  ],
+  "doomNote": "Clima Roblox - Tempestade com granizo e trovão remoto.md",
+  "roblox": {
+    "uploaded": false,
+    "testedInStudio": false,
+    "noCombat": true
+  }
+}

@@ -1,0 +1,141 @@
+[
+  {
+    "slug": "qzhcore-ui-importer-pro",
+    "revision": "fb92081eb1fe8e568a2cb3e28b7ece38561260dc",
+    "xmlSha256": "f22d052dc7bc3ec7570acde210aede66028eaebea2f896c3f5a52f1e879aea7e",
+    "rojoXmlSha256": "f1400ac3b2370a245621ae7e6cfc3780f0df1f7f284c823a3a6b513699454aea",
+    "artifactSource": "https://github.com/qzhcore/UI-Importer-Pro-/tree/fb92081eb1fe8e568a2cb3e28b7ece38561260dc",
+    "pinnedSourceUrl": "https://github.com/qzhcore/UI-Importer-Pro-/blob/fb92081eb1fe8e568a2cb3e28b7ece38561260dc/src/init.server.luau",
+    "rights": [
+      {
+        "component": "qzhcore/UI-Importer-Pro-",
+        "revision": "fb92081eb1fe8e568a2cb3e28b7ece38561260dc",
+        "source": "https://github.com/qzhcore/UI-Importer-Pro-/blob/fb92081eb1fe8e568a2cb3e28b7ece38561260dc/LICENSE",
+        "license": "MIT",
+        "notice": "LICENSE.txt",
+        "noticeSha256": "178b1d05e055526cdaf1b14f464646430b0b9e0b7e6d1ac498a0ba97c3295a7a",
+        "files": [
+          "UIImporterPro.rbxmx"
+        ]
+      }
+    ],
+    "sourceHashes": [
+      {
+        "path": "src/init.server.luau",
+        "sha256": "465285a01e1e6f6fdf42ab3c7dd0faac863c7b112fcc618cf6764c2005936307",
+        "companionRawSha256": "4c16cf7d6e15c57175e175c06e60fd7c5a1b7052f38b4021493b84d089867c62"
+      },
+      {
+        "path": "src/Components/MainButton.luau",
+        "sha256": "6e5c5aaacd07a756ddd26126e9c1bc16f5971ce372d7203a5398107afdac2a4b",
+        "companionRawSha256": "4a482980f3f26cd75d4b94050e0378a72cf09f6d45f6bb16e2abef71571d217b"
+      },
+      {
+        "path": "src/Components/MainWidget.luau",
+        "sha256": "bbfd52a974c8ad8fe3b265a1c13c30a75b209b42bf517598aa5cf0ff901e00c0",
+        "companionRawSha256": "07ba0b030e25f98b6688c0e9e9ae19d4bb39b9da54933d9b2ceba2a96b2faadd"
+      },
+      {
+        "path": "src/Hooks/useSelection.luau",
+        "sha256": "1c48f4af9f7753b6e3849e18c74d4b6617d370ce78b004eb2c3d83ba5fa2f962",
+        "companionRawSha256": "2b03364e9fbcfe4452a2bc706e671a0eabe0bc0773d47a60859277ca25a845fe"
+      },
+      {
+        "path": "src/Logic/AnchorHandler.luau",
+        "sha256": "3b8f5b7f31c7040020fb7a30264b9ac0f0b4e42db0906f14563dcdc3ef475c66",
+        "companionRawSha256": "eba1d3658791fa53ac8cbee03222bec136a5d5852e2b2fbbe81af9f76e6985fe"
+      },
+      {
+        "path": "src/Logic/AssetUploader.luau",
+        "sha256": "5b2c2f240c926db5325d69767971bced9ee6ee9a8da00beeeadef692cb094eec",
+        "companionRawSha256": "d784334b3237e64d1df72405a5dde4493a3584ebc757cffad5f8dcf76d962ed1"
+      },
+      {
+        "path": "src/Logic/Deflate.luau",
+        "sha256": "0ea1a656806aa98173161778e4766f41634b2a3ddfdd441de7732e331a067a84",
+        "companionRawSha256": "55670267a032501c5116d4163ca999ca91cb0420fa8c4be6a3219ba049437c76"
+      },
+      {
+        "path": "src/Logic/DesignImporter.luau",
+        "sha256": "e9dfdf64744fa8285ebf2cd82c1a556c7e3868e6e7a9cd8c7bdfcbd837ccd88f",
+        "companionRawSha256": "799c78770109d6d4e0c5a2a3125e827ca4d943930d6fda941b55aa5061d7ca34"
+      },
+      {
+        "path": "src/Logic/FigParser.luau",
+        "sha256": "8c34d592a04b7704a745e7f5e097a0c7c612e530d91d07b145715d0f4a3844d6",
+        "companionRawSha256": "1e3b2158a88640793a4087c8cb3d6e3234fa1c3dc383b0c64fb32ac605c87d22"
+      },
+      {
+        "path": "src/Logic/FigmaLayout.luau",
+        "sha256": "22aa027ab331346660412cbf76cd0c00782ec0ef87320f52f287421fed8f36e7",
+        "companionRawSha256": "22d8accbf8e7ec9591f3a2007ad62c6f1a2cb1fb0489a12454f96be4c1f9bca5"
+      },
+      {
+        "path": "src/Logic/FigmaVisual.luau",
+        "sha256": "e8ff71784e104e2872227bddd9372f24f8c423e9e27c7df8700bb6ea67235dec",
+        "companionRawSha256": "0b734f67fc6e9302f5e37c5d638a1b19477737bdcb8e2712ef12596612c1eb37"
+      },
+      {
+        "path": "src/Logic/FileParser.luau",
+        "sha256": "caa6548b23d1f11bdfe47f9505499edfe808bca97ad4739e640e6badc36ab474",
+        "companionRawSha256": "e22bb672a0d0b1af91222eb545ed97d593e8e9766a7e39f5c36841847fdaea52"
+      },
+      {
+        "path": "src/Logic/ImageResampler.luau",
+        "sha256": "e5df1b7cdcf4e749cb39b045af91023f509c52ee6c740a3fc90fbbee6ef3063b",
+        "companionRawSha256": "3a369060708abf4803fe48b6ced52a53aa675270d41bab1ee02761c7d4232521"
+      },
+      {
+        "path": "src/Logic/LayoutOrganizer.luau",
+        "sha256": "2645908297a36f089bc20652f19e356ecba753709a9a10594ec0f055c0e65a3c",
+        "companionRawSha256": "2cd7c2b7f7ac537f9a4cb7dd576802c6e771643a3a9527f63667f90e88ef0048"
+      },
+      {
+        "path": "src/Logic/PngDecoder.luau",
+        "sha256": "bb81d65157b8b43ca4f480d1dbce7e409f70c7022943622bdb21336067f47bce",
+        "companionRawSha256": "9a6d1ebd715b81454334e947f114861b690f7751244dac5a7fef518697fe8b5b"
+      },
+      {
+        "path": "src/Logic/PsdParser.luau",
+        "sha256": "c6f108488382524adfc9887def3a0f09990ce5226e876464f899132df2a5d1ad",
+        "companionRawSha256": "3c463b6692bff781cb81621455f62f06433dee6614be6d7401bb09d90bb774c1"
+      },
+      {
+        "path": "src/Logic/ScalingEngine.luau",
+        "sha256": "10046a3466829b7b07037784961475a41c1bb3a232fe79c3d9f52abf7b2c1019",
+        "companionRawSha256": "3c54e3ad02554da06191cbc8d6fb8ae03097b791ccfcf30cb5fd19d74cf7e78b"
+      },
+      {
+        "path": "src/Logic/UIBuilder.luau",
+        "sha256": "aad0d27e397fe558606b0b1500637cb52c83663a119bcf01f5034f3f38e1506a",
+        "companionRawSha256": "4ce5fb6f64bb126b8ad2bac0c0ced263193f915ad12d6f8feaaea85fb7d92967"
+      },
+      {
+        "path": "src/Logic/ViewportHandler.luau",
+        "sha256": "126283267d382d8a7410fe46aee7f50d878adad051e47584bb9531edfef06d7d",
+        "companionRawSha256": "3671573fc62c31dbeacf2faae55e84c4b7c5d7a2210b809181df0888cab3633e"
+      },
+      {
+        "path": "src/Plugin/Selection.luau",
+        "sha256": "b0907753bb0aaff10e37dbc3e43c72b0a1d6bfe04cb70e7a3ed223aaaa9fff17",
+        "companionRawSha256": "8eca58e7d4fe68da26ebac56b93845d0a862fceadc92a3378516525e35725118"
+      },
+      {
+        "path": "src/Plugin/Toolbar.luau",
+        "sha256": "03dcdd2a7e6cfa299cb49cf993de16e2c3c9d821366c75fdc573a8a12b5eb7b7",
+        "companionRawSha256": "75a6ea24ea4df1356de762357bc0a228cf524e43680d6ad7c74f110ac00841d0"
+      },
+      {
+        "path": "src/Shared/Constants.luau",
+        "sha256": "6065913e4442716891eb911311adb6e03cda2ccbf03e52c47edd3910048f023a",
+        "companionRawSha256": "4e9d5250b9e1e4c09fe7a5d3c71308e3d62c3e087458ac463251cebfb7f8031b"
+      }
+    ],
+    "includedZipContents": [
+      "LICENSE.txt",
+      "ORIGEM.txt",
+      "UIImporterPro.rbxmx"
+    ],
+    "inspectedLines": 5513
+  }
+]

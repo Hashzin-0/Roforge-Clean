@@ -1,0 +1,36 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  # Validate stacked pull requests as well as those targeting main.
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          lfs: true
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm install
+      - name: Validate YARA rules
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y yara
+          bash scripts/security/test-yara.sh
+      - run: npm run validate:skills
+      - run: npm run evaluate:skills
+      - run: npm run validate:kardec
+      - run: npm run evaluate:kardec
+      - run: npm run typecheck
+      - run: npm run lint
+      - run: npm run test
+      - run: npm run build
+      - run: node scripts/check-serverless-tracing.mjs

@@ -1,0 +1,359 @@
+{
+  "schemaVersion": 1,
+  "sources": [
+    {
+      "slug": "parallax-backgrounds",
+      "sourceUrl": "https://opengameart.org/content/parallax-backgrounds",
+      "archiveUrl": "https://opengameart.org/sites/default/files/parallax_backgrounds_0.zip",
+      "archiveBytes": 241615,
+      "archiveSha256": "c1394afa7a561c68b98643516ffd10906b88a73286a6e9ac1406fadbe1d169f4",
+      "author": "Admurin",
+      "authorUrl": "https://admurin.itch.io/",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "slug": "warped-ocean-view",
+      "sourceUrl": "https://opengameart.org/content/warped-ocean-view",
+      "archiveUrl": "https://opengameart.org/sites/default/files/ocean_view_files.zip",
+      "archiveBytes": 246031,
+      "archiveSha256": "48656c8f77213b1714c45b1cda0a65ac593c9cf83d81c397d4854beeb7ac7514",
+      "author": "Luis Zuno (Ansimuz)",
+      "authorUrl": "https://ansimuz.itch.io/",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+  ],
+  "items": [
+    {
+      "slug": "admurin-caverna-basaltica",
+      "category": "banners",
+      "sourceUrl": "https://opengameart.org/content/parallax-backgrounds",
+      "license": "CC-BY-4.0",
+      "sourceInnerArchive": "Parallax_Backgrounds_Cave.zip",
+      "visualChanges": "Composição já fornecida no arquivo 0.png. Adaptação Roforge: ampliação de 4× por vizinho mais próximo.",
+      "path": "public/assets/files/oga-parallax-diverso/admurin-caverna-basaltica.zip",
+      "bytes": 46529,
+      "sha256": "d1aeb3b9ec6658e313dbff17fcafee5b03c601e71bf740a88613bf512e8d9cd4",
+      "previewPath": "public/assets/files/oga-parallax-diverso/admurin-caverna-basaltica.png",
+      "previewSha256": "9ff150409d18951aa36a2e6907ce15f380727e5f4a320888de36180f31c968f0",
+      "width": 1536,
+      "height": 864,
+      "layers": [
+        {
+          "sourcePath": "1.png",
+          "path": "camadas/1.png",
+          "sha256": "47ced5975fefcd304d4f6accd076d6e532f25faa544113ed5c924297664da8eb",
+          "width": 384,
+          "height": 216
+        },
+        {
+          "sourcePath": "2.png",
+          "path": "camadas/2.png",
+          "sha256": "b1de9915798c0101a9e021320e8f8bc236faa8cfaa599ab639901a85bade60a7",
+          "width": 384,
+          "height": 216
+        },
+        {
+          "sourcePath": "3.png",
+          "path": "camadas/3.png",
+          "sha256": "5d107ccfa94a323679ea0502dd7e9c834c9f22c7fc1be87dce482cd83efc9934",
+          "width": 384,
+          "height": 216
+        },
+        {
+          "sourcePath": "4.png",
+          "path": "camadas/4.png",
+          "sha256": "02444659f4f622cac6321a2e3b717cb13eb24aff9a2dcf9dd9a459b7f7cae8b2",
+          "width": 384,
+          "height": 216
+        },
+        {
+          "sourcePath": "5.png",
+          "path": "camadas/5.png",
+          "sha256": "a2e8b6803c9da52e13c62c0001cf3bb62caf0e2d677be2ad0f83ab0c6c6f1484",
+          "width": 384,
+          "height": 216
+        },
+        {
+          "sourcePath": "6.png",
+          "path": "camadas/6.png",
+          "sha256": "762419d4da86a44b447f7241ad87db980597b590f141b815bdfe167a1e7b394b",
+          "width": 384,
+          "height": 216
+        },
+        {
+          "sourcePath": "7.png",
+          "path": "camadas/7.png",
+          "sha256": "009cbf4f349a19fecdf18e6fdcf6f742ead42ae3860963e4b560edd593eb1cf7",
+          "width": 384,
+          "height": 216
+        }
+      ]
+    },
+    {
+      "slug": "admurin-bosque-seco",
+      "category": "banners",
+      "sourceUrl": "https://opengameart.org/content/parallax-backgrounds",
+      "license": "CC-BY-4.0",
+      "sourceInnerArchive": "Parallax_Backgrounds_DeadForest.zip",
+      "visualChanges": "Composição já fornecida no arquivo 0.png. Adaptação Roforge: ampliação de 4× por vizinho mais próximo.",
+      "path": "public/assets/files/oga-parallax-diverso/admurin-bosque-seco.zip",
+      "bytes": 64217,
+      "sha256": "534920d766032d0b175c8626d6b064ac5de2388a2267dad5fc59fb6fbe339356",
+      "previewPath": "public/assets/files/oga-parallax-diverso/admurin-bosque-seco.png",
+      "previewSha256": "6bd2d2309806a1b34d8899c7dbe403bc25f671090ce021d820870726470b0ae9",
+      "width": 1536,
+      "height": 864,
+      "layers": [
+        {
+          "sourcePath": "1.png",
+          "path": "camadas/1.png",
+          "sha256": "63cef46707838876ad437711964e841ff1aa12411fe5a743ffa119fcc77fabcc",
+          "width": 384,
+          "height": 216
+        },
+        {
+          "sourcePath": "2.png",
+          "path": "camadas/2.png",
+          "sha256": "2f1fedf0739894479b011082d5513be7f4cf5e185ff39fec1ee6e0f28abf7f33",
+          "width": 384,
+          "height": 216
+        },
+        {
+          "sourcePath": "3.png",
+          "path": "camadas/3.png",
+          "sha256": "1448fca1d3f84e51008b69b618deb7f0ed6d99a960886e879d42af587725d5a6",
+          "width": 384,
+          "height": 216
+        },
+        {
+          "sourcePath": "4.png",
+          "path": "camadas/4.png",
+          "sha256": "c1481b0d074e037eaa3cad3a0cfd7292b6c9902e303a94ea5a2bfd81b3d7c4a5",
+          "width": 384,
+          "height": 216
+        },
+        {
+          "sourcePath": "5.png",
+          "path": "camadas/5.png",
+          "sha256": "8e9e2e0cdc1039c11aa3629c0d45f435ec4a53a7e0ca3a8292b8f65c53997353",
+          "width": 384,
+          "height": 216
+        },
+        {
+          "sourcePath": "6.png",
+          "path": "camadas/6.png",
+          "sha256": "d2252bde4749852500ca8a6f717ba7c53ac1f5421cdafb3d7a5332aa04e3cdd2",
+          "width": 384,
+          "height": 216
+        }
+      ]
+    },
+    {
+      "slug": "admurin-inverno-coniferas",
+      "category": "banners",
+      "sourceUrl": "https://opengameart.org/content/parallax-backgrounds",
+      "license": "CC-BY-4.0",
+      "sourceInnerArchive": "Parallax_Backgrounds_SnowyMountains.zip",
+      "visualChanges": "Composição já fornecida no arquivo 0.png. Adaptação Roforge: ampliação de 4× por vizinho mais próximo.",
+      "path": "public/assets/files/oga-parallax-diverso/admurin-inverno-coniferas.zip",
+      "bytes": 62942,
+      "sha256": "79a8637e21da464391d6794e1e2fb849663474090327a563204534030b939bed",
+      "previewPath": "public/assets/files/oga-parallax-diverso/admurin-inverno-coniferas.png",
+      "previewSha256": "ccc0cd8deb506adb8c0392ab551ae59291178b353c38cbc914066e8f80eb2f61",
+      "width": 1536,
+      "height": 864,
+      "layers": [
+        {
+          "sourcePath": "1.png",
+          "path": "camadas/1.png",
+          "sha256": "f152028c4dd160a96d9d9ebc6ac05885e29fd5bcc7b56ea7d1e7d1bf97990830",
+          "width": 384,
+          "height": 216
+        },
+        {
+          "sourcePath": "2.png",
+          "path": "camadas/2.png",
+          "sha256": "66558652e93bb387b56ce1c1ef3ed6431ed3df0b24471bbab145a904e2a57295",
+          "width": 384,
+          "height": 216
+        },
+        {
+          "sourcePath": "3.png",
+          "path": "camadas/3.png",
+          "sha256": "8bc416cd84df6466faa7a1c0f0bc0e992fb1ca938aaa2faed243f9b41e7d8561",
+          "width": 384,
+          "height": 216
+        },
+        {
+          "sourcePath": "4.png",
+          "path": "camadas/4.png",
+          "sha256": "7dbb55a80479f7b35c0e8393ac1d67705202d53cb8fdb79b9ed421daa4098415",
+          "width": 384,
+          "height": 216
+        },
+        {
+          "sourcePath": "5.png",
+          "path": "camadas/5.png",
+          "sha256": "217a2c4d07b6017b6b9a099cc750fb68347a4128265da10229a3e18e7686f788",
+          "width": 384,
+          "height": 216
+        }
+      ]
+    },
+    {
+      "slug": "admurin-lago-espelhado",
+      "category": "banners",
+      "sourceUrl": "https://opengameart.org/content/parallax-backgrounds",
+      "license": "CC-BY-4.0",
+      "sourceInnerArchive": "Parallax_Backgrounds_Dock.zip",
+      "visualChanges": "Composição Roforge: camadas sobrepostas na ordem 0, 1, 2, 4, 5, 6, 7, 8; ampliação de 4× por vizinho mais próximo.",
+      "path": "public/assets/files/oga-parallax-diverso/admurin-lago-espelhado.zip",
+      "bytes": 28969,
+      "sha256": "9b3df4a946dfe2868844c3aa2352f63ce7b6b896c7861880b1069bbd46fc6023",
+      "previewPath": "public/assets/files/oga-parallax-diverso/admurin-lago-espelhado.png",
+      "previewSha256": "aa7b7e62bd7338ed74de917263032e24211e74e31f1f01c7ca9945da6e3c9b89",
+      "width": 1536,
+      "height": 864,
+      "layers": [
+        {
+          "sourcePath": "Dock/0.png",
+          "path": "camadas/0.png",
+          "sha256": "abc43cb602a8852b31bdb3dbb364f84b22adf16df33c4c1757d3697ed8b3ed74",
+          "width": 384,
+          "height": 216
+        },
+        {
+          "sourcePath": "Dock/1.png",
+          "path": "camadas/1.png",
+          "sha256": "c00c964746914a7de454023218b5077e8bbaac34036a0cdf6e50e89b8d283ab7",
+          "width": 384,
+          "height": 216
+        },
+        {
+          "sourcePath": "Dock/2.png",
+          "path": "camadas/2.png",
+          "sha256": "5ace7646707a1566eaeed5deeb2560fc534aaffa5fb3c308b87b506092e0a762",
+          "width": 384,
+          "height": 216
+        },
+        {
+          "sourcePath": "Dock/3.png",
+          "path": "camadas/3.png",
+          "sha256": "b6a3616c3fe5095db3744e8e7ea62b228b16c3272b207233f8bbb75937216218",
+          "width": 384,
+          "height": 216
+        },
+        {
+          "sourcePath": "Dock/4.png",
+          "path": "camadas/4.png",
+          "sha256": "7e5491ead8c5358b1e021c60870b9fe59e7eb0bc5fbb2d86ae4a0bf4e98f943d",
+          "width": 384,
+          "height": 216
+        },
+        {
+          "sourcePath": "Dock/5.png",
+          "path": "camadas/5.png",
+          "sha256": "07cc744bf5d0e1da995a90c2b83c98c8ccb3297c7bb33f546c4a0da84bf1fd15",
+          "width": 384,
+          "height": 216
+        },
+        {
+          "sourcePath": "Dock/6.png",
+          "path": "camadas/6.png",
+          "sha256": "1ed2bff2f5137c2442a96ff67ee4548937f403158d81e6f63fdc3ffb699c881d",
+          "width": 384,
+          "height": 216
+        },
+        {
+          "sourcePath": "Dock/7.png",
+          "path": "camadas/7.png",
+          "sha256": "7715b6432d341c525c44a4cadf2b803de4a4026ea70322e6ead87b4abb28010e",
+          "width": 384,
+          "height": 216
+        },
+        {
+          "sourcePath": "Dock/8.png",
+          "path": "camadas/8.png",
+          "sha256": "6e676cdb00888f3f02918dfd0fc45e9e288202eba768a25a4e56eb022db2eabb",
+          "width": 384,
+          "height": 216
+        }
+      ]
+    },
+    {
+      "slug": "ansimuz-cupulas-oceanicas",
+      "category": "banners",
+      "sourceUrl": "https://opengameart.org/content/warped-ocean-view",
+      "license": "CC0-1.0",
+      "sourceInnerArchive": null,
+      "visualChanges": "Adaptação Roforge: recorte diurno a partir da prévia de 704 por 240 pixels e ampliação de 4× por vizinho mais próximo. Outras iluminações não foram incluídas.",
+      "path": "public/assets/files/oga-parallax-diverso/ansimuz-cupulas-oceanicas.zip",
+      "bytes": 52504,
+      "sha256": "304b06a98e124c8d869aaf786d4344ac8771fc16865930f07f5bd47b9e3bbded",
+      "previewPath": "public/assets/files/oga-parallax-diverso/ansimuz-cupulas-oceanicas.png",
+      "previewSha256": "a9de411070c18e344e90c801d5586031477d10881592d6e7e170ccd8b3f81573",
+      "width": 1600,
+      "height": 900,
+      "layers": [
+        {
+          "sourcePath": "Ocean View Files/Layers/Day/Tile.png",
+          "path": "camadas-dia/Tile.png",
+          "sha256": "2c3d11862caaf065a2416d3b655bf12de6527b89c74fcd92f7df1ea65ccfe40f",
+          "width": 176,
+          "height": 128
+        },
+        {
+          "sourcePath": "Ocean View Files/Layers/Day/Clouds.png",
+          "path": "camadas-dia/Clouds.png",
+          "sha256": "b4d18697e50bf33c267b785b697d000116cff1fce7eae0d313ad5e8679c82224",
+          "width": 320,
+          "height": 240
+        },
+        {
+          "sourcePath": "Ocean View Files/Layers/Day/props/buildings.png",
+          "path": "camadas-dia/props/buildings.png",
+          "sha256": "21023f5f65d96bb9e79ea2dda0d95e89c2b90c24a10f70a5e40457f3ed14f188",
+          "width": 80,
+          "height": 96
+        },
+        {
+          "sourcePath": "Ocean View Files/Layers/Day/props/tower.png",
+          "path": "camadas-dia/props/tower.png",
+          "sha256": "830c897b3be895ecab80abcdd9e089be97411f37e0e979a5d7d2c0279e3c25c1",
+          "width": 16,
+          "height": 112
+        },
+        {
+          "sourcePath": "Ocean View Files/Layers/Day/props/dome-2.png",
+          "path": "camadas-dia/props/dome-2.png",
+          "sha256": "86e703d0c171a4e3823bfe404c44adca0c2d44280320bfa85531dd1e8ca70367",
+          "width": 80,
+          "height": 96
+        },
+        {
+          "sourcePath": "Ocean View Files/Layers/Day/props/dome-1.png",
+          "path": "camadas-dia/props/dome-1.png",
+          "sha256": "b1dc210953de035e5b456976cfc95103ab9e79ab6a88df985f931d947c53a621",
+          "width": 80,
+          "height": 96
+        },
+        {
+          "sourcePath": "Ocean View Files/Layers/Day/Middle.png",
+          "path": "camadas-dia/Middle.png",
+          "sha256": "99c38dcfd84f3806de65f16d0d996bcf40ba93479a108b357d813195ecadb424",
+          "width": 144,
+          "height": 240
+        },
+        {
+          "sourcePath": "Ocean View Files/Layers/Day/Back.png",
+          "path": "camadas-dia/Back.png",
+          "sha256": "eded11229052093e52132eca79dc850fe01f6eac629861940869dff9ad699068",
+          "width": 336,
+          "height": 240
+        }
+      ]
+    }
+  ]
+}

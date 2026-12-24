@@ -1,0 +1,85 @@
+{
+  "slug": "topbarplus-icones-e-acessos-roblox",
+  "title": "TopbarPlus: ícones e navegação responsiva no Roblox Studio",
+  "author": "Ben Horton (ForeverHD), HD Admin e colaboradores do TopbarPlus",
+  "license": "MPL-2.0 + crédito TopbarPlus",
+  "licenseEvidence": "https://github.com/1ForeverHD/TopbarPlus/blob/664958f0c74b9932bf50a866f245ebdb25c61f1a/LICENSE",
+  "sourceCommit": "664958f0c74b9932bf50a866f245ebdb25c61f1a",
+  "sourceTree": "https://github.com/1ForeverHD/TopbarPlus/tree/664958f0c74b9932bf50a866f245ebdb25c61f1a",
+  "notice": "3 capítulos editoriais em português com autoria, licença e revisão da fonte em cada nota. Conteúdo somente textual; não é um vault publicado pelo autor original, não instala ferramentas e não teve playtest no Studio.",
+  "licenseSha256": "949088be9299064e44db620904c1c28b4b8cfb859825a8dd6d2f2782dc19cf24",
+  "sourceLicenseEvidence": [
+    "https://github.com/1ForeverHD/TopbarPlus/blob/664958f0c74b9932bf50a866f245ebdb25c61f1a/LICENSE",
+    "https://github.com/1ForeverHD/TopbarPlus/blob/664958f0c74b9932bf50a866f245ebdb25c61f1a/README.md"
+  ],
+  "sourceNoteCount": 3,
+  "documentFileCount": 5,
+  "accessoryFiles": 3,
+  "fileCount": 6,
+  "totalBytes": 26772,
+  "isTextOnly": true,
+  "draftVerificationZipSha256": "61855e6f0ce1f278c7efcebd04e93d2c0e2a493a88ce752cdfa96124d52b8fc7",
+  "draftVerificationZipBytes": 11896,
+  "notes": [
+    {
+      "path": "01 Navegação/foco-nao-e-acao.md",
+      "section": "01 Navegação",
+      "title": "O ícone está em foco ou a tela já foi aberta?",
+      "author": "Ben Horton (ForeverHD), HD Admin e colaboradores do TopbarPlus",
+      "license": "MPL-2.0 + crédito TopbarPlus",
+      "licenseEvidence": "https://github.com/1ForeverHD/TopbarPlus/blob/664958f0c74b9932bf50a866f245ebdb25c61f1a/LICENSE",
+      "sourceUrl": "https://github.com/1ForeverHD/TopbarPlus/blob/664958f0c74b9932bf50a866f245ebdb25c61f1a/docs/index.md",
+      "sourceCommit": "664958f0c74b9932bf50a866f245ebdb25c61f1a",
+      "sourceBlobGitSha": "6de164bd1e418c3d378ffdf1ac0070dea648a9fa",
+      "sourceSha256": "4c6249c401d452c4186a75524df3d490173f2be69889bb79a9ab6601ed471372",
+      "sha256": "109e9ad7c5f0563ae2a611636f77dd1c8e4b3f54cf0ed76609c4e5c77cce33f4",
+      "bytes": 2177,
+      "contentKind": "editorial-adaptation-of-author-documentation",
+      "language": "pt-BR",
+      "selectedSections": [
+        "States",
+        "About"
+      ]
+    },
+    {
+      "path": "01 Navegação/estreitamento-do-hud.md",
+      "section": "01 Navegação",
+      "title": "Que atalhos continuam encontráveis com a tela estreita?",
+      "author": "Ben Horton (ForeverHD), HD Admin e colaboradores do TopbarPlus",
+      "license": "MPL-2.0 + crédito TopbarPlus",
+      "licenseEvidence": "https://github.com/1ForeverHD/TopbarPlus/blob/664958f0c74b9932bf50a866f245ebdb25c61f1a/LICENSE",
+      "sourceUrl": "https://github.com/1ForeverHD/TopbarPlus/blob/664958f0c74b9932bf50a866f245ebdb25c61f1a/docs/features.md",
+      "sourceCommit": "664958f0c74b9932bf50a866f245ebdb25c61f1a",
+      "sourceBlobGitSha": "3214556641533043fac1bf924a38cd9a369898c8",
+      "sourceSha256": "a7836d8185d2d2d0b9cf6069c269ac023cffd3001dcd8ca13b344b82dc22876c",
+      "sha256": "96ca851daa4184a6e373b7f300fca2e0468798f6bd7cbc1dc81bc8a289f1972f",
+      "bytes": 2285,
+      "contentKind": "editorial-adaptation-of-author-documentation",
+      "language": "pt-BR",
+      "selectedSections": [
+        "Overflows",
+        "Gamepad & Console Support"
+      ]
+    },
+    {
+      "path": "02 Sobreposição/escopo-da-barra.md",
+      "section": "02 Sobreposição",
+      "title": "Esconder atalhos próprios não esconde a interface do Roblox",
+      "author": "Ben Horton (ForeverHD), HD Admin e colaboradores do TopbarPlus",
+      "license": "MPL-2.0 + crédito TopbarPlus",
+      "licenseEvidence": "https://github.com/1ForeverHD/TopbarPlus/blob/664958f0c74b9932bf50a866f245ebdb25c61f1a/LICENSE",
+      "sourceUrl": "https://github.com/1ForeverHD/TopbarPlus/blob/664958f0c74b9932bf50a866f245ebdb25c61f1a/docs/api.md",
+      "sourceCommit": "664958f0c74b9932bf50a866f245ebdb25c61f1a",
+      "sourceBlobGitSha": "399dd7b4071efd17707e41b85538b6bc4d5ad2e4",
+      "sourceSha256": "1de3d17b3e8c86568dfb628097e286dc4a82a4650ab18c123297b95dff81c0dc",
+      "sha256": "702e40fcd17e12ebf873c4b470b9962ce363021f70db7380bdd9ed8a64cd54a1",
+      "bytes": 2344,
+      "contentKind": "editorial-adaptation-of-author-documentation",
+      "language": "pt-BR",
+      "selectedSections": [
+        "setTopbarEnabled",
+        "setEnabled"
+      ]
+    }
+  ]
+}

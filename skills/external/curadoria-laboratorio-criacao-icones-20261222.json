@@ -1,0 +1,62 @@
+{
+  "catalogProfiles": [
+    {
+      "slug": "creatordocs-icone-conceito-svg-png-studio",
+      "kind": "skill",
+      "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/production/publishing/experience-icons.md",
+      "sourceRevision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+      "files": {
+        "SKILL.md": "2e3117c7e3330f1e816189bd906a765385071fa2e17c1730504ebf72d1e692c0",
+        "SOURCE.md": "bdabb97942e7e8614cd84dabc9ef10e5ba3f636b82c86ed78551bb4a11421471",
+        "LICENSE.txt": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+      }
+    },
+    {
+      "slug": "creatordocs-revisor-icone-padronizacao-e-leitura",
+      "kind": "agent",
+      "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/ui/labels.md",
+      "sourceRevision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+      "files": {
+        "AGENT.md": "45ef88200da16f5ae4554e52a05f72c83457b8258ee23f0ab01aa6110b583e01",
+        "SOURCE.md": "bdabb97942e7e8614cd84dabc9ef10e5ba3f636b82c86ed78551bb4a11421471",
+        "LICENSE.txt": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+      }
+    }
+  ],
+  "vault": "laboratorio-de-icones-roblox-studio",
+  "sourceNotes": [
+    {
+      "path": "01 Uso e conceito/Brief do glifo e da capa.md",
+      "title": "Brief do glifo e da capa",
+      "author": "Roforge / Roblox Creator Documentation Contributors",
+      "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/production/publishing/experience-icons.md",
+      "sourceCommit": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+      "license": "CC-BY-4.0",
+      "sha256": "328795c057c01e09876cb3416319f04947fa152e2b702baf6c4cf1efe8c578c4"
+    },
+    {
+      "path": "02 Vetor e imagem/Do SVG mestre ao PNG no Studio.md",
+      "title": "Do SVG mestre ao PNG no Studio",
+      "author": "Roforge / Roblox Creator Documentation Contributors",
+      "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/studio/importer.md",
+      "sourceCommit": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+      "license": "CC-BY-4.0",
+      "sha256": "677d75c5671b81bf9d5c870e33b6726d1c8ab13169e1c37888adcbed121cf222"
+    },
+    {
+      "path": "03 Validacao/Leitura em tamanho real e checklist.md",
+      "title": "Leitura em tamanho real e checklist",
+      "author": "Roforge / Roblox Creator Documentation Contributors",
+      "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/ui/labels.md",
+      "sourceCommit": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+      "license": "CC-BY-4.0",
+      "sha256": "54f6bc325f3d311fa8cdddd2b322d5dfca77bd9e3c2699524ff9136219f88115"
+    }
+  ],
+  "otherReferences": [
+    "https://inkscape.org/learn/tutorials/",
+    "https://help.figma.com/hc/pt-br/articles/13402894554519-Formatos-e-configura%C3%A7%C3%B5es-de-exporta%C3%A7%C3%A3o",
+    "https://github.com/CManReal/laurel",
+    "https://github.com/zhsj0089944/roblox-free-assets.skill/blob/f48d055028a1e98a0f2dd919822e54980e08dde0/SKILL.md"
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "schemaVersion": 1,
+  "source": {
+    "author": "ACTG",
+    "sourceUrl": "https://actg.itch.io/australasian-swamphen",
+    "archiveName": "australasian_swamphen.zip",
+    "package": {
+      "sha256": "c6f117366a8029e4d55dd5db8a436099d4e66d8ff894dd42aee0fd744a0bf61f",
+      "bytes": 73031
+    },
+    "originalGlb": {
+      "member": "australasian_swamphen/glb/australasian_swamphen.glb",
+      "sha256": "1828a285fa78dc939fbbaaf2f8ea1bca25d25f9ecf98a63d09305a5531832c9c",
+      "bytes": 91680
+    },
+    "originalTexture": {
+      "member": "australasian_swamphen/texture/australasian_swamphen.png",
+      "sha256": "d4ef02a5e17519c49a2d291fba44f8dd4f9e9d09675b4c5243d17649d739d6a7",
+      "bytes": 1704
+    },
+    "license": {
+      "id": "CC0-1.0",
+      "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "member": "australasian_swamphen/license/license.txt",
+      "sha256": "a19d58aaab15c4d0019e569d1c073d1b5286fdd37dbeee7a58a7d1ae76045ae1",
+      "bytes": 7167
+    },
+    "sourceTool": "Blockbench 5.1.6",
+    "creatorAiDisclosure": "No generative AI was used"
+  },
+  "inventory": {
+    "baseline": "f87f8b5de5adc0e729c29f2c491cb5499c913e43",
+    "catalogRecords": 2988,
+    "animationRows": 279,
+    "priorManifestCount": 195,
+    "priorRelatedSlugs": [
+      "openpixel-tucano-voo",
+      "pixel-frog-mov-ave-aterrissagem",
+      "mesh2motion-ave-ciclo-voo",
+      "gobkit-criatura-flamingo",
+      "gobkit-criatura-hummingbird"
+    ],
+    "diversity": "Comparadas as famílias de ave existentes: os ciclos de tucano e ave aterrissando são 2D; Mesh2Motion entrega outro rig e movimento, e os dois pássaros Gobkit têm geometria e clipes próprios. Não são estes movimentos autorais de ACTG. Sem auditoria perceptual de todos os bytes históricos.",
+    "grouping": "Uma família pelo mesmo rig e autor. Três comportamentos entregues sem multiplicar poses, ciclos ou geometrias. Filhote semelhante excluído."
+  },
+  "porter": "Roforge",
+  "studioTested": false,
+  "validatedIn": "Blender 4.3.2 offline",
+  "integration": "Rig rígido convertido em pele esquelética para FBX; posição, atlas UV e três movimentos preservados. Não é R6/R15. Cuboides da fonte são fechados mas se tocam em algumas arestas. Sem teste no Studio.",
+  "items": [
+    {
+      "slug": "actg-pukeko-adulto-animado",
+      "download": {
+        "url": "/assets/files/actg-pukeko-cc0/pukeko-ciclos.zip",
+        "sha256": "1b706ed5b93b6513f31818c98b89ef91094d4afbd7134929778bd09a43ee250b",
+        "bytes": 161647
+      },
+      "preview": {
+        "url": "/assets/files/actg-pukeko-cc0/pukeko.png",
+        "sha256": "df84e556ada6fcf9885805a2e1ba2a4a3d8a653e80bfb5503b7d7fb05d438abe",
+        "bytes": 23538
+      },
+      "fbxs": {
+        "pukeko-fly.fbx": {
+          "sha256": "4bccb8a8eaa13e75e449fa57c6010e35141f6e6ce587c9b4335f43711f94c9b8",
+          "bytes": 192076
+        },
+        "pukeko-walk.fbx": {
+          "sha256": "0bf99112d0b09007fe05819eccd8291f00bd2f72e2fd697d6edd865f9e1da1b4",
+          "bytes": 205196
+        },
+        "pukeko-pose.fbx": {
+          "sha256": "adb5c895d530dcbba9187701282b20358fa8d1e150751f961e3732ab15a7ba73",
+          "bytes": 247596
+        }
+      },
+      "validation": {
+        "fly": {
+          "fps": 24,
+          "frames": 39,
+          "durationSeconds": 1.5833333333333333,
+          "poseSamples": 39,
+          "normalizedSurfaceDistanceOriginalVsRebind": 1.6964351560374719e-07,
+          "normalizedSurfaceDistanceOriginalVsReimport": 2.141852376604768e-07,
+          "normalizedMotionExcursion": 0.18853810035417232,
+          "weights": 1,
+          "bones": 16,
+          "root": "RobloxRoot",
+          "topology": {
+            "triangles": 264,
+            "openOrOverlappingEdges": 10,
+            "orientationMismatch": 0,
+            "volume": 0.07373046960090807,
+            "minFaceArea": 0.0019531245343386572,
+            "sourceClosedCuboids": 22
+          },
+          "textureEmbedded": true
+        },
+        "walk": {
+          "fps": 24,
+          "frames": 49,
+          "durationSeconds": 2.0,
+          "poseSamples": 49,
+          "normalizedSurfaceDistanceOriginalVsRebind": 1.4004910703996535e-07,
+          "normalizedSurfaceDistanceOriginalVsReimport": 2.5939334592595207e-07,
+          "normalizedMotionExcursion": 0.2085361654384198,
+          "weights": 1,
+          "bones": 16,
+          "root": "RobloxRoot",
+          "topology": {
+            "triangles": 264,
+            "openOrOverlappingEdges": 10,
+            "orientationMismatch": 0,
+            "volume": 0.07373046960090807,
+            "minFaceArea": 0.0019531245343386572,
+            "sourceClosedCuboids": 22
+          },
+          "textureEmbedded": true
+        },
+        "pose": {
+          "fps": 24,
+          "frames": 97,
+          "durationSeconds": 4.0,
+          "poseSamples": 97,
+          "normalizedSurfaceDistanceOriginalVsRebind": 1.3704027346064209e-07,
+          "normalizedSurfaceDistanceOriginalVsReimport": 1.7868379496804988e-07,
+          "normalizedMotionExcursion": 0.04522827049433666,
+          "weights": 1,
+          "bones": 16,
+          "root": "RobloxRoot",
+          "topology": {
+            "triangles": 264,
+            "openOrOverlappingEdges": 10,
+            "orientationMismatch": 0,
+            "volume": 0.07373046960090807,
+            "minFaceArea": 0.0019531245343386572,
+            "sourceClosedCuboids": 22
+          },
+          "textureEmbedded": true
+        }
+      }
+    }
+  ]
+}

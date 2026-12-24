@@ -1,0 +1,669 @@
+{
+  "schemaVersion": 1,
+  "comparisonHead": "086c01ec5b4e34eda838cbdac1975e73c01320b6",
+  "sources": {
+    "factory": {
+      "author": "Kenney",
+      "sourcePage": "https://opengameart.org/content/factory-kit",
+      "officialSite": "https://kenney.nl/assets/factory-kit",
+      "distribution": "https://opengameart.org/sites/default/files/kenney_factory-kit_3.0.zip",
+      "zipBytes": 4511890,
+      "zipSha256": "7e31fb2308e90304672bd15cd18fa9d9f02c03731a8cbc57a8e3e1c181dfb0a7",
+      "licenseSha256": "61e86565dd297e143ad631594980eda0a17fc81a4cd7c6d71acf2f5e0cad30b6",
+      "pageRecordSha256": "63c46d5e16a0ae642b9fb2709f54871b9fb8beecd9cdde67a8ba3c0848227e67"
+    },
+    "nature": {
+      "author": "flo-bit",
+      "sourcePage": "https://github.com/flo-bit/low-poly-asset-packs/tree/61bbdb032e079c7276a6558cbedc3ef1ea8b1575/nature-pack",
+      "revision": "61bbdb032e079c7276a6558cbedc3ef1ea8b1575",
+      "licenseSource": "https://github.com/flo-bit/low-poly-asset-packs/blob/61bbdb032e079c7276a6558cbedc3ef1ea8b1575/nature-pack/Readme.md",
+      "licenseSha256": "482f3804540ed0d3b78410371772495639c5de042ea321be5b6b90c2cb68d78b"
+    },
+    "retro": {
+      "author": "Animimo Studios",
+      "sourcePage": "https://animimostudios.itch.io/psx-electronics-asset-pack-free",
+      "archiveSource": "PSX Electronics Asset Pack.zip",
+      "zipBytes": 2283693,
+      "zipSha256": "3a4dfa0710ecc5967a22ec5ffe16cedc8b0b5c0dd341085d44e77ccc13704abb",
+      "licensePageSha256": "ea7852aef8afa41e3b4f1745b8a1c720c937e3be0a70f29e2027d418454a430a"
+    }
+  },
+  "packs": [
+    {
+      "path": "public/assets/files/acervos-industria-natureza-retro-cc0/industria.zip",
+      "bytes": 201817,
+      "sha256": "934972515bb3591efd9153adff10799429918c1fdf7af07390ab0390487c21a6",
+      "models": 12
+    },
+    {
+      "path": "public/assets/files/acervos-industria-natureza-retro-cc0/natureza.zip",
+      "bytes": 95359,
+      "sha256": "687b52ceb0cdcb5dddaaf72f02a865fcd03e90b1364c0313ae20c74aaa15e4f8",
+      "models": 7
+    },
+    {
+      "path": "public/assets/files/acervos-industria-natureza-retro-cc0/eletronicos.zip",
+      "bytes": 194346,
+      "sha256": "f8451c4341c26534a208594aef3152115bf22867d048dc7fda0764617ebda2cc",
+      "models": 2
+    }
+  ],
+  "items": [
+    {
+      "slug": "ludico-factory-botao-pressao",
+      "title": "Botão redondo de chão",
+      "role": "interface física",
+      "author": "Kenney",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "group": "factory",
+      "sourceUrl": "https://opengameart.org/content/factory-kit",
+      "sourceAsset": "Models/GLB format/button-floor-round.glb",
+      "sourceSha256": "154e93fa4613e5fcec4c0c4804ff3d0e4422b638385e1b9e08a6c39b9cd5fd5f",
+      "geometrySha256": "f9f70aa3f618a9fd54d7fb9126552d2888e14e8e1e2f8ff8f8efa75dd8d7c996",
+      "normalizedShapeSha256": "01ca79b99f0df0580d7258dd46a7ba62627a5c825cccf12ad07ebfcc64ad06c5",
+      "triangleCount": 92,
+      "textureMaps": [
+        {
+          "name": "colormap",
+          "deliveredSha256": "35d7bd6900dde0208429eeaec87fa17fbf024ed59f3f4eab54bc92802eba9dd7"
+        }
+      ],
+      "change": "Atlas colormap original incorporado sem recompressão; malha, transformações e materiais preservados. Somente pose estática; os clipes originais não estão ativos.",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/acervos-industria-natureza-retro-cc0/industria.zip",
+        "offset": 62,
+        "compressed": 13327,
+        "method": 8,
+        "bytes": 25772,
+        "sha256": "8a7a6e35f3365e17778de41274b33a093b49714a37a9e8ec1de089f1636063e7"
+      }
+    },
+    {
+      "slug": "ludico-factory-passarela-curva",
+      "title": "Curva de passarela elevada",
+      "role": "circulação",
+      "author": "Kenney",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "group": "factory",
+      "sourceUrl": "https://opengameart.org/content/factory-kit",
+      "sourceAsset": "Models/GLB format/catwalk-corner.glb",
+      "sourceSha256": "aa797b48556a723f96c415c8608a2ededd0d1a4bdce735231047cde8762b7de1",
+      "geometrySha256": "bd57b0d8411eac663da31da28474c5be9bb6b2d4a9e19819e5f9f7c5e076c3e5",
+      "normalizedShapeSha256": "338c09b751bb1a5e79d779840c51f24dd138ee1db553a75af06910140f17e17f",
+      "triangleCount": 486,
+      "textureMaps": [
+        {
+          "name": "colormap",
+          "deliveredSha256": "35d7bd6900dde0208429eeaec87fa17fbf024ed59f3f4eab54bc92802eba9dd7"
+        }
+      ],
+      "change": "Atlas colormap original incorporado sem recompressão; malha, transformações e materiais preservados.",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/acervos-industria-natureza-retro-cc0/industria.zip",
+        "offset": 13453,
+        "compressed": 25783,
+        "method": 8,
+        "bytes": 61764,
+        "sha256": "dbd8dd7e759c321cea4befa4d6c83c0208081925a87d6695b16d8f39ea9b3bbc"
+      }
+    },
+    {
+      "slug": "ludico-factory-engrenagem",
+      "title": "Engrenagem industrial com cubo",
+      "role": "transmissão mecânica",
+      "author": "Kenney",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "group": "factory",
+      "sourceUrl": "https://opengameart.org/content/factory-kit",
+      "sourceAsset": "Models/GLB format/cog-e.glb",
+      "sourceSha256": "24f9fb331e6547f21aae5cbc644f1be69f4cdff9fffc10b582b09d3c6c9d1692",
+      "geometrySha256": "4e75b0800cade19f3e072f0daac0150b2db9124fbd48aff5e586ef6b0bafb732",
+      "normalizedShapeSha256": "5f4aeeb482a046aa0da240aa5c2b577c45d4d442d20f0ca1f5ab2ab8ba3992be",
+      "triangleCount": 224,
+      "textureMaps": [
+        {
+          "name": "colormap",
+          "deliveredSha256": "35d7bd6900dde0208429eeaec87fa17fbf024ed59f3f4eab54bc92802eba9dd7"
+        }
+      ],
+      "change": "Atlas colormap original incorporado sem recompressão; malha, transformações e materiais preservados.",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/acervos-industria-natureza-retro-cc0/industria.zip",
+        "offset": 39295,
+        "compressed": 14482,
+        "method": 8,
+        "bytes": 31296,
+        "sha256": "de32dc0f66c7c8049d6f7f9fc247caefa11ba63db89844305953b13836239e2f"
+      }
+    },
+    {
+      "slug": "ludico-factory-esteira-divisoria",
+      "title": "Esteira transportadora com junção em T",
+      "role": "logística",
+      "author": "Kenney",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "group": "factory",
+      "sourceUrl": "https://opengameart.org/content/factory-kit",
+      "sourceAsset": "Models/GLB format/conveyor-junction-t.glb",
+      "sourceSha256": "a640c87707f17ddf49179f7dc00fc3621f84bb751bf0bfea90e537c153606ed3",
+      "geometrySha256": "0ff777f819cb49a9d2ddc1ecf065edfa3cf6c31f06b6452e6236da3e5f430e86",
+      "normalizedShapeSha256": "4f41a262dc0620ae4f2b276ba57f08c612cc27c08f1927ebd6748f57d93742fe",
+      "triangleCount": 120,
+      "textureMaps": [
+        {
+          "name": "colormap",
+          "deliveredSha256": "35d7bd6900dde0208429eeaec87fa17fbf024ed59f3f4eab54bc92802eba9dd7"
+        }
+      ],
+      "change": "Atlas colormap original incorporado sem recompressão; malha, transformações e materiais preservados.",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/acervos-industria-natureza-retro-cc0/industria.zip",
+        "offset": 53843,
+        "compressed": 13837,
+        "method": 8,
+        "bytes": 24448,
+        "sha256": "0a0240a7c96042f980b35fb58a7f3a07ef7fde9ae3d9ece12fd8a5202c4b6e8f"
+      }
+    },
+    {
+      "slug": "ludico-factory-ponte-guindaste",
+      "title": "Guindaste de produção com braço separado",
+      "role": "movimentação de carga",
+      "author": "Kenney",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "group": "factory",
+      "sourceUrl": "https://opengameart.org/content/factory-kit",
+      "sourceAsset": "Models/GLB format/crane.glb",
+      "sourceSha256": "ceaf20fb976ce0415d2b3d40e723b6ad377845818fa4fa68b55434108b1a6880",
+      "geometrySha256": "f89ce3862cb4aa5ef2b4bb98d8e6fd794e207372c3818ec1830f35e0f9557aff",
+      "normalizedShapeSha256": "8bad830d65a264aeda412bf784ffd3c58c87852444b74e748fa238eb959912cd",
+      "triangleCount": 564,
+      "textureMaps": [
+        {
+          "name": "colormap",
+          "deliveredSha256": "35d7bd6900dde0208429eeaec87fa17fbf024ed59f3f4eab54bc92802eba9dd7"
+        }
+      ],
+      "change": "Atlas colormap original incorporado sem recompressão; malha, transformações e materiais preservados.",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/acervos-industria-natureza-retro-cc0/industria.zip",
+        "offset": 67744,
+        "compressed": 19853,
+        "method": 8,
+        "bytes": 65552,
+        "sha256": "67b871b7bd00051f46a0121bab429db3e97b63c5fdee2f994e90d0fe22ea0842"
+      }
+    },
+    {
+      "slug": "ludico-factory-funil-producao",
+      "title": "Funil industrial de alimentação",
+      "role": "processamento",
+      "author": "Kenney",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "group": "factory",
+      "sourceUrl": "https://opengameart.org/content/factory-kit",
+      "sourceAsset": "Models/GLB format/hopper-round.glb",
+      "sourceSha256": "8d4a49f1608b0cdb33d4506bed0ca0648df31437ae2b488a418fa15e5a65b278",
+      "geometrySha256": "2548dc90bfa6a2b3d328cd1410a1bce76e5572970c2436ed7bd4952346d24413",
+      "normalizedShapeSha256": "efa346571129331e4f23a4701d4e277351cec2f042d06dd3917f72ce6c3b2cf2",
+      "triangleCount": 144,
+      "textureMaps": [
+        {
+          "name": "colormap",
+          "deliveredSha256": "35d7bd6900dde0208429eeaec87fa17fbf024ed59f3f4eab54bc92802eba9dd7"
+        }
+      ],
+      "change": "Atlas colormap original incorporado sem recompressão; malha, transformações e materiais preservados.",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/acervos-industria-natureza-retro-cc0/industria.zip",
+        "offset": 87660,
+        "compressed": 13876,
+        "method": 8,
+        "bytes": 25860,
+        "sha256": "cd85cc9fad169484f9835a7f4e33d9f82bf6cb67542acd77a230e8ffb9b8377c"
+      }
+    },
+    {
+      "slug": "ludico-factory-alavanca-controle",
+      "title": "Alavanca de comando com base",
+      "role": "controle",
+      "author": "Kenney",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "group": "factory",
+      "sourceUrl": "https://opengameart.org/content/factory-kit",
+      "sourceAsset": "Models/GLB format/lever-single.glb",
+      "sourceSha256": "d7056a698ecb46c972d51848a77c8a9aca86f085cc5800347fce1c19c6c59477",
+      "geometrySha256": "bd25601264d1943f6220846c066ce9bdb6bef3dce0c94aef061c3f3805165195",
+      "normalizedShapeSha256": "80c165df9443ac49300067b8b4722154bca617d31e43fa688330779379cba766",
+      "triangleCount": 102,
+      "textureMaps": [
+        {
+          "name": "colormap",
+          "deliveredSha256": "35d7bd6900dde0208429eeaec87fa17fbf024ed59f3f4eab54bc92802eba9dd7"
+        }
+      ],
+      "change": "Atlas colormap original incorporado sem recompressão; malha, transformações e materiais preservados. Somente pose estática; os clipes originais não estão ativos.",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/acervos-industria-natureza-retro-cc0/industria.zip",
+        "offset": 101602,
+        "compressed": 14159,
+        "method": 8,
+        "bytes": 28648,
+        "sha256": "3ecb9f9e6f1731b91a7fdbe6ed182256ee006e6ba05825004fb40a2d4a2f96ab"
+      }
+    },
+    {
+      "slug": "ludico-factory-modulo-blindado",
+      "title": "Estação industrial carenada",
+      "role": "produção",
+      "author": "Kenney",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "group": "factory",
+      "sourceUrl": "https://opengameart.org/content/factory-kit",
+      "sourceAsset": "Models/GLB format/machine-fortified.glb",
+      "sourceSha256": "0907f6616f49bbdaa20241ac4b568b780f30352f204851c53568b8e7df59b528",
+      "geometrySha256": "4bbe2688df6add53d8e343be9dbbdfd430b1fd767352935677364fc5b7c0372b",
+      "normalizedShapeSha256": "3506557997bf67fd86211f7bb31ce09249482efa782114a3a02c5eae4af2b639",
+      "triangleCount": 320,
+      "textureMaps": [
+        {
+          "name": "colormap",
+          "deliveredSha256": "35d7bd6900dde0208429eeaec87fa17fbf024ed59f3f4eab54bc92802eba9dd7"
+        }
+      ],
+      "change": "Atlas colormap original incorporado sem recompressão; malha, transformações e materiais preservados.",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/acervos-industria-natureza-retro-cc0/industria.zip",
+        "offset": 115825,
+        "compressed": 16421,
+        "method": 8,
+        "bytes": 41988,
+        "sha256": "31f7adfe14d1001201fe7458b9c9f5e02d72acf62db8082ba7bacc06ea3c1aaa"
+      }
+    },
+    {
+      "slug": "ludico-factory-tubo-valvula",
+      "title": "Trecho de tubo de vidro com válvula",
+      "role": "tubulação",
+      "author": "Kenney",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "group": "factory",
+      "sourceUrl": "https://opengameart.org/content/factory-kit",
+      "sourceAsset": "Models/GLB format/pipe-glass-large-valve.glb",
+      "sourceSha256": "13d2c9d0b3b0253c2019556c1cb16eb85d045ac0f09b268df75dc7761f768da3",
+      "geometrySha256": "193c87c047f80fe1376e6dbe10107d2ec9771eb696d013c14297c0ee69b6c754",
+      "normalizedShapeSha256": "eada1eeedfa37cc58377bf838fbbeb95819ef781192fe0c331db6960e479cfd6",
+      "triangleCount": 416,
+      "textureMaps": [
+        {
+          "name": "colormap",
+          "deliveredSha256": "35d7bd6900dde0208429eeaec87fa17fbf024ed59f3f4eab54bc92802eba9dd7"
+        }
+      ],
+      "change": "Atlas colormap original incorporado sem recompressão; malha, transformações e materiais preservados.",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/acervos-industria-natureza-retro-cc0/industria.zip",
+        "offset": 132307,
+        "compressed": 19042,
+        "method": 8,
+        "bytes": 51872,
+        "sha256": "d2f0b2ad77751356de2ebf4f4589d65562db0c47ae9fd19b8650adb31a54bd2b"
+      }
+    },
+    {
+      "slug": "ludico-factory-pistao",
+      "title": "Pistão cilíndrico em peças",
+      "role": "atuação",
+      "author": "Kenney",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "group": "factory",
+      "sourceUrl": "https://opengameart.org/content/factory-kit",
+      "sourceAsset": "Models/GLB format/piston-round.glb",
+      "sourceSha256": "cd67c755d4ea6f53b5a5583447f45e9abb5d87f344d9f053820d1b09d719fcdd",
+      "geometrySha256": "83800b731c5eb74540b2918b0922ac41fbf37aeba218dcebf8bbb67a25ab107e",
+      "normalizedShapeSha256": "d291d58f5299e994e6d55a4cabfc9d697d2f97dbb7ded73ac5a2e2b40209af18",
+      "triangleCount": 276,
+      "textureMaps": [
+        {
+          "name": "colormap",
+          "deliveredSha256": "35d7bd6900dde0208429eeaec87fa17fbf024ed59f3f4eab54bc92802eba9dd7"
+        }
+      ],
+      "change": "Atlas colormap original incorporado sem recompressão; malha, transformações e materiais preservados. Somente pose estática; os clipes originais não estão ativos.",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/acervos-industria-natureza-retro-cc0/industria.zip",
+        "offset": 151404,
+        "compressed": 17871,
+        "method": 8,
+        "bytes": 47968,
+        "sha256": "77be197f5cb0173008a39f60b3a2bbfc80159b6dd99bb1b44e11602b5b6677f9"
+      }
+    },
+    {
+      "slug": "ludico-factory-braco-robo",
+      "title": "Braço robótico com garra segmentada",
+      "role": "robótica",
+      "author": "Kenney",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "group": "factory",
+      "sourceUrl": "https://opengameart.org/content/factory-kit",
+      "sourceAsset": "Models/GLB format/robot-arm-a.glb",
+      "sourceSha256": "ad3f766791adadd1cfb5ccc27d2b2ac8787848282f2a15b3c407f350dc281b68",
+      "geometrySha256": "6b216d67ee9c4aea55eb1f4c53efd33bb10472ff0f2129d4d723d2f817eda9c2",
+      "normalizedShapeSha256": "e0dc8d78b7aa469f685eb6d54fd311d13173ab6581978cc2ceda2a6a35c641b7",
+      "triangleCount": 472,
+      "textureMaps": [
+        {
+          "name": "colormap",
+          "deliveredSha256": "35d7bd6900dde0208429eeaec87fa17fbf024ed59f3f4eab54bc92802eba9dd7"
+        }
+      ],
+      "change": "Atlas colormap original incorporado sem recompressão; malha, transformações e materiais preservados.",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/acervos-industria-natureza-retro-cc0/industria.zip",
+        "offset": 169334,
+        "compressed": 16709,
+        "method": 8,
+        "bytes": 62724,
+        "sha256": "a56a7c39ba9c6107e81803ba68cf546b101ee2eb52016c649657cbf01f70c8af"
+      }
+    },
+    {
+      "slug": "ludico-factory-portal-leitura",
+      "title": "Portal de leitura sobre esteira",
+      "role": "inspeção",
+      "author": "Kenney",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "group": "factory",
+      "sourceUrl": "https://opengameart.org/content/factory-kit",
+      "sourceAsset": "Models/GLB format/scanner-high.glb",
+      "sourceSha256": "b71d8ab86fe1a12542eac14e4185e17babf15ac086c3343acf8600a080ed985a",
+      "geometrySha256": "43883ece973b45ebc632ffa545279b0d04c3cdcb86e6e227e79d259b4e43048d",
+      "normalizedShapeSha256": "75afc5c03e93488ac249193395d18312bed29ce8e2923514f50e4afb3cc9e12b",
+      "triangleCount": 240,
+      "textureMaps": [
+        {
+          "name": "colormap",
+          "deliveredSha256": "35d7bd6900dde0208429eeaec87fa17fbf024ed59f3f4eab54bc92802eba9dd7"
+        }
+      ],
+      "change": "Atlas colormap original incorporado sem recompressão; malha, transformações e materiais preservados.",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/acervos-industria-natureza-retro-cc0/industria.zip",
+        "offset": 186106,
+        "compressed": 14751,
+        "method": 8,
+        "bytes": 33816,
+        "sha256": "94dfc301d9ee2e1e16e1ea44dafe10a9f402f5ee82add15be4a1e855bdcd1eee"
+      }
+    },
+    {
+      "slug": "ludico-nature-arbusto-frutifero",
+      "title": "Arbusto de frutos arredondados",
+      "role": "mata",
+      "author": "flo-bit",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "group": "nature",
+      "sourceUrl": "https://github.com/flo-bit/low-poly-asset-packs/blob/61bbdb032e079c7276a6558cbedc3ef1ea8b1575/nature-pack/glb/bush_berries_1.glb",
+      "sourceAsset": "nature-pack/glb/bush_berries_1.glb",
+      "sourceSha256": "d1a393139557ac229b48a66ea0c2516d2dbec8d7638a35959f3ddeef3a628d23",
+      "geometrySha256": "893ed2be99bba52f5caa34228baa4c179f71a432266ab1fe9a0498eb9822c97e",
+      "normalizedShapeSha256": "95913bbb1a97ff7cd313102af5c48919e035212aa61eed8dd87cd31da248d3c8",
+      "triangleCount": 428,
+      "textureMaps": [],
+      "change": "Acrescentados somente os metadados de autoria/licença.",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/acervos-industria-natureza-retro-cc0/natureza.zip",
+        "offset": 65,
+        "compressed": 11068,
+        "method": 8,
+        "bytes": 36156,
+        "sha256": "4c9b1c4d78bb3bd174d389b1dc3d480bbeab74e73ca54c124e18ec134ab19f79"
+      }
+    },
+    {
+      "slug": "ludico-nature-nuvem-estilizada",
+      "title": "Nuvem 3D estilizada",
+      "role": "céu",
+      "author": "flo-bit",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "group": "nature",
+      "sourceUrl": "https://github.com/flo-bit/low-poly-asset-packs/blob/61bbdb032e079c7276a6558cbedc3ef1ea8b1575/nature-pack/glb/cloud_2.glb",
+      "sourceAsset": "nature-pack/glb/cloud_2.glb",
+      "sourceSha256": "c74d0847ca6feb1cc94c451b00d23aa7fec8a790f0df777ad39743623cc818a7",
+      "geometrySha256": "6cdf34e9c8f496f8243564810d722daf15bf9f97c39f8bfaecf55f5dca467235",
+      "normalizedShapeSha256": "edd20ef509ee3377f0a212fed04c06f8e7c9adcf48b6463e8c3fd0697ad9ba1a",
+      "triangleCount": 1360,
+      "textureMaps": [],
+      "change": "Acrescentados somente os metadados de autoria/licença.",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/acervos-industria-natureza-retro-cc0/natureza.zip",
+        "offset": 11197,
+        "compressed": 41051,
+        "method": 8,
+        "bytes": 140052,
+        "sha256": "091171c576d0a69712aab3694d3f70fe55b0a24a0d75337f864b72067feb674e"
+      }
+    },
+    {
+      "slug": "ludico-nature-flor-silvestre",
+      "title": "Flor de campo com caule e pétalas",
+      "role": "prado",
+      "author": "flo-bit",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "group": "nature",
+      "sourceUrl": "https://github.com/flo-bit/low-poly-asset-packs/blob/61bbdb032e079c7276a6558cbedc3ef1ea8b1575/nature-pack/glb/flower_2.glb",
+      "sourceAsset": "nature-pack/glb/flower_2.glb",
+      "sourceSha256": "835386dfe3eed796760e3ba2769fdfe8723be98ef983e9b39b88b277821e8a66",
+      "geometrySha256": "4d5556085fc2aa58f324511557ff6c6017a18436356e9c241e04f26fe6cf96a3",
+      "normalizedShapeSha256": "c63dcc2d91af25cb860c5d7b7bd431fe18a65abf02ba2315e7078b98ee86c16a",
+      "triangleCount": 528,
+      "textureMaps": [],
+      "change": "Acrescentados somente os metadados de autoria/licença.",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/acervos-industria-natureza-retro-cc0/natureza.zip",
+        "offset": 52310,
+        "compressed": 10996,
+        "method": 8,
+        "bytes": 37324,
+        "sha256": "e17a9048e9d0215d91efeb58e6254f0d1077973ea34fe325fca82385564f7efe"
+      }
+    },
+    {
+      "slug": "ludico-nature-touceira",
+      "title": "Touceira de folhas em fita",
+      "role": "sub-bosque",
+      "author": "flo-bit",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "group": "nature",
+      "sourceUrl": "https://github.com/flo-bit/low-poly-asset-packs/blob/61bbdb032e079c7276a6558cbedc3ef1ea8b1575/nature-pack/glb/grass_3.glb",
+      "sourceAsset": "nature-pack/glb/grass_3.glb",
+      "sourceSha256": "34dd8426fb2a2db80b579a858765af361ae1e3990d1841996c3cf9b715020872",
+      "geometrySha256": "d58a6e40ee66e4f930f7a2ffa2ed347a0f4f151a25629070e2c48ec9acfc55cc",
+      "normalizedShapeSha256": "052d48051b7e062a3b16cfdc49a2890778cf71a1d4435466f5a8857e46bae08d",
+      "triangleCount": 216,
+      "textureMaps": [],
+      "change": "Acrescentados somente os metadados de autoria/licença.",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/acervos-industria-natureza-retro-cc0/natureza.zip",
+        "offset": 63362,
+        "compressed": 7390,
+        "method": 8,
+        "bytes": 23760,
+        "sha256": "bdb74c6261ac211d1e2deb6413851cb0abb28a96bd0c04c3c06a16a72397d9fd"
+      }
+    },
+    {
+      "slug": "ludico-nature-grupo-cogumelos",
+      "title": "Agrupamento de cogumelos de floresta",
+      "role": "solo úmido",
+      "author": "flo-bit",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "group": "nature",
+      "sourceUrl": "https://github.com/flo-bit/low-poly-asset-packs/blob/61bbdb032e079c7276a6558cbedc3ef1ea8b1575/nature-pack/glb/mushroom_group_1.glb",
+      "sourceAsset": "nature-pack/glb/mushroom_group_1.glb",
+      "sourceSha256": "9e90b1e7d1a9d8a703dcc0bf2221f3f207f19bb1456ab4a31f3db2e01b8c6e40",
+      "geometrySha256": "add5c73e90067835deff903f851b4f9c6e53070ce8c115bec9810d6d9de1be74",
+      "normalizedShapeSha256": "22810f2355d17a16ecfde55048c773946727b1f4d6865c79b6f058b3f8857999",
+      "triangleCount": 272,
+      "textureMaps": [],
+      "change": "Acrescentados somente os metadados de autoria/licença.",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/acervos-industria-natureza-retro-cc0/natureza.zip",
+        "offset": 70815,
+        "compressed": 8069,
+        "method": 8,
+        "bytes": 25624,
+        "sha256": "9846f49193474649594deac30c86507245597b9b98d0ba0ba4a60e4d31860855"
+      }
+    },
+    {
+      "slug": "ludico-nature-planta-folhagem",
+      "title": "Planta baixa com folhagem aberta",
+      "role": "vegetação baixa",
+      "author": "flo-bit",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "group": "nature",
+      "sourceUrl": "https://github.com/flo-bit/low-poly-asset-packs/blob/61bbdb032e079c7276a6558cbedc3ef1ea8b1575/nature-pack/glb/plant_3.glb",
+      "sourceAsset": "nature-pack/glb/plant_3.glb",
+      "sourceSha256": "303b938025493a3b905d26c0a4863d6d49c4342aee8ac52f79e4abc3a800368b",
+      "geometrySha256": "6bc82824dc396ae64ddb64c75a2566a4da02b1a3a7d1e46c895277ad92baf3ba",
+      "normalizedShapeSha256": "522df270dd75d7f595cf8cdf9f628b1a799e68244cc180fb724b3548c8cd8ea4",
+      "triangleCount": 378,
+      "textureMaps": [],
+      "change": "Acrescentados somente os metadados de autoria/licença.",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/acervos-industria-natureza-retro-cc0/natureza.zip",
+        "offset": 78947,
+        "compressed": 12110,
+        "method": 8,
+        "bytes": 40092,
+        "sha256": "402f772286436b51d654728b5c53dd7099302c7c3d428e63817733b65adab496"
+      }
+    },
+    {
+      "slug": "ludico-nature-toco-cortado",
+      "title": "Toco cortado para trilha",
+      "role": "clareira",
+      "author": "flo-bit",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "group": "nature",
+      "sourceUrl": "https://github.com/flo-bit/low-poly-asset-packs/blob/61bbdb032e079c7276a6558cbedc3ef1ea8b1575/nature-pack/glb/tree_stump_1.glb",
+      "sourceAsset": "nature-pack/glb/tree_stump_1.glb",
+      "sourceSha256": "fce5bd3046596fe6f54f7d55328dbe47eafea9ba83d1dddc2b7d93f1f01da781",
+      "geometrySha256": "6f5161711aa3e597447cd91cd80813d333d72f9e9c42ba7ff440c530bba32117",
+      "normalizedShapeSha256": "1f49a2a102db90adc16f2ae09e3f5fce40038ddc273c399bb7aa0ac4bc3b89de",
+      "triangleCount": 80,
+      "textureMaps": [],
+      "change": "Acrescentados somente os metadados de autoria/licença.",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/acervos-industria-natureza-retro-cc0/natureza.zip",
+        "offset": 91117,
+        "compressed": 3675,
+        "method": 8,
+        "bytes": 10660,
+        "sha256": "445283e9d910d66fc041e59fbd5b693b1a9a3f9a24523c40a8bafc559c2e2232"
+      }
+    },
+    {
+      "slug": "ludico-retro-radio-portatil",
+      "title": "Rádio portátil retrô com mostrador",
+      "role": "eletrônicos retrô",
+      "author": "Animimo Studios",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "group": "retro",
+      "sourceUrl": "https://animimostudios.itch.io/psx-electronics-asset-pack-free",
+      "sourceAsset": "PSX Electronics Asset Pack.glb#node=7",
+      "sourceSha256": "d7324ed46344bc712c95a4a79a8c43e7030e4e3b83b8f78058a4932b20ad035c",
+      "geometrySha256": "d799849edcc3fa13cff5274ac177e09c6f2dd3d30fc5428746861bc95db9f6f6",
+      "normalizedShapeSha256": "e6bf7fe745578e596e234be31475ab7f0eaa012014ccb5b948451db6b49b9ff8",
+      "triangleCount": 82,
+      "textureMaps": [
+        {
+          "name": "PSX Radio Atlas",
+          "deliveredSha256": "e15812ee92ad23ff1c1671012a084ee665e13902fd09751f72f9f65613c1dada"
+        }
+      ],
+      "change": "Objeto extraído da cena de demonstração, recentrado, com escala, malha e texturas originais.",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/acervos-industria-natureza-retro-cc0/eletronicos.zip",
+        "offset": 61,
+        "compressed": 81808,
+        "method": 8,
+        "bytes": 86832,
+        "sha256": "7272edace2027372d3de879c7d656c6b38ef41d4311bc0d11ff52a18fb2d10cf"
+      }
+    },
+    {
+      "slug": "ludico-retro-fita-vhs",
+      "title": "Fita VHS com carretéis e etiqueta neutra",
+      "role": "mídia retrô",
+      "author": "Animimo Studios",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "group": "retro",
+      "sourceUrl": "https://animimostudios.itch.io/psx-electronics-asset-pack-free",
+      "sourceAsset": "PSX Electronics Asset Pack.glb#node=4",
+      "sourceSha256": "d7324ed46344bc712c95a4a79a8c43e7030e4e3b83b8f78058a4932b20ad035c",
+      "geometrySha256": "c759a7e04651b6dcf7bf418b6c90931113fe0a2f88c036d4ae265c10d9a838e1",
+      "normalizedShapeSha256": "88d786c94a453ae7fca81c556620bc0335e303740c846f97b80c7bc2d3ca9c22",
+      "triangleCount": 112,
+      "textureMaps": [
+        {
+          "name": "VHS Atlas",
+          "deliveredSha256": "9ce172084bf9ef220a64d58a762f47b44d90580bed14b430bf5fc4fa8acbc052"
+        }
+      ],
+      "change": "Objeto extraído da cena de demonstração, recentrado, com escala, malha e texturas originais.",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/acervos-industria-natureza-retro-cc0/eletronicos.zip",
+        "offset": 81924,
+        "compressed": 112252,
+        "method": 8,
+        "bytes": 117932,
+        "sha256": "b4a167e3eaba7f13cefd2f5211a7d83374846bb6ec2719f9d1ad29559cdc4051"
+      }
+    }
+  ]
+}

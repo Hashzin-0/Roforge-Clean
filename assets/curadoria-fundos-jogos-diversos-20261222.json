@@ -1,0 +1,1355 @@
+{
+  "schemaVersion": 1,
+  "sourcePinnedCommit": "e8674a03ab4456802f71f848c4df79eccca23f7a",
+  "packs": [
+    {
+      "path": "public/assets/files/fundos-jogos-sparklin-gameart-vircon/cenas.zip",
+      "sha256": "d9b74d3cebb907c704955db5f2c3d55aa6d08dbe1df312b7eca70a8f5d2d87a3",
+      "bytes": 762170
+    }
+  ],
+  "items": [
+    {
+      "slug": "sparklin-fundo-dirigivel-art-deco",
+      "category": "banners",
+      "title": "Dirigível sobre cidade Art Déco",
+      "theme": "cidade industrial",
+      "author": "Pixel-boy / Sparklin Labs",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://github.com/sparklinlabs/superpowers-asset-packs/blob/e8674a03ab4456802f71f848c4df79eccca23f7a/LICENSE.txt",
+      "sourceUrl": "https://github.com/sparklinlabs/superpowers-asset-packs/blob/e8674a03ab4456802f71f848c4df79eccca23f7a/backgrounds/backgrounds/6.png",
+      "sourceGroup": "sparklin",
+      "width": 137,
+      "height": 89,
+      "member": "sparklin-fundo-dirigivel-art-deco.zip",
+      "bytes": 20560,
+      "sha256": "df21e8c43d976718a3bcdd4726176abffad673364600cf5242c78dd569227e0e",
+      "previewSha256": "5831117ea9399634dfd810c738e4bca0d23ccd190c58a9ca6d91cfd597c1cc47",
+      "originalSources": [
+        {
+          "path": "backgrounds/backgrounds/6.png",
+          "bytes": 6839,
+          "sha256": "5831117ea9399634dfd810c738e4bca0d23ccd190c58a9ca6d91cfd597c1cc47",
+          "gitBlob": "30c3d51b3d1990294208a4abb9b03887afd5afe4",
+          "url": "https://github.com/sparklinlabs/superpowers-asset-packs/blob/e8674a03ab4456802f71f848c4df79eccca23f7a/backgrounds/backgrounds/6.png"
+        },
+        {
+          "path": "backgrounds/layers/14.png",
+          "bytes": 3768,
+          "sha256": "dab879810f9f6f065fde717a0e35cf6e469645379f7f18674f64430fc3e388c2",
+          "gitBlob": "fd8e3469d3d498c1d3bf3d680caa0fd2aa9c4411",
+          "url": "https://github.com/sparklinlabs/superpowers-asset-packs/blob/e8674a03ab4456802f71f848c4df79eccca23f7a/backgrounds/layers/14.png"
+        },
+        {
+          "path": "backgrounds/layers/15.png",
+          "bytes": 6553,
+          "sha256": "8e80195678e1d14e2473cbcd4b7ceb758c4a83219e0d16c67ac7e1fe69e7cda9",
+          "gitBlob": "6e3ee07e5751b4eca8cfa416c2e80d935efd83d8",
+          "url": "https://github.com/sparklinlabs/superpowers-asset-packs/blob/e8674a03ab4456802f71f848c4df79eccca23f7a/backgrounds/layers/15.png"
+        }
+      ],
+      "layerCount": 2,
+      "layerEvidence": "Ordem Camada-01 ao topo numérico, do fundo para a frente; composição RGBA idêntica ao PNG original no commit fixado.",
+      "memberSha256": {
+        "Cena.png": "5831117ea9399634dfd810c738e4bca0d23ccd190c58a9ca6d91cfd597c1cc47",
+        "Camada-01.png": "dab879810f9f6f065fde717a0e35cf6e469645379f7f18674f64430fc3e388c2",
+        "Camada-02.png": "8e80195678e1d14e2473cbcd4b7ceb758c4a83219e0d16c67ac7e1fe69e7cda9",
+        "LICENSE.txt": "36ffd9dc085d529a7e60e1276d73ae5a030b020313e6c5408593a6ae2af39673",
+        "ORIGEM-E-USO.md": "d1a8eb113e3fe530b82d1198187bd8117e23bd8d33864ffcbf2580789988cbf8"
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/fundos-jogos-sparklin-gameart-vircon/cenas.zip",
+        "offset": 67,
+        "compressed": 20560,
+        "method": 0,
+        "bytes": 20560,
+        "sha256": "df21e8c43d976718a3bcdd4726176abffad673364600cf5242c78dd569227e0e"
+      }
+    },
+    {
+      "slug": "sparklin-fundo-piramides-planicie",
+      "category": "banners",
+      "title": "Pirâmides na planície arenosa",
+      "theme": "arqueologia",
+      "author": "Pixel-boy / Sparklin Labs",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://github.com/sparklinlabs/superpowers-asset-packs/blob/e8674a03ab4456802f71f848c4df79eccca23f7a/LICENSE.txt",
+      "sourceUrl": "https://github.com/sparklinlabs/superpowers-asset-packs/blob/e8674a03ab4456802f71f848c4df79eccca23f7a/backgrounds/backgrounds/9.png",
+      "sourceGroup": "sparklin",
+      "width": 137,
+      "height": 89,
+      "member": "sparklin-fundo-piramides-planicie.zip",
+      "bytes": 17834,
+      "sha256": "3c7006f1d07f34f8adcef5cabdfea10bda79680a9033f21df6b88056b088c044",
+      "previewSha256": "6e5d6e683c7c86b0f4b7d0f8717cecae34b734c7fe7987a6604221e47a1a1301",
+      "originalSources": [
+        {
+          "path": "backgrounds/backgrounds/9.png",
+          "bytes": 4132,
+          "sha256": "6e5d6e683c7c86b0f4b7d0f8717cecae34b734c7fe7987a6604221e47a1a1301",
+          "gitBlob": "1133aa6772e538844eee94f38d3baf1c3471b035",
+          "url": "https://github.com/sparklinlabs/superpowers-asset-packs/blob/e8674a03ab4456802f71f848c4df79eccca23f7a/backgrounds/backgrounds/9.png"
+        },
+        {
+          "path": "backgrounds/layers/24.png",
+          "bytes": 3407,
+          "sha256": "9749dfae5b39bf82ae906924dc1d4cd0d10326c03839cf9a09b72ae2c90e5381",
+          "gitBlob": "5885cc058cc21ae9cb26f2722aae3f5ea02f1af2",
+          "url": "https://github.com/sparklinlabs/superpowers-asset-packs/blob/e8674a03ab4456802f71f848c4df79eccca23f7a/backgrounds/layers/24.png"
+        },
+        {
+          "path": "backgrounds/layers/25.png",
+          "bytes": 3288,
+          "sha256": "16ab047f03290cf6fbfe1d5ad4a7e8b1e8163e6ac294dbf66a0b8553d343f8bc",
+          "gitBlob": "60496f37e5ca7b1d2076bb51b02385e1e1773786",
+          "url": "https://github.com/sparklinlabs/superpowers-asset-packs/blob/e8674a03ab4456802f71f848c4df79eccca23f7a/backgrounds/layers/25.png"
+        },
+        {
+          "path": "backgrounds/layers/26.png",
+          "bytes": 3590,
+          "sha256": "2ecd5af29836e54ae38e9792a053127fc0c7156615d26c80d9adb339b7682ae8",
+          "gitBlob": "6b071c1cd210b4010f6a1fc4458c6977bb40515b",
+          "url": "https://github.com/sparklinlabs/superpowers-asset-packs/blob/e8674a03ab4456802f71f848c4df79eccca23f7a/backgrounds/layers/26.png"
+        }
+      ],
+      "layerCount": 3,
+      "layerEvidence": "Ordem Camada-01 ao topo numérico, do fundo para a frente; composição RGBA idêntica ao PNG original no commit fixado.",
+      "memberSha256": {
+        "Cena.png": "6e5d6e683c7c86b0f4b7d0f8717cecae34b734c7fe7987a6604221e47a1a1301",
+        "Camada-01.png": "9749dfae5b39bf82ae906924dc1d4cd0d10326c03839cf9a09b72ae2c90e5381",
+        "Camada-02.png": "16ab047f03290cf6fbfe1d5ad4a7e8b1e8163e6ac294dbf66a0b8553d343f8bc",
+        "Camada-03.png": "2ecd5af29836e54ae38e9792a053127fc0c7156615d26c80d9adb339b7682ae8",
+        "LICENSE.txt": "36ffd9dc085d529a7e60e1276d73ae5a030b020313e6c5408593a6ae2af39673",
+        "ORIGEM-E-USO.md": "894534c7c1a9c77cca73b683d4a597095b2be02523916cce0051e2ac15b11eb9"
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/fundos-jogos-sparklin-gameart-vircon/cenas.zip",
+        "offset": 20694,
+        "compressed": 17834,
+        "method": 0,
+        "bytes": 17834,
+        "sha256": "3c7006f1d07f34f8adcef5cabdfea10bda79680a9033f21df6b88056b088c044"
+      }
+    },
+    {
+      "slug": "sparklin-fundo-ilhas-flutuantes",
+      "category": "banners",
+      "title": "Ilhas flutuantes entre nuvens",
+      "theme": "fantasia aérea",
+      "author": "Pixel-boy / Sparklin Labs",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://github.com/sparklinlabs/superpowers-asset-packs/blob/e8674a03ab4456802f71f848c4df79eccca23f7a/LICENSE.txt",
+      "sourceUrl": "https://github.com/sparklinlabs/superpowers-asset-packs/blob/e8674a03ab4456802f71f848c4df79eccca23f7a/backgrounds/backgrounds/15.png",
+      "sourceGroup": "sparklin",
+      "width": 137,
+      "height": 89,
+      "member": "sparklin-fundo-ilhas-flutuantes.png",
+      "bytes": 5794,
+      "sha256": "9148ce791f314ed3958470fdea5272afa2f7a699361a87a44dd902acb3138931",
+      "previewSha256": "9148ce791f314ed3958470fdea5272afa2f7a699361a87a44dd902acb3138931",
+      "originalSources": [
+        {
+          "path": "backgrounds/backgrounds/15.png",
+          "bytes": 5794,
+          "sha256": "9148ce791f314ed3958470fdea5272afa2f7a699361a87a44dd902acb3138931",
+          "gitBlob": "8587db2022494f76bb40c2a022940c1a3920000d",
+          "url": "https://github.com/sparklinlabs/superpowers-asset-packs/blob/e8674a03ab4456802f71f848c4df79eccca23f7a/backgrounds/backgrounds/15.png"
+        }
+      ],
+      "layerCount": 0,
+      "layerEvidence": "PNG original com a composição pronta; não emparelhamos camadas sem validar os pixels.",
+      "memberSha256": {},
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/fundos-jogos-sparklin-gameart-vircon/cenas.zip",
+        "offset": 38593,
+        "compressed": 5794,
+        "method": 0,
+        "bytes": 5794,
+        "sha256": "9148ce791f314ed3958470fdea5272afa2f7a699361a87a44dd902acb3138931"
+      }
+    },
+    {
+      "slug": "sparklin-fundo-colunata-dourada",
+      "category": "banners",
+      "title": "Colunata dourada nas montanhas",
+      "theme": "arquitetura clássica",
+      "author": "Pixel-boy / Sparklin Labs",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://github.com/sparklinlabs/superpowers-asset-packs/blob/e8674a03ab4456802f71f848c4df79eccca23f7a/LICENSE.txt",
+      "sourceUrl": "https://github.com/sparklinlabs/superpowers-asset-packs/blob/e8674a03ab4456802f71f848c4df79eccca23f7a/backgrounds/backgrounds/16.png",
+      "sourceGroup": "sparklin",
+      "width": 137,
+      "height": 89,
+      "member": "sparklin-fundo-colunata-dourada.zip",
+      "bytes": 23294,
+      "sha256": "71bf438189f78913e7d97335e8973b04fff4abe395e2b7d3adb75025e12827f2",
+      "previewSha256": "898aea6179ababc05044fcecddb14c26b48a3766f229224bcb8eb1e40fae0fdc",
+      "originalSources": [
+        {
+          "path": "backgrounds/backgrounds/16.png",
+          "bytes": 4903,
+          "sha256": "898aea6179ababc05044fcecddb14c26b48a3766f229224bcb8eb1e40fae0fdc",
+          "gitBlob": "87dc54ae1925831536f2226040488a85672faa63",
+          "url": "https://github.com/sparklinlabs/superpowers-asset-packs/blob/e8674a03ab4456802f71f848c4df79eccca23f7a/backgrounds/backgrounds/16.png"
+        },
+        {
+          "path": "backgrounds/layers/40.png",
+          "bytes": 3278,
+          "sha256": "c3e26aa0f95b8a956c15219ab64cdb4c6479f6c527dfd6d0b85dd465840840a4",
+          "gitBlob": "e77c1399c34b873b130b578a495fbc0591c4aa49",
+          "url": "https://github.com/sparklinlabs/superpowers-asset-packs/blob/e8674a03ab4456802f71f848c4df79eccca23f7a/backgrounds/layers/40.png"
+        },
+        {
+          "path": "backgrounds/layers/41.png",
+          "bytes": 4357,
+          "sha256": "ce0dd07d17dced447d3046c2ec60c2b7de94ec6dfabfeed5288bc31de381da05",
+          "gitBlob": "59af32b659d1e53f85b6d862dff10f88132d243a",
+          "url": "https://github.com/sparklinlabs/superpowers-asset-packs/blob/e8674a03ab4456802f71f848c4df79eccca23f7a/backgrounds/layers/41.png"
+        },
+        {
+          "path": "backgrounds/layers/42.png",
+          "bytes": 3716,
+          "sha256": "7ebb76f50b904d5e27e03452bbc01673332da02c3de3b86e69afb2cd7059b974",
+          "gitBlob": "8d69ae6b6033701f3b0f2524be66a4c3f34680b0",
+          "url": "https://github.com/sparklinlabs/superpowers-asset-packs/blob/e8674a03ab4456802f71f848c4df79eccca23f7a/backgrounds/layers/42.png"
+        },
+        {
+          "path": "backgrounds/layers/43.png",
+          "bytes": 3577,
+          "sha256": "7eb0c43985a8a889bb5c232b184e0ef0c336b29990632d505ecdd3ed55ec9fb0",
+          "gitBlob": "831a2e77e32e69983ccbae41025314f88057f240",
+          "url": "https://github.com/sparklinlabs/superpowers-asset-packs/blob/e8674a03ab4456802f71f848c4df79eccca23f7a/backgrounds/layers/43.png"
+        }
+      ],
+      "layerCount": 4,
+      "layerEvidence": "Ordem Camada-01 ao topo numérico, do fundo para a frente; composição RGBA idêntica ao PNG original no commit fixado.",
+      "memberSha256": {
+        "Cena.png": "898aea6179ababc05044fcecddb14c26b48a3766f229224bcb8eb1e40fae0fdc",
+        "Camada-01.png": "c3e26aa0f95b8a956c15219ab64cdb4c6479f6c527dfd6d0b85dd465840840a4",
+        "Camada-02.png": "ce0dd07d17dced447d3046c2ec60c2b7de94ec6dfabfeed5288bc31de381da05",
+        "Camada-03.png": "7ebb76f50b904d5e27e03452bbc01673332da02c3de3b86e69afb2cd7059b974",
+        "Camada-04.png": "7eb0c43985a8a889bb5c232b184e0ef0c336b29990632d505ecdd3ed55ec9fb0",
+        "LICENSE.txt": "36ffd9dc085d529a7e60e1276d73ae5a030b020313e6c5408593a6ae2af39673",
+        "ORIGEM-E-USO.md": "b9b490b8b0f162d1edc1f58bb5975a46f73ef8f6403ddeb313be8aa054ce5535"
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/fundos-jogos-sparklin-gameart-vircon/cenas.zip",
+        "offset": 44452,
+        "compressed": 23294,
+        "method": 0,
+        "bytes": 23294,
+        "sha256": "71bf438189f78913e7d97335e8973b04fff4abe395e2b7d3adb75025e12827f2"
+      }
+    },
+    {
+      "slug": "sparklin-fundo-ponte-orbital-violeta",
+      "category": "banners",
+      "title": "Ponte orbital violeta",
+      "theme": "ficção científica",
+      "author": "Pixel-boy / Sparklin Labs",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://github.com/sparklinlabs/superpowers-asset-packs/blob/e8674a03ab4456802f71f848c4df79eccca23f7a/LICENSE.txt",
+      "sourceUrl": "https://github.com/sparklinlabs/superpowers-asset-packs/blob/e8674a03ab4456802f71f848c4df79eccca23f7a/backgrounds/backgrounds/17.png",
+      "sourceGroup": "sparklin",
+      "width": 137,
+      "height": 89,
+      "member": "sparklin-fundo-ponte-orbital-violeta.zip",
+      "bytes": 19798,
+      "sha256": "a1e61549620c4a5a842f2303fe249def64f55b2413acef0ea42a00c623a6ee42",
+      "previewSha256": "6d0314bc73c5ec5e4e7fabcbbb8d331eea985fd7be5375fb7e0df4170de5c6b4",
+      "originalSources": [
+        {
+          "path": "backgrounds/backgrounds/17.png",
+          "bytes": 4976,
+          "sha256": "6d0314bc73c5ec5e4e7fabcbbb8d331eea985fd7be5375fb7e0df4170de5c6b4",
+          "gitBlob": "3bafe2ac73e4907e7f760776bfb17058f0132a4c",
+          "url": "https://github.com/sparklinlabs/superpowers-asset-packs/blob/e8674a03ab4456802f71f848c4df79eccca23f7a/backgrounds/backgrounds/17.png"
+        },
+        {
+          "path": "backgrounds/layers/44.png",
+          "bytes": 3778,
+          "sha256": "1b58046cbec32165792b2c270eafdd559a582945f8809445f5416785b02fbb9b",
+          "gitBlob": "90d3886693b7d47fab7a739be96faf075d573b42",
+          "url": "https://github.com/sparklinlabs/superpowers-asset-packs/blob/e8674a03ab4456802f71f848c4df79eccca23f7a/backgrounds/layers/44.png"
+        },
+        {
+          "path": "backgrounds/layers/45.png",
+          "bytes": 4158,
+          "sha256": "6b2c52fe2b37744327411f69738c41b39b56f5b5231adbeeadbe07197d10f072",
+          "gitBlob": "4464a4e2973b1f813b21134401cbb110cfb9bb91",
+          "url": "https://github.com/sparklinlabs/superpowers-asset-packs/blob/e8674a03ab4456802f71f848c4df79eccca23f7a/backgrounds/layers/45.png"
+        },
+        {
+          "path": "backgrounds/layers/46.png",
+          "bytes": 3432,
+          "sha256": "1ccaa109284dcb71eac02f9883a4bd58974e1503462808a7b49da4c6c7760d8c",
+          "gitBlob": "a3a5fa3dab5f0a448bc7175444690b3eb965d296",
+          "url": "https://github.com/sparklinlabs/superpowers-asset-packs/blob/e8674a03ab4456802f71f848c4df79eccca23f7a/backgrounds/layers/46.png"
+        }
+      ],
+      "layerCount": 3,
+      "layerEvidence": "Ordem Camada-01 ao topo numérico, do fundo para a frente; composição RGBA idêntica ao PNG original no commit fixado.",
+      "memberSha256": {
+        "Cena.png": "6d0314bc73c5ec5e4e7fabcbbb8d331eea985fd7be5375fb7e0df4170de5c6b4",
+        "Camada-01.png": "1b58046cbec32165792b2c270eafdd559a582945f8809445f5416785b02fbb9b",
+        "Camada-02.png": "6b2c52fe2b37744327411f69738c41b39b56f5b5231adbeeadbe07197d10f072",
+        "Camada-03.png": "1ccaa109284dcb71eac02f9883a4bd58974e1503462808a7b49da4c6c7760d8c",
+        "LICENSE.txt": "36ffd9dc085d529a7e60e1276d73ae5a030b020313e6c5408593a6ae2af39673",
+        "ORIGEM-E-USO.md": "5222d73b3f3b0007f30be4849a230b5f465de760e712df69d576c4714829d1ec"
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/fundos-jogos-sparklin-gameart-vircon/cenas.zip",
+        "offset": 67816,
+        "compressed": 19798,
+        "method": 0,
+        "bytes": 19798,
+        "sha256": "a1e61549620c4a5a842f2303fe249def64f55b2413acef0ea42a00c623a6ee42"
+      }
+    },
+    {
+      "slug": "sparklin-fundo-canion-cactos",
+      "category": "banners",
+      "title": "Cânion vermelho com cactos",
+      "theme": "mesas rochosas",
+      "author": "Pixel-boy / Sparklin Labs",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://github.com/sparklinlabs/superpowers-asset-packs/blob/e8674a03ab4456802f71f848c4df79eccca23f7a/LICENSE.txt",
+      "sourceUrl": "https://github.com/sparklinlabs/superpowers-asset-packs/blob/e8674a03ab4456802f71f848c4df79eccca23f7a/backgrounds/backgrounds/18.png",
+      "sourceGroup": "sparklin",
+      "width": 137,
+      "height": 89,
+      "member": "sparklin-fundo-canion-cactos.png",
+      "bytes": 5151,
+      "sha256": "0a4c6093ab6e120340fbfca3416e96244b2380e3f82f330a03de9f67fbffe6b4",
+      "previewSha256": "0a4c6093ab6e120340fbfca3416e96244b2380e3f82f330a03de9f67fbffe6b4",
+      "originalSources": [
+        {
+          "path": "backgrounds/backgrounds/18.png",
+          "bytes": 5151,
+          "sha256": "0a4c6093ab6e120340fbfca3416e96244b2380e3f82f330a03de9f67fbffe6b4",
+          "gitBlob": "60b90c027b986638a3e5b602ad53568bab7b364f",
+          "url": "https://github.com/sparklinlabs/superpowers-asset-packs/blob/e8674a03ab4456802f71f848c4df79eccca23f7a/backgrounds/backgrounds/18.png"
+        }
+      ],
+      "layerCount": 0,
+      "layerEvidence": "PNG original com a composição pronta; não emparelhamos camadas sem validar os pixels.",
+      "memberSha256": {},
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/fundos-jogos-sparklin-gameart-vircon/cenas.zip",
+        "offset": 87676,
+        "compressed": 5151,
+        "method": 0,
+        "bytes": 5151,
+        "sha256": "0a4c6093ab6e120340fbfca3416e96244b2380e3f82f330a03de9f67fbffe6b4"
+      }
+    },
+    {
+      "slug": "sparklin-fundo-bosque-paredoes",
+      "category": "banners",
+      "title": "Bosque entre paredões altos",
+      "theme": "mata fechada",
+      "author": "Pixel-boy / Sparklin Labs",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://github.com/sparklinlabs/superpowers-asset-packs/blob/e8674a03ab4456802f71f848c4df79eccca23f7a/LICENSE.txt",
+      "sourceUrl": "https://github.com/sparklinlabs/superpowers-asset-packs/blob/e8674a03ab4456802f71f848c4df79eccca23f7a/backgrounds/backgrounds/20.png",
+      "sourceGroup": "sparklin",
+      "width": 137,
+      "height": 89,
+      "member": "sparklin-fundo-bosque-paredoes.zip",
+      "bytes": 17592,
+      "sha256": "e868dd2073f43cd66f1587927065c40775b9e2772ebbd4b3d9a1846ae798cbac",
+      "previewSha256": "c9ec79ce54965c2ac828a85f385e30abb9e0cd2b6ff30739e8b54a62c700d006",
+      "originalSources": [
+        {
+          "path": "backgrounds/backgrounds/20.png",
+          "bytes": 5352,
+          "sha256": "c9ec79ce54965c2ac828a85f385e30abb9e0cd2b6ff30739e8b54a62c700d006",
+          "gitBlob": "2142e3d204b11fc21818503b28e22bd88f23fb35",
+          "url": "https://github.com/sparklinlabs/superpowers-asset-packs/blob/e8674a03ab4456802f71f848c4df79eccca23f7a/backgrounds/backgrounds/20.png"
+        },
+        {
+          "path": "backgrounds/layers/53.png",
+          "bytes": 4385,
+          "sha256": "28b915b38bfad48bc740c7b99ae9e8eef2b09d118e88ab96a22b4c31b0c18f3f",
+          "gitBlob": "c2bd9ca14bd00244219a87251cb4a2f05d31223e",
+          "url": "https://github.com/sparklinlabs/superpowers-asset-packs/blob/e8674a03ab4456802f71f848c4df79eccca23f7a/backgrounds/layers/53.png"
+        },
+        {
+          "path": "backgrounds/layers/54.png",
+          "bytes": 4479,
+          "sha256": "0e236ae079a872d83a91cc63610dfc31fbf500c67f4a9847692e9881ab88802f",
+          "gitBlob": "6361364c1b169fa17f615e3763b4d31a636c946d",
+          "url": "https://github.com/sparklinlabs/superpowers-asset-packs/blob/e8674a03ab4456802f71f848c4df79eccca23f7a/backgrounds/layers/54.png"
+        }
+      ],
+      "layerCount": 2,
+      "layerEvidence": "Ordem Camada-01 ao topo numérico, do fundo para a frente; composição RGBA idêntica ao PNG original no commit fixado.",
+      "memberSha256": {
+        "Cena.png": "c9ec79ce54965c2ac828a85f385e30abb9e0cd2b6ff30739e8b54a62c700d006",
+        "Camada-01.png": "28b915b38bfad48bc740c7b99ae9e8eef2b09d118e88ab96a22b4c31b0c18f3f",
+        "Camada-02.png": "0e236ae079a872d83a91cc63610dfc31fbf500c67f4a9847692e9881ab88802f",
+        "LICENSE.txt": "36ffd9dc085d529a7e60e1276d73ae5a030b020313e6c5408593a6ae2af39673",
+        "ORIGEM-E-USO.md": "22bdef02d9cb56d67b564a306a876e8e92951fff51dda46ef708ca5a8dc7e1e7"
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/fundos-jogos-sparklin-gameart-vircon/cenas.zip",
+        "offset": 92891,
+        "compressed": 17592,
+        "method": 0,
+        "bytes": 17592,
+        "sha256": "e868dd2073f43cd66f1587927065c40775b9e2772ebbd4b3d9a1846ae798cbac"
+      }
+    },
+    {
+      "slug": "sparklin-fundo-aldeia-domos-luminosos",
+      "category": "banners",
+      "title": "Aldeia de domos luminosos",
+      "theme": "fantasia arquitetônica",
+      "author": "Pixel-boy / Sparklin Labs",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://github.com/sparklinlabs/superpowers-asset-packs/blob/e8674a03ab4456802f71f848c4df79eccca23f7a/LICENSE.txt",
+      "sourceUrl": "https://github.com/sparklinlabs/superpowers-asset-packs/blob/e8674a03ab4456802f71f848c4df79eccca23f7a/backgrounds/backgrounds/21.png",
+      "sourceGroup": "sparklin",
+      "width": 137,
+      "height": 89,
+      "member": "sparklin-fundo-aldeia-domos-luminosos.zip",
+      "bytes": 19530,
+      "sha256": "7b9ce6f3175681e28c76931ca4d9643040bf671ae0f58de8c65efc361df85e47",
+      "previewSha256": "e93eb1c613c8ee266b3e7119a050c29404e1966d6b91bb596306ad9d5e03e745",
+      "originalSources": [
+        {
+          "path": "backgrounds/backgrounds/21.png",
+          "bytes": 4750,
+          "sha256": "e93eb1c613c8ee266b3e7119a050c29404e1966d6b91bb596306ad9d5e03e745",
+          "gitBlob": "8a4db8fa88132227a838093565d677f46bc5bd27",
+          "url": "https://github.com/sparklinlabs/superpowers-asset-packs/blob/e8674a03ab4456802f71f848c4df79eccca23f7a/backgrounds/backgrounds/21.png"
+        },
+        {
+          "path": "backgrounds/layers/55.png",
+          "bytes": 3615,
+          "sha256": "202e736c1379fbb956ef69b384b6054a91f28ff576590105adc5108c1952393f",
+          "gitBlob": "c5f019c292e4c1592e50f470bfb81a0fdec707cb",
+          "url": "https://github.com/sparklinlabs/superpowers-asset-packs/blob/e8674a03ab4456802f71f848c4df79eccca23f7a/backgrounds/layers/55.png"
+        },
+        {
+          "path": "backgrounds/layers/56.png",
+          "bytes": 4277,
+          "sha256": "35f58ee366632b4f3897e4f9f389b05378a265515ee2c52f7b089df951696cac",
+          "gitBlob": "d598173c6f3a8bc387511a9336373f6396834dd1",
+          "url": "https://github.com/sparklinlabs/superpowers-asset-packs/blob/e8674a03ab4456802f71f848c4df79eccca23f7a/backgrounds/layers/56.png"
+        },
+        {
+          "path": "backgrounds/layers/57.png",
+          "bytes": 3449,
+          "sha256": "92dee97f9462be4def4fa7a5f8a584c498b650ad94b127dd7949eaeb1eb05678",
+          "gitBlob": "fb5629a16098edac1f46178feb836de7546d9f85",
+          "url": "https://github.com/sparklinlabs/superpowers-asset-packs/blob/e8674a03ab4456802f71f848c4df79eccca23f7a/backgrounds/layers/57.png"
+        }
+      ],
+      "layerCount": 3,
+      "layerEvidence": "Ordem Camada-01 ao topo numérico, do fundo para a frente; composição RGBA idêntica ao PNG original no commit fixado.",
+      "memberSha256": {
+        "Cena.png": "e93eb1c613c8ee266b3e7119a050c29404e1966d6b91bb596306ad9d5e03e745",
+        "Camada-01.png": "202e736c1379fbb956ef69b384b6054a91f28ff576590105adc5108c1952393f",
+        "Camada-02.png": "35f58ee366632b4f3897e4f9f389b05378a265515ee2c52f7b089df951696cac",
+        "Camada-03.png": "92dee97f9462be4def4fa7a5f8a584c498b650ad94b127dd7949eaeb1eb05678",
+        "LICENSE.txt": "36ffd9dc085d529a7e60e1276d73ae5a030b020313e6c5408593a6ae2af39673",
+        "ORIGEM-E-USO.md": "dc25b8ff7eef70ea61fda13e6a514861aa54a5748df1284e747bbf9167ec871f"
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/fundos-jogos-sparklin-gameart-vircon/cenas.zip",
+        "offset": 110554,
+        "compressed": 19530,
+        "method": 0,
+        "bytes": 19530,
+        "sha256": "7b9ce6f3175681e28c76931ca4d9643040bf671ae0f58de8c65efc361df85e47"
+      }
+    },
+    {
+      "slug": "sparklin-fundo-areal-submerso",
+      "category": "banners",
+      "title": "Areal submerso iluminado",
+      "theme": "vida marinha",
+      "author": "Pixel-boy / Sparklin Labs",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://github.com/sparklinlabs/superpowers-asset-packs/blob/e8674a03ab4456802f71f848c4df79eccca23f7a/LICENSE.txt",
+      "sourceUrl": "https://github.com/sparklinlabs/superpowers-asset-packs/blob/e8674a03ab4456802f71f848c4df79eccca23f7a/backgrounds/backgrounds/22.png",
+      "sourceGroup": "sparklin",
+      "width": 137,
+      "height": 89,
+      "member": "sparklin-fundo-areal-submerso.zip",
+      "bytes": 20146,
+      "sha256": "a466f2fbf641d3f2018350c977ddaae7ba9e715f71faa5a2862c01625bfaf898",
+      "previewSha256": "49d1632ffea253e2fd0a2b6bf2297ce3baa00cbd8198ef7b8020e6ec2b5e85d7",
+      "originalSources": [
+        {
+          "path": "backgrounds/backgrounds/22.png",
+          "bytes": 5323,
+          "sha256": "49d1632ffea253e2fd0a2b6bf2297ce3baa00cbd8198ef7b8020e6ec2b5e85d7",
+          "gitBlob": "100cd5872ba68bf888627a6d5e4238a385750752",
+          "url": "https://github.com/sparklinlabs/superpowers-asset-packs/blob/e8674a03ab4456802f71f848c4df79eccca23f7a/backgrounds/backgrounds/22.png"
+        },
+        {
+          "path": "backgrounds/layers/58.png",
+          "bytes": 4199,
+          "sha256": "fd59362e453c348a79c90dd3b937186cac63c2911c9b79a146faac37bc561696",
+          "gitBlob": "3a4ab63c58336582bff134e0a1a6c2bb82ab8703",
+          "url": "https://github.com/sparklinlabs/superpowers-asset-packs/blob/e8674a03ab4456802f71f848c4df79eccca23f7a/backgrounds/layers/58.png"
+        },
+        {
+          "path": "backgrounds/layers/59.png",
+          "bytes": 3543,
+          "sha256": "4df22005f633b26ad2e6825044149077e02a3b2c7a0e93846ac517a3359bb8ea",
+          "gitBlob": "01270fbdecc0f9661154b29a0796c7beb3631c94",
+          "url": "https://github.com/sparklinlabs/superpowers-asset-packs/blob/e8674a03ab4456802f71f848c4df79eccca23f7a/backgrounds/layers/59.png"
+        },
+        {
+          "path": "backgrounds/layers/60.png",
+          "bytes": 3755,
+          "sha256": "5788e14ba148ccfbe24e67bad6c66bb1a3443b973b2b5b3e1af5795b93ad1b60",
+          "gitBlob": "c5867637b3bdc7e4e972917a2b4768be43d159a4",
+          "url": "https://github.com/sparklinlabs/superpowers-asset-packs/blob/e8674a03ab4456802f71f848c4df79eccca23f7a/backgrounds/layers/60.png"
+        }
+      ],
+      "layerCount": 3,
+      "layerEvidence": "Ordem Camada-01 ao topo numérico, do fundo para a frente; composição RGBA idêntica ao PNG original no commit fixado.",
+      "memberSha256": {
+        "Cena.png": "49d1632ffea253e2fd0a2b6bf2297ce3baa00cbd8198ef7b8020e6ec2b5e85d7",
+        "Camada-01.png": "fd59362e453c348a79c90dd3b937186cac63c2911c9b79a146faac37bc561696",
+        "Camada-02.png": "4df22005f633b26ad2e6825044149077e02a3b2c7a0e93846ac517a3359bb8ea",
+        "Camada-03.png": "5788e14ba148ccfbe24e67bad6c66bb1a3443b973b2b5b3e1af5795b93ad1b60",
+        "LICENSE.txt": "36ffd9dc085d529a7e60e1276d73ae5a030b020313e6c5408593a6ae2af39673",
+        "ORIGEM-E-USO.md": "a656dc81a54b78743c5781cf477cb31d65f4c346c6fe5999c05a99126373c094"
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/fundos-jogos-sparklin-gameart-vircon/cenas.zip",
+        "offset": 130147,
+        "compressed": 20146,
+        "method": 0,
+        "bytes": 20146,
+        "sha256": "a466f2fbf641d3f2018350c977ddaae7ba9e715f71faa5a2862c01625bfaf898"
+      }
+    },
+    {
+      "slug": "sparklin-fundo-palicada-fumaca",
+      "category": "banners",
+      "title": "Paliçada ao pé da fumaça",
+      "theme": "fortificação",
+      "author": "Pixel-boy / Sparklin Labs",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://github.com/sparklinlabs/superpowers-asset-packs/blob/e8674a03ab4456802f71f848c4df79eccca23f7a/LICENSE.txt",
+      "sourceUrl": "https://github.com/sparklinlabs/superpowers-asset-packs/blob/e8674a03ab4456802f71f848c4df79eccca23f7a/backgrounds/backgrounds/23.png",
+      "sourceGroup": "sparklin",
+      "width": 137,
+      "height": 89,
+      "member": "sparklin-fundo-palicada-fumaca.zip",
+      "bytes": 21147,
+      "sha256": "b2f858f3735936c4b52bdc9296d46070dd9dc6a4bfaae4ef486c88637699a03a",
+      "previewSha256": "ab654fb9ffe37fc78e049912d629a93b32821b9b3307e48eef2f8d9a1d811052",
+      "originalSources": [
+        {
+          "path": "backgrounds/backgrounds/23.png",
+          "bytes": 5683,
+          "sha256": "ab654fb9ffe37fc78e049912d629a93b32821b9b3307e48eef2f8d9a1d811052",
+          "gitBlob": "232a079389f50cad015b20b82d59d72ef895196c",
+          "url": "https://github.com/sparklinlabs/superpowers-asset-packs/blob/e8674a03ab4456802f71f848c4df79eccca23f7a/backgrounds/backgrounds/23.png"
+        },
+        {
+          "path": "backgrounds/layers/61.png",
+          "bytes": 4164,
+          "sha256": "3f003689271893d882a3825a7cd8d2f3fc1da921550c609aab651e06867c3a83",
+          "gitBlob": "87205dc3c4264d1300167505b2b3b10415e6abd3",
+          "url": "https://github.com/sparklinlabs/superpowers-asset-packs/blob/e8674a03ab4456802f71f848c4df79eccca23f7a/backgrounds/layers/61.png"
+        },
+        {
+          "path": "backgrounds/layers/62.png",
+          "bytes": 4281,
+          "sha256": "6e540209cc4b7338f6a4bb59060f3724aa855d93bcc7a1a8e9efe17360b5f1f7",
+          "gitBlob": "4e0f0cc134d0279548a70ea5bc69f30e3e687ea2",
+          "url": "https://github.com/sparklinlabs/superpowers-asset-packs/blob/e8674a03ab4456802f71f848c4df79eccca23f7a/backgrounds/layers/62.png"
+        },
+        {
+          "path": "backgrounds/layers/63.png",
+          "bytes": 3635,
+          "sha256": "ab45394dddc7becaa2bf3391d36b6e0d4b242691a138c1da37a3a2ce36b0464f",
+          "gitBlob": "1ac6769d63e4de70c1b8a0bf0805327f7ade1043",
+          "url": "https://github.com/sparklinlabs/superpowers-asset-packs/blob/e8674a03ab4456802f71f848c4df79eccca23f7a/backgrounds/layers/63.png"
+        }
+      ],
+      "layerCount": 3,
+      "layerEvidence": "Ordem Camada-01 ao topo numérico, do fundo para a frente; composição RGBA idêntica ao PNG original no commit fixado.",
+      "memberSha256": {
+        "Cena.png": "ab654fb9ffe37fc78e049912d629a93b32821b9b3307e48eef2f8d9a1d811052",
+        "Camada-01.png": "3f003689271893d882a3825a7cd8d2f3fc1da921550c609aab651e06867c3a83",
+        "Camada-02.png": "6e540209cc4b7338f6a4bb59060f3724aa855d93bcc7a1a8e9efe17360b5f1f7",
+        "Camada-03.png": "ab45394dddc7becaa2bf3391d36b6e0d4b242691a138c1da37a3a2ce36b0464f",
+        "LICENSE.txt": "36ffd9dc085d529a7e60e1276d73ae5a030b020313e6c5408593a6ae2af39673",
+        "ORIGEM-E-USO.md": "e6479b43707fb769eaa724d95b12340e56138f90f9779c942dda10beec8d73df"
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/fundos-jogos-sparklin-gameart-vircon/cenas.zip",
+        "offset": 150357,
+        "compressed": 21147,
+        "method": 0,
+        "bytes": 21147,
+        "sha256": "b2f858f3735936c4b52bdc9296d46070dd9dc6a4bfaae4ef486c88637699a03a"
+      }
+    },
+    {
+      "slug": "sparklin-fundo-gruta-vinha-pendente",
+      "category": "banners",
+      "title": "Gruta com vinha pendente",
+      "theme": "caverna",
+      "author": "Pixel-boy / Sparklin Labs",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://github.com/sparklinlabs/superpowers-asset-packs/blob/e8674a03ab4456802f71f848c4df79eccca23f7a/LICENSE.txt",
+      "sourceUrl": "https://github.com/sparklinlabs/superpowers-asset-packs/blob/e8674a03ab4456802f71f848c4df79eccca23f7a/backgrounds/backgrounds/25.png",
+      "sourceGroup": "sparklin",
+      "width": 137,
+      "height": 89,
+      "member": "sparklin-fundo-gruta-vinha-pendente.zip",
+      "bytes": 19083,
+      "sha256": "f04014176e371617ce06d621852d9325989a93d139beed8013ba29226f9868d1",
+      "previewSha256": "c09f90a3fbe94ed782aebec40b71f262e7088786c8d55acf659c9c6828eef46f",
+      "originalSources": [
+        {
+          "path": "backgrounds/backgrounds/25.png",
+          "bytes": 5858,
+          "sha256": "c09f90a3fbe94ed782aebec40b71f262e7088786c8d55acf659c9c6828eef46f",
+          "gitBlob": "cd8e1c68f0510ee4863ad636e7dcc3bdd646f62f",
+          "url": "https://github.com/sparklinlabs/superpowers-asset-packs/blob/e8674a03ab4456802f71f848c4df79eccca23f7a/backgrounds/backgrounds/25.png"
+        },
+        {
+          "path": "backgrounds/layers/66.png",
+          "bytes": 5766,
+          "sha256": "bd2cba7b58ba38fd016b6fdd2b5bc0e568a0bf58ee530ba99c81f90c1961882f",
+          "gitBlob": "6117df48da3daf2466f5cd080d4e2ca3c26aeb13",
+          "url": "https://github.com/sparklinlabs/superpowers-asset-packs/blob/e8674a03ab4456802f71f848c4df79eccca23f7a/backgrounds/layers/66.png"
+        },
+        {
+          "path": "backgrounds/layers/67.png",
+          "bytes": 4052,
+          "sha256": "4324a6d50261f7c70eb36b9f6de8c502d43dc5a4f590925cc3ab2065d3624294",
+          "gitBlob": "d7f8940aa2947c28bfe7884a70edb7f983c838d9",
+          "url": "https://github.com/sparklinlabs/superpowers-asset-packs/blob/e8674a03ab4456802f71f848c4df79eccca23f7a/backgrounds/layers/67.png"
+        }
+      ],
+      "layerCount": 2,
+      "layerEvidence": "Ordem Camada-01 ao topo numérico, do fundo para a frente; composição RGBA idêntica ao PNG original no commit fixado.",
+      "memberSha256": {
+        "Cena.png": "c09f90a3fbe94ed782aebec40b71f262e7088786c8d55acf659c9c6828eef46f",
+        "Camada-01.png": "bd2cba7b58ba38fd016b6fdd2b5bc0e568a0bf58ee530ba99c81f90c1961882f",
+        "Camada-02.png": "4324a6d50261f7c70eb36b9f6de8c502d43dc5a4f590925cc3ab2065d3624294",
+        "LICENSE.txt": "36ffd9dc085d529a7e60e1276d73ae5a030b020313e6c5408593a6ae2af39673",
+        "ORIGEM-E-USO.md": "2a7ccf5171fa8238a84b5a348367aebce979af06d8cb30824b15425c6cf97b6a"
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/fundos-jogos-sparklin-gameart-vircon/cenas.zip",
+        "offset": 171573,
+        "compressed": 19083,
+        "method": 0,
+        "bytes": 19083,
+        "sha256": "f04014176e371617ce06d621852d9325989a93d139beed8013ba29226f9868d1"
+      }
+    },
+    {
+      "slug": "sparklin-fundo-vulcao-rios-lava",
+      "category": "banners",
+      "title": "Vulcão cortado por rios de lava",
+      "theme": "vulcão",
+      "author": "Pixel-boy / Sparklin Labs",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://github.com/sparklinlabs/superpowers-asset-packs/blob/e8674a03ab4456802f71f848c4df79eccca23f7a/LICENSE.txt",
+      "sourceUrl": "https://github.com/sparklinlabs/superpowers-asset-packs/blob/e8674a03ab4456802f71f848c4df79eccca23f7a/backgrounds/backgrounds/27.png",
+      "sourceGroup": "sparklin",
+      "width": 137,
+      "height": 89,
+      "member": "sparklin-fundo-vulcao-rios-lava.zip",
+      "bytes": 22480,
+      "sha256": "2f8cc46e2472b4df30bf8120d4a4ecce7914242505e7d8a765a7b55ae48a70d8",
+      "previewSha256": "9b7f5469d11ad0ce76b07224e8c4e59767746bedee5938c1bd90141bde83e3df",
+      "originalSources": [
+        {
+          "path": "backgrounds/backgrounds/27.png",
+          "bytes": 6120,
+          "sha256": "9b7f5469d11ad0ce76b07224e8c4e59767746bedee5938c1bd90141bde83e3df",
+          "gitBlob": "0ef10db2f5a84143e3aa98ab822a80526cb4fd1b",
+          "url": "https://github.com/sparklinlabs/superpowers-asset-packs/blob/e8674a03ab4456802f71f848c4df79eccca23f7a/backgrounds/backgrounds/27.png"
+        },
+        {
+          "path": "backgrounds/layers/71.png",
+          "bytes": 3344,
+          "sha256": "bb9d070b9fd9a8048b310804e028fa26f64d00f90b0192ebac9f0d909937221c",
+          "gitBlob": "1bc5f7a5e349fa7cd9d09659b708a7de50f4e26f",
+          "url": "https://github.com/sparklinlabs/superpowers-asset-packs/blob/e8674a03ab4456802f71f848c4df79eccca23f7a/backgrounds/layers/71.png"
+        },
+        {
+          "path": "backgrounds/layers/72.png",
+          "bytes": 5456,
+          "sha256": "192dc005ea84c7a98d16d5190832a5b336db614bc630ba45b15e8646c7e7ee10",
+          "gitBlob": "1184532ef4c373081c732fcd75335e7bd9989310",
+          "url": "https://github.com/sparklinlabs/superpowers-asset-packs/blob/e8674a03ab4456802f71f848c4df79eccca23f7a/backgrounds/layers/72.png"
+        },
+        {
+          "path": "backgrounds/layers/73.png",
+          "bytes": 4166,
+          "sha256": "cee7419ea7b0022dac271cf5a813c6c2896a016b37c92fd8ec048009bed9721e",
+          "gitBlob": "bbe181c6eb925f293f29615f477bfdd905caf49b",
+          "url": "https://github.com/sparklinlabs/superpowers-asset-packs/blob/e8674a03ab4456802f71f848c4df79eccca23f7a/backgrounds/layers/73.png"
+        }
+      ],
+      "layerCount": 3,
+      "layerEvidence": "Ordem Camada-01 ao topo numérico, do fundo para a frente; composição RGBA idêntica ao PNG original no commit fixado.",
+      "memberSha256": {
+        "Cena.png": "9b7f5469d11ad0ce76b07224e8c4e59767746bedee5938c1bd90141bde83e3df",
+        "Camada-01.png": "bb9d070b9fd9a8048b310804e028fa26f64d00f90b0192ebac9f0d909937221c",
+        "Camada-02.png": "192dc005ea84c7a98d16d5190832a5b336db614bc630ba45b15e8646c7e7ee10",
+        "Camada-03.png": "cee7419ea7b0022dac271cf5a813c6c2896a016b37c92fd8ec048009bed9721e",
+        "LICENSE.txt": "36ffd9dc085d529a7e60e1276d73ae5a030b020313e6c5408593a6ae2af39673",
+        "ORIGEM-E-USO.md": "5c71245b637fb84c25451734e650ae361faaf7bcd41bdc891fdc51457bfe7a62"
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/fundos-jogos-sparklin-gameart-vircon/cenas.zip",
+        "offset": 190721,
+        "compressed": 22480,
+        "method": 0,
+        "bytes": 22480,
+        "sha256": "2f8cc46e2472b4df30bf8120d4a4ecce7914242505e7d8a765a7b55ae48a70d8"
+      }
+    },
+    {
+      "slug": "sparklin-fundo-sala-janelas-arco",
+      "category": "banners",
+      "title": "Sala de pedra com janelas em arco",
+      "theme": "interior antigo",
+      "author": "Pixel-boy / Sparklin Labs",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://github.com/sparklinlabs/superpowers-asset-packs/blob/e8674a03ab4456802f71f848c4df79eccca23f7a/LICENSE.txt",
+      "sourceUrl": "https://github.com/sparklinlabs/superpowers-asset-packs/blob/e8674a03ab4456802f71f848c4df79eccca23f7a/backgrounds/backgrounds/29.png",
+      "sourceGroup": "sparklin",
+      "width": 137,
+      "height": 89,
+      "member": "sparklin-fundo-sala-janelas-arco.png",
+      "bytes": 6078,
+      "sha256": "7c51ee54301ad62ab56a0734382aa8e389553c6e83cff253a41a2694a9f911ff",
+      "previewSha256": "7c51ee54301ad62ab56a0734382aa8e389553c6e83cff253a41a2694a9f911ff",
+      "originalSources": [
+        {
+          "path": "backgrounds/backgrounds/29.png",
+          "bytes": 6078,
+          "sha256": "7c51ee54301ad62ab56a0734382aa8e389553c6e83cff253a41a2694a9f911ff",
+          "gitBlob": "09a7f873a49225940a7733ffcb0455cba3bde403",
+          "url": "https://github.com/sparklinlabs/superpowers-asset-packs/blob/e8674a03ab4456802f71f848c4df79eccca23f7a/backgrounds/backgrounds/29.png"
+        }
+      ],
+      "layerCount": 0,
+      "layerEvidence": "PNG original com a composição pronta; não emparelhamos camadas sem validar os pixels.",
+      "memberSha256": {},
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/fundos-jogos-sparklin-gameart-vircon/cenas.zip",
+        "offset": 213267,
+        "compressed": 6078,
+        "method": 0,
+        "bytes": 6078,
+        "sha256": "7c51ee54301ad62ab56a0734382aa8e389553c6e83cff253a41a2694a9f911ff"
+      }
+    },
+    {
+      "slug": "sparklin-fundo-rota-colheita",
+      "category": "banners",
+      "title": "Caminho entre campos de colheita",
+      "theme": "fazenda",
+      "author": "Pixel-boy / Sparklin Labs",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://github.com/sparklinlabs/superpowers-asset-packs/blob/e8674a03ab4456802f71f848c4df79eccca23f7a/LICENSE.txt",
+      "sourceUrl": "https://github.com/sparklinlabs/superpowers-asset-packs/blob/e8674a03ab4456802f71f848c4df79eccca23f7a/backgrounds/backgrounds/30.png",
+      "sourceGroup": "sparklin",
+      "width": 137,
+      "height": 89,
+      "member": "sparklin-fundo-rota-colheita.png",
+      "bytes": 5304,
+      "sha256": "6f0c892564b58e894a9f7ab1ba46c83a151a276dad425cd835d752bb79fdc4dd",
+      "previewSha256": "6f0c892564b58e894a9f7ab1ba46c83a151a276dad425cd835d752bb79fdc4dd",
+      "originalSources": [
+        {
+          "path": "backgrounds/backgrounds/30.png",
+          "bytes": 5304,
+          "sha256": "6f0c892564b58e894a9f7ab1ba46c83a151a276dad425cd835d752bb79fdc4dd",
+          "gitBlob": "74a4ae2c1bc0389b422798899c60ba14c571a904",
+          "url": "https://github.com/sparklinlabs/superpowers-asset-packs/blob/e8674a03ab4456802f71f848c4df79eccca23f7a/backgrounds/backgrounds/30.png"
+        }
+      ],
+      "layerCount": 0,
+      "layerEvidence": "PNG original com a composição pronta; não emparelhamos camadas sem validar os pixels.",
+      "memberSha256": {},
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/fundos-jogos-sparklin-gameart-vircon/cenas.zip",
+        "offset": 219407,
+        "compressed": 5304,
+        "method": 0,
+        "bytes": 5304,
+        "sha256": "6f0c892564b58e894a9f7ab1ba46c83a151a276dad425cd835d752bb79fdc4dd"
+      }
+    },
+    {
+      "slug": "sparklin-fundo-formacao-aeronaves",
+      "category": "banners",
+      "title": "Formação de aeronaves sobre o mar",
+      "theme": "ficção científica",
+      "author": "Pixel-boy / Sparklin Labs",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://github.com/sparklinlabs/superpowers-asset-packs/blob/e8674a03ab4456802f71f848c4df79eccca23f7a/LICENSE.txt",
+      "sourceUrl": "https://github.com/sparklinlabs/superpowers-asset-packs/blob/e8674a03ab4456802f71f848c4df79eccca23f7a/backgrounds/backgrounds/31.png",
+      "sourceGroup": "sparklin",
+      "width": 137,
+      "height": 89,
+      "member": "sparklin-fundo-formacao-aeronaves.png",
+      "bytes": 5616,
+      "sha256": "2b2b9273b2c96051fb0f4a4cfa5a24ace490a90f6f3e663d32a2853ce456c04d",
+      "previewSha256": "2b2b9273b2c96051fb0f4a4cfa5a24ace490a90f6f3e663d32a2853ce456c04d",
+      "originalSources": [
+        {
+          "path": "backgrounds/backgrounds/31.png",
+          "bytes": 5616,
+          "sha256": "2b2b9273b2c96051fb0f4a4cfa5a24ace490a90f6f3e663d32a2853ce456c04d",
+          "gitBlob": "6b22916e6e75f90026ebbd3f039c07bdd232accc",
+          "url": "https://github.com/sparklinlabs/superpowers-asset-packs/blob/e8674a03ab4456802f71f848c4df79eccca23f7a/backgrounds/backgrounds/31.png"
+        }
+      ],
+      "layerCount": 0,
+      "layerEvidence": "PNG original com a composição pronta; não emparelhamos camadas sem validar os pixels.",
+      "memberSha256": {},
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/fundos-jogos-sparklin-gameart-vircon/cenas.zip",
+        "offset": 224778,
+        "compressed": 5616,
+        "method": 0,
+        "bytes": 5616,
+        "sha256": "2b2b9273b2c96051fb0f4a4cfa5a24ace490a90f6f3e663d32a2853ce456c04d"
+      }
+    },
+    {
+      "slug": "sparklin-fundo-arena-arcos",
+      "category": "banners",
+      "title": "Arena com arquibancada de arcos",
+      "theme": "arena",
+      "author": "Pixel-boy / Sparklin Labs",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://github.com/sparklinlabs/superpowers-asset-packs/blob/e8674a03ab4456802f71f848c4df79eccca23f7a/LICENSE.txt",
+      "sourceUrl": "https://github.com/sparklinlabs/superpowers-asset-packs/blob/e8674a03ab4456802f71f848c4df79eccca23f7a/backgrounds/backgrounds/32.png",
+      "sourceGroup": "sparklin",
+      "width": 137,
+      "height": 89,
+      "member": "sparklin-fundo-arena-arcos.png",
+      "bytes": 4925,
+      "sha256": "1ca87a58092d2c5ffa570372fe39ffb8435e532e9608a6d8e2ee657011048b64",
+      "previewSha256": "1ca87a58092d2c5ffa570372fe39ffb8435e532e9608a6d8e2ee657011048b64",
+      "originalSources": [
+        {
+          "path": "backgrounds/backgrounds/32.png",
+          "bytes": 4925,
+          "sha256": "1ca87a58092d2c5ffa570372fe39ffb8435e532e9608a6d8e2ee657011048b64",
+          "gitBlob": "50a161f9c17a405061d27ef6471d2d25d7876393",
+          "url": "https://github.com/sparklinlabs/superpowers-asset-packs/blob/e8674a03ab4456802f71f848c4df79eccca23f7a/backgrounds/backgrounds/32.png"
+        }
+      ],
+      "layerCount": 0,
+      "layerEvidence": "PNG original com a composição pronta; não emparelhamos camadas sem validar os pixels.",
+      "memberSha256": {},
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/fundos-jogos-sparklin-gameart-vircon/cenas.zip",
+        "offset": 230454,
+        "compressed": 4925,
+        "method": 0,
+        "bytes": 4925,
+        "sha256": "1ca87a58092d2c5ffa570372fe39ffb8435e532e9608a6d8e2ee657011048b64"
+      }
+    },
+    {
+      "slug": "sparklin-fundo-castelo-tempestade",
+      "category": "banners",
+      "title": "Castelo durante a tempestade",
+      "theme": "tempestade",
+      "author": "Pixel-boy / Sparklin Labs",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://github.com/sparklinlabs/superpowers-asset-packs/blob/e8674a03ab4456802f71f848c4df79eccca23f7a/LICENSE.txt",
+      "sourceUrl": "https://github.com/sparklinlabs/superpowers-asset-packs/blob/e8674a03ab4456802f71f848c4df79eccca23f7a/backgrounds/backgrounds/33.png",
+      "sourceGroup": "sparklin",
+      "width": 137,
+      "height": 89,
+      "member": "sparklin-fundo-castelo-tempestade.zip",
+      "bytes": 21473,
+      "sha256": "854f88c5111f7760802c69e03d3132d7422b0cb544b319ade31c0beedfbee952",
+      "previewSha256": "65e772580b62a93d38f3f1df06f8144ed3660036c257d5e4e891f5b32ef20727",
+      "originalSources": [
+        {
+          "path": "backgrounds/backgrounds/33.png",
+          "bytes": 5592,
+          "sha256": "65e772580b62a93d38f3f1df06f8144ed3660036c257d5e4e891f5b32ef20727",
+          "gitBlob": "f79601aa45333328db3a648c0168796f1f0a8bae",
+          "url": "https://github.com/sparklinlabs/superpowers-asset-packs/blob/e8674a03ab4456802f71f848c4df79eccca23f7a/backgrounds/backgrounds/33.png"
+        },
+        {
+          "path": "backgrounds/layers/83.png",
+          "bytes": 5008,
+          "sha256": "95d83d05186b9f2ceba49609f794b4e662ce9a05390c1217e2f6d8a07c645dc3",
+          "gitBlob": "97f51b1b4026c17774ea712c19fd25a79cddaf5e",
+          "url": "https://github.com/sparklinlabs/superpowers-asset-packs/blob/e8674a03ab4456802f71f848c4df79eccca23f7a/backgrounds/layers/83.png"
+        },
+        {
+          "path": "backgrounds/layers/84.png",
+          "bytes": 3898,
+          "sha256": "daf442c86c1dc5de733ada781350127c6850aa40c4653b567778a625afa6c155",
+          "gitBlob": "dc8caac8f4dee5d3a96847feda1b1cf2bc7114a7",
+          "url": "https://github.com/sparklinlabs/superpowers-asset-packs/blob/e8674a03ab4456802f71f848c4df79eccca23f7a/backgrounds/layers/84.png"
+        },
+        {
+          "path": "backgrounds/layers/85.png",
+          "bytes": 3458,
+          "sha256": "61bf622875f17f08b08a54b211556eebd71798cf976ed23aef2bbadce9f45f5c",
+          "gitBlob": "14a432e6317002bedfd535342e0e129ead1a1879",
+          "url": "https://github.com/sparklinlabs/superpowers-asset-packs/blob/e8674a03ab4456802f71f848c4df79eccca23f7a/backgrounds/layers/85.png"
+        }
+      ],
+      "layerCount": 3,
+      "layerEvidence": "Ordem Camada-01 ao topo numérico, do fundo para a frente; composição RGBA idêntica ao PNG original no commit fixado.",
+      "memberSha256": {
+        "Cena.png": "65e772580b62a93d38f3f1df06f8144ed3660036c257d5e4e891f5b32ef20727",
+        "Camada-01.png": "95d83d05186b9f2ceba49609f794b4e662ce9a05390c1217e2f6d8a07c645dc3",
+        "Camada-02.png": "daf442c86c1dc5de733ada781350127c6850aa40c4653b567778a625afa6c155",
+        "Camada-03.png": "61bf622875f17f08b08a54b211556eebd71798cf976ed23aef2bbadce9f45f5c",
+        "LICENSE.txt": "36ffd9dc085d529a7e60e1276d73ae5a030b020313e6c5408593a6ae2af39673",
+        "ORIGEM-E-USO.md": "f16ac72b63e6aec9c3be779eeaffd84f686a603d61683688a818d405dc18fdb0"
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/fundos-jogos-sparklin-gameart-vircon/cenas.zip",
+        "offset": 235446,
+        "compressed": 21473,
+        "method": 0,
+        "bytes": 21473,
+        "sha256": "854f88c5111f7760802c69e03d3132d7422b0cb544b319ade31c0beedfbee952"
+      }
+    },
+    {
+      "slug": "sparklin-fundo-trem-viaduto",
+      "category": "banners",
+      "title": "Trem sobre viaduto de pedra",
+      "theme": "ferrovia",
+      "author": "Pixel-boy / Sparklin Labs",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://github.com/sparklinlabs/superpowers-asset-packs/blob/e8674a03ab4456802f71f848c4df79eccca23f7a/LICENSE.txt",
+      "sourceUrl": "https://github.com/sparklinlabs/superpowers-asset-packs/blob/e8674a03ab4456802f71f848c4df79eccca23f7a/backgrounds/backgrounds/34.png",
+      "sourceGroup": "sparklin",
+      "width": 137,
+      "height": 89,
+      "member": "sparklin-fundo-trem-viaduto.png",
+      "bytes": 4210,
+      "sha256": "8deaf6d80825d8e99dd0a3f41e5ae786b9967ee09b23fe65d3be86daa851a679",
+      "previewSha256": "8deaf6d80825d8e99dd0a3f41e5ae786b9967ee09b23fe65d3be86daa851a679",
+      "originalSources": [
+        {
+          "path": "backgrounds/backgrounds/34.png",
+          "bytes": 4210,
+          "sha256": "8deaf6d80825d8e99dd0a3f41e5ae786b9967ee09b23fe65d3be86daa851a679",
+          "gitBlob": "e2aef6aab22dbe13d3ddc6c91ea6078a0b6aeb76",
+          "url": "https://github.com/sparklinlabs/superpowers-asset-packs/blob/e8674a03ab4456802f71f848c4df79eccca23f7a/backgrounds/backgrounds/34.png"
+        }
+      ],
+      "layerCount": 0,
+      "layerEvidence": "PNG original com a composição pronta; não emparelhamos camadas sem validar os pixels.",
+      "memberSha256": {},
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/fundos-jogos-sparklin-gameart-vircon/cenas.zip",
+        "offset": 256980,
+        "compressed": 4210,
+        "method": 0,
+        "bytes": 4210,
+        "sha256": "8deaf6d80825d8e99dd0a3f41e5ae786b9967ee09b23fe65d3be86daa851a679"
+      }
+    },
+    {
+      "slug": "sparklin-fundo-atol-ilhotas",
+      "category": "banners",
+      "title": "Atol com ilhotas rasas",
+      "theme": "arquipélago",
+      "author": "Pixel-boy / Sparklin Labs",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://github.com/sparklinlabs/superpowers-asset-packs/blob/e8674a03ab4456802f71f848c4df79eccca23f7a/LICENSE.txt",
+      "sourceUrl": "https://github.com/sparklinlabs/superpowers-asset-packs/blob/e8674a03ab4456802f71f848c4df79eccca23f7a/backgrounds/backgrounds/35.png",
+      "sourceGroup": "sparklin",
+      "width": 137,
+      "height": 89,
+      "member": "sparklin-fundo-atol-ilhotas.png",
+      "bytes": 5026,
+      "sha256": "709298ecb2d90dda8773dfb8270f9b15176d6e20b011467dc9db1c8aa6ce9ba1",
+      "previewSha256": "709298ecb2d90dda8773dfb8270f9b15176d6e20b011467dc9db1c8aa6ce9ba1",
+      "originalSources": [
+        {
+          "path": "backgrounds/backgrounds/35.png",
+          "bytes": 5026,
+          "sha256": "709298ecb2d90dda8773dfb8270f9b15176d6e20b011467dc9db1c8aa6ce9ba1",
+          "gitBlob": "d1f446e00e158f2d51fff77a54a56a6c0901f083",
+          "url": "https://github.com/sparklinlabs/superpowers-asset-packs/blob/e8674a03ab4456802f71f848c4df79eccca23f7a/backgrounds/backgrounds/35.png"
+        }
+      ],
+      "layerCount": 0,
+      "layerEvidence": "PNG original com a composição pronta; não emparelhamos camadas sem validar os pixels.",
+      "memberSha256": {},
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/fundos-jogos-sparklin-gameart-vircon/cenas.zip",
+        "offset": 261251,
+        "compressed": 5026,
+        "method": 0,
+        "bytes": 5026,
+        "sha256": "709298ecb2d90dda8773dfb8270f9b15176d6e20b011467dc9db1c8aa6ce9ba1"
+      }
+    },
+    {
+      "slug": "sparklin-fundo-pagode-colinas",
+      "category": "banners",
+      "title": "Pagode entre colinas nebulosas",
+      "theme": "arquitetura oriental",
+      "author": "Pixel-boy / Sparklin Labs",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://github.com/sparklinlabs/superpowers-asset-packs/blob/e8674a03ab4456802f71f848c4df79eccca23f7a/LICENSE.txt",
+      "sourceUrl": "https://github.com/sparklinlabs/superpowers-asset-packs/blob/e8674a03ab4456802f71f848c4df79eccca23f7a/backgrounds/backgrounds/38.png",
+      "sourceGroup": "sparklin",
+      "width": 137,
+      "height": 89,
+      "member": "sparklin-fundo-pagode-colinas.zip",
+      "bytes": 20342,
+      "sha256": "94af11d9e01503293c2dae1f3296e21e9b78b3ebd0c3c09301ddc341e0f1c6a7",
+      "previewSha256": "6593fa6d79c71943fefc5bf66e5e2869dc5c15ddc3cd5e497312eb02f72ef0ae",
+      "originalSources": [
+        {
+          "path": "backgrounds/backgrounds/38.png",
+          "bytes": 5351,
+          "sha256": "6593fa6d79c71943fefc5bf66e5e2869dc5c15ddc3cd5e497312eb02f72ef0ae",
+          "gitBlob": "da3c59077258cce018bb5b005859738d68d130cb",
+          "url": "https://github.com/sparklinlabs/superpowers-asset-packs/blob/e8674a03ab4456802f71f848c4df79eccca23f7a/backgrounds/backgrounds/38.png"
+        },
+        {
+          "path": "backgrounds/layers/95.png",
+          "bytes": 3552,
+          "sha256": "ea001f4ce6f7ad579ca342357735f208b983f7d36f77367374ec89403569bd3f",
+          "gitBlob": "6d18aa42a2aa8e8239812581da769aa3c2e9cccb",
+          "url": "https://github.com/sparklinlabs/superpowers-asset-packs/blob/e8674a03ab4456802f71f848c4df79eccca23f7a/backgrounds/layers/95.png"
+        },
+        {
+          "path": "backgrounds/layers/96.png",
+          "bytes": 4461,
+          "sha256": "e93e8feb25abdea91ce0424fd7ff35d6c955f5e2d6e2bf66f0731e9e3e1f27ef",
+          "gitBlob": "de477ff183f7d56df36c472afe2756fed91a592b",
+          "url": "https://github.com/sparklinlabs/superpowers-asset-packs/blob/e8674a03ab4456802f71f848c4df79eccca23f7a/backgrounds/layers/96.png"
+        },
+        {
+          "path": "backgrounds/layers/97.png",
+          "bytes": 3581,
+          "sha256": "d432061bf43d1aa32b18125a82f12174830b59b5fa70dead58a58514952d1ecb",
+          "gitBlob": "9b396232beba581e54b4ca781d3cdc6f96f1135d",
+          "url": "https://github.com/sparklinlabs/superpowers-asset-packs/blob/e8674a03ab4456802f71f848c4df79eccca23f7a/backgrounds/layers/97.png"
+        }
+      ],
+      "layerCount": 3,
+      "layerEvidence": "Ordem Camada-01 ao topo numérico, do fundo para a frente; composição RGBA idêntica ao PNG original no commit fixado.",
+      "memberSha256": {
+        "Cena.png": "6593fa6d79c71943fefc5bf66e5e2869dc5c15ddc3cd5e497312eb02f72ef0ae",
+        "Camada-01.png": "ea001f4ce6f7ad579ca342357735f208b983f7d36f77367374ec89403569bd3f",
+        "Camada-02.png": "e93e8feb25abdea91ce0424fd7ff35d6c955f5e2d6e2bf66f0731e9e3e1f27ef",
+        "Camada-03.png": "d432061bf43d1aa32b18125a82f12174830b59b5fa70dead58a58514952d1ecb",
+        "LICENSE.txt": "36ffd9dc085d529a7e60e1276d73ae5a030b020313e6c5408593a6ae2af39673",
+        "ORIGEM-E-USO.md": "7e591fdb3ecb5a4c9396a24f538de409f022627539f8ca3a9805786d4fdfd9c1"
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/fundos-jogos-sparklin-gameart-vircon/cenas.zip",
+        "offset": 266340,
+        "compressed": 20342,
+        "method": 0,
+        "bytes": 20342,
+        "sha256": "94af11d9e01503293c2dae1f3296e21e9b78b3ebd0c3c09301ddc341e0f1c6a7"
+      }
+    },
+    {
+      "slug": "sparklin-fundo-ruinas-torres-areia",
+      "category": "banners",
+      "title": "Ruínas de torres na areia",
+      "theme": "ruína desértica",
+      "author": "Pixel-boy / Sparklin Labs",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://github.com/sparklinlabs/superpowers-asset-packs/blob/e8674a03ab4456802f71f848c4df79eccca23f7a/LICENSE.txt",
+      "sourceUrl": "https://github.com/sparklinlabs/superpowers-asset-packs/blob/e8674a03ab4456802f71f848c4df79eccca23f7a/backgrounds/backgrounds/40.png",
+      "sourceGroup": "sparklin",
+      "width": 137,
+      "height": 89,
+      "member": "sparklin-fundo-ruinas-torres-areia.png",
+      "bytes": 5317,
+      "sha256": "5fdcef8c67fbade2801d325460a9415b87551c4659f76ec3fc9b115e77eb9041",
+      "previewSha256": "5fdcef8c67fbade2801d325460a9415b87551c4659f76ec3fc9b115e77eb9041",
+      "originalSources": [
+        {
+          "path": "backgrounds/backgrounds/40.png",
+          "bytes": 5317,
+          "sha256": "5fdcef8c67fbade2801d325460a9415b87551c4659f76ec3fc9b115e77eb9041",
+          "gitBlob": "400007a9a7b4d4fa6bdff75b70857a4df4732509",
+          "url": "https://github.com/sparklinlabs/superpowers-asset-packs/blob/e8674a03ab4456802f71f848c4df79eccca23f7a/backgrounds/backgrounds/40.png"
+        }
+      ],
+      "layerCount": 0,
+      "layerEvidence": "PNG original com a composição pronta; não emparelhamos camadas sem validar os pixels.",
+      "memberSha256": {},
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/fundos-jogos-sparklin-gameart-vircon/cenas.zip",
+        "offset": 286750,
+        "compressed": 5317,
+        "method": 0,
+        "bytes": 5317,
+        "sha256": "5fdcef8c67fbade2801d325460a9415b87551c4659f76ec3fc9b115e77eb9041"
+      }
+    },
+    {
+      "slug": "vircon-fundo-deserto",
+      "category": "banners",
+      "title": "Montanhas desérticas em profundidade",
+      "theme": "deserto montanhoso",
+      "author": "Vircon32",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://opengameart.org/content/multilayer-scroll-backgrounds",
+      "sourceGroup": "vircon",
+      "width": 640,
+      "height": 360,
+      "member": "vircon-fundo-deserto.zip",
+      "bytes": 48497,
+      "sha256": "0c664318a0514968a586bbc7e187450041e1c6307cce1c91ed525623da39493e",
+      "previewSha256": "c4953244520c582f518ce6cf37c977b9037e5b05fd0365e344e56d6b0512dc6d",
+      "originalSources": [
+        {
+          "path": "Desert mountains - Layer 1.png",
+          "bytes": 9705,
+          "sha256": "b4b9f4873013a1ff8321ea983a1af97f417dd7ecbe87c55c0a226204c80f8305",
+          "archiveSha256": "d4feced182273e8ced17ffdb7a79fa3ef7a485c631b7229e75eb0f9cc7e8a2c6",
+          "url": "https://opengameart.org/sites/default/files/multilayer_scroll_backgrounds_-_desert_mountains.zip"
+        },
+        {
+          "path": "Desert mountains - Layer 2.png",
+          "bytes": 3841,
+          "sha256": "5775a7ff4c43b9f667704df64c2ff7ed1775b3825ea4cb6d512db61e4ee5fc1d",
+          "archiveSha256": "d4feced182273e8ced17ffdb7a79fa3ef7a485c631b7229e75eb0f9cc7e8a2c6",
+          "url": "https://opengameart.org/sites/default/files/multilayer_scroll_backgrounds_-_desert_mountains.zip"
+        },
+        {
+          "path": "Desert mountains - Layer 3.png",
+          "bytes": 8188,
+          "sha256": "120c80f5e22dabdfce1cc3f4700662f1b80748ffa71d7745921ae46353bb870f",
+          "archiveSha256": "d4feced182273e8ced17ffdb7a79fa3ef7a485c631b7229e75eb0f9cc7e8a2c6",
+          "url": "https://opengameart.org/sites/default/files/multilayer_scroll_backgrounds_-_desert_mountains.zip"
+        },
+        {
+          "path": "Desert mountains - Layer 4.png",
+          "bytes": 9330,
+          "sha256": "a317843939ffed17fcb6ecfdeb339aad074593a4f13dffcb2ca5a7f15b9127cb",
+          "archiveSha256": "d4feced182273e8ced17ffdb7a79fa3ef7a485c631b7229e75eb0f9cc7e8a2c6",
+          "url": "https://opengameart.org/sites/default/files/multilayer_scroll_backgrounds_-_desert_mountains.zip"
+        }
+      ],
+      "layerCount": 4,
+      "layerEvidence": "Composição de prévia criada sobre as quatro camadas originais, do fundo para a frente; somente Cena.png é nova. Camadas não modificadas. Não inclui o projeto .ase. A página de Vircon32 identifica o cenário como adaptação de One Skill.",
+      "memberSha256": {
+        "Cena.png": "c4953244520c582f518ce6cf37c977b9037e5b05fd0365e344e56d6b0512dc6d",
+        "Camada-01.png": "b4b9f4873013a1ff8321ea983a1af97f417dd7ecbe87c55c0a226204c80f8305",
+        "Camada-02.png": "5775a7ff4c43b9f667704df64c2ff7ed1775b3825ea4cb6d512db61e4ee5fc1d",
+        "Camada-03.png": "120c80f5e22dabdfce1cc3f4700662f1b80748ffa71d7745921ae46353bb870f",
+        "Camada-04.png": "a317843939ffed17fcb6ecfdeb339aad074593a4f13dffcb2ca5a7f15b9127cb",
+        "ORIGEM-E-USO.md": "9ce42ab8c22ed9180da6d73e4da0c981989076138a131e1fa4051ee5328c3d44"
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/fundos-jogos-sparklin-gameart-vircon/cenas.zip",
+        "offset": 292121,
+        "compressed": 48497,
+        "method": 0,
+        "bytes": 48497,
+        "sha256": "0c664318a0514968a586bbc7e187450041e1c6307cce1c91ed525623da39493e"
+      }
+    },
+    {
+      "slug": "vircon-fundo-tropical",
+      "category": "banners",
+      "title": "Montanhas tropicais e palmeiras",
+      "theme": "panorama tropical",
+      "author": "Vircon32",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://opengameart.org/content/multilayer-scroll-backgrounds",
+      "sourceGroup": "vircon",
+      "width": 640,
+      "height": 360,
+      "member": "vircon-fundo-tropical.zip",
+      "bytes": 232789,
+      "sha256": "6681b2ada238ed650c4f101e4e27c2771ce04b83e99337c747165152ac52e4e2",
+      "previewSha256": "8bbfc609a97bbc64c15fa73bbdb93d77467bffd295b16536f35b8ecf2fca182c",
+      "originalSources": [
+        {
+          "path": "Tropical mountains - Layer 1.png",
+          "bytes": 156137,
+          "sha256": "cb73eacdf711f3b0029788967159aa26793f3438e19cfc11257ebcff8bd90864",
+          "archiveSha256": "ed8e17f1325b1cd7035434902747e741a89d11ec4b3daeb1970b32a571b1cc40",
+          "url": "https://opengameart.org/sites/default/files/multilayer_scroll_backgrounds_-_tropical_mountains.zip"
+        },
+        {
+          "path": "Tropical mountains - Layer 2.png",
+          "bytes": 2388,
+          "sha256": "8732f342b2b889bef598e84bc17f08f9c496b00604877dcaa3ed8f3ba3ed92e0",
+          "archiveSha256": "ed8e17f1325b1cd7035434902747e741a89d11ec4b3daeb1970b32a571b1cc40",
+          "url": "https://opengameart.org/sites/default/files/multilayer_scroll_backgrounds_-_tropical_mountains.zip"
+        },
+        {
+          "path": "Tropical mountains - Layer 3.png",
+          "bytes": 3366,
+          "sha256": "b5cd61f96853ecad7d55ee1e99c746d3b86817cb6c443a8c6fbe6b3436604c9b",
+          "archiveSha256": "ed8e17f1325b1cd7035434902747e741a89d11ec4b3daeb1970b32a571b1cc40",
+          "url": "https://opengameart.org/sites/default/files/multilayer_scroll_backgrounds_-_tropical_mountains.zip"
+        },
+        {
+          "path": "Tropical mountains - Layer 4.png",
+          "bytes": 1906,
+          "sha256": "e385e64151ce2cb349908771db72e3aefb88f267983c02a3ff17406128ba8ad2",
+          "archiveSha256": "ed8e17f1325b1cd7035434902747e741a89d11ec4b3daeb1970b32a571b1cc40",
+          "url": "https://opengameart.org/sites/default/files/multilayer_scroll_backgrounds_-_tropical_mountains.zip"
+        }
+      ],
+      "layerCount": 4,
+      "layerEvidence": "Composição de prévia criada sobre as quatro camadas originais, do fundo para a frente; somente Cena.png é nova. Camadas não modificadas. Não inclui o projeto .ase. A página de Vircon32 identifica o cenário como adaptação de Fierce Soldier.",
+      "memberSha256": {
+        "Cena.png": "8bbfc609a97bbc64c15fa73bbdb93d77467bffd295b16536f35b8ecf2fca182c",
+        "Camada-01.png": "cb73eacdf711f3b0029788967159aa26793f3438e19cfc11257ebcff8bd90864",
+        "Camada-02.png": "8732f342b2b889bef598e84bc17f08f9c496b00604877dcaa3ed8f3ba3ed92e0",
+        "Camada-03.png": "b5cd61f96853ecad7d55ee1e99c746d3b86817cb6c443a8c6fbe6b3436604c9b",
+        "Camada-04.png": "e385e64151ce2cb349908771db72e3aefb88f267983c02a3ff17406128ba8ad2",
+        "ORIGEM-E-USO.md": "3f14fc6b820c16607230cb8394029fc8ef2daa81f3abd81fd82689ac2fc3b884"
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/fundos-jogos-sparklin-gameart-vircon/cenas.zip",
+        "offset": 340673,
+        "compressed": 232789,
+        "method": 0,
+        "bytes": 232789,
+        "sha256": "6681b2ada238ed650c4f101e4e27c2771ce04b83e99337c747165152ac52e4e2"
+      }
+    },
+    {
+      "slug": "gameart2d-fundo-floresta-clara",
+      "category": "banners",
+      "title": "Montanhas claras e bosque de plataforma",
+      "theme": "bosque vetorial",
+      "author": "Zuhria Alfitra / GameArt2D",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://www.gameart2d.com/license.html",
+      "sourceUrl": "https://www.gameart2d.com/free-platformer-game-tileset.html",
+      "sourceGroup": "gameart2d",
+      "width": 1000,
+      "height": 750,
+      "member": "gameart2d-fundo-floresta-clara.png",
+      "bytes": 122466,
+      "sha256": "0d582107ca28aaa3abdf30e5783f16e53c01254aed1428acb47601cd0b2ba922",
+      "previewSha256": "0d582107ca28aaa3abdf30e5783f16e53c01254aed1428acb47601cd0b2ba922",
+      "originalSources": [
+        {
+          "path": "png/BG/BG.png",
+          "bytes": 122466,
+          "sha256": "0d582107ca28aaa3abdf30e5783f16e53c01254aed1428acb47601cd0b2ba922",
+          "archiveSha256": "a4dabc46ca5c16adb8c6fb550c6cd53affc83fb489f6a151feec34f9ff03a448",
+          "url": "https://www.gameart2d.com/uploads/3/0/9/1/30917885/freetileset.zip",
+          "archiveMemberDate": [
+            2014,
+            12,
+            28,
+            15,
+            7,
+            30
+          ]
+        }
+      ],
+      "layerCount": 0,
+      "layerEvidence": "PNG original preservado, sem camadas separadas fornecidas.",
+      "memberSha256": {},
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/fundos-jogos-sparklin-gameart-vircon/cenas.zip",
+        "offset": 573526,
+        "compressed": 122466,
+        "method": 0,
+        "bytes": 122466,
+        "sha256": "0d582107ca28aaa3abdf30e5783f16e53c01254aed1428acb47601cd0b2ba922"
+      }
+    },
+    {
+      "slug": "gameart2d-fundo-dunas-ocres",
+      "category": "banners",
+      "title": "Dunas ocres sob céu azul",
+      "theme": "dunas vetoriais",
+      "author": "Zuhria Alfitra / GameArt2D",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://www.gameart2d.com/license.html",
+      "sourceUrl": "https://www.gameart2d.com/free-desert-platformer-tileset.html",
+      "sourceGroup": "gameart2d",
+      "width": 1280,
+      "height": 960,
+      "member": "gameart2d-fundo-dunas-ocres.png",
+      "bytes": 64094,
+      "sha256": "71890c6ef8c6dde6c15de3793d64505f0ac7746f5c1c694018ef57e4d01403eb",
+      "previewSha256": "71890c6ef8c6dde6c15de3793d64505f0ac7746f5c1c694018ef57e4d01403eb",
+      "originalSources": [
+        {
+          "path": "png/BG.png",
+          "bytes": 64094,
+          "sha256": "71890c6ef8c6dde6c15de3793d64505f0ac7746f5c1c694018ef57e4d01403eb",
+          "archiveSha256": "60a253c2b56262c86c95b99cd197b3df8cd1f1e8f3e78e7b28167963d25c8da0",
+          "url": "https://www.gameart2d.com/uploads/3/0/9/1/30917885/deserttileset.zip",
+          "archiveMemberDate": [
+            2015,
+            2,
+            8,
+            19,
+            47,
+            8
+          ]
+        }
+      ],
+      "layerCount": 0,
+      "layerEvidence": "PNG original preservado, sem camadas separadas fornecidas.",
+      "memberSha256": {},
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/fundos-jogos-sparklin-gameart-vircon/cenas.zip",
+        "offset": 696053,
+        "compressed": 64094,
+        "method": 0,
+        "bytes": 64094,
+        "sha256": "71890c6ef8c6dde6c15de3793d64505f0ac7746f5c1c694018ef57e4d01403eb"
+      }
+    }
+  ]
+}

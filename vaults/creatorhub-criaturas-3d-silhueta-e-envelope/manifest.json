@@ -1,0 +1,89 @@
+{
+  "slug": "creatorhub-criaturas-3d-silhueta-e-envelope",
+  "title": "Criaturas 3D: silhueta, animação e envelope físico no Roblox",
+  "author": "Roblox Creator Documentation Contributors",
+  "license": "CC-BY-4.0",
+  "licenseEvidence": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/LICENSE",
+  "sourceCommit": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+  "sourceTree": "https://github.com/Roblox/creator-docs/tree/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us",
+  "sourceTrees": [
+    "https://github.com/Roblox/creator-docs/tree/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/art/modeling",
+    "https://github.com/Roblox/creator-docs/tree/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/animation",
+    "https://github.com/Roblox/creator-docs/tree/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/workspace"
+  ],
+  "notice": "3 capítulos editoriais em português com autoria, licença e revisão da fonte em cada nota. Conteúdo somente textual; não é um vault publicado pelo autor original, não instala ferramentas e não teve playtest no Studio.",
+  "licenseSha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+  "sourceLicenseEvidence": [
+    "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/LICENSE",
+    "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/README.md#licenses"
+  ],
+  "sourceNoteCount": 3,
+  "documentFileCount": 5,
+  "accessoryFiles": 3,
+  "fileCount": 6,
+  "totalBytes": 28695,
+  "isTextOnly": true,
+  "draftVerificationZipSha256": "53ff3d50a1cdc870b00f71a64feae64886b7c6886466ded3c24eb956e09ea9ce",
+  "draftVerificationZipBytes": 12699,
+  "notes": [
+    {
+      "path": "01 Leitura da silhueta/pose-dobrada-e-aberta.md",
+      "section": "01 Leitura da silhueta",
+      "title": "A criatura continua legível quando dobra asas e cauda?",
+      "author": "Roblox Creator Documentation Contributors",
+      "license": "CC-BY-4.0",
+      "licenseEvidence": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/LICENSE",
+      "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/art/modeling/rigging.md",
+      "sourceCommit": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+      "sourceBlobGitSha": "db01fa8c8f3f4086e89ae4f520f678bc2fafc336",
+      "sourceSha256": "bd0d56fc1d682df91fe79481b9ac494edc2ea4e91c4cd69451f81647ee531c8e",
+      "sha256": "252e3000af5c9fb9ddeb7694a1dc33faa96eabce369ec53d95fd25126c1f1afd",
+      "bytes": 2590,
+      "contentKind": "editorial-adaptation-of-author-documentation",
+      "language": "pt-BR",
+      "selectedSections": [
+        "Rigs and bones",
+        "Types of rigs"
+      ]
+    },
+    {
+      "path": "02 Rig e clipe separados/diagnostico-sem-humanoid.md",
+      "section": "02 Rig e clipe separados",
+      "title": "A silhueta está errada ou o clipe está no rig incorreto?",
+      "author": "Roblox Creator Documentation Contributors",
+      "license": "CC-BY-4.0",
+      "licenseEvidence": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/LICENSE",
+      "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/animation/using.md",
+      "sourceCommit": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+      "sourceBlobGitSha": "59bc1a39eb6e2b4913008452e8330ba36db7ef99",
+      "sourceSha256": "f26287605d61f07135382566330934acf424de7a8298959b6c11b12f485d74a7",
+      "sha256": "e22371cb7605e8c784210ee10953d7345b41cb54f2bae118aa23bd196924058e",
+      "bytes": 2519,
+      "contentKind": "editorial-adaptation-of-author-documentation",
+      "language": "pt-BR",
+      "selectedSections": [
+        "Non-humanoids"
+      ]
+    },
+    {
+      "path": "03 Envelope físico/corpo-bloqueia-asa-visual.md",
+      "section": "03 Envelope físico",
+      "title": "O que deve ocupar lugar físico sob a pele animada?",
+      "author": "Roblox Creator Documentation Contributors",
+      "license": "CC-BY-4.0",
+      "licenseEvidence": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/LICENSE",
+      "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/workspace/collisions.md",
+      "sourceCommit": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+      "sourceBlobGitSha": "29baadcc827ff05320581cefdb0b93d42e4d57d0",
+      "sourceSha256": "a96e04678932de487af87666d9bff1fed3f3d2ab5a9b8e643c0c8ea9ec59644d",
+      "sha256": "413a5fe24435d67353b43f86f28a85b2520c5b30f9a0c42e2333abc8bc450d07",
+      "bytes": 2787,
+      "contentKind": "editorial-adaptation-of-author-documentation",
+      "language": "pt-BR",
+      "selectedSections": [
+        "Collision filtering",
+        "Mesh and solid model collisions"
+      ]
+    }
+  ]
+}

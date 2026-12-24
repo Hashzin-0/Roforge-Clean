@@ -1,0 +1,86 @@
+{
+  "slug": "game-dev-vault-rotina-documental-roblox",
+  "title": "Game Dev Vault: da especificação à evidência no Roblox Studio",
+  "author": "Doom Studio (myflxr) e colaboradores do Game Dev Vault",
+  "license": "MIT",
+  "licenseEvidence": "https://github.com/myflxr/game-dev-vault/blob/c8651daf653c073094a43eb73911a4ff222ccdb4/LICENSE",
+  "sourceCommit": "c8651daf653c073094a43eb73911a4ff222ccdb4",
+  "sourceTree": "https://github.com/myflxr/game-dev-vault/tree/c8651daf653c073094a43eb73911a4ff222ccdb4",
+  "notice": "3 capítulos editoriais em português com autoria, licença e revisão da fonte em cada nota. Conteúdo somente textual; não é um vault publicado pelo autor original, não instala ferramentas e não teve playtest no Studio.",
+  "licenseSha256": "77879de05c7e8b7b125e9b7c516b3c7d566de054e88de32d125455712db5430f",
+  "sourceLicenseEvidence": [
+    "https://github.com/myflxr/game-dev-vault/blob/c8651daf653c073094a43eb73911a4ff222ccdb4/LICENSE",
+    "https://github.com/myflxr/game-dev-vault/blob/c8651daf653c073094a43eb73911a4ff222ccdb4/README.md"
+  ],
+  "sourceNoteCount": 3,
+  "documentFileCount": 5,
+  "accessoryFiles": 3,
+  "fileCount": 6,
+  "totalBytes": 9328,
+  "isTextOnly": true,
+  "draftVerificationZipSha256": "e46d811ad8fdf098f358a4ebe180a839e3bdfe516f7972807b5844be8f363074",
+  "draftVerificationZipBytes": 6656,
+  "notes": [
+    {
+      "path": "01 Planejamento Roblox/escopo-e-aceitacao.md",
+      "section": "01 Planejamento Roblox",
+      "title": "O que precisa mudar sem descaracterizar o que já funciona?",
+      "author": "Doom Studio (myflxr) e colaboradores do Game Dev Vault",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/myflxr/game-dev-vault/blob/c8651daf653c073094a43eb73911a4ff222ccdb4/LICENSE",
+      "sourceUrl": "https://github.com/myflxr/game-dev-vault/blob/c8651daf653c073094a43eb73911a4ff222ccdb4/Game Dev Vault/Templates/Spec.md",
+      "sourceCommit": "c8651daf653c073094a43eb73911a4ff222ccdb4",
+      "sourceBlobGitSha": "89e4d2dbffef1482a51cfeabf623ca6837277e45",
+      "sourceSha256": "4ae13f41f6fe3c8fec2ba0fd4bad2970c88caaae616f68d57a19a6aee8687d90",
+      "sha256": "cfef4d80f55d0dd5e07f1ae40849dd8b4f3ce190f366a185ddbf81d7bb246c78",
+      "bytes": 1972,
+      "contentKind": "editorial-adaptation-of-author-documentation",
+      "language": "pt-BR",
+      "selectedSections": [
+        "Spec / Must have",
+        "Spec / Must NOT change",
+        "Spec / How I’ll know it’s done"
+      ]
+    },
+    {
+      "path": "02 Evidência e histórico/teste-que-outra-pessoa-consegue-repetir.md",
+      "section": "02 Evidência e histórico",
+      "title": "A falha existe no cliente do jogo ou só na prévia?",
+      "author": "Doom Studio (myflxr) e colaboradores do Game Dev Vault",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/myflxr/game-dev-vault/blob/c8651daf653c073094a43eb73911a4ff222ccdb4/LICENSE",
+      "sourceUrl": "https://github.com/myflxr/game-dev-vault/blob/c8651daf653c073094a43eb73911a4ff222ccdb4/Game Dev Vault/Templates/Bug report.md",
+      "sourceCommit": "c8651daf653c073094a43eb73911a4ff222ccdb4",
+      "sourceBlobGitSha": "63846c4406431ad9a702bdc7c1fbe71b17e668fa",
+      "sourceSha256": "cd6fe7815553e61c3467249699be8768b5488dea0026e5bcc4a2df50fe43d9ce",
+      "sha256": "dae982c61f3f7e1421674fdb3ad16aff2d5a2cb8ca6efb6eb3a2ce6bf258b5b3",
+      "bytes": 1984,
+      "contentKind": "editorial-adaptation-of-author-documentation",
+      "language": "pt-BR",
+      "selectedSections": [
+        "Bug report / What happens",
+        "Bug report / How to make it happen",
+        "Bug report / Where / when"
+      ]
+    },
+    {
+      "path": "02 Evidência e histórico/mudanca-e-evidencia-na-linha-do-tempo.md",
+      "section": "02 Evidência e histórico",
+      "title": "O que mudou e com qual evidência aquilo foi encerrado?",
+      "author": "Doom Studio (myflxr) e colaboradores do Game Dev Vault",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/myflxr/game-dev-vault/blob/c8651daf653c073094a43eb73911a4ff222ccdb4/LICENSE",
+      "sourceUrl": "https://github.com/myflxr/game-dev-vault/blob/c8651daf653c073094a43eb73911a4ff222ccdb4/Game Dev Vault/Templates/Timeline entry.md",
+      "sourceCommit": "c8651daf653c073094a43eb73911a4ff222ccdb4",
+      "sourceBlobGitSha": "8153634b278ef82134f397161cf55d654dfaf08f",
+      "sourceSha256": "64dd6e2b10e1fcda2f578693845476e958b33b7265af8b58617377ef632151a6",
+      "sha256": "73394f8ec178f532806cfdbaf45b544cf2069cd5e37b75a9064c727f6903f41d",
+      "bytes": 1968,
+      "contentKind": "editorial-adaptation-of-author-documentation",
+      "language": "pt-BR",
+      "selectedSections": [
+        "Timeline entry / modelo de registro cronológico"
+      ]
+    }
+  ]
+}

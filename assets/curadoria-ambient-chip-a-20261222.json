@@ -1,0 +1,222 @@
+{
+  "schemaVersion": 1,
+  "robloxAudioRequirements": "https://create.roblox.com/docs/pt-br/audio/assets",
+  "filter": {
+    "baselineCommit": "ad26cd1e0930d445c080d267476c49531f80b622",
+    "referenceCatalogFiles": 80,
+    "referenceFingerprints": 73,
+    "shortFilesWithoutReliableFingerprint": [
+      "beatscribe-carga",
+      "beatscribe-ecos",
+      "beatscribe-falha",
+      "beatscribe-fim-jogo",
+      "beatscribe-suspense",
+      "beatscribe-tempo-acabando",
+      "beatscribe-tesouro"
+    ],
+    "threshold": 0.82,
+    "analysis": "Chromaprint raw algoritmo 1: comparação de Hamming com deslocamento de até 245 palavras e sobreposição mínima de 83% do menor; clipes curtos sem suporte não valem como match. O hash do arquivo foi comparado com as 80 trilhas já presentes; as muito curtas não oferecem impressão digital confiável.",
+    "rights": "Autoria e licença da composição/gravação verificadas por faixa ou no manifesto oficial, sem obras identificadas de terceiros.",
+    "packaging": "OGG Vorbis Q4, sem cortes, com redução de 3 dB somente se o codec exceder o teto; preservadas taxa e canais; decodificação completa e correspondência acústica com o original.",
+    "rejectedOrHeld": [],
+    "studio": "Não publicado nem testado no Roblox Studio"
+  },
+  "sourceInformation": {
+    "cz": {
+      "author": "Chris Zabriskie",
+      "policy": "https://chriszabriskie.com/use/",
+      "policySha256": "6d4708511e91a7f3b05406018a7ae4b74451f90ba0d8da001f1b30660c3e42dd",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "permission": "CC BY 4.0 da faixa na página do artista. Créditos expressos atribuem sua composição, interpretação e produção ao próprio compositor.",
+      "provenance": "Páginas por faixa classificam o áudio como instrumental. Não há amostra de terceiros identificada nos créditos públicos; não alegamos auditoria de stems.",
+      "primarySource": "https://chriszabriskie.com/"
+    },
+    "jk": {
+      "author": "Juhani Junkala (SubspaceAudio)",
+      "primarySource": "https://opengameart.org/content/5-chiptunes-action",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "archive": "https://opengameart.org/sites/default/files/5%20Action%20Chiptunes%20By%20Juhani%20Junkala.zip",
+      "archiveSha256": "ea189990c0fb9a700187ccc740eda72400341a082305a163867467d96346460d",
+      "archiveBytes": 49639688,
+      "licenseEvidenceSha256": "1d583448b4625ea8561d4bbbb13fbfa1ed82b54da602bd02966473092c8ade01",
+      "permission": "Página do autor CC0, arquivo original INFO.txt dedicado ao domínio público, arquivos da edição retro.",
+      "provenance": "Faixas chiptune autorais destacadas da publicação de jogos; sem vozes creditadas nem amostras externas declaradas."
+    }
+  },
+  "items": [
+    {
+      "slug": "ambient-chip-estacao-submarina",
+      "title": "Itasca, It's Glowing Red Hot",
+      "author": "Chris Zabriskie",
+      "authorUrl": "https://chriszabriskie.com/",
+      "sourcePage": "https://chriszabriskie.bandcamp.com/track/itasca-its-glowing-red-hot",
+      "collectionEvidenceUrl": "https://chriszabriskie.com/neptuneflux/",
+      "officialAudioOrArchive": "https://audio.chriszabriskie.com/neptuneflux/neptuneflux-06.m4a",
+      "officialMember": null,
+      "sourcePageSHA256": "30f50d0aad3ddd4e39aad616a4cc94f2b589ed9ac5ee47023776ded45f8bb4a2",
+      "licenseEvidenceSHA256": "e24f4419c05e0db3a10d8497157620b0ff29ee420edb0d7c0345819ea2286673",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceSha256": "92343351c78931dbf61a10ecc44bd6ed805834cb0682efe0fa942261232e605a",
+      "originalFormat": "aac",
+      "originalSize": 2392377,
+      "masterGainAdjustmentDb": 0,
+      "durationSeconds": 116.702041,
+      "channels": 2,
+      "sampleRate": 44100,
+      "oggSHA256": "d81dda68bd3aa9304f907c9c646401a7bddfe0516cbbbcbc7a2bb48ac31f7b1f",
+      "bytes": 1096965,
+      "decodedSamples": 10293120,
+      "peak": 0.75958705,
+      "rms": 0.12083121,
+      "originDeclaredLoop": false,
+      "activity": "Exploração em estação submarina ou aparelho desconhecido",
+      "nearest": [
+        {
+          "slug": "comigo-spacerangers",
+          "similarity": 0.6275,
+          "fpShiftWords": 36,
+          "fingerprintWords": 75
+        },
+        {
+          "slug": "oga-trilha-shrine",
+          "similarity": 0.623919,
+          "fpShiftWords": -70,
+          "fingerprintWords": 347
+        },
+        {
+          "slug": "oga-musica-magician-village-loop",
+          "similarity": 0.621261,
+          "fpShiftWords": -14,
+          "fingerprintWords": 117
+        },
+        {
+          "slug": "fma-temas-john-bartmann-interstellar-space",
+          "similarity": 0.614281,
+          "fpShiftWords": 128,
+          "fingerprintWords": 793
+        }
+      ],
+      "preservationFingerprintScore": 0.996777,
+      "fingerprintWordsSource": 921,
+      "oggFingerprintSHA256": "8af97b857f0dd36a6661a733fd1bea54a4d5e7b6e38bc723070aa85df4d7267e",
+      "uri": "/assets/files/ambient-chip-original/ambient-chip-estacao-submarina.ogg"
+    },
+    {
+      "slug": "ambient-chip-fase-acao",
+      "title": "Level 1",
+      "author": "Juhani Junkala (SubspaceAudio)",
+      "authorUrl": "https://subspaceaudio.itch.io/",
+      "sourcePage": "https://opengameart.org/content/5-chiptunes-action",
+      "collectionEvidenceUrl": "https://opengameart.org/content/5-chiptunes-action",
+      "officialAudioOrArchive": "https://opengameart.org/sites/default/files/5%20Action%20Chiptunes%20By%20Juhani%20Junkala.zip",
+      "officialMember": "Juhani Junkala [Retro Game Music Pack] Level 1.wav",
+      "sourcePageSHA256": "80c9cb1b155b0877d3707ab4af7911a6a4947615c64c4974747b02f8973b0e74",
+      "licenseEvidenceSHA256": "1d583448b4625ea8561d4bbbb13fbfa1ed82b54da602bd02966473092c8ade01",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceSha256": "6f79ae4c6f2b59baa62c46bcd264c9d157f5dca2c30845fabc3c5be4e2b64a43",
+      "originalFormat": "pcm_s16le",
+      "originalSize": 13098822,
+      "masterGainAdjustmentDb": -3,
+      "durationSeconds": 74.25415,
+      "channels": 2,
+      "sampleRate": 44100,
+      "oggSHA256": "8a9d60d0a42044595ce7173a3642c7cba2795862bcbdcd9ab3d88d62735eaf9a",
+      "bytes": 1411317,
+      "decodedSamples": 6549216,
+      "peak": 0.87535644,
+      "rms": 0.26941797,
+      "originDeclaredLoop": true,
+      "activity": "Movimento em fase retro com ritmo contínuo de ação",
+      "nearest": [
+        {
+          "slug": "comigo-spacerangers",
+          "similarity": 0.582917,
+          "fpShiftWords": 144,
+          "fingerprintWords": 75
+        },
+        {
+          "slug": "fma-musica-starships",
+          "similarity": 0.564879,
+          "fpShiftWords": -186,
+          "fingerprintWords": 578
+        },
+        {
+          "slug": "comigo-sweettalk",
+          "similarity": 0.561334,
+          "fpShiftWords": 9,
+          "fingerprintWords": 134
+        },
+        {
+          "slug": "abstraction-trilha-cd749f11dd09",
+          "similarity": 0.559813,
+          "fpShiftWords": 53,
+          "fingerprintWords": 221
+        }
+      ],
+      "preservationFingerprintScore": 0.992431,
+      "fingerprintWordsSource": 578,
+      "oggFingerprintSHA256": "e612bb9e3393d28661746441529a579539b550d266a4a31ae83b9e96f62a7962",
+      "uri": "/assets/files/ambient-chip-original/ambient-chip-fase-acao.ogg"
+    },
+    {
+      "slug": "ambient-chip-desfecho-retro",
+      "title": "Ending",
+      "author": "Juhani Junkala (SubspaceAudio)",
+      "authorUrl": "https://subspaceaudio.itch.io/",
+      "sourcePage": "https://opengameart.org/content/5-chiptunes-action",
+      "collectionEvidenceUrl": "https://opengameart.org/content/5-chiptunes-action",
+      "officialAudioOrArchive": "https://opengameart.org/sites/default/files/5%20Action%20Chiptunes%20By%20Juhani%20Junkala.zip",
+      "officialMember": "Juhani Junkala [Retro Game Music Pack] Ending.wav",
+      "sourcePageSHA256": "80c9cb1b155b0877d3707ab4af7911a6a4947615c64c4974747b02f8973b0e74",
+      "licenseEvidenceSHA256": "1d583448b4625ea8561d4bbbb13fbfa1ed82b54da602bd02966473092c8ade01",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceSha256": "d5ec74e7f90f0b407f68e44ef791b28af30b47e5252414bdb289ae371fc59173",
+      "originalFormat": "pcm_s16le",
+      "originalSize": 7876878,
+      "masterGainAdjustmentDb": -3,
+      "durationSeconds": 44.651179,
+      "channels": 2,
+      "sampleRate": 44100,
+      "oggSHA256": "d723344279f5cd27c462c63c4cf1954196e8976bec0dec90509eb576ba609f86",
+      "bytes": 743775,
+      "decodedSamples": 3938234,
+      "peak": 0.76356655,
+      "rms": 0.17414702,
+      "originDeclaredLoop": true,
+      "activity": "Encerramento de fase ou créditos curtos em jogo arcade",
+      "nearest": [
+        {
+          "slug": "ambient-chip-fase-acao",
+          "similarity": 0.599221,
+          "fpShiftWords": 2,
+          "fingerprintWords": 337
+        },
+        {
+          "slug": "oga-musica-magician-village-loop",
+          "similarity": 0.582974,
+          "fpShiftWords": -15,
+          "fingerprintWords": 116
+        },
+        {
+          "slug": "comigo-sweettalk",
+          "similarity": 0.574219,
+          "fpShiftWords": -6,
+          "fingerprintWords": 128
+        },
+        {
+          "slug": "fma-temas-john-bartmann-interstellar-space",
+          "similarity": 0.571053,
+          "fpShiftWords": 54,
+          "fingerprintWords": 285
+        }
+      ],
+      "preservationFingerprintScore": 0.994377,
+      "fingerprintWordsSource": 339,
+      "oggFingerprintSHA256": "61962467a640f400f434a77e0d48f25d607f26d711cfb27b70f1df2e33d460ac",
+      "uri": "/assets/files/ambient-chip-original/ambient-chip-desfecho-retro.ogg"
+    }
+  ]
+}

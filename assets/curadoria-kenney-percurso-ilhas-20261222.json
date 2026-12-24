@@ -1,0 +1,68 @@
+[
+  {
+    "slug": "kenney-ilhas-plataformas-em-altura",
+    "sourceUrl": "https://github.com/KenneyNL/Starter-Kit-3D-Platformer/blob/3fa8a04b1c01ab23db43123d4ce814a34c3fc7f0/scenes/main.tscn",
+    "license": "MIT",
+    "licenseEvidence": "https://github.com/KenneyNL/Starter-Kit-3D-Platformer/blob/3fa8a04b1c01ab23db43123d4ce814a34c3fc7f0/LICENSE.md",
+    "sourceSha256": "4c77a5bd35a8c8c19e0b3f95e9ad034a36a7fea1f959ba220031b4e02de0dfaf",
+    "sourceFiles": {
+      "scenes/main.tscn": {
+        "url": "https://github.com/KenneyNL/Starter-Kit-3D-Platformer/blob/3fa8a04b1c01ab23db43123d4ce814a34c3fc7f0/scenes/main.tscn",
+        "sha256": "4c77a5bd35a8c8c19e0b3f95e9ad034a36a7fea1f959ba220031b4e02de0dfaf",
+        "gitBlobSha": "4517e8581a1088af6bb24778a379a34983772e83"
+      },
+      "objects/platform.tscn": {
+        "url": "https://github.com/KenneyNL/Starter-Kit-3D-Platformer/blob/3fa8a04b1c01ab23db43123d4ce814a34c3fc7f0/objects/platform.tscn",
+        "sha256": "28dc08750be44677d64c413bbecfb61f3ee449f9245f0442b7a60ea9e6f6fb15",
+        "gitBlobSha": "98c655cc2e30313718ed6676cc308a9a8dbd612a"
+      },
+      "objects/platform_medium.tscn": {
+        "url": "https://github.com/KenneyNL/Starter-Kit-3D-Platformer/blob/3fa8a04b1c01ab23db43123d4ce814a34c3fc7f0/objects/platform_medium.tscn",
+        "sha256": "bd96ab5dc19f94859785fc35bf8419730bdaab6a6f2a501790d4b33efd5b93d4",
+        "gitBlobSha": "ee06d61d4673e3bb9b7094a83605572410976792"
+      },
+      "objects/platform_grass_large_round.tscn": {
+        "url": "https://github.com/KenneyNL/Starter-Kit-3D-Platformer/blob/3fa8a04b1c01ab23db43123d4ce814a34c3fc7f0/objects/platform_grass_large_round.tscn",
+        "sha256": "61e0a77408abd2bafe0fd439b7768fb21272ff1e16298313a863d9dfb7ac7634",
+        "gitBlobSha": "256138f24a0929d264f2a2e7da76d436e44013a6"
+      },
+      "objects/platform_falling.tscn": {
+        "url": "https://github.com/KenneyNL/Starter-Kit-3D-Platformer/blob/3fa8a04b1c01ab23db43123d4ce814a34c3fc7f0/objects/platform_falling.tscn",
+        "sha256": "9e525aad19a67e97f3944b806d069f29a23ddf0be2152978c5a0e97ccf156a85",
+        "gitBlobSha": "cc6b6f351ab139bf468581283e05f140fe76300c"
+      },
+      "objects/brick.tscn": {
+        "url": "https://github.com/KenneyNL/Starter-Kit-3D-Platformer/blob/3fa8a04b1c01ab23db43123d4ce814a34c3fc7f0/objects/brick.tscn",
+        "sha256": "57d288cdae62252514738b563327a46ccf4478a13ec115faf4bf7a3d3ac9402f",
+        "gitBlobSha": "14d648c542f4d928affd5eea744d8fb900c08dfb"
+      },
+      "LICENSE.md": {
+        "url": "https://github.com/KenneyNL/Starter-Kit-3D-Platformer/blob/3fa8a04b1c01ab23db43123d4ce814a34c3fc7f0/LICENSE.md",
+        "sha256": "f755bf8f21002f8d5baedaf75564141d363971f3f7bc8c4062956b0b15a6f04f",
+        "gitBlobSha": "b98ddc44eb9f18a4ae2cc9a990d8fb79058a8b60"
+      },
+      "README.md": {
+        "url": "https://github.com/KenneyNL/Starter-Kit-3D-Platformer/blob/3fa8a04b1c01ab23db43123d4ce814a34c3fc7f0/README.md",
+        "sha256": "d8f51d172d58e62d289105a5a1561e02e54cccc4c6d1215472169bc50ff2f91f",
+        "gitBlobSha": "780437a467d638c72bb84b3e367b9afd0f90baee"
+      }
+    },
+    "topologySha256": "a5214716bcc973eadd42b0ef8b9b646b2d9aea8b0370f177ac56c86da323b0f8",
+    "partCount": 18,
+    "platformCount": 15,
+    "brickCount": 3,
+    "markerCount": 16,
+    "file": "/assets/files/kenney-percurso-ilhas-mit/kenney-ilhas-plataformas-em-altura.zip",
+    "preview": "/assets/files/kenney-percurso-ilhas-mit/kenney-ilhas-plataformas-em-altura.png",
+    "bytes": 5845,
+    "sha256": "ee1a7abdd0e965299e0bb9b9cf2144d3f02f3ab96353611e94954848eac358aa",
+    "previewSha256": "fb9001ca435860fc0ca3f9bc83a874c059583582dff7409d81693146bd77b9d1",
+    "memberSha256": {
+      "Mapa.rbxmx": "825dca75bab9f7637ad7c702df1504b02bea5114b6cdc974c230985992027f28",
+      "Layout.json": "a5214716bcc973eadd42b0ef8b9b646b2d9aea8b0370f177ac56c86da323b0f8",
+      "LICENSE.txt": "0afd540f74e7e7d739a48c59299a681618d4891d0cb228b68dc22479091af57a",
+      "ORIGEM-E-USO.md": "b9a31299f1b0e9710efa65bcc35cf6042bf30d6555e82f0eb896da148d9eee6d",
+      "Fontes.json": "f59a439eb9029be36f49c864331e3ce3573f64be042706ba6b1da9face79a845"
+    }
+  }
+]

@@ -1,0 +1,470 @@
+{
+  "schemaVersion": 1,
+  "items": [
+    {
+      "slug": "pixor-vfx-portal-de-cristais",
+      "download": "/assets/files/pixor-portais-cc0/pixor-vfx-portal-de-cristais.zip",
+      "preview": "/assets/files/pixor-portais-cc0/pixor-vfx-portal-de-cristais.webp",
+      "bytes": 9341,
+      "sha256": "804716d71c880b8eba08ae27cb6108c15bee81d0a112e0c8a2a527d7b161e426",
+      "previewSha256": "730743423c4694189f3f87ddd7ddbae5b6c313cb02846e96733803f672da0157",
+      "clip": {
+        "cellWidth": 96,
+        "cellHeight": 96,
+        "columns": 4,
+        "rows": 3,
+        "atlasWidth": 384,
+        "atlasHeight": 288,
+        "count": 12,
+        "frames": [
+          {
+            "index": 0,
+            "sourceRect": [
+              0,
+              0,
+              96,
+              96
+            ],
+            "x": 0,
+            "y": 0,
+            "durationMs": 83,
+            "pivot": {
+              "x": 48,
+              "y": 65
+            },
+            "alphaSha256": "7d09a55817e2c8d4d99ff66b5b3b04bec56d2ca882d8372a96e4418f4660502e",
+            "rgbaSha256": "1afeace8ebba783e7abc1e0783938c9b23198c756bd89a9babeffb27f526b125"
+          },
+          {
+            "index": 1,
+            "sourceRect": [
+              96,
+              0,
+              96,
+              96
+            ],
+            "x": 96,
+            "y": 0,
+            "durationMs": 84,
+            "pivot": {
+              "x": 48,
+              "y": 65
+            },
+            "alphaSha256": "7d09a55817e2c8d4d99ff66b5b3b04bec56d2ca882d8372a96e4418f4660502e",
+            "rgbaSha256": "8499f98a0e60f3bd051c4be2f5263138882eecf3c67009c58d052e7922520f12"
+          },
+          {
+            "index": 2,
+            "sourceRect": [
+              192,
+              0,
+              96,
+              96
+            ],
+            "x": 192,
+            "y": 0,
+            "durationMs": 83,
+            "pivot": {
+              "x": 48,
+              "y": 65
+            },
+            "alphaSha256": "7d09a55817e2c8d4d99ff66b5b3b04bec56d2ca882d8372a96e4418f4660502e",
+            "rgbaSha256": "31ce2d512afe9b66d44da62b61880a24dc1982b6f65f5b6bdc0e67f7307fe6ee"
+          },
+          {
+            "index": 3,
+            "sourceRect": [
+              288,
+              0,
+              96,
+              96
+            ],
+            "x": 288,
+            "y": 0,
+            "durationMs": 83,
+            "pivot": {
+              "x": 48,
+              "y": 65
+            },
+            "alphaSha256": "7d09a55817e2c8d4d99ff66b5b3b04bec56d2ca882d8372a96e4418f4660502e",
+            "rgbaSha256": "be4fc21d187723e5286203a6c32a30220e78474091f5e98bfe13afc5604cdeeb"
+          },
+          {
+            "index": 4,
+            "sourceRect": [
+              384,
+              0,
+              96,
+              96
+            ],
+            "x": 0,
+            "y": 96,
+            "durationMs": 84,
+            "pivot": {
+              "x": 48,
+              "y": 65
+            },
+            "alphaSha256": "7d09a55817e2c8d4d99ff66b5b3b04bec56d2ca882d8372a96e4418f4660502e",
+            "rgbaSha256": "3717d4923754f975bfd65661dd359ffbb5cd827f62261f17f4e47bfd4c8a28d3"
+          },
+          {
+            "index": 5,
+            "sourceRect": [
+              480,
+              0,
+              96,
+              96
+            ],
+            "x": 96,
+            "y": 96,
+            "durationMs": 83,
+            "pivot": {
+              "x": 48,
+              "y": 65
+            },
+            "alphaSha256": "7d09a55817e2c8d4d99ff66b5b3b04bec56d2ca882d8372a96e4418f4660502e",
+            "rgbaSha256": "daef823d9e0c3451ba6267c1e747df3422c63f0931f803b67b2e60fcd35a52a9"
+          },
+          {
+            "index": 6,
+            "sourceRect": [
+              576,
+              0,
+              96,
+              96
+            ],
+            "x": 192,
+            "y": 96,
+            "durationMs": 83,
+            "pivot": {
+              "x": 48,
+              "y": 65
+            },
+            "alphaSha256": "7d09a55817e2c8d4d99ff66b5b3b04bec56d2ca882d8372a96e4418f4660502e",
+            "rgbaSha256": "051ad72b5eb697c44b488f3b87323f72da66f7356ad50fe0f23ee3f9a51d606c"
+          },
+          {
+            "index": 7,
+            "sourceRect": [
+              672,
+              0,
+              96,
+              96
+            ],
+            "x": 288,
+            "y": 96,
+            "durationMs": 84,
+            "pivot": {
+              "x": 48,
+              "y": 65
+            },
+            "alphaSha256": "7d09a55817e2c8d4d99ff66b5b3b04bec56d2ca882d8372a96e4418f4660502e",
+            "rgbaSha256": "b46ec1310d4653fa02b596519739edf1780a1471deb0147cf92e6d6bb876c9d0"
+          },
+          {
+            "index": 8,
+            "sourceRect": [
+              768,
+              0,
+              96,
+              96
+            ],
+            "x": 0,
+            "y": 192,
+            "durationMs": 83,
+            "pivot": {
+              "x": 48,
+              "y": 65
+            },
+            "alphaSha256": "7d09a55817e2c8d4d99ff66b5b3b04bec56d2ca882d8372a96e4418f4660502e",
+            "rgbaSha256": "a6f2b4ffef8a406dc5285a2a3526e1a4878df95035da2400ff51fa958adc13ad"
+          },
+          {
+            "index": 9,
+            "sourceRect": [
+              864,
+              0,
+              96,
+              96
+            ],
+            "x": 96,
+            "y": 192,
+            "durationMs": 83,
+            "pivot": {
+              "x": 48,
+              "y": 65
+            },
+            "alphaSha256": "7d09a55817e2c8d4d99ff66b5b3b04bec56d2ca882d8372a96e4418f4660502e",
+            "rgbaSha256": "027db980437a9afbadc1e12da50cfd20c2c6ab0541d1b4135aeb2f3e38871cfb"
+          },
+          {
+            "index": 10,
+            "sourceRect": [
+              960,
+              0,
+              96,
+              96
+            ],
+            "x": 192,
+            "y": 192,
+            "durationMs": 84,
+            "pivot": {
+              "x": 48,
+              "y": 65
+            },
+            "alphaSha256": "7d09a55817e2c8d4d99ff66b5b3b04bec56d2ca882d8372a96e4418f4660502e",
+            "rgbaSha256": "452a0c3d6d9a710b5bce028d2db46b6d502c943c33c04b7d1bec86b6874dc73d"
+          },
+          {
+            "index": 11,
+            "sourceRect": [
+              1056,
+              0,
+              96,
+              96
+            ],
+            "x": 288,
+            "y": 192,
+            "durationMs": 83,
+            "pivot": {
+              "x": 48,
+              "y": 65
+            },
+            "alphaSha256": "7d09a55817e2c8d4d99ff66b5b3b04bec56d2ca882d8372a96e4418f4660502e",
+            "rgbaSha256": "7bfd50013b2a3847f7b84cddc35f05b22c2e0761fff36e4d50a0735895cf0726"
+          }
+        ],
+        "originalAnimation": "Swirl_South",
+        "loop": true,
+        "totalDurationMs": 1000,
+        "ImageRectSize": [
+          96,
+          96
+        ],
+        "ResampleMode": "Pixelated"
+      },
+      "provenance": {
+        "page": "https://pixor.art/library/crystals/portal/",
+        "author": "Frakassets / Pixor",
+        "archive": "https://pixor.art/library/files/portal/pixor-library-portal.zip",
+        "archiveSha256": "be4bdc0d0d308fdab55ba6e0e14c964090b8519e00cddfde52fe10bfc2b6bf9d",
+        "pageSha256": "75230e438ed561bcef678b2e423330ec5af3f31350c03561968159a1cc002152",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/legalcode",
+        "originalMembers": [
+          "pixor-library-portal/sprites/selout/portal-96px-8-sides.png",
+          "pixor-library-portal/aseprite/portal-selout-96.json",
+          "pixor-library-portal/LICENSE.txt"
+        ],
+        "originalPngSha256": "0034f03996435ef505dbb9a79a2878aaebe5ae27159b0f849c7e9db618503c99",
+        "metadataSha256": "f4d54ad06979e3609ed85325a9ba3d4b3bd42dbaefcbdc5d643059f56ea154f8",
+        "exclusion": "Sem geometria 3D, editor externo, scripts, outros ângulos ou paletas."
+      },
+      "members": {
+        "portal-atlas.png": "7ea364bc1be4849d688f6e34b081e5fb1f8aebb19862e94ccb11cc03030427da",
+        "quadros.json": "be87428e05808a3e743a0840cdefd2cd967ee5e4f45252b4cae1f7f628279328",
+        "ORIGEM.md": "4656a66001f04fc880ec32732f4e2765bfa9fa5b46fda1be740926553077c769",
+        "LICENSE.txt": "2148594cd7add3aa1e8c2bf4131b3945c8f6e10df5945ea1565352aa5871a28a"
+      }
+    },
+    {
+      "slug": "pixor-vfx-fenda-suspensa",
+      "download": "/assets/files/pixor-portais-cc0/pixor-vfx-fenda-suspensa.zip",
+      "preview": "/assets/files/pixor-portais-cc0/pixor-vfx-fenda-suspensa.webp",
+      "bytes": 5434,
+      "sha256": "d4a4edac6c03cc32d151e8c920fcc4e4c977a33d68a8a50c2687a70568dec44a",
+      "previewSha256": "2cf1a0c3e2d93f38036a4d32f79ee33606659394949b2c4014a944f9a48ef058",
+      "clip": {
+        "cellWidth": 56,
+        "cellHeight": 56,
+        "columns": 4,
+        "rows": 2,
+        "atlasWidth": 224,
+        "atlasHeight": 112,
+        "count": 8,
+        "frames": [
+          {
+            "index": 0,
+            "sourceRect": [
+              0,
+              0,
+              56,
+              56
+            ],
+            "x": 0,
+            "y": 0,
+            "durationMs": 83,
+            "pivot": {
+              "x": 28,
+              "y": 43
+            },
+            "alphaSha256": "14f1201af11f86326340df145cec2a4a4ccecd4ae11a067158350cc4eac293d8",
+            "rgbaSha256": "542ed9e69f72f99076705a24364875a0201bb45a2f33898b614fbd04da236dde"
+          },
+          {
+            "index": 1,
+            "sourceRect": [
+              56,
+              0,
+              56,
+              56
+            ],
+            "x": 56,
+            "y": 0,
+            "durationMs": 84,
+            "pivot": {
+              "x": 28,
+              "y": 43
+            },
+            "alphaSha256": "c7c6fdd99e9b006acb0ed7260cf664f568503b0c7b8785fe75263ded2287747f",
+            "rgbaSha256": "6d5d282fe6c84c2a194e99ff14914a7cf36cb16b2807a0c05eb8ed4be516d271"
+          },
+          {
+            "index": 2,
+            "sourceRect": [
+              112,
+              0,
+              56,
+              56
+            ],
+            "x": 112,
+            "y": 0,
+            "durationMs": 83,
+            "pivot": {
+              "x": 28,
+              "y": 43
+            },
+            "alphaSha256": "cba4282f94d2cf7c91c83acd8f0eef217e01d4264e80ecea3ff8d2dd703e85b9",
+            "rgbaSha256": "dab2df6f87992402c5722a1adf2a36cd7e653a8e8c8b162967d547445bbd5d1b"
+          },
+          {
+            "index": 3,
+            "sourceRect": [
+              168,
+              0,
+              56,
+              56
+            ],
+            "x": 168,
+            "y": 0,
+            "durationMs": 83,
+            "pivot": {
+              "x": 28,
+              "y": 43
+            },
+            "alphaSha256": "aefeb2e476826f056e4c483226ac4f1d31638117fb52c26fa0be5f3b069b841e",
+            "rgbaSha256": "bc95f3dc8c10560cf57e548e6b4c3f82bb5d457a7726cf8b99a72d44b25aa498"
+          },
+          {
+            "index": 4,
+            "sourceRect": [
+              224,
+              0,
+              56,
+              56
+            ],
+            "x": 0,
+            "y": 56,
+            "durationMs": 84,
+            "pivot": {
+              "x": 28,
+              "y": 43
+            },
+            "alphaSha256": "4bb0912bc99c3a945dd605a01095b43245329d020a8edd2151dedb2b28f34291",
+            "rgbaSha256": "91a1a1b3f8282120cfdaae15dc4b632437b6c690ec8086dc342dbe419c4f87f4"
+          },
+          {
+            "index": 5,
+            "sourceRect": [
+              280,
+              0,
+              56,
+              56
+            ],
+            "x": 56,
+            "y": 56,
+            "durationMs": 83,
+            "pivot": {
+              "x": 28,
+              "y": 43
+            },
+            "alphaSha256": "a140dfcb8fdaf1f65a4d4cae30946cfe500287b85544304bd2922203a81037b6",
+            "rgbaSha256": "15ce4cd004828eb5aa570fa6966cac18580acfb75439508ff542f99831ce8b54"
+          },
+          {
+            "index": 6,
+            "sourceRect": [
+              336,
+              0,
+              56,
+              56
+            ],
+            "x": 112,
+            "y": 56,
+            "durationMs": 83,
+            "pivot": {
+              "x": 28,
+              "y": 43
+            },
+            "alphaSha256": "bc75ca067947ee7e5c354649cf0def339d1d74621067cca26dd7ffe16a373f28",
+            "rgbaSha256": "42b77aa92bd9fcd6f656c125117781578fe5b35cf4d004fba741297b2e94c075"
+          },
+          {
+            "index": 7,
+            "sourceRect": [
+              392,
+              0,
+              56,
+              56
+            ],
+            "x": 168,
+            "y": 56,
+            "durationMs": 84,
+            "pivot": {
+              "x": 28,
+              "y": 43
+            },
+            "alphaSha256": "b54c839eca5fd7119741b695c8fcddb21e336771807ef3f433cb9eb8d08c06b2",
+            "rgbaSha256": "f4704ae07fdcbe46f74f77c8dd0c406f105dff576ac0ef8f547dc086399ca1e4"
+          }
+        ],
+        "originalAnimation": "Swirl_South",
+        "loop": true,
+        "totalDurationMs": 667,
+        "ImageRectSize": [
+          56,
+          56
+        ],
+        "ResampleMode": "Pixelated"
+      },
+      "provenance": {
+        "page": "https://pixor.art/library/elements/portal-small/",
+        "author": "Frakassets / Pixor",
+        "archive": "https://pixor.art/library/files/portal-small/pixor-library-portal-small.zip",
+        "archiveSha256": "a33f7d04512a377de3a2b225cccee75094f1bbbf57d5520daf0c747be6cc8308",
+        "pageSha256": "9f0dd21a502d7f95203617271716771dea795d1023d0af5de441eeba57f2383d",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/legalcode",
+        "originalMembers": [
+          "pixor-library-portal-small/sprites/selout/portal-small-56px-8-sides.png",
+          "pixor-library-portal-small/aseprite/portal-small-selout-56.json",
+          "pixor-library-portal-small/LICENSE.txt"
+        ],
+        "originalPngSha256": "e1e02c39cd69686b48cdb3de58caac69337b717d66db4689821c4b5be33fe617",
+        "metadataSha256": "3efd4afb88db489611e8fdfebce95ba2e21146f47d8f8d530c708bc52470b503",
+        "exclusion": "Sem geometria 3D, editor externo, scripts, outros ângulos ou paletas."
+      },
+      "members": {
+        "portal-atlas.png": "711fa27e86ddc12dc55c87e413785dcbaafbe392e4d31d822d29305e08fc72ae",
+        "quadros.json": "4a8623bdd189e73e3c397449b1691540cb14755060b33aa1c6b531facba9347a",
+        "ORIGEM.md": "a372a49b5868698259e33c1d59aa40a94d5c128445a7cbe01d30b6b1093f953d",
+        "LICENSE.txt": "2148594cd7add3aa1e8c2bf4131b3945c8f6e10df5945ea1565352aa5871a28a"
+      }
+    }
+  ],
+  "conceptualAssets": 2,
+  "verifiedInStudio": false,
+  "excludedDuplicates": [
+    "Rotação, versões de tamanho e paleta do mesmo efeito não contam; já-registrados portal oval Niekack e portal estático Andrea não foram copiados."
+  ]
+}

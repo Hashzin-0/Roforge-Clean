@@ -1,0 +1,163 @@
+[
+  {
+    "slug": "roblox-ui-checker-alvo-de-toque",
+    "key": "alvo-de-toque",
+    "title": "Alvo de toque em coleta",
+    "rule": "SMALL_TOUCH_TARGET",
+    "author": "Roblox UI Checker contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/Cliking2/Roblox-UI-Checker/blob/315730d646db1a0720adaf6228e1dc099aae5bc2/LICENSE",
+    "sourceUrl": "https://github.com/Cliking2/Roblox-UI-Checker/blob/315730d646db1a0720adaf6228e1dc099aae5bc2/examples/create_demo_ui.lua",
+    "sourceGitBlob": "15149709a5fe9d1d13a20a548473fc3fd95306be",
+    "sourceSha256": "0b9b694d1ff5b90d4bf0605d17031c733e2773fcbf4b7904a1529f7c7a3d6c97",
+    "sourceDocs": "https://github.com/Cliking2/Roblox-UI-Checker/blob/315730d646db1a0720adaf6228e1dc099aae5bc2/docs/RULES.md",
+    "file": "/assets/files/roblox-ui-checker-lab-mit/roblox-ui-checker-alvo-de-toque.zip",
+    "bytes": 4761,
+    "sha256": "350125a1e3c398dd530d3c64b0d8945489a0316a40243e734b58dd43550814dd",
+    "preview": "/assets/files/roblox-ui-checker-lab-mit/roblox-ui-checker-alvo-de-toque.webp",
+    "previewSha256": "894b85d1842f4a741133c468e44cc30c283b3ce698b206e626722a1e4e4a943c",
+    "beforeClasses": {
+      "ScreenGui": 1,
+      "Frame": 1,
+      "UICorner": 2,
+      "TextLabel": 3,
+      "TextButton": 1
+    },
+    "afterClasses": {
+      "ScreenGui": 1,
+      "Frame": 1,
+      "UICorner": 2,
+      "TextLabel": 3,
+      "TextButton": 1
+    },
+    "membersSha256": {
+      "antes.rbxmx": "48413586d485b9d9248a649a92ae8bd6379c17917614a89045882755b29f9d9d",
+      "depois.rbxmx": "4bbd38853944cc3a9a89387eb0f4a6fcbb9730206eb6277fa7d85e5eaba4329f",
+      "verificacao.json": "afa51ee4ec7e36d42babf66e18c32775d0c28d89188124a5d8aefcee65aa85ea",
+      "LEIA-ME.txt": "63f69b178edd9a196124cd6c8063fa7264b0da0663a10a0165ace61dbf90f739",
+      "CREDITOS.txt": "57d17a4836e8781cb7a7eb969efab0a4a48b2128c8d6e6bdea8c2237b27942d4",
+      "LICENSE.txt": "11ba631395e636cf3110d39fae9a760c663d82e69f2dc0b656a130b821988faf"
+    }
+  },
+  {
+    "slug": "roblox-ui-checker-texto-em-duas-linhas",
+    "key": "texto-em-duas-linhas",
+    "title": "Texto longo em duas linhas",
+    "rule": "TEXT_SCALED_UNBOUNDED",
+    "author": "Roblox UI Checker contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/Cliking2/Roblox-UI-Checker/blob/315730d646db1a0720adaf6228e1dc099aae5bc2/LICENSE",
+    "sourceUrl": "https://github.com/Cliking2/Roblox-UI-Checker/blob/315730d646db1a0720adaf6228e1dc099aae5bc2/examples/create_demo_ui.lua",
+    "sourceGitBlob": "15149709a5fe9d1d13a20a548473fc3fd95306be",
+    "sourceSha256": "0b9b694d1ff5b90d4bf0605d17031c733e2773fcbf4b7904a1529f7c7a3d6c97",
+    "sourceDocs": "https://github.com/Cliking2/Roblox-UI-Checker/blob/315730d646db1a0720adaf6228e1dc099aae5bc2/docs/RULES.md",
+    "file": "/assets/files/roblox-ui-checker-lab-mit/roblox-ui-checker-texto-em-duas-linhas.zip",
+    "bytes": 4858,
+    "sha256": "d079189e78faa29ee1feadf56ba094e63719909742bf3c07cfcf424780e3e6bf",
+    "preview": "/assets/files/roblox-ui-checker-lab-mit/roblox-ui-checker-texto-em-duas-linhas.webp",
+    "previewSha256": "eed430679274d3ea589ce6ea86f91ac95b435ccb8903f2cfe6c3a9dced8aa168",
+    "beforeClasses": {
+      "ScreenGui": 1,
+      "Frame": 1,
+      "UICorner": 2,
+      "TextLabel": 4
+    },
+    "afterClasses": {
+      "ScreenGui": 1,
+      "Frame": 1,
+      "UICorner": 2,
+      "TextLabel": 4,
+      "UITextSizeConstraint": 1
+    },
+    "membersSha256": {
+      "antes.rbxmx": "750a9fe05ea3df6dd1a60228d8d8eadbaed26f46bbc392b9e8a527f190c4c874",
+      "depois.rbxmx": "004c12a485de6b52f043d65b008ecc83ea12025518d74f2179d7eef9c8897f7a",
+      "verificacao.json": "0192f6dd12518662d30a0b1ae0bd0b689245b43f3212b1f9c3cb8eb983e22783",
+      "LEIA-ME.txt": "ab6353e995ce02f217cf33bd68b9264c8ae10c13446e275b7041fd9d146c8cb3",
+      "CREDITOS.txt": "57d17a4836e8781cb7a7eb969efab0a4a48b2128c8d6e6bdea8c2237b27942d4",
+      "LICENSE.txt": "11ba631395e636cf3110d39fae9a760c663d82e69f2dc0b656a130b821988faf"
+    }
+  },
+  {
+    "slug": "roblox-ui-checker-lista-rolavel-completa",
+    "key": "lista-rolavel-completa",
+    "title": "Lista completa de expedições",
+    "rule": "SCROLL_CANVAS_MANUAL",
+    "author": "Roblox UI Checker contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/Cliking2/Roblox-UI-Checker/blob/315730d646db1a0720adaf6228e1dc099aae5bc2/LICENSE",
+    "sourceUrl": "https://github.com/Cliking2/Roblox-UI-Checker/blob/315730d646db1a0720adaf6228e1dc099aae5bc2/examples/create_demo_ui.lua",
+    "sourceGitBlob": "15149709a5fe9d1d13a20a548473fc3fd95306be",
+    "sourceSha256": "0b9b694d1ff5b90d4bf0605d17031c733e2773fcbf4b7904a1529f7c7a3d6c97",
+    "sourceDocs": "https://github.com/Cliking2/Roblox-UI-Checker/blob/315730d646db1a0720adaf6228e1dc099aae5bc2/docs/RULES.md",
+    "file": "/assets/files/roblox-ui-checker-lab-mit/roblox-ui-checker-lista-rolavel-completa.zip",
+    "bytes": 5683,
+    "sha256": "6d809cd22b958dac70b09924d93cef37b87f7c93fad7f18f0236e8e384fc510f",
+    "preview": "/assets/files/roblox-ui-checker-lab-mit/roblox-ui-checker-lista-rolavel-completa.webp",
+    "previewSha256": "2cdc8d3df317709957427b3b11f4aa6a3c34c5e028bb670a2fa0d8904b3362b4",
+    "beforeClasses": {
+      "ScreenGui": 1,
+      "Frame": 1,
+      "UICorner": 8,
+      "TextLabel": 9,
+      "ScrollingFrame": 1,
+      "UIListLayout": 1
+    },
+    "afterClasses": {
+      "ScreenGui": 1,
+      "Frame": 1,
+      "UICorner": 8,
+      "TextLabel": 9,
+      "ScrollingFrame": 1,
+      "UIListLayout": 1
+    },
+    "membersSha256": {
+      "antes.rbxmx": "0d51f5eb16b79a3ee425f35a9a95bf2e451031c1430a424405a1370344b34231",
+      "depois.rbxmx": "b9b0c56a42bb42ed0f3add29ce4b89124213500ebc5d9cc325d9d92711577762",
+      "verificacao.json": "caa270ffe28b2845ebdec131f837e11a123e191b46c75584f56e309bcbfa301c",
+      "LEIA-ME.txt": "5a5ba4400a0386bed66eca9b27ba917b380288cbe3b1ea6a636a8eb5840ca59c",
+      "CREDITOS.txt": "57d17a4836e8781cb7a7eb969efab0a4a48b2128c8d6e6bdea8c2237b27942d4",
+      "LICENSE.txt": "11ba631395e636cf3110d39fae9a760c663d82e69f2dc0b656a130b821988faf"
+    }
+  },
+  {
+    "slug": "roblox-ui-checker-atalho-em-area-segura",
+    "key": "atalho-em-area-segura",
+    "title": "Atalho de oficina na área segura",
+    "rule": "ROOT_OUTSIDE_VIEWPORT",
+    "author": "Roblox UI Checker contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/Cliking2/Roblox-UI-Checker/blob/315730d646db1a0720adaf6228e1dc099aae5bc2/LICENSE",
+    "sourceUrl": "https://github.com/Cliking2/Roblox-UI-Checker/blob/315730d646db1a0720adaf6228e1dc099aae5bc2/examples/create_demo_ui.lua",
+    "sourceGitBlob": "15149709a5fe9d1d13a20a548473fc3fd95306be",
+    "sourceSha256": "0b9b694d1ff5b90d4bf0605d17031c733e2773fcbf4b7904a1529f7c7a3d6c97",
+    "sourceDocs": "https://github.com/Cliking2/Roblox-UI-Checker/blob/315730d646db1a0720adaf6228e1dc099aae5bc2/docs/RULES.md",
+    "file": "/assets/files/roblox-ui-checker-lab-mit/roblox-ui-checker-atalho-em-area-segura.zip",
+    "bytes": 4941,
+    "sha256": "316f29c1e82c375f84abbb4c607bfbe2185dc2a5a560ffeb999c2732761f6a9f",
+    "preview": "/assets/files/roblox-ui-checker-lab-mit/roblox-ui-checker-atalho-em-area-segura.webp",
+    "previewSha256": "77ad9c63e0cd3fe213073a1232163b48e46488087ed6ab7c39704faac4f9ade7",
+    "beforeClasses": {
+      "ScreenGui": 1,
+      "Frame": 2,
+      "UICorner": 2,
+      "TextLabel": 2,
+      "TextButton": 1
+    },
+    "afterClasses": {
+      "ScreenGui": 1,
+      "Frame": 2,
+      "UICorner": 2,
+      "TextLabel": 2,
+      "TextButton": 1
+    },
+    "membersSha256": {
+      "antes.rbxmx": "f32a580e8728907a0cf835fae1bd9a103948871c89defe395a11008bef7631a9",
+      "depois.rbxmx": "5398c1c7b8482402101f3b97740819b9e701a33c7a9c8bbd7bdfada8b1bb2b7b",
+      "verificacao.json": "cd2bb86af6a4490e92ee4c4614d9fb855373dcbce3630e328ffba6984317116e",
+      "LEIA-ME.txt": "f070e7981bdce4f5d6618470cd45229d88977fb6eb96d96d7b371a633262d693",
+      "CREDITOS.txt": "57d17a4836e8781cb7a7eb969efab0a4a48b2128c8d6e6bdea8c2237b27942d4",
+      "LICENSE.txt": "11ba631395e636cf3110d39fae9a760c663d82e69f2dc0b656a130b821988faf"
+    }
+  }
+]

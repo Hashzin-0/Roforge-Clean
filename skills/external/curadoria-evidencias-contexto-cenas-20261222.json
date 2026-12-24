@@ -1,0 +1,228 @@
+{
+  "schemaVersion": 1,
+  "catalogHead": "3ffa1f2de8bea68579de8c1273e22c02d69a1977",
+  "language": "pt-BR",
+  "adaptations": true,
+  "catalogProfiles": [
+    {
+      "slug": "roagent-revisor-contextos-edicao-sessao",
+      "kind": "agent",
+      "title": "Revisor de divergências entre edição e sessão Roblox",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/visualcomments/RoAgent/blob/fcf35be476a644afa330cf33dbed961f470e831d/LICENSE",
+      "copyright": "Copyright (c) 2026 visualcomments",
+      "licenseGitBlobSha1": "07f5e8d02f3a19d6f471daa7fc7fa45a1881204c",
+      "licenseSha256": "148437c49714936d83de1efc189399d27d5c256c783d9cde823f3e45d0d92fdd",
+      "upstreamRepo": "visualcomments/RoAgent",
+      "upstreamCommit": "fcf35be476a644afa330cf33dbed961f470e831d",
+      "sourcePath": "agents/roblox.md",
+      "sourceUrl": "https://github.com/visualcomments/RoAgent/blob/fcf35be476a644afa330cf33dbed961f470e831d/agents/roblox.md",
+      "sourceLanguage": "en",
+      "sourceGitBlobSha1": "613866726d3634d9dd3deca7e551330aefab438a",
+      "sourceSha256": "ff2e19c8e7628ea4c98a15b69c7b4ad1399446177eac3524c6a928b40c2d0fd9",
+      "upstreamLicenseScopeReadme": "https://github.com/visualcomments/RoAgent/blob/fcf35be476a644afa330cf33dbed961f470e831d/README.md",
+      "qualityMarker": "comparação edição–servidor–cliente",
+      "closestCatalogEntries": [
+        "andrian-revisor-montagem-interface",
+        "aronov-streaming-vinculo-componente-review",
+        "fog-revisor-versoes-places"
+      ],
+      "distinctiveness": "Compara o mesmo objeto lógico em contextos e momentos de observação; não mapeia origem de arquivos de UI, verifica componentes no streaming ou revisa compatibilidade entre places.",
+      "files": {
+        "AGENT.md": "d1a290a27340f0b1e799732497419e34fd254023913eb3177343bfe64e74edef",
+        "LICENSE.txt": "148437c49714936d83de1efc189399d27d5c256c783d9cde823f3e45d0d92fdd",
+        "SOURCE.md": "85d12ae33fc77029d58ba1bc129fc5a6f4e62539c20d600cc70552040f4c21d7"
+      },
+      "lexicalDedup": {
+        "legacyAgentFilesChecked": 74,
+        "topLegacySlug": "freakling-revisor-desvio-jogo-entregue",
+        "legacyTrigramJaccard": 0.0056,
+        "topInternalTrigramJaccard": 0.0036
+      }
+    },
+    {
+      "slug": "roagent-revisor-captura-e-oclusao",
+      "kind": "agent",
+      "title": "Revisor de visibilidade e oclusão em capturas Roblox",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/visualcomments/RoAgent/blob/fcf35be476a644afa330cf33dbed961f470e831d/LICENSE",
+      "copyright": "Copyright (c) 2026 visualcomments",
+      "licenseGitBlobSha1": "07f5e8d02f3a19d6f471daa7fc7fa45a1881204c",
+      "licenseSha256": "148437c49714936d83de1efc189399d27d5c256c783d9cde823f3e45d0d92fdd",
+      "upstreamRepo": "visualcomments/RoAgent",
+      "upstreamCommit": "fcf35be476a644afa330cf33dbed961f470e831d",
+      "sourcePath": "agents/roblox-vision.md",
+      "sourceUrl": "https://github.com/visualcomments/RoAgent/blob/fcf35be476a644afa330cf33dbed961f470e831d/agents/roblox-vision.md",
+      "sourceLanguage": "en",
+      "sourceGitBlobSha1": "c2fdc346bfbc180b32f81cc9b284cf03eacac78e",
+      "sourceSha256": "e2feccfc11dbe44f100e93bfc0199412b6a0345fecab8f30cbc749154a91cc37",
+      "upstreamLicenseScopeReadme": "https://github.com/visualcomments/RoAgent/blob/fcf35be476a644afa330cf33dbed961f470e831d/README.md",
+      "qualityMarker": "registro de visibilidade por tomada",
+      "closestCatalogEntries": [
+        "claudeblox-showcase-enquadramento-revisao",
+        "stahura-revisor-calibracao-visual-cega",
+        "creatordocs-revisor-atmosfera-silhuetas"
+      ],
+      "distinctiveness": "Diz se a tomada permite responder uma pergunta visual; não avalia composição promocional, notas de arte ou leitura através da névoa.",
+      "files": {
+        "AGENT.md": "02d3c2689accdfeb8ed4402bf92d58af85eba752a350a9dee239619ed95debef",
+        "LICENSE.txt": "148437c49714936d83de1efc189399d27d5c256c783d9cde823f3e45d0d92fdd",
+        "SOURCE.md": "e3a22e66581d27e2932959436c20ef2b1c8228a9e8de0f526d157567265eae8b"
+      },
+      "lexicalDedup": {
+        "legacyAgentFilesChecked": 74,
+        "topLegacySlug": "freakling-revisor-desvio-jogo-entregue",
+        "legacyTrigramJaccard": 0.0038,
+        "topInternalTrigramJaccard": 0.0019
+      }
+    },
+    {
+      "slug": "tencent-revisor-vinculos-sprites-cena",
+      "kind": "agent",
+      "title": "Revisor de vínculos de sprites por ação e cena",
+      "license": "Apache-2.0",
+      "licenseUrl": "https://github.com/Tencent/Game-Creation-Agents/blob/ac0f18b9e3a362f4171e2b7d48c3337a0bdcf824/LICENSE",
+      "copyright": "Copyright (C) 2026 Tencent. All rights reserved.",
+      "licenseGitBlobSha1": "d54cbfc5145eb2bb0077121cbf82e83dccd47c66",
+      "licenseSha256": "fe134c61827e14e43d41afcf782bbd78e876301d7ffb6f1c1106ce92bc2426a2",
+      "upstreamRepo": "Tencent/Game-Creation-Agents",
+      "upstreamCommit": "ac0f18b9e3a362f4171e2b7d48c3337a0bdcf824",
+      "sourcePath": ".claude/agents/asset-integration-agent.md",
+      "sourceUrl": "https://github.com/Tencent/Game-Creation-Agents/blob/ac0f18b9e3a362f4171e2b7d48c3337a0bdcf824/.claude/agents/asset-integration-agent.md",
+      "sourceLanguage": "en",
+      "sourceGitBlobSha1": "b049beebc2bb8fa9a05804e3fb8b73ae23dd8610",
+      "sourceSha256": "6511a1c9f4baf4cbf04f36562f279136c8ee87463b251aa8e5a33cc6bd15f482",
+      "upstreamLicenseScopeReadme": "https://github.com/Tencent/Game-Creation-Agents/blob/ac0f18b9e3a362f4171e2b7d48c3337a0bdcf824/README.md",
+      "qualityMarker": "cruzamento cena, ação e textura",
+      "closestCatalogEntries": [
+        "open-game-sprite-atlas",
+        "mrcalderon-animation-programmer",
+        "mrcalderon-cenario-transferencia-review"
+      ],
+      "distinctiveness": "Confere a ligação da ação à textura e suas dimensões em uso; não desenha atlas, resolve transições da máquina de estados nem transfere pacote 3D.",
+      "files": {
+        "AGENT.md": "c5161b403f58bac9c6abfb15a47b3bc9d95d69d40a9d20d8debc053385c84099",
+        "LICENSE.txt": "d9f095d43bc3a7f91ed8823b55e4d24939cb076fd43ed460c663060662440e8e",
+        "SOURCE.md": "94754547222254dadb859d4ecdbccc7c64b8ba6fcc2bf6b060d696a1c4c69685"
+      },
+      "lexicalDedup": {
+        "legacyAgentFilesChecked": 74,
+        "topLegacySlug": "rgblox-revisor-entrega-cues-sonoros",
+        "legacyTrigramJaccard": 0.0048,
+        "topInternalTrigramJaccard": 0.0414
+      },
+      "licensePackaging": "Texto integral; apenas CRLF convertido em LF. licenseSha256 é da fonte, files registra o empacotado."
+    },
+    {
+      "slug": "tencent-revisor-projecao-niveis",
+      "kind": "agent",
+      "title": "Revisor de autoridade dos dados de fases",
+      "license": "Apache-2.0",
+      "licenseUrl": "https://github.com/Tencent/Game-Creation-Agents/blob/ac0f18b9e3a362f4171e2b7d48c3337a0bdcf824/LICENSE",
+      "copyright": "Copyright (C) 2026 Tencent. All rights reserved.",
+      "licenseGitBlobSha1": "d54cbfc5145eb2bb0077121cbf82e83dccd47c66",
+      "licenseSha256": "fe134c61827e14e43d41afcf782bbd78e876301d7ffb6f1c1106ce92bc2426a2",
+      "upstreamRepo": "Tencent/Game-Creation-Agents",
+      "upstreamCommit": "ac0f18b9e3a362f4171e2b7d48c3337a0bdcf824",
+      "sourcePath": ".claude/agents/level-design-agent.md",
+      "sourceUrl": "https://github.com/Tencent/Game-Creation-Agents/blob/ac0f18b9e3a362f4171e2b7d48c3337a0bdcf824/.claude/agents/level-design-agent.md",
+      "sourceLanguage": "en",
+      "sourceGitBlobSha1": "5dd9874b72f7a21607073d05aec0ab5d68607211",
+      "sourceSha256": "86e864f129fc21fe212084efa37bb2aaa0dc42b614f5cc902a7269e94e92a806",
+      "upstreamLicenseScopeReadme": "https://github.com/Tencent/Game-Creation-Agents/blob/ac0f18b9e3a362f4171e2b7d48c3337a0bdcf824/README.md",
+      "qualityMarker": "quadro de procedência por campo",
+      "closestCatalogEntries": [
+        "fog-roblox-level-designer",
+        "stahura-revisor-jornadas-alcancaveis",
+        "sayee-revisor-fronteiras-terreno"
+      ],
+      "distinctiveness": "Examina autoridade de campos e unidades em nível estruturado; não cria percurso, verifica travessia nem revisa evidência física de fronteiras.",
+      "files": {
+        "AGENT.md": "115251656b2be39596e61f4d7dabbbd182946e66456d2b1e04c2867c90262058",
+        "LICENSE.txt": "d9f095d43bc3a7f91ed8823b55e4d24939cb076fd43ed460c663060662440e8e",
+        "SOURCE.md": "7d03ebf08afbfce53444ad2ed477222cf689a5df434022ff2ae4f9e72fa31285"
+      },
+      "lexicalDedup": {
+        "legacyAgentFilesChecked": 74,
+        "topLegacySlug": "hayukataishi-revisor-decisoes-marco",
+        "legacyTrigramJaccard": 0.0081,
+        "topInternalTrigramJaccard": 0.0414
+      },
+      "licensePackaging": "Texto integral; apenas CRLF convertido em LF. licenseSha256 é da fonte, files registra o empacotado."
+    },
+    {
+      "slug": "tencent-revisor-frescor-evidencias",
+      "kind": "agent",
+      "title": "Revisor de frescor de evidências de verificação",
+      "license": "Apache-2.0",
+      "licenseUrl": "https://github.com/Tencent/Game-Creation-Agents/blob/ac0f18b9e3a362f4171e2b7d48c3337a0bdcf824/LICENSE",
+      "copyright": "Copyright (C) 2026 Tencent. All rights reserved.",
+      "licenseGitBlobSha1": "d54cbfc5145eb2bb0077121cbf82e83dccd47c66",
+      "licenseSha256": "fe134c61827e14e43d41afcf782bbd78e876301d7ffb6f1c1106ce92bc2426a2",
+      "upstreamRepo": "Tencent/Game-Creation-Agents",
+      "upstreamCommit": "ac0f18b9e3a362f4171e2b7d48c3337a0bdcf824",
+      "sourcePath": ".claude/agents/verify-agent.md",
+      "sourceUrl": "https://github.com/Tencent/Game-Creation-Agents/blob/ac0f18b9e3a362f4171e2b7d48c3337a0bdcf824/.claude/agents/verify-agent.md",
+      "sourceLanguage": "en",
+      "sourceGitBlobSha1": "e09fcbcf4dd38ea83dd1674625d5224641d9838d",
+      "sourceSha256": "811e5cb9fb9142fe6e0683aa7129915b5f81a664ccd52804d2ccfbbd720b850a",
+      "upstreamLicenseScopeReadme": "https://github.com/Tencent/Game-Creation-Agents/blob/ac0f18b9e3a362f4171e2b7d48c3337a0bdcf824/README.md",
+      "qualityMarker": "matriz de vigência por evidência",
+      "closestCatalogEntries": [
+        "freakling-revisor-desvio-jogo-entregue",
+        "fog-revisor-rastreabilidade-vault",
+        "blazium-autowork-evidencia-review"
+      ],
+      "distinctiveness": "Separa vigência por build e dimensão de QA; não verifica aderência ao design, proveniência de vault ou evidência de uma rotina de engine específica.",
+      "files": {
+        "AGENT.md": "e6c0861bb4e97a8b30e0e3b2f86df7221a8ec3b0eb59bf31d782b02d8b8d4c01",
+        "LICENSE.txt": "d9f095d43bc3a7f91ed8823b55e4d24939cb076fd43ed460c663060662440e8e",
+        "SOURCE.md": "99143f17c516ab4ca0ef74b8964374fd6c5c8a547025e998959a5eacecc115c9"
+      },
+      "lexicalDedup": {
+        "legacyAgentFilesChecked": 74,
+        "topLegacySlug": "sayee-revisor-fronteiras-terreno",
+        "legacyTrigramJaccard": 0.0048,
+        "topInternalTrigramJaccard": 0.0399
+      },
+      "licensePackaging": "Texto integral; apenas CRLF convertido em LF. licenseSha256 é da fonte, files registra o empacotado."
+    },
+    {
+      "slug": "tencent-revisor-fundos-rolagem",
+      "kind": "agent",
+      "title": "Revisor de continuidade de fundos em rolagem 2D",
+      "license": "Apache-2.0",
+      "licenseUrl": "https://github.com/Tencent/Game-Creation-Agents/blob/ac0f18b9e3a362f4171e2b7d48c3337a0bdcf824/LICENSE",
+      "copyright": "Copyright (C) 2026 Tencent. All rights reserved.",
+      "licenseGitBlobSha1": "d54cbfc5145eb2bb0077121cbf82e83dccd47c66",
+      "licenseSha256": "fe134c61827e14e43d41afcf782bbd78e876301d7ffb6f1c1106ce92bc2426a2",
+      "upstreamRepo": "Tencent/Game-Creation-Agents",
+      "upstreamCommit": "ac0f18b9e3a362f4171e2b7d48c3337a0bdcf824",
+      "sourcePath": ".claude/agents/assets-agent.md",
+      "sourceUrl": "https://github.com/Tencent/Game-Creation-Agents/blob/ac0f18b9e3a362f4171e2b7d48c3337a0bdcf824/.claude/agents/assets-agent.md",
+      "sourceLanguage": "en",
+      "sourceGitBlobSha1": "d10bf9e3b9fc3197f1a37ba618bb729d76372bc2",
+      "sourceSha256": "b8aa86fbdf82d931cb66eaa1fadbd3c78e408efc365115ea2c27e7c745c418c3",
+      "upstreamLicenseScopeReadme": "https://github.com/Tencent/Game-Creation-Agents/blob/ac0f18b9e3a362f4171e2b7d48c3337a0bdcf824/README.md",
+      "qualityMarker": "mapa de emenda e faixa útil",
+      "closestCatalogEntries": [
+        "mrcalderon-2d-artist",
+        "gatekeeper-revisor-paleta-entre-ambientes",
+        "sayee-revisor-fronteiras-terreno"
+      ],
+      "distinctiveness": "Distingue faixa de rolagem da imagem de revisão e emenda no movimento; não revisa paleta, pixel art geral ou continuidade de relevo 3D.",
+      "files": {
+        "AGENT.md": "23e557951fda269b088abd51a6bf0ac1dd31aa6cf02feaaed8db7b3c1ddcfa07",
+        "LICENSE.txt": "d9f095d43bc3a7f91ed8823b55e4d24939cb076fd43ed460c663060662440e8e",
+        "SOURCE.md": "12606990a126796c1cb35b714a7ab3ed068a2500a976432bf315680ff3901330"
+      },
+      "lexicalDedup": {
+        "legacyAgentFilesChecked": 74,
+        "topLegacySlug": "claudeblox-infraestrutura-cenario-revisao",
+        "legacyTrigramJaccard": 0.0037,
+        "topInternalTrigramJaccard": 0.041
+      },
+      "licensePackaging": "Texto integral; apenas CRLF convertido em LF. licenseSha256 é da fonte, files registra o empacotado."
+    }
+  ]
+}

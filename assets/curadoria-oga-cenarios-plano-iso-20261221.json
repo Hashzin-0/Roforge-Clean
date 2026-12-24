@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 1,
+  "sources": [
+    {
+      "url": "https://opengameart.org/content/interior-spritesheet-16x16-tiles",
+      "fileUrl": "https://opengameart.org/sites/default/files/interior_0_1.png",
+      "fileBytes": 1505,
+      "fileSha256": "3ffb2e58755238f0d05bf2006233182e460e9eb3a0949ef8010be301ec4c1a0a",
+      "author": "InThePixel",
+      "authorUrl": "https://opengameart.org/users/inthepixel",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "url": "https://opengameart.org/content/20-sidescroller-tiles-by-starsteelgaming",
+      "fileUrl": "https://opengameart.org/sites/default/files/Tileset_17.png",
+      "fileBytes": 38095,
+      "fileSha256": "5c6fee49f555985c448d633ec285b6a26f7fe526839c9c6d042c4d3b2d9c8a53",
+      "author": "StarsteelGaming",
+      "authorUrl": "https://opengameart.org/users/starsteelgaming",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "url": "https://opengameart.org/content/2d-isometric-rendered-objects",
+      "fileUrl": "https://opengameart.org/sites/default/files/object_sprites.zip",
+      "fileBytes": 18808309,
+      "fileSha256": "6e14d0f32d64170fb0195b598b03231787bf87759aff03f897390fbe5d8c8c56",
+      "author": "Brian Pressley",
+      "authorUrl": "https://opengameart.org/users/evo",
+      "license": "CC-BY-3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/"
+    }
+  ],
+  "packs": [
+    {
+      "path": "public/assets/files/oga-cenarios-plano-iso/cenas-cc0.zip",
+      "bytes": 16176,
+      "sha256": "ccb65645d108b87f0a9818e76a9869af589513780891fecadd844d85348ec4b5"
+    },
+    {
+      "path": "public/assets/files/oga-cenarios-plano-iso/evoeon-cc-by.zip",
+      "bytes": 1082042,
+      "sha256": "f9c7e4cc6dd550bcb60d08464d7e9f2c5563c32d6cd6966fb8ff39fe0bb24491"
+    }
+  ],
+  "items": [
+    {
+      "slug": "inthepixel-interior-enxaimel",
+      "category": "2d",
+      "sourceUrl": "https://opengameart.org/content/interior-spritesheet-16x16-tiles",
+      "sourceFile": "interior_0_1.png",
+      "sourcePngSha256": "3ffb2e58755238f0d05bf2006233182e460e9eb3a0949ef8010be301ec4c1a0a",
+      "license": "CC0-1.0",
+      "author": "InThePixel",
+      "pixelRect": null,
+      "dimensions": [
+        112,
+        112
+      ],
+      "rgbaSha256": "6e2c43bc0e2e2e13814f8af77be68863fbdabeb894fac9febddc46a8389b5b40",
+      "change": "Folha integral; metadados de origem adicionados.",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-cenarios-plano-iso/cenas-cc0.zip",
+        "offset": 62,
+        "compressed": 1604,
+        "method": 0,
+        "bytes": 1604,
+        "sha256": "c24ba73737bd0240ebece77b079ae67894e773ebf3e5fb9b4369affb3d4af07c"
+      }
+    },
+    {
+      "slug": "starsteel-azulejo-luminoso",
+      "category": "2d",
+      "sourceUrl": "https://opengameart.org/content/20-sidescroller-tiles-by-starsteelgaming",
+      "sourceFile": "Tileset_17.png",
+      "sourcePngSha256": "5c6fee49f555985c448d633ec285b6a26f7fe526839c9c6d042c4d3b2d9c8a53",
+      "license": "CC0-1.0",
+      "author": "StarsteelGaming",
+      "pixelRect": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "dimensions": [
+        32,
+        32
+      ],
+      "rgbaSha256": "9f1d3074ceb8315332c7be67bd2650c3d28777ccdafcceea828b133dfbba62af",
+      "change": "Recortado do atlas sem alterar RGBA.",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-cenarios-plano-iso/cenas-cc0.zip",
+        "offset": 1726,
+        "compressed": 1947,
+        "method": 0,
+        "bytes": 1947,
+        "sha256": "80321cb0c7129409ac1605d4e3ba021ed3cb508efbce528ad5cc23ccac02c2c0"
+      }
+    },
+    {
+      "slug": "starsteel-tijolo-carvao",
+      "category": "2d",
+      "sourceUrl": "https://opengameart.org/content/20-sidescroller-tiles-by-starsteelgaming",
+      "sourceFile": "Tileset_17.png",
+      "sourcePngSha256": "5c6fee49f555985c448d633ec285b6a26f7fe526839c9c6d042c4d3b2d9c8a53",
+      "license": "CC0-1.0",
+      "author": "StarsteelGaming",
+      "pixelRect": [
+        96,
+        32,
+        128,
+        64
+      ],
+      "dimensions": [
+        32,
+        32
+      ],
+      "rgbaSha256": "ea4b5b1b504071233f7db4e1b7413d796b2ef86c4ead09d6164413436238fcee",
+      "change": "Recortado do atlas sem alterar RGBA.",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-cenarios-plano-iso/cenas-cc0.zip",
+        "offset": 3730,
+        "compressed": 2689,
+        "method": 0,
+        "bytes": 2689,
+        "sha256": "89140c70b95d50a27a6ee0a900c0701ca33dc55f127f154e522d49c1a0cd4644"
+      }
+    },
+    {
+      "slug": "starsteel-terra-vermiculada",
+      "category": "2d",
+      "sourceUrl": "https://opengameart.org/content/20-sidescroller-tiles-by-starsteelgaming",
+      "sourceFile": "Tileset_17.png",
+      "sourcePngSha256": "5c6fee49f555985c448d633ec285b6a26f7fe526839c9c6d042c4d3b2d9c8a53",
+      "license": "CC0-1.0",
+      "author": "StarsteelGaming",
+      "pixelRect": [
+        0,
+        64,
+        32,
+        96
+      ],
+      "dimensions": [
+        32,
+        32
+      ],
+      "rgbaSha256": "20a2e23d53f9bddb485b907cb5ab5b2ea73e101760357ff56f535e9b84dacab7",
+      "change": "Recortado do atlas sem alterar RGBA.",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-cenarios-plano-iso/cenas-cc0.zip",
+        "offset": 6480,
+        "compressed": 1655,
+        "method": 0,
+        "bytes": 1655,
+        "sha256": "75717f07207bdb2455f45495e5a02815b3e86a63dfa9412caa67f0bc40015431"
+      }
+    },
+    {
+      "slug": "starsteel-gelo-estriado",
+      "category": "2d",
+      "sourceUrl": "https://opengameart.org/content/20-sidescroller-tiles-by-starsteelgaming",
+      "sourceFile": "Tileset_17.png",
+      "sourcePngSha256": "5c6fee49f555985c448d633ec285b6a26f7fe526839c9c6d042c4d3b2d9c8a53",
+      "license": "CC0-1.0",
+      "author": "StarsteelGaming",
+      "pixelRect": [
+        64,
+        64,
+        96,
+        96
+      ],
+      "dimensions": [
+        32,
+        32
+      ],
+      "rgbaSha256": "732cc77561b59f9e8c4fce38ba12808dc2d53a1d97859928eef988d4c16c3c00",
+      "change": "Recortado do atlas sem alterar RGBA.",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-cenarios-plano-iso/cenas-cc0.zip",
+        "offset": 8192,
+        "compressed": 1772,
+        "method": 0,
+        "bytes": 1772,
+        "sha256": "64928891a76f15b7a8757890c4044ae8b5386fae4ab366db302a987207ffdfd0"
+      }
+    },
+    {
+      "slug": "starsteel-areia-granulada",
+      "category": "2d",
+      "sourceUrl": "https://opengameart.org/content/20-sidescroller-tiles-by-starsteelgaming",
+      "sourceFile": "Tileset_17.png",
+      "sourcePngSha256": "5c6fee49f555985c448d633ec285b6a26f7fe526839c9c6d042c4d3b2d9c8a53",
+      "license": "CC0-1.0",
+      "author": "StarsteelGaming",
+      "pixelRect": [
+        96,
+        64,
+        128,
+        96
+      ],
+      "dimensions": [
+        32,
+        32
+      ],
+      "rgbaSha256": "de4417507607fd2d8e012bcd4485f8a79e72e0ec3fae20f56bdcd828bd8fa92c",
+      "change": "Recortado do atlas sem alterar RGBA.",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-cenarios-plano-iso/cenas-cc0.zip",
+        "offset": 10023,
+        "compressed": 2088,
+        "method": 0,
+        "bytes": 2088,
+        "sha256": "ff4642da652e27247d16bc4d5de5bc443e5f94b6b5ee44089f4f5187643c5795"
+      }
+    },
+    {
+      "slug": "starsteel-rocha-estriada",
+      "category": "2d",
+      "sourceUrl": "https://opengameart.org/content/20-sidescroller-tiles-by-starsteelgaming",
+      "sourceFile": "Tileset_17.png",
+      "sourcePngSha256": "5c6fee49f555985c448d633ec285b6a26f7fe526839c9c6d042c4d3b2d9c8a53",
+      "license": "CC0-1.0",
+      "author": "StarsteelGaming",
+      "pixelRect": [
+        0,
+        96,
+        32,
+        128
+      ],
+      "dimensions": [
+        32,
+        32
+      ],
+      "rgbaSha256": "c8ccc8606979cfaca0ef1749698f25179f5025ed3f9b358275f072e0ff3f7fb7",
+      "change": "Recortado do atlas sem alterar RGBA.",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-cenarios-plano-iso/cenas-cc0.zip",
+        "offset": 12169,
+        "compressed": 1812,
+        "method": 0,
+        "bytes": 1812,
+        "sha256": "580ed83429fda9786903425b641217278125f090ed541417503211f0d8864af5"
+      }
+    },
+    {
+      "slug": "evoeon-relogio-comoda-e-assento",
+      "category": "2d",
+      "sourceUrl": "https://opengameart.org/content/2d-isometric-rendered-objects",
+      "sourceFile": "Evoeon_interior_01.png",
+      "sourcePngSha256": "0c1fb0b7096eb35a23e03bd8b72b1dce396b035c391ea6dda5b5abc468286796",
+      "license": "CC-BY-3.0",
+      "author": "Brian Pressley",
+      "pixelRect": null,
+      "dimensions": [
+        512,
+        384
+      ],
+      "rgbaSha256": "75c1dd8ecef89cb8c2b4535210b7182debbe456f4bb2d693be2ec8f758ed31bf",
+      "change": "Folha integral reduzida a 50%; metadados de atribuição adicionados.",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-cenarios-plano-iso/evoeon-cc-by.zip",
+        "offset": 65,
+        "compressed": 163381,
+        "method": 0,
+        "bytes": 163381,
+        "sha256": "6131788dc5b08dc6addfba8053677a29e8065b9059be5cea62ef41e81e1d739a"
+      }
+    },
+    {
+      "slug": "evoeon-vitrine-envidracada",
+      "category": "2d",
+      "sourceUrl": "https://opengameart.org/content/2d-isometric-rendered-objects",
+      "sourceFile": "Evoeon_interior_03.png",
+      "sourcePngSha256": "c94237128c0c9ffda3b50b80520f5a4be3a32aa2c1bfe53467468fe00d96e556",
+      "license": "CC-BY-3.0",
+      "author": "Brian Pressley",
+      "pixelRect": null,
+      "dimensions": [
+        512,
+        384
+      ],
+      "rgbaSha256": "2e079a0612ddceb4e93712da12a62958c186645bc45d3c575e7d0c56fcab83d4",
+      "change": "Folha integral reduzida a 50%; metadados de atribuição adicionados.",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-cenarios-plano-iso/evoeon-cc-by.zip",
+        "offset": 163506,
+        "compressed": 112683,
+        "method": 0,
+        "bytes": 112683,
+        "sha256": "3ae844901d155743ab743b4ebe7fa717f054181a33cac91d2082e4724154718f"
+      }
+    },
+    {
+      "slug": "evoeon-cama-colunas",
+      "category": "2d",
+      "sourceUrl": "https://opengameart.org/content/2d-isometric-rendered-objects",
+      "sourceFile": "Evoeon_interior_05.png",
+      "sourcePngSha256": "14fd6e466b29db48e7a8e8f30f74a55b0ede9d10163578c94c391e1aa119f58d",
+      "license": "CC-BY-3.0",
+      "author": "Brian Pressley",
+      "pixelRect": null,
+      "dimensions": [
+        512,
+        384
+      ],
+      "rgbaSha256": "3efde7098bc89ab3e4d1677544d81103122814a5f554d23a0bc3d41eebdfce6c",
+      "change": "Folha integral reduzida a 50%; metadados de atribuição adicionados.",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-cenarios-plano-iso/evoeon-cc-by.zip",
+        "offset": 276242,
+        "compressed": 239033,
+        "method": 0,
+        "bytes": 239033,
+        "sha256": "e07efaf8c1a5507db0828313a6e34f850ae879caa04050f639af523a0b7b0875"
+      }
+    },
+    {
+      "slug": "evoeon-biombo-pintado",
+      "category": "2d",
+      "sourceUrl": "https://opengameart.org/content/2d-isometric-rendered-objects",
+      "sourceFile": "Evoeon_interior_06.png",
+      "sourcePngSha256": "73cae9f69060ee175f90f9c4c10799523c8acc728d613bc7cd9234cdc1c2adf4",
+      "license": "CC-BY-3.0",
+      "author": "Brian Pressley",
+      "pixelRect": null,
+      "dimensions": [
+        512,
+        384
+      ],
+      "rgbaSha256": "f15ae78dbee1d259c2a3bd1847555baceb3befac387c1609e415cfc023290701",
+      "change": "Folha integral reduzida a 50%; metadados de atribuição adicionados.",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-cenarios-plano-iso/evoeon-cc-by.zip",
+        "offset": 515330,
+        "compressed": 213332,
+        "method": 0,
+        "bytes": 213332,
+        "sha256": "1482250298505c3d6e43ecae7497035ed89f7c8490b6e884db15c8b9371b37b8"
+      }
+    },
+    {
+      "slug": "evoeon-sofa-estofado",
+      "category": "2d",
+      "sourceUrl": "https://opengameart.org/content/2d-isometric-rendered-objects",
+      "sourceFile": "Evoeon_interior_07.png",
+      "sourcePngSha256": "ed341a0030d9bbd897ab874f2cc9922398c2a92d83d60d9c98e57946536b0ef8",
+      "license": "CC-BY-3.0",
+      "author": "Brian Pressley",
+      "pixelRect": [
+        0,
+        70,
+        1024,
+        455
+      ],
+      "dimensions": [
+        512,
+        193
+      ],
+      "rgbaSha256": "2fd869e557b4eee03991e2b4e3b0d4d24309060330cfcb2928c56fdbd69741d1",
+      "change": "Recortado e reduzido a 50%; metadados de atribuição adicionados.",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-cenarios-plano-iso/evoeon-cc-by.zip",
+        "offset": 728716,
+        "compressed": 112392,
+        "method": 0,
+        "bytes": 112392,
+        "sha256": "5b84c2d93c10f9fa7df550c8767953fddc519150de6747b494a0524ae339c1c3"
+      }
+    },
+    {
+      "slug": "evoeon-portao-madeira-arqueado",
+      "category": "2d",
+      "sourceUrl": "https://opengameart.org/content/2d-isometric-rendered-objects",
+      "sourceFile": "Evoeon_interior_12.png",
+      "sourcePngSha256": "11557801c0b49c78d61fe66b97c2ca107e63318e99b5a624b28b2ea24a1ba586",
+      "license": "CC-BY-3.0",
+      "author": "Brian Pressley",
+      "pixelRect": [
+        0,
+        0,
+        705,
+        340
+      ],
+      "dimensions": [
+        353,
+        170
+      ],
+      "rgbaSha256": "6b3e16287f0d657f82a1182114f83e7d3823ecbce424851b966c27a9b07a8108",
+      "change": "Recortado e reduzido a 50%; metadados de atribuição adicionados.",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-cenarios-plano-iso/evoeon-cc-by.zip",
+        "offset": 841172,
+        "compressed": 55612,
+        "method": 0,
+        "bytes": 55612,
+        "sha256": "ea75883eb3d2fb1e5a826f3330dc51664ddac92452dc1c2d24e3344eea4a8228"
+      }
+    },
+    {
+      "slug": "evoeon-escada-larga",
+      "category": "2d",
+      "sourceUrl": "https://opengameart.org/content/2d-isometric-rendered-objects",
+      "sourceFile": "Evoeon_interior_14.png",
+      "sourcePngSha256": "271eeaebc4e63315d05c1f1eb49582bbb02dfe2da6da366b5f969a3d4a352cd1",
+      "license": "CC-BY-3.0",
+      "author": "Brian Pressley",
+      "pixelRect": null,
+      "dimensions": [
+        512,
+        384
+      ],
+      "rgbaSha256": "6e7649f236f11dfd496602e6fe48b5d2638ec301654bc10ddfe9e3db17a99a13",
+      "change": "Folha integral reduzida a 50%; metadados de atribuição adicionados.",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-cenarios-plano-iso/evoeon-cc-by.zip",
+        "offset": 896837,
+        "compressed": 182916,
+        "method": 0,
+        "bytes": 182916,
+        "sha256": "95eb382c83518ab35398cbffbf3a57fb26ade2ef52eb3bb2f9f125bf818835ad"
+      }
+    }
+  ]
+}

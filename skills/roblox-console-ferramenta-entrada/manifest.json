@@ -1,0 +1,24 @@
+{
+  "schemaVersion": "1.0",
+  "name": "roblox-console-ferramenta-entrada",
+  "displayName": "Separar entrada do console 3D e do pincel equipado",
+  "version": "1.0.0",
+  "description": "Compare botão físico e Tool equipado no Roblox, e valide por dispositivo sem confundir clique, toque e autorização de pintar.",
+  "license": "MIT",
+  "entrypoint": "SKILL.md",
+  "compatibility": [
+    "Roblox Studio"
+  ],
+  "tags": [
+    "roblox",
+    "ui-3d",
+    "surfacegui",
+    "tool",
+    "input",
+    "qa"
+  ],
+  "references": [
+    "SOURCE.md",
+    "references/curated-references.json"
+  ]
+}

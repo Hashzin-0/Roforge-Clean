@@ -1,0 +1,294 @@
+{
+  "items": [
+    {
+      "slug": "relevos-vulcanicos-originais-cone-caldera",
+      "author": "Roforge",
+      "sourceUrl": "https://github.com/Hashzin-0/Roforge",
+      "file": "/assets/files/relevos-vulcanicos-originais/relevos-vulcanicos-originais-cone-caldera.zip",
+      "preview": "/assets/files/relevos-vulcanicos-originais/relevos-vulcanicos-originais-cone-caldera.webp",
+      "previewSha256": "4868237d94f86d355c21368b6014b8a602857189da19971677b5dd295dacdf2d",
+      "bytes": 864752,
+      "sha256": "8f762eb84c9b794ca4ce19fb0395a7db30c8f8079fd866e94fe92882247e8993",
+      "members": {
+        "modelo.glb": "5cb4a4ad1d18890d7a77e08a50d1a3844a45e2993408d85842ef717fb7116d48",
+        "LEIA-ME.md": "564537a39eac9a043a8ebf083821d7a1dfce4e2d11d1193635800919fe6e4e21",
+        "CREDITOS.txt": "a4f0e63165225525e670d4059f93f5e9f150736cee92fbd696981fdb9000c81c",
+        "LICENSE.txt": "0663f2b10598bea4e2f676e06e47ca318f8952ba30788b4ae59ae027cf5b18df",
+        "manifesto.json": "e259dbb555846cc16c67c834e74e1f61564816b3bb56ef98de9b4883429fcdc8"
+      },
+      "source": {
+        "title": "Cone com caldeira",
+        "role": "Marco de horizonte e vista elevada",
+        "author": "Roforge",
+        "sourceUrl": "https://github.com/Hashzin-0/Roforge",
+        "license": "MIT",
+        "licenseUrl": "https://github.com/Hashzin-0/Roforge/blob/main/LICENSE",
+        "licenseSha256": "0663f2b10598bea4e2f676e06e47ca318f8952ba30788b4ae59ae027cf5b18df",
+        "authoringSourceSha256": {
+          "shapes.py": "6c231006f6e77b5f2725e4758a878fca08ec3e4e029747168c927795be0f1926",
+          "maps.py": "cda4cebbce64848cb356736d35556e59f38eb5e1d3a12305c98eb8286f67ee11",
+          "author.py": "c15494821a1bf373b96567539fb6c1d67640e9562f79cec8277f01221e979d82"
+        },
+        "triangles": 8056,
+        "canonicalTriangleSha256": "f733c5ba06a9a1bb610d34ab89f7d91baceef20e3cbb90d88054478c2aca116d",
+        "topology": {
+          "openEdges": 0,
+          "nonManifold": 0,
+          "degenerate": 0,
+          "signedVolumeM3": 186.39870621850102
+        },
+        "sizeGLBMetres": [
+          15.882421,
+          3.109387,
+          15.252001
+        ],
+        "uvTrianglesWithDegenerateCoordinates": 0,
+        "materialSlots": 1,
+        "images": [
+          [
+            768,
+            768
+          ],
+          [
+            768,
+            768
+          ]
+        ],
+        "modelBytes": 900324,
+        "modelSha256": "5cb4a4ad1d18890d7a77e08a50d1a3844a45e2993408d85842ef717fb7116d48",
+        "imagesEmbedded": [
+          {
+            "role": "baseColor",
+            "mimeType": "image/png",
+            "dimensions": [
+              768,
+              768
+            ],
+            "sha256": "723a8806f90aa509f01e1a5a7f139fd086e8b755c01c63b1ac868260cf3ec6a3"
+          },
+          {
+            "role": "metallicRoughness",
+            "mimeType": "image/png",
+            "dimensions": [
+              768,
+              768
+            ],
+            "sha256": "868107efd9ac972de553e7c1a0d279079ec7742f36bb00335a93062a64e69d5b"
+          }
+        ],
+        "pivot": "centro da base",
+        "upAxis": "Y",
+        "studioTested": false,
+        "collisionPrepared": false,
+        "scriptsIncluded": false,
+        "vfxIncluded": false,
+        "firstPartyDocs": [
+          "https://create.roblox.com/docs/studio/importer",
+          "https://create.roblox.com/docs/art/modeling/specifications"
+        ]
+      }
+    },
+    {
+      "slug": "relevos-vulcanicos-originais-canal-crosta",
+      "author": "Roforge",
+      "sourceUrl": "https://github.com/Hashzin-0/Roforge",
+      "file": "/assets/files/relevos-vulcanicos-originais/relevos-vulcanicos-originais-canal-crosta.zip",
+      "preview": "/assets/files/relevos-vulcanicos-originais/relevos-vulcanicos-originais-canal-crosta.webp",
+      "previewSha256": "a6f942996164c4cd7c047ee789786a4a0953e155eb9ccf49ba7a4f5e855b6ae6",
+      "bytes": 852646,
+      "sha256": "4d121938b659bb8fdce53ce31d9c9a79d42392f01a7c75cb890249498c9e4c74",
+      "members": {
+        "modelo.glb": "4835b6600e88707ecc544eb743b9c9da8bc5a05056efa7c64489640e4e7dcfc7",
+        "LEIA-ME.md": "34740de9b1cdfcbb8a2386d6ed891fd6d43018abb3c5d4eec74662ea62c43ec2",
+        "CREDITOS.txt": "68a21e0fd637def6a6f00010e3bf5c5fdd238d00f7e3b9aaa274e659cee5a653",
+        "LICENSE.txt": "0663f2b10598bea4e2f676e06e47ca318f8952ba30788b4ae59ae027cf5b18df",
+        "manifesto.json": "d1be85270ad8b118c8e14c471e38bcb0a924f81e265b7671a2a73ef559d11b69"
+      },
+      "source": {
+        "title": "Canal de crosta resfriada",
+        "role": "Corredor visual que atravessa o cenário",
+        "author": "Roforge",
+        "sourceUrl": "https://github.com/Hashzin-0/Roforge",
+        "license": "MIT",
+        "licenseUrl": "https://github.com/Hashzin-0/Roforge/blob/main/LICENSE",
+        "licenseSha256": "0663f2b10598bea4e2f676e06e47ca318f8952ba30788b4ae59ae027cf5b18df",
+        "authoringSourceSha256": {
+          "shapes.py": "6c231006f6e77b5f2725e4758a878fca08ec3e4e029747168c927795be0f1926",
+          "maps.py": "cda4cebbce64848cb356736d35556e59f38eb5e1d3a12305c98eb8286f67ee11",
+          "author.py": "c15494821a1bf373b96567539fb6c1d67640e9562f79cec8277f01221e979d82"
+        },
+        "triangles": 10800,
+        "canonicalTriangleSha256": "f0dc880a92922503e03626104f5cb9afa49925b43ca1078682de94cab675918e",
+        "topology": {
+          "openEdges": 0,
+          "nonManifold": 0,
+          "degenerate": 0,
+          "signedVolumeM3": 26.456089959115957
+        },
+        "sizeGLBMetres": [
+          7.357617,
+          1.385621,
+          10.4
+        ],
+        "uvTrianglesWithDegenerateCoordinates": 0,
+        "materialSlots": 1,
+        "images": [
+          [
+            768,
+            768
+          ],
+          [
+            768,
+            768
+          ]
+        ],
+        "modelBytes": 980612,
+        "modelSha256": "4835b6600e88707ecc544eb743b9c9da8bc5a05056efa7c64489640e4e7dcfc7",
+        "imagesEmbedded": [
+          {
+            "role": "baseColor",
+            "mimeType": "image/png",
+            "dimensions": [
+              768,
+              768
+            ],
+            "sha256": "f9cde61e93b8d4790d32612550efc814ebb29c5419f69b0e5348b0bb3312aeae"
+          },
+          {
+            "role": "metallicRoughness",
+            "mimeType": "image/png",
+            "dimensions": [
+              768,
+              768
+            ],
+            "sha256": "90128ec995ea8cdac5cf23520257c552f3084e87cd71d197bd5766a09aa2f0f7"
+          }
+        ],
+        "pivot": "centro da base",
+        "upAxis": "Y",
+        "studioTested": false,
+        "collisionPrepared": false,
+        "scriptsIncluded": false,
+        "vfxIncluded": false,
+        "firstPartyDocs": [
+          "https://create.roblox.com/docs/studio/importer",
+          "https://create.roblox.com/docs/art/modeling/specifications"
+        ]
+      }
+    },
+    {
+      "slug": "relevos-vulcanicos-originais-ravina-degrau",
+      "author": "Roforge",
+      "sourceUrl": "https://github.com/Hashzin-0/Roforge",
+      "file": "/assets/files/relevos-vulcanicos-originais/relevos-vulcanicos-originais-ravina-degrau.zip",
+      "preview": "/assets/files/relevos-vulcanicos-originais/relevos-vulcanicos-originais-ravina-degrau.webp",
+      "previewSha256": "a0c4ad3667bb1fa4786712b45470f27cab76892e7d7127fc75290e4a461ab945",
+      "bytes": 1026355,
+      "sha256": "13ff09d5171eb27c7359afcf52db9eab3543e62872c748347812f23d73eb3fb0",
+      "members": {
+        "modelo.glb": "bef13b19784f815a95d9cc874f399339ffb4cf932c42973e831e225b45cf29e7",
+        "LEIA-ME.md": "48693c8624357ce1bff46da8362ff0ea98c18648333614984d0134adc1331336",
+        "CREDITOS.txt": "123b956387669c7a12a464fd27d0c8ef2f9a783e90cea03f8c5294f89312202e",
+        "LICENSE.txt": "0663f2b10598bea4e2f676e06e47ca318f8952ba30788b4ae59ae027cf5b18df",
+        "manifesto.json": "92115b3014b402be51791601328a2c51bd0ea27455987087999377b76695f037"
+      },
+      "source": {
+        "title": "Ravina com patamar erodido",
+        "role": "Limite de terreno com um mezanino rochoso",
+        "author": "Roforge",
+        "sourceUrl": "https://github.com/Hashzin-0/Roforge",
+        "license": "MIT",
+        "licenseUrl": "https://github.com/Hashzin-0/Roforge/blob/main/LICENSE",
+        "licenseSha256": "0663f2b10598bea4e2f676e06e47ca318f8952ba30788b4ae59ae027cf5b18df",
+        "authoringSourceSha256": {
+          "shapes.py": "6c231006f6e77b5f2725e4758a878fca08ec3e4e029747168c927795be0f1926",
+          "maps.py": "cda4cebbce64848cb356736d35556e59f38eb5e1d3a12305c98eb8286f67ee11",
+          "author.py": "c15494821a1bf373b96567539fb6c1d67640e9562f79cec8277f01221e979d82"
+        },
+        "triangles": 10384,
+        "canonicalTriangleSha256": "80b575cd746a6881de5e2f9c1c24a9ed7b3680bbb86dde962a4d9bea1ce9010c",
+        "topology": {
+          "openEdges": 0,
+          "nonManifold": 0,
+          "degenerate": 0,
+          "signedVolumeM3": 41.30509653061485
+        },
+        "sizeGLBMetres": [
+          7.599787,
+          2.598838,
+          5.04
+        ],
+        "uvTrianglesWithDegenerateCoordinates": 0,
+        "materialSlots": 1,
+        "images": [
+          [
+            768,
+            768
+          ],
+          [
+            768,
+            768
+          ]
+        ],
+        "modelBytes": 1148472,
+        "modelSha256": "bef13b19784f815a95d9cc874f399339ffb4cf932c42973e831e225b45cf29e7",
+        "imagesEmbedded": [
+          {
+            "role": "baseColor",
+            "mimeType": "image/png",
+            "dimensions": [
+              768,
+              768
+            ],
+            "sha256": "3f71b6537596ca931008eac924fed8ed9b92cad3e5fdfe918ed34aa07193dd6c"
+          },
+          {
+            "role": "metallicRoughness",
+            "mimeType": "image/png",
+            "dimensions": [
+              768,
+              768
+            ],
+            "sha256": "60d87d34c58ec06f98e9c5a75970e38fd300910c6bc634f1c61e9a85a7941f2b"
+          }
+        ],
+        "pivot": "centro da base",
+        "upAxis": "Y",
+        "studioTested": false,
+        "collisionPrepared": false,
+        "scriptsIncluded": false,
+        "vfxIncluded": false,
+        "firstPartyDocs": [
+          "https://create.roblox.com/docs/studio/importer",
+          "https://create.roblox.com/docs/art/modeling/specifications"
+        ]
+      }
+    }
+  ],
+  "visualDedup": {
+    "method": "Dois renders ortográficos, recorte de alfa preservando aspecto, máximo da média de IoU sob D4 comum",
+    "pairs": [
+      {
+        "a": "canal-crosta",
+        "b": "cone-caldera",
+        "match": 0.597655
+      },
+      {
+        "a": "canal-crosta",
+        "b": "ravina-degrau",
+        "match": 0.601038
+      },
+      {
+        "a": "cone-caldera",
+        "b": "ravina-degrau",
+        "match": 0.662347
+      }
+    ],
+    "maxBatch": 0.662347
+  },
+  "historicalComparison": {
+    "batch": 405,
+    "manifest": "assets/curadoria-geo-subterranea-cc0-20261222.json",
+    "note": "Seis props subterrâneos, sem cone com caldeira, corredor em S ou patamar de borda. A comparação histórica de finalidade e inventário não mede similaridade visual."
+  }
+}

@@ -1,0 +1,459 @@
+[
+  {
+    "slug": "hck-ui-paineis-aba-suspensao",
+    "title": "Painéis de aba e de suspensão",
+    "sourceUrl": "https://opengameart.org/content/hck-ui-set-1-2d",
+    "sourceFile": "https://opengameart.org/sites/default/files/hck-ui-set-1_0.png",
+    "sourceSha256": "dcd1e5acd11e3dbf5da558bd1048530a4933378ec5e2e79fb397645375ad3960",
+    "author": "Hernandack",
+    "authorUrl": "https://hernandack.com",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "file": "/assets/files/hernandack-hck-ui-ccby/hck-ui-paineis-aba-suspensao.zip",
+    "bytes": 2587,
+    "sha256": "4c80c11ef2ea0ab8b15591db8247d6072ae880e81d35ea83c384d0b29a208c4f",
+    "preview": "/assets/files/hernandack-hck-ui-ccby/hck-ui-paineis-aba-suspensao.webp",
+    "previewSha256": "a41e7efa46b8f5e54ab5da561f4ab1f4a02d698d80761e53e1aa1f75dbf74df5",
+    "images": [
+      {
+        "file": "fundo-aba.png",
+        "width": 64,
+        "height": 64,
+        "atlasRectXYXY": [
+          0,
+          0,
+          64,
+          64
+        ],
+        "sha256": "3ac6362550dc726b3c8ec9ba7ea2ef9ac9a9639c5df3f9ac433c1330fb47a277",
+        "sliceCenterXYXY": null
+      },
+      {
+        "file": "fundo-suspenso.png",
+        "width": 64,
+        "height": 64,
+        "atlasRectXYXY": [
+          64,
+          64,
+          128,
+          128
+        ],
+        "sha256": "051ee05c694306b2fbf7972581eb65f2e695a701dc554e4c61d053fb3837ec2e",
+        "sliceCenterXYXY": null
+      }
+    ],
+    "membersSha256": {
+      "fundo-aba.png": "3ac6362550dc726b3c8ec9ba7ea2ef9ac9a9639c5df3f9ac433c1330fb47a277",
+      "fundo-suspenso.png": "051ee05c694306b2fbf7972581eb65f2e695a701dc554e4c61d053fb3837ec2e",
+      "roblox-imagens.json": "c3154799c55f67cbcb61e3516754f09df5c63d8800bf54b5f2f76655c5d915dd",
+      "CREDITOS.txt": "d569aa308a0f86e719735ac94757860412e1f1f92234b98ee5e1637e440ad7ea",
+      "LEIA-ME.txt": "eb35572a62699ab8db8dff4f8a8afa517f54db3fb5578b9129aedda45a643997"
+    }
+  },
+  {
+    "slug": "hck-ui-slots-equipamento",
+    "title": "Slots de equipamento RPG",
+    "sourceUrl": "https://opengameart.org/content/hck-ui-set-1-2d",
+    "sourceFile": "https://opengameart.org/sites/default/files/hck-ui-set-1_0.png",
+    "sourceSha256": "dcd1e5acd11e3dbf5da558bd1048530a4933378ec5e2e79fb397645375ad3960",
+    "author": "Hernandack",
+    "authorUrl": "https://hernandack.com",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "file": "/assets/files/hernandack-hck-ui-ccby/hck-ui-slots-equipamento.zip",
+    "bytes": 4333,
+    "sha256": "a1132e810c36438a29ce4dd57dc674c494f31cf148d98bfa06674c5946ca4eba",
+    "preview": "/assets/files/hernandack-hck-ui-ccby/hck-ui-slots-equipamento.webp",
+    "previewSha256": "1ae4ef8f504e564054c2dcbb9f78526538dced028819c288c48210a3289fc8c1",
+    "images": [
+      {
+        "file": "base-arredondada.png",
+        "width": 16,
+        "height": 16,
+        "atlasRectXYXY": [
+          128,
+          0,
+          144,
+          16
+        ],
+        "sha256": "9bf955ee68496bb0b70e6a880775c71097e32323527b6ecd6afd9a3a40336cd4",
+        "sliceCenterXYXY": null
+      },
+      {
+        "file": "base-quadrada.png",
+        "width": 16,
+        "height": 16,
+        "atlasRectXYXY": [
+          144,
+          0,
+          160,
+          16
+        ],
+        "sha256": "b6922d02118d524a221dc88e28239399d120cad318736a11acaa5141521978f1",
+        "sliceCenterXYXY": null
+      },
+      {
+        "file": "capacete.png",
+        "width": 16,
+        "height": 16,
+        "atlasRectXYXY": [
+          160,
+          0,
+          176,
+          16
+        ],
+        "sha256": "ded998d890a447291efdc8eb568194d795d3e77ac1f571b4428865f73164dd7b",
+        "sliceCenterXYXY": null
+      },
+      {
+        "file": "espada.png",
+        "width": 16,
+        "height": 16,
+        "atlasRectXYXY": [
+          176,
+          0,
+          192,
+          16
+        ],
+        "sha256": "09d5dfea3ed01a145804d5bb00426b1c69f48b92b3a6ebfc04fc2abf24686486",
+        "sliceCenterXYXY": null
+      },
+      {
+        "file": "botas.png",
+        "width": 16,
+        "height": 16,
+        "atlasRectXYXY": [
+          160,
+          16,
+          176,
+          32
+        ],
+        "sha256": "2f7416dc59882ccc417573c6b589ff828912cd76bbd9b05805aec6e671c3e5e0",
+        "sliceCenterXYXY": null
+      },
+      {
+        "file": "armadura.png",
+        "width": 16,
+        "height": 16,
+        "atlasRectXYXY": [
+          176,
+          16,
+          192,
+          32
+        ],
+        "sha256": "18cf71054da331bbd670ad5b1e782ece1ed6936799dfb654c9c892e25c9ee5a6",
+        "sliceCenterXYXY": null
+      },
+      {
+        "file": "amuleto.png",
+        "width": 16,
+        "height": 16,
+        "atlasRectXYXY": [
+          160,
+          32,
+          176,
+          48
+        ],
+        "sha256": "0f655e8b954c2d774122659c64db8dada2a855b904ac191c3b796735f2d55656",
+        "sliceCenterXYXY": null
+      },
+      {
+        "file": "escudo.png",
+        "width": 16,
+        "height": 16,
+        "atlasRectXYXY": [
+          176,
+          32,
+          192,
+          48
+        ],
+        "sha256": "63c6fc464db6217d1bf7c68c78d5d397d15151c8708e082f04efbac69c066c31",
+        "sliceCenterXYXY": null
+      }
+    ],
+    "membersSha256": {
+      "base-arredondada.png": "9bf955ee68496bb0b70e6a880775c71097e32323527b6ecd6afd9a3a40336cd4",
+      "base-quadrada.png": "b6922d02118d524a221dc88e28239399d120cad318736a11acaa5141521978f1",
+      "capacete.png": "ded998d890a447291efdc8eb568194d795d3e77ac1f571b4428865f73164dd7b",
+      "espada.png": "09d5dfea3ed01a145804d5bb00426b1c69f48b92b3a6ebfc04fc2abf24686486",
+      "botas.png": "2f7416dc59882ccc417573c6b589ff828912cd76bbd9b05805aec6e671c3e5e0",
+      "armadura.png": "18cf71054da331bbd670ad5b1e782ece1ed6936799dfb654c9c892e25c9ee5a6",
+      "amuleto.png": "0f655e8b954c2d774122659c64db8dada2a855b904ac191c3b796735f2d55656",
+      "escudo.png": "63c6fc464db6217d1bf7c68c78d5d397d15151c8708e082f04efbac69c066c31",
+      "roblox-imagens.json": "4032019b88a6219e7725023d9ebe6561a4a1e6f4bb624b13c04bb8cee0f59d22",
+      "CREDITOS.txt": "d569aa308a0f86e719735ac94757860412e1f1f92234b98ee5e1637e440ad7ea",
+      "LEIA-ME.txt": "ff89c4888bac354adc0b76cf907b567ea73896431996bf186922677168c1d450"
+    }
+  },
+  {
+    "slug": "hck-ui-campo-edicao-e-acao",
+    "title": "Campo de edição e ação",
+    "sourceUrl": "https://opengameart.org/content/hck-ui-set-1-2d",
+    "sourceFile": "https://opengameart.org/sites/default/files/hck-ui-set-1_0.png",
+    "sourceSha256": "dcd1e5acd11e3dbf5da558bd1048530a4933378ec5e2e79fb397645375ad3960",
+    "author": "Hernandack",
+    "authorUrl": "https://hernandack.com",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "file": "/assets/files/hernandack-hck-ui-ccby/hck-ui-campo-edicao-e-acao.zip",
+    "bytes": 2942,
+    "sha256": "c57bf1b9c03d1302c56e78b95ea849d694f7246ca4ab865441c7828db815818f",
+    "preview": "/assets/files/hernandack-hck-ui-ccby/hck-ui-campo-edicao-e-acao.webp",
+    "previewSha256": "6f7906c7aed74158cf3833fbe0f188767b490471c62d434de5c7577d0c55648e",
+    "images": [
+      {
+        "file": "base-campo-longo.png",
+        "width": 44,
+        "height": 12,
+        "atlasRectXYXY": [
+          130,
+          98,
+          174,
+          110
+        ],
+        "sha256": "9d8816a6a9e7f5e2758476cf868cab68c26d222243ec8c49d9eed3d4aeff4139",
+        "sliceCenterXYXY": [
+          4,
+          3,
+          40,
+          9
+        ]
+      },
+      {
+        "file": "acao-quadrada.png",
+        "width": 12,
+        "height": 12,
+        "atlasRectXYXY": [
+          178,
+          98,
+          190,
+          110
+        ],
+        "sha256": "74cc945f4e44f27e9c51c70ad93296ca1f6c25dfe4493158d174eca5adbec18e",
+        "sliceCenterXYXY": null
+      },
+      {
+        "file": "acao-normal.png",
+        "width": 28,
+        "height": 12,
+        "atlasRectXYXY": [
+          130,
+          114,
+          158,
+          126
+        ],
+        "sha256": "bc54caf6766330fc408325ea8d1f477b01a75d78a3f1e8515a53efcfff38327f",
+        "sliceCenterXYXY": [
+          4,
+          3,
+          24,
+          9
+        ]
+      },
+      {
+        "file": "acao-pressionada.png",
+        "width": 28,
+        "height": 12,
+        "atlasRectXYXY": [
+          162,
+          114,
+          190,
+          126
+        ],
+        "sha256": "2e13fe6c3f5611192fd44247f9ba9be15d8a4535fa3d31928aa1f2d2dbb79609",
+        "sliceCenterXYXY": [
+          4,
+          3,
+          24,
+          9
+        ]
+      }
+    ],
+    "membersSha256": {
+      "base-campo-longo.png": "9d8816a6a9e7f5e2758476cf868cab68c26d222243ec8c49d9eed3d4aeff4139",
+      "acao-quadrada.png": "74cc945f4e44f27e9c51c70ad93296ca1f6c25dfe4493158d174eca5adbec18e",
+      "acao-normal.png": "bc54caf6766330fc408325ea8d1f477b01a75d78a3f1e8515a53efcfff38327f",
+      "acao-pressionada.png": "2e13fe6c3f5611192fd44247f9ba9be15d8a4535fa3d31928aa1f2d2dbb79609",
+      "roblox-imagens.json": "b6a45c07641a61212fa06abacda0e7dbb00da773143390cb7342023dfdbc3e4e",
+      "CREDITOS.txt": "d569aa308a0f86e719735ac94757860412e1f1f92234b98ee5e1637e440ad7ea",
+      "LEIA-ME.txt": "55d21b78e3e1e5e2fb88e6d26c47609b996f8f89c735497a59867365ba5ab7ac"
+    }
+  },
+  {
+    "slug": "hck-ui-medidor-azul-modular",
+    "title": "Medidor azul modular",
+    "sourceUrl": "https://opengameart.org/content/hck-ui-set-1-2d",
+    "sourceFile": "https://opengameart.org/sites/default/files/hck-ui-set-1_0.png",
+    "sourceSha256": "dcd1e5acd11e3dbf5da558bd1048530a4933378ec5e2e79fb397645375ad3960",
+    "author": "Hernandack",
+    "authorUrl": "https://hernandack.com",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "file": "/assets/files/hernandack-hck-ui-ccby/hck-ui-medidor-azul-modular.zip",
+    "bytes": 3060,
+    "sha256": "ede4e3610ae1306a9eb4748a79231c425065c5dbe484f1f90be20ef76a6818fb",
+    "preview": "/assets/files/hernandack-hck-ui-ccby/hck-ui-medidor-azul-modular.webp",
+    "previewSha256": "d19289586fcc98eda1276faffbff86e405409a9583531dbc3cbdfd2a948fbefd",
+    "images": [
+      {
+        "file": "medidor-vazio.png",
+        "width": 35,
+        "height": 7,
+        "atlasRectXYXY": [
+          151,
+          84,
+          186,
+          91
+        ],
+        "sha256": "288be7141b60ca0b233bc31b795c83abe3b456fd989bce13cac02d4b1dfdf30c",
+        "sliceCenterXYXY": [
+          5,
+          2,
+          30,
+          5
+        ]
+      },
+      {
+        "file": "medidor-parcial.png",
+        "width": 35,
+        "height": 7,
+        "atlasRectXYXY": [
+          151,
+          68,
+          186,
+          75
+        ],
+        "sha256": "83ae1c802270e0f1ffd74681786dc8482f5a2621f6c1a45da1debc6c024fff54",
+        "sliceCenterXYXY": null
+      },
+      {
+        "file": "segmento-inicio.png",
+        "width": 3,
+        "height": 7,
+        "atlasRectXYXY": [
+          128,
+          84,
+          131,
+          91
+        ],
+        "sha256": "af377caa6da0ecdc8f4245652c070b9746fee844535525e189a8d2b6deff17b0",
+        "sliceCenterXYXY": null
+      },
+      {
+        "file": "segmento-centro.png",
+        "width": 5,
+        "height": 7,
+        "atlasRectXYXY": [
+          133,
+          84,
+          138,
+          91
+        ],
+        "sha256": "7a4faf0e18e1ddf7775c5362f5a186d68baa3bae8fb7a7e0e9ee9f388988362a",
+        "sliceCenterXYXY": null
+      },
+      {
+        "file": "segmento-final.png",
+        "width": 4,
+        "height": 7,
+        "atlasRectXYXY": [
+          140,
+          84,
+          144,
+          91
+        ],
+        "sha256": "31bdf37211a267655291b165af94952b3a6e81d629940b5758a16d9b965c0768",
+        "sliceCenterXYXY": null
+      }
+    ],
+    "membersSha256": {
+      "medidor-vazio.png": "288be7141b60ca0b233bc31b795c83abe3b456fd989bce13cac02d4b1dfdf30c",
+      "medidor-parcial.png": "83ae1c802270e0f1ffd74681786dc8482f5a2621f6c1a45da1debc6c024fff54",
+      "segmento-inicio.png": "af377caa6da0ecdc8f4245652c070b9746fee844535525e189a8d2b6deff17b0",
+      "segmento-centro.png": "7a4faf0e18e1ddf7775c5362f5a186d68baa3bae8fb7a7e0e9ee9f388988362a",
+      "segmento-final.png": "31bdf37211a267655291b165af94952b3a6e81d629940b5758a16d9b965c0768",
+      "roblox-imagens.json": "1b6267998e35fa6d3a25439178475007d14af974949330d6f7b737019a8e890a",
+      "CREDITOS.txt": "d569aa308a0f86e719735ac94757860412e1f1f92234b98ee5e1637e440ad7ea",
+      "LEIA-ME.txt": "2b98cf6b9693e4b545c4fb438dc5b2a9bad3deeea017de115128a27ff837bb18"
+    }
+  },
+  {
+    "slug": "hck-ui-selecao-check-radio",
+    "title": "Seleção binária e exclusiva",
+    "sourceUrl": "https://opengameart.org/content/hck-ui-set-1-2d",
+    "sourceFile": "https://opengameart.org/sites/default/files/hck-ui-set-1_0.png",
+    "sourceSha256": "dcd1e5acd11e3dbf5da558bd1048530a4933378ec5e2e79fb397645375ad3960",
+    "author": "Hernandack",
+    "authorUrl": "https://hernandack.com",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "file": "/assets/files/hernandack-hck-ui-ccby/hck-ui-selecao-check-radio.zip",
+    "bytes": 2795,
+    "sha256": "e4748531ca369ebd54dd9631df276a29a2b6e8213f980580a90c99ee0bec527a",
+    "preview": "/assets/files/hernandack-hck-ui-ccby/hck-ui-selecao-check-radio.webp",
+    "previewSha256": "e5ebefe2687f8a72a696ebb99ef3d778ed92dea198e7c86427416c573cba6bcf",
+    "images": [
+      {
+        "file": "caixa-ativa.png",
+        "width": 8,
+        "height": 8,
+        "atlasRectXYXY": [
+          68,
+          132,
+          76,
+          140
+        ],
+        "sha256": "7b12b8fe2c85504b7d761eec25b2e058507385e109ed36ac3989ff35fe8499cd",
+        "sliceCenterXYXY": null
+      },
+      {
+        "file": "caixa-inativa.png",
+        "width": 8,
+        "height": 8,
+        "atlasRectXYXY": [
+          84,
+          132,
+          92,
+          140
+        ],
+        "sha256": "eefb35e838004404a5dc11c3a46f64b8f6f1f27302156ca130bca39216353eb9",
+        "sliceCenterXYXY": null
+      },
+      {
+        "file": "radio-inativo.png",
+        "width": 5,
+        "height": 5,
+        "atlasRectXYXY": [
+          133,
+          22,
+          138,
+          27
+        ],
+        "sha256": "481855b854105e92853dbe663463c3afce33be07c00c38f95d0fbfcdd664ea6f",
+        "sliceCenterXYXY": null
+      },
+      {
+        "file": "radio-ativo.png",
+        "width": 5,
+        "height": 5,
+        "atlasRectXYXY": [
+          149,
+          22,
+          154,
+          27
+        ],
+        "sha256": "27768acef23bfa89acc23da9f024ce7ff1c20982d75ceb159b1022b683d02f3b",
+        "sliceCenterXYXY": null
+      }
+    ],
+    "membersSha256": {
+      "caixa-ativa.png": "7b12b8fe2c85504b7d761eec25b2e058507385e109ed36ac3989ff35fe8499cd",
+      "caixa-inativa.png": "eefb35e838004404a5dc11c3a46f64b8f6f1f27302156ca130bca39216353eb9",
+      "radio-inativo.png": "481855b854105e92853dbe663463c3afce33be07c00c38f95d0fbfcdd664ea6f",
+      "radio-ativo.png": "27768acef23bfa89acc23da9f024ce7ff1c20982d75ceb159b1022b683d02f3b",
+      "roblox-imagens.json": "1777aa6744f71e0df216b1184bafaef54b49f9e1bb5351412a9d1d07f9e2b70a",
+      "CREDITOS.txt": "d569aa308a0f86e719735ac94757860412e1f1f92234b98ee5e1637e440ad7ea",
+      "LEIA-ME.txt": "efbf0c26bba2ca7622d8199a039aa037e81dff43c3ccff22dd568b22f1f20925"
+    }
+  }
+]

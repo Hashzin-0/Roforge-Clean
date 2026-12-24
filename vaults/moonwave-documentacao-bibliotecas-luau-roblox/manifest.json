@@ -1,0 +1,82 @@
+{
+  "slug": "moonwave-documentacao-bibliotecas-luau-roblox",
+  "title": "Moonwave: documentar bibliotecas Luau usadas no Roblox",
+  "author": "evaera e colaboradores de Moonwave",
+  "license": "MPL-2.0",
+  "licenseEvidence": "https://github.com/evaera/moonwave/blob/ff90433b85d992d00804cd00056f9b4cfe900e54/LICENSE.txt",
+  "sourceCommit": "ff90433b85d992d00804cd00056f9b4cfe900e54",
+  "sourceTree": "https://github.com/evaera/moonwave/tree/ff90433b85d992d00804cd00056f9b4cfe900e54",
+  "notice": "3 páginas da documentação em inglês com introduções de aplicação em português. O pacote contém somente Markdown e a licença de texto. Não inclui o software nem instala plugins. Os testes não executam Roblox Studio.",
+  "sourceLicenseEvidence": [
+    "https://github.com/evaera/moonwave/blob/ff90433b85d992d00804cd00056f9b4cfe900e54/LICENSE.txt",
+    "https://github.com/evaera/moonwave/blob/ff90433b85d992d00804cd00056f9b4cfe900e54/README.md"
+  ],
+  "sourceNoteCount": 3,
+  "documentFileCount": 5,
+  "accessoryFiles": 3,
+  "fileCount": 6,
+  "totalBytes": 35225,
+  "isTextOnly": true,
+  "draftVerificationZipSha256": "3558ece1916769228974cdec57e781b157e2781a61da7bee708d7c196ee331ef",
+  "draftVerificationZipBytes": 14825,
+  "notes": [
+    {
+      "path": "01 Referência de API/anotacoes-e-contexto.md",
+      "section": "01 Referência de API",
+      "title": "Associar membros à API e ao contexto correto",
+      "author": "evaera e colaboradores de Moonwave",
+      "license": "MPL-2.0",
+      "licenseEvidence": "https://github.com/evaera/moonwave/blob/ff90433b85d992d00804cd00056f9b4cfe900e54/LICENSE.txt",
+      "sourceUrl": "https://github.com/evaera/moonwave/blob/ff90433b85d992d00804cd00056f9b4cfe900e54/website/docs/TagList.md",
+      "sourceCommit": "ff90433b85d992d00804cd00056f9b4cfe900e54",
+      "sourceBlobGitSha": "5ec9e242d1c3c78815bbff9f35b88ad48c3abc99",
+      "sourceSha256": "7ec5dccc696c89620f465129f8a3687810b3ec5694067cef30bc387d27e3515c",
+      "sha256": "2a02f8f8fa1bd5e2fb9f9e38c814dfc22991dc16bd59970fd42df9f710883556",
+      "bytes": 9939,
+      "contentKind": "official-library-documentation",
+      "language": "en with pt-BR editorial notes",
+      "selectedSections": [
+        "chapter, minus fenced examples and website formatting"
+      ]
+    },
+    {
+      "path": "01 Referência de API/tipos-e-assinaturas.md",
+      "section": "01 Referência de API",
+      "title": "Descrever entradas, respostas e relações de tipo",
+      "author": "evaera e colaboradores de Moonwave",
+      "license": "MPL-2.0",
+      "licenseEvidence": "https://github.com/evaera/moonwave/blob/ff90433b85d992d00804cd00056f9b4cfe900e54/LICENSE.txt",
+      "sourceUrl": "https://github.com/evaera/moonwave/blob/ff90433b85d992d00804cd00056f9b4cfe900e54/website/docs/Types.md",
+      "sourceCommit": "ff90433b85d992d00804cd00056f9b4cfe900e54",
+      "sourceBlobGitSha": "e3899c58705cf00e2c7d4e4d8374bb6a0b5ff35e",
+      "sourceSha256": "ca1051cc28f09734ef5744542f081f0389974509b0c5d826e1656f5ba926b660",
+      "sha256": "96aef60f2946dd20fde041eb52060ee134415f97bff5eab55e643bb403f03e17",
+      "bytes": 4063,
+      "contentKind": "official-library-documentation",
+      "language": "en with pt-BR editorial notes",
+      "selectedSections": [
+        "chapter, minus fenced examples and website formatting"
+      ]
+    },
+    {
+      "path": "02 Guia dos mantenedores/organizacao-do-manual.md",
+      "section": "02 Guia dos mantenedores",
+      "title": "Guiar o leitor do conceito ao membro da biblioteca",
+      "author": "evaera e colaboradores de Moonwave",
+      "license": "MPL-2.0",
+      "licenseEvidence": "https://github.com/evaera/moonwave/blob/ff90433b85d992d00804cd00056f9b4cfe900e54/LICENSE.txt",
+      "sourceUrl": "https://github.com/evaera/moonwave/blob/ff90433b85d992d00804cd00056f9b4cfe900e54/website/docs/Docs.md",
+      "sourceCommit": "ff90433b85d992d00804cd00056f9b4cfe900e54",
+      "sourceBlobGitSha": "0cd10895d11e47347b53a627c1bad1d786a3707b",
+      "sourceSha256": "0127d38ed386848124a71d21af58e71b919f045dadb529b76f65110526c584ed",
+      "sha256": "d4bb7c04fa89a05291dc2c55b3b55f9c147b4621101f7f889ac30055732c0ce9",
+      "bytes": 2386,
+      "contentKind": "official-library-documentation",
+      "language": "en with pt-BR editorial notes",
+      "selectedSections": [
+        "Markdown Docs",
+        "Blog"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1910 @@
+{
+  "author": "ARoachIFoundOnMyPillow",
+  "license": "CC0-1.0",
+  "sources": [
+    {
+      "sourceUrl": "https://opengameart.org/content/16x16-food",
+      "sourceArchive": "https://opengameart.org/sites/default/files/food_0.zip",
+      "sourceBytes": 73736,
+      "sourceSha256": "ec8523f935bca514868f4285596bdd5a85c3e423e19f3f03c1b900799a1e65bb",
+      "outputPath": "public/assets/files/oga-sprites-varios-cc0/pixel-food.zip",
+      "outputSha256": "7c9e27ad683dd6dd7b0435a394f17c1be9604b7837c7dcfe57f4c3ffa5e20942",
+      "outputBytes": 31033,
+      "count": 75
+    },
+    {
+      "sourceUrl": "https://opengameart.org/content/fish-db32",
+      "sourceArchive": "https://opengameart.org/sites/default/files/pixel_fishes.zip",
+      "sourceBytes": 145662,
+      "sourceSha256": "09125015719e218df873439fe2b906947ec0aa058987e424a442c1f2e6871b30",
+      "outputPath": "public/assets/files/oga-sprites-varios-cc0/pixel-fish.zip",
+      "outputSha256": "4c78365d3ad4f9087b2d40425839e472cdf3903382e948004eaaebead32e649a",
+      "outputBytes": 14129,
+      "count": 21
+    },
+    {
+      "sourceUrl": "https://opengameart.org/content/16x16-detective-items",
+      "sourceArchive": "https://opengameart.org/sites/default/files/detective_items.zip",
+      "sourceBytes": 4644,
+      "sourceSha256": "6868173162a3fa3658c4ec0acfd319bae3420227270edb3dd8587fc6dafecfd8",
+      "outputPath": "public/assets/files/oga-sprites-varios-cc0/pixel-clues.zip",
+      "outputSha256": "e1e8efde8ae3a3d48f960a37003efa4bc9d16e1f372c9552583f3a585d532bb4",
+      "outputBytes": 3371,
+      "count": 8
+    }
+  ],
+  "items": [
+    {
+      "slug": "roach-comida-almonds",
+      "category": "icons",
+      "sourceUrl": "https://opengameart.org/content/16x16-food",
+      "sourceMember": "food/almonds.png",
+      "width": 16,
+      "height": 16,
+      "rgbaSha256": "65fc984d34b7a71ba96bab26be449dc8bab2834c51dc77e9f57f5e5b39f820b9",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-sprites-varios-cc0/pixel-food.zip",
+        "offset": 54,
+        "compressed": 255,
+        "method": 0,
+        "bytes": 255,
+        "sha256": "1c2db49b9e4ac4037442db147b5546317e924ac022e7a6f7d2850f9b0cc3b397"
+      }
+    },
+    {
+      "slug": "roach-comida-apple-red",
+      "category": "icons",
+      "sourceUrl": "https://opengameart.org/content/16x16-food",
+      "sourceMember": "food/apple_red.png",
+      "width": 16,
+      "height": 16,
+      "rgbaSha256": "f27733a797b309fc4533a70b5f7563b1d0b009f0dd024a3e6ef9958b37193d74",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-sprites-varios-cc0/pixel-food.zip",
+        "offset": 365,
+        "compressed": 237,
+        "method": 0,
+        "bytes": 237,
+        "sha256": "8389d5ce436aba2dcbfb94c3846678c2d478ecef09e72d720960658404758313"
+      }
+    },
+    {
+      "slug": "roach-comida-asparagus",
+      "category": "icons",
+      "sourceUrl": "https://opengameart.org/content/16x16-food",
+      "sourceMember": "food/asparagus.png",
+      "width": 16,
+      "height": 16,
+      "rgbaSha256": "f16bfa505cf7a2f113fb7de3ae580660bf65cfc9e67b8ce43a3c604f00e24aba",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-sprites-varios-cc0/pixel-food.zip",
+        "offset": 658,
+        "compressed": 267,
+        "method": 0,
+        "bytes": 267,
+        "sha256": "98a71b35a68bfdc165ca8f71837db199a5b53d9491f7b385999f49a0585142df"
+      }
+    },
+    {
+      "slug": "roach-comida-avocado-half",
+      "category": "icons",
+      "sourceUrl": "https://opengameart.org/content/16x16-food",
+      "sourceMember": "food/avocado_half.png",
+      "width": 16,
+      "height": 16,
+      "rgbaSha256": "f324bd9f62586fe05665eebced95b7a345371b0051cc640cbadb4bef376326c8",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-sprites-varios-cc0/pixel-food.zip",
+        "offset": 984,
+        "compressed": 204,
+        "method": 0,
+        "bytes": 204,
+        "sha256": "60e904cfcce95b36a6f91a3cf5c066dcb069980b285d3802beb2025d14ffb109"
+      }
+    },
+    {
+      "slug": "roach-comida-bacon",
+      "category": "icons",
+      "sourceUrl": "https://opengameart.org/content/16x16-food",
+      "sourceMember": "food/bacon.png",
+      "width": 16,
+      "height": 16,
+      "rgbaSha256": "50ae4083518ec4410a463ea69bb636e9d9efa6761f3758402d1674953ab28ba4",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-sprites-varios-cc0/pixel-food.zip",
+        "offset": 1240,
+        "compressed": 324,
+        "method": 0,
+        "bytes": 324,
+        "sha256": "85b84c21ca06a6463d667655cf96b51420c81f213f1400bac2c4c8b9154a3922"
+      }
+    },
+    {
+      "slug": "roach-comida-baguette",
+      "category": "icons",
+      "sourceUrl": "https://opengameart.org/content/16x16-food",
+      "sourceMember": "food/baguette.png",
+      "width": 16,
+      "height": 16,
+      "rgbaSha256": "00cca97721c0826170c595a1ec11f1b1390320a324500eb96c4697db87020b5a",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-sprites-varios-cc0/pixel-food.zip",
+        "offset": 1619,
+        "compressed": 264,
+        "method": 0,
+        "bytes": 264,
+        "sha256": "02ff3034a24b58f879b0f7197ea16c331fdec9f202786b37fbf1704bab01fede"
+      }
+    },
+    {
+      "slug": "roach-comida-banana",
+      "category": "icons",
+      "sourceUrl": "https://opengameart.org/content/16x16-food",
+      "sourceMember": "food/banana.png",
+      "width": 16,
+      "height": 16,
+      "rgbaSha256": "bdeb7e9616b99a53b4d94b6f5c05aa45c0cd4892f528d73ab496c749b0b19e51",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-sprites-varios-cc0/pixel-food.zip",
+        "offset": 1936,
+        "compressed": 249,
+        "method": 0,
+        "bytes": 249,
+        "sha256": "dd3b041321adcd188f796e54b2aee3fcd4cc2880d41fb1db4c12f98331fb25f9"
+      }
+    },
+    {
+      "slug": "roach-comida-beet",
+      "category": "icons",
+      "sourceUrl": "https://opengameart.org/content/16x16-food",
+      "sourceMember": "food/beet.png",
+      "width": 16,
+      "height": 16,
+      "rgbaSha256": "e89a3f672bad6b37200855711a4e1a466a437eed5072e313d9c9606732dd791d",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-sprites-varios-cc0/pixel-food.zip",
+        "offset": 2236,
+        "compressed": 318,
+        "method": 0,
+        "bytes": 318,
+        "sha256": "75e26cd381f017bd35d3bd8f388cf6868e8f74901b5e33f84f2a769d8263697f"
+      }
+    },
+    {
+      "slug": "roach-comida-blueberries",
+      "category": "icons",
+      "sourceUrl": "https://opengameart.org/content/16x16-food",
+      "sourceMember": "food/blueberries.png",
+      "width": 16,
+      "height": 16,
+      "rgbaSha256": "cff2d2a230775d338c067dceaa2435629ef1d40018104dae8ecfa640569d30c1",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-sprites-varios-cc0/pixel-food.zip",
+        "offset": 2612,
+        "compressed": 288,
+        "method": 0,
+        "bytes": 288,
+        "sha256": "50f90bacd9cdb85bbf4d5ed9fd4d64cc5a59d58317a76762a804be1d77bb7a95"
+      }
+    },
+    {
+      "slug": "roach-comida-broccoli",
+      "category": "icons",
+      "sourceUrl": "https://opengameart.org/content/16x16-food",
+      "sourceMember": "food/broccoli.png",
+      "width": 16,
+      "height": 16,
+      "rgbaSha256": "4f5da76ab844c71c40f5b4bc3ed9b7fb8a7b57daf3ab2a681b8d0cc3a48a9469",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-sprites-varios-cc0/pixel-food.zip",
+        "offset": 2955,
+        "compressed": 339,
+        "method": 0,
+        "bytes": 339,
+        "sha256": "0fca5911ccb4e9c8ccafb6733451c7a0104514481f818aef5c87b4a1972be5ee"
+      }
+    },
+    {
+      "slug": "roach-comida-burger",
+      "category": "icons",
+      "sourceUrl": "https://opengameart.org/content/16x16-food",
+      "sourceMember": "food/burger.png",
+      "width": 16,
+      "height": 16,
+      "rgbaSha256": "1e8fc79c5c242d929e033b55a7ce759de437b275bf8fec4f69f3fab47086c378",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-sprites-varios-cc0/pixel-food.zip",
+        "offset": 3347,
+        "compressed": 345,
+        "method": 0,
+        "bytes": 345,
+        "sha256": "d5d4bfa1a72a825bfc69dde777f775bc44d47f9ab5562911dce1a4a40bbe477c"
+      }
+    },
+    {
+      "slug": "roach-comida-burrito",
+      "category": "icons",
+      "sourceUrl": "https://opengameart.org/content/16x16-food",
+      "sourceMember": "food/burrito.png",
+      "width": 16,
+      "height": 16,
+      "rgbaSha256": "f7f4f7ae92354ef058e645697940cb8f5d7672e5ff5208f5e458394989fc4589",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-sprites-varios-cc0/pixel-food.zip",
+        "offset": 3746,
+        "compressed": 339,
+        "method": 0,
+        "bytes": 339,
+        "sha256": "68eec55871ef90546f3f9d5df2449ad52fd98af2f6b7f7739f7aea0da2ab6da3"
+      }
+    },
+    {
+      "slug": "roach-comida-butter",
+      "category": "icons",
+      "sourceUrl": "https://opengameart.org/content/16x16-food",
+      "sourceMember": "food/butter.png",
+      "width": 16,
+      "height": 16,
+      "rgbaSha256": "14f56e6b799e51df095c549d9d446954166d4e5b02d57f09ba862aabce2412e5",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-sprites-varios-cc0/pixel-food.zip",
+        "offset": 4138,
+        "compressed": 240,
+        "method": 0,
+        "bytes": 240,
+        "sha256": "2441e6f76c70f06e5cebe79f8f201603dcbb043bcde54d7a0f92a96479ae0437"
+      }
+    },
+    {
+      "slug": "roach-comida-candy-cane",
+      "category": "icons",
+      "sourceUrl": "https://opengameart.org/content/16x16-food",
+      "sourceMember": "food/candy_cane.png",
+      "width": 16,
+      "height": 16,
+      "rgbaSha256": "59414c3c32372972b642c75263e05e5d6920d1e9f54ec46cc0e831b88e799f2b",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-sprites-varios-cc0/pixel-food.zip",
+        "offset": 4435,
+        "compressed": 300,
+        "method": 0,
+        "bytes": 300,
+        "sha256": "d715cf00561e0974677937fa11924320d703f104802217241ba489ef9e604a12"
+      }
+    },
+    {
+      "slug": "roach-comida-cantaloupe-slice",
+      "category": "icons",
+      "sourceUrl": "https://opengameart.org/content/16x16-food",
+      "sourceMember": "food/cantaloupe_slice.png",
+      "width": 16,
+      "height": 16,
+      "rgbaSha256": "a6dfc9dca8499689ac8e77f1c4e224086bb0252e10c5bc1dbee9077493c8d7f6",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-sprites-varios-cc0/pixel-food.zip",
+        "offset": 4798,
+        "compressed": 249,
+        "method": 0,
+        "bytes": 249,
+        "sha256": "cd93974bee81c5480eaf1f5e0c81c0c6b0de2d206dffbf42d4e7ffa221d3bb9f"
+      }
+    },
+    {
+      "slug": "roach-comida-carrot",
+      "category": "icons",
+      "sourceUrl": "https://opengameart.org/content/16x16-food",
+      "sourceMember": "food/carrot.png",
+      "width": 16,
+      "height": 16,
+      "rgbaSha256": "2a7e6604c1318228c60a201a43a4f6e014ce79bb7b462f4717ae55d95d2711cf",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-sprites-varios-cc0/pixel-food.zip",
+        "offset": 5100,
+        "compressed": 315,
+        "method": 0,
+        "bytes": 315,
+        "sha256": "783b5ed1c99ceb7fb1de85bff47ee4e04cb3891d736eba31502121e00dffda27"
+      }
+    },
+    {
+      "slug": "roach-comida-cheese",
+      "category": "icons",
+      "sourceUrl": "https://opengameart.org/content/16x16-food",
+      "sourceMember": "food/cheese.png",
+      "width": 16,
+      "height": 16,
+      "rgbaSha256": "3ab67a722a9dbf605585dadc350de8dd2799d2632824284aa62c6883b5702fd1",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-sprites-varios-cc0/pixel-food.zip",
+        "offset": 5468,
+        "compressed": 204,
+        "method": 0,
+        "bytes": 204,
+        "sha256": "6db35d64665d0364f4bed34d2985a291d5d1f8494d53b8ff17943d06f71e1b38"
+      }
+    },
+    {
+      "slug": "roach-comida-cherries",
+      "category": "icons",
+      "sourceUrl": "https://opengameart.org/content/16x16-food",
+      "sourceMember": "food/cherries.png",
+      "width": 16,
+      "height": 16,
+      "rgbaSha256": "c5e625651baceea31f36af5eb16fc66753ca31fab114639f0460e98ddfa89f02",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-sprites-varios-cc0/pixel-food.zip",
+        "offset": 5727,
+        "compressed": 279,
+        "method": 0,
+        "bytes": 279,
+        "sha256": "bf4e982be9f7a9aa56e4d08d20077daf92ab1bcf7e0f4b36fa8307ff953697eb"
+      }
+    },
+    {
+      "slug": "roach-comida-chili-pepper-red",
+      "category": "icons",
+      "sourceUrl": "https://opengameart.org/content/16x16-food",
+      "sourceMember": "food/chili_pepper_red.png",
+      "width": 16,
+      "height": 16,
+      "rgbaSha256": "bfb5f29c078dc40e5b9eb8203c10dd319e53eb5e848c377f865dd7efc9dcbe08",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-sprites-varios-cc0/pixel-food.zip",
+        "offset": 6069,
+        "compressed": 270,
+        "method": 0,
+        "bytes": 270,
+        "sha256": "ed8305719e857be9837e29f7bbcdd125c59a513e280f76d151bb07c3b64c9a4b"
+      }
+    },
+    {
+      "slug": "roach-comida-chicken-drumstick-cooked",
+      "category": "icons",
+      "sourceUrl": "https://opengameart.org/content/16x16-food",
+      "sourceMember": "food/chicken_drumstick_cooked.png",
+      "width": 16,
+      "height": 16,
+      "rgbaSha256": "16da0fc528e7d8791b0b56d82e8c40481dadfc540daa4d58a56b4a9543a2e044",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-sprites-varios-cc0/pixel-food.zip",
+        "offset": 6410,
+        "compressed": 285,
+        "method": 0,
+        "bytes": 285,
+        "sha256": "eb15d8fec2c3eb821b707b04577137f6d3d6ec1d1134618d52178ffc01679d51"
+      }
+    },
+    {
+      "slug": "roach-comida-chocolate",
+      "category": "icons",
+      "sourceUrl": "https://opengameart.org/content/16x16-food",
+      "sourceMember": "food/chocolate.png",
+      "width": 16,
+      "height": 16,
+      "rgbaSha256": "da403368ba26a4cf78fdf0264ccc387271b396e40887f18556281a95ad261df4",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-sprites-varios-cc0/pixel-food.zip",
+        "offset": 6751,
+        "compressed": 255,
+        "method": 0,
+        "bytes": 255,
+        "sha256": "f6f7fdac63a7d646da76d90f8c430e7dc7ef1c0015917b73796eaa77475e2c63"
+      }
+    },
+    {
+      "slug": "roach-comida-cinnamon",
+      "category": "icons",
+      "sourceUrl": "https://opengameart.org/content/16x16-food",
+      "sourceMember": "food/cinnamon.png",
+      "width": 16,
+      "height": 16,
+      "rgbaSha256": "e67c12fb10a4b4701df95e458b7ff58cef20cd7d20edeb783bb70f23a4c81ba5",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-sprites-varios-cc0/pixel-food.zip",
+        "offset": 7061,
+        "compressed": 255,
+        "method": 0,
+        "bytes": 255,
+        "sha256": "06da8f1a2feb55bd3df5b19798f6e909027fcd7c2c937973896f48bee6fe9534"
+      }
+    },
+    {
+      "slug": "roach-comida-coconut-half",
+      "category": "icons",
+      "sourceUrl": "https://opengameart.org/content/16x16-food",
+      "sourceMember": "food/coconut_half.png",
+      "width": 16,
+      "height": 16,
+      "rgbaSha256": "2cd54a949661f655026b56fa2007e83e51549ecfd5c409358946cd3e257790e7",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-sprites-varios-cc0/pixel-food.zip",
+        "offset": 7375,
+        "compressed": 243,
+        "method": 0,
+        "bytes": 243,
+        "sha256": "c53309ed816daa60eafb4b480f9db37266d9e66b4fd9cb9d787057b3532aba03"
+      }
+    },
+    {
+      "slug": "roach-comida-corn",
+      "category": "icons",
+      "sourceUrl": "https://opengameart.org/content/16x16-food",
+      "sourceMember": "food/corn.png",
+      "width": 16,
+      "height": 16,
+      "rgbaSha256": "4b1a46fd212f08416cab126acfa8911b42d68dbfb9ed7c788abc1b1f97fe55b6",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-sprites-varios-cc0/pixel-food.zip",
+        "offset": 7669,
+        "compressed": 333,
+        "method": 0,
+        "bytes": 333,
+        "sha256": "319a74bf1762d3870cf87a28e52a8611bef076ffd205b7c2abbc88b47ded00fa"
+      }
+    },
+    {
+      "slug": "roach-comida-crab-legs",
+      "category": "icons",
+      "sourceUrl": "https://opengameart.org/content/16x16-food",
+      "sourceMember": "food/crab_legs.png",
+      "width": 16,
+      "height": 16,
+      "rgbaSha256": "5e2ce590700ea0295ef1bb8556530bd77f27b5ce7b4feadac5f9b90b471a1df7",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-sprites-varios-cc0/pixel-food.zip",
+        "offset": 8058,
+        "compressed": 240,
+        "method": 0,
+        "bytes": 240,
+        "sha256": "018ac9c81f8bbf4c5aedfc6575f7ffd8779dc2c166cf01fc5a25e689210c3d2e"
+      }
+    },
+    {
+      "slug": "roach-comida-croissant",
+      "category": "icons",
+      "sourceUrl": "https://opengameart.org/content/16x16-food",
+      "sourceMember": "food/croissant.png",
+      "width": 16,
+      "height": 16,
+      "rgbaSha256": "03bc28f122787cf0ce86bbaddbb627bbc33dd7073c37083d84105e3741ebe49d",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-sprites-varios-cc0/pixel-food.zip",
+        "offset": 8354,
+        "compressed": 291,
+        "method": 0,
+        "bytes": 291,
+        "sha256": "9cc72fbacee6a5ad3662b4e467efdbf44304a2e0e8b476461fb4df919182bdea"
+      }
+    },
+    {
+      "slug": "roach-comida-cucumber",
+      "category": "icons",
+      "sourceUrl": "https://opengameart.org/content/16x16-food",
+      "sourceMember": "food/cucumber.png",
+      "width": 16,
+      "height": 16,
+      "rgbaSha256": "36224ac8d9538db7a69fb378fe7920fe7d81eb23620d0c492935f1e531e930ec",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-sprites-varios-cc0/pixel-food.zip",
+        "offset": 8700,
+        "compressed": 270,
+        "method": 0,
+        "bytes": 270,
+        "sha256": "7f5e4845afd72104dda6f62997b4b689124d861d25a3c9f22a49ff517224ceb1"
+      }
+    },
+    {
+      "slug": "roach-comida-cupcake-vanilla",
+      "category": "icons",
+      "sourceUrl": "https://opengameart.org/content/16x16-food",
+      "sourceMember": "food/cupcake_vanilla.png",
+      "width": 16,
+      "height": 16,
+      "rgbaSha256": "a26fa79807a72dfe953fe81063142e3487a933879302043cde79d8a225baf063",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-sprites-varios-cc0/pixel-food.zip",
+        "offset": 9032,
+        "compressed": 264,
+        "method": 0,
+        "bytes": 264,
+        "sha256": "ab459049463e8417104d01fadf2ea4b5c95aef4159695a559d58d1d5023c8e21"
+      }
+    },
+    {
+      "slug": "roach-comida-dango",
+      "category": "icons",
+      "sourceUrl": "https://opengameart.org/content/16x16-food",
+      "sourceMember": "food/dango.png",
+      "width": 16,
+      "height": 16,
+      "rgbaSha256": "87209e35ff72d1ca839f1368b020be6ed6bf0eb529e87bc4102784006a0945c7",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-sprites-varios-cc0/pixel-food.zip",
+        "offset": 9348,
+        "compressed": 336,
+        "method": 0,
+        "bytes": 336,
+        "sha256": "83eec0e83b7cadd22b70591006fd3808fa15becbabba2238a4981761110b5782"
+      }
+    },
+    {
+      "slug": "roach-comida-doughnut-pink-sprinkles",
+      "category": "icons",
+      "sourceUrl": "https://opengameart.org/content/16x16-food",
+      "sourceMember": "food/doughnut_pink_sprinkles.png",
+      "width": 16,
+      "height": 16,
+      "rgbaSha256": "2e6f8027dcbad531ab5cc0ae36b5b1a01f40cb76c46b6b4e15088ba2dcef9da5",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-sprites-varios-cc0/pixel-food.zip",
+        "offset": 9754,
+        "compressed": 357,
+        "method": 0,
+        "bytes": 357,
+        "sha256": "8cf112b02e6307415b096cb9e657125873f3084a25f68b3733bb73890380503a"
+      }
+    },
+    {
+      "slug": "roach-comida-dumpling",
+      "category": "icons",
+      "sourceUrl": "https://opengameart.org/content/16x16-food",
+      "sourceMember": "food/dumpling.png",
+      "width": 16,
+      "height": 16,
+      "rgbaSha256": "2c301952c3ee0ba33c7cf7b753cd6a42595899a749b4998bc372af0433fe5c7f",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-sprites-varios-cc0/pixel-food.zip",
+        "offset": 10166,
+        "compressed": 273,
+        "method": 0,
+        "bytes": 273,
+        "sha256": "4eee5400dbcbe6e29b10419a6686cedc00358cd3050e61c379553d95fb8b4c49"
+      }
+    },
+    {
+      "slug": "roach-comida-durian",
+      "category": "icons",
+      "sourceUrl": "https://opengameart.org/content/16x16-food",
+      "sourceMember": "food/durian.png",
+      "width": 16,
+      "height": 16,
+      "rgbaSha256": "ab7063abf5d0c59562bc1b6a39d5eac4f2e0b843efa8dd0f3c8b56294f26c670",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-sprites-varios-cc0/pixel-food.zip",
+        "offset": 10492,
+        "compressed": 276,
+        "method": 0,
+        "bytes": 276,
+        "sha256": "9c2f0e86d945892787b38529821dc755a6cea5b7b0ae118f4da9d868dea42e8e"
+      }
+    },
+    {
+      "slug": "roach-comida-egg-fried",
+      "category": "icons",
+      "sourceUrl": "https://opengameart.org/content/16x16-food",
+      "sourceMember": "food/egg_fried.png",
+      "width": 16,
+      "height": 16,
+      "rgbaSha256": "55fafc73dfedca3df5a9a2775d514fb2e4eed7153830e9c73f2d5962c1251eab",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-sprites-varios-cc0/pixel-food.zip",
+        "offset": 10824,
+        "compressed": 273,
+        "method": 0,
+        "bytes": 273,
+        "sha256": "3fde4e9366ac535778e7ed7a375eb8976b42379602bcf2c9fd7b6e9e034c8f20"
+      }
+    },
+    {
+      "slug": "roach-comida-eggplant",
+      "category": "icons",
+      "sourceUrl": "https://opengameart.org/content/16x16-food",
+      "sourceMember": "food/eggplant.png",
+      "width": 16,
+      "height": 16,
+      "rgbaSha256": "495694e12754050a024364fb4a380426dfaa8a85dd2eb32b82f442cd6c0bd82f",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-sprites-varios-cc0/pixel-food.zip",
+        "offset": 11152,
+        "compressed": 282,
+        "method": 0,
+        "bytes": 282,
+        "sha256": "abd7c19803348873d99cac983e1e6eb6d1637ed220b1f85189b2a6795fa35d2b"
+      }
+    },
+    {
+      "slug": "roach-comida-falafel",
+      "category": "icons",
+      "sourceUrl": "https://opengameart.org/content/16x16-food",
+      "sourceMember": "food/falafel.png",
+      "width": 16,
+      "height": 16,
+      "rgbaSha256": "27c585fb6348455a12c886c6eff5b3e504415da3f2fe97e4f3e3e632563e4168",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-sprites-varios-cc0/pixel-food.zip",
+        "offset": 11488,
+        "compressed": 315,
+        "method": 0,
+        "bytes": 315,
+        "sha256": "a31dcb93eb4fbe0326ef4f25a88dc08202d0073657b180d48d1b61c404ee5779"
+      }
+    },
+    {
+      "slug": "roach-comida-fish-fillet",
+      "category": "icons",
+      "sourceUrl": "https://opengameart.org/content/16x16-food",
+      "sourceMember": "food/fish_fillet.png",
+      "width": 16,
+      "height": 16,
+      "rgbaSha256": "d1dcb74f1b093e691cf29c160ec0cf12b6adb3afeb5247cfdcea5ad6d4c7532c",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-sprites-varios-cc0/pixel-food.zip",
+        "offset": 11861,
+        "compressed": 300,
+        "method": 0,
+        "bytes": 300,
+        "sha256": "08386d7720d662bdb9c671f45c1f2c472ada0e8f275e45653ee88be548c7501d"
+      }
+    },
+    {
+      "slug": "roach-comida-flan",
+      "category": "icons",
+      "sourceUrl": "https://opengameart.org/content/16x16-food",
+      "sourceMember": "food/flan.png",
+      "width": 16,
+      "height": 16,
+      "rgbaSha256": "4ad644eb5024a59ae4aa59027ac016277b770bfb3408ad3e92081ddd8e9e7bf5",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-sprites-varios-cc0/pixel-food.zip",
+        "offset": 12212,
+        "compressed": 336,
+        "method": 0,
+        "bytes": 336,
+        "sha256": "01354d22afe9fd686733b638e52dd42c58cf56ff6eb91006e43e6c83e94aa514"
+      }
+    },
+    {
+      "slug": "roach-comida-fortune-cookie",
+      "category": "icons",
+      "sourceUrl": "https://opengameart.org/content/16x16-food",
+      "sourceMember": "food/fortune_cookie.png",
+      "width": 16,
+      "height": 16,
+      "rgbaSha256": "1dc7e1bfa03e636d6ffce32ecaf407d36a62727e5b0fa444e7b2a63dc9ad2255",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-sprites-varios-cc0/pixel-food.zip",
+        "offset": 12609,
+        "compressed": 234,
+        "method": 0,
+        "bytes": 234,
+        "sha256": "8e54514fd7409a5924dd4fe016ac3ed245dfb481eaa54ed81a66c733737fb625"
+      }
+    },
+    {
+      "slug": "roach-comida-french-fries",
+      "category": "icons",
+      "sourceUrl": "https://opengameart.org/content/16x16-food",
+      "sourceMember": "food/french_fries.png",
+      "width": 16,
+      "height": 16,
+      "rgbaSha256": "e5643ad66a1f812fedbeb883e12c644beba09abdbcff5d36cdb78d3111d00320",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-sprites-varios-cc0/pixel-food.zip",
+        "offset": 12902,
+        "compressed": 252,
+        "method": 0,
+        "bytes": 252,
+        "sha256": "366626c9b772f9be6f77c045fdd9dcc8c3b77c4ec069aff69a952184cc96e2d1"
+      }
+    },
+    {
+      "slug": "roach-comida-garlic",
+      "category": "icons",
+      "sourceUrl": "https://opengameart.org/content/16x16-food",
+      "sourceMember": "food/garlic.png",
+      "width": 16,
+      "height": 16,
+      "rgbaSha256": "8e41a7d8f3998f24b4e758dd863a5e6eb489ea4463620014c31cae8c40e2d4b0",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-sprites-varios-cc0/pixel-food.zip",
+        "offset": 13207,
+        "compressed": 246,
+        "method": 0,
+        "bytes": 246,
+        "sha256": "b81b9e61181bed33181d37966aaff0eb85e546d5b686d8fb7c2cbe650b2bbd7f"
+      }
+    },
+    {
+      "slug": "roach-comida-ginger",
+      "category": "icons",
+      "sourceUrl": "https://opengameart.org/content/16x16-food",
+      "sourceMember": "food/ginger.png",
+      "width": 16,
+      "height": 16,
+      "rgbaSha256": "aa65c32ef2fcd6b27f35db8793ecd25e18a98e01f86547acf222e89b3688d8ef",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-sprites-varios-cc0/pixel-food.zip",
+        "offset": 13506,
+        "compressed": 345,
+        "method": 0,
+        "bytes": 345,
+        "sha256": "71382eaa17c2705e9287b3c721a23c84892c6e4efa39c283341a05b7553390b1"
+      }
+    },
+    {
+      "slug": "roach-comida-gingerbread-man",
+      "category": "icons",
+      "sourceUrl": "https://opengameart.org/content/16x16-food",
+      "sourceMember": "food/gingerbread_man.png",
+      "width": 16,
+      "height": 16,
+      "rgbaSha256": "8be084675fde94de12a76282966cc37f2df1f1f2de05672c30969bcf4dcf3cbb",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-sprites-varios-cc0/pixel-food.zip",
+        "offset": 13913,
+        "compressed": 255,
+        "method": 0,
+        "bytes": 255,
+        "sha256": "2a7549ca40a4277db29685a8546d1152240cb6e86dc78df25bfd013ca44725b7"
+      }
+    },
+    {
+      "slug": "roach-comida-grapes-purple",
+      "category": "icons",
+      "sourceUrl": "https://opengameart.org/content/16x16-food",
+      "sourceMember": "food/grapes_purple.png",
+      "width": 16,
+      "height": 16,
+      "rgbaSha256": "1b607d8e213ab3c3c01b34c100cde5ba7a96e69eeb3a0cf9dc205a95da403b7c",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-sprites-varios-cc0/pixel-food.zip",
+        "offset": 14228,
+        "compressed": 318,
+        "method": 0,
+        "bytes": 318,
+        "sha256": "9e79de662fc57fdfd995e6c5e8a3f95ffbd1eacc97d67159f82a316059707540"
+      }
+    },
+    {
+      "slug": "roach-comida-honey-pot",
+      "category": "icons",
+      "sourceUrl": "https://opengameart.org/content/16x16-food",
+      "sourceMember": "food/honey_pot.png",
+      "width": 16,
+      "height": 16,
+      "rgbaSha256": "7fccbae2793ca2c0211d8ad7c876292d4af2bbe23e7e6d0f1e5fadfbe372cca8",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-sprites-varios-cc0/pixel-food.zip",
+        "offset": 14602,
+        "compressed": 261,
+        "method": 0,
+        "bytes": 261,
+        "sha256": "48edc7f86320f1839348482ba4230dcd74178dfe77cad1b05bc9d4ae63e588f9"
+      }
+    },
+    {
+      "slug": "roach-comida-hotdog",
+      "category": "icons",
+      "sourceUrl": "https://opengameart.org/content/16x16-food",
+      "sourceMember": "food/hotdog.png",
+      "width": 16,
+      "height": 16,
+      "rgbaSha256": "a6f1df6b128b8bcbdc3b199ff86d51e43ddb5d09c8f6386eb0bfa4105c9736fa",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-sprites-varios-cc0/pixel-food.zip",
+        "offset": 14916,
+        "compressed": 282,
+        "method": 0,
+        "bytes": 282,
+        "sha256": "16f512814c0d71884d6dc81c242acd6094c65f3f4ea5a273fe09c3ff2ea02765"
+      }
+    },
+    {
+      "slug": "roach-comida-icecream-vanilla",
+      "category": "icons",
+      "sourceUrl": "https://opengameart.org/content/16x16-food",
+      "sourceMember": "food/icecream_vanilla.png",
+      "width": 16,
+      "height": 16,
+      "rgbaSha256": "22648fb7df82aa7fe43fb37d34ece4e4d950b091e5297b49423fbbbe39931b56",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-sprites-varios-cc0/pixel-food.zip",
+        "offset": 15261,
+        "compressed": 261,
+        "method": 0,
+        "bytes": 261,
+        "sha256": "929de5008ffcd8ab70a17c9921f0f06bc833a7537d390ad78e194b68d634bd24"
+      }
+    },
+    {
+      "slug": "roach-comida-jalebi",
+      "category": "icons",
+      "sourceUrl": "https://opengameart.org/content/16x16-food",
+      "sourceMember": "food/jalebi.png",
+      "width": 16,
+      "height": 16,
+      "rgbaSha256": "6b42378e9cdeb9ab41bdea0108919f72695f09acb1dd2b9db2967dbd74041a08",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-sprites-varios-cc0/pixel-food.zip",
+        "offset": 15575,
+        "compressed": 270,
+        "method": 0,
+        "bytes": 270,
+        "sha256": "87e24bc2e38d0b5184a0878e5852c736ea90484d4af66782d8dcc1d127aff5c6"
+      }
+    },
+    {
+      "slug": "roach-comida-jello",
+      "category": "icons",
+      "sourceUrl": "https://opengameart.org/content/16x16-food",
+      "sourceMember": "food/jello.png",
+      "width": 16,
+      "height": 16,
+      "rgbaSha256": "27869dab61d4e356d3b5eb29a5000a90d91111b8a3e34ee0895fcea156558b14",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-sprites-varios-cc0/pixel-food.zip",
+        "offset": 15897,
+        "compressed": 306,
+        "method": 0,
+        "bytes": 306,
+        "sha256": "2003e798c044b93f7e2cfc68bbb125728431256fd3484a5f66e59f77cf979a41"
+      }
+    },
+    {
+      "slug": "roach-comida-lemon",
+      "category": "icons",
+      "sourceUrl": "https://opengameart.org/content/16x16-food",
+      "sourceMember": "food/lemon.png",
+      "width": 16,
+      "height": 16,
+      "rgbaSha256": "82f58aeafa5f6409c9db94e436e95b451a89cdc5e441d9a5817b79fd3c5180d3",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-sprites-varios-cc0/pixel-food.zip",
+        "offset": 16255,
+        "compressed": 291,
+        "method": 0,
+        "bytes": 291,
+        "sha256": "81752598fdd301512c06db3cbc061c86bdbe26c99a139e35b33bcf90312ab28b"
+      }
+    },
+    {
+      "slug": "roach-comida-lollipop",
+      "category": "icons",
+      "sourceUrl": "https://opengameart.org/content/16x16-food",
+      "sourceMember": "food/lollipop.png",
+      "width": 16,
+      "height": 16,
+      "rgbaSha256": "495e478f3a8a3925c38a2e65c21b33b2047d26fa1796bc4d71a773da583cebad",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-sprites-varios-cc0/pixel-food.zip",
+        "offset": 16601,
+        "compressed": 252,
+        "method": 0,
+        "bytes": 252,
+        "sha256": "5dcf8ce5eec02cd9b995bcca4b3f7e27881b0e4b705f2cb0a3b8967c1e992a83"
+      }
+    },
+    {
+      "slug": "roach-comida-mango",
+      "category": "icons",
+      "sourceUrl": "https://opengameart.org/content/16x16-food",
+      "sourceMember": "food/mango.png",
+      "width": 16,
+      "height": 16,
+      "rgbaSha256": "bc2f262a76bd6baabf2312fdc0f3583610ed701c7743d9089e51bffd3b2981d9",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-sprites-varios-cc0/pixel-food.zip",
+        "offset": 16905,
+        "compressed": 270,
+        "method": 0,
+        "bytes": 270,
+        "sha256": "4eee69e0ef180f680d4334e3be9b5c4f537ba37ca056860cefc39e2748ca63a4"
+      }
+    },
+    {
+      "slug": "roach-comida-mushroom",
+      "category": "icons",
+      "sourceUrl": "https://opengameart.org/content/16x16-food",
+      "sourceMember": "food/mushroom.png",
+      "width": 16,
+      "height": 16,
+      "rgbaSha256": "67e722a9399776fe02cd74a12a5ac4ae8aa75c26c005d39eab40276c959f999c",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-sprites-varios-cc0/pixel-food.zip",
+        "offset": 17230,
+        "compressed": 201,
+        "method": 0,
+        "bytes": 201,
+        "sha256": "44b1a2d4437646b9dd3c39c5a136ad0d54ee24e3940a2a3e3e561312eedd73c7"
+      }
+    },
+    {
+      "slug": "roach-comida-narutomaki",
+      "category": "icons",
+      "sourceUrl": "https://opengameart.org/content/16x16-food",
+      "sourceMember": "food/narutomaki.png",
+      "width": 16,
+      "height": 16,
+      "rgbaSha256": "8585465bbe198561a98c4d49eb804e5a7ddba7a0467957c28a4273b850746112",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-sprites-varios-cc0/pixel-food.zip",
+        "offset": 17488,
+        "compressed": 249,
+        "method": 0,
+        "bytes": 249,
+        "sha256": "695a218d8a305837b4ec83ace4497dbb709ae200cb481e57db877e245ee19a67"
+      }
+    },
+    {
+      "slug": "roach-comida-octopus",
+      "category": "icons",
+      "sourceUrl": "https://opengameart.org/content/16x16-food",
+      "sourceMember": "food/octopus.png",
+      "width": 16,
+      "height": 16,
+      "rgbaSha256": "e484383411ffb2614942a3f8d398a0c37c7f3d1e4b92c20a772263d09babfc85",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-sprites-varios-cc0/pixel-food.zip",
+        "offset": 17791,
+        "compressed": 294,
+        "method": 0,
+        "bytes": 294,
+        "sha256": "c40465c8d511854440df48c615d5c13882b70ff1e8c0513bd7a3f58efc15794a"
+      }
+    },
+    {
+      "slug": "roach-comida-onion-purple",
+      "category": "icons",
+      "sourceUrl": "https://opengameart.org/content/16x16-food",
+      "sourceMember": "food/onion_purple.png",
+      "width": 16,
+      "height": 16,
+      "rgbaSha256": "431d19b7d07e963d04fdc3595489279eb615c89b34919849abf33f9327b54c03",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-sprites-varios-cc0/pixel-food.zip",
+        "offset": 18144,
+        "compressed": 222,
+        "method": 0,
+        "bytes": 222,
+        "sha256": "a0dd9d74c7c8ed1a91bae87cbded7b99ded28dfdb8440a50f4e29550f967ec43"
+      }
+    },
+    {
+      "slug": "roach-comida-pancakes",
+      "category": "icons",
+      "sourceUrl": "https://opengameart.org/content/16x16-food",
+      "sourceMember": "food/pancakes.png",
+      "width": 16,
+      "height": 16,
+      "rgbaSha256": "b7ba1fea1ae1f2503172f71bb346c2895a89ef552b31dd9b5ba348fd14b36c50",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-sprites-varios-cc0/pixel-food.zip",
+        "offset": 18421,
+        "compressed": 279,
+        "method": 0,
+        "bytes": 279,
+        "sha256": "575508f861875c8916dc2a48f1721cc8834c35d47ca65f3ae9376458aa8a47a0"
+      }
+    },
+    {
+      "slug": "roach-comida-pea-pod",
+      "category": "icons",
+      "sourceUrl": "https://opengameart.org/content/16x16-food",
+      "sourceMember": "food/pea_pod.png",
+      "width": 16,
+      "height": 16,
+      "rgbaSha256": "e0bbab6b62c034f001f50398e1e593d0331b9bb4e731ba5b7ef4bd6cdaf907de",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-sprites-varios-cc0/pixel-food.zip",
+        "offset": 18754,
+        "compressed": 273,
+        "method": 0,
+        "bytes": 273,
+        "sha256": "3436dfaa85eac15640f7b0bdc7342c6471474108a47762f53c12955b71f5068a"
+      }
+    },
+    {
+      "slug": "roach-comida-pear",
+      "category": "icons",
+      "sourceUrl": "https://opengameart.org/content/16x16-food",
+      "sourceMember": "food/pear.png",
+      "width": 16,
+      "height": 16,
+      "rgbaSha256": "c952f508000cdf344f442a8903dd1b0c2a075f1c757c8618ffbc5bd232559f4e",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-sprites-varios-cc0/pixel-food.zip",
+        "offset": 19078,
+        "compressed": 240,
+        "method": 0,
+        "bytes": 240,
+        "sha256": "7aac3ac1a1caf4853699ae4ed5bcb2f203c5dffced6daa358ff771a7c6c39761"
+      }
+    },
+    {
+      "slug": "roach-comida-pineapple",
+      "category": "icons",
+      "sourceUrl": "https://opengameart.org/content/16x16-food",
+      "sourceMember": "food/pineapple.png",
+      "width": 16,
+      "height": 16,
+      "rgbaSha256": "a5717c2dec1988678269cf0150fea768d6c6de99c8b11554414a45fa93356cf6",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-sprites-varios-cc0/pixel-food.zip",
+        "offset": 19374,
+        "compressed": 333,
+        "method": 0,
+        "bytes": 333,
+        "sha256": "1000c528c8a3f1e43c8596869cca553dced14bf9ef08c1243d457ab8d3b025c1"
+      }
+    },
+    {
+      "slug": "roach-comida-pizza-pepperoni-slice",
+      "category": "icons",
+      "sourceUrl": "https://opengameart.org/content/16x16-food",
+      "sourceMember": "food/pizza_pepperoni_slice.png",
+      "width": 16,
+      "height": 16,
+      "rgbaSha256": "05a01233908b84cbd223ed1cd7355717ab6c2f340c75a39fbeaedef65e543008",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-sprites-varios-cc0/pixel-food.zip",
+        "offset": 19775,
+        "compressed": 321,
+        "method": 0,
+        "bytes": 321,
+        "sha256": "2b326d9090fffa50f5ee9264f8866abab612d689735a8427c252583c8013dd84"
+      }
+    },
+    {
+      "slug": "roach-comida-pomegranate",
+      "category": "icons",
+      "sourceUrl": "https://opengameart.org/content/16x16-food",
+      "sourceMember": "food/pomegranate.png",
+      "width": 16,
+      "height": 16,
+      "rgbaSha256": "6b26e3736f7cae2d76685d206a26e1958b8bd74537179afac9dec656327c2f57",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-sprites-varios-cc0/pixel-food.zip",
+        "offset": 20154,
+        "compressed": 300,
+        "method": 0,
+        "bytes": 300,
+        "sha256": "18f2503f3cca2d3c1912f80d53a22e12a32c02dc734ce2cd0b6af5e96db0b6f2"
+      }
+    },
+    {
+      "slug": "roach-comida-popcorn",
+      "category": "icons",
+      "sourceUrl": "https://opengameart.org/content/16x16-food",
+      "sourceMember": "food/popcorn.png",
+      "width": 16,
+      "height": 16,
+      "rgbaSha256": "5e1ab406f60d9d1cf9eb442475f93d209bfda6ce1702b2e97e8de65ba00427fd",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-sprites-varios-cc0/pixel-food.zip",
+        "offset": 20508,
+        "compressed": 324,
+        "method": 0,
+        "bytes": 324,
+        "sha256": "970f98548eaf366219f65dce13e072131dffaf4221312b743198f11884895c7f"
+      }
+    },
+    {
+      "slug": "roach-comida-popsicle",
+      "category": "icons",
+      "sourceUrl": "https://opengameart.org/content/16x16-food",
+      "sourceMember": "food/popsicle.png",
+      "width": 16,
+      "height": 16,
+      "rgbaSha256": "3be39dce01b15047ba04ed429d966ed9e98d2e605650de2820c0db21a8fdbab4",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-sprites-varios-cc0/pixel-food.zip",
+        "offset": 20887,
+        "compressed": 240,
+        "method": 0,
+        "bytes": 240,
+        "sha256": "a92d0eda07ad75a9f379e920564ac8e89426c4377c24d407f8bc654f7af0646c"
+      }
+    },
+    {
+      "slug": "roach-comida-pretzel",
+      "category": "icons",
+      "sourceUrl": "https://opengameart.org/content/16x16-food",
+      "sourceMember": "food/pretzel.png",
+      "width": 16,
+      "height": 16,
+      "rgbaSha256": "df0a3594c69cac5245b3129b610c156a98ffe1591bc63e225150bd5432e7a3bc",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-sprites-varios-cc0/pixel-food.zip",
+        "offset": 21181,
+        "compressed": 309,
+        "method": 0,
+        "bytes": 309,
+        "sha256": "3f6670278bc9fc65e1ce9a767980e710b39589a202011006fb88ad3869dc6fbb"
+      }
+    },
+    {
+      "slug": "roach-comida-pumpkin",
+      "category": "icons",
+      "sourceUrl": "https://opengameart.org/content/16x16-food",
+      "sourceMember": "food/pumpkin.png",
+      "width": 16,
+      "height": 16,
+      "rgbaSha256": "226f771b7106a2cfa1749db3e1047e692acf9aa4f0d8cfc7303d63cdabc3079d",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-sprites-varios-cc0/pixel-food.zip",
+        "offset": 21544,
+        "compressed": 291,
+        "method": 0,
+        "bytes": 291,
+        "sha256": "bbc2ac866cdb744242e67faab35e388dead0c6c91965cacd49e98b695fbfde13"
+      }
+    },
+    {
+      "slug": "roach-comida-rice-ball",
+      "category": "icons",
+      "sourceUrl": "https://opengameart.org/content/16x16-food",
+      "sourceMember": "food/rice_ball.png",
+      "width": 16,
+      "height": 16,
+      "rgbaSha256": "1d40c4bd56c31500a149138026ba9ed2cd833d09192d99c997c2444d49bdc2c3",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-sprites-varios-cc0/pixel-food.zip",
+        "offset": 21891,
+        "compressed": 243,
+        "method": 0,
+        "bytes": 243,
+        "sha256": "4685f74c0c7c8983a33253342a3d127a0a999e8e01b0e47b8e6a919803648b6f"
+      }
+    },
+    {
+      "slug": "roach-comida-shrimp",
+      "category": "icons",
+      "sourceUrl": "https://opengameart.org/content/16x16-food",
+      "sourceMember": "food/shrimp.png",
+      "width": 16,
+      "height": 16,
+      "rgbaSha256": "79153a704abcf477a7ddf0bf94f5f5688ee4e2f831164db20ef08f4a148b2168",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-sprites-varios-cc0/pixel-food.zip",
+        "offset": 22187,
+        "compressed": 267,
+        "method": 0,
+        "bytes": 267,
+        "sha256": "5ba0212fb40c08e3e649ed87954a6fb006811c84e6ee59c84d19ce14cfd0c4a2"
+      }
+    },
+    {
+      "slug": "roach-comida-soup-miso",
+      "category": "icons",
+      "sourceUrl": "https://opengameart.org/content/16x16-food",
+      "sourceMember": "food/soup_miso.png",
+      "width": 16,
+      "height": 16,
+      "rgbaSha256": "b0de4e9b727a0a095c3cfcc0c2d7fc6dfe114e068c4fc5b18a0c63bd5826ef1e",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-sprites-varios-cc0/pixel-food.zip",
+        "offset": 22510,
+        "compressed": 294,
+        "method": 0,
+        "bytes": 294,
+        "sha256": "6bd3ec7977128f12e62e5f1c1fee386c03f097fae22c804c935676f7d09c898c"
+      }
+    },
+    {
+      "slug": "roach-comida-steak-grilled",
+      "category": "icons",
+      "sourceUrl": "https://opengameart.org/content/16x16-food",
+      "sourceMember": "food/steak_grilled.png",
+      "width": 16,
+      "height": 16,
+      "rgbaSha256": "8cd5c1ff0378678510c81df114d865030a0b0c8a6c917f254790168ad9dc0f71",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-sprites-varios-cc0/pixel-food.zip",
+        "offset": 22864,
+        "compressed": 258,
+        "method": 0,
+        "bytes": 258,
+        "sha256": "fc3c9f5bf88d196ef2f557b5035bc725462dd7861ed643e73406215d9b758316"
+      }
+    },
+    {
+      "slug": "roach-comida-strawberry",
+      "category": "icons",
+      "sourceUrl": "https://opengameart.org/content/16x16-food",
+      "sourceMember": "food/strawberry.png",
+      "width": 16,
+      "height": 16,
+      "rgbaSha256": "8485cbee7d1cbed06a8c843cf51641c20764ce9dc4fa1d428678b3cad355e63f",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-sprites-varios-cc0/pixel-food.zip",
+        "offset": 23179,
+        "compressed": 327,
+        "method": 0,
+        "bytes": 327,
+        "sha256": "eb9f4e63231040d99eb46fceee85a15d3b37d3b63df3e9d856a9c7cb08b3bb6e"
+      }
+    },
+    {
+      "slug": "roach-comida-sushi-nigiri",
+      "category": "icons",
+      "sourceUrl": "https://opengameart.org/content/16x16-food",
+      "sourceMember": "food/sushi_nigiri.png",
+      "width": 16,
+      "height": 16,
+      "rgbaSha256": "d59c153e9d5da71b3798ea6b6775629145b4bd78545a7fd00ddc52c445199d76",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-sprites-varios-cc0/pixel-food.zip",
+        "offset": 23565,
+        "compressed": 288,
+        "method": 0,
+        "bytes": 288,
+        "sha256": "e65fdb5ab9c50210933ec5eb9fd5ecc0e8ef0aeb8b10e7a65308613ad8391252"
+      }
+    },
+    {
+      "slug": "roach-comida-taco",
+      "category": "icons",
+      "sourceUrl": "https://opengameart.org/content/16x16-food",
+      "sourceMember": "food/taco.png",
+      "width": 16,
+      "height": 16,
+      "rgbaSha256": "18d526c7687019628d2c4ad9d38997cb8ed8c229e1fabdd0de484f2066ed45d8",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-sprites-varios-cc0/pixel-food.zip",
+        "offset": 23904,
+        "compressed": 339,
+        "method": 0,
+        "bytes": 339,
+        "sha256": "2b7c350a0991b22d63104082d317d5aa494ac08d3a2242843722efbab1fd4350"
+      }
+    },
+    {
+      "slug": "roach-comida-tofu",
+      "category": "icons",
+      "sourceUrl": "https://opengameart.org/content/16x16-food",
+      "sourceMember": "food/tofu.png",
+      "width": 16,
+      "height": 16,
+      "rgbaSha256": "f6ea4ae5572e1b735f273ca93fdacb77ee6e91480cf3d91efccc361822d827b0",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-sprites-varios-cc0/pixel-food.zip",
+        "offset": 24294,
+        "compressed": 243,
+        "method": 0,
+        "bytes": 243,
+        "sha256": "16c8a98360a662bed8da108217c5b56c0cbfb7418be2b02cd78c64a551868412"
+      }
+    },
+    {
+      "slug": "roach-comida-tomato",
+      "category": "icons",
+      "sourceUrl": "https://opengameart.org/content/16x16-food",
+      "sourceMember": "food/tomato.png",
+      "width": 16,
+      "height": 16,
+      "rgbaSha256": "901027208f13ed03b8fcf866ba52de5c1e3fd4d46e63cbf9d8fae33563969366",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-sprites-varios-cc0/pixel-food.zip",
+        "offset": 24590,
+        "compressed": 330,
+        "method": 0,
+        "bytes": 330,
+        "sha256": "321ff29fe4db94ab1cf6b91f7195b7deedbd6f5112960b2fabb81e19858a84b8"
+      }
+    },
+    {
+      "slug": "roach-comida-watermelon-slice",
+      "category": "icons",
+      "sourceUrl": "https://opengameart.org/content/16x16-food",
+      "sourceMember": "food/watermelon_slice.png",
+      "width": 16,
+      "height": 16,
+      "rgbaSha256": "bf87ad0c391ee1a04324af8a2a7857fe5a1ea1eb3f46e8b9a8076b2be5753ac4",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-sprites-varios-cc0/pixel-food.zip",
+        "offset": 24983,
+        "compressed": 264,
+        "method": 0,
+        "bytes": 264,
+        "sha256": "38b2b0a6ce74d8aa424a6ef2df3d5b399979382498ec008b033341407656d1aa"
+      }
+    },
+    {
+      "slug": "roach-peixe-aetobatus-ocellatus",
+      "category": "2d",
+      "sourceUrl": "https://opengameart.org/content/fish-db32",
+      "sourceMember": "pixel fishes/Aetobatus_ocellatus.png",
+      "width": 80,
+      "height": 80,
+      "rgbaSha256": "f6571e31ce9131052658173e42d09955334f3d3f7a93a79ed12e6e560faeba52",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-sprites-varios-cc0/pixel-fish.zip",
+        "offset": 65,
+        "compressed": 1128,
+        "method": 0,
+        "bytes": 1128,
+        "sha256": "034a6a508c7da7b162a273ed48225377b12ee0753ae21f6a52ade7595567bd80"
+      }
+    },
+    {
+      "slug": "roach-peixe-anguilla-anguilla",
+      "category": "2d",
+      "sourceUrl": "https://opengameart.org/content/fish-db32",
+      "sourceMember": "pixel fishes/Anguilla_anguilla.png",
+      "width": 32,
+      "height": 32,
+      "rgbaSha256": "95a060c47803f8e7d16d3df4e79c37c7dabc39de6f4a84bf5ab0bbacc2714af2",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-sprites-varios-cc0/pixel-fish.zip",
+        "offset": 1256,
+        "compressed": 510,
+        "method": 0,
+        "bytes": 510,
+        "sha256": "dce2637243e3bd7c76b6afea1d7c4b1ff483126b4c425c616fb2cdef785bffa5"
+      }
+    },
+    {
+      "slug": "roach-peixe-aulostomus-chinensis",
+      "category": "2d",
+      "sourceUrl": "https://opengameart.org/content/fish-db32",
+      "sourceMember": "pixel fishes/Aulostomus_chinensis.png",
+      "width": 48,
+      "height": 16,
+      "rgbaSha256": "b77a93fde81db5e94f0e001ab046cd23241e17d09a9453a2b6f9f9c671d2f0b3",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-sprites-varios-cc0/pixel-fish.zip",
+        "offset": 1832,
+        "compressed": 366,
+        "method": 0,
+        "bytes": 366,
+        "sha256": "865b1905bff08292e00de4ff704cf8c7d72dc2d22b06a8cd244e6066f6f1be60"
+      }
+    },
+    {
+      "slug": "roach-peixe-diodon-holocanthus",
+      "category": "2d",
+      "sourceUrl": "https://opengameart.org/content/fish-db32",
+      "sourceMember": "pixel fishes/Diodon_holocanthus.png",
+      "width": 16,
+      "height": 16,
+      "rgbaSha256": "f14adc98f8aca40d69a355716d956fbe09e4913f7a5f358953327572a51e2a93",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-sprites-varios-cc0/pixel-fish.zip",
+        "offset": 2262,
+        "compressed": 321,
+        "method": 0,
+        "bytes": 321,
+        "sha256": "d26b9d0071bacafdd022005c74c85f1ec224bf635a2c9fb8a9f0229b31df203b"
+      }
+    },
+    {
+      "slug": "roach-peixe-mola-mola",
+      "category": "2d",
+      "sourceUrl": "https://opengameart.org/content/fish-db32",
+      "sourceMember": "pixel fishes/Mola_mola.png",
+      "width": 64,
+      "height": 80,
+      "rgbaSha256": "503b1e6902e4034b0cf89e5153d32fbe12671de6f4c310270b0862314b5b6845",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-sprites-varios-cc0/pixel-fish.zip",
+        "offset": 2638,
+        "compressed": 1293,
+        "method": 0,
+        "bytes": 1293,
+        "sha256": "fdd6dfd3e91e28339912dca848f74a831b920292945b5754d73fc9628c5c909e"
+      }
+    },
+    {
+      "slug": "roach-peixe-ostracion-cubicum",
+      "category": "2d",
+      "sourceUrl": "https://opengameart.org/content/fish-db32",
+      "sourceMember": "pixel fishes/Ostracion_cubicum.png",
+      "width": 16,
+      "height": 16,
+      "rgbaSha256": "d466a62676c4c92b2e68e3870291413badc20d4ae48f574b39e66e6950d7e0ca",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-sprites-varios-cc0/pixel-fish.zip",
+        "offset": 3994,
+        "compressed": 279,
+        "method": 0,
+        "bytes": 279,
+        "sha256": "952590ef9f85a91a0a45d03b757dc9feecb1284bed4041b0396918f1a13bc1a6"
+      }
+    },
+    {
+      "slug": "roach-peixe-pterois-volitans",
+      "category": "2d",
+      "sourceUrl": "https://opengameart.org/content/fish-db32",
+      "sourceMember": "pixel fishes/Pterois_volitans.png",
+      "width": 32,
+      "height": 32,
+      "rgbaSha256": "0f6bc3dab976d048fe3a77520044bb7cabf0f3efed78791a159c67d361cd3e6a",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-sprites-varios-cc0/pixel-fish.zip",
+        "offset": 4335,
+        "compressed": 624,
+        "method": 0,
+        "bytes": 624,
+        "sha256": "2a80e7e47bfd6c70ca22117ae8e46f8d68aa7ed57d77b40c96b62c6edc03469f"
+      }
+    },
+    {
+      "slug": "roach-peixe-platichthys-flesus",
+      "category": "2d",
+      "sourceUrl": "https://opengameart.org/content/fish-db32",
+      "sourceMember": "pixel fishes/Platichthys_flesus.png",
+      "width": 32,
+      "height": 32,
+      "rgbaSha256": "72b28852df15baced53c8d5be4f3b0865b3fd25b009a8d500182dd7d223da749",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-sprites-varios-cc0/pixel-fish.zip",
+        "offset": 5023,
+        "compressed": 600,
+        "method": 0,
+        "bytes": 600,
+        "sha256": "cd0d87a51564ad1ac3b7b7717f55f97993d7959fbf6f8cb2019080094f157cfa"
+      }
+    },
+    {
+      "slug": "roach-peixe-periophthalmus-argentilineatus",
+      "category": "2d",
+      "sourceUrl": "https://opengameart.org/content/fish-db32",
+      "sourceMember": "pixel fishes/Periophthalmus_argentilineatus.png",
+      "width": 16,
+      "height": 16,
+      "rgbaSha256": "e88c3b973f2a521ab9ef3a866dcc5841f757579aaeed3944ba2aead1c3477e7d",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-sprites-varios-cc0/pixel-fish.zip",
+        "offset": 5699,
+        "compressed": 225,
+        "method": 0,
+        "bytes": 225,
+        "sha256": "09bcdb3beace5441cb8b5bcaeb4185f2582f0e376f81b79089abc9321ca44582"
+      }
+    },
+    {
+      "slug": "roach-peixe-lepisosteus-platyrhincus",
+      "category": "2d",
+      "sourceUrl": "https://opengameart.org/content/fish-db32",
+      "sourceMember": "pixel fishes/Lepisosteus_platyrhincus.png",
+      "width": 48,
+      "height": 16,
+      "rgbaSha256": "62cf684a1604f2a5010880a9c206b97569b2d44d0479e44983e49c5d6cc8fd8c",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-sprites-varios-cc0/pixel-fish.zip",
+        "offset": 5994,
+        "compressed": 603,
+        "method": 0,
+        "bytes": 603,
+        "sha256": "6c092981a98b9660d3163b12320515a3ce89ebb3033aecaba229e7cf27b00e19"
+      }
+    },
+    {
+      "slug": "roach-peixe-amphiprion-ocellaris",
+      "category": "2d",
+      "sourceUrl": "https://opengameart.org/content/fish-db32",
+      "sourceMember": "pixel fishes/Amphiprion_ocellaris.png",
+      "width": 16,
+      "height": 16,
+      "rgbaSha256": "d66eaa539dcc5f4b9600a10e7c872c8956fe05ba0006fe6a8d4667a56f7dc66f",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-sprites-varios-cc0/pixel-fish.zip",
+        "offset": 6663,
+        "compressed": 309,
+        "method": 0,
+        "bytes": 309,
+        "sha256": "8afb9b30215291d3ee75e8346aa08718830dd546e26fa662733c2e0fe2d81388"
+      }
+    },
+    {
+      "slug": "roach-peixe-zanclus-cornutus",
+      "category": "2d",
+      "sourceUrl": "https://opengameart.org/content/fish-db32",
+      "sourceMember": "pixel fishes/Zanclus_cornutus.png",
+      "width": 16,
+      "height": 16,
+      "rgbaSha256": "5df3025155e742bb6242f691557a87dfcc883bcb5f3e42f5fe36407a1fb336f4",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-sprites-varios-cc0/pixel-fish.zip",
+        "offset": 7034,
+        "compressed": 318,
+        "method": 0,
+        "bytes": 318,
+        "sha256": "3325acb6dd2c0e59c4d670a8835fe55a5f4773d089959859414f161363cf634b"
+      }
+    },
+    {
+      "slug": "roach-peixe-scyliorhinus-canicula",
+      "category": "2d",
+      "sourceUrl": "https://opengameart.org/content/fish-db32",
+      "sourceMember": "pixel fishes/Scyliorhinus_canicula.png",
+      "width": 32,
+      "height": 16,
+      "rgbaSha256": "7ae8f753b9c1cb841f89388e4d9f8e4739abe5fa71e719e71be6b889fd3bd3fb",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-sprites-varios-cc0/pixel-fish.zip",
+        "offset": 7419,
+        "compressed": 438,
+        "method": 0,
+        "bytes": 438,
+        "sha256": "ba874a79d8350c90465d925772d131c21073690f55a182696702279995c67d7f"
+      }
+    },
+    {
+      "slug": "roach-peixe-pygocentrus-nattereri",
+      "category": "2d",
+      "sourceUrl": "https://opengameart.org/content/fish-db32",
+      "sourceMember": "pixel fishes/Pygocentrus_nattereri.png",
+      "width": 16,
+      "height": 16,
+      "rgbaSha256": "78c42c8adf7ec689b14cf5a117debcbd702385775c7ca5b825cb07b27e87b7b6",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-sprites-varios-cc0/pixel-fish.zip",
+        "offset": 7924,
+        "compressed": 342,
+        "method": 0,
+        "bytes": 342,
+        "sha256": "7d9e833e4b5e6056106adf690775f81ed731c40c265efbe547b3a5df36c6619f"
+      }
+    },
+    {
+      "slug": "roach-peixe-odonus-niger",
+      "category": "2d",
+      "sourceUrl": "https://opengameart.org/content/fish-db32",
+      "sourceMember": "pixel fishes/Odonus_niger.png",
+      "width": 16,
+      "height": 16,
+      "rgbaSha256": "4b7ffe21298ac63923ce65f67351378c0cbd3e1c5a851be1b27338ab584ff47c",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-sprites-varios-cc0/pixel-fish.zip",
+        "offset": 8324,
+        "compressed": 285,
+        "method": 0,
+        "bytes": 285,
+        "sha256": "8471f3caed78f176b890ecbdf111ade77129c719dfb0535422dda87f29cd7837"
+      }
+    },
+    {
+      "slug": "roach-peixe-oncorhynchus-nerka",
+      "category": "2d",
+      "sourceUrl": "https://opengameart.org/content/fish-db32",
+      "sourceMember": "pixel fishes/Oncorhynchus_nerka.png",
+      "width": 32,
+      "height": 32,
+      "rgbaSha256": "5f39acef7a4f764c8cc71bc6a5312b1fba119e46bc4ec3d4fef06139ef4b4f07",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-sprites-varios-cc0/pixel-fish.zip",
+        "offset": 8673,
+        "compressed": 675,
+        "method": 0,
+        "bytes": 675,
+        "sha256": "110d86f8192b9917f17979891a5df383d67ac7a4009851b70d0853d9ab75afbf"
+      }
+    },
+    {
+      "slug": "roach-peixe-pylodictis-olivaris",
+      "category": "2d",
+      "sourceUrl": "https://opengameart.org/content/fish-db32",
+      "sourceMember": "pixel fishes/Pylodictis_olivaris.png",
+      "width": 48,
+      "height": 32,
+      "rgbaSha256": "8fc9cd95a37b2d03303d6973d1253a6147dbc5bf1199ce688e4e33905ef305c0",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-sprites-varios-cc0/pixel-fish.zip",
+        "offset": 9413,
+        "compressed": 888,
+        "method": 0,
+        "bytes": 888,
+        "sha256": "140704d4bd775b671be64e8d87790b7b45a6dc27d39a8213e83ca974d19c7859"
+      }
+    },
+    {
+      "slug": "roach-peixe-poecilia-reticulata",
+      "category": "2d",
+      "sourceUrl": "https://opengameart.org/content/fish-db32",
+      "sourceMember": "pixel fishes/Poecilia_reticulata.png",
+      "width": 16,
+      "height": 16,
+      "rgbaSha256": "cf4a33ae0d081813ce08289ee751a4e0872c3d58b9ce1429b7b7d030d4f66978",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-sprites-varios-cc0/pixel-fish.zip",
+        "offset": 10366,
+        "compressed": 207,
+        "method": 0,
+        "bytes": 207,
+        "sha256": "f2d4ce4e4483064a902b291f5f28d9f4769e09a0eaaf5fc3eaacc18004ef78d8"
+      }
+    },
+    {
+      "slug": "roach-peixe-platax-boersii",
+      "category": "2d",
+      "sourceUrl": "https://opengameart.org/content/fish-db32",
+      "sourceMember": "pixel fishes/Platax_boersii.png",
+      "width": 16,
+      "height": 16,
+      "rgbaSha256": "1819e40ac2eba234dfa6eb2e604c9e5b713b8c78161e0395f1e1c020c3adfe90",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-sprites-varios-cc0/pixel-fish.zip",
+        "offset": 10633,
+        "compressed": 393,
+        "method": 0,
+        "bytes": 393,
+        "sha256": "8e6e841cc897c321e3014821021882113d18f0ad96ee43e8dc0b0594d00bb423"
+      }
+    },
+    {
+      "slug": "roach-peixe-acanthurus-lineatus",
+      "category": "2d",
+      "sourceUrl": "https://opengameart.org/content/fish-db32",
+      "sourceMember": "pixel fishes/Acanthurus_lineatus.png",
+      "width": 16,
+      "height": 16,
+      "rgbaSha256": "c1dd8886913e7c1c082ffbcefc0070238a5ad23f7a619a2aadac0efe5ac3487b",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-sprites-varios-cc0/pixel-fish.zip",
+        "offset": 11091,
+        "compressed": 330,
+        "method": 0,
+        "bytes": 330,
+        "sha256": "6ffbd203f27c78b4adfc839b292ad14d98615fcc76d3bc73c0d28b4f5533242c"
+      }
+    },
+    {
+      "slug": "roach-peixe-prochilodus-lineatus",
+      "category": "2d",
+      "sourceUrl": "https://opengameart.org/content/fish-db32",
+      "sourceMember": "pixel fishes/Prochilodus_lineatus.png",
+      "width": 32,
+      "height": 16,
+      "rgbaSha256": "1eb8f88ddb374d8125199bd606a255682c993458c86c0b1ec6480c66455e9759",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-sprites-varios-cc0/pixel-fish.zip",
+        "offset": 11487,
+        "compressed": 573,
+        "method": 0,
+        "bytes": 573,
+        "sha256": "59c9b6541186be93437184e32817b6f8a534c85ae9f4c51316f8b499d982a904"
+      }
+    },
+    {
+      "slug": "roach-pista-binoculars",
+      "category": "icons",
+      "sourceUrl": "https://opengameart.org/content/16x16-detective-items",
+      "sourceMember": "detective_items/binoculars.png",
+      "width": 16,
+      "height": 16,
+      "rgbaSha256": "e3dbf620099cd23d6c5e8cddef0d1eebf9bd5190cb47e7ad42f1dc8af9f3db4d",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-sprites-varios-cc0/pixel-clues.zip",
+        "offset": 56,
+        "compressed": 243,
+        "method": 0,
+        "bytes": 243,
+        "sha256": "caad8a6e0d1823036e80ab551a1b60c4d93af0f4b4a068adb6ad76ac157e8901"
+      }
+    },
+    {
+      "slug": "roach-pista-envelope",
+      "category": "icons",
+      "sourceUrl": "https://opengameart.org/content/16x16-detective-items",
+      "sourceMember": "detective_items/envelope.png",
+      "width": 16,
+      "height": 16,
+      "rgbaSha256": "a67b416cbb98e16c055cdf2fd446fc0119c67f99876ce3149333914b674b1c56",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-sprites-varios-cc0/pixel-clues.zip",
+        "offset": 353,
+        "compressed": 216,
+        "method": 0,
+        "bytes": 216,
+        "sha256": "f1697d00f4f19ebb339b98343895582b8aa8075b43a01166d0de6dce103e4b78"
+      }
+    },
+    {
+      "slug": "roach-pista-magnifying-glass",
+      "category": "icons",
+      "sourceUrl": "https://opengameart.org/content/16x16-detective-items",
+      "sourceMember": "detective_items/magnifying_glass.png",
+      "width": 16,
+      "height": 16,
+      "rgbaSha256": "a20b97ae6141f8fc4054196219cc6a181e087e2a18dc8b155440b4e09d44ab00",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-sprites-varios-cc0/pixel-clues.zip",
+        "offset": 631,
+        "compressed": 264,
+        "method": 0,
+        "bytes": 264,
+        "sha256": "cf0ffbe3d015ed453104abb2837ac1215ef0636961815d0f88b2fb266c9650a5"
+      }
+    },
+    {
+      "slug": "roach-pista-newspaper",
+      "category": "icons",
+      "sourceUrl": "https://opengameart.org/content/16x16-detective-items",
+      "sourceMember": "detective_items/newspaper.png",
+      "width": 16,
+      "height": 16,
+      "rgbaSha256": "0e8f2be4e63308eb638caf4ad8ece3e24cad38b4e8a67bdffa3db8e7eac11aea",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-sprites-varios-cc0/pixel-clues.zip",
+        "offset": 950,
+        "compressed": 228,
+        "method": 0,
+        "bytes": 228,
+        "sha256": "ede8f068b4a5f1077bdc98d15a50fde29b5ffe33025be802b2e39c00ebf9d093"
+      }
+    },
+    {
+      "slug": "roach-pista-shovel",
+      "category": "icons",
+      "sourceUrl": "https://opengameart.org/content/16x16-detective-items",
+      "sourceMember": "detective_items/shovel.png",
+      "width": 16,
+      "height": 16,
+      "rgbaSha256": "2741d239abba25771d68544135bb774c0d6ad7929dd7f87a966336c93c67512d",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-sprites-varios-cc0/pixel-clues.zip",
+        "offset": 1230,
+        "compressed": 273,
+        "method": 0,
+        "bytes": 273,
+        "sha256": "773d813e3d79347fd8eef7dc065c30a7a21251d4ac18c34633afe9d997066e6f"
+      }
+    },
+    {
+      "slug": "roach-pista-yarn",
+      "category": "icons",
+      "sourceUrl": "https://opengameart.org/content/16x16-detective-items",
+      "sourceMember": "detective_items/yarn.png",
+      "width": 16,
+      "height": 16,
+      "rgbaSha256": "21f692c1ac272362c24f82fc0412e480173dda5543b3a10c512fb8f7594f8120",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-sprites-varios-cc0/pixel-clues.zip",
+        "offset": 1553,
+        "compressed": 264,
+        "method": 0,
+        "bytes": 264,
+        "sha256": "83ec8bd3c40628beec320872f11ab593919a5f8becca74567e728b9b61e09dab"
+      }
+    },
+    {
+      "slug": "roach-pista-bottle",
+      "category": "icons",
+      "sourceUrl": "https://opengameart.org/content/16x16-detective-items",
+      "sourceMember": "detective_items/bottle.png",
+      "width": 16,
+      "height": 16,
+      "rgbaSha256": "677a0415e3a9c675cdf0070c448d5095074d16c2e10999bae8f9dc60e7e9df25",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-sprites-varios-cc0/pixel-clues.zip",
+        "offset": 1869,
+        "compressed": 243,
+        "method": 0,
+        "bytes": 243,
+        "sha256": "0b8e816a8f6b56b88068a4a724bc975dc274fbf97668caeed9554aab2175154a"
+      }
+    },
+    {
+      "slug": "roach-pista-bone-femur",
+      "category": "icons",
+      "sourceUrl": "https://opengameart.org/content/16x16-detective-items",
+      "sourceMember": "detective_items/bone_femur.png",
+      "width": 16,
+      "height": 16,
+      "rgbaSha256": "33b11ad492d96985751ab282970af8d35b038aa8e452845bd836b80d7f0168c6",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-sprites-varios-cc0/pixel-clues.zip",
+        "offset": 2168,
+        "compressed": 246,
+        "method": 0,
+        "bytes": 246,
+        "sha256": "6823de50a8244ad78e2637fee6d3e5938427fb9554e85b27afa08de3e971523e"
+      }
+    }
+  ]
+}

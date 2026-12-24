@@ -1,0 +1,89 @@
+{
+  "slug": "studiowidgets-paineis-de-editor-roblox",
+  "title": "StudioWidgets: padrões para painéis de plugins no Roblox Studio",
+  "author": "Roblox Corporation e colaboradores de StudioWidgets",
+  "license": "Apache-2.0",
+  "licenseEvidence": "https://github.com/Roblox/StudioWidgets/blob/c2be29292d3035b1d99e0d2b360d9594df97e9fc/LICENSE",
+  "sourceCommit": "c2be29292d3035b1d99e0d2b360d9594df97e9fc",
+  "sourceTree": "https://github.com/Roblox/StudioWidgets/tree/c2be29292d3035b1d99e0d2b360d9594df97e9fc",
+  "notice": "3 capítulos editoriais em português com autoria, licença e revisão da fonte em cada nota. Conteúdo somente textual; não é um vault publicado pelo autor original, não instala ferramentas e não teve playtest no Studio.",
+  "licenseSha256": "43070e2d4e532684de521b885f385d0841030efa2b1a20bafb76133a5e1379c1",
+  "sourceLicenseEvidence": [
+    "https://github.com/Roblox/StudioWidgets/blob/c2be29292d3035b1d99e0d2b360d9594df97e9fc/LICENSE",
+    "https://github.com/Roblox/StudioWidgets/blob/c2be29292d3035b1d99e0d2b360d9594df97e9fc/README.md"
+  ],
+  "sourceNoteCount": 3,
+  "documentFileCount": 5,
+  "accessoryFiles": 3,
+  "fileCount": 6,
+  "totalBytes": 19467,
+  "isTextOnly": true,
+  "draftVerificationZipSha256": "e8fe38ef8a47369cb26d611bd5584f1e76409801d41f86b05fb8701201d4d598",
+  "draftVerificationZipBytes": 9715,
+  "notes": [
+    {
+      "path": "01 Aparência e espaço/paleta-com-significado.md",
+      "section": "01 Aparência e espaço",
+      "title": "O tema troca a paleta, não o significado dos controles",
+      "author": "Roblox Corporation e colaboradores de StudioWidgets",
+      "license": "Apache-2.0",
+      "licenseEvidence": "https://github.com/Roblox/StudioWidgets/blob/c2be29292d3035b1d99e0d2b360d9594df97e9fc/LICENSE",
+      "sourceUrl": "https://github.com/Roblox/StudioWidgets/blob/c2be29292d3035b1d99e0d2b360d9594df97e9fc/src/GuiUtilities.lua",
+      "sourceCommit": "c2be29292d3035b1d99e0d2b360d9594df97e9fc",
+      "sourceBlobGitSha": "8c7fe5476a03c09ac70c88a92d87893614b5eb46",
+      "sourceSha256": "c7120f41bbb8b9a6c91763cbdbb3fae150109467c9099e7ea6b27f3fe8301478",
+      "sha256": "b45b9739dd2965be6f0ab7e6b61602e6e2976f9ef864f1b3df46a1f2c0d719ef",
+      "bytes": 1933,
+      "contentKind": "editorial-adaptation-of-author-documentation",
+      "language": "pt-BR",
+      "selectedSections": [
+        "syncGuiElementBackgroundColor",
+        "syncGuiElementBorderColor",
+        "syncGuiElementFontColor",
+        "ThemeChanged"
+      ]
+    },
+    {
+      "path": "01 Aparência e espaço/extensao-rolavel-do-painel.md",
+      "section": "01 Aparência e espaço",
+      "title": "A lista cresceu ou só diminuiu a janela do Studio?",
+      "author": "Roblox Corporation e colaboradores de StudioWidgets",
+      "license": "Apache-2.0",
+      "licenseEvidence": "https://github.com/Roblox/StudioWidgets/blob/c2be29292d3035b1d99e0d2b360d9594df97e9fc/LICENSE",
+      "sourceUrl": "https://github.com/Roblox/StudioWidgets/blob/c2be29292d3035b1d99e0d2b360d9594df97e9fc/src/VerticalScrollingFrame.lua",
+      "sourceCommit": "c2be29292d3035b1d99e0d2b360d9594df97e9fc",
+      "sourceBlobGitSha": "fa5049583f6a8ed3f3f5b7d6ce328a9ba938e6ac",
+      "sourceSha256": "a565a749b403adb856b20cda9af7434143d15fe63984a3ccca666697fe6c4302",
+      "sha256": "bdd11ea84dea353683a4e634f76325cd486042d972140f0895cbbc94d33407d7",
+      "bytes": 2010,
+      "contentKind": "editorial-adaptation-of-author-documentation",
+      "language": "pt-BR",
+      "selectedSections": [
+        "Conexões para AbsoluteSize e AbsoluteContentSize",
+        "_updateScrollingFrameCanvas",
+        "_updateScrollbarBackingVisibility"
+      ]
+    },
+    {
+      "path": "02 Estado de controles/valor-visivel-e-preferencia.md",
+      "section": "02 Estado de controles",
+      "title": "Desabilitar uma caixa de seleção não deve apagar a preferência",
+      "author": "Roblox Corporation e colaboradores de StudioWidgets",
+      "license": "Apache-2.0",
+      "licenseEvidence": "https://github.com/Roblox/StudioWidgets/blob/c2be29292d3035b1d99e0d2b360d9594df97e9fc/LICENSE",
+      "sourceUrl": "https://github.com/Roblox/StudioWidgets/blob/c2be29292d3035b1d99e0d2b360d9594df97e9fc/src/LabeledCheckbox.lua",
+      "sourceCommit": "c2be29292d3035b1d99e0d2b360d9594df97e9fc",
+      "sourceBlobGitSha": "a214c4389232dd2975ef23eca692d321f81fafa0",
+      "sourceSha256": "16a8e89b1bc0dabf3bccd6a56598903dbcfce77ebe1c55d88528c9ccd56ba429",
+      "sha256": "02cfd821d66c14ea18842aca67183bd498c5fdc7ed36d991b399e04ef3c73f73",
+      "bytes": 1949,
+      "contentKind": "editorial-adaptation-of-author-documentation",
+      "language": "pt-BR",
+      "selectedSections": [
+        "GetValue",
+        "SetDisabled",
+        "DisableWithOverrideValue"
+      ]
+    }
+  ]
+}

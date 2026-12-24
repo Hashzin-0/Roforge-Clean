@@ -1,0 +1,145 @@
+{
+  "positive": [
+    {
+      "id": "shop-catalog",
+      "prompt": "Design a Roblox game shop UI with offer catalog, categories, dynamic prices, owned states and purchase details.",
+      "mustContain": [
+        "offerKey",
+        "displayPrice",
+        "owned",
+        "availability"
+      ]
+    },
+    {
+      "id": "developer-product-flow",
+      "prompt": "Build a Developer Product Robux shop and make receipt grants idempotent using PurchaseId and BindReceiptHandler.",
+      "mustContain": [
+        "BindReceiptHandler",
+        "PurchaseId",
+        "NotProcessedYet",
+        "durable"
+      ]
+    },
+    {
+      "id": "game-pass",
+      "prompt": "Create a Game Pass store UI that checks ownership separately from repeatable Developer Products.",
+      "mustContain": [
+        "UserOwnsGamePassAsync",
+        "Game Pass",
+        "Developer Product"
+      ]
+    },
+    {
+      "id": "soft-currency",
+      "prompt": "Implement a soft-currency shop checkout with server-authoritative prices, wallet debit, requestId and atomic grant.",
+      "mustContain": [
+        "requestId",
+        "server",
+        "atomic",
+        "price"
+      ]
+    },
+    {
+      "id": "subscriptions",
+      "prompt": "Design a Roblox subscription storefront that shows recurring price, billing period and server-checked entitlement status.",
+      "mustContain": [
+        "subscription",
+        "recurring",
+        "GetUserSubscriptionStatusAsync",
+        "period"
+      ]
+    },
+    {
+      "id": "paid-random-policy",
+      "prompt": "Sell paid random items such as egg hatches with Robux-bought gems; disclose exact odds and use PolicyService restrictions.",
+      "mustContain": [
+        "ArePaidRandomItemsRestricted",
+        "PolicyService",
+        "numerical",
+        "100%"
+      ]
+    },
+    {
+      "id": "recovery",
+      "prompt": "Fix a Robux shop that reports purchase success as soon as PromptProductPurchaseFinished fires, before the item is granted.",
+      "mustContain": [
+        "ProcessReceipt",
+        "prompt",
+        "receipt",
+        "reconcile"
+      ]
+    }
+  ],
+  "negative": [
+    {
+      "id": "inventory-domain",
+      "prompt": "Design a complete player inventory with item stacks, unique item IDs, storage capacity and equipment persistence.",
+      "mustNotContainSkill": true
+    },
+    {
+      "id": "interaction-only",
+      "prompt": "Fix a generic button firing twice and restore gamepad focus after a modal closes.",
+      "mustNotContainSkill": true
+    },
+    {
+      "id": "motion-only",
+      "prompt": "Create a TweenService cinematic reveal sequence for a shop opening animation.",
+      "mustNotContainSkill": true
+    },
+    {
+      "id": "responsive-only",
+      "prompt": "Make a shop layout responsive for phone portrait and desktop landscape.",
+      "mustNotContainSkill": true
+    },
+    {
+      "id": "gacha-domain",
+      "prompt": "Design weighted gacha pools, pity counters, reward reveal and probability balancing.",
+      "mustNotContainSkill": true
+    },
+    {
+      "id": "quest-domain",
+      "prompt": "Build branching quest dialogue, objectives and quest progression screens.",
+      "mustNotContainSkill": true
+    },
+    {
+      "id": "character-progression",
+      "prompt": "Create a character level-up and skill tree progression UI.",
+      "mustNotContainSkill": true
+    },
+    {
+      "id": "viewer-only",
+      "prompt": "Build a ViewportFrame 3D creature preview with orbit camera and idle animation.",
+      "mustNotContainSkill": true
+    },
+    {
+      "id": "architecture-only",
+      "prompt": "Design the complete Roblox UI module graph, navigation stack and bootstrap architecture.",
+      "mustNotContainSkill": true
+    },
+    {
+      "id": "visual-only",
+      "prompt": "Design a fantasy-themed shop panel with ornate borders and gold typography, no purchase logic.",
+      "mustNotContainSkill": true
+    }
+  ],
+  "requiredConcepts": [
+    "offerKey",
+    "Developer Product",
+    "Game Pass",
+    "MarketplaceService",
+    "BindReceiptHandler",
+    "PurchaseId",
+    "ProcessReceipt",
+    "UserOwnsGamePassAsync",
+    "PolicyService",
+    "ArePaidRandomItemsRestricted",
+    "requestId",
+    "server",
+    "managed pricing",
+    "subscription",
+    "recurring",
+    "NotProcessedYet",
+    "atomic",
+    "reconcile"
+  ]
+}

@@ -1,0 +1,325 @@
+{
+  "schemaVersion": 1,
+  "catalogProfiles": [
+    {
+      "slug": "creatordocs-billboard-deslocamento-camera-mundo",
+      "kind": "skill",
+      "title": "Posicionar uma etiqueta: lado da câmera ou lado do objeto?",
+      "description": "Compare o deslocamento relativo à câmera e ao mundo em duas vistas opostas e isole a unidade de tamanho de uma placa flutuante.",
+      "tags": [
+        "roblox-studio",
+        "billboardgui",
+        "referencial",
+        "sinalizacao"
+      ],
+      "category": "Produção Roblox Studio",
+      "license": "CC-BY-4.0",
+      "author": "Roforge / Roblox Creator Documentation Contributors",
+      "authorUrl": "https://github.com/Roblox/creator-docs",
+      "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/BillboardGui.yaml#L516-L528",
+      "curatedMarkdown": true,
+      "sourceRevision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+      "references": [
+        {
+          "path": "content/en-us/reference/engine/classes/BillboardGui.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "810506632135b40a2fc957f0ea9a0f23ec42b375",
+          "sha256": "290164a76e3434042cf921e23f1f54b7b0a82de4a085dee7734408e363e33d16",
+          "lineStart": 516,
+          "lineEnd": 528,
+          "sectionSha256": "800af20db49598670f0e57039a848a4f7f3ee3f7f7f0979c993e4ca904188405",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/BillboardGui.yaml#L516-L528",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/BillboardGui"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/BillboardGui.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "810506632135b40a2fc957f0ea9a0f23ec42b375",
+          "sha256": "290164a76e3434042cf921e23f1f54b7b0a82de4a085dee7734408e363e33d16",
+          "lineStart": 543,
+          "lineEnd": 554,
+          "sectionSha256": "b7edbd29b4cba3fb83027c02f0653d6fe27ac94af19ad25697560426322f6bc9",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/BillboardGui.yaml#L543-L554",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/BillboardGui"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/BillboardGui.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "810506632135b40a2fc957f0ea9a0f23ec42b375",
+          "sha256": "290164a76e3434042cf921e23f1f54b7b0a82de4a085dee7734408e363e33d16",
+          "lineStart": 22,
+          "lineEnd": 24,
+          "sectionSha256": "450eb46eb8db37636b49e920dfdb06054ef7e9f043175ecb9cc897ef771eb703",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/BillboardGui.yaml#L22-L24",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/BillboardGui"
+        }
+      ],
+      "rightsNoticeUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/README.md#licenses",
+      "licenseUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/LICENSE",
+      "licenseSha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "differentFrom": {
+        "creatordocs-revisor-densidade-surfacegui": "Mede a densidade de uma tela em uma face; aqui, a placa sempre olha para o observador.",
+        "creatordocs-camera-angulo-invariante-proporcao": "Altera o campo de visão; nesta bancada a lente não muda.",
+        "open-game-minimap-pins": "Prioriza marcadores em minimapa, não configura o espaço do deslocamento."
+      },
+      "markers": [
+        "duas vistas opostas",
+        "StudsOffsetWorldSpace",
+        "80 × 24 pixels"
+      ],
+      "dedup": {
+        "method": "Jaccard de sequências de 4 palavras contra dossiês disponíveis; revisada a finalidade dos três vizinhos temáticos. Registro histórico roblox-tools inclui metadados quando não há corpo no diretório de produção.",
+        "skill": 130,
+        "agent": 102,
+        "ownCompared": 20,
+        "legacyProfiles": 28,
+        "nearest": [
+          {
+            "slug": "matter084-ordem-de-portais",
+            "score": 0.001464
+          },
+          {
+            "slug": "yamazaki-revisor-aparencia-interativa",
+            "score": 0.0
+          },
+          {
+            "slug": "ui-reverse-engineering",
+            "score": 0.0
+          }
+        ]
+      },
+      "files": {
+        "LICENSE.txt": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+        "SKILL.md": "8ee33d751edadb887b42eeae77d94f8a4dcf576b1ee766a89aab0666abc9c2b0",
+        "SOURCE.md": "59d7ee0dfd2a19de2fb8c523f30aff405aa50bbbdad2179e7f71dae67ce69d4a"
+      },
+      "executedInStudio": false
+    },
+    {
+      "slug": "creatordocs-flipbook-duracao-pulso-oneshot",
+      "kind": "skill",
+      "title": "Temporizar um pulso de partículas sem repetir o último ciclo",
+      "description": "Calibre um flipbook de quatro fases para terminar com a partícula e faça um controle separado no modo de repetição.",
+      "tags": [
+        "roblox-studio",
+        "particulas",
+        "flipbook",
+        "temporizacao"
+      ],
+      "category": "Produção Roblox Studio",
+      "license": "CC-BY-4.0",
+      "author": "Roforge / Roblox Creator Documentation Contributors",
+      "authorUrl": "https://github.com/Roblox/creator-docs",
+      "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/enums/ParticleFlipbookMode.yaml#L22-L30",
+      "curatedMarkdown": true,
+      "sourceRevision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+      "references": [
+        {
+          "path": "content/en-us/reference/engine/enums/ParticleFlipbookMode.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "d24c864006902f3a95c253ae8d21b77ecb5b1fec",
+          "sha256": "4bff0c0dd00b756ab855521f12be80ab313db8a4f243f2cbb0b8aad76390f2c1",
+          "lineStart": 22,
+          "lineEnd": 30,
+          "sectionSha256": "11ebb8b2d1abd83d5578f073521aa2757f14c8a471d6f4001defcd37ad519339",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/enums/ParticleFlipbookMode.yaml#L22-L30",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/enums/ParticleFlipbookMode"
+        },
+        {
+          "path": "content/en-us/reference/engine/enums/ParticleFlipbookMode.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "d24c864006902f3a95c253ae8d21b77ecb5b1fec",
+          "sha256": "4bff0c0dd00b756ab855521f12be80ab313db8a4f243f2cbb0b8aad76390f2c1",
+          "lineStart": 15,
+          "lineEnd": 19,
+          "sectionSha256": "e37e7ac86c95b24847da97f2c6551a374af157e31240bdc7730a88f258dce594",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/enums/ParticleFlipbookMode.yaml#L15-L19",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/enums/ParticleFlipbookMode"
+        },
+        {
+          "path": "content/en-us/reference/engine/enums/ParticleFlipbookLayout.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "5ffb8197ce94172a02fb9bdc211d7a5f73ed5a0f",
+          "sha256": "2063537e33b34f51b8d9778397654876865c89f777724138b5303748e0cc1e7b",
+          "lineStart": 22,
+          "lineEnd": 30,
+          "sectionSha256": "285c127b404dafd6d6a8836b09aaee2c3be415c14fa783cab5d1fc415b287911",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/enums/ParticleFlipbookLayout.yaml#L22-L30",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/enums/ParticleFlipbookLayout"
+        }
+      ],
+      "rightsNoticeUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/README.md#licenses",
+      "licenseUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/LICENSE",
+      "licenseSha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "differentFrom": {
+        "open-game-sprite-atlas": "Prepara bordas e exportação da folha; não escolhe o relógio do emissor.",
+        "open-game-pixel-animation": "Desenha animação em pixels; não distingue Lifetime de FlipbookFramerate.",
+        "creatordocs-revisor-particulas-plataforma": "Distingue movimento herdado e referencial da fonte móvel; aqui a fonte fica parada."
+      },
+      "markers": [
+        "Grid2x2",
+        "0,20 s por quadro",
+        "FlipbookFramerate"
+      ],
+      "dedup": {
+        "method": "Jaccard de sequências de 4 palavras contra dossiês disponíveis; revisada a finalidade dos três vizinhos temáticos. Registro histórico roblox-tools inclui metadados quando não há corpo no diretório de produção.",
+        "skill": 130,
+        "agent": 102,
+        "ownCompared": 20,
+        "legacyProfiles": 28,
+        "nearest": [
+          {
+            "slug": "creatordocs-ceu-seis-faces-costuras",
+            "score": 0.001425
+          },
+          {
+            "slug": "yamazaki-revisor-aparencia-interativa",
+            "score": 0.0
+          },
+          {
+            "slug": "ui-reverse-engineering",
+            "score": 0.0
+          }
+        ]
+      },
+      "files": {
+        "LICENSE.txt": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+        "SKILL.md": "a1ddaaa1cb92d20c3106eebbdf4a9a012a308e55f5a0a1b133197ec2a149661d",
+        "SOURCE.md": "4a3f4dc13ec56a4acc859a6b057ce4a00815cdf2d585072458b4d011ee7e7a3f"
+      },
+      "executedInStudio": false
+    },
+    {
+      "slug": "creatordocs-audioecho-isolar-intervalo-realimentacao",
+      "kind": "skill",
+      "title": "Ajustar o eco de um sinal sonoro sem mascarar a segunda pista",
+      "description": "Isole atraso, ganho da repetição e realimentação de AudioEcho com um pulso seco, uma saída e dois intervalos conhecidos.",
+      "tags": [
+        "roblox-studio",
+        "audioecho",
+        "mixagem",
+        "sinais"
+      ],
+      "category": "Produção Roblox Studio",
+      "license": "CC-BY-4.0",
+      "author": "Roforge / Roblox Creator Documentation Contributors",
+      "authorUrl": "https://github.com/Roblox/creator-docs",
+      "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/AudioEcho.yaml#L80-L86",
+      "curatedMarkdown": true,
+      "sourceRevision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+      "references": [
+        {
+          "path": "content/en-us/reference/engine/classes/AudioEcho.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "a2fb540dfa850b1932320787b840bfe3a3875703",
+          "sha256": "f08c0b98fbf37f471a9dd2034287d592c46429efab95d22bfd72d81273e2a98b",
+          "lineStart": 80,
+          "lineEnd": 86,
+          "sectionSha256": "48bb4f624491952f8188d6ff7684aeb3edd81e918095a9d5222c439a6979edc2",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/AudioEcho.yaml#L80-L86",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/AudioEcho"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/AudioEcho.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "a2fb540dfa850b1932320787b840bfe3a3875703",
+          "sha256": "f08c0b98fbf37f471a9dd2034287d592c46429efab95d22bfd72d81273e2a98b",
+          "lineStart": 40,
+          "lineEnd": 44,
+          "sectionSha256": "10f54e6be0ccc6c51ed3e95f1dfdfd927e83ef6a8e102156f4bed4c08e6bca6c",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/AudioEcho.yaml#L40-L44",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/AudioEcho"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/AudioEcho.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "a2fb540dfa850b1932320787b840bfe3a3875703",
+          "sha256": "f08c0b98fbf37f471a9dd2034287d592c46429efab95d22bfd72d81273e2a98b",
+          "lineStart": 59,
+          "lineEnd": 65,
+          "sectionSha256": "96a5509986afac7800ab46441304bea4c496c086c4ff468cf32403d599a1fc92",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/AudioEcho.yaml#L59-L65",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/AudioEcho"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/AudioEcho.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "a2fb540dfa850b1932320787b840bfe3a3875703",
+          "sha256": "f08c0b98fbf37f471a9dd2034287d592c46429efab95d22bfd72d81273e2a98b",
+          "lineStart": 126,
+          "lineEnd": 131,
+          "sectionSha256": "06024501e40757fc064301251dbcaadcb28a3cd171b44f01b2a0f7d39addbf0e",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/AudioEcho.yaml#L126-L131",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/AudioEcho"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/AudioEcho.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "a2fb540dfa850b1932320787b840bfe3a3875703",
+          "sha256": "f08c0b98fbf37f471a9dd2034287d592c46429efab95d22bfd72d81273e2a98b",
+          "lineStart": 9,
+          "lineEnd": 13,
+          "sectionSha256": "da93a5af592c88cf8fbbeeb5f87137e73b202436cd3dfbaa3c0f45a852a97d37",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/AudioEcho.yaml#L9-L13",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/AudioEcho"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/AudioEcho.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "a2fb540dfa850b1932320787b840bfe3a3875703",
+          "sha256": "f08c0b98fbf37f471a9dd2034287d592c46429efab95d22bfd72d81273e2a98b",
+          "lineStart": 21,
+          "lineEnd": 25,
+          "sectionSha256": "e3741924fbeb3b6405b96b13eaa09b3f1d9346e104e1c00039accf21ceac9a57",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/AudioEcho.yaml#L21-L25",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/AudioEcho"
+        }
+      ],
+      "rightsNoticeUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/README.md#licenses",
+      "licenseUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/LICENSE",
+      "licenseSha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "differentFrom": {
+        "roblox-audiocompressor-dialogo-sidechain": "Abaixa música com sidechain; esta bancada não mede compressão.",
+        "creatordocs-revisor-direcao-audio": "Revisa direção espacial, não a separação temporal de repetições.",
+        "rgblox-revisor-entrega-cues-sonoros": "Valida se um evento tem um sinal entregue; aqui o material é um pulso controlado para medir a repetição."
+      },
+      "markers": [
+        "Feedback = 0",
+        "250 ms",
+        "uma única saída"
+      ],
+      "dedup": {
+        "method": "Jaccard de sequências de 4 palavras contra dossiês disponíveis; revisada a finalidade dos três vizinhos temáticos. Registro histórico roblox-tools inclui metadados quando não há corpo no diretório de produção.",
+        "skill": 130,
+        "agent": 102,
+        "ownCompared": 20,
+        "legacyProfiles": 28,
+        "nearest": [
+          {
+            "slug": "focusnav-propagacao-editor-da-grade",
+            "score": 0.001458
+          },
+          {
+            "slug": "yamazaki-revisor-aparencia-interativa",
+            "score": 0.0
+          },
+          {
+            "slug": "ui-reverse-engineering",
+            "score": 0.0
+          }
+        ]
+      },
+      "files": {
+        "LICENSE.txt": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+        "SKILL.md": "93ba5a03d87edcdf53e085414ca0ab76b47e1d7f0b4ef6c7449693b77bd966b5",
+        "SOURCE.md": "c8f0920397e10450aaebef1b6b4c2c009e7d8c7fcc2a8f80e41d9ec8b60382cc"
+      },
+      "executedInStudio": false
+    }
+  ],
+  "newConceptualSkills": 3,
+  "exclusions": [
+    "Nenhum plugin executável, pacote externo de áudio, atlas de imagens ou arquivo do Studio foi importado."
+  ],
+  "note": "Adaptações editoriais CC BY 4.0. Contagem por fluxo distinto, não por arquivo, etapa, quadro ou idioma. Sem execução no Studio."
+}

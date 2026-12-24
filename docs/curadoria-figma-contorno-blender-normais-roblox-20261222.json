@@ -1,0 +1,241 @@
+{
+  "schemaVersion": 1,
+  "curated": "2026-12-22",
+  "platform": "Roblox Studio",
+  "ownSkillAdditions": 2,
+  "productionCatalogChange": 0,
+  "otherKindChanges": 0,
+  "creatorDocsRevision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+  "license": "MIT",
+  "sources": {
+    "UIStroke.yaml": {
+      "url": "https://raw.githubusercontent.com/Roblox/creator-docs/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/UIStroke.yaml",
+      "language": "en",
+      "bytes": 11881,
+      "sha256": "d005a1fe415e053d991d27e1034f4a31f9fe0f703434ba1c6bab775019c2856f",
+      "delivery": "reference-only"
+    },
+    "UIGradient.yaml": {
+      "url": "https://raw.githubusercontent.com/Roblox/creator-docs/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/UIGradient.yaml",
+      "language": "en",
+      "bytes": 10474,
+      "sha256": "4a17b875a64ba21596661c17b0abd12d46866ebb58a2393f65f17d1b3f77d1a1",
+      "delivery": "reference-only"
+    },
+    "SurfaceAppearance.yaml": {
+      "url": "https://raw.githubusercontent.com/Roblox/creator-docs/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/SurfaceAppearance.yaml",
+      "language": "en",
+      "bytes": 18878,
+      "sha256": "053467db3143e34239a1d8bca8c6dd2755eefc875d58685ffefa4bce9a796837",
+      "delivery": "reference-only"
+    },
+    "texture-specifications.md": {
+      "url": "https://raw.githubusercontent.com/Roblox/creator-docs/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/art/modeling/texture-specifications.md",
+      "language": "en",
+      "bytes": 5724,
+      "sha256": "b756da75898eddcbc8de0bb46b23509ede18a217bc6b182ac056fd077ed4556a",
+      "delivery": "reference-only"
+    },
+    "figma-strokealign.html": {
+      "url": "https://developers.figma.com/docs/plugins/api/properties/nodes-strokealign/",
+      "language": "en",
+      "bytes": 98692,
+      "sha256": "bc9c168ec4b6dba357e6c0076ea4ca45a964f40c96a39ed710d09c9d9b0ace39",
+      "delivery": "reference-only"
+    },
+    "figma-paint.html": {
+      "url": "https://developers.figma.com/docs/rest-api/file-property-types/",
+      "language": "en",
+      "bytes": 171251,
+      "sha256": "7187d0df6f245bd0d5f3077c5044673d763e3262526e22a41702856d742dbad4",
+      "delivery": "reference-only"
+    },
+    "uistroke-release.json": {
+      "url": "https://devforum.roblox.com/t/3958036.json",
+      "language": "en",
+      "bytes": 82756,
+      "sha256": "24a2efb14dd8bff6010e1b025e6785d097171603a4b1f75f5260fba14c6a2be4",
+      "delivery": "reference-only"
+    },
+    "blender-normal-pt.html": {
+      "url": "https://docs.blender.org/manual/pt/4.5/render/shader_nodes/vector/normal_map.html",
+      "language": "pt",
+      "bytes": 417460,
+      "sha256": "7a896ce6fb041a8fe8e96cb90b7e894e04f8340a67273212e4586dc8bbda5b7d",
+      "delivery": "reference-only"
+    },
+    "blender-bake-ja.html": {
+      "url": "https://docs.blender.org/manual/ja/4.5/render/cycles/baking.html",
+      "language": "ja",
+      "bytes": 447135,
+      "sha256": "9a3432c385ba3d26357dd56a3c44c8ccb939e7ead8bc6a52d2a5e787d61e3b90",
+      "delivery": "reference-only"
+    }
+  },
+  "items": [
+    {
+      "slug": "roblox-figma-contorno-proporcional-degrade",
+      "title": "Criar um contorno responsivo do Figma no Roblox",
+      "description": "Converta a borda para UIStroke com espessura pelo menor eixo, posição e gradiente independente do preenchimento.",
+      "goal": "transferir contorno linear de um frame e provar posição, peso e canais do gradiente",
+      "api": [
+        "UIStroke",
+        "ApplyStrokeMode",
+        "StrokeSizingMode",
+        "ScaledSize",
+        "BorderStrokePosition",
+        "UIGradient",
+        "ColorSequence",
+        "NumberSequence"
+      ],
+      "checked": [
+        "UIStroke.yaml",
+        "UIGradient.yaml",
+        "figma-strokealign.html",
+        "figma-paint.html",
+        "uistroke-release.json"
+      ],
+      "excludedOverlap": [
+        "LihFolk Figma: pipeline geral de conversão, não bancada proporcional de contorno",
+        "rodesigner-roblox-ui-typography: espessura relativa ao texto, não régua de Frame com alpha de gradiente",
+        "W15 consoles 3D: ZIndex/ZOffset/oclusão, não importação de borda"
+      ],
+      "tags": [
+        "roblox",
+        "figma",
+        "uistroke",
+        "uigradient",
+        "responsivo",
+        "qa"
+      ],
+      "filesSha256": {
+        "LICENSE.txt": "0663f2b10598bea4e2f676e06e47ca318f8952ba30788b4ae59ae027cf5b18df",
+        "SKILL.md": "62fbdc9e18b15c1ba37bd2ab8d3ffcfd4cbe95b0ef87e8806c2eb24b95134016",
+        "SOURCE.md": "f9ddb74e79a7c94f29e507a34e5490709d55d43d2042ddf68157422a66fd02c7",
+        "manifest.json": "6b0ab0081f90c768855499a2b34e7fa21f4f66f95eee8dcdaa4cc35cef1b799d",
+        "references/curated-references.json": "64a86e4c15758a0eef49f008dc3e8b598f51eecacf57dc8650c51ddbe0e239ff"
+      },
+      "origin": "own",
+      "validation": "documentation and controls; no Studio, Blender or Figma runtime"
+    },
+    {
+      "slug": "roblox-blender-normalmap-y-uv-tangentes",
+      "title": "Diagnosticar normal map invertido do Blender no Roblox",
+      "description": "Verifique +Y, espaço tangente e UV comparando uma placa Blender com referências de geometria e luz no Studio.",
+      "goal": "isolar formato OpenGL, dados de tangentes e costura UV em um material Roblox por contraste controlado",
+      "api": [
+        "SurfaceAppearance.NormalMap",
+        "OpenGL +Y",
+        "DirectX −Y",
+        "Non-Color",
+        "UV",
+        "Tangent"
+      ],
+      "checked": [
+        "SurfaceAppearance.yaml",
+        "texture-specifications.md",
+        "blender-normal-pt.html",
+        "blender-bake-ja.html"
+      ],
+      "excludedOverlap": [
+        "Luks: pipeline de bake geral com recomendação legada incompatível de sinal Y; preservado historicamente",
+        "rgblox-revisor-leitura-material-pbr: auditoria geral de materiais, sem bancada controlada de sinal",
+        "W11 GIMP TintMask: cor/alpha, não mapa normal",
+        "glTF e FBX: transporte genérico, não diagnóstico de sinal e UV"
+      ],
+      "tags": [
+        "roblox",
+        "blender",
+        "normalmap",
+        "pbr",
+        "uv",
+        "qa"
+      ],
+      "filesSha256": {
+        "LICENSE.txt": "0663f2b10598bea4e2f676e06e47ca318f8952ba30788b4ae59ae027cf5b18df",
+        "SKILL.md": "f64fc0a15237133016c38a4903fe12615087ec45b3d9e0c59ff533a47eb72296",
+        "SOURCE.md": "2a5a7d8a0f08cc8fd02a7ae8b7452e2c1ac59b4eab4554ff4b676f311d0eb7d9",
+        "manifest.json": "b2cbd17514048f78f9dadd629dfbeec38226b6fd18dbb0178e356b0a593670ea",
+        "references/curated-references.json": "dd56c6da031c657d3d67c51f72900e0b00f047dec519922a5883980d9fd1c76b"
+      },
+      "origin": "own",
+      "validation": "documentation and controls; no Studio, Blender or Figma runtime"
+    }
+  ],
+  "legacyCorrection": {
+    "convention": "OpenGL +Y",
+    "legacyFilesUnchanged": [
+      {
+        "path": "skills/external/luks/blender-3d/07-blender-texture-baking-pipeline.md",
+        "sha256": "0053b0ea98a7a02cf45ea8229b4b4625c0118f378a3c14a2b5621942d4f01b12"
+      },
+      {
+        "path": "skills/external/luks/blender-roblox/16-roblox-surfaceappearance-pbr-setup.md",
+        "sha256": "18f10f0adeb34458f2b4049b43735efe177a977c84a9fb6102b4aeb7970426b0"
+      },
+      {
+        "path": "skills/external/luks/texturas-pbr/27-texture-wood-bark-planks-pbr.md",
+        "sha256": "6276ab77a21818b3c96c18cd3f95c2e325159b2ffab24371adf117df8a055935"
+      },
+      {
+        "path": "skills/external/luks/texturas-pbr/30-texture-fabric-leather-fur-clothing.md",
+        "sha256": "b5e9570ce387a6eff86ba6aa99a7a614ac7a39099280682f6d825d9713b56c91"
+      },
+      {
+        "path": "skills/external/luks/texturas-pbr/32-texture-procedural-nodes-to-bake-mastery.md",
+        "sha256": "2673e91007f2a0164ecf26b082b079f973e343245a33611ce47b8e8462cb7719"
+      },
+      {
+        "path": "skills/external/luks/texturas-pbr/33-texture-roblox-materialvariant-surfaceappearance.md",
+        "sha256": "0debccc9226b94db61699c66e9254ceadb6ac057df8b74eac14dd68ed98e3fcd"
+      }
+    ]
+  },
+  "controls": {
+    "reference": [
+      320,
+      160
+    ],
+    "referenceWeight": 4,
+    "factor": 0.025,
+    "cases": [
+      {
+        "canvas": [
+          320,
+          160
+        ],
+        "width": 4
+      },
+      {
+        "canvas": [
+          360,
+          92
+        ],
+        "width": 2.3
+      },
+      {
+        "canvas": [
+          360,
+          72
+        ],
+        "width": 1.8
+      }
+    ],
+    "alpha": [
+      1,
+      0.25,
+      0
+    ],
+    "transparency": [
+      0,
+      0.75,
+      1
+    ],
+    "flatRGB": [
+      127,
+      127,
+      255
+    ],
+    "studioOutcome": "pending"
+  }
+}

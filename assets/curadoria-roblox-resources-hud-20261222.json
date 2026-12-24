@@ -1,0 +1,224 @@
+[
+  {
+    "slug": "recursos-roblox-aviso-falha-dados",
+    "category": "ui",
+    "author": "Roblox Corporation",
+    "license": "MIT",
+    "sourceCommit": "c6a19bc11301dd3bff9727d9e7665e7112b9d5c6",
+    "licenseUrl": "https://github.com/Roblox/resources/blob/c6a19bc11301dd3bff9727d9e7665e7112b9d5c6/LICENSE.md",
+    "licenseSha256": "bd8d862e8eb19dd2b04151af482f90e89a6fd9b5aa9c72823c10452c6f2fd7e3",
+    "sourceUrl": "https://github.com/Roblox/resources/blob/c6a19bc11301dd3bff9727d9e7665e7112b9d5c6/experiences/plant/src/ReplicatedStorage/Instances/GuiPrefabs/DataErrorNoticePrefab.rbxm",
+    "sources": [
+      {
+        "path": "experiences/plant/src/ReplicatedStorage/Instances/GuiPrefabs/DataErrorNoticePrefab.rbxm",
+        "url": "https://github.com/Roblox/resources/blob/c6a19bc11301dd3bff9727d9e7665e7112b9d5c6/experiences/plant/src/ReplicatedStorage/Instances/GuiPrefabs/DataErrorNoticePrefab.rbxm",
+        "gitBlob": "bdf0549ba04d37d5052c6df5ea0e50b9d47e033d",
+        "sha256": "4a88390f19b905c02d4a3b2a8b32e0a9a8351341355a407aa26dd4943cd270f1",
+        "bytes": 9085
+      }
+    ],
+    "method": "rbxm original, sem alterações",
+    "model": "DataErrorNoticePrefab.rbxm",
+    "modelBytes": 9085,
+    "modelSha256": "4a88390f19b905c02d4a3b2a8b32e0a9a8351341355a407aa26dd4943cd270f1",
+    "file": "/assets/files/roblox-resources-hud-mit/recursos-roblox-aviso-falha-dados.zip",
+    "bytes": 4055,
+    "sha256": "fe82406cbac10f3a1f7dc0c9e4a507a02473a69367632c401e08f3153b41f625",
+    "instanceCount": 8,
+    "classes": {
+      "CanvasGroup": 1,
+      "ScreenGui": 1,
+      "TextLabel": 2,
+      "UIAspectRatioConstraint": 1,
+      "UICorner": 1,
+      "UIListLayout": 1,
+      "UIPadding": 1
+    },
+    "names": [
+      "CanvasGroup",
+      "DataErrorNoticePrefab",
+      "DetailText",
+      "HeadingText",
+      "UIAspectRatioConstraint",
+      "UICorner",
+      "UIListLayout",
+      "UIPadding"
+    ]
+  },
+  {
+    "slug": "recursos-roblox-tempo-crescimento",
+    "category": "ui",
+    "author": "Roblox Corporation",
+    "license": "MIT",
+    "sourceCommit": "c6a19bc11301dd3bff9727d9e7665e7112b9d5c6",
+    "licenseUrl": "https://github.com/Roblox/resources/blob/c6a19bc11301dd3bff9727d9e7665e7112b9d5c6/LICENSE.md",
+    "licenseSha256": "bd8d862e8eb19dd2b04151af482f90e89a6fd9b5aa9c72823c10452c6f2fd7e3",
+    "sourceUrl": "https://github.com/Roblox/resources/blob/c6a19bc11301dd3bff9727d9e7665e7112b9d5c6/experiences/plant/src/ReplicatedStorage/Instances/GuiPrefabs/PlantStageTimerBillboardGui.rbxm",
+    "sources": [
+      {
+        "path": "experiences/plant/src/ReplicatedStorage/Instances/GuiPrefabs/PlantStageTimerBillboardGui.rbxm",
+        "url": "https://github.com/Roblox/resources/blob/c6a19bc11301dd3bff9727d9e7665e7112b9d5c6/experiences/plant/src/ReplicatedStorage/Instances/GuiPrefabs/PlantStageTimerBillboardGui.rbxm",
+        "gitBlob": "d7f4b58fbd9840ce9eec3c502b417a20d2918fab",
+        "sha256": "04f23f961ce526dbbd73ff4f89acc9df9dca2d7b6e738b62f64af84707e8728e",
+        "bytes": 7347
+      }
+    ],
+    "method": "rbxm original, sem alterações",
+    "model": "PlantStageTimerBillboardGui.rbxm",
+    "modelBytes": 7347,
+    "modelSha256": "04f23f961ce526dbbd73ff4f89acc9df9dca2d7b6e738b62f64af84707e8728e",
+    "file": "/assets/files/roblox-resources-hud-mit/recursos-roblox-tempo-crescimento.zip",
+    "bytes": 3575,
+    "sha256": "186c4eba4cf85b8555fb3785870b9b2b67545f897a2a52f533fde65c852f431b",
+    "instanceCount": 6,
+    "classes": {
+      "BillboardGui": 1,
+      "Frame": 2,
+      "TextLabel": 1,
+      "UICorner": 2
+    },
+    "names": [
+      "PlantStageTimerBillboardGui",
+      "ProgressBar",
+      "Background",
+      "CountdownLabel",
+      "UICorner",
+      "UICorner"
+    ]
+  },
+  {
+    "slug": "recursos-roblox-indicador-reiniciar-studio",
+    "category": "ui",
+    "author": "Roblox Corporation",
+    "license": "MIT",
+    "sourceCommit": "c6a19bc11301dd3bff9727d9e7665e7112b9d5c6",
+    "licenseUrl": "https://github.com/Roblox/resources/blob/c6a19bc11301dd3bff9727d9e7665e7112b9d5c6/LICENSE.md",
+    "licenseSha256": "bd8d862e8eb19dd2b04151af482f90e89a6fd9b5aa9c72823c10452c6f2fd7e3",
+    "sourceUrl": "https://github.com/Roblox/resources/blob/c6a19bc11301dd3bff9727d9e7665e7112b9d5c6/experiences/plant/src/ReplicatedStorage/Instances/GuiPrefabs/ResetDataButtonPrefab.rbxm",
+    "sources": [
+      {
+        "path": "experiences/plant/src/ReplicatedStorage/Instances/GuiPrefabs/ResetDataButtonPrefab.rbxm",
+        "url": "https://github.com/Roblox/resources/blob/c6a19bc11301dd3bff9727d9e7665e7112b9d5c6/experiences/plant/src/ReplicatedStorage/Instances/GuiPrefabs/ResetDataButtonPrefab.rbxm",
+        "gitBlob": "8edf40959a40dd6b9d56ed8fc3510c348508a11a",
+        "sha256": "2f765599821f6169663939320d10d3b0c14762f71c06fd5cc016c48d4f3d7370",
+        "bytes": 8425
+      }
+    ],
+    "method": "rbxm original, sem alterações",
+    "model": "ResetDataButtonPrefab.rbxm",
+    "modelBytes": 8425,
+    "modelSha256": "2f765599821f6169663939320d10d3b0c14762f71c06fd5cc016c48d4f3d7370",
+    "file": "/assets/files/roblox-resources-hud-mit/recursos-roblox-indicador-reiniciar-studio.zip",
+    "bytes": 3785,
+    "sha256": "5c3fe720e9976e678cbfdb2bc66c5872542fdf31126514540d3c6f3e9477d290",
+    "instanceCount": 8,
+    "classes": {
+      "Frame": 2,
+      "ScreenGui": 1,
+      "TextLabel": 2,
+      "UICorner": 1,
+      "UIListLayout": 1,
+      "UIPadding": 1
+    },
+    "names": [
+      "ContentFrame",
+      "BackgroundFrame",
+      "ResetDataButtonPrefab",
+      "MainTextLabel",
+      "SubTextLabel",
+      "UICorner",
+      "UIListLayout",
+      "UIPadding"
+    ]
+  },
+  {
+    "slug": "recursos-roblox-analogico-leitura-xy",
+    "category": "ui",
+    "author": "Roblox Corporation",
+    "license": "MIT",
+    "sourceCommit": "c6a19bc11301dd3bff9727d9e7665e7112b9d5c6",
+    "licenseUrl": "https://github.com/Roblox/resources/blob/c6a19bc11301dd3bff9727d9e7665e7112b9d5c6/LICENSE.md",
+    "licenseSha256": "bd8d862e8eb19dd2b04151af482f90e89a6fd9b5aa9c72823c10452c6f2fd7e3",
+    "sourceUrl": "https://github.com/Roblox/resources/blob/c6a19bc11301dd3bff9727d9e7665e7112b9d5c6/experiences/ias-direction2d-example/tests/ias_direction2d/StarterGui/Direction2DGui.model.json",
+    "sources": [
+      {
+        "path": "experiences/ias-direction2d-example/tests/ias_direction2d/StarterGui/Direction2DGui.model.json",
+        "url": "https://github.com/Roblox/resources/blob/c6a19bc11301dd3bff9727d9e7665e7112b9d5c6/experiences/ias-direction2d-example/tests/ias_direction2d/StarterGui/Direction2DGui.model.json",
+        "gitBlob": "3829232332ad1198aea07503e35ec3aaa20124f2",
+        "sha256": "10b35964e7c0e784cd9d988ec7aabe6025b7496e6d9333220f44d395706af9ef",
+        "bytes": 1219
+      },
+      {
+        "path": "experiences/ias-direction2d-example/tests/ias_direction2d/StarterGui/ThumbstickGui.model.json",
+        "url": "https://github.com/Roblox/resources/blob/c6a19bc11301dd3bff9727d9e7665e7112b9d5c6/experiences/ias-direction2d-example/tests/ias_direction2d/StarterGui/ThumbstickGui.model.json",
+        "gitBlob": "47c472f5c70fe4780fda61a1fd0557dc16deca35",
+        "sha256": "c01c1f89f42fbab665be03eeb2dcf14c55fee20284daf9046d1f0236b12558a1",
+        "bytes": 1870
+      }
+    ],
+    "method": "composição estática de dois modelos Rojo; anel visível e fonte interna RobotoMono preservada",
+    "model": "Interface.rbxmx",
+    "modelBytes": 4374,
+    "modelSha256": "6a0bda3a7a62f7c3addc4320c5ef8cb49da2b94fa20a9884d5975467417462d0",
+    "file": "/assets/files/roblox-resources-hud-mit/recursos-roblox-analogico-leitura-xy.zip",
+    "bytes": 2221,
+    "sha256": "6f59281e2a6bb667ac61567ff0b6dc51189e2f2ba995c58fe0f6717c26c3898a",
+    "instanceCount": 9,
+    "classes": {
+      "Frame": 3,
+      "ScreenGui": 1,
+      "TextLabel": 1,
+      "UICorner": 3,
+      "UIStroke": 1
+    }
+  },
+  {
+    "slug": "recursos-roblox-legenda-acao",
+    "category": "ui",
+    "author": "Roblox Corporation",
+    "license": "MIT",
+    "sourceCommit": "c6a19bc11301dd3bff9727d9e7665e7112b9d5c6",
+    "licenseUrl": "https://github.com/Roblox/resources/blob/c6a19bc11301dd3bff9727d9e7665e7112b9d5c6/LICENSE.md",
+    "licenseSha256": "bd8d862e8eb19dd2b04151af482f90e89a6fd9b5aa9c72823c10452c6f2fd7e3",
+    "sourceUrl": "https://github.com/Roblox/resources/blob/c6a19bc11301dd3bff9727d9e7665e7112b9d5c6/packages/action-manager/src/shared/ActionManager/Instances/ActionFrame.rbxmx",
+    "sources": [
+      {
+        "path": "packages/action-manager/src/shared/ActionManager/Instances/ActionFrame.rbxmx",
+        "url": "https://github.com/Roblox/resources/blob/c6a19bc11301dd3bff9727d9e7665e7112b9d5c6/packages/action-manager/src/shared/ActionManager/Instances/ActionFrame.rbxmx",
+        "gitBlob": "7f4055ad1bb2310eb908c2302cb8dabd50ae9562",
+        "sha256": "ed6eec7830153b3b24103714ffc549ec3f997e2b1970ad8e4b736a5ee39c9dfd",
+        "bytes": 17344
+      },
+      {
+        "path": "packages/action-manager/src/shared/ActionManager/Instances/ButtonDisplayFrame.rbxmx",
+        "url": "https://github.com/Roblox/resources/blob/c6a19bc11301dd3bff9727d9e7665e7112b9d5c6/packages/action-manager/src/shared/ActionManager/Instances/ButtonDisplayFrame.rbxmx",
+        "gitBlob": "7f2e54bbfcef178fa26c2015dc301670d4070553",
+        "sha256": "9b355d0ada7b80c0a1307acabfe86996301e025809f0e2a7557f1add4b88bd1a",
+        "bytes": 2459
+      },
+      {
+        "path": "packages/action-manager/src/shared/ActionManager/Instances/KeyboardTextLabel.rbxmx",
+        "url": "https://github.com/Roblox/resources/blob/c6a19bc11301dd3bff9727d9e7665e7112b9d5c6/packages/action-manager/src/shared/ActionManager/Instances/KeyboardTextLabel.rbxmx",
+        "gitBlob": "5e0c771e6df2b03f6d9e36b60a4b498253c30629",
+        "sha256": "64c58e0f72ff531f8e6bd35163546066b942e755738c81ddba40f665622e36d0",
+        "bytes": 3564
+      }
+    ],
+    "method": "layout de três prefabs com contêiner ScreenGui e texto em português; sem camada de toque",
+    "model": "Interface.rbxmx",
+    "modelBytes": 9018,
+    "modelSha256": "fe96f19034bf2e0356bbb97840cd9c41a7aea092603974b35cd5cf3f67ea2dd4",
+    "file": "/assets/files/roblox-resources-hud-mit/recursos-roblox-legenda-acao.zip",
+    "bytes": 2700,
+    "sha256": "b3e2ecc74104efd15ca8b343bddf4ade440ac0f8e4323a3963f5683f9f54591f",
+    "instanceCount": 11,
+    "classes": {
+      "Frame": 4,
+      "ScreenGui": 1,
+      "TextLabel": 2,
+      "UICorner": 2,
+      "UIListLayout": 1,
+      "UIPadding": 1
+    }
+  }
+]

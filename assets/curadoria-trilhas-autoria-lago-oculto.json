@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "items": [
+    {
+      "slug": "magory-trilha-water-owl",
+      "title": "Water Owl",
+      "author": "Tomasz Kucza / Magory.net",
+      "authorUrl": "https://magory.net/",
+      "source": "https://magory.net/music-assets/",
+      "downloadEvidence": "https://magory.net/assets/MagoryNET-Water-Owl.ogg",
+      "rightsEvidence": "https://magory.net/music-assets/",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Water Owl — Tomasz Kucza / Magory.net · https://magory.net/music-assets/ · CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) · áudio sem alterações.",
+      "usage": "Paisagem melódica espaçada para um lago ou mirante noturno.",
+      "style": "eletrônica textural",
+      "format": "OGG",
+      "bytes": 2655826,
+      "duration": 142.896125,
+      "codec": "vorbis",
+      "sampleRate": 48000,
+      "channels": 2,
+      "sha256": "d29c0db8c35db7725b02ec0cac0d889e036f2897e3967ae6842f88ea074c1fae",
+      "loopSeamCertified": false,
+      "upstreamPath": "MagoryNET-Water-Owl.ogg",
+      "audioProcessing": "Nenhum; arquivo original íntegro",
+      "licenseSourceSHA256": "d5fb1ee68578d8229ff4f0bc6cce897324add25f0b9c2b0129db6bbd851eb1a8",
+      "fingerprintFrames": 1133,
+      "fingerprintSha256": "e31aa4de86f37eca27a0cb13c23f7459f2691731bd1be8a356177303a1d33d92",
+      "nearest": [
+        {
+          "slug": "beatscribe-flauta",
+          "similarity": 0.64609,
+          "frameOffset": -882,
+          "frames": 40
+        },
+        {
+          "slug": "fma-temas-peter-gresser-no-rocking-in-the-jazzhands-zone",
+          "similarity": 0.60329,
+          "frameOffset": -907,
+          "frames": 226
+        },
+        {
+          "slug": "comigo-spacerangers",
+          "similarity": 0.59827,
+          "frameOffset": -1054,
+          "frames": 76
+        },
+        {
+          "slug": "fma-temas-holiznacc0-cave-2",
+          "similarity": 0.59396,
+          "frameOffset": 1248,
+          "frames": 152
+        }
+      ],
+      "path": "/assets/files/trilhas-autoria-lago-oculto/magory-trilha-water-owl.ogg",
+      "nativeStatus": "Arquivo bruto, sem AssetId, sem teste Studio; uma peça integral, não demonstrada como loop contínuo.",
+      "verifiedVersion": "Arquivo integral; decodificação estrita por FFmpeg e metadados com nome do autor e título da obra."
+    }
+  ],
+  "dedup": {
+    "catalogHead": "55fab4964e672694175fceadd172e09f59e5d4f6",
+    "catalogMusicRows": 108,
+    "exactHashRows": 108,
+    "fingerprintedRows": 92,
+    "tooShortForChromaprint": [
+      "beatscribe-aparece-chefe",
+      "beatscribe-carga",
+      "beatscribe-ecos",
+      "beatscribe-falha",
+      "beatscribe-fim-jogo",
+      "beatscribe-final-feliz",
+      "beatscribe-inicio-fase",
+      "beatscribe-marcha",
+      "beatscribe-noticia",
+      "beatscribe-orgao",
+      "beatscribe-revelacao",
+      "beatscribe-suspense",
+      "beatscribe-susto",
+      "beatscribe-tempo-acabando",
+      "beatscribe-tesouro",
+      "beatscribe-vitoria"
+    ],
+    "referenceFingerprints": 92,
+    "checkedNewTracks": 4,
+    "registrySourcePreviouslyPublished": false,
+    "method": "Fonte, título, compositor e composição conferidos. SHA-256 integral e Chromaprint/FFmpeg, alinhamento com busca de deslocamento e janelas de coincidência de pelo menos 32 frames; compara gravações disponíveis, não todo arranjo, remix ou reinterpretação.",
+    "threshold": 0.82
+  },
+  "doomNote": "Trilhas autorais - Lago noturno.md",
+  "compatibility": {
+    "studioTested": false,
+    "uploadedToRoblox": false,
+    "official": "https://create.roblox.com/docs/audio/assets"
+  }
+}

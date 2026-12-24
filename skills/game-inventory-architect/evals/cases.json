@@ -1,0 +1,113 @@
+{
+  "positive": [
+    {
+      "id": "domain-model",
+      "prompt": "Design an inventory with stackable potions, unique weapons, stable IDs and slot capacity.",
+      "mustContain": [
+        "definitions",
+        "instanceId",
+        "maxStack",
+        "Capacity"
+      ]
+    },
+    {
+      "id": "secure-remotes",
+      "prompt": "Audit my Roblox inventory RemoteEvents against item duplication and exploit attempts.",
+      "mustContain": [
+        "Validate argument",
+        "ownership",
+        "rate limit",
+        "idempotency"
+      ]
+    },
+    {
+      "id": "persistence",
+      "prompt": "Design DataStore persistence with session locking, autosave, retries and schema migration for inventory.",
+      "mustContain": [
+        "UpdateAsync",
+        "session lock",
+        "SchemaVersion",
+        "backoff"
+      ]
+    },
+    {
+      "id": "creature-collection",
+      "prompt": "Model a creature collection with party slots, storage boxes, eggs and a one-time hatch reveal.",
+      "mustContain": [
+        "speciesId",
+        "creature ID",
+        "Hatching",
+        "server determines"
+      ]
+    },
+    {
+      "id": "equipment",
+      "prompt": "Build an equipment/loadout system that equips owned instances without duplicating items.",
+      "mustContain": [
+        "Equipment",
+        "Backpack",
+        "stable IDs"
+      ]
+    },
+    {
+      "id": "trading",
+      "prompt": "Design safe cross-server item trade flow and idempotent developer product grants.",
+      "mustContain": [
+        "transaction ID",
+        "PurchaseId",
+        "recoverable",
+        "two profiles"
+      ]
+    }
+  ],
+  "negative": [
+    {
+      "id": "motion-only",
+      "prompt": "Create a TweenService spring motion engine for a menu panel.",
+      "mustNotContainSkill": true
+    },
+    {
+      "id": "responsive-only",
+      "prompt": "Make an existing settings menu responsive on phones and tablets.",
+      "mustNotContainSkill": true
+    },
+    {
+      "id": "viewer-only",
+      "prompt": "Create a ViewportFrame viewer with camera orbit for a selected creature.",
+      "mustNotContainSkill": true
+    },
+    {
+      "id": "reverse-only",
+      "prompt": "Recreate this settings menu screenshot exactly in Roblox Studio.",
+      "mustNotContainSkill": true
+    },
+    {
+      "id": "broad-ui-architecture",
+      "prompt": "Design the complete Roblox UI framework, routing and component architecture.",
+      "mustNotContainSkill": true
+    },
+    {
+      "id": "tool-only",
+      "prompt": "Give every player a Tool on respawn using StarterPack.",
+      "mustNotContainSkill": true
+    }
+  ],
+  "requiredConcepts": [
+    "definitions",
+    "instanceId",
+    "maxStack",
+    "UpdateAsync",
+    "session lock",
+    "SchemaVersion",
+    "idempotency",
+    "Backpack",
+    "MemoryStore",
+    "PurchaseId",
+    "speciesId",
+    "Hatching",
+    "transaction ID",
+    "rate limit",
+    "stable IDs",
+    "server determines"
+  ]
+}

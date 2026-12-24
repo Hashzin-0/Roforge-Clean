@@ -1,0 +1,643 @@
+{
+  "schemaVersion": 1,
+  "baseline": "6b461cd4c730c4f558bc3584375c92f93c6bf1e3",
+  "source": {
+    "repository": "https://github.com/dimasma0305/blockrig",
+    "commit": "fc34e95149f1aa0188ba1cab161a682e400047ba",
+    "author": "dimasma0305",
+    "clipSource": "https://github.com/dimasma0305/blockrig/blob/fc34e95149f1aa0188ba1cab161a682e400047ba/src/clips.js",
+    "sourceSha256": "002f2bfbc76668628d19592a42ca208e7778470b8c3f1919fd53fa8e806c2276",
+    "animatorSource": "https://github.com/dimasma0305/blockrig/blob/fc34e95149f1aa0188ba1cab161a682e400047ba/src/animator.js",
+    "animatorSha256": "e4ddb71be5c7478c6c2d79134bc2f5a17341767251494f03ed0bb5b8cc0e2e74",
+    "jointAxes": "https://github.com/dimasma0305/blockrig/blob/fc34e95149f1aa0188ba1cab161a682e400047ba/src/keyframes.js",
+    "jointAxesSha256": "a6f080aaaad1fe52a689b85690cbeca8b1933ba517e9207c1ae6b6ac904a2f56",
+    "licenseUrl": "https://github.com/dimasma0305/blockrig/blob/fc34e95149f1aa0188ba1cab161a682e400047ba/LICENSE",
+    "licenseSha256": "5e35427f23d13d42428f4683f0091cc33007cda1e58ca5a9f29a100844824cfd",
+    "verifiedScope": "https://github.com/dimasma0305/blockrig/blob/fc34e95149f1aa0188ba1cab161a682e400047ba/README.md#assets-and-trademarks"
+  },
+  "definition": {
+    "frameRate": 30,
+    "extraAnchors": "Tempos exatos das chaves e marcadores preservados.",
+    "parts": "R15 padrão alinhado ao eixo do personagem; R6 em bases locais C0 documentadas.",
+    "policies": [
+      "Somente clipes autorais; sem geometria, plugin, Lua, assets Roblox nem IDs externos.",
+      "R6 e R15 são versões para rigs diferentes do mesmo gesto e não têm contagem separada.",
+      "A reprodução não foi testada no Roblox Studio."
+    ],
+    "nearestPosePairs": [
+      {
+        "meanAngularDegrees": 15.207,
+        "a": "blockrig-gesto-abatimento",
+        "b": "blockrig-gesto-olhar-e-fala-para-cima"
+      },
+      {
+        "meanAngularDegrees": 17.255,
+        "a": "blockrig-gesto-truque-com-carta",
+        "b": "blockrig-gesto-apontar-em-frente"
+      },
+      {
+        "meanAngularDegrees": 20.424,
+        "a": "blockrig-gesto-apontar-em-frente",
+        "b": "blockrig-gesto-olhar-e-fala-para-cima"
+      },
+      {
+        "meanAngularDegrees": 21.387,
+        "a": "blockrig-gesto-fala-inclinada",
+        "b": "blockrig-gesto-olhar-e-fala-para-cima"
+      },
+      {
+        "meanAngularDegrees": 22.141,
+        "a": "blockrig-gesto-truque-com-carta",
+        "b": "blockrig-gesto-fala-inclinada"
+      }
+    ],
+    "r6CrossReference": "https://github.com/AsyncFinn/rook/blob/main/docs/behavior/characters/rigs.md#r6"
+  },
+  "packs": [
+    {
+      "path": "public/assets/files/blockrig-gestos-mit/gestos-1.zip",
+      "bytes": 113818,
+      "sha256": "3b1d7296c32784e2668809bb9bf3d87ebaa05a0d821d22330ec936123d9f73dd"
+    },
+    {
+      "path": "public/assets/files/blockrig-gestos-mit/gestos-2.zip",
+      "bytes": 71149,
+      "sha256": "b6f68d46af22f8de1e17c402628604f8acf3152bdfd9ba2dfd2f02c93384de20"
+    }
+  ],
+  "items": [
+    {
+      "slug": "blockrig-gesto-pose-palco",
+      "title": "Pose de apresentação de palco",
+      "description": "Peito gira, uma mão emoldura o rosto e o outro braço se abre para o público; pernas dão apoio assimétrico.",
+      "sourceUrl": "https://github.com/dimasma0305/blockrig/blob/fc34e95149f1aa0188ba1cab161a682e400047ba/src/clips.js#L34-L43",
+      "author": "dimasma0305",
+      "license": "MIT",
+      "sourceClip": "showtime",
+      "sourceKeyframes": 3,
+      "durationSeconds": 2.4,
+      "markers": [],
+      "variants": [
+        {
+          "rig": "R15",
+          "file": "showtime_R15.rbxmx",
+          "keyframes": 73,
+          "sha256": "bbf700b22f6d6b561ad5846708b7996f7dc3943c7e4dfba5af9916b7db013105",
+          "bytes": 898524,
+          "drivenParts": [
+            "Head",
+            "LeftHand",
+            "LeftLowerArm",
+            "LeftLowerLeg",
+            "LeftUpperArm",
+            "LeftUpperLeg",
+            "LowerTorso",
+            "RightHand",
+            "RightLowerArm",
+            "RightLowerLeg",
+            "RightUpperArm",
+            "RightUpperLeg",
+            "UpperTorso"
+          ]
+        }
+      ],
+      "loop": true,
+      "previewUrl": "/assets/files/blockrig-gestos-mit/blockrig-gesto-pose-palco.webp",
+      "previewSha256": "11b8ecd6f11682740b27b0c5ff04c8fd23cf7c6f4e18e287e83e84121f69b135",
+      "sourceMotionSha256": "5867f09534e822c828ee8011141a64df7c8727ed33a7806864228fdcccc6c3ec",
+      "archiveBytes": 32726,
+      "archiveSha256": "a50023d4fc6cc657422403b0098de0ca662df403d1ce595d2cbcde64a1c29f6e",
+      "studioTested": false,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/blockrig-gestos-mit/gestos-1.zip",
+        "offset": 59,
+        "compressed": 29441,
+        "method": 8,
+        "bytes": 32726,
+        "sha256": "a50023d4fc6cc657422403b0098de0ca662df403d1ce595d2cbcde64a1c29f6e"
+      }
+    },
+    {
+      "slug": "blockrig-gesto-truque-com-carta",
+      "title": "Mímica de um truque com carta",
+      "description": "Ombro recua, braço se estende e recupera; marcadores autorais de exibição e soltura. Nenhuma carta, prop ou efeito está incluído.",
+      "sourceUrl": "https://github.com/dimasma0305/blockrig/blob/fc34e95149f1aa0188ba1cab161a682e400047ba/src/clips.js#L63-L75",
+      "author": "dimasma0305",
+      "license": "MIT",
+      "sourceClip": "card",
+      "sourceKeyframes": 5,
+      "durationSeconds": 1.8,
+      "markers": [
+        {
+          "time": 0.05,
+          "name": "card-show",
+          "value": ""
+        },
+        {
+          "time": 0.62,
+          "name": "card-throw",
+          "value": ""
+        }
+      ],
+      "variants": [
+        {
+          "rig": "R15",
+          "file": "card_R15.rbxmx",
+          "keyframes": 59,
+          "sha256": "c7c21003267abc36672d298321a9da715f9f43ce7f59423e084cd99cd979d453",
+          "bytes": 562079,
+          "drivenParts": [
+            "Head",
+            "LeftUpperArm",
+            "LeftUpperLeg",
+            "LowerTorso",
+            "RightHand",
+            "RightLowerArm",
+            "RightLowerLeg",
+            "RightUpperArm",
+            "RightUpperLeg",
+            "UpperTorso"
+          ]
+        }
+      ],
+      "loop": false,
+      "previewUrl": "/assets/files/blockrig-gestos-mit/blockrig-gesto-truque-com-carta.webp",
+      "previewSha256": "382c65e856081c09b62b68ca77be691f21b9ab09ef6bb242ea6d8920d5ee3a7c",
+      "sourceMotionSha256": "9256286aa45cdb1f6dd52f436f81d255f2acda99152280f343f2f704ef0d9f40",
+      "archiveBytes": 34720,
+      "archiveSha256": "b06855b2e59da58979822da1af1dfed18448c2b0a78bf9f4baf1d35fd98a5407",
+      "studioTested": false,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/blockrig-gestos-mit/gestos-1.zip",
+        "offset": 29565,
+        "compressed": 34249,
+        "method": 8,
+        "bytes": 34720,
+        "sha256": "b06855b2e59da58979822da1af1dfed18448c2b0a78bf9f4baf1d35fd98a5407"
+      }
+    },
+    {
+      "slug": "blockrig-gesto-reflexao-mao-queixo",
+      "title": "Reflexão com mão no queixo",
+      "description": "Cotovelos dobram de modo assimétrico enquanto a cabeça inclina e o tronco respira. Contato visual pode variar com proporções.",
+      "sourceUrl": "https://github.com/dimasma0305/blockrig/blob/fc34e95149f1aa0188ba1cab161a682e400047ba/src/clips.js#L102-L106",
+      "author": "dimasma0305",
+      "license": "MIT",
+      "sourceClip": "chinThink",
+      "sourceKeyframes": 3,
+      "durationSeconds": 2.4,
+      "markers": [],
+      "variants": [
+        {
+          "rig": "R15",
+          "file": "chinThink_R15.rbxmx",
+          "keyframes": 73,
+          "sha256": "50ba5f1fe3d64f787b039e97071c1ef65015349ceedf0d21ee63dd74bf1ce7e9",
+          "bytes": 576668,
+          "drivenParts": [
+            "Head",
+            "LeftLowerArm",
+            "LeftUpperArm",
+            "RightHand",
+            "RightLowerArm",
+            "RightUpperArm",
+            "UpperTorso"
+          ]
+        }
+      ],
+      "loop": true,
+      "previewUrl": "/assets/files/blockrig-gestos-mit/blockrig-gesto-reflexao-mao-queixo.webp",
+      "previewSha256": "9aac423e6ce9fe2ae1505a95be028cca2dee6d5d40c86815c1286c2bb8c0bca2",
+      "sourceMotionSha256": "9ae4ea8f54c785ee62b1bc4a0d5ddd94c6cab7abe024171059ab8a4363032f9c",
+      "archiveBytes": 19895,
+      "archiveSha256": "c555dffa24756e5bbb491b55a3bc42a73c4acb96b3ab3176f085de20c2a46077",
+      "studioTested": false,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/blockrig-gestos-mit/gestos-1.zip",
+        "offset": 63882,
+        "compressed": 17445,
+        "method": 8,
+        "bytes": 19895,
+        "sha256": "c555dffa24756e5bbb491b55a3bc42a73c4acb96b3ab3176f085de20c2a46077"
+      }
+    },
+    {
+      "slug": "blockrig-gesto-surpresa-maos-rosto",
+      "title": "Surpresa com as mãos no rosto",
+      "description": "Reação bilateral curta: tronco recua e os antebraços sobem junto ao rosto. Contato visual pode variar com proporções.",
+      "sourceUrl": "https://github.com/dimasma0305/blockrig/blob/fc34e95149f1aa0188ba1cab161a682e400047ba/src/clips.js#L108-L111",
+      "author": "dimasma0305",
+      "license": "MIT",
+      "sourceClip": "handsToFace",
+      "sourceKeyframes": 3,
+      "durationSeconds": 0.6,
+      "markers": [],
+      "variants": [
+        {
+          "rig": "R15",
+          "file": "handsToFace_R15.rbxmx",
+          "keyframes": 19,
+          "sha256": "2675344c1c4756d3b151f3c34f65ac725000f0b531a9ca87b9b3f944f63f22e8",
+          "bytes": 132904,
+          "drivenParts": [
+            "Head",
+            "LeftLowerArm",
+            "LeftUpperArm",
+            "RightLowerArm",
+            "RightUpperArm",
+            "UpperTorso"
+          ]
+        }
+      ],
+      "loop": true,
+      "previewUrl": "/assets/files/blockrig-gestos-mit/blockrig-gesto-surpresa-maos-rosto.webp",
+      "previewSha256": "52d13ba892ff21c467fe3114218ee5a5b91c7a69fbecf37d2bb1f99d907ac5b2",
+      "sourceMotionSha256": "c80dec97fcbbdf2d041034f743604778ef4dfd0458297d40e01db30f40a2ff6b",
+      "archiveBytes": 8507,
+      "archiveSha256": "acd55175d2bdac94d19af433c259110125fff4ed997ec1fa7184972277b96062",
+      "studioTested": false,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/blockrig-gestos-mit/gestos-1.zip",
+        "offset": 81395,
+        "compressed": 8193,
+        "method": 8,
+        "bytes": 8507,
+        "sha256": "acd55175d2bdac94d19af433c259110125fff4ed997ec1fa7184972277b96062"
+      }
+    },
+    {
+      "slug": "blockrig-gesto-surpresa-bracos-abertos",
+      "title": "Surpresa com braços abertos",
+      "description": "Os dois ombros abrem lateralmente e a cabeça recua. O R6 preserva a abertura dos ombros sem cotovelos ou punhos.",
+      "sourceUrl": "https://github.com/dimasma0305/blockrig/blob/fc34e95149f1aa0188ba1cab161a682e400047ba/src/clips.js#L113-L116",
+      "author": "dimasma0305",
+      "license": "MIT",
+      "sourceClip": "armsOut",
+      "sourceKeyframes": 3,
+      "durationSeconds": 0.8,
+      "markers": [],
+      "variants": [
+        {
+          "rig": "R15",
+          "file": "armsOut_R15.rbxmx",
+          "keyframes": 25,
+          "sha256": "e0cf8c1eae4ac0d1acecc4d84b6b239f681fa9113ec571c5dedffe98b792bf0f",
+          "bytes": 218497,
+          "drivenParts": [
+            "Head",
+            "LeftHand",
+            "LeftLowerArm",
+            "LeftUpperArm",
+            "RightHand",
+            "RightLowerArm",
+            "RightUpperArm",
+            "UpperTorso"
+          ]
+        },
+        {
+          "rig": "R6",
+          "file": "armsOut_R6.rbxmx",
+          "keyframes": 25,
+          "sha256": "95f885fc696886d765e699a48ab059d6a1e16f5a072eb00441ee3d481dbe3266",
+          "bytes": 104191,
+          "drivenParts": [
+            "Head",
+            "Left Arm",
+            "Right Arm",
+            "Torso"
+          ]
+        }
+      ],
+      "loop": true,
+      "previewUrl": "/assets/files/blockrig-gestos-mit/blockrig-gesto-surpresa-bracos-abertos.webp",
+      "previewSha256": "0bfd97e7e03fa3427b639b9de687605f9478c13e8a11acc91ebc7a5ea706b531",
+      "sourceMotionSha256": "e5281a07f3e5c7cf58f4fc3af0e3379f94ebf55153e04378acdafc3b12760d68",
+      "archiveBytes": 12554,
+      "archiveSha256": "81b87efe7a31f7284c6001d058c1b363ef1b6e864f2950cba0437ac03baf9108",
+      "studioTested": false,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/blockrig-gestos-mit/gestos-1.zip",
+        "offset": 89660,
+        "compressed": 11579,
+        "method": 8,
+        "bytes": 12554,
+        "sha256": "81b87efe7a31f7284c6001d058c1b363ef1b6e864f2950cba0437ac03baf9108"
+      }
+    },
+    {
+      "slug": "blockrig-gesto-postura-bracos-cruzados",
+      "title": "Postura de braços cruzados",
+      "description": "Cotovelos viram para dentro enquanto o queixo sobe, com respiração leve. Contato visual pode variar com proporções.",
+      "sourceUrl": "https://github.com/dimasma0305/blockrig/blob/fc34e95149f1aa0188ba1cab161a682e400047ba/src/clips.js#L118-L122",
+      "author": "dimasma0305",
+      "license": "MIT",
+      "sourceClip": "crossArms",
+      "sourceKeyframes": 3,
+      "durationSeconds": 2.4,
+      "markers": [],
+      "variants": [
+        {
+          "rig": "R15",
+          "file": "crossArms_R15.rbxmx",
+          "keyframes": 73,
+          "sha256": "2a1ca7759a392270cffd401b56f7a82ecdcff06844213f39dbba1f36acc140cd",
+          "bytes": 501795,
+          "drivenParts": [
+            "Head",
+            "LeftLowerArm",
+            "LeftUpperArm",
+            "RightLowerArm",
+            "RightUpperArm",
+            "UpperTorso"
+          ]
+        }
+      ],
+      "loop": true,
+      "previewUrl": "/assets/files/blockrig-gestos-mit/blockrig-gesto-postura-bracos-cruzados.webp",
+      "previewSha256": "249c6502b091114c36debc0076b003ecca507d865fb85a80c213151b350f7172",
+      "sourceMotionSha256": "fbf5c6b3e3ba765db01270f01260175a8693a0f7411260d545669d6aed4b2bac",
+      "archiveBytes": 14527,
+      "archiveSha256": "7c484015fff67b6c40ae4b4f5032f7c14535546144ab902c0507f65be7361c6d",
+      "studioTested": false,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/blockrig-gestos-mit/gestos-1.zip",
+        "offset": 101311,
+        "compressed": 11985,
+        "method": 8,
+        "bytes": 14527,
+        "sha256": "7c484015fff67b6c40ae4b4f5032f7c14535546144ab902c0507f65be7361c6d"
+      }
+    },
+    {
+      "slug": "blockrig-gesto-timidez-corpo-virado",
+      "title": "Timidez com corpo virado",
+      "description": "Cabeça baixa e gira em desvio de olhar enquanto o peito vira e os cotovelos se aproximam do eixo do corpo.",
+      "sourceUrl": "https://github.com/dimasma0305/blockrig/blob/fc34e95149f1aa0188ba1cab161a682e400047ba/src/clips.js#L124-L127",
+      "author": "dimasma0305",
+      "license": "MIT",
+      "sourceClip": "shy",
+      "sourceKeyframes": 3,
+      "durationSeconds": 2.0,
+      "markers": [],
+      "variants": [
+        {
+          "rig": "R15",
+          "file": "shy_R15.rbxmx",
+          "keyframes": 61,
+          "sha256": "e5d2d92a90f0f860cd615150dc56cce5f643f2eb048a83b4f675de028b20f2eb",
+          "bytes": 423520,
+          "drivenParts": [
+            "Head",
+            "LeftLowerArm",
+            "LeftUpperArm",
+            "RightLowerArm",
+            "RightUpperArm",
+            "UpperTorso"
+          ]
+        }
+      ],
+      "loop": true,
+      "previewUrl": "/assets/files/blockrig-gestos-mit/blockrig-gesto-timidez-corpo-virado.webp",
+      "previewSha256": "4a950090cee813e0f2dc341e60e0febaf1e54fbb22722d54ced4869e309115f0",
+      "sourceMotionSha256": "58ef445b4fb1da960d29d654f03f4489c9dcaee38e9d6c79cfde2ecc301fa341",
+      "archiveBytes": 15991,
+      "archiveSha256": "670b89931f596421f617699bfd190b7f5f2dd4c56312a1168001361f939b6953",
+      "studioTested": false,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/blockrig-gestos-mit/gestos-2.zip",
+        "offset": 69,
+        "compressed": 13890,
+        "method": 8,
+        "bytes": 15991,
+        "sha256": "670b89931f596421f617699bfd190b7f5f2dd4c56312a1168001361f939b6953"
+      }
+    },
+    {
+      "slug": "blockrig-gesto-abatimento",
+      "title": "Abatimento com cabeça baixa",
+      "description": "O peito cai à frente e a cabeça pende. O R6 simplifica as divisões de tronco e deixa os cotovelos rígidos.",
+      "sourceUrl": "https://github.com/dimasma0305/blockrig/blob/fc34e95149f1aa0188ba1cab161a682e400047ba/src/clips.js#L129-L132",
+      "author": "dimasma0305",
+      "license": "MIT",
+      "sourceClip": "slump",
+      "sourceKeyframes": 3,
+      "durationSeconds": 3.0,
+      "markers": [],
+      "variants": [
+        {
+          "rig": "R15",
+          "file": "slump_R15.rbxmx",
+          "keyframes": 91,
+          "sha256": "8258c420c6125bb6cd6bcd996ec99763706aee199080eb770bf771306d74b4d7",
+          "bytes": 627161,
+          "drivenParts": [
+            "Head",
+            "LeftLowerArm",
+            "LeftUpperArm",
+            "LowerTorso",
+            "RightLowerArm",
+            "RightUpperArm",
+            "UpperTorso"
+          ]
+        },
+        {
+          "rig": "R6",
+          "file": "slump_R6.rbxmx",
+          "keyframes": 91,
+          "sha256": "447b521ebbc61f3a332e1d75f98ec32b4f9505d9f9f0ec024c9fa61cfcc6f2fd",
+          "bytes": 377729,
+          "drivenParts": [
+            "Head",
+            "Left Arm",
+            "Right Arm",
+            "Torso"
+          ]
+        }
+      ],
+      "loop": true,
+      "previewUrl": "/assets/files/blockrig-gestos-mit/blockrig-gesto-abatimento.webp",
+      "previewSha256": "e0bd7a4e591693e70d00399953f7a6f945a9ced0293c86de522957009dd1985a",
+      "sourceMotionSha256": "1bea29b64a57b89bff10fecc0fe397eef90cf9828123aa990d75b3cd315763b5",
+      "archiveBytes": 28003,
+      "archiveSha256": "28cb00b22125aab62fc947a2c2f0409fa93741e2f3ee8d929be63dc474efd75d",
+      "studioTested": false,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/blockrig-gestos-mit/gestos-2.zip",
+        "offset": 14018,
+        "compressed": 20967,
+        "method": 8,
+        "bytes": 28003,
+        "sha256": "28cb00b22125aab62fc947a2c2f0409fa93741e2f3ee8d929be63dc474efd75d"
+      }
+    },
+    {
+      "slug": "blockrig-gesto-apontar-em-frente",
+      "title": "Apontar em frente",
+      "description": "Um braço estende-se isoladamente enquanto a cabeça acompanha de leve. O R6 conserva a indicação pelo ombro.",
+      "sourceUrl": "https://github.com/dimasma0305/blockrig/blob/fc34e95149f1aa0188ba1cab161a682e400047ba/src/clips.js#L134-L137",
+      "author": "dimasma0305",
+      "license": "MIT",
+      "sourceClip": "point",
+      "sourceKeyframes": 3,
+      "durationSeconds": 1.2,
+      "markers": [],
+      "variants": [
+        {
+          "rig": "R15",
+          "file": "point_R15.rbxmx",
+          "keyframes": 37,
+          "sha256": "cfedd5288f3faa9e89702c69d02e3227eb2ffa4468e775e64e282b668b6d1dd8",
+          "bytes": 257263,
+          "drivenParts": [
+            "Head",
+            "LeftUpperArm",
+            "RightHand",
+            "RightLowerArm",
+            "RightUpperArm",
+            "UpperTorso"
+          ]
+        },
+        {
+          "rig": "R6",
+          "file": "point_R6.rbxmx",
+          "keyframes": 37,
+          "sha256": "decfcff33c33bb2c7ae3273cb58700246898f5938cac9599a2bc50b06331b0f6",
+          "bytes": 157436,
+          "drivenParts": [
+            "Head",
+            "Left Arm",
+            "Right Arm",
+            "Torso"
+          ]
+        }
+      ],
+      "loop": true,
+      "previewUrl": "/assets/files/blockrig-gestos-mit/blockrig-gesto-apontar-em-frente.webp",
+      "previewSha256": "1b4d53848ad53a5c82791290018dd13b273ebac360b80d93bad885a3181d8d42",
+      "sourceMotionSha256": "2fb55b79db5b2bc26cc688b1fcec433e1806af2fa857ab9a7ed204f70f6fcada",
+      "archiveBytes": 15895,
+      "archiveSha256": "73f38975d71a56723137ed3a94219652ee2a1109f7b783c31605815e1ebdf6f5",
+      "studioTested": false,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/blockrig-gestos-mit/gestos-2.zip",
+        "offset": 35051,
+        "compressed": 14746,
+        "method": 8,
+        "bytes": 15895,
+        "sha256": "73f38975d71a56723137ed3a94219652ee2a1109f7b783c31605815e1ebdf6f5"
+      }
+    },
+    {
+      "slug": "blockrig-gesto-fala-inclinada",
+      "title": "Fala com inclinação à frente",
+      "description": "O tórax se aproxima e uma mão gesticula; o rosto contrainclina para manter a atenção do interlocutor.",
+      "sourceUrl": "https://github.com/dimasma0305/blockrig/blob/fc34e95149f1aa0188ba1cab161a682e400047ba/src/clips.js#L139-L142",
+      "author": "dimasma0305",
+      "license": "MIT",
+      "sourceClip": "leanIn",
+      "sourceKeyframes": 3,
+      "durationSeconds": 1.4,
+      "markers": [],
+      "variants": [
+        {
+          "rig": "R15",
+          "file": "leanIn_R15.rbxmx",
+          "keyframes": 43,
+          "sha256": "1284f7d2f5af2ae52a22192e3155e531b77f69b592bae174ca3d53da52bdcffa",
+          "bytes": 298943,
+          "drivenParts": [
+            "Head",
+            "LeftUpperArm",
+            "RightHand",
+            "RightLowerArm",
+            "RightUpperArm",
+            "UpperTorso"
+          ]
+        }
+      ],
+      "loop": true,
+      "previewUrl": "/assets/files/blockrig-gestos-mit/blockrig-gesto-fala-inclinada.webp",
+      "previewSha256": "4f9c9b238c2d3bd0657c4728997de0241a767f254edc2015e9627ffa746114b9",
+      "sourceMotionSha256": "6bb7e071e8a4f5bc640acfe3dfc3719bffa292bc07f779cdbc88bddf5721743a",
+      "archiveBytes": 12457,
+      "archiveSha256": "633d447ad1b9e3d639e11d8aa9a1cd7818e28f0c3b50738f425acc1abb945618",
+      "studioTested": false,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/blockrig-gestos-mit/gestos-2.zip",
+        "offset": 49860,
+        "compressed": 11443,
+        "method": 8,
+        "bytes": 12457,
+        "sha256": "633d447ad1b9e3d639e11d8aa9a1cd7818e28f0c3b50738f425acc1abb945618"
+      }
+    },
+    {
+      "slug": "blockrig-gesto-olhar-e-fala-para-cima",
+      "title": "Olhar e falar para cima",
+      "description": "Inclinação superior de cabeça com pequeno aceno no queixo; sem chaves para as pernas. R6 conserva a leitura do gesto.",
+      "sourceUrl": "https://github.com/dimasma0305/blockrig/blob/fc34e95149f1aa0188ba1cab161a682e400047ba/src/clips.js#L146-L146",
+      "author": "dimasma0305",
+      "license": "MIT",
+      "sourceClip": "lookUp",
+      "sourceKeyframes": 3,
+      "durationSeconds": 1.1,
+      "markers": [],
+      "variants": [
+        {
+          "rig": "R15",
+          "file": "lookUp_R15.rbxmx",
+          "keyframes": 35,
+          "sha256": "ad1139b5b7cadb32426b2262723f426b6df277a67eaf7471270702343797d0ed",
+          "bytes": 116637,
+          "drivenParts": [
+            "Head",
+            "UpperTorso"
+          ]
+        },
+        {
+          "rig": "R6",
+          "file": "lookUp_R6.rbxmx",
+          "keyframes": 35,
+          "sha256": "8537cba725ebddbf6c97959f0919f6e7362f25936120c404fd0a0918a02e3405",
+          "bytes": 88207,
+          "drivenParts": [
+            "Head",
+            "Torso"
+          ]
+        }
+      ],
+      "loop": true,
+      "previewUrl": "/assets/files/blockrig-gestos-mit/blockrig-gesto-olhar-e-fala-para-cima.webp",
+      "previewSha256": "91c314fe7dba04142d136ef374b602857b88eeff21bdea0cf2e9d136d166441f",
+      "sourceMotionSha256": "b25ed70c8b11f06ecc3a67984e7af64d7b0b8df89c6aaefea8973ab6d1ce2ef5",
+      "archiveBytes": 9831,
+      "archiveSha256": "646398511b11202c6c181125f5c07bbc766e13682934c67d69ce08febe7e0115",
+      "studioTested": false,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/blockrig-gestos-mit/gestos-2.zip",
+        "offset": 61374,
+        "compressed": 9345,
+        "method": 8,
+        "bytes": 9831,
+        "sha256": "646398511b11202c6c181125f5c07bbc766e13682934c67d69ce08febe7e0115"
+      }
+    }
+  ],
+  "validation": {
+    "parsedRbxmx": 15,
+    "xmlChecks": "Tipos permitidos; hierarquia de partes; tempo estritamente crescente; ausência de geometria, scripts e IDs; rotações reanalisadas ortonormais e comparadas com a amostragem das curvas.",
+    "robloxStudio": false,
+    "tests": "12 Vitest, ESLint e tsc sem emissão, em cópia isolada."
+  }
+}

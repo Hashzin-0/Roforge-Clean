@@ -1,0 +1,797 @@
+{
+  "items": [
+    {
+      "slug": "geo-subterranea-cc0-degraus-de-travertino",
+      "author": "3DAssets.dev",
+      "sourceUrl": "https://3dassets.dev/assets/cave-and-crystal-networks-rimstone-dams-0543f30f",
+      "file": "/assets/files/geo-subterranea-cc0/geo-subterranea-cc0-degraus-de-travertino.zip",
+      "preview": "/assets/files/geo-subterranea-cc0/geo-subterranea-cc0-degraus-de-travertino.webp",
+      "previewSha256": "777c0dd644e675736b5b8c6887135c9cf1538021b04ee33ccf2a6baeca919277",
+      "bytes": 19693,
+      "sha256": "94585c7ac6d0eed03b28b2e8387812022c4aaa732e7934dc2c0e110175b8573c",
+      "membersSha256": {
+        "modelo.glb": "80420be86ce27c5b5cc61dd13f2f62f2c5dd7976e5053cc5f7f59c0f04b65c76",
+        "CREDITOS.txt": "cdd623d2c5a4160238441a0f293b77f738bec81c5efcacae6828de007e044b25",
+        "LEIA-ME.md": "9e35d233481b3677270d5b93a702724450267e50d31f4f1508801d5370a4d485",
+        "LICENSE.txt": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+        "manifesto.json": "ffa25e42c47c4fe10156fc42478e57abaebb26a8035ed959f0349b20828b3593"
+      },
+      "source": {
+        "key": "degraus-de-travertino",
+        "title": "Degraus de travertino",
+        "description": "Conjunto de bordas naturais escalonadas, em uma única peça cárstica. Sem água, partículas ou efeito.",
+        "author": "3DAssets.dev",
+        "authorUrl": "https://3dassets.dev/",
+        "assetPage": "https://3dassets.dev/assets/cave-and-crystal-networks-rimstone-dams-0543f30f",
+        "download": "https://cdn.3dassets.dev/assets/21256/v1/model.glb",
+        "upstreamTriangles": 816,
+        "disclosure": "O fornecedor declara geração de modelagem procedural com Claude Fable 5.1.",
+        "group": "3dassets",
+        "rawPath": "raw/degraus-de-travertino.glb",
+        "sha256": "31d97f4b6feeb08ad4f4b307f21e2835acb8586a8e33aa2679908438ef3a9ff9",
+        "input": "selected/degraus-de-travertino.glb",
+        "canonicalTriangleSha256": "f6687d25e0ca1e34dc5b1e339b8b92e384c27df9134c7e1161229d303739284a",
+        "triangles": 816,
+        "sizeGLBMeters": [
+          2.8,
+          1.149907,
+          3.1
+        ],
+        "embeddedTextureSizes": [
+          [
+            32,
+            32
+          ]
+        ],
+        "topology": {
+          "boundary": 0,
+          "nonManifold": 0,
+          "degenerate": 0,
+          "signedVolumeCubicMeters": 1.8375625764724477
+        },
+        "format": "GLB2",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "licenseSha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+        "glbSha256": "80420be86ce27c5b5cc61dd13f2f62f2c5dd7976e5053cc5f7f59c0f04b65c76",
+        "glbBytes": 64520,
+        "textureHashes": [
+          {
+            "dimensions": [
+              32,
+              32
+            ],
+            "format": "image/png",
+            "sha256": "c001c0221cfa0149db729b740a1e297c353195133510648b8f9d170043d75e76"
+          }
+        ],
+        "repair": {
+          "source": {
+            "boundary": 0,
+            "branched": 0,
+            "nonManifold": 0,
+            "degenerate": 0
+          },
+          "target": {
+            "boundary": 0,
+            "branched": 0,
+            "nonManifold": 0,
+            "degenerate": 0
+          },
+          "largestNewFace": 0,
+          "capFacesBeforeTriangulation": 0,
+          "trianglesBefore": 816,
+          "trianglesAfter": 816
+        },
+        "roundTripBlender": true,
+        "worldAxes": "GLB +Y up; centro da base; metros autorais",
+        "repairSilhouetteIoUAtOneAngle": 1.0,
+        "studioTested": false,
+        "scriptsIncluded": false,
+        "emissionIncluded": false,
+        "colliderIncluded": false,
+        "docs": [
+          "https://create.roblox.com/docs/studio/importer",
+          "https://create.roblox.com/docs/art/modeling/specifications"
+        ]
+      }
+    },
+    {
+      "slug": "geo-subterranea-cc0-espirais-de-helictita",
+      "author": "3DAssets.dev",
+      "sourceUrl": "https://3dassets.dev/assets/cave-and-crystal-networks-helictites-2c4ca1d2",
+      "file": "/assets/files/geo-subterranea-cc0/geo-subterranea-cc0-espirais-de-helictita.zip",
+      "preview": "/assets/files/geo-subterranea-cc0/geo-subterranea-cc0-espirais-de-helictita.webp",
+      "previewSha256": "6406ec7a37a0d9fdfeeb4ec38389e10b4f7e4decb17e595eaa71c26498db9749",
+      "bytes": 18652,
+      "sha256": "bbf506f1ae66604d517ca2093a2b64a4887dcbe9a2714162b72f3dd5a3fa5453",
+      "membersSha256": {
+        "modelo.glb": "3a7c065d4b36c9555b823b7bce99c6723a247fdf2ddc3ad02c9b6b6228c5113b",
+        "CREDITOS.txt": "7df4a0dc14f0cf2e3afd0063d07a3d507b82a15c2396f0ff8e5699d96c319b15",
+        "LEIA-ME.md": "df860d1c2f60e551e13a9aa3abd37d1838789adbe572d86df10a6772529b9d6b",
+        "LICENSE.txt": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+        "manifesto.json": "3106bc5afc5730344e9c7bf0e7dd009662d8e54dda126fe31ca20ac9bf8bf5f9"
+      },
+      "source": {
+        "key": "espirais-de-helictita",
+        "title": "Espirais de helictita",
+        "description": "Pontas retorcidas de concreção calcária, diferentes de colunas cônicas.",
+        "author": "3DAssets.dev",
+        "authorUrl": "https://3dassets.dev/",
+        "assetPage": "https://3dassets.dev/assets/cave-and-crystal-networks-helictites-2c4ca1d2",
+        "download": "https://cdn.3dassets.dev/assets/21261/v1/model.glb",
+        "upstreamTriangles": 546,
+        "disclosure": "O fornecedor declara geração de modelagem procedural com Claude Fable 5.1.",
+        "group": "3dassets",
+        "rawPath": "raw/espirais-de-helictita.glb",
+        "sha256": "d93b9981e6dc8937a685f22ad6adcbf5d44cbe69f9f560ef676ecdbf925c4fe1",
+        "input": "selected/espirais-de-helictita.glb",
+        "canonicalTriangleSha256": "6ef6cd0240bdf0888db4a2fc1ad7de20512f8cd1f39326c57cb9f3f35d430a7f",
+        "triangles": 546,
+        "sizeGLBMeters": [
+          0.805957,
+          0.67942,
+          0.800297
+        ],
+        "embeddedTextureSizes": [
+          [
+            32,
+            32
+          ]
+        ],
+        "topology": {
+          "boundary": 0,
+          "nonManifold": 0,
+          "degenerate": 0,
+          "signedVolumeCubicMeters": 0.011301607979686823
+        },
+        "format": "GLB2",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "licenseSha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+        "glbSha256": "3a7c065d4b36c9555b823b7bce99c6723a247fdf2ddc3ad02c9b6b6228c5113b",
+        "glbBytes": 40140,
+        "textureHashes": [
+          {
+            "dimensions": [
+              32,
+              32
+            ],
+            "format": "image/png",
+            "sha256": "c001c0221cfa0149db729b740a1e297c353195133510648b8f9d170043d75e76"
+          }
+        ],
+        "repair": {
+          "source": {
+            "boundary": 0,
+            "branched": 0,
+            "nonManifold": 0,
+            "degenerate": 0
+          },
+          "target": {
+            "boundary": 0,
+            "branched": 0,
+            "nonManifold": 0,
+            "degenerate": 0
+          },
+          "largestNewFace": 0,
+          "capFacesBeforeTriangulation": 0,
+          "trianglesBefore": 546,
+          "trianglesAfter": 546
+        },
+        "roundTripBlender": true,
+        "worldAxes": "GLB +Y up; centro da base; metros autorais",
+        "repairSilhouetteIoUAtOneAngle": 1.0,
+        "studioTested": false,
+        "scriptsIncluded": false,
+        "emissionIncluded": false,
+        "colliderIncluded": false,
+        "docs": [
+          "https://create.roblox.com/docs/studio/importer",
+          "https://create.roblox.com/docs/art/modeling/specifications"
+        ]
+      }
+    },
+    {
+      "slug": "geo-subterranea-cc0-lascas-de-obsidiana",
+      "author": "3DAssets.dev",
+      "sourceUrl": "https://3dassets.dev/assets/cave-and-crystal-networks-obsidian-shards-a65e027d",
+      "file": "/assets/files/geo-subterranea-cc0/geo-subterranea-cc0-lascas-de-obsidiana.zip",
+      "preview": "/assets/files/geo-subterranea-cc0/geo-subterranea-cc0-lascas-de-obsidiana.webp",
+      "previewSha256": "55cc6573e4b6d39b4a97d6095b47d5d5116e35e0f2c41a4bb83dadf3e3301fd0",
+      "bytes": 11445,
+      "sha256": "44ec7be568e16e4df0a33a72e5115b50693d58700132fbd1c6171602a72b4cdd",
+      "membersSha256": {
+        "modelo.glb": "e17a2666e1545db99e7cdbed1c59be645c2d8cd1cf6e39ad404d9929d7034e0d",
+        "CREDITOS.txt": "cff173d2d4a44e7f929288c0e1b5beccc655321463341c8dbca8953c899629ea",
+        "LEIA-ME.md": "ca83067671ffa84fc26e58cae3f1be6ea7e205943706f2fac921ec8cdd5bba77",
+        "LICENSE.txt": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+        "manifesto.json": "45a01c07f53c459c28f9f80a06b0ae613bfac0398b5c9d68d7e9d4fe9db87d6f"
+      },
+      "source": {
+        "key": "lascas-de-obsidiana",
+        "title": "Lascas de obsidiana",
+        "description": "Fragmentos afiados de rocha vítrea como conjunto decorativo estático. Sem interação.",
+        "author": "3DAssets.dev",
+        "authorUrl": "https://3dassets.dev/",
+        "assetPage": "https://3dassets.dev/assets/cave-and-crystal-networks-obsidian-shards-a65e027d",
+        "download": "https://cdn.3dassets.dev/assets/21269/v1/model.glb",
+        "upstreamTriangles": 208,
+        "disclosure": "O fornecedor declara geração de modelagem procedural com Claude Fable 5.1.",
+        "group": "3dassets",
+        "rawPath": "raw/lascas-de-obsidiana.glb",
+        "sha256": "d4576b1db1bb92cf85d8d79508c882d67cf138fe0e3d17fc3ca41df7b6bc10a1",
+        "input": "selected/lascas-de-obsidiana.glb",
+        "canonicalTriangleSha256": "f6521c530f79e2c900ac43981a7c4f333dc65726ac60a51754e7f07eebc29c34",
+        "triangles": 208,
+        "sizeGLBMeters": [
+          0.721893,
+          1.0,
+          0.661694
+        ],
+        "embeddedTextureSizes": [
+          [
+            32,
+            32
+          ]
+        ],
+        "topology": {
+          "boundary": 0,
+          "nonManifold": 0,
+          "degenerate": 0,
+          "signedVolumeCubicMeters": 0.09423637955959639
+        },
+        "format": "GLB2",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "licenseSha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+        "glbSha256": "e17a2666e1545db99e7cdbed1c59be645c2d8cd1cf6e39ad404d9929d7034e0d",
+        "glbBytes": 18700,
+        "textureHashes": [
+          {
+            "dimensions": [
+              32,
+              32
+            ],
+            "format": "image/png",
+            "sha256": "c001c0221cfa0149db729b740a1e297c353195133510648b8f9d170043d75e76"
+          }
+        ],
+        "repair": {
+          "source": {
+            "boundary": 0,
+            "branched": 0,
+            "nonManifold": 0,
+            "degenerate": 0
+          },
+          "target": {
+            "boundary": 0,
+            "branched": 0,
+            "nonManifold": 0,
+            "degenerate": 0
+          },
+          "largestNewFace": 0,
+          "capFacesBeforeTriangulation": 0,
+          "trianglesBefore": 208,
+          "trianglesAfter": 208
+        },
+        "roundTripBlender": true,
+        "worldAxes": "GLB +Y up; centro da base; metros autorais",
+        "repairSilhouetteIoUAtOneAngle": 1.0,
+        "studioTested": false,
+        "scriptsIncluded": false,
+        "emissionIncluded": false,
+        "colliderIncluded": false,
+        "docs": [
+          "https://create.roblox.com/docs/studio/importer",
+          "https://create.roblox.com/docs/art/modeling/specifications"
+        ]
+      }
+    },
+    {
+      "slug": "geo-subterranea-cc0-borda-de-dolina",
+      "author": "3DAssets.dev",
+      "sourceUrl": "https://3dassets.dev/assets/cave-and-crystal-networks-sinkhole-4045e8d9",
+      "file": "/assets/files/geo-subterranea-cc0/geo-subterranea-cc0-borda-de-dolina.zip",
+      "preview": "/assets/files/geo-subterranea-cc0/geo-subterranea-cc0-borda-de-dolina.webp",
+      "previewSha256": "9c26a846b5690da0f52a9399eee7448dcbf28b08c76e190fab7b42e3837909ef",
+      "bytes": 17066,
+      "sha256": "57ac4618b8b4fa7a2d25971d8dec1bfdd9409e60a7442c8fa307a9a812a7e61b",
+      "membersSha256": {
+        "modelo.glb": "d46019ad79954f3cc27ffb694cf701f07b0f9fda14a9ce53db637050a84fedc8",
+        "CREDITOS.txt": "4620cbf3fd398bba09a06ff1406888ad1ac02321623b60290d43cc896513e9c5",
+        "LEIA-ME.md": "d38b818bfe5baaf749a8428379598df27105f0ac417ba8b9488993aab13056dd",
+        "LICENSE.txt": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+        "manifesto.json": "e8eda42bcbe5b5a9c71b29660c2aa4d7b62396cfa5f75b3770c2a1e7fc3b85a8"
+      },
+      "source": {
+        "key": "borda-de-dolina",
+        "title": "Borda de dolina",
+        "description": "Abertura natural larga para posicionar no piso de uma área rebaixada. Não inclui terreno, mapa ou passagem jogável.",
+        "author": "3DAssets.dev",
+        "authorUrl": "https://3dassets.dev/",
+        "assetPage": "https://3dassets.dev/assets/cave-and-crystal-networks-sinkhole-4045e8d9",
+        "download": "https://cdn.3dassets.dev/assets/21241/v1/model.glb",
+        "upstreamTriangles": 456,
+        "disclosure": "O fornecedor declara geração de modelagem procedural com Claude Fable 5.1.",
+        "group": "3dassets",
+        "rawPath": "raw/borda-de-dolina.glb",
+        "sha256": "4073be8c7f8d4334eacc1e53e4a1809779035b62229e3f9bd8b5c3cf27d1796f",
+        "input": "selected/borda-de-dolina.glb",
+        "canonicalTriangleSha256": "1abbe1679465d7e5d04062604833f1e242112846084412238bb9b95b823ada51",
+        "triangles": 456,
+        "sizeGLBMeters": [
+          5.620404,
+          1.100081,
+          5.563455
+        ],
+        "embeddedTextureSizes": [
+          [
+            32,
+            32
+          ]
+        ],
+        "topology": {
+          "boundary": 0,
+          "nonManifold": 0,
+          "degenerate": 0,
+          "signedVolumeCubicMeters": 9.515884939190915
+        },
+        "format": "GLB2",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "licenseSha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+        "glbSha256": "d46019ad79954f3cc27ffb694cf701f07b0f9fda14a9ce53db637050a84fedc8",
+        "glbBytes": 38700,
+        "textureHashes": [
+          {
+            "dimensions": [
+              32,
+              32
+            ],
+            "format": "image/png",
+            "sha256": "c001c0221cfa0149db729b740a1e297c353195133510648b8f9d170043d75e76"
+          }
+        ],
+        "repair": {
+          "source": {
+            "boundary": 0,
+            "branched": 0,
+            "nonManifold": 0,
+            "degenerate": 0
+          },
+          "target": {
+            "boundary": 0,
+            "branched": 0,
+            "nonManifold": 0,
+            "degenerate": 0
+          },
+          "largestNewFace": 0,
+          "capFacesBeforeTriangulation": 0,
+          "trianglesBefore": 456,
+          "trianglesAfter": 456
+        },
+        "roundTripBlender": true,
+        "worldAxes": "GLB +Y up; centro da base; metros autorais",
+        "repairSilhouetteIoUAtOneAngle": 1.0,
+        "studioTested": false,
+        "scriptsIncluded": false,
+        "emissionIncluded": false,
+        "colliderIncluded": false,
+        "docs": [
+          "https://create.roblox.com/docs/studio/importer",
+          "https://create.roblox.com/docs/art/modeling/specifications"
+        ]
+      }
+    },
+    {
+      "slug": "geo-subterranea-cc0-colunas-de-basalto",
+      "author": "Tevy",
+      "sourceUrl": "https://tevy.dev/models/basalt-columns",
+      "file": "/assets/files/geo-subterranea-cc0/geo-subterranea-cc0-colunas-de-basalto.zip",
+      "preview": "/assets/files/geo-subterranea-cc0/geo-subterranea-cc0-colunas-de-basalto.webp",
+      "previewSha256": "74d6dfcd64ebcb8c4a93c02b9369efc953d42109d992c6375f32de1d99e138e3",
+      "bytes": 2026584,
+      "sha256": "9c20fa771598f6f2040e9db7ba9dce41283aa93befacd93a7dcaf3f5f0d70372",
+      "membersSha256": {
+        "modelo.glb": "67eed891768c6871f33f671417dca52b3563b9a15a3c03d75d8abe8f93c5f67e",
+        "CREDITOS.txt": "129a7fdff60c29caa7f30eb7f8d9716188fe8c2799031b7eaba6a7b9c7f405a1",
+        "LEIA-ME.md": "e6360c55bdca1c9b29d95e4c05aba80df08d5d98d907691f8bba591803584be2",
+        "LICENSE.txt": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+        "manifesto.json": "770bf3fbbb3b6d10f3752b7d4b217ef59447a1911061a1c61f27a106abdf89ed"
+      },
+      "source": {
+        "key": "colunas-de-basalto",
+        "title": "Colunas de basalto fraturado",
+        "description": "Parede baixa de colunas prismáticas e troncos rochosos. Geologia para cavernas vulcânicas; sem lava ou emissão.",
+        "author": "Tevy",
+        "authorUrl": "https://tevy.dev/",
+        "assetPage": "https://tevy.dev/models/basalt-columns",
+        "download": "https://tevy.dev/models/basalt-columns/v1/lod1.glb",
+        "upstreamTriangles": 3110,
+        "disclosure": "Tevy está identificado no próprio GLB e na página; o processo de autoria não é informado na ficha.",
+        "group": "tevy",
+        "version": "v1",
+        "lod": 1,
+        "rawPath": "raw/basalt-columns.glb",
+        "sha256": "1469e8cb3894d253bb95b094503647714933b9af99d48b0547e5c669a9754133",
+        "input": "selected/colunas-de-basalto.glb",
+        "canonicalTriangleSha256": "848919d052663c7d1719ff9c28fabf3f7154aef123bace2f4361a55190395fa4",
+        "triangles": 3502,
+        "sizeGLBMeters": [
+          5.676696,
+          6.150453,
+          5.386696
+        ],
+        "embeddedTextureSizes": [
+          [
+            768,
+            768
+          ],
+          [
+            768,
+            768
+          ],
+          [
+            512,
+            512
+          ]
+        ],
+        "topology": {
+          "boundary": 0,
+          "nonManifold": 0,
+          "degenerate": 0,
+          "signedVolumeCubicMeters": 13.345674697951402
+        },
+        "format": "GLB2",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "licenseSha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+        "glbSha256": "67eed891768c6871f33f671417dca52b3563b9a15a3c03d75d8abe8f93c5f67e",
+        "glbBytes": 2051028,
+        "textureHashes": [
+          {
+            "dimensions": [
+              768,
+              768
+            ],
+            "format": "image/png",
+            "sha256": "739a620cb668df0ffaa372f3ac16741259c8fc48ad674f0e37d6d8cbd3166744"
+          },
+          {
+            "dimensions": [
+              512,
+              512
+            ],
+            "format": "image/png",
+            "sha256": "7f7879c069ef68063dbabd8109dbf2a3653f6e8ce8261039fef6a14bc4abd49c"
+          },
+          {
+            "dimensions": [
+              768,
+              768
+            ],
+            "format": "image/png",
+            "sha256": "8415ecad400b31810f2e097924702888bec9a57548d06c52a3e32cdc9d9b163b"
+          }
+        ],
+        "repair": {
+          "source": {
+            "boundary": 554,
+            "branched": 0,
+            "nonManifold": 554,
+            "degenerate": 0
+          },
+          "target": {
+            "boundary": 0,
+            "branched": 0,
+            "nonManifold": 0,
+            "degenerate": 0
+          },
+          "largestNewFace": 2.75088501,
+          "capFacesBeforeTriangulation": 47,
+          "trianglesBefore": 3110,
+          "trianglesAfter": 3502
+        },
+        "roundTripBlender": true,
+        "worldAxes": "GLB +Y up; centro da base; metros autorais",
+        "repairSilhouetteIoUAtOneAngle": 0.999148,
+        "studioTested": false,
+        "scriptsIncluded": false,
+        "emissionIncluded": false,
+        "colliderIncluded": false,
+        "docs": [
+          "https://create.roblox.com/docs/studio/importer",
+          "https://create.roblox.com/docs/art/modeling/specifications"
+        ]
+      }
+    },
+    {
+      "slug": "geo-subterranea-cc0-paredao-rocha-fraturada",
+      "author": "Dario Barresi + Rico Cilliers",
+      "sourceUrl": "https://polyhaven.com/a/rock_face_02",
+      "file": "/assets/files/geo-subterranea-cc0/geo-subterranea-cc0-paredao-rocha-fraturada.zip",
+      "preview": "/assets/files/geo-subterranea-cc0/geo-subterranea-cc0-paredao-rocha-fraturada.webp",
+      "previewSha256": "d8749f4d7d45754175e2a6d87e4ec32f1e94b817ac5b76db43dafe24dce10a16",
+      "bytes": 705201,
+      "sha256": "1b81f3a3fcb59505eaf79f36f7b12bbefb22ff822bade98dac07256b960cf39e",
+      "membersSha256": {
+        "modelo.glb": "91a76e6193e450689042e608b3410553cd8d7ed96351bbd55d9179708a79a89c",
+        "CREDITOS.txt": "4b96335ed7ff7a15b45af8fcc1ce1c2cf4d172c7d7d08e2449a286207c18781e",
+        "LEIA-ME.md": "5ebbe858262540b870ef67431d2a301faaac456134e95525111662be1df4e86e",
+        "LICENSE.txt": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+        "manifesto.json": "6998466f2c27f4e97a71431826bf6b81eee41f17b48bf7d77740de1ea04a1aa1"
+      },
+      "source": {
+        "key": "paredao-rocha-fraturada",
+        "title": "Paredão de rocha fraturada",
+        "description": "Face rochosa fotogramétrica para acentuar paredes de galeria. Modelo de um paredão, não textura avulsa ou mapa.",
+        "author": "Dario Barresi + Rico Cilliers",
+        "authorUrl": "https://polyhaven.com/",
+        "assetPage": "https://polyhaven.com/a/rock_face_02",
+        "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/rock_face_02/rock_face_02_1k.gltf",
+        "upstreamTriangles": null,
+        "disclosure": "Fotogrametria publicada pela Poly Haven; créditos mantidos e arquivos 1K verificados pelo manifesto oficial.",
+        "group": "polyhaven",
+        "rawPath": "raw/polyhaven/rock_face_02.gltf",
+        "files": [
+          {
+            "path": "rock_face_02.gltf",
+            "bytes": 2794,
+            "md5": "f4c7eefa474143b14312409cad4fb4b8",
+            "sha256": "ebeab82d463c89eb5f894b85807da111280a73b552d694257118f3f2d47bf760",
+            "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/rock_face_02/rock_face_02_1k.gltf"
+          },
+          {
+            "path": "textures/rock_face_02_nor_gl_1k.jpg",
+            "bytes": 1082942,
+            "md5": "af2e17bb469b499dc14765dc13ad30ae",
+            "sha256": "a9dc200810f5488395fdc928b5a9441c007c33047d0375d946f33dcd2ff1c853",
+            "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/rock_face_02/rock_face_02_nor_gl_1k.jpg"
+          },
+          {
+            "path": "textures/rock_face_02_arm_1k.jpg",
+            "bytes": 820389,
+            "md5": "9e59b31d77e404500effa446e790f8fb",
+            "sha256": "0f3f64b9f56e3c5cecbb99e45d8fa0d4cbf025d4455439d1c5f6672a408365ee",
+            "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/rock_face_02/rock_face_02_arm_1k.jpg"
+          },
+          {
+            "path": "rock_face_02.bin",
+            "bytes": 702068,
+            "md5": "add01c9b573fdddd688acb6378c78c3b",
+            "sha256": "cfa3dea8f0f91525b5dfe93d889acacf961d20f7174aae100eae2c6e101edf31",
+            "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/rock_face_02/rock_face_02.bin"
+          },
+          {
+            "path": "textures/rock_face_02_diff_1k.jpg",
+            "bytes": 920193,
+            "md5": "8f3731e5c8e4e5c7f5de983353cf3ee3",
+            "sha256": "d777f2c9b598773c2143751c34913cf5eef0ae392af31fb73c28b98afab6fb7b",
+            "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/rock_face_02/rock_face_02_diff_1k.jpg"
+          }
+        ],
+        "sha256": "ebeab82d463c89eb5f894b85807da111280a73b552d694257118f3f2d47bf760",
+        "input": "raw/polyhaven/rock_face_02.gltf",
+        "canonicalTriangleSha256": "5b4cad5d42df96c4d19b7f97fe245d3aa320d42eca6ea7292d86397efe2ad40e",
+        "triangles": 19576,
+        "sizeGLBMeters": [
+          2.755443,
+          2.495666,
+          2.145452
+        ],
+        "embeddedTextureSizes": [
+          [
+            768,
+            768
+          ],
+          [
+            768,
+            768
+          ],
+          [
+            768,
+            768
+          ]
+        ],
+        "topology": {
+          "boundary": 0,
+          "nonManifold": 0,
+          "degenerate": 0,
+          "signedVolumeCubicMeters": 0.2113309276747978
+        },
+        "format": "GLB2",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "licenseSha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+        "glbSha256": "91a76e6193e450689042e608b3410553cd8d7ed96351bbd55d9179708a79a89c",
+        "glbBytes": 796576,
+        "textureHashes": [
+          {
+            "dimensions": [
+              768,
+              768
+            ],
+            "format": "image/jpeg",
+            "sha256": "2b8971dd9455f303ca4dd85810296b1121709e903863d6312c85e2f3dfce0301"
+          },
+          {
+            "dimensions": [
+              768,
+              768
+            ],
+            "format": "image/jpeg",
+            "sha256": "239b78f065cdfc7bdae69937d178c27d908fa249854604f3376c6801e8a2f7d5"
+          },
+          {
+            "dimensions": [
+              768,
+              768
+            ],
+            "format": "image/jpeg",
+            "sha256": "55a3b965e7e62af0577630f145c4fe9941568f68cacde07d98af69d569613315"
+          }
+        ],
+        "repair": {
+          "triangleCountImported": 29564,
+          "trianglesAfter": 19576,
+          "sourceTopology": {
+            "boundary": 752,
+            "branche": 8,
+            "nonManifold": 760,
+            "degenerate": 0
+          },
+          "decimatedTopology": {
+            "boundary": 440,
+            "branche": 8,
+            "nonManifold": 448,
+            "degenerate": 0
+          },
+          "targetTopology": {
+            "boundary": 0,
+            "branche": 0,
+            "nonManifold": 0,
+            "degenerate": 0
+          },
+          "thicknessAddedMeters": 0.0244,
+          "textures": [
+            {
+              "original": [
+                1024,
+                1024
+              ],
+              "delivered": [
+                768,
+                768
+              ]
+            },
+            {
+              "original": [
+                1024,
+                1024
+              ],
+              "delivered": [
+                768,
+                768
+              ]
+            },
+            {
+              "original": [
+                1024,
+                1024
+              ],
+              "delivered": [
+                768,
+                768
+              ]
+            }
+          ],
+          "sizeGLBMeters": [
+            2.755442,
+            2.495666,
+            2.145452
+          ]
+        },
+        "roundTripBlender": true,
+        "worldAxes": "GLB +Y up; centro da base; metros autorais",
+        "repairSilhouetteIoUAtOneAngle": 0.987718,
+        "studioTested": false,
+        "scriptsIncluded": false,
+        "emissionIncluded": false,
+        "colliderIncluded": false,
+        "docs": [
+          "https://create.roblox.com/docs/studio/importer",
+          "https://create.roblox.com/docs/art/modeling/specifications"
+        ]
+      }
+    }
+  ],
+  "visualDedup": {
+    "method": "Front 3/4 and elevated alternate; thresholded alpha cropped and scaled w/h preserving aspect; each pair compared under common D4 (rotations/reflection); maximum mean of two IoU.",
+    "maxMeanIoU": 0.726021,
+    "pairs": [
+      {
+        "a": "borda-de-dolina",
+        "b": "colunas-de-basalto",
+        "maxMeanIoU": 0.45703
+      },
+      {
+        "a": "borda-de-dolina",
+        "b": "degraus-de-travertino",
+        "maxMeanIoU": 0.531587
+      },
+      {
+        "a": "borda-de-dolina",
+        "b": "espirais-de-helictita",
+        "maxMeanIoU": 0.287797
+      },
+      {
+        "a": "borda-de-dolina",
+        "b": "lascas-de-obsidiana",
+        "maxMeanIoU": 0.476358
+      },
+      {
+        "a": "borda-de-dolina",
+        "b": "paredao-rocha-fraturada",
+        "maxMeanIoU": 0.542584
+      },
+      {
+        "a": "colunas-de-basalto",
+        "b": "degraus-de-travertino",
+        "maxMeanIoU": 0.687916
+      },
+      {
+        "a": "colunas-de-basalto",
+        "b": "espirais-de-helictita",
+        "maxMeanIoU": 0.390612
+      },
+      {
+        "a": "colunas-de-basalto",
+        "b": "lascas-de-obsidiana",
+        "maxMeanIoU": 0.626165
+      },
+      {
+        "a": "colunas-de-basalto",
+        "b": "paredao-rocha-fraturada",
+        "maxMeanIoU": 0.694194
+      },
+      {
+        "a": "degraus-de-travertino",
+        "b": "espirais-de-helictita",
+        "maxMeanIoU": 0.398919
+      },
+      {
+        "a": "degraus-de-travertino",
+        "b": "lascas-de-obsidiana",
+        "maxMeanIoU": 0.574951
+      },
+      {
+        "a": "degraus-de-travertino",
+        "b": "paredao-rocha-fraturada",
+        "maxMeanIoU": 0.726021
+      },
+      {
+        "a": "espirais-de-helictita",
+        "b": "lascas-de-obsidiana",
+        "maxMeanIoU": 0.429816
+      },
+      {
+        "a": "espirais-de-helictita",
+        "b": "paredao-rocha-fraturada",
+        "maxMeanIoU": 0.371943
+      },
+      {
+        "a": "lascas-de-obsidiana",
+        "b": "paredao-rocha-fraturada",
+        "maxMeanIoU": 0.615595
+      }
+    ]
+  },
+  "excluded": [
+    "calcita-em-cascata",
+    "geodo-de-ametista",
+    "perolas-da-caverna",
+    "ponte-rocosa-natural"
+  ],
+  "studioTested": false
+}

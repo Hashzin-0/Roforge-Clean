@@ -1,0 +1,13 @@
+interface:
+  display_name: "Roblox Documentation"
+  short_description: "Look up official Roblox APIs and guides"
+  default_prompt: "Use $roblox-docs to verify this Roblox API or workflow against official documentation."
+
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "Roblox_Studio"
+      description: "Roblox Studio MCP server for official documentation lookup"
+
+policy:
+  allow_implicit_invocation: true

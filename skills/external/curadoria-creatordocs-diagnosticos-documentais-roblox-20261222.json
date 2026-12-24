@@ -1,0 +1,238 @@
+{
+  "schemaVersion": 1,
+  "baseHead": "c9504aa0bb0188e3bbcebb9f17da2c6faed9b6f0",
+  "date": "2026-12-22",
+  "upstreamCommit": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+  "proseLicense": "CC-BY-4.0",
+  "licenseSha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+  "catalogProfiles": [
+    {
+      "slug": "creatordocs-revisor-teleporte-grupo-parcial",
+      "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/TeleportService.yaml#L1105-L1127",
+      "license": "CC-BY-4.0",
+      "copyright": "Roblox Creator Documentation Contributors",
+      "sourceGitBlobSha1": "c394fe3bfdce0b8b23f9f2c37ef7df2a9d30b9aa",
+      "sourceSha256": "c398522f3db9ae0ef9e19a35f85b301025070a4b7c46cead34d6d70ac0dccfb1",
+      "sourceFragmentSha256": "ce617a7b53f122c6a7d4977e133e07a433d263b1c9b0db95a7d6766a468e90ce",
+      "qualityMarker": "Quadro de partida e chegada",
+      "reference": {
+        "path": "content/en-us/reference/engine/classes/TeleportService.yaml",
+        "full": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/TeleportService.yaml",
+        "url": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/TeleportService.yaml#L1105-L1127",
+        "hub": "https://create.roblox.com/docs/reference/engine/classes/TeleportService",
+        "fragmentSha256": "ce617a7b53f122c6a7d4977e133e07a433d263b1c9b0db95a7d6766a468e90ce",
+        "sourceSha256": "c398522f3db9ae0ef9e19a35f85b301025070a4b7c46cead34d6d70ac0dccfb1",
+        "gitBlobSha1": "c394fe3bfdce0b8b23f9f2c37ef7df2a9d30b9aa"
+      },
+      "references": [
+        {
+          "path": "content/en-us/projects/teleport.md",
+          "full": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/projects/teleport.md",
+          "url": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/projects/teleport.md",
+          "hub": "https://create.roblox.com/docs/projects/teleport",
+          "fragmentSha256": "0b776bbef081a1c4c7443980b0acc91d957369caa9429cf0f14305a2cccb4f00",
+          "sourceSha256": "0b776bbef081a1c4c7443980b0acc91d957369caa9429cf0f14305a2cccb4f00",
+          "gitBlobSha1": "889c744b75d990e2133a2329febe375d0d13443f"
+        }
+      ],
+      "lexicalDedup": {
+        "legacyAgentFilesChecked": 85,
+        "closest": "arcade-revisor-contorno-alpha",
+        "score": 0.00208
+      },
+      "functionalDedup": {
+        "previous": [
+          "fog-revisor-versoes-places",
+          "rodesigner-roblox-match-flow",
+          "arcade-revisor-retomada-progresso"
+        ],
+        "different": "Não examina compatibilidade de builds, regras da rodada nem salvamento; confirma falha e recuperação por integrante de uma tentativa de teleporte coletivo."
+      },
+      "files": {
+        "AGENT.md": "8a90679cf643c95ca2310577486385a26d928d6d2b6cca62641cf53aa9d09c3a",
+        "LICENSE.txt": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+        "SOURCE.md": "0ab367d7db44d129064ba93ea88e7fcda997bea73f5a1310e883773e18612d52"
+      }
+    },
+    {
+      "slug": "creatordocs-revisor-ponteiro-mundo-3d",
+      "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/Camera.yaml#L1270-L1307",
+      "license": "CC-BY-4.0",
+      "copyright": "Roblox Creator Documentation Contributors",
+      "sourceGitBlobSha1": "3124575a666fd3001ca03f8323ac3e6068f127fe",
+      "sourceSha256": "797daceb91e916d66c52f19afe7b9e9602533fde7a446c04f0491331af5757d2",
+      "sourceFragmentSha256": "be4e8224b351e8d8c0e6b337092c4ec149a8885cb92d06e10d158aa8fe2b40c6",
+      "qualityMarker": "Mapa de espaços de coordenadas",
+      "reference": {
+        "path": "content/en-us/reference/engine/classes/Camera.yaml",
+        "full": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/Camera.yaml",
+        "url": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/Camera.yaml#L1270-L1307",
+        "hub": "https://create.roblox.com/docs/reference/engine/classes/Camera",
+        "fragmentSha256": "be4e8224b351e8d8c0e6b337092c4ec149a8885cb92d06e10d158aa8fe2b40c6",
+        "sourceSha256": "797daceb91e916d66c52f19afe7b9e9602533fde7a446c04f0491331af5757d2",
+        "gitBlobSha1": "3124575a666fd3001ca03f8323ac3e6068f127fe"
+      },
+      "references": [
+        {
+          "path": "content/en-us/reference/engine/classes/Camera.yaml",
+          "full": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/Camera.yaml",
+          "url": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/Camera.yaml#L1081-L1096",
+          "hub": "https://create.roblox.com/docs/reference/engine/classes/Camera",
+          "fragmentSha256": "14900cc406918712152fae2de77ee59031270bd9c722478df5ce16968aa087ba",
+          "sourceSha256": "797daceb91e916d66c52f19afe7b9e9602533fde7a446c04f0491331af5757d2",
+          "gitBlobSha1": "3124575a666fd3001ca03f8323ac3e6068f127fe"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/GuiService.yaml",
+          "full": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/GuiService.yaml",
+          "url": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/GuiService.yaml",
+          "hub": "https://create.roblox.com/docs/reference/engine/classes/GuiService",
+          "fragmentSha256": "18f796a94cedf61d46ca3d843df500000f2d883471087b45f5f32943bb5d9fe1",
+          "sourceSha256": "18f796a94cedf61d46ca3d843df500000f2d883471087b45f5f32943bb5d9fe1",
+          "gitBlobSha1": "b0ad0d43c3f60fc1b43b8729bfa7214c0ac9f884"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/UserInputService.yaml",
+          "full": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/UserInputService.yaml",
+          "url": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/UserInputService.yaml",
+          "hub": "https://create.roblox.com/docs/reference/engine/classes/UserInputService",
+          "fragmentSha256": "d4dd3d3b9878578ccbe0e7b23467c1b28144961eaa417dbde6cec8b84c5b1acd",
+          "sourceSha256": "d4dd3d3b9878578ccbe0e7b23467c1b28144961eaa417dbde6cec8b84c5b1acd",
+          "gitBlobSha1": "d8b73a8b40e873e661ddaff2dd8c875d095860d2"
+        }
+      ],
+      "lexicalDedup": {
+        "legacyAgentFilesChecked": 85,
+        "closest": "izzy-revisor-estados-interativos",
+        "score": 0.00386
+      },
+      "functionalDedup": {
+        "previous": [
+          "creatordocs-revisao-recortes-topbar",
+          "creatordocs-worldmodel-inspecao-seletiva",
+          "roagent-revisor-captura-e-oclusao"
+        ],
+        "different": "Rastreia a transformação de entrada 2D para seleção no mundo por Workspace.CurrentCamera; não audita recorte de HUD, montagem de WorldModel ou oclusão em captura."
+      },
+      "files": {
+        "AGENT.md": "d8f6021854fb623e6dcfedbe093c122b19b32716241137e87b882c2ab512971f",
+        "LICENSE.txt": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+        "SOURCE.md": "46464a2cf1851bd3c827fe2aed8b0a4df0cbd93af198f6ebd32c160348f109de"
+      }
+    },
+    {
+      "slug": "creatordocs-revisor-chave-materialvariant",
+      "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/MaterialService.yaml#L8-L27",
+      "license": "CC-BY-4.0",
+      "copyright": "Roblox Creator Documentation Contributors",
+      "sourceGitBlobSha1": "7ca8cbb35364685be834d7a846d25111c484bb9a",
+      "sourceSha256": "d289690641bfa5b4bd06985f2dd3a8b9ef533bd45973b09c8b332698a43db9fe",
+      "sourceFragmentSha256": "47a408458b4d3b7562af4e6f9309a87c1084f96cbc962fcbc73bfe0c6718586f",
+      "qualityMarker": "Matriz de resolução de material",
+      "reference": {
+        "path": "content/en-us/reference/engine/classes/MaterialService.yaml",
+        "full": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/MaterialService.yaml",
+        "url": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/MaterialService.yaml#L8-L27",
+        "hub": "https://create.roblox.com/docs/reference/engine/classes/MaterialService",
+        "fragmentSha256": "47a408458b4d3b7562af4e6f9309a87c1084f96cbc962fcbc73bfe0c6718586f",
+        "sourceSha256": "d289690641bfa5b4bd06985f2dd3a8b9ef533bd45973b09c8b332698a43db9fe",
+        "gitBlobSha1": "7ca8cbb35364685be834d7a846d25111c484bb9a"
+      },
+      "references": [
+        {
+          "path": "content/en-us/reference/engine/classes/BasePart.yaml",
+          "full": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/BasePart.yaml",
+          "url": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/BasePart.yaml#L1415-L1425",
+          "hub": "https://create.roblox.com/docs/reference/engine/classes/BasePart",
+          "fragmentSha256": "0a55d04ad0bc68eec18710b3d1479bb72bfbf048f165702a3cc4305e386869d1",
+          "sourceSha256": "db65bde126508eb6291759400824f72836c2070b7609cc44145556d5d1bcc15d",
+          "gitBlobSha1": "bb506c1de4df5cedc6fd641070cefbf236f3c548"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/MaterialVariant.yaml",
+          "full": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/MaterialVariant.yaml",
+          "url": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/MaterialVariant.yaml",
+          "hub": "https://create.roblox.com/docs/reference/engine/classes/MaterialVariant",
+          "fragmentSha256": "c266db2c2517353f91e8f130a450b36eb3373fba4010dddae3be63ce4b98aae8",
+          "sourceSha256": "c266db2c2517353f91e8f130a450b36eb3373fba4010dddae3be63ce4b98aae8",
+          "gitBlobSha1": "db1007819c3240d86090e8594c03d0f3c76f7175"
+        }
+      ],
+      "lexicalDedup": {
+        "legacyAgentFilesChecked": 85,
+        "closest": "alterlab-web3d-render-review",
+        "score": 0.00407
+      },
+      "functionalDedup": {
+        "previous": [
+          "rgblox-revisor-leitura-material-pbr",
+          "rodesigner-roblox-fbx-roundtrip",
+          "fog-roblox-technical-artist"
+        ],
+        "different": "Revisa a chave Material + nome e a política de substituição, não iluminação, maps PBR, geometria exportada ou desempenho gráfico."
+      },
+      "files": {
+        "AGENT.md": "d1f29ebd124430ffc75bdcb80259fdecff9ce4a719c1c81612a3a85169d097a9",
+        "LICENSE.txt": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+        "SOURCE.md": "3bfab40a2c1af91d3ce4e5bde57b1818ec84c778cc9d35daf4618fb3a80f3ade"
+      }
+    },
+    {
+      "slug": "creatordocs-revisor-dobradica-referencial",
+      "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/HingeConstraint.yaml#L8-L43",
+      "license": "CC-BY-4.0",
+      "copyright": "Roblox Creator Documentation Contributors",
+      "sourceGitBlobSha1": "93617c364741391005a6e948ca2594ffa9004cad",
+      "sourceSha256": "1609f94884e9c4468e3cf05911fb215369158ef998725d4057d6c285865a1251",
+      "sourceFragmentSha256": "5477b84794cee2d0bde8ac8cac67a30d87f094e3b297c71572ff32dac442b065",
+      "qualityMarker": "Tabela de referencial da dobradiça",
+      "reference": {
+        "path": "content/en-us/reference/engine/classes/HingeConstraint.yaml",
+        "full": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/HingeConstraint.yaml",
+        "url": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/HingeConstraint.yaml#L8-L43",
+        "hub": "https://create.roblox.com/docs/reference/engine/classes/HingeConstraint",
+        "fragmentSha256": "5477b84794cee2d0bde8ac8cac67a30d87f094e3b297c71572ff32dac442b065",
+        "sourceSha256": "1609f94884e9c4468e3cf05911fb215369158ef998725d4057d6c285865a1251",
+        "gitBlobSha1": "93617c364741391005a6e948ca2594ffa9004cad"
+      },
+      "references": [
+        {
+          "path": "content/en-us/reference/engine/classes/Attachment.yaml",
+          "full": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/Attachment.yaml",
+          "url": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/Attachment.yaml",
+          "hub": "https://create.roblox.com/docs/reference/engine/classes/Attachment",
+          "fragmentSha256": "3b9c7bc4a32bf5344663373c75ac2393c0464c86f4e9acae1b1945ab246eb49b",
+          "sourceSha256": "3b9c7bc4a32bf5344663373c75ac2393c0464c86f4e9acae1b1945ab246eb49b",
+          "gitBlobSha1": "a539b21e89d550b0d839fc094702a944fce4a11f"
+        },
+        {
+          "path": "content/en-us/physics/constraints/hinge.md",
+          "full": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/physics/constraints/hinge.md",
+          "url": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/physics/constraints/hinge.md",
+          "hub": "https://create.roblox.com/docs/physics/constraints/hinge",
+          "fragmentSha256": "cf54838484701600987e02f55bd476f93d471c2e510f5e8b1b097742201d4e42",
+          "sourceSha256": "cf54838484701600987e02f55bd476f93d471c2e510f5e8b1b097742201d4e42",
+          "gitBlobSha1": "d554dea5fb8ff31c03f6d58acea3f006c2ed38a9"
+        }
+      ],
+      "lexicalDedup": {
+        "legacyAgentFilesChecked": 85,
+        "closest": "creatordocs-revisor-tamanho-texto",
+        "score": 0.00406
+      },
+      "functionalDedup": {
+        "previous": [
+          "creatordocs-gaveta-batentes-lineares",
+          "mrcalderon-physics-programmer",
+          "mrcalderon-cenario-transferencia-review"
+        ],
+        "different": "Distingue o referencial rotacional e a correspondência angular de uma dobradiça; diferente de batentes de translação, física de personagem e inspeção de colisão de cenário."
+      },
+      "files": {
+        "AGENT.md": "73e978812a20ed2ee0972ee3543ad758585937d9cbfe759f8a8d7266abf34c61",
+        "LICENSE.txt": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+        "SOURCE.md": "7b38e885f9846bd124be28279b7c348e2e5c7c0c12776d1fef10480847700d7d"
+      }
+    }
+  ]
+}

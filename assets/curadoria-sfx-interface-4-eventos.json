@@ -1,0 +1,343 @@
+{
+  "schemaVersion": 1,
+  "items": [
+    {
+      "key": "stamp",
+      "slug": "ui-confirmar-missao-carimbo",
+      "title": "Confirmar missão · carimbo",
+      "originalTitle": "Quest Accept Stamp Thunk",
+      "author": "PixelArtVFX",
+      "authorUrl": "https://pixelartvfx.com/",
+      "role": "confirmar",
+      "description": "Resposta seca de carimbo para aceitar uma missão ou concluir algo que já foi confirmado.",
+      "production": "síntese DSP de código",
+      "source": "https://pixelartvfx.com/ja/free-assets/sounds/ui/#quest-accept-stamp-thunk",
+      "sourceMedia": "https://pixelartvfx.pages.dev/sfx-vault/gacha-card/quest-accept-stamp-thunk.wav",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "pageSha256": "90f5084508b90305def88e570db9ec6cddbb65260173a24ddb86ca726462f37d",
+      "sourceDuration": 0.31,
+      "bytes": 59618,
+      "sha256": "8de32e8a73fc19dfa565f9e2ca10d6dbf25a400f92fe9f0d8fff9573d9061e8d",
+      "format": "WAV",
+      "path": "/assets/files/sfx-interface-4-eventos/ui-confirmar-missao-carimbo.wav",
+      "medium": "WAV conforme o arquivo distribuído na página.",
+      "diagnostics": {
+        "decodedSeconds": 0.310104,
+        "initialOnsetSeconds": 0.000208,
+        "amplitudeMax": 0.890686,
+        "channelRmsDifferenceDb": 0.012,
+        "loopCertified": false,
+        "formatChecked": true,
+        "channels": 2,
+        "sampleRate": 48000
+      },
+      "sourceSha256": "8de32e8a73fc19dfa565f9e2ca10d6dbf25a400f92fe9f0d8fff9573d9061e8d",
+      "unmodified": true,
+      "adaptation": null,
+      "pcm16kSha256": "9fb95da0a0bfd5e001ca440057752790e64789b39a2bac74b497235da8caf91d",
+      "sourcePcm16kSha256": "9fb95da0a0bfd5e001ca440057752790e64789b39a2bac74b497235da8caf91d",
+      "nearest": [
+        {
+          "slug": "kenney-city-builder-sfx",
+          "sourceName": "sounds/removal-d.ogg",
+          "score": 0.459215,
+          "wave": 0.737641,
+          "envelope": 0.917169,
+          "spectrum": 0.750976,
+          "durationRatio": 0.750124
+        },
+        {
+          "slug": "saturalabs-sfx-passo-pedra",
+          "sourceName": "stone-step-2.wav",
+          "score": 0.425288,
+          "wave": 0.703071,
+          "envelope": 0.669661,
+          "spectrum": 0.703927,
+          "durationRatio": 0.881035
+        },
+        {
+          "slug": "saturalabs-sfx-passo-pedra",
+          "sourceName": "/assets/files/saturalabs-gamejam-audio-cc0/saturalabs-sfx-passo-pedra.wav",
+          "score": 0.411216,
+          "wave": 0.714444,
+          "envelope": 0.668076,
+          "spectrum": 0.880108,
+          "durationRatio": 0.750622
+        },
+        {
+          "slug": "kenney-city-builder-sfx",
+          "sourceName": "sounds/removal-c.ogg",
+          "score": 0.409091,
+          "wave": 0.604812,
+          "envelope": 0.929554,
+          "spectrum": 0.703828,
+          "durationRatio": 0.836237
+        },
+        {
+          "slug": "kenney-city-builder-sfx",
+          "sourceName": "sounds/removal-a.ogg",
+          "score": 0.398112,
+          "wave": 0.512065,
+          "envelope": 0.931489,
+          "spectrum": 0.712404,
+          "durationRatio": 0.954394
+        }
+      ]
+    },
+    {
+      "key": "denied",
+      "slug": "ui-erro-negado-duplo",
+      "title": "Ação indisponível · dois pulsos",
+      "originalTitle": "Ui Denied Double Muted",
+      "author": "PixelArtVFX",
+      "authorUrl": "https://pixelartvfx.com/",
+      "role": "erro",
+      "description": "Dois pulsos abafados para ação indisponível. Mostre o motivo em texto e não repita em toda tentativa.",
+      "production": "síntese DSP de código",
+      "source": "https://pixelartvfx.com/ja/free-assets/sounds/ui/#ui-denied-double-muted",
+      "sourceMedia": "https://pixelartvfx.pages.dev/sfx-vault/gacha-card/ui-denied-double-muted.wav",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "pageSha256": "90f5084508b90305def88e570db9ec6cddbb65260173a24ddb86ca726462f37d",
+      "sourceDuration": 0.472,
+      "bytes": 90610,
+      "sha256": "478248d3f816f37e20b1e894fe5b525dfe97cd70494b5bef702cdbfae7ca5aa7",
+      "format": "WAV",
+      "path": "/assets/files/sfx-interface-4-eventos/ui-erro-negado-duplo.wav",
+      "medium": "WAV conforme o arquivo distribuído na página.",
+      "diagnostics": {
+        "decodedSeconds": 0.471521,
+        "initialOnsetSeconds": 0.0015,
+        "amplitudeMax": 0.890686,
+        "channelRmsDifferenceDb": 0.2,
+        "loopCertified": false,
+        "formatChecked": true,
+        "channels": 2,
+        "sampleRate": 48000
+      },
+      "sourceSha256": "478248d3f816f37e20b1e894fe5b525dfe97cd70494b5bef702cdbfae7ca5aa7",
+      "unmodified": true,
+      "adaptation": null,
+      "pcm16kSha256": "69c62c16a23a1c6ecccfcbed261d206532e2fc89e57113919d3019df7f3aeafa",
+      "sourcePcm16kSha256": "69c62c16a23a1c6ecccfcbed261d206532e2fc89e57113919d3019df7f3aeafa",
+      "nearest": [
+        {
+          "slug": "oculus-sfx-madeira-caindo",
+          "sourceName": "WOODImpt_LargeWoodDrop_OS_01.ogg",
+          "score": 0.389615,
+          "wave": 0.577599,
+          "envelope": 0.697932,
+          "spectrum": 0.927443,
+          "durationRatio": 0.838416
+        },
+        {
+          "slug": "kenney-racing-sfx",
+          "sourceName": "audio/impact.ogg",
+          "score": 0.294368,
+          "wave": 0.486885,
+          "envelope": 0.810285,
+          "spectrum": 0.878176,
+          "durationRatio": 0.716728
+        },
+        {
+          "slug": "oculus-sfx-passos-neve",
+          "sourceName": "FEETHmn_ShoeSnowWalk_OS_01.ogg",
+          "score": 0.269936,
+          "wave": 0.36963,
+          "envelope": 0.645647,
+          "spectrum": 0.872325,
+          "durationRatio": 0.9731
+        },
+        {
+          "slug": "kenney-fps-sfx",
+          "sourceName": "sounds/enemy_attack.ogg",
+          "score": 0.251066,
+          "wave": 0.425699,
+          "envelope": 0.725365,
+          "spectrum": 0.711859,
+          "durationRatio": 0.820747
+        },
+        {
+          "slug": "warsong-foley-impacto-crocante",
+          "sourceName": "warsong-foley-impacto-crocante-03.wav",
+          "score": 0.247341,
+          "wave": 0.455135,
+          "envelope": 0.692174,
+          "spectrum": 0.7636,
+          "durationRatio": 0.747506
+        }
+      ]
+    },
+    {
+      "key": "focus",
+      "slug": "ui-foco-menu-metalico",
+      "title": "Mudança de foco · toque metálico",
+      "originalTitle": "Menu Select Tick",
+      "author": "el_boss",
+      "authorUrl": "https://freesound.org/people/el_boss/",
+      "role": "foco",
+      "description": "Toque metálico curto para mudança efetiva no foco de navegação, não para ativação do controle.",
+      "production": "amostragem de som informada pelo autor",
+      "source": "https://freesound.org/people/el_boss/sounds/628638/",
+      "sourceMedia": "https://cdn.freesound.org/previews/628/628638_9129912-hq.mp3",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "pageSha256": "e627679b7c5ab22505cf341e7f036cc465e20116638e6d0573ed57c143b3c24c",
+      "sourceDuration": 0.153,
+      "bytes": 11804,
+      "sha256": "8e4f01ef3a50c07bd9de7f14b0561cebdeb576ac436b93642fe52c854b90822b",
+      "format": "WAV",
+      "path": "/assets/files/sfx-interface-4-eventos/ui-foco-menu-metalico.wav",
+      "medium": "WAV mono adaptado do MP3 HQ público integral; foram retirados 20 ms iniciais abaixo do início medido. Não foi usado o WAV master.",
+      "diagnostics": {
+        "decodedSeconds": 0.132948,
+        "initialOnsetSeconds": 0.017483,
+        "amplitudeMax": 0.217041,
+        "channelRmsDifferenceDb": 0,
+        "loopCertified": false,
+        "formatChecked": true,
+        "channels": 1,
+        "sampleRate": 44100
+      },
+      "unmodified": false,
+      "sourceSha256": "c2150f06e53ca1ec541e66282907a3b6594258fed07f2cae3ba6906fc31d2081",
+      "sourceDiagnostics": {
+        "decodedSeconds": 0.152948,
+        "initialOnsetSeconds": 0.037302,
+        "amplitudeMax": 0.463328,
+        "channelRmsDifferenceDb": 4.485,
+        "loopCertified": false,
+        "formatChecked": true,
+        "channels": 2,
+        "sampleRate": 44100
+      },
+      "adaptation": {
+        "initialTrimMilliseconds": 20,
+        "mode": "média aritmética de L/R para centralizar a UI",
+        "waveformComparisonMaxError": 1.526e-05,
+        "gainChanged": false
+      },
+      "pcm16kSha256": "5144c6cb69fda12b5f517580b44dfc7e1de0c16de5e6bb27baf12fd7a24d454d",
+      "sourcePcm16kSha256": "1646ed229705a695bbd22d855d7dc788c857379f4b1605024eee0c169c15042d",
+      "nearest": [
+        {
+          "slug": "warsong-foley-movimento-rapido",
+          "sourceName": "warsong-foley-movimento-rapido-02.wav",
+          "score": 0.181619,
+          "wave": 0.295897,
+          "envelope": 0.792805,
+          "spectrum": 0.523504,
+          "durationRatio": 0.952747
+        },
+        {
+          "slug": "wyzowl-sfx-props-book-close",
+          "sourceName": "/assets/files/wyzowl-sfx-cc0/wyzowl-sfx-props-book-close.ogg",
+          "score": 0.169179,
+          "wave": 0.38303,
+          "envelope": 0.802143,
+          "spectrum": 0.609038,
+          "durationRatio": 0.631924
+        },
+        {
+          "slug": "warsong-foley-movimento-rapido",
+          "sourceName": "warsong-foley-movimento-rapido-01.wav",
+          "score": 0.162189,
+          "wave": 0.31755,
+          "envelope": 0.658994,
+          "spectrum": 0.487356,
+          "durationRatio": 0.901247
+        }
+      ]
+    },
+    {
+      "key": "switch",
+      "slug": "ui-alternancia-pedal-mecanica",
+      "title": "Alternar ajuste · pedal mecânico",
+      "originalTitle": "Toggle Switch",
+      "author": "pillwave",
+      "authorUrl": "https://freesound.org/people/pillwave/",
+      "role": "alternância",
+      "description": "Uma tomada de pedal para uma mudança de estado em um ajuste. A tomada não distingue ligado de desligado; use o rótulo do controle para isso.",
+      "production": "gravação de interruptor de pedal de guitarra",
+      "source": "https://freesound.org/people/pillwave/sounds/423957/",
+      "sourceMedia": "https://cdn.freesound.org/previews/423/423957_6164481-hq.mp3",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "pageSha256": "b8fe5613f98b3d948845241a47f9a11020f9bc5a9f04c200cb788045d0f3c97c",
+      "sourceDuration": 0.354,
+      "bytes": 25136,
+      "sha256": "b4156f52eebb2fa0664f06616b34c05394220ac47894a626a6aee4bbffff3b71",
+      "format": "WAV",
+      "path": "/assets/files/sfx-interface-4-eventos/ui-alternancia-pedal-mecanica.wav",
+      "medium": "WAV mono adaptado do MP3 HQ público integral; foram retirados 70 ms iniciais abaixo do início medido. Não foi usado o WAV master.",
+      "diagnostics": {
+        "decodedSeconds": 0.284104,
+        "initialOnsetSeconds": 0.015873,
+        "amplitudeMax": 0.627747,
+        "channelRmsDifferenceDb": 0,
+        "loopCertified": false,
+        "formatChecked": true,
+        "channels": 1,
+        "sampleRate": 44100
+      },
+      "unmodified": false,
+      "sourceSha256": "2c9123f3b3a83bbf18b8f098ae294c050a3ad600d39d37fa0f322082da58c002",
+      "sourceDiagnostics": {
+        "decodedSeconds": 0.354104,
+        "initialOnsetSeconds": 0.085873,
+        "amplitudeMax": 0.628415,
+        "channelRmsDifferenceDb": 0.004,
+        "loopCertified": false,
+        "formatChecked": true,
+        "channels": 2,
+        "sampleRate": 44100
+      },
+      "adaptation": {
+        "initialTrimMilliseconds": 70,
+        "mode": "média aritmética de L/R para centralizar a UI",
+        "waveformComparisonMaxError": 1.526e-05,
+        "gainChanged": false
+      },
+      "pcm16kSha256": "5a4eb8a10c253f4a8271921a2a1e0435077bb0ec14d5a0a10b537174fc24465e",
+      "sourcePcm16kSha256": "814a1b605ab7cd6efe96c53f11e44c8eb54b9febdb37c33d9896a535013587e4",
+      "nearest": [
+        {
+          "slug": "oculus-sfx-botao-mecanico",
+          "sourceName": "MECHSwtch_SwitchSmallOff_OS_01.ogg",
+          "score": 0.084651,
+          "wave": 0.285883,
+          "envelope": 0.443282,
+          "spectrum": 0.411095,
+          "durationRatio": 0.693633
+        },
+        {
+          "slug": "warsong-foley-criatura-gorgolejo",
+          "sourceName": "warsong-foley-criatura-gorgolejo-04.wav",
+          "score": 0.078356,
+          "wave": 0.172331,
+          "envelope": 0.477824,
+          "spectrum": 0.743354,
+          "durationRatio": 0.762916
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "baseline": "1e8061d285ffc98f8c0b02f554d73ea4a4070c07",
+    "sfxCatalogRows": 282,
+    "historyTitlesDecoded": 211,
+    "historyFilesDecoded": 269,
+    "otherUXAudioDecoded": 3,
+    "queuedFilesDecoded": 0,
+    "nearestScoreThreshold": 0.87,
+    "method": "Fonte e evento; hash do arquivo e do PCM de três formatos por decodificação mono 16 kHz; filtragem por duração ativa, envelope RMS e espectro com alinhamento temporal em vizinhos e reamostragens ±15%. As obras sem mídia recuperada não têm comparação acústica. Não prova ausência de qualquer remix."
+  },
+  "doomNote": "Feedback de interface Roblox - Quatro eventos sonoros.md",
+  "roblox": {
+    "published": false,
+    "testedInStudio": false,
+    "noAutoplay": true,
+    "noCombat": true
+  }
+}

@@ -1,0 +1,405 @@
+[
+  {
+    "slug": "kaykit-movimento-cortar-madeira",
+    "category": "animations",
+    "author": "Kay Lousberg",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "licenseFile": "KayKit_Character_Animations_1.1/License.txt",
+    "licenseSha256": "373b159044d1a886ed15f57ca5a7673ba14e2623c460283452705f2056912ed9",
+    "sourceUrl": "https://kaylousberg.itch.io/kaykit-character-animations",
+    "sourceMirrorUrl": "https://github.com/MightyBubble/Ludots-Assets/blob/fab331eff1cb9c552c60399ea10186ef675cd460/animations/KayKit-Character-Animations-Free-1.1.zip",
+    "archiveSha256": "65882f31f905ad2e953819648a59287cdeab8f623908d5ef701971d3758be20f",
+    "sourceMember": "KayKit_Character_Animations_1.1/Animations/gltf/Rig_Medium/Rig_Medium_Tools.glb",
+    "sourceSha256": "e3b62dc122c5073373376a846e354137add2088ddcce8731c389fc5c20734aad",
+    "rig": "Rig_Medium",
+    "jointCount": 23,
+    "sourceHashComparison": "exact input/output accessor bytes on named joints",
+    "clips": [
+      {
+        "name": "Chopping",
+        "motionHash": "0bdb75d315d0837c8d408b72505a9c439b083a30d1a398d25846b7d236abca17",
+        "seconds": 1.33333
+      }
+    ],
+    "file": "/assets/files/kaykit-movimentos-cc0/kaykit-movimento-cortar-madeira.glb",
+    "bytes": 427532,
+    "sha256": "8ed7c2839964dd3d0c6005014a537f3f2a64d44f24465451cd4938990ebc5b90"
+  },
+  {
+    "slug": "kaykit-movimento-cavar",
+    "category": "animations",
+    "author": "Kay Lousberg",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "licenseFile": "KayKit_Character_Animations_1.1/License.txt",
+    "licenseSha256": "373b159044d1a886ed15f57ca5a7673ba14e2623c460283452705f2056912ed9",
+    "sourceUrl": "https://kaylousberg.itch.io/kaykit-character-animations",
+    "sourceMirrorUrl": "https://github.com/MightyBubble/Ludots-Assets/blob/fab331eff1cb9c552c60399ea10186ef675cd460/animations/KayKit-Character-Animations-Free-1.1.zip",
+    "archiveSha256": "65882f31f905ad2e953819648a59287cdeab8f623908d5ef701971d3758be20f",
+    "sourceMember": "KayKit_Character_Animations_1.1/Animations/gltf/Rig_Medium/Rig_Medium_Tools.glb",
+    "sourceSha256": "e3b62dc122c5073373376a846e354137add2088ddcce8731c389fc5c20734aad",
+    "rig": "Rig_Medium",
+    "jointCount": 23,
+    "sourceHashComparison": "exact input/output accessor bytes on named joints",
+    "clips": [
+      {
+        "name": "Digging",
+        "motionHash": "5c55e568c950a17d19299ecb8d3ce07b2e67aaede62c943b7409c37b652a6fc6",
+        "seconds": 1.4
+      }
+    ],
+    "file": "/assets/files/kaykit-movimentos-cc0/kaykit-movimento-cavar.glb",
+    "bytes": 427400,
+    "sha256": "4b0d54b16c2dd539c02ad587cef62b6136839f88fedc4ad38ad1e0de8478e9d6"
+  },
+  {
+    "slug": "kaykit-movimento-pescar",
+    "category": "animations",
+    "author": "Kay Lousberg",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "licenseFile": "KayKit_Character_Animations_1.1/License.txt",
+    "licenseSha256": "373b159044d1a886ed15f57ca5a7673ba14e2623c460283452705f2056912ed9",
+    "sourceUrl": "https://kaylousberg.itch.io/kaykit-character-animations",
+    "sourceMirrorUrl": "https://github.com/MightyBubble/Ludots-Assets/blob/fab331eff1cb9c552c60399ea10186ef675cd460/animations/KayKit-Character-Animations-Free-1.1.zip",
+    "archiveSha256": "65882f31f905ad2e953819648a59287cdeab8f623908d5ef701971d3758be20f",
+    "sourceMember": "KayKit_Character_Animations_1.1/Animations/gltf/Rig_Medium/Rig_Medium_Tools.glb",
+    "sourceSha256": "e3b62dc122c5073373376a846e354137add2088ddcce8731c389fc5c20734aad",
+    "rig": "Rig_Medium",
+    "jointCount": 23,
+    "sourceHashComparison": "exact input/output accessor bytes on named joints",
+    "clips": [
+      {
+        "name": "Fishing_Cast",
+        "motionHash": "1439c8ba80176f9b8e1a332d83f24eef49b18f0cb1b955955ed104aabbf6a729",
+        "seconds": 1.93333
+      },
+      {
+        "name": "Fishing_Idle",
+        "motionHash": "b512eea122d4f636fd1a3e6e91648c7d670c0362177a26ff3ad4846b9c22a482",
+        "seconds": 2.33333
+      },
+      {
+        "name": "Fishing_Reeling",
+        "motionHash": "637c2bc56b2a5ab204f9a3a2f92e9210badde1889b7513f7100baf934fb0b4b9",
+        "seconds": 1.6
+      },
+      {
+        "name": "Fishing_Catch",
+        "motionHash": "47373d0e3c198bf3b9c7a3cdd33d947d4693e41b1c65a90ae1f0522dce777f6d",
+        "seconds": 3.23333
+      }
+    ],
+    "file": "/assets/files/kaykit-movimentos-cc0/kaykit-movimento-pescar.glb",
+    "bytes": 549668,
+    "sha256": "38a818b1f7d2008233e451d2d57ce8aa293fcc1131ce746954bcb533f9e9f8cc"
+  },
+  {
+    "slug": "kaykit-movimento-martelar",
+    "category": "animations",
+    "author": "Kay Lousberg",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "licenseFile": "KayKit_Character_Animations_1.1/License.txt",
+    "licenseSha256": "373b159044d1a886ed15f57ca5a7673ba14e2623c460283452705f2056912ed9",
+    "sourceUrl": "https://kaylousberg.itch.io/kaykit-character-animations",
+    "sourceMirrorUrl": "https://github.com/MightyBubble/Ludots-Assets/blob/fab331eff1cb9c552c60399ea10186ef675cd460/animations/KayKit-Character-Animations-Free-1.1.zip",
+    "archiveSha256": "65882f31f905ad2e953819648a59287cdeab8f623908d5ef701971d3758be20f",
+    "sourceMember": "KayKit_Character_Animations_1.1/Animations/gltf/Rig_Medium/Rig_Medium_Tools.glb",
+    "sourceSha256": "e3b62dc122c5073373376a846e354137add2088ddcce8731c389fc5c20734aad",
+    "rig": "Rig_Medium",
+    "jointCount": 23,
+    "sourceHashComparison": "exact input/output accessor bytes on named joints",
+    "clips": [
+      {
+        "name": "Hammering",
+        "motionHash": "cc1fa1d264ee8487d86ef73574354a7ff433d07185b353c73333ac23d7ee7de5",
+        "seconds": 2.66667
+      }
+    ],
+    "file": "/assets/files/kaykit-movimentos-cc0/kaykit-movimento-martelar.glb",
+    "bytes": 426888,
+    "sha256": "7787a152360646f5b294a7338167dbbff62a89d583867726a75f43d796b568e2"
+  },
+  {
+    "slug": "kaykit-movimento-minerar",
+    "category": "animations",
+    "author": "Kay Lousberg",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "licenseFile": "KayKit_Character_Animations_1.1/License.txt",
+    "licenseSha256": "373b159044d1a886ed15f57ca5a7673ba14e2623c460283452705f2056912ed9",
+    "sourceUrl": "https://kaylousberg.itch.io/kaykit-character-animations",
+    "sourceMirrorUrl": "https://github.com/MightyBubble/Ludots-Assets/blob/fab331eff1cb9c552c60399ea10186ef675cd460/animations/KayKit-Character-Animations-Free-1.1.zip",
+    "archiveSha256": "65882f31f905ad2e953819648a59287cdeab8f623908d5ef701971d3758be20f",
+    "sourceMember": "KayKit_Character_Animations_1.1/Animations/gltf/Rig_Medium/Rig_Medium_Tools.glb",
+    "sourceSha256": "e3b62dc122c5073373376a846e354137add2088ddcce8731c389fc5c20734aad",
+    "rig": "Rig_Medium",
+    "jointCount": 23,
+    "sourceHashComparison": "exact input/output accessor bytes on named joints",
+    "clips": [
+      {
+        "name": "Pickaxing",
+        "motionHash": "af0e7d5c2d9b3812c59ddb2260cdd6f67662238aec8d232265fe8904dd35e349",
+        "seconds": 3.73333
+      }
+    ],
+    "file": "/assets/files/kaykit-movimentos-cc0/kaykit-movimento-minerar.glb",
+    "bytes": 444092,
+    "sha256": "f6b1a18be729729dea7c14485de30568ae8a5d142bbb1e67b691cb4a2543ade4"
+  },
+  {
+    "slug": "kaykit-movimento-serrar",
+    "category": "animations",
+    "author": "Kay Lousberg",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "licenseFile": "KayKit_Character_Animations_1.1/License.txt",
+    "licenseSha256": "373b159044d1a886ed15f57ca5a7673ba14e2623c460283452705f2056912ed9",
+    "sourceUrl": "https://kaylousberg.itch.io/kaykit-character-animations",
+    "sourceMirrorUrl": "https://github.com/MightyBubble/Ludots-Assets/blob/fab331eff1cb9c552c60399ea10186ef675cd460/animations/KayKit-Character-Animations-Free-1.1.zip",
+    "archiveSha256": "65882f31f905ad2e953819648a59287cdeab8f623908d5ef701971d3758be20f",
+    "sourceMember": "KayKit_Character_Animations_1.1/Animations/gltf/Rig_Medium/Rig_Medium_Tools.glb",
+    "sourceSha256": "e3b62dc122c5073373376a846e354137add2088ddcce8731c389fc5c20734aad",
+    "rig": "Rig_Medium",
+    "jointCount": 23,
+    "sourceHashComparison": "exact input/output accessor bytes on named joints",
+    "clips": [
+      {
+        "name": "Sawing",
+        "motionHash": "cecfbde821c74cd394e515967e669d4feab68085e520dc50b95862783cafccee",
+        "seconds": 0.66667
+      }
+    ],
+    "file": "/assets/files/kaykit-movimentos-cc0/kaykit-movimento-serrar.glb",
+    "bytes": 420740,
+    "sha256": "96079c60d58da2498e63d23d134038621c8b3a61d3f24cdced905bcc54ec59aa"
+  },
+  {
+    "slug": "kaykit-movimento-flexoes",
+    "category": "animations",
+    "author": "Kay Lousberg",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "licenseFile": "KayKit_Character_Animations_1.1/License.txt",
+    "licenseSha256": "373b159044d1a886ed15f57ca5a7673ba14e2623c460283452705f2056912ed9",
+    "sourceUrl": "https://kaylousberg.itch.io/kaykit-character-animations",
+    "sourceMirrorUrl": "https://github.com/MightyBubble/Ludots-Assets/blob/fab331eff1cb9c552c60399ea10186ef675cd460/animations/KayKit-Character-Animations-Free-1.1.zip",
+    "archiveSha256": "65882f31f905ad2e953819648a59287cdeab8f623908d5ef701971d3758be20f",
+    "sourceMember": "KayKit_Character_Animations_1.1/Animations/gltf/Rig_Medium/Rig_Medium_Simulation.glb",
+    "sourceSha256": "ab6ffeed40c8281dd0ce0506534eadf7385151f1c266643a10fa2a0f0a7ba3b1",
+    "rig": "Rig_Medium",
+    "jointCount": 23,
+    "sourceHashComparison": "exact input/output accessor bytes on named joints",
+    "clips": [
+      {
+        "name": "Push_Ups",
+        "motionHash": "4b173e05e311d3947b788e83405a7d74a84e9686d7032344c602af6cdab56335",
+        "seconds": 1.03333
+      }
+    ],
+    "file": "/assets/files/kaykit-movimentos-cc0/kaykit-movimento-flexoes.glb",
+    "bytes": 428596,
+    "sha256": "19dc0a511ba598192ebb6778975ab60eefc3a765bd8f3849d8f1bcd7064e373f"
+  },
+  {
+    "slug": "kaykit-movimento-abdominais",
+    "category": "animations",
+    "author": "Kay Lousberg",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "licenseFile": "KayKit_Character_Animations_1.1/License.txt",
+    "licenseSha256": "373b159044d1a886ed15f57ca5a7673ba14e2623c460283452705f2056912ed9",
+    "sourceUrl": "https://kaylousberg.itch.io/kaykit-character-animations",
+    "sourceMirrorUrl": "https://github.com/MightyBubble/Ludots-Assets/blob/fab331eff1cb9c552c60399ea10186ef675cd460/animations/KayKit-Character-Animations-Free-1.1.zip",
+    "archiveSha256": "65882f31f905ad2e953819648a59287cdeab8f623908d5ef701971d3758be20f",
+    "sourceMember": "KayKit_Character_Animations_1.1/Animations/gltf/Rig_Medium/Rig_Medium_Simulation.glb",
+    "sourceSha256": "ab6ffeed40c8281dd0ce0506534eadf7385151f1c266643a10fa2a0f0a7ba3b1",
+    "rig": "Rig_Medium",
+    "jointCount": 23,
+    "sourceHashComparison": "exact input/output accessor bytes on named joints",
+    "clips": [
+      {
+        "name": "Sit_Ups",
+        "motionHash": "41dffe69198a31941bdfa1e08bdcf8eb11a7081f2bbd0f94e763c95365115898",
+        "seconds": 1.73333
+      }
+    ],
+    "file": "/assets/files/kaykit-movimentos-cc0/kaykit-movimento-abdominais.glb",
+    "bytes": 433672,
+    "sha256": "592f72cce9bc449d6024dc370750a079eaadaa9cd48125bc265eadc5420066e9"
+  },
+  {
+    "slug": "kaykit-movimento-sentar-chao",
+    "category": "animations",
+    "author": "Kay Lousberg",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "licenseFile": "KayKit_Character_Animations_1.1/License.txt",
+    "licenseSha256": "373b159044d1a886ed15f57ca5a7673ba14e2623c460283452705f2056912ed9",
+    "sourceUrl": "https://kaylousberg.itch.io/kaykit-character-animations",
+    "sourceMirrorUrl": "https://github.com/MightyBubble/Ludots-Assets/blob/fab331eff1cb9c552c60399ea10186ef675cd460/animations/KayKit-Character-Animations-Free-1.1.zip",
+    "archiveSha256": "65882f31f905ad2e953819648a59287cdeab8f623908d5ef701971d3758be20f",
+    "sourceMember": "KayKit_Character_Animations_1.1/Animations/gltf/Rig_Medium/Rig_Medium_Simulation.glb",
+    "sourceSha256": "ab6ffeed40c8281dd0ce0506534eadf7385151f1c266643a10fa2a0f0a7ba3b1",
+    "rig": "Rig_Medium",
+    "jointCount": 23,
+    "sourceHashComparison": "exact input/output accessor bytes on named joints",
+    "clips": [
+      {
+        "name": "Sit_Floor_Down",
+        "motionHash": "382588f2010d4419f620cbb93379549c69817e9acef6f4bf705665523bb1812d",
+        "seconds": 1.0
+      },
+      {
+        "name": "Sit_Floor_Idle",
+        "motionHash": "75517f66e5808c3af22984a0ae3e88aabdb7a1b416bec3b10c069e8bd924dfc7",
+        "seconds": 4.0
+      },
+      {
+        "name": "Sit_Floor_StandUp",
+        "motionHash": "6f1b69f345ce5993eff52b185bf4e982f1b04b6775d5945e3e8e226346774ae8",
+        "seconds": 1.13333
+      }
+    ],
+    "file": "/assets/files/kaykit-movimentos-cc0/kaykit-movimento-sentar-chao.glb",
+    "bytes": 499536,
+    "sha256": "af18c3aeea3190148d3b15b168bfc8886d18e0c1758099cda4980d0b7b067b92"
+  },
+  {
+    "slug": "kaykit-movimento-andar-furtivo",
+    "category": "animations",
+    "author": "Kay Lousberg",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "licenseFile": "KayKit_Character_Animations_1.1/License.txt",
+    "licenseSha256": "373b159044d1a886ed15f57ca5a7673ba14e2623c460283452705f2056912ed9",
+    "sourceUrl": "https://kaylousberg.itch.io/kaykit-character-animations",
+    "sourceMirrorUrl": "https://github.com/MightyBubble/Ludots-Assets/blob/fab331eff1cb9c552c60399ea10186ef675cd460/animations/KayKit-Character-Animations-Free-1.1.zip",
+    "archiveSha256": "65882f31f905ad2e953819648a59287cdeab8f623908d5ef701971d3758be20f",
+    "sourceMember": "KayKit_Character_Animations_1.1/Animations/gltf/Rig_Medium/Rig_Medium_MovementAdvanced.glb",
+    "sourceSha256": "8b2317cf81e3f24149e4b791c27e1932bebd46cd378ed962e7d27d642fad8c56",
+    "rig": "Rig_Medium",
+    "jointCount": 23,
+    "sourceHashComparison": "exact input/output accessor bytes on named joints",
+    "clips": [
+      {
+        "name": "Sneaking",
+        "motionHash": "d3af949b242dc9c8fd8ecbbf61941d228e8c09e7c129aabc65382ffba81d7f84",
+        "seconds": 2.13333
+      }
+    ],
+    "file": "/assets/files/kaykit-movimentos-cc0/kaykit-movimento-andar-furtivo.glb",
+    "bytes": 439152,
+    "sha256": "c94b9bede78b861f2fb3f9adfa85e6a3ee439a1df19dbb35e8cd74a99d2277b7"
+  },
+  {
+    "slug": "kaykit-movimento-esquiva-recuo",
+    "category": "animations",
+    "author": "Kay Lousberg",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "licenseFile": "KayKit_Character_Animations_1.1/License.txt",
+    "licenseSha256": "373b159044d1a886ed15f57ca5a7673ba14e2623c460283452705f2056912ed9",
+    "sourceUrl": "https://kaylousberg.itch.io/kaykit-character-animations",
+    "sourceMirrorUrl": "https://github.com/MightyBubble/Ludots-Assets/blob/fab331eff1cb9c552c60399ea10186ef675cd460/animations/KayKit-Character-Animations-Free-1.1.zip",
+    "archiveSha256": "65882f31f905ad2e953819648a59287cdeab8f623908d5ef701971d3758be20f",
+    "sourceMember": "KayKit_Character_Animations_1.1/Animations/gltf/Rig_Medium/Rig_Medium_MovementAdvanced.glb",
+    "sourceSha256": "8b2317cf81e3f24149e4b791c27e1932bebd46cd378ed962e7d27d642fad8c56",
+    "rig": "Rig_Medium",
+    "jointCount": 23,
+    "sourceHashComparison": "exact input/output accessor bytes on named joints",
+    "clips": [
+      {
+        "name": "Dodge_Backward",
+        "motionHash": "ffb498f69eef2db917404d765bc849ccee0235c64aa67f3292e9420066051c53",
+        "seconds": 0.4
+      }
+    ],
+    "file": "/assets/files/kaykit-movimentos-cc0/kaykit-movimento-esquiva-recuo.glb",
+    "bytes": 423020,
+    "sha256": "474631cd87a52712e47441bbef1036c1e2753298cc922e83ec6821d37cb2f29a"
+  },
+  {
+    "slug": "kaykit-movimento-despertar-esqueleto",
+    "category": "animations",
+    "author": "Kay Lousberg",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "licenseFile": "KayKit_Character_Animations_1.1/License.txt",
+    "licenseSha256": "373b159044d1a886ed15f57ca5a7673ba14e2623c460283452705f2056912ed9",
+    "sourceUrl": "https://kaylousberg.itch.io/kaykit-character-animations",
+    "sourceMirrorUrl": "https://github.com/MightyBubble/Ludots-Assets/blob/fab331eff1cb9c552c60399ea10186ef675cd460/animations/KayKit-Character-Animations-Free-1.1.zip",
+    "archiveSha256": "65882f31f905ad2e953819648a59287cdeab8f623908d5ef701971d3758be20f",
+    "sourceMember": "KayKit_Character_Animations_1.1/Animations/gltf/Rig_Medium/Rig_Medium_Special.glb",
+    "sourceSha256": "74047dd2178fbed388656051664158e921b7bfc613abb119860aeb7b646bd640",
+    "rig": "Rig_Medium",
+    "jointCount": 23,
+    "sourceHashComparison": "exact input/output accessor bytes on named joints",
+    "clips": [
+      {
+        "name": "Skeletons_Awaken_Standing",
+        "motionHash": "60e69e928b15eead7c8a59163627f56753342ad11ed3165f5089fcf0f5067d0c",
+        "seconds": 1.0
+      }
+    ],
+    "file": "/assets/files/kaykit-movimentos-cc0/kaykit-movimento-despertar-esqueleto.glb",
+    "bytes": 427404,
+    "sha256": "42c8a580263db22a2353e748040f48575845c1726f25d7945779f21bcdf6af9f"
+  },
+  {
+    "slug": "kaykit-movimento-provocacao-esqueleto",
+    "category": "animations",
+    "author": "Kay Lousberg",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "licenseFile": "KayKit_Character_Animations_1.1/License.txt",
+    "licenseSha256": "373b159044d1a886ed15f57ca5a7673ba14e2623c460283452705f2056912ed9",
+    "sourceUrl": "https://kaylousberg.itch.io/kaykit-character-animations",
+    "sourceMirrorUrl": "https://github.com/MightyBubble/Ludots-Assets/blob/fab331eff1cb9c552c60399ea10186ef675cd460/animations/KayKit-Character-Animations-Free-1.1.zip",
+    "archiveSha256": "65882f31f905ad2e953819648a59287cdeab8f623908d5ef701971d3758be20f",
+    "sourceMember": "KayKit_Character_Animations_1.1/Animations/gltf/Rig_Medium/Rig_Medium_Special.glb",
+    "sourceSha256": "74047dd2178fbed388656051664158e921b7bfc613abb119860aeb7b646bd640",
+    "rig": "Rig_Medium",
+    "jointCount": 23,
+    "sourceHashComparison": "exact input/output accessor bytes on named joints",
+    "clips": [
+      {
+        "name": "Skeletons_Taunt",
+        "motionHash": "46f7f2f16badbfc543690bb966d00998264420ce450eb3de4e35ab6f26b456ad",
+        "seconds": 1.03333
+      }
+    ],
+    "file": "/assets/files/kaykit-movimentos-cc0/kaykit-movimento-provocacao-esqueleto.glb",
+    "bytes": 429932,
+    "sha256": "6b6c54ca78c2e2ddb69772c377e99d58cd19812a35ac3be31f35ae3d0a89697f"
+  },
+  {
+    "slug": "kaykit-movimento-entrada-no-ar",
+    "category": "animations",
+    "author": "Kay Lousberg",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "licenseFile": "KayKit_Character_Animations_1.1/License.txt",
+    "licenseSha256": "373b159044d1a886ed15f57ca5a7673ba14e2623c460283452705f2056912ed9",
+    "sourceUrl": "https://kaylousberg.itch.io/kaykit-character-animations",
+    "sourceMirrorUrl": "https://github.com/MightyBubble/Ludots-Assets/blob/fab331eff1cb9c552c60399ea10186ef675cd460/animations/KayKit-Character-Animations-Free-1.1.zip",
+    "archiveSha256": "65882f31f905ad2e953819648a59287cdeab8f623908d5ef701971d3758be20f",
+    "sourceMember": "KayKit_Character_Animations_1.1/Animations/gltf/Rig_Medium/Rig_Medium_General.glb",
+    "sourceSha256": "5f725c0f745f36078c7238968cd5c04843cbc6260689eb6e7f5e2bbd7ffdd7ad",
+    "rig": "Rig_Medium",
+    "jointCount": 23,
+    "sourceHashComparison": "exact input/output accessor bytes on named joints",
+    "clips": [
+      {
+        "name": "Spawn_Air",
+        "motionHash": "4fdb886255be7732890da1a00c311c0f03396c3a46ed9af1099db3dab87cfecd",
+        "seconds": 1.3
+      }
+    ],
+    "file": "/assets/files/kaykit-movimentos-cc0/kaykit-movimento-entrada-no-ar.glb",
+    "bytes": 446876,
+    "sha256": "d32006d96a0c9504b3d1434bfb8890185d59c2473d8cb8a5ae225da6c26d123e"
+  }
+]

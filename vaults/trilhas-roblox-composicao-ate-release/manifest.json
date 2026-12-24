@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 1,
+  "title": "Trilhas Roblox: da composição à publicação",
+  "notes": [
+    {
+      "path": "00 Start Here/Home.md",
+      "author": "Roforge",
+      "sources": [
+        {
+          "path": "docs/src/notes_and_patterns.md",
+          "commit": "edaec6f0b551480a82e2b622d46fa2957d578537",
+          "source": "https://github.com/YuriSizov/boscaceoil-blue/blob/edaec6f0b551480a82e2b622d46fa2957d578537/docs/src/notes_and_patterns.md",
+          "official": "https://humnom.net/apps/boscaceoil/docs/notes_and_patterns.html",
+          "sha256": "1a7c9149519f912b4820ad6b3b61793c2e063ad80a4720dd5e38a2d9da6c18c7"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/AudioFader.yaml",
+          "commit": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "source": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/AudioFader.yaml",
+          "official": "https://create.roblox.com/docs/reference/engine/classes/AudioFader",
+          "sha256": "82253395a1cef5d799fb926e4bfa606f7ff2bdc463698f27da137682a2491551"
+        }
+      ],
+      "license": "CC-BY-4.0",
+      "sha256": "705657407b9b5ca76d6a042ff7bf7c4b367a4d344733fbb006926d93c5edd1fd"
+    },
+    {
+      "path": "01 Criacao e transicoes/Mapa musical entre estados.md",
+      "author": "Roforge",
+      "sources": [
+        {
+          "path": "docs/src/notes_and_patterns.md",
+          "commit": "edaec6f0b551480a82e2b622d46fa2957d578537",
+          "source": "https://github.com/YuriSizov/boscaceoil-blue/blob/edaec6f0b551480a82e2b622d46fa2957d578537/docs/src/notes_and_patterns.md",
+          "official": "https://humnom.net/apps/boscaceoil/docs/notes_and_patterns.html",
+          "sha256": "1a7c9149519f912b4820ad6b3b61793c2e063ad80a4720dd5e38a2d9da6c18c7"
+        },
+        {
+          "path": "docs/src/export_import.md",
+          "commit": "edaec6f0b551480a82e2b622d46fa2957d578537",
+          "source": "https://github.com/YuriSizov/boscaceoil-blue/blob/edaec6f0b551480a82e2b622d46fa2957d578537/docs/src/export_import.md",
+          "official": "https://humnom.net/apps/boscaceoil/docs/export_import.html",
+          "sha256": "68ac2f33a0624cbdba21742a2b080f3e7e891859e8f3f7dfb00e76f4bfc3248a"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/AudioFader.yaml",
+          "commit": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "source": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/AudioFader.yaml",
+          "official": "https://create.roblox.com/docs/reference/engine/classes/AudioFader",
+          "sha256": "82253395a1cef5d799fb926e4bfa606f7ff2bdc463698f27da137682a2491551"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/AudioPlayer.yaml",
+          "commit": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "source": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/AudioPlayer.yaml",
+          "official": "https://create.roblox.com/docs/reference/engine/classes/AudioPlayer",
+          "sha256": "e3b7fdc00659287e2b981dae28530403a5a02fb610739e5f32d0847fd63cd1de"
+        }
+      ],
+      "license": "CC-BY-4.0",
+      "sha256": "2a50da13d1d232840c78ae7ccaddda4cf72a8e2e5eb76080c35d085674b7ba2f"
+    },
+    {
+      "path": "02 Entrega e QA/Aprovacao de composicao, gravacao e recorte.md",
+      "author": "Roforge",
+      "sources": [
+        {
+          "official": "https://creativecommons.org/licenses/by/4.0/",
+          "sha256": "d86513515c844d8ce02f00930137a703da585ca5062f6386701dd9fc2a4bdf7e",
+          "source": "https://creativecommons.org/licenses/by/4.0/legalcode"
+        },
+        {
+          "path": "content/en-us/audio/assets.md",
+          "commit": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "source": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/audio/assets.md",
+          "official": "https://create.roblox.com/docs/audio/assets",
+          "sha256": "4f4eb6c02a1723ad48ad1b3fbd21d45d90f7320e9a1315e27f02a25bfd407644"
+        }
+      ],
+      "license": "CC-BY-4.0",
+      "sha256": "56f0ea44a4d3fe2067a742dcccf3996e6f5bce783898e099b49e98981618518c"
+    },
+    {
+      "path": "02 Entrega e QA/Sessao de escuta e ferramentas.md",
+      "author": "Roforge",
+      "sources": [
+        {
+          "path": "docs/src/notes_and_patterns.md",
+          "commit": "edaec6f0b551480a82e2b622d46fa2957d578537",
+          "source": "https://github.com/YuriSizov/boscaceoil-blue/blob/edaec6f0b551480a82e2b622d46fa2957d578537/docs/src/notes_and_patterns.md",
+          "official": "https://humnom.net/apps/boscaceoil/docs/notes_and_patterns.html",
+          "sha256": "1a7c9149519f912b4820ad6b3b61793c2e063ad80a4720dd5e38a2d9da6c18c7"
+        },
+        {
+          "path": "docs/src/export_import.md",
+          "commit": "edaec6f0b551480a82e2b622d46fa2957d578537",
+          "source": "https://github.com/YuriSizov/boscaceoil-blue/blob/edaec6f0b551480a82e2b622d46fa2957d578537/docs/src/export_import.md",
+          "official": "https://humnom.net/apps/boscaceoil/docs/export_import.html",
+          "sha256": "68ac2f33a0624cbdba21742a2b080f3e7e891859e8f3f7dfb00e76f4bfc3248a"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/AudioPlayer.yaml",
+          "commit": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "source": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/AudioPlayer.yaml",
+          "official": "https://create.roblox.com/docs/reference/engine/classes/AudioPlayer",
+          "sha256": "e3b7fdc00659287e2b981dae28530403a5a02fb610739e5f32d0847fd63cd1de"
+        },
+        {
+          "path": "content/en-us/audio/assets.md",
+          "commit": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "source": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/audio/assets.md",
+          "official": "https://create.roblox.com/docs/audio/assets",
+          "sha256": "4f4eb6c02a1723ad48ad1b3fbd21d45d90f7320e9a1315e27f02a25bfd407644"
+        }
+      ],
+      "license": "CC-BY-4.0",
+      "sha256": "4c45d97ee57c8f5ece22505577238771a2e56a9b8b1fe7d54fdcf1c89d7f37b2"
+    }
+  ],
+  "localMarkdownOnly": true,
+  "studioTested": false,
+  "independentVault": true,
+  "tools": {
+    "installed": false,
+    "pluginsRedistributed": false,
+    "native": [
+      "AudioPlayer",
+      "AudioFader",
+      "Wire",
+      "AudioDeviceOutput"
+    ]
+  }
+}

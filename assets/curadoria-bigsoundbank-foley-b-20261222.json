@@ -1,0 +1,222 @@
+{
+  "schemaVersion": 1,
+  "provider": "BigSoundBank / LaSonothèque",
+  "providerLicenseUrl": "https://bigsoundbank.com/licenses.html",
+  "providerLicensePageSha256": "dd11e7de4d6d4e9a06b96f9fd9f6e43ff92fc87d6d769c9354d9df814772e480",
+  "creativeCommons": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "robloxAudioRequirements": "https://create.roblox.com/docs/pt-br/audio/assets",
+  "verification": {
+    "existingCatalogSnapshot": "c9504aa0bb0188e3bbcebb9f17da2c6faed9b6f0",
+    "catalogSoundEntriesReviewed": 206,
+    "historicalAudioDecoded": 97,
+    "sourceRule": "Verificado item por item: página nomeia autor e descreve liberação CC0, expressa redistribuição na FAQ e publica OGG original em schema.org com tamanho igual ao corpo baixado.",
+    "comparison": "SHA-256 de bytes originais e PCM normalizado e triagem de envelope temporal, energia por banda e duração ativa nos primeiros 35 s. Comparada a prévias históricas acessíveis e outros candidatos. Não é cobertura integral de áudio do catálogo.",
+    "technical": "OGG Vorbis completo decodificado sem erro em FFmpeg; 1 fluxo, 1–2 canais, duração inferior a 7 minutos, taxa até 48 kHz, menos de 20 MB por item. Sem dependência de plugin, script ou motor. Não testado/publicado no Roblox Studio.",
+    "omitted": [
+      {
+        "sourceId": "0845",
+        "reason": "Mugido imitado em foley pelo autor; preferido o registro de gado no item 0546."
+      },
+      {
+        "sourceId": "1045",
+        "reason": "Três rebotes de balão; não duplicar outra família de quiques nesta seleção."
+      },
+      {
+        "sourceId": "1493",
+        "reason": "Acionamento de cilindro próximo demais da família histórica de hidráulica/atuadores."
+      },
+      {
+        "sourceId": "0504",
+        "reason": "Textura de maquinário estacionário próxima das faixas históricas de ciclo de máquina e de outros efeitos desta seleção."
+      },
+      {
+        "sourceId": "3218",
+        "reason": "Torrente de montanha excluída para não repetir a camada hidroacústica dominante na roda d’água."
+      },
+      {
+        "sourceId": "1098",
+        "reason": "Acima de 20 MB na variante OGG do autor; não confundir com áudio apto a Studio."
+      }
+    ],
+    "cueTypeCounts": {
+      "oficina": 1,
+      "agricultura": 1,
+      "cozinha": 1
+    },
+    "scope": "Entrega B: conjunto disjunto. Os arquivos de outros recortes da curadoria não entram nesta contagem."
+  },
+  "items": [
+    {
+      "slug": "bigsoundbank-sfx-talha-corrente",
+      "ptBrTitle": "Talha manual de corrente",
+      "publisher": "BigSoundBank / LaSonothèque",
+      "author": "Joseph Sardin",
+      "authorUrl": "https://josephsardin.fr/",
+      "sourceCredit": "Joseph SARDIN",
+      "originalTitle": "Manual chain hoist, mounted",
+      "sourceDate": "2018-12-23T09:54:32+01:00",
+      "sourceId": "1133",
+      "sourceUnderLicense": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://bigsoundbank.com/manual-chain-hoist-mounted-s1133.html",
+      "sourcePageSha256": "625364ba819ed4d754004d954d4e3b3655244618d2bb3681e7c9091051dec567",
+      "sourceUrlFr": "https://lasonotheque.org/palan-manuel-a-chaine-monte-s1133.html",
+      "officialOggUrl": "https://bigsoundbank.com/UPLOAD/ogg/1133.ogg",
+      "ratingsReportedAtSource": 0,
+      "suggestedUse": "Erguer carga em oficina ou porto",
+      "cueType": "oficina",
+      "path": "/assets/files/bigsoundbank-foley-cc0/bigsoundbank-sfx-talha-corrente.ogg",
+      "bytes": 996998,
+      "sha256": "14f429c352a5f056d12791c90253305e18eaa27a2869fe5df979d285ca43665a",
+      "normalizedPcm35sSha256": "e77ec3701dd2251a5cce029aa30d4712ca1a48f344b7eeca6bc68d9089fd37c4",
+      "codec": "vorbis",
+      "channels": 1,
+      "sampleRate": 48000,
+      "durationSeconds": 24.848937,
+      "samplesPerChannel": 1192749,
+      "peak": 1.001953,
+      "rms": 0.11989,
+      "nearestCompared": [
+        {
+          "slug": "oga-audio-chuva-janela",
+          "envelope": 0.99121,
+          "spectrum": 0.64524,
+          "activeDurationRatio": 0.94236
+        },
+        {
+          "slug": "bigsoundbank-sfx-locomotiva-vapor",
+          "envelope": 0.70548,
+          "spectrum": 0.83796,
+          "activeDurationRatio": 0.72651
+        },
+        {
+          "slug": "oga-audio-grilos-noturnos",
+          "envelope": 0.9864,
+          "spectrum": 0.84088,
+          "activeDurationRatio": 0.46741
+        },
+        {
+          "slug": "foleykit-nature-beach-night",
+          "envelope": 0.92995,
+          "spectrum": 0.61965,
+          "activeDurationRatio": 0.65303
+        }
+      ]
+    },
+    {
+      "slug": "bigsoundbank-sfx-irrigacao-rotativa",
+      "ptBrTitle": "Irrigação automática agrícola",
+      "publisher": "BigSoundBank / LaSonothèque",
+      "author": "Joseph Sardin",
+      "authorUrl": "https://josephsardin.fr/",
+      "sourceCredit": "Joseph SARDIN",
+      "originalTitle": "Agricultural automatic watering",
+      "sourceDate": "2013-07-27T12:53:50+02:00",
+      "sourceId": "0703",
+      "sourceUnderLicense": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://bigsoundbank.com/agricultural-automatic-watering-s0703.html",
+      "sourcePageSha256": "f7c2cd69d89451e89673c887bd8227d002e6fed5b28b2cfb1a15fa3cf7e2e31a",
+      "sourceUrlFr": "https://lasonotheque.org/arrosage-automatique-agricole-s0703.html",
+      "officialOggUrl": "https://bigsoundbank.com/UPLOAD/ogg/0703.ogg",
+      "ratingsReportedAtSource": 8,
+      "suggestedUse": "Regar o cultivo por aspersores",
+      "cueType": "agricultura",
+      "path": "/assets/files/bigsoundbank-foley-cc0/bigsoundbank-sfx-irrigacao-rotativa.ogg",
+      "bytes": 1209694,
+      "sha256": "0652802474df4a01da1b3c9096a4cf21c1db594affdd5f084a2e72bd26c65abb",
+      "normalizedPcm35sSha256": "9e5a1b007c19d5e7a61e6a8effb052f3e01efb6673df55a53faa028296835edb",
+      "codec": "vorbis",
+      "channels": 1,
+      "sampleRate": 48000,
+      "durationSeconds": 38.718375,
+      "samplesPerChannel": 1858482,
+      "peak": 0.654064,
+      "rms": 0.036857,
+      "nearestCompared": [
+        {
+          "slug": "bigsoundbank-sfx-moinho-roda",
+          "envelope": 0.99355,
+          "spectrum": 0.90354,
+          "activeDurationRatio": 1.0
+        },
+        {
+          "slug": "bigsoundbank-sfx-locomotiva-vapor",
+          "envelope": 0.73741,
+          "spectrum": 0.9146,
+          "activeDurationRatio": 0.96357
+        },
+        {
+          "slug": "oga-audio-chuva-janela",
+          "envelope": 0.98398,
+          "spectrum": 0.84303,
+          "activeDurationRatio": 0.74286
+        },
+        {
+          "slug": "oga-audio-vento-puredata",
+          "envelope": 0.9861,
+          "spectrum": 0.62264,
+          "activeDurationRatio": 1.0
+        }
+      ]
+    },
+    {
+      "slug": "bigsoundbank-sfx-chaleira-apito",
+      "ptBrTitle": "Apito de chaleira aquecida",
+      "publisher": "BigSoundBank / LaSonothèque",
+      "author": "Joseph Sardin",
+      "authorUrl": "https://josephsardin.fr/",
+      "sourceCredit": "Joseph SARDIN",
+      "originalTitle": "Whistling kettle #1",
+      "sourceDate": "2019-04-22T09:53:31+02:00",
+      "sourceId": "1351",
+      "sourceUnderLicense": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://bigsoundbank.com/whistling-kettle-1-s1351.html",
+      "sourcePageSha256": "c0f4cf5aa6596b174e34583461fd5cb9d016fc3866f392e2579768b45d65d7aa",
+      "sourceUrlFr": "https://lasonotheque.org/sifflement-de-bouilloire-1-s1351.html",
+      "officialOggUrl": "https://bigsoundbank.com/UPLOAD/ogg/1351.ogg",
+      "ratingsReportedAtSource": 3,
+      "suggestedUse": "Indicar água fervida ou um equipamento quente",
+      "cueType": "cozinha",
+      "path": "/assets/files/bigsoundbank-foley-cc0/bigsoundbank-sfx-chaleira-apito.ogg",
+      "bytes": 2041207,
+      "sha256": "7ef5d69cb3bbe1e38da2942481bd6738df2405538272ecaac50ac2d88f249243",
+      "normalizedPcm35sSha256": "b1b5645f764732cbae36a5cd481455be7eba37cd6c41bc7e5f6aebc077adf172",
+      "codec": "vorbis",
+      "channels": 1,
+      "sampleRate": 48000,
+      "durationSeconds": 68.031937,
+      "samplesPerChannel": 3265533,
+      "peak": 1.022026,
+      "rms": 0.183843,
+      "nearestCompared": [
+        {
+          "slug": "bigsoundbank-sfx-locomotiva-vapor",
+          "envelope": 0.91181,
+          "spectrum": 0.52638,
+          "activeDurationRatio": 0.97217
+        },
+        {
+          "slug": "bigsoundbank-sfx-irrigacao-rotativa",
+          "envelope": 0.77913,
+          "spectrum": 0.53328,
+          "activeDurationRatio": 0.99115
+        },
+        {
+          "slug": "bigsoundbank-sfx-talha-corrente",
+          "envelope": 0.751,
+          "spectrum": 0.58066,
+          "activeDurationRatio": 0.70628
+        },
+        {
+          "slug": "bigsoundbank-sfx-moinho-roda",
+          "envelope": 0.75822,
+          "spectrum": 0.402,
+          "activeDurationRatio": 0.99116
+        }
+      ]
+    }
+  ],
+  "shipment": "B"
+}

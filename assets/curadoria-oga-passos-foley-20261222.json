@@ -1,0 +1,279 @@
+{
+  "schemaVersion": 1,
+  "sources": [
+    {
+      "author": "TinyWorlds",
+      "sourceUrl": "https://opengameart.org/content/different-steps-on-wood-stone-leaves-gravel-and-mud",
+      "archiveUrl": "https://opengameart.org/sites/default/files/%5Bkdd%5DDifferentSteps_0.zip",
+      "archiveBytes": 77711,
+      "archiveSha256": "987d072b7deaa65177e005ddd8185f2351be7c9a76cd7575dea560549c39b33b",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "author": "artisticdude",
+      "sourceUrl": "https://opengameart.org/content/rpg-sound-pack",
+      "archiveUrl": "https://opengameart.org/sites/default/files/rpg_sound_pack.zip",
+      "archiveBytes": 12465564,
+      "archiveSha256": "f80754a9c04854e30c9da89d0186540ad097309d98b41387b6e83029e2601421",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+  ],
+  "packs": [
+    {
+      "path": "public/assets/files/oga-passos-foley-cc0/steps.zip",
+      "bytes": 53832,
+      "sha256": "175b5fb3def92e6ae3e221732b51de5dacbb53f2012854b14a201e2c14a63bbb"
+    },
+    {
+      "path": "public/assets/files/oga-passos-foley-cc0/rpg.zip",
+      "bytes": 728969,
+      "sha256": "0746336e8ec22daad59e4a24c0ee3092de914ea2f8319cd2e1a72f462808a3a5"
+    }
+  ],
+  "items": [
+    {
+      "slug": "oga-foley-passo-madeira",
+      "title": "Passo em madeira",
+      "category": "sfx",
+      "role": "madeira",
+      "format": "OGG",
+      "sourceIndex": 0,
+      "sourcePath": "wood03.ogg",
+      "originalBytes": 9832,
+      "originalSha256": "9b677c284389163f132b94e1323ea713a4c7ac9d5fba849cf7cbf8b53a1627e2",
+      "pcmSha256": "784e39b0fc960696c14b73f2c8569d324a3f8e0d3acf555820807a6eff560ba0",
+      "durationSeconds": 0.317914,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-passos-foley-cc0/steps.zip",
+        "offset": 57,
+        "compressed": 7986,
+        "method": 8,
+        "bytes": 9832,
+        "sha256": "9b677c284389163f132b94e1323ea713a4c7ac9d5fba849cf7cbf8b53a1627e2"
+      }
+    },
+    {
+      "slug": "oga-foley-passo-pedra",
+      "title": "Passo em pedra",
+      "category": "sfx",
+      "role": "pedra",
+      "format": "OGG",
+      "sourceIndex": 0,
+      "sourcePath": "stone01.ogg",
+      "originalBytes": 9329,
+      "originalSha256": "99b04d784eb6b531777a64fb0e319f104eb7cdd6b625c1fac68f511605930a2c",
+      "pcmSha256": "13db0955970ff3935faa6f6c81d168eb1a5b4e7166e8673410877fda99bb2f4d",
+      "durationSeconds": 0.293469,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-passos-foley-cc0/steps.zip",
+        "offset": 8098,
+        "compressed": 7493,
+        "method": 8,
+        "bytes": 9329,
+        "sha256": "99b04d784eb6b531777a64fb0e319f104eb7cdd6b625c1fac68f511605930a2c"
+      }
+    },
+    {
+      "slug": "oga-foley-passo-lama",
+      "title": "Passo em lama",
+      "category": "sfx",
+      "role": "lama",
+      "format": "OGG",
+      "sourceIndex": 0,
+      "sourcePath": "mud02.ogg",
+      "originalBytes": 9925,
+      "originalSha256": "354682c2cb340cd787d892d31beb87c45dda94ca6e8363b16828ab2f1d129b82",
+      "pcmSha256": "da4a9103824e21595c59c25bcd3acff54912fa8b83c748e5011275980ecbc62b",
+      "durationSeconds": 0.259955,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-passos-foley-cc0/steps.zip",
+        "offset": 15645,
+        "compressed": 8155,
+        "method": 8,
+        "bytes": 9925,
+        "sha256": "354682c2cb340cd787d892d31beb87c45dda94ca6e8363b16828ab2f1d129b82"
+      }
+    },
+    {
+      "slug": "oga-foley-passo-folhas",
+      "title": "Passo em folhas secas",
+      "category": "sfx",
+      "role": "folhas",
+      "format": "OGG",
+      "sourceIndex": 0,
+      "sourcePath": "leaves01.ogg",
+      "originalBytes": 11761,
+      "originalSha256": "93b3bbcd06380eec54335d1869924db6ff2cc6c1cb103502133d78484c5ca836",
+      "pcmSha256": "b2d14b93710f3c139abca42a8beee4ae8205407f2f68fe69007be164da2fa22d",
+      "durationSeconds": 0.391293,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-passos-foley-cc0/steps.zip",
+        "offset": 23856,
+        "compressed": 9930,
+        "method": 8,
+        "bytes": 11761,
+        "sha256": "93b3bbcd06380eec54335d1869924db6ff2cc6c1cb103502133d78484c5ca836"
+      }
+    },
+    {
+      "slug": "oga-foley-passo-cascalho",
+      "title": "Passo em cascalho",
+      "category": "sfx",
+      "role": "cascalho",
+      "format": "OGG",
+      "sourceIndex": 0,
+      "sourcePath": "gravel.ogg",
+      "originalBytes": 21087,
+      "originalSha256": "34e6057ec1581b5cb8802e4942952b00b1dac235bfcb0ed8cff0ceb15a3ebbbf",
+      "pcmSha256": "24e29ce08ba330d6c01378dc753e7b23582844bcce9e72395cb29176775a66a2",
+      "durationSeconds": 0.7039,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-passos-foley-cc0/steps.zip",
+        "offset": 33844,
+        "compressed": 19321,
+        "method": 8,
+        "bytes": 21087,
+        "sha256": "34e6057ec1581b5cb8802e4942952b00b1dac235bfcb0ed8cff0ceb15a3ebbbf"
+      }
+    },
+    {
+      "slug": "oga-foley-manusear-contas",
+      "title": "Manuseio de contas",
+      "category": "sfx",
+      "role": "inventário",
+      "format": "WAV",
+      "sourceIndex": 1,
+      "sourcePath": "RPG Sound Pack/inventory/beads.wav",
+      "originalBytes": 88434,
+      "originalSha256": "dd8ae313bcb28b50725050780fe0d312d248e3aad15f33d7bea2ba58cbb2093b",
+      "pcmSha256": "d67daa4a52f66f1c921d8622b1ab8520cf577d2bfb18eecce121848afdb1990d",
+      "durationSeconds": 0.5,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-passos-foley-cc0/rpg.zip",
+        "offset": 59,
+        "compressed": 48204,
+        "method": 8,
+        "bytes": 88434,
+        "sha256": "dd8ae313bcb28b50725050780fe0d312d248e3aad15f33d7bea2ba58cbb2093b"
+      }
+    },
+    {
+      "slug": "oga-foley-mexer-cota-malha",
+      "title": "Movimento de cota de malha",
+      "category": "sfx",
+      "role": "equipamento",
+      "format": "WAV",
+      "sourceIndex": 1,
+      "sourcePath": "RPG Sound Pack/inventory/chainmail1.wav",
+      "originalBytes": 155298,
+      "originalSha256": "44d4d6b0cda8138c9d5545ba4f434f53b7817ba32d98ddfdf5bff6ae7acdefdf",
+      "pcmSha256": "2b63b61f6f2d18bedee06de2b9561a30aa52afb7fd69f9fc102f9b490bacc0a6",
+      "durationSeconds": 0.583356,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-passos-foley-cc0/rpg.zip",
+        "offset": 48323,
+        "compressed": 109338,
+        "method": 8,
+        "bytes": 155298,
+        "sha256": "44d4d6b0cda8138c9d5545ba4f434f53b7817ba32d98ddfdf5bff6ae7acdefdf"
+      }
+    },
+    {
+      "slug": "oga-foley-bolha-de-item",
+      "title": "Bolha de item",
+      "category": "sfx",
+      "role": "poção",
+      "format": "WAV",
+      "sourceIndex": 1,
+      "sourcePath": "RPG Sound Pack/inventory/bubble.wav",
+      "originalBytes": 121630,
+      "originalSha256": "c5f15d81e2b169784b737d31876ef67eb6957232f3e9c8186dde12c2370c822e",
+      "pcmSha256": "42e54b4a14247afb684085886c98024ec5149da70a0988b457aea18d40a7fb85",
+      "durationSeconds": 0.456281,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-passos-foley-cc0/rpg.zip",
+        "offset": 157718,
+        "compressed": 96862,
+        "method": 8,
+        "bytes": 121630,
+        "sha256": "c5f15d81e2b169784b737d31876ef67eb6957232f3e9c8186dde12c2370c822e"
+      }
+    },
+    {
+      "slug": "oga-foley-arroto-comico",
+      "title": "Arroto cômico",
+      "category": "sfx",
+      "role": "personagem",
+      "format": "WAV",
+      "sourceIndex": 1,
+      "sourcePath": "RPG Sound Pack/misc/burp.wav",
+      "originalBytes": 349200,
+      "originalSha256": "cebc5ef40701bd7916b7e9661f23fe431efa5df1d4a52aad769e27b4c7f29f15",
+      "pcmSha256": "34c2c09718585e32b58a3d6f16587cf9cc6725ac4d9daf3ce1239f96ca5df5d6",
+      "durationSeconds": 1.208345,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-passos-foley-cc0/rpg.zip",
+        "offset": 254637,
+        "compressed": 296740,
+        "method": 8,
+        "bytes": 349200,
+        "sha256": "cebc5ef40701bd7916b7e9661f23fe431efa5df1d4a52aad769e27b4c7f29f15"
+      }
+    },
+    {
+      "slug": "oga-foley-mordida-besouro",
+      "title": "Mordida curta de besouro",
+      "category": "sfx",
+      "role": "criatura",
+      "format": "WAV",
+      "sourceIndex": 1,
+      "sourcePath": "RPG Sound Pack/NPC/beetle/bite-small.wav",
+      "originalBytes": 73804,
+      "originalSha256": "bc0e9d150aaf71aefa99111cfff90ca1deea5e72fb31c7371df75288d74ab2b5",
+      "pcmSha256": "375bfd922555d322036774b0dba4e2bd8784aa3505e33cc4779feede69615dd3",
+      "durationSeconds": 0.383356,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-passos-foley-cc0/rpg.zip",
+        "offset": 551436,
+        "compressed": 58218,
+        "method": 8,
+        "bytes": 73804,
+        "sha256": "bc0e9d150aaf71aefa99111cfff90ca1deea5e72fb31c7371df75288d74ab2b5"
+      }
+    },
+    {
+      "slug": "oga-foley-voz-espectral",
+      "title": "Voz espectral",
+      "category": "sfx",
+      "role": "fantasma",
+      "format": "WAV",
+      "sourceIndex": 1,
+      "sourcePath": "RPG Sound Pack/NPC/shade/shade1.wav",
+      "originalBytes": 153646,
+      "originalSha256": "962c30499b62b49eb78e70ae72073b26f3a6328bf3bab1ad093f3d7a4db26f7c",
+      "pcmSha256": "5335a517f8ddae6c27a8a44a0264aa6a35c492d15433437783ba6c72065f1b3c",
+      "durationSeconds": 0.530249,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-passos-foley-cc0/rpg.zip",
+        "offset": 609711,
+        "compressed": 118541,
+        "method": 8,
+        "bytes": 153646,
+        "sha256": "962c30499b62b49eb78e70ae72073b26f3a6328bf3bab1ad093f3d7a4db26f7c"
+      }
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "items": [
+    {
+      "slug": "oga-trilha-misc6-pi",
+      "title": "Misc6 - Pi",
+      "author": "thenewkgb",
+      "authorUrl": "https://opengameart.org/users/thenewkgb",
+      "style": "tema de abertura",
+      "usage": "Use o tema de piano e tom esperançoso na abertura da história ou no menu principal.",
+      "source": "https://opengameart.org/content/misc6-pi",
+      "sourceMedia": "https://opengameart.org/sites/default/files/pi_final.ogg",
+      "license": "CC0-1.0",
+      "licenseEvidence": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sha256": "f9784a3123a51659c3f823cae92bb20f610b4d9fca904a8ac28888d4688c2a21",
+      "pageSha256": "fdc37eff3950c575d71c0a709342793752881924f2f50ee1cc8286abc348b837",
+      "channels": 2,
+      "rate": 44100,
+      "format": "OGG",
+      "codec": "vorbis",
+      "duration": 36.0,
+      "bytes": 588171,
+      "fingerprintFrames": 269,
+      "fingerprintSha256": "0a0f248d53715273343df13f69874ba511633b0878419ad16a5239942e477061",
+      "nearest": [
+        {
+          "slug": "beatscribe-flauta",
+          "similarity": 0.64141,
+          "frameOffset": -160,
+          "frames": 40
+        },
+        {
+          "slug": "oga-musica-krakatoa",
+          "similarity": 0.62876,
+          "frameOffset": 402,
+          "frames": 158
+        },
+        {
+          "slug": "comigo-spacerangers",
+          "similarity": 0.62747,
+          "frameOffset": -128,
+          "frames": 76
+        },
+        {
+          "slug": "comigo-suspended",
+          "similarity": 0.61458,
+          "frameOffset": -182,
+          "frames": 87
+        }
+      ],
+      "path": "/assets/files/oga-trilhas-game-abertura-climax/oga-trilha-misc6-pi.ogg"
+    },
+    {
+      "slug": "oga-trilha-oh-boss",
+      "title": "Oh! boss!",
+      "author": "haruta",
+      "authorUrl": "https://opengameart.org/users/haruta",
+      "style": "tema de clímax",
+      "usage": "Use a composição criada pelo autor japonês para a fase final de um desafio contra chefe.",
+      "source": "https://opengameart.org/content/oh-boss",
+      "sourceMedia": "https://opengameart.org/sites/default/files/oh_boss.mp3",
+      "license": "CC0-1.0",
+      "licenseEvidence": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sha256": "3b87e3259cc0c33216b6e9c9192e1a7544c4daa06bc6390d2c99cb4eef4935c2",
+      "pageSha256": "e89037854c970fb848e2e80c528f2bf4d833558b025e7ba926b3fcc953911411",
+      "channels": 2,
+      "rate": 48000,
+      "format": "MP3",
+      "codec": "mp3",
+      "duration": 123.048,
+      "bytes": 2465056,
+      "fingerprintFrames": 972,
+      "fingerprintSha256": "afde91a5669c7d3638999d900e893dce26dc46ddced8a7b9701b4fd6c2f5c310",
+      "nearest": [
+        {
+          "slug": "oga-musica-magician-village-loop",
+          "similarity": 0.63942,
+          "frameOffset": -894,
+          "frames": 78
+        },
+        {
+          "slug": "ambient-chip-menu-retro",
+          "similarity": 0.60332,
+          "frameOffset": 21,
+          "frames": 49
+        },
+        {
+          "slug": "abstraction-trilha-a02d499b250e",
+          "similarity": 0.60213,
+          "frameOffset": -849,
+          "frames": 123
+        },
+        {
+          "slug": "beatscribe-flauta",
+          "similarity": 0.59844,
+          "frameOffset": -907,
+          "frames": 40
+        }
+      ],
+      "path": "/assets/files/oga-trilhas-game-abertura-climax/oga-trilha-oh-boss.mp3"
+    }
+  ],
+  "dedup": {
+    "catalogHead": "e0654b6af08ae2e4af9a744993b4ea5e164e059a",
+    "catalogMusicRows": 103,
+    "fingerprintedRows": 95,
+    "referenceFingerprints": 95,
+    "checkedNewTracks": 5,
+    "sameSource": false,
+    "method": "Fonte, título, compositor e composição conferidos. SHA-256 integral e Chromaprint/FFmpeg, alinhamento com busca de deslocamento e janelas de coincidência de pelo menos 32 frames; compara gravações disponíveis, não todo arranjo, remix ou reinterpretação.",
+    "threshold": 0.82
+  },
+  "roblox": {
+    "documentation": "https://create.roblox.com/docs/pt-br/audio/assets",
+    "upload": false,
+    "studioPlaytest": false,
+    "media": "Faixas originais em OGG/MP3; em Bicycle removemos apenas a capa embutida, sem modificar o áudio. Validação de faixas inteiras e downloads."
+  }
+}

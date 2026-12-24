@@ -1,0 +1,52 @@
+{
+  "schemaVersion": "1.0",
+  "name": "3d-item-creature-viewer",
+  "displayName": "3D Item & Creature Viewer",
+  "version": "1.0.0",
+  "description": "Roblox ViewportFrame and WorldModel viewer engineering for items, equipment, characters and creatures, including camera fitting/orbit, rig animation, asset compatibility and lifecycle performance.",
+  "entrypoint": "SKILL.md",
+  "license": "MIT",
+  "compatibility": [
+    "Roblox Studio",
+    "Luau",
+    "ViewportFrame",
+    "WorldModel"
+  ],
+  "tags": [
+    "roblox",
+    "3d",
+    "viewportframe",
+    "worldmodel",
+    "viewer",
+    "creature",
+    "item-preview",
+    "camera",
+    "animation",
+    "performance"
+  ],
+  "references": [
+    "references/viewer-architecture.md",
+    "references/viewportframe-worldmodel.md",
+    "references/camera-framing-orbit-input.md",
+    "references/rigs-animation-materials.md",
+    "references/lifecycle-performance.md",
+    "references/asset-pipeline-and-compatibility.md",
+    "references/libraries-assets-and-inspiration.md",
+    "examples/README.md",
+    "examples/creature-inspection-viewer.md",
+    "examples/item-equipment-preview.md",
+    "examples/collection-card-strategy.md",
+    "checklist.md",
+    "SOURCES.md",
+    "evals/README.md",
+    "references/curated-references.md",
+    "references/curated-references.json"
+  ],
+  "evaluation": {
+    "cases": "evals/cases.json",
+    "runner": "scripts/evaluate.mjs"
+  },
+  "validation": {
+    "runner": "scripts/validate.mjs"
+  }
+}

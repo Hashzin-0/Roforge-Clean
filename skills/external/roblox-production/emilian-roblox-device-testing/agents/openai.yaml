@@ -1,0 +1,13 @@
+interface:
+  display_name: "Roblox Device Testing"
+  short_description: "Test Roblox UI across simulated devices"
+  default_prompt: "Use $roblox-device-testing to verify this Roblox UI across representative devices and orientations."
+
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "Roblox_Studio"
+      description: "Roblox Studio MCP server for device simulation and visual QA"
+
+policy:
+  allow_implicit_invocation: true

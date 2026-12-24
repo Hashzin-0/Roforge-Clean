@@ -1,0 +1,50 @@
+{
+  "schemaVersion": "1.0",
+  "name": "lihfolk-v2",
+  "displayName": "LihFolk Vault V2 (external references)",
+  "version": "upstream-reference",
+  "description": "External catalog of LihFolk Roblox UI/UX-related skills and general-purpose agents. Links only; upstream files are not vendored.",
+  "entrypoint": "README.md",
+  "sourceType": "external",
+  "upstream": {
+    "repository": "https://github.com/lihfolk-cy/v2-vault",
+    "referenceCommit": "43ba05dbad93e9ff4e4b06633d10260ca59f0602",
+    "referenceDate": "2026-10-29",
+    "author": "LihFolk",
+    "license": "CC BY 4.0 declared in LICENSE.md; README.md contains a conflicting no-repackaging request",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "redistributionStatus": "reference-only; no copying, adaptation, packaging, installation or redistribution pending maintainer clarification"
+  },
+  "catalog": {
+    "directSkills": [
+      "lihfolk-ui",
+      "lihfolk-figma",
+      "roblox-ui-builder",
+      "quality-score"
+    ],
+    "adjacentSkills": [
+      "lihfolk-systems"
+    ],
+    "agents": [
+      "lihfolk-lookup",
+      "council-chair",
+      "council-member"
+    ],
+    "uiUxSpecialistAgents": 0
+  },
+  "tags": [
+    "roblox",
+    "ui",
+    "ux",
+    "figma",
+    "responsive-ui",
+    "quality-review",
+    "external-reference",
+    "lihfolk"
+  ],
+  "references": [
+    "README.md",
+    "SOURCES.md",
+    "CHANGELOG.md"
+  ]
+}

@@ -1,0 +1,278 @@
+{
+  "schemaVersion": 1,
+  "catalogProfiles": [
+    {
+      "slug": "creatordocs-rigging-blender-peso-root-limite4",
+      "kind": "skill",
+      "title": "Limpar pesos de uma dobradiça de malha antes de importar o rig",
+      "description": "Diferencie soma normalizada, até quatro influências por vértice e ausência de peso no Root num exercício genérico Blender → Roblox Studio.",
+      "tags": [
+        "roblox-studio",
+        "rigging",
+        "blender",
+        "skinning"
+      ],
+      "category": "Produção Roblox Studio",
+      "license": "CC-BY-4.0",
+      "author": "Roforge / Roblox Creator Documentation Contributors",
+      "authorUrl": "https://github.com/Roblox/creator-docs",
+      "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/art/modeling/specifications.md#L49-L55",
+      "curatedMarkdown": true,
+      "sourceRevision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+      "references": [
+        {
+          "path": "content/en-us/art/modeling/specifications.md",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "7aa390a61b64601178fa93ff538502ecd0e8d0a3",
+          "sha256": "5f9ff32485d456e1c182ca6f146f80f6c08962d99f6d0603437a1b4e9c1cfff9",
+          "lineStart": 49,
+          "lineEnd": 55,
+          "sectionSha256": "ffc76a33ebf61fdf9afbba7d17af144fe4315b3056f03387ed553404aa142c28",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/art/modeling/specifications.md#L49-L55",
+          "officialUrl": "https://create.roblox.com/docs/art/modeling/specifications"
+        },
+        {
+          "path": "content/en-us/art/modeling/skin-a-simple-mesh.md",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "de480c722ddb05d9df53fff53f107bb7c851c78a",
+          "sha256": "d4b6b28515d8b10e78627e2b3a800e403332768f0ed28c72d1c53cfdb595131c",
+          "lineStart": 128,
+          "lineEnd": 136,
+          "sectionSha256": "3f3d21de431ead35711224c375288c7734b0712c7646634f8c268529e061d55c",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/art/modeling/skin-a-simple-mesh.md#L128-L136",
+          "officialUrl": "https://create.roblox.com/docs/art/modeling/skin-a-simple-mesh"
+        },
+        {
+          "path": "content/en-us/art/modeling/skin-a-simple-mesh.md",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "de480c722ddb05d9df53fff53f107bb7c851c78a",
+          "sha256": "d4b6b28515d8b10e78627e2b3a800e403332768f0ed28c72d1c53cfdb595131c",
+          "lineStart": 156,
+          "lineEnd": 172,
+          "sectionSha256": "abfef8a60539296fb146db5fc3597a212dedfb0ab97a4abe78aa2c726cf49bcd",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/art/modeling/skin-a-simple-mesh.md#L156-L172",
+          "officialUrl": "https://create.roblox.com/docs/art/modeling/skin-a-simple-mesh"
+        },
+        {
+          "path": "content/en-us/art/modeling/rigging.md",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "db01fa8c8f3f4086e89ae4f520f678bc2fafc336",
+          "sha256": "bd0d56fc1d682df91fe79481b9ac494edc2ea4e91c4cd69451f81647ee531c8e",
+          "lineStart": 37,
+          "lineEnd": 44,
+          "sectionSha256": "c3060d5b9bad8032817630cf05944dcc7efae484a68859cc2e61a983aa9cc799",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/art/modeling/rigging.md#L37-L44",
+          "officialUrl": "https://create.roblox.com/docs/art/modeling/rigging"
+        }
+      ],
+      "rightsNoticeUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/README.md#licenses",
+      "licenseUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/LICENSE",
+      "licenseSha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "differentFrom": {
+        "open-game-skin-weights": "Trata geração de pesos e validações para esqueleto de sprites 2D; aqui o controle é de um rig genérico Blender→Studio.",
+        "roblox-blender-export-motor6d-skinned": "Escolhe formato de entrega e confere exportação de clipe; aqui nenhum clipe é criado e a auditoria é por vértice.",
+        "creatordocs-avatar-diagnostico-camadas": "Investiga roupas em camada; esta ficha trabalha malha genérica, sem cages, roupas ou R15."
+      },
+      "markers": [
+        "0,96",
+        "quatro influências",
+        "Root sem peso"
+      ],
+      "dedup": {
+        "method": "Jaccard de sequências de 4 palavras contra dossiês disponíveis; revisada a finalidade dos três vizinhos temáticos. Registro histórico roblox-tools inclui metadados quando não há corpo no diretório de produção.",
+        "skill": 152,
+        "agent": 117,
+        "ownCompared": 20,
+        "legacyProfiles": 28,
+        "nearest": [
+          {
+            "slug": "creatordocs-animacao-adaptativa-rig",
+            "score": 0.002759
+          },
+          {
+            "slug": "creatordocs-blender-folhagem-verso-geometria",
+            "score": 0.001284
+          },
+          {
+            "slug": "roblox-blender-normalmap-y-uv-tangentes",
+            "score": 0.001036
+          }
+        ]
+      },
+      "files": {
+        "LICENSE.txt": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+        "SKILL.md": "e3847c647eddc844c2f1d2e001fccc29ac675bcf23c45383a4375f1c1724cb58",
+        "SOURCE.md": "0213d43de984d007c677e4adff0a9b30d0652d3fb886a13fd94dd2f107ae5b35"
+      },
+      "executedInStudio": false
+    },
+    {
+      "slug": "creatordocs-revisor-rigging-motor6d-repouso-ancoras",
+      "kind": "agent",
+      "title": "Revisor de encaixe em repouso de um rig de partes Roblox",
+      "description": "Separe peça mal posicionada, âncoras locais C0/C1 incompatíveis e pose não neutra num Motor6D de adereço articulado.",
+      "tags": [
+        "roblox-studio",
+        "rigging",
+        "motor6d",
+        "junta"
+      ],
+      "category": "Produção Roblox Studio",
+      "license": "CC-BY-4.0",
+      "author": "Roforge / Roblox Creator Documentation Contributors",
+      "authorUrl": "https://github.com/Roblox/creator-docs",
+      "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/JointInstance.yaml#L71-L82",
+      "curatedMarkdown": true,
+      "sourceRevision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+      "references": [
+        {
+          "path": "content/en-us/reference/engine/classes/JointInstance.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "e1260fe223680f124ce11ce390cc3fd37986a75e",
+          "sha256": "7d47c6bab25bc8f5a517c2e3a29f0c176f5bf397c73218a86a66d806af28380c",
+          "lineStart": 71,
+          "lineEnd": 82,
+          "sectionSha256": "b75d3d9f1c8960bedfc9604f610a823e35d90fdab11074816088a51f7c8d3cbb",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/JointInstance.yaml#L71-L82",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/JointInstance"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/JointInstance.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "e1260fe223680f124ce11ce390cc3fd37986a75e",
+          "sha256": "7d47c6bab25bc8f5a517c2e3a29f0c176f5bf397c73218a86a66d806af28380c",
+          "lineStart": 97,
+          "lineEnd": 106,
+          "sectionSha256": "e264eef5ff552e6102cb78f2edefb789ce7633041981caa356f536fb5450539b",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/JointInstance.yaml#L97-L106",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/JointInstance"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/Weld.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "60470b4465abe0b8b4f8a906c5242f65f8e09628",
+          "sha256": "b39c9aca0fa892af0365246d1dd342bf5e43c6785aa6a078d0b70278dc9dc0c5",
+          "lineStart": 12,
+          "lineEnd": 28,
+          "sectionSha256": "8e9d9d682af81da005291c56b70a84537a8556d234f9ef6b601d34eff321e49b",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/Weld.yaml#L12-L28",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/Weld"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/Motor6D.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "f836970d7e8507cf65e0763ad4d19938feb89dd7",
+          "sha256": "950d1c225a065ca5cea63a4c9c8b348a94c504a10ea4b5a148a30bd951a61683",
+          "lineStart": 16,
+          "lineEnd": 25,
+          "sectionSha256": "3180c0cc62607e9a42bf45de22867507d86791f669f1d3687fc1bf5a82e65821",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/Motor6D.yaml#L16-L25",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/Motor6D"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/Motor6D.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "f836970d7e8507cf65e0763ad4d19938feb89dd7",
+          "sha256": "950d1c225a065ca5cea63a4c9c8b348a94c504a10ea4b5a148a30bd951a61683",
+          "lineStart": 108,
+          "lineEnd": 115,
+          "sectionSha256": "7a5ac5a04b8b13048e84aface76eb438dfd8175c72ffb1619f78ed25676218b8",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/Motor6D.yaml#L108-L115",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/Motor6D"
+        }
+      ],
+      "rightsNoticeUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/README.md#licenses",
+      "licenseUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/LICENSE",
+      "licenseSha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "differentFrom": {
+        "creatordocs-revisor-deslocamento-soldado": "Revisa reposicionamento de adereço soldado; o parecer aqui exige junta animável Motor6D em montagem explícita e pose neutra.",
+        "creatordocs-revisor-osso-pose-mundial": "Distingue marcador e osso na pose de uma malha; aqui são duas BaseParts com âncoras locais de junta.",
+        "roblox-blender-export-motor6d-skinned": "Trata exportação de movimento; este agente revisa a montagem em repouso, sem criar clipe ou retarget."
+      },
+      "markers": [
+        "Transform identidade",
+        "Part0 e Part1",
+        "x = 2"
+      ],
+      "dedup": {
+        "method": "Jaccard de sequências de 4 palavras contra dossiês disponíveis; revisada a finalidade dos três vizinhos temáticos. Registro histórico roblox-tools inclui metadados quando não há corpo no diretório de produção.",
+        "skill": 152,
+        "agent": 117,
+        "ownCompared": 20,
+        "legacyProfiles": 28,
+        "nearest": [
+          {
+            "slug": "creatordocs-revisor-repeticao-textura",
+            "score": 0.003053
+          },
+          {
+            "slug": "jashan-revisor-ausencia-valores-ui",
+            "score": 0.001859
+          },
+          {
+            "slug": "claudeblox-infraestrutura-cenario-revisao",
+            "score": 0.001812
+          }
+        ]
+      },
+      "files": {
+        "AGENT.md": "e399a22a19096f5637e1b79edef91dc615cce1839605a338f95aa842c0c6685e",
+        "LICENSE.txt": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+        "SOURCE.md": "ec2425e9fe91d38054d732a8bf0751cb90a40b154130a21457ee68ac7a9e17eb"
+      },
+      "executedInStudio": false
+    }
+  ],
+  "newConceptualSkills": 1,
+  "newConceptualAgents": 1,
+  "researchScope": [
+    {
+      "kind": "skills",
+      "count": 1,
+      "status": "preparado",
+      "basis": "Bancada original por vértice, sem criar clipes.",
+      "checked": [
+        "https://create.roblox.com/docs/art/modeling/specifications",
+        "https://create.roblox.com/docs/art/modeling/skin-a-simple-mesh"
+      ]
+    },
+    {
+      "kind": "agents",
+      "count": 1,
+      "status": "preparado",
+      "basis": "Parecer documental da junta neutra, sem scripts ou automação.",
+      "checked": [
+        "https://create.roblox.com/docs/reference/engine/classes/JointInstance"
+      ]
+    },
+    {
+      "kind": "assets",
+      "count": 0,
+      "status": "lote independente",
+      "basis": "SimpleSkin identificada como CC0 por material; triagem para fixture neutro, sem contar osso ou animação. Nenhum arquivo de rig neste pacote.",
+      "checked": [
+        "https://github.com/KhronosGroup/glTF-Sample-Assets/tree/6927e3f720516e33929f0361d564a2c075f4b3d2/Models/SimpleSkin"
+      ]
+    },
+    {
+      "kind": "vaults",
+      "count": 0,
+      "status": "sem novo",
+      "basis": "Nenhum vault externo específico de rigging com redistribuição clara verificado. O acervo Roblox/Blender já catalogado não foi contado outra vez.",
+      "checked": [
+        "https://github.com/Roblox/roblox-blender-plugin"
+      ]
+    },
+    {
+      "kind": "plugins",
+      "count": 0,
+      "status": "triado sem importação",
+      "basis": "RigEdit Lite no Creator Store oferece edição de juntas, mas não ficou comprovado direito de redistribuição. Blender Animations Plugin GPL-3.0 envolve fluxos fora do escopo e exigiria auditoria de versão e dependências.",
+      "checked": [
+        "https://create.roblox.com/store/asset/1274343708",
+        "https://github.com/Cautioned/Blender-Animations-Plugin"
+      ]
+    }
+  ],
+  "note": "Rigging neutro; nenhum clipe, plugin, execução de Studio ou arquivo upstream incorporado neste pacote documental."
+}

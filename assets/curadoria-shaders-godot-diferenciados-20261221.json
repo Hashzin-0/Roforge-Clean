@@ -1,0 +1,430 @@
+[
+  {
+    "slug": "godot-shader-transicao-circular",
+    "category": "shaders",
+    "author": "Serj",
+    "title": "Transição circular de tela",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/gamedevserj/Godot-Shaders/blob/2ff00d21b0d8cd7d6cabb1a2be98d827565f1f6c/LICENSE",
+    "licenseSha256": "b2ac25424cd2a6e3d5fbcb1f5e6c579c2f45274091283fc93045ef43185ce461",
+    "sourceCommit": "2ff00d21b0d8cd7d6cabb1a2be98d827565f1f6c",
+    "sourcePath": "CircularFadeOutShader/circular_fade_out_shader.gdshader",
+    "sourceUrl": "https://github.com/gamedevserj/Godot-Shaders/blob/2ff00d21b0d8cd7d6cabb1a2be98d827565f1f6c/CircularFadeOutShader/circular_fade_out_shader.gdshader",
+    "sourceSha256": "d80a73085d40e681e293546db92ceff9c84e0a4649cf10331fd8d60423c6d103",
+    "file": "/assets/files/shaders-godot-curados-mit/godot-shader-transicao-circular.zip",
+    "bytes": 1741,
+    "sha256": "b31d1f00da9cff989be0583d5eb2c27bca4bebd086dfbe53939fec45c7acf385",
+    "shaderType": "canvas_item",
+    "verification": "static-and-godot-4.8-headless-resource-load-no-render",
+    "uniforms": [
+      {
+        "type": "float",
+        "name": "fadeAmount"
+      },
+      {
+        "type": "float",
+        "name": "fadeSmoothing"
+      },
+      {
+        "type": "vec4",
+        "name": "fadeColor"
+      },
+      {
+        "type": "vec2",
+        "name": "offset"
+      },
+      {
+        "type": "vec2",
+        "name": "tiling"
+      },
+      {
+        "type": "float",
+        "name": "hypotenuse"
+      }
+    ]
+  },
+  {
+    "slug": "godot-shader-perspectiva-plana",
+    "category": "shaders",
+    "author": "Serj",
+    "title": "Perspectiva simulada em textura plana",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/gamedevserj/Godot-Shaders/blob/2ff00d21b0d8cd7d6cabb1a2be98d827565f1f6c/LICENSE",
+    "licenseSha256": "b2ac25424cd2a6e3d5fbcb1f5e6c579c2f45274091283fc93045ef43185ce461",
+    "sourceCommit": "2ff00d21b0d8cd7d6cabb1a2be98d827565f1f6c",
+    "sourcePath": "FakePerspective/fake_perspective_v2.gdshader",
+    "sourceUrl": "https://github.com/gamedevserj/Godot-Shaders/blob/2ff00d21b0d8cd7d6cabb1a2be98d827565f1f6c/FakePerspective/fake_perspective_v2.gdshader",
+    "sourceSha256": "bb53b88582dde1024db8c904bfb38a16ebbb959664deea96e184e828e5625652",
+    "file": "/assets/files/shaders-godot-curados-mit/godot-shader-perspectiva-plana.zip",
+    "bytes": 1633,
+    "sha256": "11b7491255829c0488c6169df909bc53e254c1f1ed8e6ec7c81acb9285437e81",
+    "shaderType": "canvas_item",
+    "verification": "static-and-godot-4.8-headless-resource-load-no-render",
+    "uniforms": [
+      {
+        "type": "vec2",
+        "name": "tiling"
+      },
+      {
+        "type": "vec2",
+        "name": "offset"
+      },
+      {
+        "type": "float",
+        "name": "perspective"
+      }
+    ]
+  },
+  {
+    "slug": "godot-shader-vegetacao-oscilante",
+    "category": "shaders",
+    "author": "Serj",
+    "title": "Oscilação de vegetação 2D",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/gamedevserj/Godot-Shaders/blob/2ff00d21b0d8cd7d6cabb1a2be98d827565f1f6c/LICENSE",
+    "licenseSha256": "b2ac25424cd2a6e3d5fbcb1f5e6c579c2f45274091283fc93045ef43185ce461",
+    "sourceCommit": "2ff00d21b0d8cd7d6cabb1a2be98d827565f1f6c",
+    "sourcePath": "GrassSway/grass_sway_shader.gdshader",
+    "sourceUrl": "https://github.com/gamedevserj/Godot-Shaders/blob/2ff00d21b0d8cd7d6cabb1a2be98d827565f1f6c/GrassSway/grass_sway_shader.gdshader",
+    "sourceSha256": "26701d817ce005f16ba073f35dd9b8309e07e1762fb889f4da01124c75e7120b",
+    "file": "/assets/files/shaders-godot-curados-mit/godot-shader-vegetacao-oscilante.zip",
+    "bytes": 1602,
+    "sha256": "7ed4789fe68214de21b2812e668ccc3d5c7c796a45784ec7b7956d7aa99fcb4f",
+    "shaderType": "canvas_item",
+    "verification": "static-and-godot-4.8-headless-resource-load-no-render",
+    "uniforms": [
+      {
+        "type": "float",
+        "name": "frequency"
+      },
+      {
+        "type": "float",
+        "name": "amplitude"
+      }
+    ]
+  },
+  {
+    "slug": "godot-shader-lupa-distorcao",
+    "category": "shaders",
+    "author": "Serj",
+    "title": "Lupa de inspeção com borda",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/gamedevserj/Godot-Shaders/blob/2ff00d21b0d8cd7d6cabb1a2be98d827565f1f6c/LICENSE",
+    "licenseSha256": "b2ac25424cd2a6e3d5fbcb1f5e6c579c2f45274091283fc93045ef43185ce461",
+    "sourceCommit": "2ff00d21b0d8cd7d6cabb1a2be98d827565f1f6c",
+    "sourcePath": "MagnifyingGlass/magnifying_glass.gdshader",
+    "sourceUrl": "https://github.com/gamedevserj/Godot-Shaders/blob/2ff00d21b0d8cd7d6cabb1a2be98d827565f1f6c/MagnifyingGlass/magnifying_glass.gdshader",
+    "sourceSha256": "f1e4fa1ac7875e92835a6f70927b3143a9113e6dd01effa75af93cbf1900ccc6",
+    "file": "/assets/files/shaders-godot-curados-mit/godot-shader-lupa-distorcao.zip",
+    "bytes": 1994,
+    "sha256": "9b1f4c64a787b563ac739df1880e88aba2b498de199a6f4b424ca09c757566e9",
+    "shaderType": "canvas_item",
+    "verification": "static-and-godot-4.8-headless-resource-load-no-render",
+    "uniforms": [
+      {
+        "type": "float",
+        "name": "edgeDistortionStrength"
+      },
+      {
+        "type": "vec2",
+        "name": "tiling"
+      },
+      {
+        "type": "vec2",
+        "name": "offset"
+      },
+      {
+        "type": "float",
+        "name": "distortionSize"
+      },
+      {
+        "type": "float",
+        "name": "smoothingOuter"
+      },
+      {
+        "type": "float",
+        "name": "smoothingInner"
+      },
+      {
+        "type": "sampler2D",
+        "name": "SCREEN_TEXTURE"
+      }
+    ]
+  },
+  {
+    "slug": "godot-shader-anel-indicador",
+    "category": "shaders",
+    "author": "Serj",
+    "title": "Anel procedural de UI",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/gamedevserj/Godot-Shaders/blob/2ff00d21b0d8cd7d6cabb1a2be98d827565f1f6c/LICENSE",
+    "licenseSha256": "b2ac25424cd2a6e3d5fbcb1f5e6c579c2f45274091283fc93045ef43185ce461",
+    "sourceCommit": "2ff00d21b0d8cd7d6cabb1a2be98d827565f1f6c",
+    "sourcePath": "RingShader/ring.gdshader",
+    "sourceUrl": "https://github.com/gamedevserj/Godot-Shaders/blob/2ff00d21b0d8cd7d6cabb1a2be98d827565f1f6c/RingShader/ring.gdshader",
+    "sourceSha256": "b038b77dfbcd306bb3bc4353363eac2f1551ef237b28ea786895c313db68044a",
+    "file": "/assets/files/shaders-godot-curados-mit/godot-shader-anel-indicador.zip",
+    "bytes": 1740,
+    "sha256": "8573823c193ef3e1423d450d4301c20778e769693edd29d6e8f9bbfe01a88525",
+    "shaderType": "canvas_item",
+    "verification": "static-and-godot-4.8-headless-resource-load-no-render",
+    "uniforms": [
+      {
+        "type": "vec4",
+        "name": "ringColor"
+      },
+      {
+        "type": "float",
+        "name": "ringRadius"
+      },
+      {
+        "type": "float",
+        "name": "ringWidth"
+      },
+      {
+        "type": "float",
+        "name": "innerSmoothing"
+      },
+      {
+        "type": "float",
+        "name": "outerSmoothing"
+      }
+    ]
+  },
+  {
+    "slug": "godot-shader-agua-reflexiva-2d",
+    "category": "shaders",
+    "author": "Serj",
+    "title": "Água reflexiva 2D",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/gamedevserj/Godot-Shaders/blob/2ff00d21b0d8cd7d6cabb1a2be98d827565f1f6c/LICENSE",
+    "licenseSha256": "b2ac25424cd2a6e3d5fbcb1f5e6c579c2f45274091283fc93045ef43185ce461",
+    "sourceCommit": "2ff00d21b0d8cd7d6cabb1a2be98d827565f1f6c",
+    "sourcePath": "WaterShader/water_shader.gdshader",
+    "sourceUrl": "https://github.com/gamedevserj/Godot-Shaders/blob/2ff00d21b0d8cd7d6cabb1a2be98d827565f1f6c/WaterShader/water_shader.gdshader",
+    "sourceSha256": "252da0ad4e485da634d5359f9e07286e6b6319a695cd173d8fb4b49b64ff6e64",
+    "file": "/assets/files/shaders-godot-curados-mit/godot-shader-agua-reflexiva-2d.zip",
+    "bytes": 2696,
+    "sha256": "1d010996708071c3fbd19ffd145d6ccd2643ed1e96c1da7ef772bd60c2bc51fa",
+    "shaderType": "canvas_item",
+    "verification": "static-and-godot-4.8-headless-resource-load-no-render",
+    "uniforms": [
+      {
+        "type": "float",
+        "name": "tintStrength"
+      },
+      {
+        "type": "vec4",
+        "name": "waterColor"
+      },
+      {
+        "type": "float",
+        "name": "reflectionOffset"
+      },
+      {
+        "type": "float",
+        "name": "reflectionBlur"
+      },
+      {
+        "type": "float",
+        "name": "calculatedOffset"
+      },
+      {
+        "type": "float",
+        "name": "calculatedAspect"
+      },
+      {
+        "type": "sampler2D",
+        "name": "noiseTexture"
+      },
+      {
+        "type": "vec2",
+        "name": "distortionScale"
+      },
+      {
+        "type": "vec2",
+        "name": "distortionSpeed"
+      },
+      {
+        "type": "float",
+        "name": "distortionStrength"
+      },
+      {
+        "type": "float",
+        "name": "waveSmoothing"
+      },
+      {
+        "type": "float",
+        "name": "mainWaveSpeed"
+      },
+      {
+        "type": "float",
+        "name": "mainWaveFrequency"
+      },
+      {
+        "type": "float",
+        "name": "mainWaveAmplitude"
+      },
+      {
+        "type": "float",
+        "name": "secondWaveSpeed"
+      },
+      {
+        "type": "float",
+        "name": "secondWaveFrequency"
+      },
+      {
+        "type": "float",
+        "name": "secondWaveAmplitude"
+      },
+      {
+        "type": "float",
+        "name": "thirdWaveSpeed"
+      },
+      {
+        "type": "float",
+        "name": "thirdWaveFrequency"
+      },
+      {
+        "type": "float",
+        "name": "thirdWaveAmplitude"
+      },
+      {
+        "type": "float",
+        "name": "squashing"
+      },
+      {
+        "type": "vec4",
+        "name": "shorelineColor"
+      },
+      {
+        "type": "float",
+        "name": "shorelineSize"
+      },
+      {
+        "type": "float",
+        "name": "foamSize"
+      },
+      {
+        "type": "float",
+        "name": "foamStrength"
+      },
+      {
+        "type": "float",
+        "name": "foamSpeed"
+      },
+      {
+        "type": "vec2",
+        "name": "foamScale"
+      },
+      {
+        "type": "sampler2D",
+        "name": "SCREEN_TEXTURE"
+      }
+    ]
+  },
+  {
+    "slug": "godot-shader-estado-gelo",
+    "category": "shaders",
+    "author": "haowg · Godot VFX Library",
+    "title": "Gelo em sprite 2D",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/haowg/GODOT-VFX-LIBRARY/blob/6e8fc84ef426f82f747cd540823e1d5e1fdc563a/LICENSE",
+    "licenseSha256": "4a258fb992ef444a86364b9646cac7466611657f30339428c4b1d3c9acb2f7b3",
+    "sourceCommit": "6e8fc84ef426f82f747cd540823e1d5e1fdc563a",
+    "sourcePath": "addons/vfx_library/shaders/frozen.gdshader",
+    "sourceUrl": "https://github.com/haowg/GODOT-VFX-LIBRARY/blob/6e8fc84ef426f82f747cd540823e1d5e1fdc563a/addons/vfx_library/shaders/frozen.gdshader",
+    "sourceSha256": "4ad7df712e94dc279749653e3bdd7f307d11c4dc87d2b9373b03f38c95db36ef",
+    "file": "/assets/files/shaders-godot-curados-mit/godot-shader-estado-gelo.zip",
+    "bytes": 1843,
+    "sha256": "7f93a485ac0d45548f50f94a211575c5ddbd5c81525966536786543ab31ca528",
+    "shaderType": "canvas_item",
+    "verification": "static-and-godot-4.8-headless-resource-load-no-render",
+    "uniforms": [
+      {
+        "type": "float",
+        "name": "freeze_amount"
+      },
+      {
+        "type": "vec4",
+        "name": "ice_color"
+      },
+      {
+        "type": "sampler2D",
+        "name": "ice_texture"
+      },
+      {
+        "type": "float",
+        "name": "crystal_intensity"
+      }
+    ]
+  },
+  {
+    "slug": "godot-shader-estado-pedra",
+    "category": "shaders",
+    "author": "haowg · Godot VFX Library",
+    "title": "Estado de pedra em sprite 2D",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/haowg/GODOT-VFX-LIBRARY/blob/6e8fc84ef426f82f747cd540823e1d5e1fdc563a/LICENSE",
+    "licenseSha256": "4a258fb992ef444a86364b9646cac7466611657f30339428c4b1d3c9acb2f7b3",
+    "sourceCommit": "6e8fc84ef426f82f747cd540823e1d5e1fdc563a",
+    "sourcePath": "addons/vfx_library/shaders/petrify.gdshader",
+    "sourceUrl": "https://github.com/haowg/GODOT-VFX-LIBRARY/blob/6e8fc84ef426f82f747cd540823e1d5e1fdc563a/addons/vfx_library/shaders/petrify.gdshader",
+    "sourceSha256": "0cc55b87cf87d8262a519518f079f744fee8d64a681cf1f4e20439fc847b435f",
+    "file": "/assets/files/shaders-godot-curados-mit/godot-shader-estado-pedra.zip",
+    "bytes": 1880,
+    "sha256": "e3c29ec8411ecdd7e0bf8ae3fd304919c684fdbb4b8d2a2d21b6ff16acba9c70",
+    "shaderType": "canvas_item",
+    "verification": "static-and-godot-4.8-headless-resource-load-no-render",
+    "uniforms": [
+      {
+        "type": "float",
+        "name": "petrify_amount"
+      },
+      {
+        "type": "vec4",
+        "name": "stone_color"
+      },
+      {
+        "type": "sampler2D",
+        "name": "crack_texture"
+      },
+      {
+        "type": "float",
+        "name": "crack_intensity"
+      }
+    ]
+  },
+  {
+    "slug": "godot-shader-vinheta-indicadora",
+    "category": "shaders",
+    "author": "haowg · Godot VFX Library",
+    "title": "Vinheta colorida de estado",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/haowg/GODOT-VFX-LIBRARY/blob/6e8fc84ef426f82f747cd540823e1d5e1fdc563a/LICENSE",
+    "licenseSha256": "4a258fb992ef444a86364b9646cac7466611657f30339428c4b1d3c9acb2f7b3",
+    "sourceCommit": "6e8fc84ef426f82f747cd540823e1d5e1fdc563a",
+    "sourcePath": "addons/vfx_library/shaders/vignette.gdshader",
+    "sourceUrl": "https://github.com/haowg/GODOT-VFX-LIBRARY/blob/6e8fc84ef426f82f747cd540823e1d5e1fdc563a/addons/vfx_library/shaders/vignette.gdshader",
+    "sourceSha256": "016eb55b9dde052dcf8255a95b0f54dfdc51bb0144d15f8545467808f3d780b8",
+    "file": "/assets/files/shaders-godot-curados-mit/godot-shader-vinheta-indicadora.zip",
+    "bytes": 1820,
+    "sha256": "7f4904f3ee0f9fc9ac1633138bc293a77a624a24dfee4f90b34f1652a64cd005",
+    "shaderType": "canvas_item",
+    "verification": "static-and-godot-4.8-headless-resource-load-no-render",
+    "uniforms": [
+      {
+        "type": "float",
+        "name": "vignette_strength"
+      },
+      {
+        "type": "float",
+        "name": "vignette_size"
+      },
+      {
+        "type": "vec4",
+        "name": "vignette_color"
+      }
+    ]
+  }
+]

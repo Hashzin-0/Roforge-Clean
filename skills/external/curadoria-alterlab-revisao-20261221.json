@@ -1,0 +1,50 @@
+[
+  {
+    "slug": "alterlab-web3d-render-review",
+    "kind": "agent",
+    "author": "Cem Ipek · AlterLab",
+    "sourceCommit": "7e42ca54b50f9a03a3fd78e1f55b370e67796e02",
+    "sourceUrl": "https://github.com/AlterLab-IEU/AlterLab_GameForge/blob/7e42ca54b50f9a03a3fd78e1f55b370e67796e02/skills/engine-specialists/game-threejs-specialist/SKILL.md",
+    "sourceSha256": "42ba23fc65a0825779fb919aaf8d9068052c5fd28e9d675b0586a15d163deba4",
+    "sourceLicenseUrl": "https://github.com/AlterLab-IEU/AlterLab_GameForge/blob/7e42ca54b50f9a03a3fd78e1f55b370e67796e02/LICENSE",
+    "license": "MIT",
+    "mode": "read-only-adaptation",
+    "files": {
+      "AGENT.md": "009926032ea10dfb4ef8696070d8ae38b62de5a2387d306e47c0a4445a3994f2",
+      "LICENSE.txt": "97268169893faebb5cf53ac5c348f7bf1fc997218d8c92ea8a3a45555f964f9c",
+      "SOURCE.md": "c88e9cee09f872f13dbc5185b408d4f088976389045622af91162cb7101b0262"
+    }
+  },
+  {
+    "slug": "alterlab-web2d-pixel-input-review",
+    "kind": "agent",
+    "author": "Cem Ipek · AlterLab",
+    "sourceCommit": "7e42ca54b50f9a03a3fd78e1f55b370e67796e02",
+    "sourceUrl": "https://github.com/AlterLab-IEU/AlterLab_GameForge/blob/7e42ca54b50f9a03a3fd78e1f55b370e67796e02/skills/engine-specialists/game-web2d-specialist/SKILL.md",
+    "sourceSha256": "850a78d49f20b25f492f0e667b0f4d9e9c6de39992aacf07f351e8c5981015cb",
+    "sourceLicenseUrl": "https://github.com/AlterLab-IEU/AlterLab_GameForge/blob/7e42ca54b50f9a03a3fd78e1f55b370e67796e02/LICENSE",
+    "license": "MIT",
+    "mode": "read-only-adaptation",
+    "files": {
+      "AGENT.md": "c8d73ae0746e7a39e5f93ac72c4291705bd1296db4a1ffcff19dc2386fb88096",
+      "LICENSE.txt": "97268169893faebb5cf53ac5c348f7bf1fc997218d8c92ea8a3a45555f964f9c",
+      "SOURCE.md": "58aaafc6aa79c7f27e4158dd62f9f0caa96fd566436221e00fbc4d765f56e917"
+    }
+  },
+  {
+    "slug": "alterlab-posmortem-marcos-jogos",
+    "kind": "skill",
+    "author": "Cem Ipek · AlterLab",
+    "sourceCommit": "7e42ca54b50f9a03a3fd78e1f55b370e67796e02",
+    "sourceUrl": "https://github.com/AlterLab-IEU/AlterLab_GameForge/blob/7e42ca54b50f9a03a3fd78e1f55b370e67796e02/skills/workflows/game-postmortem/SKILL.md",
+    "sourceSha256": "2eec1a53318a719feab94ef3c66933c93828cd576b5725906e115bfbef434798",
+    "sourceLicenseUrl": "https://github.com/AlterLab-IEU/AlterLab_GameForge/blob/7e42ca54b50f9a03a3fd78e1f55b370e67796e02/LICENSE",
+    "license": "MIT",
+    "mode": "read-only-adaptation",
+    "files": {
+      "LICENSE.txt": "97268169893faebb5cf53ac5c348f7bf1fc997218d8c92ea8a3a45555f964f9c",
+      "SKILL.md": "0c356edd1434b6a9229827545a017d3bc0178b3f1374d7403b69d0656d302138",
+      "SOURCE.md": "93e71f49cf57789fd879bd6a91dea92f31cc1fbb7b7dba86c1af997d94b60c4b"
+    }
+  }
+]

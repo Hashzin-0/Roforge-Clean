@@ -1,0 +1,50 @@
+{
+  "name": "roforge",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Open-source Roblox UI editor, component registry and Skills library",
+  "scripts": {
+    "dev": "npm run api:generate && next dev",
+    "build": "npm run api:generate && next build",
+    "start": "next start",
+    "lint": "eslint .",
+    "typecheck": "npm run api:generate && tsc --noEmit",
+    "test": "vitest run",
+    "validate:skills": "node scripts/skills/validate.mjs",
+    "evaluate:skills": "node scripts/skills/evaluate.mjs",
+    "validate:kardec": "node skills/kardec-installer/scripts/validate.mjs",
+    "evaluate:kardec": "node skills/kardec-installer/scripts/evaluate.mjs",
+    "security:provision-sandbox": "node scripts/security/provision-sandbox.mjs",
+    "api:generate": "node scripts/api/generate-routes.mjs",
+    "api:check": "node scripts/api/generate-routes.mjs --check"
+  },
+  "dependencies": {
+    "@google/model-viewer": "4.4.0",
+    "@openrouter/sdk": "1.5.262",
+    "@supabase/ssr": "0.12.7",
+    "@supabase/supabase-js": "2.120.0",
+    "@vercel/sandbox": "5.2.0",
+    "lucide-react": "0.468.0",
+    "next": "15.5.29",
+    "react": "19.1.2",
+    "react-dom": "19.1.2",
+    "robot-heads": "0.4.0",
+    "saxes": "6.0.0",
+    "yaml": "2.9.1",
+    "zod": "3.25.67"
+  },
+  "devDependencies": {
+    "@eslint/eslintrc": "3.3.1",
+    "@types/node": "22.15.30",
+    "@types/react": "19.1.6",
+    "@types/react-dom": "19.1.6",
+    "autoprefixer": "10.4.21",
+    "esbuild": "^0.28.2",
+    "eslint": "9.28.0",
+    "eslint-config-next": "15.5.29",
+    "postcss": "8.5.4",
+    "tailwindcss": "3.4.17",
+    "typescript": "5.8.3",
+    "vitest": "3.2.3"
+  }
+}

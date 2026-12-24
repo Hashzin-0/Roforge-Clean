@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "items": [
+    {
+      "slug": "oga-trilha-desert-theme-0",
+      "title": "Desert Theme",
+      "author": "Tarush Singhal",
+      "authorUrl": "https://opengameart.org/users/tarush-singhal",
+      "style": "instrumental de aventura",
+      "usage": "Use a faixa instrumental ao atravessar dunas ou na entrada de uma ruína.",
+      "source": "https://opengameart.org/content/desert-theme-0",
+      "sourceMedia": "https://opengameart.org/sites/default/files/desertvibes.mp3",
+      "license": "CC0-1.0",
+      "licenseEvidence": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sha256": "e135e7d736884820271f4b0502b1bf7a3a28cbe721a5be1daeb56600c11d8f08",
+      "pageSha256": "f3a443d23061ed660e4d5a9c6df8ef58d06b2ced074dccbb0103709729d1eb44",
+      "channels": 2,
+      "rate": 48000,
+      "format": "MP3",
+      "codec": "mp3",
+      "duration": 126.072,
+      "bytes": 3025797,
+      "fingerprintFrames": 997,
+      "fingerprintSha256": "b02e7ee7c3eb82f1cff9f9a76e58a726530508080c9c30cd4b8c4dcfd2c6ed4a",
+      "nearest": [
+        {
+          "slug": "comigo-bugmintide",
+          "similarity": 0.6125,
+          "frameOffset": -937,
+          "frames": 60
+        },
+        {
+          "slug": "comigo-spacerangers",
+          "similarity": 0.60377,
+          "frameOffset": 23,
+          "frames": 53
+        },
+        {
+          "slug": "comigo-europaice",
+          "similarity": 0.60197,
+          "frameOffset": -99,
+          "frames": 76
+        },
+        {
+          "slug": "ambient-chip-menu-retro",
+          "similarity": 0.60089,
+          "frameOffset": -799,
+          "frames": 70
+        }
+      ],
+      "path": "/assets/files/oga-trilhas-game-dunas-outono/oga-trilha-desert-theme-0.mp3"
+    },
+    {
+      "slug": "oga-trilha-aimless-autumn",
+      "title": "Aimless Autumn",
+      "author": "Icerider007",
+      "authorUrl": "https://opengameart.org/users/icerider007",
+      "style": "violão clássico",
+      "usage": "Use o violão calmo como pano de fundo para plantar e colher em um mapa de outono.",
+      "source": "https://opengameart.org/content/aimless-autumn",
+      "sourceMedia": "https://opengameart.org/sites/default/files/bgmdearyekate.ogg",
+      "license": "CC0-1.0",
+      "licenseEvidence": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sha256": "14e72a25f7642bef3d71877b336a16e9fb15dbd6ce683b77b49c3925f000d6f8",
+      "pageSha256": "f98d164f9e0ecf396202c4888fc22047eb1aaaf925c584484bcf580bf440e436",
+      "channels": 2,
+      "rate": 44100,
+      "format": "OGG",
+      "codec": "vorbis",
+      "duration": 28.687846,
+      "bytes": 463435,
+      "fingerprintFrames": 210,
+      "fingerprintSha256": "e0663c9b0363bd1fa4f98b838ae373c247c9ee0a0965f27b62169453946a55f4",
+      "nearest": [
+        {
+          "slug": "oga-musica-bluebonnet",
+          "similarity": 0.57918,
+          "frameOffset": -92,
+          "frames": 118
+        },
+        {
+          "slug": "fma-temas-holiznacc0-cave-2",
+          "similarity": 0.57455,
+          "frameOffset": 665,
+          "frames": 210
+        },
+        {
+          "slug": "fma-temas-holiznacc0-cave-4",
+          "similarity": 0.57158,
+          "frameOffset": 1838,
+          "frames": 210
+        },
+        {
+          "slug": "oga-trilha-unsolved-investigation",
+          "similarity": 0.56898,
+          "frameOffset": -75,
+          "frames": 135
+        }
+      ],
+      "path": "/assets/files/oga-trilhas-game-dunas-outono/oga-trilha-aimless-autumn.ogg"
+    }
+  ],
+  "dedup": {
+    "catalogHead": "bfafa071356c88d66d20391b4f38cd09d2627a68",
+    "catalogMusicRows": 96,
+    "fingerprintedRows": 88,
+    "referenceFingerprints": 88,
+    "checkedNewTracks": 7,
+    "sameSource": false,
+    "method": "Fonte, título, compositor e composição conferidos. SHA-256 integral e Chromaprint/FFmpeg, alinhamento com busca de deslocamento e janelas de coincidência de pelo menos 32 frames; compara gravações disponíveis, não todo arranjo, remix ou reinterpretação.",
+    "threshold": 0.82
+  },
+  "roblox": {
+    "documentation": "https://create.roblox.com/docs/pt-br/audio/assets",
+    "upload": false,
+    "studioPlaytest": false,
+    "media": "Originais OGG/MP3, sem modificação; validação de faixas inteiras e downloads."
+  }
+}

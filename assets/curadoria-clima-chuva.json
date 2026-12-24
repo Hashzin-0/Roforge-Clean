@@ -1,0 +1,239 @@
+{
+  "schemaVersion": 1,
+  "verification": {
+    "baseline": "5d0aeb565655f33bbd9f37ad5395592b38b3b174",
+    "sfxCatalogRows": 286,
+    "relevantSfxRows": 15,
+    "itemsWithReferenceAudio": 15,
+    "uniqueReferencesDecoded": 27,
+    "unavailableRelevantSlugs": [],
+    "nearestScoreThreshold": 0.84,
+    "method": "Fonte e tema no catálogo; SHA-256 do arquivo e PCM mono 8 kHz recuperados; correlação passa-altas em janelas de até 450 ms, com variação perto de ±10%, ponderada por duração ativa, envelope e espectro. Recorte de clima e geologia, não todo o acervo por bytes.",
+    "additionalAudioShard": {
+      "count": 519,
+      "method": "source URLs and byte hashes only",
+      "referenceVersion": "fixture shard verified previously at #412"
+    }
+  },
+  "items": [
+    {
+      "key": "plantas",
+      "slug": "clima-chuva-gotas-sob-folhas",
+      "title": "Gotas de chuva sob folhas",
+      "sourceTitle": "regen op planten/ rain on plants",
+      "author": "nathan.v",
+      "authorUrl": "https://freesound.org/people/nathan.v/",
+      "tag": "vegetação externa",
+      "desc": "Chuva captada por baixo da folhagem de uma planta. Ambiente externo para jardins ou trilhas, sem depender de janela.",
+      "source": "https://freesound.org/people/nathan.v/sounds/735714/",
+      "sourceMedia": "https://cdn.freesound.org/previews/735/735714_8737053-hq.mp3",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "pageSha256": "0263a80ac7dc00755c5c2c03c528d03c0cfe367ff55f321d29981dd78caa2616",
+      "sha256": "612d091fc7b0cdac3e38476b1c56b4c7b0df5b82fc4416e9121f5088f530dfa7",
+      "bytes": 733056,
+      "sampleRate": 48000,
+      "channels": 2,
+      "sourceListedSeconds": 27.9573,
+      "durationSeconds": 27.957333,
+      "edgeWindowRmsDbfs": [
+        -47.834,
+        -32.258
+      ],
+      "fullRmsDbfs": -41.092,
+      "peakDbfs": -2.278,
+      "edgeDeltaVsLocalP98": 0.0626,
+      "sourceDeclaredLoop": false,
+      "loopCertified": false,
+      "notes": "MP3 HQ público da ficha, integral e sem alterações; o master não foi baixado.",
+      "nearest": [
+        {
+          "slug": "foley-oficios-transporte-tabua-lavar",
+          "member": "/assets/files/foley-oficios-transporte/foley-oficios-transporte-tabua-lavar.ogg",
+          "wavePeak": 0.41276,
+          "combinedScore": 0.26654,
+          "activeDurationRatio": 0.92428,
+          "envelope": 0.703,
+          "spectrum": 0.69431
+        },
+        {
+          "slug": "foley-registros-lago-lava",
+          "member": "/assets/files/foley-registros-originais/foley-registros-lago-lava.mp3",
+          "wavePeak": 0.36558,
+          "combinedScore": 0.26218,
+          "activeDurationRatio": 0.95424,
+          "envelope": 0.66921,
+          "spectrum": 0.844
+        },
+        {
+          "slug": "clima-chuva-interna-carro-teto",
+          "member": "evidence/carro.mp3",
+          "wavePeak": 0.31508,
+          "combinedScore": 0.23207,
+          "activeDurationRatio": 0.82481,
+          "envelope": 0.85919,
+          "spectrum": 0.92812
+        },
+        {
+          "slug": "clima-temporal-granizo-jardim",
+          "member": "evidence/granizo.mp3",
+          "wavePeak": 0.18987,
+          "combinedScore": 0.1523,
+          "activeDurationRatio": 0.92193,
+          "envelope": 0.80565,
+          "spectrum": 0.93961
+        }
+      ],
+      "pcmMono8kSHA256": "d6218f8fc9fed54e6d6157028eea7eab98bc8a377249a8cc4ec420a17d84cc5d",
+      "path": "/assets/files/clima-chuva-cc0/clima-chuva-gotas-sob-folhas.mp3"
+    },
+    {
+      "key": "lona",
+      "slug": "clima-chuva-toldo-lona",
+      "title": "Chuva em toldo sobre escadaria",
+      "sourceTitle": "rain_on_awning.flac",
+      "author": "yawfle",
+      "authorUrl": "https://freesound.org/people/yawfle/",
+      "tag": "abrigo semiaberto",
+      "desc": "Gotas agudas no toldo de lona sobre uma escadaria de concreto, com a lona oscilando ao vento. Gravação binaural, útil na passagem entre rua e abrigo.",
+      "source": "https://freesound.org/people/yawfle/sounds/19848/",
+      "sourceMedia": "https://cdn.freesound.org/previews/19/19848_11628-hq.mp3",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "pageSha256": "719cbebe1210227be94e2eb59e03dcc5321845ae287f36056e48eff6afa3b541",
+      "sha256": "89763001f1359e2cbab5c19befa8cdbd412aeb614a41c2212e9ac4df535b30e3",
+      "bytes": 1448458,
+      "sampleRate": 44100,
+      "channels": 2,
+      "sourceListedSeconds": 60.1911,
+      "durationSeconds": 60.191134,
+      "edgeWindowRmsDbfs": [
+        -84.561,
+        -52.77
+      ],
+      "fullRmsDbfs": -24.025,
+      "peakDbfs": -0.177,
+      "edgeDeltaVsLocalP98": 0.047,
+      "sourceDeclaredLoop": false,
+      "loopCertified": false,
+      "notes": "MP3 HQ público da ficha, integral e sem alterações; o master não foi baixado.",
+      "nearest": [
+        {
+          "slug": "clima-chuva-gotas-sob-folhas",
+          "member": "evidence/plantas.mp3",
+          "wavePeak": 0.27834,
+          "combinedScore": 0.11813,
+          "activeDurationRatio": 0.46836,
+          "envelope": 0.8534,
+          "spectrum": 0.96223
+        },
+        {
+          "slug": "pacote:geologia.zip",
+          "member": "yell-FountainPaintPot.mp3",
+          "wavePeak": 0.24088,
+          "combinedScore": 0.09229,
+          "activeDurationRatio": 0.49915,
+          "envelope": 0.94866,
+          "spectrum": 0.62114
+        },
+        {
+          "slug": "foley-oficios-transporte-tabua-lavar",
+          "member": "/assets/files/foley-oficios-transporte/foley-oficios-transporte-tabua-lavar.ogg",
+          "wavePeak": 0.18423,
+          "combinedScore": 0.07151,
+          "activeDurationRatio": 0.50673,
+          "envelope": 0.83787,
+          "spectrum": 0.70021
+        },
+        {
+          "slug": "clima-vulcao-yasur-erupcao-ambiente",
+          "member": "evidence/yasur.mp3",
+          "wavePeak": 0.15371,
+          "combinedScore": 0.0705,
+          "activeDurationRatio": 0.61016,
+          "envelope": 0.71621,
+          "spectrum": 0.78893
+        }
+      ],
+      "pcmMono8kSHA256": "a5c2f9e1240e3491c72ccd3e5957c5e4c7baeeb80d0ec642ccf9903b04e56930",
+      "path": "/assets/files/clima-chuva-cc0/clima-chuva-toldo-lona.mp3"
+    },
+    {
+      "key": "carro",
+      "slug": "clima-chuva-interna-carro-teto",
+      "title": "Chuva no teto ouvida dentro do carro",
+      "sourceTitle": "Ambiance_Rain_Inside_Car_Close_Roof_Loop_Stereo.wav",
+      "author": "Nox_Sound",
+      "authorUrl": "https://freesound.org/people/Nox_Sound/",
+      "tag": "cabine fechada",
+      "desc": "Gotas registradas com microfone Rode NT4 junto ao teto, dentro do carro. O autor preparou o master para repetição; a emenda da cópia pública não foi certificada.",
+      "source": "https://freesound.org/people/Nox_Sound/sounds/535870/",
+      "sourceMedia": "https://cdn.freesound.org/previews/535/535870_9250976-hq.mp3",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "pageSha256": "fbc879dd5082261787d539de4375624addaf906c8dc43292e4e30586160f0ed9",
+      "sha256": "2f79e90a4f9ace5e4bd36a2d059e8b201ad214175a18333156cfdd3982c2e0a2",
+      "bytes": 598560,
+      "sampleRate": 48000,
+      "channels": 2,
+      "sourceListedSeconds": 22.9512,
+      "durationSeconds": 22.951208,
+      "edgeWindowRmsDbfs": [
+        -38.612,
+        -33.604
+      ],
+      "fullRmsDbfs": -32.011,
+      "peakDbfs": -5.152,
+      "edgeDeltaVsLocalP98": 3.0949,
+      "sourceDeclaredLoop": true,
+      "loopCertified": false,
+      "notes": "MP3 HQ público da ficha, integral e sem alterações; o master não foi baixado.",
+      "nearest": [
+        {
+          "slug": "clima-chuva-gotas-sob-folhas",
+          "member": "evidence/plantas.mp3",
+          "wavePeak": 0.35881,
+          "combinedScore": 0.26428,
+          "activeDurationRatio": 0.82481,
+          "envelope": 0.85919,
+          "spectrum": 0.92812
+        },
+        {
+          "slug": "foley-oficios-transporte-tabua-lavar",
+          "member": "/assets/files/foley-oficios-transporte/foley-oficios-transporte-tabua-lavar.ogg",
+          "wavePeak": 0.31652,
+          "combinedScore": 0.18395,
+          "activeDurationRatio": 0.76236,
+          "envelope": 0.70866,
+          "spectrum": 0.82007
+        },
+        {
+          "slug": "bigsoundbank-sfx-locomotiva-vapor",
+          "member": "/assets/files/bigsoundbank-foley-cc0/bigsoundbank-sfx-locomotiva-vapor.ogg",
+          "wavePeak": 0.40264,
+          "combinedScore": 0.17963,
+          "activeDurationRatio": 0.6255,
+          "envelope": 0.70418,
+          "spectrum": 0.7224
+        },
+        {
+          "slug": "foley-registros-lago-lava",
+          "member": "/assets/files/foley-registros-originais/foley-registros-lago-lava.mp3",
+          "wavePeak": 0.23637,
+          "combinedScore": 0.17283,
+          "activeDurationRatio": 0.86437,
+          "envelope": 0.75373,
+          "spectrum": 0.94938
+        }
+      ],
+      "pcmMono8kSHA256": "fa310a7cf095e46a660b76041d2e356f3e55eae3cb11ff3d65efb7bbd638fb1c",
+      "path": "/assets/files/clima-chuva-cc0/clima-chuva-interna-carro-teto.mp3"
+    }
+  ],
+  "doomNote": "Clima Roblox - Chuva ao ar livre, sob lona e na cabine.md",
+  "roblox": {
+    "uploaded": false,
+    "testedInStudio": false,
+    "noCombat": true
+  }
+}

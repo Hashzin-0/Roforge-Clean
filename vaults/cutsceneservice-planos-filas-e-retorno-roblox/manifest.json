@@ -1,0 +1,84 @@
+{
+  "slug": "cutsceneservice-planos-filas-e-retorno-roblox",
+  "title": "CutsceneService: planos, filas e retorno ao jogador no Roblox",
+  "author": "Vaschex e colaboradores de CutsceneService",
+  "license": "MIT",
+  "licenseEvidence": "https://github.com/bstummer/CutsceneService/blob/059a60d14913ae40e449930df1fe8140423394c9/LICENSE",
+  "sourceCommit": "059a60d14913ae40e449930df1fe8140423394c9",
+  "sourceTree": "https://github.com/bstummer/CutsceneService/tree/059a60d14913ae40e449930df1fe8140423394c9",
+  "notice": "3 capítulos editoriais em português com autoria, licença e revisão da fonte em cada nota. Conteúdo somente textual; não é um vault publicado pelo autor original, não instala ferramentas e não teve playtest no Studio.",
+  "licenseSha256": "6f9faeb229285f8934107144e59326d1eddb0198b92ef543803956c258cb0556",
+  "sourceLicenseEvidence": [
+    "https://github.com/bstummer/CutsceneService/blob/059a60d14913ae40e449930df1fe8140423394c9/LICENSE",
+    "https://github.com/bstummer/CutsceneService/blob/059a60d14913ae40e449930df1fe8140423394c9/README.md"
+  ],
+  "sourceNoteCount": 3,
+  "documentFileCount": 5,
+  "accessoryFiles": 3,
+  "fileCount": 6,
+  "totalBytes": 9063,
+  "isTextOnly": true,
+  "draftVerificationZipSha256": "aff7573c5bbf686cd9f83a63d573a919fedfd6e7786f2060864e55432d6bd14c",
+  "draftVerificationZipBytes": 6436,
+  "notes": [
+    {
+      "path": "01 Gramática de planos/ordem-dos-pontos.md",
+      "section": "01 Gramática de planos",
+      "title": "O plano deveria passar pela porta antes de mostrar a praça?",
+      "author": "Vaschex e colaboradores de CutsceneService",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/bstummer/CutsceneService/blob/059a60d14913ae40e449930df1fe8140423394c9/LICENSE",
+      "sourceUrl": "https://github.com/bstummer/CutsceneService/blob/059a60d14913ae40e449930df1fe8140423394c9/src/CutsceneService.lua",
+      "sourceCommit": "059a60d14913ae40e449930df1fe8140423394c9",
+      "sourceBlobGitSha": "fc4b1cd5b7ef264f67aacc36c54c7dbafec3daed",
+      "sourceSha256": "ef3671f660f8504926ca5d6c02784fde348631e2c20515b7be3ae2b1f68a14ca",
+      "sha256": "52faca9fe89e10f8274d5ff01f6b5a835ca232c72b41eb932d50631b058548c5",
+      "bytes": 2020,
+      "contentKind": "editorial-adaptation-of-author-documentation",
+      "language": "pt-BR",
+      "selectedSections": [
+        "Create / ordenação de pontos por nome numérico",
+        "Create / lista de CFrames"
+      ]
+    },
+    {
+      "path": "02 Encadeamento e retorno/fila-nao-e-duas-aberturas.md",
+      "section": "02 Encadeamento e retorno",
+      "title": "Encadear dois planos sem devolver a câmera no meio",
+      "author": "Vaschex e colaboradores de CutsceneService",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/bstummer/CutsceneService/blob/059a60d14913ae40e449930df1fe8140423394c9/LICENSE",
+      "sourceUrl": "https://github.com/bstummer/CutsceneService/blob/059a60d14913ae40e449930df1fe8140423394c9/README.md",
+      "sourceCommit": "059a60d14913ae40e449930df1fe8140423394c9",
+      "sourceBlobGitSha": "4e39526dc2a28da11b870ea056bb3470cbb35f52",
+      "sourceSha256": "d6747390fea9aa55389813247e097b98a291c79b9eeacfaee480c7cbeb8541bf",
+      "sha256": "1f7508ae9b80222f323583f422e9ff0108104e9033fc36a541bd5780e4ddd556",
+      "bytes": 1921,
+      "contentKind": "editorial-adaptation-of-author-documentation",
+      "language": "pt-BR",
+      "selectedSections": [
+        "Queues",
+        "Advanced Tips & Tricks / PreviousCameraType and PreviousCoreGuis"
+      ]
+    },
+    {
+      "path": "02 Encadeamento e retorno/pausa-nao-devolve-o-jogo.md",
+      "section": "02 Encadeamento e retorno",
+      "title": "Pausa para leitura não é retornar ao jogador",
+      "author": "Vaschex e colaboradores de CutsceneService",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/bstummer/CutsceneService/blob/059a60d14913ae40e449930df1fe8140423394c9/LICENSE",
+      "sourceUrl": "https://github.com/bstummer/CutsceneService/blob/059a60d14913ae40e449930df1fe8140423394c9/docs/index.html",
+      "sourceCommit": "059a60d14913ae40e449930df1fe8140423394c9",
+      "sourceBlobGitSha": "6400de0318fdb9a2d0f86c4bc0c4fcd741386acb",
+      "sourceSha256": "14eaf77d1f6a573d6afffe629f4f76525fbf78a5b94949a36eec42798c018362",
+      "sha256": "808cf78d99fbb829acc4e9fe73c8707d139340defaec8d01d7569a9e4b04c59d",
+      "bytes": 1938,
+      "contentKind": "editorial-adaptation-of-author-documentation",
+      "language": "pt-BR",
+      "selectedSections": [
+        "Documentação pública de Cutscene e Queue / Play, Pause, Resume e Cancel"
+      ]
+    }
+  ]
+}

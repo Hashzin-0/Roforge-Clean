@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "sourceRepository": "https://github.com/dillydog580/animate-roblox-characters",
+  "sourceCommit": "9f73625a84abdf40144bf769d5c72f6d9a93318e",
+  "sourceLanguage": "en",
+  "adaptationLanguage": "pt-BR",
+  "license": "MIT",
+  "sourceFiles": {
+    "LICENSE": {
+      "bytes": 1092,
+      "sha256": "f4f33261e9f463b90bb85da5e3c909fed275e8ef3cf31e37a64352cfc9ed7367",
+      "gitBlob": "e5a2a79b0f0b2f8fa8ec75837dee1bc6a787cba3"
+    },
+    "README.md": {
+      "bytes": 8892,
+      "sha256": "f3b8714f57d72977c2541fd460a8e3da8c8e93c7ed95799c5d8ac5539e2ea27e",
+      "gitBlob": "1fef0259d7f56b809af591f52cfbf0c6d8859a66"
+    },
+    "THIRD_PARTY_NOTICES.md": {
+      "bytes": 2474,
+      "sha256": "4b1986838c2896eae8ebd6bc675c6c4fc4b7282d536bdc93fa84e59972c2e7d4",
+      "gitBlob": "d2ec55c290100741fe58838548bfdd7bd3efd1a9"
+    },
+    "animate-roblox-characters/SKILL.md": {
+      "bytes": 25998,
+      "sha256": "596ae0e3d4f03394f82acbfeb1944fe4a875c50b33560f3dce9e669780ec752f",
+      "gitBlob": "c66035d57e57ba31df8422f7a81a7d473f149a13"
+    },
+    "animate-roblox-characters/references/preview-media.md": {
+      "bytes": 2527,
+      "sha256": "0ce1bd9a06c631c070d3be2e14ab08c8258a70e4722c59a73eefe0aaffff3bb9",
+      "gitBlob": "5f2e7c4fe66f7f7f2c89aa4570240d7edf180cd3"
+    },
+    "animate-roblox-characters/references/roblox-rigs-export.md": {
+      "bytes": 8655,
+      "sha256": "a533abe177c2eeebffb065435f81d8914c7c7841149ef3c5d3ad9bb72800db30",
+      "gitBlob": "0c20ca319eb4659b3f3a579aeb442fe93d884356"
+    }
+  },
+  "excludedThirdParty": [
+    "Cautioned GPL-3.0-or-later add-on",
+    "Aeresei community rig with unconfirmed redistribution license",
+    "all sample assets and code"
+  ],
+  "items": [
+    {
+      "slug": "roblox-blender-controle-osso-mapeamento",
+      "sourcePaths": [
+        "animate-roblox-characters/references/roblox-rigs-export.md",
+        "animate-roblox-characters/SKILL.md"
+      ],
+      "sourcePath": "animate-roblox-characters/references/roblox-rigs-export.md#r15-and-custom-avatars",
+      "filesSha256": {
+        "LICENSE.txt": "f4f33261e9f463b90bb85da5e3c909fed275e8ef3cf31e37a64352cfc9ed7367",
+        "SKILL.md": "14528eb626c3b8e4db03edddd0e4df032ecf7c3801a01f34f4741235525f591d",
+        "SOURCE.md": "5d957c030c3ba08836b90aaf6710b6b813b1b82105fb28324847248973eca11c"
+      }
+    },
+    {
+      "slug": "roblox-blender-passada-costura-velocidade",
+      "sourcePaths": [
+        "animate-roblox-characters/SKILL.md"
+      ],
+      "sourcePath": "animate-roblox-characters/SKILL.md#phase-6--loop-test-and-final-review",
+      "filesSha256": {
+        "LICENSE.txt": "f4f33261e9f463b90bb85da5e3c909fed275e8ef3cf31e37a64352cfc9ed7367",
+        "SKILL.md": "ba16ebcdcf899ee98af352ba5d22316946391cd5898697ba9f843db3a9c2f098",
+        "SOURCE.md": "00223d0df14e98434f88bdeb4c48df04955b7e7895531dc3ddd63be6a91cf0ce"
+      }
+    },
+    {
+      "slug": "roblox-blender-previa-gif-tempo-paleta",
+      "sourcePaths": [
+        "animate-roblox-characters/references/preview-media.md",
+        "animate-roblox-characters/SKILL.md"
+      ],
+      "sourcePath": "animate-roblox-characters/references/preview-media.md#loop-frames",
+      "filesSha256": {
+        "LICENSE.txt": "f4f33261e9f463b90bb85da5e3c909fed275e8ef3cf31e37a64352cfc9ed7367",
+        "SKILL.md": "92e118b974188815f5ac1aa520db22a1c2f73ec2f7b84e36919731e3b47ce604",
+        "SOURCE.md": "cb39ad1d1929fd6fe2b2fe7d4f4a31ebac99c3345b1052ab6d9a966afcc4f07f"
+      }
+    },
+    {
+      "slug": "roblox-blender-export-motor6d-skinned",
+      "sourcePaths": [
+        "animate-roblox-characters/references/roblox-rigs-export.md",
+        "README.md"
+      ],
+      "sourcePath": "animate-roblox-characters/references/roblox-rigs-export.md#motor6d-part-rigs-rbxanim",
+      "filesSha256": {
+        "LICENSE.txt": "f4f33261e9f463b90bb85da5e3c909fed275e8ef3cf31e37a64352cfc9ed7367",
+        "SKILL.md": "a3b2b742d89c0614d20dcb82b9eda76ddf02b01a681f6d2cb89267ec109d2e89",
+        "SOURCE.md": "9943249a8e29acba64ba74864a0968ce59c7f71a8a4ad194c89ce9d1ca169c96"
+      }
+    }
+  ]
+}

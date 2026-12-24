@@ -1,0 +1,85 @@
+{
+  "slug": "darklua-caminhos-para-modulos-roblox",
+  "title": "darklua: do caminho no projeto ao ModuleScript no Studio",
+  "author": "jeparlefrancais e colaboradores de darklua",
+  "license": "MIT",
+  "licenseEvidence": "https://github.com/seaofvoices/darklua/blob/83a3a9d0a241fb193140807e4e77e81545f6f60d/site/LICENSE",
+  "sourceCommit": "83a3a9d0a241fb193140807e4e77e81545f6f60d",
+  "sourceTree": "https://github.com/seaofvoices/darklua/tree/83a3a9d0a241fb193140807e4e77e81545f6f60d",
+  "notice": "3 capítulos editoriais em português com autoria, licença e revisão da fonte em cada nota. Conteúdo somente textual; não é um vault publicado pelo autor original, não instala ferramentas e não teve playtest no Studio.",
+  "sourceLicenseEvidence": [
+    "https://github.com/seaofvoices/darklua/blob/83a3a9d0a241fb193140807e4e77e81545f6f60d/site/LICENSE",
+    "https://github.com/seaofvoices/darklua/blob/83a3a9d0a241fb193140807e4e77e81545f6f60d/README.md"
+  ],
+  "sourceNoteCount": 3,
+  "documentFileCount": 5,
+  "accessoryFiles": 3,
+  "fileCount": 6,
+  "totalBytes": 9015,
+  "isTextOnly": true,
+  "draftVerificationZipSha256": "ddaeb598aaacb9c3ff2909cbd0dcec9133452d5b61efb432a1668e0fcad6ee27",
+  "draftVerificationZipBytes": 6235,
+  "notes": [
+    {
+      "path": "01 Identidade do módulo/resolucao-na-origem.md",
+      "section": "01 Identidade do módulo",
+      "title": "Qual arquivo a referência local escolheu?",
+      "author": "jeparlefrancais e colaboradores de darklua",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/seaofvoices/darklua/blob/83a3a9d0a241fb193140807e4e77e81545f6f60d/site/LICENSE",
+      "sourceUrl": "https://github.com/seaofvoices/darklua/blob/83a3a9d0a241fb193140807e4e77e81545f6f60d/site/content/docs/path-require-mode/index.md",
+      "sourceCommit": "83a3a9d0a241fb193140807e4e77e81545f6f60d",
+      "sourceBlobGitSha": "73e46a426e7eb2687362558e71fa3b7e7298dd5c",
+      "sourceSha256": "df47cc67601ca7bb967715ab2f5f05abdc8edd39f033535aad8f3772abbaa144",
+      "sha256": "7555197c51536144c6ed8c6a2628b16cd7dd8516e6dfb06121eaa43c3ae43f7a",
+      "bytes": 1880,
+      "contentKind": "editorial-adaptation-of-author-documentation",
+      "language": "pt-BR",
+      "selectedSections": [
+        "Path Resolution",
+        "Module Folder Name"
+      ]
+    },
+    {
+      "path": "02 Destino no Studio/mapeamento-no-datamodel.md",
+      "section": "02 Destino no Studio",
+      "title": "Quando um vizinho no disco vira filho no Studio",
+      "author": "jeparlefrancais e colaboradores de darklua",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/seaofvoices/darklua/blob/83a3a9d0a241fb193140807e4e77e81545f6f60d/site/LICENSE",
+      "sourceUrl": "https://github.com/seaofvoices/darklua/blob/83a3a9d0a241fb193140807e4e77e81545f6f60d/site/content/docs/roblox-require-mode/index.md",
+      "sourceCommit": "83a3a9d0a241fb193140807e4e77e81545f6f60d",
+      "sourceBlobGitSha": "2b85a925956d41b9cefd171242ff4bafba308bbd",
+      "sourceSha256": "285a11244549b2a08bbf40f68414d0c5c7b5f42997519f31e7e8a62bd43f0ede",
+      "sha256": "dbd3bf83852544dc2c133f3fc2f1d874d7dcd150750ce42a5760b78f4c20e498",
+      "bytes": 1910,
+      "contentKind": "editorial-adaptation-of-author-documentation",
+      "language": "pt-BR",
+      "selectedSections": [
+        "With a Rojo Sourcemap",
+        "Without a Rojo sourcemap",
+        "Indexing Style"
+      ]
+    },
+    {
+      "path": "02 Destino no Studio/direcao-e-limites.md",
+      "section": "02 Destino no Studio",
+      "title": "Referências portáveis não tornam um módulo inteiro portável",
+      "author": "jeparlefrancais e colaboradores de darklua",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/seaofvoices/darklua/blob/83a3a9d0a241fb193140807e4e77e81545f6f60d/site/LICENSE",
+      "sourceUrl": "https://github.com/seaofvoices/darklua/blob/83a3a9d0a241fb193140807e4e77e81545f6f60d/site/content/rules/convert_require.md",
+      "sourceCommit": "83a3a9d0a241fb193140807e4e77e81545f6f60d",
+      "sourceBlobGitSha": "43428c06607adb9b8f469bebb2c03011e9284d00",
+      "sourceSha256": "299c70107c542a35742b82d6820042d81b0071aba41bbbb5f985d6dbbe3cd40e",
+      "sha256": "6cd3e38a2e2acd4760c91164e443c815c0b552749830b387445d655502808636",
+      "bytes": 2007,
+      "contentKind": "editorial-adaptation-of-author-documentation",
+      "language": "pt-BR",
+      "selectedSections": [
+        "support matrix",
+        "Configuration Overview"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,188 @@
+{
+  "schemaVersion": 1,
+  "items": [
+    {
+      "slug": "trilha-lao-ban-uni-inst",
+      "title": "ウニInst",
+      "author": "Lao Ban",
+      "authorUrl": "https://freemusicarchive.org/music/lao-ban/",
+      "style": "bossa nova instrumental",
+      "role": "Dê ao café do mercado uma fonte musical visível, como um rádio atrás do balcão, sem colocar esta faixa no fundo global.",
+      "source": "https://freemusicarchive.org/music/lao-ban/single/inst/",
+      "sourceMedia": "https://files.freemusicarchive.org/storage-freemusicarchive-org/tracks/54Vc47xzUy6UhjhTz0G2gXP3el2gf4vGbGzFCqsE.mp3",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "licenseSourceSHA256": "2aea4aafa8f9ae6349640cfd1fb988910bee3b8e166c08e5d234d352430df0bd",
+      "sourceBytes": 7978262,
+      "sourceSha256": "3296c893267c47fc46cb22bb268ea3e1d1facbefb1037627473677973ed5451b",
+      "sourceAudioDecodedSeconds": 195.264,
+      "sourceDurationPublishedSeconds": 195,
+      "publicListeningCopy": false,
+      "coverOmitted": true,
+      "converted": true,
+      "format": "OGG",
+      "bytes": 2279476,
+      "sha256": "f3c2fc3adc31ab24f5d111e721aea856c0ffb608121f161e99610ee40267f9bc",
+      "sampleRate": 48000,
+      "channels": 2,
+      "offlineLoopCheck": {
+        "method": "Inspeção offline de amostras PCM estéreo a 24 kHz: módulo do salto fim→início, comparação com p99 de deltas na vizinhança e RMS nos primeiros/últimos 100 ms. Não avalia continuidade de frase, pareamento de reverb percebido nem reprodução após upload.",
+        "decodedSeconds": 195.264,
+        "edgeStepDbfs": -93.15,
+        "edgeWindowFirstRmsDbfs": -140.0,
+        "edgeWindowLastRmsDbfs": -76.5,
+        "edgeStepVsLocalP99": 0.2486,
+        "status": "não certificado",
+        "auditionInStudio": false,
+        "audioEdited": false,
+        "finding": "As bordas têm diferença de nível de mais de 10 dB nas janelas; não trate como repetição sem pausa."
+      },
+      "loopSeamCertified": false,
+      "medium": "OGG Vorbis convertido do MP3 oficial sob CC0; sem corte, sem edição musical e sem capa.",
+      "fullDeliveryFingerprintSimilarity": 0.989898,
+      "fingerprintFrames": 1556,
+      "fingerprintSha256": "40604a7bec4e56ba5043f78c4402a61f4581740ad5996b2f080b33837a259a12",
+      "nearest": [
+        {
+          "slug": "ambient-chip-menu-retro",
+          "similarity": 0.6,
+          "frameOffset": -979,
+          "frames": 70
+        },
+        {
+          "slug": "beatscribe-flauta",
+          "similarity": 0.59609,
+          "frameOffset": -328,
+          "frames": 40
+        },
+        {
+          "slug": "comigo-suspended",
+          "similarity": 0.59471,
+          "frameOffset": -106,
+          "frames": 98
+        },
+        {
+          "slug": "fma-temas-john-bartmann-balkan-gypsy-party",
+          "similarity": 0.58811,
+          "frameOffset": 1299,
+          "frames": 144
+        }
+      ],
+      "queuedNearest": {
+        "slug": "trilha-koidiscovery-empsykoun",
+        "similarity": 0.564433
+      },
+      "path": "/assets/files/trilhas-diegeticas-cafe-do-mercado/trilha-lao-ban-uni-inst.ogg"
+    },
+    {
+      "slug": "trilha-holizna-busted-guitar-jazz-1",
+      "title": "1 (jazz)",
+      "author": "HoliznaCC0",
+      "authorUrl": "https://freemusicarchive.org/music/holiznacc0/",
+      "style": "jazz de guitarra elétrica solo",
+      "role": "Guitarra elétrica solo para apresentação de salão. A página do artista informa que gravou tocando a própria guitarra; não selecionamos a edição lo-fi.",
+      "source": "https://freemusicarchive.org/music/holiznacc0/busted-guitar-jazz/1-jazz/",
+      "sourceMedia": "https://files.freemusicarchive.org/storage-freemusicarchive-org/tracks/ClQc5eeEHJlnBM0GxgtOwzehhkht5mu57hJr7sq2.mp3",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "licenseSourceSHA256": "bca682ebefd4702109b6b8c03aab849bbac9ccca2c22dd70d6ac4d26a0d9dc0c",
+      "sourceBytes": 4920205,
+      "sourceSha256": "d672ce325341cd0057079ee2fc32518acadff13723203b1c11be9c5ead709fbb",
+      "sourceAudioDecodedSeconds": 122.953,
+      "sourceDurationPublishedSeconds": 122,
+      "publicListeningCopy": false,
+      "coverOmitted": false,
+      "converted": true,
+      "format": "OGG",
+      "bytes": 1323132,
+      "sha256": "e4a9679ee737503e2c00f4720c02a1c7eca026e5bdad2e10d4b99ccf253ec7f1",
+      "sampleRate": 48000,
+      "channels": 2,
+      "offlineLoopCheck": {
+        "method": "Inspeção offline de amostras PCM estéreo a 24 kHz: módulo do salto fim→início, comparação com p99 de deltas na vizinhança e RMS nos primeiros/últimos 100 ms. Não avalia continuidade de frase, pareamento de reverb percebido nem reprodução após upload.",
+        "decodedSeconds": 122.953,
+        "edgeStepDbfs": -71.83,
+        "edgeWindowFirstRmsDbfs": -140.0,
+        "edgeWindowLastRmsDbfs": -62.9,
+        "edgeStepVsLocalP99": 0.0099,
+        "status": "não certificado",
+        "auditionInStudio": false,
+        "audioEdited": false,
+        "finding": "As bordas têm diferença de nível de mais de 10 dB nas janelas; não trate como repetição sem pausa."
+      },
+      "loopSeamCertified": false,
+      "medium": "OGG Vorbis convertido do MP3 oficial sob CC0; sem corte, sem edição musical e sem capa.",
+      "fullDeliveryFingerprintSimilarity": 0.992831,
+      "fingerprintFrames": 972,
+      "fingerprintSha256": "2d60b916ad6dd1502f124757dcfcd80b7d9b02d66169e66216ec9113f25b11d0",
+      "nearest": [
+        {
+          "slug": "comigo-suspended",
+          "similarity": 0.58801,
+          "frameOffset": -276,
+          "frames": 98
+        },
+        {
+          "slug": "oga-audio-magic-space",
+          "similarity": 0.57794,
+          "frameOffset": -804,
+          "frames": 168
+        },
+        {
+          "slug": "oga-trilha-jazzy-blues",
+          "similarity": 0.57484,
+          "frameOffset": 246,
+          "frames": 157
+        },
+        {
+          "slug": "oga-musica-bluebonnet",
+          "similarity": 0.57252,
+          "frameOffset": -788,
+          "frames": 184
+        }
+      ],
+      "queuedNearest": {
+        "slug": "trilha-zuleta-soft-calm",
+        "similarity": 0.565538
+      },
+      "path": "/assets/files/trilhas-diegeticas-cafe-do-mercado/trilha-holizna-busted-guitar-jazz-1.ogg"
+    }
+  ],
+  "dedup": {
+    "catalogHead": "9080d4b9442279d6ba51632d6a94a288362222bf",
+    "comparisonMissingRows": [],
+    "catalogMusicRows": 112,
+    "exactHashRows": 112,
+    "fingerprintedRows": 96,
+    "tooShortForChromaprint": [
+      "beatscribe-aparece-chefe",
+      "beatscribe-carga",
+      "beatscribe-ecos",
+      "beatscribe-falha",
+      "beatscribe-fim-jogo",
+      "beatscribe-final-feliz",
+      "beatscribe-inicio-fase",
+      "beatscribe-marcha",
+      "beatscribe-noticia",
+      "beatscribe-orgao",
+      "beatscribe-revelacao",
+      "beatscribe-suspense",
+      "beatscribe-susto",
+      "beatscribe-tempo-acabando",
+      "beatscribe-tesouro",
+      "beatscribe-vitoria"
+    ],
+    "referenceFingerprints": 96,
+    "checkedNewTracks": 5,
+    "registrySourcePreviouslyPublished": false,
+    "method": "Fonte, título, compositor e composição conferidos. SHA-256 integral e Chromaprint/FFmpeg, alinhamento com busca de deslocamento e janelas de coincidência de pelo menos 32 frames; compara gravações disponíveis, não todo arranjo, remix ou reinterpretação.",
+    "threshold": 0.82,
+    "queuedComparedTracks": 5
+  },
+  "doomNote": "Música diegética Roblox - Café do mercado.md",
+  "roblox": {
+    "imported": false,
+    "published": false,
+    "playtested": false
+  }
+}

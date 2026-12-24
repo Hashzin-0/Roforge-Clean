@@ -1,0 +1,261 @@
+{
+  "schemaVersion": 1,
+  "baseline": "e28b28c756982ea98584fcb09c67c15e2d94a2f7",
+  "source": {
+    "repository": "https://github.com/marginsystems/the-lost-storm",
+    "commit": "5b1d3ab65d054b0345ac11c03404962975e5ad21",
+    "licenseEvidence": "https://github.com/marginsystems/the-lost-storm/blob/5b1d3ab65d054b0345ac11c03404962975e5ad21/ASSETS.md",
+    "licenseEvidenceSha256": "01e364c6865f459aaf1556b97c2f15a63fb1a4be0302520d7339562777d3f22a",
+    "author": "The Lost Storm contributors / Margin Systems"
+  },
+  "robloxImporter": "https://create.roblox.com/docs/studio/importer",
+  "exportSettings": "https://create.roblox.com/docs/art/modeling/export-requirements",
+  "blenderVersion": "4.3.2",
+  "offlineNoOtherEngineDependency": true,
+  "studioTested": false,
+  "excluded": [
+    {
+      "slug": "lost-storm-rig-relogio-de-pendulo",
+      "reason": "Não passou a auditoria de malha fechada para o Studio.",
+      "boundary": 0,
+      "nonManifold": 148
+    },
+    {
+      "slug": "lost-storm-rig-monolito-orbitante",
+      "reason": "Não passou a auditoria de malha fechada para o Studio.",
+      "boundary": 0,
+      "nonManifold": 92
+    },
+    {
+      "slug": "lost-storm-rig-vibora-ondulante",
+      "reason": "Não passou a auditoria de malha fechada para o Studio.",
+      "boundary": 44,
+      "nonManifold": 44
+    }
+  ],
+  "packs": [
+    {
+      "path": "public/assets/files/lost-storm-rigs-cc0/rigs-objetos.zip",
+      "bytes": 85612,
+      "sha256": "73085c876df393a1eef451b1c35d0dedf558facbadd246a97b2c4d9e9db7a647"
+    }
+  ],
+  "items": [
+    {
+      "slug": "lost-storm-rig-livro-paginas-vivas",
+      "title": "Livro de páginas que tremulam",
+      "description": "Livro de cenário sobre púlpito com movimento sutil nas folhas, para biblioteca, santuário ou sala de enigmas.",
+      "sourceModel": {
+        "file": "lost-ledger_plinth.glb",
+        "url": "https://raw.githubusercontent.com/marginsystems/the-lost-storm/5b1d3ab65d054b0345ac11c03404962975e5ad21/public/models/creatures/ledger_plinth.glb",
+        "repoPath": "public/models/creatures/ledger_plinth.glb",
+        "bytes": 22780,
+        "sha256": "6c0da2b1072db1a5a168d5a0ebc7352f864a8eace71e54d3a8072f8c58010195"
+      },
+      "sourceAnimation": {
+        "file": "lost-Ledger_Idle.glb",
+        "url": "https://raw.githubusercontent.com/marginsystems/the-lost-storm/5b1d3ab65d054b0345ac11c03404962975e5ad21/public/models/animations/ledger_plinth/Ledger_Idle.glb",
+        "repoPath": "public/models/animations/ledger_plinth/Ledger_Idle.glb",
+        "bytes": 3832,
+        "sha256": "b973b1acb0bc6a60ccf3ed709c1d2811a8050d049f5b5d68b2d4f4d4a5a70074"
+      },
+      "licenseEvidenceLines": [
+        190,
+        191
+      ],
+      "clipName": "Ledger_Idle",
+      "duration": 2.4,
+      "channels": 2,
+      "animatedJoints": [
+        "leaf",
+        "page"
+      ],
+      "joints": [
+        6
+      ],
+      "meshoptModes": [
+        "ATTRIBUTES/NONE",
+        "TRIANGLES/NONE"
+      ],
+      "textureConversions": [],
+      "sourceMotionValuesSha256": "a6a5fa155ba0dad594406d2b4a20ca08e3ab935eea0016a237d97cf354eb71ce",
+      "geometrySha256": "30ba7942311dbc66cc7f89d2dee48be258aed7f3f220951e665ae444ea1fdd50",
+      "glbSha256": "c6015a76b3b611517aa3c5ea9b68067618c15bf812466daff35db5656c205446",
+      "glbBytes": 40196,
+      "sourceUrl": "https://github.com/marginsystems/the-lost-storm/blob/5b1d3ab65d054b0345ac11c03404962975e5ad21/public/models/creatures/ledger_plinth.glb",
+      "sourceAnimationUrl": "https://github.com/marginsystems/the-lost-storm/blob/5b1d3ab65d054b0345ac11c03404962975e5ad21/public/models/animations/ledger_plinth/Ledger_Idle.glb",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "previewUrl": "/assets/files/lost-storm-rigs-cc0/lost-storm-rig-livro-paginas-vivas.png",
+      "previewSha256": "53a0b5c442abeae544413e9abd02b6767234586a0d8fa4e96c32c95225824b8a",
+      "archiveSha256": "6deaec2b37211eff43a0331c26fdaf448f41ac2ec4f0f274bfba73aaec8f04e6",
+      "archiveBytes": 30772,
+      "fbxFile": "lost-storm-rig-livro-paginas-vivas.fbx",
+      "fbxSha256": "c908ec070fef3b043a8eee8c99032631e8ed4c0773481a9b0fb3fa1be1c86fca",
+      "fbxBytes": 112268,
+      "validation": {
+        "meshes": [
+          {
+            "name": "ledger_plinth",
+            "vertices": 912,
+            "triangles": 448,
+            "materialSlots": 6,
+            "maxInfluences": 1
+          }
+        ],
+        "durationSeconds": 2.4,
+        "motionDistance": 0.02120020118180353,
+        "sourcePoseBoundsMaxDeviation": 1.5995026815045284e-07,
+        "root": "root",
+        "rootPosition": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rootWeighted": false,
+        "edgeAnalysis": [
+          {
+            "positiveVolumeProof": "closed oriented surface edge pairs with weight-aware seams",
+            "boundary": 0,
+            "nonManifold": 0,
+            "oddOrSameOrientation": 0,
+            "duplicateFaces": 0,
+            "surfaceBlocks": 24,
+            "nonClosedBlocks": [],
+            "minimumSignedSolidVolume": 2.0080513871996108e-06,
+            "closedShellCount": 24,
+            "counts": {
+              "2": 672
+            },
+            "maxWeights": 1,
+            "unweightedVerts": 0
+          }
+        ],
+        "reimportActionCount": 1,
+        "robloxStudioTested": false
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/lost-storm-rigs-cc0/rigs-objetos.zip",
+        "offset": 68,
+        "compressed": 30544,
+        "method": 8,
+        "bytes": 30772,
+        "sha256": "6deaec2b37211eff43a0331c26fdaf448f41ac2ec4f0f274bfba73aaec8f04e6"
+      }
+    },
+    {
+      "slug": "lost-storm-rig-tear-articulado",
+      "title": "Tear de madeira articulado",
+      "description": "Tear fantástico com estrutura móvel, rolete, urdidura e peças de madeira e metal, para oficinas e mecanismos de cenário.",
+      "sourceModel": {
+        "file": "lost-loom_frame.glb",
+        "url": "https://raw.githubusercontent.com/marginsystems/the-lost-storm/5b1d3ab65d054b0345ac11c03404962975e5ad21/public/models/creatures/loom_frame.glb",
+        "repoPath": "public/models/creatures/loom_frame.glb",
+        "bytes": 41056,
+        "sha256": "a41384ffce9cd6ae50e021c606744069b47080800db063f2a33dd7f7f2dab8ec"
+      },
+      "sourceAnimation": {
+        "file": "lost-Loom_Idle.glb",
+        "url": "https://raw.githubusercontent.com/marginsystems/the-lost-storm/5b1d3ab65d054b0345ac11c03404962975e5ad21/public/models/animations/loom_frame/Loom_Idle.glb",
+        "repoPath": "public/models/animations/loom_frame/Loom_Idle.glb",
+        "bytes": 6460,
+        "sha256": "c132cd3ada6d59a8b1482b8eccfa6cc1e37ba24c5df0206e4e15e3ed15a2c7eb"
+      },
+      "licenseEvidenceLines": [
+        216,
+        217
+      ],
+      "clipName": "Loom_Idle",
+      "duration": 2.0,
+      "channels": 13,
+      "animatedJoints": [
+        "arm_l",
+        "arm_r",
+        "chassis",
+        "leg_bl",
+        "leg_br",
+        "leg_fl",
+        "leg_fr",
+        "shin_bl",
+        "shin_br",
+        "shin_fl",
+        "shin_fr",
+        "spindle"
+      ],
+      "joints": [
+        13
+      ],
+      "meshoptModes": [
+        "ATTRIBUTES/NONE",
+        "TRIANGLES/NONE"
+      ],
+      "textureConversions": [],
+      "sourceMotionValuesSha256": "dc65b2e92c9c70824090da49d9b3e534a767f98d84f3b3dfac35739cef647bfa",
+      "geometrySha256": "5e06a8ff312e87bd8005bd586bb07d735be2ae4db6a7f2dcf2396acecba0935f",
+      "glbSha256": "a6cf0d6e5ab1098dcce05447013d230108a278b1c8d50b75d720a3ebdfaae916",
+      "glbBytes": 85136,
+      "sourceUrl": "https://github.com/marginsystems/the-lost-storm/blob/5b1d3ab65d054b0345ac11c03404962975e5ad21/public/models/creatures/loom_frame.glb",
+      "sourceAnimationUrl": "https://github.com/marginsystems/the-lost-storm/blob/5b1d3ab65d054b0345ac11c03404962975e5ad21/public/models/animations/loom_frame/Loom_Idle.glb",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "previewUrl": "/assets/files/lost-storm-rigs-cc0/lost-storm-rig-tear-articulado.png",
+      "previewSha256": "1cc4f0d365c32699e9f58927e3f861be7c40030bb4a2077e32396a6c0263518f",
+      "archiveSha256": "c2cb14bb859027afd1f83ae405a26352bb11cdc713e10e645410d4807933f9b9",
+      "archiveBytes": 55221,
+      "fbxFile": "lost-storm-rig-tear-articulado.fbx",
+      "fbxSha256": "9d12046fc1a8a8bf31916d6a5239f6de6f0604a6be0581027285c25dc583c503",
+      "fbxBytes": 196428,
+      "validation": {
+        "meshes": [
+          {
+            "name": "loom_frame",
+            "vertices": 2268,
+            "triangles": 1068,
+            "materialSlots": 6,
+            "maxInfluences": 1
+          }
+        ],
+        "durationSeconds": 2.0,
+        "motionDistance": 0.3600006256201896,
+        "sourcePoseBoundsMaxDeviation": 1.0769847801338262e-07,
+        "root": "root",
+        "rootPosition": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rootWeighted": false,
+        "edgeAnalysis": [
+          {
+            "positiveVolumeProof": "closed oriented surface edge pairs with weight-aware seams",
+            "boundary": 0,
+            "nonManifold": 0,
+            "oddOrSameOrientation": 0,
+            "duplicateFaces": 0,
+            "surfaceBlocks": 43,
+            "nonClosedBlocks": [],
+            "minimumSignedSolidVolume": 0.00030455999999999897,
+            "closedShellCount": 43,
+            "counts": {
+              "2": 1602
+            },
+            "maxWeights": 1,
+            "unweightedVerts": 0
+          }
+        ],
+        "reimportActionCount": 1,
+        "robloxStudioTested": false
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/lost-storm-rigs-cc0/rigs-objetos.zip",
+        "offset": 30676,
+        "compressed": 54750,
+        "method": 8,
+        "bytes": 55221,
+        "sha256": "c2cb14bb859027afd1f83ae405a26352bb11cdc713e10e645410d4807933f9b9"
+      }
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+/* Fullscreen MCP OAuth identity bridge */
+body:has(.mcp-consent-page){background:#0d120d;overflow-x:hidden}
+body:has(.mcp-consent-page)>.legal-site-footer,body:has(.mcp-consent-page)>.privacy-consent-banner,body:has(.mcp-consent-page)>.privacy-terms-banner{display:none}
+.mcp-consent-page{--mcp-green:#b9dd9e;position:relative;isolation:isolate;min-height:100dvh;display:grid;place-items:center;padding:32px 16px;background:radial-gradient(ellipse at 50% 26%,#23352066,transparent 48%),#0d120d;color:#ebf2e7}
+.mcp-consent-page *{box-sizing:border-box}
+.mcp-consent-stars{position:absolute;inset:0;pointer-events:none;opacity:.4;background-image:radial-gradient(#a9cc923b .7px,transparent .7px);background-size:24px 24px;mask-image:linear-gradient(180deg,#000,transparent 85%)}
+.mcp-consent-shell{position:relative;width:min(620px,100%);border:1px solid #35462f;border-radius:26px;padding:26px clamp(18px,4.5vw,38px) 22px;background:linear-gradient(155deg,#1c281b,#111a12 68%);box-shadow:0 24px 85px #0008}
+.mcp-consent-top,.mcp-consent-stage,.mcp-connect-node,.mcp-consent-security,.mcp-consent-brand,.mcp-consent-bottom{display:flex;align-items:center}
+.mcp-consent-top{justify-content:space-between;gap:10px}
+.mcp-consent-brand{gap:8px;font-size:12px;font-weight:800;letter-spacing:.16em;color:#cce8b6}
+.mcp-consent-brand em{font-size:10px;color:#80937b;font-style:normal}
+.mcp-brand-mark,.mcp-roforge-logo{display:grid;place-items:center;background:#283d21;color:#c8f3ad;border:1px solid #688957;font-weight:900;font-size:24px}
+.mcp-brand-mark{width:30px;height:30px;border-radius:9px;font-size:17px}
+.mcp-consent-security{gap:6px;color:#9ab78e;font-size:10px;letter-spacing:.06em}
+.mcp-consent-stage{justify-content:center;gap:12px;padding:48px 0 27px}
+.mcp-connect-node{min-width:88px;flex-direction:column;gap:12px;color:#c1cdb9;font-size:12px}
+.mcp-client-logo,.mcp-roforge-logo{width:74px;height:74px;border-radius:22px;display:grid;place-items:center}
+.mcp-client-logo{background:#252c25;border:1px solid #566352;color:#e4e9df;font-size:32px;font-weight:800;overflow:hidden}
+.mcp-client-photo{width:100%;height:100%;background-position:center;background-size:cover}
+.mcp-roforge-logo{font-size:45px}
+.mcp-link-bridge{flex:1;min-width:55px;max-width:170px;display:flex;align-items:center;gap:3px;margin-top:-24px}
+.mcp-link-bridge>span{flex:1;height:2px;background:repeating-linear-gradient(90deg,#6b8b58 0 5px,transparent 5px 10px)}
+.mcp-link-center{width:42px;height:42px;flex:0 0 42px;display:grid;place-items:center;border:1px solid #719a61;border-radius:50%;color:#c2edaa;background:#22331e;box-shadow:0 0 32px #92c37c25;animation:mcp-breathe 2.8s ease-in-out infinite}
+.mcp-consent-copy{text-align:center}
+.mcp-consent-eyebrow{color:#a3c78a;font-size:10px;letter-spacing:.16em;font-weight:750}
+.mcp-consent-copy h1{margin:12px 0;font-size:clamp(25px,5vw,35px);line-height:1.15;letter-spacing:-.04em;font-weight:750}
+.mcp-consent-copy p{max-width:455px;margin:0 auto;color:#aab8a4;line-height:1.7;font-size:13px}
+.mcp-consent-grant{margin-top:30px}
+.mcp-consent-account{display:flex;align-items:center;gap:13px;padding:14px;border:1px solid #43543a;border-radius:14px;background:#1e2a1c}
+.mcp-consent-account>div{display:flex;flex:1;flex-direction:column;min-width:0;gap:3px}
+.mcp-consent-account small{font-size:9px;color:#90aa80;letter-spacing:.1em}
+.mcp-consent-account strong{font-size:13px;color:#e7f2e0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mcp-consent-account span:not(.mcp-avatar):not(.mcp-avatar-photo){color:#96a88e;font-size:11px;overflow:hidden;text-overflow:ellipsis}
+.mcp-consent-account>svg{color:#b9dc9a}
+.mcp-avatar{width:49px;height:49px;flex:0 0 49px;display:grid;place-items:center;border-radius:50%;background:#bad7a7;color:#33492b;border:2px solid #c8e9b2;box-shadow:0 0 18px #8ac8792b;overflow:hidden}
+.mcp-avatar-photo{width:100%;height:100%;display:block;background-size:cover;background-position:center}
+.mcp-consent-permission{margin-top:15px;padding:16px 18px;border:1px solid #2f402e;border-radius:14px;background:#162016;color:#afbea7}
+.mcp-consent-permission>div{display:flex;align-items:center;gap:9px;color:#d9e9d2;font-size:13px}
+.mcp-consent-permission ul{display:flex;flex-wrap:wrap;gap:7px;margin:13px 0 0;padding:0;list-style:none}
+.mcp-consent-permission li{font-size:11px;color:#c4d9b5;background:#283b23;border:1px solid #425938;border-radius:99px;padding:6px 10px;overflow-wrap:anywhere}
+.mcp-consent-permission p{font-size:11px;margin:14px 0 0;color:#92a28b;overflow-wrap:anywhere}
+.mcp-consent-permission p span{color:#ccdcc4}
+.mcp-slide-rail{--slide-ratio:0;--slide-angle:0deg;touch-action:none;user-select:none;position:relative;min-height:72px;border-radius:999px;border:1px solid #648252;background:#22311c;margin-top:24px;display:flex;align-items:center;overflow:hidden;cursor:grab;box-shadow:inset 0 0 15px #090f0990}
+.mcp-slide-rail:active{cursor:grabbing}
+.mcp-slide-rail:focus-visible{outline:3px solid #b9dd9e;outline-offset:4px}
+.mcp-slide-rail.is-busy{opacity:.75;pointer-events:none}
+.mcp-slide-fill{position:absolute;inset:0 auto 0 0;width:calc(36px + (100% - 72px) * var(--slide-ratio));transition:width .28s cubic-bezier(.2,.75,.25,1);background:linear-gradient(90deg,#4e7038,#7fab59,#a8d88b);box-shadow:0 0 30px #95dc777a;pointer-events:none}
+.mcp-slide-thumb{position:absolute;left:calc(8px + (100% - 72px) * var(--slide-ratio));transform:rotate(var(--slide-angle));width:56px;height:56px;flex-basis:56px;z-index:2;pointer-events:none;box-shadow:0 0 20px #a8dc8e66;transition:left .28s cubic-bezier(.2,.75,.25,1),transform .28s cubic-bezier(.2,.75,.25,1),box-shadow .2s}
+.mcp-slide-rail.is-dragging .mcp-slide-thumb,.mcp-slide-rail.is-dragging .mcp-slide-fill{transition:none}
+.mcp-slide-caption{position:relative;z-index:1;opacity:calc(1 - var(--slide-ratio));margin:auto;font-size:13px;font-weight:700;color:#d9eccc;display:flex;align-items:center;gap:8px;pointer-events:none}
+.mcp-slide-chevron{position:absolute;z-index:1;opacity:calc(1 - var(--slide-ratio));right:15px;color:#bbdb9c;pointer-events:none;animation:mcp-chevron 1.5s ease-in-out infinite}
+.mcp-consent-actions{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:16px}
+.mcp-consent-actions button{border:0;background:transparent;color:#b3c3ac;font-size:12px;display:flex;align-items:center;gap:6px;padding:8px}
+.mcp-consent-actions button:hover{color:#e6f1e0}
+.mcp-consent-actions small{color:#83957f;font-size:10px;text-align:right}
+.mcp-consent-bottom{justify-content:center;gap:7px;margin-top:29px;padding-top:20px;border-top:1px solid #354431;color:#8ea284;font-size:10px;text-align:center}
+.mcp-consent-login,.mcp-consent-alert{display:flex;flex-direction:column;align-items:center;gap:12px;text-align:center;margin-top:28px;padding:23px 18px;border:1px solid #485b40;background:#1b2919;border-radius:16px}
+.mcp-consent-login>svg{color:#bcdfa3}
+.mcp-consent-login strong,.mcp-consent-alert strong{font-size:15px}
+.mcp-consent-login p,.mcp-consent-alert p{margin:0;color:#aabfa0;line-height:1.65;font-size:12px}
+.mcp-consent-login button,.mcp-consent-alert button{display:flex;gap:12px;align-items:center;justify-content:center;background:#b1d58f;color:#142112;border:0;border-radius:10px;padding:12px 18px;font-weight:700;min-height:45px}
+.mcp-consent-status,.mcp-consent-error{color:#c2d6b8;text-align:center;font-size:13px;padding:20px}
+.mcp-consent-error{color:#ffc1b4}
+.mcp-consent-page.is-redirecting .mcp-exit{animation:mcp-disperse .55s cubic-bezier(.2,.75,.25,1) forwards;pointer-events:none}
+.mcp-redirect-scene{position:fixed;z-index:9999;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:22px;background:radial-gradient(circle at center,#21331f 0,#0a100b 64%);animation:mcp-redirect-reveal .58s both}
+.mcp-redirect-orbit{width:245px;height:245px;display:grid;place-items:center;position:relative}
+.mcp-redirect-rings{position:absolute;inset:5px;border:1px solid #93c77877;border-radius:50%;box-shadow:0 0 40px #a5e18c30,inset 0 0 30px #9dca8933;animation:mcp-orbit 5s linear infinite}
+.mcp-redirect-rings:before,.mcp-redirect-rings:after{content:"";position:absolute;border-radius:50%;border:1px dashed #7fa96b88;inset:17px}
+.mcp-redirect-rings:after{inset:-20px;border-style:dotted;opacity:.5;animation:mcp-orbit 8s linear reverse infinite}
+.mcp-redirect-avatar{width:112px;height:112px;border-width:3px;box-shadow:0 0 70px #a5d98866;animation:mcp-avatar-arrive .72s cubic-bezier(.2,.9,.25,1) both}
+.mcp-redirect-avatar>svg{width:56px;height:56px}
+.mcp-redirect-emblem{position:absolute;top:150px;left:153px;width:57px;height:57px;display:grid;place-items:center;background:#233a1e;color:#c4edaa;border:2px solid #b0e294;border-radius:50%;box-shadow:0 0 27px #a9d68c78;animation:mcp-avatar-arrive .72s .15s both}
+.mcp-redirect-beam{margin:23px 0 8px;font-size:clamp(22px,5vw,30px);letter-spacing:.02em;background:linear-gradient(100deg,#567149 0%,#94bb80 34%,#f1ffe3 49%,#6c9159 65%,#526f46 100%);background-size:260% auto;background-position:100% 50%;color:transparent;-webkit-background-clip:text;background-clip:text;animation:mcp-text-beam 1.2s linear infinite}
+.mcp-redirect-scene>p{font-size:12px;text-align:center;color:#99b18e}
+.mcp-redirect-scene>a{display:flex;align-items:center;gap:7px;margin-top:18px;color:#c1eaa5;font-size:12px;text-decoration:underline}
+@keyframes mcp-breathe{50%{box-shadow:0 0 36px #8dca6866}}
+@keyframes mcp-chevron{50%{transform:translateX(4px);opacity:.55}}
+@keyframes mcp-disperse{to{opacity:0;transform:scale(1.08);filter:blur(10px)}}
+@keyframes mcp-redirect-reveal{from{opacity:0;transform:scale(.94)}to{opacity:1;transform:scale(1)}}
+@keyframes mcp-avatar-arrive{from{transform:translateY(60px) scale(.48);opacity:0}to{transform:translateY(0) scale(1);opacity:1}}
+@keyframes mcp-orbit{to{transform:rotate(360deg)}}
+@keyframes mcp-text-beam{to{background-position:0 50%}}
+@media(max-width:440px){.mcp-consent-shell{padding:23px 15px}.mcp-consent-stage{padding:35px 0 24px;gap:5px}.mcp-client-logo,.mcp-roforge-logo{width:62px;height:62px;border-radius:18px}.mcp-connect-node{min-width:74px}.mcp-consent-security{font-size:9px}.mcp-consent-actions small{max-width:135px}}
+@media(prefers-reduced-motion:reduce){.mcp-consent-page *, .mcp-consent-page *:before,.mcp-consent-page *:after{animation:none!important;transition:none!important}}

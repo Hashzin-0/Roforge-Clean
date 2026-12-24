@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "items": [
+    {
+      "slug": "oga-trilha-bright-eyes",
+      "title": "Bright Eyes",
+      "author": "tomcat",
+      "authorUrl": "https://opengameart.org/users/tomcat-0",
+      "style": "piano e flauta",
+      "usage": "Coloque a melodia alegre de piano, flauta e assobio no primeiro acesso a uma vila ou praça.",
+      "source": "https://opengameart.org/content/bright-eyes",
+      "sourceMedia": "https://opengameart.org/sites/default/files/bright_eyes.ogg",
+      "license": "CC0-1.0",
+      "licenseEvidence": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sha256": "aba00ab0df9fedb871719d34091ff2383057aa25edf35e8a13573051e90af5bc",
+      "pageSha256": "a8a1c8bb49eacc154f0b8ef75ddee84c06d8fc234b4a3399af53deb8e4d9801f",
+      "channels": 2,
+      "rate": 48000,
+      "format": "OGG",
+      "codec": "vorbis",
+      "duration": 66.461542,
+      "bytes": 1617442,
+      "fingerprintFrames": 515,
+      "fingerprintSha256": "4175e3623c580bbba058922c3c963832cea72d94d5d1bfd389f477c3d87bacc1",
+      "nearest": [
+        {
+          "slug": "comigo-suspended",
+          "similarity": 0.60714,
+          "frameOffset": -267,
+          "frames": 98
+        },
+        {
+          "slug": "oga-musica-magician-village-loop",
+          "similarity": 0.5947,
+          "frameOffset": -245,
+          "frames": 131
+        },
+        {
+          "slug": "oga-trilha-aimless-autumn",
+          "similarity": 0.58839,
+          "frameOffset": -34,
+          "frames": 210
+        },
+        {
+          "slug": "oga-trilha-unsolved-investigation",
+          "similarity": 0.58531,
+          "frameOffset": -315,
+          "frames": 200
+        }
+      ],
+      "path": "/assets/files/oga-trilhas-game-vila-alegre/oga-trilha-bright-eyes.ogg"
+    }
+  ],
+  "dedup": {
+    "catalogHead": "e0654b6af08ae2e4af9a744993b4ea5e164e059a",
+    "catalogMusicRows": 103,
+    "fingerprintedRows": 95,
+    "referenceFingerprints": 95,
+    "checkedNewTracks": 5,
+    "sameSource": false,
+    "method": "Fonte, título, compositor e composição conferidos. SHA-256 integral e Chromaprint/FFmpeg, alinhamento com busca de deslocamento e janelas de coincidência de pelo menos 32 frames; compara gravações disponíveis, não todo arranjo, remix ou reinterpretação.",
+    "threshold": 0.82
+  },
+  "roblox": {
+    "documentation": "https://create.roblox.com/docs/pt-br/audio/assets",
+    "upload": false,
+    "studioPlaytest": false,
+    "media": "Faixas originais em OGG/MP3; em Bicycle removemos apenas a capa embutida, sem modificar o áudio. Validação de faixas inteiras e downloads."
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "1.0",
+  "name": "roblox-gimp-tintmask-rgb-oculto",
+  "displayName": "Preparar uma textura TintMask no GIMP para Roblox",
+  "version": "1.0.0",
+  "description": "Preserve o RGB não tingido em um PNG de uma camada e comprove no Studio que só as áreas desejadas de um MeshPart trocam de cor.",
+  "entrypoint": "SKILL.md",
+  "license": "MIT",
+  "compatibility": [
+    "Roblox Studio",
+    "GIMP 3.0"
+  ],
+  "tags": [
+    "roblox",
+    "gimp",
+    "tintmask",
+    "surfaceappearance",
+    "pbr",
+    "qa"
+  ],
+  "references": [
+    "SOURCE.md",
+    "references/curated-references.json"
+  ]
+}

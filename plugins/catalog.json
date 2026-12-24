@@ -1,0 +1,1540 @@
+[
+  {
+    "slug": "ksa-accessibility-preflight",
+    "title": "KSA Accessibility Preflight",
+    "description": "Checklist estático de acessibilidade no Roblox Studio: sinaliza contrastes, escala de texto, alvos pequenos e casos que pedem revisão de movimento reduzido na seleção. Não corrige nem altera as interfaces analisadas.",
+    "category": "Acessibilidade e UI",
+    "tags": [
+      "roblox",
+      "studio",
+      "a11y",
+      "ui"
+    ],
+    "origin": "external",
+    "version": "1.0.0",
+    "author": "KSAGlory",
+    "authorUrl": "https://github.com/KSAGlory",
+    "license": "MIT",
+    "licenseUrl": "https://raw.githubusercontent.com/KSAGlory/KSA-Accessibility-Preflight/267e0b27bff2c6d64306efdf6690472ea7766d01/LICENSE",
+    "sourceUrl": "https://github.com/KSAGlory/KSA-Accessibility-Preflight/blob/267e0b27bff2c6d64306efdf6690472ea7766d01/src/Main.server.luau",
+    "releaseUrl": "https://github.com/KSAGlory/KSA-Accessibility-Preflight/releases/tag/v1.0.0",
+    "revision": "267e0b27bff2c6d64306efdf6690472ea7766d01",
+    "permissions": [
+      "Lê a seleção local e instâncias GUI no StarterGui.",
+      "Usa painel do Studio e altera somente os controles do próprio painel.",
+      "Requer apenas os módulos locais Contrast, Auditor e Theme."
+    ],
+    "notes": [
+      "A estimativa de contraste não reproduz todo o renderizador, transparência e aparência em dispositivo precisam de revisão humana.",
+      "O ícone é uma referência a recurso externo do Roblox; a imagem não é copiada nem redistribuída.",
+      "Ausência de indicadores estáticos não equivale a aprovação de antivírus ou teste no Studio."
+    ],
+    "platform": "Roblox Studio",
+    "review": "static-only",
+    "package": {
+      "bytes": 7048,
+      "sha256": "9f3cab2ec7681dc518ba15daf60377a578f8ce960375eceecaa001ecb15ba202",
+      "licenseSha256": "71c28108b2a26d9f06bd79c581a4fbe8d0391efc5cb2742342d3c611089586d3"
+    },
+    "artifact": {
+      "file": "KSA-Accessibility-Preflight.rbxmx",
+      "bytes": 23161,
+      "sha256": "f227940e1b47da3c92a628e5875f8f6bc11df248361614dac30bbfeb4d99af69"
+    }
+  },
+  {
+    "slug": "attribute-clipboard",
+    "title": "Attribute Clipboard",
+    "description": "Copia, cola e limpa atributos dos objetos selecionados no Roblox Studio. Atalhos configuráveis e registro de Undo para ações de colar e limpar. O clipboard é só memória da sessão do plug-in.",
+    "category": "Produtividade de cena",
+    "tags": [
+      "roblox",
+      "studio",
+      "atributos",
+      "produtividade"
+    ],
+    "origin": "external",
+    "version": "1.0.0",
+    "author": "Ossie / OssieNomae",
+    "authorUrl": "https://github.com/OssieNomae",
+    "license": "MIT",
+    "licenseUrl": "https://raw.githubusercontent.com/OssieNomae/AttributeClipboard/1135c5b2291c75bcd94ef0499ecb426b7d9418b1/LICENSE",
+    "sourceUrl": "https://github.com/OssieNomae/AttributeClipboard/blob/1135c5b2291c75bcd94ef0499ecb426b7d9418b1/src/AttributeClipboard.luau",
+    "releaseUrl": "https://github.com/OssieNomae/AttributeClipboard/releases/tag/1.0.0",
+    "revision": "1135c5b2291c75bcd94ef0499ecb426b7d9418b1",
+    "permissions": [
+      "Lê atributos da primeira instância selecionada e guarda cópia em uma tabela local.",
+      "Colar ou limpar por comando explícito altera atributos dos objetos selecionados; registra Undo em ChangeHistoryService.",
+      "Grava nomes e valores de atributos no Output do Studio. Não use em valores secretos."
+    ],
+    "notes": [
+      "Limpar remove todos os atributos da seleção, não apenas os que foram copiados.",
+      "O release tem uma diferença restrita ao link do repositório no comentário inicial; o corpo executável coincide com a versão fixada.",
+      "Ícones referenciados por ID do Roblox não são arquivos redistribuídos.",
+      "Sem teste Studio, antivírus ou publicação."
+    ],
+    "platform": "Roblox Studio",
+    "review": "static-only",
+    "package": {
+      "bytes": 3310,
+      "sha256": "9b01ede11f3c4670cd983b09310c31210b4370dfb09f498ce2eef6aba59aa564",
+      "licenseSha256": "22723ba31c5515a60bd233fcd909988dfcc20401d4a7906675376f215df5be45"
+    },
+    "artifact": {
+      "file": "AttributeClipboard.rbxmx",
+      "bytes": 6533,
+      "sha256": "26f40330d028da8e564d9847f816b4160f6aa86513fff25823786eda323c6399"
+    }
+  },
+  {
+    "slug": "stravant-material-flip",
+    "title": "MaterialFlip",
+    "description": "Reorienta faces de peças a partir do lado clicado no viewport, mantendo o centro e reordenando superfícies ou dimensões conforme a forma. Destaca a peça sob o cursor antes da alteração.",
+    "category": "Modelagem de cena",
+    "tags": [
+      "roblox",
+      "studio",
+      "modelagem",
+      "materiais"
+    ],
+    "version": "1.1.0",
+    "author": "Mark Langen / Stravant",
+    "permissions": [
+      "Usa o mouse do Studio para identificar a face e a peça clicadas. Peças travadas ficam de fora.",
+      "No clique, modifica superfícies, rotação ou dimensões da peça, pode romper juntas e registra um ponto de Undo.",
+      "Usa CoreGui apenas para a referência da barra compartilhada e o destaque visual local."
+    ],
+    "notes": [
+      "Prefira usar em peças soltas ou numa cópia. A ação pode desconectar juntas e afetar rigs ou montagens.",
+      "Inclui os avisos MIT originais do plugin e da dependência Create Shared Toolbar v0.1.0.",
+      "Inspeção estática somente; não houve teste de comportamento no Studio nem varredura antivírus."
+    ],
+    "revision": "76aa1a250b44b9103e389caebcc58d62eb49a6cc",
+    "origin": "external",
+    "platform": "Roblox Studio",
+    "review": "static-only",
+    "authorUrl": "https://github.com/stravant",
+    "license": "MIT",
+    "licenseUrl": "https://raw.githubusercontent.com/stravant/roblox-materialflip/76aa1a250b44b9103e389caebcc58d62eb49a6cc/LICENSE",
+    "sourceUrl": "https://github.com/stravant/roblox-materialflip/blob/76aa1a250b44b9103e389caebcc58d62eb49a6cc/src/main.server.lua",
+    "releaseUrl": "https://github.com/stravant/roblox-materialflip/releases/tag/v1.1.0",
+    "package": {
+      "bytes": 6599,
+      "sha256": "9f4df9ce73aa7c84bbf7b2bce2d48d3c8f7179ab7659f83710cf26c8feef6f01",
+      "licenseSha256": "ca01c07505cd1cd7dfa0858ac6c823f9bbae921a255486e72f64b2ec094aac2e"
+    },
+    "artifact": {
+      "file": "MaterialFlip.1.1.0.rbxmx",
+      "bytes": 15283,
+      "sha256": "0a8efa658cf858fd7539cc3f8e282a4df812932b898f7f9f15ba0152c0790025"
+    }
+  },
+  {
+    "slug": "mass-animation-uploader",
+    "title": "Mass Animation Uploader",
+    "description": "Envia sequências KeyframeSequence selecionadas para o Roblox, na conta ou grupo escolhidos, e cria referências Animation no projeto. A tela confirma destino, quantidade e pasta antes de iniciar o envio.",
+    "category": "Animação",
+    "tags": [
+      "roblox",
+      "studio",
+      "animacao",
+      "exportacao"
+    ],
+    "version": "1.0.0",
+    "author": "SeasonedRiceFarmer",
+    "permissions": [
+      "Lê apenas as instâncias KeyframeSequence selecionadas.",
+      "Em modo grupo, consulta o grupo digitado via GroupService quando a pessoa inicia o fluxo.",
+      "Só após a confirmação, AssetService cria animações oficiais no Roblox. Cria referências Animation locais na pasta escolhida ou em ServerStorage/UploadedAnimations."
+    ],
+    "notes": [
+      "Usa a API legada CreateAssetAsync. Pode exigir o recurso beta, além da permissão da conta ou grupo; o modo Standalone do Studio não é suportado por esta API.",
+      "Envia as sequências selecionadas ao Roblox e cria assets reais; confira o destino antes de confirmar. Não edita scripts nem as sequências originais.",
+      "Inspeção estática somente; sem chamadas de publicação, teste no Studio ou varredura antivírus."
+    ],
+    "revision": "5981c59bb1bd3b7ed2602cf9d1329fa881e25544",
+    "origin": "external",
+    "platform": "Roblox Studio",
+    "review": "static-only",
+    "authorUrl": "https://github.com/SeasonedRiceFarmer",
+    "license": "MIT",
+    "licenseUrl": "https://raw.githubusercontent.com/SeasonedRiceFarmer/Mass-Animation-Uploader/5981c59bb1bd3b7ed2602cf9d1329fa881e25544/LICENSE",
+    "sourceUrl": "https://github.com/SeasonedRiceFarmer/Mass-Animation-Uploader/blob/5981c59bb1bd3b7ed2602cf9d1329fa881e25544/BulkAnimUploader.lua",
+    "releaseUrl": "https://github.com/SeasonedRiceFarmer/Mass-Animation-Uploader/releases/tag/v1.0.0",
+    "package": {
+      "bytes": 6464,
+      "sha256": "66ff4c2481d70c2679b0023b8ef5311c9f6eab408d486edadb5edf1ef3ecbd6f",
+      "licenseSha256": "fa235b31486ecc9fcf35f84d6a1b790ea85088a37909c95335f17f46e6853dc0"
+    },
+    "artifact": {
+      "file": "MassAnimationUpload.rbxmx",
+      "bytes": 21569,
+      "sha256": "b858b5b53bdf46d6ec03b88cb35874124454e727bb5ee12a4bdb1c8085850109"
+    }
+  },
+  {
+    "slug": "sad-civilian-enzyme",
+    "title": "Enzyme",
+    "description": "Conta linhas de código, comentários e linhas vazias no script ativo, na seleção ou no DataModel. Exibe os totais e nomes dos scripts num painel local, sem modificar o projeto.",
+    "category": "Inspeção de código",
+    "tags": [
+      "roblox",
+      "studio",
+      "luau",
+      "métricas"
+    ],
+    "origin": "external",
+    "platform": "Roblox Studio",
+    "version": "1.0.0",
+    "author": "SadCivilian",
+    "authorUrl": "https://github.com/SadCivilian",
+    "license": "MIT",
+    "licenseUrl": "https://raw.githubusercontent.com/SadCivilian/Enzyme/e123fe9a617a7e90a9427301e420e494fa9a4490/LICENSE",
+    "sourceUrl": "https://github.com/SadCivilian/Enzyme/blob/e123fe9a617a7e90a9427301e420e494fa9a4490/src/main.luau",
+    "releaseUrl": "https://github.com/SadCivilian/Enzyme/releases/tag/v1.0.0",
+    "revision": "e123fe9a617a7e90a9427301e420e494fa9a4490",
+    "permissions": [
+      "Lê Source dos scripts somente depois de escolha explícita: script ativo, descendentes da seleção ou DataModel inteiro.",
+      "Exibe nomes dos scripts e contagens no painel local; não envia os resultados nem altera o código analisado.",
+      "Cria controles no próprio painel e usa um ícone referenciado por ID do Roblox."
+    ],
+    "notes": [
+      "A classificação é aproximada: delimitadores dentro de literais e formatos de comentário menos comuns podem afetar os totais.",
+      "A opção DataModel percorre todo o projeto; para repositórios grandes, prefira a seleção.",
+      "O ícone é referenciado pelo código original; o arquivo de imagem e a imagem de apresentação não são incluídos.",
+      "Revisão estática apenas. Não houve teste no Roblox Studio nem varredura antivírus."
+    ],
+    "review": "static-only",
+    "package": {
+      "bytes": 6473,
+      "sha256": "665261102780952cb135d30475c5ab062240b7852ef7724b1c902e07eace5547",
+      "licenseSha256": "fb7da307bc0c230cb08da3350f77539f977c43b3bb8f5ff269e7db223e30ad95"
+    },
+    "artifact": {
+      "file": "Enzyme.rbxmx",
+      "bytes": 17799,
+      "sha256": "ba1df9018f7ca6612b1880bf839988c48c3b327434f184e612cb2f611f8272a7"
+    }
+  },
+  {
+    "slug": "nexus-todo-list-studio",
+    "title": "Nexus TODO List",
+    "description": "Reúne ocorrências de TODO dos scripts do projeto em um painel pesquisável do Roblox Studio. Um duplo clique abre o editor na linha correspondente.",
+    "category": "Organização de scripts",
+    "tags": [
+      "roblox",
+      "studio",
+      "luau",
+      "tarefas"
+    ],
+    "origin": "external",
+    "platform": "Roblox Studio",
+    "version": "1.1.1",
+    "author": "TheNexusAvenger",
+    "authorUrl": "https://github.com/TheNexusAvenger",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/TheNexusAvenger/Nexus-TODO-List-Plugin/blob/30fc72ac1d04804831f5143d69ac669e63cd68c3/LICENSE",
+    "sourceUrl": "https://github.com/TheNexusAvenger/Nexus-TODO-List-Plugin/blob/30fc72ac1d04804831f5143d69ac669e63cd68c3/src/ScriptMonitor.luau",
+    "releaseUrl": "https://github.com/TheNexusAvenger/Nexus-TODO-List-Plugin/releases/tag/V.1.1.1",
+    "revision": "30fc72ac1d04804831f5143d69ac669e63cd68c3",
+    "permissions": [
+      "Na primeira abertura monitora as fontes de scripts do projeto nos serviços elegíveis (exceto CoreGui); acompanha mudanças e novos descendentes.",
+      "Exibe nomes e trechos correspondentes localmente; um duplo clique abre o script na linha, sem executar o trecho nem escrever em Source.",
+      "A interface usa o ícone Roblox 1690576230 e o Fusion gera GUID local. Não há envio de código ao autor."
+    ],
+    "notes": [
+      "A busca é por texto, não uma análise sintática dos comentários. Projetos grandes podem demandar mais processamento.",
+      "Fechar o painel não garante que seus observadores deixem de acompanhar edições.",
+      "O ZIP contém o XML de release sem modificações e avisos MIT dos quatro componentes; a imagem do ícone não está embutida. Revisão estática, não teste no Studio nem antivírus."
+    ],
+    "review": "static-only",
+    "package": {
+      "bytes": 55110,
+      "sha256": "68fc6223256ed8ac1a438c2a3acfe95c264abb9591f34b28b0b59789a04d9f2b",
+      "licenseSha256": "7bc7ff42b81536b6d84827f4a4c8547813588a97ee9b808c8d1ff4a66461dfc4"
+    },
+    "artifact": {
+      "file": "NexusTODOListPlugin.rbxmx",
+      "bytes": 270421,
+      "sha256": "588f54a5d7b86583554c41b1aa15b66423a8cccdfe4002fb47ec508ceef78ef4"
+    }
+  },
+  {
+    "slug": "flash-materials-studio",
+    "title": "Flash Materials",
+    "description": "Troca o material nativo das peças selecionadas em lote, com prévia e registro para desfazer. Permite preservar variantes personalizadas.",
+    "category": "Materiais e cenário",
+    "tags": [
+      "roblox",
+      "studio",
+      "flash-materials"
+    ],
+    "origin": "external",
+    "platform": "Roblox Studio",
+    "version": "0.0.0-src.4ebdf2af7049",
+    "author": "flshmodels",
+    "authorUrl": "https://github.com/flshmodels",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/flshmodels/flash-materials/blob/4ebdf2af70491a0074e061af819970b3eab03827/LICENSE",
+    "sourceUrl": "https://github.com/flshmodels/flash-materials/blob/4ebdf2af70491a0074e061af819970b3eab03827/src/Plugin.server.luau",
+    "releaseUrl": "https://github.com/flshmodels/flash-materials/tree/4ebdf2af70491a0074e061af819970b3eab03827",
+    "revision": "4ebdf2af70491a0074e061af819970b3eab03827",
+    "permissions": [
+      "Lê a seleção e, opcionalmente, seus descendentes; recusa alterações em modo de teste.",
+      "Após aplicar, escreve Material e, se solicitado, MaterialVariant. Registra as mudanças no histórico do Studio."
+    ],
+    "notes": [
+      "A prévia mostra até 100 linhas; a aplicação pode atingir até 1.000 BaseParts.",
+      "Mudar o material também pode mudar o comportamento físico padrão da peça.",
+      "Snapshot do arquivo publicado pelo autor no repositório; 0.0.0-src identifica a revisão no Roforge, não uma versão ou release declarada pelo autor.",
+      "Apenas inspeção estática, sem instalação, execução no Studio ou garantia antivírus."
+    ],
+    "review": "static-only",
+    "package": {
+      "bytes": 5629,
+      "sha256": "38ee02107799e77656394b60a2a474a2e09e56ef252557d24c5acf422f39b3e2",
+      "licenseSha256": "9ced3df7057435e775e14300040c17c3446766993e56d7a30a5a662ad42116ba"
+    },
+    "artifact": {
+      "file": "FlashMaterials.rbxmx",
+      "bytes": 14017,
+      "sha256": "3ecd8e785998384c812a571633c1643dd29bcbd7a66d8e3c79145a1b789da405"
+    }
+  },
+  {
+    "slug": "flash-rename-studio",
+    "title": "Flash Rename",
+    "description": "Planeja nomes por modelo e numeração, detecta colisões entre irmãos e renomeia a seleção como uma única operação no histórico.",
+    "category": "Organização do Explorer",
+    "tags": [
+      "roblox",
+      "studio",
+      "flash-rename"
+    ],
+    "origin": "external",
+    "platform": "Roblox Studio",
+    "version": "0.0.0-src.4344aea93021",
+    "author": "flshmodels",
+    "authorUrl": "https://github.com/flshmodels",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/flshmodels/flash-rename/blob/4344aea93021797ff7114a0703ebacc4db7d28a3/LICENSE",
+    "sourceUrl": "https://github.com/flshmodels/flash-rename/blob/4344aea93021797ff7114a0703ebacc4db7d28a3/src/Plugin.server.luau",
+    "releaseUrl": "https://github.com/flshmodels/flash-rename/tree/4344aea93021797ff7114a0703ebacc4db7d28a3",
+    "revision": "4344aea93021797ff7114a0703ebacc4db7d28a3",
+    "permissions": [
+      "Lê nomes, hierarquia e irmãos para validar colisões. Altera apenas Name após aplicar; usa o histórico para desfazer."
+    ],
+    "notes": [
+      "Aceita até 500 selecionados, sem expandir descendentes. Referências textuais a objetos renomeados em outros scripts não são atualizadas.",
+      "Snapshot do arquivo publicado pelo autor no repositório; 0.0.0-src identifica a revisão no Roforge, não uma versão ou release declarada pelo autor.",
+      "Apenas inspeção estática, sem instalação, execução no Studio ou garantia antivírus."
+    ],
+    "review": "static-only",
+    "package": {
+      "bytes": 5499,
+      "sha256": "8ffcea6889ee85d26dac1c8f5b0c3753497e6aaa00043448091c8295cdcd7ad6",
+      "licenseSha256": "9ced3df7057435e775e14300040c17c3446766993e56d7a30a5a662ad42116ba"
+    },
+    "artifact": {
+      "file": "FlashRename.rbxmx",
+      "bytes": 13784,
+      "sha256": "c51154b282b30d8bf42333d81c1fff554e771ca26252a269e4da1465baf43378"
+    }
+  },
+  {
+    "slug": "flash-paths-studio",
+    "title": "Flash Paths",
+    "description": "Gera texto Luau para localizar objetos de uma seleção por sua hierarquia. Permite copiar o resultado sem inserir ou executar scripts.",
+    "category": "Hierarquia e Luau",
+    "tags": [
+      "roblox",
+      "studio",
+      "flash-paths"
+    ],
+    "origin": "external",
+    "platform": "Roblox Studio",
+    "version": "0.0.0-src.863ea4f02b54",
+    "author": "flshmodels",
+    "authorUrl": "https://github.com/flshmodels",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/flshmodels/flash-paths/blob/863ea4f02b543679c69d626b1fe22756d5ff6269/LICENSE",
+    "sourceUrl": "https://github.com/flshmodels/flash-paths/blob/863ea4f02b543679c69d626b1fe22756d5ff6269/src/Plugin.server.luau",
+    "releaseUrl": "https://github.com/flshmodels/flash-paths/tree/863ea4f02b543679c69d626b1fe22756d5ff6269",
+    "revision": "863ea4f02b543679c69d626b1fe22756d5ff6269",
+    "permissions": [
+      "Lê nomes, irmãos e ancestrais da seleção e gera texto na janela. Não insere o código no projeto nem acessa o conteúdo dos scripts."
+    ],
+    "notes": [
+      "Até 50 objetos; caminhos com irmãos de nomes idênticos são recusados. No modo de espera, os 10 segundos são por segmento, não pelo caminho inteiro.",
+      "Snapshot do arquivo publicado pelo autor no repositório; 0.0.0-src identifica a revisão no Roforge, não uma versão ou release declarada pelo autor.",
+      "Apenas inspeção estática, sem instalação, execução no Studio ou garantia antivírus."
+    ],
+    "review": "static-only",
+    "package": {
+      "bytes": 4970,
+      "sha256": "1a1b2a9a390e3d9b21a625970113a76228d659b83ff1cb4a62193e93b7b4dbd9",
+      "licenseSha256": "9ced3df7057435e775e14300040c17c3446766993e56d7a30a5a662ad42116ba"
+    },
+    "artifact": {
+      "file": "FlashPaths.rbxmx",
+      "bytes": 11359,
+      "sha256": "408b1def29b7c909e551c38a2f75fe4c98f632a2b84e8ba608932f61ebc05797"
+    }
+  },
+  {
+    "slug": "rules-of-third-studio",
+    "title": "Rules of Third",
+    "description": "Exibe uma grade de terços para compor capturas no viewport do Roblox Studio. O usuário associa uma tecla à ação do plugin.",
+    "category": "Composição de câmera",
+    "tags": [
+      "roblox",
+      "studio",
+      "rules-of-third"
+    ],
+    "origin": "external",
+    "platform": "Roblox Studio",
+    "version": "1.0.0",
+    "author": "milk-studio (ShortAspect)",
+    "authorUrl": "https://github.com/ShortAspect",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/ShortAspect/RulesOfThird/blob/9d9f6524263525f39255470ba24fb1e19083550d/LICENSE.txt",
+    "sourceUrl": "https://github.com/ShortAspect/RulesOfThird/blob/9d9f6524263525f39255470ba24fb1e19083550d/src/Main.client.lua",
+    "releaseUrl": "https://github.com/ShortAspect/RulesOfThird/releases/tag/1.0.0",
+    "revision": "9d9f6524263525f39255470ba24fb1e19083550d",
+    "permissions": [
+      "Cria uma ScreenGui temporária dentro de CoreGui, alterna sua visibilidade e a destrói ao descarregar.",
+      "Registra uma ação de teclado, não um botão na barra. O ícone é uma referência Roblox (13063603556); a imagem não é redistribuída."
+    ],
+    "notes": [
+      "Não tira a captura nem move a câmera. A grade é uma sobreposição do editor.",
+      "Fusion 0.2 inclui uma cópia reformatada de PubTypes; Maid apresenta três diferenças de formatação/sintaxe frente à origem MIT. As licenças dos três componentes seguem no ZIP.",
+      "Apenas inspeção estática, sem instalação, execução no Studio ou garantia antivírus."
+    ],
+    "review": "static-only",
+    "package": {
+      "bytes": 33276,
+      "sha256": "616bc32969baf12d0e9843155bedd4ba4510b16feef149e89184edf1d7c9b45a",
+      "licenseSha256": "cc2b43970789b19103e5013ad173687c65fa09bacc5accc56d26b5101b48d1ac"
+    },
+    "artifact": {
+      "file": "RulesOfThird.rbxmx",
+      "bytes": 150554,
+      "sha256": "60f37a87f5469c98191505739e221c46809af0a1a3e4d3af3779499585b914be"
+    }
+  },
+  {
+    "slug": "camera-positioner-mqxsyy",
+    "title": "Camera Positioner",
+    "description": "Alinha posição e orientação da câmera a uma peça selecionada, ou move a peça para o enquadramento atual.",
+    "category": "Câmera e cenário",
+    "tags": [
+      "roblox",
+      "studio",
+      "Câmera e cenário"
+    ],
+    "origin": "external",
+    "platform": "Roblox Studio",
+    "version": "0.0.0-src.0489a7f41bb2",
+    "author": "Mqxsyy",
+    "authorUrl": "https://github.com/Mqxsyy",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/Mqxsyy/plugins-collection/blob/0489a7f41bb239255e48764162636a81607a9279/LICENSE",
+    "sourceUrl": "https://github.com/Mqxsyy/plugins-collection/blob/0489a7f41bb239255e48764162636a81607a9279/CameraPositioner/CameraPositioner.lua",
+    "releaseUrl": "https://github.com/Mqxsyy/plugins-collection/tree/0489a7f41bb239255e48764162636a81607a9279",
+    "revision": "0489a7f41bb239255e48764162636a81607a9279",
+    "permissions": [
+      "Lê a seleção; um botão altera CFrame e CameraType da câmera, o outro altera CFrame da peça."
+    ],
+    "notes": [
+      "Selecione uma única BasePart. A implementação não valida a classe e, ao mover a câmera, termina em CameraType.Custom sem restaurar o tipo anterior. Não cria registro explícito de undo.",
+      "Ícones/fontes referidos por ID Roblox (19004803672, 19004804783) não são redistribuídos como mídia.",
+      "Snapshot original do autor, identificado pelo hash da revisão; a versão 0.0.0-src não indica uma release oficial. Inspeção estática, sem instalar nem executar no Studio."
+    ],
+    "review": "static-only",
+    "artifact": {
+      "file": "CameraPositioner.rbxmx",
+      "bytes": 2666,
+      "sha256": "332f6354b22ee82c67af5deb4a4cd2c020c3f25d91322db0154ccb8356afa80a"
+    },
+    "package": {
+      "bytes": 2566,
+      "sha256": "5d6b1bd0570de4c262e3d9ce161d08eb691e050967e87e33e3f84761ae41febf",
+      "licenseSha256": "220824f82175a1a87a06438690b97392d107b65353c371790f1355c92ce1784b"
+    }
+  },
+  {
+    "slug": "descendants-anchorer-mqxsyy",
+    "title": "Descendants Anchorer",
+    "description": "Ancora ou desancora todas as BaseParts de uma seleção, incluindo peças dentro de pastas e modelos.",
+    "category": "Montagem de cenários",
+    "tags": [
+      "roblox",
+      "studio",
+      "Montagem de cenários"
+    ],
+    "origin": "external",
+    "platform": "Roblox Studio",
+    "version": "0.0.0-src.0489a7f41bb2",
+    "author": "Mqxsyy",
+    "authorUrl": "https://github.com/Mqxsyy",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/Mqxsyy/plugins-collection/blob/0489a7f41bb239255e48764162636a81607a9279/LICENSE",
+    "sourceUrl": "https://github.com/Mqxsyy/plugins-collection/blob/0489a7f41bb239255e48764162636a81607a9279/DescendantsAnchorer/DescendantsAnchorer.lua",
+    "releaseUrl": "https://github.com/Mqxsyy/plugins-collection/tree/0489a7f41bb239255e48764162636a81607a9279",
+    "revision": "0489a7f41bb239255e48764162636a81607a9279",
+    "permissions": [
+      "Lê os objetos selecionados e seus descendentes; dois botões alteram Anchored nas BaseParts."
+    ],
+    "notes": [
+      "O comando aplica um único valor a todas as peças atingidas. Desancorar não restaura quais peças estavam ancoradas antes. Não cria registro explícito de undo.",
+      "Ícones/fontes referidos por ID Roblox (18215389607, 18215390596) não são redistribuídos como mídia.",
+      "Snapshot original do autor, identificado pelo hash da revisão; a versão 0.0.0-src não indica uma release oficial. Inspeção estática, sem instalar nem executar no Studio."
+    ],
+    "review": "static-only",
+    "artifact": {
+      "file": "DescendantsAnchorer.rbxmx",
+      "bytes": 2553,
+      "sha256": "23ba50d587c8f805a1cd87aff0fc4008f40b6c78a8485b75cac521a0cce05b0b"
+    },
+    "package": {
+      "bytes": 2489,
+      "sha256": "373a0cf9316a8c5978a0a5406e392129ec16d900745c3e5456db175ff7baafbc",
+      "licenseSha256": "220824f82175a1a87a06438690b97392d107b65353c371790f1355c92ce1784b"
+    }
+  },
+  {
+    "slug": "studio-playtime-mqxsyy",
+    "title": "Studio Playtime",
+    "description": "Soma o tempo de edição no Studio e exibe horas, minutos e segundos no Output.",
+    "category": "Organização de sessões",
+    "tags": [
+      "roblox",
+      "studio",
+      "Organização de sessões"
+    ],
+    "origin": "external",
+    "platform": "Roblox Studio",
+    "version": "0.0.0-src.0489a7f41bb2",
+    "author": "Mqxsyy",
+    "authorUrl": "https://github.com/Mqxsyy",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/Mqxsyy/plugins-collection/blob/0489a7f41bb239255e48764162636a81607a9279/LICENSE",
+    "sourceUrl": "https://github.com/Mqxsyy/plugins-collection/blob/0489a7f41bb239255e48764162636a81607a9279/StudioPlaytime/StudioPlaytime.lua",
+    "releaseUrl": "https://github.com/Mqxsyy/plugins-collection/tree/0489a7f41bb239255e48764162636a81607a9279",
+    "revision": "0489a7f41bb239255e48764162636a81607a9279",
+    "permissions": [
+      "Lê o relógio do sistema; grava Playtime e LastCheck nas configurações locais do plugin ao consultar ou descarregar. Não transmite nem publica o resultado."
+    ],
+    "notes": [
+      "Mede tempo decorrido, não tempo de atividade no teclado; inclui períodos ociosos. Um encerramento abrupto pode perder o trecho desde a última gravação.",
+      "Ícones/fontes referidos por ID Roblox (79824075738696) não são redistribuídos como mídia.",
+      "Snapshot original do autor, identificado pelo hash da revisão; a versão 0.0.0-src não indica uma release oficial. Inspeção estática, sem instalar nem executar no Studio."
+    ],
+    "review": "static-only",
+    "artifact": {
+      "file": "StudioPlaytime.rbxmx",
+      "bytes": 2904,
+      "sha256": "e42a7c1955625b7c033ee0c66d9740ef9c4443081ecbe57fa4514bd4b463ecc7"
+    },
+    "package": {
+      "bytes": 2817,
+      "sha256": "94d9528f24501182ad49410ad1eee42f977b637f43154836e8b2ec2f683d116d",
+      "licenseSha256": "220824f82175a1a87a06438690b97392d107b65353c371790f1355c92ce1784b"
+    }
+  },
+  {
+    "slug": "animation-combiner-yarik",
+    "title": "Animation Combiner",
+    "description": "Combina poses de KeyframeSequences selecionadas em uma nova sequência dentro de ServerStorage, sem substituir os originais.",
+    "category": "Animação por keyframes",
+    "tags": [
+      "roblox",
+      "studio",
+      "Animação por keyframes"
+    ],
+    "origin": "external",
+    "platform": "Roblox Studio",
+    "version": "0.0.0-src.f5dca7c96be7",
+    "author": "YarikSuperpro",
+    "authorUrl": "https://github.com/YarikSuperpro",
+    "license": "Apache-2.0",
+    "licenseUrl": "https://github.com/YarikSuperpro/Animation-Combiner/blob/f5dca7c96be7440f5e21ea7d78cea4e3662be855/LICENSE",
+    "sourceUrl": "https://github.com/YarikSuperpro/Animation-Combiner/blob/f5dca7c96be7440f5e21ea7d78cea4e3662be855/Plugin.luau",
+    "releaseUrl": "https://github.com/YarikSuperpro/Animation-Combiner/tree/f5dca7c96be7440f5e21ea7d78cea4e3662be855",
+    "revision": "f5dca7c96be7440f5e21ea7d78cea4e3662be855",
+    "permissions": [
+      "Lê a seleção e o tema do Studio, cria e seleciona uma nova KeyframeSequence e salva a tolerância de fusão nas configurações locais do plugin."
+    ],
+    "notes": [
+      "A tolerância é lida ao carregar o plugin; mudanças no campo só entram no cálculo depois de recarregá-lo. Marcadores em tempos aproximados podem não ser transferidos, pois o código os indexa pelo tempo original.",
+      "Não copia propriedades de sequência como Loop ou Priority. Confira os marcadores e a interpolação quando poses de outras sequências se sobrepõem.",
+      "Ícones/fontes referidos por ID Roblox (16658221428, 91594023857577) não são redistribuídos como mídia.",
+      "Snapshot original do autor, identificado pelo hash da revisão; a versão 0.0.0-src não indica uma release oficial. Inspeção estática, sem instalar nem executar no Studio."
+    ],
+    "review": "static-only",
+    "artifact": {
+      "file": "AnimationCombiner.rbxmx",
+      "bytes": 17194,
+      "sha256": "c0dfc550ef2611104f08987b931923fbe2f6f0ed6a619476ac9a2bc8fbeeefd1"
+    },
+    "package": {
+      "bytes": 9731,
+      "sha256": "f3ba1cd2d7d2acbc4d4f72d3e49f2d4eabce3d054575f5e27627026f173fadc0",
+      "licenseSha256": "2dd15d4b122ee45a9cf5b40f01694fbf2bbd7ca5a6c2e8ddb84fb27dfe1828b0"
+    }
+  },
+  {
+    "slug": "ret-cenarios-blender",
+    "title": "Roblox Environment Toolkit",
+    "description": "Gera corredores modulares com iluminação e importa blockouts de caixas a partir de JSON do Blender no Roblox Studio.",
+    "category": "Construção de cenários",
+    "tags": [
+      "roblox",
+      "studio",
+      "Construção de cenários"
+    ],
+    "origin": "external",
+    "platform": "Roblox Studio",
+    "version": "0.1.0",
+    "author": "Roblox Environment Toolkit contributors",
+    "authorUrl": "https://github.com/advvvav",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/advvvav/Roblox-Environment-Toolkit/blob/80d66ea109a543e973a3a4fbf29fa436f613ed8c/LICENSE",
+    "sourceUrl": "https://github.com/advvvav/Roblox-Environment-Toolkit/blob/80d66ea109a543e973a3a4fbf29fa436f613ed8c/RET.rbxmx",
+    "releaseUrl": "https://github.com/advvvav/Roblox-Environment-Toolkit/tree/80d66ea109a543e973a3a4fbf29fa436f613ed8c",
+    "revision": "80d66ea109a543e973a3a4fbf29fa436f613ed8c",
+    "permissions": [
+      "Somente em modo de edição. Cria Models, Parts e PointLights no Workspace, seleciona o resultado e usa o histórico de alterações.",
+      "Lê peças selecionadas para medir sombras e ancoragem, altera iluminação e pode replicar um SurfaceAppearance existente em MeshParts sem material."
+    ],
+    "notes": [
+      "A ponte recebe JSON colado manualmente; não é sincronização ao vivo nem importador de malhas. Aceita de 1 a 250 caixas por entrada e só uma rotação em torno de Y. O exportador Blender separado permanece na fonte.",
+      "A geração aceita 1 a 60 módulos de 12 studs; alterar o clima atua nas lâmpadas identificadas pelo plugin. A interface do XML está em espanhol.",
+      "Inspeção estática do XML; não foi instalado nem executado em Roblox Studio."
+    ],
+    "review": "static-only",
+    "artifact": {
+      "file": "RET.rbxmx",
+      "bytes": 8583,
+      "sha256": "83a1ca0386e78fb8b184762be253a0c789e03fab3fa4554aaff4690fc121168e"
+    },
+    "package": {
+      "bytes": 4917,
+      "sha256": "f4568d68c1662877d461dbb389ac14d8a5b2aa49aaadb1b0781af778dc8d06df",
+      "licenseSha256": "e991f1e51f4bd374723b04141cc3b0a8cafed465477416b8a3c6e017b06352fc"
+    }
+  },
+  {
+    "slug": "pmpony-orientacao-de-eixos",
+    "title": "Show Front Direction",
+    "description": "Exibe eixos e orientação relativa da seleção no viewport, inverte a frente do pivô e alterna a visualização da geometria de colisão.",
+    "category": "Orientação de modelos",
+    "tags": [
+      "roblox",
+      "studio",
+      "Orientação de modelos"
+    ],
+    "origin": "external",
+    "platform": "Roblox Studio",
+    "version": "0.0.0-src.eba8a82ab1ac",
+    "author": "PMpony",
+    "authorUrl": "https://github.com/PMpony",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/PMpony/roblox-show-front-direction/blob/eba8a82ab1acdf7c6763a420ce8cfb6264659b12/LICENSE",
+    "sourceUrl": "https://github.com/PMpony/roblox-show-front-direction/blob/eba8a82ab1acdf7c6763a420ce8cfb6264659b12/release/ShowFrontDirection.rbxmx",
+    "releaseUrl": "https://github.com/PMpony/roblox-show-front-direction/tree/eba8a82ab1acdf7c6763a420ce8cfb6264659b12",
+    "revision": "eba8a82ab1acdf7c6763a420ce8cfb6264659b12",
+    "permissions": [
+      "Lê seleção, posição e pivô, usa CoreGui e Workspace para elementos de visualização e altera o pivô dos itens escolhidos ao acionar Flip Front.",
+      "Ao ativar Collision Mesh, altera a visualização física do Studio e tenta restaurar a configuração anterior ao desligar."
+    ],
+    "notes": [
+      "Exibe até 12 referências. Sem nova seleção, Flip pode usar a última seleção ainda existente. O XML usa os nomes reservados PVE_FrontArrow_Plugin, DirectionPluginToast e DirectionPluginPanel ao limpar objetos; evite objetos próprios com esses nomes nos mesmos contêineres.",
+      "O XML distribuído e o .luau da mesma revisão divergem em três constantes de nomes internos. A fonte primária do pacote é o XML original, não uma reconstrução do .luau. Os quatro ícones de ferramentas referidos por ID não são redistribuídos como imagens.",
+      "A revisão não declara versão de release; 0.0.0-src é um identificador do snapshot.",
+      "Inspeção estática do XML; não foi instalado nem executado em Roblox Studio."
+    ],
+    "review": "static-only",
+    "artifact": {
+      "file": "ShowFrontDirection.rbxmx",
+      "bytes": 33573,
+      "sha256": "d89cb16d5a2a37178679bb9c6ff765762d89f4b648fe0570c33e1ce356e6cf97"
+    },
+    "package": {
+      "bytes": 10960,
+      "sha256": "e39b7f83a3da801b378b7c77fd748176195dac8f11f0478fd6323431e99e518a",
+      "licenseSha256": "16819bdae701cb5fb79180739928cbade299fa478248652c80cae8b744497ea1"
+    }
+  },
+  {
+    "slug": "arduoussteel-fit-ui",
+    "title": "FitUI",
+    "description": "Converte tamanho e posição de interfaces entre pixels (Offset) e proporções do contêiner (Scale). Permite manter as proporções visuais e ativar TextScaled.",
+    "category": "UI responsiva",
+    "tags": [
+      "roblox",
+      "studio",
+      "interface",
+      "escala",
+      "HUD"
+    ],
+    "origin": "external",
+    "platform": "Roblox Studio",
+    "version": "0.0.0-src.d7d002f468a0",
+    "author": "arduoussteel",
+    "authorUrl": "https://github.com/arduoussteel",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/arduoussteel/fit-ui/blob/d7d002f468a0f6f0de41727511a62c15ea1a738a/LICENSE",
+    "sourceUrl": "https://github.com/arduoussteel/fit-ui/blob/d7d002f468a0f6f0de41727511a62c15ea1a738a/dist/FitUI.rbxmx",
+    "releaseUrl": "https://github.com/arduoussteel/fit-ui/tree/d7d002f468a0f6f0de41727511a62c15ea1a738a",
+    "revision": "d7d002f468a0f6f0de41727511a62c15ea1a738a",
+    "permissions": [
+      "O comando lê a seleção e alterações são aplicadas aos GuiObjects dela e de seus descendentes. Modifica Size e, por opção, Position, TextScaled e UIAspectRatioConstraint; agrupa as alterações no histórico do Studio.",
+      "O módulo genérico Studio também inclui funções para abrir, ler e editar scripts usando ScriptEditorService. O caminho que converte as interfaces não chama essas funções; os quatro scripts do XML foram inspecionados."
+    ],
+    "notes": [
+      "Use uma raiz por vez e nomes distintos para irmãos. O plugin usa caminhos de nomes como identificadores e o primeiro contêiner como referência; seleções sobrepostas, contêineres de tamanhos diferentes ou caminhos ambíguos podem produzir resultados incorretos.",
+      "Offset → Scale usa as dimensões atuais. Scale → Offset usa a resolução de referência configurada e arredonda para pixels; não é uma restauração exata do estado anterior. Use Desfazer para revertê-lo. Posição não muda nos filhos de UIListLayout, UIGridLayout, UITableLayout ou UIPageLayout.",
+      "O identificador 0.0.0-src corresponde ao snapshot do repositório, não a uma versão anunciada pelo autor. Ícone da barra referenciado por ID, não incluído como imagem.",
+      "Inspeção estática; o plugin não foi instalado nem executado em Roblox Studio."
+    ],
+    "review": "static-only",
+    "artifact": {
+      "file": "FitUI.rbxmx",
+      "bytes": 28072,
+      "sha256": "e88aa0991fc7c4a32734462de7412b44f6a1b2474aece7d52b2915aa2bebe1d8"
+    },
+    "package": {
+      "bytes": 10346,
+      "sha256": "2b74d3ebfcfe1c198525070995be0b31c070274a38c4868aa4c80ff7d815e08b",
+      "licenseSha256": "d79f868716068033573bc09ad8828579fc1dc419a4a6096be96d80f93342660b"
+    }
+  },
+  {
+    "slug": "ossienomae-blueprint",
+    "title": "Blueprint",
+    "description": "Define modelos de código locais para Script, LocalScript e ModuleScript. Ao abrir um documento com o texto padrão exato do Studio, substitui esse texto pelo modelo da classe.",
+    "category": "Fluxo de autoria Luau",
+    "tags": [
+      "roblox",
+      "studio",
+      "Luau",
+      "modelos de script"
+    ],
+    "origin": "external",
+    "platform": "Roblox Studio",
+    "version": "1.2.2",
+    "author": "OssieNomae",
+    "authorUrl": "https://github.com/OssieNomae",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/OssieNomae/Blueprint/blob/91d71dc76340710614a84a22bec436df7450bd68/LICENSE.md",
+    "sourceUrl": "https://github.com/OssieNomae/Blueprint/blob/91d71dc76340710614a84a22bec436df7450bd68/src/Blueprint.luau",
+    "releaseUrl": "https://github.com/OssieNomae/Blueprint/releases/tag/1.2.2",
+    "revision": "91d71dc76340710614a84a22bec436df7450bd68",
+    "permissions": [
+      "Lê o código dos documentos abertos, compara com os dois textos padrão esperados e substitui via ScriptEditorService quando há correspondência. A regra vale também para um script antigo que ainda tenha exatamente o texto padrão.",
+      "Para editar um modelo, cria um script temporário no Workspace e abre seu documento. Ao fechar, salva o texto nas configurações locais do plugin e remove a instância temporária. Não sincroniza modelos entre colaboradores."
+    ],
+    "notes": [
+      "Abra o documento de modelo só em modo de edição e feche a aba antes de testar ou salvar. A instância temporária contém o código do modelo. Observa aberturas de documentos enquanto o plugin está ativado.",
+      "Se o texto padrão estiver traduzido, alterado por uma atualização do Studio ou apenas tiver espaços diferentes, não há correspondência. O plugin não oferece migração nem backup de scripts existentes.",
+      "O único Script dentro do XML da release corresponde ao Luau no commit da tag, normalizados os finais de linha. O ícone da barra é referenciado por ID e não é distribuído como imagem.",
+      "Revisão estática; nenhum modelo nem plugin foi instalado ou executado em Roblox Studio."
+    ],
+    "review": "static-only",
+    "artifact": {
+      "file": "Blueprint.rbxmx",
+      "bytes": 6880,
+      "sha256": "d3bd38d33dd81f1465f97f0774b6b98207f8c46123133ed695f21c17c4f37115"
+    },
+    "package": {
+      "bytes": 4031,
+      "sha256": "0357d3ff4c589b2b5a97c07dfe759aa41dcb00df72cc05bd91154a978cb6bc13",
+      "licenseSha256": "2283b888cebc6f753861fafbc7cbf47d4241841a04fc3879c2b1496edd38cea9"
+    }
+  },
+  {
+    "slug": "combine-lighting-config-saver",
+    "title": "LightingConfigSaver",
+    "description": "Salva presets de iluminação como objetos Configuration dentro do próprio place e restaura um preset selecionado, incluindo céu, atmosfera, pós-processamento e nuvens quando capturados.",
+    "category": "Iluminação de cenários",
+    "tags": [
+      "roblox",
+      "studio",
+      "iluminação",
+      "atmosfera"
+    ],
+    "origin": "external",
+    "platform": "Roblox Studio",
+    "version": "1.1.0",
+    "author": "CombineBenefactor e forka42",
+    "authorUrl": "https://github.com/CombineBenefactor",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/CombineBenefactor/LightingConfigSaver/blob/5ad53f9b9b8b3bfe0adaa9d9e182e03c74f63847/LICENSE",
+    "sourceUrl": "https://github.com/CombineBenefactor/LightingConfigSaver/blob/5ad53f9b9b8b3bfe0adaa9d9e182e03c74f63847/source.lua",
+    "releaseUrl": "https://github.com/CombineBenefactor/LightingConfigSaver/releases/tag/1.1",
+    "revision": "5ad53f9b9b8b3bfe0adaa9d9e182e03c74f63847",
+    "permissions": [
+      "Consulta propriedades de Lighting usando ReflectionService e uma lista complementar. Salvar cria um Configuration em Lighting com atributos e cópias de instâncias compatíveis; seleciona esse objeto e marca o histórico.",
+      "Carregar altera propriedades de Lighting. Se o preset tiver o marcador de instâncias, remove os efeitos compatíveis atuais em Lighting e as nuvens de Terrain antes de repor as cópias do preset. Não há mesclagem de efeitos."
+    ],
+    "notes": [
+      "Salve um preset do estado atual antes de carregar outro. Instâncias não clonáveis e propriedades ilegíveis ou não graváveis podem ficar de fora; uma restauração completa não é garantida. Presets antigos sem o marcador não substituem os efeitos instanciados.",
+      "Abra somente configurações de origem conhecida. O plugin clona os objetos com os respectivos descendentes, e os dois ícones de barra são referências a IDs do Roblox, não arquivos incluídos.",
+      "Autor do código: CombineBenefactor; atualizações creditadas a forka42 no próprio XML. O aviso MIT é de CombineBenefactor e CombineSupremacy, mantido integralmente. A tag upstream 1.1 aparece como 1.1.0 no catálogo.",
+      "Inspeção estática do ZIP, XML e fonte da tag: a única diferença textual do script é o espaço em branco nas margens das linhas. Sem instalação ou teste no Roblox Studio."
+    ],
+    "review": "static-only",
+    "artifact": {
+      "file": "LightingConfigSaver.rbxmx",
+      "bytes": 11782,
+      "sha256": "5cfcbf765bcdc6a0b2b198d5e070d800733e5a40ffa0fbaa9a147c0cd672abe6"
+    },
+    "package": {
+      "bytes": 6043,
+      "sha256": "750228d0b56be566c688a5e0a03248d09ec4f933a71b0f21f90dabc360d1e74f",
+      "licenseSha256": "76f83521be795656143ddaf7989442ebc051897e1bdc851a48a7031834bd4532"
+    }
+  },
+  {
+    "slug": "flash-measure-studio",
+    "title": "Flash Measure",
+    "description": "Mede peças em studs e calcula o espaço ocupado pelo conjunto mesmo quando as peças estão giradas. Com duas peças, separa a distância entre origens da distância entre suas caixas.",
+    "category": "Medição de cenário",
+    "tags": [
+      "roblox",
+      "studio",
+      "flash-measure"
+    ],
+    "origin": "external",
+    "platform": "Roblox Studio",
+    "version": "0.0.0-src.8451bd0ebdcf",
+    "author": "flshmodels",
+    "authorUrl": "https://github.com/flshmodels",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/flshmodels/flash-measure/blob/8451bd0ebdcf4ce4e007bca5fe94371f43704789/LICENSE",
+    "sourceUrl": "https://github.com/flshmodels/flash-measure/blob/8451bd0ebdcf4ce4e007bca5fe94371f43704789/src/Plugin.server.luau",
+    "releaseUrl": "https://github.com/flshmodels/flash-measure/tree/8451bd0ebdcf4ce4e007bca5fe94371f43704789",
+    "revision": "8451bd0ebdcf4ce4e007bca5fe94371f43704789",
+    "permissions": [
+      "Lê CFrame, Size e hierarquia das peças em Workspace. Clicar num resultado muda a seleção do Studio, sem editar as peças."
+    ],
+    "notes": [
+      "Volumes e afastamentos usam caixas, não as superfícies reais das malhas. Sobreposições contam mais de uma vez na soma dos volumes. O relatório cobre até 1.000 peças e mostra até 100 linhas.",
+      "Pacote da revisão do autor, não de uma release numerada. Código comparado com o XML e inspecionado estaticamente; sem instalação ou teste no Studio."
+    ],
+    "review": "static-only",
+    "artifact": {
+      "file": "FlashMeasure.rbxmx",
+      "bytes": 14242,
+      "sha256": "08c500b5f76f07285f7369031a4ba94232bad82549334ac3dc19d8bf4e2bc766"
+    },
+    "package": {
+      "bytes": 5751,
+      "sha256": "819289b966e9e884a763a64d257b0e473dfe786217b037c0bf6fc6eeeb6ce626",
+      "licenseSha256": "9ced3df7057435e775e14300040c17c3446766993e56d7a30a5a662ad42116ba"
+    }
+  },
+  {
+    "slug": "flash-grid-studio",
+    "title": "Flash Grid",
+    "description": "Alinha o centro de peças selecionadas à grade mundial nos eixos escolhidos, com uma prévia das posições e sem alterar a orientação.",
+    "category": "Alinhamento de cenários",
+    "tags": [
+      "roblox",
+      "studio",
+      "flash-grid"
+    ],
+    "origin": "external",
+    "platform": "Roblox Studio",
+    "version": "0.0.0-src.a18491604989",
+    "author": "flshmodels",
+    "authorUrl": "https://github.com/flshmodels",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/flshmodels/flash-grid/blob/a184916049894f6cb0e42f4ef0da378ea0b4af5d/LICENSE",
+    "sourceUrl": "https://github.com/flshmodels/flash-grid/blob/a184916049894f6cb0e42f4ef0da378ea0b4af5d/src/Plugin.server.luau",
+    "releaseUrl": "https://github.com/flshmodels/flash-grid/tree/a184916049894f6cb0e42f4ef0da378ea0b4af5d",
+    "revision": "a184916049894f6cb0e42f4ef0da378ea0b4af5d",
+    "permissions": [
+      "Após confirmação, muda CFrame de até 500 peças selecionadas e registra o lote no histórico do Studio. Exige peças soltas, ancoradas e desbloqueadas."
+    ],
+    "notes": [
+      "Move cada peça individualmente. Não usa os pivôs dos modelos, não preserva o espaçamento entre peças e não testa colisões. Prefira uma cópia do mapa para avaliar o resultado.",
+      "Pacote da revisão do autor, não de uma release numerada. Código comparado com o XML e inspecionado estaticamente; sem instalação ou teste no Studio."
+    ],
+    "review": "static-only",
+    "artifact": {
+      "file": "FlashGrid.rbxmx",
+      "bytes": 12738,
+      "sha256": "c5e920f287ac253364bc1bdaff5f3ec082164269bb58811ab66d7f262d3c3880"
+    },
+    "package": {
+      "bytes": 5310,
+      "sha256": "fd2401760f67bdbaa67a85b0446c4cc5e724e3267dadd66349d316cd59085f57",
+      "licenseSha256": "9ced3df7057435e775e14300040c17c3446766993e56d7a30a5a662ad42116ba"
+    }
+  },
+  {
+    "slug": "flash-links-studio",
+    "title": "Flash Links",
+    "description": "Localiza referências vazias, desconectadas ou inconsistentes em objetos como beams, trilhas, juntas e restrições. Cada resultado seleciona no Studio o objeto que precisa de revisão.",
+    "category": "Inspeção de cenários",
+    "tags": [
+      "roblox",
+      "studio",
+      "flash-links"
+    ],
+    "origin": "external",
+    "platform": "Roblox Studio",
+    "version": "0.0.0-src.ff36df76490c",
+    "author": "flshmodels",
+    "authorUrl": "https://github.com/flshmodels",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/flshmodels/flash-links/blob/ff36df76490c982501245ab0c682bb72da3fafd3/LICENSE",
+    "sourceUrl": "https://github.com/flshmodels/flash-links/blob/ff36df76490c982501245ab0c682bb72da3fafd3/src/Plugin.server.luau",
+    "releaseUrl": "https://github.com/flshmodels/flash-links/tree/ff36df76490c982501245ab0c682bb72da3fafd3",
+    "revision": "ff36df76490c982501245ab0c682bb72da3fafd3",
+    "permissions": [
+      "Lê os campos de ligação de classes específicas na seleção ou em Workspace e muda a seleção ao clicar em um resultado. Não corrige nem exclui objetos."
+    ],
+    "notes": [
+      "Inspeciona até 20.000 objetos e lista até 100 achados. Uma referência vazia pode ser intencional; os resultados são um retrato do momento da inspeção.",
+      "Pacote da revisão do autor, não de uma release numerada. Código comparado com o XML e inspecionado estaticamente; sem instalação ou teste no Studio."
+    ],
+    "review": "static-only",
+    "artifact": {
+      "file": "FlashLinks.rbxmx",
+      "bytes": 12577,
+      "sha256": "7f2c79d52090145f131001860de6514fad0fad13534e2d27e089d16e4dfbb375"
+    },
+    "package": {
+      "bytes": 5291,
+      "sha256": "c3b513c0adf9ad74c67186641a2e9a1f1cd42b8dba85c85c014c1fd122fcaaa9",
+      "licenseSha256": "9ced3df7057435e775e14300040c17c3446766993e56d7a30a5a662ad42116ba"
+    }
+  },
+  {
+    "slug": "flash-interact-studio",
+    "title": "Flash Interact",
+    "description": "Padroniza prompts de interação: compara e aplica em lote a distância de ativação, a duração do pressionamento e a exigência de linha de visão.",
+    "category": "Interações no cenário",
+    "tags": [
+      "roblox",
+      "studio",
+      "flash-interact"
+    ],
+    "origin": "external",
+    "platform": "Roblox Studio",
+    "version": "0.0.0-src.440527b5520d",
+    "author": "flshmodels",
+    "authorUrl": "https://github.com/flshmodels",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/flshmodels/flash-interact/blob/440527b5520d2b12d4d9896bb5af82eb7bf6944d/LICENSE",
+    "sourceUrl": "https://github.com/flshmodels/flash-interact/blob/440527b5520d2b12d4d9896bb5af82eb7bf6944d/src/Plugin.server.luau",
+    "releaseUrl": "https://github.com/flshmodels/flash-interact/tree/440527b5520d2b12d4d9896bb5af82eb7bf6944d",
+    "revision": "440527b5520d2b12d4d9896bb5af82eb7bf6944d",
+    "permissions": [
+      "Lê a seleção e, opcionalmente, seus descendentes. Após confirmação, altera MaxActivationDistance, HoldDuration e RequiresLineOfSight com registro no histórico."
+    ],
+    "notes": [
+      "O lote cobre até 1.000 prompts e exibe até 100 linhas na prévia. Os textos, teclas e scripts de jogo não mudam. Essas três propriedades não são regras de autorização do servidor.",
+      "Pacote da revisão do autor, não de uma release numerada. Código comparado com o XML e inspecionado estaticamente; sem instalação ou teste no Studio."
+    ],
+    "review": "static-only",
+    "artifact": {
+      "file": "FlashInteract.rbxmx",
+      "bytes": 13767,
+      "sha256": "3315c669d2b0062b89e8b2225d810f389c44c833e4321bf2e7e8a4762d696317"
+    },
+    "package": {
+      "bytes": 5496,
+      "sha256": "72fbfcc57c0c918e1c5d70f592d46d69888878c925b9710cb508f0b30f990562",
+      "licenseSha256": "9ced3df7057435e775e14300040c17c3446766993e56d7a30a5a662ad42116ba"
+    }
+  },
+  {
+    "slug": "flash-collision-studio",
+    "title": "Flash Collision",
+    "description": "Atribui peças a um grupo de colisão já existente. A prévia mostra quais peças do cenário precisam mudar antes de aplicar a seleção.",
+    "category": "Física de cenário",
+    "tags": [
+      "roblox",
+      "studio",
+      "flash-collision"
+    ],
+    "origin": "external",
+    "platform": "Roblox Studio",
+    "version": "0.0.0-src.c147a1e3c706",
+    "author": "flshmodels",
+    "authorUrl": "https://github.com/flshmodels",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/flshmodels/flash-collision/blob/c147a1e3c706b8ee242ed61ab38fc948a8db49e0/LICENSE",
+    "sourceUrl": "https://github.com/flshmodels/flash-collision/blob/c147a1e3c706b8ee242ed61ab38fc948a8db49e0/src/Plugin.server.luau",
+    "releaseUrl": "https://github.com/flshmodels/flash-collision/tree/c147a1e3c706b8ee242ed61ab38fc948a8db49e0",
+    "revision": "c147a1e3c706b8ee242ed61ab38fc948a8db49e0",
+    "permissions": [
+      "Lê os grupos registrados e as peças escolhidas. Confirmar grava CollisionGroup e registra o lote para desfazer no Studio."
+    ],
+    "notes": [
+      "Não cria grupos nem altera a matriz de colisões ou CanCollide. Uma peça bloqueada impede a prévia; o limite é de 1.000 peças elegíveis.",
+      "Pacote da revisão do autor, não de uma release numerada. Código comparado com o XML e inspecionado estaticamente; sem instalação ou teste no Studio."
+    ],
+    "review": "static-only",
+    "artifact": {
+      "file": "FlashCollision.rbxmx",
+      "bytes": 14020,
+      "sha256": "fa8dc84604fe7cb18f6e1e44a325b4777d2beeeab53ca05c82c655fcfb724fa2"
+    },
+    "package": {
+      "bytes": 5597,
+      "sha256": "4795946fae4ef444dc916af89e55592628ab1f4314c558133c8ef0b61c4a2566",
+      "licenseSha256": "9ced3df7057435e775e14300040c17c3446766993e56d7a30a5a662ad42116ba"
+    }
+  },
+  {
+    "slug": "flash-tags-studio",
+    "title": "Flash Tags",
+    "description": "Adiciona, remove ou troca tags de uma coleção de instâncias, com prévia e opção para incluir descendentes.",
+    "category": "Organização de conteúdo",
+    "tags": [
+      "roblox",
+      "studio",
+      "flash-tags"
+    ],
+    "origin": "external",
+    "platform": "Roblox Studio",
+    "version": "0.0.0-src.c04271eebd5b",
+    "author": "flshmodels",
+    "authorUrl": "https://github.com/flshmodels",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/flshmodels/flash-tags/blob/c04271eebd5bd2b19e0a5cc5a092784fed2a5263/LICENSE",
+    "sourceUrl": "https://github.com/flshmodels/flash-tags/blob/c04271eebd5bd2b19e0a5cc5a092784fed2a5263/src/Plugin.server.luau",
+    "releaseUrl": "https://github.com/flshmodels/flash-tags/tree/c04271eebd5bd2b19e0a5cc5a092784fed2a5263",
+    "revision": "c04271eebd5bd2b19e0a5cc5a092784fed2a5263",
+    "permissions": [
+      "Consulta a seleção e, ao confirmar, usa AddTag e RemoveTag nos objetos do plano. Registra as mudanças no histórico."
+    ],
+    "notes": [
+      "Não renomeia tags dentro de scripts nem altera atributos. Se outro plugin observar as tags, os efeitos produzidos por ele não são necessariamente desfeitos.",
+      "Pacote da revisão do autor, não de uma release numerada. Código comparado com o XML e inspecionado estaticamente; sem instalação ou teste no Studio."
+    ],
+    "review": "static-only",
+    "artifact": {
+      "file": "FlashTags.rbxmx",
+      "bytes": 13896,
+      "sha256": "ff0515cfe4bedcbe6a8950c5201b05d78cee981eaf71b6b0b3ede2e6cf6b7568"
+    },
+    "package": {
+      "bytes": 5406,
+      "sha256": "303599b9881fc2da5f3eea9b7897d62984941ac0f2af75f9f2af86c3a6bfd6c7",
+      "licenseSha256": "9ced3df7057435e775e14300040c17c3446766993e56d7a30a5a662ad42116ba"
+    }
+  },
+  {
+    "slug": "flash-inspect-studio",
+    "title": "Flash Inspect",
+    "description": "Encontra peças soltas em cenários marcados como estáticos e IDs de interação inválidos ou repetidos em objetos marcados.",
+    "category": "Validação de cenários",
+    "tags": [
+      "roblox",
+      "studio",
+      "flash-inspect"
+    ],
+    "origin": "external",
+    "platform": "Roblox Studio",
+    "version": "0.0.0-src.9f4102275f7e",
+    "author": "flshmodels",
+    "authorUrl": "https://github.com/flshmodels",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/flshmodels/flash-inspect/blob/9f4102275f7e1e6fe37ed34d50f6572e7e39201b/LICENSE",
+    "sourceUrl": "https://github.com/flshmodels/flash-inspect/blob/9f4102275f7e1e6fe37ed34d50f6572e7e39201b/src/Plugin.server.luau",
+    "releaseUrl": "https://github.com/flshmodels/flash-inspect/tree/9f4102275f7e1e6fe37ed34d50f6572e7e39201b",
+    "revision": "9f4102275f7e1e6fe37ed34d50f6572e7e39201b",
+    "permissions": [
+      "Lê hierarquia, ancoragem, tags e o atributo de ID. Clicar em um achado apenas seleciona a instância no Studio."
+    ],
+    "notes": [
+      "A configuração padrão espera StaticScenery, Interactable e InteractionId. Verifica duplicação apenas no escopo inspecionado; não corrige automaticamente o jogo. Limite de 25.000 objetos e 300 achados exibidos.",
+      "Pacote da revisão do autor, não de uma release numerada. Código comparado com o XML e inspecionado estaticamente; sem instalação ou teste no Studio."
+    ],
+    "review": "static-only",
+    "artifact": {
+      "file": "FlashInspect.rbxmx",
+      "bytes": 8659,
+      "sha256": "f6372efaba15b0a9823c066c11e265bf4bc295a31e456508fcd315df4101ef2b"
+    },
+    "package": {
+      "bytes": 4607,
+      "sha256": "700966b049aae8d3ee8ac5cbffa3b0ede5840b6fdc3b4bdbc7ab853a83822da3",
+      "licenseSha256": "9ced3df7057435e775e14300040c17c3446766993e56d7a30a5a662ad42116ba"
+    }
+  },
+  {
+    "slug": "qzhcore-ui-importer-pro",
+    "title": "UI Importer Pro",
+    "description": "Importa arquivos locais .psd e .fig selecionados no Studio e monta uma interface em StarterGui com camadas Roblox editáveis quando o formato permite.",
+    "category": "Importação de interfaces",
+    "tags": [
+      "roblox",
+      "studio",
+      "figma",
+      "photoshop",
+      "ui"
+    ],
+    "origin": "external",
+    "platform": "Roblox Studio",
+    "version": "0.0.0-src.fb92081eb1fe",
+    "author": "qzhl (qzhcore)",
+    "authorUrl": "https://github.com/qzhcore",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/qzhcore/UI-Importer-Pro-/blob/fb92081eb1fe8e568a2cb3e28b7ece38561260dc/LICENSE",
+    "sourceUrl": "https://github.com/qzhcore/UI-Importer-Pro-/blob/fb92081eb1fe8e568a2cb3e28b7ece38561260dc/src/init.server.luau",
+    "releaseUrl": "https://github.com/qzhcore/UI-Importer-Pro-/tree/fb92081eb1fe8e568a2cb3e28b7ece38561260dc",
+    "revision": "fb92081eb1fe8e568a2cb3e28b7ece38561260dc",
+    "permissions": [
+      "Abre o seletor de arquivos do Studio, lê apenas o arquivo escolhido e cria um novo ScreenGui. Usa EditableImage e CreateDataModelContentAsync para incorporar imagens ao place. A operação tem registro para Desfazer."
+    ],
+    "notes": [
+      "O place salvo pode conter imagens do design original. Não o compartilhe se o projeto contiver material privado. Plugins de importação não recuperam uma hierarquia editável de todo efeito complexo; a aparência pode ser preservada como composição visual.",
+      "O único ícone da barra referencia um ID do Roblox não incluído no ZIP.",
+      "XML montado com Rojo 7.5.1 a partir da revisão imutável. O campo XML Source foi normalizado sem mudar o texto Luau. Não é o .rbxm publicado no upstream.",
+      "Inspeção estática, sem instalação, execução ou validação no Roblox Studio."
+    ],
+    "review": "static-only",
+    "artifact": {
+      "file": "UIImporterPro.rbxmx",
+      "bytes": 166504,
+      "sha256": "f22d052dc7bc3ec7570acde210aede66028eaebea2f896c3f5a52f1e879aea7e"
+    },
+    "package": {
+      "bytes": 41357,
+      "sha256": "509854a02bee55ba89b5619c1c737024aa9336128f79c6aba9dcd47b89e72f13",
+      "licenseSha256": "178b1d05e055526cdaf1b14f464646430b0b9e0b7e6d1ac498a0ba97c3295a7a"
+    }
+  },
+  {
+    "slug": "platinumstar-component-vault",
+    "title": "Component Vault",
+    "description": "Salva uma seleção de interface como componente reutilizável, com tags e prévia, para inserir em outros projetos. Importa e exporta a biblioteca em JSON, sem sincronização em nuvem.",
+    "category": "Bibliotecas de componentes de interface",
+    "tags": [
+      "roblox",
+      "studio",
+      "componentes",
+      "ui",
+      "design system"
+    ],
+    "origin": "external",
+    "platform": "Roblox Studio",
+    "version": "0.1.1",
+    "author": "webb (platinumstar523-ops)",
+    "authorUrl": "https://github.com/platinumstar523-ops",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/platinumstar523-ops/roblox-component-vault/blob/de1880d8efdbdc64ae0c8645e70ee6952a14ecc5/LICENSE",
+    "sourceUrl": "https://github.com/platinumstar523-ops/roblox-component-vault/blob/de1880d8efdbdc64ae0c8645e70ee6952a14ecc5/src/init.server.luau",
+    "releaseUrl": "https://github.com/platinumstar523-ops/roblox-component-vault/releases/tag/v0.1.1",
+    "revision": "de1880d8efdbdc64ae0c8645e70ee6952a14ecc5",
+    "permissions": [
+      "Lê a seleção e grava a biblioteca nas configurações locais do plugin. Inserir reconstitui as instâncias no contêiner escolhido ou em StarterGui, com registro no histórico.",
+      "Ao abrir o painel ou pedir nova verificação, consulta a última versão no repositório oficial do GitHub. A chamada é somente leitura e não envia a biblioteca. Se houver atualização, fornece o link de download; não baixa nem instala o plugin sozinho."
+    ],
+    "notes": [
+      "A serialização só preserva classes e propriedades de interface previstas pelo plugin. Não confunda essa biblioteca local com um vault de conhecimento do Roforge.",
+      "Trate o JSON exportado como conteúdo do seu projeto: ele pode conter textos e referências de mídia da interface.",
+      "XML montado com Rojo 7.5.1 a partir da tag v0.1.1 do autor, sem distribuir código de terceiros. O campo XML Source foi normalizado sem alterar o texto Luau.",
+      "Inspeção estática. Não houve instalação, execução ou teste no Roblox Studio."
+    ],
+    "review": "static-only",
+    "artifact": {
+      "file": "ComponentVault.rbxmx",
+      "bytes": 74985,
+      "sha256": "65fd71e7486caba86ae0e2561b32286c8c6ded060f49b92468b440556edbe640"
+    },
+    "package": {
+      "bytes": 18422,
+      "sha256": "283633d9649f5472e15e61eb5a84f64e02c7deca5a1f23fdb327c95ad7772fbf",
+      "licenseSha256": "089ad117ab8b1bf704aace4cbab78025732789dcf0846d27857c6e4b014b4b43"
+    }
+  },
+  {
+    "slug": "cliking2-roblox-performance-analyzer",
+    "title": "Roblox Performance Analyzer",
+    "description": "Inspeciona a seleção ou o Workspace em busca de configurações que podem merecer investigação de desempenho, como malhas com colisão precisa e emissores densos.",
+    "category": "Desempenho de cenário",
+    "tags": [
+      "roblox",
+      "studio",
+      "desempenho",
+      "cenário",
+      "partículas"
+    ],
+    "origin": "external",
+    "platform": "Roblox Studio",
+    "version": "1.0.0-rc.src.434d903de4d9",
+    "author": "Roblox Performance Analyzer contributors",
+    "authorUrl": "https://github.com/Cliking2",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/Cliking2/Roblox-Performance-Analyzer/blob/434d903de4d97ac08db691caaa424ae0cce207b4/LICENSE",
+    "sourceUrl": "https://github.com/Cliking2/Roblox-Performance-Analyzer/blob/434d903de4d97ac08db691caaa424ae0cce207b4/plugin/RobloxPerformanceAnalyzer.lua",
+    "releaseUrl": "https://github.com/Cliking2/Roblox-Performance-Analyzer/tree/434d903de4d97ac08db691caaa424ae0cce207b4",
+    "revision": "434d903de4d97ac08db691caaa424ae0cce207b4",
+    "permissions": [
+      "Lê a hierarquia e as propriedades da cena. Abre um painel de relatório e só muda a seleção ao clicar em um achado; não edita o place nem faz requisições."
+    ],
+    "notes": [
+      "As regras são heurísticas, não medem FPS, memória ou custo em tempo de execução. A estimativa de partículas é calculada a partir da configuração do emissor.",
+      "O XML contém somente o script MIT do autor. O cenário de teste opcional upstream não faz parte do ZIP.",
+      "Esta é a revisão candidata 1.0.0, não um teste no Studio. A inspeção foi estática e o relatório do plugin também é estático."
+    ],
+    "review": "static-only",
+    "artifact": {
+      "file": "RobloxPerformanceAnalyzer.rbxmx",
+      "bytes": 19675,
+      "sha256": "11f3e09d72007597f35eccd0a94e5d70a7486d33241acd9e26843d51a1127ec6"
+    },
+    "package": {
+      "bytes": 7163,
+      "sha256": "f19566118b9470f943bd68b73ff830b72e06f535a08b3ed39da71591524a9cd7",
+      "licenseSha256": "f88652e0084c05a2a007686e68341f9f4cf7a575e2fc0c641e36161d008301ea"
+    }
+  },
+  {
+    "slug": "flash-attributes-studio",
+    "title": "Flash Attributes",
+    "description": "Altera o mesmo atributo em vários objetos de uma vez. Digite o valor e confira a prévia antes de aplicar; também é possível remover um atributo sem apagar os objetos.",
+    "category": "Configuração em lote",
+    "tags": [
+      "roblox",
+      "studio",
+      "flash-attributes"
+    ],
+    "origin": "external",
+    "platform": "Roblox Studio",
+    "version": "0.0.0-src.6fa0f31154f1",
+    "author": "flshmodels",
+    "authorUrl": "https://github.com/flshmodels",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/flshmodels/flash-attributes/blob/6fa0f31154f1558814d5b598bee00897c7a5ee56/LICENSE",
+    "sourceUrl": "https://github.com/flshmodels/flash-attributes/blob/6fa0f31154f1558814d5b598bee00897c7a5ee56/src/Plugin.server.luau",
+    "releaseUrl": "https://github.com/flshmodels/flash-attributes/tree/6fa0f31154f1558814d5b598bee00897c7a5ee56",
+    "revision": "6fa0f31154f1558814d5b598bee00897c7a5ee56",
+    "permissions": [
+      "Lê até 500 objetos selecionados. A confirmação grava um atributo por objeto e cria um registro para desfazer. Não lê nem modifica scripts ou DataStores."
+    ],
+    "notes": [
+      "Diferentemente de copiar atributos existentes, a ferramenta cria valores digitados do tipo texto, número ou booleano. Se o atributo existente tiver outro tipo, a prévia recusa o lote. Não inclui descendentes automaticamente.",
+      "Pacote da revisão do autor, não de uma release numerada. Código comparado com o XML e inspecionado estaticamente; sem instalação ou teste no Studio."
+    ],
+    "review": "static-only",
+    "artifact": {
+      "file": "FlashAttributes.rbxmx",
+      "bytes": 12660,
+      "sha256": "8edac5f2c166fbc9eac19698e4749ba21b9d03030685084814429069c1761724"
+    },
+    "package": {
+      "bytes": 5335,
+      "sha256": "992a8e06d76c622f8fec012943e24f82f8f2c533c82afe47ad53dcb5f731003a",
+      "licenseSha256": "9ced3df7057435e775e14300040c17c3446766993e56d7a30a5a662ad42116ba"
+    }
+  },
+  {
+    "slug": "pizevfx-vfx-tool-kits",
+    "title": "VFXToolKits",
+    "description": "Ajuda a preparar e visualizar partículas, feixes, rastros e luzes no Studio. Agrupa controles de ritmo, escala, cor e curvas e oferece um módulo opcional para repetir os efeitos no jogo.",
+    "category": "Edição de efeitos visuais",
+    "tags": [
+      "roblox",
+      "studio",
+      "vfx",
+      "partículas",
+      "curvas"
+    ],
+    "origin": "external",
+    "platform": "Roblox Studio",
+    "version": "0.8.0",
+    "author": "PizeVFX (pize333)",
+    "authorUrl": "https://github.com/pize333",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/pize333/VFXTool-Kits/blob/ead08372d3e47a4f4916f8efac26a892d20eb8a5/LICENSE.md",
+    "sourceUrl": "https://github.com/pize333/VFXTool-Kits/blob/ead08372d3e47a4f4916f8efac26a892d20eb8a5/src/VFXToolKits.plugin.lua",
+    "releaseUrl": "https://github.com/pize333/VFXTool-Kits/releases/tag/v0.8.0",
+    "revision": "ead08372d3e47a4f4916f8efac26a892d20eb8a5",
+    "permissions": [
+      "Lê os efeitos selecionados. Aplicar pode modificar atributos, propriedades ou curvas com registro para desfazer. A prévia usa cópias temporárias e não instala módulos automaticamente.",
+      "Os controles de instalação adicionam VFXRuntime ou Rock ao projeto; ao atualizar uma versão anterior, o plugin renomeia a cópia antiga como backup. O pacote inclui o RemoteEvent do recurso opcional Rock."
+    ],
+    "notes": [
+      "Teste primeiro em uma cópia do place. Ajustes de ritmo e tamanho podem substituir configurações existentes. O botão de prévia não garante que o resultado se repita em todos os dispositivos.",
+      "Não inclui bibliotecas externas nem faz requisições HTTP. XML da release v0.8.0; 13 fontes Luau conferidas byte a byte após normalização de fim de linha. Inspeção estática, sem instalar ou executar em Studio."
+    ],
+    "review": "static-only",
+    "artifact": {
+      "file": "VFXToolKits-0.8.0.rbxmx",
+      "bytes": 235113,
+      "sha256": "48dcb2c3bbd8228657f23e78a623077dc77683d3bad7aabf3d5bb10082af5127"
+    },
+    "package": {
+      "bytes": 64584,
+      "sha256": "9344affd5c6d8d1114e7d0d73ba8c7ecef63c88048e3612a6ea7d884014e45b5",
+      "licenseSha256": "02fb96a1836f1df0427fc49f336e7afccba42fb279e1bb00e32369aada7c5147"
+    }
+  },
+  {
+    "slug": "ggaming-viewport-board",
+    "title": "ViewportBoard",
+    "description": "Guarda uma referência da interface selecionada e compara o antes e o depois em tamanhos virtuais de celular, tablet e desktop. A interface original não muda.",
+    "category": "Comparação de layout responsivo",
+    "tags": [
+      "roblox",
+      "studio",
+      "dispositivos",
+      "ui",
+      "layout responsivo"
+    ],
+    "origin": "external",
+    "platform": "Roblox Studio",
+    "version": "0.1.0",
+    "author": "Ggaming5005",
+    "authorUrl": "https://github.com/Ggaming5005",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/Ggaming5005/ViewportBoard/blob/4427fb47fae738bc891f555057cb965556becff4/LICENSE",
+    "sourceUrl": "https://github.com/Ggaming5005/ViewportBoard/blob/4427fb47fae738bc891f555057cb965556becff4/src/init.server.luau",
+    "releaseUrl": "https://github.com/Ggaming5005/ViewportBoard/releases/tag/v0.1.0",
+    "revision": "4427fb47fae738bc891f555057cb965556becff4",
+    "permissions": [
+      "Lê o objeto de interface selecionado, monta cópias inertes no painel e guarda até três estados nomeados na memória da sessão. Salva a preferência de dispositivos do plugin, não as cópias no place."
+    ],
+    "notes": [
+      "Compara propriedades e layouts nativos, sem executar scripts da interface, reproduzir entradas ou simular margens do aparelho. O limite é de 800 instâncias na seleção e até seis dispositivos por comparação.",
+      "O modo de capturas de tela é experimental e não funciona na versão testada pelo autor. O modo de layout não usa captura nem requer upload ou conta.",
+      "XML montado via Rojo 7.5.1 a partir da tag 0.1.0. O campo XML Source foi normalizado sem alterar o texto Luau. Inspeção estática, sem executar nem instalar os arquivos no Studio."
+    ],
+    "review": "static-only",
+    "artifact": {
+      "file": "ViewportBoard.rbxmx",
+      "bytes": 44584,
+      "sha256": "4162a47e6542ce6c3e4369c46942d8d825f672ada7632e90978c73bea2f90bd1"
+    },
+    "package": {
+      "bytes": 13150,
+      "sha256": "d48054cce4b28e87d9f8df98f699b40d72ea5d3204ee96f4c5e430be9cfa887d",
+      "licenseSha256": "c45d3165addd74a619b0598498c528b03465687a22bbeecf054c8616796d1cb3"
+    }
+  },
+  {
+    "slug": "better-imports-itwillystyle",
+    "title": "BetterImports",
+    "description": "Revê malhas recém-importadas: encontra peças sem ancoragem, offsets de pivô, modelos sem PrimaryPart e opções de colisão, consulta e sombras que merecem ajuste.",
+    "category": "Preparação de malhas importadas",
+    "tags": [
+      "roblox",
+      "studio",
+      "malhas",
+      "importação",
+      "blender"
+    ],
+    "origin": "external",
+    "platform": "Roblox Studio",
+    "version": "0.0.0-src.5c5f2d2a7c49",
+    "author": "Luke Williams (itwillystyle)",
+    "authorUrl": "https://github.com/itwillystyle",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/itwillystyle/better-imports/blob/5c5f2d2a7c49b21b2ff8e012aa86b319e1de42a7/LICENSE",
+    "sourceUrl": "https://github.com/itwillystyle/better-imports/blob/5c5f2d2a7c49b21b2ff8e012aa86b319e1de42a7/src/BetterImports.server.lua",
+    "releaseUrl": "https://github.com/itwillystyle/better-imports/tree/5c5f2d2a7c49b21b2ff8e012aa86b319e1de42a7",
+    "revision": "5c5f2d2a7c49b21b2ff8e012aa86b319e1de42a7",
+    "permissions": [
+      "Lê a seleção ou Workspace para montar a lista. A confirmação aplica apenas as correções escolhidas, com registro para desfazer. Redimensionar pela altura, mover para outra pasta e alterar colisão são opções."
+    ],
+    "notes": [
+      "Use primeiro na seleção recém-importada. Restaurar pivô e escolher uma PrimaryPart podem mudar o comportamento de objetos que já funcionam; não aceite todas as mudanças às cegas.",
+      "A ferramenta limita ajustes de cenário a MeshParts e unions. Há exclusões de proteção para terreno, algumas classes, nomes comuns de piso e personagens.",
+      "XML original da revisão do autor, com código Luau íntegro e licença MIT. Inspeção estática; não houve teste no Studio."
+    ],
+    "review": "static-only",
+    "artifact": {
+      "file": "BetterImports.rbxmx",
+      "bytes": 19327,
+      "sha256": "c156e87e0f8f97917aa681e7a4d64b99b9bac223a3e4a6c8f1c0f6352d66dde4"
+    },
+    "package": {
+      "bytes": 8006,
+      "sha256": "6c2dbe4d3722944b35788ed7f10edd0d1e6b4ce69d627778c0e6cfb357669c10",
+      "licenseSha256": "b45fb24cd169449dbac4ae66f87d8b62371d8bcc9b9b81c9bd5fde652491f7f7"
+    }
+  },
+  {
+    "slug": "kipuki-mesh-converter-studio",
+    "title": "Mesh Converter",
+    "description": "Converte representação de uma malha estática entre MeshPart e Part com SpecialMesh no Studio. Útil para revisar peças legadas; não altera o arquivo Blender nem é um simplificador de geometria.",
+    "category": "Modelagem estática no Roblox Studio",
+    "tags": [
+      "roblox",
+      "studio",
+      "meshpart",
+      "specialmesh",
+      "modelagem"
+    ],
+    "origin": "external",
+    "platform": "Roblox Studio",
+    "version": "0.0.0-src.822eaaf703db",
+    "author": "kipuki",
+    "authorUrl": "https://github.com/kipuki",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/kipuki/roblox-mesh-converter-plugin/blob/822eaaf703dbf0f33fc5d3562d26abb2df10676f/LICENSE",
+    "sourceUrl": "https://github.com/kipuki/roblox-mesh-converter-plugin/blob/822eaaf703dbf0f33fc5d3562d26abb2df10676f/src/main/MeshConverterPlugin/init.server.luau",
+    "releaseUrl": "https://github.com/kipuki/roblox-mesh-converter-plugin/tree/822eaaf703dbf0f33fc5d3562d26abb2df10676f",
+    "revision": "822eaaf703dbf0f33fc5d3562d26abb2df10676f",
+    "permissions": [
+      "Ao confirmar uma conversão, lê a seleção e o asset de malha, cria uma peça substituta, muda os pais dos filhos e remove a peça anterior da hierarquia."
+    ],
+    "notes": [
+      "Teste primeiro numa cópia: a identidade muda e Offset, vínculos externos, colisão e materiais precisam de revisão. Na direção para MeshPart, o construtor usa Hull e Automatic.",
+      "Montagem XML com os dois módulos Luau, licença e fontes originais mantidas. Inspeção estática; não houve teste no Studio."
+    ],
+    "review": "static-only",
+    "artifact": {
+      "file": "MeshConverterPlugin.rbxmx",
+      "bytes": 8469,
+      "sha256": "8fcc227cf7826e39f2954ae30a18698f488f39c611a74c91b7583a4b6a1fed9a"
+    },
+    "package": {
+      "bytes": 9089,
+      "sha256": "b10c2bed4bcd5b8ad4630a97e5b9f7bb43ab27e872dec851cf2ead2765411d17",
+      "licenseSha256": "b77e0decd6f138e5137a838dcc90912329fb8fd63da8cfc5f5e7fb034f620b3a"
+    }
+  },
+  {
+    "slug": "kingarif275-roui-toolkit",
+    "title": "RoUI Toolkit",
+    "description": "Audita a primeira interface selecionada e ordena alertas sobre estrutura e layout: tamanhos fixos, âncoras ausentes, LayoutOrder padrão, proporção de imagens e botões ativos de fundo transparente.",
+    "category": "Auditoria estática de interfaces",
+    "tags": [
+      "roblox",
+      "studio",
+      "usabilidade",
+      "ui",
+      "layout",
+      "auditoria"
+    ],
+    "origin": "external",
+    "platform": "Roblox Studio",
+    "version": "0.1.0-src.0e9cc74006a7",
+    "author": "RoUI Toolkit contributors",
+    "authorUrl": "https://github.com/kingarif275",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/kingarif275/RoUI-Toolkit/blob/0e9cc74006a7c03fe5d9d8b184c87e27fd4784c2/LICENSE",
+    "sourceUrl": "https://github.com/kingarif275/RoUI-Toolkit/blob/0e9cc74006a7c03fe5d9d8b184c87e27fd4784c2/src/Plugin.server.luau",
+    "releaseUrl": "https://github.com/kingarif275/RoUI-Toolkit/tree/0e9cc74006a7c03fe5d9d8b184c87e27fd4784c2",
+    "revision": "0e9cc74006a7c03fe5d9d8b184c87e27fd4784c2",
+    "permissions": [
+      "Lê a árvore do primeiro ScreenGui ou contêiner selecionado, suas propriedades de layout e nomes. Exibe pontuação e recomendações no painel de Studio. Não coleta, envia ou grava informações do jogo; não modifica os objetos examinados."
+    ],
+    "notes": [
+      "Nove regras heurísticas. Botão com fundo transparente pode ter texto ou ícone legíveis. Revise cada achado; a pontuação não mede contraste, navegação por teclado/controle ou conformidade de acessibilidade. Prefira uma seleção pequena porque a varredura é recursiva e não tem limite explícito.",
+      "O ícone da barra é uma referência Roblox externa e não vem no ZIP.",
+      "A revisão do autor se identifica como 0.1.0; src indica um pacote local do Roforge, não uma release binária oficial. O XML organiza os dez arquivos Luau sob o Script de entrada exigido pelas referências locais, sem mudar o código. Auditoria estática, sem instalar ou executar no Studio."
+    ],
+    "review": "static-only",
+    "artifact": {
+      "file": "RoUIToolkit.rbxmx",
+      "bytes": 27371,
+      "sha256": "970ab11999802e9c123a90ff61954b2f36d3af86412696cc2f89842cbefe39b9"
+    },
+    "package": {
+      "bytes": 8383,
+      "sha256": "410e5d18bb7dde9e8770a2a952b65b888a4b40aab315d2978c77b597dae9ce08",
+      "licenseSha256": "34cb6766cc170e4969a144d17ea81dd43719e468700520038e0a5e5750b9d7ba"
+    }
+  },
+  {
+    "slug": "alqw-animation-studio",
+    "title": "Animation Studio",
+    "description": "Editor local de cutscenes no Roblox Studio com trilhas de câmeras, objetos e propriedades, gráficos de valor e velocidade e prévia na própria cena. Guarda as sequências como dados JSON no projeto.",
+    "category": "Edição local de cutscene",
+    "tags": [
+      "roblox",
+      "studio",
+      "cutscene",
+      "editor",
+      "timeline"
+    ],
+    "origin": "external",
+    "platform": "Roblox Studio",
+    "version": "1.10.4-src.a7596e949189",
+    "author": "alqw",
+    "authorUrl": "https://github.com/alqw",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/alqw/roblox-animation-studio-plugin/blob/a7596e949189e61e51720efd04b9675a8025237e/LICENSE",
+    "sourceUrl": "https://github.com/alqw/roblox-animation-studio-plugin/blob/a7596e949189e61e51720efd04b9675a8025237e/roblox/AnimationStudio.plugin.luau",
+    "releaseUrl": "https://github.com/alqw/roblox-animation-studio-plugin/tree/a7596e949189e61e51720efd04b9675a8025237e",
+    "revision": "a7596e949189e61e51720efd04b9675a8025237e",
+    "permissions": [
+      "Usa o projeto aberto, lendo seleção, objetos vinculados e câmera da cena. A prévia atua na câmera do editor e nos objetos vinculados, com tentativa de restauração ao parar; edições explícitas persistem dados de cena no local.",
+      "Guarda a biblioteca local em ReplicatedStorage.AnimationStudioLibrary e câmeras do editor em Workspace.AnimationStudioCameras. O botão opcional de runtime copia apenas módulos que já acompanham o plugin para ReplicatedStorage.AnimationStudio. Pode substituir uma cópia que já esteja marcada como runtime do Animation Studio.",
+      "Não precisa de bridge, instalador externo ou permissão HTTP para editar e pré-visualizar propriedades e câmeras. O uso de HttpService no código revisado se restringe a JSON e GUID; sem telemetria detectada. Trilhas opcionais com IDs de mídia usam o carregamento nativo da Roblox e podem depender da permissão/disponibilidade do asset. A demonstração opcional Run + Transform lê a corrida do rig ou usa o ID nativo fixo 507767714; só é criada por comando explícito e não toca ao abrir o plugin. Nenhum áudio ou animação é distribuído."
+    ],
+    "notes": [
+      "Versão 1.10.4 indicada nos documentos do autor; o sufixo src identifica nossa embalagem gerada a partir de 19 arquivos Luau no commit fixo, não um binário publicado pelo autor. Licença MIT do código, sem imagens, preservada integralmente no ZIP.",
+      "Serve para editar cenas locais, não para editar juntas R6/R15 nem converter KeyframeSequence/CurveAnimation. O JSON de eventos é dado emitido pelo runtime, não código avaliado dentro da prévia; integrações com callbacks de jogo devem ser revisadas separadamente.",
+      "Nenhum plugin foi instalado ou executado. Inspeção estática sem indicadores não substitui teste de restauração e comportamento em uma cópia de projeto. Evite guardar informação sensível no JSON das trilhas, pois a biblioteca do plugin fica em ReplicatedStorage ao usar o runtime."
+    ],
+    "review": "static-only",
+    "artifact": {
+      "file": "AnimationStudio.rbxmx",
+      "bytes": 216030,
+      "sha256": "49ab67a031216b1d45fcf93502471ec286a2599c31d7df7a480b6167266ac6fd"
+    },
+    "package": {
+      "bytes": 55804,
+      "sha256": "291cc8a9a58575480dc76fccd9cec561cc4d4619ac85887299ec3b47800d1daf",
+      "licenseSha256": "ceacb8aeb4a9d9cee2023546deef3e7bf9bbba5b2832eb00becaa2fde9ac1430"
+    }
+  },
+  {
+    "slug": "alexey-pentegov-pathforge",
+    "title": "PathForge",
+    "description": "Ferramenta visual para traçar pistas, ruas, tubos, half-pipes e trilhos com seções ao longo de pontos e curva spline no Roblox Studio. A prévia do eixo é separada da construção.",
+    "category": "Modelagem de percursos",
+    "tags": [
+      "roblox",
+      "studio",
+      "spline",
+      "pista",
+      "level design"
+    ],
+    "origin": "external",
+    "platform": "Roblox Studio",
+    "version": "0.0.0-src-bb3e982",
+    "author": "Alexey Pentegov (Alexeum)",
+    "authorUrl": "https://github.com/AlexeyPentegov",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/AlexeyPentegov/roblox-path-forge/blob/bb3e9823c22f800ab5538884effb805f10c05d6d/LICENSE",
+    "sourceUrl": "https://github.com/AlexeyPentegov/roblox-path-forge/blob/bb3e9823c22f800ab5538884effb805f10c05d6d/src/Plugin/init.server.luau",
+    "releaseUrl": "https://github.com/AlexeyPentegov/roblox-path-forge/tree/bb3e9823c22f800ab5538884effb805f10c05d6d",
+    "revision": "bb3e9823c22f800ab5538884effb805f10c05d6d",
+    "review": "static-only",
+    "permissions": [
+      "Usa a seleção e câmera atuais do Studio para acrescentar ou remover pontos por comandos do painel.",
+      "Cria ou atualiza Workspace.PathForge, atributos dos parâmetros, pontos e modelo Track. A prévia fica separada em Preview.",
+      "Construir, reconstruir ou limpar pode substituir ou excluir Track e Preview com nomes esperados em Workspace.PathForge.",
+      "Live Rebuild é opcional e altera Track ao observar pontos e atributos; não usa a mesma gravação de Undo dos comandos manuais."
+    ],
+    "notes": [
+      "Snapshot sem tag do autor, empacotado localmente a partir do manifesto Rojo fixado; não é release oficial.",
+      "Não há HTTP, require por ID remoto, imagens externas ou publicação encontrados nos 15 arquivos distribuídos.",
+      "Cria geometria Parts ancoradas, não edita Terrain nem testa navegação ou colisão. Preserve cópia do mapa e mantenha Live desligado para mudanças controladas.",
+      "Inspeção estática, sem prova de funcionamento no Studio nem aprovação de antivírus."
+    ],
+    "package": {
+      "bytes": 10168,
+      "sha256": "7f441399c659472500f2216a33893b1b88cebcd797b710ee49afebe4c725123f",
+      "licenseSha256": "55bfc2c3902d14ca5b7640cf37becec27a841b879002853be65c689af7b3b7d1"
+    },
+    "artifact": {
+      "file": "PathForge.rbxmx",
+      "bytes": 34751,
+      "sha256": "f95ad2687f27e183b374dc74c310479f1be5f0fb60977687951520af789c20fc"
+    }
+  }
+]

@@ -1,0 +1,598 @@
+{
+  "slug": "fog-studios-wiki-roblox",
+  "title": "FoG Studios: wiki Roblox Studio",
+  "author": "FoG Studios (Fear of Game Studios)",
+  "license": "MIT",
+  "licenseEvidence": "https://github.com/CodePhobiia/claude-roblox-game-studio/blob/0d48de7d40e9ce51d7e84cf4af14b5ac3ef3da70/LICENSE",
+  "sourceCommit": "0d48de7d40e9ce51d7e84cf4af14b5ac3ef3da70",
+  "sourceTree": "https://github.com/CodePhobiia/claude-roblox-game-studio/tree/0d48de7d40e9ce51d7e84cf4af14b5ac3ef3da70/wiki",
+  "notice": "Wiki comunitária com referências operacionais de Roblox Studio, mundo, câmera, interação e testes. A publicação de origem declara que o corpus é mantido com LLM. Este recorte inclui somente as notas de síntese, não os materiais brutos, agentes, exploits, plugins, comandos ou o indexador.",
+  "sourceNoteCount": 20,
+  "documentFileCount": 22,
+  "accessoryFiles": 3,
+  "fileCount": 23,
+  "totalBytes": 164510,
+  "isTextOnly": true,
+  "draftVerificationZipSha256": "147288c80c99e5bd5b8d20df21cd51853907fc1154f7ad6de8d5b7ba11e1a101",
+  "draftVerificationZipBytes": 70496,
+  "notes": [
+    {
+      "path": "01 Ferramentas do Studio/attributes.md",
+      "section": "01 Ferramentas do Studio",
+      "title": "Attributes",
+      "author": "FoG Studios (Fear of Game Studios)",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/CodePhobiia/claude-roblox-game-studio/blob/0d48de7d40e9ce51d7e84cf4af14b5ac3ef3da70/LICENSE",
+      "sourceUrl": "https://github.com/CodePhobiia/claude-roblox-game-studio/blob/0d48de7d40e9ce51d7e84cf4af14b5ac3ef3da70/wiki/studio/attributes.md",
+      "sourceCommit": "0d48de7d40e9ce51d7e84cf4af14b5ac3ef3da70",
+      "sourceBlobGitSha": "1d99323d583174de74a8152b4da25074b3c6ce27",
+      "sourceSha256": "adb67d0eba116e460da0cff924e4b6caee63f7aa635722283c0dcd4dbff00a72",
+      "sha256": "3c6933e170434c7867a76d8e9f0112e0c41e24114a640aa7973afbe4fb35fe78",
+      "bytes": 6071,
+      "contentKind": "community-reference",
+      "language": "en",
+      "navigationalEdits": {
+        "links internos resolvidos": 2,
+        "links fora do recorte convertidos em texto": 3
+      },
+      "originalMetadata": {
+        "status": "complete",
+        "created": "2026-04-16",
+        "updated": "2026-04-15"
+      },
+      "referencesDeclared": [
+        "wiki/raw/roblox-creator-docs/services/CollectionService.md"
+      ]
+    },
+    {
+      "path": "01 Ferramentas do Studio/collection-service-tags.md",
+      "section": "01 Ferramentas do Studio",
+      "title": "CollectionService Tags",
+      "author": "FoG Studios (Fear of Game Studios)",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/CodePhobiia/claude-roblox-game-studio/blob/0d48de7d40e9ce51d7e84cf4af14b5ac3ef3da70/LICENSE",
+      "sourceUrl": "https://github.com/CodePhobiia/claude-roblox-game-studio/blob/0d48de7d40e9ce51d7e84cf4af14b5ac3ef3da70/wiki/studio/collection-service-tags.md",
+      "sourceCommit": "0d48de7d40e9ce51d7e84cf4af14b5ac3ef3da70",
+      "sourceBlobGitSha": "a969f29ce80f5a540d3e29fac339622d90949364",
+      "sourceSha256": "f3e3ca2bed39fae48c06e9ed4d4bb9bc3890cdb39df84016140c29e6a905d23a",
+      "sha256": "050ef491a11d7c5b58218fd7f15127c7db6e120dc200f2e513d1573996613515",
+      "bytes": 6289,
+      "contentKind": "community-reference",
+      "language": "en",
+      "navigationalEdits": {
+        "links fora do recorte convertidos em texto": 5,
+        "links internos resolvidos": 3
+      },
+      "originalMetadata": {
+        "status": "complete",
+        "created": "2026-04-16",
+        "updated": "2026-04-15"
+      },
+      "referencesDeclared": [
+        "wiki/raw/community/reddit/collectionservice-tags-pattern.md",
+        "wiki/raw/roblox-creator-docs/services/CollectionService.md"
+      ]
+    },
+    {
+      "path": "01 Ferramentas do Studio/packages.md",
+      "section": "01 Ferramentas do Studio",
+      "title": "Packages",
+      "author": "FoG Studios (Fear of Game Studios)",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/CodePhobiia/claude-roblox-game-studio/blob/0d48de7d40e9ce51d7e84cf4af14b5ac3ef3da70/LICENSE",
+      "sourceUrl": "https://github.com/CodePhobiia/claude-roblox-game-studio/blob/0d48de7d40e9ce51d7e84cf4af14b5ac3ef3da70/wiki/studio/packages.md",
+      "sourceCommit": "0d48de7d40e9ce51d7e84cf4af14b5ac3ef3da70",
+      "sourceBlobGitSha": "988f4157a18dec519dbfd8c57ea2db19d2026cc7",
+      "sourceSha256": "2c75a1ec4cba5bd30a2306e6ae3d79f4159f8e42f4d39a8dbcc6ecf35b3965d5",
+      "sha256": "04330c83898c9983c54c974a84bb4588c6a1e49d01c5f158f114d929ce146cd1",
+      "bytes": 5386,
+      "contentKind": "community-reference",
+      "language": "en",
+      "navigationalEdits": {
+        "links fora do recorte convertidos em texto": 4,
+        "links internos resolvidos": 2
+      },
+      "originalMetadata": {
+        "status": "complete",
+        "created": "2026-04-15",
+        "updated": "2026-04-15"
+      },
+      "referencesDeclared": [
+        "wiki/raw/community/articles/studio-features/packages-official-docs.md",
+        "wiki/raw/community/articles/studio-features/packages-devforum-guide.md",
+        "wiki/raw/roblox-creator-docs/best-practices/assets/packages.md"
+      ]
+    },
+    {
+      "path": "01 Ferramentas do Studio/terrain-editor.md",
+      "section": "01 Ferramentas do Studio",
+      "title": "Terrain Editor",
+      "author": "FoG Studios (Fear of Game Studios)",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/CodePhobiia/claude-roblox-game-studio/blob/0d48de7d40e9ce51d7e84cf4af14b5ac3ef3da70/LICENSE",
+      "sourceUrl": "https://github.com/CodePhobiia/claude-roblox-game-studio/blob/0d48de7d40e9ce51d7e84cf4af14b5ac3ef3da70/wiki/studio/terrain-editor.md",
+      "sourceCommit": "0d48de7d40e9ce51d7e84cf4af14b5ac3ef3da70",
+      "sourceBlobGitSha": "de210bc6426549d36fa8d63547070e46f7c6f4d3",
+      "sourceSha256": "ab602e6ea6b51c540a294a044f62b595a97f090988fa4e8c7116490e16fbda37",
+      "sha256": "736e7440f1d75b841aa49eb484e4c59d20ed1d43dbe3e07ef6ef1660caf2e972",
+      "bytes": 5487,
+      "contentKind": "community-reference",
+      "language": "en",
+      "navigationalEdits": {
+        "links fora do recorte convertidos em texto": 2
+      },
+      "originalMetadata": {
+        "status": "complete",
+        "created": "2026-04-15",
+        "updated": "2026-04-15"
+      },
+      "referencesDeclared": [
+        "wiki/raw/community/articles/studio-features/terrain-editor-official.md"
+      ]
+    },
+    {
+      "path": "01 Ferramentas do Studio/team-create.md",
+      "section": "01 Ferramentas do Studio",
+      "title": "Team Create",
+      "author": "FoG Studios (Fear of Game Studios)",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/CodePhobiia/claude-roblox-game-studio/blob/0d48de7d40e9ce51d7e84cf4af14b5ac3ef3da70/LICENSE",
+      "sourceUrl": "https://github.com/CodePhobiia/claude-roblox-game-studio/blob/0d48de7d40e9ce51d7e84cf4af14b5ac3ef3da70/wiki/studio/team-create.md",
+      "sourceCommit": "0d48de7d40e9ce51d7e84cf4af14b5ac3ef3da70",
+      "sourceBlobGitSha": "79a19b509dcf0b07066532fb2a7a7a807c8e0d37",
+      "sourceSha256": "87a38ae24d1acc02b0f065de4e891234104b338a554b4a5c192b9c2e2970b6cc",
+      "sha256": "8f5e960029b5b49feb65d00aa1336cd6b13fae22a4a133c62f45d43a3b2bde10",
+      "bytes": 5200,
+      "contentKind": "community-reference",
+      "language": "en",
+      "navigationalEdits": {
+        "links internos resolvidos": 2,
+        "links fora do recorte convertidos em texto": 1
+      },
+      "originalMetadata": {
+        "status": "complete",
+        "created": "2026-04-15",
+        "updated": "2026-04-15"
+      },
+      "referencesDeclared": [
+        "wiki/raw/community/articles/studio-features/packages-official-docs.md"
+      ]
+    },
+    {
+      "path": "02 Movimento e mundo/constraints-guide.md",
+      "section": "02 Movimento e mundo",
+      "title": "Physics Constraints Guide",
+      "author": "FoG Studios (Fear of Game Studios)",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/CodePhobiia/claude-roblox-game-studio/blob/0d48de7d40e9ce51d7e84cf4af14b5ac3ef3da70/LICENSE",
+      "sourceUrl": "https://github.com/CodePhobiia/claude-roblox-game-studio/blob/0d48de7d40e9ce51d7e84cf4af14b5ac3ef3da70/wiki/concepts/constraints-guide.md",
+      "sourceCommit": "0d48de7d40e9ce51d7e84cf4af14b5ac3ef3da70",
+      "sourceBlobGitSha": "2c6c03c72af55d998d72aa28e58f47ca6821ab03",
+      "sourceSha256": "9e46e897a522aa49ba580ba1a5d615f0336865d5efc65712664708ee73138a41",
+      "sha256": "4c4ff66f0301d709edb0925ae30095e8ee44e8356d0015f173ca0e5dfef63c78",
+      "bytes": 8055,
+      "contentKind": "community-reference",
+      "language": "en",
+      "navigationalEdits": {
+        "links internos resolvidos": 1,
+        "links fora do recorte convertidos em texto": 5
+      },
+      "originalMetadata": {
+        "status": "complete",
+        "created": "2026-04-15",
+        "updated": "2026-04-15"
+      },
+      "referencesDeclared": [
+        "wiki/raw/community/articles/physics/mechanical-constraints-overview.md",
+        "wiki/raw/community/articles/physics/vehicle-constraints-tutorial-devforum.md",
+        "wiki/raw/community/articles/physics/scripted-car-physics-devforum.md",
+        "wiki/raw/community/articles/physics/motor6d-usage-devforum.md"
+      ]
+    },
+    {
+      "path": "02 Movimento e mundo/streaming-enabled.md",
+      "section": "02 Movimento e mundo",
+      "title": "StreamingEnabled",
+      "author": "FoG Studios (Fear of Game Studios)",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/CodePhobiia/claude-roblox-game-studio/blob/0d48de7d40e9ce51d7e84cf4af14b5ac3ef3da70/LICENSE",
+      "sourceUrl": "https://github.com/CodePhobiia/claude-roblox-game-studio/blob/0d48de7d40e9ce51d7e84cf4af14b5ac3ef3da70/wiki/concepts/streaming-enabled.md",
+      "sourceCommit": "0d48de7d40e9ce51d7e84cf4af14b5ac3ef3da70",
+      "sourceBlobGitSha": "fb7f87707890fd80d2a029373ffe5aeeb195040d",
+      "sourceSha256": "c7ac3b6f592c34b83a5cc98d7e320b91d3c98109035428689d9b6803907c14ae",
+      "sha256": "ef7b2dfddfc4dee5fdf982c8d014f869fd1b2b5427de22f7d24dc61fa53b3fb7",
+      "bytes": 6590,
+      "contentKind": "community-reference",
+      "language": "en",
+      "navigationalEdits": {
+        "links fora do recorte convertidos em texto": 4
+      },
+      "originalMetadata": {
+        "status": "complete",
+        "created": "2026-04-16",
+        "updated": "2026-04-16"
+      },
+      "referencesDeclared": [
+        "wiki/raw/community/performance/network/streaming-enabled-guide.md"
+      ]
+    },
+    {
+      "path": "02 Movimento e mundo/pathfinding-system.md",
+      "section": "02 Movimento e mundo",
+      "title": "Pathfinding System",
+      "author": "FoG Studios (Fear of Game Studios)",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/CodePhobiia/claude-roblox-game-studio/blob/0d48de7d40e9ce51d7e84cf4af14b5ac3ef3da70/LICENSE",
+      "sourceUrl": "https://github.com/CodePhobiia/claude-roblox-game-studio/blob/0d48de7d40e9ce51d7e84cf4af14b5ac3ef3da70/wiki/patterns/pathfinding-system.md",
+      "sourceCommit": "0d48de7d40e9ce51d7e84cf4af14b5ac3ef3da70",
+      "sourceBlobGitSha": "0a56c94a04a2a874ef365a7d7a08376710e0cb96",
+      "sourceSha256": "b2b49b303fdc4c846c0e8de511bc5f7869898123c92fe4860fd0a4c9f00d28d7",
+      "sha256": "4730d540e50f54cf49198b25b986646b90c58e39a9d51da0d33b0d1651545434",
+      "bytes": 13757,
+      "contentKind": "community-reference",
+      "language": "en",
+      "navigationalEdits": {
+        "links fora do recorte convertidos em texto": 9
+      },
+      "originalMetadata": {
+        "status": "complete",
+        "created": "2026-04-15",
+        "updated": "2026-04-15"
+      },
+      "referencesDeclared": [
+        "wiki/raw/community/articles/game-mechanics/pathfinding-service-2.md",
+        "wiki/raw/community/articles/game-mechanics/ai-pathfinding-tutorial.md",
+        "wiki/raw/community/articles/game-mechanics/simplepath-module.md",
+        "wiki/raw/community/articles/game-mechanics/pathfinding-oop-module.md",
+        "wiki/raw/community/articles/game-mechanics/simple-pathfinding-ai.md"
+      ]
+    },
+    {
+      "path": "02 Movimento e mundo/camera-modes.md",
+      "section": "02 Movimento e mundo",
+      "title": "Camera Modes",
+      "author": "FoG Studios (Fear of Game Studios)",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/CodePhobiia/claude-roblox-game-studio/blob/0d48de7d40e9ce51d7e84cf4af14b5ac3ef3da70/LICENSE",
+      "sourceUrl": "https://github.com/CodePhobiia/claude-roblox-game-studio/blob/0d48de7d40e9ce51d7e84cf4af14b5ac3ef3da70/wiki/patterns/camera-modes.md",
+      "sourceCommit": "0d48de7d40e9ce51d7e84cf4af14b5ac3ef3da70",
+      "sourceBlobGitSha": "24726a806c2fb33df64a9baee00f3fa158124560",
+      "sourceSha256": "3b2a7170f4cb577b6d05e8ee2ccd540d1a67b99d2ef37e08d8cb5109df0c1ebe",
+      "sha256": "03914e4fea159e822a9fc33348e25156b606f234c432401fb44dd1d4e020806f",
+      "bytes": 9937,
+      "contentKind": "community-reference",
+      "language": "en",
+      "navigationalEdits": {
+        "links internos resolvidos": 1,
+        "links fora do recorte convertidos em texto": 7
+      },
+      "originalMetadata": {
+        "status": "complete",
+        "created": "2026-04-15",
+        "updated": "2026-04-15"
+      },
+      "referencesDeclared": [
+        "wiki/raw/community/articles/camera/third-person-camera-tutorial-devforum.md",
+        "wiki/raw/community/articles/camera/third-person-camera-system-devforum.md",
+        "wiki/raw/community/articles/camera/isometric-camera-devforum.md",
+        "wiki/raw/community/articles/camera/cutscene-camera-tutorial-devforum.md",
+        "wiki/raw/community/articles/camera/first-third-person-toggle-devforum.md"
+      ]
+    },
+    {
+      "path": "02 Movimento e mundo/building-placement-system.md",
+      "section": "02 Movimento e mundo",
+      "title": "Building / Placement System",
+      "author": "FoG Studios (Fear of Game Studios)",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/CodePhobiia/claude-roblox-game-studio/blob/0d48de7d40e9ce51d7e84cf4af14b5ac3ef3da70/LICENSE",
+      "sourceUrl": "https://github.com/CodePhobiia/claude-roblox-game-studio/blob/0d48de7d40e9ce51d7e84cf4af14b5ac3ef3da70/wiki/patterns/building-placement-system.md",
+      "sourceCommit": "0d48de7d40e9ce51d7e84cf4af14b5ac3ef3da70",
+      "sourceBlobGitSha": "ff705a4abe4bd160a644c1feba4a70810a4c3e71",
+      "sourceSha256": "6b6e82dc8029114aa4b2ccee73eb3f68c92cd3122574f7f9369dcf960fd0b808",
+      "sha256": "d9d82c3d2144ce87f0db78f351639ddc2f6e62e5c6142856954649333226140c",
+      "bytes": 12190,
+      "contentKind": "community-reference",
+      "language": "en",
+      "navigationalEdits": {
+        "links fora do recorte convertidos em texto": 7,
+        "links internos resolvidos": 1
+      },
+      "originalMetadata": {
+        "status": "complete",
+        "created": "2026-04-15",
+        "updated": "2026-04-15"
+      },
+      "referencesDeclared": [
+        "wiki/raw/community/articles/game-mechanics/3d-placement-system-tutorial.md",
+        "wiki/raw/community/articles/game-mechanics/grid-placement-snapping.md",
+        "wiki/raw/community/articles/game-mechanics/interior-building-system-guide.md",
+        "wiki/raw/community/articles/game-mechanics/plot-based-placement-system.md"
+      ]
+    },
+    {
+      "path": "03 Interação, interfaces e serviços/lobby-system.md",
+      "section": "03 Interação, interfaces e serviços",
+      "title": "Lobby System",
+      "author": "FoG Studios (Fear of Game Studios)",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/CodePhobiia/claude-roblox-game-studio/blob/0d48de7d40e9ce51d7e84cf4af14b5ac3ef3da70/LICENSE",
+      "sourceUrl": "https://github.com/CodePhobiia/claude-roblox-game-studio/blob/0d48de7d40e9ce51d7e84cf4af14b5ac3ef3da70/wiki/patterns/lobby-system.md",
+      "sourceCommit": "0d48de7d40e9ce51d7e84cf4af14b5ac3ef3da70",
+      "sourceBlobGitSha": "55428b8e4cf60c61dd48881ac3620006d15e41bb",
+      "sourceSha256": "7f1f5ac3fd642bbdfcd9e3e9ddf4a45dfc0d9fd9c1e7f14775aca42547b5a265",
+      "sha256": "d848ac1a5cc0beb3656dabe7c8fab892b14bd20f615705815a68114221adb17e",
+      "bytes": 10643,
+      "contentKind": "community-reference",
+      "language": "en",
+      "navigationalEdits": {
+        "links fora do recorte convertidos em texto": 5
+      },
+      "originalMetadata": {
+        "status": "complete",
+        "created": "2026-04-16",
+        "updated": "2026-04-16"
+      },
+      "referencesDeclared": [
+        "wiki/raw/community/articles/game-patterns/lobby-party-teleport-system.md"
+      ]
+    },
+    {
+      "path": "03 Interação, interfaces e serviços/accessibility-patterns.md",
+      "section": "03 Interação, interfaces e serviços",
+      "title": "Accessibility Patterns",
+      "author": "FoG Studios (Fear of Game Studios)",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/CodePhobiia/claude-roblox-game-studio/blob/0d48de7d40e9ce51d7e84cf4af14b5ac3ef3da70/LICENSE",
+      "sourceUrl": "https://github.com/CodePhobiia/claude-roblox-game-studio/blob/0d48de7d40e9ce51d7e84cf4af14b5ac3ef3da70/wiki/patterns/accessibility-patterns.md",
+      "sourceCommit": "0d48de7d40e9ce51d7e84cf4af14b5ac3ef3da70",
+      "sourceBlobGitSha": "9f9cd46a5d5938076db514be4896e555d8020551",
+      "sourceSha256": "bd37bbe6c3978fdb7583ff36fe0c2dbccf6ab6faf1726e6fd2f0b942379b9575",
+      "sha256": "0dab75fdcc812ca6f2249d0758446547253bc52afa994bdebf747644e3abedf3",
+      "bytes": 4107,
+      "contentKind": "community-reference",
+      "language": "en",
+      "navigationalEdits": {
+        "links fora do recorte convertidos em texto": 3
+      },
+      "originalMetadata": {
+        "status": "complete",
+        "created": "2026-04-15",
+        "updated": "2026-04-15"
+      },
+      "referencesDeclared": [
+        "wiki/raw/community/articles/ui-frameworks/accessibility-settings-devforum.md"
+      ]
+    },
+    {
+      "path": "03 Interação, interfaces e serviços/Camera.md",
+      "section": "03 Interação, interfaces e serviços",
+      "title": "Camera",
+      "author": "FoG Studios (Fear of Game Studios)",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/CodePhobiia/claude-roblox-game-studio/blob/0d48de7d40e9ce51d7e84cf4af14b5ac3ef3da70/LICENSE",
+      "sourceUrl": "https://github.com/CodePhobiia/claude-roblox-game-studio/blob/0d48de7d40e9ce51d7e84cf4af14b5ac3ef3da70/wiki/services/Camera.md",
+      "sourceCommit": "0d48de7d40e9ce51d7e84cf4af14b5ac3ef3da70",
+      "sourceBlobGitSha": "7dfbab386cb05d0d308bb4daf25dcd9bc921895f",
+      "sourceSha256": "e2ecc5ad034045f1a97e2f8f771924cb0ead38f5180503671c005b560e2515d5",
+      "sha256": "aa599125df5fb40e41d6c3141d2f9fe72adfd07f7d0a5a32c57a6ce1d7d7f189",
+      "bytes": 6573,
+      "contentKind": "community-reference",
+      "language": "en",
+      "navigationalEdits": {
+        "links fora do recorte convertidos em texto": 4,
+        "links internos resolvidos": 1
+      },
+      "originalMetadata": {
+        "status": "complete",
+        "created": "2026-04-16",
+        "updated": "2026-04-16"
+      },
+      "referencesDeclared": [
+        "wiki/raw/roblox-creator-docs/services/Camera.md"
+      ]
+    },
+    {
+      "path": "03 Interação, interfaces e serviços/ProximityPrompt.md",
+      "section": "03 Interação, interfaces e serviços",
+      "title": "ProximityPrompt",
+      "author": "FoG Studios (Fear of Game Studios)",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/CodePhobiia/claude-roblox-game-studio/blob/0d48de7d40e9ce51d7e84cf4af14b5ac3ef3da70/LICENSE",
+      "sourceUrl": "https://github.com/CodePhobiia/claude-roblox-game-studio/blob/0d48de7d40e9ce51d7e84cf4af14b5ac3ef3da70/wiki/services/ProximityPrompt.md",
+      "sourceCommit": "0d48de7d40e9ce51d7e84cf4af14b5ac3ef3da70",
+      "sourceBlobGitSha": "f679b86c90d45c3f50013bddb94f1bc6b9ba698c",
+      "sourceSha256": "16d6afcee5e6f1ae1c545cc81143443bbc970d988219f5336683fed95ade285f",
+      "sha256": "c8f1627e0c113784e5cc054702cb626c41f0a0d7d71ae2ee7e9e96e4317b197f",
+      "bytes": 6291,
+      "contentKind": "community-reference",
+      "language": "en",
+      "navigationalEdits": {
+        "links fora do recorte convertidos em texto": 3,
+        "links internos resolvidos": 1
+      },
+      "originalMetadata": {
+        "status": "complete",
+        "created": "2026-04-16",
+        "updated": "2026-04-16"
+      },
+      "referencesDeclared": [
+        "wiki/raw/roblox-creator-docs/services/ProximityPrompt.md"
+      ]
+    },
+    {
+      "path": "03 Interação, interfaces e serviços/TweenService.md",
+      "section": "03 Interação, interfaces e serviços",
+      "title": "TweenService",
+      "author": "FoG Studios (Fear of Game Studios)",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/CodePhobiia/claude-roblox-game-studio/blob/0d48de7d40e9ce51d7e84cf4af14b5ac3ef3da70/LICENSE",
+      "sourceUrl": "https://github.com/CodePhobiia/claude-roblox-game-studio/blob/0d48de7d40e9ce51d7e84cf4af14b5ac3ef3da70/wiki/services/TweenService.md",
+      "sourceCommit": "0d48de7d40e9ce51d7e84cf4af14b5ac3ef3da70",
+      "sourceBlobGitSha": "9c646422c81a8692f5d8bd775deed7ebd3603057",
+      "sourceSha256": "5ea527cf953ffcf8511ad3cdf827fc3a8e49ab27cbccd414365ef61db388b50a",
+      "sha256": "3cc586d5b87478f878b2828b24990fb09451e76264ea7aa77a163b742121c5a5",
+      "bytes": 4953,
+      "contentKind": "community-reference",
+      "language": "en",
+      "navigationalEdits": {
+        "links fora do recorte convertidos em texto": 2,
+        "links internos resolvidos": 1
+      },
+      "originalMetadata": {
+        "status": "complete",
+        "created": "2026-04-16",
+        "updated": "2026-04-16"
+      },
+      "referencesDeclared": [
+        "wiki/raw/roblox-creator-docs/services/TweenService.md"
+      ]
+    },
+    {
+      "path": "04 Testes e manutenção/play-solo-team-test.md",
+      "section": "04 Testes e manutenção",
+      "title": "Play Solo and Team Test",
+      "author": "FoG Studios (Fear of Game Studios)",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/CodePhobiia/claude-roblox-game-studio/blob/0d48de7d40e9ce51d7e84cf4af14b5ac3ef3da70/LICENSE",
+      "sourceUrl": "https://github.com/CodePhobiia/claude-roblox-game-studio/blob/0d48de7d40e9ce51d7e84cf4af14b5ac3ef3da70/wiki/studio/play-solo-team-test.md",
+      "sourceCommit": "0d48de7d40e9ce51d7e84cf4af14b5ac3ef3da70",
+      "sourceBlobGitSha": "5ef2d66dbcfe3cff4260f3fda9447d4f98daee5c",
+      "sourceSha256": "d447f2f6ca89848144c5d4337ff2f2dd16722a328bdc5d7e63dbdaa77e9a4163",
+      "sha256": "6a638ca823bb815be93d0f9fa1e17ddc782df75f7f154d47ee460e8ba1258854",
+      "bytes": 7784,
+      "contentKind": "community-reference",
+      "language": "en",
+      "navigationalEdits": {
+        "links fora do recorte convertidos em texto": 9
+      },
+      "originalMetadata": {
+        "status": "complete",
+        "created": "2026-04-16",
+        "updated": "2026-04-15"
+      },
+      "referencesDeclared": [
+        "wiki/raw/community/monetization/publishing/device-testing-emulator.md",
+        "wiki/raw/community/monetization/publishing/universe-place-structure.md",
+        "wiki/raw/community/monetization/publishing/bindtoclose-deployment.md"
+      ]
+    },
+    {
+      "path": "04 Testes e manutenção/integration-testing.md",
+      "section": "04 Testes e manutenção",
+      "title": "Integration Testing",
+      "author": "FoG Studios (Fear of Game Studios)",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/CodePhobiia/claude-roblox-game-studio/blob/0d48de7d40e9ce51d7e84cf4af14b5ac3ef3da70/LICENSE",
+      "sourceUrl": "https://github.com/CodePhobiia/claude-roblox-game-studio/blob/0d48de7d40e9ce51d7e84cf4af14b5ac3ef3da70/wiki/patterns/integration-testing.md",
+      "sourceCommit": "0d48de7d40e9ce51d7e84cf4af14b5ac3ef3da70",
+      "sourceBlobGitSha": "8b4243c83489f1d636b2d7cbe6a84567af2e8064",
+      "sourceSha256": "9759dba68ca3a96f883ab7545f7f13185b7ef22047c2acf728a59e5d1cae35fd",
+      "sha256": "7498536b1a38c6923f0b34c814ac450127be74857b8464625338571f04459f2b",
+      "bytes": 10315,
+      "contentKind": "community-reference",
+      "language": "en",
+      "navigationalEdits": {
+        "links fora do recorte convertidos em texto": 6,
+        "links internos resolvidos": 2
+      },
+      "originalMetadata": {
+        "status": "complete",
+        "created": "2026-04-15",
+        "updated": "2026-04-15"
+      },
+      "referencesDeclared": [
+        "wiki/raw/community/articles/testing/integration-testing-roblox.md",
+        "wiki/raw/community/articles/testing/load-testing-stress-testing.md"
+      ]
+    },
+    {
+      "path": "04 Testes e manutenção/mocking-strategies.md",
+      "section": "04 Testes e manutenção",
+      "title": "Mocking Strategies",
+      "author": "FoG Studios (Fear of Game Studios)",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/CodePhobiia/claude-roblox-game-studio/blob/0d48de7d40e9ce51d7e84cf4af14b5ac3ef3da70/LICENSE",
+      "sourceUrl": "https://github.com/CodePhobiia/claude-roblox-game-studio/blob/0d48de7d40e9ce51d7e84cf4af14b5ac3ef3da70/wiki/patterns/mocking-strategies.md",
+      "sourceCommit": "0d48de7d40e9ce51d7e84cf4af14b5ac3ef3da70",
+      "sourceBlobGitSha": "0ad48ca4f6e6ccb077871bafb327c84349575acf",
+      "sourceSha256": "e9504a03960100d2e2a041ca6744a93dee2c7495172ebfc3477619645ad749d6",
+      "sha256": "631e5cbaff60183a3daec871fbe5f818f15537d8464c01716546daad996ab8b3",
+      "bytes": 11229,
+      "contentKind": "community-reference",
+      "language": "en",
+      "navigationalEdits": {
+        "links fora do recorte convertidos em texto": 7,
+        "links internos resolvidos": 1
+      },
+      "originalMetadata": {
+        "status": "complete",
+        "created": "2026-04-15",
+        "updated": "2026-04-15"
+      },
+      "referencesDeclared": [
+        "wiki/raw/community/articles/testing/mocking-roblox-services.md",
+        "wiki/raw/community/articles/testing/jest-lua-mock-functions.md",
+        "wiki/raw/community/articles/testing/jest-lua-readme.md"
+      ]
+    },
+    {
+      "path": "04 Testes e manutenção/signal-pattern.md",
+      "section": "04 Testes e manutenção",
+      "title": "Signal Pattern",
+      "author": "FoG Studios (Fear of Game Studios)",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/CodePhobiia/claude-roblox-game-studio/blob/0d48de7d40e9ce51d7e84cf4af14b5ac3ef3da70/LICENSE",
+      "sourceUrl": "https://github.com/CodePhobiia/claude-roblox-game-studio/blob/0d48de7d40e9ce51d7e84cf4af14b5ac3ef3da70/wiki/concepts/signal-pattern.md",
+      "sourceCommit": "0d48de7d40e9ce51d7e84cf4af14b5ac3ef3da70",
+      "sourceBlobGitSha": "c49e06658f50a53abe58801bc513891331875eba",
+      "sourceSha256": "e222e63629af6fe1c36620822713953b9082bc5833c9d299fc8fd81b59f82a18",
+      "sha256": "71f1c0590f47a233e02a04bfd156c2fa460fbbeaa7ca7cd95bb366dc3d8835aa",
+      "bytes": 7208,
+      "contentKind": "community-reference",
+      "language": "en",
+      "navigationalEdits": {
+        "links internos resolvidos": 3,
+        "links fora do recorte convertidos em texto": 8
+      },
+      "originalMetadata": {
+        "status": "complete",
+        "created": "2026-04-16",
+        "updated": "2026-04-16"
+      },
+      "referencesDeclared": [
+        "wiki/raw/community/devforum/goodsignal-lua-signal-comparison.md",
+        "wiki/raw/community/devforum/fastsignal-consistent-signal-library.md",
+        "wiki/raw/community/articles/library-readmes/goodsignal-readme.md"
+      ]
+    },
+    {
+      "path": "04 Testes e manutenção/trove-maid-cleanup.md",
+      "section": "04 Testes e manutenção",
+      "title": "Trove / Maid / Janitor Cleanup",
+      "author": "FoG Studios (Fear of Game Studios)",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/CodePhobiia/claude-roblox-game-studio/blob/0d48de7d40e9ce51d7e84cf4af14b5ac3ef3da70/LICENSE",
+      "sourceUrl": "https://github.com/CodePhobiia/claude-roblox-game-studio/blob/0d48de7d40e9ce51d7e84cf4af14b5ac3ef3da70/wiki/concepts/trove-maid-cleanup.md",
+      "sourceCommit": "0d48de7d40e9ce51d7e84cf4af14b5ac3ef3da70",
+      "sourceBlobGitSha": "f80106e659020dc4574cb50df846646793af9cd3",
+      "sourceSha256": "b710c761b0f4675136eec50226c144dff6bba9881e9c941044a6c799dbe41c4a",
+      "sha256": "6f896e5fdac781998c6e1bf861a2a0614c31025954e89c39d62f21a72b2c90f6",
+      "bytes": 5980,
+      "contentKind": "community-reference",
+      "language": "en",
+      "navigationalEdits": {
+        "links internos resolvidos": 1,
+        "links fora do recorte convertidos em texto": 4
+      },
+      "originalMetadata": {
+        "status": "complete",
+        "created": "2026-04-16",
+        "updated": "2026-04-16"
+      },
+      "referencesDeclared": [
+        "wiki/raw/community/devforum/using-janitor-memory-leaks.md"
+      ]
+    }
+  ]
+}

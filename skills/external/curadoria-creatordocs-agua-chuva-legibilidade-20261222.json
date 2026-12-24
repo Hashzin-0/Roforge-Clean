@@ -1,0 +1,227 @@
+{
+  "schemaVersion": 1,
+  "catalogProfiles": [
+    {
+      "slug": "creatordocs-agua-terrain-soleira-reflexo-transparencia",
+      "kind": "skill",
+      "title": "Manter a soleira da água legível com gráficos baixos no Roblox",
+      "description": "Use um marcador de superfície, outro submerso e duas vistas para separar reflexo, transparência e leitura da borda em Terrain.",
+      "tags": [
+        "roblox-studio",
+        "vfx",
+        "terrain",
+        "agua",
+        "qualidade-grafica"
+      ],
+      "category": "Produção Roblox Studio",
+      "license": "CC-BY-4.0",
+      "author": "Roforge / Roblox Creator Documentation Contributors",
+      "authorUrl": "https://github.com/Roblox/creator-docs",
+      "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/parts/terrain.md#L115-L127",
+      "curatedMarkdown": true,
+      "sourceRevision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+      "references": [
+        {
+          "path": "content/en-us/parts/terrain.md",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "ad195be10ec68be7e10618a605868d2776aea7aa",
+          "sha256": "15fb0fa665bdc02d04286e5422f2dc89eeaa5965bf02dac126d0f6487bc2493f",
+          "lineStart": 115,
+          "lineEnd": 127,
+          "sectionSha256": "74e16379a9f977132fa190258c66f252d0ffdb6650ca82abdb99ce3bff9afe06",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/parts/terrain.md#L115-L127",
+          "officialUrl": "https://create.roblox.com/docs/parts/terrain"
+        },
+        {
+          "path": "content/en-us/parts/terrain.md",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "ad195be10ec68be7e10618a605868d2776aea7aa",
+          "sha256": "15fb0fa665bdc02d04286e5422f2dc89eeaa5965bf02dac126d0f6487bc2493f",
+          "lineStart": 136,
+          "lineEnd": 161,
+          "sectionSha256": "227357fa4887ad9f2832d7fc83568f611dd6aafbce8bdd718374d0eb065f0b37",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/parts/terrain.md#L136-L161",
+          "officialUrl": "https://create.roblox.com/docs/parts/terrain"
+        },
+        {
+          "path": "content/en-us/reference/engine/enums/QualityLevel.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "85ee54904e49a6e8b82253d699b7877a518da2ee",
+          "sha256": "41d8963e87de910580753cd591f53bd3680208f5d91398a3389cf3c75c7664d6",
+          "lineStart": 13,
+          "lineEnd": 21,
+          "sectionSha256": "6800f858014cfb45e9cbb94ce576fa4ecd7e3e88f027157a3c0ac77c00ba2174",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/enums/QualityLevel.yaml#L13-L21",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/enums/QualityLevel"
+        }
+      ],
+      "rightsNoticeUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/README.md#licenses",
+      "licenseUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/LICENSE",
+      "licenseSha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "differentFrom": {
+        "creatordocs-terrain-transecto-liquido-solido": "Lê canais de voxels e ocupação física. Este ensaio mantém o Terrain fixo e testa a aparência renderizada da soleira.",
+        "creatordocs-vfx-tonemapping-comparacao-offline-cenario": "Compara opções globais de tom em uma cena. Aqui a exposição não muda; os controles atuam só nas propriedades da água do Terrain.",
+        "creatordocs-revisor-vfx-3d-sem-movimento-mobile": "Verifica significado de rastros, auras e portais com a preferência ligada. Aqui são dois controles da água, sem alternância de preferência."
+      },
+      "markers": [
+        "marcador submerso",
+        "WaterReflectance",
+        "WaterTransparency",
+        "mesma soleira",
+        "não comprova profundidade"
+      ],
+      "executedInStudio": false,
+      "dedup": {
+        "method": "Inventário por título e descrição e corpos locais disponíveis; comparação textual Jaccard de sequências contíguas de 4 palavras, seguida de revisão de escopo.",
+        "skill": 173,
+        "agent": 132,
+        "ownCompared": 20,
+        "legacyProfiles": 28,
+        "nearest": [
+          {
+            "slug": "creatordocs-r15-revisor-sequencia-canais-nativos",
+            "score": 0.001471
+          },
+          {
+            "slug": "jashan-revisor-ausencia-valores-ui",
+            "score": 0.00146
+          },
+          {
+            "slug": "arcade-revisor-contorno-alpha",
+            "score": 0.001458
+          }
+        ]
+      },
+      "files": {
+        "LICENSE.txt": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+        "SKILL.md": "217a3e596ef2559c813c97688de4c5a81b10b9ded9faf2c50dde574dea184abc",
+        "SOURCE.md": "2e902a4ccb18bf7013ce98739da7f592c512ef76d3b8ff0efb5bd0368a660f71"
+      }
+    },
+    {
+      "slug": "creatordocs-revisor-chuva-fundos-luz-local-baixo",
+      "kind": "agent",
+      "title": "Revisor de chuva Roblox em fundos claros e escuros com gráfico baixo",
+      "description": "Distingue gotas pouco legíveis de partículas que rareiam e usa uma superfície-testemunha para separar mistura, iluminação e densidade.",
+      "tags": [
+        "roblox-studio",
+        "vfx",
+        "chuva",
+        "luz",
+        "particulas",
+        "qualidade-grafica"
+      ],
+      "category": "Produção Roblox Studio",
+      "license": "CC-BY-4.0",
+      "author": "Roforge / Roblox Creator Documentation Contributors",
+      "authorUrl": "https://github.com/Roblox/creator-docs",
+      "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/effects/particle-emitters.md#L485-L508",
+      "curatedMarkdown": true,
+      "sourceRevision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+      "references": [
+        {
+          "path": "content/en-us/effects/particle-emitters.md",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "43ac3502fa6977e93689889b85871304d7470944",
+          "sha256": "124ee290a15c9dd47fa87e98de4a9a9855369ca2fc3b817796aaa9cee0164fbf",
+          "lineStart": 485,
+          "lineEnd": 508,
+          "sectionSha256": "abc9c3f0a325e751f1e9c8552f89a3e8e09030bb751eba2ce52102bc3c636a47",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/effects/particle-emitters.md#L485-L508",
+          "officialUrl": "https://create.roblox.com/docs/effects/particle-emitters"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/ParticleEmitter.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "518780d4c671e2b6847a887ed6b8925a3583600f",
+          "sha256": "264728c6bf21c548bb0bf01b9b462def46352b1570555b4b97200f557f2d608c",
+          "lineStart": 447,
+          "lineEnd": 463,
+          "sectionSha256": "6603588e6b25a0ec351c3cbc605cd986969f25260c66d13bc9b79d10b6165214",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/ParticleEmitter.yaml#L447-L463",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/ParticleEmitter"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/ParticleEmitter.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "518780d4c671e2b6847a887ed6b8925a3583600f",
+          "sha256": "264728c6bf21c548bb0bf01b9b462def46352b1570555b4b97200f557f2d608c",
+          "lineStart": 478,
+          "lineEnd": 487,
+          "sectionSha256": "221ad7899fae412d2ed53b2f80b1bc9f644f35d2aa532e714386ec1fe9b49a8a",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/ParticleEmitter.yaml#L478-L487",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/ParticleEmitter"
+        },
+        {
+          "path": "content/en-us/effects/light-sources.md",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "fc2613c8fa02a4cabb2328cfe538415ccb4faf93",
+          "sha256": "ff1f1c7e269d7f431171cc30d7305863afb16c7f3fb11df508c9c1efc6727373",
+          "lineStart": 26,
+          "lineEnd": 34,
+          "sectionSha256": "ba3a6c27765df6b3961da41d7bdd2e4d1c8d5725361795895b77e8d526135e76",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/effects/light-sources.md#L26-L34",
+          "officialUrl": "https://create.roblox.com/docs/effects/light-sources"
+        },
+        {
+          "path": "content/en-us/reference/engine/enums/QualityLevel.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "85ee54904e49a6e8b82253d699b7877a518da2ee",
+          "sha256": "41d8963e87de910580753cd591f53bd3680208f5d91398a3389cf3c75c7664d6",
+          "lineStart": 13,
+          "lineEnd": 21,
+          "sectionSha256": "6800f858014cfb45e9cbb94ce576fa4ecd7e3e88f027157a3c0ac77c00ba2174",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/enums/QualityLevel.yaml#L13-L21",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/enums/QualityLevel"
+        }
+      ],
+      "rightsNoticeUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/README.md#licenses",
+      "licenseUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/LICENSE",
+      "licenseSha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "differentFrom": {
+        "creatordocs-revisor-trail-contraste-luz-mistura": "Revisa uma fita contínua apenas por luz e mistura, sem evidência de gotas discretas, volume, cobertura ou leitura de extinção sob qualidade variável.",
+        "creatordocs-revisor-vfx-overdraw-por-enquadramento": "Revisa custo medido em perfil para transparências. Este parecer usa amostras de queda para distinguir visibilidade de densidade, sem inferir GPU ou FPS.",
+        "creatordocs-vfx-timescale-pausa-dreno-estufa": "Investiga congelar, parar emissão e limpar. Aqui o tempo não é alterado e o conjunto cai continuamente durante o ensaio.",
+        "creatordocs-revisor-particulas-origem-volume-direcao": "Vê ponto ou volume de nascimento. Aqui o emissor já funciona e varia-se apenas um fator visual ou tamanho da área amostrada."
+      },
+      "markers": [
+        "superfície-testemunha",
+        "LightEmission",
+        "LightInfluence",
+        "chuva desligada",
+        "densidade observada"
+      ],
+      "executedInStudio": false,
+      "dedup": {
+        "method": "Inventário por título e descrição e corpos locais disponíveis; comparação textual Jaccard de sequências contíguas de 4 palavras, seguida de revisão de escopo.",
+        "skill": 173,
+        "agent": 132,
+        "ownCompared": 20,
+        "legacyProfiles": 28,
+        "nearest": [
+          {
+            "slug": "creatordocs-revisor-trail-contraste-luz-mistura",
+            "score": 0.00486
+          },
+          {
+            "slug": "creatordocs-revisor-matriz-colisao-mundo-partes",
+            "score": 0.002165
+          },
+          {
+            "slug": "creatordocs-blender-folhagem-verso-geometria",
+            "score": 0.001089
+          }
+        ]
+      },
+      "files": {
+        "AGENT.md": "de000e4fd3348e32ddcb840b494c69cad1a3440d3f27054dd8aaf6572592192c",
+        "LICENSE.txt": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+        "SOURCE.md": "af595450e80b3d501a9872c4928a03fab33b1cfbac853484b8794ad649f639f0"
+      }
+    }
+  ],
+  "newConceptualSkills": 1,
+  "newConceptualAgents": 1,
+  "assetsCreated": 0,
+  "note": "Aparência da água e chuva 3D, não inclui efeitos, mapas, scripts, cofre ou resultado de aparelho/Studio."
+}

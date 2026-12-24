@@ -1,0 +1,68 @@
+openapi: 3.1.0
+info:
+  title: Roforge Geração3D API
+  version: 0.0.0-soon
+  description: >-
+    Namespace exclusivo da geração tridimensional. EM BREVE.
+    A API não cria objetos, texturas, personagens ou modelos enquanto indisponível.
+servers:
+  - url: /api/v2.7
+paths:
+  /:
+    get:
+      summary: Estado e descoberta da API Geração3D
+      responses:
+        "200":
+          description: Metadados do domínio, status soon e executable false
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [data]
+                properties:
+                  data:
+                    type: object
+                    required: [namespace, domain, availability, executable, documentation, message]
+                    properties:
+                      namespace: { const: v2.7 }
+                      domain: { type: string }
+                      availability: { type: string, enum: [development, soon] }
+                      executable: { const: false }
+                      documentation: { type: string }
+                      message: { type: string }
+  /generate-3d:
+    get:
+      summary: Estado do gerador 3D (EM BREVE)
+      responses:
+        "501":
+          description: Geração indisponível, availability soon
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [engine, title, availability, executable, message, documentation]
+                properties:
+                  engine: { type: string, enum: [editor-jogo, geracao-3d] }
+                  title: { type: string }
+                  availability: { type: string, enum: [development, soon] }
+                  executable: { const: false }
+                  message: { type: string }
+                  documentation: { type: string }
+    post:
+      summary: Gerar modelos 3D (EM BREVE)
+      description: Contrato reservado; nenhum modelo é produzido ou persistido.
+      responses:
+        "501":
+          description: Funcionalidade não implementada, executable false
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [engine, title, availability, executable, message, documentation]
+                properties:
+                  engine: { type: string, enum: [editor-jogo, geracao-3d] }
+                  title: { type: string }
+                  availability: { type: string, enum: [development, soon] }
+                  executable: { const: false }
+                  message: { type: string }
+                  documentation: { type: string }

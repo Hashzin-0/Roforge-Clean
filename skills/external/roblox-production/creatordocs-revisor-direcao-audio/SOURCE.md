@@ -1,0 +1,8 @@
+# Fonte e licença
+
+Roblox Creator Documentation Contributors. Adaptação editorial em pt-BR pelo Roforge: papel de revisão, exemplos, evidências e critérios próprios. Não é tradução literal. Exclui exemplos de código MIT, figuras, cenas, arquivos ou scripts.
+
+- [Creator Hub](https://create.roblox.com/docs/reference/engine/classes/AudioEmitter/SetAngleAttenuation) · [Fonte fixada](https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/AudioEmitter.yaml#L444-L494) · SHA-256 `1dfa31c3e83d530f2a1af299e300d6c6c5e86bca66cf8f690b9a2a874cb13b81` · blob Git calculado `339bcb1e9ceb9a6d35976b32316c69b8ea692a1a` · fragmento SHA-256 `4d0f5efd9fb8c4f7380297dfb8d1a4ccaea949b88060b2b8b6c8333e24d63e92`.
+- [Creator Hub](https://create.roblox.com/docs/reference/engine/classes/AudioListener/GetAudibilityFor) · [Fonte fixada](https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/AudioListener.yaml) · SHA-256 `35fdd56f64dc858ee0181628a1c41ba8a7df33aecf7b5a17067bb6b88d1f9abe` · blob Git calculado `7e00411b965fc4f816c85c9846644c71fb7f1827` · fragmento SHA-256 `35fdd56f64dc858ee0181628a1c41ba8a7df33aecf7b5a17067bb6b88d1f9abe`.
+
+[Licença CC BY 4.0 da prosa](https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/LICENSE), preservada integralmente no pacote. A separação de licenças é explicada no [README upstream](https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/README.md#license). O procedimento é proposto e não testado no runtime do Studio.

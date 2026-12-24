@@ -1,0 +1,263 @@
+{
+  "schemaVersion": 1,
+  "baseline": "6b461cd4c730c4f558bc3584375c92f93c6bf1e3",
+  "knownCatalogShaderFamilies": 46,
+  "notes": "Licença por arquivo ou snippet; sem mídia de terceiros. Triagem por hash, origem e função; validação estática, sem runtime.",
+  "items": [
+    {
+      "slug": "gds-fumaca-industrial",
+      "author": "a python script",
+      "authorUrl": "https://godotshaders.com/author/a-python-script/",
+      "sourceUrl": "https://godotshaders.com/shader/industrial-smoke/",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "shaderType": "fog",
+      "engine": "Godot 4",
+      "source": {
+        "kind": "published-snippet",
+        "pageSha256": "fe7dc62e5ac65c7e3c1ba3af54004363afb42c7564e524723f078fbe58b306aa",
+        "selection": "Aba código do artigo; entidades HTML decodificadas; somente whitespace exterior normalizado."
+      },
+      "usage": "Volume de névoa em torno de uma chaminé ou maquinário. Exige duas texturas de ruído e renderizador Forward+ no Godot 4.4–4.6.",
+      "sourceSha256": "975ccb78005372ec76286a7386dbac8e87853d19064adb18fada9dc878cd3d25",
+      "files": {
+        "shader.gdshader": "975ccb78005372ec76286a7386dbac8e87853d19064adb18fada9dc878cd3d25",
+        "README.md": "b60f16cfde7499627cdc77cb6523188c9a3c6ee7aac03738b9dc9c3ff105da98",
+        "LICENSE.txt": "e1b684c64b629e17d4f493e5cd1e58d9a828c2d9196a7329436678b120a301f3"
+      },
+      "nearestInBatch": 0.0,
+      "bundle": {
+        "path": "/assets/files/godot-shaders-hud-ambiente-lic/gds-fumaca-industrial.zip",
+        "bytes": 1313,
+        "sha256": "4c9c1f6c3589dde0475008c0b828a00d818c0495ca956d87b731875ad85e0f08"
+      }
+    },
+    {
+      "slug": "gds-grao-de-filme",
+      "author": "mujtaba-io",
+      "authorUrl": "https://godotshaders.com/author/mujtaba-io/",
+      "sourceUrl": "https://godotshaders.com/shader/film-grain-shader/",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "shaderType": "canvas_item",
+      "engine": "Godot 4",
+      "source": {
+        "kind": "published-snippet",
+        "pageSha256": "112b57856bb8cb4fa0f8a82ba090700538d3d6e162cea09bb2b5dba97257ef69",
+        "selection": "Aba código do artigo; entidades HTML decodificadas; somente whitespace exterior normalizado."
+      },
+      "usage": "Aplica granulação parametrizada a uma camada de pós-processamento 2D. Usa amostragem da tela.",
+      "sourceSha256": "ac3facd83c8124cdefb03e17098d80063fc38fe92a5c4a9ad7666cd526ef9250",
+      "files": {
+        "shader.gdshader": "ac3facd83c8124cdefb03e17098d80063fc38fe92a5c4a9ad7666cd526ef9250",
+        "README.md": "1b041201e17a0b9e69ef13464f558acc8a6ebc837b1fa2c320de9cd7b0260600",
+        "LICENSE.txt": "c31be21270ae3a9958cf29c3982703335cf551e08a751f773d812aa43bec2e57"
+      },
+      "nearestInBatch": 0.0645,
+      "bundle": {
+        "path": "/assets/files/godot-shaders-hud-ambiente-lic/gds-grao-de-filme.zip",
+        "bytes": 1237,
+        "sha256": "9fa4ef392f116636d625e50bd79ad3ae8e8513693d21d21bfeac2cdf82fb0155"
+      }
+    },
+    {
+      "slug": "gds-reflexo-pixel-gradiente",
+      "author": "shadecore_dev",
+      "authorUrl": "https://godotshaders.com/author/shadecore_dev/",
+      "sourceUrl": "https://godotshaders.com/shader/gradient-pixel-glint-2/",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "shaderType": "canvas_item",
+      "engine": "Godot 4",
+      "source": {
+        "kind": "published-snippet",
+        "pageSha256": "f0ec5ce6dbe4742fe3059b75eae6579a4f6dd004ad165382c48f8115dfecb678",
+        "selection": "Aba código do artigo; entidades HTML decodificadas; somente whitespace exterior normalizado."
+      },
+      "usage": "Destaca uma área de sprite por cor selecionada e gradiente. Informe o gradiente e controle o avanço da faixa.",
+      "sourceSha256": "cf3eb321587b1ce39c8f0d1dc379a1c8475f0c0a14128e3d76d5c15d3737ad9b",
+      "files": {
+        "shader.gdshader": "cf3eb321587b1ce39c8f0d1dc379a1c8475f0c0a14128e3d76d5c15d3737ad9b",
+        "README.md": "436a699eb216a7702f177076f9d001b4386d2eaae8327db0636b723ca5b4d230",
+        "LICENSE.txt": "b350ce917569b50236363ec1f6236f901989db2e8a13c07334ed92c8ff79b8cc"
+      },
+      "nearestInBatch": 0.2774,
+      "bundle": {
+        "path": "/assets/files/godot-shaders-hud-ambiente-lic/gds-reflexo-pixel-gradiente.zip",
+        "bytes": 1390,
+        "sha256": "d6e57bc2ee8af43f553e3bf03f5ecb055a8c28ce2b493916d4656d2cf5434b9f"
+      }
+    },
+    {
+      "slug": "gds-rampa-de-luz-2d",
+      "author": "ebmccray",
+      "authorUrl": "https://godotshaders.com/author/ebmccray/",
+      "sourceUrl": "https://godotshaders.com/shader/2d-cell-toon-style-shader/",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "shaderType": "canvas_item",
+      "engine": "Godot 4",
+      "source": {
+        "kind": "published-snippet",
+        "pageSha256": "bc0db7a21bb0aec7f6bab4c3963320ca5f6553bee48bd26f91996aedd054852b",
+        "selection": "Aba código do artigo; entidades HTML decodificadas; somente whitespace exterior normalizado."
+      },
+      "usage": "Mapeia incidência da luz do canvas numa rampa de cores. A rampa deve ser fornecida separadamente.",
+      "sourceSha256": "fc8e4f66d59e1136a86595814127576fdb62adca14488188f367d28b993ccfb9",
+      "files": {
+        "shader.gdshader": "fc8e4f66d59e1136a86595814127576fdb62adca14488188f367d28b993ccfb9",
+        "README.md": "0612e70dfcb0ec79f2fc277d823dd5a997347a7732ece324ddc228f0bb268918",
+        "LICENSE.txt": "a650d41fd4dbd870c4fae51136e1bdcb2fb1d38fd8e7f8d46b183b8b33b441fb"
+      },
+      "nearestInBatch": 0.2736,
+      "bundle": {
+        "path": "/assets/files/godot-shaders-hud-ambiente-lic/gds-rampa-de-luz-2d.zip",
+        "bytes": 1109,
+        "sha256": "6a7342126b6ca20d5f30a6521f33d25bf3059bcbeed39a3e61f21d350598fcaa"
+      }
+    },
+    {
+      "slug": "gds-atmosfera-por-profundidade",
+      "author": "spaghetti",
+      "authorUrl": "https://godotshaders.com/author/spaghetti/",
+      "sourceUrl": "https://godotshaders.com/shader/atmospheric-fog/",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "shaderType": "spatial",
+      "engine": "Godot 4",
+      "source": {
+        "kind": "published-snippet",
+        "pageSha256": "2e3535422a3643f5d9f6adcf474974cf7cdd750696418532475a5ab36bf03818",
+        "selection": "Aba código do artigo; entidades HTML decodificadas; somente whitespace exterior normalizado."
+      },
+      "usage": "Usa profundidade e reconstrução da posição para atmosfera em cena grande. O fonte pressupõe NDC com Z de 0 a 1; não foi adaptado ao renderer Compatibility.",
+      "sourceSha256": "6f3b636feb3b65f15527433c297294ec4f0f37effbb63fe9335835c0e37b8ce4",
+      "files": {
+        "shader.gdshader": "6f3b636feb3b65f15527433c297294ec4f0f37effbb63fe9335835c0e37b8ce4",
+        "README.md": "84f0f140883316740396eb5afad7b505c570a408adbdc2aa98ec73926075e54b",
+        "LICENSE.txt": "7aa906fe9773db03eb700243e8565471d42cfa72d6d8b920db3041a1a4610158"
+      },
+      "nearestInBatch": 0.3107,
+      "bundle": {
+        "path": "/assets/files/godot-shaders-hud-ambiente-lic/gds-atmosfera-por-profundidade.zip",
+        "bytes": 1428,
+        "sha256": "a875a0e39398c1974158b0540faff5cd368e70aca36e43f8a91d0d8a900a995c"
+      }
+    },
+    {
+      "slug": "gds-grade-pixel-tela",
+      "author": "Hesoyam",
+      "authorUrl": "https://godotshaders.com/author/hesoyam/",
+      "sourceUrl": "https://godotshaders.com/shader/pixelate-screen-effect/",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "shaderType": "canvas_item",
+      "engine": "Godot 4",
+      "source": {
+        "kind": "published-snippet",
+        "pageSha256": "6786752beb85a7978fa9abb4bf24c15686341ffc3d4c5262f4ebf1d35968f2c0",
+        "selection": "Aba código do artigo; entidades HTML decodificadas; somente whitespace exterior normalizado."
+      },
+      "usage": "Reduz a amostragem por blocos em pós-processamento. Atualize o uniforme de resolução para que a grade acompanhe a viewport.",
+      "sourceSha256": "0d2546196fa25df158c3b2d787521cc0991762153e9479cb2859d0ed6149fbd8",
+      "files": {
+        "shader.gdshader": "0d2546196fa25df158c3b2d787521cc0991762153e9479cb2859d0ed6149fbd8",
+        "README.md": "951e661dc47003b05488f61563fd89eb48ded6c6ff5b210f4459153e552be28c",
+        "LICENSE.txt": "0be0f6b41c4fa7f1170382d1ad795c80299392c3ad93769c670b4671060e630f"
+      },
+      "nearestInBatch": 0.3923,
+      "bundle": {
+        "path": "/assets/files/godot-shaders-hud-ambiente-lic/gds-grade-pixel-tela.zip",
+        "bytes": 1214,
+        "sha256": "67b5a9c929ac4098ef082b4f9d09973716176dc0b1e02522648860baeb7ab793"
+      }
+    },
+    {
+      "slug": "gds-holograma-fresnel-3d",
+      "author": "Alessandro Senese (ceceppa)",
+      "authorUrl": "https://github.com/ceceppa",
+      "sourceUrl": "https://github.com/ceceppa/godot-shaders/blob/ea5d2f6c8c6aae6545e8f0dc70fb8fe72b61c256/Hologram/3D%20Hologram.gdshader",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/ceceppa/godot-shaders/blob/ea5d2f6c8c6aae6545e8f0dc70fb8fe72b61c256/LICENCE",
+      "shaderType": "spatial",
+      "engine": "Godot 4",
+      "source": {
+        "kind": "pinned-git-file",
+        "commit": "ea5d2f6c8c6aae6545e8f0dc70fb8fe72b61c256",
+        "shaderGitBlob": "9cebeb95739c5fd5a36960c8fd08112706b6057a",
+        "licenseGitBlob": "22fe0bd815b07c83681edff1fc1d2501441c2227"
+      },
+      "usage": "Material espacial de holograma para malhas; não é o shader 2D de interferência. Informe textura própria onde necessário.",
+      "sourceSha256": "1385c81b3573665e144b26fa5646be0ed1b3f75f92f19e15df31d61b83cb2ed4",
+      "files": {
+        "shader.gdshader": "1385c81b3573665e144b26fa5646be0ed1b3f75f92f19e15df31d61b83cb2ed4",
+        "README.md": "9a39470a73a526af40fc067dd62434956ad2fef97fbb26dba350a0f9743c780f",
+        "LICENSE.txt": "9cef73361ac2b88e4836a353affee2fb6442691e0ee0ac12c838a37cc582e012"
+      },
+      "nearestInBatch": 0.219,
+      "bundle": {
+        "path": "/assets/files/godot-shaders-hud-ambiente-lic/gds-holograma-fresnel-3d.zip",
+        "bytes": 1873,
+        "sha256": "a28a4754dba9df7b06c7f33fd3194acf6c851facd9296bbb709b7ba2b9846cb5"
+      }
+    },
+    {
+      "slug": "gds-ceu-panoramico-com-vento",
+      "author": "ELF32bit",
+      "authorUrl": "https://github.com/ELF32bit",
+      "sourceUrl": "https://github.com/ELF32bit/godot-flowing-sky/blob/f223084f5922abaa81e0681911cca0f63049e91a/addons/flowing-sky/shaders/panorama.gdshader",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/ELF32bit/godot-flowing-sky/blob/f223084f5922abaa81e0681911cca0f63049e91a/LICENSE.md",
+      "shaderType": "sky",
+      "engine": "Godot 4",
+      "source": {
+        "kind": "pinned-git-file",
+        "commit": "f223084f5922abaa81e0681911cca0f63049e91a",
+        "shaderGitBlob": "3dc3808a8609d909cd8b7407d4b971c8cea420b2",
+        "licenseGitBlob": "3caf706d621adcb27dfb2b1f6e520d7238dce183"
+      },
+      "usage": "Escoa uma textura panorâmica em duas fases e trata os polos da esfera. Exige panorama próprio; não inclui plugin de céu ou HDRI.",
+      "sourceSha256": "0050b33e63cdfa3b9d8847609497ffaa15ef891846163d0c376148a0a6b8dbd5",
+      "files": {
+        "shader.gdshader": "0050b33e63cdfa3b9d8847609497ffaa15ef891846163d0c376148a0a6b8dbd5",
+        "README.md": "69edc79be839d959dc5bdc771c9a597041df190c008c1f3e905c037c3820923b",
+        "LICENSE.txt": "94f923df4275c0b4d336f8e62232b47fdc75b0685f26da76628081e9aa96fdde"
+      },
+      "nearestInBatch": 0.1691,
+      "bundle": {
+        "path": "/assets/files/godot-shaders-hud-ambiente-lic/gds-ceu-panoramico-com-vento.zip",
+        "bytes": 2376,
+        "sha256": "29b7beea5b6d8004a3eb0f66e1eb53e8943526ffb995fec12b8b42e922f93ed1"
+      }
+    },
+    {
+      "slug": "gds-transicao-mascara-formas",
+      "author": "Chris Baker",
+      "authorUrl": "https://github.com/Chris-Baker",
+      "sourceUrl": "https://github.com/Chris-Baker/universal-transition-shader/blob/b779db695690b6883ba31f0b285e57f76b209b00/transition.gdshader",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://github.com/Chris-Baker/universal-transition-shader/blob/b779db695690b6883ba31f0b285e57f76b209b00/LICENSE",
+      "shaderType": "canvas_item",
+      "engine": "Godot 4",
+      "source": {
+        "kind": "pinned-git-file",
+        "commit": "b779db695690b6883ba31f0b285e57f76b209b00",
+        "shaderGitBlob": "abc8431bde9fe80765ae9fd3a17643d12cd58991",
+        "licenseGitBlob": "1625c1793607996fcfc46420e8aa2f3d2b7efd1e"
+      },
+      "usage": "Combina máscara personalizada, forma poligonal e setores de relógio em um só shader. Os modos contam como o mesmo recurso.",
+      "sourceSha256": "184bd2ed7fa92a0f2cbea0bb35ad5b1cb3d0e7c99cc252679317a063cadcbfe1",
+      "files": {
+        "shader.gdshader": "184bd2ed7fa92a0f2cbea0bb35ad5b1cb3d0e7c99cc252679317a063cadcbfe1",
+        "README.md": "a0d82a591dae329c92eed77aaaac53fc7690d7d5517cbcaad78b7d970a655e54",
+        "LICENSE.txt": "6d489af6292662d9e36d34ce49423784984a5f6e41d7b58f49b01264df59fa03"
+      },
+      "nearestInBatch": 0.08,
+      "bundle": {
+        "path": "/assets/files/godot-shaders-hud-ambiente-lic/gds-transicao-mascara-formas.zip",
+        "bytes": 5042,
+        "sha256": "2f93edb52595375404f3d6585a36f2ee54141b84f9b55ffe0c324d6ec39138ed"
+      }
+    }
+  ]
+}

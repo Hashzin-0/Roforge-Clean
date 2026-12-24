@@ -1,0 +1,677 @@
+{
+  "schemaVersion": 1,
+  "baseline": "3ffa1f2de8bea68579de8c1273e22c02d69a1977",
+  "sourceLicensingSha256": "5047a806a0e2cc5178982d9df8152b85056ba0e83c03909f46ace1c4578785ae",
+  "sourceLicensingPage": "https://www.lazytextures.com/CC0",
+  "comparedCatalogMaterials": 282,
+  "imageDedup": "Comparação de gradiente da cor no lote, corte 0,91; histórico por slug, URL, SHA disponível e finalidade.",
+  "method": "384 px max; resize preserva proporção, cor em sRGB, normal RGB renormalizada sem remapeamento de eixos, roughness em cinza; sem atribuição de mapas ausentes ou claim tile.",
+  "items": [
+    {
+      "slug": "lazy-pbr-acoustic-foam01",
+      "title": "Espuma acústica",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://www.lazytextures.com/CC0",
+      "author": "Damongraphics",
+      "source": {
+        "name": "Acoustic_Foam01",
+        "creator": "Damongraphics",
+        "sourceApi": "https://lazytextures.net:3000/Asset/materials/Acoustic_Foam01",
+        "sourceMetadataSha256": "25e62de1ece12b1fd220887919e71bc47d1e7ea8505aba92abf73b6a1b1b293f",
+        "resolution": "4K",
+        "maps": {
+          "Color": {
+            "url": "https://lazytextures.net:3000/Assets/Materials/Wall/Acoustic_Foam01/Mat/4k/Acoustic_Foam01_Color.png",
+            "bytes": 1734493,
+            "sha256": "f81b14762b375bbb1cc1ae01f52705084ae0a0fec18f9699da62587015e49e30"
+          },
+          "Normal": {
+            "url": "https://lazytextures.net:3000/Assets/Materials/Wall/Acoustic_Foam01/Mat/4k/Acoustic_Foam01_normal.png",
+            "bytes": 7004653,
+            "sha256": "dc366ab62e2f7e48d4abc598378693687bf8d17f1d845c664cef1e103544139d"
+          },
+          "Roughness": {
+            "url": "https://lazytextures.net:3000/Assets/Materials/Wall/Acoustic_Foam01/Mat/4k/Acoustic_Foam01_roughness.png",
+            "bytes": 82713,
+            "sha256": "5641d89bd35c264ed53025a78df8c481d99093e8cd3d47e99ad2305c654d4d40"
+          }
+        },
+        "category": "Wall",
+        "downloads": 10
+      },
+      "originalDimensions": [
+        4096,
+        4096
+      ],
+      "outputDimensions": [
+        384,
+        384
+      ],
+      "files": {
+        "Color": {
+          "filename": "Color.png",
+          "sha256": "ae2d573e8b7904aa3ec52c4e599f0a1973185faaee46bf44445a77e5724c677b",
+          "bytes": 3842,
+          "mode": "RGB"
+        },
+        "Normal": {
+          "filename": "Normal.png",
+          "sha256": "ef3b9ec589ede66e798884dffabcdb92a9236aff57a0d2fb26946fd7b806e08d",
+          "bytes": 19789,
+          "mode": "RGB"
+        },
+        "Roughness": {
+          "filename": "Roughness.png",
+          "sha256": "b570a82c3c42c21937aa460488e092af2ddb4e53c597ca5117e1c9010763ecab",
+          "bytes": 590,
+          "mode": "L"
+        }
+      },
+      "bundle": {
+        "path": "/assets/files/lazytextures-materiais-cc0/lazy-pbr-acoustic-foam01.zip",
+        "bytes": 24377,
+        "sha256": "c499bae38a54240efa17034b3a859173d8cfba9581601bbab643d50cc370bf08"
+      },
+      "preview": {
+        "path": "/assets/files/lazytextures-materiais-cc0/lazy-pbr-acoustic-foam01.webp",
+        "sha256": "ac8777ab17a484afc2ff201e1615d263571174a479e750dc72f5ef5d6c9c27fd"
+      },
+      "closestBatchColor": [
+        0.0,
+        ""
+      ]
+    },
+    {
+      "slug": "lazy-pbr-asphalt01",
+      "title": "Asfalto de rua",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://www.lazytextures.com/CC0",
+      "author": "Damongraphics",
+      "source": {
+        "name": "Asphalt01",
+        "creator": "Damongraphics",
+        "sourceApi": "https://lazytextures.net:3000/Asset/materials/Asphalt01",
+        "sourceMetadataSha256": "3118d52442e7befa48f68ce57ee7fa57ef123f47142856bcc891c380a7bd048e",
+        "resolution": "4K",
+        "maps": {
+          "Color": {
+            "url": "https://lazytextures.net:3000/Assets/Materials/Street/Asphalt01/Mat/4k/Asphalt01_Color.png",
+            "bytes": 478070,
+            "sha256": "cb55cc5217904c70980630f92bdd2ca567dfacada0d2cd9244311e1a2151691f"
+          },
+          "Normal": {
+            "url": "https://lazytextures.net:3000/Assets/Materials/Street/Asphalt01/Mat/4k/Asphalt01_Normal.png",
+            "bytes": 454984,
+            "sha256": "c5c2f54da0fb54680d485f02503b948d9c48a1e9d17794a9da854ab58b57998e"
+          },
+          "Roughness": {
+            "url": "https://lazytextures.net:3000/Assets/Materials/Street/Asphalt01/Mat/4k/Asphalt01_Roughness.png",
+            "bytes": 188516,
+            "sha256": "419232112099d9bedc6fe6014d7527d687eb9b83c1dfe00209455ed54da1f12a"
+          }
+        },
+        "category": "Street",
+        "downloads": 19
+      },
+      "originalDimensions": [
+        512,
+        512
+      ],
+      "outputDimensions": [
+        384,
+        384
+      ],
+      "files": {
+        "Color": {
+          "filename": "Color.png",
+          "sha256": "2d4e40b586ccd13f49def73242b17c7a6882e04527f91c3f0d1a7c5d67201633",
+          "bytes": 263289,
+          "mode": "RGB"
+        },
+        "Normal": {
+          "filename": "Normal.png",
+          "sha256": "41a06e856c111c676677d5ef75da17946f2cf434439c7b875308032bb1e155e7",
+          "bytes": 181017,
+          "mode": "RGB"
+        },
+        "Roughness": {
+          "filename": "Roughness.png",
+          "sha256": "547b815b1ac849e46e008fca3b8807d0d9d85335ca6e00ee27dd842d67b7d7b3",
+          "bytes": 54087,
+          "mode": "L"
+        }
+      },
+      "bundle": {
+        "path": "/assets/files/lazytextures-materiais-cc0/lazy-pbr-asphalt01.zip",
+        "bytes": 497722,
+        "sha256": "74050edd4b753d1cb06e89264d43c115ac6a45d8cf616057992bcddd49044bea"
+      },
+      "preview": {
+        "path": "/assets/files/lazytextures-materiais-cc0/lazy-pbr-asphalt01.webp",
+        "sha256": "8b33793aa17668b548a5dfb4aa9ba28d762d9d86439144fc5acde79f0e96b340"
+      },
+      "closestBatchColor": [
+        0.59375,
+        "Acoustic_Foam01"
+      ]
+    },
+    {
+      "slug": "lazy-pbr-forestfloor01",
+      "title": "Solo de floresta com detritos",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://www.lazytextures.com/CC0",
+      "author": "Damongraphics",
+      "source": {
+        "name": "ForestFloor01",
+        "creator": "Damongraphics",
+        "sourceApi": "https://lazytextures.net:3000/Asset/materials/ForestFloor01",
+        "sourceMetadataSha256": "3a55a84ceeeee77b5344dfd24a0bf4db09512dab57ec1ed3f4db786faa060054",
+        "resolution": "4K",
+        "maps": {
+          "Color": {
+            "url": "https://lazytextures.net:3000/Assets/Materials/Forest/ForestFloor01/Mat/4k/ForestFloor01_Color.png",
+            "bytes": 721788,
+            "sha256": "c01ce3177c81ddbc6e4c9c20881d87607af103da92fbbdace5ac18cc8e22eb08"
+          },
+          "Normal": {
+            "url": "https://lazytextures.net:3000/Assets/Materials/Forest/ForestFloor01/Mat/4k/ForestFloor01_Normal.png",
+            "bytes": 762042,
+            "sha256": "f301c68c8ec0f8ea2381fcb392b64bb384847ab148608333e73aed0e00b18b2e"
+          },
+          "Roughness": {
+            "url": "https://lazytextures.net:3000/Assets/Materials/Forest/ForestFloor01/Mat/4k/ForestFloor01_Roughness.png",
+            "bytes": 216381,
+            "sha256": "d25707f90825f94512a50f7e794577c5bd1ae427f0b062197f059bd4220ce6a9"
+          }
+        },
+        "category": "Forest",
+        "downloads": 30
+      },
+      "originalDimensions": [
+        512,
+        512
+      ],
+      "outputDimensions": [
+        384,
+        384
+      ],
+      "files": {
+        "Color": {
+          "filename": "Color.png",
+          "sha256": "420c10a3c5df62b7b657559713d1694c9d9ea274f8142f8643d0cb1a47655093",
+          "bytes": 354743,
+          "mode": "RGB"
+        },
+        "Normal": {
+          "filename": "Normal.png",
+          "sha256": "15c3dcc9d90ee20122cd45ece7e0eacff8c35e4782535c7e77a5091dd5621d14",
+          "bytes": 358607,
+          "mode": "RGB"
+        },
+        "Roughness": {
+          "filename": "Roughness.png",
+          "sha256": "c318752e3572e3a430c37aba75fbc7e79d0f732c3f53867523552e55b1485280",
+          "bytes": 79733,
+          "mode": "L"
+        }
+      },
+      "bundle": {
+        "path": "/assets/files/lazytextures-materiais-cc0/lazy-pbr-forestfloor01.zip",
+        "bytes": 793947,
+        "sha256": "793be6cfca7bb4f67934297041b849fe3972aac8a0a34d858ec7d26df0c80ee4"
+      },
+      "preview": {
+        "path": "/assets/files/lazytextures-materiais-cc0/lazy-pbr-forestfloor01.webp",
+        "sha256": "e248d66ed06bb41bbe43b8a0b36cad149f55ee914b5fa61f339adc83ef830aba"
+      },
+      "closestBatchColor": [
+        0.546875,
+        "Asphalt01"
+      ]
+    },
+    {
+      "slug": "lazy-pbr-grass01",
+      "title": "Campo de grama",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://www.lazytextures.com/CC0",
+      "author": "Damongraphics",
+      "source": {
+        "name": "Grass01",
+        "creator": "Damongraphics",
+        "sourceApi": "https://lazytextures.net:3000/Asset/materials/Grass01",
+        "sourceMetadataSha256": "0d03574e3c7236e50031b69bf5d5c27f8ec7eae45114c3ff3aac76a2ea93eef2",
+        "resolution": "4K",
+        "maps": {
+          "Color": {
+            "url": "https://lazytextures.net:3000/Assets/Materials/Grass/Grass01/Mat/4k/Grass01_Color.png",
+            "bytes": 665398,
+            "sha256": "055e1faa868fcec85ac431d4ef924a7a797517e1831a88c31af30db7b1e2c77f"
+          },
+          "Normal": {
+            "url": "https://lazytextures.net:3000/Assets/Materials/Grass/Grass01/Mat/4k/Grass01_Normal.png",
+            "bytes": 714682,
+            "sha256": "1cf80b70102ca04f416de883c5d6d569dd15aecdbf35a4f19d389fce89a8de74"
+          },
+          "Roughness": {
+            "url": "https://lazytextures.net:3000/Assets/Materials/Grass/Grass01/Mat/4k/Grass01_Roughness.png",
+            "bytes": 228976,
+            "sha256": "092806a8bb1f24546a5a4177a10932f82b5b4e42d0047169752d2ede149f544d"
+          }
+        },
+        "category": "Grass",
+        "downloads": 35
+      },
+      "originalDimensions": [
+        512,
+        512
+      ],
+      "outputDimensions": [
+        384,
+        384
+      ],
+      "files": {
+        "Color": {
+          "filename": "Color.png",
+          "sha256": "62ae8ee9d3ea6c051815838ccb0a34293289b967cc8ce37196c9d3beeb00e643",
+          "bytes": 326114,
+          "mode": "RGB"
+        },
+        "Normal": {
+          "filename": "Normal.png",
+          "sha256": "a54c177951315b7c977057714d7883999a4230ebedc432de4e0034141cb362f5",
+          "bytes": 317627,
+          "mode": "RGB"
+        },
+        "Roughness": {
+          "filename": "Roughness.png",
+          "sha256": "ba0c303b4a5a7f697bb4f665ec8ee754518ac70ed35cd34585f4f77498a56540",
+          "bytes": 84059,
+          "mode": "L"
+        }
+      },
+      "bundle": {
+        "path": "/assets/files/lazytextures-materiais-cc0/lazy-pbr-grass01.zip",
+        "bytes": 728697,
+        "sha256": "731c0079e96fb45f8537cd9dc6681ab6cdb612f646af462f6434cafe89fb5cc4"
+      },
+      "preview": {
+        "path": "/assets/files/lazytextures-materiais-cc0/lazy-pbr-grass01.webp",
+        "sha256": "732f0f36001786de1fc9ab17daa2090be4449317b1f754ab3acfb8ef19b910a4"
+      },
+      "closestBatchColor": [
+        0.5234375,
+        "ForestFloor01"
+      ]
+    },
+    {
+      "slug": "lazy-pbr-rock01",
+      "title": "Parede rochosa",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://www.lazytextures.com/CC0",
+      "author": "Damongraphics",
+      "source": {
+        "name": "Rock01",
+        "creator": "Damongraphics",
+        "sourceApi": "https://lazytextures.net:3000/Asset/materials/Rock01",
+        "sourceMetadataSha256": "41c2e1b81ae9b7da6c7a0af6f84f7cfaed247f2ed4e6566f7dca94d82cf61f3b",
+        "resolution": "4K",
+        "maps": {
+          "Color": {
+            "url": "https://lazytextures.net:3000/Assets/Materials/Rock/Rock01/Mat/4k/Rock01_Color.png",
+            "bytes": 593928,
+            "sha256": "0ce78adf6f35eeded38b10013a379c653df876d09fb81b233c32db62fe81bbbf"
+          },
+          "Normal": {
+            "url": "https://lazytextures.net:3000/Assets/Materials/Rock/Rock01/Mat/4k/Rock01_Normal.png",
+            "bytes": 531595,
+            "sha256": "c0663ed1b602d014d2e9de7d8a4ffb9da6d1e2c57bf0c103e9797e6171a2e2a3"
+          },
+          "Roughness": {
+            "url": "https://lazytextures.net:3000/Assets/Materials/Rock/Rock01/Mat/4k/Rock01_Roughness.png",
+            "bytes": 209035,
+            "sha256": "86460ec3fc05c8eb597fd0c1e028073e44e40af5b50f7a7816c7e3e93df2f10d"
+          }
+        },
+        "category": "Rock",
+        "downloads": 10
+      },
+      "originalDimensions": [
+        512,
+        512
+      ],
+      "outputDimensions": [
+        384,
+        384
+      ],
+      "files": {
+        "Color": {
+          "filename": "Color.png",
+          "sha256": "12b1b735aa57c3d52adba0e7a28430eb887fa97abbd14f01cf8bb2ee5d73875a",
+          "bytes": 274485,
+          "mode": "RGB"
+        },
+        "Normal": {
+          "filename": "Normal.png",
+          "sha256": "ee9e5357b2587ec4a57d398b3733587c985e13a35a534d8744c472bb3e2723c1",
+          "bytes": 224110,
+          "mode": "RGB"
+        },
+        "Roughness": {
+          "filename": "Roughness.png",
+          "sha256": "19aef6bbaa837d2e003da05067201749de9820cff8bc6272a26f04fc7c655f92",
+          "bytes": 55364,
+          "mode": "L"
+        }
+      },
+      "bundle": {
+        "path": "/assets/files/lazytextures-materiais-cc0/lazy-pbr-rock01.zip",
+        "bytes": 553351,
+        "sha256": "1125ff0ca9075e931e6bbe596ec08c5efd20c45d1995fd954911892a6d680801"
+      },
+      "preview": {
+        "path": "/assets/files/lazytextures-materiais-cc0/lazy-pbr-rock01.webp",
+        "sha256": "473c4b573ef22dc59e8d8618cb62c1d69bd74a2adb79a15034dc5f755ab8f545"
+      },
+      "closestBatchColor": [
+        0.5703125,
+        "Acoustic_Foam01"
+      ]
+    },
+    {
+      "slug": "lazy-pbr-snow01",
+      "title": "Superfície de neve",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://www.lazytextures.com/CC0",
+      "author": "Damongraphics",
+      "source": {
+        "name": "Snow01",
+        "creator": "Damongraphics",
+        "sourceApi": "https://lazytextures.net:3000/Asset/materials/Snow01",
+        "sourceMetadataSha256": "997caf9055ccd39ca80a27157f9efa42eed3aab3bc7583924edf0af82f5d6687",
+        "resolution": "4K",
+        "maps": {
+          "Color": {
+            "url": "https://lazytextures.net:3000/Assets/Materials/Snow/Snow01/Mat/4k/Snow01_Color.png",
+            "bytes": 443461,
+            "sha256": "4a538fe9ed3374e4188834667f5dd57d39817272f17826400743eaa94a48d2fe"
+          },
+          "Normal": {
+            "url": "https://lazytextures.net:3000/Assets/Materials/Snow/Snow01/Mat/4k/Snow01_Normal.png",
+            "bytes": 700236,
+            "sha256": "3c34e3246209d57731c5c9bda42e9a4a63fc04367ada34bc61038a9182c8fbf2"
+          },
+          "Roughness": {
+            "url": "https://lazytextures.net:3000/Assets/Materials/Snow/Snow01/Mat/4k/Snow01_Roughness.png",
+            "bytes": 170818,
+            "sha256": "cfa2a8c66d82b95b1ebcca1edde0d387e412eb808e4df3996b58f1a586b77aee"
+          }
+        },
+        "category": "Snow",
+        "downloads": 7
+      },
+      "originalDimensions": [
+        512,
+        512
+      ],
+      "outputDimensions": [
+        384,
+        384
+      ],
+      "files": {
+        "Color": {
+          "filename": "Color.png",
+          "sha256": "f1071020eda06f6b97f5550acb50e2300cd7042be8d2b6cee54297a1e75b6217",
+          "bytes": 245402,
+          "mode": "RGB"
+        },
+        "Normal": {
+          "filename": "Normal.png",
+          "sha256": "36fa8c8e41ffd7b1c96b240077a3c64ae1ca6d554019b4724412da5646776145",
+          "bytes": 307098,
+          "mode": "RGB"
+        },
+        "Roughness": {
+          "filename": "Roughness.png",
+          "sha256": "f0489b736e1719d50e72ec43f0cc9385d623ec08a3db07947822884b6f350a21",
+          "bytes": 48537,
+          "mode": "L"
+        }
+      },
+      "bundle": {
+        "path": "/assets/files/lazytextures-materiais-cc0/lazy-pbr-snow01.zip",
+        "bytes": 601254,
+        "sha256": "c86727f06e56fe392362a69d90fa5b2190fbf437069d927b1537ee2b56f94c3d"
+      },
+      "preview": {
+        "path": "/assets/files/lazytextures-materiais-cc0/lazy-pbr-snow01.webp",
+        "sha256": "53643e553511f363ce3821564b2a53dfcbe2cc4bde3cb667239aa962bbe13f00"
+      },
+      "closestBatchColor": [
+        0.53515625,
+        "Asphalt01"
+      ]
+    },
+    {
+      "slug": "lazy-pbr-streetcover01",
+      "title": "Tampa de inspeção urbana",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://www.lazytextures.com/CC0",
+      "author": "Damongraphics",
+      "source": {
+        "name": "Streetcover01",
+        "creator": "Damongraphics",
+        "sourceApi": "https://lazytextures.net:3000/Asset/materials/Streetcover01",
+        "sourceMetadataSha256": "a8e238e5819c033344c2b387caa290bea77b6f84d04740743105e273e2b8d665",
+        "resolution": "4K",
+        "maps": {
+          "Color": {
+            "url": "https://lazytextures.net:3000/Assets/Materials/Decals/Streetcover01/Mat/4k/Streetcover01_Color.png",
+            "bytes": 541182,
+            "sha256": "594a1b4d41590f4f0f2ccf2d6c9b0c6c640ed37d07ff481ce851bea2572b9e60"
+          },
+          "Normal": {
+            "url": "https://lazytextures.net:3000/Assets/Materials/Decals/Streetcover01/Mat/4k/Streetcover01_Normal.png",
+            "bytes": 671948,
+            "sha256": "3255dfe28074274c8b2f5d334552ccea70ddc6cbbe454aee54f4c6eb9bde6c38"
+          },
+          "Roughness": {
+            "url": "https://lazytextures.net:3000/Assets/Materials/Decals/Streetcover01/Mat/4k/Streetcover01_Roughness.png",
+            "bytes": 225109,
+            "sha256": "7820d07a21d3d59921e92fe81fd994a78ac4fc0e1646a7cc335ac3245b639d67"
+          }
+        },
+        "category": "Decals",
+        "downloads": 25
+      },
+      "originalDimensions": [
+        512,
+        512
+      ],
+      "outputDimensions": [
+        384,
+        384
+      ],
+      "files": {
+        "Color": {
+          "filename": "Color.png",
+          "sha256": "f7360b01515decd858ea8b6b6b1590d5e4f162250ac93fe9cd8767481975dadf",
+          "bytes": 274974,
+          "mode": "RGB"
+        },
+        "Normal": {
+          "filename": "Normal.png",
+          "sha256": "07f7cf6d4da2feca4776ba2998487d2111e8076bda7966a2a58dec34a6a83e52",
+          "bytes": 295705,
+          "mode": "RGB"
+        },
+        "Roughness": {
+          "filename": "Roughness.png",
+          "sha256": "43331fa029a0b981532f54909ad535f4e7140e2aea76e7d01c98da3327ccc936",
+          "bytes": 60757,
+          "mode": "L"
+        }
+      },
+      "bundle": {
+        "path": "/assets/files/lazytextures-materiais-cc0/lazy-pbr-streetcover01.zip",
+        "bytes": 630444,
+        "sha256": "1fdecf047ed5f1845bc336896fb9590ac85bbacee78acea999202ed8c77a0fdc"
+      },
+      "preview": {
+        "path": "/assets/files/lazytextures-materiais-cc0/lazy-pbr-streetcover01.webp",
+        "sha256": "e8660d9c3440674e6da37fab225024085d4ee2cadd87b0ee76d3b6aa6e2036b4"
+      },
+      "closestBatchColor": [
+        0.58203125,
+        "Acoustic_Foam01"
+      ]
+    },
+    {
+      "slug": "lazy-pbr-triangle01",
+      "title": "Triângulos prismáticos",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://www.lazytextures.com/CC0",
+      "author": "Damongraphics",
+      "source": {
+        "name": "Triangle01",
+        "creator": "Damongraphics",
+        "sourceApi": "https://lazytextures.net:3000/Asset/materials/Triangle01",
+        "sourceMetadataSha256": "e575f8bc31494eb76c05f59daf1bc77020273a344ad868fa25fde84b27e0df56",
+        "resolution": "4K",
+        "maps": {
+          "Color": {
+            "url": "https://lazytextures.net:3000/Assets/Materials/Abstract/Triangle01/Mat/4k/Triangle01_Color.png",
+            "bytes": 18556480,
+            "sha256": "0b2f04e454938e3ac64c43fe57525cdcb74700f5e33de6b882ab226859063b03"
+          },
+          "Normal": {
+            "url": "https://lazytextures.net:3000/Assets/Materials/Abstract/Triangle01/Mat/4k/Triangle01_normal.png",
+            "bytes": 14214726,
+            "sha256": "59375a7df2849303276b392636d8f7da6ba8b13732e7266e12e1da804f7031b8"
+          },
+          "Roughness": {
+            "url": "https://lazytextures.net:3000/Assets/Materials/Abstract/Triangle01/Mat/4k/Triangle01_roughness.png",
+            "bytes": 82713,
+            "sha256": "1958c051af9efa1a0edfb5d1edff30f3e54caa39e35a1d134ce645dd5b63f22c"
+          }
+        },
+        "category": "Abstract",
+        "downloads": 5
+      },
+      "originalDimensions": [
+        4096,
+        4096
+      ],
+      "outputDimensions": [
+        384,
+        384
+      ],
+      "files": {
+        "Color": {
+          "filename": "Color.png",
+          "sha256": "96f032e02cc66a81cdc61040c62b56d0dbb41f01abd4dad033b74d2aa239aa28",
+          "bytes": 90480,
+          "mode": "RGB"
+        },
+        "Normal": {
+          "filename": "Normal.png",
+          "sha256": "d67f23a2be067283d7a748101cf6a49bb35000bbfbc3f9007627c9d603bf3116",
+          "bytes": 139423,
+          "mode": "RGB"
+        },
+        "Roughness": {
+          "filename": "Roughness.png",
+          "sha256": "62b3e3a9f1bf097cfbce515bc1e3132654f9ffb2fdc5955f2917ed48f01b221e",
+          "bytes": 590,
+          "mode": "L"
+        }
+      },
+      "bundle": {
+        "path": "/assets/files/lazytextures-materiais-cc0/lazy-pbr-triangle01.zip",
+        "bytes": 230776,
+        "sha256": "b5ce9ee4af93ad6e878c27aa71560f31b1fa6fc3cec237f3e25c427404c61808"
+      },
+      "preview": {
+        "path": "/assets/files/lazytextures-materiais-cc0/lazy-pbr-triangle01.webp",
+        "sha256": "fbfaeb84a614e4b6dd28d08e1abec9434ab934a0afb3c47491150b7f57c99390"
+      },
+      "closestBatchColor": [
+        0.671875,
+        "Acoustic_Foam01"
+      ]
+    },
+    {
+      "slug": "lazy-pbr-woodtop01",
+      "title": "Topo de madeira",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://www.lazytextures.com/CC0",
+      "author": "Damongraphics",
+      "source": {
+        "name": "WoodTop01",
+        "creator": "Damongraphics",
+        "sourceApi": "https://lazytextures.net:3000/Asset/materials/WoodTop01",
+        "sourceMetadataSha256": "5ebf95cae0bd9ee9d68dd2dbebec671dadf404c965fa2fcddb53ec69f3f8ff8f",
+        "resolution": "4K",
+        "maps": {
+          "Color": {
+            "url": "https://lazytextures.net:3000/Assets/Materials/Wood/WoodTop01/Mat/4k/woodtop01_Color.png",
+            "bytes": 568183,
+            "sha256": "088d0420bd484eda982915c21ef452223b3659bbd8ce5b0928094b222ff6a1a2"
+          },
+          "Normal": {
+            "url": "https://lazytextures.net:3000/Assets/Materials/Wood/WoodTop01/Mat/4k/woodtop01_Normal.png",
+            "bytes": 566385,
+            "sha256": "9c883d08e5438fd3de08fe3a850f5271afa18469c0effb0a3faf02d5c50dc05e"
+          },
+          "Roughness": {
+            "url": "https://lazytextures.net:3000/Assets/Materials/Wood/WoodTop01/Mat/4k/woodtop01_Roughness.png",
+            "bytes": 369227,
+            "sha256": "9a301da72b3ba489cd7f13fbf2731b764902c01aa180635e40b0063c201163d8"
+          }
+        },
+        "category": "Wood",
+        "downloads": 28
+      },
+      "originalDimensions": [
+        512,
+        512
+      ],
+      "outputDimensions": [
+        384,
+        384
+      ],
+      "files": {
+        "Color": {
+          "filename": "Color.png",
+          "sha256": "455da504f0f90d48cb930fdeb812c38d2a9b365c16676c6ec225a01bebfd0d89",
+          "bytes": 254427,
+          "mode": "RGB"
+        },
+        "Normal": {
+          "filename": "Normal.png",
+          "sha256": "770a64d1b56c12aa3559e8005b9be7ec6133bcd7c7636e7a4dc36206723efcdc",
+          "bytes": 212092,
+          "mode": "RGB"
+        },
+        "Roughness": {
+          "filename": "Roughness.png",
+          "sha256": "649fdb166db9e78307140226554ef7e9abc36843283bf263a5f20e4ee0347fd0",
+          "bytes": 87614,
+          "mode": "L"
+        }
+      },
+      "bundle": {
+        "path": "/assets/files/lazytextures-materiais-cc0/lazy-pbr-woodtop01.zip",
+        "bytes": 554896,
+        "sha256": "4031d357d9d905c3ce756faf35253d08b2cca71b5d48a366a56d9b493324e5f1"
+      },
+      "preview": {
+        "path": "/assets/files/lazytextures-materiais-cc0/lazy-pbr-woodtop01.webp",
+        "sha256": "d999ba7caee34f777b2d8a60a0ee206b62f167bb79ac5c3056f1fccb054c64d8"
+      },
+      "closestBatchColor": [
+        0.55859375,
+        "Rock01"
+      ]
+    }
+  ]
+}

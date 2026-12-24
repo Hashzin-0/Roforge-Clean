@@ -1,0 +1,112 @@
+{
+  "catalogProfiles": [
+    {
+      "slug": "creatordocs-r6-canais-poses-e-raiz",
+      "kind": "skill",
+      "title": "Diagnosticar um canal mudo numa animação nativa R6",
+      "description": "Confirme nomes e parentesco de poses para recuperar uma cabeça que não acompanha o gesto sem alterar a junta neutra do boneco.",
+      "tags": [
+        "roblox-studio",
+        "r6",
+        "animação",
+        "keyframe"
+      ],
+      "category": "Produção Roblox Studio",
+      "license": "CC-BY-4.0",
+      "author": "Roforge / Roblox Creator Documentation Contributors",
+      "authorUrl": "https://github.com/Roblox/creator-docs",
+      "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/Pose.yaml#L53-L66",
+      "curatedMarkdown": true,
+      "sourceRevision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+      "rightsUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/LICENSE",
+      "startLine": 53,
+      "endLine": 66,
+      "sourceGitBlob": "6eca2e202ebb730d9263c3d0ada19fc81655acf8",
+      "sourceSha256": "663ea1eac1c1ebefee93d926170391320e23d484527d9b90073f6562bbf7837e",
+      "sourceSectionSha256": "2cc0d9c5ecb1ddedb1ef9599cdd012d83393a212aee0e3d2e17c051af861f013",
+      "licenseSha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "files": {
+        "SKILL.md": "ec2735def3fe2634c3e666f03c1dfebd4ba4b3db10b10b9ee62bfa8e1f31a2d2",
+        "SOURCE.md": "66236d9264d9f1da995bc93d72799558d4f85273281a2bac73be94718260214a",
+        "LICENSE.txt": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+      },
+      "markers": [
+        "HumanoidRootPart → Torso → Head",
+        "C0 e C1",
+        "Pai certo antes do ângulo"
+      ],
+      "executedInStudio": false,
+      "dedup": {
+        "compared": 317,
+        "nearest": [
+          [
+            0.003134796238244514,
+            "creatordocs-vfx-bloom-limiar-raio-farol"
+          ],
+          [
+            0.003129890453834116,
+            "creatordocs-luminaria-face-alcance-abertura"
+          ],
+          [
+            0.0019723865877712033,
+            "arcade-revisor-retomada-progresso"
+          ]
+        ]
+      }
+    },
+    {
+      "slug": "animate-roblox-r6-revisor-apoio-e-emenda",
+      "kind": "agent",
+      "title": "Revisor de apoio e emenda para animações Roblox R6",
+      "description": "Separe continuidade da pose, velocidade da emenda e contato dos pés em um ciclo ou gesto R6, sem instalar ferramentas ou editar o rig.",
+      "tags": [
+        "roblox-studio",
+        "r6",
+        "animação",
+        "keyframe"
+      ],
+      "category": "Produção Roblox Studio",
+      "license": "MIT",
+      "author": "Roforge / Roblox Animation Skill Contributors",
+      "authorUrl": "https://github.com/dillydog580/animate-roblox-characters",
+      "sourceUrl": "https://github.com/dillydog580/animate-roblox-characters/blob/9f73625a84abdf40144bf769d5c72f6d9a93318e/animate-roblox-characters/SKILL.md#L168-L181",
+      "curatedMarkdown": true,
+      "sourceRevision": "9f73625a84abdf40144bf769d5c72f6d9a93318e",
+      "rightsUrl": "https://github.com/dillydog580/animate-roblox-characters/blob/9f73625a84abdf40144bf769d5c72f6d9a93318e/LICENSE",
+      "startLine": 168,
+      "endLine": 181,
+      "sourceGitBlob": "c66035d57e57ba31df8422f7a81a7d473f149a13",
+      "sourceSha256": "596ae0e3d4f03394f82acbfeb1944fe4a875c50b33560f3dce9e669780ec752f",
+      "sourceSectionSha256": "9d8c7d2e982ca362ef36aeb0fce555852a56a4ae93cdd91defffd57f4abd3f71",
+      "licenseSha256": "f4f33261e9f463b90bb85da5e3c909fed275e8ef3cf31e37a64352cfc9ed7367",
+      "files": {
+        "AGENT.md": "b08e915f250eb2c1e3c0ba263d5b8223f2128ffbd1a27f9bf431396128eb1a7c",
+        "SOURCE.md": "383a6b80b93d3a48940487ed87cb2b0e20a9eeff7dafb9afce31242ea8af6676",
+        "LICENSE.txt": "f4f33261e9f463b90bb85da5e3c909fed275e8ef3cf31e37a64352cfc9ed7367"
+      },
+      "markers": [
+        "Ponto antes e depois da emenda",
+        "Contato declarado",
+        "R6 confirmado"
+      ],
+      "executedInStudio": false,
+      "dedup": {
+        "compared": 317,
+        "nearest": [
+          [
+            0.003883495145631068,
+            "arcade-revisor-retomada-progresso"
+          ],
+          [
+            0.001652892561983471,
+            "hayukataishi-revisor-decisoes-marco"
+          ],
+          [
+            0.0016501650165016502,
+            "rgblox-revisor-contato-marcadores"
+          ]
+        ]
+      }
+    }
+  ]
+}

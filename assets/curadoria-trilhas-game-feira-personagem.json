@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "items": [
+    {
+      "slug": "oga-trilha-jazzy-blues",
+      "title": "Jazzy Blues",
+      "author": "LushoGames",
+      "authorUrl": "https://opengameart.org/users/lushogames",
+      "style": "blues com balanço",
+      "usage": "Dê ritmo a uma rua, feira ou oficina movimentada com a gravação curta de 2009.",
+      "source": "https://opengameart.org/content/jazzy-blues",
+      "sourceMedia": "https://opengameart.org/sites/default/files/blues_0.mp3",
+      "license": "CC0-1.0",
+      "licenseEvidence": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sha256": "9e410244ba3bf767b57a97564a3886fada87661ec51346329f0c2b3435fe9858",
+      "pageSha256": "a2b5daf6c5cf87f538d3fefb8ad218fc01f0372e3ff3d3d5e2a73d3a4a24d495",
+      "channels": 2,
+      "rate": 44100,
+      "format": "MP3",
+      "codec": "mp3",
+      "duration": 52.587675,
+      "bytes": 2103507,
+      "fingerprintFrames": 403,
+      "fingerprintSha256": "a51570b5352ca230a7e0b11944d636020b450ccb4a89d5e8895e9be4d0fc9d62",
+      "nearest": [
+        {
+          "slug": "oga-musica-magician-village-loop",
+          "similarity": 0.58588,
+          "frameOffset": -63,
+          "frames": 131
+        },
+        {
+          "slug": "abstraction-trilha-19820782cc03",
+          "similarity": 0.58418,
+          "frameOffset": 192,
+          "frames": 284
+        },
+        {
+          "slug": "abstraction-trilha-587c74506a27",
+          "similarity": 0.58027,
+          "frameOffset": 152,
+          "frames": 153
+        },
+        {
+          "slug": "oga-musica-bluebonnet",
+          "similarity": 0.58018,
+          "frameOffset": 62,
+          "frames": 403
+        }
+      ],
+      "path": "/assets/files/oga-trilhas-game-feira-personagem/oga-trilha-jazzy-blues.mp3"
+    },
+    {
+      "slug": "oga-trilha-destiny-formation",
+      "title": "Destiny Formation",
+      "author": "Bobjt",
+      "authorUrl": "https://opengameart.org/users/bobjt",
+      "style": "cordas e arpejo",
+      "usage": "Apresente a história de um personagem com arpejo lento e cordas em notas curtas. A versão de piano e a tonalidade alternativa ficam de fora.",
+      "source": "https://opengameart.org/content/destiny-formation",
+      "sourceMedia": "https://opengameart.org/sites/default/files/destiny_formation_2.mp3",
+      "license": "CC0-1.0",
+      "licenseEvidence": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sha256": "84fc91522c71217bf396b836fa8b7b71a7de15ec6c5ca30e045f84dcaf2df7ca",
+      "pageSha256": "3284b746ce9ecf037ba93ed4349b064157d02e598d1897db16f5e81c3c0fd92d",
+      "channels": 2,
+      "rate": 44100,
+      "format": "MP3",
+      "codec": "mp3",
+      "duration": 67.4743,
+      "bytes": 1353582,
+      "fingerprintFrames": 523,
+      "fingerprintSha256": "ffb069c00d0fe786730e5afc814452537e660f7f084b9580440b9db5b49cbd4b",
+      "nearest": [
+        {
+          "slug": "fma-temas-holiznacc0-cave-4",
+          "similarity": 0.59717,
+          "frameOffset": -322,
+          "frames": 201
+        },
+        {
+          "slug": "oga-musica-bluebonnet",
+          "similarity": 0.59243,
+          "frameOffset": 837,
+          "frames": 166
+        },
+        {
+          "slug": "oga-musica-lonely-night",
+          "similarity": 0.58934,
+          "frameOffset": 343,
+          "frames": 156
+        },
+        {
+          "slug": "fma-musica-comfort-game-1",
+          "similarity": 0.58842,
+          "frameOffset": -347,
+          "frames": 176
+        }
+      ],
+      "path": "/assets/files/oga-trilhas-game-feira-personagem/oga-trilha-destiny-formation.mp3"
+    }
+  ],
+  "dedup": {
+    "catalogHead": "bfafa071356c88d66d20391b4f38cd09d2627a68",
+    "catalogMusicRows": 96,
+    "fingerprintedRows": 88,
+    "referenceFingerprints": 88,
+    "checkedNewTracks": 7,
+    "sameSource": false,
+    "method": "Fonte, título, compositor e composição conferidos. SHA-256 integral e Chromaprint/FFmpeg, alinhamento com busca de deslocamento e janelas de coincidência de pelo menos 32 frames; compara gravações disponíveis, não todo arranjo, remix ou reinterpretação.",
+    "threshold": 0.82
+  },
+  "roblox": {
+    "documentation": "https://create.roblox.com/docs/pt-br/audio/assets",
+    "upload": false,
+    "studioPlaytest": false,
+    "media": "Originais OGG/MP3, sem modificação; validação de faixas inteiras e downloads."
+  }
+}

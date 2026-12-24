@@ -1,0 +1,98 @@
+{
+  "slug": "knit-ciclo-servicos-controladores-roblox",
+  "title": "Knit: manter serviços e controladores no Roblox",
+  "author": "Stephen Leitnick e colaboradores de Knit",
+  "license": "MIT",
+  "licenseEvidence": "https://github.com/Sleitnick/Knit/blob/bb1ecf3dea69ca89147b9abe802a8c14399cb5e5/LICENSE.md",
+  "sourceCommit": "bb1ecf3dea69ca89147b9abe802a8c14399cb5e5",
+  "sourceTree": "https://github.com/Sleitnick/Knit/tree/bb1ecf3dea69ca89147b9abe802a8c14399cb5e5/docs",
+  "notice": "Guia de manutenção para projetos Roblox existentes que usam Knit, framework arquivado pelo autor. Distingue serviços, controladores locais e as etapas KnitInit e KnitStart. Não é uma recomendação de adoção em jogos novos.",
+  "evidenceOfScope": "https://github.com/Sleitnick/Knit/blob/bb1ecf3dea69ca89147b9abe802a8c14399cb5e5/LICENSE.md",
+  "sourceLicenseEvidence": [
+    "https://github.com/Sleitnick/Knit/blob/bb1ecf3dea69ca89147b9abe802a8c14399cb5e5/LICENSE.md"
+  ],
+  "sourceNoteCount": 3,
+  "documentFileCount": 5,
+  "accessoryFiles": 3,
+  "fileCount": 6,
+  "totalBytes": 21342,
+  "isTextOnly": true,
+  "draftVerificationZipSha256": "3f6e4baee7a45a58a95694d440dbb379bc4fb59ca1e268d05a8c9458cafaf3ea",
+  "draftVerificationZipBytes": 10432,
+  "notes": [
+    {
+      "path": "01 Estrutura do jogo/services.md",
+      "section": "01 Estrutura do jogo",
+      "title": "Services",
+      "author": "Stephen Leitnick e colaboradores de Knit",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/Sleitnick/Knit/blob/bb1ecf3dea69ca89147b9abe802a8c14399cb5e5/LICENSE.md",
+      "sourceUrl": "https://github.com/Sleitnick/Knit/blob/bb1ecf3dea69ca89147b9abe802a8c14399cb5e5/docs/services.md",
+      "sourceCommit": "bb1ecf3dea69ca89147b9abe802a8c14399cb5e5",
+      "sourceBlobGitSha": "a543e8051728acafaa5a358247bb5c86d55e2f19",
+      "sourceSha256": "bcab649c1895379361275ce1b5843dcee0822556470460acc5c246ac8012c346",
+      "sha256": "d18bfdc10cdf77f394a5cb934bff0b1b2611179bcb4a170e9dbc32807b38ef0f",
+      "bytes": 7041,
+      "contentKind": "official-library-documentation",
+      "language": "en",
+      "navigationalEdits": {
+        "exemplos preservados como texto": 7,
+        "comunicação remota e exemplos completos fora do recorte": 1,
+        "links internos resolvidos": 1
+      },
+      "originalMetadata": {},
+      "referencesDeclared": [],
+      "creditedAuthor": null,
+      "originalOrigin": "official-library-documentation"
+    },
+    {
+      "path": "01 Estrutura do jogo/controllers.md",
+      "section": "01 Estrutura do jogo",
+      "title": "Controllers",
+      "author": "Stephen Leitnick e colaboradores de Knit",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/Sleitnick/Knit/blob/bb1ecf3dea69ca89147b9abe802a8c14399cb5e5/LICENSE.md",
+      "sourceUrl": "https://github.com/Sleitnick/Knit/blob/bb1ecf3dea69ca89147b9abe802a8c14399cb5e5/docs/controllers.md",
+      "sourceCommit": "bb1ecf3dea69ca89147b9abe802a8c14399cb5e5",
+      "sourceBlobGitSha": "163af5a8eda4a5cabd03bb536eda653d577910f8",
+      "sourceSha256": "7e2299e6f199377109dae8565caf015e9843654454e1e3edca405cadbd50385e",
+      "sha256": "53ba2b82ec6e0155aac4f31bec0f1234e5c7af285cdc3503b9f7c93767cb02e6",
+      "bytes": 5874,
+      "contentKind": "official-library-documentation",
+      "language": "en",
+      "navigationalEdits": {
+        "exemplos preservados como texto": 8,
+        "comunicação remota fora do recorte": 1,
+        "links internos resolvidos": 2
+      },
+      "originalMetadata": {},
+      "referencesDeclared": [],
+      "creditedAuthor": null,
+      "originalOrigin": "official-library-documentation"
+    },
+    {
+      "path": "02 Ordem de inicialização/executionmodel.md",
+      "section": "02 Ordem de inicialização",
+      "title": "Execution Model",
+      "author": "Stephen Leitnick e colaboradores de Knit",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/Sleitnick/Knit/blob/bb1ecf3dea69ca89147b9abe802a8c14399cb5e5/LICENSE.md",
+      "sourceUrl": "https://github.com/Sleitnick/Knit/blob/bb1ecf3dea69ca89147b9abe802a8c14399cb5e5/docs/executionmodel.md",
+      "sourceCommit": "bb1ecf3dea69ca89147b9abe802a8c14399cb5e5",
+      "sourceBlobGitSha": "f021b7a9861c5e321f68f1d3fc3e9ed9042b459e",
+      "sourceSha256": "3868457c214e096e7daea16d4fb43e76ff9095f5c553e537fe789d082033fe6e",
+      "sha256": "bd686141b2cd17581a6a526dddfde54e7c6483f284088a5e7511f98d03c702c2",
+      "bytes": 3346,
+      "contentKind": "official-library-documentation",
+      "language": "en",
+      "navigationalEdits": {
+        "exemplos preservados como texto": 3,
+        "embeds omitidos": 1
+      },
+      "originalMetadata": {},
+      "referencesDeclared": [],
+      "creditedAuthor": null,
+      "originalOrigin": "official-library-documentation"
+    }
+  ]
+}

@@ -1,0 +1,223 @@
+{
+  "schemaVersion": 1,
+  "baseline": "e28b28c756982ea98584fcb09c67c15e2d94a2f7",
+  "scope": "Candidatos detectados por título, categoria, descrição e tags; revisão funcional pendente.",
+  "historicalRegistryCounts": {
+    "skill": 129,
+    "agent": 92
+  },
+  "reviewCounts": {
+    "skill": 11,
+    "agent": 9
+  },
+  "newFronts": {
+    "studioPluginsPublishedInThisBatch": 0,
+    "vaultsPublishedInThisBatch": 0,
+    "existingStaticVaults": [
+      "vanta-v2-5",
+      "doom"
+    ]
+  },
+  "pending": [],
+  "resolved": [
+    {
+      "kind": "agent",
+      "slug": "donchitos-godot-shader-specialist",
+      "title": "Especialista em shaders Godot 4",
+      "sourceUrl": "https://github.com/Donchitos/Claude-Code-Game-Studios/blob/abc0de79d6ceb0b5d7aa693945849b3937afbe6a/.claude/agents/godot-shader-specialist.md",
+      "state": "archived",
+      "replacement": null,
+      "resolutionManifest": "skills/external/auditoria-escopo-agentes-engines-20261222.json",
+      "resolutionReason": "O núcleo usa linguagem e pipelines Godot; VFX ambientais, PBR e pós-processamento local já têm revisores ou receitas Roblox."
+    },
+    {
+      "kind": "agent",
+      "slug": "donchitos-unity-addressables-specialist",
+      "title": "Revisor de carregamento Unity Addressables",
+      "sourceUrl": "https://github.com/Donchitos/Claude-Code-Game-Studios/blob/abc0de79d6ceb0b5d7aa693945849b3937afbe6a/.claude/agents/unity-addressables-specialist.md",
+      "state": "ported",
+      "replacement": "donchitos-revisor-posse-previa-3d-roblox",
+      "resolutionManifest": "skills/external/auditoria-escopo-agentes-engines-20261222.json",
+      "resolutionReason": "Porta só a distinção entre ciclo da operação e posse de instâncias, para prévias 3D descartáveis no Roblox. Não porta grupos, bundles, handles, APIs ou uma promessa de descarregar cache."
+    },
+    {
+      "kind": "agent",
+      "slug": "donchitos-unity-dots-specialist",
+      "title": "Revisor de arquitetura Unity DOTS/ECS",
+      "sourceUrl": "https://github.com/Donchitos/Claude-Code-Game-Studios/blob/abc0de79d6ceb0b5d7aa693945849b3937afbe6a/.claude/agents/unity-dots-specialist.md",
+      "state": "archived",
+      "replacement": null,
+      "resolutionManifest": "skills/external/auditoria-escopo-agentes-engines-20261222.json",
+      "resolutionReason": "Chunks, arquétipos, jobs e buffers do DOTS não são APIs Roblox; a família Matter já oferece orientação concreta de ECS Roblox."
+    },
+    {
+      "kind": "agent",
+      "slug": "donchitos-ue-umg-specialist",
+      "title": "Revisor de foco e layout UMG/CommonUI",
+      "sourceUrl": "https://github.com/Donchitos/Claude-Code-Game-Studios/blob/abc0de79d6ceb0b5d7aa693945849b3937afbe6a/.claude/agents/ue-umg-specialist.md",
+      "state": "archived",
+      "replacement": null,
+      "resolutionManifest": "skills/external/auditoria-escopo-agentes-engines-20261222.json",
+      "resolutionReason": "Bindings e widgets dependem de UMG. Candidatos de retorno de foco e propagação direcional já têm guias Roblox; o revisor de console cobre a dimensão de evidência."
+    },
+    {
+      "kind": "agent",
+      "slug": "donchitos-ue-gas-specialist",
+      "title": "Revisor de habilidades e efeitos Unreal GAS",
+      "sourceUrl": "https://github.com/Donchitos/Claude-Code-Game-Studios/blob/abc0de79d6ceb0b5d7aa693945849b3937afbe6a/.claude/agents/ue-gas-specialist.md",
+      "state": "ported",
+      "replacement": "donchitos-revisor-modificadores-sobrepostos",
+      "resolutionManifest": "skills/external/auditoria-escopo-agentes-engines-20261222.json",
+      "resolutionReason": "Porta apenas sobreposição, expiração e recomposição de modificadores com exemplos sintéticos; não porta Unreal GAS, tags, rede ou sistemas de habilidades."
+    },
+    {
+      "kind": "agent",
+      "slug": "donchitos-godot-gdextension-specialist",
+      "title": "Revisor de integração Godot GDExtension",
+      "sourceUrl": "https://github.com/Donchitos/Claude-Code-Game-Studios/blob/abc0de79d6ceb0b5d7aa693945849b3937afbe6a/.claude/agents/godot-gdextension-specialist.md",
+      "state": "archived",
+      "replacement": null,
+      "resolutionManifest": "skills/external/auditoria-escopo-agentes-engines-20261222.json",
+      "resolutionReason": "A ABI GDExtension, bindings e empacotamento de binários por plataforma não têm contraparte útil nesse recorte; a orientação genérica sobre medir antes de migrar já existe."
+    },
+    {
+      "kind": "agent",
+      "slug": "blazium-luau-portabilidade-review",
+      "title": "Revisor de portabilidade Luau para Blazium",
+      "sourceUrl": "https://github.com/blazium-games/blazium-subagents/blob/b99f6ed1d21628de5a88264cff55152f2e75dc1e/agents/blazium-luau-specialist.md",
+      "state": "archived",
+      "replacement": null,
+      "resolutionManifest": "skills/external/auditoria-escopo-agentes-engines-20261222.json",
+      "resolutionReason": "A tarefa é sair de Roblox para Blazium e validar um novo host específico. Fronteiras de módulos Roblox não exigem portar informações de um host de fora do recorte."
+    },
+    {
+      "kind": "agent",
+      "slug": "blazium-export-evidencia-review",
+      "title": "Revisor de artefatos de exportação Blazium",
+      "sourceUrl": "https://github.com/blazium-games/blazium-subagents/blob/b99f6ed1d21628de5a88264cff55152f2e75dc1e/agents/blazium-export-specialist.md",
+      "state": "archived",
+      "replacement": null,
+      "resolutionManifest": "skills/external/auditoria-escopo-agentes-engines-20261222.json",
+      "resolutionReason": "Templates de exportação Blazium, Web/threads e builds nativos não equivalem a abrir, importar ou usar recursos no Roblox. O catálogo já cobre a transferência de cenários e a conferência de FBX."
+    },
+    {
+      "kind": "agent",
+      "slug": "blazium-autowork-evidencia-review",
+      "title": "Revisor de evidências Autowork no Blazium",
+      "sourceUrl": "https://github.com/blazium-games/blazium-subagents/blob/b99f6ed1d21628de5a88264cff55152f2e75dc1e/agents/blazium-autowork-specialist.md",
+      "state": "archived",
+      "replacement": null,
+      "resolutionManifest": "skills/external/auditoria-escopo-agentes-engines-20261222.json",
+      "resolutionReason": "Autowork, descoberta e runners de linguagens mistas dependem de Blazium. Suítes vazias, cobertura e asserções observáveis já têm revisores adequados."
+    },
+    {
+      "kind": "skill",
+      "slug": "pbzona-godot-procedural-generation",
+      "title": "Geração procedural determinística no Godot",
+      "sourceUrl": "https://github.com/pbzona/godot-skills/blob/0ad8f3c58d54580a57a1a6de3cd345a1d9376e3d/skills/godot-procedural-generation/SKILL.md",
+      "state": "ported",
+      "resolutionManifest": "skills/external/curadoria-portes-godot-roblox-20261222.json",
+      "resolutionReason": "Princípio preservado com procedimento, verificações e APIs nativas do Roblox. Original deslistado e arquivos legados mantidos.",
+      "replacement": "roblox-layout-semente-adjacencia-reproduzivel"
+    },
+    {
+      "kind": "skill",
+      "slug": "pbzona-godot-navigation-ai",
+      "title": "Navegação e IA de movimento no Godot",
+      "sourceUrl": "https://github.com/pbzona/godot-skills/blob/0ad8f3c58d54580a57a1a6de3cd345a1d9376e3d/skills/godot-navigation-ai/SKILL.md",
+      "state": "archived",
+      "resolutionManifest": "skills/external/curadoria-portes-godot-roblox-20261222.json",
+      "resolutionReason": "Usa NavigationServer e agentes Godot. Os critérios isolados de stuck/replanejamento já estão melhor ancorados nas revisões Roblox existentes; não duplicar."
+    },
+    {
+      "kind": "skill",
+      "slug": "pbzona-godot-mobile",
+      "title": "Produção mobile no Godot",
+      "sourceUrl": "https://github.com/pbzona/godot-skills/blob/0ad8f3c58d54580a57a1a6de3cd345a1d9376e3d/skills/godot-mobile/SKILL.md",
+      "state": "archived",
+      "resolutionManifest": "skills/external/curadoria-portes-godot-roblox-20261222.json",
+      "resolutionReason": "A rotina depende de input, viewport e export móvel Godot. Safe areas, toque/teclado e medição de desempenho já têm fluxos Roblox específicos."
+    },
+    {
+      "kind": "skill",
+      "slug": "pbzona-godot-2d-gameplay",
+      "title": "Física e controle 2D no Godot",
+      "sourceUrl": "https://github.com/pbzona/godot-skills/blob/0ad8f3c58d54580a57a1a6de3cd345a1d9376e3d/skills/godot-2d-gameplay/SKILL.md",
+      "state": "archived",
+      "resolutionManifest": "skills/external/curadoria-portes-godot-roblox-20261222.json",
+      "resolutionReason": "CharacterBody2D, física 2D e TileMap são o núcleo. Um controlador 2,5D Roblox precisaria de arquitetura e teste próprios; não houve equivalência nesta rodada."
+    },
+    {
+      "kind": "skill",
+      "slug": "pbzona-godot-3d-gameplay",
+      "title": "Controladores e câmera 3D no Godot",
+      "sourceUrl": "https://github.com/pbzona/godot-skills/blob/0ad8f3c58d54580a57a1a6de3cd345a1d9376e3d/skills/godot-3d-gameplay/SKILL.md",
+      "state": "archived",
+      "resolutionManifest": "skills/external/curadoria-portes-godot-roblox-20261222.json",
+      "resolutionReason": "O roteiro depende de CharacterBody3D, Camera3D e pilha de cena Godot. Física e retorno de câmera já têm procedimentos nativos e específicos."
+    },
+    {
+      "kind": "skill",
+      "slug": "pbzona-godot-ui",
+      "title": "Interfaces e navegação por foco no Godot",
+      "sourceUrl": "https://github.com/pbzona/godot-skills/blob/0ad8f3c58d54580a57a1a6de3cd345a1d9376e3d/skills/godot-ui/SKILL.md",
+      "state": "archived",
+      "resolutionManifest": "skills/external/curadoria-portes-godot-roblox-20261222.json",
+      "resolutionReason": "A árvore de Control, containers e foco é específica do motor. Em Roblox, paginação e navegação de entrada já têm fichas nativas; repetir seria expansão artificial."
+    },
+    {
+      "kind": "skill",
+      "slug": "pbzona-game-balance",
+      "title": "Balanceamento quantitativo de jogos",
+      "sourceUrl": "https://github.com/pbzona/godot-skills/blob/0ad8f3c58d54580a57a1a6de3cd345a1d9376e3d/skills/game-balance/SKILL.md",
+      "state": "kept-engine-agnostic",
+      "resolutionManifest": "skills/external/curadoria-portes-godot-roblox-20261222.json",
+      "resolutionReason": "A ficha não depende de APIs ou runtime Godot; o nome do autor era a única âncora à engine. Curvas marginais, distribuições e desenho de experimentos são aplicáveis ao Roblox e complementam os guias econômicos. Mesmos bytes, slug e licença; só a categoria deixa de indicar Godot.",
+      "category": "Design de jogos · agnóstico"
+    },
+    {
+      "kind": "skill",
+      "slug": "godot45-terreno-encaixe-bordas",
+      "title": "Corrigir bordas de terreno no TileMapLayer",
+      "sourceUrl": "https://github.com/godotengine/godot-docs/blob/2dde781dae037bfcdc6e540cbc726c3521030255/tutorials/2d/using_tilemaps.rst",
+      "state": "ported",
+      "resolutionManifest": "skills/external/curadoria-portes-godot-roblox-20261222.json",
+      "resolutionReason": "Princípio preservado com procedimento, verificações e APIs nativas do Roblox. Original deslistado e arquivos legados mantidos.",
+      "replacement": "roblox-grade-pecas-modulares-encaixes"
+    },
+    {
+      "kind": "skill",
+      "slug": "godot45-parallax-cobertura-emenda",
+      "title": "Diagnosticar emendas e lacunas no Parallax2D",
+      "sourceUrl": "https://github.com/godotengine/godot-docs/blob/2dde781dae037bfcdc6e540cbc726c3521030255/tutorials/2d/2d_parallax.rst",
+      "state": "ported",
+      "resolutionManifest": "skills/external/curadoria-portes-godot-roblox-20261222.json",
+      "resolutionReason": "Princípio preservado com procedimento, verificações e APIs nativas do Roblox. Original deslistado e arquivos legados mantidos.",
+      "replacement": "roblox-paralaxe-tile-imagem-sem-lacuna"
+    },
+    {
+      "kind": "skill",
+      "slug": "godot45-dialogo-ducking-sidechain",
+      "title": "Abrir espaço para diálogos sem achatar a trilha",
+      "sourceUrl": "https://github.com/godotengine/godot-docs/blob/2dde781dae037bfcdc6e540cbc726c3521030255/tutorials/audio/audio_effects.rst",
+      "state": "ported",
+      "resolutionManifest": "skills/external/curadoria-portes-godot-roblox-20261222.json",
+      "resolutionReason": "Princípio preservado com procedimento, verificações e APIs nativas do Roblox. Original deslistado e arquivos legados mantidos.",
+      "replacement": "roblox-audiocompressor-dialogo-sidechain"
+    },
+    {
+      "kind": "skill",
+      "slug": "godot45-recurso-compartilhado-estado-local",
+      "title": "Separar dados de recursos do estado por instância",
+      "sourceUrl": "https://github.com/godotengine/godot-docs/blob/2dde781dae037bfcdc6e540cbc726c3521030255/tutorials/scripting/resources.rst",
+      "state": "ported",
+      "resolutionManifest": "skills/external/curadoria-portes-godot-roblox-20261222.json",
+      "resolutionReason": "Princípio preservado com procedimento, verificações e APIs nativas do Roblox. Original deslistado e arquivos legados mantidos.",
+      "replacement": "roblox-config-compartilhada-estado-estacoes"
+    }
+  ],
+  "remainingReviewCounts": {
+    "skill": 0,
+    "agent": 0
+  }
+}

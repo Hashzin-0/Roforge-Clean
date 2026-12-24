@@ -1,0 +1,24 @@
+{
+  "schemaVersion": "1.0",
+  "name": "roblox-blender-normalmap-y-uv-tangentes",
+  "displayName": "Diagnosticar normal map invertido do Blender no Roblox",
+  "version": "1.0.0",
+  "description": "Verifique +Y, espaço tangente e UV comparando uma placa Blender com referências de geometria e luz no Studio.",
+  "license": "MIT",
+  "entrypoint": "SKILL.md",
+  "compatibility": [
+    "Roblox Studio"
+  ],
+  "tags": [
+    "roblox",
+    "blender",
+    "normalmap",
+    "pbr",
+    "uv",
+    "qa"
+  ],
+  "references": [
+    "SOURCE.md",
+    "references/curated-references.json"
+  ]
+}

@@ -1,0 +1,8 @@
+# Origem e licença
+
+Adaptação editorial em português por Roforge de conceitos descritos em inglês pelos colaboradores da Roblox Creator Documentation. Novos: bancada, controles, valores ilustrativos e diagnóstico. Não é um recurso oficial da Roblox. Não são incluídos mídia, código da Roblox ou componentes executáveis.
+
+- [Referência oficial](https://create.roblox.com/docs/reference/engine/classes/GuiService) · [linhas utilizadas](https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/GuiService.yaml#L225-L243) · objeto Git: `b0ad0d43c3f60fc1b43b8729bfa7214c0ac9f884` · SHA-256 do arquivo: `18f796a94cedf61d46ca3d843df500000f2d883471087b45f5f32943bb5d9fe1` · SHA-256 das linhas: `c74e726ea1ca676b5cff92d1fac4a8aeb9559b779d99d36e99dc741c4d632065`.
+- [Referência oficial](https://create.roblox.com/docs/production/publishing/accessibility) · [linhas utilizadas](https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/production/publishing/accessibility.md#L94-L103) · objeto Git: `6a34ac3943c78f9a6e2a8d8addc134926fc5d0f4` · SHA-256 do arquivo: `d9959cdb508bb87efa467fd6a4ab14a8385d73ed83ad817eba5ee1278e2a4799` · SHA-256 das linhas: `e119af8a19fcff25cbe42859a04ef2833ce98cc19f1c111d88dfc5ff7079b044`.
+
+[Declaração da licença da prosa](https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/README.md#licenses) · [Texto CC BY 4.0](https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/LICENSE); cópia integral em LICENSE.txt. O procedimento e os exemplos também usam CC BY 4.0. Não houve execução no Roblox Studio.

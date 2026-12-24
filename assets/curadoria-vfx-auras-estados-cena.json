@@ -1,0 +1,1209 @@
+{
+  "schemaVersion": 1,
+  "verification": {
+    "baseline": "c68cf883a0ad854c1854107afbba69b608e778c1",
+    "curatedFamilies": 196,
+    "curatedFamiliesWithVisualReferences": 192,
+    "historicalEntries": 1279,
+    "curationManifestsChecked": 231,
+    "visualReferences": 725,
+    "method": "Nomes, fontes e hashes anteriores; comparação por diferença média de RGB em grades de 16 px sobre fundo cinza (três tempos de cada novo atlas). Família definida por comportamento, não por rotação, paleta, tamanho ou quadros. A comparação visual cobre apenas mídias e quadros recuperados.",
+    "studio": "Atlases RGBA inertes, geometria validada e quadros conferidos via pixel; importação/AssetId e execução no Studio não realizadas.",
+    "conceptualDifferences": {
+      "foco": "Marcas retangulares organizadas em coroa radial; diferente da órbita de mosaicos turquesa, que move blocos no centro.",
+      "progressao": "Dois fios contínuos, ondulantes, em vez de preenchimento difuso ou de marcas separadas.",
+      "cenografia": "Fumaça coesa e rotacional em vez de trilhas de condensação ou leque de bolhas.",
+      "omissions": "Outras cores dos números 003 e 004 e a dupla de auréolas espiculadas 001/002 não entraram. Os exemplos de composição de Substance, GIFs e arquivos de código/fonte também não entram."
+    }
+  },
+  "items": [
+    {
+      "slug": "vfx-aura-roblox-veu-circular",
+      "title": "Véu nebuloso em órbita",
+      "tag": "luz cenográfica",
+      "description": "Acrescente um halo difuso em órbita ao redor de um objeto exposto ou de um ponto cenográfico, sem partículas físicas, interações ou rastro.",
+      "provenance": {
+        "page": "https://opengameart.org/content/smoke-aura",
+        "author": "Beast",
+        "authorUrl": "https://opengameart.org/users/beast",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "pageSHA256": "619d969344a2656a4f82632439fcfca7da1072b67761e44ef18f22ac50587c74",
+        "download": "https://opengameart.org/sites/default/files/Smoke.zip",
+        "archiveOrOriginalSHA256": "dc43f8fae0c142d6e3422d25bde5d0e64c7b15b6a023e2795e383ead3ff9cec1",
+        "originalMembers": [
+          "0000.png",
+          "0002.png",
+          "0004.png",
+          "0006.png",
+          "0008.png",
+          "0010.png",
+          "0012.png",
+          "0014.png",
+          "0016.png",
+          "0018.png",
+          "0020.png",
+          "0022.png",
+          "0024.png",
+          "0026.png",
+          "0028.png",
+          "0030.png",
+          "0032.png",
+          "0034.png",
+          "0036.png",
+          "0038.png",
+          "0040.png",
+          "0042.png",
+          "0044.png",
+          "0046.png",
+          "0048.png",
+          "0050.png",
+          "0052.png",
+          "0054.png",
+          "0056.png",
+          "0058.png",
+          "0060.png",
+          "0062.png",
+          "0064.png",
+          "0066.png",
+          "0068.png",
+          "0070.png",
+          "0072.png",
+          "0074.png",
+          "0076.png",
+          "0078.png",
+          "0080.png",
+          "0082.png",
+          "0084.png",
+          "0086.png",
+          "0088.png"
+        ],
+        "keptIndices": [
+          0,
+          2,
+          4,
+          6,
+          8,
+          10,
+          12,
+          14,
+          16,
+          18,
+          20,
+          22,
+          24,
+          26,
+          28,
+          30,
+          32,
+          34,
+          36,
+          38,
+          40,
+          42,
+          44,
+          46,
+          48,
+          50,
+          52,
+          54,
+          56,
+          58,
+          60,
+          62,
+          64,
+          66,
+          68,
+          70,
+          72,
+          74,
+          76,
+          78,
+          80,
+          82,
+          84,
+          86,
+          88
+        ],
+        "conversion": "Reamostragem Lanczos dos PNG RGBA prontos e organização em grade. Seleção temporal uniforme para caber em um atlas; nenhuma abertura de Blender, Substance ou código do autor."
+      },
+      "download": "/assets/files/vfx-auras-estados-cena/vfx-aura-roblox-veu-circular.png",
+      "preview": "/assets/files/vfx-auras-estados-cena/vfx-aura-roblox-veu-circular.webp",
+      "length": 769523,
+      "sha256": "84d33d2a8d6dd941ad64856a44825e47327a253bf7c0c94782ee1d7455cea29f",
+      "previewSHA256": "e6caffff840de037434ab1465dcb2491a671093f1a1d0206102153385586e130",
+      "clip": {
+        "cellWidth": 128,
+        "cellHeight": 128,
+        "atlasWidth": 1024,
+        "atlasHeight": 768,
+        "columns": 8,
+        "rows": 6,
+        "count": 45,
+        "frames": [
+          {
+            "index": 0,
+            "x": 0,
+            "y": 0,
+            "rgbaSHA256": "491e804fb3c2e7097c31617ff35463830bc9bc72d3da1755628787b115b6057f",
+            "alphaSHA256": "8fdbe3667a5ec8d6edcc2e337be9801eb54199d6c4e88ad53a41587a04571a07"
+          },
+          {
+            "index": 1,
+            "x": 128,
+            "y": 0,
+            "rgbaSHA256": "8eb7ecce95c29a9684a4586f9c305608dcda788f9b3f70efaa3f983775f335c6",
+            "alphaSHA256": "fddc7d12900db508f9d4a70410b142b46c10923cc39e77a1d5ed4628c1635d26"
+          },
+          {
+            "index": 2,
+            "x": 256,
+            "y": 0,
+            "rgbaSHA256": "ef324d134e46ebed36c43304a43a628f7daa107c99608cc0c00c07c18cf0701c",
+            "alphaSHA256": "32d3ec7ed6b22187bc9a1a8674639112326a99aa150efc200b1fafb3fb8667f2"
+          },
+          {
+            "index": 3,
+            "x": 384,
+            "y": 0,
+            "rgbaSHA256": "c7b8fa4156c08e8340f66d6ad8e8b0e2691fb291931de17c053ffb87c8d9ab3f",
+            "alphaSHA256": "2543998809b8bf55acfea5930d0e9722900876ec1da963632596f92aa3519eb2"
+          },
+          {
+            "index": 4,
+            "x": 512,
+            "y": 0,
+            "rgbaSHA256": "1c041e02b791a4a9e8630e23a2e327f56c56f93d8a7fa22fe16d3ecf7e0e8588",
+            "alphaSHA256": "8c99d071cd211bca9ab7f6ff4299e5e90f8b909e79db323e80faff1d4f8a15b5"
+          },
+          {
+            "index": 5,
+            "x": 640,
+            "y": 0,
+            "rgbaSHA256": "e885b78680b387f069fdaf8b3d44b9d576c6582398e23f11d5149db097f8f155",
+            "alphaSHA256": "815f9345599e591b4e701ff26412c27483848e0cb0c05a7c933ef291d146485c"
+          },
+          {
+            "index": 6,
+            "x": 768,
+            "y": 0,
+            "rgbaSHA256": "b882de50c1285ced802906d031956a996dd9035341bea9ddcd034e1e3f475533",
+            "alphaSHA256": "4a3ecd2cd46b5f1f7135e44b21bbca5f1e273101a155d5af605277bcc4d2342f"
+          },
+          {
+            "index": 7,
+            "x": 896,
+            "y": 0,
+            "rgbaSHA256": "6843c25184ca4901e12ad337fd2885b320353076391ba3aaa10efb85c96ef48d",
+            "alphaSHA256": "1b2e1ee17cb8afa2ccff0e48ad0dc801cb72c0e1155227dc07512d40cb32e72d"
+          },
+          {
+            "index": 8,
+            "x": 0,
+            "y": 128,
+            "rgbaSHA256": "c6b0168498e0a414be252b8b7dcd46da1d07760cb257a62486a73ee2c67d462e",
+            "alphaSHA256": "c60f7af338db34c1f30b351334989205e5afaee02ca739853f2b2eacc3105dbb"
+          },
+          {
+            "index": 9,
+            "x": 128,
+            "y": 128,
+            "rgbaSHA256": "2f10c39b04fc545e8c1bacda7b8f9e4b70f4aba938a3323e9cd000b04c6b8821",
+            "alphaSHA256": "ca57197bf89d21a83d9789ca071b898afb0dca0a5afd19feb581b67f176c0264"
+          },
+          {
+            "index": 10,
+            "x": 256,
+            "y": 128,
+            "rgbaSHA256": "f46207ac461214b445cc625c40e3dcaa3a0b57a441825a2bd501d4f59d2359a9",
+            "alphaSHA256": "71e8acc754e0586f58bcc82a0daaba157ca6f377674353841003330a868e156c"
+          },
+          {
+            "index": 11,
+            "x": 384,
+            "y": 128,
+            "rgbaSHA256": "763ec1821bcf0922d5cc63ca473d6414c5c8ab5fdb5cf9ee74162fb7a483d530",
+            "alphaSHA256": "ec3e241a9b356b48808949a5e20ed4902ea4034722991b84f7e21bab6a730c6c"
+          },
+          {
+            "index": 12,
+            "x": 512,
+            "y": 128,
+            "rgbaSHA256": "3110df30a64e189755be153c0ead28252130899a5c0178442352ff0e4f16f0ac",
+            "alphaSHA256": "7a6a51c998bfb58ca69473e421a64a143396844132d7513a5370b83088fae515"
+          },
+          {
+            "index": 13,
+            "x": 640,
+            "y": 128,
+            "rgbaSHA256": "7a883f64b335c904d39758fa41305c4648aef3352bb03336d9a3c624d2942879",
+            "alphaSHA256": "bd0f499cf36cda8696edc965182d8a2c5786276654ebfc2da929c092a057906b"
+          },
+          {
+            "index": 14,
+            "x": 768,
+            "y": 128,
+            "rgbaSHA256": "b494a553e7193c498c69ddec5c10592a04310cb7aeb8edaeac22158d0d1f9ca8",
+            "alphaSHA256": "cbe2499c43c047c910fcd74bc421ff1dac069a63caa05a95151f2e693a265d08"
+          },
+          {
+            "index": 15,
+            "x": 896,
+            "y": 128,
+            "rgbaSHA256": "bae7978d3c66d0ab77f170313298a58a52699365e4ef4454e86f17ddac4dc2ab",
+            "alphaSHA256": "2703f2e29c4abf33bfb13306459c64165d6cae8cc261aa4aebbbd34b87a08f05"
+          },
+          {
+            "index": 16,
+            "x": 0,
+            "y": 256,
+            "rgbaSHA256": "a5ebc8f7d402553b32f79a76f8a24a156475fad60cedd91d080dc09141489a6e",
+            "alphaSHA256": "6e7ab32957ad0f1bdf14b9b2d21dfcd3693b644e1b324c7b784020778c57728a"
+          },
+          {
+            "index": 17,
+            "x": 128,
+            "y": 256,
+            "rgbaSHA256": "ead809000ca7c792cfc4b16d8a7f48bf897ebc001f09a4e133de5563f5ec8b82",
+            "alphaSHA256": "6f0f5b9084dbd78ebe4e014ea3341ba939e7d95bfbcb0775b43b4df67b7be2fa"
+          },
+          {
+            "index": 18,
+            "x": 256,
+            "y": 256,
+            "rgbaSHA256": "2c7329d950b6cc7aef1d63471ffa2f88586946ed87afa57025e2c09e200e93f6",
+            "alphaSHA256": "da11c6996588d2837ec1d5640dc047884f3e67b74bf6cd7d0b192330c6bb1d65"
+          },
+          {
+            "index": 19,
+            "x": 384,
+            "y": 256,
+            "rgbaSHA256": "fc414413fbe08c34c63334684ac68661eb2c060ac188c4b4306ca755a2de49ae",
+            "alphaSHA256": "a94dd2f3fd2ce67c44f8e7ce62aaba9a98fa5be5c603ff31fda25bcf5a01aa5d"
+          },
+          {
+            "index": 20,
+            "x": 512,
+            "y": 256,
+            "rgbaSHA256": "852e07fc0da5da709583b43a67b44f248de8e2c21933b0bbc3eb12442f677a60",
+            "alphaSHA256": "97e226f81388ad9d03519dc725e2022d8c2a15cab98ac3c7b1628901cc88b64b"
+          },
+          {
+            "index": 21,
+            "x": 640,
+            "y": 256,
+            "rgbaSHA256": "3d7a2fd02c77e83917fcc66c48b8f58dbd0dc44c84e64bf3d5e4c5f1289ce75c",
+            "alphaSHA256": "4db9aba2342b798cb5d4a7d6847bab7e18f154210035cef1fa790f068493f6e9"
+          },
+          {
+            "index": 22,
+            "x": 768,
+            "y": 256,
+            "rgbaSHA256": "c46a88e56d791d71aa55db010cd3e479a28e005f83d2d73ed350d9426de9c6e1",
+            "alphaSHA256": "4055a1810cbb3df2433adbe6be6b2ead27b2b4ef14664a9fdea8817b6a7f1ef9"
+          },
+          {
+            "index": 23,
+            "x": 896,
+            "y": 256,
+            "rgbaSHA256": "0f0a5c91f0febfb304fb54bd233665af69edcfef340ce8bd6cf5e7a66ed1167f",
+            "alphaSHA256": "2e0b299837e4b869623f69c2e6e2807b0b2aa93ee57e09d384a46095b448a96f"
+          },
+          {
+            "index": 24,
+            "x": 0,
+            "y": 384,
+            "rgbaSHA256": "32b5669fa5faf2ff3980d3bcc1374bd71ea738442b6a999f29c06722bd333473",
+            "alphaSHA256": "7834efe10e1af9b9ad389bb28d6f24ecdab480748ba76c01ec6807a124054eac"
+          },
+          {
+            "index": 25,
+            "x": 128,
+            "y": 384,
+            "rgbaSHA256": "465c4e153462b9c61a36236c40010e6d57cb07e6b8afce8b23dc8ef3987b850a",
+            "alphaSHA256": "4d0bd1180c29605195e14b9ab40845129c82e389dcffc48687476d32d34da334"
+          },
+          {
+            "index": 26,
+            "x": 256,
+            "y": 384,
+            "rgbaSHA256": "5cc3a2f441418fdfc24e8b5cb9cb9ff8974ee6310fa98f013a8a83caf6457b49",
+            "alphaSHA256": "b886573cff0fc2c501cfdc5d70caa921931dacadfb4f6923b06ff0674778d1d0"
+          },
+          {
+            "index": 27,
+            "x": 384,
+            "y": 384,
+            "rgbaSHA256": "b75e85358bd1ba078b2d2fa4148b52f1236f63970ed11dc04e516d664fdf18f3",
+            "alphaSHA256": "5ca9676d0b7ca384966df0cd03eda2ca2a01efc782db28a666a1aed2b48a47ab"
+          },
+          {
+            "index": 28,
+            "x": 512,
+            "y": 384,
+            "rgbaSHA256": "acb6e05d46e08f40744be93ca482bb537200ffc2f95c15754b503d284980036e",
+            "alphaSHA256": "4d550b56dceda08a795754999ac6ac7095770ec2010bc247c61d644b5f2976c1"
+          },
+          {
+            "index": 29,
+            "x": 640,
+            "y": 384,
+            "rgbaSHA256": "c40994d36c4806fbe1cf2ed3be85dedd7d33f15e6ca0c486ae7198c6ff2dd27e",
+            "alphaSHA256": "bcc8028effb1984b3beffb318db455e53af30a8fabb64d8625f042c2d597d8f8"
+          },
+          {
+            "index": 30,
+            "x": 768,
+            "y": 384,
+            "rgbaSHA256": "d528704b08b17d62344aa378dc087ad46b927f4f04057116a8ee3e1378331dca",
+            "alphaSHA256": "a840fc3cefbab6bdef5dfd7d2ae828cd5378fc368f9de937fa29193d2237bb78"
+          },
+          {
+            "index": 31,
+            "x": 896,
+            "y": 384,
+            "rgbaSHA256": "ccbfdf2efff7f583d7ec90a2e62c8b666247898b356e2d2116a44741800cd9d0",
+            "alphaSHA256": "350a543b6e891fbbcfa4b0f621d02fed8c60c86e50f8321a7c1de2f9d7137860"
+          },
+          {
+            "index": 32,
+            "x": 0,
+            "y": 512,
+            "rgbaSHA256": "b6ee5e01b93fe57947933218dc8341f348c85c92b43493c6748b4931d8cf817d",
+            "alphaSHA256": "c5706e6f3ff9cce7472cd0f31a3f37ecd4097af7ed764799b750a4982e05221a"
+          },
+          {
+            "index": 33,
+            "x": 128,
+            "y": 512,
+            "rgbaSHA256": "d591d4b7b92d8e09bf150beec8a62a6db0de035f33bce03882aaa588473344c6",
+            "alphaSHA256": "b76b87767f760bb1e9599beeb8ce6b217df1c86ba714ee437719692531115c31"
+          },
+          {
+            "index": 34,
+            "x": 256,
+            "y": 512,
+            "rgbaSHA256": "9db6bb9ab97ef0f81128af798fc764721da4634e19654b72ad1773bd4a6b0ca7",
+            "alphaSHA256": "0482ff9f5dc222b93077c7e1d84878f9db43b4cce32c6b041724509e23dcee34"
+          },
+          {
+            "index": 35,
+            "x": 384,
+            "y": 512,
+            "rgbaSHA256": "9658495af2fcc525bb290aafcf8acaf43df8fc5d7ec36795f851d4b1954bfb0b",
+            "alphaSHA256": "c5b925f870ddd7403f68c1576a197b0e580639ab2029104d548553e896b654a5"
+          },
+          {
+            "index": 36,
+            "x": 512,
+            "y": 512,
+            "rgbaSHA256": "a9d4c2342dd4a35102f5b089e3be3be9e6872771d0547cf0d92f9e899acff3fd",
+            "alphaSHA256": "41c2d28ac3dcbc070284d88f68bbbd25b2ef183b1adb94988acb1133c923f876"
+          },
+          {
+            "index": 37,
+            "x": 640,
+            "y": 512,
+            "rgbaSHA256": "2ed1a36c62ccc0673e5c585c6c81ff61ad9a2511e846f4fa00d07cbd18c5bcbb",
+            "alphaSHA256": "0140c6b96ad8a703db45f414ee8180bd698f0283f56f22b5185fa1a9e478c9e7"
+          },
+          {
+            "index": 38,
+            "x": 768,
+            "y": 512,
+            "rgbaSHA256": "2003834ae73ab929a45843c124a2466e8a2920188be0510297b906a0840a6372",
+            "alphaSHA256": "51473515255f531c78b9654f3860026cb0b40c83ffe2ea35c6384ef279c1f19a"
+          },
+          {
+            "index": 39,
+            "x": 896,
+            "y": 512,
+            "rgbaSHA256": "d2791fcd1b889f64077f8a99d9270c9b9e85521158996f5040c133e73e646557",
+            "alphaSHA256": "6fc6199dfcfc0a3b9625e8ee5aeb449564e04f1c3f81577cddc8775fbffd6326"
+          },
+          {
+            "index": 40,
+            "x": 0,
+            "y": 640,
+            "rgbaSHA256": "0c20418c02c98ad6b0b855995177ab27d332d5f16f60b3d079b238b652d590cd",
+            "alphaSHA256": "3b46eafb92accb5b14f821e1d19a09124e5a23a9216673ea46f397171013a7a4"
+          },
+          {
+            "index": 41,
+            "x": 128,
+            "y": 640,
+            "rgbaSHA256": "26cad67b7e19c3fc8832f1db3146ba8f53de07b9ae5baf616270543db3e4c69d",
+            "alphaSHA256": "132a1815eafdd5d6d67867cf18a9d2a6c527b8bb9d051fc929ff42bfa759c072"
+          },
+          {
+            "index": 42,
+            "x": 256,
+            "y": 640,
+            "rgbaSHA256": "89f3ad96040fe8c7b849d71bd056064a708e90781b3d7236592a642353efb3e3",
+            "alphaSHA256": "0c2654d775518c5284122e3492b6007ae84973cdc5107c781064163ec319866f"
+          },
+          {
+            "index": 43,
+            "x": 384,
+            "y": 640,
+            "rgbaSHA256": "2f84ec9f3c402a075a4da024e71c5197d842bf28243485aacefa1a142b7d51ee",
+            "alphaSHA256": "79a5890f2c5231f9f20d1da694697375d2a9e37b5fb1ac21a4e16108e2b6e994"
+          },
+          {
+            "index": 44,
+            "x": 512,
+            "y": 640,
+            "rgbaSHA256": "b4856eb7ca5063e80266021042eb4a10d7b8d682a073cc5c3177c8317bcb0d70",
+            "alphaSHA256": "aa1ffac97dcfea041ae81fe6fed878e64e80d2abf4e5135b06e0d23c1e786413"
+          }
+        ],
+        "usableCellsOnly": true,
+        "order": "row-major",
+        "suggestedFps": 20,
+        "loop": true,
+        "roblox": {
+          "ImageRectSize": [
+            128,
+            128
+          ],
+          "BackgroundTransparency": 1,
+          "ResampleMode": "Default"
+        }
+      },
+      "nearestByFrame": [
+        {
+          "name": "oga-vfx-historico-microbolhas-fracas",
+          "meanAbsolutePixelDifference": 3.997
+        },
+        {
+          "name": "atmosfera-cc0-condensacao-filamentos",
+          "meanAbsolutePixelDifference": 4.012
+        },
+        {
+          "name": "rpicster-risco-horizontal",
+          "meanAbsolutePixelDifference": 4.023
+        },
+        {
+          "name": "niekack-vfx-petalas-rajada",
+          "meanAbsolutePixelDifference": 4.103
+        },
+        {
+          "name": "niekack-vfx-singularidade",
+          "meanAbsolutePixelDifference": 4.145
+        }
+      ],
+      "nearestBatchTemporal": [
+        {
+          "name": "vfx-aura-roblox-foco-marcas-radiais",
+          "meanAbsolutePixelDifference": 6.457
+        },
+        {
+          "name": "vfx-aura-roblox-progresso-faixas-concentricas",
+          "meanAbsolutePixelDifference": 11.814
+        }
+      ]
+    },
+    {
+      "slug": "vfx-aura-roblox-foco-marcas-radiais",
+      "title": "Aura de marcas radiais",
+      "tag": "sinal de estado",
+      "description": "Use as marcas segmentadas em movimento ao redor do objeto ou cartão focado. A quantidade de marcas não mede progresso.",
+      "provenance": {
+        "page": "https://opengameart.org/content/auras",
+        "author": "Kutejnikov",
+        "authorUrl": "https://opengameart.org/users/kutejnikov",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "pageSHA256": "406e7d8f4c5bccd368ff6de83cd87571536cbac4c8e64a466f7dcf8cf009e8a1",
+        "download": "https://opengameart.org/sites/default/files/auras-003-004.7z",
+        "archiveOrOriginalSHA256": "d2bbabbcc1352ef5b407ffa588fb42570c9858c18af37c247f366d76d0e6f733",
+        "originalMembers": [
+          "003/003_blue/003_Rectangles_FX_0000.png",
+          "003/003_blue/003_Rectangles_FX_0002.png",
+          "003/003_blue/003_Rectangles_FX_0004.png",
+          "003/003_blue/003_Rectangles_FX_0006.png",
+          "003/003_blue/003_Rectangles_FX_0008.png",
+          "003/003_blue/003_Rectangles_FX_0010.png",
+          "003/003_blue/003_Rectangles_FX_0012.png",
+          "003/003_blue/003_Rectangles_FX_0014.png",
+          "003/003_blue/003_Rectangles_FX_0016.png",
+          "003/003_blue/003_Rectangles_FX_0018.png",
+          "003/003_blue/003_Rectangles_FX_0020.png",
+          "003/003_blue/003_Rectangles_FX_0022.png",
+          "003/003_blue/003_Rectangles_FX_0024.png",
+          "003/003_blue/003_Rectangles_FX_0026.png",
+          "003/003_blue/003_Rectangles_FX_0028.png",
+          "003/003_blue/003_Rectangles_FX_0030.png",
+          "003/003_blue/003_Rectangles_FX_0032.png",
+          "003/003_blue/003_Rectangles_FX_0034.png",
+          "003/003_blue/003_Rectangles_FX_0036.png",
+          "003/003_blue/003_Rectangles_FX_0038.png",
+          "003/003_blue/003_Rectangles_FX_0040.png",
+          "003/003_blue/003_Rectangles_FX_0042.png",
+          "003/003_blue/003_Rectangles_FX_0044.png",
+          "003/003_blue/003_Rectangles_FX_0046.png",
+          "003/003_blue/003_Rectangles_FX_0048.png",
+          "003/003_blue/003_Rectangles_FX_0050.png",
+          "003/003_blue/003_Rectangles_FX_0052.png",
+          "003/003_blue/003_Rectangles_FX_0054.png",
+          "003/003_blue/003_Rectangles_FX_0056.png",
+          "003/003_blue/003_Rectangles_FX_0058.png"
+        ],
+        "keptIndices": [
+          0,
+          2,
+          4,
+          6,
+          8,
+          10,
+          12,
+          14,
+          16,
+          18,
+          20,
+          22,
+          24,
+          26,
+          28,
+          30,
+          32,
+          34,
+          36,
+          38,
+          40,
+          42,
+          44,
+          46,
+          48,
+          50,
+          52,
+          54,
+          56,
+          58
+        ],
+        "conversion": "Reamostragem Lanczos dos PNG RGBA prontos e organização em grade. Seleção temporal uniforme para caber em um atlas; nenhuma abertura de Blender, Substance ou código do autor."
+      },
+      "download": "/assets/files/vfx-auras-estados-cena/vfx-aura-roblox-foco-marcas-radiais.png",
+      "preview": "/assets/files/vfx-auras-estados-cena/vfx-aura-roblox-foco-marcas-radiais.webp",
+      "length": 343970,
+      "sha256": "14847978970ae21c64ebfc8e34b1e113da2dbc641887c273f1ec31f6b3d5c0ce",
+      "previewSHA256": "379618877c01b5f0e82259c7800099c30e7984c2bc3da88ff2e48f1ea2819867",
+      "clip": {
+        "cellWidth": 128,
+        "cellHeight": 128,
+        "atlasWidth": 1024,
+        "atlasHeight": 512,
+        "columns": 8,
+        "rows": 4,
+        "count": 30,
+        "frames": [
+          {
+            "index": 0,
+            "x": 0,
+            "y": 0,
+            "rgbaSHA256": "27c5f7e2bf4658e58539d772740bbaac9f27bde65fed73902cdccc7d8db10588",
+            "alphaSHA256": "9c6a63abf56a711594c36e6bb2404bc2447b5c00159e5abb6d8e2cff176358f1"
+          },
+          {
+            "index": 1,
+            "x": 128,
+            "y": 0,
+            "rgbaSHA256": "1f68be72642bbb3099912aa95c1eefeb47920bcc36f30001aa7fe38e3f3f2bd3",
+            "alphaSHA256": "8c48479398607cc5ea8b6dffd3873be3e4b67baad0f39589633f532b0bb677c0"
+          },
+          {
+            "index": 2,
+            "x": 256,
+            "y": 0,
+            "rgbaSHA256": "55c9c9a816b11592d6bbda13aeb3860ceeb79842b60c2045ff16528477e2a242",
+            "alphaSHA256": "50cc2cc514d17ffc1cfd6f99b386d0e30e7889370d36a468ab36ab96f1a97260"
+          },
+          {
+            "index": 3,
+            "x": 384,
+            "y": 0,
+            "rgbaSHA256": "b02ed00ae9ee2cd1e3a865dc324c96f29cbb581d6b6f5618446a76f7cdd9b535",
+            "alphaSHA256": "fd6b1ea04c30fc5a0caba98b194ac9660f66c15034ab41d39d4346fc41b4055a"
+          },
+          {
+            "index": 4,
+            "x": 512,
+            "y": 0,
+            "rgbaSHA256": "e05d57f09c115154385b14202db305df6d5aadd926d6c8e25bfc8d44afa0b99e",
+            "alphaSHA256": "88aa63c16406f2fa5b98e287e5fc324910d5c33ae9d3779d674c15dad573468f"
+          },
+          {
+            "index": 5,
+            "x": 640,
+            "y": 0,
+            "rgbaSHA256": "1434c2fe897abd718218b10266ed1c98285c2d2e1aa8f037fbd4684cd950a6d9",
+            "alphaSHA256": "9f7bd91a18da7bc447d9cce3e0e5c395d7aa60ab627f2c77f277fc51130bb449"
+          },
+          {
+            "index": 6,
+            "x": 768,
+            "y": 0,
+            "rgbaSHA256": "a3bcc9d7032f834067f0b95e606f053c600d1426b91d0bf93a6ec2ae2f947921",
+            "alphaSHA256": "1d4ed5346e0df8e87e461ab600a7565bd19bf3b12199d12f72b7a6ad94e3c750"
+          },
+          {
+            "index": 7,
+            "x": 896,
+            "y": 0,
+            "rgbaSHA256": "8a36a52b7e096316b89487960c578fdfb6573f7d3ce1cfc4b8e41b8dab534301",
+            "alphaSHA256": "fef12e828a39d93d53038d35391c3b9f76ff826fc567a32a8a4a418baeb944b3"
+          },
+          {
+            "index": 8,
+            "x": 0,
+            "y": 128,
+            "rgbaSHA256": "3e45b03ea6b3834804389852ffe4606754664bd4df8f0a391a712f98603d2ca2",
+            "alphaSHA256": "c490b2426966af4e10c74173a510a0e318ed351e4ce5ecd640a4431824bf4635"
+          },
+          {
+            "index": 9,
+            "x": 128,
+            "y": 128,
+            "rgbaSHA256": "4eaa71dfed0818566840bafac8fa77371431da31048e4837b5ad5b8ca956e541",
+            "alphaSHA256": "bd7133d6c9b8b0e5e55bc9159e8247686b45971ec5acc262da1b02559b03c5df"
+          },
+          {
+            "index": 10,
+            "x": 256,
+            "y": 128,
+            "rgbaSHA256": "406e7d1652d27a6c2bdeb2d585ec817343e6e4e5aa988040b9297ef54135617b",
+            "alphaSHA256": "10b834732d0a5164d220ecb9bb41f184c8c79bbf46b806645a6e8a15a444c421"
+          },
+          {
+            "index": 11,
+            "x": 384,
+            "y": 128,
+            "rgbaSHA256": "b44d836112c90ed9bc15ecc334f639988ba2edbe1f4e0dcc8d528ab1cbd6fb71",
+            "alphaSHA256": "700862361df46e030e57d9e0901394dd15a642ccf6d59175b39b14c84953675a"
+          },
+          {
+            "index": 12,
+            "x": 512,
+            "y": 128,
+            "rgbaSHA256": "b62505f0b07a567b87e3d43c205ee741b9b58f52724bbe60a45b302812ab9df0",
+            "alphaSHA256": "c8192dc34ccc3e22eb5145aee3b70a74c2338a5b7288d49754333270397d3444"
+          },
+          {
+            "index": 13,
+            "x": 640,
+            "y": 128,
+            "rgbaSHA256": "9bcfae07133d7b2774be2a6ebfa5f8cf4258a1965e6594e082f7d30172250b3b",
+            "alphaSHA256": "d72ab96f1b0470c93b2a1adb5e5440ceb70befd7a56028f74930de88743a2a4b"
+          },
+          {
+            "index": 14,
+            "x": 768,
+            "y": 128,
+            "rgbaSHA256": "65e561752e5f6e1c26fefff2e3c3094f6674ec9bc8523ae0ae8f239321c2ebc3",
+            "alphaSHA256": "3282791e448c2ced7b7b50da7f3ce1791f19a327dbb57573f2a6466946510fd2"
+          },
+          {
+            "index": 15,
+            "x": 896,
+            "y": 128,
+            "rgbaSHA256": "6182fbfdc7bce5e4aed4912adaecb2b503f11a37f9fd1d77268ec8d29cefeca8",
+            "alphaSHA256": "cff231d512c2da1b4eb9699179339046032f604bd0010f3d1732b764d7761f82"
+          },
+          {
+            "index": 16,
+            "x": 0,
+            "y": 256,
+            "rgbaSHA256": "74f38fb694aada2a414538c2d04f42f16f286e69dd6348c663cd9d889fac07f5",
+            "alphaSHA256": "90e0a4c849282f55ba7e83705dca6fc7919f5362fb8eba83e2dd264fa54c526f"
+          },
+          {
+            "index": 17,
+            "x": 128,
+            "y": 256,
+            "rgbaSHA256": "dd489333c1ca412f110a189b02397691911452afb0b875955f6b9a8452e47dd5",
+            "alphaSHA256": "bd2b46a6654b0ce701bfc4d3bb06e1a7f5d2716bba35a18d705608d178dda23a"
+          },
+          {
+            "index": 18,
+            "x": 256,
+            "y": 256,
+            "rgbaSHA256": "f8f8d4fc0896eb1ae1265904de17c4c395eacc8ed8606175d419d7b8339dd817",
+            "alphaSHA256": "9b6ccbe23d66f86b903071c1a350a6e30d49bd3df36f8138a6f298a000c8e7f8"
+          },
+          {
+            "index": 19,
+            "x": 384,
+            "y": 256,
+            "rgbaSHA256": "f117d0472877c30009f4610a2b1e4fc85d4944ed5517b40ed0b531c59548b980",
+            "alphaSHA256": "7446c4dd60642daf6832f92db0ec66a4f187b7d3b4b9d6c533bcf0ae18246226"
+          },
+          {
+            "index": 20,
+            "x": 512,
+            "y": 256,
+            "rgbaSHA256": "60021bdf297bbbd608ae942da7f7397cd758a50f7e36a3ac5244f61d91e0993b",
+            "alphaSHA256": "8c0d71b7e80d9c1738e052218cdec0f5f5dfcdb6d68523fbb79095be4a48d7e6"
+          },
+          {
+            "index": 21,
+            "x": 640,
+            "y": 256,
+            "rgbaSHA256": "8c10e8c20a3075d025529abb0739faba902b98081dd97761932d970900e340e5",
+            "alphaSHA256": "e492e9a3f55eb82d33d9a42635739f984ca7bc8d74754fa519a8b7d7a15b35a5"
+          },
+          {
+            "index": 22,
+            "x": 768,
+            "y": 256,
+            "rgbaSHA256": "0d96253bfdc42ff93407d549313b8bb4bb5775f1582eaf2f74fe0c977f4deb81",
+            "alphaSHA256": "95648eaa5f21dcb784387dd8c38074b434340f8295a9b756cf1416a23c7bd51a"
+          },
+          {
+            "index": 23,
+            "x": 896,
+            "y": 256,
+            "rgbaSHA256": "27618c445ac0f8afbb637c224bed0d53ee71408914c8ea54c6e99b0d8ac69d30",
+            "alphaSHA256": "5614b23718d876af51c61219f4a6d4b34a744a32ed7dd5b0f60351b72627dbf4"
+          },
+          {
+            "index": 24,
+            "x": 0,
+            "y": 384,
+            "rgbaSHA256": "009d0af6f17e2a7eafd9edf3498dc6a8762beebcdde0c14332316ec5a8213923",
+            "alphaSHA256": "103560eb2343c1e099ff4e23166a89414e510f348a7d266ecff2bf4bbe0f5d09"
+          },
+          {
+            "index": 25,
+            "x": 128,
+            "y": 384,
+            "rgbaSHA256": "c25ff3f0bcb373d9ad319b0f557ca558e64d7680c3f7f1d9a8c27ad57195747e",
+            "alphaSHA256": "85344fdc12e3b8fefe495feea4476dcb533c14048349d57efe63c5a10efcc25c"
+          },
+          {
+            "index": 26,
+            "x": 256,
+            "y": 384,
+            "rgbaSHA256": "4e6897136c773761976c28666e49a898cb4b16de8bdbf2717acfaabff09778c3",
+            "alphaSHA256": "79664cb8d9fc9e2064ba195c70096547d14be7c524f22096ab5d5cb206b5da26"
+          },
+          {
+            "index": 27,
+            "x": 384,
+            "y": 384,
+            "rgbaSHA256": "29b4287acf484724057f8e3dae6466849f19f55849209f68324ee8fdc22bed78",
+            "alphaSHA256": "51b4fa802399ecdd5f41f3e5c29914dbb24287d88f08d1d4b967da55b1982f88"
+          },
+          {
+            "index": 28,
+            "x": 512,
+            "y": 384,
+            "rgbaSHA256": "07963845b6387847606de0327a197d75a996666f5631a201023e7a32146916bf",
+            "alphaSHA256": "40b22897a8f5ec2070aff97f6c2cca79a7e2203aa355aa1b4ab77bf6d0549b7e"
+          },
+          {
+            "index": 29,
+            "x": 640,
+            "y": 384,
+            "rgbaSHA256": "a501f81acad172f28fcbf83c1ca7ebe842d9f965a7ee69a84b183dd91a8c8b1d",
+            "alphaSHA256": "a28ad4a2067912e528037b817569f6a175d4d771a548e08adeab839659bde7af"
+          }
+        ],
+        "usableCellsOnly": true,
+        "order": "row-major",
+        "suggestedFps": 20,
+        "loop": true,
+        "roblox": {
+          "ImageRectSize": [
+            128,
+            128
+          ],
+          "BackgroundTransparency": 1,
+          "ResampleMode": "Default"
+        }
+      },
+      "nearestByFrame": [
+        {
+          "name": "historico-oga:opengameart-2d-art-22/smoke-platform/smoke_4.png",
+          "meanAbsolutePixelDifference": 2.939
+        },
+        {
+          "name": "spellspark-raio-vertical-animado",
+          "meanAbsolutePixelDifference": 2.939
+        },
+        {
+          "name": "spellspark-arco-direcional",
+          "meanAbsolutePixelDifference": 2.939
+        },
+        {
+          "name": "spellspark-cura-cruzes-ascendentes",
+          "meanAbsolutePixelDifference": 2.939
+        },
+        {
+          "name": "spellspark-arco-direcional",
+          "meanAbsolutePixelDifference": 2.939
+        }
+      ],
+      "nearestBatchTemporal": [
+        {
+          "name": "vfx-aura-roblox-veu-circular",
+          "meanAbsolutePixelDifference": 6.457
+        },
+        {
+          "name": "vfx-aura-roblox-progresso-faixas-concentricas",
+          "meanAbsolutePixelDifference": 9.847
+        }
+      ]
+    },
+    {
+      "slug": "vfx-aura-roblox-progresso-faixas-concentricas",
+      "title": "Aura de faixas concêntricas ondulantes",
+      "tag": "sinal de estado",
+      "description": "Destaque um marco já alcançado com dois contornos contínuos em pulsação. Indique o estágio também por texto ou ícone estático.",
+      "provenance": {
+        "page": "https://opengameart.org/content/auras",
+        "author": "Kutejnikov",
+        "authorUrl": "https://opengameart.org/users/kutejnikov",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "pageSHA256": "406e7d8f4c5bccd368ff6de83cd87571536cbac4c8e64a466f7dcf8cf009e8a1",
+        "download": "https://opengameart.org/sites/default/files/auras-003-004.7z",
+        "archiveOrOriginalSHA256": "d2bbabbcc1352ef5b407ffa588fb42570c9858c18af37c247f366d76d0e6f733",
+        "originalMembers": [
+          "004/004_purple/004_Base_Color_0000.png",
+          "004/004_purple/004_Base_Color_0002.png",
+          "004/004_purple/004_Base_Color_0004.png",
+          "004/004_purple/004_Base_Color_0006.png",
+          "004/004_purple/004_Base_Color_0008.png",
+          "004/004_purple/004_Base_Color_0010.png",
+          "004/004_purple/004_Base_Color_0012.png",
+          "004/004_purple/004_Base_Color_0014.png",
+          "004/004_purple/004_Base_Color_0016.png",
+          "004/004_purple/004_Base_Color_0018.png",
+          "004/004_purple/004_Base_Color_0020.png",
+          "004/004_purple/004_Base_Color_0022.png",
+          "004/004_purple/004_Base_Color_0024.png",
+          "004/004_purple/004_Base_Color_0026.png",
+          "004/004_purple/004_Base_Color_0028.png",
+          "004/004_purple/004_Base_Color_0030.png",
+          "004/004_purple/004_Base_Color_0032.png",
+          "004/004_purple/004_Base_Color_0034.png",
+          "004/004_purple/004_Base_Color_0036.png",
+          "004/004_purple/004_Base_Color_0038.png",
+          "004/004_purple/004_Base_Color_0040.png",
+          "004/004_purple/004_Base_Color_0042.png",
+          "004/004_purple/004_Base_Color_0044.png",
+          "004/004_purple/004_Base_Color_0046.png",
+          "004/004_purple/004_Base_Color_0048.png",
+          "004/004_purple/004_Base_Color_0050.png",
+          "004/004_purple/004_Base_Color_0052.png",
+          "004/004_purple/004_Base_Color_0054.png",
+          "004/004_purple/004_Base_Color_0056.png",
+          "004/004_purple/004_Base_Color_0058.png"
+        ],
+        "keptIndices": [
+          0,
+          2,
+          4,
+          6,
+          8,
+          10,
+          12,
+          14,
+          16,
+          18,
+          20,
+          22,
+          24,
+          26,
+          28,
+          30,
+          32,
+          34,
+          36,
+          38,
+          40,
+          42,
+          44,
+          46,
+          48,
+          50,
+          52,
+          54,
+          56,
+          58
+        ],
+        "conversion": "Reamostragem Lanczos dos PNG RGBA prontos e organização em grade. Seleção temporal uniforme para caber em um atlas; nenhuma abertura de Blender, Substance ou código do autor."
+      },
+      "download": "/assets/files/vfx-auras-estados-cena/vfx-aura-roblox-progresso-faixas-concentricas.png",
+      "preview": "/assets/files/vfx-auras-estados-cena/vfx-aura-roblox-progresso-faixas-concentricas.webp",
+      "length": 449433,
+      "sha256": "3c0791866cc94253c97fc3feee242fdb484737eb4ece4f85c075d36f83d71ba4",
+      "previewSHA256": "906cf72bf31067c4e7914ff7b220474a26fe751573b4c1674553f36c664928d5",
+      "clip": {
+        "cellWidth": 128,
+        "cellHeight": 128,
+        "atlasWidth": 1024,
+        "atlasHeight": 512,
+        "columns": 8,
+        "rows": 4,
+        "count": 30,
+        "frames": [
+          {
+            "index": 0,
+            "x": 0,
+            "y": 0,
+            "rgbaSHA256": "6fcea22affa0e13e15902755bada37852d3a8fa609111a13bc2a99dbec3b7672",
+            "alphaSHA256": "8629b873881fa4c18162c9f8b0d3938f42d65e4a17497e55b2774269e7e31792"
+          },
+          {
+            "index": 1,
+            "x": 128,
+            "y": 0,
+            "rgbaSHA256": "6fa5c1cc62cd22c6056daace78e1f6e625fb4a209e19cf49747e8e1d76cecf56",
+            "alphaSHA256": "321d96fabc46bdc6e41e3809b90d8aee2b5ba1fa64912e13bade54bf98586bf7"
+          },
+          {
+            "index": 2,
+            "x": 256,
+            "y": 0,
+            "rgbaSHA256": "c953f227657cbbfefdce3ab158f0643e4c6ccf4afee61173e9e7f26026e834c6",
+            "alphaSHA256": "7b9e61f3b40fadbf2b385645931a44f0af959c68be01abbcd94764a9a567b889"
+          },
+          {
+            "index": 3,
+            "x": 384,
+            "y": 0,
+            "rgbaSHA256": "fd068ac885de0301b8dd47cf4a658e79ddba13bc20a1f1f28366ca5ecf080e1f",
+            "alphaSHA256": "b8f0b0aa3bfc04636fdd4fe0709385bf148922c2cd6cf1dfbfc90ac07629fc18"
+          },
+          {
+            "index": 4,
+            "x": 512,
+            "y": 0,
+            "rgbaSHA256": "e43264c8dd0e86a162bea6e42719c0608f273b4cf76ea50c02fbb5fe1c056ded",
+            "alphaSHA256": "047ec195a672e3b5773b34ce726508e8b7c94cb1aea8ce4db4fac2448abeb273"
+          },
+          {
+            "index": 5,
+            "x": 640,
+            "y": 0,
+            "rgbaSHA256": "93c17bf8cdc044fa0f3ba0ab0ac5e22a034b84f0e65f569296d1c326499e2243",
+            "alphaSHA256": "0902fad74a1be0cbf72e4c00cf4976348d505a941a499c86409a22450b25a6ce"
+          },
+          {
+            "index": 6,
+            "x": 768,
+            "y": 0,
+            "rgbaSHA256": "d745389949c41e4f71d52ca36d7a197e8f512b2d923447c3bd75902299817052",
+            "alphaSHA256": "a855a54bbbe4eccd367855f38f55c88046f17f82b9de35f06e0ba21d14c4f0f1"
+          },
+          {
+            "index": 7,
+            "x": 896,
+            "y": 0,
+            "rgbaSHA256": "c86098f33e29cfdcbc9e1f4530923141d6088042d04dfcd8d97de48d70c1dc16",
+            "alphaSHA256": "8d129f9ddb6e96556c686aa7d903a485600d4fbec8ecec8d5305e9afe849cef5"
+          },
+          {
+            "index": 8,
+            "x": 0,
+            "y": 128,
+            "rgbaSHA256": "706f5a751e051eb41da9f8ad9ac31b9bf2578a3d4b76cc4cac1eefd9fa8a0d5a",
+            "alphaSHA256": "6235294b0563780a911f6d7c9c9d78ab4e2d42f6e97719e2081042668b14e937"
+          },
+          {
+            "index": 9,
+            "x": 128,
+            "y": 128,
+            "rgbaSHA256": "7687c6ef60d5ad07f24c343cddd90e5625358a576359261d20b217c90d7bae36",
+            "alphaSHA256": "44f4ff84cc4e7672e6382ae10934c7d086eac0db4f985d37a02b4775d68b8668"
+          },
+          {
+            "index": 10,
+            "x": 256,
+            "y": 128,
+            "rgbaSHA256": "218a739468baa85cb0faed58a12c843eec41f247c88a411482518eeac5eecf25",
+            "alphaSHA256": "a648f11437b6d2714dbb79c17632223b47c9e02527133bce03fa67672146a93a"
+          },
+          {
+            "index": 11,
+            "x": 384,
+            "y": 128,
+            "rgbaSHA256": "4ac44c3068debd040e3e7b04e0eadd8d4bc17a5d46b3f628732f29f2d8791ea5",
+            "alphaSHA256": "7dd4ad2aae8242c07a20c871896f1c749d18ed028568ef00786444b9be79f6b9"
+          },
+          {
+            "index": 12,
+            "x": 512,
+            "y": 128,
+            "rgbaSHA256": "59ddbcc4979a4ec3f83276cdaa696f94d7cb9628abbb82df298bbcfc433c5dd5",
+            "alphaSHA256": "1bc6bd18cf76049294983b2b58d1f4d4391f4fdfbf5cbc266a5fb3b96682ecc4"
+          },
+          {
+            "index": 13,
+            "x": 640,
+            "y": 128,
+            "rgbaSHA256": "393bcb3b015434218330fd7292f6300d9230835b1044c8a8453c647aadc98df2",
+            "alphaSHA256": "4820c2fa5952df968a52e62c821cd4e7b2d0d59930707a18ca99f2e91a771424"
+          },
+          {
+            "index": 14,
+            "x": 768,
+            "y": 128,
+            "rgbaSHA256": "fbcac306582c2780f2052099cb4f56615f5a325cd94aa472205b876feb9521cb",
+            "alphaSHA256": "7b2b2ba262ffbe9fe2c68ab42fb478c511e69a1ffcc270ba6168f541ffd3bfdc"
+          },
+          {
+            "index": 15,
+            "x": 896,
+            "y": 128,
+            "rgbaSHA256": "58f594cc12419f219b0db06fa041a5a4d7eb6b7c1b63063c6bde8d5e486c03d3",
+            "alphaSHA256": "ee239d0da44e1eabc32936a770989f5d2ceadcc5a7291d90ef79054ac0c2b7b7"
+          },
+          {
+            "index": 16,
+            "x": 0,
+            "y": 256,
+            "rgbaSHA256": "8c99bc0249cbcc384ad6484350cf0e85fe764ad0496ae359be660a7362f57cd3",
+            "alphaSHA256": "d6f9de70540d87b2922e3c9aa4700df20683f476b1ea488042a525a7f288336f"
+          },
+          {
+            "index": 17,
+            "x": 128,
+            "y": 256,
+            "rgbaSHA256": "424a0c4f7cb78057204f80ece3df3e3a73064cb717c2f29ab881d42abf13e717",
+            "alphaSHA256": "8cbf28964c3d6efff363f8bfc5d09902c6d701f57361a412349298a404294d89"
+          },
+          {
+            "index": 18,
+            "x": 256,
+            "y": 256,
+            "rgbaSHA256": "c2317678b8b187f64b2f4f2529d048b748475404cb22d954ebc0593e875e15da",
+            "alphaSHA256": "7203dc12b0176557551481fee922e89dc5cb551752f6410f18f4204f389a2076"
+          },
+          {
+            "index": 19,
+            "x": 384,
+            "y": 256,
+            "rgbaSHA256": "ffd9a992af60f37c979df69afc244f8aaff036df247dfd8c04c3d9f4a12d1fdf",
+            "alphaSHA256": "733cbce32eaf0553a1fe30229ef19c79a11bedda8df9769a8cfbc1f86f643787"
+          },
+          {
+            "index": 20,
+            "x": 512,
+            "y": 256,
+            "rgbaSHA256": "ab956d13ab60f9f34ee6bb617ee3370928258daa11200cab911b1b27ebf4af94",
+            "alphaSHA256": "8b48b9c773a1bd5e97dd5c8dedb09fec678b0ce2475d87f43aa7c9404507a391"
+          },
+          {
+            "index": 21,
+            "x": 640,
+            "y": 256,
+            "rgbaSHA256": "d8da36eabfa1475725908e7ce098ada2c9124a7de6446c3cf86ab6f267596c19",
+            "alphaSHA256": "2b513ca42054ef629a52aeff4dba4e9ab26e693ca80a2bd9a0088d82a460523c"
+          },
+          {
+            "index": 22,
+            "x": 768,
+            "y": 256,
+            "rgbaSHA256": "75ddd017beff4840aae7a6a1284ea54fbdaa649780b2cfe60de4cf71e9d8d9c4",
+            "alphaSHA256": "3b7ab339fdbaa9f3361da846a9a1ffeeddae7c302d831ff0012716be38e31a03"
+          },
+          {
+            "index": 23,
+            "x": 896,
+            "y": 256,
+            "rgbaSHA256": "cdc2ac48886f9c6eee0c820a77b9016fd6dfd8c63f980c4348a92a0df7882ba3",
+            "alphaSHA256": "ed70512451eb62988e895295a49b261d0fd7fbfda93b6760d5a082a458d14722"
+          },
+          {
+            "index": 24,
+            "x": 0,
+            "y": 384,
+            "rgbaSHA256": "42d2ff9ba0a48ab45a89742432ea270397d49dd3e1ae52c934345fdc7c036bcd",
+            "alphaSHA256": "a0dd47b231a03798f90bf7a367f2df43a5db864a1ee3a1b1fe4a4b8e8fc12188"
+          },
+          {
+            "index": 25,
+            "x": 128,
+            "y": 384,
+            "rgbaSHA256": "41c011a4588192eef92b13ef387d5cce64807cab6d652221763ee6490344ddd4",
+            "alphaSHA256": "b52a5726d79d9ae6f0e785d2f81579b6cb4c15724dc0682b959bdb035a31e977"
+          },
+          {
+            "index": 26,
+            "x": 256,
+            "y": 384,
+            "rgbaSHA256": "bf25cd3cb62fffd8a9a623f1ddf8ab775b3f7de67c5ed16258ec2d795d40c839",
+            "alphaSHA256": "ab9bcfa9ec870341804c1f2d7a84fd9d10fd24736d725acafe394d48138b2a11"
+          },
+          {
+            "index": 27,
+            "x": 384,
+            "y": 384,
+            "rgbaSHA256": "ca3277269c345ae7e0f068910e0dc5fb90031f5d4d41e76e0119da6d6ccfe5db",
+            "alphaSHA256": "49ac058ba8b22ab28ff9433d57c84eef4675dcf986e23b6b694eb44c99398d0f"
+          },
+          {
+            "index": 28,
+            "x": 512,
+            "y": 384,
+            "rgbaSHA256": "2fee833faa21cf8d350b61f33eccfaf347afbcc631e4808f92575fc263c5f22d",
+            "alphaSHA256": "2b26bff7addc10f46b3f99bf72a627de65d42081d454d1d5ff7db64401486029"
+          },
+          {
+            "index": 29,
+            "x": 640,
+            "y": 384,
+            "rgbaSHA256": "b0c76d83611e04e51da6d652af4cd66ab04ceb2990b047b4a105a8f8f8b8a979",
+            "alphaSHA256": "f3b24e3ff5b4077280840557e97d1a07a0777e74b17f9cb256381be906118bb5"
+          }
+        ],
+        "usableCellsOnly": true,
+        "order": "row-major",
+        "suggestedFps": 20,
+        "loop": true,
+        "roblox": {
+          "ImageRectSize": [
+            128,
+            128
+          ],
+          "BackgroundTransparency": 1,
+          "ResampleMode": "Default"
+        }
+      },
+      "nearestByFrame": [
+        {
+          "name": "historico-oga:opengameart-2d-art-22/smoke-platform/smoke_4.png",
+          "meanAbsolutePixelDifference": 7.651
+        },
+        {
+          "name": "spellspark-arco-direcional",
+          "meanAbsolutePixelDifference": 7.651
+        },
+        {
+          "name": "spellspark-arco-direcional",
+          "meanAbsolutePixelDifference": 7.651
+        },
+        {
+          "name": "spellspark-raio-vertical-animado",
+          "meanAbsolutePixelDifference": 7.651
+        },
+        {
+          "name": "historico-oga:opengameart-2d-art-22/spell-effects-by-starsteelgaming/Spell Effects/Fireball1.png",
+          "meanAbsolutePixelDifference": 7.651
+        }
+      ],
+      "nearestBatchTemporal": [
+        {
+          "name": "vfx-aura-roblox-foco-marcas-radiais",
+          "meanAbsolutePixelDifference": 9.847
+        },
+        {
+          "name": "vfx-aura-roblox-veu-circular",
+          "meanAbsolutePixelDifference": 11.814
+        }
+      ]
+    }
+  ]
+}

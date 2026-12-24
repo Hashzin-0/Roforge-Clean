@@ -1,0 +1,340 @@
+{
+  "schemaVersion": 1,
+  "sources": [
+    {
+      "author": "wolfwoot",
+      "sourceUrl": "https://opengameart.org/content/voice-clip-pack-male-adventurer-rpg",
+      "archiveUrl": "https://opengameart.org/sites/default/files/RPG%20Male%20Adventurer.zip",
+      "archiveBytes": 3717331,
+      "archiveSha256": "eb874f027758ccf9eca0449d09dc3220dc44eb4095e8b0da93351d276e176f7f",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "author": "yd",
+      "sourceUrl": "https://opengameart.org/content/platformer-sounds-terminal-interaction-door-shots-bang-and-footsteps",
+      "archiveUrl": "https://opengameart.org/sites/default/files/yd-Sounds.zip",
+      "archiveBytes": 172479,
+      "archiveSha256": "d88921e4a4c3d02acc09d605aaa02ab89fa1d9f6e28ed56d79d37e04e15241b5",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "author": "themightyglider",
+      "sourceUrl": "https://opengameart.org/content/moving-boulder",
+      "archiveUrl": "https://opengameart.org/sites/default/files/move_boulder_0.ogg",
+      "archiveBytes": 8855,
+      "archiveSha256": "d5666a189178a9e39ae65591aa0e8868512ced34a09f70c9e19ed725eca370ff",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+  ],
+  "packs": [
+    {
+      "path": "public/assets/files/oga-voz-mecanica-cc0/voz.zip",
+      "bytes": 623251,
+      "sha256": "b74772be4f33e53dfef688987067f87ca0758784f571da7ef504840590762fd4",
+      "itemCount": 6
+    },
+    {
+      "path": "public/assets/files/oga-voz-mecanica-cc0/mecanica.zip",
+      "bytes": 114745,
+      "sha256": "c80603b2a7a66daa6da33f6afa7eb93c520bb1384e40d4d7f6f99b2eb5374df2",
+      "itemCount": 6
+    },
+    {
+      "path": "public/assets/files/oga-voz-mecanica-cc0/pedra.zip",
+      "bytes": 8453,
+      "sha256": "3bdba107abf110c7eecd02e50bede349afcaec281baea8192fc6164237899339",
+      "itemCount": 1
+    }
+  ],
+  "items": [
+    {
+      "slug": "oga-sfx-resposta-afirmativa",
+      "title": "Resposta afirmativa do aventureiro",
+      "sourceIndex": 0,
+      "sourcePath": "RPG Male Adventurer/yes0.wav",
+      "category": "sfx",
+      "format": "WAV",
+      "role": "diálogo",
+      "originalBytes": 123932,
+      "originalSha256": "cce4e7a43ab9bd5e34d58f568e21e724d8aee6d058d6e3d3372079e3fcc2c113",
+      "pcmSha256": "58d36fcc3cf0436a757db9edee64e634960443ecfefaa12fe4f5d8e7d79927cb",
+      "durationSeconds": 0.702313,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-voz-mecanica-cc0/voz.zip",
+        "offset": 273,
+        "compressed": 101082,
+        "method": 8,
+        "bytes": 123932,
+        "sha256": "cce4e7a43ab9bd5e34d58f568e21e724d8aee6d058d6e3d3372079e3fcc2c113"
+      }
+    },
+    {
+      "slug": "oga-sfx-resposta-negativa",
+      "title": "Resposta negativa do aventureiro",
+      "sourceIndex": 0,
+      "sourcePath": "RPG Male Adventurer/no0.wav",
+      "category": "sfx",
+      "format": "WAV",
+      "role": "diálogo",
+      "originalBytes": 101272,
+      "originalSha256": "00df0d132ae95f99b7589f8d8176d0f2d85e0e4330bf4b6b6780c69e8206e8da",
+      "pcmSha256": "4047ab6473c0c0b1ac8e0e17c8511ad96a0d1a444fe69a1ea520d232a3e918c4",
+      "durationSeconds": 0.573878,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-voz-mecanica-cc0/voz.zip",
+        "offset": 101414,
+        "compressed": 88752,
+        "method": 8,
+        "bytes": 101272,
+        "sha256": "00df0d132ae95f99b7589f8d8176d0f2d85e0e4330bf4b6b6780c69e8206e8da"
+      }
+    },
+    {
+      "slug": "oga-sfx-impulso-salto",
+      "title": "Esforço vocal de salto",
+      "sourceIndex": 0,
+      "sourcePath": "RPG Male Adventurer/jump0.wav",
+      "category": "sfx",
+      "format": "WAV",
+      "role": "locomoção",
+      "originalBytes": 52712,
+      "originalSha256": "e94fb7ded133d30b6757dcc09305394a6833d3febecde2c5fcb306adb5607588",
+      "pcmSha256": "9da2cf1e05ae7d9cfc23d61afbfdcd39276bb7e1e2a756f198db98696ad17b9a",
+      "durationSeconds": 0.298594,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-voz-mecanica-cc0/voz.zip",
+        "offset": 190221,
+        "compressed": 41677,
+        "method": 8,
+        "bytes": 52712,
+        "sha256": "e94fb7ded133d30b6757dcc09305394a6833d3febecde2c5fcb306adb5607588"
+      }
+    },
+    {
+      "slug": "oga-sfx-saudacao",
+      "title": "Saudação de aventureiro",
+      "sourceIndex": 0,
+      "sourcePath": "RPG Male Adventurer/greet0.wav",
+      "category": "sfx",
+      "format": "WAV",
+      "role": "diálogo",
+      "originalBytes": 99760,
+      "originalSha256": "34b931ceef4055ba5ff776d6c819caa947c66dd914a826047e9eda0569c45518",
+      "pcmSha256": "891cf55e8e74ef161a51ebc66ee77f2e1cd27eeae13d6876cdd2a11286dc2ebe",
+      "durationSeconds": 0.565306,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-voz-mecanica-cc0/voz.zip",
+        "offset": 231948,
+        "compressed": 75466,
+        "method": 8,
+        "bytes": 99760,
+        "sha256": "34b931ceef4055ba5ff776d6c819caa947c66dd914a826047e9eda0569c45518"
+      }
+    },
+    {
+      "slug": "oga-sfx-fim-de-partida",
+      "title": "Voz de fim de partida",
+      "sourceIndex": 0,
+      "sourcePath": "RPG Male Adventurer/gameover0.wav",
+      "category": "sfx",
+      "format": "WAV",
+      "role": "resultado",
+      "originalBytes": 143404,
+      "originalSha256": "89f6d981e3d22706aebea6b3f0147c5bba3d1f73240c32e967985c48ca9fadfc",
+      "pcmSha256": "955ca74381257409e9656037502805fdc0733ab79970495c9b85e7a9dfda2949",
+      "durationSeconds": 0.812698,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-voz-mecanica-cc0/voz.zip",
+        "offset": 307470,
+        "compressed": 125522,
+        "method": 8,
+        "bytes": 143404,
+        "sha256": "89f6d981e3d22706aebea6b3f0147c5bba3d1f73240c32e967985c48ca9fadfc"
+      }
+    },
+    {
+      "slug": "oga-sfx-vitoria",
+      "title": "Voz de vitória",
+      "sourceIndex": 0,
+      "sourcePath": "RPG Male Adventurer/victory0.wav",
+      "category": "sfx",
+      "format": "WAV",
+      "role": "resultado",
+      "originalBytes": 231204,
+      "originalSha256": "3eec2046486166deb2cad4efbf59f2d3b71c5c0335354f659d7fd473d3fa81c2",
+      "pcmSha256": "edcaa57bede64533df87a14e3e71fdd62aa185c407ad1229e65b99a032201121",
+      "durationSeconds": 1.310431,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-voz-mecanica-cc0/voz.zip",
+        "offset": 433041,
+        "compressed": 189706,
+        "method": 8,
+        "bytes": 231204,
+        "sha256": "3eec2046486166deb2cad4efbf59f2d3b71c5c0335354f659d7fd473d3fa81c2"
+      }
+    },
+    {
+      "slug": "oga-sfx-mensagem-terminal",
+      "title": "Aviso de mensagem no terminal",
+      "sourceIndex": 1,
+      "sourcePath": "yd-Sounds/beep_message.ogg",
+      "category": "sfx",
+      "format": "OGG",
+      "role": "interface",
+      "originalBytes": 36814,
+      "originalSha256": "6602c331d1900113fd041aabee5337e3b1570cc52e760bc991d41aee8ae655b2",
+      "pcmSha256": "05aecf9dd1ee6cee332288f14f32d0d4f4701941a337f45758e4a8cc2f0f73c5",
+      "durationSeconds": 3.711202,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-voz-mecanica-cc0/mecanica.zip",
+        "offset": 298,
+        "compressed": 34059,
+        "method": 8,
+        "bytes": 36814,
+        "sha256": "6602c331d1900113fd041aabee5337e3b1570cc52e760bc991d41aee8ae655b2"
+      }
+    },
+    {
+      "slug": "oga-sfx-porta-mecanica",
+      "title": "Abertura de porta mecânica",
+      "sourceIndex": 1,
+      "sourcePath": "yd-Sounds/door_open.ogg",
+      "category": "sfx",
+      "format": "OGG",
+      "role": "cenário",
+      "originalBytes": 11910,
+      "originalSha256": "f56cc2401b73e05f1f2ca2639b63f6142927d6dc2309257c6316e9cd0a001a22",
+      "pcmSha256": "ac7fa57e17302ceb306d4f00217fa65fe75b64e29b4138260277208d2da7a8bd",
+      "durationSeconds": 1.640952,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-voz-mecanica-cc0/mecanica.zip",
+        "offset": 34413,
+        "compressed": 11042,
+        "method": 8,
+        "bytes": 11910,
+        "sha256": "f56cc2401b73e05f1f2ca2639b63f6142927d6dc2309257c6316e9cd0a001a22"
+      }
+    },
+    {
+      "slug": "oga-sfx-engrenagens",
+      "title": "Ativação de engrenagens",
+      "sourceIndex": 1,
+      "sourcePath": "yd-Sounds/cogs.ogg",
+      "category": "sfx",
+      "format": "OGG",
+      "role": "cenário",
+      "originalBytes": 32413,
+      "originalSha256": "d5c3737bbb08d4a84797588199bb0c95981bdd3702e4ba9b084abd2c830f53ce",
+      "pcmSha256": "e7aa0fc8ea5fe47a74f4afa83350e4d487fc368109826284ba5f2d9b797ffa29",
+      "durationSeconds": 1.509297,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-voz-mecanica-cc0/mecanica.zip",
+        "offset": 45508,
+        "compressed": 30601,
+        "method": 8,
+        "bytes": 32413,
+        "sha256": "d5c3737bbb08d4a84797588199bb0c95981bdd3702e4ba9b084abd2c830f53ce"
+      }
+    },
+    {
+      "slug": "oga-sfx-caixa-aberta",
+      "title": "Abertura de caixa",
+      "sourceIndex": 1,
+      "sourcePath": "yd-Sounds/boxopen.ogg",
+      "category": "sfx",
+      "format": "OGG",
+      "role": "interação",
+      "originalBytes": 25621,
+      "originalSha256": "b1a2231ce3a68b001ab58755bc0c23fb6b979de900f93a95225412bf4f7f83e5",
+      "pcmSha256": "39af4bf0c4de2495e0e5082abe07a700e19b05e343025b37a47fbad22a96ecbb",
+      "durationSeconds": 1.358413,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-voz-mecanica-cc0/mecanica.zip",
+        "offset": 76163,
+        "compressed": 23665,
+        "method": 8,
+        "bytes": 25621,
+        "sha256": "b1a2231ce3a68b001ab58755bc0c23fb6b979de900f93a95225412bf4f7f83e5"
+      }
+    },
+    {
+      "slug": "oga-sfx-passo-escada",
+      "title": "Passos em escada de plataforma",
+      "sourceIndex": 1,
+      "sourcePath": "yd-Sounds/steps_stairs.ogg",
+      "category": "sfx",
+      "format": "OGG",
+      "role": "locomoção",
+      "originalBytes": 8329,
+      "originalSha256": "35c6700491e6acc98d00d7d7c018d0f177e3af3c92df4039f46bf3840140d821",
+      "pcmSha256": "4b1a49eee1f229290144d01d7371b47813000adbc75c95576f305d6e6bbf6505",
+      "durationSeconds": 0.451383,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-voz-mecanica-cc0/mecanica.zip",
+        "offset": 99882,
+        "compressed": 6992,
+        "method": 8,
+        "bytes": 8329,
+        "sha256": "35c6700491e6acc98d00d7d7c018d0f177e3af3c92df4039f46bf3840140d821"
+      }
+    },
+    {
+      "slug": "oga-sfx-passo-corrente",
+      "title": "Passos sobre corrente",
+      "sourceIndex": 1,
+      "sourcePath": "yd-Sounds/steps_chain.ogg",
+      "category": "sfx",
+      "format": "OGG",
+      "role": "locomoção",
+      "originalBytes": 8088,
+      "originalSha256": "090807cfa3e50f262e7d42bfd3f300d31af289ee37ef60f3c48db081f4252195",
+      "pcmSha256": "a66a1a6d06fa8153ecd5e114b19b914f935c4e9b270b489372792836202166bb",
+      "durationSeconds": 0.354104,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-voz-mecanica-cc0/mecanica.zip",
+        "offset": 106930,
+        "compressed": 7309,
+        "method": 8,
+        "bytes": 8088,
+        "sha256": "090807cfa3e50f262e7d42bfd3f300d31af289ee37ef60f3c48db081f4252195"
+      }
+    },
+    {
+      "slug": "oga-sfx-pedra-deslizando",
+      "title": "Pedra pesada arrastando",
+      "sourceIndex": 2,
+      "sourcePath": "move_boulder_0.ogg",
+      "category": "sfx",
+      "format": "OGG",
+      "role": "física",
+      "originalBytes": 8855,
+      "originalSha256": "d5666a189178a9e39ae65591aa0e8868512ced34a09f70c9e19ed725eca370ff",
+      "pcmSha256": "698234b8fe1952dff3d77e2515a04a64b982b5d5e7d4989630583def36aaa7f0",
+      "durationSeconds": 0.679093,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-voz-mecanica-cc0/pedra.zip",
+        "offset": 256,
+        "compressed": 8045,
+        "method": 8,
+        "bytes": 8855,
+        "sha256": "d5666a189178a9e39ae65591aa0e8868512ced34a09f70c9e19ed725eca370ff"
+      }
+    }
+  ]
+}

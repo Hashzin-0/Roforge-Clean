@@ -1,0 +1,385 @@
+[
+  {
+    "slug": "vale-bangla-perimetro-casa-roblox",
+    "category": "maps",
+    "mapStyle": "Arquitetura e relevo Roblox",
+    "author": "Dewan Mukto",
+    "license": "MIT",
+    "licenseEvidence": "https://github.com/dwmk/RobloxGames/blob/46e6241c607f1b7dea8b41380f7041055e86c9bc/LICENSE",
+    "sourceCredits": "https://github.com/dwmk/RobloxGames/blob/46e6241c607f1b7dea8b41380f7041055e86c9bc/README.md",
+    "sourceUrl": "https://github.com/dwmk/RobloxGames/blob/46e6241c607f1b7dea8b41380f7041055e86c9bc/BanglaBattlegrounds_20240706_01.rbxl",
+    "sourceBlobGitSha": "09e11683d2885bcac3da42bfe11ed7689dc4424f",
+    "sourceSha256": "268eb1a09c3bcbc99217ec04161f10cb703be44810f7131e2d94ca051605ca36",
+    "sourceFiles": [
+      {
+        "path": "BanglaBattlegrounds_20240706_01.rbxl",
+        "url": "https://github.com/dwmk/RobloxGames/blob/46e6241c607f1b7dea8b41380f7041055e86c9bc/BanglaBattlegrounds_20240706_01.rbxl",
+        "commit": "46e6241c607f1b7dea8b41380f7041055e86c9bc",
+        "blobGitSha": "09e11683d2885bcac3da42bfe11ed7689dc4424f",
+        "sha256": "268eb1a09c3bcbc99217ec04161f10cb703be44810f7131e2d94ca051605ca36",
+        "bytes": 235188
+      }
+    ],
+    "partCount": 55,
+    "bounds": [
+      [
+        -1197.6835236,
+        1090.6090088
+      ],
+      [
+        -128.1177403,
+        415.152755
+      ],
+      [
+        -1119.6312511,
+        1111.0735952
+      ]
+    ],
+    "routeClosed": false,
+    "geometrySha256": "99e9d08d4417dd80c4c0d07a61ee14535f10fc28ba5be199003843439baa5514",
+    "sourceScope": "55 primitivas bloqueadas originais das camadas House1 e Borders. Sem Terrain original, avatares, equipamentos, portal ou arte externa. A casa e o relevo são um único layout.",
+    "file": "/assets/files/blockouts-3d-arquitetura-circuitos/vale-bangla-perimetro-casa-roblox.zip",
+    "preview": "/assets/files/blockouts-3d-arquitetura-circuitos/vale-bangla-perimetro-casa-roblox.png",
+    "bytes": 7421,
+    "sha256": "bbbcfd274688d00adec7f6a83083f0cff690b2a3b20e87953d6c14a656f3b443",
+    "previewSha256": "b7ad3b0931cc7bc6bff52650a413827501637fd128fc56d6c292a2b801f8cb4f",
+    "memberSha256": {
+      "Mapa.rbxmx": "b90de9274f15858c6378447745dde9e53596f4b2918b12e6f7f29553536d372a",
+      "Layout.json": "bdc6322df040e8991ff01e31f1ec31e5dbf5624c9bccc4b9e5e3abb1f9ea7599",
+      "LICENSE.txt": "c73d3e1e4ccf291122936fa7a0445e9f877e3aadb7772fb87757d733c9d1f95f",
+      "ORIGEM-E-USO.md": "05b49fc649880f92cf9716a010b64faf0d2a7d4937ca02be0113aa2c870e9de6"
+    }
+  },
+  {
+    "slug": "brackeys-masmorra-3d-salas-pilares",
+    "category": "maps",
+    "mapStyle": "Interior / exploração",
+    "author": "Brackeys",
+    "license": "CC0-1.0",
+    "licenseEvidence": "https://github.com/Brackeys/3d-game-in-godot/blob/ee810266e0d71e993a63a15fa14b1ea6cb91d80e/LICENSE",
+    "sourceCredits": "https://github.com/Brackeys/3d-game-in-godot/blob/ee810266e0d71e993a63a15fa14b1ea6cb91d80e/README.md",
+    "sourceUrl": "https://github.com/Brackeys/3d-game-in-godot/blob/ee810266e0d71e993a63a15fa14b1ea6cb91d80e/3d_game/main.tscn",
+    "sourceBlobGitSha": "aa1889df035f7f309c41ce3a1d27efe18afe4d3e",
+    "sourceSha256": "587cf5e30b2ae2462c8723a976d51f80046cef6a8b646042ff9e4b8adb56ceb5",
+    "sourceFiles": [
+      {
+        "path": "3d_game/main.tscn",
+        "url": "https://github.com/Brackeys/3d-game-in-godot/blob/ee810266e0d71e993a63a15fa14b1ea6cb91d80e/3d_game/main.tscn",
+        "commit": "ee810266e0d71e993a63a15fa14b1ea6cb91d80e",
+        "blobGitSha": "aa1889df035f7f309c41ce3a1d27efe18afe4d3e",
+        "sha256": "587cf5e30b2ae2462c8723a976d51f80046cef6a8b646042ff9e4b8adb56ceb5",
+        "bytes": 62145
+      },
+      {
+        "path": "3d_game/scenes/wall.tscn",
+        "url": "https://github.com/Brackeys/3d-game-in-godot/blob/ee810266e0d71e993a63a15fa14b1ea6cb91d80e/3d_game/scenes/wall.tscn",
+        "commit": "ee810266e0d71e993a63a15fa14b1ea6cb91d80e",
+        "blobGitSha": "4433097f92ffb54eb8214c0565d1141697ba87d5",
+        "sha256": "0493070d95149e53cc1d7f39a2df8154ae44135d66edfe938c57b34c7fc52147",
+        "bytes": 521
+      },
+      {
+        "path": "3d_game/scenes/wall_corner.tscn",
+        "url": "https://github.com/Brackeys/3d-game-in-godot/blob/ee810266e0d71e993a63a15fa14b1ea6cb91d80e/3d_game/scenes/wall_corner.tscn",
+        "commit": "ee810266e0d71e993a63a15fa14b1ea6cb91d80e",
+        "blobGitSha": "c4dead511c4358381a10a7d7b08a2d2d09e6d257",
+        "sha256": "955f179ed902e11a370736227e45bee216e8ac657c5c89b558b58421a38dd004",
+        "bytes": 830
+      },
+      {
+        "path": "3d_game/scenes/wall_t_split.tscn",
+        "url": "https://github.com/Brackeys/3d-game-in-godot/blob/ee810266e0d71e993a63a15fa14b1ea6cb91d80e/3d_game/scenes/wall_t_split.tscn",
+        "commit": "ee810266e0d71e993a63a15fa14b1ea6cb91d80e",
+        "blobGitSha": "1998a167d17612d9564824f9de05b6f72d6cdaca",
+        "sha256": "caafcb2993112197dafec2c64a0d4cbe530644e540e296aa7ce547756c370dc2",
+        "bytes": 826
+      },
+      {
+        "path": "3d_game/scenes/wall_half_endcap.tscn",
+        "url": "https://github.com/Brackeys/3d-game-in-godot/blob/ee810266e0d71e993a63a15fa14b1ea6cb91d80e/3d_game/scenes/wall_half_endcap.tscn",
+        "commit": "ee810266e0d71e993a63a15fa14b1ea6cb91d80e",
+        "blobGitSha": "b31d5c1aedb9fa0651aa7f510719a89de980f929",
+        "sha256": "ec873b8081f406b8ed56c794496afc9d0983f70eb535ce708e726175c1dac189",
+        "bytes": 556
+      },
+      {
+        "path": "3d_game/scenes/pillar.tscn",
+        "url": "https://github.com/Brackeys/3d-game-in-godot/blob/ee810266e0d71e993a63a15fa14b1ea6cb91d80e/3d_game/scenes/pillar.tscn",
+        "commit": "ee810266e0d71e993a63a15fa14b1ea6cb91d80e",
+        "blobGitSha": "1ea96875aba7fbc7b95584736ace1d761f4ccc14",
+        "sha256": "68c0526a50cac9de55eb209469cfd4da44a7ac6f762777d75a0f71ac36a86ffb",
+        "bytes": 545
+      },
+      {
+        "path": "3d_game/scenes/wall_doorway.tscn",
+        "url": "https://github.com/Brackeys/3d-game-in-godot/blob/ee810266e0d71e993a63a15fa14b1ea6cb91d80e/3d_game/scenes/wall_doorway.tscn",
+        "commit": "ee810266e0d71e993a63a15fa14b1ea6cb91d80e",
+        "blobGitSha": "bc06a1b1b9dc19e9d3162ee691d9977b5a72adcc",
+        "sha256": "57025f9fa3e7c4f9755d4f38fabe9dd240b96e726c3bb23ae801aa0ba90e1745",
+        "bytes": 29190
+      },
+      {
+        "path": "3d_game/scenes/wall_arched_window_gated.tscn",
+        "url": "https://github.com/Brackeys/3d-game-in-godot/blob/ee810266e0d71e993a63a15fa14b1ea6cb91d80e/3d_game/scenes/wall_arched_window_gated.tscn",
+        "commit": "ee810266e0d71e993a63a15fa14b1ea6cb91d80e",
+        "blobGitSha": "846c9bad775b6b6ef5e2bc9312645e56bf072e5e",
+        "sha256": "14551659900b84ecede73929bb15e0b3bcf0776f38be60e8153531ae4705f5c6",
+        "bytes": 577
+      },
+      {
+        "path": "3d_game/scenes/wall_cracked.tscn",
+        "url": "https://github.com/Brackeys/3d-game-in-godot/blob/ee810266e0d71e993a63a15fa14b1ea6cb91d80e/3d_game/scenes/wall_cracked.tscn",
+        "commit": "ee810266e0d71e993a63a15fa14b1ea6cb91d80e",
+        "blobGitSha": "3d20161a53e082013b19db51d619472272881f39",
+        "sha256": "0b2173128a7f615a221d9bc8f0bd39e715c94a3c8021972c1f9e7b593eee1e29",
+        "bytes": 543
+      },
+      {
+        "path": "3d_game/scenes/wall_arched.tscn",
+        "url": "https://github.com/Brackeys/3d-game-in-godot/blob/ee810266e0d71e993a63a15fa14b1ea6cb91d80e/3d_game/scenes/wall_arched.tscn",
+        "commit": "ee810266e0d71e993a63a15fa14b1ea6cb91d80e",
+        "blobGitSha": "36ecb868567fad2c042d2bd763f29d51d319a422",
+        "sha256": "6ea4bfaa12be86df76fdba8b5ffe2e865978162dba3748b53fc78bbfc1ee662f",
+        "bytes": 542
+      },
+      {
+        "path": "3d_game/scenes/wall_shelved.tscn",
+        "url": "https://github.com/Brackeys/3d-game-in-godot/blob/ee810266e0d71e993a63a15fa14b1ea6cb91d80e/3d_game/scenes/wall_shelved.tscn",
+        "commit": "ee810266e0d71e993a63a15fa14b1ea6cb91d80e",
+        "blobGitSha": "7334e8334aedc86cd25d74de12725743013936bc",
+        "sha256": "9fb9505e85a203b4d257cdcd7c5161aa4c69c6cc35087a74b6673487e16fbf60",
+        "bytes": 543
+      },
+      {
+        "path": "3d_game/scenes/wall_window_closed.tscn",
+        "url": "https://github.com/Brackeys/3d-game-in-godot/blob/ee810266e0d71e993a63a15fa14b1ea6cb91d80e/3d_game/scenes/wall_window_closed.tscn",
+        "commit": "ee810266e0d71e993a63a15fa14b1ea6cb91d80e",
+        "blobGitSha": "41635fffa951aacf73090f5872f01c264e4ff53a",
+        "sha256": "134d63d6e3058e43734cfd08fa7be6ed796a1d1f87a2414cc200e84587acd980",
+        "bytes": 562
+      }
+    ],
+    "partCount": 89,
+    "bounds": [
+      [
+        -64.65,
+        113.55
+      ],
+      [
+        -3.0,
+        24.0
+      ],
+      [
+        -82.2,
+        132.6
+      ]
+    ],
+    "routeClosed": false,
+    "geometrySha256": "d33d9ee2b2f4fd4767a2d12c06fd912814950f72e1a2be7b7b95b7d134cdf501",
+    "sourceScope": "Masmorra 3D: transposição da laje e caixas originais das divisórias e pilares; dois vãos concavos foram convertidos em portais retangulares. Sem teto, decoração, materiais ou mecanismos.",
+    "file": "/assets/files/blockouts-3d-arquitetura-circuitos/brackeys-masmorra-3d-salas-pilares.zip",
+    "preview": "/assets/files/blockouts-3d-arquitetura-circuitos/brackeys-masmorra-3d-salas-pilares.png",
+    "bytes": 8209,
+    "sha256": "f902ed86088ab6245c2bc8ee163b4e9f44a21d864efba3cc19561654015a2048",
+    "previewSha256": "ce3c14a67eb355470ec327987ddfddb35e300dd9e201ad82797ff23d3a8886b2",
+    "memberSha256": {
+      "Mapa.rbxmx": "07aeff39b12fb437a79b2292916e1e625d6b498e88333a4f66ce6bdb86175c27",
+      "Layout.json": "98f361bfcd21870ec5c4b4839533e9bae4de8a43682f01b5a17fddbd70bb2642",
+      "LICENSE.txt": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "ORIGEM-E-USO.md": "ca4aca2d8cdddc611484e5c2434d0f1a02552595bb008e0b03fd6acfe4ee7d60"
+    }
+  },
+  {
+    "slug": "kenney-circuito-modular-curvas-gridmap",
+    "category": "maps",
+    "mapStyle": "Corrida / circuito fechado",
+    "author": "Kenney",
+    "license": "MIT",
+    "licenseEvidence": "https://github.com/KenneyNL/Starter-Kit-Racing/blob/2f2e5f2646dda89cb21d4e8539bab60c6e955dc8/LICENSE",
+    "sourceCredits": "https://github.com/KenneyNL/Starter-Kit-Racing/blob/2f2e5f2646dda89cb21d4e8539bab60c6e955dc8/README.md",
+    "sourceUrl": "https://github.com/KenneyNL/Starter-Kit-Racing/blob/2f2e5f2646dda89cb21d4e8539bab60c6e955dc8/scenes/main.tscn",
+    "sourceBlobGitSha": "66e338cdf2d28020ba3d001f55139f4ee2fdecb8",
+    "sourceSha256": "5138d40275304a21644a6fb3500e03a2b734e6761f8dc4c677d08781902f1122",
+    "sourceFiles": [
+      {
+        "path": "scenes/main.tscn",
+        "url": "https://github.com/KenneyNL/Starter-Kit-Racing/blob/2f2e5f2646dda89cb21d4e8539bab60c6e955dc8/scenes/main.tscn",
+        "commit": "2f2e5f2646dda89cb21d4e8539bab60c6e955dc8",
+        "blobGitSha": "66e338cdf2d28020ba3d001f55139f4ee2fdecb8",
+        "sha256": "5138d40275304a21644a6fb3500e03a2b734e6761f8dc4c677d08781902f1122",
+        "bytes": 6292
+      },
+      {
+        "path": "models/Library/mesh-library.tres",
+        "url": "https://github.com/KenneyNL/Starter-Kit-Racing/blob/2f2e5f2646dda89cb21d4e8539bab60c6e955dc8/models/Library/mesh-library.tres",
+        "commit": "2f2e5f2646dda89cb21d4e8539bab60c6e955dc8",
+        "blobGitSha": "2527084fc73842fb9d9c2f30bbf946206471a9c9",
+        "sha256": "c6bad9e41b76be1e9a55597b1d67d2499c3412927ac8a8625247b796d00687af",
+        "bytes": 607804
+      }
+    ],
+    "partCount": 68,
+    "bounds": [
+      [
+        -62.19375,
+        17.23875
+      ],
+      [
+        -0.735,
+        -0.375
+      ],
+      [
+        -62.19375,
+        62.19375
+      ]
+    ],
+    "routeClosed": true,
+    "geometrySha256": "cc3ff6cd3a4d7a7d7b2fc2452ab92c37195ae2e14bf3f5a5b1428252e453f116",
+    "sourceScope": "Circuito fechado convertido das 16 células conectadas de pista; 138 células decorativas e veículos ficam de fora. As curvas são reconstruídas em segmentos, sem modelos de pista originais. A largura foi adaptada para o blockout.",
+    "file": "/assets/files/blockouts-3d-arquitetura-circuitos/kenney-circuito-modular-curvas-gridmap.zip",
+    "preview": "/assets/files/blockouts-3d-arquitetura-circuitos/kenney-circuito-modular-curvas-gridmap.png",
+    "bytes": 6328,
+    "sha256": "776c811b66bbc7185fc3ec2eac6016a0a38ad329b39550e6c5a2d3a6fd2dd33e",
+    "previewSha256": "b617ac9816b54ab0b67c7ef34aa4d36c6ca0c460c5d823343b15293b51672401",
+    "memberSha256": {
+      "Mapa.rbxmx": "632d902fe20fbc5cbca3fa8affbabff17af7dcf7845c4603d5eda4b49c49113b",
+      "Layout.json": "6fb63aa9cfd8bf5dc593aa7e7a030d33c1ff22be980a0f404e39bee579491c40",
+      "LICENSE.txt": "db2c350e96739247706b6b395aae08ac335395eda9cfe2bc80b79636934ecdc2",
+      "ORIGEM-E-USO.md": "fa8569606dd8e338c61e09f6c4f2517904528426b92e7dfc83637ced9f29f2b6"
+    }
+  },
+  {
+    "slug": "carlito-tracado-ferroviario-continuo-3d",
+    "category": "maps",
+    "mapStyle": "Ferrovia / traçado fechado",
+    "author": "Leaukojo",
+    "license": "MIT",
+    "licenseEvidence": "https://github.com/leaukojo/carlito/blob/949bca2adf6772718fc88cdb2fe6ea23a354dd9b/LICENSE",
+    "sourceCredits": "https://github.com/leaukojo/carlito/blob/949bca2adf6772718fc88cdb2fe6ea23a354dd9b/README.md",
+    "sourceUrl": "https://github.com/leaukojo/carlito/blob/949bca2adf6772718fc88cdb2fe6ea23a354dd9b/src/levels/island/level_5/level_5.tscn",
+    "sourceBlobGitSha": "561de33100dbd0f81af4e6b52d80fc80f449171c",
+    "sourceSha256": "b266f3509752f281a753a6d54be099fdf6c5cce8fd7babf4f565aea418708b4c",
+    "sourceFiles": [
+      {
+        "path": "src/levels/island/level_5/level_5.tscn",
+        "url": "https://github.com/leaukojo/carlito/blob/949bca2adf6772718fc88cdb2fe6ea23a354dd9b/src/levels/island/level_5/level_5.tscn",
+        "commit": "949bca2adf6772718fc88cdb2fe6ea23a354dd9b",
+        "blobGitSha": "561de33100dbd0f81af4e6b52d80fc80f449171c",
+        "sha256": "b266f3509752f281a753a6d54be099fdf6c5cce8fd7babf4f565aea418708b4c",
+        "bytes": 5619
+      },
+      {
+        "path": "src/levels/island/level_5/level_5_rail_curve.tres",
+        "url": "https://github.com/leaukojo/carlito/blob/949bca2adf6772718fc88cdb2fe6ea23a354dd9b/src/levels/island/level_5/level_5_rail_curve.tres",
+        "commit": "949bca2adf6772718fc88cdb2fe6ea23a354dd9b",
+        "blobGitSha": "f7eb7cf736a4fbe2f2b59193671dcd18ee3e746e",
+        "sha256": "c87a7b78f048a440aff8cb73e27b26da61e61a581dab05f25a8b70f42bbb1106",
+        "bytes": 1449
+      }
+    ],
+    "partCount": 150,
+    "bounds": [
+      [
+        -247.0172382,
+        186.1023733
+      ],
+      [
+        53.5620356,
+        61.9068739
+      ],
+      [
+        -213.3236386,
+        115.3944814
+      ]
+    ],
+    "routeClosed": true,
+    "geometrySha256": "47e996cf06fea3dd5191a1b823fdc05da604fcb26cf152478a1dd761c51c39d3",
+    "sourceScope": "Traçado ferroviário contínuo: mantidos os 13 pontos de controle e a inclinação. Entregue só como leito segmentado, sem trilhos modelados, terreno, locomotiva ou sinais.",
+    "file": "/assets/files/blockouts-3d-arquitetura-circuitos/carlito-tracado-ferroviario-continuo-3d.zip",
+    "preview": "/assets/files/blockouts-3d-arquitetura-circuitos/carlito-tracado-ferroviario-continuo-3d.png",
+    "bytes": 25976,
+    "sha256": "f044a64eb3e93d620bced57bc54ffef8a27e460aeb7983ab3e4a2a533e6793cc",
+    "previewSha256": "89bb261076e9270636204a38f0a81de0b5855c549323d6b49c8378fe4a3c0a33",
+    "memberSha256": {
+      "Mapa.rbxmx": "a8c280c19db479229e6d76eccd6c72501b7e0a8efcefc4606d4a8885199f8b8e",
+      "Layout.json": "37575d63276681488fbfc161e3f55ac0192c899879eb9e8e0e8435b01d2604c6",
+      "LICENSE.txt": "e8191fffa78b98ddd13781cdbf710e16c24fc7c259577800d5c94d93347e52d8",
+      "ORIGEM-E-USO.md": "bff679b82db79f20ce5c2ffb269938e7ba8273a6207c3ee8da7a4b29c887a7df"
+    }
+  },
+  {
+    "slug": "carlito-skyport-viaduto-3d",
+    "category": "maps",
+    "mapStyle": "Corrida vertical / viaduto",
+    "author": "Leaukojo",
+    "license": "MIT",
+    "licenseEvidence": "https://github.com/leaukojo/carlito/blob/949bca2adf6772718fc88cdb2fe6ea23a354dd9b/LICENSE",
+    "sourceCredits": "https://github.com/leaukojo/carlito/blob/949bca2adf6772718fc88cdb2fe6ea23a354dd9b/README.md",
+    "sourceUrl": "https://github.com/leaukojo/carlito/blob/949bca2adf6772718fc88cdb2fe6ea23a354dd9b/src/levels/island/level_6/level_6.tscn",
+    "sourceBlobGitSha": "47000f98fecfb241689eb0398007735c325afbbf",
+    "sourceSha256": "b7b41c37c36678431fa849e503661650d129c620bfa5713ae047d5442c9938ed",
+    "sourceFiles": [
+      {
+        "path": "src/levels/island/level_6/level_6.tscn",
+        "url": "https://github.com/leaukojo/carlito/blob/949bca2adf6772718fc88cdb2fe6ea23a354dd9b/src/levels/island/level_6/level_6.tscn",
+        "commit": "949bca2adf6772718fc88cdb2fe6ea23a354dd9b",
+        "blobGitSha": "47000f98fecfb241689eb0398007735c325afbbf",
+        "sha256": "b7b41c37c36678431fa849e503661650d129c620bfa5713ae047d5442c9938ed",
+        "bytes": 21792
+      },
+      {
+        "path": "src/levels/island/level_6/level_6_loop_curve.tres",
+        "url": "https://github.com/leaukojo/carlito/blob/949bca2adf6772718fc88cdb2fe6ea23a354dd9b/src/levels/island/level_6/level_6_loop_curve.tres",
+        "commit": "949bca2adf6772718fc88cdb2fe6ea23a354dd9b",
+        "blobGitSha": "bd57fc66bd2639c550ecee55b79120080f5b7d69",
+        "sha256": "b35b5b30c86bfaed974b9ba635232dedde11963bb64c3a6d519a3a8a5fc21560",
+        "bytes": 1022
+      },
+      {
+        "path": "src/levels/island/level_6/level_6_viaduct_curve.tres",
+        "url": "https://github.com/leaukojo/carlito/blob/949bca2adf6772718fc88cdb2fe6ea23a354dd9b/src/levels/island/level_6/level_6_viaduct_curve.tres",
+        "commit": "949bca2adf6772718fc88cdb2fe6ea23a354dd9b",
+        "blobGitSha": "d127bf217b8170ff51c487eef917e57b92a57e63",
+        "sha256": "3724e9b6c2e2688c16cfff54832c6c094322c2bd5b399f78c7ce219096aeae48",
+        "bytes": 341
+      },
+      {
+        "path": "src/levels/island/level_6/level_6_rim_curve.tres",
+        "url": "https://github.com/leaukojo/carlito/blob/949bca2adf6772718fc88cdb2fe6ea23a354dd9b/src/levels/island/level_6/level_6_rim_curve.tres",
+        "commit": "949bca2adf6772718fc88cdb2fe6ea23a354dd9b",
+        "blobGitSha": "f5d4eb963083ac3c937c5fdcc33d7ae36af1ae24",
+        "sha256": "1d158392771ac0b921e56ed54d1088647967ae4e105c127f9770cf67b7c24bb1",
+        "bytes": 771
+      }
+    ],
+    "partCount": 248,
+    "bounds": [
+      [
+        -329.5013026,
+        325.2709951
+      ],
+      [
+        35.1277663,
+        84.5353162
+      ],
+      [
+        -187.8448435,
+        325.2095842
+      ]
+    ],
+    "routeClosed": true,
+    "geometrySha256": "37dccd3cc5d84806ede9a1a60085dc18249ef42f72ca6d6ade40eb6407de7403",
+    "sourceScope": "Três trechos fecham um circuito de altitude com viaduto: mantidos pontos, tangentes e desníveis; não inclui relevo, pista de pouso, veículos ou objetos de cenário.",
+    "file": "/assets/files/blockouts-3d-arquitetura-circuitos/carlito-skyport-viaduto-3d.zip",
+    "preview": "/assets/files/blockouts-3d-arquitetura-circuitos/carlito-skyport-viaduto-3d.png",
+    "bytes": 36346,
+    "sha256": "b545bc8113b468ecd6651df0754527974b51039015cd24ceb9520e5d178e7d07",
+    "previewSha256": "09539e3647d185e32680508bb99e6997d13d3a44139badbd910f2e6f825e98a6",
+    "memberSha256": {
+      "Mapa.rbxmx": "3fc37e9821c427a49acb7bd5077a302b49c528001f7da4b4ace97449b85f04ac",
+      "Layout.json": "ebd13c5481f7991a2f5f09a76b5e49ba9a6840293670311f720c8e0785f07061",
+      "LICENSE.txt": "e8191fffa78b98ddd13781cdbf710e16c24fc7c259577800d5c94d93347e52d8",
+      "ORIGEM-E-USO.md": "c3a909aa1c1c7d99298ea953817f4ab49811cfc4ffcd9dd21e553c51d6e946b3"
+    }
+  }
+]

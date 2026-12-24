@@ -1,0 +1,15 @@
+# Fonte e licença
+
+Roblox Creator Documentation Contributors. Papel e procedimento em pt-BR redigidos pelo Roforge a partir das referências pinadas. Não contém código upstream, exemplos executáveis, figuras ou tradução literal.
+
+- [Creator Hub](https://create.roblox.com/docs/reference/engine/classes/HapticEffect/Ended) · [Referência pinada](https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/HapticEffect.yaml#L231-L249) · SHA-256 `100e774541ad09c0c9605e51965d83e83b1dded99a41d7920fde5b16a810e981` · Git blob SHA-1 `3f9e2e5a629404e1eba83e2c8d72136f97675f07` · SHA-256 do fragmento `1fcb43187a349a64dc15a2ac888513270f62f5e9c7e04d2ff42df04f42429310`.
+
+- [Creator Hub](https://create.roblox.com/docs/reference/engine/classes/HapticEffect/Play) · [Referência pinada](https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/HapticEffect.yaml#L131-L147) · SHA-256 `100e774541ad09c0c9605e51965d83e83b1dded99a41d7920fde5b16a810e981` · Git blob SHA-1 `3f9e2e5a629404e1eba83e2c8d72136f97675f07` · SHA-256 do fragmento `664462d854c8491be7625ec2938577ea787de9d384a43ae0ed3ffc75fe4d1f65`.
+
+- [Creator Hub](https://create.roblox.com/docs/reference/engine/classes/HapticEffect/Stop) · [Referência pinada](https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/HapticEffect.yaml#L213-L229) · SHA-256 `100e774541ad09c0c9605e51965d83e83b1dded99a41d7920fde5b16a810e981` · Git blob SHA-1 `3f9e2e5a629404e1eba83e2c8d72136f97675f07` · SHA-256 do fragmento `000ebe31583a5d33447cc81e9057147d83fa3f2590af9de41c7bfe81dff34950`.
+
+- [Creator Hub](https://create.roblox.com/docs/reference/engine/classes/HapticEffect/Looped) · [Referência pinada](https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/HapticEffect.yaml#L30-L49) · SHA-256 `100e774541ad09c0c9605e51965d83e83b1dded99a41d7920fde5b16a810e981` · Git blob SHA-1 `3f9e2e5a629404e1eba83e2c8d72136f97675f07` · SHA-256 do fragmento `3cebc72fa0a27095cb45e7e0bc87f26cd858c25c4365773612c14c4b3f5da9dd`.
+
+- [Creator Hub](https://create.roblox.com/docs/reference/engine/classes/HapticEffect) · [Referência pinada](https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/HapticEffect.yaml#L11-L22) · SHA-256 `100e774541ad09c0c9605e51965d83e83b1dded99a41d7920fde5b16a810e981` · Git blob SHA-1 `3f9e2e5a629404e1eba83e2c8d72136f97675f07` · SHA-256 do fragmento `760074976063baa4f6570955a133d870dec12b316664b60236c80483d98f317a`.
+
+[CC BY 4.0 da prosa](https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/LICENSE), integralmente incluída. O [README upstream](https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/README.md#license) separa prosa, figuras e amostras de código. Não houve execução ou ensaio no Roblox Studio.

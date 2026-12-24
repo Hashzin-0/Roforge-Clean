@@ -1,0 +1,663 @@
+[
+  {
+    "slug": "kenney-ui-botao",
+    "category": "ui",
+    "sourceUrl": "https://kenney-assets.itch.io/ui-pack",
+    "mirrorUrl": "https://github.com/shorepine/kenney/tree/3694c6879e487c108f55677be7dd2ca75b07cc3b/ui/UI%20Pack",
+    "mirrorCommit": "3694c6879e487c108f55677be7dd2ca75b07cc3b",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "license": "CC0-1.0",
+    "author": "Kenney",
+    "file": "/assets/files/kenney-ui-controles/kenney-ui-botao.zip",
+    "bytes": 1502,
+    "sha256": "beb96a86f9b5f955d8577ae7b2434ce6ec4669bb3978204b5553040dc4c2ecf4",
+    "preview": "/assets/files/kenney-ui-controles/kenney-ui-botao.png",
+    "previewSha256": "3ea1dd2314f77b76196dd50737be239abea941a511c4b39588e17e88eef9a89a",
+    "parts": [
+      {
+        "sourcePath": "ui/UI Pack/Blue/button_rectangle_depth_border.png",
+        "filename": "Blue/button_rectangle_depth_border.png",
+        "sha256": "19dd881d5c38d58e93db451152356a8ecb1375b247615d4e340b678233398b01",
+        "rgbaSha256": "096c1620a03267ed51a97053d684f2f214e7cbd9f0738cbec02ec0b86a028b51",
+        "width": 192,
+        "height": 64,
+        "bytes": 411
+      },
+      {
+        "sourcePath": "ui/UI Pack/Blue/button_rectangle_border.png",
+        "filename": "Blue/button_rectangle_border.png",
+        "sha256": "eb7405e75b9aeddad0b6f0a81f61b142a38b21896f508decf6623c7ab47dbcd3",
+        "rgbaSha256": "6462bf38712e468ad1a2f3c51ac5d6a55dbaedde941050857225012ab0f7dc13",
+        "width": 192,
+        "height": 64,
+        "bytes": 338
+      }
+    ]
+  },
+  {
+    "slug": "kenney-ui-selecao-multipla",
+    "category": "ui",
+    "sourceUrl": "https://kenney-assets.itch.io/ui-pack",
+    "mirrorUrl": "https://github.com/shorepine/kenney/tree/3694c6879e487c108f55677be7dd2ca75b07cc3b/ui/UI%20Pack",
+    "mirrorCommit": "3694c6879e487c108f55677be7dd2ca75b07cc3b",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "license": "CC0-1.0",
+    "author": "Kenney",
+    "file": "/assets/files/kenney-ui-controles/kenney-ui-selecao-multipla.zip",
+    "bytes": 2097,
+    "sha256": "8fe777cf709abfcb1d0be9ec5eb4dd19d774f9ee61d3095224b1d22ea2329a5c",
+    "preview": "/assets/files/kenney-ui-controles/kenney-ui-selecao-multipla.png",
+    "previewSha256": "60c4601dbb9b15c1daf682543c0fa8ccadd1854054e0c3123e93f1ac310f7508",
+    "parts": [
+      {
+        "sourcePath": "ui/UI Pack/Blue/check_square_grey.png",
+        "filename": "Blue/check_square_grey.png",
+        "sha256": "e11648f1188535916da8645cde5532f90c806ff0d678a03b668957f0aea431df",
+        "rgbaSha256": "ba156c358bf3486a9d763ccf6d3f3e0c80fcb9057cfcb5e01c38af97236431a6",
+        "width": 32,
+        "height": 32,
+        "bytes": 280
+      },
+      {
+        "sourcePath": "ui/UI Pack/Blue/check_square_color_checkmark.png",
+        "filename": "Blue/check_square_color_checkmark.png",
+        "sha256": "4cfdc27d788a8f932e8f5c8bf5fa3d15e0ced631185d786161afe4b8d860d006",
+        "rgbaSha256": "2d9acd1a5ec1c7e9be7014214cff6ac0c6ad53a632c67297740efe72c1762e93",
+        "width": 32,
+        "height": 32,
+        "bytes": 555
+      },
+      {
+        "sourcePath": "ui/UI Pack/Blue/check_square_color_square.png",
+        "filename": "Blue/check_square_color_square.png",
+        "sha256": "6b0f0e63e569aba715118a8401d67f0a39e7bc8cb4581f68d12dc2d2bd1a32fc",
+        "rgbaSha256": "ea74f5ac33c1d8a1914c0e15e4d51f2f23a0745c9b5e5a6eb5de306d58e30aac",
+        "width": 32,
+        "height": 32,
+        "bytes": 319
+      }
+    ]
+  },
+  {
+    "slug": "kenney-ui-selecao-unica",
+    "category": "ui",
+    "sourceUrl": "https://kenney-assets.itch.io/ui-pack",
+    "mirrorUrl": "https://github.com/shorepine/kenney/tree/3694c6879e487c108f55677be7dd2ca75b07cc3b/ui/UI%20Pack",
+    "mirrorCommit": "3694c6879e487c108f55677be7dd2ca75b07cc3b",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "license": "CC0-1.0",
+    "author": "Kenney",
+    "file": "/assets/files/kenney-ui-controles/kenney-ui-selecao-unica.zip",
+    "bytes": 2135,
+    "sha256": "8a9344ff04a336d63c30004960a4fe429d50ce0ed527c092fcc927cc0f075039",
+    "preview": "/assets/files/kenney-ui-controles/kenney-ui-selecao-unica.png",
+    "previewSha256": "a952e66340add9d4e475e89fc821300bac3db59e374638267dfc9830f079d255",
+    "parts": [
+      {
+        "sourcePath": "ui/UI Pack/Blue/check_round_grey.png",
+        "filename": "Blue/check_round_grey.png",
+        "sha256": "daac46633c475f983c34a37c8e2230dd20a32a8bbef7aea5d5462be2c30b16d3",
+        "rgbaSha256": "7bf9c6739aff1c7a02898bd32dac6550671475168c9ea48c1b3b5cb63fdbfec1",
+        "width": 32,
+        "height": 32,
+        "bytes": 579
+      },
+      {
+        "sourcePath": "ui/UI Pack/Blue/check_round_round_circle.png",
+        "filename": "Blue/check_round_round_circle.png",
+        "sha256": "f25a0a71f96dda65cf3e530ec67882e02c96a3565bfc7f9757f9f1b4e36d10c7",
+        "rgbaSha256": "b4b5b67aa9c7d0b01f285883956a0eddb652b9680221127bc2bdbca75b05ec2c",
+        "width": 32,
+        "height": 32,
+        "bytes": 767
+      }
+    ]
+  },
+  {
+    "slug": "kenney-ui-slider",
+    "category": "ui",
+    "sourceUrl": "https://kenney-assets.itch.io/ui-pack",
+    "mirrorUrl": "https://github.com/shorepine/kenney/tree/3694c6879e487c108f55677be7dd2ca75b07cc3b/ui/UI%20Pack",
+    "mirrorCommit": "3694c6879e487c108f55677be7dd2ca75b07cc3b",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "license": "CC0-1.0",
+    "author": "Kenney",
+    "file": "/assets/files/kenney-ui-controles/kenney-ui-slider.zip",
+    "bytes": 3030,
+    "sha256": "8826ec04d192c150ea6f295b27823ea541092998f071723dd48d6ac284dad13a",
+    "preview": "/assets/files/kenney-ui-controles/kenney-ui-slider.png",
+    "previewSha256": "3c9c469ecfc0bcb1b69bae6ba09f335cc231d1b2c817663b0cbd3259ed846f70",
+    "parts": [
+      {
+        "sourcePath": "ui/UI Pack/Blue/slide_horizontal_color.png",
+        "filename": "Blue/slide_horizontal_color.png",
+        "sha256": "5e4336d1d816aefd6a17441ea190bacdab54705b560b59f0e54f5449f46c8798",
+        "rgbaSha256": "0096321228d5bdf7c9e3f354393d10a771d227bd64bb56c072b6074ec47f35cd",
+        "width": 96,
+        "height": 16,
+        "bytes": 383
+      },
+      {
+        "sourcePath": "ui/UI Pack/Blue/slide_horizontal_grey.png",
+        "filename": "Blue/slide_horizontal_grey.png",
+        "sha256": "a80f54d81912dcac6827b8b71bb81f6b8b8a0c190573006aee9612d6bbd91618",
+        "rgbaSha256": "2da0189a5fa848bd33883ffab3ec604b0b329a1c12cd9213d0b0c5c9633b6c39",
+        "width": 96,
+        "height": 16,
+        "bytes": 383
+      },
+      {
+        "sourcePath": "ui/UI Pack/Blue/slide_vertical_color.png",
+        "filename": "Blue/slide_vertical_color.png",
+        "sha256": "72a1e04e9bef76222ae0adda4c1c5dcc714c50699584c8d5878f3bd09374d984",
+        "rgbaSha256": "ac5d7fedb338d1bacb2b33a38e93cd322674a34c8562317a500d5dca5996c8e6",
+        "width": 16,
+        "height": 96,
+        "bytes": 379
+      },
+      {
+        "sourcePath": "ui/UI Pack/Blue/slide_vertical_grey.png",
+        "filename": "Blue/slide_vertical_grey.png",
+        "sha256": "43395d2de831de9f8d25f2351a3d06cb6ca340781bc9051edaa2406c1dede70d",
+        "rgbaSha256": "8fed82403eda5c713633d82e5967eb990a1ee4c431ba1e1c7afddc294cc0b45f",
+        "width": 16,
+        "height": 96,
+        "bytes": 379
+      },
+      {
+        "sourcePath": "ui/UI Pack/Blue/slide_hangle.png",
+        "filename": "Blue/slide_hangle.png",
+        "sha256": "17c026426e4981ae0cb10f597da20e1d732273a515b4976c79057a5673d06f48",
+        "rgbaSha256": "9acd0f95fe015f57ecae98c81c63f8fda2bb02ed63811795f18b325335409c0d",
+        "width": 24,
+        "height": 32,
+        "bytes": 295
+      }
+    ]
+  },
+  {
+    "slug": "kenney-ui-navegacao-menu",
+    "category": "ui",
+    "sourceUrl": "https://kenney-assets.itch.io/ui-pack",
+    "mirrorUrl": "https://github.com/shorepine/kenney/tree/3694c6879e487c108f55677be7dd2ca75b07cc3b/ui/UI%20Pack",
+    "mirrorCommit": "3694c6879e487c108f55677be7dd2ca75b07cc3b",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "license": "CC0-1.0",
+    "author": "Kenney",
+    "file": "/assets/files/kenney-ui-controles/kenney-ui-navegacao-menu.zip",
+    "bytes": 2621,
+    "sha256": "35faddccdf8d46c7717e4f1f3d0991b709f0abe56e370792e249b32d87922151",
+    "preview": "/assets/files/kenney-ui-controles/kenney-ui-navegacao-menu.png",
+    "previewSha256": "ce0e674c364e62d28b6ef5dc0951e8ef47d3ed644cd0d293e03aa1127f5ed00a",
+    "parts": [
+      {
+        "sourcePath": "ui/UI Pack/Blue/arrow_basic_e.png",
+        "filename": "Blue/arrow_basic_e.png",
+        "sha256": "5517436e154ef58b64ae46ebac37ab1b8a8df8ef3e9220b4154e78acde0221da",
+        "rgbaSha256": "2f35611de2cc70c24b75ad9a0d02875114718e3986b2303287cec99569e0b71a",
+        "width": 32,
+        "height": 32,
+        "bytes": 422
+      },
+      {
+        "sourcePath": "ui/UI Pack/Blue/arrow_basic_n.png",
+        "filename": "Blue/arrow_basic_n.png",
+        "sha256": "8afaa9889de96dbc5ce2dd6623a3b95aad814b6419247d9f6b4af282c71f9c72",
+        "rgbaSha256": "88640348f2c35d087a09bab69c21150d329dcc55a98f15f4c642a2f9ad3ebe18",
+        "width": 32,
+        "height": 32,
+        "bytes": 391
+      },
+      {
+        "sourcePath": "ui/UI Pack/Blue/arrow_basic_w.png",
+        "filename": "Blue/arrow_basic_w.png",
+        "sha256": "576db7b4e55f6937306d0fa56ea4da000aeaf4f53891fa967d2bd7dc0a83950f",
+        "rgbaSha256": "ac32eede48b288da1ca3d980f69727c63a87a04cca96838b40bfd9d341886091",
+        "width": 32,
+        "height": 32,
+        "bytes": 402
+      },
+      {
+        "sourcePath": "ui/UI Pack/Blue/arrow_basic_s.png",
+        "filename": "Blue/arrow_basic_s.png",
+        "sha256": "94cee47dc0cc708320ecadc59795413a5ac59e0802d6f42a92163411f6ed43e2",
+        "rgbaSha256": "cd9d150866af1eefabc084fb04a2c96e7ee124d7dc00bd4606ac1174aff612ec",
+        "width": 32,
+        "height": 32,
+        "bytes": 414
+      }
+    ]
+  },
+  {
+    "slug": "kenney-ui-estrelas",
+    "category": "ui",
+    "sourceUrl": "https://kenney-assets.itch.io/ui-pack",
+    "mirrorUrl": "https://github.com/shorepine/kenney/tree/3694c6879e487c108f55677be7dd2ca75b07cc3b/ui/UI%20Pack",
+    "mirrorCommit": "3694c6879e487c108f55677be7dd2ca75b07cc3b",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "license": "CC0-1.0",
+    "author": "Kenney",
+    "file": "/assets/files/kenney-ui-controles/kenney-ui-estrelas.zip",
+    "bytes": 3211,
+    "sha256": "fc7c71266bc3e075554636c8509c8920288a9ecf576bc09e354ebef33efd7a35",
+    "preview": "/assets/files/kenney-ui-controles/kenney-ui-estrelas.png",
+    "previewSha256": "7f7aa3dc6bf0bfa42f756dc8acdc57033b1eaae8822023816f0230540f81857e",
+    "parts": [
+      {
+        "sourcePath": "ui/UI Pack/Blue/star.png",
+        "filename": "Blue/star.png",
+        "sha256": "ba91a196117f8c324beac04ae426379d054e9497be901469eea5d333b369265c",
+        "rgbaSha256": "3aac9f67a82c32f95a880c0db7b3b6ccc3bf86a1691cc08135531c00c5fdfd7e",
+        "width": 64,
+        "height": 60,
+        "bytes": 1507
+      },
+      {
+        "sourcePath": "ui/UI Pack/Blue/star_outline.png",
+        "filename": "Blue/star_outline.png",
+        "sha256": "9267eda99fd68a28d036beca7a606e334edb2957f74c6531da28bc79e92bc4a1",
+        "rgbaSha256": "33e16b831f08f72dfccdefa91d2476f15d8dca52cb24dc6366a72cbb849bb37b",
+        "width": 64,
+        "height": 60,
+        "bytes": 955
+      }
+    ]
+  },
+  {
+    "slug": "kenney-ui-progresso",
+    "category": "ui",
+    "sourceUrl": "https://kenney.nl/assets/ui-pack-sci-fi",
+    "mirrorUrl": "https://github.com/shorepine/kenney/tree/3694c6879e487c108f55677be7dd2ca75b07cc3b/ui/UI%20Pack%20-%20Sci-fi",
+    "mirrorCommit": "3694c6879e487c108f55677be7dd2ca75b07cc3b",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "license": "CC0-1.0",
+    "author": "Kenney",
+    "file": "/assets/files/kenney-ui-controles/kenney-ui-progresso.zip",
+    "bytes": 2830,
+    "sha256": "acf66fccaa202d755cf2488b3f4de31b4b1868ab5dab703b8f0079b2caf4188d",
+    "preview": "/assets/files/kenney-ui-controles/kenney-ui-progresso.png",
+    "previewSha256": "54ef94d013ca624515b38abe1c05159aff7aad2a1c364951278a7a6e0bede3b5",
+    "parts": [
+      {
+        "sourcePath": "ui/UI Pack - Sci-fi/Blue/bar_round_gloss_large_l.png",
+        "filename": "Blue/bar_round_gloss_large_l.png",
+        "sha256": "5e7de4ad727ec109593bdbf240114384e387f5de77e422a66b878bb64dc18239",
+        "rgbaSha256": "3298c3bd3f5d172f4bae9010f1307e5dd701988311170e3f79f2d6c116a00310",
+        "width": 12,
+        "height": 24,
+        "bytes": 395
+      },
+      {
+        "sourcePath": "ui/UI Pack - Sci-fi/Blue/bar_round_gloss_large_m.png",
+        "filename": "Blue/bar_round_gloss_large_m.png",
+        "sha256": "9cacb60b7b6725d2a446a8b0cfcc2af4568cdf1ccf16f83e1929edb02bf9bb2c",
+        "rgbaSha256": "b929bfe4d850f284c4ff1c9e4391da0cc3fb5b17bc5afd0064ce673402528099",
+        "width": 24,
+        "height": 24,
+        "bytes": 126
+      },
+      {
+        "sourcePath": "ui/UI Pack - Sci-fi/Blue/bar_round_gloss_large_r.png",
+        "filename": "Blue/bar_round_gloss_large_r.png",
+        "sha256": "a21f41a831f4c6a0f4a0ac3f58de458f7af8f1a7b09da187cb9779cb01db2b63",
+        "rgbaSha256": "70b02dce6a2b8201a454ec5455feda8e7275dac2730953a92e6b1d5b678bb3c8",
+        "width": 12,
+        "height": 24,
+        "bytes": 393
+      },
+      {
+        "sourcePath": "ui/UI Pack - Sci-fi/Extra/bar_shadow_round_large_l.png",
+        "filename": "Extra/bar_shadow_round_large_l.png",
+        "sha256": "eccc984dc820f94a2644d8b8e8c7023862b49d39750dbcdab50b6727d672fb6f",
+        "rgbaSha256": "59ac940a84b6eb8a8afa3560c4c74252e8955d4d6cfe21ca841e9dbba607c7de",
+        "width": 12,
+        "height": 24,
+        "bytes": 219
+      },
+      {
+        "sourcePath": "ui/UI Pack - Sci-fi/Extra/bar_shadow_round_large_m.png",
+        "filename": "Extra/bar_shadow_round_large_m.png",
+        "sha256": "5e18bf35d275477e9a6264a1185a6be760a8d0a98d0994dc85b3b0202fc68313",
+        "rgbaSha256": "300de289480b7b0fc5b238ed98fd4f89001f04ab8487d6076132c02bd3739460",
+        "width": 24,
+        "height": 24,
+        "bytes": 96
+      },
+      {
+        "sourcePath": "ui/UI Pack - Sci-fi/Extra/bar_shadow_round_large_r.png",
+        "filename": "Extra/bar_shadow_round_large_r.png",
+        "sha256": "1e57e76cdb45b07a26d780f04de63f1f4588768c6fae0adce72323ccec8f4f05",
+        "rgbaSha256": "5d13e9c6ad1f9f0ae1195eac2067b615397fb49c78d1d8591bbea385a8163b2f",
+        "width": 12,
+        "height": 24,
+        "bytes": 216
+      }
+    ]
+  },
+  {
+    "slug": "kenney-ui-painel-vidro",
+    "category": "ui",
+    "sourceUrl": "https://kenney.nl/assets/ui-pack-sci-fi",
+    "mirrorUrl": "https://github.com/shorepine/kenney/tree/3694c6879e487c108f55677be7dd2ca75b07cc3b/ui/UI%20Pack%20-%20Sci-fi",
+    "mirrorCommit": "3694c6879e487c108f55677be7dd2ca75b07cc3b",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "license": "CC0-1.0",
+    "author": "Kenney",
+    "file": "/assets/files/kenney-ui-controles/kenney-ui-painel-vidro.zip",
+    "bytes": 1566,
+    "sha256": "52887a3559291e7ce1912cbbd4503f7aa19643386dda7dddc546b491111d4d02",
+    "preview": "/assets/files/kenney-ui-controles/kenney-ui-painel-vidro.png",
+    "previewSha256": "a7a2a38aec3f02ac3bf6d7ce4c1034d0f3868a5a776bc78dc5bff43f4673f359",
+    "parts": [
+      {
+        "sourcePath": "ui/UI Pack - Sci-fi/Extra/panel_glass.png",
+        "filename": "Extra/panel_glass.png",
+        "sha256": "a2b6750263c4e7255e50dd085016923cad792306383ce817fe48099cbdb4839d",
+        "rgbaSha256": "c3f327ddb3c55e35dcb59fe05472a9840262f17042756bf2f5e4c3d6d306e76f",
+        "width": 64,
+        "height": 64,
+        "bytes": 286
+      },
+      {
+        "sourcePath": "ui/UI Pack - Sci-fi/Extra/panel_glass_notches.png",
+        "filename": "Extra/panel_glass_notches.png",
+        "sha256": "a795f82da6da7bcc984f50d6550e31ea8224d4eb859d435faa0a7cd1647e156e",
+        "rgbaSha256": "61e787d34d08db299c243ececdc5b64fad840fdd565114ddf7123a1b79cd57c5",
+        "width": 64,
+        "height": 64,
+        "bytes": 494
+      }
+    ]
+  },
+  {
+    "slug": "kenney-ui-cabecalho",
+    "category": "ui",
+    "sourceUrl": "https://kenney.nl/assets/ui-pack-sci-fi",
+    "mirrorUrl": "https://github.com/shorepine/kenney/tree/3694c6879e487c108f55677be7dd2ca75b07cc3b/ui/UI%20Pack%20-%20Sci-fi",
+    "mirrorCommit": "3694c6879e487c108f55677be7dd2ca75b07cc3b",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "license": "CC0-1.0",
+    "author": "Kenney",
+    "file": "/assets/files/kenney-ui-controles/kenney-ui-cabecalho.zip",
+    "bytes": 1391,
+    "sha256": "f7e07415b7fbc589a2188232762b42ab83c912a84dab0731b20ef1b405559586",
+    "preview": "/assets/files/kenney-ui-controles/kenney-ui-cabecalho.png",
+    "previewSha256": "18be8ef404365a74b194da9c5905139a3d7c944d8a273e548257826b19df7c77",
+    "parts": [
+      {
+        "sourcePath": "ui/UI Pack - Sci-fi/Blue/button_square_header_blade_rectangle_screws.png",
+        "filename": "Blue/button_square_header_blade_rectangle_screws.png",
+        "sha256": "34e2a065ea6c4e6efefba508b96c029e1db5f4af4e4d3899dada06308199aeea",
+        "rgbaSha256": "f8e961671ff903a9faa4ab00aaead006037406b60f8c1eb9e90247529a363cac",
+        "width": 192,
+        "height": 64,
+        "bytes": 695
+      }
+    ]
+  },
+  {
+    "slug": "kenney-ui-cursor",
+    "category": "ui",
+    "sourceUrl": "https://kenney.nl/assets/ui-pack-sci-fi",
+    "mirrorUrl": "https://github.com/shorepine/kenney/tree/3694c6879e487c108f55677be7dd2ca75b07cc3b/ui/UI%20Pack%20-%20Sci-fi",
+    "mirrorCommit": "3694c6879e487c108f55677be7dd2ca75b07cc3b",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "license": "CC0-1.0",
+    "author": "Kenney",
+    "file": "/assets/files/kenney-ui-controles/kenney-ui-cursor.zip",
+    "bytes": 2050,
+    "sha256": "78dda3adef82323b48a01fa16ed1baf75c95cb32d5f0318b866677a15d220cde",
+    "preview": "/assets/files/kenney-ui-controles/kenney-ui-cursor.png",
+    "previewSha256": "a76ccadc407046703b5a99e4da5d67dbd4ea77787e3c22f4b865bffe9d846158",
+    "parts": [
+      {
+        "sourcePath": "ui/UI Pack - Sci-fi/Extra/cursor_a.png",
+        "filename": "Extra/cursor_a.png",
+        "sha256": "cb20c660c22d82a8c87884426ff2817adedd594baf6efcbf0d5ab508b960631c",
+        "rgbaSha256": "c624bc737ce145a84aa712f904e8d829c44b584f1cc1be1ef3cdccc15dd00d64",
+        "width": 21,
+        "height": 21,
+        "bytes": 381
+      },
+      {
+        "sourcePath": "ui/UI Pack - Sci-fi/Extra/crosshair_a.png",
+        "filename": "Extra/crosshair_a.png",
+        "sha256": "1929e06dcc6c916a36b154be255b8f912f7c00dfbbbbd0b4562a5813d0363c37",
+        "rgbaSha256": "f02a05f9b88d8596ff1ab318564d3921352daeb490325c627b445c58adfc908c",
+        "width": 30,
+        "height": 30,
+        "bytes": 553
+      },
+      {
+        "sourcePath": "ui/UI Pack - Sci-fi/Extra/crosshair_c.png",
+        "filename": "Extra/crosshair_c.png",
+        "sha256": "31ab77dd3893ef5e63783dbcf3a54b683448fe952a75d77177eb7127b581123b",
+        "rgbaSha256": "5e139d11a0989acb14e89fb5299813c498b2cb68cbd1bd5c318a5603c61939c2",
+        "width": 30,
+        "height": 30,
+        "bytes": 307
+      }
+    ]
+  },
+  {
+    "slug": "kenney-ui-analogico",
+    "category": "ux",
+    "sourceUrl": "https://kenney.nl/assets/mobile-controls",
+    "mirrorUrl": "https://github.com/shorepine/kenney/tree/3694c6879e487c108f55677be7dd2ca75b07cc3b/ui/Mobile%20Controls",
+    "mirrorCommit": "3694c6879e487c108f55677be7dd2ca75b07cc3b",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "license": "CC0-1.0",
+    "author": "Kenney",
+    "file": "/assets/files/kenney-ui-controles/kenney-ui-analogico.zip",
+    "bytes": 10764,
+    "sha256": "61b1a7d7cc44ad812ca29ad46d07bf619bf7efafdf6961d422765265abc72a54",
+    "preview": "/assets/files/kenney-ui-controles/kenney-ui-analogico.png",
+    "previewSha256": "da1b77a5a875903fdc68bd69b8c17a611eab94c4247e834fbbca61f3685b5b00",
+    "parts": [
+      {
+        "sourcePath": "ui/Mobile Controls/Sprites/Style A/joystick_circle_pad_a.png",
+        "filename": "Sprites/Style A/joystick_circle_pad_a.png",
+        "sha256": "f23becb77ac1f56b6c07699c44bc7059506bf1bd3ed823f36403f5c4e836ec85",
+        "rgbaSha256": "24680b5c1b28fc1bca3442f1246f2403534cbde70028e3d720be24023f4964a7",
+        "width": 128,
+        "height": 128,
+        "bytes": 3022
+      },
+      {
+        "sourcePath": "ui/Mobile Controls/Sprites/Style A/joystick_circle_nub_a.png",
+        "filename": "Sprites/Style A/joystick_circle_nub_a.png",
+        "sha256": "1adbced9ada093325a86f1fd432c082c2ce3af59d057828fa2e1e8c1314e67d0",
+        "rgbaSha256": "15e8935d70314a70bd79119d93f301d7284a6c84d9afb9a87951ea0faf84f926",
+        "width": 64,
+        "height": 64,
+        "bytes": 1776
+      },
+      {
+        "sourcePath": "ui/Mobile Controls/Sprites/Highlights A/joystick_circle_pad_highlight.png",
+        "filename": "Sprites/Highlights A/joystick_circle_pad_highlight.png",
+        "sha256": "790ba4865ae85c10457412c64957bfb756b8c481b0638bb75b943455b92d2af7",
+        "rgbaSha256": "58c904c094b37b5e083ca8109997e094fcc4624cace27d8d0bde630d50204c22",
+        "width": 128,
+        "height": 128,
+        "bytes": 3097
+      },
+      {
+        "sourcePath": "ui/Mobile Controls/Sprites/Highlights A/joystick_circle_nub_highlight.png",
+        "filename": "Sprites/Highlights A/joystick_circle_nub_highlight.png",
+        "sha256": "31753f0d5aa0a90082b14d3dfd58b834fba6a86e11c6ecceacb14315085ca93d",
+        "rgbaSha256": "0e5ae465fe21dc5845152e0ff9f017edad763a23e57f29dad45f4e81836e5f5c",
+        "width": 64,
+        "height": 64,
+        "bytes": 2080
+      }
+    ]
+  },
+  {
+    "slug": "kenney-ui-dpad",
+    "category": "ux",
+    "sourceUrl": "https://kenney.nl/assets/mobile-controls",
+    "mirrorUrl": "https://github.com/shorepine/kenney/tree/3694c6879e487c108f55677be7dd2ca75b07cc3b/ui/Mobile%20Controls",
+    "mirrorCommit": "3694c6879e487c108f55677be7dd2ca75b07cc3b",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "license": "CC0-1.0",
+    "author": "Kenney",
+    "file": "/assets/files/kenney-ui-controles/kenney-ui-dpad.zip",
+    "bytes": 5841,
+    "sha256": "fc6b8368e8e89cb5378d190c89b16a4bd8fc9aac8af86ed7026988795173a294",
+    "preview": "/assets/files/kenney-ui-controles/kenney-ui-dpad.png",
+    "previewSha256": "0a38dec0c541798b6479d4c82d2a9faf953ad48701ba9a66e34fe9911f924398",
+    "parts": [
+      {
+        "sourcePath": "ui/Mobile Controls/Sprites/Style A/dpad.png",
+        "filename": "Sprites/Style A/dpad.png",
+        "sha256": "113b18c076b23866a5fd32f10bd4063e392aa58658146420eec1a02626ffb213",
+        "rgbaSha256": "d8338fbc84ff83c41326c4e475838393ec92af76904cd7b6a71c6614b5d7cdb4",
+        "width": 128,
+        "height": 128,
+        "bytes": 1198
+      },
+      {
+        "sourcePath": "ui/Mobile Controls/Sprites/Highlights A/dpad_element_east_highlight.png",
+        "filename": "Sprites/Highlights A/dpad_element_east_highlight.png",
+        "sha256": "541de23a4c251b41c8f1cb82fb8ee86e0f3a83ad39d9e4bad5ae3917f579cdaa",
+        "rgbaSha256": "65000b97b0f925a0b255b445ca6783bec1c48bb00b852acd0510b81bd2aab2b6",
+        "width": 64,
+        "height": 64,
+        "bytes": 932
+      },
+      {
+        "sourcePath": "ui/Mobile Controls/Sprites/Highlights A/dpad_element_north_highlight.png",
+        "filename": "Sprites/Highlights A/dpad_element_north_highlight.png",
+        "sha256": "849f802be92132624ca294da20121c56d3406a5d318e274fe753d1a5fca5d444",
+        "rgbaSha256": "a522af2b24f355a726275ccb07872511b7fcf8bcf8234e35b5561d52a4f29ab1",
+        "width": 64,
+        "height": 64,
+        "bytes": 781
+      },
+      {
+        "sourcePath": "ui/Mobile Controls/Sprites/Highlights A/dpad_element_south_highlight.png",
+        "filename": "Sprites/Highlights A/dpad_element_south_highlight.png",
+        "sha256": "cd7b9bd3f83a7b2b94c4fd621addad752db8cfeb27da626028d05532f0200540",
+        "rgbaSha256": "1829a925404a2dbefe55ae309c3e2adcb7df5bd4c898f70934f48013749be53c",
+        "width": 64,
+        "height": 64,
+        "bytes": 737
+      },
+      {
+        "sourcePath": "ui/Mobile Controls/Sprites/Highlights A/dpad_element_west_highlight.png",
+        "filename": "Sprites/Highlights A/dpad_element_west_highlight.png",
+        "sha256": "696e74150cc39c4f8998dfab73f27bc99f38135e217af2a7349e861a075cc960",
+        "rgbaSha256": "6033a5b7d1ec34e41a255144d38c5016fab9ea19c0c4f80448d5be60ed991aa0",
+        "width": 64,
+        "height": 64,
+        "bytes": 917
+      }
+    ]
+  },
+  {
+    "slug": "kenney-ui-acao",
+    "category": "ux",
+    "sourceUrl": "https://kenney.nl/assets/mobile-controls",
+    "mirrorUrl": "https://github.com/shorepine/kenney/tree/3694c6879e487c108f55677be7dd2ca75b07cc3b/ui/Mobile%20Controls",
+    "mirrorCommit": "3694c6879e487c108f55677be7dd2ca75b07cc3b",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "license": "CC0-1.0",
+    "author": "Kenney",
+    "file": "/assets/files/kenney-ui-controles/kenney-ui-acao.zip",
+    "bytes": 5233,
+    "sha256": "818578b2da89d73b26e963616da73a3d1acc831ade314a857651920cc581e097",
+    "preview": "/assets/files/kenney-ui-controles/kenney-ui-acao.png",
+    "previewSha256": "096370685d22e421aa9d026a6a42a6d40bcc566acfa700c4ea5d90e73e4cc1ca",
+    "parts": [
+      {
+        "sourcePath": "ui/Mobile Controls/Sprites/Style A/button_circle.png",
+        "filename": "Sprites/Style A/button_circle.png",
+        "sha256": "1d76f94cd758abb649a781e895ed08984648d5c21464f773bd8eea6e4e7b4d15",
+        "rgbaSha256": "429bc62020d3271d8cd537d89d08fa0d2cb66d75d399a0b84ecb76feca919d35",
+        "width": 64,
+        "height": 64,
+        "bytes": 1549
+      },
+      {
+        "sourcePath": "ui/Mobile Controls/Sprites/Highlights A/button_circle_highlight.png",
+        "filename": "Sprites/Highlights A/button_circle_highlight.png",
+        "sha256": "f626e753c274c06138f709950d3be2f47f86225226aff0444b7fda1251e12913",
+        "rgbaSha256": "e78ae7a8f82165298dbd93d8e4c15b264a9dc971e5d946e527e9c2f10dec5bc7",
+        "width": 64,
+        "height": 64,
+        "bytes": 2030
+      },
+      {
+        "sourcePath": "ui/Mobile Controls/Sprites/Icons/icon_jump.png",
+        "filename": "Sprites/Icons/icon_jump.png",
+        "sha256": "e63b25805434fee6913296811f903f6c2fa1722d627af6ad03d0d5e1d50ee157",
+        "rgbaSha256": "de355f586deb336b61367c055cd9e9a9f995bb4f96f5e6b882ab2ab682c4fb6e",
+        "width": 48,
+        "height": 48,
+        "bytes": 389
+      },
+      {
+        "sourcePath": "ui/Mobile Controls/Sprites/Icons/icon_hand.png",
+        "filename": "Sprites/Icons/icon_hand.png",
+        "sha256": "64b338e8b2242a5770a3aff98923cbb10c8ee432358fb8818b904d31b03307a2",
+        "rgbaSha256": "e5b7120a55e138edfdc3fa14da77f8b4945c2fe17ce359f8c2447353a2d2c444",
+        "width": 48,
+        "height": 48,
+        "bytes": 427
+      }
+    ]
+  },
+  {
+    "slug": "kenney-ui-duas-direcoes",
+    "category": "ux",
+    "sourceUrl": "https://kenney.nl/assets/mobile-controls",
+    "mirrorUrl": "https://github.com/shorepine/kenney/tree/3694c6879e487c108f55677be7dd2ca75b07cc3b/ui/Mobile%20Controls",
+    "mirrorCommit": "3694c6879e487c108f55677be7dd2ca75b07cc3b",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "license": "CC0-1.0",
+    "author": "Kenney",
+    "file": "/assets/files/kenney-ui-controles/kenney-ui-duas-direcoes.zip",
+    "bytes": 5861,
+    "sha256": "95b390972a4cad0b91137899e36112f7b1ac56c5598b5ceded69b0a8c2e5ccde",
+    "preview": "/assets/files/kenney-ui-controles/kenney-ui-duas-direcoes.png",
+    "previewSha256": "0801d1e992727cdb9e2b44f52b2e65b566fc65143948818b2afcc2056ce1b0a2",
+    "parts": [
+      {
+        "sourcePath": "ui/Mobile Controls/Sprites/Style A/direction_left.png",
+        "filename": "Sprites/Style A/direction_left.png",
+        "sha256": "5ecbb4cea2c0eb410522510c16d17bfc92e675e54d3b4b25cfd7a09d61cddb6f",
+        "rgbaSha256": "ef9f566bb3a2ee043378634ef3e116b3e201583e3360fc35d76b9cef9d517d8b",
+        "width": 64,
+        "height": 64,
+        "bytes": 1045
+      },
+      {
+        "sourcePath": "ui/Mobile Controls/Sprites/Style A/direction_right.png",
+        "filename": "Sprites/Style A/direction_right.png",
+        "sha256": "198243c5515ae62e14bf78299013f4f6aa2acbd03e78fde4d1e5c3feb618bf09",
+        "rgbaSha256": "746fea488a651625f32f9b4d0e86a58c7b9d49bd73dab0e8e0f6e719ba03903f",
+        "width": 64,
+        "height": 64,
+        "bytes": 1062
+      },
+      {
+        "sourcePath": "ui/Mobile Controls/Sprites/Highlights A/direction_left_highlight.png",
+        "filename": "Sprites/Highlights A/direction_left_highlight.png",
+        "sha256": "06621d8f46abcd6ceac86f35064a243e8f2f8bc50a0c8584a7173bb1e7a7ee89",
+        "rgbaSha256": "89078e319d770a3df5bcf627debfa5f141188228c507090c1895d4b5496516d2",
+        "width": 64,
+        "height": 64,
+        "bytes": 1331
+      },
+      {
+        "sourcePath": "ui/Mobile Controls/Sprites/Highlights A/direction_right_highlight.png",
+        "filename": "Sprites/Highlights A/direction_right_highlight.png",
+        "sha256": "6a51e04c693725e4b56e8e2bbd96c1678639af7d581b505b409d44f9c6ab8954",
+        "rgbaSha256": "772876e571898aa913a10a7d8c62676e01e227097eb0fa184f24df38e5f2d395",
+        "width": 64,
+        "height": 64,
+        "bytes": 1287
+      }
+    ]
+  }
+]

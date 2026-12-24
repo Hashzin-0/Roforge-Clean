@@ -1,0 +1,88 @@
+{
+  "slug": "simplepath-navegacao-personagens-roblox",
+  "title": "SimplePath: navegação de personagens no Roblox",
+  "author": "grayzcale e colaboradores de SimplePath",
+  "license": "MIT",
+  "licenseEvidence": "https://github.com/grayzcale/simplepath/blob/f072cb39630c42ceb50fb993ef5862664a3234c7/LICENSE",
+  "sourceCommit": "f072cb39630c42ceb50fb993ef5862664a3234c7",
+  "sourceTree": "https://github.com/grayzcale/simplepath/tree/f072cb39630c42ceb50fb993ef5862664a3234c7",
+  "notice": "3 páginas da documentação em inglês, selecionadas e adaptadas em português; o capítulo de exemplos sem Humanoid de SimplePath é comentado em português, sem código ou vídeo. O pacote contém somente Markdown e a licença e não instala o software. Sem playtest no Roblox Studio.",
+  "sourceLicenseEvidence": [
+    "https://github.com/grayzcale/simplepath/blob/f072cb39630c42ceb50fb993ef5862664a3234c7/LICENSE",
+    "https://github.com/grayzcale/simplepath/blob/f072cb39630c42ceb50fb993ef5862664a3234c7/README.md"
+  ],
+  "sourceNoteCount": 3,
+  "documentFileCount": 5,
+  "accessoryFiles": 3,
+  "fileCount": 6,
+  "totalBytes": 16854,
+  "isTextOnly": true,
+  "draftVerificationZipSha256": "2addb41e0536a0ceccc45c582c35a19013f86bbf2816e92df5c00c9d579db9aa",
+  "draftVerificationZipBytes": 9212,
+  "notes": [
+    {
+      "path": "01 Decisões de movimento/eventos-e-recalculo.md",
+      "section": "01 Decisões de movimento",
+      "title": "Eventos ou recálculo periódico?",
+      "author": "grayzcale e colaboradores de SimplePath",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/grayzcale/simplepath/blob/f072cb39630c42ceb50fb993ef5862664a3234c7/LICENSE",
+      "sourceUrl": "https://github.com/grayzcale/simplepath/blob/f072cb39630c42ceb50fb993ef5862664a3234c7/docs/guides/getting-started.md",
+      "sourceCommit": "f072cb39630c42ceb50fb993ef5862664a3234c7",
+      "sourceBlobGitSha": "90c0aebab17a060b887f44df331fb6aa7d5376f2",
+      "sourceSha256": "a37187c62449c3b33cf40d6b9f3293a9790027899590f85c6b0a0126b0ad73cf",
+      "sha256": "4225be95576bb4cf592738cea79bde83c6c1959c6a4b93ece29ab33873660894",
+      "bytes": 3897,
+      "contentKind": "official-library-documentation",
+      "language": "en with pt-BR editorial notes",
+      "selectedSections": [
+        "Method 1: Using Events",
+        "Method 2: Using Loops",
+        "Choosing the right method"
+      ]
+    },
+    {
+      "path": "02 Estados e sinais/estado-sinal-condicao.md",
+      "section": "02 Estados e sinais",
+      "title": "Distinguir obstáculos, atrasos e erros de rota",
+      "author": "grayzcale e colaboradores de SimplePath",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/grayzcale/simplepath/blob/f072cb39630c42ceb50fb993ef5862664a3234c7/LICENSE",
+      "sourceUrl": "https://github.com/grayzcale/simplepath/blob/f072cb39630c42ceb50fb993ef5862664a3234c7/docs/api-reference.md",
+      "sourceCommit": "f072cb39630c42ceb50fb993ef5862664a3234c7",
+      "sourceBlobGitSha": "3317250744a74790ef7b70b5ee8e1cc86529c5e8",
+      "sourceSha256": "979ed2c4e3eb20530c255642d6aa9f7a3229320d360b83d1745942833a06ad25",
+      "sha256": "70a53a3a2984e2ddbf7ab22e9c5d42455854a07705bb460b1b1a711428a4fa4c",
+      "bytes": 7471,
+      "contentKind": "official-library-documentation",
+      "language": "en with pt-BR editorial notes",
+      "selectedSections": [
+        "Configuration",
+        "ErrorTypes",
+        "StatusTypes",
+        "Path"
+      ]
+    },
+    {
+      "path": "02 Estados e sinais/modelos-sem-humanoid.md",
+      "section": "02 Estados e sinais",
+      "title": "Mover um modelo que não tem Humanoid",
+      "author": "grayzcale e colaboradores de SimplePath",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/grayzcale/simplepath/blob/f072cb39630c42ceb50fb993ef5862664a3234c7/LICENSE",
+      "sourceUrl": "https://github.com/grayzcale/simplepath/blob/f072cb39630c42ceb50fb993ef5862664a3234c7/docs/examples/non-humanoid.md",
+      "sourceCommit": "f072cb39630c42ceb50fb993ef5862664a3234c7",
+      "sourceBlobGitSha": "762d10688ca00308d623f6d872b4b2579c55d96b",
+      "sourceSha256": "49cd45bba163a9bfcb869066e5abe93439b068e6b4b4d0b1ad5c4fbc602a61ab",
+      "sha256": "4df71227cbf62de71939ed3ee9b810b8ece0548f07b9303d00de3225771b919c",
+      "bytes": 2332,
+      "contentKind": "official-library-documentation",
+      "language": "pt-BR editorial adaptation",
+      "selectedSections": [
+        "Example 1",
+        "Example 2",
+        "Example 3"
+      ]
+    }
+  ]
+}

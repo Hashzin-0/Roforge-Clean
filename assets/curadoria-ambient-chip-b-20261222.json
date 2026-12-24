@@ -1,0 +1,222 @@
+{
+  "schemaVersion": 1,
+  "robloxAudioRequirements": "https://create.roblox.com/docs/pt-br/audio/assets",
+  "filter": {
+    "baselineCommit": "ad26cd1e0930d445c080d267476c49531f80b622",
+    "referenceCatalogFiles": 80,
+    "referenceFingerprints": 73,
+    "shortFilesWithoutReliableFingerprint": [
+      "beatscribe-carga",
+      "beatscribe-ecos",
+      "beatscribe-falha",
+      "beatscribe-fim-jogo",
+      "beatscribe-suspense",
+      "beatscribe-tempo-acabando",
+      "beatscribe-tesouro"
+    ],
+    "threshold": 0.82,
+    "analysis": "Chromaprint raw algoritmo 1: comparação de Hamming com deslocamento de até 245 palavras e sobreposição mínima de 83% do menor; clipes curtos sem suporte não valem como match. O hash do arquivo foi comparado com as 80 trilhas já presentes; as muito curtas não oferecem impressão digital confiável.",
+    "rights": "Autoria e licença da composição/gravação verificadas por faixa ou no manifesto oficial, sem obras identificadas de terceiros.",
+    "packaging": "OGG Vorbis Q4, sem cortes, com redução de 3 dB somente se o codec exceder o teto; preservadas taxa e canais; decodificação completa e correspondência acústica com o original.",
+    "rejectedOrHeld": [],
+    "studio": "Não publicado nem testado no Roblox Studio"
+  },
+  "sourceInformation": {
+    "cz": {
+      "author": "Chris Zabriskie",
+      "policy": "https://chriszabriskie.com/use/",
+      "policySha256": "6d4708511e91a7f3b05406018a7ae4b74451f90ba0d8da001f1b30660c3e42dd",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "permission": "CC BY 4.0 da faixa na página do artista. Créditos expressos atribuem sua composição, interpretação e produção ao próprio compositor.",
+      "provenance": "Páginas por faixa classificam o áudio como instrumental. Não há amostra de terceiros identificada nos créditos públicos; não alegamos auditoria de stems.",
+      "primarySource": "https://chriszabriskie.com/"
+    },
+    "jk": {
+      "author": "Juhani Junkala (SubspaceAudio)",
+      "primarySource": "https://opengameart.org/content/5-chiptunes-action",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "archive": "https://opengameart.org/sites/default/files/5%20Action%20Chiptunes%20By%20Juhani%20Junkala.zip",
+      "archiveSha256": "ea189990c0fb9a700187ccc740eda72400341a082305a163867467d96346460d",
+      "archiveBytes": 49639688,
+      "licenseEvidenceSha256": "1d583448b4625ea8561d4bbbb13fbfa1ed82b54da602bd02966473092c8ade01",
+      "permission": "Página do autor CC0, arquivo original INFO.txt dedicado ao domínio público, arquivos da edição retro.",
+      "provenance": "Faixas chiptune autorais destacadas da publicação de jogos; sem vozes creditadas nem amostras externas declaradas."
+    }
+  },
+  "items": [
+    {
+      "slug": "ambient-chip-interludio-contemplativo",
+      "title": "Cylinder Six",
+      "author": "Chris Zabriskie",
+      "authorUrl": "https://chriszabriskie.com/",
+      "sourcePage": "https://chriszabriskie.bandcamp.com/track/cylinder-six",
+      "collectionEvidenceUrl": "https://chriszabriskie.com/cylinders/",
+      "officialAudioOrArchive": "https://audio.chriszabriskie.com/cylinders/cylinders-06.m4a",
+      "officialMember": null,
+      "sourcePageSHA256": "389fd5d24486307683896f24333c782a2ab3d756c6eea606b447fcf78fb06f31",
+      "licenseEvidenceSHA256": "4306e5b2a16522b5486b94b8eb3f8d52f142667b8f164125ea8335f024140481",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceSha256": "a678ff359b86ff2a35e31e4c0aa1168941e0d8d4cf43142eb6c9a28bc6c87a82",
+      "originalFormat": "aac",
+      "originalSize": 2171257,
+      "masterGainAdjustmentDb": 0,
+      "durationSeconds": 105.649342,
+      "channels": 2,
+      "sampleRate": 44100,
+      "oggSHA256": "905a436ca9c21b797082a745d9adfa7d777e42f6828b8ad2359b4e37cbf10a80",
+      "bytes": 1056166,
+      "decodedSamples": 9318272,
+      "peak": 0.68598133,
+      "rms": 0.10365856,
+      "originDeclaredLoop": false,
+      "activity": "Transição contemplativa entre cenas, sala de descanso ou contemplação",
+      "nearest": [
+        {
+          "slug": "comigo-spacerangers",
+          "similarity": 0.610833,
+          "fpShiftWords": 126,
+          "fingerprintWords": 75
+        },
+        {
+          "slug": "comigo-thedivineelf",
+          "similarity": 0.610102,
+          "fpShiftWords": 149,
+          "fingerprintWords": 172
+        },
+        {
+          "slug": "comigo-europaice",
+          "similarity": 0.602917,
+          "fpShiftWords": 138,
+          "fingerprintWords": 75
+        },
+        {
+          "slug": "comigo-bugmintide",
+          "similarity": 0.599248,
+          "fpShiftWords": 213,
+          "fingerprintWords": 108
+        }
+      ],
+      "preservationFingerprintScore": 0.997709,
+      "fingerprintWordsSource": 832,
+      "oggFingerprintSHA256": "bbc155a7407f319e61579ac077b0d8ee7b8f439478604a48b8ba0d6703e3a08e",
+      "uri": "/assets/files/ambient-chip-original/ambient-chip-interludio-contemplativo.ogg"
+    },
+    {
+      "slug": "ambient-chip-menu-retro",
+      "title": "Title Screen",
+      "author": "Juhani Junkala (SubspaceAudio)",
+      "authorUrl": "https://subspaceaudio.itch.io/",
+      "sourcePage": "https://opengameart.org/content/5-chiptunes-action",
+      "collectionEvidenceUrl": "https://opengameart.org/content/5-chiptunes-action",
+      "officialAudioOrArchive": "https://opengameart.org/sites/default/files/5%20Action%20Chiptunes%20By%20Juhani%20Junkala.zip",
+      "officialMember": "Juhani Junkala [Retro Game Music Pack] Title Screen.wav",
+      "sourcePageSHA256": "80c9cb1b155b0877d3707ab4af7911a6a4947615c64c4974747b02f8973b0e74",
+      "licenseEvidenceSHA256": "1d583448b4625ea8561d4bbbb13fbfa1ed82b54da602bd02966473092c8ade01",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceSha256": "d1590ec1b4a9e0ff948437c8e1d7f416ee382600af6e454fa0452903d8de1964",
+      "originalFormat": "pcm_s16le",
+      "originalSize": 1992686,
+      "masterGainAdjustmentDb": -3,
+      "durationSeconds": 11.294127,
+      "channels": 2,
+      "sampleRate": 44100,
+      "oggSHA256": "e4c6fcc6f6a93007b0ee1683add3f5261c74f067cc2567a30a3a409b189f72a5",
+      "bytes": 212446,
+      "decodedSamples": 996142,
+      "peak": 0.83315665,
+      "rms": 0.24363732,
+      "originDeclaredLoop": true,
+      "activity": "Tela de abertura de jogo retro, antes do início da partida",
+      "nearest": [
+        {
+          "slug": "abstraction-trilha-0edd5955f118",
+          "similarity": 0.629767,
+          "fpShiftWords": 11,
+          "fingerprintWords": 59
+        },
+        {
+          "slug": "ambient-chip-fase-acao",
+          "similarity": 0.621875,
+          "fpShiftWords": -20,
+          "fingerprintWords": 70
+        },
+        {
+          "slug": "fma-musica-dizzy-racing",
+          "similarity": 0.616518,
+          "fpShiftWords": -33,
+          "fingerprintWords": 70
+        },
+        {
+          "slug": "fma-temas-john-bartmann-gameshow-brazz",
+          "similarity": 0.604911,
+          "fpShiftWords": -6,
+          "fingerprintWords": 70
+        }
+      ],
+      "preservationFingerprintScore": 0.991518,
+      "fingerprintWordsSource": 70,
+      "oggFingerprintSHA256": "c67dcb6d80891077b65468b7f4bfd94b1ff2784ee38f28cd3024c8a2e83244bb",
+      "uri": "/assets/files/ambient-chip-original/ambient-chip-menu-retro.ogg"
+    },
+    {
+      "slug": "ambient-chip-fase-escalada",
+      "title": "Level 2",
+      "author": "Juhani Junkala (SubspaceAudio)",
+      "authorUrl": "https://subspaceaudio.itch.io/",
+      "sourcePage": "https://opengameart.org/content/5-chiptunes-action",
+      "collectionEvidenceUrl": "https://opengameart.org/content/5-chiptunes-action",
+      "officialAudioOrArchive": "https://opengameart.org/sites/default/files/5%20Action%20Chiptunes%20By%20Juhani%20Junkala.zip",
+      "officialMember": "Juhani Junkala [Retro Game Music Pack] Level 2.wav",
+      "sourcePageSHA256": "80c9cb1b155b0877d3707ab4af7911a6a4947615c64c4974747b02f8973b0e74",
+      "licenseEvidenceSHA256": "1d583448b4625ea8561d4bbbb13fbfa1ed82b54da602bd02966473092c8ade01",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceSha256": "c782eccc0634db2818feee4b1f01360dd355505df036732359f2bedb7c772758",
+      "originalFormat": "pcm_s16le",
+      "originalSize": 12841642,
+      "masterGainAdjustmentDb": -3,
+      "durationSeconds": 72.796213,
+      "channels": 2,
+      "sampleRate": 44100,
+      "oggSHA256": "bf248f00aa98a2b4fdd6834522dafa3898e94e9cb2721bb47c85f150ed3ee45a",
+      "bytes": 1351908,
+      "decodedSamples": 6420626,
+      "peak": 0.86625379,
+      "rms": 0.26897088,
+      "originDeclaredLoop": true,
+      "activity": "Segundo cenário de arcade, para escalada de ritmo em fase intermediária",
+      "nearest": [
+        {
+          "slug": "oga-trilha-underwater-ambient-pad",
+          "similarity": 0.615321,
+          "fpShiftWords": 132,
+          "fingerprintWords": 113
+        },
+        {
+          "slug": "ambient-chip-menu-retro",
+          "similarity": 0.608482,
+          "fpShiftWords": 137,
+          "fingerprintWords": 70
+        },
+        {
+          "slug": "fma-musica-starships",
+          "similarity": 0.576454,
+          "fpShiftWords": 89,
+          "fingerprintWords": 477
+        },
+        {
+          "slug": "ambient-chip-fase-acao",
+          "similarity": 0.571174,
+          "fpShiftWords": -34,
+          "fingerprintWords": 544
+        }
+      ],
+      "preservationFingerprintScore": 0.991994,
+      "fingerprintWordsSource": 566,
+      "oggFingerprintSHA256": "fe98ea895ba76abc0469dcc1c9597cd9be7e2297f2dcef93f35d5b29d7247efa",
+      "uri": "/assets/files/ambient-chip-original/ambient-chip-fase-escalada.ogg"
+    }
+  ]
+}

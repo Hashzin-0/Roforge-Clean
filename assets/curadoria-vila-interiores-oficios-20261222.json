@@ -1,0 +1,371 @@
+{
+  "items": [
+    {
+      "slug": "vila-interiores-oficios-estante-jarros-boticario",
+      "author": "3DAssets.dev",
+      "sourceUrl": "https://3dassets.dev/assets/medieval-monastery-and-scriptorium-apothecary-jar-shel-cf7c7d3a",
+      "file": "/assets/files/vila-interiores-oficios/vila-interiores-oficios-estante-jarros-boticario.zip",
+      "preview": "/assets/files/vila-interiores-oficios/vila-interiores-oficios-estante-jarros-boticario.webp",
+      "previewSha256": "a7547f31619a0d6545937a65eba3918938da6e0b9cc0b4ebed7bc80f5385bcf9",
+      "bytes": 53976,
+      "sha256": "a8f4a44339fbbcee0d05589fab363ac39149b85567b40d0368401a459d4026a5",
+      "membersSha256": {
+        "modelo.glb": "59a9777349d5bbf2893f9d9e6596319be3c6f3997a3c893f1a95d587e8a9e36b",
+        "CREDITOS.txt": "4ee361c06b9d2325a82bf1d1e08caeae68cb320a7d05bba9fae6443dd55133e5",
+        "LEIA-ME.md": "17b0f7a2daecac6a0d14f8f2500bde33e1e9020bc302ce353359ff0950698ae6",
+        "LICENSE.txt": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+        "manifesto.json": "81db3c9489b2a72c8dbcc23dd2757e579bef91e19311d575aee792766ba24af7"
+      },
+      "source": {
+        "key": "estante-jarros-boticario",
+        "title": "Estante de jarros de boticário",
+        "description": "Móvel de nichos com recipientes variados como uma composição única, sem itens separados.",
+        "author": "3DAssets.dev",
+        "assetPage": "https://3dassets.dev/assets/medieval-monastery-and-scriptorium-apothecary-jar-shel-cf7c7d3a",
+        "download": "https://cdn.3dassets.dev/assets/37424/v1/model.glb",
+        "upstreamTriangles": 4916,
+        "expectedTex": 0,
+        "upstreamAnimationNames": [],
+        "disclosure": "3DAssets.dev declara geração automatizada de malha procedural com Claude Opus 5.",
+        "group": "scriptorium",
+        "rawPath": "raw/estante-jarros-boticario.glb",
+        "rawSha256": "7be6f46895fd7b7cae2d75884114c784c6091e1d6d94f6b2c111fee1ea2e0908",
+        "triangles": 5236,
+        "sizeGLBMeters": [
+          1.300043,
+          1.689974,
+          0.299936
+        ],
+        "embeddedTextureSizes": [],
+        "topology": {
+          "boundary": 0,
+          "nonManifold": 0,
+          "degenerate": 0,
+          "signedVolumeCubicMeters": 0.1419524251830367
+        },
+        "licensed": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "licenseSha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+        "glbBytes": 104140,
+        "glbSha256": "59a9777349d5bbf2893f9d9e6596319be3c6f3997a3c893f1a95d587e8a9e36b",
+        "mappedTextures": [],
+        "pivot": "centro da base, +Y no GLB",
+        "changesBy": "Roforge",
+        "closedAfterPositionMergeToleranceMeters": 1e-05,
+        "repairWithCaps": {
+          "source": {
+            "boundary": 400,
+            "branched": 0,
+            "nonManifold": 400,
+            "degenerate": 0
+          },
+          "target": {
+            "boundary": 0,
+            "branched": 0,
+            "nonManifold": 0,
+            "degenerate": 0
+          },
+          "largestNewFace": 0.008894406,
+          "capFacesBeforeTriangulation": 40,
+          "trianglesBefore": 4916,
+          "trianglesAfter": 5236
+        },
+        "originalSilhouetteIoUAtReviewAngle": 1.0,
+        "studioTested": false,
+        "officialCompatibilityReferences": [
+          "https://create.roblox.com/docs/studio/importer",
+          "https://create.roblox.com/docs/art/modeling/specifications"
+        ]
+      }
+    },
+    {
+      "slug": "vila-interiores-oficios-forno-alvenaria-pao",
+      "author": "3DAssets.dev",
+      "sourceUrl": "https://3dassets.dev/assets/medieval-monastery-and-scriptorium-bread-oven-2dd79126",
+      "file": "/assets/files/vila-interiores-oficios/vila-interiores-oficios-forno-alvenaria-pao.zip",
+      "preview": "/assets/files/vila-interiores-oficios/vila-interiores-oficios-forno-alvenaria-pao.webp",
+      "previewSha256": "d93ffe9456b34cfa9e5abbe1bf76fc7958e1664999b1e716cb68f389f9c63173",
+      "bytes": 23073,
+      "sha256": "964d5ae406a2bc598438de8659f24dfa1197e2dca81cf6f89c142ef0f9b7a1be",
+      "membersSha256": {
+        "modelo.glb": "ed0f91af831aa1647fa5478c6f7893d169400d7d7bb9055e5bb82211bdbcf34f",
+        "CREDITOS.txt": "b66ebab6b195342059f36df311965c9ec0d7fa9f4bd1696b1d0c166204256eae",
+        "LEIA-ME.md": "42c9b436af847aeb929f1e5478f067d973c82aaf41a31a15489a29f87b9c7390",
+        "LICENSE.txt": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+        "manifesto.json": "a7ff804cf9d11a6c455634f9c7c8fcde8958f7bb6786d6d8d5fea0555064955e"
+      },
+      "source": {
+        "key": "forno-alvenaria-pao",
+        "title": "Forno de pão em alvenaria",
+        "description": "Forno estático para padaria de vilarejo. Sem partículas, fogo, iluminação ou interação.",
+        "author": "3DAssets.dev",
+        "assetPage": "https://3dassets.dev/assets/medieval-monastery-and-scriptorium-bread-oven-2dd79126",
+        "download": "https://cdn.3dassets.dev/assets/37417/v1/model.glb",
+        "upstreamTriangles": 1716,
+        "expectedTex": 0,
+        "upstreamAnimationNames": [
+          "open",
+          "close"
+        ],
+        "disclosure": "3DAssets.dev declara geração automatizada de malha procedural com Claude Opus 5.",
+        "group": "scriptorium",
+        "rawPath": "raw/forno-alvenaria-pao.glb",
+        "rawSha256": "6b242fe6acbfda6e297009ec8479e172565226515868670a84ac32b529377f3f",
+        "triangles": 1726,
+        "sizeGLBMeters": [
+          2.400087,
+          2.18001,
+          2.44
+        ],
+        "embeddedTextureSizes": [],
+        "topology": {
+          "boundary": 0,
+          "nonManifold": 0,
+          "degenerate": 0,
+          "signedVolumeCubicMeters": 6.138964473768202
+        },
+        "licensed": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "licenseSha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+        "glbBytes": 43948,
+        "glbSha256": "ed0f91af831aa1647fa5478c6f7893d169400d7d7bb9055e5bb82211bdbcf34f",
+        "mappedTextures": [],
+        "pivot": "centro da base, +Y no GLB",
+        "changesBy": "Roforge",
+        "closedAfterPositionMergeToleranceMeters": 1e-05,
+        "repairWithCaps": {
+          "source": {
+            "boundary": 12,
+            "branched": 0,
+            "nonManifold": 12,
+            "degenerate": 0
+          },
+          "target": {
+            "boundary": 0,
+            "branched": 0,
+            "nonManifold": 0,
+            "degenerate": 0
+          },
+          "largestNewFace": 0.202757955,
+          "capFacesBeforeTriangulation": 1,
+          "trianglesBefore": 1716,
+          "trianglesAfter": 1726
+        },
+        "originalSilhouetteIoUAtReviewAngle": 1.0,
+        "studioTested": false,
+        "officialCompatibilityReferences": [
+          "https://create.roblox.com/docs/studio/importer",
+          "https://create.roblox.com/docs/art/modeling/specifications"
+        ]
+      }
+    },
+    {
+      "slug": "vila-interiores-oficios-prensa-encadernacao",
+      "author": "3DAssets.dev",
+      "sourceUrl": "https://3dassets.dev/assets/medieval-monastery-and-scriptorium-book-press-1b1725a3",
+      "file": "/assets/files/vila-interiores-oficios/vila-interiores-oficios-prensa-encadernacao.zip",
+      "preview": "/assets/files/vila-interiores-oficios/vila-interiores-oficios-prensa-encadernacao.webp",
+      "previewSha256": "2a229517e2f863e6ea28999eb0d425f1c937e46fb01ddf1625f8481cce0c86b9",
+      "bytes": 30319,
+      "sha256": "342492b86fcaa1eddec08e3930b666c6f6111112ab3ce06521b4ed3d7dc3c435",
+      "membersSha256": {
+        "modelo.glb": "bf945428da267cc68cdbf404ef24330c2485d550233d40654bda745e98d7c052",
+        "CREDITOS.txt": "031a6daca1d5c69a0685766634de214ece873510ba9801a6e0f9730f119db6ea",
+        "LEIA-ME.md": "7cb94909764365bfced373fdb05c65216ff3ae09246da3aacb769896864a24b1",
+        "LICENSE.txt": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+        "manifesto.json": "f89db514c544e1dc89bbd57743face7ac197b96fa484925c96df9f0d10417280"
+      },
+      "source": {
+        "key": "prensa-encadernacao",
+        "title": "Prensa manual de encadernação",
+        "description": "Prensa de parafuso cenográfica para fechar livros e trabalhar capas. Sem mecanismo.",
+        "author": "3DAssets.dev",
+        "assetPage": "https://3dassets.dev/assets/medieval-monastery-and-scriptorium-book-press-1b1725a3",
+        "download": "https://cdn.3dassets.dev/assets/37400/v1/model.glb",
+        "upstreamTriangles": 3156,
+        "expectedTex": 0,
+        "upstreamAnimationNames": [
+          "press"
+        ],
+        "disclosure": "3DAssets.dev declara geração automatizada de malha procedural com Claude Opus 5.",
+        "group": "scriptorium",
+        "rawPath": "raw/prensa-encadernacao.glb",
+        "rawSha256": "ae8870c2a1939cd8916cd3642e5ad3d1cbd8b5af9e0cd63045513d6fe462bf06",
+        "triangles": 3276,
+        "sizeGLBMeters": [
+          1.02,
+          1.150008,
+          0.739933
+        ],
+        "embeddedTextureSizes": [],
+        "topology": {
+          "boundary": 0,
+          "nonManifold": 0,
+          "degenerate": 0,
+          "signedVolumeCubicMeters": 0.3147925450640812
+        },
+        "licensed": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "licenseSha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+        "glbBytes": 64824,
+        "glbSha256": "bf945428da267cc68cdbf404ef24330c2485d550233d40654bda745e98d7c052",
+        "mappedTextures": [],
+        "pivot": "centro da base, +Y no GLB",
+        "changesBy": "Roforge",
+        "closedAfterPositionMergeToleranceMeters": 1e-05,
+        "repairWithCaps": {
+          "source": {
+            "boundary": 152,
+            "branched": 0,
+            "nonManifold": 152,
+            "degenerate": 0
+          },
+          "target": {
+            "boundary": 0,
+            "branched": 0,
+            "nonManifold": 0,
+            "degenerate": 0
+          },
+          "largestNewFace": 0.016871557,
+          "capFacesBeforeTriangulation": 16,
+          "trianglesBefore": 3156,
+          "trianglesAfter": 3276
+        },
+        "originalSilhouetteIoUAtReviewAngle": 1.0,
+        "studioTested": false,
+        "officialCompatibilityReferences": [
+          "https://create.roblox.com/docs/studio/importer",
+          "https://create.roblox.com/docs/art/modeling/specifications"
+        ]
+      }
+    },
+    {
+      "slug": "vila-interiores-oficios-escada-biblioteca-rodizio",
+      "author": "Tevy",
+      "sourceUrl": "https://tevy.dev/models/library-rolling-ladder",
+      "file": "/assets/files/vila-interiores-oficios/vila-interiores-oficios-escada-biblioteca-rodizio.zip",
+      "preview": "/assets/files/vila-interiores-oficios/vila-interiores-oficios-escada-biblioteca-rodizio.webp",
+      "previewSha256": "0793abf93bd8c6803a01724998b8ae9c389f6b0b02462d92d40ad92b3da01c3f",
+      "bytes": 209325,
+      "sha256": "2a1be90d48120dc3227dda917a8bbe5bc796e6d06df5b4669c66443486d43c19",
+      "membersSha256": {
+        "modelo.glb": "24004fbcdc3bb1f6c6c22a16ea7f9b64d5c1b31d28038b698b5c9468270ae44b",
+        "CREDITOS.txt": "65065ead839d1372bde20d11676dd2ee4cd73466756c29404e0420110cebbfd6",
+        "LEIA-ME.md": "0c2ec84dbccbe9154455c437263806f2fd62be8d9fe3772cdfcab3f86e41a9c3",
+        "LICENSE.txt": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+        "manifesto.json": "f3daa0b5b80830844e5b24c26101a2fe3d912bd04eb15e41f70d6c02903c9e36"
+      },
+      "source": {
+        "key": "escada-biblioteca-rodizio",
+        "title": "Escada de biblioteca sobre rodízios",
+        "description": "Escada estreita com guarda e rodízios para estantes altas. Decorativa, sem movimento nem escalada programada.",
+        "author": "Tevy",
+        "assetPage": "https://tevy.dev/models/library-rolling-ladder",
+        "download": "https://tevy.dev/models/library-rolling-ladder/v1/lod0.glb",
+        "upstreamTriangles": 772,
+        "expectedTex": 3,
+        "disclosure": "Tevy está identificado no GLB; o processo de modelagem não foi informado na ficha original.",
+        "upstreamAnimationNames": [],
+        "group": "tevy",
+        "pinnedVersion": "v1",
+        "lod": 0,
+        "inputPath": "raw/library-rolling-ladder-decoded.glb",
+        "rawPath": "raw/library-rolling-ladder.glb",
+        "rawSha256": "f2780a6e9cc3a662d74596d57d8415f6ef05c971566bb61b74303709653822b7",
+        "triangles": 740,
+        "sizeGLBMeters": [
+          2.92,
+          2.670481,
+          1.018841
+        ],
+        "embeddedTextureSizes": [
+          [
+            768,
+            768
+          ],
+          [
+            512,
+            512
+          ],
+          [
+            256,
+            256
+          ]
+        ],
+        "topology": {
+          "boundary": 0,
+          "nonManifold": 0,
+          "degenerate": 0,
+          "signedVolumeCubicMeters": 0.027044607516324495
+        },
+        "licensed": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "licenseSha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+        "glbBytes": 238648,
+        "glbSha256": "24004fbcdc3bb1f6c6c22a16ea7f9b64d5c1b31d28038b698b5c9468270ae44b",
+        "mappedTextures": [
+          {
+            "dimensions": [
+              512,
+              512
+            ],
+            "kind": "image/png",
+            "sha256": "b40e19c720a51cb75135f60ad50f050a4afa37aeb2a3b80ea5c087d63f5db2e1"
+          },
+          {
+            "dimensions": [
+              256,
+              256
+            ],
+            "kind": "image/png",
+            "sha256": "a39c846b6acda88465a1b61a93f6a47b649463182273c2e41f223b35c0978ecf"
+          },
+          {
+            "dimensions": [
+              768,
+              768
+            ],
+            "kind": "image/png",
+            "sha256": "7350a730e737ac72241281b36aa921d80cf36deb19b1ded50bec1913d3cd0486"
+          }
+        ],
+        "pivot": "centro da base, +Y no GLB",
+        "changesBy": "Roforge",
+        "closedAfterPositionMergeToleranceMeters": 1e-05,
+        "repairWithCaps": {
+          "source": {
+            "boundary": 132,
+            "branched": 0,
+            "nonManifold": 132,
+            "degenerate": 0
+          },
+          "target": {
+            "boundary": 0,
+            "branched": 0,
+            "nonManifold": 0,
+            "degenerate": 0
+          },
+          "largestNewFace": 0.003605643,
+          "capFacesBeforeTriangulation": 24,
+          "trianglesBefore": 772,
+          "trianglesAfter": 740
+        },
+        "originalSilhouetteIoUAtReviewAngle": 1.0,
+        "studioTested": false,
+        "officialCompatibilityReferences": [
+          "https://create.roblox.com/docs/studio/importer",
+          "https://create.roblox.com/docs/art/modeling/specifications"
+        ]
+      }
+    }
+  ],
+  "discardedCandidates": [
+    "armario-pintado-cabana",
+    "balcao-ceramica-vilarejo",
+    "bandeja-pigmentos",
+    "bastidor-pergaminho",
+    "incensario-correntes",
+    "mesa-escriba-inclinada"
+  ],
+  "testProtocol": "Um recurso por função. Checagem Blender e inspeção comparativa. Nenhum teste no Studio."
+}

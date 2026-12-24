@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "verification": {
+    "baseline": "5d0aeb565655f33bbd9f37ad5395592b38b3b174",
+    "sfxCatalogRows": 286,
+    "relevantSfxRows": 15,
+    "itemsWithReferenceAudio": 15,
+    "uniqueReferencesDecoded": 27,
+    "unavailableRelevantSlugs": [],
+    "nearestScoreThreshold": 0.84,
+    "method": "Fonte e tema no catálogo; SHA-256 do arquivo e PCM mono 8 kHz recuperados; correlação passa-altas em janelas de até 450 ms, com variação perto de ±10%, ponderada por duração ativa, envelope e espectro. Recorte de clima e geologia, não todo o acervo por bytes.",
+    "additionalAudioShard": {
+      "count": 519,
+      "method": "source URLs and byte hashes only",
+      "referenceVersion": "fixture shard verified previously at #412"
+    }
+  },
+  "items": [
+    {
+      "key": "yasur",
+      "slug": "clima-vulcao-yasur-erupcao-ambiente",
+      "title": "Cratera do Yasur e pequena erupção",
+      "sourceTitle": "YasurVolcanoe-Vanuatu-TannaIsland-SmallEruption.wav",
+      "author": "Hendrik",
+      "authorUrl": "https://freesound.org/people/Hendrik/",
+      "tag": "atividade de cratera",
+      "desc": "Gravação de atividade natural do Yasur, na ilha de Tanna (Vanuatu): lava borbulhando e uma pequena erupção. Use para caracterizar o entorno de uma cratera, como evento natural não cíclico.",
+      "source": "https://freesound.org/people/Hendrik/sounds/176589/",
+      "sourceMedia": "https://cdn.freesound.org/previews/176/176589_173983-hq.mp3",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "pageSha256": "2e9a2ce4d29a56c863356347b8a7b032a82d00b993161c98b525bb255aaf99fe",
+      "sha256": "5755b3bc072b19053b73572cb0e58b748369b2109fc8c508b9aada5053caa93c",
+      "bytes": 2517735,
+      "sampleRate": 44100,
+      "channels": 2,
+      "sourceListedSeconds": 109.816,
+      "durationSeconds": 109.815624,
+      "edgeWindowRmsDbfs": [
+        -50.398,
+        -71.169
+      ],
+      "fullRmsDbfs": -16.683,
+      "peakDbfs": -0.377,
+      "edgeDeltaVsLocalP98": 3.2062,
+      "sourceDeclaredLoop": false,
+      "loopCertified": false,
+      "notes": "MP3 HQ público da ficha, integral e sem alterações; o master não foi baixado.",
+      "nearest": [
+        {
+          "slug": "pacote:geologia.zip",
+          "member": "yell-FountainPaintPot.mp3",
+          "wavePeak": 0.21616,
+          "combinedScore": 0.13238,
+          "activeDurationRatio": 0.81806,
+          "envelope": 0.64592,
+          "spectrum": 0.8677
+        },
+        {
+          "slug": "pacote:geologia.zip",
+          "member": "yell-YellowstoneLakeSings.mp3",
+          "wavePeak": 0.23459,
+          "combinedScore": 0.11297,
+          "activeDurationRatio": 0.73704,
+          "envelope": 0.66949,
+          "spectrum": 0.63764
+        },
+        {
+          "slug": "clima-chuva-toldo-lona",
+          "member": "evidence/lona.mp3",
+          "wavePeak": 0.14236,
+          "combinedScore": 0.06529,
+          "activeDurationRatio": 0.61016,
+          "envelope": 0.71621,
+          "spectrum": 0.78893
+        },
+        {
+          "slug": "bigsoundbank-sfx-locomotiva-vapor",
+          "member": "/assets/files/bigsoundbank-foley-cc0/bigsoundbank-sfx-locomotiva-vapor.ogg",
+          "wavePeak": 0.09973,
+          "combinedScore": 0.01682,
+          "activeDurationRatio": 0.37684,
+          "envelope": 0.3225,
+          "spectrum": 0.62106
+        }
+      ],
+      "pcmMono8kSHA256": "604899bc01dcf2e64e38d509cc3ad18e3801c813422fdd63a6aec83e7992060f",
+      "path": "/assets/files/clima-vulcao-cc0/clima-vulcao-yasur-erupcao-ambiente.mp3"
+    }
+  ],
+  "doomNote": "Clima Roblox - Atividade natural do Yasur.md",
+  "roblox": {
+    "uploaded": false,
+    "testedInStudio": false,
+    "noCombat": true
+  }
+}

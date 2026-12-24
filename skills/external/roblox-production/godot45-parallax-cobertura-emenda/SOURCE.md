@@ -1,0 +1,8 @@
+# Origem e licença
+
+Juan Linietsky, Ariel Manzur e a comunidade Godot (incluindo os tradutores oficiais): atribuição para o manual e para as traduções. O Roforge adaptou o conteúdo em pt-BR com um diagnóstico e uma bancada novos. Não é tradução literal, conselho oficial do motor, pacote de instalação, código ou projeto Godot. Nenhum recurso visual ou exemplo executável do upstream foi incluído.
+
+- [Página na tradução zh-CN](https://docs.godotengine.org/zh-cn/4.5/tutorials/2d/2d_parallax.html) · [original fixado](https://github.com/godotengine/godot-docs/blob/2dde781dae037bfcdc6e540cbc726c3521030255/tutorials/2d/2d_parallax.rst) · blob Git `dd87bce176e15dbda16073d66f506f0d064fb0ad` · 64 entradas localizadas relevantes verificadas nesse arquivo (contagem não representa cobertura da página).
+
+- [Catálogo de tradução zh-CN no mesmo par de versões](https://github.com/godotengine/godot-docs-l10n/blob/2ba6d25aa9e2aea28dd3bc147f02d27828a31462/weblate/zh_CN.po) · blob Git `6ccd6600bc25a19616ca0fbe118c1ee3fb703267` · SHA-256 `fb2692d485738208ef73ea57cc39d90f6088fbf79b3ec1ef31c7194fe2188a9a`. A revisão da tradução fixa o original por submódulo.
+- [Declaração do manual](https://github.com/godotengine/godot-docs/blob/2dde781dae037bfcdc6e540cbc726c3521030255/README.md#license) e [declaração da tradução](https://github.com/godotengine/godot-docs-l10n/blob/2ba6d25aa9e2aea28dd3bc147f02d27828a31462/README.md#license): [CC BY 3.0 Unported](https://creativecommons.org/licenses/by/3.0/). A licença integral em LICENSE.txt é idêntica nas duas fontes. Não usamos arquivos de referência na pasta classes/.

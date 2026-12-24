@@ -1,0 +1,1305 @@
+{
+  "schemaVersion": 1,
+  "author": "Kenney",
+  "license": "CC0-1.0",
+  "sources": [
+    {
+      "pack": "minigolf-kit",
+      "sourceUrl": "https://opengameart.org/content/minigolf-kit",
+      "archiveUrl": "https://opengameart.org/sites/default/files/kenney_minigolf-kit_0.zip",
+      "archiveBytes": 3163116,
+      "archiveSha256": "74b7bf5cf82bf8a5225319ade1284600c64f9482ae66f0ccf1f22d2212d5a952",
+      "licenseSha256": "1921de0377e3912e14fd2b9c76f92c530bd63794caabc3e411b97672d5a3951c",
+      "path": "public/assets/files/kenney-esporte-transporte-cc0/minigolf-kit.zip",
+      "bytes": 62477,
+      "sha256": "c11feba6a1a8bb37cfccf8c573486c98aae03eb332ebbd6549c4de5b01e7b457",
+      "items": 12
+    },
+    {
+      "pack": "train-kit",
+      "sourceUrl": "https://opengameart.org/content/train-kit",
+      "archiveUrl": "https://opengameart.org/sites/default/files/kenney_train-kit_0.zip",
+      "archiveBytes": 5266588,
+      "archiveSha256": "cf50d77e8cbacbf38dd50826d4bce5392db8e4f67373d3c4e583b0ed0e474475",
+      "licenseSha256": "8ad3a0453dc1416d54e9af692dafe875a24069d577fe64edb193d3c8d868881a",
+      "path": "public/assets/files/kenney-esporte-transporte-cc0/train-kit.zip",
+      "bytes": 188015,
+      "sha256": "252154d3b6b66ea1edaf37bd4d69f6c2adc71a2200fc737519ea9d19e49aafee",
+      "items": 13
+    },
+    {
+      "pack": "watercraft-pack",
+      "sourceUrl": "https://opengameart.org/content/watercraft-pack",
+      "archiveUrl": "https://opengameart.org/sites/default/files/kenney_watercraft_kit_0.zip",
+      "archiveBytes": 1884801,
+      "archiveSha256": "149e303de27b7eeb7b6b6ae3471649175b6ff6ad8b8e4afc8fc4b47a6e2940bb",
+      "licenseSha256": "c91d12ff8333d6489fb3c0cc83cc271098f99ad5323da754b431a84672eefb94",
+      "path": "public/assets/files/kenney-esporte-transporte-cc0/watercraft-pack.zip",
+      "bytes": 102319,
+      "sha256": "9019c8e7fc656c5c405af853fcf3574bd8510e2ffd287e0e9c99c6933778e029",
+      "items": 11
+    }
+  ],
+  "items": [
+    {
+      "slug": "kenney-minigolf-ball-blue",
+      "category": "3d",
+      "pack": "minigolf-kit",
+      "sourceUrl": "https://opengameart.org/content/minigolf-kit",
+      "sourcePath": "Models/GLB format/ball-blue.glb",
+      "triangles": 572,
+      "size": [
+        0.069943,
+        0.069943,
+        0.069696
+      ],
+      "geometrySha256": "0d390ca32dc10b412d337b9a7cfb3179ccc02e8220a0c6b39fd1323fc5acd697",
+      "vertices": 288,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-esporte-transporte-cc0/minigolf-kit.zip",
+        "offset": 8830,
+        "compressed": 16791,
+        "method": 8,
+        "bytes": 58356,
+        "sha256": "e5647a0140cbbc31cdbb7b35b744d42384e2e980e3120e261e5646f996833775",
+        "textures": [
+          {
+            "name": "Textures/colormap.png",
+            "path": "public/assets/files/kenney-esporte-transporte-cc0/minigolf-kit.zip",
+            "offset": 488,
+            "compressed": 8299,
+            "method": 8,
+            "bytes": 8706,
+            "sha256": "0d4947d34ff32acf4a359c7f22ca784e057e7e72f622170a9a77b6fc88fdb70e"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "kenney-minigolf-club-blue",
+      "category": "3d",
+      "pack": "minigolf-kit",
+      "sourceUrl": "https://opengameart.org/content/minigolf-kit",
+      "sourcePath": "Models/GLB format/club-blue.glb",
+      "triangles": 112,
+      "size": [
+        0.073801,
+        0.210198,
+        1.05049
+      ],
+      "geometrySha256": "beaa84546164c418be3c4ea6afe267068c4e7aa40b74d4779065ff97cfec839a",
+      "vertices": 64,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-esporte-transporte-cc0/minigolf-kit.zip",
+        "offset": 25664,
+        "compressed": 2992,
+        "method": 8,
+        "bytes": 11680,
+        "sha256": "ef35ba955982ac7c75ed6a8ff93e5b3f0ff99a45d184de1d8183c7fa5e6c2dac",
+        "textures": [
+          {
+            "name": "Textures/colormap.png",
+            "path": "public/assets/files/kenney-esporte-transporte-cc0/minigolf-kit.zip",
+            "offset": 488,
+            "compressed": 8299,
+            "method": 8,
+            "bytes": 8706,
+            "sha256": "0d4947d34ff32acf4a359c7f22ca784e057e7e72f622170a9a77b6fc88fdb70e"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "kenney-minigolf-flag-large-green",
+      "category": "3d",
+      "pack": "minigolf-kit",
+      "sourceUrl": "https://opengameart.org/content/minigolf-kit",
+      "sourcePath": "Models/GLB format/flag-large-green.glb",
+      "triangles": 86,
+      "size": [
+        0.295552,
+        0.078064,
+        1.024895
+      ],
+      "geometrySha256": "760aea619a5099593f49d0e6e0774ea580efa1c0eb5bdee67a22052546a98650",
+      "vertices": 36,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-esporte-transporte-cc0/minigolf-kit.zip",
+        "offset": 28706,
+        "compressed": 2062,
+        "method": 8,
+        "bytes": 9412,
+        "sha256": "745d38cca568427dc6aceeee0326bc8864bce886104d7b6e5b324d0adbfaea9a",
+        "textures": [
+          {
+            "name": "Textures/colormap.png",
+            "path": "public/assets/files/kenney-esporte-transporte-cc0/minigolf-kit.zip",
+            "offset": 488,
+            "compressed": 8299,
+            "method": 8,
+            "bytes": 8706,
+            "sha256": "0d4947d34ff32acf4a359c7f22ca784e057e7e72f622170a9a77b6fc88fdb70e"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "kenney-minigolf-hole-round",
+      "category": "3d",
+      "pack": "minigolf-kit",
+      "sourceUrl": "https://opengameart.org/content/minigolf-kit",
+      "sourcePath": "Models/GLB format/hole-round.glb",
+      "triangles": 148,
+      "size": [
+        0.9999,
+        0.9999,
+        0.146652
+      ],
+      "geometrySha256": "d910ccab5c1bf52ca7a2c82c017d3250e1db38b702a398934698aecde0bd9dc7",
+      "vertices": 76,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-esporte-transporte-cc0/minigolf-kit.zip",
+        "offset": 32333,
+        "compressed": 2702,
+        "method": 8,
+        "bytes": 13116,
+        "sha256": "732c5aec724a13d20f2826c2a5030fa62bf6b749883c2117e6d38bca8e1cd343",
+        "textures": [
+          {
+            "name": "Textures/colormap.png",
+            "path": "public/assets/files/kenney-esporte-transporte-cc0/minigolf-kit.zip",
+            "offset": 488,
+            "compressed": 8299,
+            "method": 8,
+            "bytes": 8706,
+            "sha256": "0d4947d34ff32acf4a359c7f22ca784e057e7e72f622170a9a77b6fc88fdb70e"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "kenney-minigolf-spline-default-looping",
+      "category": "3d",
+      "pack": "minigolf-kit",
+      "sourceUrl": "https://opengameart.org/content/minigolf-kit",
+      "sourcePath": "Models/GLB format/spline-default-looping.glb",
+      "triangles": 428,
+      "size": [
+        1.999901,
+        3.981629,
+        4.0
+      ],
+      "geometrySha256": "ca6794221265346fdb98eb5230b64cff4543fa82097e06f91a06f0c633080f53",
+      "vertices": 225,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-esporte-transporte-cc0/minigolf-kit.zip",
+        "offset": 38930,
+        "compressed": 8530,
+        "method": 8,
+        "bytes": 36368,
+        "sha256": "144ecadad751496ab4d15ec0b5aad4447688be3287d11e8b4528be1ef3da7a34",
+        "textures": [
+          {
+            "name": "Textures/colormap.png",
+            "path": "public/assets/files/kenney-esporte-transporte-cc0/minigolf-kit.zip",
+            "offset": 488,
+            "compressed": 8299,
+            "method": 8,
+            "bytes": 8706,
+            "sha256": "0d4947d34ff32acf4a359c7f22ca784e057e7e72f622170a9a77b6fc88fdb70e"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "kenney-minigolf-spline-default-straight-hill-complete",
+      "category": "3d",
+      "pack": "minigolf-kit",
+      "sourceUrl": "https://opengameart.org/content/minigolf-kit",
+      "sourcePath": "Models/GLB format/spline-default-straight-hill-complete.glb",
+      "triangles": 172,
+      "size": [
+        0.9999,
+        4.0,
+        1.146652
+      ],
+      "geometrySha256": "a6e0d567b52117a4d11b6ed4b78d5adbb491f72cb12058419024414fbc2cd64e",
+      "vertices": 88,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-esporte-transporte-cc0/minigolf-kit.zip",
+        "offset": 47531,
+        "compressed": 2877,
+        "method": 8,
+        "bytes": 15660,
+        "sha256": "f689be206ab128433765e3464c84a8e38a8748d0b579459ef97977617a8dddde",
+        "textures": [
+          {
+            "name": "Textures/colormap.png",
+            "path": "public/assets/files/kenney-esporte-transporte-cc0/minigolf-kit.zip",
+            "offset": 488,
+            "compressed": 8299,
+            "method": 8,
+            "bytes": 8706,
+            "sha256": "0d4947d34ff32acf4a359c7f22ca784e057e7e72f622170a9a77b6fc88fdb70e"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "kenney-minigolf-round-large-corner",
+      "category": "3d",
+      "pack": "minigolf-kit",
+      "sourceUrl": "https://opengameart.org/content/minigolf-kit",
+      "sourcePath": "Models/GLB format/round-large-corner.glb",
+      "triangles": 204,
+      "size": [
+        2.0,
+        2.0,
+        0.146652
+      ],
+      "geometrySha256": "82c5f1ba1b68a5a3f67a9ad535f18ac3ed22bba17f16f51035f10b125f7428dc",
+      "vertices": 105,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-esporte-transporte-cc0/minigolf-kit.zip",
+        "offset": 35087,
+        "compressed": 3787,
+        "method": 8,
+        "bytes": 17940,
+        "sha256": "478096a9e1564f924561f5177cc991b52ae02e19dd5becf42dc8d53415332e04",
+        "textures": [
+          {
+            "name": "Textures/colormap.png",
+            "path": "public/assets/files/kenney-esporte-transporte-cc0/minigolf-kit.zip",
+            "offset": 488,
+            "compressed": 8299,
+            "method": 8,
+            "bytes": 8706,
+            "sha256": "0d4947d34ff32acf4a359c7f22ca784e057e7e72f622170a9a77b6fc88fdb70e"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "kenney-minigolf-split-t",
+      "category": "3d",
+      "pack": "minigolf-kit",
+      "sourceUrl": "https://opengameart.org/content/minigolf-kit",
+      "sourcePath": "Models/GLB format/split-t.glb",
+      "triangles": 40,
+      "size": [
+        0.9999,
+        0.9999,
+        0.146652
+      ],
+      "geometrySha256": "07beb58f1f1f82a8508408fabd1f3907a3916391e1aa5caedc82143a7446dae5",
+      "vertices": 28,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-esporte-transporte-cc0/minigolf-kit.zip",
+        "offset": 50449,
+        "compressed": 1328,
+        "method": 8,
+        "bytes": 5204,
+        "sha256": "146d957dfe7df83631ae6ba2656ff6ddad69f736a757c38e636e836b4ea5ed85",
+        "textures": [
+          {
+            "name": "Textures/colormap.png",
+            "path": "public/assets/files/kenney-esporte-transporte-cc0/minigolf-kit.zip",
+            "offset": 488,
+            "compressed": 8299,
+            "method": 8,
+            "bytes": 8706,
+            "sha256": "0d4947d34ff32acf4a359c7f22ca784e057e7e72f622170a9a77b6fc88fdb70e"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "kenney-minigolf-gap",
+      "category": "3d",
+      "pack": "minigolf-kit",
+      "sourceUrl": "https://opengameart.org/content/minigolf-kit",
+      "sourcePath": "Models/GLB format/gap.glb",
+      "triangles": 64,
+      "size": [
+        0.9999,
+        0.9999,
+        0.146652
+      ],
+      "geometrySha256": "a701f6dd13997d86268603ba83155177abf8814fe8114275b9cfdd556e1a33d4",
+      "vertices": 32,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-esporte-transporte-cc0/minigolf-kit.zip",
+        "offset": 30805,
+        "compressed": 1484,
+        "method": 8,
+        "bytes": 6500,
+        "sha256": "0dc4b74bf34bee40075e7d54d48d55ce2bde8a85e81eea4661502e0ce520818b",
+        "textures": [
+          {
+            "name": "Textures/colormap.png",
+            "path": "public/assets/files/kenney-esporte-transporte-cc0/minigolf-kit.zip",
+            "offset": 488,
+            "compressed": 8299,
+            "method": 8,
+            "bytes": 8706,
+            "sha256": "0d4947d34ff32acf4a359c7f22ca784e057e7e72f622170a9a77b6fc88fdb70e"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "kenney-minigolf-tunnel-double",
+      "category": "3d",
+      "pack": "minigolf-kit",
+      "sourceUrl": "https://opengameart.org/content/minigolf-kit",
+      "sourcePath": "Models/GLB format/tunnel-double.glb",
+      "triangles": 106,
+      "size": [
+        0.9999,
+        0.9999,
+        0.296637
+      ],
+      "geometrySha256": "e0dec383cd80e4654681426c8b169b8819c30d54d5536f3fd0135f6f99f1bb96",
+      "vertices": 60,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-esporte-transporte-cc0/minigolf-kit.zip",
+        "offset": 59693,
+        "compressed": 1853,
+        "method": 8,
+        "bytes": 10132,
+        "sha256": "0e0b45939e92a5a946f7e8f0e0b2705449b7acd826becb2f53dc008fcf031fbe",
+        "textures": [
+          {
+            "name": "Textures/colormap.png",
+            "path": "public/assets/files/kenney-esporte-transporte-cc0/minigolf-kit.zip",
+            "offset": 488,
+            "compressed": 8299,
+            "method": 8,
+            "bytes": 8706,
+            "sha256": "0d4947d34ff32acf4a359c7f22ca784e057e7e72f622170a9a77b6fc88fdb70e"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "kenney-minigolf-structure-windmill",
+      "category": "3d",
+      "pack": "minigolf-kit",
+      "sourceUrl": "https://opengameart.org/content/minigolf-kit",
+      "sourcePath": "Models/GLB format/structure-windmill.glb",
+      "triangles": 258,
+      "size": [
+        1.204439,
+        0.94158,
+        1.495541
+      ],
+      "geometrySha256": "d33d95af4cdb36d9c0d1f0709521fcbc5e14e6b4f29f8b649b322de10cd5fa85",
+      "vertices": 153,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-esporte-transporte-cc0/minigolf-kit.zip",
+        "offset": 54607,
+        "compressed": 5039,
+        "method": 8,
+        "bytes": 25152,
+        "sha256": "b0e05c46b8c9b6aeb583b1904922e960dcdf19c3fc74ecc38d724e7e858f5abb",
+        "textures": [
+          {
+            "name": "Textures/colormap.png",
+            "path": "public/assets/files/kenney-esporte-transporte-cc0/minigolf-kit.zip",
+            "offset": 488,
+            "compressed": 8299,
+            "method": 8,
+            "bytes": 8706,
+            "sha256": "0d4947d34ff32acf4a359c7f22ca784e057e7e72f622170a9a77b6fc88fdb70e"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "kenney-minigolf-structure-gate-building",
+      "category": "3d",
+      "pack": "minigolf-kit",
+      "sourceUrl": "https://opengameart.org/content/minigolf-kit",
+      "sourcePath": "Models/GLB format/structure-gate-building.glb",
+      "triangles": 152,
+      "size": [
+        0.915489,
+        0.309975,
+        0.587701
+      ],
+      "geometrySha256": "51003d159869b5509571d9ffb79c546b7d2bf11078dc54e5c5e0bf54fba2ab76",
+      "vertices": 88,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-esporte-transporte-cc0/minigolf-kit.zip",
+        "offset": 51834,
+        "compressed": 2721,
+        "method": 8,
+        "bytes": 13880,
+        "sha256": "d4817f7e609e61d64edafae23a3abcef62f4de48c06a13f33e9d908827c5b8c8",
+        "textures": [
+          {
+            "name": "Textures/colormap.png",
+            "path": "public/assets/files/kenney-esporte-transporte-cc0/minigolf-kit.zip",
+            "offset": 488,
+            "compressed": 8299,
+            "method": 8,
+            "bytes": 8706,
+            "sha256": "0d4947d34ff32acf4a359c7f22ca784e057e7e72f622170a9a77b6fc88fdb70e"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "kenney-train-train-locomotive-a",
+      "category": "3d",
+      "pack": "train-kit",
+      "sourceUrl": "https://opengameart.org/content/train-kit",
+      "sourcePath": "Models/GLB format/train-locomotive-a.glb",
+      "triangles": 1666,
+      "size": [
+        1.429332,
+        2.6,
+        1.659499
+      ],
+      "geometrySha256": "cb63cb50c847f3adc4282e36680e7752b7a394708eb63e1bd0d72f86677159a2",
+      "vertices": 972,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-esporte-transporte-cc0/train-kit.zip",
+        "offset": 144783,
+        "compressed": 22234,
+        "method": 8,
+        "bytes": 154620,
+        "sha256": "8dfe9d20667c1534652286149fb0e1639ff48975a4187d3ad2fd956add0bba2a",
+        "textures": [
+          {
+            "name": "Textures/colormap.png",
+            "path": "public/assets/files/kenney-esporte-transporte-cc0/train-kit.zip",
+            "offset": 516,
+            "compressed": 12166,
+            "method": 8,
+            "bytes": 12684,
+            "sha256": "e264660f3fc9ecbd642bdb7fb7b7dc10755a061560a66651baf48274c729af09"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "kenney-train-train-diesel-a",
+      "category": "3d",
+      "pack": "train-kit",
+      "sourceUrl": "https://opengameart.org/content/train-kit",
+      "sourcePath": "Models/GLB format/train-diesel-a.glb",
+      "triangles": 1742,
+      "size": [
+        1.2,
+        2.4,
+        1.596999
+      ],
+      "geometrySha256": "80bd922a7a2bc9637b421d0ae3988350535396263ed8c792c4d4a6e1c2b0b98f",
+      "vertices": 1042,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-esporte-transporte-cc0/train-kit.zip",
+        "offset": 90250,
+        "compressed": 18755,
+        "method": 8,
+        "bytes": 156432,
+        "sha256": "20c6c7c23c005e8cda1c1e922473c0fc9c93fc7c1d1bc5a637d640424f811cc3",
+        "textures": [
+          {
+            "name": "Textures/colormap.png",
+            "path": "public/assets/files/kenney-esporte-transporte-cc0/train-kit.zip",
+            "offset": 516,
+            "compressed": 12166,
+            "method": 8,
+            "bytes": 12684,
+            "sha256": "e264660f3fc9ecbd642bdb7fb7b7dc10755a061560a66651baf48274c729af09"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "kenney-train-train-electric-bullet-a",
+      "category": "3d",
+      "pack": "train-kit",
+      "sourceUrl": "https://opengameart.org/content/train-kit",
+      "sourcePath": "Models/GLB format/train-electric-bullet-a.glb",
+      "triangles": 1261,
+      "size": [
+        1.32,
+        2.799021,
+        1.637421
+      ],
+      "geometrySha256": "d346bf9f07a57be4d1aaa85bc5a1778f42c21b6449843149ee01c3f458ff5a7a",
+      "vertices": 749,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-esporte-transporte-cc0/train-kit.zip",
+        "offset": 109062,
+        "compressed": 16731,
+        "method": 8,
+        "bytes": 114608,
+        "sha256": "523bba3b09d7e6c30d4040316f3f8ecaf8441943cbca82855769438c40c3b2c0",
+        "textures": [
+          {
+            "name": "Textures/colormap.png",
+            "path": "public/assets/files/kenney-esporte-transporte-cc0/train-kit.zip",
+            "offset": 516,
+            "compressed": 12166,
+            "method": 8,
+            "bytes": 12684,
+            "sha256": "e264660f3fc9ecbd642bdb7fb7b7dc10755a061560a66651baf48274c729af09"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "kenney-train-train-electric-subway-a",
+      "category": "3d",
+      "pack": "train-kit",
+      "sourceUrl": "https://opengameart.org/content/train-kit",
+      "sourcePath": "Models/GLB format/train-electric-subway-a.glb",
+      "triangles": 1544,
+      "size": [
+        1.35,
+        2.6,
+        1.571196
+      ],
+      "geometrySha256": "600277313b46a42768d99061be1078491437680ff53b6b6c7b957331fe9adb92",
+      "vertices": 914,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-esporte-transporte-cc0/train-kit.zip",
+        "offset": 125850,
+        "compressed": 18881,
+        "method": 8,
+        "bytes": 139896,
+        "sha256": "394f305ad8f27ec3af59080bdbc362961946541dca8925301979e75696787f7e",
+        "textures": [
+          {
+            "name": "Textures/colormap.png",
+            "path": "public/assets/files/kenney-esporte-transporte-cc0/train-kit.zip",
+            "offset": 516,
+            "compressed": 12166,
+            "method": 8,
+            "bytes": 12684,
+            "sha256": "e264660f3fc9ecbd642bdb7fb7b7dc10755a061560a66651baf48274c729af09"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "kenney-train-train-tram-classic",
+      "category": "3d",
+      "pack": "train-kit",
+      "sourceUrl": "https://opengameart.org/content/train-kit",
+      "sourcePath": "Models/GLB format/train-tram-classic.glb",
+      "triangles": 1648,
+      "size": [
+        1.25,
+        2.6125,
+        2.519194
+      ],
+      "geometrySha256": "729aa721b44f3fa303b54f2a6f0c54efa1c7a65b3e00cedc4405172a4e24f8a5",
+      "vertices": 980,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-esporte-transporte-cc0/train-kit.zip",
+        "offset": 167069,
+        "compressed": 19869,
+        "method": 8,
+        "bytes": 143536,
+        "sha256": "2f64db140f523985f29714c6b4e5844b15a0c789b2d486963d7eba3f9b1ac194",
+        "textures": [
+          {
+            "name": "Textures/colormap.png",
+            "path": "public/assets/files/kenney-esporte-transporte-cc0/train-kit.zip",
+            "offset": 516,
+            "compressed": 12166,
+            "method": 8,
+            "bytes": 12684,
+            "sha256": "e264660f3fc9ecbd642bdb7fb7b7dc10755a061560a66651baf48274c729af09"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "kenney-train-train-carriage-coal",
+      "category": "3d",
+      "pack": "train-kit",
+      "sourceUrl": "https://opengameart.org/content/train-kit",
+      "sourcePath": "Models/GLB format/train-carriage-coal.glb",
+      "triangles": 1184,
+      "size": [
+        1.200024,
+        2.7,
+        1.645696
+      ],
+      "geometrySha256": "55d6f3e6910d31f8462a7fbb10e980a549cff339bd6438bdc77e00aa2635c5b2",
+      "vertices": 690,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-esporte-transporte-cc0/train-kit.zip",
+        "offset": 36177,
+        "compressed": 14122,
+        "method": 8,
+        "bytes": 110244,
+        "sha256": "95c6282a6b13317640ac48bd75d7aeec10faa9bfc035ba21977bb0296df7199a",
+        "textures": [
+          {
+            "name": "Textures/colormap.png",
+            "path": "public/assets/files/kenney-esporte-transporte-cc0/train-kit.zip",
+            "offset": 516,
+            "compressed": 12166,
+            "method": 8,
+            "bytes": 12684,
+            "sha256": "e264660f3fc9ecbd642bdb7fb7b7dc10755a061560a66651baf48274c729af09"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "kenney-train-train-carriage-lumber",
+      "category": "3d",
+      "pack": "train-kit",
+      "sourceUrl": "https://opengameart.org/content/train-kit",
+      "sourcePath": "Models/GLB format/train-carriage-lumber.glb",
+      "triangles": 1170,
+      "size": [
+        1.1,
+        2.7,
+        1.159499
+      ],
+      "geometrySha256": "cd0f10a62b34f51a42aecac1686c31e196ec04b81e092073fc4286ef91173aea",
+      "vertices": 702,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-esporte-transporte-cc0/train-kit.zip",
+        "offset": 63575,
+        "compressed": 12736,
+        "method": 8,
+        "bytes": 110308,
+        "sha256": "c205eff406b60d1c3df668c688ec5841a476568aaccc970a195287aa863b9bf6",
+        "textures": [
+          {
+            "name": "Textures/colormap.png",
+            "path": "public/assets/files/kenney-esporte-transporte-cc0/train-kit.zip",
+            "offset": 516,
+            "compressed": 12166,
+            "method": 8,
+            "bytes": 12684,
+            "sha256": "e264660f3fc9ecbd642bdb7fb7b7dc10755a061560a66651baf48274c729af09"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "kenney-train-train-carriage-tank-large",
+      "category": "3d",
+      "pack": "train-kit",
+      "sourceUrl": "https://opengameart.org/content/train-kit",
+      "sourcePath": "Models/GLB format/train-carriage-tank-large.glb",
+      "triangles": 1146,
+      "size": [
+        1.386,
+        2.7,
+        1.752499
+      ],
+      "geometrySha256": "795f70e50a832becbc0dc64df2334ddcbcd5817ad9c6fefb40bd9adbe137332e",
+      "vertices": 684,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-esporte-transporte-cc0/train-kit.zip",
+        "offset": 76370,
+        "compressed": 12484,
+        "method": 8,
+        "bytes": 106772,
+        "sha256": "12ef83eea173dcceb180b4fa1909276d094477ea06235e27c4bcfd9257fa45fe",
+        "textures": [
+          {
+            "name": "Textures/colormap.png",
+            "path": "public/assets/files/kenney-esporte-transporte-cc0/train-kit.zip",
+            "offset": 516,
+            "compressed": 12166,
+            "method": 8,
+            "bytes": 12684,
+            "sha256": "e264660f3fc9ecbd642bdb7fb7b7dc10755a061560a66651baf48274c729af09"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "kenney-train-train-carriage-container-blue",
+      "category": "3d",
+      "pack": "train-kit",
+      "sourceUrl": "https://opengameart.org/content/train-kit",
+      "sourcePath": "Models/GLB format/train-carriage-container-blue.glb",
+      "triangles": 1242,
+      "size": [
+        1.0,
+        2.7,
+        1.359499
+      ],
+      "geometrySha256": "8a1a4a7e00b6b40713d184093d950aaf027c9e588c0dd3e2c882efd6948c225b",
+      "vertices": 768,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-esporte-transporte-cc0/train-kit.zip",
+        "offset": 50362,
+        "compressed": 13158,
+        "method": 8,
+        "bytes": 116192,
+        "sha256": "3e76c5367080f8b82efc4ab8ecf50af15c01e5b41e96576515ede0a76a6257e2",
+        "textures": [
+          {
+            "name": "Textures/colormap.png",
+            "path": "public/assets/files/kenney-esporte-transporte-cc0/train-kit.zip",
+            "offset": 516,
+            "compressed": 12166,
+            "method": 8,
+            "bytes": 12684,
+            "sha256": "e264660f3fc9ecbd642bdb7fb7b7dc10755a061560a66651baf48274c729af09"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "kenney-train-train-connector",
+      "category": "3d",
+      "pack": "train-kit",
+      "sourceUrl": "https://opengameart.org/content/train-kit",
+      "sourcePath": "Models/GLB format/train-connector.glb",
+      "triangles": 40,
+      "size": [
+        0.9,
+        0.2,
+        0.9
+      ],
+      "geometrySha256": "0046ee3fc98774ac6590eee6ee331675709ae0232e7e70ce43e5a6dee57f9221",
+      "vertices": 20,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-esporte-transporte-cc0/train-kit.zip",
+        "offset": 88903,
+        "compressed": 1299,
+        "method": 8,
+        "bytes": 4940,
+        "sha256": "9d9d5154308e9298c0904be683d7471d23ab80bf00523f1d82326258ab7c2a4e",
+        "textures": [
+          {
+            "name": "Textures/colormap.png",
+            "path": "public/assets/files/kenney-esporte-transporte-cc0/train-kit.zip",
+            "offset": 516,
+            "compressed": 12166,
+            "method": 8,
+            "bytes": 12684,
+            "sha256": "e264660f3fc9ecbd642bdb7fb7b7dc10755a061560a66651baf48274c729af09"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "kenney-train-railroad-straight",
+      "category": "3d",
+      "pack": "train-kit",
+      "sourceUrl": "https://opengameart.org/content/train-kit",
+      "sourcePath": "Models/GLB format/railroad-straight.glb",
+      "triangles": 376,
+      "size": [
+        1.0,
+        4.0,
+        0.1
+      ],
+      "geometrySha256": "6dcdf9a3d9d4bd910d90103466ea25d261531f8fdb3a154dd7a88ad648c8f206",
+      "vertices": 240,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-esporte-transporte-cc0/train-kit.zip",
+        "offset": 32037,
+        "compressed": 4087,
+        "method": 8,
+        "bytes": 34736,
+        "sha256": "bcbd501f74b754b61f2ddb5cba2d45d5d694bfd25c497fa72af65202a53930d9",
+        "textures": [
+          {
+            "name": "Textures/colormap.png",
+            "path": "public/assets/files/kenney-esporte-transporte-cc0/train-kit.zip",
+            "offset": 516,
+            "compressed": 12166,
+            "method": 8,
+            "bytes": 12684,
+            "sha256": "e264660f3fc9ecbd642bdb7fb7b7dc10755a061560a66651baf48274c729af09"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "kenney-train-railroad-corner-large-ramp",
+      "category": "3d",
+      "pack": "train-kit",
+      "sourceUrl": "https://opengameart.org/content/train-kit",
+      "sourcePath": "Models/GLB format/railroad-corner-large-ramp.glb",
+      "triangles": 568,
+      "size": [
+        4.487516,
+        4.486556,
+        1.101125
+      ],
+      "geometrySha256": "16e89fbc2b872da73d4c9332b188ec1f076f8054a65eb703ee6714dfdfc589d8",
+      "vertices": 336,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-esporte-transporte-cc0/train-kit.zip",
+        "offset": 12742,
+        "compressed": 11370,
+        "method": 8,
+        "bytes": 51400,
+        "sha256": "df5d8b73750426e432301fda7764b003902838791cea119cfce7ce9e6576cecc",
+        "textures": [
+          {
+            "name": "Textures/colormap.png",
+            "path": "public/assets/files/kenney-esporte-transporte-cc0/train-kit.zip",
+            "offset": 516,
+            "compressed": 12166,
+            "method": 8,
+            "bytes": 12684,
+            "sha256": "e264660f3fc9ecbd642bdb7fb7b7dc10755a061560a66651baf48274c729af09"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "kenney-train-railroad-damaged-straight-bump-up",
+      "category": "3d",
+      "pack": "train-kit",
+      "sourceUrl": "https://opengameart.org/content/train-kit",
+      "sourcePath": "Models/GLB format/railroad-damaged-straight-bump-up.glb",
+      "triangles": 416,
+      "size": [
+        1.026372,
+        3.999991,
+        0.598677
+      ],
+      "geometrySha256": "2aba963193951a06c3edbf0fb8e478fadb408d6a52ffe0ac9c3ded4c30ea767e",
+      "vertices": 252,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-esporte-transporte-cc0/train-kit.zip",
+        "offset": 24179,
+        "compressed": 7807,
+        "method": 8,
+        "bytes": 40100,
+        "sha256": "b82c336eee8f6cdd0c96a21a6c63faec6832cbe9dc5788194707fc1f7e000a96",
+        "textures": [
+          {
+            "name": "Textures/colormap.png",
+            "path": "public/assets/files/kenney-esporte-transporte-cc0/train-kit.zip",
+            "offset": 516,
+            "compressed": 12166,
+            "method": 8,
+            "bytes": 12684,
+            "sha256": "e264660f3fc9ecbd642bdb7fb7b7dc10755a061560a66651baf48274c729af09"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "kenney-watercraft-boat-fan",
+      "category": "3d",
+      "pack": "watercraft-pack",
+      "sourceUrl": "https://opengameart.org/content/watercraft-pack",
+      "sourcePath": "Models/GLB format/boat-fan.glb",
+      "triangles": 310,
+      "size": [
+        1.785,
+        2.87,
+        2.185
+      ],
+      "geometrySha256": "d230e9d06ac541d0cd5c165ab9d892b041ffc5dcd1c9c618f30ca1643c04f289",
+      "vertices": 167,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-esporte-transporte-cc0/watercraft-pack.zip",
+        "offset": 8903,
+        "compressed": 5518,
+        "method": 8,
+        "bytes": 31172,
+        "sha256": "8a347193f6235821a3b5508a8937450190296b1e9344a01d61b0a503240e6a43",
+        "textures": [
+          {
+            "name": "Textures/colormap.png",
+            "path": "public/assets/files/kenney-esporte-transporte-cc0/watercraft-pack.zip",
+            "offset": 492,
+            "compressed": 8369,
+            "method": 8,
+            "bytes": 8814,
+            "sha256": "311138350e74e35c5497a1bd8076a01740b7c302bed11027639fa553459a68de"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "kenney-watercraft-boat-row-small",
+      "category": "3d",
+      "pack": "watercraft-pack",
+      "sourceUrl": "https://opengameart.org/content/watercraft-pack",
+      "sourcePath": "Models/GLB format/boat-row-small.glb",
+      "triangles": 168,
+      "size": [
+        2.748538,
+        2.372146,
+        0.847696
+      ],
+      "geometrySha256": "670ff230ba8aa77a18424d3b4fc2d34d5b024d8a6753e7ec8a58428f1f3abad5",
+      "vertices": 95,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-esporte-transporte-cc0/watercraft-pack.zip",
+        "offset": 25867,
+        "compressed": 4044,
+        "method": 8,
+        "bytes": 17636,
+        "sha256": "82e85f716f059b3e5cd90088a6e5b7c7722518ff93e1592afe3fff076b617830",
+        "textures": [
+          {
+            "name": "Textures/colormap.png",
+            "path": "public/assets/files/kenney-esporte-transporte-cc0/watercraft-pack.zip",
+            "offset": 492,
+            "compressed": 8369,
+            "method": 8,
+            "bytes": 8814,
+            "sha256": "311138350e74e35c5497a1bd8076a01740b7c302bed11027639fa553459a68de"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "kenney-watercraft-boat-fishing-small",
+      "category": "3d",
+      "pack": "watercraft-pack",
+      "sourceUrl": "https://opengameart.org/content/watercraft-pack",
+      "sourcePath": "Models/GLB format/boat-fishing-small.glb",
+      "triangles": 237,
+      "size": [
+        1.785,
+        3.87,
+        2.6
+      ],
+      "geometrySha256": "7d7082b9949357b7f82e9acba9704547296ef71561b380bd434558d31f7c73b7",
+      "vertices": 142,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-esporte-transporte-cc0/watercraft-pack.zip",
+        "offset": 14473,
+        "compressed": 4974,
+        "method": 8,
+        "bytes": 22948,
+        "sha256": "f6a03c86e7147764de6aac135433a428ee503d42852ecd101c1795a278480742",
+        "textures": [
+          {
+            "name": "Textures/colormap.png",
+            "path": "public/assets/files/kenney-esporte-transporte-cc0/watercraft-pack.zip",
+            "offset": 492,
+            "compressed": 8369,
+            "method": 8,
+            "bytes": 8814,
+            "sha256": "311138350e74e35c5497a1bd8076a01740b7c302bed11027639fa553459a68de"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "kenney-watercraft-boat-house-a",
+      "category": "3d",
+      "pack": "watercraft-pack",
+      "sourceUrl": "https://opengameart.org/content/watercraft-pack",
+      "sourcePath": "Models/GLB format/boat-house-a.glb",
+      "triangles": 408,
+      "size": [
+        2.6775,
+        4.644,
+        2.1725
+      ],
+      "geometrySha256": "f0b74d1f2b35be8ec0d80064130c3c3568310d0e9a4b34e1a447efbf3584f5b8",
+      "vertices": 252,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-esporte-transporte-cc0/watercraft-pack.zip",
+        "offset": 19493,
+        "compressed": 6326,
+        "method": 8,
+        "bytes": 38416,
+        "sha256": "8b912a92f6e12192fe360077377336990e214f6171cb7d68cad56feca84cdad6",
+        "textures": [
+          {
+            "name": "Textures/colormap.png",
+            "path": "public/assets/files/kenney-esporte-transporte-cc0/watercraft-pack.zip",
+            "offset": 492,
+            "compressed": 8369,
+            "method": 8,
+            "bytes": 8814,
+            "sha256": "311138350e74e35c5497a1bd8076a01740b7c302bed11027639fa553459a68de"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "kenney-watercraft-boat-sail-a",
+      "category": "3d",
+      "pack": "watercraft-pack",
+      "sourceUrl": "https://opengameart.org/content/watercraft-pack",
+      "sourcePath": "Models/GLB format/boat-sail-a.glb",
+      "triangles": 386,
+      "size": [
+        1.785,
+        3.77,
+        4.73914
+      ],
+      "geometrySha256": "281315e9630cf84f44ba42121e98c1b8ac423578a87df542f4b59e79520df3dd",
+      "vertices": 228,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-esporte-transporte-cc0/watercraft-pack.zip",
+        "offset": 29956,
+        "compressed": 5866,
+        "method": 8,
+        "bytes": 35276,
+        "sha256": "35c8e2adae1d3f0fe9d0e37c65422f1c6c6f1f10d818f9bde273a9da264eef4c",
+        "textures": [
+          {
+            "name": "Textures/colormap.png",
+            "path": "public/assets/files/kenney-esporte-transporte-cc0/watercraft-pack.zip",
+            "offset": 492,
+            "compressed": 8369,
+            "method": 8,
+            "bytes": 8814,
+            "sha256": "311138350e74e35c5497a1bd8076a01740b7c302bed11027639fa553459a68de"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "kenney-watercraft-boat-speed-a",
+      "category": "3d",
+      "pack": "watercraft-pack",
+      "sourceUrl": "https://opengameart.org/content/watercraft-pack",
+      "sourcePath": "Models/GLB format/boat-speed-a.glb",
+      "triangles": 156,
+      "size": [
+        1.785,
+        3.37,
+        1.5
+      ],
+      "geometrySha256": "e327fd9f0aad15b22bc1741a46b3ea8e24659dbe19e38f0fcf5014ccfc9e6867",
+      "vertices": 88,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-esporte-transporte-cc0/watercraft-pack.zip",
+        "offset": 35868,
+        "compressed": 4484,
+        "method": 8,
+        "bytes": 16520,
+        "sha256": "d6d5605408e8be888551588b4c73d2953414250e2f29864ee133e9ba5ee2e8b2",
+        "textures": [
+          {
+            "name": "Textures/colormap.png",
+            "path": "public/assets/files/kenney-esporte-transporte-cc0/watercraft-pack.zip",
+            "offset": 492,
+            "compressed": 8369,
+            "method": 8,
+            "bytes": 8814,
+            "sha256": "311138350e74e35c5497a1bd8076a01740b7c302bed11027639fa553459a68de"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "kenney-watercraft-boat-tug-a",
+      "category": "3d",
+      "pack": "watercraft-pack",
+      "sourceUrl": "https://opengameart.org/content/watercraft-pack",
+      "sourcePath": "Models/GLB format/boat-tug-a.glb",
+      "triangles": 471,
+      "size": [
+        1.785,
+        3.47,
+        2.237
+      ],
+      "geometrySha256": "715df935337e0191ec5a107cc03a44a55aa4a47c5ba521bc0e62c45ee73dd7d4",
+      "vertices": 262,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-esporte-transporte-cc0/watercraft-pack.zip",
+        "offset": 40396,
+        "compressed": 8703,
+        "method": 8,
+        "bytes": 41036,
+        "sha256": "02bae14474daa601658692fb7737fc7b7547a869412590243e08e883b8ba3985",
+        "textures": [
+          {
+            "name": "Textures/colormap.png",
+            "path": "public/assets/files/kenney-esporte-transporte-cc0/watercraft-pack.zip",
+            "offset": 492,
+            "compressed": 8369,
+            "method": 8,
+            "bytes": 8814,
+            "sha256": "311138350e74e35c5497a1bd8076a01740b7c302bed11027639fa553459a68de"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "kenney-watercraft-ship-cargo-a",
+      "category": "3d",
+      "pack": "watercraft-pack",
+      "sourceUrl": "https://opengameart.org/content/watercraft-pack",
+      "sourcePath": "Models/GLB format/ship-cargo-a.glb",
+      "triangles": 1060,
+      "size": [
+        3.917202,
+        10.548719,
+        3.380314
+      ],
+      "geometrySha256": "fc04e2601a38f7bf8f5e1e0b95372a8f3951b9afa866f4c878459de960b3a92b",
+      "vertices": 690,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-esporte-transporte-cc0/watercraft-pack.zip",
+        "offset": 55856,
+        "compressed": 12516,
+        "method": 8,
+        "bytes": 98052,
+        "sha256": "deb0c23eebda5d6271f5e0a0d0f836b045372886adb6e552fdaadfcd77f6882e",
+        "textures": [
+          {
+            "name": "Textures/colormap.png",
+            "path": "public/assets/files/kenney-esporte-transporte-cc0/watercraft-pack.zip",
+            "offset": 492,
+            "compressed": 8369,
+            "method": 8,
+            "bytes": 8814,
+            "sha256": "311138350e74e35c5497a1bd8076a01740b7c302bed11027639fa553459a68de"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "kenney-watercraft-ship-ocean-liner",
+      "category": "3d",
+      "pack": "watercraft-pack",
+      "sourceUrl": "https://opengameart.org/content/watercraft-pack",
+      "sourcePath": "Models/GLB format/ship-ocean-liner.glb",
+      "triangles": 2796,
+      "size": [
+        4.76,
+        21.280003,
+        8.933801
+      ],
+      "geometrySha256": "ac4ed042d2f642480951f8c5dec7756e64a85093271f3cb3a796560349682fa9",
+      "vertices": 1748,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-esporte-transporte-cc0/watercraft-pack.zip",
+        "offset": 68422,
+        "compressed": 33068,
+        "method": 8,
+        "bytes": 228268,
+        "sha256": "431a6e023753cacf46fed96543130f14371cf15f2952ba5e3b23cb194a68f579",
+        "textures": [
+          {
+            "name": "Textures/colormap.png",
+            "path": "public/assets/files/kenney-esporte-transporte-cc0/watercraft-pack.zip",
+            "offset": 492,
+            "compressed": 8369,
+            "method": 8,
+            "bytes": 8814,
+            "sha256": "311138350e74e35c5497a1bd8076a01740b7c302bed11027639fa553459a68de"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "kenney-watercraft-buoy-flag",
+      "category": "3d",
+      "pack": "watercraft-pack",
+      "sourceUrl": "https://opengameart.org/content/watercraft-pack",
+      "sourcePath": "Models/GLB format/buoy-flag.glb",
+      "triangles": 218,
+      "size": [
+        0.9282,
+        1.289323,
+        2.717518
+      ],
+      "geometrySha256": "596c8d0cd8c0e49ba6a481c012d5eca8628844c30c176e49c09b10564d301837",
+      "vertices": 122,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-esporte-transporte-cc0/watercraft-pack.zip",
+        "offset": 49142,
+        "compressed": 3933,
+        "method": 8,
+        "bytes": 21720,
+        "sha256": "2c1116caef32bc00ac939f73c7c48fff343ef577580fad2210f31c0afc5836bd",
+        "textures": [
+          {
+            "name": "Textures/colormap.png",
+            "path": "public/assets/files/kenney-esporte-transporte-cc0/watercraft-pack.zip",
+            "offset": 492,
+            "compressed": 8369,
+            "method": 8,
+            "bytes": 8814,
+            "sha256": "311138350e74e35c5497a1bd8076a01740b7c302bed11027639fa553459a68de"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "kenney-watercraft-gate-finish",
+      "category": "3d",
+      "pack": "watercraft-pack",
+      "sourceUrl": "https://opengameart.org/content/watercraft-pack",
+      "sourcePath": "Models/GLB format/gate-finish.glb",
+      "triangles": 104,
+      "size": [
+        6.2,
+        1.2,
+        4.65
+      ],
+      "geometrySha256": "96253556168b582576fbc16ccaea4d9e46f406f23ad5bf2bfc41b7c6ec13b055",
+      "vertices": 54,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-esporte-transporte-cc0/watercraft-pack.zip",
+        "offset": 53120,
+        "compressed": 2690,
+        "method": 8,
+        "bytes": 9140,
+        "sha256": "62713288af22cdd8f7832ad31194866f942be105daac45d563b89a06215b653a",
+        "textures": [
+          {
+            "name": "Textures/colormap.png",
+            "path": "public/assets/files/kenney-esporte-transporte-cc0/watercraft-pack.zip",
+            "offset": 492,
+            "compressed": 8369,
+            "method": 8,
+            "bytes": 8814,
+            "sha256": "311138350e74e35c5497a1bd8076a01740b7c302bed11027639fa553459a68de"
+          }
+        ]
+      }
+    }
+  ]
+}

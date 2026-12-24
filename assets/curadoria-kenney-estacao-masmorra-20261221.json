@@ -1,0 +1,733 @@
+{
+  "schemaVersion": 1,
+  "author": "Kenney",
+  "license": "CC0-1.0",
+  "sources": [
+    {
+      "pack": "space-station-kit",
+      "sourceUrl": "https://opengameart.org/content/space-station-kit",
+      "archiveUrl": "https://opengameart.org/sites/default/files/kenney_space-station-kit.zip",
+      "archiveBytes": 1835875,
+      "archiveSha256": "215e79bd5415cff93665183390f0343ed9acf87780306331013b78520170c6d8",
+      "licenseSha256": "e8de83b5cb2f01810e32f07691cb1dcf9494dc4a7f8cce0ec8175dfb8c5d98d9",
+      "path": "public/assets/files/kenney-estacao-masmorra-cc0/space-station-kit.zip",
+      "bytes": 38592,
+      "sha256": "f8885d6cb5a0b35fe182db82834e7cc89f6c6bc6f70b4ec1c3ca2b4fb2af0d1b",
+      "items": 13
+    },
+    {
+      "pack": "mini-dungeon",
+      "sourceUrl": "https://opengameart.org/content/mini-dungeon",
+      "archiveUrl": "https://opengameart.org/sites/default/files/kenney_mini-dungeon_2.0.zip",
+      "archiveBytes": 1796820,
+      "archiveSha256": "19c4648680cb1d2e8836cade96cbf9781c0c1f45fbc6d2ce41cee8239a3ec4d8",
+      "licenseSha256": "f8b470068a1c043854101c9ff7161d376ba02c36239da3c1dbdfa928b08444b6",
+      "path": "public/assets/files/kenney-estacao-masmorra-cc0/mini-dungeon.zip",
+      "bytes": 29141,
+      "sha256": "b71ff6ae037e04de3373240cdc3db2f0d7e6b5280d2a8fc5f9ba685152f85f02",
+      "items": 5
+    }
+  ],
+  "items": [
+    {
+      "slug": "kenney-modulos-balcony-rail-corner",
+      "category": "3d",
+      "pack": "space-station-kit",
+      "sourceUrl": "https://opengameart.org/content/space-station-kit",
+      "sourcePath": "Models/GLB format/balcony-rail-corner.glb",
+      "triangles": 124,
+      "size": [
+        0.7,
+        0.7,
+        0.4
+      ],
+      "geometrySha256": "09dd17ed6678ef2f64dfaa2f8efc2c57cf341a27ea4fd64ad84b97bd9d6e11e5",
+      "actions": [],
+      "sourceActionNames": [],
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-estacao-masmorra-cc0/space-station-kit.zip",
+        "offset": 7562,
+        "compressed": 2772,
+        "method": 8,
+        "bytes": 12912,
+        "sha256": "e72c1fa4b87268e733f2e7358c27c9d79cdf915b9440d08b97d975a7d5e3f36d",
+        "textures": [
+          {
+            "name": "Textures/colormap.png",
+            "path": "public/assets/files/kenney-estacao-masmorra-cc0/space-station-kit.zip",
+            "offset": 489,
+            "compressed": 7020,
+            "method": 8,
+            "bytes": 7440,
+            "sha256": "6ca023be9f12e8c2358fcf94320c8a894b4c05a3dd0bad1f5c268312053caca1"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "kenney-modulos-bed-double",
+      "category": "3d",
+      "pack": "space-station-kit",
+      "sourceUrl": "https://opengameart.org/content/space-station-kit",
+      "sourcePath": "Models/GLB format/bed-double.glb",
+      "triangles": 68,
+      "size": [
+        1.0,
+        1.0,
+        0.35
+      ],
+      "geometrySha256": "7485cb6a2aa8e66f89106e84f1e727b0a7e5d301035714fdace0a8f0f85dc483",
+      "actions": [],
+      "sourceActionNames": [],
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-estacao-masmorra-cc0/space-station-kit.zip",
+        "offset": 10378,
+        "compressed": 1629,
+        "method": 8,
+        "bytes": 7672,
+        "sha256": "311047ed0eb49e5e13a5e43204ad24149ae9d931ebdcdab26c409b8a1ef76ae7",
+        "textures": [
+          {
+            "name": "Textures/colormap.png",
+            "path": "public/assets/files/kenney-estacao-masmorra-cc0/space-station-kit.zip",
+            "offset": 489,
+            "compressed": 7020,
+            "method": 8,
+            "bytes": 7440,
+            "sha256": "6ca023be9f12e8c2358fcf94320c8a894b4c05a3dd0bad1f5c268312053caca1"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "kenney-modulos-chair-cushion-headrest",
+      "category": "3d",
+      "pack": "space-station-kit",
+      "sourceUrl": "https://opengameart.org/content/space-station-kit",
+      "sourcePath": "Models/GLB format/chair-cushion-headrest.glb",
+      "triangles": 118,
+      "size": [
+        0.3,
+        0.35,
+        0.7
+      ],
+      "geometrySha256": "2b62e499a85c4e4e3c14e3ca928c60fdb8c9f865a4f4fe9cedd37b5c883c43d0",
+      "actions": [],
+      "sourceActionNames": [],
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-estacao-masmorra-cc0/space-station-kit.zip",
+        "offset": 12063,
+        "compressed": 2794,
+        "method": 8,
+        "bytes": 11764,
+        "sha256": "c0e6cdad402a48112bf125e0742b88b09522517783663bf5ea9a705debdff5a8",
+        "textures": [
+          {
+            "name": "Textures/colormap.png",
+            "path": "public/assets/files/kenney-estacao-masmorra-cc0/space-station-kit.zip",
+            "offset": 489,
+            "compressed": 7020,
+            "method": 8,
+            "bytes": 7440,
+            "sha256": "6ca023be9f12e8c2358fcf94320c8a894b4c05a3dd0bad1f5c268312053caca1"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "kenney-modulos-computer-system",
+      "category": "3d",
+      "pack": "space-station-kit",
+      "sourceUrl": "https://opengameart.org/content/space-station-kit",
+      "sourcePath": "Models/GLB format/computer-system.glb",
+      "triangles": 176,
+      "size": [
+        0.9,
+        0.6949,
+        0.6
+      ],
+      "geometrySha256": "5d7bb5ae0ee6bd0bb223237a2e22b085ea46ca4e035949e7a95242f01a6dd202",
+      "actions": [],
+      "sourceActionNames": [],
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-estacao-masmorra-cc0/space-station-kit.zip",
+        "offset": 14906,
+        "compressed": 3760,
+        "method": 8,
+        "bytes": 17552,
+        "sha256": "87666d5211fdce8830d1abf55fab16bc21d67714d78f9525f1399c33c4cb54bb",
+        "textures": [
+          {
+            "name": "Textures/colormap.png",
+            "path": "public/assets/files/kenney-estacao-masmorra-cc0/space-station-kit.zip",
+            "offset": 489,
+            "compressed": 7020,
+            "method": 8,
+            "bytes": 7440,
+            "sha256": "6ca023be9f12e8c2358fcf94320c8a894b4c05a3dd0bad1f5c268312053caca1"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "kenney-modulos-container-flat-open",
+      "category": "3d",
+      "pack": "space-station-kit",
+      "sourceUrl": "https://opengameart.org/content/space-station-kit",
+      "sourcePath": "Models/GLB format/container-flat-open.glb",
+      "triangles": 132,
+      "size": [
+        0.6595,
+        0.9909,
+        0.6
+      ],
+      "geometrySha256": "3077a5050b215497ef3e6cea3419dfdd5c5efc3ced98a4e6a604c0553936d2ee",
+      "actions": [],
+      "sourceActionNames": [],
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-estacao-masmorra-cc0/space-station-kit.zip",
+        "offset": 18719,
+        "compressed": 2964,
+        "method": 8,
+        "bytes": 13028,
+        "sha256": "b85823ea93a830fe515732e800e515f66432453369a2f3ff42597bdf3588d832",
+        "textures": [
+          {
+            "name": "Textures/colormap.png",
+            "path": "public/assets/files/kenney-estacao-masmorra-cc0/space-station-kit.zip",
+            "offset": 489,
+            "compressed": 7020,
+            "method": 8,
+            "bytes": 7440,
+            "sha256": "6ca023be9f12e8c2358fcf94320c8a894b4c05a3dd0bad1f5c268312053caca1"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "kenney-modulos-door-double-half",
+      "category": "3d",
+      "pack": "space-station-kit",
+      "sourceUrl": "https://opengameart.org/content/space-station-kit",
+      "sourcePath": "Models/GLB format/door-double-half.glb",
+      "triangles": 40,
+      "size": [
+        0.6,
+        0.1,
+        0.7
+      ],
+      "geometrySha256": "903ccf81e959c067670f47860c07a720db957d0dac129e55ce6d41dfa4dbd7a3",
+      "actions": [],
+      "sourceActionNames": [],
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-estacao-masmorra-cc0/space-station-kit.zip",
+        "offset": 21733,
+        "compressed": 1227,
+        "method": 8,
+        "bytes": 4764,
+        "sha256": "ae76af7119b9760c074fafa860ca6ac28f8c8fd9b147ac77d8a861c70531150e",
+        "textures": [
+          {
+            "name": "Textures/colormap.png",
+            "path": "public/assets/files/kenney-estacao-masmorra-cc0/space-station-kit.zip",
+            "offset": 489,
+            "compressed": 7020,
+            "method": 8,
+            "bytes": 7440,
+            "sha256": "6ca023be9f12e8c2358fcf94320c8a894b4c05a3dd0bad1f5c268312053caca1"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "kenney-modulos-floor-panel-end",
+      "category": "3d",
+      "pack": "space-station-kit",
+      "sourceUrl": "https://opengameart.org/content/space-station-kit",
+      "sourcePath": "Models/GLB format/floor-panel-end.glb",
+      "triangles": 60,
+      "size": [
+        1.0,
+        1.0,
+        0.3
+      ],
+      "geometrySha256": "a07b573b7282c07d0ef79dec37faec1e66315f201a3e9086a657bc4c2090ae2b",
+      "actions": [],
+      "sourceActionNames": [],
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-estacao-masmorra-cc0/space-station-kit.zip",
+        "offset": 23009,
+        "compressed": 1427,
+        "method": 8,
+        "bytes": 6508,
+        "sha256": "a64edc5d000510b1ec19a339e900edc92ef41b09c4da1bf68cc546a3b2e39043",
+        "textures": [
+          {
+            "name": "Textures/colormap.png",
+            "path": "public/assets/files/kenney-estacao-masmorra-cc0/space-station-kit.zip",
+            "offset": 489,
+            "compressed": 7020,
+            "method": 8,
+            "bytes": 7440,
+            "sha256": "6ca023be9f12e8c2358fcf94320c8a894b4c05a3dd0bad1f5c268312053caca1"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "kenney-modulos-pipe-bend-diagonal",
+      "category": "3d",
+      "pack": "space-station-kit",
+      "sourceUrl": "https://opengameart.org/content/space-station-kit",
+      "sourcePath": "Models/GLB format/pipe-bend-diagonal.glb",
+      "triangles": 40,
+      "size": [
+        0.4257,
+        0.2845,
+        0.6071
+      ],
+      "geometrySha256": "d68432e33ea335977ca1bc541682ac76790685975cc5cf11a3d3a9570a234ae0",
+      "actions": [],
+      "sourceActionNames": [],
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-estacao-masmorra-cc0/space-station-kit.zip",
+        "offset": 24488,
+        "compressed": 1674,
+        "method": 8,
+        "bytes": 5704,
+        "sha256": "43cf3783d91df2d6d7353fef9cf5d972edeb925602d37587737759eccc5a351d",
+        "textures": [
+          {
+            "name": "Textures/colormap.png",
+            "path": "public/assets/files/kenney-estacao-masmorra-cc0/space-station-kit.zip",
+            "offset": 489,
+            "compressed": 7020,
+            "method": 8,
+            "bytes": 7440,
+            "sha256": "6ca023be9f12e8c2358fcf94320c8a894b4c05a3dd0bad1f5c268312053caca1"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "kenney-modulos-stairs-ramp",
+      "category": "3d",
+      "pack": "space-station-kit",
+      "sourceUrl": "https://opengameart.org/content/space-station-kit",
+      "sourcePath": "Models/GLB format/stairs-ramp.glb",
+      "triangles": 60,
+      "size": [
+        1.0,
+        1.0,
+        0.3
+      ],
+      "geometrySha256": "f0782e3a4fdd8b092eede634820ea1bb4bb8306ac780a0d0428b89140e94e727",
+      "actions": [],
+      "sourceActionNames": [],
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-estacao-masmorra-cc0/space-station-kit.zip",
+        "offset": 26207,
+        "compressed": 1364,
+        "method": 8,
+        "bytes": 6740,
+        "sha256": "20447d16cd23b537b46811b7fe52e4c70aa3b9ddfd99bc4d1d82ef4681af124a",
+        "textures": [
+          {
+            "name": "Textures/colormap.png",
+            "path": "public/assets/files/kenney-estacao-masmorra-cc0/space-station-kit.zip",
+            "offset": 489,
+            "compressed": 7020,
+            "method": 8,
+            "bytes": 7440,
+            "sha256": "6ca023be9f12e8c2358fcf94320c8a894b4c05a3dd0bad1f5c268312053caca1"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "kenney-modulos-structure-barrier-high",
+      "category": "3d",
+      "pack": "space-station-kit",
+      "sourceUrl": "https://opengameart.org/content/space-station-kit",
+      "sourcePath": "Models/GLB format/structure-barrier-high.glb",
+      "triangles": 256,
+      "size": [
+        1.1,
+        1.1,
+        1.0
+      ],
+      "geometrySha256": "33eeabd56e62f1d4271c945a6c347110ed0ed8af892e161ed99225f406cf5d48",
+      "actions": [],
+      "sourceActionNames": [],
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-estacao-masmorra-cc0/space-station-kit.zip",
+        "offset": 27627,
+        "compressed": 3582,
+        "method": 8,
+        "bytes": 44348,
+        "sha256": "7c2c9a3ec930baa18200ebf72ae2995f63bbc30d457c199e49ede20c6743871e",
+        "textures": [
+          {
+            "name": "Textures/colormap.png",
+            "path": "public/assets/files/kenney-estacao-masmorra-cc0/space-station-kit.zip",
+            "offset": 489,
+            "compressed": 7020,
+            "method": 8,
+            "bytes": 7440,
+            "sha256": "6ca023be9f12e8c2358fcf94320c8a894b4c05a3dd0bad1f5c268312053caca1"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "kenney-modulos-table-display-planet",
+      "category": "3d",
+      "pack": "space-station-kit",
+      "sourceUrl": "https://opengameart.org/content/space-station-kit",
+      "sourcePath": "Models/GLB format/table-display-planet.glb",
+      "triangles": 140,
+      "size": [
+        0.5,
+        0.5,
+        0.4
+      ],
+      "geometrySha256": "3838cf6a1bd7737cb873de8bee938eb38d0d7ac97f0e97c223b214fabc2a4e58",
+      "actions": [],
+      "sourceActionNames": [],
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-estacao-masmorra-cc0/space-station-kit.zip",
+        "offset": 31263,
+        "compressed": 3922,
+        "method": 8,
+        "bytes": 16740,
+        "sha256": "55f4055020546163a7bc4b025d150b128917a046f903def087a9cc52767fa68a",
+        "textures": [
+          {
+            "name": "Textures/colormap.png",
+            "path": "public/assets/files/kenney-estacao-masmorra-cc0/space-station-kit.zip",
+            "offset": 489,
+            "compressed": 7020,
+            "method": 8,
+            "bytes": 7440,
+            "sha256": "6ca023be9f12e8c2358fcf94320c8a894b4c05a3dd0bad1f5c268312053caca1"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "kenney-modulos-wall-switch",
+      "category": "3d",
+      "pack": "space-station-kit",
+      "sourceUrl": "https://opengameart.org/content/space-station-kit",
+      "sourcePath": "Models/GLB format/wall-switch.glb",
+      "triangles": 18,
+      "size": [
+        0.1,
+        0.025,
+        0.2
+      ],
+      "geometrySha256": "4803d6bc9d4dc92bd46cb4de125ad0d71b0ae37ad010f5e635d009502558e1b4",
+      "actions": [],
+      "sourceActionNames": [],
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-estacao-masmorra-cc0/space-station-kit.zip",
+        "offset": 35230,
+        "compressed": 1059,
+        "method": 8,
+        "bytes": 3192,
+        "sha256": "2b297783053aa9b091972f31f5fc3892b7cb7572d017dd37fc22af9ac2640c20",
+        "textures": [
+          {
+            "name": "Textures/colormap.png",
+            "path": "public/assets/files/kenney-estacao-masmorra-cc0/space-station-kit.zip",
+            "offset": 489,
+            "compressed": 7020,
+            "method": 8,
+            "bytes": 7440,
+            "sha256": "6ca023be9f12e8c2358fcf94320c8a894b4c05a3dd0bad1f5c268312053caca1"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "kenney-modulos-wall-window-shutters",
+      "category": "3d",
+      "pack": "space-station-kit",
+      "sourceUrl": "https://opengameart.org/content/space-station-kit",
+      "sourcePath": "Models/GLB format/wall-window-shutters.glb",
+      "triangles": 44,
+      "size": [
+        0.6,
+        0.1,
+        0.4
+      ],
+      "geometrySha256": "cb05d464b6794394dc4f9b4f33a47eb2849bdc0d6d1c26070066c7aa4b2cd27d",
+      "actions": [],
+      "sourceActionNames": [],
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-estacao-masmorra-cc0/space-station-kit.zip",
+        "offset": 36343,
+        "compressed": 1235,
+        "method": 8,
+        "bytes": 5352,
+        "sha256": "ba607af511db91c8ec6768550962cfb05fb7fcf3d6b834bf953ac25945abbb49",
+        "textures": [
+          {
+            "name": "Textures/colormap.png",
+            "path": "public/assets/files/kenney-estacao-masmorra-cc0/space-station-kit.zip",
+            "offset": 489,
+            "compressed": 7020,
+            "method": 8,
+            "bytes": 7440,
+            "sha256": "6ca023be9f12e8c2358fcf94320c8a894b4c05a3dd0bad1f5c268312053caca1"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "kenney-modulos-gate",
+      "category": "animations",
+      "pack": "mini-dungeon",
+      "sourceUrl": "https://opengameart.org/content/mini-dungeon",
+      "sourcePath": "Models/GLB format/gate.glb",
+      "triangles": 76,
+      "size": [
+        0.8,
+        0.2,
+        0.75
+      ],
+      "geometrySha256": "f24600cd907c6e7e0bd39f09cc42f27eb5f8ce6303ebf2d27dd06aee06751e11",
+      "actions": [
+        {
+          "name": "close_door",
+          "frames": [
+            0.0,
+            24.0
+          ]
+        },
+        {
+          "name": "open-close_door",
+          "frames": [
+            0.0,
+            48.0
+          ]
+        },
+        {
+          "name": "open_door",
+          "frames": [
+            0.0,
+            24.0
+          ]
+        }
+      ],
+      "sourceActionNames": [
+        "open",
+        "close",
+        "open-close"
+      ],
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-estacao-masmorra-cc0/mini-dungeon.zip",
+        "offset": 9046,
+        "compressed": 3013,
+        "method": 8,
+        "bytes": 14152,
+        "sha256": "0e05755294d56ce1298f6b950e99d520f292efdc8c94de1ea40e2f7d5e4f88ba",
+        "textures": [
+          {
+            "name": "Textures/colormap.png",
+            "path": "public/assets/files/kenney-estacao-masmorra-cc0/mini-dungeon.zip",
+            "offset": 481,
+            "compressed": 8527,
+            "method": 8,
+            "bytes": 10838,
+            "sha256": "bc492d755caf9e64924447f065681be0d5438a33cd0acddc72f3d00fd75893be"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "kenney-modulos-trap",
+      "category": "animations",
+      "pack": "mini-dungeon",
+      "sourceUrl": "https://opengameart.org/content/mini-dungeon",
+      "sourcePath": "Models/GLB format/trap.glb",
+      "triangles": 408,
+      "size": [
+        0.7897,
+        0.7897,
+        0.1887
+      ],
+      "geometrySha256": "4fcaa6c8fb20b22b8dc00cd8d8d4685ad097b6c135889703563832ac227f720e",
+      "actions": [
+        {
+          "name": "hide_spikes",
+          "frames": [
+            0.0,
+            4.800000190734863
+          ]
+        },
+        {
+          "name": "show-hide_spikes",
+          "frames": [
+            0.0,
+            28.80000114440918
+          ]
+        },
+        {
+          "name": "show_spikes",
+          "frames": [
+            0.0,
+            4.800000190734863
+          ]
+        }
+      ],
+      "sourceActionNames": [
+        "show",
+        "hide",
+        "show-hide"
+      ],
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-estacao-masmorra-cc0/mini-dungeon.zip",
+        "offset": 15642,
+        "compressed": 6529,
+        "method": 8,
+        "bytes": 42944,
+        "sha256": "7d2f0b0d06d1df1963df438baa81943d64de4fa59918f95406fffdbd3867e7ea",
+        "textures": [
+          {
+            "name": "Textures/colormap.png",
+            "path": "public/assets/files/kenney-estacao-masmorra-cc0/mini-dungeon.zip",
+            "offset": 481,
+            "compressed": 8527,
+            "method": 8,
+            "bytes": 10838,
+            "sha256": "bc492d755caf9e64924447f065681be0d5438a33cd0acddc72f3d00fd75893be"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "kenney-modulos-wall-opening",
+      "category": "3d",
+      "pack": "mini-dungeon",
+      "sourceUrl": "https://opengameart.org/content/mini-dungeon",
+      "sourcePath": "Models/GLB format/wall-opening.glb",
+      "triangles": 200,
+      "size": [
+        1.0,
+        1.05,
+        1.0
+      ],
+      "geometrySha256": "42bfa7750bd6bab25f6dd44dba81b6698059f9eb07dfcc8c74ab1c69bcc86e07",
+      "actions": [],
+      "sourceActionNames": [],
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-estacao-masmorra-cc0/mini-dungeon.zip",
+        "offset": 22217,
+        "compressed": 4454,
+        "method": 8,
+        "bytes": 19220,
+        "sha256": "d040af59a774769cdbf4e6a1e50a363dcaba870fa5a4577752e93edffb6f7750",
+        "textures": [
+          {
+            "name": "Textures/colormap.png",
+            "path": "public/assets/files/kenney-estacao-masmorra-cc0/mini-dungeon.zip",
+            "offset": 481,
+            "compressed": 8527,
+            "method": 8,
+            "bytes": 10838,
+            "sha256": "bc492d755caf9e64924447f065681be0d5438a33cd0acddc72f3d00fd75893be"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "kenney-modulos-wood-support",
+      "category": "3d",
+      "pack": "mini-dungeon",
+      "sourceUrl": "https://opengameart.org/content/mini-dungeon",
+      "sourcePath": "Models/GLB format/wood-support.glb",
+      "triangles": 104,
+      "size": [
+        1.0881,
+        0.2381,
+        1.0
+      ],
+      "geometrySha256": "5319fc603084230c2e368bb92ed4d1becfdc34fac08633364409fbba0e3a147c",
+      "actions": [],
+      "sourceActionNames": [],
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-estacao-masmorra-cc0/mini-dungeon.zip",
+        "offset": 26717,
+        "compressed": 1990,
+        "method": 8,
+        "bytes": 11236,
+        "sha256": "620e958b3fff0f3955458b95d79effd520293d25441bbddcfdd4b03eec3ac29f",
+        "textures": [
+          {
+            "name": "Textures/colormap.png",
+            "path": "public/assets/files/kenney-estacao-masmorra-cc0/mini-dungeon.zip",
+            "offset": 481,
+            "compressed": 8527,
+            "method": 8,
+            "bytes": 10838,
+            "sha256": "bc492d755caf9e64924447f065681be0d5438a33cd0acddc72f3d00fd75893be"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "kenney-modulos-potion",
+      "category": "3d",
+      "pack": "mini-dungeon",
+      "sourceUrl": "https://opengameart.org/content/mini-dungeon",
+      "sourcePath": "Models/GLB format/potion.glb",
+      "triangles": 120,
+      "size": [
+        0.328,
+        0.328,
+        0.4021
+      ],
+      "geometrySha256": "61ee9a7b83303a785cf59d0590dcf24453996266db9bd34878ac50cdccad24e5",
+      "actions": [],
+      "sourceActionNames": [],
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-estacao-masmorra-cc0/mini-dungeon.zip",
+        "offset": 12099,
+        "compressed": 3505,
+        "method": 8,
+        "bytes": 12860,
+        "sha256": "7c2718bdf15517da87032cb3dfe26c9f47c9235dbd278e6704d81b89f92ea61f",
+        "textures": [
+          {
+            "name": "Textures/colormap.png",
+            "path": "public/assets/files/kenney-estacao-masmorra-cc0/mini-dungeon.zip",
+            "offset": 481,
+            "compressed": 8527,
+            "method": 8,
+            "bytes": 10838,
+            "sha256": "bc492d755caf9e64924447f065681be0d5438a33cd0acddc72f3d00fd75893be"
+          }
+        ]
+      }
+    }
+  ]
+}

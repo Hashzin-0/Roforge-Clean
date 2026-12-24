@@ -1,0 +1,380 @@
+{
+  "schemaVersion": 1,
+  "catalogProfiles": [
+    {
+      "slug": "creatordocs-dragdetector-bancada-plano-referencia",
+      "kind": "skill",
+      "title": "Arrastar uma peça no plano de uma mesa inclinada",
+      "description": "Defina o arrasto de uma placa cenográfica pelo referencial fixo da mesa, não pelos eixos da câmera ou da interface.",
+      "tags": [
+        "roblox-studio",
+        "dragdetector",
+        "bancada",
+        "referencial"
+      ],
+      "category": "Produção Roblox Studio",
+      "license": "CC-BY-4.0",
+      "author": "Roforge / Roblox Creator Documentation Contributors",
+      "authorUrl": "https://github.com/Roblox/creator-docs",
+      "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/DragDetector.yaml#L122-L132",
+      "curatedMarkdown": true,
+      "sourceRevision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+      "references": [
+        {
+          "path": "content/en-us/reference/engine/classes/DragDetector.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "dafa2771c7778af2b48f35f8de891b9ea97d059e",
+          "sha256": "92e6c2d5dbaadfdfd750fa1a420fee657804cccc39d4c2a7c1543f0126eb133a",
+          "lineStart": 122,
+          "lineEnd": 132,
+          "sectionSha256": "476b7568408aa802310fcaef8e76619b60d3e7fbdd9bfaef79179b2e51c4bfd4",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/DragDetector.yaml#L122-L132",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/DragDetector"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/DragDetector.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "dafa2771c7778af2b48f35f8de891b9ea97d059e",
+          "sha256": "92e6c2d5dbaadfdfd750fa1a420fee657804cccc39d4c2a7c1543f0126eb133a",
+          "lineStart": 293,
+          "lineEnd": 305,
+          "sectionSha256": "456bdd9381a63a07fa86d79fe14f4e92cb288d9c5f0b4808996d2cfe9a446cb6",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/DragDetector.yaml#L293-L305",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/DragDetector"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/DragDetector.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "dafa2771c7778af2b48f35f8de891b9ea97d059e",
+          "sha256": "92e6c2d5dbaadfdfd750fa1a420fee657804cccc39d4c2a7c1543f0126eb133a",
+          "lineStart": 473,
+          "lineEnd": 486,
+          "sectionSha256": "09cdbfbb21e04ad7ad332cf5b1676fbc082650edb8ce4856e9f1841545a70885",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/DragDetector.yaml#L473-L486",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/DragDetector"
+        },
+        {
+          "path": "content/en-us/reference/engine/enums/DragDetectorDragStyle.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "cfd69af6e9cdd206fa025abae361d04ea56ca015",
+          "sha256": "9292353fd9bf0be6debf49a93aad05262aef5d79c2366ddcdf3ee64c7e790455",
+          "lineStart": 24,
+          "lineEnd": 30,
+          "sectionSha256": "a8bb37433882355554708b39903a798d6df0b8024189d9503f13453ad12478e0",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/enums/DragDetectorDragStyle.yaml#L24-L30",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/enums/DragDetectorDragStyle"
+        },
+        {
+          "path": "content/en-us/reference/engine/enums/DragDetectorDragStyle.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "cfd69af6e9cdd206fa025abae361d04ea56ca015",
+          "sha256": "9292353fd9bf0be6debf49a93aad05262aef5d79c2366ddcdf3ee64c7e790455",
+          "lineStart": 47,
+          "lineEnd": 54,
+          "sectionSha256": "cafb2ccb55fe74052a745df0bbfb79932613539cbd7c5e2125b89102cf2b3adc",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/enums/DragDetectorDragStyle.yaml#L47-L54",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/enums/DragDetectorDragStyle"
+        },
+        {
+          "path": "content/en-us/reference/engine/enums/DragDetectorResponseStyle.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "371d640f67292e001be49e26cf037e2bc3bdca18",
+          "sha256": "48be13becc5139c5ae43c9237d6b8bb19399bf3fb42a17828da05d0ba8d3a918",
+          "lineStart": 17,
+          "lineEnd": 24,
+          "sectionSha256": "295b48ba0303e64b7c1c66b18c91648a9c9ee692439a6a39340a2fa791196ec1",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/enums/DragDetectorResponseStyle.yaml#L17-L24",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/enums/DragDetectorResponseStyle"
+        }
+      ],
+      "rightsNoticeUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/README.md#licenses",
+      "licenseUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/LICENSE",
+      "licenseSha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "differentFrom": {
+        "creatordocs-uidrag-limites-redimensionamento": "Trata uma interface 2D e seus limites responsivos; aqui se move uma Part no mundo 3D.",
+        "creatordocs-revisor-ponteiro-mundo-3d": "Audita origem do ponteiro e seleção visual; a placa já está selecionável e o objetivo é restringir o plano do deslocamento.",
+        "creatordocs-revisor-pivo-modelo": "Analisa pivô de modelos artísticos; nesta bancada o referencial é deliberadamente uma peça fixa separada."
+      },
+      "markers": [
+        "Axis = (0, 1, 0)",
+        "plano XZ local",
+        "ReferenceInstance"
+      ],
+      "dedup": {
+        "method": "Jaccard de sequências de 4 palavras contra dossiês disponíveis; revisada a finalidade dos três vizinhos temáticos. Registro histórico roblox-tools inclui metadados quando não há corpo no diretório de produção.",
+        "skill": 139,
+        "agent": 108,
+        "ownCompared": 20,
+        "legacyProfiles": 28,
+        "nearest": [
+          {
+            "slug": "yamazaki-revisor-aparencia-interativa",
+            "score": 0.0
+          },
+          {
+            "slug": "ui-reverse-engineering",
+            "score": 0.0
+          },
+          {
+            "slug": "ui-motion-engine",
+            "score": 0.0
+          }
+        ]
+      },
+      "files": {
+        "LICENSE.txt": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+        "SKILL.md": "064e64d13658735f0db6e0644b4819679a871c96dd63f5c8ad3555c32dc6915d",
+        "SOURCE.md": "412fc3e80c636ede370103e114ddb499ea9cdfb0de3a4fa3a8544551358191a0"
+      },
+      "executedInStudio": false
+    },
+    {
+      "slug": "creatordocs-uiflexitem-barra-acoes-centro-elastico",
+      "kind": "skill",
+      "title": "Preservar ações laterais numa barra responsiva do Roblox",
+      "description": "Dê expansão e compressão só ao centro de uma linha com dois controles laterais que não podem mudar de tamanho.",
+      "tags": [
+        "roblox-studio",
+        "uiflexitem",
+        "responsividade",
+        "barra"
+      ],
+      "category": "Produção Roblox Studio",
+      "license": "CC-BY-4.0",
+      "author": "Roforge / Roblox Creator Documentation Contributors",
+      "authorUrl": "https://github.com/Roblox/creator-docs",
+      "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/UIFlexItem.yaml#L10-L14",
+      "curatedMarkdown": true,
+      "sourceRevision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+      "references": [
+        {
+          "path": "content/en-us/reference/engine/classes/UIFlexItem.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "1d2738d34febbe958d71e10cb3fd7ce56f616d04",
+          "sha256": "15e7e5dd97509e524b6bfded80d9d0777613b8e625756689eb956900483dcdd6",
+          "lineStart": 10,
+          "lineEnd": 14,
+          "sectionSha256": "680ffc5521f1102451b9a5ad4e714f5add852ceecd664064dcbe32fd77eec091",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/UIFlexItem.yaml#L10-L14",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/UIFlexItem"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/UIFlexItem.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "1d2738d34febbe958d71e10cb3fd7ce56f616d04",
+          "sha256": "15e7e5dd97509e524b6bfded80d9d0777613b8e625756689eb956900483dcdd6",
+          "lineStart": 26,
+          "lineEnd": 39,
+          "sectionSha256": "180b18f9658e35c29436219c76ea46fabda34f25cea7464e21f5c0c2c109e00c",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/UIFlexItem.yaml#L26-L39",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/UIFlexItem"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/UIFlexItem.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "1d2738d34febbe958d71e10cb3fd7ce56f616d04",
+          "sha256": "15e7e5dd97509e524b6bfded80d9d0777613b8e625756689eb956900483dcdd6",
+          "lineStart": 44,
+          "lineEnd": 50,
+          "sectionSha256": "ab0070e5010396cb958feded4944faaa66f7a0e5cf34b9112adac6196b8c6d63",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/UIFlexItem.yaml#L44-L50",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/UIFlexItem"
+        },
+        {
+          "path": "content/en-us/reference/engine/enums/UIFlexMode.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "57536499ac0a4a0448bad5e5fc8874f193c09009",
+          "sha256": "76eb1df859ed8b07f93e2118a8a0f2e29216fbc8e04f3f972d1a8cfa3c48de60",
+          "lineStart": 17,
+          "lineEnd": 27,
+          "sectionSha256": "499c52418daf072795a79d24033331e2e9e7bd127a0220077126b25bd6657e24",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/enums/UIFlexMode.yaml#L17-L27",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/enums/UIFlexMode"
+        },
+        {
+          "path": "content/en-us/reference/engine/enums/UIFlexMode.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "57536499ac0a4a0448bad5e5fc8874f193c09009",
+          "sha256": "76eb1df859ed8b07f93e2118a8a0f2e29216fbc8e04f3f972d1a8cfa3c48de60",
+          "lineStart": 41,
+          "lineEnd": 45,
+          "sectionSha256": "6012520dd7f8f41eaca369b87b4afe768adf9aa92f579a68a09120293e80e49a",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/enums/UIFlexMode.yaml#L41-L45",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/enums/UIFlexMode"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/UIListLayout.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "5a74a41b074bd45cc4d8c98217a8d6e879df6f79",
+          "sha256": "543da6746fae4c3ca04fc1c68619d91e01283566eb495dc62c29a09a7b36c8a0",
+          "lineStart": 67,
+          "lineEnd": 74,
+          "sectionSha256": "673fab3d05caeeb15f627f35b5cbbbd0a851e333637372ed1a9b4fb988077c95",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/UIListLayout.yaml#L67-L74",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/UIListLayout"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/UIListLayout.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "5a74a41b074bd45cc4d8c98217a8d6e879df6f79",
+          "sha256": "543da6746fae4c3ca04fc1c68619d91e01283566eb495dc62c29a09a7b36c8a0",
+          "lineStart": 84,
+          "lineEnd": 90,
+          "sectionSha256": "17320a899c66efa0b1a7f16116f83322ceadf1edf50076fba11b8b25c0d30d5e",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/UIListLayout.yaml#L84-L90",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/UIListLayout"
+        }
+      ],
+      "rightsNoticeUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/README.md#licenses",
+      "licenseUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/LICENSE",
+      "licenseSha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "differentFrom": {
+        "creatordocs-grade-quebra-medida": "Investiga quebra de colunas de uma grade; esta linha desativa quebra e experimenta flex por item com tamanhos diferentes.",
+        "creatordocs-rolagem-calibrar-fim-lista": "Mede o canvas e a janela de rolagem; esta barra deve caber sem rolagem.",
+        "creatordocs-hud-truncamento-nome-descricao": "Define tratamento de texto longo; a bancada atual sequer precisa de letras, para medir só larguras."
+      },
+      "markers": [
+        "272 px",
+        "UIFlexMode.None",
+        "160 px"
+      ],
+      "dedup": {
+        "method": "Jaccard de sequências de 4 palavras contra dossiês disponíveis; revisada a finalidade dos três vizinhos temáticos. Registro histórico roblox-tools inclui metadados quando não há corpo no diretório de produção.",
+        "skill": 139,
+        "agent": 108,
+        "ownCompared": 20,
+        "legacyProfiles": 28,
+        "nearest": [
+          {
+            "slug": "creatordocs-streaming-ciclo-cliente",
+            "score": 0.001404
+          },
+          {
+            "slug": "creatordocs-luminaria-face-alcance-abertura",
+            "score": 0.001376
+          },
+          {
+            "slug": "yamazaki-revisor-aparencia-interativa",
+            "score": 0.0
+          }
+        ]
+      },
+      "files": {
+        "LICENSE.txt": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+        "SKILL.md": "593f1cd4ceb4275bfd081052dff5f44e42687579b448f19c21a0d70c0dd42701",
+        "SOURCE.md": "e51f49ab8762e565893d15acb61305db5b3ad8adaca69950b4dcef15d589c866"
+      },
+      "executedInStudio": false
+    },
+    {
+      "slug": "creatordocs-meshpart-renderfidelity-silhueta-distancia",
+      "kind": "skill",
+      "title": "Conservar a silhueta de um marco a distâncias de jogo",
+      "description": "Meça como o modo de renderização muda o desenho de uma MeshPart, sem confundir malha visual, colisão ou objeto descarregado.",
+      "tags": [
+        "roblox-studio",
+        "renderfidelity",
+        "meshpart",
+        "lod"
+      ],
+      "category": "Produção Roblox Studio",
+      "license": "CC-BY-4.0",
+      "author": "Roforge / Roblox Creator Documentation Contributors",
+      "authorUrl": "https://github.com/Roblox/creator-docs",
+      "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/MeshPart.yaml#L189-L199",
+      "curatedMarkdown": true,
+      "sourceRevision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+      "references": [
+        {
+          "path": "content/en-us/reference/engine/classes/MeshPart.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "758852727cf689bcae4e7139bed05f117267cc9c",
+          "sha256": "b8d4dabea775a6de8916eed16d88304fdf4c3bb3225f7548b45eab18d7c71052",
+          "lineStart": 189,
+          "lineEnd": 199,
+          "sectionSha256": "ee1a66659ed5c878e3418f9e60482fd404e39d851acb8feba94fdab88b35ab95",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/MeshPart.yaml#L189-L199",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/MeshPart"
+        },
+        {
+          "path": "content/en-us/reference/engine/enums/RenderFidelity.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "00f091e768ce4cc3cfb20b77238f45c0530c2f1d",
+          "sha256": "7ac1d200ff30e2ae4c0715418bd1783cbc06f64588ad55d959490dc50f6553ed",
+          "lineStart": 11,
+          "lineEnd": 15,
+          "sectionSha256": "bd10cf898afe76a6bf271b3c39bdd624cedb6d710f24f478e4facd727cd6910d",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/enums/RenderFidelity.yaml#L11-L15",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/enums/RenderFidelity"
+        },
+        {
+          "path": "content/en-us/reference/engine/enums/RenderFidelity.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "00f091e768ce4cc3cfb20b77238f45c0530c2f1d",
+          "sha256": "7ac1d200ff30e2ae4c0715418bd1783cbc06f64588ad55d959490dc50f6553ed",
+          "lineStart": 24,
+          "lineEnd": 36,
+          "sectionSha256": "3760b1c9371c0cd836b6771106baf92711166a0d3557f4b3c57893d438e005ec",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/enums/RenderFidelity.yaml#L24-L36",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/enums/RenderFidelity"
+        },
+        {
+          "path": "content/en-us/reference/engine/enums/RenderFidelity.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "00f091e768ce4cc3cfb20b77238f45c0530c2f1d",
+          "sha256": "7ac1d200ff30e2ae4c0715418bd1783cbc06f64588ad55d959490dc50f6553ed",
+          "lineStart": 43,
+          "lineEnd": 62,
+          "sectionSha256": "4daf6de9f8c0f43cd2993aa917f9a969a137140d407edf9892a197e0af743080",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/enums/RenderFidelity.yaml#L43-L62",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/enums/RenderFidelity"
+        }
+      ],
+      "rightsNoticeUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/README.md#licenses",
+      "licenseUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/LICENSE",
+      "licenseSha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "differentFrom": {
+        "creatordocs-editablemesh-colisao-commit": "Verifica atualização de malha de colisão; mudar RenderFidelity não é uma correção de colisor.",
+        "gltf20-orcamento-triangulos-e-instancias": "Mede orçamento de geometria no arquivo de origem; esta bancada avalia como o objeto fica representado no Studio conforme a distância.",
+        "creatordocs-streaming-ciclo-cliente": "Verifica presença do objeto no cliente; aqui só compare forma quando o mesmo objeto está presente."
+      },
+      "markers": [
+        "100, 350 e 650 studs",
+        "RenderFidelity = Precise",
+        "mesma distância"
+      ],
+      "dedup": {
+        "method": "Jaccard de sequências de 4 palavras contra dossiês disponíveis; revisada a finalidade dos três vizinhos temáticos. Registro histórico roblox-tools inclui metadados quando não há corpo no diretório de produção.",
+        "skill": 139,
+        "agent": 108,
+        "ownCompared": 20,
+        "legacyProfiles": 28,
+        "nearest": [
+          {
+            "slug": "creatordocs-audioanalyzer-medidor-interface",
+            "score": 0.001761
+          },
+          {
+            "slug": "rodesigner-roblox-fbx-roundtrip",
+            "score": 0.001479
+          },
+          {
+            "slug": "yamazaki-revisor-aparencia-interativa",
+            "score": 0.0
+          }
+        ]
+      },
+      "files": {
+        "LICENSE.txt": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+        "SKILL.md": "f426ba84c9356df20cd48036dad6f6597de2c058a052ac614444888a60144558",
+        "SOURCE.md": "599cf345f7b7ea70ad448b89e41521ab0f9eedd334990d9e38c3e2d7d9fb1b1a"
+      },
+      "executedInStudio": false
+    }
+  ],
+  "newConceptualSkills": 3,
+  "exclusions": [
+    "Sem modelos anexados, código, plugins ou teste de Studio executado."
+  ],
+  "note": "Procedimentos editoriais CC BY 4.0, um por fluxo distinto. Cenários e controles originais do Roforge."
+}

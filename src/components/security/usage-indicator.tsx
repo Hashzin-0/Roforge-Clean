@@ -1,0 +1,82 @@
+"use client";
+import {useEffect,useState} from "react";
+import {compactCount} from "@/components/catalog/compact-count";
+import {Download,Users} from "lucide-react";
+import {useAuthUser} from "@/lib/supabase/use-auth";
+import {communityRequest,errorText} from "@/components/community/phase4-client";
+import {usageEndpoint} from "@/lib/community/usage-key";
+
+type Stats={active:number;total:number;downloads?:{today:number;total:number}};
+type Entry={at:number;promise:Promise<Stats>};
+const cache=new Map<string,Entry>();
+// Share requests across cards and retain failures briefly during an outage.
+function getStats(key:string,refresh=false):Promise<Stats>{
+ const path=usageEndpoint(key);
+ if(!path)return Promise.reject(new Error("Chave de recurso inválida"));
+ const previous=cache.get(key);
+ if(!refresh&&previous&&Date.now()-previous.at<60_000)return previous.promise;
+ const promise=communityRequest(path).then(data=>({
+  active:Number(data.active??0),total:Number(data.total??0),
+  downloads:data.downloads as Stats["downloads"]
+ }));
+ cache.set(key,{at:Date.now(),promise});
+ if(cache.size>1000){const oldest=cache.keys().next().value;if(oldest!==undefined&&oldest!==key)cache.delete(oldest);}
+ return promise;
+}
+export function UsageIndicator({resourceKey,activeOnly=false,compact=false}:{resourceKey:string;activeOnly?:boolean;compact?:boolean}){
+ const [mode,setMode]=useState<"active"|"total">("active");
+ const [result,setResult]=useState<{key:string;stats:Stats}|null>(null);
+ useEffect(()=>{
+  if(!usageEndpoint(resourceKey))return;
+  let live=true;
+  const load=()=>{if(document.visibilityState==="hidden")return;
+   void getStats(resourceKey).then(stats=>{if(live)setResult({key:resourceKey,stats});}).catch(()=>{});
+  };
+  load();
+  document.addEventListener("visibilitychange",load);
+  window.addEventListener("focus",load);
+  return()=>{live=false;document.removeEventListener("visibilitychange",load);window.removeEventListener("focus",load);};
+ },[resourceKey]);
+ useEffect(()=>{
+  if(activeOnly)return;
+  const swap=setInterval(()=>{if(document.visibilityState==="visible")setMode(m=>m==="active"?"total":"active");},7000);
+  return()=>clearInterval(swap);
+ },[activeOnly]);
+ const stats=result?.key===resourceKey?result.stats:null;
+ if(!stats)return null;
+ const current=activeOnly?"active":mode;
+ const downloads=resourceKey.startsWith("catalog:asset:")?stats.downloads:undefined;
+ const amount=downloads?(current==="active"?downloads.today:downloads.total):current==="active"?stats.active:stats.total;
+ const label=downloads?(current==="active"?"Downloads hoje":"Downloads totais"):(current==="active"?"Utilizando agora":"Usaram historicamente");
+ return <span className={"community-usage-indicator "+(current==="active"?"is-active":"is-total")} title={label} aria-label={label+": "+amount}>
+  {downloads?<Download size={14} aria-hidden="true"/>:<Users size={14} aria-hidden="true"/>}<span key={current} className="usage-switch">{compact?compactCount(amount):amount.toLocaleString("pt-BR")}</span>
+ </span>;
+}
+export function UsageActivityControl({resourceKey}:{resourceKey:string}){
+ const {user}=useAuthUser(),[active,setActive]=useState(false),[error,setError]=useState("");
+ useEffect(()=>{
+  if(!active||!user)return;
+  const path=usageEndpoint(resourceKey);
+  if(!path){setActive(false);return;}
+  let pending=false,live=true;
+  const beat=()=>{if(pending||document.visibilityState!=="visible")return;
+   pending=true;
+   void communityRequest(path.slice(0,path.lastIndexOf("/")+1)+"heartbeat","POST",{resource_key:resourceKey})
+    .then(()=>{if(live){void getStats(resourceKey,true).catch(()=>{});}})
+    .catch(e=>{if(live){setError(errorText(e));setActive(false);}})
+    .finally(()=>{pending=false;});
+  };
+  beat();
+  const interval=setInterval(beat,45_000);
+  const visibility=()=>{if(document.visibilityState==="visible")beat();else setActive(false);};
+  document.addEventListener("visibilitychange",visibility);
+  return()=>{live=false;clearInterval(interval);document.removeEventListener("visibilitychange",visibility);};
+ },[active,user,resourceKey]);
+ return <div className="community-usage-control"><UsageIndicator resourceKey={resourceKey}/>
+  <button type="button" disabled={!user||!usageEndpoint(resourceKey)} aria-pressed={active} onClick={()=>{setError("");setActive(v=>!v);}}>
+   {active?"Encerrar sessão de utilização":"Estou utilizando este recurso"}
+  </button>
+  {error&&<small role="alert">{error}</small>}
+  <small>Contagem baseada em utilização declarada e sessões autenticadas. Não mede execução offline.</small>
+ </div>;
+}

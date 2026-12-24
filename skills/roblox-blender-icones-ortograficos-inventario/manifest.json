@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "1.0",
+  "name": "roblox-blender-icones-ortograficos-inventario",
+  "displayName": "Renderizar ícones de inventário Roblox em uma bancada Blender",
+  "version": "1.0.0",
+  "description": "Renderize famílias de itens em PNG RGBA com câmera ortográfica e margens mensuráveis, e valide a grade real de Roblox Studio.",
+  "entrypoint": "SKILL.md",
+  "license": "MIT",
+  "compatibility": [
+    "Blender 4.5 LTS",
+    "Roblox Studio"
+  ],
+  "tags": [
+    "roblox",
+    "blender",
+    "icone",
+    "inventario",
+    "imagelabel",
+    "qa"
+  ],
+  "references": [
+    "SOURCE.md",
+    "references/curated-references.json"
+  ]
+}

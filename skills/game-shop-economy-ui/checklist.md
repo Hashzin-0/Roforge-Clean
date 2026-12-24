@@ -1,0 +1,25 @@
+# Implementation checklist
+
+- [ ] Separate earned soft currency, Robux-funded currency, Developer Products, Game Passes, subscriptions, direct item sales and paid random offers.
+- [ ] Every offer has stable key, type, display metadata, authoritative source, grant mapping and availability.
+- [ ] Distinguish repeatable products, one-time passes and recurring subscriptions.
+- [ ] No UI-owned price, balance, stock, ownership or reward authority.
+- [ ] Shop has categories, cards, details, balance, loading/empty/error and owned/disabled states.
+- [ ] Dynamic Robux prices fetched per player; currency labels unambiguous.
+- [ ] Terms, duration, expiry, quantity and grant contents explicit.
+- [ ] Prompting, pending, cancellation, success, failure and reconciliation are distinct.
+- [ ] Server validates offer, product ID, eligibility, price, wallet, ownership and grant.
+- [ ] Soft-currency debit/grant uses existing atomic profile/ledger mechanism.
+- [ ] Client never submits trusted price, discount, balance or grant payload.
+- [ ] Exactly one owner/dispatcher handles Developer Product receipts.
+- [ ] Receipt grant idempotent across retries/servers, keyed by PurchaseId.
+- [ ] Receipt acknowledged only after durable grant or safe duplicate recognition.
+- [ ] Pass ownership checked through pass API; subscriptions checked on server.
+- [ ] PolicyService consulted for paid random items and relevant eligibility.
+- [ ] Paid random outcomes and numerical odds disclosed before payment, including indirect paid currency.
+- [ ] Restricted users receive compliant alternative or cannot access paid random mechanic.
+- [ ] No fake scarcity, false countdown, fabricated discount or coercive pressure.
+- [ ] Test success, cancel, failure, duplicate/concurrent receipt, reconnect and delayed profile load.
+- [ ] Test managed price variation, metadata failure, pass ownership and subscription status failure.
+- [ ] Test policy restrictions, touch, keyboard, gamepad, focus, reduced motion and small viewports.
+- [ ] Verify asset licenses; do not redistribute unverified Creator Store content.

@@ -1,0 +1,683 @@
+{
+  "items": [
+    {
+      "slug": "diogo-estrutura-muro-quadriculado-modular",
+      "category": "3d",
+      "title": "Muro modular de 10 studs",
+      "author": "Diogo Santos Oliveira",
+      "license": "MIT",
+      "role": "alvenaria modular",
+      "sourceUrl": "https://github.com/Diogo-S-Oliveira/Roblox-Build-System/blob/7c57bb9e7e459f5f2ea987680353db0153deb6eb/BuildSystem.rbxl",
+      "sourceFiles": [
+        {
+          "path": "BuildSystem.rbxl",
+          "url": "https://github.com/Diogo-S-Oliveira/Roblox-Build-System/blob/7c57bb9e7e459f5f2ea987680353db0153deb6eb/BuildSystem.rbxl",
+          "commit": "7c57bb9e7e459f5f2ea987680353db0153deb6eb",
+          "blobGitSha": "d86b68e8bd672fcd919cc62bbcb7360fcaebe746",
+          "sha256": "eb66f0a88827bcf4db3063e10c018535bfa9b40f535eef5ab042c5c202e5afa7",
+          "bytes": 94642
+        }
+      ],
+      "licenseEvidence": "https://github.com/Diogo-S-Oliveira/Roblox-Build-System/blob/7c57bb9e7e459f5f2ea987680353db0153deb6eb/LICENSE",
+      "sourceCredits": "https://github.com/Diogo-S-Oliveira/Roblox-Build-System/blob/7c57bb9e7e459f5f2ea987680353db0153deb6eb/README.md",
+      "downloadUrl": "/assets/files/arquitetura-estatica-dio-arnklit/diogo-estrutura-muro-quadriculado-modular.zip",
+      "previewUrl": "/assets/files/arquitetura-estatica-dio-arnklit/diogo-estrutura-muro-quadriculado-modular.png",
+      "format": "ZIP",
+      "bytes": 2936,
+      "sha256": "b7e3980db04eeeeab6b78e0dd246a57fc63ae0fb35a87f40aaab510678019b64",
+      "previewSha256": "6afbcebe3e1fc9a819f66b8b5164827da2ccd19577e55fa54a50ccfdc3d7e8b0",
+      "memberSha256": {
+        "Modelo.rbxmx": "a336e285980c91750981adae75c09615fe501a0ddf738f69c7ee6c30114ad10b",
+        "Layout.json": "4626b367aac9505fa371e3e41ce251593dfb18c5c74c1f4bec9ba8079333b01f",
+        "LICENCA.txt": "d12629a0d6bddf94e398f94ad5e53210c56ffd1cf56894ec0feccc3438f6d50c",
+        "ORIGEM-E-USO.md": "fcd8503ae0c2be07c0094aca1c863739c133fcc4cd34d663fa3183cf0ce52de4"
+      },
+      "metadata": {
+        "assetType": "RBXMX",
+        "partCount": 3,
+        "bounds": [
+          [
+            -5.0000125,
+            38.5
+          ],
+          [
+            0,
+            10.0
+          ],
+          [
+            -0.5000012,
+            0.5000012
+          ]
+        ],
+        "use": "Insira Modelo.rbxmx no Workspace. Cada tamanho tem seu subgrupo. Peças recenterizadas com a base em Y=0, com posições originais fornecidas no Layout.json; sem remotes ou ações de edição."
+      }
+    },
+    {
+      "slug": "diogo-estrutura-laje-modular-de-encaixe",
+      "category": "3d",
+      "title": "Laje modular de encaixe",
+      "author": "Diogo Santos Oliveira",
+      "license": "MIT",
+      "role": "piso modular",
+      "sourceUrl": "https://github.com/Diogo-S-Oliveira/Roblox-Build-System/blob/7c57bb9e7e459f5f2ea987680353db0153deb6eb/BuildSystem.rbxl",
+      "sourceFiles": [
+        {
+          "path": "BuildSystem.rbxl",
+          "url": "https://github.com/Diogo-S-Oliveira/Roblox-Build-System/blob/7c57bb9e7e459f5f2ea987680353db0153deb6eb/BuildSystem.rbxl",
+          "commit": "7c57bb9e7e459f5f2ea987680353db0153deb6eb",
+          "blobGitSha": "d86b68e8bd672fcd919cc62bbcb7360fcaebe746",
+          "sha256": "eb66f0a88827bcf4db3063e10c018535bfa9b40f535eef5ab042c5c202e5afa7",
+          "bytes": 94642
+        }
+      ],
+      "licenseEvidence": "https://github.com/Diogo-S-Oliveira/Roblox-Build-System/blob/7c57bb9e7e459f5f2ea987680353db0153deb6eb/LICENSE",
+      "sourceCredits": "https://github.com/Diogo-S-Oliveira/Roblox-Build-System/blob/7c57bb9e7e459f5f2ea987680353db0153deb6eb/README.md",
+      "downloadUrl": "/assets/files/arquitetura-estatica-dio-arnklit/diogo-estrutura-laje-modular-de-encaixe.zip",
+      "previewUrl": "/assets/files/arquitetura-estatica-dio-arnklit/diogo-estrutura-laje-modular-de-encaixe.png",
+      "format": "ZIP",
+      "bytes": 2924,
+      "sha256": "b06b2de1e588c929f6bcd98b5a62061e4828b363258fdfe09bbaf1fec25b29ef",
+      "previewSha256": "de5e5d173d49f97d18b66f8d054550c4f54647e0b76c4dd8273154d653e19fed",
+      "memberSha256": {
+        "Modelo.rbxmx": "3ab0440847334f3f0be68752b3aee6a84c7ec90650c902f9007b708df2380819",
+        "Layout.json": "521a3fb4e928145b7c0f938f214cf3918a08895f9c62ebe2dddbcbe239570229",
+        "LICENCA.txt": "d12629a0d6bddf94e398f94ad5e53210c56ffd1cf56894ec0feccc3438f6d50c",
+        "ORIGEM-E-USO.md": "576f673bc1906bbe2a1bbb3c78358e7a91f57be2388965d99d1b5632e3f27e18"
+      },
+      "metadata": {
+        "assetType": "RBXMX",
+        "partCount": 3,
+        "bounds": [
+          [
+            -5.0,
+            38.5
+          ],
+          [
+            0,
+            1.0
+          ],
+          [
+            -5.0,
+            5.0
+          ]
+        ],
+        "use": "Insira Modelo.rbxmx no Workspace. Cada tamanho tem seu subgrupo. Peças recenterizadas com a base em Y=0, com posições originais fornecidas no Layout.json; sem remotes ou ações de edição."
+      }
+    },
+    {
+      "slug": "diogo-estrutura-rampa-plana-de-30-graus",
+      "category": "3d",
+      "title": "Rampa plana a 30°",
+      "author": "Diogo Santos Oliveira",
+      "license": "MIT",
+      "role": "acesso inclinado",
+      "sourceUrl": "https://github.com/Diogo-S-Oliveira/Roblox-Build-System/blob/7c57bb9e7e459f5f2ea987680353db0153deb6eb/BuildSystem.rbxl",
+      "sourceFiles": [
+        {
+          "path": "BuildSystem.rbxl",
+          "url": "https://github.com/Diogo-S-Oliveira/Roblox-Build-System/blob/7c57bb9e7e459f5f2ea987680353db0153deb6eb/BuildSystem.rbxl",
+          "commit": "7c57bb9e7e459f5f2ea987680353db0153deb6eb",
+          "blobGitSha": "d86b68e8bd672fcd919cc62bbcb7360fcaebe746",
+          "sha256": "eb66f0a88827bcf4db3063e10c018535bfa9b40f535eef5ab042c5c202e5afa7",
+          "bytes": 94642
+        }
+      ],
+      "licenseEvidence": "https://github.com/Diogo-S-Oliveira/Roblox-Build-System/blob/7c57bb9e7e459f5f2ea987680353db0153deb6eb/LICENSE",
+      "sourceCredits": "https://github.com/Diogo-S-Oliveira/Roblox-Build-System/blob/7c57bb9e7e459f5f2ea987680353db0153deb6eb/README.md",
+      "downloadUrl": "/assets/files/arquitetura-estatica-dio-arnklit/diogo-estrutura-rampa-plana-de-30-graus.zip",
+      "previewUrl": "/assets/files/arquitetura-estatica-dio-arnklit/diogo-estrutura-rampa-plana-de-30-graus.png",
+      "format": "ZIP",
+      "bytes": 2653,
+      "sha256": "8fbea452075d83e9dccab3f2a7a629a021407ba919317acde310b284d7d474a3",
+      "previewSha256": "fbba08f295235a5cd83f22f1bfbfb5d87e18e00036ad11ed1f4ad8383c4ad46b",
+      "memberSha256": {
+        "Modelo.rbxmx": "35b0419bf11464db2ed674fee2106e5b3252856b5a24790e2c22cfa2d85c1639",
+        "Layout.json": "0e56dad7ad1a1f767db98517ee0a78f3719ffa5da69513e4327ada2abfccbe56",
+        "LICENCA.txt": "d12629a0d6bddf94e398f94ad5e53210c56ffd1cf56894ec0feccc3438f6d50c",
+        "ORIGEM-E-USO.md": "81f8b23abf9e47f8e2e52289c6e05532384d2159e04c8b89a5931740078488d3"
+      },
+      "metadata": {
+        "assetType": "RBXMX",
+        "partCount": 1,
+        "bounds": [
+          [
+            -6.3121778,
+            6.3121778
+          ],
+          [
+            0,
+            7.8660254
+          ],
+          [
+            -5.0,
+            5.0
+          ]
+        ],
+        "use": "Insira Modelo.rbxmx no Workspace. Cada tamanho tem seu subgrupo. Peças recenterizadas com a base em Y=0, com posições originais fornecidas no Layout.json; sem remotes ou ações de edição."
+      }
+    },
+    {
+      "slug": "arnklit-estrutura-paredes-macicas-porta-janela",
+      "category": "3d",
+      "title": "Kit de paredes de pedra da adega",
+      "author": "Kasper Arnklit Frandsen",
+      "license": "CC0-1.0",
+      "role": "parede modular de pedra",
+      "sourceUrl": "https://github.com/Arnklit/godot_cellar/blob/967345ee6d9ee64ee1b30d9d1ab9948fe5437022/assets/models/Wall.glb",
+      "sourceFiles": [
+        {
+          "path": "assets/models/Wall.glb",
+          "url": "https://github.com/Arnklit/godot_cellar/blob/967345ee6d9ee64ee1b30d9d1ab9948fe5437022/assets/models/Wall.glb",
+          "commit": "967345ee6d9ee64ee1b30d9d1ab9948fe5437022",
+          "blobGitSha": "6490a75ac365904371468ecd3fc3b65a658a159c",
+          "sha256": "a7aab08ec53e4ad73027dd5dddc498e1c6e2828b661662b83129b434e33c7270",
+          "bytes": 235584
+        },
+        {
+          "path": "assets/models/WallWithDoor.glb",
+          "url": "https://github.com/Arnklit/godot_cellar/blob/967345ee6d9ee64ee1b30d9d1ab9948fe5437022/assets/models/WallWithDoor.glb",
+          "commit": "967345ee6d9ee64ee1b30d9d1ab9948fe5437022",
+          "blobGitSha": "c987e232f9d7174bc393fd92687f3e44d5443452",
+          "sha256": "2783b453b45b9078928b0967b3eb3b587111dbbb4b1ce4247b9b2b93ce366f93",
+          "bytes": 398944
+        },
+        {
+          "path": "assets/models/WallWithWindow.glb",
+          "url": "https://github.com/Arnklit/godot_cellar/blob/967345ee6d9ee64ee1b30d9d1ab9948fe5437022/assets/models/WallWithWindow.glb",
+          "commit": "967345ee6d9ee64ee1b30d9d1ab9948fe5437022",
+          "blobGitSha": "45710dcf7d7b22f749df3d81c430272e04de9a95",
+          "sha256": "f5be2ac7684e96c0a71c80fe7bd8d0d657622c0aafb2f89af3e8dcd255e97bdd",
+          "bytes": 374224
+        }
+      ],
+      "licenseEvidence": "https://github.com/Arnklit/godot_cellar_art/blob/592b07cee23d603dedd8e488691f365a2030dd4b/LICENSE",
+      "sourceCredits": "https://github.com/Arnklit/godot_cellar_art/blob/592b07cee23d603dedd8e488691f365a2030dd4b/README.md",
+      "downloadUrl": "/assets/files/arquitetura-estatica-dio-arnklit/arnklit-estrutura-paredes-macicas-porta-janela.zip",
+      "previewUrl": "/assets/files/arquitetura-estatica-dio-arnklit/arnklit-estrutura-paredes-macicas-porta-janela.png",
+      "format": "ZIP",
+      "bytes": 785694,
+      "sha256": "9974393a01857137f53d06d720d825f6a638152708a8dc9afd804b6924d01d00",
+      "previewSha256": "fd8ff81d2c34e71248f6c57f9a2d990da9a898670063e0fdfac6658998f38661",
+      "memberSha256": {
+        "Wall.glb": "a7aab08ec53e4ad73027dd5dddc498e1c6e2828b661662b83129b434e33c7270",
+        "WallWithDoor.glb": "2783b453b45b9078928b0967b3eb3b587111dbbb4b1ce4247b9b2b93ce366f93",
+        "WallWithWindow.glb": "f5be2ac7684e96c0a71c80fe7bd8d0d657622c0aafb2f89af3e8dcd255e97bdd",
+        "LICENCA.txt": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+        "ORIGEM-E-USO.md": "4f516ad8ada3c363ffc96cd846872398cf72c86152889eea6bf988375b227184",
+        "Metadados.json": "8dc6b94f9c319a3e9cad973626fb3b80bd11523e43b7944d2bc1300fda2b2d52"
+      },
+      "metadata": {
+        "assetType": "GLB",
+        "meshStats": [
+          {
+            "member": "Wall.glb",
+            "triangles": 10484,
+            "bounds": [
+              [
+                -2.0004752,
+                -0.0040188,
+                -0.0161444
+              ],
+              [
+                2.0005515,
+                4.0066752,
+                0.0651273
+              ]
+            ],
+            "visibleNodes": [
+              "Wall"
+            ]
+          },
+          {
+            "member": "WallWithDoor.glb",
+            "triangles": 15969,
+            "bounds": [
+              [
+                -2.0004752,
+                -0.0084765,
+                -0.0709175
+              ],
+              [
+                2.0005515,
+                4.0066752,
+                0.1093148
+              ]
+            ],
+            "visibleNodes": [
+              "Door",
+              "DoorArch",
+              "WallWithDoor"
+            ]
+          },
+          {
+            "member": "WallWithWindow.glb",
+            "triangles": 15491,
+            "bounds": [
+              [
+                -2.0004752,
+                -0.0040188,
+                -0.4932544
+              ],
+              [
+                2.0005515,
+                4.0066752,
+                0.0942819
+              ]
+            ],
+            "visibleNodes": [
+              "WallWithWindowBacking",
+              "WindowEdge",
+              "WallWithWindow"
+            ]
+          }
+        ],
+        "use": "No Roblox Studio, importe o arquivo GLB por Arquivo > Importar. Edite a escala e aplique material a seu gosto. Para a abóbada, importe Arch-visual.glb em vez de duplicar o colisor. Para paredes, selecione a alternativa necessária; modelos não trazem scripts, IDs do Roblox ou texturas externas."
+      }
+    },
+    {
+      "slug": "arnklit-estrutura-abobada-quadripartida",
+      "category": "3d",
+      "title": "Abóbada quadripartida de alvenaria",
+      "author": "Kasper Arnklit Frandsen",
+      "license": "CC0-1.0",
+      "role": "abóbada em cruz",
+      "sourceUrl": "https://github.com/Arnklit/godot_cellar/blob/967345ee6d9ee64ee1b30d9d1ab9948fe5437022/assets/models/Arch.glb",
+      "sourceFiles": [
+        {
+          "path": "assets/models/Arch.glb",
+          "url": "https://github.com/Arnklit/godot_cellar/blob/967345ee6d9ee64ee1b30d9d1ab9948fe5437022/assets/models/Arch.glb",
+          "commit": "967345ee6d9ee64ee1b30d9d1ab9948fe5437022",
+          "blobGitSha": "90b3e0c1f0625b9a20783835b9954afc482d97e5",
+          "sha256": "5853f7fc429bd46631f62d7eedeb4738b72b7be2ab2fba57ac1c23c293a838dd",
+          "bytes": 246460
+        }
+      ],
+      "licenseEvidence": "https://github.com/Arnklit/godot_cellar_art/blob/592b07cee23d603dedd8e488691f365a2030dd4b/LICENSE",
+      "sourceCredits": "https://github.com/Arnklit/godot_cellar_art/blob/592b07cee23d603dedd8e488691f365a2030dd4b/README.md",
+      "downloadUrl": "/assets/files/arquitetura-estatica-dio-arnklit/arnklit-estrutura-abobada-quadripartida.zip",
+      "previewUrl": "/assets/files/arquitetura-estatica-dio-arnklit/arnklit-estrutura-abobada-quadripartida.png",
+      "format": "ZIP",
+      "bytes": 399315,
+      "sha256": "45215746c0a079a233a55bf054de36522de4ad96664eaa149bee996ee19d7671",
+      "previewSha256": "db17e38feda7550dffa731e280366da1eb5eeb388652914f7e7f200ca8879b0e",
+      "memberSha256": {
+        "Arch.glb": "5853f7fc429bd46631f62d7eedeb4738b72b7be2ab2fba57ac1c23c293a838dd",
+        "Arch-visual.glb": "d005c8ab8c00b32e651e27eba84392f5ed5de8b6956ada1c22bd4e8fcd32cbb8",
+        "LICENCA.txt": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+        "ORIGEM-E-USO.md": "0df56d3e77381b0a7d7dc5512f270cff3991c37e1289a9555c11c69ad54aa1ed",
+        "Metadados.json": "b136a8e434f912121f825822b51eb4619f9c36ad4613be0027c56aec988123e4"
+      },
+      "metadata": {
+        "assetType": "GLB",
+        "meshStats": [
+          {
+            "member": "Arch.glb",
+            "triangles": 9977,
+            "bounds": [
+              [
+                -2.0,
+                1.3879669,
+                -2.0000005
+              ],
+              [
+                2.0000002,
+                3.2009532,
+                2.0
+              ]
+            ],
+            "visibleNodes": [
+              "Arch"
+            ]
+          }
+        ],
+        "use": "No Roblox Studio, importe o arquivo GLB por Arquivo > Importar. Edite a escala e aplique material a seu gosto. Para a abóbada, importe Arch-visual.glb em vez de duplicar o colisor. Para paredes, selecione a alternativa necessária; modelos não trazem scripts, IDs do Roblox ou texturas externas."
+      }
+    },
+    {
+      "slug": "arnklit-estrutura-pilar-base-e-capitel",
+      "category": "3d",
+      "title": "Pilar com base e capitel",
+      "author": "Kasper Arnklit Frandsen",
+      "license": "CC0-1.0",
+      "role": "pilar de pedra",
+      "sourceUrl": "https://github.com/Arnklit/godot_cellar/blob/967345ee6d9ee64ee1b30d9d1ab9948fe5437022/assets/models/Pillar.glb",
+      "sourceFiles": [
+        {
+          "path": "assets/models/Pillar.glb",
+          "url": "https://github.com/Arnklit/godot_cellar/blob/967345ee6d9ee64ee1b30d9d1ab9948fe5437022/assets/models/Pillar.glb",
+          "commit": "967345ee6d9ee64ee1b30d9d1ab9948fe5437022",
+          "blobGitSha": "cf3965c285680bae93ec5edc60b65b153505281b",
+          "sha256": "239b8cde136fc8980a698e244c9d59b16e72c99902d604534a96cabb2e3e7607",
+          "bytes": 55220
+        }
+      ],
+      "licenseEvidence": "https://github.com/Arnklit/godot_cellar_art/blob/592b07cee23d603dedd8e488691f365a2030dd4b/LICENSE",
+      "sourceCredits": "https://github.com/Arnklit/godot_cellar_art/blob/592b07cee23d603dedd8e488691f365a2030dd4b/README.md",
+      "downloadUrl": "/assets/files/arquitetura-estatica-dio-arnklit/arnklit-estrutura-pilar-base-e-capitel.zip",
+      "previewUrl": "/assets/files/arquitetura-estatica-dio-arnklit/arnklit-estrutura-pilar-base-e-capitel.png",
+      "format": "ZIP",
+      "bytes": 50097,
+      "sha256": "fae7c7a24813e593a5778b488f870fb9ab9d100a48de97147c722843a9807069",
+      "previewSha256": "b6981e20160257e9b251ec23fe08224cbe4884a3f6f94c0afb7715c55f838c3e",
+      "memberSha256": {
+        "Pillar.glb": "239b8cde136fc8980a698e244c9d59b16e72c99902d604534a96cabb2e3e7607",
+        "LICENCA.txt": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+        "ORIGEM-E-USO.md": "06cad388a63bd4865cfe139d479a2755f29c799bc058ebf6639be4cadfad2180",
+        "Metadados.json": "16a1cba2cd1ed37a85de8cf5bac2ede3c32ca169a9614ca4b57b171030f50bf7"
+      },
+      "metadata": {
+        "assetType": "GLB",
+        "meshStats": [
+          {
+            "member": "Pillar.glb",
+            "triangles": 2359,
+            "bounds": [
+              [
+                -0.2346111,
+                -0.0077124,
+                -0.2359418
+              ],
+              [
+                0.2254852,
+                1.4094564,
+                0.2352842
+              ]
+            ],
+            "visibleNodes": [
+              "Pillar"
+            ]
+          }
+        ],
+        "use": "No Roblox Studio, importe o arquivo GLB por Arquivo > Importar. Edite a escala e aplique material a seu gosto. Para a abóbada, importe Arch-visual.glb em vez de duplicar o colisor. Para paredes, selecione a alternativa necessária; modelos não trazem scripts, IDs do Roblox ou texturas externas."
+      }
+    },
+    {
+      "slug": "arnklit-estrutura-estante-armazenagem-compartimentos",
+      "category": "3d",
+      "title": "Estante de almoxarifado",
+      "author": "Kasper Arnklit Frandsen",
+      "license": "CC0-1.0",
+      "role": "marcenaria de armazenamento",
+      "sourceUrl": "https://github.com/Arnklit/godot_cellar/blob/967345ee6d9ee64ee1b30d9d1ab9948fe5437022/assets/models/Shelves.glb",
+      "sourceFiles": [
+        {
+          "path": "assets/models/Shelves.glb",
+          "url": "https://github.com/Arnklit/godot_cellar/blob/967345ee6d9ee64ee1b30d9d1ab9948fe5437022/assets/models/Shelves.glb",
+          "commit": "967345ee6d9ee64ee1b30d9d1ab9948fe5437022",
+          "blobGitSha": "ba2b3d19f5fb17b14856389aed352abba4d4c742",
+          "sha256": "1e3138365ed17a4c0b1fe60208099c3b4d97d2ba69220a4f01747a96871ea2fc",
+          "bytes": 146440
+        }
+      ],
+      "licenseEvidence": "https://github.com/Arnklit/godot_cellar_art/blob/592b07cee23d603dedd8e488691f365a2030dd4b/LICENSE",
+      "sourceCredits": "https://github.com/Arnklit/godot_cellar_art/blob/592b07cee23d603dedd8e488691f365a2030dd4b/README.md",
+      "downloadUrl": "/assets/files/arquitetura-estatica-dio-arnklit/arnklit-estrutura-estante-armazenagem-compartimentos.zip",
+      "previewUrl": "/assets/files/arquitetura-estatica-dio-arnklit/arnklit-estrutura-estante-armazenagem-compartimentos.png",
+      "format": "ZIP",
+      "bytes": 44494,
+      "sha256": "c0f87e72ba0e141d58490c26dac79a626ce1b01fe5eb6eecff531fc4a2b37436",
+      "previewSha256": "757a922e33dbb14128ac8ce038930178c3781d1cbbe026ae2a45a367d0594529",
+      "memberSha256": {
+        "Shelves.glb": "1e3138365ed17a4c0b1fe60208099c3b4d97d2ba69220a4f01747a96871ea2fc",
+        "LICENCA.txt": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+        "ORIGEM-E-USO.md": "c68ee46ac0496d5d15a46c85d4d65a73ac3f82fb365ee15d97170d6c9d35fffc",
+        "Metadados.json": "a7fa4e959a17ef1e481209992755798410975cee914604f1124d9961de39a93f"
+      },
+      "metadata": {
+        "assetType": "GLB",
+        "meshStats": [
+          {
+            "member": "Shelves.glb",
+            "triangles": 4472,
+            "bounds": [
+              [
+                -0.6000001,
+                0,
+                -0.2248051
+              ],
+              [
+                0.6,
+                1.4,
+                0.2242338
+              ]
+            ],
+            "visibleNodes": [
+              "Shelves"
+            ]
+          }
+        ],
+        "use": "No Roblox Studio, importe o arquivo GLB por Arquivo > Importar. Edite a escala e aplique material a seu gosto. Para a abóbada, importe Arch-visual.glb em vez de duplicar o colisor. Para paredes, selecione a alternativa necessária; modelos não trazem scripts, IDs do Roblox ou texturas externas."
+      }
+    },
+    {
+      "slug": "arnklit-estrutura-arandela-forjada-parede",
+      "category": "3d",
+      "title": "Arandela forjada de parede",
+      "author": "Kasper Arnklit Frandsen",
+      "license": "CC0-1.0",
+      "role": "suporte de iluminação arquitetônica",
+      "sourceUrl": "https://github.com/Arnklit/godot_cellar/blob/967345ee6d9ee64ee1b30d9d1ab9948fe5437022/assets/models/Torch.glb",
+      "sourceFiles": [
+        {
+          "path": "assets/models/Torch.glb",
+          "url": "https://github.com/Arnklit/godot_cellar/blob/967345ee6d9ee64ee1b30d9d1ab9948fe5437022/assets/models/Torch.glb",
+          "commit": "967345ee6d9ee64ee1b30d9d1ab9948fe5437022",
+          "blobGitSha": "7651555780b948ccd2c42a1fe87fa6d2636f52f7",
+          "sha256": "bcd9f01175d16d3bae20fcafdc11c0f612fe79dfcfba5bde8abf1cd075bbe301",
+          "bytes": 96380
+        }
+      ],
+      "licenseEvidence": "https://github.com/Arnklit/godot_cellar_art/blob/592b07cee23d603dedd8e488691f365a2030dd4b/LICENSE",
+      "sourceCredits": "https://github.com/Arnklit/godot_cellar_art/blob/592b07cee23d603dedd8e488691f365a2030dd4b/README.md",
+      "downloadUrl": "/assets/files/arquitetura-estatica-dio-arnklit/arnklit-estrutura-arandela-forjada-parede.zip",
+      "previewUrl": "/assets/files/arquitetura-estatica-dio-arnklit/arnklit-estrutura-arandela-forjada-parede.png",
+      "format": "ZIP",
+      "bytes": 58913,
+      "sha256": "48ca5110bb1b7ccc5e19d94557bc7ad870c61f1fa37a8f5e30b4c3a30ced39ba",
+      "previewSha256": "c4e3647134f0fbcb5deddf551b53620dfdd4d2f5e90b4a802030cae16612721f",
+      "memberSha256": {
+        "Torch.glb": "bcd9f01175d16d3bae20fcafdc11c0f612fe79dfcfba5bde8abf1cd075bbe301",
+        "LICENCA.txt": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+        "ORIGEM-E-USO.md": "9506bd7e66d38cfac5dfeea299749a07796f85b56b7333d21b6911d5277ef2f0",
+        "Metadados.json": "d5c1b64cdf77b9ab4930825c0c0830630764808fa9ec9a2340e21f56c4512a30"
+      },
+      "metadata": {
+        "assetType": "GLB",
+        "meshStats": [
+          {
+            "member": "Torch.glb",
+            "triangles": 3568,
+            "bounds": [
+              [
+                -0.097255,
+                -0.2140321,
+                -0.180897
+              ],
+              [
+                0.097255,
+                0.463187,
+                0.4801531
+              ]
+            ],
+            "visibleNodes": [
+              "Torch"
+            ]
+          }
+        ],
+        "use": "No Roblox Studio, importe o arquivo GLB por Arquivo > Importar. Edite a escala e aplique material a seu gosto. Para a abóbada, importe Arch-visual.glb em vez de duplicar o colisor. Para paredes, selecione a alternativa necessária; modelos não trazem scripts, IDs do Roblox ou texturas externas."
+      }
+    },
+    {
+      "slug": "arnklit-mapa-adega-corredores-pilares",
+      "category": "maps",
+      "title": "Adega medieval de corredores e pilares",
+      "author": "Kasper Arnklit Frandsen",
+      "license": "MIT",
+      "role": "interior medieval",
+      "sourceUrl": "https://github.com/Arnklit/godot_cellar/blob/967345ee6d9ee64ee1b30d9d1ab9948fe5437022/FantasyCellar.tscn",
+      "sourceFiles": [
+        {
+          "path": "FantasyCellar.tscn",
+          "url": "https://github.com/Arnklit/godot_cellar/blob/967345ee6d9ee64ee1b30d9d1ab9948fe5437022/FantasyCellar.tscn",
+          "commit": "967345ee6d9ee64ee1b30d9d1ab9948fe5437022",
+          "blobGitSha": "09c980d00ac8fc6faa312dbfa40f9b6d30eb1353",
+          "sha256": "34c605c145b2f1207ca0e071fc00a43cac56a4e668b278e2e0a5b5c1a11664c8",
+          "bytes": 40736
+        },
+        {
+          "path": "assets/architecture/Floor.tscn",
+          "url": "https://github.com/Arnklit/godot_cellar/blob/967345ee6d9ee64ee1b30d9d1ab9948fe5437022/assets/architecture/Floor.tscn",
+          "commit": "967345ee6d9ee64ee1b30d9d1ab9948fe5437022",
+          "blobGitSha": "c1303ae3a49745d9babc181aae0d66d8394912af",
+          "sha256": "f97fc20dc18f0a02bf7b535a578d07bffe5d9c6736bb1c959c72d81cc646c0b1",
+          "bytes": 615
+        },
+        {
+          "path": "assets/architecture/Wall.tscn",
+          "url": "https://github.com/Arnklit/godot_cellar/blob/967345ee6d9ee64ee1b30d9d1ab9948fe5437022/assets/architecture/Wall.tscn",
+          "commit": "967345ee6d9ee64ee1b30d9d1ab9948fe5437022",
+          "blobGitSha": "db6964d20fae77897bd957ed4aee81f6e5c68728",
+          "sha256": "3a383708c515ce63f68131476be2b8b1ce7c8b8dd093f59dc242bca34912fcd4",
+          "bytes": 616
+        },
+        {
+          "path": "assets/models/WallWithDoor.glb",
+          "url": "https://github.com/Arnklit/godot_cellar/blob/967345ee6d9ee64ee1b30d9d1ab9948fe5437022/assets/models/WallWithDoor.glb",
+          "commit": "967345ee6d9ee64ee1b30d9d1ab9948fe5437022",
+          "blobGitSha": "c987e232f9d7174bc393fd92687f3e44d5443452",
+          "sha256": "2783b453b45b9078928b0967b3eb3b587111dbbb4b1ce4247b9b2b93ce366f93",
+          "bytes": 398944
+        },
+        {
+          "path": "assets/models/WallWithWindow.glb",
+          "url": "https://github.com/Arnklit/godot_cellar/blob/967345ee6d9ee64ee1b30d9d1ab9948fe5437022/assets/models/WallWithWindow.glb",
+          "commit": "967345ee6d9ee64ee1b30d9d1ab9948fe5437022",
+          "blobGitSha": "45710dcf7d7b22f749df3d81c430272e04de9a95",
+          "sha256": "f5be2ac7684e96c0a71c80fe7bd8d0d657622c0aafb2f89af3e8dcd255e97bdd",
+          "bytes": 374224
+        },
+        {
+          "path": "assets/models/Pillar.glb",
+          "url": "https://github.com/Arnklit/godot_cellar/blob/967345ee6d9ee64ee1b30d9d1ab9948fe5437022/assets/models/Pillar.glb",
+          "commit": "967345ee6d9ee64ee1b30d9d1ab9948fe5437022",
+          "blobGitSha": "cf3965c285680bae93ec5edc60b65b153505281b",
+          "sha256": "239b8cde136fc8980a698e244c9d59b16e72c99902d604534a96cabb2e3e7607",
+          "bytes": 55220
+        }
+      ],
+      "licenseEvidence": "https://github.com/Arnklit/godot_cellar/blob/967345ee6d9ee64ee1b30d9d1ab9948fe5437022/LICENSE",
+      "sourceCredits": "https://github.com/Arnklit/godot_cellar/blob/967345ee6d9ee64ee1b30d9d1ab9948fe5437022/README.md",
+      "downloadUrl": "/assets/files/arquitetura-estatica-dio-arnklit/arnklit-mapa-adega-corredores-pilares.zip",
+      "previewUrl": "/assets/files/arquitetura-estatica-dio-arnklit/arnklit-mapa-adega-corredores-pilares.png",
+      "format": "ZIP",
+      "bytes": 6205,
+      "sha256": "ebb38831081b276257d433d28a79554b4becb93ff405838251ab99766c453841",
+      "previewSha256": "4d662da057cabc7faad5153470c69c796875b9ff8e12f95e9a2de231fcd4d87f",
+      "memberSha256": {
+        "Mapa.rbxmx": "9a9685b763008bcfb999386805d855e4950323560d1701ba700f9354d695552d",
+        "Layout.json": "6dedb28cc9dfb4f43c7eec6d329b05ca64a5fd9c96aa42d8abfe60edd72ea3e8",
+        "LICENCA.txt": "8da0249fe2a334230e8c7bb633f4558e40ddafc95d30c1cfcffbf302a3f83c34",
+        "ORIGEM-E-USO.md": "e15b274f39f68bbc43a877a042d56ae5335e7f4dc389ca88adec3fdc3f0c4f6f"
+      },
+      "metadata": {
+        "assetType": "RBXMX",
+        "partCount": 83,
+        "sceneNodeCount": 67,
+        "sourceNodeCounts": {
+          "1": 18,
+          "2": 16,
+          "3": 2,
+          "4": 4,
+          "5": 27
+        },
+        "bounds": [
+          [
+            -7.8211388,
+            63.0
+          ],
+          [
+            -0.7,
+            14.0
+          ],
+          [
+            -7.8257961,
+            63.8234973
+          ]
+        ],
+        "scale": 3.5,
+        "use": "Insira Mapa.rbxmx em Workspace. O layout usa 3,5 studs por unidade Godot. Há simplificação de pilares e dos vãos; portas são transitáveis, as janelas altas permanecem acima do piso. Cobertura e decoração foram removidas para visualizar as rotas."
+      }
+    },
+    {
+      "slug": "arnklit-mapa-planalto-arido-heightmap",
+      "category": "maps",
+      "title": "Planalto árido de cristas e bacia",
+      "author": "Kasper Arnklit Frandsen",
+      "license": "CC0-1.0",
+      "role": "terreno desértico editável",
+      "sourceUrl": "https://github.com/Arnklit/godot_desert_art/blob/26554bdb6eb354488d167e042979ca78ccde59df/Desert.blend",
+      "sourceFiles": [
+        {
+          "path": "Desert.blend",
+          "url": "https://github.com/Arnklit/godot_desert_art/blob/26554bdb6eb354488d167e042979ca78ccde59df/Desert.blend",
+          "commit": "26554bdb6eb354488d167e042979ca78ccde59df",
+          "blobGitSha": "a8da0e85dbccab97dd2da60606f89308f3d762cd",
+          "sha256": "585bb8cc353b27d9f2e655fad1b6bbe878166b70c62cd9d4c4ad3ff8c0803a9e",
+          "bytes": 4261668
+        },
+        {
+          "path": "Desert.tscn",
+          "url": "https://github.com/Arnklit/godot_desert/blob/b487c969b833c6828feb603f606185213f850d7b/Desert.tscn",
+          "commit": "b487c969b833c6828feb603f606185213f850d7b",
+          "blobGitSha": "0fe7e4fbad0cb07ee38461296327ac0d4fd657e0",
+          "sha256": "36a23b9fa8a928bc29e868dfffbdf5dfd2ca35d7f9ac25c526f4597b234ca2dd",
+          "bytes": 23189
+        }
+      ],
+      "licenseEvidence": "https://github.com/Arnklit/godot_desert_art/blob/26554bdb6eb354488d167e042979ca78ccde59df/LICENSE",
+      "sourceCredits": "https://github.com/Arnklit/godot_desert_art/blob/26554bdb6eb354488d167e042979ca78ccde59df/README.md",
+      "downloadUrl": "/assets/files/arquitetura-estatica-dio-arnklit/arnklit-mapa-planalto-arido-heightmap.zip",
+      "previewUrl": "/assets/files/arquitetura-estatica-dio-arnklit/arnklit-mapa-planalto-arido-heightmap.png",
+      "format": "ZIP",
+      "bytes": 97091,
+      "sha256": "e8a03a5aae585d95b7f78da3d0809b2b2bc290cc368441a9476b90b7b65f7582",
+      "previewSha256": "b4a65018f5019cd9d9e92909ed6d42ca156378c8ba94a2274851f3269c4e4b98",
+      "memberSha256": {
+        "Altura-Roblox-8bit.png": "ecc5a7aaa5c27673a0dcc6aae7321ef890dac6610b70bf3a6c1299bfcb4b6c19",
+        "Altura-mestre-16bit.png": "43217addd3d033e301c0596b218ee0cad1bde70bb30c4692e65516be074cf5a6",
+        "Cores-areia-rocha.png": "e55352c157fa629217f637aa0e348dabe3129b172f3a13666035d870e39c141d",
+        "Amostragem.json": "47bc9a6765e936f183eb16062dc7d998654625ba30a5d0093ed1aff1a5445a22",
+        "LICENCA.txt": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+        "ORIGEM-E-USO.md": "c89f6413fc647a4572f61b051f3a3ccb5772a6b5577f038b58c55aaf8057dea4",
+        "Metadados.json": "10a9a7afe07774cf31a25730076222a599de75d7bac335e5cbbc412eb85bec5a"
+      },
+      "metadata": {
+        "assetType": "Terrain Heightmap",
+        "heightmapDimensions": [
+          256,
+          256
+        ],
+        "groundVertices": 4225,
+        "samples": 65536,
+        "sourceHeightRange": [
+          8e-07,
+          16.1470013
+        ],
+        "sourceCoverage": 1,
+        "recommendedRegionStuds": [
+          1024,
+          412,
+          1024
+        ],
+        "use": "No Editor de Terreno do Roblox Studio, use Criar > Importar. Selecione Altura-Roblox-8bit.png; Cores-areia-rocha.png é uma sugestão adicional, com arestas duras e as cores padrão oficiais. Se o Terrain Expandido tiver cores personalizadas, confirme a correspondência. Comece com uma região de 1024 × 412 × 1024 studs (X, Y e Z), ajuste a altura ao mapa e escolha Areia como padrão. Altura-mestre-16bit.png serve para preservar precisão em editores externos. Documentação oficial: https://create.roblox.com/docs/parts/terrain#heightmaps-and-colormaps."
+      }
+    }
+  ],
+  "counts": {
+    "3d": 8,
+    "maps": 2
+  },
+  "nativeRbxmxItems": 4,
+  "terrainEditorItems": 1,
+  "glbItems": 5
+}

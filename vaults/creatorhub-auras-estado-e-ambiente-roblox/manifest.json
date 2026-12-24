@@ -1,0 +1,94 @@
+{
+  "slug": "creatorhub-auras-estado-e-ambiente-roblox",
+  "title": "Creator Hub: auras 3D de estado e ambiente no Roblox",
+  "author": "Roblox Creator Documentation Contributors",
+  "license": "CC-BY-4.0",
+  "licenseEvidence": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/LICENSE",
+  "sourceCommit": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+  "sourceTree": "https://github.com/Roblox/creator-docs/tree/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/effects",
+  "sourceTrees": [
+    "https://github.com/Roblox/creator-docs/tree/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/effects",
+    "https://github.com/Roblox/creator-docs/tree/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/environment"
+  ],
+  "notice": "3 capítulos editoriais em português com autoria, licença e revisão da fonte em cada nota. Conteúdo somente textual; não é um vault publicado pelo autor original, não instala ferramentas e não teve playtest no Studio.",
+  "licenseSha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+  "sourceLicenseEvidence": [
+    "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/LICENSE",
+    "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/README.md#licenses"
+  ],
+  "sourceNoteCount": 3,
+  "documentFileCount": 5,
+  "accessoryFiles": 3,
+  "fileCount": 6,
+  "totalBytes": 28345,
+  "isTextOnly": true,
+  "draftVerificationZipSha256": "7e78ef1627f89e537b29cbe53b72eba665c0e4c0d38eec5cb236fb1f97b73806",
+  "draftVerificationZipBytes": 12626,
+  "notes": [
+    {
+      "path": "01 Contorno de estado/tres-estados-sem-brilho.md",
+      "section": "01 Contorno de estado",
+      "title": "O que a aura diz quando o cenário esconde parte do objeto?",
+      "author": "Roblox Creator Documentation Contributors",
+      "license": "CC-BY-4.0",
+      "licenseEvidence": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/LICENSE",
+      "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/effects/highlighting.md",
+      "sourceCommit": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+      "sourceBlobGitSha": "ea8c0815dfbfef34883dd0eb53281b9b36f8f2a8",
+      "sourceSha256": "8c9c8609578f095989dc80a22eb34fddae85290ebdae74d7a09e6e4142de8a81",
+      "sha256": "fde273d57be9c6bd9ed013bb69dfd895a286e921bd250b70d9ce08b05c13c187",
+      "bytes": 2540,
+      "contentKind": "editorial-adaptation-of-author-documentation",
+      "language": "pt-BR",
+      "selectedSections": [
+        "Set the adornee",
+        "DepthMode",
+        "Enabled",
+        "Performance tips"
+      ]
+    },
+    {
+      "path": "02 Fim da emissão/fim-suave-ou-interrupcao.md",
+      "section": "02 Fim da emissão",
+      "title": "A cauda é memória visual ou um estado errado?",
+      "author": "Roblox Creator Documentation Contributors",
+      "license": "CC-BY-4.0",
+      "licenseEvidence": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/LICENSE",
+      "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/effects/particle-emitters.md",
+      "sourceCommit": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+      "sourceBlobGitSha": "43ac3502fa6977e93689889b85871304d7470944",
+      "sourceSha256": "124ee290a15c9dd47fa87e98de4a9a9855369ca2fc3b817796aaa9cee0164fbf",
+      "sha256": "bcf42111eccf26cea8d0705bab757083e300514c8927330ecac50db36f06f83f",
+      "bytes": 2580,
+      "contentKind": "editorial-adaptation-of-author-documentation",
+      "language": "pt-BR",
+      "selectedSections": [
+        "Lifetime",
+        "Rate",
+        "Transparency",
+        "Other properties"
+      ]
+    },
+    {
+      "path": "03 Campo de vento/deriva-ambiental-separada.md",
+      "section": "03 Campo de vento",
+      "title": "As partículas se afastam, mas o estado fica no lugar?",
+      "author": "Roblox Creator Documentation Contributors",
+      "license": "CC-BY-4.0",
+      "licenseEvidence": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/LICENSE",
+      "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/environment/global-wind.md",
+      "sourceCommit": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+      "sourceBlobGitSha": "7df949940a1e00f7362d0947d78a90d635626bb5",
+      "sourceSha256": "8ebcccfec18b915bde27e9390581867e6c44941fecd7ad3db6bdfcc5788cc169",
+      "sha256": "97662860ffd8d7d4bafb29ef84f3e9abd7e3276cee64089e7c0eec2730824e11",
+      "bytes": 2457,
+      "contentKind": "editorial-adaptation-of-author-documentation",
+      "language": "pt-BR",
+      "selectedSections": [
+        "Global wind vector",
+        "Particle Influence",
+        "Wind direction widget"
+      ]
+    }
+  ]
+}

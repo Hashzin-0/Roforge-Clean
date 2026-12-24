@@ -1,0 +1,119 @@
+{
+  "slug": "roforge-laboratorio-uv-proporcao",
+  "family": "exercício de densidade UV em malhas estáticas",
+  "exerciseNotProductionAsset": true,
+  "author": "Roforge",
+  "license": "MIT",
+  "capturedValidation": {
+    "source": [
+      {
+        "mesh": "Control_A_1m",
+        "dimensions": [
+          1.0,
+          0.2,
+          1.0
+        ],
+        "triangles": 12,
+        "texelsPerMeter": [
+          128.0,
+          128.0
+        ]
+      },
+      {
+        "mesh": "Fault_B_2m",
+        "dimensions": [
+          2.0,
+          0.2,
+          1.0
+        ],
+        "triangles": 12,
+        "texelsPerMeter": [
+          64.0,
+          128.0
+        ]
+      },
+      {
+        "mesh": "Reference_A_1m",
+        "dimensions": [
+          1.0,
+          0.2,
+          1.0
+        ],
+        "triangles": 12,
+        "texelsPerMeter": [
+          128.0,
+          128.0
+        ]
+      },
+      {
+        "mesh": "Reference_B_2m",
+        "dimensions": [
+          2.0,
+          0.2,
+          1.0
+        ],
+        "triangles": 12,
+        "texelsPerMeter": [
+          128.0,
+          128.0
+        ]
+      }
+    ],
+    "roundtripFrontTriangles": [
+      [
+        "Reference_A_1m",
+        128.0,
+        128.0
+      ],
+      [
+        "Reference_A_1m",
+        128.0,
+        128.0
+      ],
+      [
+        "Reference_B_2m",
+        128.0,
+        128.0
+      ],
+      [
+        "Reference_B_2m",
+        128.0,
+        128.0
+      ]
+    ],
+    "blender": "4.3.2",
+    "studio": false
+  },
+  "references": {
+    "Blender": "https://docs.blender.org/manual/en/4.5/modeling/meshes/uv/editing.html#average-islands-scale",
+    "Roblox": "https://create.roblox.com/docs/studio/importer"
+  },
+  "files": {
+    "Checker-512.png": {
+      "sha256": "98c5176c7d2e7d14f30f424f05806271e89799addcfa0f6dff9b57de4868a2d7",
+      "bytes": 3520
+    },
+    "Laboratorio-UV.blend": {
+      "sha256": "2837d4ac15ea17e217382a8876a95ccf2c0e11b8dd6815e43386c4e0373c8bb1",
+      "bytes": 89402
+    },
+    "Paineis-Corrigidos.glb": {
+      "sha256": "52c7671941cc3cc26610bd7346eeb672de7aaebf6ff19f812ac5d55ac948d28c",
+      "bytes": 7208
+    }
+  },
+  "download": "/assets/files/laboratorio-blender-studio/roforge-laboratorio-uv-proporcao.zip",
+  "preview": "/assets/files/laboratorio-blender-studio/roforge-laboratorio-uv-proporcao.webp",
+  "zipBytes": 97546,
+  "zipSha256": "827a4fed2ee8f79ef3746fe0c521a0df1e59666ce75da96bb5557cdae1772369",
+  "previewSha256": "91c67e1bcdde0f10f762513970ccf08094c7359acbac3621498baf19d8854f9d",
+  "membersSha256": {
+    "Checker-512.png": "98c5176c7d2e7d14f30f424f05806271e89799addcfa0f6dff9b57de4868a2d7",
+    "Laboratorio-UV.blend": "2837d4ac15ea17e217382a8876a95ccf2c0e11b8dd6815e43386c4e0373c8bb1",
+    "Paineis-Corrigidos.glb": "52c7671941cc3cc26610bd7346eeb672de7aaebf6ff19f812ac5d55ac948d28c",
+    "LEIA-ME.md": "b72c9401933940ed24bbc7d732e50e26c9eaa25db1e838adfd0c7fcf4eff68d4",
+    "CREDITOS.txt": "83c7f650ee3c6f795ffeeef27644a9815455170a3a85dc99bc50c9a31984e9c7",
+    "LICENSE.txt": "0663f2b10598bea4e2f676e06e47ca318f8952ba30788b4ae59ae027cf5b18df",
+    "manifesto.json": "fbcb875311ee088aed91d04f75c5bdc4f31dedfbbe66f9dc07d6a5e74f885cc1"
+  }
+}

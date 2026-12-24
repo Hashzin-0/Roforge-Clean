@@ -1,0 +1,1515 @@
+{
+  "schemaVersion": 1,
+  "packs": [
+    {
+      "path": "public/assets/files/puzzles-estaticos-sokoworld-cavepacker-charge-kid/fases.zip",
+      "sha256": "96e5d39aee7499311466ae95fd4f872d3982f6a9e096daad868a7f63f86edb19",
+      "bytes": 97011
+    }
+  ],
+  "items": [
+    {
+      "slug": "sokoworld-desvio-em-volta-da-parede",
+      "category": "maps",
+      "mapStyle": "sokoban",
+      "sourceUrl": "https://github.com/brettchalupa/sokoworld/blob/05e3a47fa6d310614c3b0c26c96b604b482a2111/packs/pack_a.lua",
+      "sourceSha256": "59d4f600cded9c9961986ed81ae3a1c2167154b7119fdd5fda7cd9eea9d05495",
+      "sourceEvidence": [
+        {
+          "url": "https://github.com/brettchalupa/sokoworld/blob/05e3a47fa6d310614c3b0c26c96b604b482a2111/packs/pack_a.lua",
+          "path": "packs/pack_a.lua",
+          "bytes": 2764,
+          "sha256": "59d4f600cded9c9961986ed81ae3a1c2167154b7119fdd5fda7cd9eea9d05495",
+          "gitBlob": "6ab25b645d0df1ae545000e488ef9235bc75ce30"
+        },
+        {
+          "url": "https://github.com/brettchalupa/sokoworld/blob/05e3a47fa6d310614c3b0c26c96b604b482a2111/README.md",
+          "path": "README.md",
+          "bytes": 1769,
+          "sha256": "f8c9faaea41a37d0b4f4cc556938117968e41b9b12afeefec382d17afb931ac9",
+          "gitBlob": "092f83f9bd9becdbeb5a955840f561202730f2a4"
+        }
+      ],
+      "topologySha256": "51a232b7dcc1bdfd6edc1fe06298ce0adb1ba183f9c4318f03dbd2febca6fcf6",
+      "author": "Brett Chalupa",
+      "license": "CC0-1.0",
+      "licenseEvidence": "https://github.com/brettchalupa/sokoworld/blob/05e3a47fa6d310614c3b0c26c96b604b482a2111/packs/pack_a.lua",
+      "partCount": 12,
+      "member": "sokoworld-desvio-em-volta-da-parede.zip",
+      "bytes": 2610,
+      "sha256": "51ba05636907f1282811a53902e7fd9d222165d58a30847e1d5a3708ae64a943",
+      "previewSha256": "45ae2964d71effcdf0d36dbf7f04283620d7984e637054c1c8fbda318e6857e8",
+      "memberSha256": {
+        "Mapa.rbxmx": "927e4ce3c54df87e752a5f322a745a9e955948d0b3405d82679104774fa6eb7a",
+        "Layout.json": "ff572352b7223a1b57d6647fc09f6d70a7e9870eb42c4a5ebafcadb562f01677",
+        "ORIGEM-E-USO.md": "a18b391211a9a07bcbfe3c77ada357785e27b49eb61ee6662caa6f8bfd3bfaf9",
+        "LICENCA.txt": "f639b989d1f0a6228dd3aeb1a57116cb3f136c550964e8599d5f4c29d018cefe",
+        "Grade-original.xsb": "737b097b69e126f89e09a62bd38589122eef6e6840eaa6ffca24253a43ccaf15"
+      },
+      "sourceLevel": "A2",
+      "validation": {
+        "result": "validado por busca independente",
+        "pushes": 4,
+        "states": 5
+      },
+      "shapeSummary": {
+        "width": 6,
+        "height": 6,
+        "walls": 21,
+        "floor": 15,
+        "boxes": 1,
+        "goals": 1,
+        "starts": 1
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/puzzles-estaticos-sokoworld-cavepacker-charge-kid/fases.zip",
+        "offset": 69,
+        "compressed": 2610,
+        "method": 0,
+        "bytes": 2610,
+        "sha256": "51ba05636907f1282811a53902e7fd9d222165d58a30847e1d5a3708ae64a943"
+      }
+    },
+    {
+      "slug": "sokoworld-duas-caixas-destinos-alternados",
+      "category": "maps",
+      "mapStyle": "sokoban",
+      "sourceUrl": "https://github.com/brettchalupa/sokoworld/blob/05e3a47fa6d310614c3b0c26c96b604b482a2111/packs/pack_a.lua",
+      "sourceSha256": "59d4f600cded9c9961986ed81ae3a1c2167154b7119fdd5fda7cd9eea9d05495",
+      "sourceEvidence": [
+        {
+          "url": "https://github.com/brettchalupa/sokoworld/blob/05e3a47fa6d310614c3b0c26c96b604b482a2111/packs/pack_a.lua",
+          "path": "packs/pack_a.lua",
+          "bytes": 2764,
+          "sha256": "59d4f600cded9c9961986ed81ae3a1c2167154b7119fdd5fda7cd9eea9d05495",
+          "gitBlob": "6ab25b645d0df1ae545000e488ef9235bc75ce30"
+        },
+        {
+          "url": "https://github.com/brettchalupa/sokoworld/blob/05e3a47fa6d310614c3b0c26c96b604b482a2111/README.md",
+          "path": "README.md",
+          "bytes": 1769,
+          "sha256": "f8c9faaea41a37d0b4f4cc556938117968e41b9b12afeefec382d17afb931ac9",
+          "gitBlob": "092f83f9bd9becdbeb5a955840f561202730f2a4"
+        }
+      ],
+      "topologySha256": "2f4ea0431a0321782a7613de2f8dcefa4d43b8867cfc27a87b70646a28c3adb1",
+      "author": "Brett Chalupa",
+      "license": "CC0-1.0",
+      "licenseEvidence": "https://github.com/brettchalupa/sokoworld/blob/05e3a47fa6d310614c3b0c26c96b604b482a2111/packs/pack_a.lua",
+      "partCount": 12,
+      "member": "sokoworld-duas-caixas-destinos-alternados.zip",
+      "bytes": 2655,
+      "sha256": "5cfefb9a070ebc998225bba81267930cf4a443175d54f62a630794ce4af6500a",
+      "previewSha256": "60956e5be8cf56ea5442a6d746ac31a9b38a31d5b06a733f74ceee65b21ba65f",
+      "memberSha256": {
+        "Mapa.rbxmx": "61929ed3ffa076d103096d6efe12e50a149d188202f1baa2329bcaf9447090b8",
+        "Layout.json": "dbebb9a0a06295eed8ed1db15a23ed4268802df826e6d2d23ce929ec21f591ee",
+        "ORIGEM-E-USO.md": "acfca79f1f0da00af180373beec9a4b2543149ee181eef5bbf365018562fc51a",
+        "LICENCA.txt": "f639b989d1f0a6228dd3aeb1a57116cb3f136c550964e8599d5f4c29d018cefe",
+        "Grade-original.xsb": "11d73cbaa8b472aaae5b364f166c66196e2e2c7ba6781cc15e115216bfe849a6"
+      },
+      "sourceLevel": "A4",
+      "validation": {
+        "result": "validado por busca independente",
+        "pushes": 3,
+        "states": 7
+      },
+      "shapeSummary": {
+        "width": 7,
+        "height": 6,
+        "walls": 23,
+        "floor": 19,
+        "boxes": 2,
+        "goals": 2,
+        "starts": 1
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/puzzles-estaticos-sokoworld-cavepacker-charge-kid/fases.zip",
+        "offset": 2754,
+        "compressed": 2655,
+        "method": 0,
+        "bytes": 2655,
+        "sha256": "5cfefb9a070ebc998225bba81267930cf4a443175d54f62a630794ce4af6500a"
+      }
+    },
+    {
+      "slug": "sokoworld-tres-alcovas-paralelas",
+      "category": "maps",
+      "mapStyle": "sokoban",
+      "sourceUrl": "https://github.com/brettchalupa/sokoworld/blob/05e3a47fa6d310614c3b0c26c96b604b482a2111/packs/pack_a.lua",
+      "sourceSha256": "59d4f600cded9c9961986ed81ae3a1c2167154b7119fdd5fda7cd9eea9d05495",
+      "sourceEvidence": [
+        {
+          "url": "https://github.com/brettchalupa/sokoworld/blob/05e3a47fa6d310614c3b0c26c96b604b482a2111/packs/pack_a.lua",
+          "path": "packs/pack_a.lua",
+          "bytes": 2764,
+          "sha256": "59d4f600cded9c9961986ed81ae3a1c2167154b7119fdd5fda7cd9eea9d05495",
+          "gitBlob": "6ab25b645d0df1ae545000e488ef9235bc75ce30"
+        },
+        {
+          "url": "https://github.com/brettchalupa/sokoworld/blob/05e3a47fa6d310614c3b0c26c96b604b482a2111/README.md",
+          "path": "README.md",
+          "bytes": 1769,
+          "sha256": "f8c9faaea41a37d0b4f4cc556938117968e41b9b12afeefec382d17afb931ac9",
+          "gitBlob": "092f83f9bd9becdbeb5a955840f561202730f2a4"
+        }
+      ],
+      "topologySha256": "12ba490adfe262b07d9de51508770cf7fa2b875a9e0a29ec2df3c81509a59469",
+      "author": "Brett Chalupa",
+      "license": "CC0-1.0",
+      "licenseEvidence": "https://github.com/brettchalupa/sokoworld/blob/05e3a47fa6d310614c3b0c26c96b604b482a2111/packs/pack_a.lua",
+      "partCount": 24,
+      "member": "sokoworld-tres-alcovas-paralelas.zip",
+      "bytes": 3000,
+      "sha256": "7d180f941559c49922fb6c351b90cfe59ece0e73bb7ea5c1518a0a91924a3e84",
+      "previewSha256": "0b53822b06b83cddc06638b3a772280a27a2ee31b1ce49238bc853be31343d87",
+      "memberSha256": {
+        "Mapa.rbxmx": "eaf880e24eb7a3c97d969011ef8b033e0cec597afbd34be2c0b0ee45908e2c44",
+        "Layout.json": "95c770b40a1015d3db8b5c2f6144505bc063bacac67eab9bd367eb3c07fca1ee",
+        "ORIGEM-E-USO.md": "8120153142c59d9ab69cd6cf395da3e775d02d0fe5ed780dee34895c124c43bb",
+        "LICENCA.txt": "f639b989d1f0a6228dd3aeb1a57116cb3f136c550964e8599d5f4c29d018cefe",
+        "Grade-original.xsb": "3ee24228f263ad5e1297f99e21e16248523d15bce6df5f274b4dbaf37e973133"
+      },
+      "sourceLevel": "A5",
+      "validation": {
+        "result": "validado por busca independente",
+        "pushes": 11,
+        "states": 37
+      },
+      "shapeSummary": {
+        "width": 8,
+        "height": 7,
+        "walls": 31,
+        "floor": 25,
+        "boxes": 3,
+        "goals": 3,
+        "starts": 1
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/puzzles-estaticos-sokoworld-cavepacker-charge-kid/fases.zip",
+        "offset": 5475,
+        "compressed": 3000,
+        "method": 0,
+        "bytes": 3000,
+        "sha256": "7d180f941559c49922fb6c351b90cfe59ece0e73bb7ea5c1518a0a91924a3e84"
+      }
+    },
+    {
+      "slug": "sokoworld-ziguezague-de-tres-caixas",
+      "category": "maps",
+      "mapStyle": "sokoban",
+      "sourceUrl": "https://github.com/brettchalupa/sokoworld/blob/05e3a47fa6d310614c3b0c26c96b604b482a2111/packs/pack_a.lua",
+      "sourceSha256": "59d4f600cded9c9961986ed81ae3a1c2167154b7119fdd5fda7cd9eea9d05495",
+      "sourceEvidence": [
+        {
+          "url": "https://github.com/brettchalupa/sokoworld/blob/05e3a47fa6d310614c3b0c26c96b604b482a2111/packs/pack_a.lua",
+          "path": "packs/pack_a.lua",
+          "bytes": 2764,
+          "sha256": "59d4f600cded9c9961986ed81ae3a1c2167154b7119fdd5fda7cd9eea9d05495",
+          "gitBlob": "6ab25b645d0df1ae545000e488ef9235bc75ce30"
+        },
+        {
+          "url": "https://github.com/brettchalupa/sokoworld/blob/05e3a47fa6d310614c3b0c26c96b604b482a2111/README.md",
+          "path": "README.md",
+          "bytes": 1769,
+          "sha256": "f8c9faaea41a37d0b4f4cc556938117968e41b9b12afeefec382d17afb931ac9",
+          "gitBlob": "092f83f9bd9becdbeb5a955840f561202730f2a4"
+        }
+      ],
+      "topologySha256": "5bb24cf03c9e339bb4443379b9ac27c728031baa1625bbc69332472c4159afaf",
+      "author": "Brett Chalupa",
+      "license": "CC0-1.0",
+      "licenseEvidence": "https://github.com/brettchalupa/sokoworld/blob/05e3a47fa6d310614c3b0c26c96b604b482a2111/packs/pack_a.lua",
+      "partCount": 19,
+      "member": "sokoworld-ziguezague-de-tres-caixas.zip",
+      "bytes": 2943,
+      "sha256": "c818e09af12fbca9def6860dc65953af6ac56e10fa657fc5c1a3d19c8414a950",
+      "previewSha256": "524a42bbf3a328bf7348bef7e6848a7c996e217e05903732c9fcd5de62cfc5eb",
+      "memberSha256": {
+        "Mapa.rbxmx": "66c1008d51bf8f6db9635012831fefc2c135d861403c2dbd4e821b5ef247a671",
+        "Layout.json": "65fdff0bf0d620a3a2c70fdf5bd30e8b016df4ffbb585b6d54df86478432ca05",
+        "ORIGEM-E-USO.md": "3e997d1478f3fd24184bf8277212c443e202acfba365a7c3f4c20564e687bfdc",
+        "LICENCA.txt": "f639b989d1f0a6228dd3aeb1a57116cb3f136c550964e8599d5f4c29d018cefe",
+        "Grade-original.xsb": "1e5ed5b96e8d52279eded5a3102ad676326455afda191134e3a2bc8ed3cd888b"
+      },
+      "sourceLevel": "A6",
+      "validation": {
+        "result": "validado por busca independente",
+        "pushes": 9,
+        "states": 35
+      },
+      "shapeSummary": {
+        "width": 7,
+        "height": 7,
+        "walls": 27,
+        "floor": 22,
+        "boxes": 3,
+        "goals": 3,
+        "starts": 1
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/puzzles-estaticos-sokoworld-cavepacker-charge-kid/fases.zip",
+        "offset": 8544,
+        "compressed": 2943,
+        "method": 0,
+        "bytes": 2943,
+        "sha256": "c818e09af12fbca9def6860dc65953af6ac56e10fa657fc5c1a3d19c8414a950"
+      }
+    },
+    {
+      "slug": "sokoworld-camaras-unidas-por-gargalo",
+      "category": "maps",
+      "mapStyle": "sokoban",
+      "sourceUrl": "https://github.com/brettchalupa/sokoworld/blob/05e3a47fa6d310614c3b0c26c96b604b482a2111/packs/pack_a.lua",
+      "sourceSha256": "59d4f600cded9c9961986ed81ae3a1c2167154b7119fdd5fda7cd9eea9d05495",
+      "sourceEvidence": [
+        {
+          "url": "https://github.com/brettchalupa/sokoworld/blob/05e3a47fa6d310614c3b0c26c96b604b482a2111/packs/pack_a.lua",
+          "path": "packs/pack_a.lua",
+          "bytes": 2764,
+          "sha256": "59d4f600cded9c9961986ed81ae3a1c2167154b7119fdd5fda7cd9eea9d05495",
+          "gitBlob": "6ab25b645d0df1ae545000e488ef9235bc75ce30"
+        },
+        {
+          "url": "https://github.com/brettchalupa/sokoworld/blob/05e3a47fa6d310614c3b0c26c96b604b482a2111/README.md",
+          "path": "README.md",
+          "bytes": 1769,
+          "sha256": "f8c9faaea41a37d0b4f4cc556938117968e41b9b12afeefec382d17afb931ac9",
+          "gitBlob": "092f83f9bd9becdbeb5a955840f561202730f2a4"
+        }
+      ],
+      "topologySha256": "5d437491ea90c4526869c78d543e9231c0bb833ead677dbbfc5e074dfaa39fd8",
+      "author": "Brett Chalupa",
+      "license": "CC0-1.0",
+      "licenseEvidence": "https://github.com/brettchalupa/sokoworld/blob/05e3a47fa6d310614c3b0c26c96b604b482a2111/packs/pack_a.lua",
+      "partCount": 18,
+      "member": "sokoworld-camaras-unidas-por-gargalo.zip",
+      "bytes": 2835,
+      "sha256": "70bfd1591a3b3281ea9b1f2044e7d9703e8e0427550c425487ea8179700c87dc",
+      "previewSha256": "aa32aeef5f56f61599d93f306563512991b5420d66f09b1bccd6f9fb21393c9b",
+      "memberSha256": {
+        "Mapa.rbxmx": "0fe3458faa234e84f2af04171915795dbccc1b34aa5d90534841219b18ea5ab1",
+        "Layout.json": "657be6ddbbe7a2df37bb7747d7a16b0ed4c720d944778cb5f9f262a0f17c96c0",
+        "ORIGEM-E-USO.md": "c735dcff3a0b8be4bf82ccdf5dc610c55ca17f079456901eff8a6a8da6b1fd48",
+        "LICENCA.txt": "f639b989d1f0a6228dd3aeb1a57116cb3f136c550964e8599d5f4c29d018cefe",
+        "Grade-original.xsb": "d80828fd75f55d0cbfa57a736a350c9eefe383e0e456233607427cca07a84e25"
+      },
+      "sourceLevel": "A8",
+      "validation": {
+        "result": "validado por busca independente",
+        "pushes": 15,
+        "states": 92
+      },
+      "shapeSummary": {
+        "width": 8,
+        "height": 6,
+        "walls": 27,
+        "floor": 21,
+        "boxes": 3,
+        "goals": 3,
+        "starts": 1
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/puzzles-estaticos-sokoworld-cavepacker-charge-kid/fases.zip",
+        "offset": 11557,
+        "compressed": 2835,
+        "method": 0,
+        "bytes": 2835,
+        "sha256": "70bfd1591a3b3281ea9b1f2044e7d9703e8e0427550c425487ea8179700c87dc"
+      }
+    },
+    {
+      "slug": "sokoworld-passagens-paralelas-com-saida-em-l",
+      "category": "maps",
+      "mapStyle": "sokoban",
+      "sourceUrl": "https://github.com/brettchalupa/sokoworld/blob/05e3a47fa6d310614c3b0c26c96b604b482a2111/packs/pack_a.lua",
+      "sourceSha256": "59d4f600cded9c9961986ed81ae3a1c2167154b7119fdd5fda7cd9eea9d05495",
+      "sourceEvidence": [
+        {
+          "url": "https://github.com/brettchalupa/sokoworld/blob/05e3a47fa6d310614c3b0c26c96b604b482a2111/packs/pack_a.lua",
+          "path": "packs/pack_a.lua",
+          "bytes": 2764,
+          "sha256": "59d4f600cded9c9961986ed81ae3a1c2167154b7119fdd5fda7cd9eea9d05495",
+          "gitBlob": "6ab25b645d0df1ae545000e488ef9235bc75ce30"
+        },
+        {
+          "url": "https://github.com/brettchalupa/sokoworld/blob/05e3a47fa6d310614c3b0c26c96b604b482a2111/README.md",
+          "path": "README.md",
+          "bytes": 1769,
+          "sha256": "f8c9faaea41a37d0b4f4cc556938117968e41b9b12afeefec382d17afb931ac9",
+          "gitBlob": "092f83f9bd9becdbeb5a955840f561202730f2a4"
+        }
+      ],
+      "topologySha256": "501fd1246b66af3fb871e0efe15d988fc720c200d1b3d206c13211e84696eb10",
+      "author": "Brett Chalupa",
+      "license": "CC0-1.0",
+      "licenseEvidence": "https://github.com/brettchalupa/sokoworld/blob/05e3a47fa6d310614c3b0c26c96b604b482a2111/packs/pack_a.lua",
+      "partCount": 19,
+      "member": "sokoworld-passagens-paralelas-com-saida-em-l.zip",
+      "bytes": 2935,
+      "sha256": "683558153f8f39b2e2f0fc00ab52b252bb0417c809c7662a536b6ba60ee6da6d",
+      "previewSha256": "adfb63e9c897d49a6cae27fb2e018a61536d3965e81f22199bd341ea3e225d13",
+      "memberSha256": {
+        "Mapa.rbxmx": "c664c2403d7ba5bd33f4caa9860766e95298e06995e25bcbd4b1ba24dfffdc07",
+        "Layout.json": "f641f31ede4b83f17091c3191ec84ae17664f8a6309f93f4858104241c22db30",
+        "ORIGEM-E-USO.md": "e433240c458292afb5573947f3a4c2ae9656f2716e6f6a8f12b4a7c403605ce7",
+        "LICENCA.txt": "f639b989d1f0a6228dd3aeb1a57116cb3f136c550964e8599d5f4c29d018cefe",
+        "Grade-original.xsb": "2bd195c9f9d8e25c2221c9390c4d20a2b4a0e3f3fcfe545f421fb69f9af701f7"
+      },
+      "sourceLevel": "A9",
+      "validation": {
+        "result": "validado por busca independente",
+        "pushes": 11,
+        "states": 21
+      },
+      "shapeSummary": {
+        "width": 8,
+        "height": 7,
+        "walls": 30,
+        "floor": 22,
+        "boxes": 2,
+        "goals": 2,
+        "starts": 1
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/puzzles-estaticos-sokoworld-cavepacker-charge-kid/fases.zip",
+        "offset": 14470,
+        "compressed": 2935,
+        "method": 0,
+        "bytes": 2935,
+        "sha256": "683558153f8f39b2e2f0fc00ab52b252bb0417c809c7662a536b6ba60ee6da6d"
+      }
+    },
+    {
+      "slug": "sokoworld-camara-com-nicho-lateral",
+      "category": "maps",
+      "mapStyle": "sokoban",
+      "sourceUrl": "https://github.com/brettchalupa/sokoworld/blob/05e3a47fa6d310614c3b0c26c96b604b482a2111/packs/pack_a.lua",
+      "sourceSha256": "59d4f600cded9c9961986ed81ae3a1c2167154b7119fdd5fda7cd9eea9d05495",
+      "sourceEvidence": [
+        {
+          "url": "https://github.com/brettchalupa/sokoworld/blob/05e3a47fa6d310614c3b0c26c96b604b482a2111/packs/pack_a.lua",
+          "path": "packs/pack_a.lua",
+          "bytes": 2764,
+          "sha256": "59d4f600cded9c9961986ed81ae3a1c2167154b7119fdd5fda7cd9eea9d05495",
+          "gitBlob": "6ab25b645d0df1ae545000e488ef9235bc75ce30"
+        },
+        {
+          "url": "https://github.com/brettchalupa/sokoworld/blob/05e3a47fa6d310614c3b0c26c96b604b482a2111/README.md",
+          "path": "README.md",
+          "bytes": 1769,
+          "sha256": "f8c9faaea41a37d0b4f4cc556938117968e41b9b12afeefec382d17afb931ac9",
+          "gitBlob": "092f83f9bd9becdbeb5a955840f561202730f2a4"
+        }
+      ],
+      "topologySha256": "2ade31fa677198dc6a7a4ce709edc91bef82e6319a00962cd7ff50548c7ca053",
+      "author": "Brett Chalupa",
+      "license": "CC0-1.0",
+      "licenseEvidence": "https://github.com/brettchalupa/sokoworld/blob/05e3a47fa6d310614c3b0c26c96b604b482a2111/packs/pack_a.lua",
+      "partCount": 20,
+      "member": "sokoworld-camara-com-nicho-lateral.zip",
+      "bytes": 2939,
+      "sha256": "983396969c3f137c0b4408ac9ad66010e81f29b904e6b04ed5087cf19ae9f5dd",
+      "previewSha256": "32f3b83eed21a61a8b6f75cc7120669c0f21e09bd465bd0ff843938c249dacb1",
+      "memberSha256": {
+        "Mapa.rbxmx": "5db5ed2e92671083d58e5b02755caa978744422b3aef23991570eec24d77ef43",
+        "Layout.json": "c14d62bfcdf57378d425f803d1fd119e206af4db14342c85cd5dd01ab27bb952",
+        "ORIGEM-E-USO.md": "da030e6a1d139726aac9dce52b59662fc8de8e7ec2a672acd8565b8c4bda9345",
+        "LICENCA.txt": "f639b989d1f0a6228dd3aeb1a57116cb3f136c550964e8599d5f4c29d018cefe",
+        "Grade-original.xsb": "0145bca9ab0e80f687e745d8322118f96d400cff71dcf1a556a87758a1ea213d"
+      },
+      "sourceLevel": "A10",
+      "validation": {
+        "result": "validado por busca independente",
+        "pushes": 22,
+        "states": 77
+      },
+      "shapeSummary": {
+        "width": 10,
+        "height": 6,
+        "walls": 29,
+        "floor": 29,
+        "boxes": 3,
+        "goals": 3,
+        "starts": 1
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/puzzles-estaticos-sokoworld-cavepacker-charge-kid/fases.zip",
+        "offset": 17473,
+        "compressed": 2939,
+        "method": 0,
+        "bytes": 2939,
+        "sha256": "983396969c3f137c0b4408ac9ad66010e81f29b904e6b04ed5087cf19ae9f5dd"
+      }
+    },
+    {
+      "slug": "sokoworld-distribuidor-de-quatro-alvos",
+      "category": "maps",
+      "mapStyle": "sokoban",
+      "sourceUrl": "https://github.com/brettchalupa/sokoworld/blob/05e3a47fa6d310614c3b0c26c96b604b482a2111/packs/pack_a.lua",
+      "sourceSha256": "59d4f600cded9c9961986ed81ae3a1c2167154b7119fdd5fda7cd9eea9d05495",
+      "sourceEvidence": [
+        {
+          "url": "https://github.com/brettchalupa/sokoworld/blob/05e3a47fa6d310614c3b0c26c96b604b482a2111/packs/pack_a.lua",
+          "path": "packs/pack_a.lua",
+          "bytes": 2764,
+          "sha256": "59d4f600cded9c9961986ed81ae3a1c2167154b7119fdd5fda7cd9eea9d05495",
+          "gitBlob": "6ab25b645d0df1ae545000e488ef9235bc75ce30"
+        },
+        {
+          "url": "https://github.com/brettchalupa/sokoworld/blob/05e3a47fa6d310614c3b0c26c96b604b482a2111/README.md",
+          "path": "README.md",
+          "bytes": 1769,
+          "sha256": "f8c9faaea41a37d0b4f4cc556938117968e41b9b12afeefec382d17afb931ac9",
+          "gitBlob": "092f83f9bd9becdbeb5a955840f561202730f2a4"
+        }
+      ],
+      "topologySha256": "3b6e86ab65794190839a6e68bb81a54f96a5a27ec016bbd7686c72b5cf484a16",
+      "author": "Brett Chalupa",
+      "license": "CC0-1.0",
+      "licenseEvidence": "https://github.com/brettchalupa/sokoworld/blob/05e3a47fa6d310614c3b0c26c96b604b482a2111/packs/pack_a.lua",
+      "partCount": 26,
+      "member": "sokoworld-distribuidor-de-quatro-alvos.zip",
+      "bytes": 3147,
+      "sha256": "5f9cfe582e95e7ae3f5b4cef33672440c0de84d34bd2bbc38873fb74705ffbe5",
+      "previewSha256": "d5d6a28018ea0524da2a8a2470a548a1f54204977a5bc60f0fab6c1ba5fb58b8",
+      "memberSha256": {
+        "Mapa.rbxmx": "6c6d7eb1e21adcc3f472fef273c20e8ab747bf802ea419b989ce5deb54be7340",
+        "Layout.json": "e12a023024eb8f1b4bd774f8bcede6b1df5cba936dae5df75d001bc47251e3ef",
+        "ORIGEM-E-USO.md": "f60ccd11521e3500f69e1902cc701631938d17265e3620413476ac8e16c37983",
+        "LICENCA.txt": "f639b989d1f0a6228dd3aeb1a57116cb3f136c550964e8599d5f4c29d018cefe",
+        "Grade-original.xsb": "023444a86b84f6f96cec2e16abebe109a6c8adb3700f2b28919078894ccb5fa8"
+      },
+      "sourceLevel": "A12",
+      "validation": {
+        "result": "validado por busca independente",
+        "pushes": 26,
+        "states": 911
+      },
+      "shapeSummary": {
+        "width": 10,
+        "height": 8,
+        "walls": 39,
+        "floor": 41,
+        "boxes": 4,
+        "goals": 4,
+        "starts": 1
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/puzzles-estaticos-sokoworld-cavepacker-charge-kid/fases.zip",
+        "offset": 20484,
+        "compressed": 3147,
+        "method": 0,
+        "bytes": 3147,
+        "sha256": "5f9cfe582e95e7ae3f5b4cef33672440c0de84d34bd2bbc38873fb74705ffbe5"
+      }
+    },
+    {
+      "slug": "sokoworld-escada-de-reentrancias",
+      "category": "maps",
+      "mapStyle": "sokoban",
+      "sourceUrl": "https://github.com/brettchalupa/sokoworld/blob/05e3a47fa6d310614c3b0c26c96b604b482a2111/packs/pack_a.lua",
+      "sourceSha256": "59d4f600cded9c9961986ed81ae3a1c2167154b7119fdd5fda7cd9eea9d05495",
+      "sourceEvidence": [
+        {
+          "url": "https://github.com/brettchalupa/sokoworld/blob/05e3a47fa6d310614c3b0c26c96b604b482a2111/packs/pack_a.lua",
+          "path": "packs/pack_a.lua",
+          "bytes": 2764,
+          "sha256": "59d4f600cded9c9961986ed81ae3a1c2167154b7119fdd5fda7cd9eea9d05495",
+          "gitBlob": "6ab25b645d0df1ae545000e488ef9235bc75ce30"
+        },
+        {
+          "url": "https://github.com/brettchalupa/sokoworld/blob/05e3a47fa6d310614c3b0c26c96b604b482a2111/README.md",
+          "path": "README.md",
+          "bytes": 1769,
+          "sha256": "f8c9faaea41a37d0b4f4cc556938117968e41b9b12afeefec382d17afb931ac9",
+          "gitBlob": "092f83f9bd9becdbeb5a955840f561202730f2a4"
+        }
+      ],
+      "topologySha256": "a3fc4b89dc217ab57ca1d3eb26d412a21e616148ba8cec4b91a1e70b04b572c5",
+      "author": "Brett Chalupa",
+      "license": "CC0-1.0",
+      "licenseEvidence": "https://github.com/brettchalupa/sokoworld/blob/05e3a47fa6d310614c3b0c26c96b604b482a2111/packs/pack_a.lua",
+      "partCount": 22,
+      "member": "sokoworld-escada-de-reentrancias.zip",
+      "bytes": 2986,
+      "sha256": "59cd9419e3ef7d62a8ea282ff68299bd061d215e5dd70fde008d26d222a4b236",
+      "previewSha256": "fc94e3402c0ddb6fb048d736e8f6a8ab431c72d1c0b4a5279e87fcdaae13c27e",
+      "memberSha256": {
+        "Mapa.rbxmx": "c3cf6d307a6b81dceeb57c3c69f00ba46dbacc5f5b8912e09263333b8f4c493b",
+        "Layout.json": "61872c353c47042cf49439d01954a078adbf06caf6ef56b9c8fb0f3f67b71c4c",
+        "ORIGEM-E-USO.md": "a5a8dfecc72fbb6861b01c9b8210d2e55e89a31d5171246d4716db1b5d902ef4",
+        "LICENCA.txt": "f639b989d1f0a6228dd3aeb1a57116cb3f136c550964e8599d5f4c29d018cefe",
+        "Grade-original.xsb": "253acfd5bfd73719646e737a05f7380c78155c366f6a026ebdca0c209b71552e"
+      },
+      "sourceLevel": "A14",
+      "validation": {
+        "result": "validado por busca independente",
+        "pushes": 26,
+        "states": 207
+      },
+      "shapeSummary": {
+        "width": 9,
+        "height": 8,
+        "walls": 35,
+        "floor": 37,
+        "boxes": 4,
+        "goals": 4,
+        "starts": 1
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/puzzles-estaticos-sokoworld-cavepacker-charge-kid/fases.zip",
+        "offset": 23697,
+        "compressed": 2986,
+        "method": 0,
+        "bytes": 2986,
+        "sha256": "59cd9419e3ef7d62a8ea282ff68299bd061d215e5dd70fde008d26d222a4b236"
+      }
+    },
+    {
+      "slug": "sokoworld-galeria-longa-e-docas",
+      "category": "maps",
+      "mapStyle": "sokoban",
+      "sourceUrl": "https://github.com/brettchalupa/sokoworld/blob/05e3a47fa6d310614c3b0c26c96b604b482a2111/packs/pack_a.lua",
+      "sourceSha256": "59d4f600cded9c9961986ed81ae3a1c2167154b7119fdd5fda7cd9eea9d05495",
+      "sourceEvidence": [
+        {
+          "url": "https://github.com/brettchalupa/sokoworld/blob/05e3a47fa6d310614c3b0c26c96b604b482a2111/packs/pack_a.lua",
+          "path": "packs/pack_a.lua",
+          "bytes": 2764,
+          "sha256": "59d4f600cded9c9961986ed81ae3a1c2167154b7119fdd5fda7cd9eea9d05495",
+          "gitBlob": "6ab25b645d0df1ae545000e488ef9235bc75ce30"
+        },
+        {
+          "url": "https://github.com/brettchalupa/sokoworld/blob/05e3a47fa6d310614c3b0c26c96b604b482a2111/README.md",
+          "path": "README.md",
+          "bytes": 1769,
+          "sha256": "f8c9faaea41a37d0b4f4cc556938117968e41b9b12afeefec382d17afb931ac9",
+          "gitBlob": "092f83f9bd9becdbeb5a955840f561202730f2a4"
+        }
+      ],
+      "topologySha256": "2df1d9144d8b6fd92a9cdc61a8695e3048d03c044958a9956fc33cc70354ce83",
+      "author": "Brett Chalupa",
+      "license": "CC0-1.0",
+      "licenseEvidence": "https://github.com/brettchalupa/sokoworld/blob/05e3a47fa6d310614c3b0c26c96b604b482a2111/packs/pack_a.lua",
+      "partCount": 29,
+      "member": "sokoworld-galeria-longa-e-docas.zip",
+      "bytes": 3182,
+      "sha256": "b184cd55f42e93d4fec95a2d5c366bb3e83e2bbc9fb5b53cb0d12f67cb9167d0",
+      "previewSha256": "0be55e9922dcc8127247971273691d30b0349b6ab11d5c0016d032a644535794",
+      "memberSha256": {
+        "Mapa.rbxmx": "59c6d0fe64452858e070834021011a5d42830eedf305b53e95cf4e0d76ff7d22",
+        "Layout.json": "9f9e1b9feda947713dc303985afa8c3d10956a4ee0aef37fabe5e1b183b119a2",
+        "ORIGEM-E-USO.md": "d39972ed56eda8428f2eb904d5e0d4a1d91992ff0799dc07126769cdd8ac3708",
+        "LICENCA.txt": "f639b989d1f0a6228dd3aeb1a57116cb3f136c550964e8599d5f4c29d018cefe",
+        "Grade-original.xsb": "7ef7b8160b9f7a05148e5607674a91d17dbb958275e0636650ffcd9c410533c8"
+      },
+      "sourceLevel": "A16",
+      "validation": {
+        "result": "validado por busca independente",
+        "pushes": 48,
+        "states": 1902
+      },
+      "shapeSummary": {
+        "width": 19,
+        "height": 7,
+        "walls": 52,
+        "floor": 67,
+        "boxes": 5,
+        "goals": 5,
+        "starts": 1
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/puzzles-estaticos-sokoworld-cavepacker-charge-kid/fases.zip",
+        "offset": 26748,
+        "compressed": 3182,
+        "method": 0,
+        "bytes": 3182,
+        "sha256": "b184cd55f42e93d4fec95a2d5c366bb3e83e2bbc9fb5b53cb0d12f67cb9167d0"
+      }
+    },
+    {
+      "slug": "sokoworld-duas-salas-e-corredor-central",
+      "category": "maps",
+      "mapStyle": "sokoban",
+      "sourceUrl": "https://github.com/brettchalupa/sokoworld/blob/05e3a47fa6d310614c3b0c26c96b604b482a2111/packs/pack_a.lua",
+      "sourceSha256": "59d4f600cded9c9961986ed81ae3a1c2167154b7119fdd5fda7cd9eea9d05495",
+      "sourceEvidence": [
+        {
+          "url": "https://github.com/brettchalupa/sokoworld/blob/05e3a47fa6d310614c3b0c26c96b604b482a2111/packs/pack_a.lua",
+          "path": "packs/pack_a.lua",
+          "bytes": 2764,
+          "sha256": "59d4f600cded9c9961986ed81ae3a1c2167154b7119fdd5fda7cd9eea9d05495",
+          "gitBlob": "6ab25b645d0df1ae545000e488ef9235bc75ce30"
+        },
+        {
+          "url": "https://github.com/brettchalupa/sokoworld/blob/05e3a47fa6d310614c3b0c26c96b604b482a2111/README.md",
+          "path": "README.md",
+          "bytes": 1769,
+          "sha256": "f8c9faaea41a37d0b4f4cc556938117968e41b9b12afeefec382d17afb931ac9",
+          "gitBlob": "092f83f9bd9becdbeb5a955840f561202730f2a4"
+        }
+      ],
+      "topologySha256": "c0cbfc51e1d9732a7005416c0e4ddf3a09d09d2e76ac10313722810c67072f1f",
+      "author": "Brett Chalupa",
+      "license": "CC0-1.0",
+      "licenseEvidence": "https://github.com/brettchalupa/sokoworld/blob/05e3a47fa6d310614c3b0c26c96b604b482a2111/packs/pack_a.lua",
+      "partCount": 27,
+      "member": "sokoworld-duas-salas-e-corredor-central.zip",
+      "bytes": 3163,
+      "sha256": "1715e7eff69977adf50bac71d3c79ac80f0fe4b5bb48927852009a82d3d68727",
+      "previewSha256": "7c6f17c0195337470058e7107c5e09beff72782b0b4930a4ab46f81c6449898e",
+      "memberSha256": {
+        "Mapa.rbxmx": "598c2ba10f73ec047ddfc1352dc379ffab383524cac4be0b84071cb8bb8a2a5f",
+        "Layout.json": "8b14a0b93281e8b1ed0dcd8881ac2ce7751908f0f8ac046574b40777db3b63f5",
+        "ORIGEM-E-USO.md": "5b1c3664e9fa2c404404600fd2af50a37e255d9994e66b94600c77b2be18b3ab",
+        "LICENCA.txt": "f639b989d1f0a6228dd3aeb1a57116cb3f136c550964e8599d5f4c29d018cefe",
+        "Grade-original.xsb": "7c2ef015aa3d2275cbb229450662d4a145764c2e82729c9adf4279a505122587"
+      },
+      "sourceLevel": "A17",
+      "validation": {
+        "result": "validado por busca independente",
+        "pushes": 23,
+        "states": 192
+      },
+      "shapeSummary": {
+        "width": 10,
+        "height": 9,
+        "walls": 39,
+        "floor": 33,
+        "boxes": 3,
+        "goals": 3,
+        "starts": 1
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/puzzles-estaticos-sokoworld-cavepacker-charge-kid/fases.zip",
+        "offset": 30003,
+        "compressed": 3163,
+        "method": 0,
+        "bytes": 3163,
+        "sha256": "1715e7eff69977adf50bac71d3c79ac80f0fe4b5bb48927852009a82d3d68727"
+      }
+    },
+    {
+      "slug": "sokoworld-camaras-deslocadas",
+      "category": "maps",
+      "mapStyle": "sokoban",
+      "sourceUrl": "https://github.com/brettchalupa/sokoworld/blob/05e3a47fa6d310614c3b0c26c96b604b482a2111/packs/pack_a.lua",
+      "sourceSha256": "59d4f600cded9c9961986ed81ae3a1c2167154b7119fdd5fda7cd9eea9d05495",
+      "sourceEvidence": [
+        {
+          "url": "https://github.com/brettchalupa/sokoworld/blob/05e3a47fa6d310614c3b0c26c96b604b482a2111/packs/pack_a.lua",
+          "path": "packs/pack_a.lua",
+          "bytes": 2764,
+          "sha256": "59d4f600cded9c9961986ed81ae3a1c2167154b7119fdd5fda7cd9eea9d05495",
+          "gitBlob": "6ab25b645d0df1ae545000e488ef9235bc75ce30"
+        },
+        {
+          "url": "https://github.com/brettchalupa/sokoworld/blob/05e3a47fa6d310614c3b0c26c96b604b482a2111/README.md",
+          "path": "README.md",
+          "bytes": 1769,
+          "sha256": "f8c9faaea41a37d0b4f4cc556938117968e41b9b12afeefec382d17afb931ac9",
+          "gitBlob": "092f83f9bd9becdbeb5a955840f561202730f2a4"
+        }
+      ],
+      "topologySha256": "1a60ed39d54d95ba7d1beb08e21df4d1b8000b146cafa4dc7c286bb1233e2eb0",
+      "author": "Brett Chalupa",
+      "license": "CC0-1.0",
+      "licenseEvidence": "https://github.com/brettchalupa/sokoworld/blob/05e3a47fa6d310614c3b0c26c96b604b482a2111/packs/pack_a.lua",
+      "partCount": 21,
+      "member": "sokoworld-camaras-deslocadas.zip",
+      "bytes": 2984,
+      "sha256": "f3613bcae90f3fdfec795e30ed98273fe6d3cf931ac93289dc5d77df59084a56",
+      "previewSha256": "f9dbc5d570f0d4e50019d2d7329e1f861d22e02ca9bf03f36d082514ba43b64a",
+      "memberSha256": {
+        "Mapa.rbxmx": "55a7d72ce4948a5f19a3dc2e26da757f2374977c26fb6eb05c7792c14fd80a73",
+        "Layout.json": "033f0321a00843b8f35a2cbfd5ab7e385fd1b5d22500c75b2c9937aec467c77c",
+        "ORIGEM-E-USO.md": "568e612dc9efbabd286667ef5ffefd7a630f4d9ef97eb4fa3a5d5f3071bd5ef5",
+        "LICENCA.txt": "f639b989d1f0a6228dd3aeb1a57116cb3f136c550964e8599d5f4c29d018cefe",
+        "Grade-original.xsb": "88074242b269a642a922399f785ac88e49b2abb371f0dc053ea73895daaac776"
+      },
+      "sourceLevel": "A18",
+      "validation": {
+        "result": "validado por busca independente",
+        "pushes": 11,
+        "states": 77
+      },
+      "shapeSummary": {
+        "width": 8,
+        "height": 7,
+        "walls": 28,
+        "floor": 23,
+        "boxes": 3,
+        "goals": 3,
+        "starts": 1
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/puzzles-estaticos-sokoworld-cavepacker-charge-kid/fases.zip",
+        "offset": 33228,
+        "compressed": 2984,
+        "method": 0,
+        "bytes": 2984,
+        "sha256": "f3613bcae90f3fdfec795e30ed98273fe6d3cf931ac93289dc5d77df59084a56"
+      }
+    },
+    {
+      "slug": "cavepacker-ramificacoes-longas",
+      "category": "maps",
+      "mapStyle": "sokoban",
+      "sourceUrl": "https://github.com/mgerhardy/caveexpress/blob/7769989b77b5e1640ebe1f684a043a15da85b4d4/base/cavepacker/maps/mgerhardy0001.sok",
+      "sourceSha256": "0138c78200ba5643795cc2a7537e81078f3b8d13f34b071167e5e6807d900b1a",
+      "sourceEvidence": [
+        {
+          "url": "https://github.com/mgerhardy/caveexpress/blob/7769989b77b5e1640ebe1f684a043a15da85b4d4/base/cavepacker/maps/mgerhardy0001.sok",
+          "path": "base/cavepacker/maps/mgerhardy0001.sok",
+          "bytes": 352,
+          "sha256": "0138c78200ba5643795cc2a7537e81078f3b8d13f34b071167e5e6807d900b1a",
+          "gitBlob": "db0b1740030eef45272786afaa5999c5ca6920b6"
+        },
+        {
+          "url": "https://github.com/mgerhardy/caveexpress/blob/7769989b77b5e1640ebe1f684a043a15da85b4d4/base/cavepacker/maps/README.maps",
+          "path": "base/cavepacker/maps/README.maps",
+          "bytes": 432,
+          "sha256": "328e05aed8a72d6be00e0917df46f7e4aab6442bb64bd5ae6c002011d1242859",
+          "gitBlob": "117f09d6b8bb648c041f11cdc96123180612c9c8"
+        }
+      ],
+      "topologySha256": "858be3d93424db606d41280a588245a674076da1eefd8f72ba9ea187286f03d6",
+      "author": "Martin Gerhardy",
+      "license": "CC0-1.0",
+      "licenseEvidence": "https://github.com/mgerhardy/caveexpress/blob/7769989b77b5e1640ebe1f684a043a15da85b4d4/base/cavepacker/maps/README.maps",
+      "partCount": 87,
+      "member": "cavepacker-ramificacoes-longas.zip",
+      "bytes": 5289,
+      "sha256": "24c3a8dd0c1546828994675b88c33b6825c175838adae8805d60d56f432c04cc",
+      "previewSha256": "77bc1bfb2c50cd9c0449aa93b10da3bc53ab63ce238bd516482fdcbabf131d4f",
+      "memberSha256": {
+        "Mapa.rbxmx": "0c72e6161bfc80e0ef3c89380bdd6a5b32f216490fd9d5ac50096b3e0012265e",
+        "Layout.json": "160771a18745d54ad8a13395a48dc0edd5747a1793c985321de9a8215deb6676",
+        "ORIGEM-E-USO.md": "bbb0f05bd46d46678bcc71c23d7236e321f20c57c42decdd345646d9ad1c9357",
+        "LICENCA.txt": "787c79dea5fb9918ecfc6a707d2a4b1eedcc17abfd5aad3d3273afc8e8658265",
+        "Grade-original.xsb": "5ea5f458c935b11a4d98ef3e311a9ad3ba379a7b4dd0176f0d691380fa7cd434"
+      },
+      "sourceLevel": "mgerhardy0001",
+      "validation": {
+        "result": "solução publicada reproduzida no modelo de grade",
+        "pushes": 92,
+        "steps": 433
+      },
+      "shapeSummary": {
+        "width": 18,
+        "height": 17,
+        "walls": 140,
+        "floor": 127,
+        "boxes": 7,
+        "goals": 7,
+        "starts": 1
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/puzzles-estaticos-sokoworld-cavepacker-charge-kid/fases.zip",
+        "offset": 36276,
+        "compressed": 5289,
+        "method": 0,
+        "bytes": 5289,
+        "sha256": "24c3a8dd0c1546828994675b88c33b6825c175838adae8805d60d56f432c04cc"
+      }
+    },
+    {
+      "slug": "cavepacker-duas-entradas",
+      "category": "maps",
+      "mapStyle": "sokoban",
+      "sourceUrl": "https://github.com/mgerhardy/caveexpress/blob/7769989b77b5e1640ebe1f684a043a15da85b4d4/base/cavepacker/maps/multiplayer0001.sok",
+      "sourceSha256": "50209686633dc16cd3491fe71e358e0f75b7e36df3292dc07baec8fc6acef5e1",
+      "sourceEvidence": [
+        {
+          "url": "https://github.com/mgerhardy/caveexpress/blob/7769989b77b5e1640ebe1f684a043a15da85b4d4/base/cavepacker/maps/multiplayer0001.sok",
+          "path": "base/cavepacker/maps/multiplayer0001.sok",
+          "bytes": 150,
+          "sha256": "50209686633dc16cd3491fe71e358e0f75b7e36df3292dc07baec8fc6acef5e1",
+          "gitBlob": "a04dba0ba2dde092e389505ff7932e825f505f98"
+        },
+        {
+          "url": "https://github.com/mgerhardy/caveexpress/blob/7769989b77b5e1640ebe1f684a043a15da85b4d4/base/cavepacker/maps/README.maps",
+          "path": "base/cavepacker/maps/README.maps",
+          "bytes": 432,
+          "sha256": "328e05aed8a72d6be00e0917df46f7e4aab6442bb64bd5ae6c002011d1242859",
+          "gitBlob": "117f09d6b8bb648c041f11cdc96123180612c9c8"
+        }
+      ],
+      "topologySha256": "f7555df964698c9f703e15e0ca349932ff1e24790f550800286ffc2b4648f34d",
+      "author": "Martin Gerhardy",
+      "license": "CC0-1.0",
+      "licenseEvidence": "https://github.com/mgerhardy/caveexpress/blob/7769989b77b5e1640ebe1f684a043a15da85b4d4/base/cavepacker/maps/README.maps",
+      "partCount": 41,
+      "member": "cavepacker-duas-entradas.zip",
+      "bytes": 3784,
+      "sha256": "877e209c07d72c75db4d27fa95c833d3d4a19b06947687350040f21749e970bc",
+      "previewSha256": "607ba53d45ae698abfdc9a60dd5bdb55e10112d955f79cf54dca06c8e2668c16",
+      "memberSha256": {
+        "Mapa.rbxmx": "8f4343a29bc6a9422eeba7bd717be92ef7d191cf4d4d9e8cc71f4a00c85289f7",
+        "Layout.json": "ecb6c66800300c8a0a7e5747c1447c201c7feb75640f6bbc6ad33933744b94d6",
+        "ORIGEM-E-USO.md": "323cb72ca0eb1fae5d97c227d1abbfd8c990cf519ded526241a812b76915f648",
+        "LICENCA.txt": "787c79dea5fb9918ecfc6a707d2a4b1eedcc17abfd5aad3d3273afc8e8658265",
+        "Grade-original.xsb": "50209686633dc16cd3491fe71e358e0f75b7e36df3292dc07baec8fc6acef5e1"
+      },
+      "sourceLevel": "multiplayer0001",
+      "validation": {
+        "result": "marcadores de dois jogadores e piso conexo; sem afirmação de solução cooperativa"
+      },
+      "shapeSummary": {
+        "width": 14,
+        "height": 10,
+        "walls": 78,
+        "floor": 62,
+        "boxes": 5,
+        "goals": 5,
+        "starts": 2
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/puzzles-estaticos-sokoworld-cavepacker-charge-kid/fases.zip",
+        "offset": 41623,
+        "compressed": 3784,
+        "method": 0,
+        "bytes": 3784,
+        "sha256": "877e209c07d72c75db4d27fa95c833d3d4a19b06947687350040f21749e970bc"
+      }
+    },
+    {
+      "slug": "charge-kid-terraplenos-e-pilares",
+      "category": "maps",
+      "mapStyle": "plataforma lateral",
+      "sourceUrl": "https://gitlab.com/uspgamedev/charge_kid/-/blob/61eec3361e1f07a7a8fa29c7df4d20e731a22917/source/levels/level02.tscn",
+      "sourceSha256": "092b7788e3a4375165bee87de5a78502d1bcb0014aadd599f1cb8ed43d2beea2",
+      "sourceEvidence": [
+        {
+          "url": "https://gitlab.com/uspgamedev/charge_kid/-/blob/61eec3361e1f07a7a8fa29c7df4d20e731a22917/source/levels/level02.tscn",
+          "path": "source/levels/level02.tscn",
+          "gitBlob": "00eee53aabb75cd07944dfab75f697bf08d44c1f",
+          "sha256": "092b7788e3a4375165bee87de5a78502d1bcb0014aadd599f1cb8ed43d2beea2",
+          "bytes": 26173
+        },
+        {
+          "url": "https://gitlab.com/uspgamedev/charge_kid/-/blob/61eec3361e1f07a7a8fa29c7df4d20e731a22917/LICENSE",
+          "path": "LICENSE",
+          "gitBlob": "29fecd00916dfce98cddff322aa3953e7a738f2b",
+          "sha256": "020150463eff3e5f7ad4a8d3d037919ae79eb5b025928d02b523c419ed9e5b82",
+          "bytes": 1137
+        },
+        {
+          "url": "https://gitlab.com/uspgamedev/charge_kid/-/blob/61eec3361e1f07a7a8fa29c7df4d20e731a22917/README.md",
+          "path": "README.md",
+          "gitBlob": "0536e7df9db190bc29bfc424238ccd041282b65b",
+          "sha256": "50a1e410cb818801fcdf724d39f9306bb80d462245da5b14d07adda0f93453b3",
+          "bytes": 1944
+        },
+        {
+          "url": "https://gitlab.com/uspgamedev/charge_kid/-/blob/61eec3361e1f07a7a8fa29c7df4d20e731a22917/source/levels/base-nodes/tilemaps/blocks.tscn",
+          "path": "source/levels/base-nodes/tilemaps/blocks.tscn",
+          "gitBlob": "e6b259628b6616a3ea70e1c214072e8aa858db77",
+          "sha256": "617b846f00fece393be156ee9a953d2e20423c853fbe3b24dbee6e73fe663e59",
+          "bytes": 40747
+        },
+        {
+          "url": "https://gitlab.com/uspgamedev/charge_kid/-/blob/61eec3361e1f07a7a8fa29c7df4d20e731a22917/source/levels/base-nodes/tilemaps/platforms.tscn",
+          "path": "source/levels/base-nodes/tilemaps/platforms.tscn",
+          "gitBlob": "83ce077959f6fa8897af6d35873173709ec926e9",
+          "sha256": "4694cc9fbfd0b42943f2fc01056070a9c990b99ad8095b6818f5431d90590309",
+          "bytes": 11986
+        },
+        {
+          "url": "https://gitlab.com/uspgamedev/charge_kid/-/blob/61eec3361e1f07a7a8fa29c7df4d20e731a22917/source/levels/base-nodes/tilemaps/spikes.tscn",
+          "path": "source/levels/base-nodes/tilemaps/spikes.tscn",
+          "gitBlob": "49e1c89bc5fa5d237be62661429ed8814c88f88b",
+          "sha256": "930885d5d5b22ee11ee9f8157b03671247364258b90eb50ab8d1519323cdf2b7",
+          "bytes": 880
+        }
+      ],
+      "topologySha256": "7f88a6b6c2e015c358caf1ace924a865990c7ba8807664fc2d386eed4985dc02",
+      "author": "USPGameDev: Ayrton Sato, Rafael Bordoni e Vicente Farias",
+      "license": "MIT",
+      "licenseEvidence": "https://gitlab.com/uspgamedev/charge_kid/-/blob/61eec3361e1f07a7a8fa29c7df4d20e731a22917/LICENSE",
+      "partCount": 39,
+      "member": "charge-kid-terraplenos-e-pilares.zip",
+      "bytes": 6304,
+      "sha256": "a3214cbb8aeabc70b2df5278a10191514b5092ea95da5cd394ad64cf475d84fe",
+      "previewSha256": "be277fd013b527b8fc6d264926402d50dbc0c3097b4057d8017033fb58fb7d4b",
+      "memberSha256": {
+        "Mapa.rbxmx": "a74609ef66856ffffe7b5d30f7cc3f230623f53589cae8aa8f7222660d90eda1",
+        "Layout.json": "fbbe521a1b45f76653dc9f322e78bd061006574db1daa3a24de5abf1e54a8bc0",
+        "ORIGEM-E-USO.md": "18c61a8b98101eac802788abb169784f143544213f543460c8b9e96b4e5d2171",
+        "LICENCA.txt": "020150463eff3e5f7ad4a8d3d037919ae79eb5b025928d02b523c419ed9e5b82",
+        "Grade-original.json": "636a1010d539e787a2386724203b02200e8a19a35ebf29f23779d483981de0c4"
+      },
+      "sourceLevel": "level02",
+      "validation": {
+        "result": "geometria estática: ocupação das células preservada; sem equivalência de colisão ou mecânica",
+        "omittedDynamicTilemaps": 0
+      },
+      "shapeSummary": {
+        "blockCells": 454,
+        "platformCells": 16,
+        "hazardCells": 67,
+        "columns": 71.0,
+        "rows": 23.0,
+        "originOffsetFractionPreserved": true
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/puzzles-estaticos-sokoworld-cavepacker-charge-kid/fases.zip",
+        "offset": 45473,
+        "compressed": 6304,
+        "method": 0,
+        "bytes": 6304,
+        "sha256": "a3214cbb8aeabc70b2df5278a10191514b5092ea95da5cd394ad64cf475d84fe"
+      }
+    },
+    {
+      "slug": "charge-kid-patamares-esparsos",
+      "category": "maps",
+      "mapStyle": "plataforma lateral",
+      "sourceUrl": "https://gitlab.com/uspgamedev/charge_kid/-/blob/61eec3361e1f07a7a8fa29c7df4d20e731a22917/source/levels/level04.tscn",
+      "sourceSha256": "eb728087f46be2414a75ba69b1e6ccdb505a65d2e2746d12322612fa7bedfa5d",
+      "sourceEvidence": [
+        {
+          "url": "https://gitlab.com/uspgamedev/charge_kid/-/blob/61eec3361e1f07a7a8fa29c7df4d20e731a22917/source/levels/level04.tscn",
+          "path": "source/levels/level04.tscn",
+          "gitBlob": "c52e330aa343329147e5efdde9c2cc2076f985c4",
+          "sha256": "eb728087f46be2414a75ba69b1e6ccdb505a65d2e2746d12322612fa7bedfa5d",
+          "bytes": 24050
+        },
+        {
+          "url": "https://gitlab.com/uspgamedev/charge_kid/-/blob/61eec3361e1f07a7a8fa29c7df4d20e731a22917/LICENSE",
+          "path": "LICENSE",
+          "gitBlob": "29fecd00916dfce98cddff322aa3953e7a738f2b",
+          "sha256": "020150463eff3e5f7ad4a8d3d037919ae79eb5b025928d02b523c419ed9e5b82",
+          "bytes": 1137
+        },
+        {
+          "url": "https://gitlab.com/uspgamedev/charge_kid/-/blob/61eec3361e1f07a7a8fa29c7df4d20e731a22917/README.md",
+          "path": "README.md",
+          "gitBlob": "0536e7df9db190bc29bfc424238ccd041282b65b",
+          "sha256": "50a1e410cb818801fcdf724d39f9306bb80d462245da5b14d07adda0f93453b3",
+          "bytes": 1944
+        },
+        {
+          "url": "https://gitlab.com/uspgamedev/charge_kid/-/blob/61eec3361e1f07a7a8fa29c7df4d20e731a22917/source/levels/base-nodes/tilemaps/blocks.tscn",
+          "path": "source/levels/base-nodes/tilemaps/blocks.tscn",
+          "gitBlob": "e6b259628b6616a3ea70e1c214072e8aa858db77",
+          "sha256": "617b846f00fece393be156ee9a953d2e20423c853fbe3b24dbee6e73fe663e59",
+          "bytes": 40747
+        },
+        {
+          "url": "https://gitlab.com/uspgamedev/charge_kid/-/blob/61eec3361e1f07a7a8fa29c7df4d20e731a22917/source/levels/base-nodes/tilemaps/platforms.tscn",
+          "path": "source/levels/base-nodes/tilemaps/platforms.tscn",
+          "gitBlob": "83ce077959f6fa8897af6d35873173709ec926e9",
+          "sha256": "4694cc9fbfd0b42943f2fc01056070a9c990b99ad8095b6818f5431d90590309",
+          "bytes": 11986
+        },
+        {
+          "url": "https://gitlab.com/uspgamedev/charge_kid/-/blob/61eec3361e1f07a7a8fa29c7df4d20e731a22917/source/levels/base-nodes/tilemaps/spikes.tscn",
+          "path": "source/levels/base-nodes/tilemaps/spikes.tscn",
+          "gitBlob": "49e1c89bc5fa5d237be62661429ed8814c88f88b",
+          "sha256": "930885d5d5b22ee11ee9f8157b03671247364258b90eb50ab8d1519323cdf2b7",
+          "bytes": 880
+        }
+      ],
+      "topologySha256": "e573ba08cb1b5b51e3a49b5347cf62e913192f258d29bf70bc7944cc2a73e70e",
+      "author": "USPGameDev: Ayrton Sato, Rafael Bordoni e Vicente Farias",
+      "license": "MIT",
+      "licenseEvidence": "https://gitlab.com/uspgamedev/charge_kid/-/blob/61eec3361e1f07a7a8fa29c7df4d20e731a22917/LICENSE",
+      "partCount": 48,
+      "member": "charge-kid-patamares-esparsos.zip",
+      "bytes": 6104,
+      "sha256": "0097b069a8467a0a1c83048fec5f0f8b8c02428ebd0ee472d690af40a997687d",
+      "previewSha256": "a9c31495c22013d3c2d42957751de3c092a034725eef7f3ee1134275879afa22",
+      "memberSha256": {
+        "Mapa.rbxmx": "a666474bafd82c184de681fbc4295eb37689598ce08496d5eca298ffb4f2fd17",
+        "Layout.json": "77019c3ced563a857dc3065b1914528bdfe962ebd2601bc873e8eded630bdbc0",
+        "ORIGEM-E-USO.md": "5a859b5348b1531a024e03c292b1ab679e766ddaa593e62014e30e72b072c114",
+        "LICENCA.txt": "020150463eff3e5f7ad4a8d3d037919ae79eb5b025928d02b523c419ed9e5b82",
+        "Grade-original.json": "9d8782ea59930fb87d7e68c0c7e09b848b3e073412eee3881a8dff59f847a076"
+      },
+      "sourceLevel": "level04",
+      "validation": {
+        "result": "geometria estática: ocupação das células preservada; sem equivalência de colisão ou mecânica",
+        "omittedDynamicTilemaps": 0
+      },
+      "shapeSummary": {
+        "blockCells": 277,
+        "platformCells": 50,
+        "hazardCells": 15,
+        "columns": 63.0,
+        "rows": 20.0,
+        "originOffsetFractionPreserved": true
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/puzzles-estaticos-sokoworld-cavepacker-charge-kid/fases.zip",
+        "offset": 51840,
+        "compressed": 6104,
+        "method": 0,
+        "bytes": 6104,
+        "sha256": "0097b069a8467a0a1c83048fec5f0f8b8c02428ebd0ee472d690af40a997687d"
+      }
+    },
+    {
+      "slug": "charge-kid-subida-abrigo-degraus",
+      "category": "maps",
+      "mapStyle": "plataforma lateral",
+      "sourceUrl": "https://gitlab.com/uspgamedev/charge_kid/-/blob/61eec3361e1f07a7a8fa29c7df4d20e731a22917/source/levels/level06.tscn",
+      "sourceSha256": "1d532ab15712e662fdec79b0f32b9b1ac34d2a44815356e72f6ab3debde1b77e",
+      "sourceEvidence": [
+        {
+          "url": "https://gitlab.com/uspgamedev/charge_kid/-/blob/61eec3361e1f07a7a8fa29c7df4d20e731a22917/source/levels/level06.tscn",
+          "path": "source/levels/level06.tscn",
+          "gitBlob": "a7e5a7776959e806b5ed31c0ceb0f4eea877167a",
+          "sha256": "1d532ab15712e662fdec79b0f32b9b1ac34d2a44815356e72f6ab3debde1b77e",
+          "bytes": 31861
+        },
+        {
+          "url": "https://gitlab.com/uspgamedev/charge_kid/-/blob/61eec3361e1f07a7a8fa29c7df4d20e731a22917/LICENSE",
+          "path": "LICENSE",
+          "gitBlob": "29fecd00916dfce98cddff322aa3953e7a738f2b",
+          "sha256": "020150463eff3e5f7ad4a8d3d037919ae79eb5b025928d02b523c419ed9e5b82",
+          "bytes": 1137
+        },
+        {
+          "url": "https://gitlab.com/uspgamedev/charge_kid/-/blob/61eec3361e1f07a7a8fa29c7df4d20e731a22917/README.md",
+          "path": "README.md",
+          "gitBlob": "0536e7df9db190bc29bfc424238ccd041282b65b",
+          "sha256": "50a1e410cb818801fcdf724d39f9306bb80d462245da5b14d07adda0f93453b3",
+          "bytes": 1944
+        },
+        {
+          "url": "https://gitlab.com/uspgamedev/charge_kid/-/blob/61eec3361e1f07a7a8fa29c7df4d20e731a22917/source/levels/base-nodes/tilemaps/blocks.tscn",
+          "path": "source/levels/base-nodes/tilemaps/blocks.tscn",
+          "gitBlob": "e6b259628b6616a3ea70e1c214072e8aa858db77",
+          "sha256": "617b846f00fece393be156ee9a953d2e20423c853fbe3b24dbee6e73fe663e59",
+          "bytes": 40747
+        },
+        {
+          "url": "https://gitlab.com/uspgamedev/charge_kid/-/blob/61eec3361e1f07a7a8fa29c7df4d20e731a22917/source/levels/base-nodes/tilemaps/platforms.tscn",
+          "path": "source/levels/base-nodes/tilemaps/platforms.tscn",
+          "gitBlob": "83ce077959f6fa8897af6d35873173709ec926e9",
+          "sha256": "4694cc9fbfd0b42943f2fc01056070a9c990b99ad8095b6818f5431d90590309",
+          "bytes": 11986
+        },
+        {
+          "url": "https://gitlab.com/uspgamedev/charge_kid/-/blob/61eec3361e1f07a7a8fa29c7df4d20e731a22917/source/levels/base-nodes/tilemaps/spikes.tscn",
+          "path": "source/levels/base-nodes/tilemaps/spikes.tscn",
+          "gitBlob": "49e1c89bc5fa5d237be62661429ed8814c88f88b",
+          "sha256": "930885d5d5b22ee11ee9f8157b03671247364258b90eb50ab8d1519323cdf2b7",
+          "bytes": 880
+        }
+      ],
+      "topologySha256": "a7e31d5a1fa1d4ee762da7de522e02c856bf099aaab5f2c52912d4d5be2db6d1",
+      "author": "USPGameDev: Ayrton Sato, Rafael Bordoni e Vicente Farias",
+      "license": "MIT",
+      "licenseEvidence": "https://gitlab.com/uspgamedev/charge_kid/-/blob/61eec3361e1f07a7a8fa29c7df4d20e731a22917/LICENSE",
+      "partCount": 48,
+      "member": "charge-kid-subida-abrigo-degraus.zip",
+      "bytes": 6632,
+      "sha256": "d4ebad743cba85630f5a58cdd0f78bae2bcd5d762b6771ad2f7d593c8078850f",
+      "previewSha256": "7e20c6f24d379c4e19710ad40cb08e69f666553aa8f6bbc3317a047d9e9b7395",
+      "memberSha256": {
+        "Mapa.rbxmx": "a25920acbebea7b043c241ebd079fc603fe3b1b85558f78138ce2af722c40696",
+        "Layout.json": "605904e2567fd7414db67ac8169a202910fa88dc9bd357027f1e480a939038db",
+        "ORIGEM-E-USO.md": "32d6f140a5e7804c24d5387ad789cf44e67845d13aeef28e4fe0771dccb3ff5d",
+        "LICENCA.txt": "020150463eff3e5f7ad4a8d3d037919ae79eb5b025928d02b523c419ed9e5b82",
+        "Grade-original.json": "45b71ca3fa0185a8916f4651242f9e6d2dcbafef3bde1de307a2581f5908e4cd"
+      },
+      "sourceLevel": "level06",
+      "validation": {
+        "result": "geometria estática: ocupação das células preservada; sem equivalência de colisão ou mecânica",
+        "omittedDynamicTilemaps": 0
+      },
+      "shapeSummary": {
+        "blockCells": 418,
+        "platformCells": 26,
+        "hazardCells": 53,
+        "columns": 71.0,
+        "rows": 22.0,
+        "originOffsetFractionPreserved": true
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/puzzles-estaticos-sokoworld-cavepacker-charge-kid/fases.zip",
+        "offset": 58010,
+        "compressed": 6632,
+        "method": 0,
+        "bytes": 6632,
+        "sha256": "d4ebad743cba85630f5a58cdd0f78bae2bcd5d762b6771ad2f7d593c8078850f"
+      }
+    },
+    {
+      "slug": "charge-kid-alas-duplas-passarela",
+      "category": "maps",
+      "mapStyle": "plataforma lateral",
+      "sourceUrl": "https://gitlab.com/uspgamedev/charge_kid/-/blob/61eec3361e1f07a7a8fa29c7df4d20e731a22917/source/levels/level08.tscn",
+      "sourceSha256": "c6fb2afb3c1448e591a1c41282ccb986b1b7f3e9e201d0ce4c8a8b289d4a3c50",
+      "sourceEvidence": [
+        {
+          "url": "https://gitlab.com/uspgamedev/charge_kid/-/blob/61eec3361e1f07a7a8fa29c7df4d20e731a22917/source/levels/level08.tscn",
+          "path": "source/levels/level08.tscn",
+          "gitBlob": "9bf82a7d6d2abaef0fceb099c6ac0165fb447b05",
+          "sha256": "c6fb2afb3c1448e591a1c41282ccb986b1b7f3e9e201d0ce4c8a8b289d4a3c50",
+          "bytes": 42318
+        },
+        {
+          "url": "https://gitlab.com/uspgamedev/charge_kid/-/blob/61eec3361e1f07a7a8fa29c7df4d20e731a22917/LICENSE",
+          "path": "LICENSE",
+          "gitBlob": "29fecd00916dfce98cddff322aa3953e7a738f2b",
+          "sha256": "020150463eff3e5f7ad4a8d3d037919ae79eb5b025928d02b523c419ed9e5b82",
+          "bytes": 1137
+        },
+        {
+          "url": "https://gitlab.com/uspgamedev/charge_kid/-/blob/61eec3361e1f07a7a8fa29c7df4d20e731a22917/README.md",
+          "path": "README.md",
+          "gitBlob": "0536e7df9db190bc29bfc424238ccd041282b65b",
+          "sha256": "50a1e410cb818801fcdf724d39f9306bb80d462245da5b14d07adda0f93453b3",
+          "bytes": 1944
+        },
+        {
+          "url": "https://gitlab.com/uspgamedev/charge_kid/-/blob/61eec3361e1f07a7a8fa29c7df4d20e731a22917/source/levels/base-nodes/tilemaps/blocks.tscn",
+          "path": "source/levels/base-nodes/tilemaps/blocks.tscn",
+          "gitBlob": "e6b259628b6616a3ea70e1c214072e8aa858db77",
+          "sha256": "617b846f00fece393be156ee9a953d2e20423c853fbe3b24dbee6e73fe663e59",
+          "bytes": 40747
+        },
+        {
+          "url": "https://gitlab.com/uspgamedev/charge_kid/-/blob/61eec3361e1f07a7a8fa29c7df4d20e731a22917/source/levels/base-nodes/tilemaps/platforms.tscn",
+          "path": "source/levels/base-nodes/tilemaps/platforms.tscn",
+          "gitBlob": "83ce077959f6fa8897af6d35873173709ec926e9",
+          "sha256": "4694cc9fbfd0b42943f2fc01056070a9c990b99ad8095b6818f5431d90590309",
+          "bytes": 11986
+        },
+        {
+          "url": "https://gitlab.com/uspgamedev/charge_kid/-/blob/61eec3361e1f07a7a8fa29c7df4d20e731a22917/source/levels/base-nodes/tilemaps/spikes.tscn",
+          "path": "source/levels/base-nodes/tilemaps/spikes.tscn",
+          "gitBlob": "49e1c89bc5fa5d237be62661429ed8814c88f88b",
+          "sha256": "930885d5d5b22ee11ee9f8157b03671247364258b90eb50ab8d1519323cdf2b7",
+          "bytes": 880
+        }
+      ],
+      "topologySha256": "0760e6549b30f2b2c1e7ba75817f7c74a1faffb0611570b1449784cc80e7eaca",
+      "author": "USPGameDev: Ayrton Sato, Rafael Bordoni e Vicente Farias",
+      "license": "MIT",
+      "licenseEvidence": "https://gitlab.com/uspgamedev/charge_kid/-/blob/61eec3361e1f07a7a8fa29c7df4d20e731a22917/LICENSE",
+      "partCount": 60,
+      "member": "charge-kid-alas-duplas-passarela.zip",
+      "bytes": 6880,
+      "sha256": "ff1485183dca226c2d586df1fb532e5b8b975b4a91601a76c6d429eef4c787b4",
+      "previewSha256": "ce9b3e07f6231b0c91cfed42918569edf4b1e9fee092a47eeccd495ca04c5dda",
+      "memberSha256": {
+        "Mapa.rbxmx": "f8318e0e4894e571b20523a2b8f99d511b707c114de22d1607a9d05e1c14bec4",
+        "Layout.json": "39bd2f985787cd13575acd6cf721c81def0a4766c1850c77f1f2770f9f04f470",
+        "ORIGEM-E-USO.md": "000635f506ae17e490a7f4b11a1ca6c01e81ae8a39627dddc63dc65080767a18",
+        "LICENCA.txt": "020150463eff3e5f7ad4a8d3d037919ae79eb5b025928d02b523c419ed9e5b82",
+        "Grade-original.json": "3d549d4e73c9abded1726ebeae629cb5511fbc883ff04cdc6970334f8f58de9e"
+      },
+      "sourceLevel": "level08",
+      "validation": {
+        "result": "geometria estática: ocupação das células preservada; sem equivalência de colisão ou mecânica",
+        "omittedDynamicTilemaps": 0
+      },
+      "shapeSummary": {
+        "blockCells": 363,
+        "platformCells": 44,
+        "hazardCells": 46,
+        "columns": 74.0,
+        "rows": 24.0,
+        "originOffsetFractionPreserved": true
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/puzzles-estaticos-sokoworld-cavepacker-charge-kid/fases.zip",
+        "offset": 64708,
+        "compressed": 6880,
+        "method": 0,
+        "bytes": 6880,
+        "sha256": "ff1485183dca226c2d586df1fb532e5b8b975b4a91601a76c6d429eef4c787b4"
+      }
+    },
+    {
+      "slug": "charge-kid-vao-fundo-dois-patamares",
+      "category": "maps",
+      "mapStyle": "plataforma lateral",
+      "sourceUrl": "https://gitlab.com/uspgamedev/charge_kid/-/blob/61eec3361e1f07a7a8fa29c7df4d20e731a22917/source/levels/level12.tscn",
+      "sourceSha256": "1454dd4cb743d01c6f4198c6bd240b7083be3728f05d4375160f5b0d3b6763eb",
+      "sourceEvidence": [
+        {
+          "url": "https://gitlab.com/uspgamedev/charge_kid/-/blob/61eec3361e1f07a7a8fa29c7df4d20e731a22917/source/levels/level12.tscn",
+          "path": "source/levels/level12.tscn",
+          "gitBlob": "976517128b5e25cdeb9ca0f26fc6503069daad04",
+          "sha256": "1454dd4cb743d01c6f4198c6bd240b7083be3728f05d4375160f5b0d3b6763eb",
+          "bytes": 19839
+        },
+        {
+          "url": "https://gitlab.com/uspgamedev/charge_kid/-/blob/61eec3361e1f07a7a8fa29c7df4d20e731a22917/LICENSE",
+          "path": "LICENSE",
+          "gitBlob": "29fecd00916dfce98cddff322aa3953e7a738f2b",
+          "sha256": "020150463eff3e5f7ad4a8d3d037919ae79eb5b025928d02b523c419ed9e5b82",
+          "bytes": 1137
+        },
+        {
+          "url": "https://gitlab.com/uspgamedev/charge_kid/-/blob/61eec3361e1f07a7a8fa29c7df4d20e731a22917/README.md",
+          "path": "README.md",
+          "gitBlob": "0536e7df9db190bc29bfc424238ccd041282b65b",
+          "sha256": "50a1e410cb818801fcdf724d39f9306bb80d462245da5b14d07adda0f93453b3",
+          "bytes": 1944
+        },
+        {
+          "url": "https://gitlab.com/uspgamedev/charge_kid/-/blob/61eec3361e1f07a7a8fa29c7df4d20e731a22917/source/levels/base-nodes/tilemaps/blocks.tscn",
+          "path": "source/levels/base-nodes/tilemaps/blocks.tscn",
+          "gitBlob": "e6b259628b6616a3ea70e1c214072e8aa858db77",
+          "sha256": "617b846f00fece393be156ee9a953d2e20423c853fbe3b24dbee6e73fe663e59",
+          "bytes": 40747
+        },
+        {
+          "url": "https://gitlab.com/uspgamedev/charge_kid/-/blob/61eec3361e1f07a7a8fa29c7df4d20e731a22917/source/levels/base-nodes/tilemaps/platforms.tscn",
+          "path": "source/levels/base-nodes/tilemaps/platforms.tscn",
+          "gitBlob": "83ce077959f6fa8897af6d35873173709ec926e9",
+          "sha256": "4694cc9fbfd0b42943f2fc01056070a9c990b99ad8095b6818f5431d90590309",
+          "bytes": 11986
+        },
+        {
+          "url": "https://gitlab.com/uspgamedev/charge_kid/-/blob/61eec3361e1f07a7a8fa29c7df4d20e731a22917/source/levels/base-nodes/tilemaps/spikes.tscn",
+          "path": "source/levels/base-nodes/tilemaps/spikes.tscn",
+          "gitBlob": "49e1c89bc5fa5d237be62661429ed8814c88f88b",
+          "sha256": "930885d5d5b22ee11ee9f8157b03671247364258b90eb50ab8d1519323cdf2b7",
+          "bytes": 880
+        }
+      ],
+      "topologySha256": "3e1587c63ebca0f35570359d154cb9d314e92a31a6db8a2e33efdc5153e1de11",
+      "author": "USPGameDev: Ayrton Sato, Rafael Bordoni e Vicente Farias",
+      "license": "MIT",
+      "licenseEvidence": "https://gitlab.com/uspgamedev/charge_kid/-/blob/61eec3361e1f07a7a8fa29c7df4d20e731a22917/LICENSE",
+      "partCount": 16,
+      "member": "charge-kid-vao-fundo-dois-patamares.zip",
+      "bytes": 4496,
+      "sha256": "f58f1af84bb2578c5a4836a6edd48c154fa883e258b9271ed47beceb6a066d93",
+      "previewSha256": "53212f7b7bf81e5781480a5e6ebb50e65f7d41b549085ebd5141fbbbd924dcf8",
+      "memberSha256": {
+        "Mapa.rbxmx": "08fd4827f14da553326e6266d61cbd9ad437368fa139b4cb6c782fbf60b71db3",
+        "Layout.json": "1c61d7d1004cd005159ba97e2a543ff6ab2b2ab2fe7a579965d5728fc6a9b229",
+        "ORIGEM-E-USO.md": "f26d19c01600823345cf005c52cab0e193e22dd3b59898a04de15ae20363b0c5",
+        "LICENCA.txt": "020150463eff3e5f7ad4a8d3d037919ae79eb5b025928d02b523c419ed9e5b82",
+        "Grade-original.json": "9007adeef9953b1fb1be490e101e16a4f7536180fab137694034994a7d1deb42"
+      },
+      "sourceLevel": "level12",
+      "validation": {
+        "result": "geometria estática: ocupação das células preservada; sem equivalência de colisão ou mecânica",
+        "omittedDynamicTilemaps": 0
+      },
+      "shapeSummary": {
+        "blockCells": 200,
+        "platformCells": 0,
+        "hazardCells": 24,
+        "columns": 38.0,
+        "rows": 24.0,
+        "originOffsetFractionPreserved": true
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/puzzles-estaticos-sokoworld-cavepacker-charge-kid/fases.zip",
+        "offset": 71657,
+        "compressed": 4496,
+        "method": 0,
+        "bytes": 4496,
+        "sha256": "f58f1af84bb2578c5a4836a6edd48c154fa883e258b9271ed47beceb6a066d93"
+      }
+    },
+    {
+      "slug": "charge-kid-sala-entrelacada-sacadas",
+      "category": "maps",
+      "mapStyle": "plataforma lateral",
+      "sourceUrl": "https://gitlab.com/uspgamedev/charge_kid/-/blob/61eec3361e1f07a7a8fa29c7df4d20e731a22917/source/levels/level14.tscn",
+      "sourceSha256": "08605f5619a2e911b4c9ddc4d2e55fe321d9723ebc1e945187ae3e06415bbef3",
+      "sourceEvidence": [
+        {
+          "url": "https://gitlab.com/uspgamedev/charge_kid/-/blob/61eec3361e1f07a7a8fa29c7df4d20e731a22917/source/levels/level14.tscn",
+          "path": "source/levels/level14.tscn",
+          "gitBlob": "1523930d59fd184c14c46aab94669233b11dde15",
+          "sha256": "08605f5619a2e911b4c9ddc4d2e55fe321d9723ebc1e945187ae3e06415bbef3",
+          "bytes": 26759
+        },
+        {
+          "url": "https://gitlab.com/uspgamedev/charge_kid/-/blob/61eec3361e1f07a7a8fa29c7df4d20e731a22917/LICENSE",
+          "path": "LICENSE",
+          "gitBlob": "29fecd00916dfce98cddff322aa3953e7a738f2b",
+          "sha256": "020150463eff3e5f7ad4a8d3d037919ae79eb5b025928d02b523c419ed9e5b82",
+          "bytes": 1137
+        },
+        {
+          "url": "https://gitlab.com/uspgamedev/charge_kid/-/blob/61eec3361e1f07a7a8fa29c7df4d20e731a22917/README.md",
+          "path": "README.md",
+          "gitBlob": "0536e7df9db190bc29bfc424238ccd041282b65b",
+          "sha256": "50a1e410cb818801fcdf724d39f9306bb80d462245da5b14d07adda0f93453b3",
+          "bytes": 1944
+        },
+        {
+          "url": "https://gitlab.com/uspgamedev/charge_kid/-/blob/61eec3361e1f07a7a8fa29c7df4d20e731a22917/source/levels/base-nodes/tilemaps/blocks.tscn",
+          "path": "source/levels/base-nodes/tilemaps/blocks.tscn",
+          "gitBlob": "e6b259628b6616a3ea70e1c214072e8aa858db77",
+          "sha256": "617b846f00fece393be156ee9a953d2e20423c853fbe3b24dbee6e73fe663e59",
+          "bytes": 40747
+        },
+        {
+          "url": "https://gitlab.com/uspgamedev/charge_kid/-/blob/61eec3361e1f07a7a8fa29c7df4d20e731a22917/source/levels/base-nodes/tilemaps/platforms.tscn",
+          "path": "source/levels/base-nodes/tilemaps/platforms.tscn",
+          "gitBlob": "83ce077959f6fa8897af6d35873173709ec926e9",
+          "sha256": "4694cc9fbfd0b42943f2fc01056070a9c990b99ad8095b6818f5431d90590309",
+          "bytes": 11986
+        },
+        {
+          "url": "https://gitlab.com/uspgamedev/charge_kid/-/blob/61eec3361e1f07a7a8fa29c7df4d20e731a22917/source/levels/base-nodes/tilemaps/spikes.tscn",
+          "path": "source/levels/base-nodes/tilemaps/spikes.tscn",
+          "gitBlob": "49e1c89bc5fa5d237be62661429ed8814c88f88b",
+          "sha256": "930885d5d5b22ee11ee9f8157b03671247364258b90eb50ab8d1519323cdf2b7",
+          "bytes": 880
+        }
+      ],
+      "topologySha256": "f156fce1900a35b6da6f9df7451912dd3c9dd7c63d2f69187789a6a786709bdf",
+      "author": "USPGameDev: Ayrton Sato, Rafael Bordoni e Vicente Farias",
+      "license": "MIT",
+      "licenseEvidence": "https://gitlab.com/uspgamedev/charge_kid/-/blob/61eec3361e1f07a7a8fa29c7df4d20e731a22917/LICENSE",
+      "partCount": 48,
+      "member": "charge-kid-sala-entrelacada-sacadas.zip",
+      "bytes": 6915,
+      "sha256": "c5af6892efb7d0ee55f9e928e6957da8f52f243e0cb80fe8aa3c847077381994",
+      "previewSha256": "efb3e55f1cd5286d75a7123d0a98c48b8b528344a413ec0d3e6cf35142a75032",
+      "memberSha256": {
+        "Mapa.rbxmx": "d73da2234331fb2cf74b06d89253d9b89c88b094db8b6afcd6f4a4da01bf6ab9",
+        "Layout.json": "ac6eab87d2fa00c701203cee3d76c4e9490499cb2c5f6e470493dd1a34c45eb9",
+        "ORIGEM-E-USO.md": "fae0801dcef91a264d8287492fd365aefdb886442f722ec4edc742af51122c2b",
+        "LICENCA.txt": "020150463eff3e5f7ad4a8d3d037919ae79eb5b025928d02b523c419ed9e5b82",
+        "Grade-original.json": "034fee1bf3fd79fc93b826720ec2e26f2e7c1cb4f41f7bf9a9f21c972c774ef3"
+      },
+      "sourceLevel": "level14",
+      "validation": {
+        "result": "geometria estática: ocupação das células preservada; sem equivalência de colisão ou mecânica",
+        "omittedDynamicTilemaps": 0
+      },
+      "shapeSummary": {
+        "blockCells": 540,
+        "platformCells": 23,
+        "hazardCells": 13,
+        "columns": 64.0,
+        "rows": 21.25,
+        "originOffsetFractionPreserved": true
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/puzzles-estaticos-sokoworld-cavepacker-charge-kid/fases.zip",
+        "offset": 76222,
+        "compressed": 6915,
+        "method": 0,
+        "bytes": 6915,
+        "sha256": "c5af6892efb7d0ee55f9e928e6957da8f52f243e0cb80fe8aa3c847077381994"
+      }
+    },
+    {
+      "slug": "charge-kid-circuito-lateral-tres-setores",
+      "category": "maps",
+      "mapStyle": "plataforma lateral",
+      "sourceUrl": "https://gitlab.com/uspgamedev/charge_kid/-/blob/61eec3361e1f07a7a8fa29c7df4d20e731a22917/source/levels/level17.tscn",
+      "sourceSha256": "54ef0b8925f315f509c361e3c8f7634a9628a6be5426ab8e199ec8781ac76a20",
+      "sourceEvidence": [
+        {
+          "url": "https://gitlab.com/uspgamedev/charge_kid/-/blob/61eec3361e1f07a7a8fa29c7df4d20e731a22917/source/levels/level17.tscn",
+          "path": "source/levels/level17.tscn",
+          "gitBlob": "5ca81372a35caf9ef1aa6b2e59d638cb7149432b",
+          "sha256": "54ef0b8925f315f509c361e3c8f7634a9628a6be5426ab8e199ec8781ac76a20",
+          "bytes": 85292
+        },
+        {
+          "url": "https://gitlab.com/uspgamedev/charge_kid/-/blob/61eec3361e1f07a7a8fa29c7df4d20e731a22917/LICENSE",
+          "path": "LICENSE",
+          "gitBlob": "29fecd00916dfce98cddff322aa3953e7a738f2b",
+          "sha256": "020150463eff3e5f7ad4a8d3d037919ae79eb5b025928d02b523c419ed9e5b82",
+          "bytes": 1137
+        },
+        {
+          "url": "https://gitlab.com/uspgamedev/charge_kid/-/blob/61eec3361e1f07a7a8fa29c7df4d20e731a22917/README.md",
+          "path": "README.md",
+          "gitBlob": "0536e7df9db190bc29bfc424238ccd041282b65b",
+          "sha256": "50a1e410cb818801fcdf724d39f9306bb80d462245da5b14d07adda0f93453b3",
+          "bytes": 1944
+        },
+        {
+          "url": "https://gitlab.com/uspgamedev/charge_kid/-/blob/61eec3361e1f07a7a8fa29c7df4d20e731a22917/source/levels/base-nodes/tilemaps/blocks.tscn",
+          "path": "source/levels/base-nodes/tilemaps/blocks.tscn",
+          "gitBlob": "e6b259628b6616a3ea70e1c214072e8aa858db77",
+          "sha256": "617b846f00fece393be156ee9a953d2e20423c853fbe3b24dbee6e73fe663e59",
+          "bytes": 40747
+        },
+        {
+          "url": "https://gitlab.com/uspgamedev/charge_kid/-/blob/61eec3361e1f07a7a8fa29c7df4d20e731a22917/source/levels/base-nodes/tilemaps/platforms.tscn",
+          "path": "source/levels/base-nodes/tilemaps/platforms.tscn",
+          "gitBlob": "83ce077959f6fa8897af6d35873173709ec926e9",
+          "sha256": "4694cc9fbfd0b42943f2fc01056070a9c990b99ad8095b6818f5431d90590309",
+          "bytes": 11986
+        },
+        {
+          "url": "https://gitlab.com/uspgamedev/charge_kid/-/blob/61eec3361e1f07a7a8fa29c7df4d20e731a22917/source/levels/base-nodes/tilemaps/spikes.tscn",
+          "path": "source/levels/base-nodes/tilemaps/spikes.tscn",
+          "gitBlob": "49e1c89bc5fa5d237be62661429ed8814c88f88b",
+          "sha256": "930885d5d5b22ee11ee9f8157b03671247364258b90eb50ab8d1519323cdf2b7",
+          "bytes": 880
+        }
+      ],
+      "topologySha256": "96b8e46ea9179a59e824bfc36975f46e3e53f166b6009e91104645ac74796fd1",
+      "author": "USPGameDev: Ayrton Sato, Rafael Bordoni e Vicente Farias",
+      "license": "MIT",
+      "licenseEvidence": "https://gitlab.com/uspgamedev/charge_kid/-/blob/61eec3361e1f07a7a8fa29c7df4d20e731a22917/LICENSE",
+      "partCount": 149,
+      "member": "charge-kid-circuito-lateral-tres-setores.zip",
+      "bytes": 12014,
+      "sha256": "cb4c646287597c09da4c7b6da96d733585a3fd3523408ee5b74fc2204e6fdb57",
+      "previewSha256": "4ebccff424e63aa21be5258e4be7a560ae3ac9b3c5422671aa610b84ed3b410a",
+      "memberSha256": {
+        "Mapa.rbxmx": "f165ebbfc293b16dd9518ca6accd0a45a83906505583e7606283d6799d671943",
+        "Layout.json": "5bf15899b4f474a60c5039d49df0e2c5a8e65fe96e3f1e5f0fc5e0c3c92e0ee9",
+        "ORIGEM-E-USO.md": "2c03927f49dc5e95640ef21abea45ace7e56e8d8ff7613ba3e5ca2932633c2c5",
+        "LICENCA.txt": "020150463eff3e5f7ad4a8d3d037919ae79eb5b025928d02b523c419ed9e5b82",
+        "Grade-original.json": "00af957d3b07a2ff81a955738837dc7db9f6deee67569015fa94b745947a9d61"
+      },
+      "sourceLevel": "level17",
+      "validation": {
+        "result": "geometria estática: ocupação das células preservada; sem equivalência de colisão ou mecânica",
+        "omittedDynamicTilemaps": 1
+      },
+      "shapeSummary": {
+        "blockCells": 763,
+        "platformCells": 108,
+        "hazardCells": 208,
+        "columns": 251.0,
+        "rows": 18.0,
+        "originOffsetFractionPreserved": true
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/puzzles-estaticos-sokoworld-cavepacker-charge-kid/fases.zip",
+        "offset": 83211,
+        "compressed": 12014,
+        "method": 0,
+        "bytes": 12014,
+        "sha256": "cb4c646287597c09da4c7b6da96d733585a3fd3523408ee5b74fc2204e6fdb57"
+      }
+    }
+  ]
+}

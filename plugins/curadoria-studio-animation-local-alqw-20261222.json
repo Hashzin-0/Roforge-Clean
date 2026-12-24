@@ -1,0 +1,227 @@
+[
+  {
+    "slug": "alqw-animation-studio",
+    "revision": "a7596e949189e61e51720efd04b9675a8025237e",
+    "xmlSha256": "49ab67a031216b1d45fcf93502471ec286a2599c31d7df7a480b6167266ac6fd",
+    "artifactSource": "https://github.com/alqw/roblox-animation-studio-plugin/tree/a7596e949189e61e51720efd04b9675a8025237e",
+    "pinnedSourceUrl": "https://github.com/alqw/roblox-animation-studio-plugin/blob/a7596e949189e61e51720efd04b9675a8025237e/roblox/AnimationStudio.plugin.luau",
+    "rights": [
+      {
+        "component": "alqw/roblox-animation-studio-plugin",
+        "revision": "a7596e949189e61e51720efd04b9675a8025237e",
+        "source": "https://github.com/alqw/roblox-animation-studio-plugin/blob/a7596e949189e61e51720efd04b9675a8025237e/LICENSE",
+        "license": "MIT",
+        "notice": "LICENSE.txt",
+        "noticeSha256": "ceacb8aeb4a9d9cee2023546deef3e7bf9bbba5b2832eb00becaa2fde9ac1430",
+        "files": [
+          "AnimationStudio.rbxmx"
+        ]
+      }
+    ],
+    "sourceHashes": [
+      {
+        "file": "roblox/AnimationStudio.plugin.luau",
+        "xmlNode": "AnimationStudioPlugin",
+        "sha256": "a46e4ea337f1ed4276f89c0112d2440dc30c066c0437b7ce68ca990935821e19",
+        "localRequires": [
+          "script.App",
+          "script.UI"
+        ],
+        "rawSha256": "0959417b6e4de6353a809742e7ffa11bd301636ed134daf64172423dc69871ef"
+      },
+      {
+        "file": "roblox/runtime/init.luau",
+        "xmlNode": "AnimationStudio",
+        "sha256": "e2ccef61998bc6cdea8235197af8107941167f93afaf321054cb7a186732e302",
+        "localRequires": [
+          "script.Curve",
+          "script.Evaluate",
+          "script.Schema",
+          "script.Signal",
+          "script.Targets",
+          "script.Value"
+        ],
+        "rawSha256": "6d7d144130ba172fd49408d4d9384a15f3208d144cea9d523ac063494719efa3"
+      },
+      {
+        "file": "roblox/runtime/Curve.luau",
+        "xmlNode": "Curve",
+        "sha256": "80648f93da4f82f348785f908045bc762be8cf732123cd05410ef35532446a51",
+        "localRequires": [],
+        "rawSha256": "0cd36c347017541645c1c5bf529312768666c9f164aca6d962ec6c2701bd3e31"
+      },
+      {
+        "file": "roblox/runtime/Value.luau",
+        "xmlNode": "Value",
+        "sha256": "db6c3dd9bd29344f2e3d47160879893ec96b86606664e7e0f191b38f588e765e",
+        "localRequires": [],
+        "rawSha256": "5e71bcd7714d1dae1b50bcaa1186604f9ae151a00da2c901549e813fe3f9e0fa"
+      },
+      {
+        "file": "roblox/runtime/Signal.luau",
+        "xmlNode": "Signal",
+        "sha256": "ba08d9c54f4581619c0d805432a853712c2aeed802ca0713ded536ee532285ad",
+        "localRequires": [],
+        "rawSha256": "fc6fe7aaf0fb1c885a0f70aeefe90cf2709f7fd039508f936e107c85bc175da9"
+      },
+      {
+        "file": "roblox/runtime/Schema.luau",
+        "xmlNode": "Schema",
+        "sha256": "9153c3ba9191ab2eba7c123b0be99f0782fddb42094905074a15bbd305161c5f",
+        "localRequires": [
+          "script.Parent.Value"
+        ],
+        "rawSha256": "c3a4243e082e331acb75ba3dd82cb7afa28833e04ecb496e5713d8ee5037c4b7"
+      },
+      {
+        "file": "roblox/runtime/Evaluate.luau",
+        "xmlNode": "Evaluate",
+        "sha256": "f4e8a066031cbe20dc484617e38d1b7fc9d413cd7365053de6e6d21cc477f21b",
+        "localRequires": [
+          "script.Parent.Curve",
+          "script.Parent.Value"
+        ],
+        "rawSha256": "d336082dcb1427832dd9695488ff402a751eda80bcb54c341b2543937a0b68a4"
+      },
+      {
+        "file": "roblox/runtime/Targets.luau",
+        "xmlNode": "Targets",
+        "sha256": "5e2199b60e765d869fa70567cac1a4a7ba8cc69dcca032b583ff7a6db6e74a39",
+        "localRequires": [],
+        "rawSha256": "e3926c35054807aefacc0cd691af08bde17d8a695b73a720f05c4e9fffc8b964"
+      },
+      {
+        "file": "roblox/editor/Storage.luau",
+        "xmlNode": "Storage",
+        "sha256": "69d46e535b54ae245ad564eecad7c92eb9a6241ba9a3fc7a183275a5cbe81c6d",
+        "localRequires": [
+          "script.Parent.AnimationStudio.Schema"
+        ],
+        "rawSha256": "c9512e4832f1b335bfdfb7dda438fef94a1d8d9b745395a988ca1a0ae6aed0cc"
+      },
+      {
+        "file": "roblox/editor/CameraEditor.luau",
+        "xmlNode": "CameraEditor",
+        "sha256": "e44261de58a4ef4f0935f6348fa0d152cb66b57d36ffdc7087a80e81c8a7cc31",
+        "localRequires": [
+          "script.Parent.AnimationStudio.Evaluate",
+          "script.Parent.AnimationStudio.Targets",
+          "script.Parent.AnimationStudio.Value",
+          "script.Parent.Storage"
+        ],
+        "rawSha256": "9ece3feae67ef8bf59fb3de8f18f9464539d854df29a48da48dd24b38ad7f913"
+      },
+      {
+        "file": "roblox/editor/Timeline.luau",
+        "xmlNode": "Timeline",
+        "sha256": "bf90fca4f2c989b0b5a810dda17c9da77c28b9e4db76a45126f40bfe3c79d880",
+        "localRequires": [],
+        "rawSha256": "b4f893cb605abfaa41f7a328f54f7c905a919ac74b5f099da4f17c84c90e04f9"
+      },
+      {
+        "file": "roblox/editor/Keyframes.luau",
+        "xmlNode": "Keyframes",
+        "sha256": "43f3a54a0709fdf71f75189e676d6384bf354fa3145c93ae7a47fdf74cfae6f0",
+        "localRequires": [
+          "script.Parent.AnimationStudio.Evaluate",
+          "script.Parent.AnimationStudio.Value"
+        ],
+        "rawSha256": "9f0e5e6f7fc25262c1de92d99e938670f293b96d0ef3be8dbeef1a5fc00b536f"
+      },
+      {
+        "file": "roblox/editor/Commands.luau",
+        "xmlNode": "Commands",
+        "sha256": "f8c0e201bae77b2fd4aeab94e19fc98e942faf34f335725ba1ae351824cdc26a",
+        "localRequires": [
+          "script.Parent.AnimationStudio.Value",
+          "script.Parent.Keyframes"
+        ],
+        "rawSha256": "88a9a6ad02025f7c5a2d8635dcec7157ea361c1a2671ee64a8cfc1bd80bd2039"
+      },
+      {
+        "file": "roblox/editor/App.luau",
+        "xmlNode": "App",
+        "sha256": "32e9e35fb4a207b664a1746d95be930fbdb848280035d4e3431832c15aa79c92",
+        "localRequires": [
+          "script.Parent.AnimationStudio",
+          "script.Parent.AnimationStudio.Curve",
+          "script.Parent.AnimationStudio.Evaluate",
+          "script.Parent.AnimationStudio.Schema",
+          "script.Parent.AnimationStudio.Targets",
+          "script.Parent.AnimationStudio.Value",
+          "script.Parent.CameraEditor",
+          "script.Parent.Keyframes",
+          "script.Parent.Storage",
+          "script.Parent.Timeline"
+        ],
+        "rawSha256": "090602013c9284e77ef259d2fc24156fdb0293b0915fce7f4cd4dc5b7ffe88f5"
+      },
+      {
+        "file": "roblox/editor/UI.luau",
+        "xmlNode": "UI",
+        "sha256": "d91acf189159a948a49bf6276325eeae80044e46c1a4756f25b74c72900cc92e",
+        "localRequires": [
+          "script.Parent.AnimationStudio.Targets",
+          "script.Parent.AnimationStudio.Value",
+          "script.Parent.Canvas",
+          "script.Parent.Commands",
+          "script.Parent.Controls",
+          "script.Parent.Demo",
+          "script.Parent.Keyframes",
+          "script.Parent.RunDemo",
+          "script.Parent.Storage"
+        ],
+        "rawSha256": "6f821f54af4006455854f60d6185e0943da27948b87ff2e4f6ccfcd3f4942d44"
+      },
+      {
+        "file": "roblox/editor/Controls.luau",
+        "xmlNode": "Controls",
+        "sha256": "00a027f21278c0834a3c65f8fdbe7d2855d09bbadc7277cf7b386d4b8558e77e",
+        "localRequires": [],
+        "rawSha256": "68991009f8783a4026708a81500ab2865ea3330e79ccf9751b1972a65f3634c5"
+      },
+      {
+        "file": "roblox/editor/Canvas.luau",
+        "xmlNode": "Canvas",
+        "sha256": "c4d45fe57dcfd2b3c52848275d539ef5add53f07ade4dd9e0cd16199e7b4778c",
+        "localRequires": [
+          "script.Parent.AnimationStudio.Curve",
+          "script.Parent.AnimationStudio.Evaluate",
+          "script.Parent.AnimationStudio.Value",
+          "script.Parent.Controls",
+          "script.Parent.Keyframes",
+          "script.Parent.Timeline"
+        ],
+        "rawSha256": "c714b3fb95f2cf598c8fb8bd8899f298228ef518d5859614dc1147e405b72c90"
+      },
+      {
+        "file": "roblox/editor/Demo.luau",
+        "xmlNode": "Demo",
+        "sha256": "bf826d80b89782cf91f26a5f0479856440696bab63cbc5029e18df6550abc1e3",
+        "localRequires": [
+          "script.Parent.AnimationStudio.Curve",
+          "script.Parent.AnimationStudio.Schema",
+          "script.Parent.Storage"
+        ],
+        "rawSha256": "065ed8d1dc627e1a6ea331630a13a7c6a4058dd0e63d41958068704a1f98e069"
+      },
+      {
+        "file": "roblox/editor/RunDemo.luau",
+        "xmlNode": "RunDemo",
+        "sha256": "a4effcf886fbaa5c710c686541158bc9e79e412c6deff3cb75e750b099ff9a33",
+        "localRequires": [
+          "script.Parent.AnimationStudio.Schema",
+          "script.Parent.AnimationStudio.Value",
+          "script.Parent.Storage"
+        ],
+        "rawSha256": "d1fbf5b72b8825b6577c706ef5c2d069e0df50db7435604e8315450d3dd00c57"
+      }
+    ],
+    "includedZipContents": [
+      "AnimationStudio.rbxmx",
+      "LICENSE.txt",
+      "ORIGEM.txt"
+    ],
+    "inspectedLines": 7456
+  }
+]

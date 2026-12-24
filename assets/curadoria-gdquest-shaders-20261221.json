@@ -1,0 +1,287 @@
+[
+  {
+    "slug": "gdquest-shader-troca-paleta",
+    "file": "/assets/files/gdquest-shaders-mit/gdquest-shader-troca-paleta.zip",
+    "bytes": 1662,
+    "sha256": "ee5b68ccfff0ebf5bfba1a8f1e66651d46e0ac5264e5ad959f3194c302b10aac",
+    "sourceUrl": "https://github.com/gdquest-demos/godot-shaders/blob/158a4905165afc27cd8f91e4b296aa7ba41c1df0/godot/Shaders/PalettSwap2D.gdshader",
+    "sourceCommit": "158a4905165afc27cd8f91e4b296aa7ba41c1df0",
+    "sourceFile": "PalettSwap2D.gdshader",
+    "sourceSha256": "1aa980f5ae140947e8cdf04abc5f6129c11e2a3b62af8bcff474b6bf3cb77fec",
+    "licenseUrl": "https://github.com/gdquest-demos/godot-shaders/blob/158a4905165afc27cd8f91e4b296aa7ba41c1df0/LICENSE",
+    "inputs": [
+      "palette"
+    ]
+  },
+  {
+    "slug": "gdquest-shader-brilho-especular",
+    "file": "/assets/files/gdquest-shaders-mit/gdquest-shader-brilho-especular.zip",
+    "bytes": 1590,
+    "sha256": "02f1a1d29173e23a9e4a5891286cfec0980bb61c9eed91c6a339d2c9a91d4d68",
+    "sourceUrl": "https://github.com/gdquest-demos/godot-shaders/blob/158a4905165afc27cd8f91e4b296aa7ba41c1df0/godot/Shaders/SpecularControl.gdshader",
+    "sourceCommit": "158a4905165afc27cd8f91e4b296aa7ba41c1df0",
+    "sourceFile": "SpecularControl.gdshader",
+    "sourceSha256": "4724cd804a8e8b399c6fb98d672c1b9de7c6d69dc097fadc9e778faf6ae445fd",
+    "licenseUrl": "https://github.com/gdquest-demos/godot-shaders/blob/158a4905165afc27cd8f91e4b296aa7ba41c1df0/LICENSE",
+    "inputs": []
+  },
+  {
+    "slug": "gdquest-shader-sombra-nuvens",
+    "file": "/assets/files/gdquest-shaders-mit/gdquest-shader-sombra-nuvens.zip",
+    "bytes": 1918,
+    "sha256": "b4c4401a312f8a77e7886584989cfd78a3c4726d781dfdf375c3d9759b1f4e62",
+    "sourceUrl": "https://github.com/gdquest-demos/godot-shaders/blob/158a4905165afc27cd8f91e4b296aa7ba41c1df0/godot/Shaders/clouds2D.gdshader",
+    "sourceCommit": "158a4905165afc27cd8f91e4b296aa7ba41c1df0",
+    "sourceFile": "clouds2D.gdshader",
+    "sourceSha256": "d9780e7a182ac5ad72b4e4261ba4c82b5e0fc737c0c322e93c9bd99920b79f46",
+    "licenseUrl": "https://github.com/gdquest-demos/godot-shaders/blob/158a4905165afc27cd8f91e4b296aa7ba41c1df0/LICENSE",
+    "inputs": [
+      "noise_texture_2",
+      "gradient_texture"
+    ]
+  },
+  {
+    "slug": "gdquest-shader-dissolucao",
+    "file": "/assets/files/gdquest-shaders-mit/gdquest-shader-dissolucao.zip",
+    "bytes": 1684,
+    "sha256": "3d68a9dcf2a4c1e8aa193f7bc99b49ee0c50b4a7482de91c3138e8d30a67ab16",
+    "sourceUrl": "https://github.com/gdquest-demos/godot-shaders/blob/158a4905165afc27cd8f91e4b296aa7ba41c1df0/godot/Shaders/dissolve2D.gdshader",
+    "sourceCommit": "158a4905165afc27cd8f91e4b296aa7ba41c1df0",
+    "sourceFile": "dissolve2D.gdshader",
+    "sourceSha256": "a6ed8422d811addd123f07cc07d89848a729b2b3aa5e89ea349412aa552630fe",
+    "licenseUrl": "https://github.com/gdquest-demos/godot-shaders/blob/158a4905165afc27cd8f91e4b296aa7ba41c1df0/LICENSE",
+    "inputs": [
+      "dissolve_texture"
+    ]
+  },
+  {
+    "slug": "gdquest-shader-bandeira",
+    "file": "/assets/files/gdquest-shaders-mit/gdquest-shader-bandeira.zip",
+    "bytes": 2035,
+    "sha256": "4c68e454abae386297074f711f59ae5d3bd19ca159ee05a92532707466cba69e",
+    "sourceUrl": "https://github.com/gdquest-demos/godot-shaders/blob/158a4905165afc27cd8f91e4b296aa7ba41c1df0/godot/Shaders/flag_3d.gdshader",
+    "sourceCommit": "158a4905165afc27cd8f91e4b296aa7ba41c1df0",
+    "sourceFile": "flag_3d.gdshader",
+    "sourceSha256": "f6098ed411ade0a07271cb5c5008dc0d09a8c500e52f096ad1327a03810b8f8f",
+    "licenseUrl": "https://github.com/gdquest-demos/godot-shaders/blob/158a4905165afc27cd8f91e4b296aa7ba41c1df0/LICENSE",
+    "inputs": [
+      "uv_offset_texture"
+    ]
+  },
+  {
+    "slug": "gdquest-shader-campo-forca",
+    "file": "/assets/files/gdquest-shaders-mit/gdquest-shader-campo-forca.zip",
+    "bytes": 2984,
+    "sha256": "ef9d799db6a9c2a991dc37005af8b7e4aa802e0ae5655402e0a8dedccf8ab382",
+    "sourceUrl": "https://github.com/gdquest-demos/godot-shaders/blob/158a4905165afc27cd8f91e4b296aa7ba41c1df0/godot/Shaders/force_field.gdshader",
+    "sourceCommit": "158a4905165afc27cd8f91e4b296aa7ba41c1df0",
+    "sourceFile": "force_field.gdshader",
+    "sourceSha256": "a6721d899ea6f84b10da27ea2888f6d9de2d2fe37876400f088c4c86f814c4f3",
+    "licenseUrl": "https://github.com/gdquest-demos/godot-shaders/blob/158a4905165afc27cd8f91e4b296aa7ba41c1df0/LICENSE",
+    "inputs": [
+      "pattern_texture"
+    ]
+  },
+  {
+    "slug": "gdquest-shader-cristal-fresnel",
+    "file": "/assets/files/gdquest-shaders-mit/gdquest-shader-cristal-fresnel.zip",
+    "bytes": 2469,
+    "sha256": "cf3471816911f8a7560bebc2b8b876762ce6ecd9ac36949e2484c518deb7d0ef",
+    "sourceUrl": "https://github.com/gdquest-demos/godot-shaders/blob/158a4905165afc27cd8f91e4b296aa7ba41c1df0/godot/Shaders/fresnel_crystal.gdshader",
+    "sourceCommit": "158a4905165afc27cd8f91e4b296aa7ba41c1df0",
+    "sourceFile": "fresnel_crystal.gdshader",
+    "sourceSha256": "517e6dbee596d5d3a7384afd06923ef5605c116d8231eb04f4fe0f2b25ca8f1f",
+    "licenseUrl": "https://github.com/gdquest-demos/godot-shaders/blob/158a4905165afc27cd8f91e4b296aa7ba41c1df0/LICENSE",
+    "inputs": [
+      "texture_albedo",
+      "texture_normal",
+      "texture_emission"
+    ]
+  },
+  {
+    "slug": "gdquest-shader-desfoque",
+    "file": "/assets/files/gdquest-shaders-mit/gdquest-shader-desfoque.zip",
+    "bytes": 1712,
+    "sha256": "81c88b49bf6a6780ed1fb8533ae619fab9a48a912aadaefffbb54801b661544b",
+    "sourceUrl": "https://github.com/gdquest-demos/godot-shaders/blob/158a4905165afc27cd8f91e4b296aa7ba41c1df0/godot/Shaders/gaussian_blur.gdshader",
+    "sourceCommit": "158a4905165afc27cd8f91e4b296aa7ba41c1df0",
+    "sourceFile": "gaussian_blur.gdshader",
+    "sourceSha256": "1480152674e7177cc49575c44744d823d730fa96ca0a2f06d66d8c0e0d13d9c0",
+    "licenseUrl": "https://github.com/gdquest-demos/godot-shaders/blob/158a4905165afc27cd8f91e4b296aa7ba41c1df0/LICENSE",
+    "inputs": []
+  },
+  {
+    "slug": "gdquest-shader-neve",
+    "file": "/assets/files/gdquest-shaders-mit/gdquest-shader-neve.zip",
+    "bytes": 2517,
+    "sha256": "61f3448ce8d2c1618972e9065cd4a997ad01305fc373f35d81852a31029e4365",
+    "sourceUrl": "https://github.com/gdquest-demos/godot-shaders/blob/158a4905165afc27cd8f91e4b296aa7ba41c1df0/godot/Shaders/interactive_snow.gdshader",
+    "sourceCommit": "158a4905165afc27cd8f91e4b296aa7ba41c1df0",
+    "sourceFile": "interactive_snow.gdshader",
+    "sourceSha256": "180c43c0f481715c3dcc9718832b6c7e2ec974c6ed4a4f6c54981e7f1aa2c705",
+    "licenseUrl": "https://github.com/gdquest-demos/godot-shaders/blob/158a4905165afc27cd8f91e4b296aa7ba41c1df0/LICENSE",
+    "inputs": [
+      "mask_texture",
+      "snow_texture",
+      "snow_texture_normal",
+      "snow_texture_roughness",
+      "dirt_texture",
+      "dirt_texture_normal",
+      "dirt_texture_roughness",
+      "blend_texture"
+    ]
+  },
+  {
+    "slug": "gdquest-shader-inversao-cores",
+    "file": "/assets/files/gdquest-shaders-mit/gdquest-shader-inversao-cores.zip",
+    "bytes": 1454,
+    "sha256": "c176309c7fb14fc8744900509c108142e476b5aeaea1ec1b074e2af89adaf838",
+    "sourceUrl": "https://github.com/gdquest-demos/godot-shaders/blob/158a4905165afc27cd8f91e4b296aa7ba41c1df0/godot/Shaders/invert.gdshader",
+    "sourceCommit": "158a4905165afc27cd8f91e4b296aa7ba41c1df0",
+    "sourceFile": "invert.gdshader",
+    "sourceSha256": "a3c32c2c5dd010ba81b6ccaad6d274681bb02f380eb89e3bbf9d3405fa621336",
+    "licenseUrl": "https://github.com/gdquest-demos/godot-shaders/blob/158a4905165afc27cd8f91e4b296aa7ba41c1df0/LICENSE",
+    "inputs": []
+  },
+  {
+    "slug": "gdquest-shader-matcap",
+    "file": "/assets/files/gdquest-shaders-mit/gdquest-shader-matcap.zip",
+    "bytes": 1642,
+    "sha256": "eed0d548727f95868596e8a6f59370308011242f4d8eb45a3588ab4c0ccc150a",
+    "sourceUrl": "https://github.com/gdquest-demos/godot-shaders/blob/158a4905165afc27cd8f91e4b296aa7ba41c1df0/godot/Shaders/matcap.gdshader",
+    "sourceCommit": "158a4905165afc27cd8f91e4b296aa7ba41c1df0",
+    "sourceFile": "matcap.gdshader",
+    "sourceSha256": "9e5fe18b3b2993ea02bd7235fc2188ae853176e6b6c3b02d87789933f1e96d9d",
+    "licenseUrl": "https://github.com/gdquest-demos/godot-shaders/blob/158a4905165afc27cd8f91e4b296aa7ba41c1df0/LICENSE",
+    "inputs": [
+      "matcap_texture"
+    ]
+  },
+  {
+    "slug": "gdquest-shader-contorno-sprite",
+    "file": "/assets/files/gdquest-shaders-mit/gdquest-shader-contorno-sprite.zip",
+    "bytes": 1779,
+    "sha256": "00c8251fad8c7c4066cd4440bb9acf9011d96b62f39cacbad7e4836285347abe",
+    "sourceUrl": "https://github.com/gdquest-demos/godot-shaders/blob/158a4905165afc27cd8f91e4b296aa7ba41c1df0/godot/Shaders/outline2D_inner_outer.gdshader",
+    "sourceCommit": "158a4905165afc27cd8f91e4b296aa7ba41c1df0",
+    "sourceFile": "outline2D_inner_outer.gdshader",
+    "sourceSha256": "ca7ecafa162965176551ee674eb735b1e779a66e56db93e422a7d67260a4dc60",
+    "licenseUrl": "https://github.com/gdquest-demos/godot-shaders/blob/158a4905165afc27cd8f91e4b296aa7ba41c1df0/LICENSE",
+    "inputs": []
+  },
+  {
+    "slug": "gdquest-shader-pontilhismo",
+    "file": "/assets/files/gdquest-shaders-mit/gdquest-shader-pontilhismo.zip",
+    "bytes": 1903,
+    "sha256": "0f909af5c0b0307cc0e286df6fd7a72457fba259d79f50eeddd7b105c273e9ff",
+    "sourceUrl": "https://github.com/gdquest-demos/godot-shaders/blob/158a4905165afc27cd8f91e4b296aa7ba41c1df0/godot/Shaders/pointilism.gdshader",
+    "sourceCommit": "158a4905165afc27cd8f91e4b296aa7ba41c1df0",
+    "sourceFile": "pointilism.gdshader",
+    "sourceSha256": "85427b33dcea030799ce387c07e99646a815ad90b8851ad9c27f8dc4a7a49a5d",
+    "licenseUrl": "https://github.com/gdquest-demos/godot-shaders/blob/158a4905165afc27cd8f91e4b296aa7ba41c1df0/LICENSE",
+    "inputs": []
+  },
+  {
+    "slug": "gdquest-shader-onda-distorcao",
+    "file": "/assets/files/gdquest-shaders-mit/gdquest-shader-onda-distorcao.zip",
+    "bytes": 1577,
+    "sha256": "cbf2c830de4d7c2147dfa16751a0ca7fa685efdf025d883bc3c2542719c33125",
+    "sourceUrl": "https://github.com/gdquest-demos/godot-shaders/blob/158a4905165afc27cd8f91e4b296aa7ba41c1df0/godot/Shaders/shockwave.gdshader",
+    "sourceCommit": "158a4905165afc27cd8f91e4b296aa7ba41c1df0",
+    "sourceFile": "shockwave.gdshader",
+    "sourceSha256": "043b9f9e26127235947ac379ed638026dfeed00577de7318757d74aa3b03625a",
+    "licenseUrl": "https://github.com/gdquest-demos/godot-shaders/blob/158a4905165afc27cd8f91e4b296aa7ba41c1df0/LICENSE",
+    "inputs": [
+      "mask_texture"
+    ]
+  },
+  {
+    "slug": "gdquest-shader-mascara-esferica",
+    "file": "/assets/files/gdquest-shaders-mit/gdquest-shader-mascara-esferica.zip",
+    "bytes": 2352,
+    "sha256": "36bfb87967e2f8fe2c240921b39d61e592a013ec56acb62e9f155c5d66cd70be",
+    "sourceUrl": "https://github.com/gdquest-demos/godot-shaders/blob/158a4905165afc27cd8f91e4b296aa7ba41c1df0/godot/Shaders/sphere_mask.gdshader",
+    "sourceCommit": "158a4905165afc27cd8f91e4b296aa7ba41c1df0",
+    "sourceFile": "sphere_mask.gdshader",
+    "sourceSha256": "69697c7c3d505dc5581492789acf0acb422762e7a8b6ef721f3712ff00892739",
+    "licenseUrl": "https://github.com/gdquest-demos/godot-shaders/blob/158a4905165afc27cd8f91e4b296aa7ba41c1df0/LICENSE",
+    "inputs": [
+      "ghost_noise"
+    ]
+  },
+  {
+    "slug": "gdquest-shader-liquido-recipiente",
+    "file": "/assets/files/gdquest-shaders-mit/gdquest-shader-liquido-recipiente.zip",
+    "bytes": 2630,
+    "sha256": "1c1273c5f13ef978d2f0ee8af03ae3d7b2187236cc5777bc7d2838e45bafbcbb",
+    "sourceUrl": "https://github.com/gdquest-demos/godot-shaders/blob/158a4905165afc27cd8f91e4b296aa7ba41c1df0/godot/Shaders/stylized_liquid.gdshader",
+    "sourceCommit": "158a4905165afc27cd8f91e4b296aa7ba41c1df0",
+    "sourceFile": "stylized_liquid.gdshader",
+    "sourceSha256": "93d701316b749446f605492a47bea05ad48a3d422a269fbb81d13012428273ae",
+    "licenseUrl": "https://github.com/gdquest-demos/godot-shaders/blob/158a4905165afc27cd8f91e4b296aa7ba41c1df0/LICENSE",
+    "inputs": [
+      "liquid_rim_gradient"
+    ]
+  },
+  {
+    "slug": "gdquest-shader-cachoeira",
+    "file": "/assets/files/gdquest-shaders-mit/gdquest-shader-cachoeira.zip",
+    "bytes": 4085,
+    "sha256": "e5ab8effb0c86c8810a10ccaab376b150d0d51c8093df5fa090116e2fa918aa9",
+    "sourceUrl": "https://github.com/gdquest-demos/godot-shaders/blob/158a4905165afc27cd8f91e4b296aa7ba41c1df0/godot/Shaders/stylized_waterfall.gdshader",
+    "sourceCommit": "158a4905165afc27cd8f91e4b296aa7ba41c1df0",
+    "sourceFile": "stylized_waterfall.gdshader",
+    "sourceSha256": "29d41cd68ec8e411b93f8f5b9860e2f5abe658d14647ca2dba1a679060b9c6af",
+    "licenseUrl": "https://github.com/gdquest-demos/godot-shaders/blob/158a4905165afc27cd8f91e4b296aa7ba41c1df0/LICENSE",
+    "inputs": [
+      "main_noise",
+      "detail_noise",
+      "depth_color_curve",
+      "debug_uv_color_grid"
+    ]
+  },
+  {
+    "slug": "gdquest-shader-mistura-texturas",
+    "file": "/assets/files/gdquest-shaders-mit/gdquest-shader-mistura-texturas.zip",
+    "bytes": 2651,
+    "sha256": "69458ef0dc307df1381aaf1a8d080655bc69cf50c4f620142b95be2ae59da096",
+    "sourceUrl": "https://github.com/gdquest-demos/godot-shaders/blob/158a4905165afc27cd8f91e4b296aa7ba41c1df0/godot/Shaders/texture_mix.gdshader",
+    "sourceCommit": "158a4905165afc27cd8f91e4b296aa7ba41c1df0",
+    "sourceFile": "texture_mix.gdshader",
+    "sourceSha256": "ea897cab70d8b40494cd2721eff681a22abf531241d0c61d6d3912969aafbbf6",
+    "licenseUrl": "https://github.com/gdquest-demos/godot-shaders/blob/158a4905165afc27cd8f91e4b296aa7ba41c1df0/LICENSE",
+    "inputs": [
+      "tex_1_albedo",
+      "tex_1_ao",
+      "tex_1_normal",
+      "tex_2_albedo",
+      "tex_2_normal"
+    ]
+  },
+  {
+    "slug": "gdquest-shader-ruido-voronoi",
+    "file": "/assets/files/gdquest-shaders-mit/gdquest-shader-ruido-voronoi.zip",
+    "bytes": 1744,
+    "sha256": "d634f6aee41c9708a317b10bf772b38ce0e15eff8edf16315b07fc33a3041cb3",
+    "sourceUrl": "https://github.com/gdquest-demos/godot-shaders/blob/158a4905165afc27cd8f91e4b296aa7ba41c1df0/godot/Shaders/voronoi_noise.gdshader",
+    "sourceCommit": "158a4905165afc27cd8f91e4b296aa7ba41c1df0",
+    "sourceFile": "voronoi_noise.gdshader",
+    "sourceSha256": "95fdb604d2d3f96ebaadfc1cb851442af60d52bbfd46e68d013b564faea7b91d",
+    "licenseUrl": "https://github.com/gdquest-demos/godot-shaders/blob/158a4905165afc27cd8f91e4b296aa7ba41c1df0/LICENSE",
+    "inputs": []
+  },
+  {
+    "slug": "gdquest-shader-tonalidade-direcional",
+    "file": "/assets/files/gdquest-shaders-mit/gdquest-shader-tonalidade-direcional.zip",
+    "bytes": 2216,
+    "sha256": "f6c6eb64cc1fd8e08cc862053cd316b6a8e3f4ba1f61ee4dce726071418ad641",
+    "sourceUrl": "https://github.com/gdquest-demos/godot-shaders/blob/158a4905165afc27cd8f91e4b296aa7ba41c1df0/godot/Shaders/unlit_directional_tint.gdshader",
+    "sourceCommit": "158a4905165afc27cd8f91e4b296aa7ba41c1df0",
+    "sourceFile": "unlit_directional_tint.gdshader",
+    "sourceSha256": "82dd805ef60567e0a4b49429499683afcda0819ce298092ac4720696127130cf",
+    "licenseUrl": "https://github.com/gdquest-demos/godot-shaders/blob/158a4905165afc27cd8f91e4b296aa7ba41c1df0/LICENSE",
+    "inputs": [
+      "albedo_texture"
+    ]
+  }
+]

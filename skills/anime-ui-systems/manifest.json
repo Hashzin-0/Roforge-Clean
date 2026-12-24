@@ -1,0 +1,44 @@
+{
+  "schemaVersion": "1.0",
+  "name": "anime-ui-systems",
+  "displayName": "Anime UI Systems",
+  "version": "1.0.0",
+  "description": "Design coherent anime-inspired Roblox UI systems across HUD, navigation, feature screens, overlays, reusable components, design tokens and responsive interaction patterns.",
+  "entrypoint": "SKILL.md",
+  "license": "MIT",
+  "compatibility": [
+    "Roblox Studio",
+    "Luau",
+    "Roforge UI document schema 1.0 (partial preview support)"
+  ],
+  "tags": [
+    "roblox",
+    "ui",
+    "anime",
+    "design-system",
+    "hud",
+    "responsive",
+    "game-interface"
+  ],
+  "references": [
+    "references/system-architecture.md",
+    "references/visual-language.md",
+    "references/roblox-implementation.md",
+    "references/asset-research.md",
+    "references/screen-patterns.md",
+    "examples/README.md",
+    "checklist.md",
+    "SOURCES.md",
+    "evals/README.md",
+    "evals/cases.json",
+    "references/curated-references.md",
+    "references/curated-references.json"
+  ],
+  "evaluation": {
+    "cases": "evals/cases.json",
+    "runner": "scripts/evaluate.mjs"
+  },
+  "validation": {
+    "runner": "scripts/validate.mjs"
+  }
+}

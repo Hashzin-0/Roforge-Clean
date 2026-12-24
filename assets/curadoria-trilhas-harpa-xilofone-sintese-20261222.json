@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "items": [
+    {
+      "slug": "oga-musica-destroyed-sanctuary",
+      "title": "Destroyed Sanctuary",
+      "author": "Mid-Air Machine",
+      "credit": "Mid-Air Machine",
+      "license": "CC-BY-3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "sourcePage": "https://opengameart.org/content/harp-theme-destroyed-sanctuary",
+      "sourceUrl": "https://opengameart.org/sites/default/files/Destroyed%20Sanctuary.mp3",
+      "sourceFile": "Destroyed Sanctuary.mp3",
+      "sourcePageSha256": "159d7e21c618db6e089d25f47d513221867c907ca1d41cc02e87918e74b9e830",
+      "sourceSha256": "19d2cbd865b52d9fe2b77ca51230a3edddccca356c521c1da357ff9483470baa",
+      "sourceBytes": 5045271,
+      "processing": "Decodificação integral e reencodificação Vorbis estéreo a 44,1 kHz; ganho -1,5 dB, sem cortes, fade ou arranjo.",
+      "channels": 2,
+      "sampleRate": 44100,
+      "durationSeconds": 210.12898,
+      "measuredPeak": 0.86692989,
+      "rms": 0.12241872,
+      "uri": "/assets/files/oga-musica-harpa-xilofone-sintese/oga-musica-destroyed-sanctuary.ogg",
+      "oggSHA256": "33a3c64ad8c72ddfc0a4204983fc8ba658adbcdde374b07c609d344abb3bfdd4",
+      "bytes": 2695438,
+      "preservationFingerprintScore": 0.99557,
+      "nearest": [
+        {
+          "reference": "comigo-bugmintide",
+          "similarity": 0.614583,
+          "offsetFrames": 127,
+          "comparedFrames": 108
+        },
+        {
+          "reference": "comigo-suspended",
+          "similarity": 0.585612,
+          "offsetFrames": -2,
+          "comparedFrames": 96
+        },
+        {
+          "reference": "fma-musica-comfort-game-1",
+          "similarity": 0.577585,
+          "offsetFrames": 109,
+          "comparedFrames": 1071
+        },
+        {
+          "reference": "comigo-thedivineelf",
+          "similarity": 0.57728,
+          "offsetFrames": -24,
+          "comparedFrames": 148
+        }
+      ]
+    },
+    {
+      "slug": "oga-musica-chimebyte",
+      "title": "ChimeByte",
+      "author": "Katsura Kurama",
+      "credit": "Katsura Kurama",
+      "license": "CC-BY-3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "sourcePage": "https://opengameart.org/content/chimebyte-chiptune-music",
+      "sourceUrl": "https://opengameart.org/sites/default/files/chimebyte.wav",
+      "sourceFile": "chimebyte.wav",
+      "sourcePageSha256": "f8503e6bf846c9ef6e2ae52615060702707c62a2f049b7e5f3a3e9f503ee2d84",
+      "sourceSha256": "8d28322389a06c8cb10020349dd8d860b63061918a191abce201cd0e4bb3358c",
+      "sourceBytes": 7680044,
+      "processing": "Decodificação integral e reencodificação Vorbis estéreo a 44,1 kHz; ganho -1,5 dB, sem cortes, fade ou arranjo.",
+      "channels": 2,
+      "sampleRate": 44100,
+      "durationSeconds": 40.0,
+      "measuredPeak": 0.23855403,
+      "rms": 0.03073059,
+      "uri": "/assets/files/oga-musica-harpa-xilofone-sintese/oga-musica-chimebyte.ogg",
+      "oggSHA256": "e513d41a5951cc16a652b811a4010b20972cfab8c8d2ec5d0ee605ed36c19664",
+      "bytes": 419318,
+      "preservationFingerprintScore": 0.997517,
+      "nearest": [
+        {
+          "reference": "comigo-europaice",
+          "similarity": 0.585417,
+          "offsetFrames": 218,
+          "comparedFrames": 75
+        },
+        {
+          "reference": "oga-trilha-the-journey-begins",
+          "similarity": 0.585161,
+          "offsetFrames": -211,
+          "comparedFrames": 302
+        },
+        {
+          "reference": "comigo-sweettalk",
+          "similarity": 0.584422,
+          "offsetFrames": 13,
+          "comparedFrames": 134
+        },
+        {
+          "reference": "oga-musica-lonely-night",
+          "similarity": 0.582368,
+          "offsetFrames": -37,
+          "comparedFrames": 302
+        }
+      ]
+    }
+  ],
+  "filter": {
+    "referenceFingerprints": 81,
+    "referenceCatalogFiles": 88,
+    "threshold": 0.82,
+    "scope": "Hashes de 88 originais/entregas históricas, fingerprints para faixas elegíveis; correlação Chromaprint 83% de sobreposição, até 180s por faixa, não comprova exaustividade; músicas completas, sem contabilizar arranjos ou cortes."
+  },
+  "mediaPolicy": "Sem upload nem teste real em Studio. A plataforma modera o envio. Verifique que sua conta tem permissões de publicação de áudio; a atribuição acompanha o catálogo, o manifesto e o arquivo CC BY."
+}

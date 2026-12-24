@@ -1,0 +1,87 @@
+{
+  "slug": "genesis-terreno-e-prefabs-roblox",
+  "title": "Genesis: terreno procedural e adereços no Roblox Studio",
+  "author": "triankl3 e colaboradores de Genesis",
+  "license": "MIT",
+  "licenseEvidence": "https://github.com/nikolapesevic/genesis/blob/f10df6415d9e7359897bb93af068f07e704b76f4/LICENSE",
+  "sourceCommit": "f10df6415d9e7359897bb93af068f07e704b76f4",
+  "sourceTree": "https://github.com/nikolapesevic/genesis/tree/f10df6415d9e7359897bb93af068f07e704b76f4",
+  "notice": "3 capítulos editoriais em português com autoria, licença e revisão da fonte em cada nota. Conteúdo somente textual; não é um vault publicado pelo autor original, não instala ferramentas e não teve playtest no Studio.",
+  "licenseSha256": "5f54ca4b4a86d4ad15b996ffbd0624be36ef1f889eff933cba318f29e481e409",
+  "sourceLicenseEvidence": [
+    "https://github.com/nikolapesevic/genesis/blob/f10df6415d9e7359897bb93af068f07e704b76f4/LICENSE",
+    "https://github.com/nikolapesevic/genesis/blob/f10df6415d9e7359897bb93af068f07e704b76f4/README.md"
+  ],
+  "sourceNoteCount": 3,
+  "documentFileCount": 5,
+  "accessoryFiles": 3,
+  "fileCount": 6,
+  "totalBytes": 9000,
+  "isTextOnly": true,
+  "draftVerificationZipSha256": "0f66e90f81ff88d5e5110162b75874e448d1a7d1494b684c00e229c7d99085df",
+  "draftVerificationZipBytes": 6224,
+  "notes": [
+    {
+      "path": "01 Revisão de cenário/comparar-sementes-e-versoes.md",
+      "section": "01 Revisão de cenário",
+      "title": "O túnel mudou: foi a semente, o tamanho ou o gerador?",
+      "author": "triankl3 e colaboradores de Genesis",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/nikolapesevic/genesis/blob/f10df6415d9e7359897bb93af068f07e704b76f4/LICENSE",
+      "sourceUrl": "https://github.com/nikolapesevic/genesis/blob/f10df6415d9e7359897bb93af068f07e704b76f4/genesis/init.lua",
+      "sourceCommit": "f10df6415d9e7359897bb93af068f07e704b76f4",
+      "sourceBlobGitSha": "5fa9b77ef1da6d887619c9d05f74f8773b8fa233",
+      "sourceSha256": "75b49b25006d55f17897ecc3505a9a64ca7ecc66b791f099067bb092494ef471",
+      "sha256": "bea46650e6ad1e3daaf68fb6170fa2a96a4187c8ce72cd226155c1a764a6c69e",
+      "bytes": 1837,
+      "contentKind": "editorial-adaptation-of-author-documentation",
+      "language": "pt-BR",
+      "selectedSections": [
+        "MapConfig",
+        "Perlin3DConfig",
+        "CreateMap"
+      ]
+    },
+    {
+      "path": "02 Adereços no nível/prefab-nao-e-malha.md",
+      "section": "02 Adereços no nível",
+      "title": "Como reaproveitar a forma sem criar o mesmo adereço várias vezes?",
+      "author": "triankl3 e colaboradores de Genesis",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/nikolapesevic/genesis/blob/f10df6415d9e7359897bb93af068f07e704b76f4/LICENSE",
+      "sourceUrl": "https://github.com/nikolapesevic/genesis/blob/f10df6415d9e7359897bb93af068f07e704b76f4/docs/intro.md",
+      "sourceCommit": "f10df6415d9e7359897bb93af068f07e704b76f4",
+      "sourceBlobGitSha": "66b02c5653d94a6ad76a9eb0483a2cfbb62df042",
+      "sourceSha256": "1f3b5ba41460d4169110d37c1ac59cd1fbcdaecc8e4494118e3701a80b0a1353",
+      "sha256": "2770267ce4f7c095f57e7b98f6f17d281d8451d8431cc1f4c4e34efdb90d579c",
+      "bytes": 1877,
+      "contentKind": "editorial-adaptation-of-author-documentation",
+      "language": "pt-BR",
+      "selectedSections": [
+        "Prepare assets",
+        "Prepare a config"
+      ]
+    },
+    {
+      "path": "02 Adereços no nível/sonda-e-superficie.md",
+      "section": "02 Adereços no nível",
+      "title": "Uma posição amostrada não é um local válido de colocação",
+      "author": "triankl3 e colaboradores de Genesis",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/nikolapesevic/genesis/blob/f10df6415d9e7359897bb93af068f07e704b76f4/LICENSE",
+      "sourceUrl": "https://github.com/nikolapesevic/genesis/blob/f10df6415d9e7359897bb93af068f07e704b76f4/genesis/generators/Perlin3D.lua",
+      "sourceCommit": "f10df6415d9e7359897bb93af068f07e704b76f4",
+      "sourceBlobGitSha": "6a3d09f65cb2448a67695f27203b7a1e93254b64",
+      "sourceSha256": "5ed16142d79300704c851b4dd109f4b4ab446ed35fafa45a2f0722c40214b58d",
+      "sha256": "5a5c077c69841002f81db54c61a85fd72ae5abef3621ddb7e627082955d2413c",
+      "bytes": 2107,
+      "contentKind": "editorial-adaptation-of-author-documentation",
+      "language": "pt-BR",
+      "selectedSections": [
+        "_generateTerrain / amostragem de candidatos",
+        "_prepareObjectPoints / determineObjectPoint",
+        "_prepareObjectPoints / normal e categoria"
+      ]
+    }
+  ]
+}

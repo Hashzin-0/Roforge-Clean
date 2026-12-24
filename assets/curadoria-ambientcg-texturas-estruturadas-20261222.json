@@ -1,0 +1,709 @@
+{
+  "schemaVersion": 1,
+  "category": "materials",
+  "license": "CC0-1.0",
+  "licenseUrl": "https://docs.ambientcg.com/license/",
+  "comparison": "305 fichas de materiais cotejadas por título, família, IDs e hashes; 103 prévias acessíveis comparadas por correlação circular de luminância 32×32 nas oito orientações. O acervo com prévia ausente foi verificado apenas por metadados.",
+  "rejected": {
+    "Snow014": "Repetição semântica com as fichas de neve irregular.",
+    "Foil001": "Família de folha metálica já representada.",
+    "Ground023": "Folhiço e terra já representados; não há ganho visual claro.",
+    "Ground087": "Solo arenoso genérico semelhante ao acervo.",
+    "Leather020": "Já há couro vermelho; não depende de combinar opacidade.",
+    "Leather032": "Variação muito próxima ao couro escuro existente.",
+    "Porcelain002": "Apenas uma variação discreta de porcelana branca.",
+    "Chipboard005": "Madeira aglomerada já representada.",
+    "Clay007": "Argila com marcas próxima às variantes de argila já importadas.",
+    "Tiles139": "Grade quadrada bege muito comum no catálogo, não conta como nova família."
+  },
+  "items": [
+    {
+      "slug": "ambientcg-estruturas-bricks111a",
+      "title": "Cantaria em mosaico de blocos",
+      "download": "/assets/files/ambientcg-texturas-estruturadas-cc0/ambientcg-estruturas-bricks111a.zip",
+      "preview": "/assets/files/ambientcg-texturas-estruturadas-cc0/ambientcg-estruturas-bricks111a.webp",
+      "zipBytes": 685220,
+      "zipSha256": "d7e3d3fd0ccf1de004082db5ca8751f4878462c386efcb6331019743680e7a32",
+      "previewSha256": "166c86fc2272e8a4589e67f8947754cbf388c903943ab1c2ad4d2f47bad0f5a2",
+      "metadata": {
+        "assetId": "Bricks111A",
+        "source": "https://ambientcg.com/a/Bricks111A",
+        "published": "2026-10-20 17:00:00",
+        "originalArchive": "https://ambientcg.com/get?file=Bricks111A_1K-JPG.zip",
+        "originalArchiveSha256": "38cec70d523b085d18d5680614c85070b73d767a7cf8d0b1dfaf53c0586f8ca9",
+        "originalArchiveBytes": 7987760,
+        "originalSize": [
+          1024,
+          1024
+        ],
+        "textureSize": [
+          512,
+          512
+        ],
+        "license": "CC0-1.0",
+        "author": "ambientCG / Lennart Demes",
+        "maps": {
+          "Color.jpg": {
+            "original": "Bricks111A_1K-JPG_Color.jpg",
+            "originalSha256": "bb7ebeb6c18a4e3eb17d9fd2ed23874d89d7ff7e2b88a50a1c9c2caca093104a",
+            "originalBytes": 1125205,
+            "studioProperty": "ColorMap",
+            "sha256": "dd80724b58e7c4883fd758525df03d3c7eb4acd77cfdd2b409bffe2f07769da8",
+            "bytes": 97871
+          },
+          "NormalGL.png": {
+            "original": "Bricks111A_1K-JPG_NormalGL.jpg",
+            "originalSha256": "ef2a472ce75b083867769786eefe6fed7e17b103de0e2917fe1106fd2ed95fae",
+            "originalBytes": 1644443,
+            "studioProperty": "NormalMap",
+            "sha256": "0f8705ee907a0f80f56a2fb70507018bdef9160ad4261ed7df0ac8d5d0665775",
+            "bytes": 423861
+          },
+          "Roughness.png": {
+            "original": "Bricks111A_1K-JPG_Roughness.jpg",
+            "originalSha256": "6829eb520aa2da3fd3749deedd6721aa23b5d10ec99bc0dc21bccc703fe50e71",
+            "originalBytes": 678491,
+            "studioProperty": "RoughnessMap",
+            "sha256": "e42327cedc8151b5071857052b66848e7896b9b8ab8283fff0f312c848d029f5",
+            "bytes": 158293
+          }
+        }
+      },
+      "sourceWrap": {
+        "vertical": {
+          "mediaBorda": 7.4831,
+          "passoInterior": 4.3539,
+          "razao": 1.7187
+        },
+        "horizontal": {
+          "mediaBorda": 5.2891,
+          "passoInterior": 4.4204,
+          "razao": 1.1965
+        }
+      },
+      "comparison": [
+        [
+          0.2789,
+          "kenney-retro-textures-liminal-door-elevator"
+        ],
+        [
+          0.27,
+          "ambientcg-rock063"
+        ],
+        [
+          0.2577,
+          "kenney-retro-textures-liminal-pool-side"
+        ],
+        [
+          0.2451,
+          "polyhaven-material-telha-ardosia"
+        ]
+      ],
+      "distinction": "Blocos distribuídos em módulos com juntas retas, em vez de fiadas de tijolos ou blocos irregulares soltos.",
+      "membersSha256": {
+        "Color.jpg": "dd80724b58e7c4883fd758525df03d3c7eb4acd77cfdd2b409bffe2f07769da8",
+        "NormalGL.png": "0f8705ee907a0f80f56a2fb70507018bdef9160ad4261ed7df0ac8d5d0665775",
+        "Roughness.png": "e42327cedc8151b5071857052b66848e7896b9b8ab8283fff0f312c848d029f5",
+        "ORIGEM-E-USO.md": "c8b43c3f93f8f0ab71c5db7260d32592dd6c8d6d755fcea2e71cbef82607e3a1",
+        "CC0-1.0.txt": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+        "Maps.json": "976411a0a2852ab5e4f60edbd17249ddc3db278a7fdc0889b44663f29bfc7b68"
+      }
+    },
+    {
+      "slug": "ambientcg-estruturas-fabric034",
+      "title": "Feltro cinza de fibras mescladas",
+      "download": "/assets/files/ambientcg-texturas-estruturadas-cc0/ambientcg-estruturas-fabric034.zip",
+      "preview": "/assets/files/ambientcg-texturas-estruturadas-cc0/ambientcg-estruturas-fabric034.webp",
+      "zipBytes": 816520,
+      "zipSha256": "1a264e32886fce351cd0c7db2385b97f7c579692f0f60262a38ba020260d2f43",
+      "previewSha256": "cbf73c911d70e9e3a6c06c0e3ccbc279ddcac4b1bc23c9aac2e6fd941e31ff34",
+      "metadata": {
+        "assetId": "Fabric034",
+        "source": "https://ambientcg.com/a/Fabric034",
+        "published": "2020-02-02 00:00:00",
+        "originalArchive": "https://ambientcg.com/get?file=Fabric034_1K-JPG.zip",
+        "originalArchiveSha256": "10ce98f31a2fd336d2bcb82731d35502932f38da42446980bc91a08166d5fb53",
+        "originalArchiveBytes": 8219829,
+        "originalSize": [
+          1024,
+          1024
+        ],
+        "textureSize": [
+          512,
+          512
+        ],
+        "license": "CC0-1.0",
+        "author": "ambientCG / Lennart Demes",
+        "maps": {
+          "Color.jpg": {
+            "original": "Fabric034_1K-JPG_Color.jpg",
+            "originalSha256": "23d4da86236b98235a493d5ab9a79f0345d041fc721544fd5f148a76d96d1f01",
+            "originalBytes": 1153031,
+            "studioProperty": "ColorMap",
+            "sha256": "40a3ab5539e08916abbdf03a85891a29084aa01d1190ab35c74c8dc1b24daf87",
+            "bytes": 100658
+          },
+          "NormalGL.png": {
+            "original": "Fabric034_1K-JPG_NormalGL.jpg",
+            "originalSha256": "2e8bcb8be56ff6f1f529ac0d9f798120210e54d98adc7e3d437904cf9287ce94",
+            "originalBytes": 2096180,
+            "studioProperty": "NormalMap",
+            "sha256": "9871823fc204ce3a4641e3db6b94111cafe694e1b060263775342deb81f46cf0",
+            "bytes": 532773
+          },
+          "Roughness.png": {
+            "original": "Fabric034_1K-JPG_Roughness.jpg",
+            "originalSha256": "768c4d09770b4198a7525d406e30c3a4c1197846a14e4cd67132fa91c7065893",
+            "originalBytes": 686699,
+            "studioProperty": "RoughnessMap",
+            "sha256": "9a854a1968f12b8277e2b064c2ed10acfbb873c7255ce8803e1101201f524f8b",
+            "bytes": 178360
+          }
+        }
+      },
+      "sourceWrap": {
+        "vertical": {
+          "mediaBorda": 7.9128,
+          "passoInterior": 7.751,
+          "razao": 1.0209
+        },
+        "horizontal": {
+          "mediaBorda": 7.4785,
+          "passoInterior": 7.2871,
+          "razao": 1.0263
+        }
+      },
+      "comparison": [
+        [
+          0.2722,
+          "ambientcg-candy001"
+        ],
+        [
+          0.2065,
+          "ambientcg-paintedplaster017"
+        ],
+        [
+          0.1999,
+          "ambientcg-rock064"
+        ],
+        [
+          0.1998,
+          "ambientcg-paintedplaster016"
+        ]
+      ],
+      "distinction": "Superfície felpuda sem a trama regular de tapetes ou tecido jacquard.",
+      "membersSha256": {
+        "Color.jpg": "40a3ab5539e08916abbdf03a85891a29084aa01d1190ab35c74c8dc1b24daf87",
+        "NormalGL.png": "9871823fc204ce3a4641e3db6b94111cafe694e1b060263775342deb81f46cf0",
+        "Roughness.png": "9a854a1968f12b8277e2b064c2ed10acfbb873c7255ce8803e1101201f524f8b",
+        "ORIGEM-E-USO.md": "174b4c3b3623c38916784aa07c8c662a5af620ef1a9824bc4794ec4994fc9cec",
+        "CC0-1.0.txt": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+        "Maps.json": "775b19b3f39ff84ddbcd848819973d6a24f8afa6d90112e66de002d5e6da7543"
+      }
+    },
+    {
+      "slug": "ambientcg-estruturas-officeceiling005",
+      "title": "Forro técnico com grelhas quadradas",
+      "download": "/assets/files/ambientcg-texturas-estruturadas-cc0/ambientcg-estruturas-officeceiling005.zip",
+      "preview": "/assets/files/ambientcg-texturas-estruturadas-cc0/ambientcg-estruturas-officeceiling005.webp",
+      "zipBytes": 573165,
+      "zipSha256": "1f2cb1447336ef7b5cfa81caf9ec85f9e04f24287c24f1d7d3e5e40c4395002d",
+      "previewSha256": "6e968e45df4d4da31b7ac087991384ec7e4da6a894bca4798b936d3c11ead063",
+      "metadata": {
+        "assetId": "OfficeCeiling005",
+        "source": "https://ambientcg.com/a/OfficeCeiling005",
+        "published": "2021-03-07 00:00:00",
+        "originalArchive": "https://ambientcg.com/get?file=OfficeCeiling005_1K-JPG.zip",
+        "originalArchiveSha256": "c5e4463b4bd33e649488d2ed5651392f0324c0260cb29d934b3c399681ef6f16",
+        "originalArchiveBytes": 7327435,
+        "originalSize": [
+          1024,
+          1024
+        ],
+        "textureSize": [
+          512,
+          512
+        ],
+        "license": "CC0-1.0",
+        "author": "ambientCG / Lennart Demes",
+        "maps": {
+          "Color.jpg": {
+            "original": "OfficeCeiling005_1K-JPG_Color.jpg",
+            "originalSha256": "65fc441afe3ec51ff57077df46a94e5620465aa1acd8ade32a93d6e20c6c6044",
+            "originalBytes": 198857,
+            "studioProperty": "ColorMap",
+            "sha256": "154e90b8bd3f6b8b720027b9f9969cda93c20a181a60ad7b40aeef8a62b24d41",
+            "bytes": 36121
+          },
+          "NormalGL.png": {
+            "original": "OfficeCeiling005_1K-JPG_NormalGL.jpg",
+            "originalSha256": "f3aafd84f7d70d0f685761930683873c5e7555b0378ce332aeb7f68b52bcb80e",
+            "originalBytes": 1878646,
+            "studioProperty": "NormalMap",
+            "sha256": "2ffa92cf41ade758dbcb4dd29dcebc1073e039550f73dbee4e2c9873d0b86ca1",
+            "bytes": 439495
+          },
+          "Roughness.png": {
+            "original": "OfficeCeiling005_1K-JPG_Roughness.jpg",
+            "originalSha256": "acba650a8fa771cf5151b523a95dbcf45bdbf496276e52587d00091e49174de6",
+            "originalBytes": 378345,
+            "studioProperty": "RoughnessMap",
+            "sha256": "3a3f0b100682ecc1ab33b240dc18d0a8e8976bb73b0938eda397c15e0ac5dcca",
+            "bytes": 92814
+          },
+          "Metalness.png": {
+            "original": "OfficeCeiling005_1K-JPG_Metalness.jpg",
+            "originalSha256": "24e3b5441e47996b733c07b4cb0900ef8807c24e8bfa9cbcb71c9708849ff4a7",
+            "originalBytes": 19890,
+            "studioProperty": "MetalnessMap",
+            "sha256": "2dc3936db0b3cef1bb5c758879573c58985497258d715c108c94e9f7baff4cf7",
+            "bytes": 1227
+          }
+        }
+      },
+      "sourceWrap": {
+        "vertical": {
+          "mediaBorda": 0.6299,
+          "passoInterior": 0.9576,
+          "razao": 0.6578
+        },
+        "horizontal": {
+          "mediaBorda": 0.6706,
+          "passoInterior": 0.9881,
+          "razao": 0.6786
+        }
+      },
+      "comparison": [
+        [
+          0.39,
+          "ambientcg-leather011"
+        ],
+        [
+          0.2443,
+          "ambientcg-sign032a"
+        ],
+        [
+          0.2311,
+          "kenney-retro-textures-liminal-door-elevator"
+        ],
+        [
+          0.2274,
+          "polyhaven-material-mosaico-marmore"
+        ]
+      ],
+      "distinction": "Inclui peças técnicas de contraste sobre a grade de placas, não um forro liso. Luminárias são apenas textura.",
+      "membersSha256": {
+        "Color.jpg": "154e90b8bd3f6b8b720027b9f9969cda93c20a181a60ad7b40aeef8a62b24d41",
+        "NormalGL.png": "2ffa92cf41ade758dbcb4dd29dcebc1073e039550f73dbee4e2c9873d0b86ca1",
+        "Roughness.png": "3a3f0b100682ecc1ab33b240dc18d0a8e8976bb73b0938eda397c15e0ac5dcca",
+        "Metalness.png": "2dc3936db0b3cef1bb5c758879573c58985497258d715c108c94e9f7baff4cf7",
+        "ORIGEM-E-USO.md": "3bc1e1367f3687ddd8d0baabbe1ce9f4cdbd7e8861bb0c47f6890fdbc8506ef8",
+        "CC0-1.0.txt": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+        "Maps.json": "5ea60e4537845b24f7cd49c7848509fa295bb16a60566c0bdd50cda93538f06e"
+      }
+    },
+    {
+      "slug": "ambientcg-estruturas-paint001",
+      "title": "Esmalte laranja com craquelado",
+      "download": "/assets/files/ambientcg-texturas-estruturadas-cc0/ambientcg-estruturas-paint001.zip",
+      "preview": "/assets/files/ambientcg-texturas-estruturadas-cc0/ambientcg-estruturas-paint001.webp",
+      "zipBytes": 530287,
+      "zipSha256": "cdda6458f82b3f07eb89b186b1557fbbdb7e2fe29ba3d0dd704f1fd6f48cf37a",
+      "previewSha256": "491fb3856badad2b1d1753c7facd2ae911c9af07eabc5f948a27a6fb6d86196b",
+      "metadata": {
+        "assetId": "Paint001",
+        "source": "https://ambientcg.com/a/Paint001",
+        "published": "2019-03-22 00:00:00",
+        "originalArchive": "https://ambientcg.com/get?file=Paint001_1K-JPG.zip",
+        "originalArchiveSha256": "f0d63dea4b9ceb21ab6defe391c04cbab175ff37e5194c6466ebbd6515df6a94",
+        "originalArchiveBytes": 6224272,
+        "originalSize": [
+          1024,
+          1024
+        ],
+        "textureSize": [
+          512,
+          512
+        ],
+        "license": "CC0-1.0",
+        "author": "ambientCG / Lennart Demes",
+        "maps": {
+          "Color.jpg": {
+            "original": "Paint001_1K-JPG_Color.jpg",
+            "originalSha256": "2647d5945a2050b6876d6570e8710c72aac0101297f8edd89c90eaa4bc43d867",
+            "originalBytes": 304183,
+            "studioProperty": "ColorMap",
+            "sha256": "6f7b9fb62beeac30ce5c2ad56d96782b1792a06d9a4bb6e6789d7ca8f27471f8",
+            "bytes": 23629
+          },
+          "NormalGL.png": {
+            "original": "Paint001_1K-JPG_NormalGL.jpg",
+            "originalSha256": "1562581377bf6010bdf1f8e5be0c7ad28f9ce8acd35aa8964c102568b75ef8e1",
+            "originalBytes": 1487339,
+            "studioProperty": "NormalMap",
+            "sha256": "36c7ef774ff2afbb572e538b20f41b9974b5dc2878ddba7527943a0c6320e461",
+            "bytes": 365448
+          },
+          "Roughness.png": {
+            "original": "Paint001_1K-JPG_Roughness.jpg",
+            "originalSha256": "33fbeb06085cc3fe93097eac314cc01b8f53d01dc1d006dda48dd47cb54ac547",
+            "originalBytes": 528603,
+            "studioProperty": "RoughnessMap",
+            "sha256": "0261ae57bfe903a0f47b409b2a6c24e8b708c3b604b7279ecde6ee6665ebc279",
+            "bytes": 136235
+          }
+        }
+      },
+      "sourceWrap": {
+        "vertical": {
+          "mediaBorda": 0.512,
+          "passoInterior": 0.4567,
+          "razao": 1.1212
+        },
+        "horizontal": {
+          "mediaBorda": 0.484,
+          "passoInterior": 0.48,
+          "razao": 1.0085
+        }
+      },
+      "comparison": [
+        [
+          0.4759,
+          "ambientcg-paint004"
+        ],
+        [
+          0.4442,
+          "oga-tile-chapa-dobras-em-x"
+        ],
+        [
+          0.4261,
+          "ambientcg-paintedwood002"
+        ],
+        [
+          0.4236,
+          "ambientcg-bark005"
+        ]
+      ],
+      "distinction": "A aparência craquelada está no normal. Não é tinta metálica descascada com substrato exposto.",
+      "membersSha256": {
+        "Color.jpg": "6f7b9fb62beeac30ce5c2ad56d96782b1792a06d9a4bb6e6789d7ca8f27471f8",
+        "NormalGL.png": "36c7ef774ff2afbb572e538b20f41b9974b5dc2878ddba7527943a0c6320e461",
+        "Roughness.png": "0261ae57bfe903a0f47b409b2a6c24e8b708c3b604b7279ecde6ee6665ebc279",
+        "ORIGEM-E-USO.md": "6df07c54148a73eee222230eaf11c3f3be2d0faf73fb27229505b76560260b3a",
+        "CC0-1.0.txt": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+        "Maps.json": "2fdd42310875dcd89e1c8c0c16b1e387cf3064fbb23b8a5526dc499f4346bed0"
+      }
+    },
+    {
+      "slug": "ambientcg-estruturas-rocks025",
+      "title": "Calçamento de placas de pedra irregulares",
+      "download": "/assets/files/ambientcg-texturas-estruturadas-cc0/ambientcg-estruturas-rocks025.zip",
+      "preview": "/assets/files/ambientcg-texturas-estruturadas-cc0/ambientcg-estruturas-rocks025.webp",
+      "zipBytes": 815656,
+      "zipSha256": "1f9d82d22f32b26fd49d91cae1524d015ffacd6f6a3fc20fea5d722275db120d",
+      "previewSha256": "132f8d52d02a6fbc20879200cd8f24755f5fe855035e6e49e71dfeabea5d39c5",
+      "metadata": {
+        "assetId": "Rocks025",
+        "source": "https://ambientcg.com/a/Rocks025",
+        "published": "2023-05-25 09:00:00",
+        "originalArchive": "https://ambientcg.com/get?file=Rocks025_1K-JPG.zip",
+        "originalArchiveSha256": "b92da13c054134309c03ca4cac8ac38ae93b2866267013b2ce53bdc942ce1d86",
+        "originalArchiveBytes": 9037823,
+        "originalSize": [
+          1024,
+          1024
+        ],
+        "textureSize": [
+          512,
+          512
+        ],
+        "license": "CC0-1.0",
+        "author": "ambientCG / Lennart Demes",
+        "maps": {
+          "Color.jpg": {
+            "original": "Rocks025_1K-JPG_Color.jpg",
+            "originalSha256": "2fad8b83d07cadc01914b122dc325ffc758d4bc9896fa35ff76ffa3cc01cf018",
+            "originalBytes": 1730929,
+            "studioProperty": "ColorMap",
+            "sha256": "5beb190d06db5e77037216187f4a9b06b0065e4c11ca91968745bca9c67f53ef",
+            "bytes": 156213
+          },
+          "NormalGL.png": {
+            "original": "Rocks025_1K-JPG_NormalGL.jpg",
+            "originalSha256": "f53181cde6fb6403872ce9e735d1f67bacdad9d91bad1ac8de9534dc550c6b4c",
+            "originalBytes": 1975803,
+            "studioProperty": "NormalMap",
+            "sha256": "6ba8d691c49bbb55187fd341e8ba380c7e9ad8097804fe6e9c104a7edd30feac",
+            "bytes": 498470
+          },
+          "Roughness.png": {
+            "original": "Rocks025_1K-JPG_Roughness.jpg",
+            "originalSha256": "e9507ad2f9dfa738e759755e7dffaa0270195468bcf60fd765193c1959958992",
+            "originalBytes": 633958,
+            "studioProperty": "RoughnessMap",
+            "sha256": "c8f0857b3dc14acf7b219999246dd3264ede9151674864674767ded9eec77fbe",
+            "bytes": 155747
+          }
+        }
+      },
+      "sourceWrap": {
+        "vertical": {
+          "mediaBorda": 12.5693,
+          "passoInterior": 11.7074,
+          "razao": 1.0736
+        },
+        "horizontal": {
+          "mediaBorda": 11.6794,
+          "passoInterior": 11.473,
+          "razao": 1.018
+        }
+      },
+      "comparison": [
+        [
+          0.2598,
+          "ambientcg-pathway001"
+        ],
+        [
+          0.2513,
+          "kenney-retro-textures-liminal-door-elevator"
+        ],
+        [
+          0.2508,
+          "ambientcg-rock056"
+        ],
+        [
+          0.2484,
+          "ambientcg-clay008"
+        ]
+      ],
+      "distinction": "Placas irregulares interligadas, distintas de seixos arredondados ou quadrículas de tijolos.",
+      "membersSha256": {
+        "Color.jpg": "5beb190d06db5e77037216187f4a9b06b0065e4c11ca91968745bca9c67f53ef",
+        "NormalGL.png": "6ba8d691c49bbb55187fd341e8ba380c7e9ad8097804fe6e9c104a7edd30feac",
+        "Roughness.png": "c8f0857b3dc14acf7b219999246dd3264ede9151674864674767ded9eec77fbe",
+        "ORIGEM-E-USO.md": "f7e64187ee6a2da932812f1ac69b8f3bd64e450c1bcd481e459d63cb4d25630d",
+        "CC0-1.0.txt": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+        "Maps.json": "7213c072a9bba576a62e750dc53467c3816c2a02836271057aec4b5a4d2d3246"
+      }
+    },
+    {
+      "slug": "ambientcg-estruturas-terrazzo018",
+      "title": "Granilite claro de lascas grandes",
+      "download": "/assets/files/ambientcg-texturas-estruturadas-cc0/ambientcg-estruturas-terrazzo018.zip",
+      "preview": "/assets/files/ambientcg-texturas-estruturadas-cc0/ambientcg-estruturas-terrazzo018.webp",
+      "zipBytes": 533614,
+      "zipSha256": "f83239f417a187b5532b5533286b558ecdb2b73ac2d3359c31323ed79235977f",
+      "previewSha256": "beb31b0c218cb8376cdf0f76850a8ce24fd54f842b84d5909c24bf8921d283f4",
+      "metadata": {
+        "assetId": "Terrazzo018",
+        "source": "https://ambientcg.com/a/Terrazzo018",
+        "published": "2021-08-22 00:00:00",
+        "originalArchive": "https://ambientcg.com/get?file=Terrazzo018_1K-JPG.zip",
+        "originalArchiveSha256": "ee741ce0dc6f166e0c20d49a7045c5e82f62e6bcf1f4cf1437b8cd6cd1cace22",
+        "originalArchiveBytes": 5552768,
+        "originalSize": [
+          1024,
+          1024
+        ],
+        "textureSize": [
+          512,
+          512
+        ],
+        "license": "CC0-1.0",
+        "author": "ambientCG / Lennart Demes",
+        "maps": {
+          "Color.jpg": {
+            "original": "Terrazzo018_1K-JPG_Color.jpg",
+            "originalSha256": "6353a7f136afd668e2443017e95b258da1a36b71291703d44198874aa2a91e92",
+            "originalBytes": 1555873,
+            "studioProperty": "ColorMap",
+            "sha256": "c0cb23ce665ce1a11bcdc2878dc43cc93c7b2cdb43973f1cdb2c10cba0932dc3",
+            "bytes": 222966
+          },
+          "NormalGL.png": {
+            "original": "Terrazzo018_1K-JPG_NormalGL.jpg",
+            "originalSha256": "f8463a9f33f476b14695238684b48c1dda649b9eb7325f9b2acbd33d7afc48fb",
+            "originalBytes": 609492,
+            "studioProperty": "NormalMap",
+            "sha256": "ca1f292553db6bcffe7a8ea4ef910cd64425f2aeda9cae53028a1b1dd2b7f10c",
+            "bytes": 164600
+          },
+          "Roughness.png": {
+            "original": "Terrazzo018_1K-JPG_Roughness.jpg",
+            "originalSha256": "c8b865ab9464f5ba6af47c2e89284a6c40d90870bfa07f826dba24431c4c2d9d",
+            "originalBytes": 532729,
+            "studioProperty": "RoughnessMap",
+            "sha256": "47d531ffcbfd01310e66259c9c5e319f46a344377136c7729bdb135c52153a88",
+            "bytes": 140914
+          }
+        }
+      },
+      "sourceWrap": {
+        "vertical": {
+          "mediaBorda": 13.0589,
+          "passoInterior": 13.2127,
+          "razao": 0.9884
+        },
+        "horizontal": {
+          "mediaBorda": 13.8034,
+          "passoInterior": 13.3275,
+          "razao": 1.0357
+        }
+      },
+      "comparison": [
+        [
+          0.2506,
+          "ambientcg-paintedplaster016"
+        ],
+        [
+          0.2398,
+          "ambientcg-footsteps002"
+        ],
+        [
+          0.2244,
+          "ambientcg-paper003"
+        ],
+        [
+          0.2158,
+          "oga-tile-revestimento-portland-descascado"
+        ]
+      ],
+      "distinction": "Lascas largas e angulares, não o granulado fino nem o compósito verde existente.",
+      "membersSha256": {
+        "Color.jpg": "c0cb23ce665ce1a11bcdc2878dc43cc93c7b2cdb43973f1cdb2c10cba0932dc3",
+        "NormalGL.png": "ca1f292553db6bcffe7a8ea4ef910cd64425f2aeda9cae53028a1b1dd2b7f10c",
+        "Roughness.png": "47d531ffcbfd01310e66259c9c5e319f46a344377136c7729bdb135c52153a88",
+        "ORIGEM-E-USO.md": "badaf54cdf6b0a7ab0acb5e66a8ddd3b94a80881728bb8c8235bffa000d1d8fd",
+        "CC0-1.0.txt": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+        "Maps.json": "e53020d0d9bf7e9c8cae071b83af8f9b190cedcb59432a07a8f7ce179ca54e3e"
+      }
+    },
+    {
+      "slug": "ambientcg-estruturas-travertine005",
+      "title": "Travertino marrom de faixas finas",
+      "download": "/assets/files/ambientcg-texturas-estruturadas-cc0/ambientcg-estruturas-travertine005.zip",
+      "preview": "/assets/files/ambientcg-texturas-estruturadas-cc0/ambientcg-estruturas-travertine005.webp",
+      "zipBytes": 393189,
+      "zipSha256": "6368c01dff3519e0614f125673337fa41b4323fb37ca136c53fc6f01fd71df67",
+      "previewSha256": "35da892ca9eda700e078a37865a4552dc0f92b55ea300c7796fbc106d65c4f7d",
+      "metadata": {
+        "assetId": "Travertine005",
+        "source": "https://ambientcg.com/a/Travertine005",
+        "published": "2023-12-20 12:00:00",
+        "originalArchive": "https://ambientcg.com/get?file=Travertine005_1K-JPG.zip",
+        "originalArchiveSha256": "cf10df1546e7b6b24d677a68a262b3b78bf7b2548bc2c6e34a534b65004a7462",
+        "originalArchiveBytes": 5231316,
+        "originalSize": [
+          1024,
+          1024
+        ],
+        "textureSize": [
+          512,
+          512
+        ],
+        "license": "CC0-1.0",
+        "author": "ambientCG / Lennart Demes",
+        "maps": {
+          "Color.jpg": {
+            "original": "Travertine005_1K-JPG_Color.jpg",
+            "originalSha256": "d51f05214a279df5266b2196f7fbebc0f5ef04ac13ae00fa951f4c81e78e5a96",
+            "originalBytes": 896488,
+            "studioProperty": "ColorMap",
+            "sha256": "1c71f47c687e732f98f25476c74ab32611c168e864309d46ebef19a1f4aeb1d2",
+            "bytes": 62428
+          },
+          "NormalGL.png": {
+            "original": "Travertine005_1K-JPG_NormalGL.jpg",
+            "originalSha256": "7114a2bef5559c86ec10b75c03303695dcd6ce98980ab5c4fa0fcefca1b008ce",
+            "originalBytes": 865412,
+            "studioProperty": "NormalMap",
+            "sha256": "0a5dbbd28ce4771b3122ae26ff061c1df756b1b954c6c047a31277bf5a8cdb76",
+            "bytes": 183319
+          },
+          "Roughness.png": {
+            "original": "Travertine005_1K-JPG_Roughness.jpg",
+            "originalSha256": "05f0e52fa39664f83582e7e3fb836a37b126c950de6eef96e17d8d015170d155",
+            "originalBytes": 600240,
+            "studioProperty": "RoughnessMap",
+            "sha256": "c97fa914fd212f2138b3597de167b843c2290dabd35f715c6cafee4f6847aa13",
+            "bytes": 142354
+          }
+        }
+      },
+      "sourceWrap": {
+        "vertical": {
+          "mediaBorda": 3.6377,
+          "passoInterior": 3.0044,
+          "razao": 1.2108
+        },
+        "horizontal": {
+          "mediaBorda": 2.9352,
+          "passoInterior": 2.3863,
+          "razao": 1.23
+        }
+      },
+      "comparison": [
+        [
+          0.5122,
+          "kenney-retro-textures-liminal-door-elevator"
+        ],
+        [
+          0.4682,
+          "kenney-retro-textures-liminal-pool-side"
+        ],
+        [
+          0.4493,
+          "ambientcg-pathway001"
+        ],
+        [
+          0.442,
+          "ambientcg-ground037"
+        ]
+      ],
+      "distinction": "A deposição horizontal contínua diferencia o material dos travertinos claros e da granitina fragmentada.",
+      "membersSha256": {
+        "Color.jpg": "1c71f47c687e732f98f25476c74ab32611c168e864309d46ebef19a1f4aeb1d2",
+        "NormalGL.png": "0a5dbbd28ce4771b3122ae26ff061c1df756b1b954c6c047a31277bf5a8cdb76",
+        "Roughness.png": "c97fa914fd212f2138b3597de167b843c2290dabd35f715c6cafee4f6847aa13",
+        "ORIGEM-E-USO.md": "6945c2f651c58e750c3786f27e0faad91e46e43e88bebe9d0b478be166cb99fa",
+        "CC0-1.0.txt": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+        "Maps.json": "da53c9d1d9cc84afad8dd21117303816d8fd6dd9cae75400767f893c2507d72a"
+      }
+    }
+  ],
+  "screeningRejected": {
+    "Fabric080": {
+      "razao": "triagem visual/continuidade",
+      "nearest": [
+        [
+          0.5044,
+          "ambientcg-travertine009"
+        ],
+        [
+          0.4813,
+          "ambientcg-bark005"
+        ],
+        [
+          0.4701,
+          "polyhaven-material-telha-ardosia"
+        ],
+        [
+          0.4521,
+          "ambientcg-flowerset001"
+        ]
+      ],
+      "edges": {
+        "vertical": {
+          "mediaBorda": 34.6953,
+          "passoInterior": 19.5632,
+          "razao": 1.7735
+        },
+        "horizontal": {
+          "mediaBorda": 53.1992,
+          "passoInterior": 15.8708,
+          "razao": 3.352
+        }
+      }
+    }
+  }
+}

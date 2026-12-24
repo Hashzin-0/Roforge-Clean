@@ -1,0 +1,944 @@
+{
+  "schemaVersion": 1,
+  "comparisonHead": "35f4223d00dc069a6b424e7f9aa352bc78e55e1b",
+  "source": "https://github.com/holokat/game-assets",
+  "upstreamRevision": "3d07a13c4c300c5e5b19388f77ae90346b4568d2",
+  "sourceManifest": "https://assets.brackenwake.com/collections/catalog.json",
+  "license": {
+    "id": "MIT",
+    "url": "https://github.com/holokat/game-assets/blob/3d07a13c4c300c5e5b19388f77ae90346b4568d2/LICENSE",
+    "notice": "MIT integral dentro de cada GLB e em LICENSE-MIT.txt nos ZIPs."
+  },
+  "scope": "Modelos civis de Holokat, seleções do prado e infraestrutura, sem scripts, sem colisores ou novas texturas.",
+  "docs": "https://create.roblox.com/docs/studio/importer",
+  "dedup": "Uma peça por família; excluídas cópias Beach farm, hierarquia/otimizado alternativos, estágios de cultivo e peças repetidas/geo próxima. IDs, SHA e geometria normalizada contra os manifestos existentes; IoU em cinco vistas dentro do lote. Sem alegar deduplicação geométrica global do catálogo.",
+  "excluded": [
+    "Versões Beach farm e GLBs alternativos do mesmo item",
+    "Pedras, gramíneas, moinho e segunda cobertura já representados ou visualmente redundantes",
+    "Usina de dessalinização e colhedora já representadas no inventário",
+    "Armaduras, armas, animação e código de runtime fora do escopo",
+    "FlakDeau: fluxo público retornou página HTML sem download final verificável"
+  ],
+  "packs": [
+    {
+      "group": "cenarios",
+      "path": "public/assets/files/holokat-brackenwake-3d/cenarios.zip",
+      "bytes": 198152,
+      "sha256": "849173d42c40bba2d00407683f5c0d5f0455c9b672c1223e8e53f5e36a361187",
+      "models": 8
+    },
+    {
+      "group": "oficina",
+      "path": "public/assets/files/holokat-brackenwake-3d/oficina.zip",
+      "bytes": 104416,
+      "sha256": "24a2aeb36c3daf9769c5cfdc23255906f6e78307bc53a0dd62348346e6414d0b",
+      "models": 10
+    },
+    {
+      "group": "transporte",
+      "path": "public/assets/files/holokat-brackenwake-3d/transporte.zip",
+      "bytes": 32481,
+      "sha256": "87a8a024e27df27e5904bb712c682d526cb7a58734c6a84c020ea3b3ae838282",
+      "models": 5
+    }
+  ],
+  "items": [
+    {
+      "slug": "brackenwake-arbor",
+      "title": "Pérgola de piquenique",
+      "sourceName": "Picnic arbor",
+      "sourceAssetId": "haven-meadow:arbor",
+      "sourceAssetKey": "3d07a13c4c300c5e5b19388f77ae90346b4568d2:haven-meadow:arbor",
+      "sourceUrl": "https://github.com/holokat/game-assets/blob/3d07a13c4c300c5e5b19388f77ae90346b4568d2/site/collections/farm/haven-meadow/models/meadow_arbor.glb",
+      "sourceDownload": "https://raw.githubusercontent.com/holokat/game-assets/3d07a13c4c300c5e5b19388f77ae90346b4568d2/site/collections/farm/haven-meadow/models/meadow_arbor.glb",
+      "sourceSha256": "28aa78f36a60bea77b547617c670c2e54b31d5ed603482c75a9940c197a77a2e",
+      "sourceBytes": 137408,
+      "sourceVariant": "GLB with authored pivots",
+      "sourceBinaryChunkSha256": "f27e3d00e096c7a5ae5d7b6ebc1e1ff693ccfa8ba75c4628df189e55dc760a53",
+      "geometrySha256": "4159d8e60dd60c7c9dcf4e41622817a2cf2cae877f1f36ed7122e11b6c4dbcaf",
+      "triangleCount": 1592,
+      "maxTrianglesPerPrimitive": 1592,
+      "primitives": 1,
+      "nodes": 1,
+      "hasVertexColors": true,
+      "dimensionsBlenderZUp": [
+        7.4,
+        4.797287,
+        4.38
+      ],
+      "description": "Abrigo com trepadeiras e mobiliário para parques e áreas de encontro.",
+      "group": "cenarios",
+      "nearestSilhouette": {
+        "slug": "brackenwake-glasshouse",
+        "overlap": 0.3778
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/holokat-brackenwake-3d/cenarios.zip",
+        "offset": 723,
+        "compressed": 34380,
+        "method": 8,
+        "bytes": 138960,
+        "sha256": "8cf3b9eadec18619235f551d303c8b36cd947ad762c8800375d740ebbf3e3e73"
+      }
+    },
+    {
+      "slug": "brackenwake-cart",
+      "title": "Carreta de pomar com frutos",
+      "sourceName": "Orchard cart",
+      "sourceAssetId": "haven-meadow:cart",
+      "sourceAssetKey": "3d07a13c4c300c5e5b19388f77ae90346b4568d2:haven-meadow:cart",
+      "sourceUrl": "https://github.com/holokat/game-assets/blob/3d07a13c4c300c5e5b19388f77ae90346b4568d2/site/collections/farm/haven-meadow/models/meadow_cart.glb",
+      "sourceDownload": "https://raw.githubusercontent.com/holokat/game-assets/3d07a13c4c300c5e5b19388f77ae90346b4568d2/site/collections/farm/haven-meadow/models/meadow_cart.glb",
+      "sourceSha256": "efbf8081f03eab868a6a8f7cd79387f1217b9d73bc0705a0b493aa205f2e753e",
+      "sourceBytes": 87804,
+      "sourceVariant": "GLB with authored pivots",
+      "sourceBinaryChunkSha256": "ec6207bd68229807fc9bdd295c3784de1f29846251ce03c818f691a61948b76b",
+      "geometrySha256": "0e44d90c8050ea5c798b8f842c221a3385d404ce08ff956ea3413df0f2e65a89",
+      "triangleCount": 956,
+      "maxTrianglesPerPrimitive": 956,
+      "primitives": 1,
+      "nodes": 1,
+      "hasVertexColors": true,
+      "dimensionsBlenderZUp": [
+        2.61,
+        2.72104,
+        1.388126
+      ],
+      "description": "Carrinho aberto para colheita e decoração de feira.",
+      "group": "cenarios",
+      "nearestSilhouette": {
+        "slug": "brackenwake-automated-milking-parlor",
+        "overlap": 0.3713
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/holokat-brackenwake-3d/cenarios.zip",
+        "offset": 35153,
+        "compressed": 25604,
+        "method": 8,
+        "bytes": 89352,
+        "sha256": "c8631ffe6f6d6b12e7bda4d0278ed7847cbc9c6edb40228ed191cdca9fb5f12e"
+      }
+    },
+    {
+      "slug": "brackenwake-kite",
+      "title": "Pipa de prado com haste",
+      "sourceName": "Meadow kite",
+      "sourceAssetId": "haven-meadow:kite",
+      "sourceAssetKey": "3d07a13c4c300c5e5b19388f77ae90346b4568d2:haven-meadow:kite",
+      "sourceUrl": "https://github.com/holokat/game-assets/blob/3d07a13c4c300c5e5b19388f77ae90346b4568d2/site/collections/farm/haven-meadow/models/meadow_kite.glb",
+      "sourceDownload": "https://raw.githubusercontent.com/holokat/game-assets/3d07a13c4c300c5e5b19388f77ae90346b4568d2/site/collections/farm/haven-meadow/models/meadow_kite.glb",
+      "sourceSha256": "77eb051fc727531c242b9beadf303b4b396bdabdf1b74c32409208a653a5b7ec",
+      "sourceBytes": 20640,
+      "sourceVariant": "GLB with authored pivots",
+      "sourceBinaryChunkSha256": "8f9d4d40b149716cefd8570e695d76225c13368d62bb1203ac8d597d5f667981",
+      "geometrySha256": "6c1c5f951bb750b33ffeb67ec45a8a0b28642788848f1a29a79397985e53bd4b",
+      "triangleCount": 230,
+      "maxTrianglesPerPrimitive": 198,
+      "primitives": 2,
+      "nodes": 2,
+      "hasVertexColors": true,
+      "dimensionsBlenderZUp": [
+        2.09,
+        1.823494,
+        10.449999
+      ],
+      "description": "Marco de exploração costeira, com dois nós e pivô preservado, sem animação.",
+      "group": "cenarios",
+      "nearestSilhouette": {
+        "slug": "brackenwake-hand-pump",
+        "overlap": 0.1567
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/holokat-brackenwake-3d/cenarios.zip",
+        "offset": 60807,
+        "compressed": 7813,
+        "method": 8,
+        "bytes": 22188,
+        "sha256": "8a30e0d5f8ac08bdb464f6daaf9ab2909e1338e2a9e7311eddd00bd9eda6ac76"
+      }
+    },
+    {
+      "slug": "brackenwake-lavender",
+      "title": "Canteiro de lavanda",
+      "sourceName": "Lavender patch",
+      "sourceAssetId": "haven-meadow:lavender",
+      "sourceAssetKey": "3d07a13c4c300c5e5b19388f77ae90346b4568d2:haven-meadow:lavender",
+      "sourceUrl": "https://github.com/holokat/game-assets/blob/3d07a13c4c300c5e5b19388f77ae90346b4568d2/site/collections/farm/haven-meadow/models/meadow_lavender.glb",
+      "sourceDownload": "https://raw.githubusercontent.com/holokat/game-assets/3d07a13c4c300c5e5b19388f77ae90346b4568d2/site/collections/farm/haven-meadow/models/meadow_lavender.glb",
+      "sourceSha256": "762022549f7e1b273beeaa4278ec6df1e7e92d43a705f2f8f9f783b03de93266",
+      "sourceBytes": 373972,
+      "sourceVariant": "GLB with authored pivots",
+      "sourceBinaryChunkSha256": "ce79e57aa44a9ea8b6572408442fd98366895da85c0023d4955c9396acd16bfe",
+      "geometrySha256": "264002b939f211b10b43282d265db08e08dfe21f7ba508ec1098775583b31cba",
+      "triangleCount": 3360,
+      "maxTrianglesPerPrimitive": 3360,
+      "primitives": 1,
+      "nodes": 1,
+      "hasVertexColors": true,
+      "dimensionsBlenderZUp": [
+        7.324105,
+        4.750315,
+        1.382881
+      ],
+      "description": "Grupo de plantas floridas para jardins e margens.",
+      "group": "cenarios",
+      "nearestSilhouette": {
+        "slug": "brackenwake-skiff",
+        "overlap": 0.3589
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/holokat-brackenwake-3d/cenarios.zip",
+        "offset": 68674,
+        "compressed": 105442,
+        "method": 8,
+        "bytes": 375528,
+        "sha256": "4e4175eabc67de9bb396e810c328546de82e1bb407f531dc5029b13d9744d0ae"
+      }
+    },
+    {
+      "slug": "brackenwake-skiff",
+      "title": "Bote de madeira com remo",
+      "sourceName": "Wooden skiff",
+      "sourceAssetId": "haven-meadow:skiff",
+      "sourceAssetKey": "3d07a13c4c300c5e5b19388f77ae90346b4568d2:haven-meadow:skiff",
+      "sourceUrl": "https://github.com/holokat/game-assets/blob/3d07a13c4c300c5e5b19388f77ae90346b4568d2/site/collections/farm/haven-meadow/models/meadow_skiff.glb",
+      "sourceDownload": "https://raw.githubusercontent.com/holokat/game-assets/3d07a13c4c300c5e5b19388f77ae90346b4568d2/site/collections/farm/haven-meadow/models/meadow_skiff.glb",
+      "sourceSha256": "e107135894ff01f255b415cd5a78229612e13d4fc354cf9d6149013ecf2eedf6",
+      "sourceBytes": 20240,
+      "sourceVariant": "GLB with authored pivots",
+      "sourceBinaryChunkSha256": "c20ce0ce5ffb7605619cef6e9f1edbf53cee16008fc6af94287c91afec64657c",
+      "geometrySha256": "571203f04291e979aefc78aa23beef0873b8a1c850dd8cd4e26118b2c7f13a18",
+      "triangleCount": 260,
+      "maxTrianglesPerPrimitive": 260,
+      "primitives": 1,
+      "nodes": 1,
+      "hasVertexColors": true,
+      "dimensionsBlenderZUp": [
+        2.028764,
+        5.283099,
+        1.700706
+      ],
+      "description": "Embarcação costeira aberta com bancos e remo, estática.",
+      "group": "cenarios",
+      "nearestSilhouette": {
+        "slug": "brackenwake-hydro-turbine",
+        "overlap": 0.426
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/holokat-brackenwake-3d/cenarios.zip",
+        "offset": 174167,
+        "compressed": 6733,
+        "method": 8,
+        "bytes": 21788,
+        "sha256": "43ad78484bbe1dd4b944f507ce42829ee04cf339e2cbed8e4f206c7080f27822"
+      }
+    },
+    {
+      "slug": "brackenwake-crab-pots",
+      "title": "Conjunto de covos para caranguejo",
+      "sourceName": "Crab pots",
+      "sourceAssetId": "infrastructure:crab-pots",
+      "sourceAssetKey": "3d07a13c4c300c5e5b19388f77ae90346b4568d2:infrastructure:crab-pots",
+      "sourceUrl": "https://github.com/holokat/game-assets/blob/3d07a13c4c300c5e5b19388f77ae90346b4568d2/site/collections/farm/infrastructure/optimized-glb/Crab-Pots.glb",
+      "sourceDownload": "https://raw.githubusercontent.com/holokat/game-assets/3d07a13c4c300c5e5b19388f77ae90346b4568d2/site/collections/farm/infrastructure/optimized-glb/Crab-Pots.glb",
+      "sourceSha256": "f8bef7e0118ef74b50a99104a5764695820b8617f75a2c55811fbd3ad85f924e",
+      "sourceBytes": 75864,
+      "sourceVariant": "Optimized GLB",
+      "sourceBinaryChunkSha256": "effba1f15ec811de2dec10de6018185ac02638024087711098c4c1641b0aba94",
+      "geometrySha256": "550d08acb4c2b2127f6f121ef149952d96688244591fadd40b43dccc246fc3dd",
+      "triangleCount": 648,
+      "maxTrianglesPerPrimitive": 456,
+      "primitives": 5,
+      "nodes": 6,
+      "hasVertexColors": true,
+      "dimensionsBlenderZUp": [
+        6.625,
+        2.2,
+        3.45
+      ],
+      "description": "Apetrechos de pesca empilhados como um único grupo cenográfico.",
+      "group": "cenarios",
+      "nearestSilhouette": {
+        "slug": "brackenwake-glasshouse",
+        "overlap": 0.6073
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/holokat-brackenwake-3d/cenarios.zip",
+        "offset": 180955,
+        "compressed": 8533,
+        "method": 8,
+        "bytes": 77420,
+        "sha256": "7e4120d48245284145d0f84e1b666b6b065a86582271ecc34e36924d7a7f197e"
+      }
+    },
+    {
+      "slug": "brackenwake-frog-pond",
+      "title": "Lagoa de anfíbios",
+      "sourceName": "Frog pond",
+      "sourceAssetId": "infrastructure:frog-pond",
+      "sourceAssetKey": "3d07a13c4c300c5e5b19388f77ae90346b4568d2:infrastructure:frog-pond",
+      "sourceUrl": "https://github.com/holokat/game-assets/blob/3d07a13c4c300c5e5b19388f77ae90346b4568d2/site/collections/farm/infrastructure/optimized-glb/Frog-pond.glb",
+      "sourceDownload": "https://raw.githubusercontent.com/holokat/game-assets/3d07a13c4c300c5e5b19388f77ae90346b4568d2/site/collections/farm/infrastructure/optimized-glb/Frog-pond.glb",
+      "sourceSha256": "12b9b2d6f8573d891b7eaec1cc57d272a53938a4db33f192166aab2f4a6785b9",
+      "sourceBytes": 33940,
+      "sourceVariant": "Optimized GLB",
+      "sourceBinaryChunkSha256": "16ed1266c685dfed5270f3cd2b8439dc0c8a84930d579e670deccfcebaede46d",
+      "geometrySha256": "5eea8d797475a205c38afcb8796e0ecd6e6b38cb2209ab797f5ba46f47053590",
+      "triangleCount": 280,
+      "maxTrianglesPerPrimitive": 256,
+      "primitives": 3,
+      "nodes": 4,
+      "hasVertexColors": true,
+      "dimensionsBlenderZUp": [
+        4.0,
+        4.0,
+        0.575
+      ],
+      "description": "Terreno temático com água rasa e vegetação baixa.",
+      "group": "cenarios",
+      "nearestSilhouette": {
+        "slug": "brackenwake-hydro-turbine",
+        "overlap": 0.3973
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/holokat-brackenwake-3d/cenarios.zip",
+        "offset": 189543,
+        "compressed": 5010,
+        "method": 8,
+        "bytes": 35496,
+        "sha256": "e300651727996d5cd653049d199ba317ea6a7c5657bd410b41e4df9c96f213b9"
+      }
+    },
+    {
+      "slug": "brackenwake-sap-collector",
+      "title": "Coletor de seiva",
+      "sourceName": "Sap collector",
+      "sourceAssetId": "infrastructure:sap-collector",
+      "sourceAssetKey": "3d07a13c4c300c5e5b19388f77ae90346b4568d2:infrastructure:sap-collector",
+      "sourceUrl": "https://github.com/holokat/game-assets/blob/3d07a13c4c300c5e5b19388f77ae90346b4568d2/site/collections/farm/infrastructure/optimized-glb/SapCollector.glb",
+      "sourceDownload": "https://raw.githubusercontent.com/holokat/game-assets/3d07a13c4c300c5e5b19388f77ae90346b4568d2/site/collections/farm/infrastructure/optimized-glb/SapCollector.glb",
+      "sourceSha256": "f64e161a6644fd1e24724a3d8d89fc6663cd6c6aa29eea3735d677388e2e5da4",
+      "sourceBytes": 8848,
+      "sourceVariant": "Optimized GLB",
+      "sourceBinaryChunkSha256": "a50f6f832d5f207a8ea64471485a19cb80d6fd6b5e0a3da4e64359459d31b1ca",
+      "geometrySha256": "1946c6dedc172ef592f558f417b86b8ad70c40721f93e0cd29a2adbb23ea0580",
+      "triangleCount": 72,
+      "maxTrianglesPerPrimitive": 24,
+      "primitives": 4,
+      "nodes": 5,
+      "hasVertexColors": false,
+      "dimensionsBlenderZUp": [
+        1.8,
+        1.375,
+        2.6
+      ],
+      "description": "Recipiente acoplado a um tronco, para produção e exploração rural.",
+      "group": "cenarios",
+      "nearestSilhouette": {
+        "slug": "brackenwake-lighthouse",
+        "overlap": 0.6706
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/holokat-brackenwake-3d/cenarios.zip",
+        "offset": 194612,
+        "compressed": 2525,
+        "method": 8,
+        "bytes": 10408,
+        "sha256": "6d25cae588457d0f3c15bb29bcd706cd18622fc8ff613c8b82e90a82d8183e56"
+      }
+    },
+    {
+      "slug": "brackenwake-automated-milking-parlor",
+      "title": "Estação de ordenha automatizada",
+      "sourceName": "Automated milking parlor",
+      "sourceAssetId": "infrastructure:automated-milking-parlor",
+      "sourceAssetKey": "3d07a13c4c300c5e5b19388f77ae90346b4568d2:infrastructure:automated-milking-parlor",
+      "sourceUrl": "https://github.com/holokat/game-assets/blob/3d07a13c4c300c5e5b19388f77ae90346b4568d2/site/collections/farm/infrastructure/optimized-glb/Automated-Milking-Parlor.glb",
+      "sourceDownload": "https://raw.githubusercontent.com/holokat/game-assets/3d07a13c4c300c5e5b19388f77ae90346b4568d2/site/collections/farm/infrastructure/optimized-glb/Automated-Milking-Parlor.glb",
+      "sourceSha256": "8fb7dbfb4cf861a61a281f87935ab397b33dd76780414a7d039e5f6b552517ef",
+      "sourceBytes": 151320,
+      "sourceVariant": "Optimized GLB",
+      "sourceBinaryChunkSha256": "7e13a5857a0cbcc296cbc68c06d41f168038f63821d640b0cafa538a325ab368",
+      "geometrySha256": "1e0e5e5fa2b2de7afb769728d5f16400c0b309932c5b807bcef10005d7919a29",
+      "triangleCount": 1344,
+      "maxTrianglesPerPrimitive": 504,
+      "primitives": 5,
+      "nodes": 6,
+      "hasVertexColors": true,
+      "dimensionsBlenderZUp": [
+        4.62,
+        5.0,
+        2.66
+      ],
+      "description": "Módulo visual de simulador, com estrutura e postos de ordenha.",
+      "group": "oficina",
+      "nearestSilhouette": {
+        "slug": "brackenwake-geothermal-plant",
+        "overlap": 0.5106
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/holokat-brackenwake-3d/oficina.zip",
+        "offset": 742,
+        "compressed": 16873,
+        "method": 8,
+        "bytes": 152904,
+        "sha256": "04b56c3ef15d8a4c83fc746d4e5426988f64cdc8e1dbd583cd37efdd0898ec25"
+      }
+    },
+    {
+      "slug": "brackenwake-biochar-kiln",
+      "title": "Forno de biocarvão",
+      "sourceName": "Biochar kiln",
+      "sourceAssetId": "infrastructure:biochar-kiln",
+      "sourceAssetKey": "3d07a13c4c300c5e5b19388f77ae90346b4568d2:infrastructure:biochar-kiln",
+      "sourceUrl": "https://github.com/holokat/game-assets/blob/3d07a13c4c300c5e5b19388f77ae90346b4568d2/site/collections/farm/infrastructure/optimized-glb/Biochar-Kiln.glb",
+      "sourceDownload": "https://raw.githubusercontent.com/holokat/game-assets/3d07a13c4c300c5e5b19388f77ae90346b4568d2/site/collections/farm/infrastructure/optimized-glb/Biochar-Kiln.glb",
+      "sourceSha256": "e7e2df73c6692cfc75d84e727b697b9f3b8dc66c14cb02b56c851b348cd9dac4",
+      "sourceBytes": 22748,
+      "sourceVariant": "Optimized GLB",
+      "sourceBinaryChunkSha256": "c88148b66fade01bb1ee108b49ce6bc7ba3230d4ba3021bbfc578c7bb51cd28a",
+      "geometrySha256": "c1371d790d04cc45422684b7b0ee48ff03818428b7c1cd674faed6796874c6c2",
+      "triangleCount": 156,
+      "maxTrianglesPerPrimitive": 68,
+      "primitives": 5,
+      "nodes": 6,
+      "hasVertexColors": true,
+      "dimensionsBlenderZUp": [
+        2.6,
+        2.6,
+        3.275
+      ],
+      "description": "Recipiente industrial estilizado para cenários de produção.",
+      "group": "oficina",
+      "nearestSilhouette": {
+        "slug": "brackenwake-lighthouse",
+        "overlap": 0.6206
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/holokat-brackenwake-3d/oficina.zip",
+        "offset": 17673,
+        "compressed": 4465,
+        "method": 8,
+        "bytes": 24308,
+        "sha256": "62d33a9a721055857a7bc445e391d9ab861fbfa87ebc577f5d3cce6d292026f6"
+      }
+    },
+    {
+      "slug": "brackenwake-fish-smokehouse",
+      "title": "Defumadouro de pescado",
+      "sourceName": "Fish smokehouse",
+      "sourceAssetId": "infrastructure:fish-smokehouse",
+      "sourceAssetKey": "3d07a13c4c300c5e5b19388f77ae90346b4568d2:infrastructure:fish-smokehouse",
+      "sourceUrl": "https://github.com/holokat/game-assets/blob/3d07a13c4c300c5e5b19388f77ae90346b4568d2/site/collections/farm/infrastructure/optimized-glb/Fish-smokehouse.glb",
+      "sourceDownload": "https://raw.githubusercontent.com/holokat/game-assets/3d07a13c4c300c5e5b19388f77ae90346b4568d2/site/collections/farm/infrastructure/optimized-glb/Fish-smokehouse.glb",
+      "sourceSha256": "ac375cdc9806ef0b52e1776b40bf17aa1e014d52821866c2ce987066d56315e2",
+      "sourceBytes": 41944,
+      "sourceVariant": "Optimized GLB",
+      "sourceBinaryChunkSha256": "632ec4ba6ef22b66a51feba7ad3c16544ac27edbf2f1449f14e9a0d7b6364148",
+      "geometrySha256": "bf24f4decaded44ae6214e051d62b6940a7a03e5a1043fe61a1023a21f5e8e70",
+      "triangleCount": 332,
+      "maxTrianglesPerPrimitive": 144,
+      "primitives": 5,
+      "nodes": 6,
+      "hasVertexColors": true,
+      "dimensionsBlenderZUp": [
+        5.92,
+        4.473259,
+        4.6
+      ],
+      "description": "Instalação costeira para cenários de processamento.",
+      "group": "oficina",
+      "nearestSilhouette": {
+        "slug": "brackenwake-geothermal-plant",
+        "overlap": 0.634
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/holokat-brackenwake-3d/oficina.zip",
+        "offset": 22199,
+        "compressed": 6085,
+        "method": 8,
+        "bytes": 43508,
+        "sha256": "8ec2e49c410ae9454222e57a85c37a1b192f305dd45d916864b0405110a1189c"
+      }
+    },
+    {
+      "slug": "brackenwake-geothermal-plant",
+      "title": "Estação geotérmica",
+      "sourceName": "Geothermal plant",
+      "sourceAssetId": "infrastructure:geothermal-plant",
+      "sourceAssetKey": "3d07a13c4c300c5e5b19388f77ae90346b4568d2:infrastructure:geothermal-plant",
+      "sourceUrl": "https://github.com/holokat/game-assets/blob/3d07a13c4c300c5e5b19388f77ae90346b4568d2/site/collections/farm/infrastructure/optimized-glb/Geothermal-Plant.glb",
+      "sourceDownload": "https://raw.githubusercontent.com/holokat/game-assets/3d07a13c4c300c5e5b19388f77ae90346b4568d2/site/collections/farm/infrastructure/optimized-glb/Geothermal-Plant.glb",
+      "sourceSha256": "5589e99320b333141b9e924cd71432792e2a5b2c2a044067e609914ac19d0a1e",
+      "sourceBytes": 56156,
+      "sourceVariant": "Optimized GLB",
+      "sourceBinaryChunkSha256": "1153d1d0ff1eac137a11cda4bf0064079b312f7431ed33a8c8998ce2c02999b5",
+      "geometrySha256": "d4bebbbb224e7808b412e904ab9e6c9db89ef869d41b13df5fa79c77ca72c20d",
+      "triangleCount": 464,
+      "maxTrianglesPerPrimitive": 192,
+      "primitives": 5,
+      "nodes": 6,
+      "hasVertexColors": true,
+      "dimensionsBlenderZUp": [
+        5.2,
+        4.25,
+        3.15
+      ],
+      "description": "Instalação de energia com equipamentos e canalizações decorativas.",
+      "group": "oficina",
+      "nearestSilhouette": {
+        "slug": "brackenwake-fish-smokehouse",
+        "overlap": 0.634
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/holokat-brackenwake-3d/oficina.zip",
+        "offset": 28346,
+        "compressed": 8768,
+        "method": 8,
+        "bytes": 57724,
+        "sha256": "f582c2c3e2220962aa212729a93b698bd38d0d92518b47454ebfe17fdf94f5d3"
+      }
+    },
+    {
+      "slug": "brackenwake-glasshouse",
+      "title": "Casa de vidro",
+      "sourceName": "Glasshouse",
+      "sourceAssetId": "infrastructure:glasshouse",
+      "sourceAssetKey": "3d07a13c4c300c5e5b19388f77ae90346b4568d2:infrastructure:glasshouse",
+      "sourceUrl": "https://github.com/holokat/game-assets/blob/3d07a13c4c300c5e5b19388f77ae90346b4568d2/site/collections/farm/infrastructure/optimized-glb/Glasshouse.glb",
+      "sourceDownload": "https://raw.githubusercontent.com/holokat/game-assets/3d07a13c4c300c5e5b19388f77ae90346b4568d2/site/collections/farm/infrastructure/optimized-glb/Glasshouse.glb",
+      "sourceSha256": "4f9055d19092d5a7f9bafc084dd96ba2ceafa68efaad2bcf63392c68ace78b1c",
+      "sourceBytes": 44704,
+      "sourceVariant": "Optimized GLB",
+      "sourceBinaryChunkSha256": "df1869fe0c67645bade5ed98aeec58e872c744f7cce30cd0a1db70f1fb3a12a3",
+      "geometrySha256": "a4151ae050c0eb103c2ba9b6e6e5e93c2d07e0c7fe31a5e4bbddb0333e3b8abd",
+      "triangleCount": 540,
+      "maxTrianglesPerPrimitive": 228,
+      "primitives": 6,
+      "nodes": 7,
+      "hasVertexColors": false,
+      "dimensionsBlenderZUp": [
+        4.13,
+        1.88,
+        2.417803
+      ],
+      "description": "Estrutura de cultivo fechada com painéis translúcidos.",
+      "group": "oficina",
+      "nearestSilhouette": {
+        "slug": "brackenwake-meltwater-collector",
+        "overlap": 0.6385
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/holokat-brackenwake-3d/oficina.zip",
+        "offset": 37170,
+        "compressed": 5765,
+        "method": 8,
+        "bytes": 46260,
+        "sha256": "87e5256f92ed59922e26add1a7083687f3e603c4eb0acb59fcae6207f0464544"
+      }
+    },
+    {
+      "slug": "brackenwake-hand-pump",
+      "title": "Bomba manual com alavanca",
+      "sourceName": "Hand pump",
+      "sourceAssetId": "infrastructure:hand-pump",
+      "sourceAssetKey": "3d07a13c4c300c5e5b19388f77ae90346b4568d2:infrastructure:hand-pump",
+      "sourceUrl": "https://github.com/holokat/game-assets/blob/3d07a13c4c300c5e5b19388f77ae90346b4568d2/site/collections/farm/infrastructure/optimized-glb/Hand-Pump.glb",
+      "sourceDownload": "https://raw.githubusercontent.com/holokat/game-assets/3d07a13c4c300c5e5b19388f77ae90346b4568d2/site/collections/farm/infrastructure/optimized-glb/Hand-Pump.glb",
+      "sourceSha256": "c4ad4e1df62db27c51a1e290fc0fdc410e39acdb3b915e51d7e4833a15121f27",
+      "sourceBytes": 118336,
+      "sourceVariant": "Optimized GLB",
+      "sourceBinaryChunkSha256": "b6364d5c7b8870d942f3d1fb5a4e555a9ac101bda0dbe11e8fe24357ffb5c4a9",
+      "geometrySha256": "c66b5effa0e3f5b37f9f62358a9ad140797a4f5c641189c66cb10f61c4486c0f",
+      "triangleCount": 1036,
+      "maxTrianglesPerPrimitive": 536,
+      "primitives": 5,
+      "nodes": 6,
+      "hasVertexColors": true,
+      "dimensionsBlenderZUp": [
+        1.465944,
+        0.54,
+        1.200002
+      ],
+      "description": "Objeto cenográfico com bico, êmbolo e alavanca.",
+      "group": "oficina",
+      "nearestSilhouette": {
+        "slug": "brackenwake-rotary-sprinkler",
+        "overlap": 0.4399
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/holokat-brackenwake-3d/oficina.zip",
+        "offset": 42990,
+        "compressed": 17620,
+        "method": 8,
+        "bytes": 119888,
+        "sha256": "f0fba806f9195bf12e4811101127189a0af4bdc917cb6b85b4e179571aedc0c4"
+      }
+    },
+    {
+      "slug": "brackenwake-hydro-turbine",
+      "title": "Turbina hidráulica",
+      "sourceName": "Hydro turbine",
+      "sourceAssetId": "infrastructure:hydro-turbine",
+      "sourceAssetKey": "3d07a13c4c300c5e5b19388f77ae90346b4568d2:infrastructure:hydro-turbine",
+      "sourceUrl": "https://github.com/holokat/game-assets/blob/3d07a13c4c300c5e5b19388f77ae90346b4568d2/site/collections/farm/infrastructure/optimized-glb/HydroTurbine.glb",
+      "sourceDownload": "https://raw.githubusercontent.com/holokat/game-assets/3d07a13c4c300c5e5b19388f77ae90346b4568d2/site/collections/farm/infrastructure/optimized-glb/HydroTurbine.glb",
+      "sourceSha256": "9e25bb80a84a4bdb64d08c7fcd8e4f3ec0ad526932caff4c94d78fae8e118338",
+      "sourceBytes": 19676,
+      "sourceVariant": "Optimized GLB",
+      "sourceBinaryChunkSha256": "ded8cd5c4a62bd837fe6c8920c6e7fb29da570b1e3d4594115c355ce6481455e",
+      "geometrySha256": "b79d76ab2f5da0e6db46544362ae122700ceb65528d6b5c7506d9ad8bab85789",
+      "triangleCount": 232,
+      "maxTrianglesPerPrimitive": 132,
+      "primitives": 3,
+      "nodes": 4,
+      "hasVertexColors": false,
+      "dimensionsBlenderZUp": [
+        2.45,
+        3.8,
+        1.48
+      ],
+      "description": "Equipamento de energia com galeria e rotor cenográfico.",
+      "group": "oficina",
+      "nearestSilhouette": {
+        "slug": "brackenwake-cargo-station",
+        "overlap": 0.5983
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/holokat-brackenwake-3d/oficina.zip",
+        "offset": 60669,
+        "compressed": 3581,
+        "method": 8,
+        "bytes": 21236,
+        "sha256": "6cd4dc40441d7bd0e4b87c03c7e478d687524d940b7b814a277920ff81ca5869"
+      }
+    },
+    {
+      "slug": "brackenwake-meltwater-collector",
+      "title": "Coletor de degelo",
+      "sourceName": "Meltwater collector",
+      "sourceAssetId": "infrastructure:meltwater-collector",
+      "sourceAssetKey": "3d07a13c4c300c5e5b19388f77ae90346b4568d2:infrastructure:meltwater-collector",
+      "sourceUrl": "https://github.com/holokat/game-assets/blob/3d07a13c4c300c5e5b19388f77ae90346b4568d2/site/collections/farm/infrastructure/optimized-glb/Meltwater-Collector.glb",
+      "sourceDownload": "https://raw.githubusercontent.com/holokat/game-assets/3d07a13c4c300c5e5b19388f77ae90346b4568d2/site/collections/farm/infrastructure/optimized-glb/Meltwater-Collector.glb",
+      "sourceSha256": "c63063e6c76e70d1ce5a823766c206a74e45a0aa0cb6c0f78fbab38185d1ca36",
+      "sourceBytes": 102116,
+      "sourceVariant": "Optimized GLB",
+      "sourceBinaryChunkSha256": "dffe2a6af6e5697003dbea43255469e0454e0e6754c7757fb398f6331f261da0",
+      "geometrySha256": "7e31106f236d118e0ff5f79f3f9fbcb741b6c8359ccd00ed760331d43ce7b1f7",
+      "triangleCount": 888,
+      "maxTrianglesPerPrimitive": 376,
+      "primitives": 5,
+      "nodes": 6,
+      "hasVertexColors": true,
+      "dimensionsBlenderZUp": [
+        3.49,
+        1.930684,
+        2.755
+      ],
+      "description": "Estrutura elevada com reservatório para áreas frias de simuladores.",
+      "group": "oficina",
+      "nearestSilhouette": {
+        "slug": "brackenwake-glasshouse",
+        "overlap": 0.6385
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/holokat-brackenwake-3d/oficina.zip",
+        "offset": 64315,
+        "compressed": 13990,
+        "method": 8,
+        "bytes": 103692,
+        "sha256": "8425f0b2dc1086391a42eb87a3b871aa1d5a1eb5541bcbae4ecf523bf6e2997d"
+      }
+    },
+    {
+      "slug": "brackenwake-oil-press",
+      "title": "Prensa de óleo",
+      "sourceName": "Oil press",
+      "sourceAssetId": "infrastructure:oil-press",
+      "sourceAssetKey": "3d07a13c4c300c5e5b19388f77ae90346b4568d2:infrastructure:oil-press",
+      "sourceUrl": "https://github.com/holokat/game-assets/blob/3d07a13c4c300c5e5b19388f77ae90346b4568d2/site/collections/farm/infrastructure/optimized-glb/Oil-Press.glb",
+      "sourceDownload": "https://raw.githubusercontent.com/holokat/game-assets/3d07a13c4c300c5e5b19388f77ae90346b4568d2/site/collections/farm/infrastructure/optimized-glb/Oil-Press.glb",
+      "sourceSha256": "d2e8808745db487c68170de7e6a9560e78bcb49ac1465fa4f7f0e258ae1a1f82",
+      "sourceBytes": 74316,
+      "sourceVariant": "Optimized GLB",
+      "sourceBinaryChunkSha256": "12bca83bc2cd2683b062d2dbadd63ca804d1bde8676c756dbdd8b60c65aa8813",
+      "geometrySha256": "922e8a70245c3473eabaca1f4c8b2d4a71b122eddd93301b8d69a5f1c6c59488",
+      "triangleCount": 632,
+      "maxTrianglesPerPrimitive": 380,
+      "primitives": 5,
+      "nodes": 6,
+      "hasVertexColors": true,
+      "dimensionsBlenderZUp": [
+        2.04,
+        1.75,
+        2.75
+      ],
+      "description": "Máquina cenográfica de bancada com armação e volante.",
+      "group": "oficina",
+      "nearestSilhouette": {
+        "slug": "brackenwake-sap-collector",
+        "overlap": 0.6585
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/holokat-brackenwake-3d/oficina.zip",
+        "offset": 78360,
+        "compressed": 10840,
+        "method": 8,
+        "bytes": 75872,
+        "sha256": "e980bb5ea083c2bcefbb2e85609aa49456dd053f741c01f77d0a127b4ced4bea"
+      }
+    },
+    {
+      "slug": "brackenwake-rotary-sprinkler",
+      "title": "Aspersor rotativo compacto",
+      "sourceName": "Rotary sprinkler",
+      "sourceAssetId": "infrastructure:rotary-sprinkler",
+      "sourceAssetKey": "3d07a13c4c300c5e5b19388f77ae90346b4568d2:infrastructure:rotary-sprinkler",
+      "sourceUrl": "https://github.com/holokat/game-assets/blob/3d07a13c4c300c5e5b19388f77ae90346b4568d2/site/collections/farm/infrastructure/optimized-glb/Rotary-Sprinkler.glb",
+      "sourceDownload": "https://raw.githubusercontent.com/holokat/game-assets/3d07a13c4c300c5e5b19388f77ae90346b4568d2/site/collections/farm/infrastructure/optimized-glb/Rotary-Sprinkler.glb",
+      "sourceSha256": "892c31a890044199b9ed115c2ebd01298e6626126eabd5a05a90d7a7374a5b1c",
+      "sourceBytes": 115096,
+      "sourceVariant": "Optimized GLB",
+      "sourceBinaryChunkSha256": "49cd91d422d9df149d7651f24543a7386547f324049e0f03a0c17131f1cbeffb",
+      "geometrySha256": "3744f7f2bc5082e2c2e1838ae95e5be127f85856290c645b33891e243063efc4",
+      "triangleCount": 1016,
+      "maxTrianglesPerPrimitive": 768,
+      "primitives": 4,
+      "nodes": 5,
+      "hasVertexColors": true,
+      "dimensionsBlenderZUp": [
+        1.455622,
+        1.680807,
+        1.3375
+      ],
+      "description": "Prop circular de irrigação com braços radiais curtos, sem animação.",
+      "group": "oficina",
+      "nearestSilhouette": {
+        "slug": "brackenwake-lighthouse",
+        "overlap": 0.4523
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/holokat-brackenwake-3d/oficina.zip",
+        "offset": 89262,
+        "compressed": 13879,
+        "method": 8,
+        "bytes": 116664,
+        "sha256": "c9b596dffb26ad495ff9fe0a17784a04ee260e5d09d2bbd22bd7d69373168978"
+      }
+    },
+    {
+      "slug": "brackenwake-aqueduct",
+      "title": "Aqueduto com arcos",
+      "sourceName": "Aqueduct",
+      "sourceAssetId": "infrastructure:aqueduct",
+      "sourceAssetKey": "3d07a13c4c300c5e5b19388f77ae90346b4568d2:infrastructure:aqueduct",
+      "sourceUrl": "https://github.com/holokat/game-assets/blob/3d07a13c4c300c5e5b19388f77ae90346b4568d2/site/collections/farm/infrastructure/optimized-glb/Aqueduct.glb",
+      "sourceDownload": "https://raw.githubusercontent.com/holokat/game-assets/3d07a13c4c300c5e5b19388f77ae90346b4568d2/site/collections/farm/infrastructure/optimized-glb/Aqueduct.glb",
+      "sourceSha256": "4885f0cf7dba3f4adade9b0a4fbdbb79d2bb64ed7b21a89d2e9e354c1b1ca522",
+      "sourceBytes": 70508,
+      "sourceVariant": "Optimized GLB",
+      "sourceBinaryChunkSha256": "eca7264d4c716bd8e84a9c7c67df2427fefcc1709f9cc8469c119b0a716d3f4d",
+      "geometrySha256": "39b75fb766293ff97db4ac1e8340afbf33dc9e1b3d0215a8bd44817c0aee9e42",
+      "triangleCount": 936,
+      "maxTrianglesPerPrimitive": 912,
+      "primitives": 3,
+      "nodes": 4,
+      "hasVertexColors": false,
+      "dimensionsBlenderZUp": [
+        4.33,
+        0.84,
+        1.934127
+      ],
+      "description": "Peça de infraestrutura com canal elevado sobre apoios.",
+      "group": "transporte",
+      "nearestSilhouette": {
+        "slug": "brackenwake-crab-pots",
+        "overlap": 0.5742
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/holokat-brackenwake-3d/transporte.zip",
+        "offset": 726,
+        "compressed": 10075,
+        "method": 8,
+        "bytes": 72060,
+        "sha256": "6598bc1f15357b08c189f08045321721b93099f4d89418bdf0a2d0516031df80"
+      }
+    },
+    {
+      "slug": "brackenwake-cable-lift",
+      "title": "Elevador de carga por cabo",
+      "sourceName": "Cable lift",
+      "sourceAssetId": "infrastructure:cable-lift",
+      "sourceAssetKey": "3d07a13c4c300c5e5b19388f77ae90346b4568d2:infrastructure:cable-lift",
+      "sourceUrl": "https://github.com/holokat/game-assets/blob/3d07a13c4c300c5e5b19388f77ae90346b4568d2/site/collections/farm/infrastructure/optimized-glb/Cable-Lift.glb",
+      "sourceDownload": "https://raw.githubusercontent.com/holokat/game-assets/3d07a13c4c300c5e5b19388f77ae90346b4568d2/site/collections/farm/infrastructure/optimized-glb/Cable-Lift.glb",
+      "sourceSha256": "0ec0b13db6b45515cc6ea940682afaca390b1192d29a2c4892e7073813151e29",
+      "sourceBytes": 49852,
+      "sourceVariant": "Optimized GLB",
+      "sourceBinaryChunkSha256": "67d1c86460d6135bc66323b80bae4f504fa6b0602f7b74b2c5300b239299059c",
+      "geometrySha256": "e8daaa32f77b1adeda8b6c2f56faeb2c66cb80ea0d6ecfcf774e69ee4bf37903",
+      "triangleCount": 408,
+      "maxTrianglesPerPrimitive": 300,
+      "primitives": 5,
+      "nodes": 6,
+      "hasVertexColors": true,
+      "dimensionsBlenderZUp": [
+        3.5,
+        4.6,
+        4.65
+      ],
+      "description": "Pórtico de transporte suspenso de carga, sem lógica de movimento.",
+      "group": "transporte",
+      "nearestSilhouette": {
+        "slug": "brackenwake-biochar-kiln",
+        "overlap": 0.3646
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/holokat-brackenwake-3d/transporte.zip",
+        "offset": 10857,
+        "compressed": 7631,
+        "method": 8,
+        "bytes": 51408,
+        "sha256": "e0384255db9ce58edfdb001c046a4a95eaad6fff19ffb008dd44a7ec9f87d14f"
+      }
+    },
+    {
+      "slug": "brackenwake-cargo-station",
+      "title": "Estação de carga",
+      "sourceName": "Cargo station",
+      "sourceAssetId": "infrastructure:cargo-station",
+      "sourceAssetKey": "3d07a13c4c300c5e5b19388f77ae90346b4568d2:infrastructure:cargo-station",
+      "sourceUrl": "https://github.com/holokat/game-assets/blob/3d07a13c4c300c5e5b19388f77ae90346b4568d2/site/collections/farm/infrastructure/optimized-glb/CargoStation.glb",
+      "sourceDownload": "https://raw.githubusercontent.com/holokat/game-assets/3d07a13c4c300c5e5b19388f77ae90346b4568d2/site/collections/farm/infrastructure/optimized-glb/CargoStation.glb",
+      "sourceSha256": "c69cc13a99d142fa51aa0171530c23b1caa29008dc898825ca2839ebf86869bb",
+      "sourceBytes": 27220,
+      "sourceVariant": "Optimized GLB",
+      "sourceBinaryChunkSha256": "18fca52db35a76ef86d28c6c647e4cf22842595ec1b9c740ac06d9fb91b5968b",
+      "geometrySha256": "4ebdad8dd5a7c8282b0145d87da824b51ed5fe3979293a3af5249bdda90b05e4",
+      "triangleCount": 312,
+      "maxTrianglesPerPrimitive": 216,
+      "primitives": 5,
+      "nodes": 6,
+      "hasVertexColors": false,
+      "dimensionsBlenderZUp": [
+        5.235,
+        7.765,
+        2.635
+      ],
+      "description": "Plataforma cenográfica com área de transferência de mercadorias.",
+      "group": "transporte",
+      "nearestSilhouette": {
+        "slug": "brackenwake-hydro-turbine",
+        "overlap": 0.5983
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/holokat-brackenwake-3d/transporte.zip",
+        "offset": 18547,
+        "compressed": 4220,
+        "method": 8,
+        "bytes": 28780,
+        "sha256": "4e5400632edc9879f16899ed43f8c0f4cc0e56d20d7733b6443177dac278c600"
+      }
+    },
+    {
+      "slug": "brackenwake-forklift",
+      "title": "Empilhadeira de galpão",
+      "sourceName": "Forklift",
+      "sourceAssetId": "infrastructure:forklift",
+      "sourceAssetKey": "3d07a13c4c300c5e5b19388f77ae90346b4568d2:infrastructure:forklift",
+      "sourceUrl": "https://github.com/holokat/game-assets/blob/3d07a13c4c300c5e5b19388f77ae90346b4568d2/site/collections/farm/infrastructure/optimized-glb/Forklift.glb",
+      "sourceDownload": "https://raw.githubusercontent.com/holokat/game-assets/3d07a13c4c300c5e5b19388f77ae90346b4568d2/site/collections/farm/infrastructure/optimized-glb/Forklift.glb",
+      "sourceSha256": "45809c45d16d34b5d2a593725aad99363371977ceed112a97486a03bb6b0ae5c",
+      "sourceBytes": 38988,
+      "sourceVariant": "Optimized GLB",
+      "sourceBinaryChunkSha256": "cb81e5dcdaf998e5cb3b7239b02c3fc81ba6fd9972c3c7ffb837b474e87f3bc1",
+      "geometrySha256": "7a4e3973cca09b7b028f85dd7dc9c4506673b01151dcb1583ecb4651a01f945f",
+      "triangleCount": 480,
+      "maxTrianglesPerPrimitive": 188,
+      "primitives": 5,
+      "nodes": 6,
+      "hasVertexColors": false,
+      "dimensionsBlenderZUp": [
+        1.84,
+        4.12,
+        2.685
+      ],
+      "description": "Veículo utilitário estático com garfos e cabine.",
+      "group": "transporte",
+      "nearestSilhouette": {
+        "slug": "brackenwake-hydro-turbine",
+        "overlap": 0.3383
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/holokat-brackenwake-3d/transporte.zip",
+        "offset": 22821,
+        "compressed": 5341,
+        "method": 8,
+        "bytes": 40540,
+        "sha256": "e43c283f77b5b6394ad469db18b27025748a8babca34fb6c7faa8d52cdb6407a"
+      }
+    },
+    {
+      "slug": "brackenwake-lighthouse",
+      "title": "Farol costeiro compacto",
+      "sourceName": "Lighthouse",
+      "sourceAssetId": "infrastructure:lighthouse",
+      "sourceAssetKey": "3d07a13c4c300c5e5b19388f77ae90346b4568d2:infrastructure:lighthouse",
+      "sourceUrl": "https://github.com/holokat/game-assets/blob/3d07a13c4c300c5e5b19388f77ae90346b4568d2/site/collections/farm/infrastructure/optimized-glb/Lighthouse.glb",
+      "sourceDownload": "https://raw.githubusercontent.com/holokat/game-assets/3d07a13c4c300c5e5b19388f77ae90346b4568d2/site/collections/farm/infrastructure/optimized-glb/Lighthouse.glb",
+      "sourceSha256": "bb007328ea6f18290a7bae8343bd2bb5dce76679ce6dae26d9ddfc303d5ddac1",
+      "sourceBytes": 15520,
+      "sourceVariant": "Optimized GLB",
+      "sourceBinaryChunkSha256": "44f0d9884d5b303c15e8a020d3523ba3585847086f32ccf819214f54f426c4bc",
+      "geometrySha256": "139bddf26f035d3f9a3e1188ebbb27231c0b88de05515e968768991a8e0b04ad",
+      "triangleCount": 100,
+      "maxTrianglesPerPrimitive": 44,
+      "primitives": 4,
+      "nodes": 5,
+      "hasVertexColors": true,
+      "dimensionsBlenderZUp": [
+        3.0,
+        3.0,
+        5.375
+      ],
+      "description": "Torre para orientação visual em cenários litorâneos.",
+      "group": "transporte",
+      "nearestSilhouette": {
+        "slug": "brackenwake-sap-collector",
+        "overlap": 0.6706
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/holokat-brackenwake-3d/transporte.zip",
+        "offset": 28218,
+        "compressed": 3508,
+        "method": 8,
+        "bytes": 17076,
+        "sha256": "2afb16a59b82623f575f7863ba509eb1d2292aa7e5713af13b28e0ad4f05d7d0"
+      }
+    }
+  ]
+}

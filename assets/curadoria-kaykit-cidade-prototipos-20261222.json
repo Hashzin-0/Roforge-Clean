@@ -1,0 +1,707 @@
+{
+  "schemaVersion": 1,
+  "author": "Kay Lousberg",
+  "license": "CC0-1.0",
+  "sources": [
+    {
+      "group": "city",
+      "repo": "KayKit-City-Builder-Bits-1.0",
+      "commit": "63976910ca04d16f0fc531b9c614244be8128713",
+      "archiveSha256": "dc101668e104968509740fcad1ed2a12f6123e1a75185f050abeef76dbefd151",
+      "archiveBytes": 974356,
+      "licenseUrl": "https://github.com/KayKit-Game-Assets/KayKit-City-Builder-Bits-1.0/blob/63976910ca04d16f0fc531b9c614244be8128713/addons/kaykit_city_builder_bits/Assets/LICENSE.txt",
+      "licenseSha256": "b076d86beec660e1550e00796ca24a8b70d7b2187d79954b2e29722b666dce93",
+      "path": "public/assets/files/kaykit-cidade-prototipos-cc0/city.zip",
+      "bytes": 291448,
+      "sha256": "91e89ca228b756059f5e4be2e52d85744408963af1ae4b80b60a13968664f780",
+      "count": 9
+    },
+    {
+      "group": "proto",
+      "repo": "KayKit-Prototype-Bits-1.0",
+      "commit": "bb159596f4f5106b663741d002c8eb45c80c0f41",
+      "archiveSha256": "17985aed180fe2f658c526e92dc300f2fde72db09494433153c7e808c6137afe",
+      "archiveBytes": 773696,
+      "licenseUrl": "https://github.com/KayKit-Game-Assets/KayKit-Prototype-Bits-1.0/blob/bb159596f4f5106b663741d002c8eb45c80c0f41/addons/kaykit_prototype_bits/Assets/LICENSE.txt",
+      "licenseSha256": "1706d3369ecd7676320c03c25a898cc29fd1bb83bd3136646c45e6f400058887",
+      "path": "public/assets/files/kaykit-cidade-prototipos-cc0/proto.zip",
+      "bytes": 435670,
+      "sha256": "8f1a849a07c6a83e3992479a1cf0eb780631a23ff6992795ba3d9ac1e46ac545",
+      "count": 15
+    }
+  ],
+  "items": [
+    {
+      "slug": "kaykit-city-building-b",
+      "group": "city",
+      "category": "3d",
+      "sourceUrl": "https://github.com/KayKit-Game-Assets/KayKit-City-Builder-Bits-1.0/blob/63976910ca04d16f0fc531b9c614244be8128713/addons/kaykit_city_builder_bits/Assets/gltf/building_B.gltf",
+      "gltfSha256": "d026df95a16e31d1d50827375db7978099af35eefbb255bf6674855d303fb390",
+      "binSha256": "310c032929c5988dd0ae5d9c15c4ea0d0e69bcbd60d87237cdd56e859639375e",
+      "textures": {
+        "citybits_texture.png": "6d2d9a5a13bce32209cd8c04572ab170504d68f34b1519165c9b0c41871e235b"
+      },
+      "triangles": 1082,
+      "size": [
+        2.0,
+        2.0,
+        1.65
+      ],
+      "geometrySha256": "63f41cd9f527193df7be745c8cde7eef1d9a42b9cafa80ce7ea1a5a3db53f8e2",
+      "vertices": 835,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kaykit-cidade-prototipos-cc0/city.zip",
+        "offset": 913,
+        "compressed": 33364,
+        "method": 8,
+        "bytes": 87056,
+        "sha256": "22729133ffc8e08b75d55b1a4b5e6059ebe0b2229ebc7d3f93755b0a142d8852"
+      }
+    },
+    {
+      "slug": "kaykit-city-building-c",
+      "group": "city",
+      "category": "3d",
+      "sourceUrl": "https://github.com/KayKit-Game-Assets/KayKit-City-Builder-Bits-1.0/blob/63976910ca04d16f0fc531b9c614244be8128713/addons/kaykit_city_builder_bits/Assets/gltf/building_C.gltf",
+      "gltfSha256": "d2477afdb8a68507ab862ede37f47a2a7b74df369290bc57712239214c6ae2c8",
+      "binSha256": "77c6e813fc59631d7866614508220f47800533cda767f55680d393eddd46705d",
+      "textures": {
+        "citybits_texture.png": "6d2d9a5a13bce32209cd8c04572ab170504d68f34b1519165c9b0c41871e235b"
+      },
+      "triangles": 1020,
+      "size": [
+        2.0,
+        2.0,
+        2.976621
+      ],
+      "geometrySha256": "366e614c99a6ba2faab8f6278e8114be4ba7e2b02eb89980cca014a82f04b5dd",
+      "vertices": 817,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kaykit-cidade-prototipos-cc0/city.zip",
+        "offset": 34321,
+        "compressed": 31826,
+        "method": 8,
+        "bytes": 83100,
+        "sha256": "d04d2848c0711155db6ff3360462bb3e9d90f5eeb55cae6e3515db873284233c"
+      }
+    },
+    {
+      "slug": "kaykit-city-building-d",
+      "group": "city",
+      "category": "3d",
+      "sourceUrl": "https://github.com/KayKit-Game-Assets/KayKit-City-Builder-Bits-1.0/blob/63976910ca04d16f0fc531b9c614244be8128713/addons/kaykit_city_builder_bits/Assets/gltf/building_D.gltf",
+      "gltfSha256": "1484455bd37ce136e1defb1639f68cf82b7b00f977856b1d9483de9c02760ba3",
+      "binSha256": "b8d7091ba017d99f25a2eb75cc1eb8c10a58945c22f7cf8416f72c13d11a30c1",
+      "textures": {
+        "citybits_texture.png": "6d2d9a5a13bce32209cd8c04572ab170504d68f34b1519165c9b0c41871e235b"
+      },
+      "triangles": 1118,
+      "size": [
+        2.0,
+        2.020421,
+        2.97
+      ],
+      "geometrySha256": "6a0f02869009fb79c09295de21efa87d4898111991bf52b7189e2922b0dcb910",
+      "vertices": 939,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kaykit-cidade-prototipos-cc0/city.zip",
+        "offset": 66191,
+        "compressed": 32211,
+        "method": 8,
+        "bytes": 91416,
+        "sha256": "d540740b4302e8752ad98289679ce3fe28a8ea416733e050cb0bf986185b3deb"
+      }
+    },
+    {
+      "slug": "kaykit-city-building-e",
+      "group": "city",
+      "category": "3d",
+      "sourceUrl": "https://github.com/KayKit-Game-Assets/KayKit-City-Builder-Bits-1.0/blob/63976910ca04d16f0fc531b9c614244be8128713/addons/kaykit_city_builder_bits/Assets/gltf/building_E.gltf",
+      "gltfSha256": "42905f3038030e27126da1454aaf1e1bff1ad66de34d9c94a9599c709ae5e97d",
+      "binSha256": "1280f8b64d68e5602472c08a76489a5b7fe7415795642b1e4fcc15bc003061e7",
+      "textures": {
+        "citybits_texture.png": "6d2d9a5a13bce32209cd8c04572ab170504d68f34b1519165c9b0c41871e235b"
+      },
+      "triangles": 1356,
+      "size": [
+        2.00674,
+        2.0,
+        2.35
+      ],
+      "geometrySha256": "c02b2d617cea0c8a090b32c14378b5d8f6564d2bf3d4a5b3830db184b4a24237",
+      "vertices": 1123,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kaykit-cidade-prototipos-cc0/city.zip",
+        "offset": 98446,
+        "compressed": 36214,
+        "method": 8,
+        "bytes": 106464,
+        "sha256": "e3a6a74334739a4152ee655446d6855d68bfde8aa82689aa59eae665892848ef"
+      }
+    },
+    {
+      "slug": "kaykit-city-building-g",
+      "group": "city",
+      "category": "3d",
+      "sourceUrl": "https://github.com/KayKit-Game-Assets/KayKit-City-Builder-Bits-1.0/blob/63976910ca04d16f0fc531b9c614244be8128713/addons/kaykit_city_builder_bits/Assets/gltf/building_G.gltf",
+      "gltfSha256": "314dad28b2ef5fdd370534ded457e0381410fe8051687517552b8f1ac43fac11",
+      "binSha256": "06f0ec0113c748687b757c8c85bd45a8d0c3adf3c2201c8a990e93b3231e91d5",
+      "textures": {
+        "citybits_texture.png": "6d2d9a5a13bce32209cd8c04572ab170504d68f34b1519165c9b0c41871e235b"
+      },
+      "triangles": 1711,
+      "size": [
+        2.00674,
+        2.0,
+        2.976353
+      ],
+      "geometrySha256": "7b2b3ae303312bf3e21556c32e3a6301a2da39e04a1eceb2d7e3dd7aaa198941",
+      "vertices": 1363,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kaykit-cidade-prototipos-cc0/city.zip",
+        "offset": 134704,
+        "compressed": 42266,
+        "method": 8,
+        "bytes": 125332,
+        "sha256": "66023fb9ead2088980c25770a58bf7b17efcc76bba7273f5862d36110e1e35ee"
+      }
+    },
+    {
+      "slug": "kaykit-city-building-h",
+      "group": "city",
+      "category": "3d",
+      "sourceUrl": "https://github.com/KayKit-Game-Assets/KayKit-City-Builder-Bits-1.0/blob/63976910ca04d16f0fc531b9c614244be8128713/addons/kaykit_city_builder_bits/Assets/gltf/building_H.gltf",
+      "gltfSha256": "319d8392ba3b1662ca8506cfda7dbecc694a7d60268e20a136cdeecbe472d6d2",
+      "binSha256": "fbee968ad467c244087d0694febfcbb32300f803ac56e434e485f6ce47577e29",
+      "textures": {
+        "citybits_texture.png": "6d2d9a5a13bce32209cd8c04572ab170504d68f34b1519165c9b0c41871e235b"
+      },
+      "triangles": 1885,
+      "size": [
+        2.00674,
+        2.0,
+        3.05
+      ],
+      "geometrySha256": "2326bd80c75434cd15bc530a9be55a42cb180dedc08fea94ea764587406fec13",
+      "vertices": 1542,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kaykit-cidade-prototipos-cc0/city.zip",
+        "offset": 177014,
+        "compressed": 43028,
+        "method": 8,
+        "bytes": 139688,
+        "sha256": "76e7e9cc69c195a141ab3610fd1c1cf7ebe75b2a88cda7e359d900a28429fea6"
+      }
+    },
+    {
+      "slug": "kaykit-city-road-straight",
+      "group": "city",
+      "category": "3d",
+      "sourceUrl": "https://github.com/KayKit-Game-Assets/KayKit-City-Builder-Bits-1.0/blob/63976910ca04d16f0fc531b9c614244be8128713/addons/kaykit_city_builder_bits/Assets/gltf/road_straight.gltf",
+      "gltfSha256": "35c74b311a04e5682dfc7fc823867aa53de1cc19b86fa801730496ee69b52e68",
+      "binSha256": "6509b3509565e250de74a19728b9dd1e1351d40c8a50f4d18a1c6b3edb0bd068",
+      "textures": {
+        "citybits_texture.png": "6d2d9a5a13bce32209cd8c04572ab170504d68f34b1519165c9b0c41871e235b"
+      },
+      "triangles": 58,
+      "size": [
+        2.0,
+        2.0,
+        0.1
+      ],
+      "geometrySha256": "955cd7f43764c072e9fd170bb91d61c4ef2689c733fd69777ee12318b1a22b81",
+      "vertices": 52,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kaykit-cidade-prototipos-cc0/city.zip",
+        "offset": 220089,
+        "compressed": 17349,
+        "method": 8,
+        "bytes": 25256,
+        "sha256": "2a26b46f931b28c4cb835a7904067fcd4b449eadffddb54f144a12f8b0e4f012"
+      }
+    },
+    {
+      "slug": "kaykit-city-road-corner",
+      "group": "city",
+      "category": "3d",
+      "sourceUrl": "https://github.com/KayKit-Game-Assets/KayKit-City-Builder-Bits-1.0/blob/63976910ca04d16f0fc531b9c614244be8128713/addons/kaykit_city_builder_bits/Assets/gltf/road_corner.gltf",
+      "gltfSha256": "592dadb7a6e81e2c5c2415d5e3872eaccece0c71ff1e34bb3ced06ceed4ce149",
+      "binSha256": "357bfda56820b66292a6fa53e3bb506625da604c2ada9667971f045f563cc015",
+      "textures": {
+        "citybits_texture.png": "6d2d9a5a13bce32209cd8c04572ab170504d68f34b1519165c9b0c41871e235b"
+      },
+      "triangles": 152,
+      "size": [
+        2.0,
+        2.0,
+        0.1
+      ],
+      "geometrySha256": "53e9a8379cba1475d0d7a8e0eb6841752413ef13b2084bf5556515cb0ef1ae91",
+      "vertices": 110,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kaykit-cidade-prototipos-cc0/city.zip",
+        "offset": 237483,
+        "compressed": 18791,
+        "method": 8,
+        "bytes": 28988,
+        "sha256": "8afdd0fadf9cb9d5495a5ce80329118f781cae268609895c844dbf976a712729"
+      }
+    },
+    {
+      "slug": "kaykit-city-car-sedan",
+      "group": "city",
+      "category": "3d",
+      "sourceUrl": "https://github.com/KayKit-Game-Assets/KayKit-City-Builder-Bits-1.0/blob/63976910ca04d16f0fc531b9c614244be8128713/addons/kaykit_city_builder_bits/Assets/gltf/car_sedan.gltf",
+      "gltfSha256": "96c9d38e682bc2c77470af09d1a7450208559ca652bf2cf6fd2bc20b8646ef59",
+      "binSha256": "1d69e7f098a5456a8c6891c4fd718ad1c71397045c8931817550a8801f00338d",
+      "textures": {
+        "citybits_texture.png": "6d2d9a5a13bce32209cd8c04572ab170504d68f34b1519165c9b0c41871e235b"
+      },
+      "triangles": 1222,
+      "size": [
+        0.418961,
+        0.938073,
+        0.368764
+      ],
+      "geometrySha256": "09db24964bc4370e6fffde8c56767fb3b3179703534a4a155013396db862d337",
+      "vertices": 696,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kaykit-cidade-prototipos-cc0/city.zip",
+        "offset": 256317,
+        "compressed": 34509,
+        "method": 8,
+        "bytes": 80384,
+        "sha256": "7be1b69b79efc7f4370ac84bfe53e66136e6e189b795ec8058f0d0a91097ed86"
+      }
+    },
+    {
+      "slug": "kaykit-proto-barrel-a",
+      "group": "proto",
+      "category": "3d",
+      "sourceUrl": "https://github.com/KayKit-Game-Assets/KayKit-Prototype-Bits-1.0/blob/bb159596f4f5106b663741d002c8eb45c80c0f41/addons/kaykit_prototype_bits/Assets/gltf/Barrel_A.gltf",
+      "gltfSha256": "7fff2cb72cc440f8b9e251878e0687daf48ddc64ee3180399a3130892d2687a2",
+      "binSha256": "8b0ace6fac6c67269a75b6196b5f60248af4f250ec03b763ef659efee86b704b",
+      "textures": {
+        "prototypebits_texture.png": "dec912e8cc8f8d09c29be48dda0daad90e653939c4e6fc799309ec1ae7a4cbcd"
+      },
+      "triangles": 384,
+      "size": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "geometrySha256": "05a5aab9387bb4ca242dffece3fa82165c528752a69c8d6d2b63ab094b4da796",
+      "vertices": 194,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kaykit-cidade-prototipos-cc0/proto.zip",
+        "offset": 910,
+        "compressed": 32930,
+        "method": 8,
+        "bytes": 46040,
+        "sha256": "e4a2909061ce6339c8b150e87a88674dee4ca66d5da263e2ec4034c63a40d5c7"
+      }
+    },
+    {
+      "slug": "kaykit-proto-can-a",
+      "group": "proto",
+      "category": "3d",
+      "sourceUrl": "https://github.com/KayKit-Game-Assets/KayKit-Prototype-Bits-1.0/blob/bb159596f4f5106b663741d002c8eb45c80c0f41/addons/kaykit_prototype_bits/Assets/gltf/Can_A.gltf",
+      "gltfSha256": "03f0f6acf126000f2f2d88746b5a9e8cf2e7ebedb05f0724a3c990c982649fdd",
+      "binSha256": "d9764162dc35c1388d29bbad003993f8bab2bdbfd95055bce2a88a639725d640",
+      "textures": {
+        "prototypebits_texture.png": "dec912e8cc8f8d09c29be48dda0daad90e653939c4e6fc799309ec1ae7a4cbcd"
+      },
+      "triangles": 208,
+      "size": [
+        0.3,
+        0.3,
+        0.482319
+      ],
+      "geometrySha256": "a9498ac60c44ab9420aad35351cbdcbc63d3463be1955c0639c99d32ae4205c5",
+      "vertices": 111,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kaykit-cidade-prototipos-cc0/proto.zip",
+        "offset": 33879,
+        "compressed": 30845,
+        "method": 8,
+        "bytes": 40336,
+        "sha256": "5e10e8913a3f1986e21c0f5173212505cbf4cade6f2864a211269112f9aff9b9"
+      }
+    },
+    {
+      "slug": "kaykit-proto-coin-a",
+      "group": "proto",
+      "category": "3d",
+      "sourceUrl": "https://github.com/KayKit-Game-Assets/KayKit-Prototype-Bits-1.0/blob/bb159596f4f5106b663741d002c8eb45c80c0f41/addons/kaykit_prototype_bits/Assets/gltf/Coin_A.gltf",
+      "gltfSha256": "9fc0a6e1bc8cd9af17184c5e229698878d222710bcf828fb79419d6b2e35fc03",
+      "binSha256": "ec0daba899fb776fd99d11b6bda072e09b578cf895017baabde900cacc965068",
+      "textures": {
+        "prototypebits_texture.png": "dec912e8cc8f8d09c29be48dda0daad90e653939c4e6fc799309ec1ae7a4cbcd"
+      },
+      "triangles": 236,
+      "size": [
+        1.0,
+        0.349191,
+        1.0
+      ],
+      "geometrySha256": "0c41e6cb7823530fce45d3283e2845a22bd2aad80180c5e284bc0a7aa3c94dda",
+      "vertices": 122,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kaykit-cidade-prototipos-cc0/proto.zip",
+        "offset": 64764,
+        "compressed": 30974,
+        "method": 8,
+        "bytes": 41076,
+        "sha256": "a8927e30d7bb81d364e6d52fc4b708117ab7d5c3f3d84eba4bbb038e791321ce"
+      }
+    },
+    {
+      "slug": "kaykit-proto-floor-dirt",
+      "group": "proto",
+      "category": "3d",
+      "sourceUrl": "https://github.com/KayKit-Game-Assets/KayKit-Prototype-Bits-1.0/blob/bb159596f4f5106b663741d002c8eb45c80c0f41/addons/kaykit_prototype_bits/Assets/gltf/Floor_Dirt.gltf",
+      "gltfSha256": "82542354146b711fc5dd2c0b1bbdfc88ddf08f0dd5bae3b0ff789d6a508cf4c4",
+      "binSha256": "5303361c949bc14db6fa892fefd5bd144dbcac25005a5cc511f6960554fa6d2e",
+      "textures": {
+        "prototypebits_texture.png": "dec912e8cc8f8d09c29be48dda0daad90e653939c4e6fc799309ec1ae7a4cbcd"
+      },
+      "triangles": 120,
+      "size": [
+        4.0,
+        4.0,
+        0.53
+      ],
+      "geometrySha256": "58c3667d079bf3bc3283ea65ef115e94dab053c0adf20ba57959e44460a5dd79",
+      "vertices": 92,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kaykit-cidade-prototipos-cc0/proto.zip",
+        "offset": 95782,
+        "compressed": 29491,
+        "method": 8,
+        "bytes": 39784,
+        "sha256": "5c6eeb7f1eafa0598b3a6c070eaea4d0579ea7a28362535e73b9c63ac8e44109"
+      }
+    },
+    {
+      "slug": "kaykit-proto-pallet-large",
+      "group": "proto",
+      "category": "3d",
+      "sourceUrl": "https://github.com/KayKit-Game-Assets/KayKit-Prototype-Bits-1.0/blob/bb159596f4f5106b663741d002c8eb45c80c0f41/addons/kaykit_prototype_bits/Assets/gltf/Pallet_Large.gltf",
+      "gltfSha256": "dac65d2406b4d695f5df994953f69d7adbc278dbe594e2e5a9fb1fe737444e93",
+      "binSha256": "13e8ed324cf009d0986a5be0c16de7a775f0c8b5ccfae026162a34b708165506",
+      "textures": {
+        "prototypebits_texture.png": "dec912e8cc8f8d09c29be48dda0daad90e653939c4e6fc799309ec1ae7a4cbcd"
+      },
+      "triangles": 132,
+      "size": [
+        4.0,
+        4.0,
+        0.5
+      ],
+      "geometrySha256": "4bf4a9ca937a1d7438955f09a088b3549b04053ab4fad382f64d1e38759876c5",
+      "vertices": 88,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kaykit-cidade-prototipos-cc0/proto.zip",
+        "offset": 125319,
+        "compressed": 28500,
+        "method": 8,
+        "bytes": 40648,
+        "sha256": "debb501faaf61d028809e6b45cb665e552b344817b4cd4ce9bfa06644687c25c"
+      }
+    },
+    {
+      "slug": "kaykit-proto-primitive-beam",
+      "group": "proto",
+      "category": "3d",
+      "sourceUrl": "https://github.com/KayKit-Game-Assets/KayKit-Prototype-Bits-1.0/blob/bb159596f4f5106b663741d002c8eb45c80c0f41/addons/kaykit_prototype_bits/Assets/gltf/Primitive_Beam.gltf",
+      "gltfSha256": "04b8a2e819d2780304ef4a53d746dcdab88a3225d7c11fb5941579aef0282d84",
+      "binSha256": "1365025a37ac8a77b856266514ded5263133fb6114bea90e06ab0332dcc2db72",
+      "textures": {
+        "prototypebits_texture.png": "dec912e8cc8f8d09c29be48dda0daad90e653939c4e6fc799309ec1ae7a4cbcd"
+      },
+      "triangles": 12,
+      "size": [
+        4.0,
+        1.0,
+        1.0
+      ],
+      "geometrySha256": "fdfd114f0072a3028a7ea619ba271c995cb6ae93daa4c3eb5e39ad25786b85c7",
+      "vertices": 8,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kaykit-cidade-prototipos-cc0/proto.zip",
+        "offset": 153867,
+        "compressed": 27214,
+        "method": 8,
+        "bytes": 32260,
+        "sha256": "9b6293f427b7fc0380b32c42b499b3c6796de5b0f3db3d36fd47225444b5b0c6"
+      }
+    },
+    {
+      "slug": "kaykit-proto-primitive-doorway",
+      "group": "proto",
+      "category": "3d",
+      "sourceUrl": "https://github.com/KayKit-Game-Assets/KayKit-Prototype-Bits-1.0/blob/bb159596f4f5106b663741d002c8eb45c80c0f41/addons/kaykit_prototype_bits/Assets/gltf/Primitive_Doorway.gltf",
+      "gltfSha256": "66115931c7daa3d1b7e63716233e9eeb30203f8209b31c8e09553c7b24b78ba1",
+      "binSha256": "3f8c90ff8c019721aff20d1b60f16dd8b689a2ad14dc5fb83be695e731d92530",
+      "textures": {
+        "prototypebits_texture.png": "dec912e8cc8f8d09c29be48dda0daad90e653939c4e6fc799309ec1ae7a4cbcd"
+      },
+      "triangles": 28,
+      "size": [
+        4.0,
+        1.0,
+        4.0
+      ],
+      "geometrySha256": "0427e7508852492298dbd50603f54aedeeef89d6ea99cc075eae2ac7cbdeded5",
+      "vertices": 16,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kaykit-cidade-prototipos-cc0/proto.zip",
+        "offset": 181132,
+        "compressed": 27484,
+        "method": 8,
+        "bytes": 33148,
+        "sha256": "b0fd47dc7dc12dc9870fe1f1c4113b78ebeace75834231fcb6272b8bba1e7a44"
+      }
+    },
+    {
+      "slug": "kaykit-proto-primitive-floor-hole",
+      "group": "proto",
+      "category": "3d",
+      "sourceUrl": "https://github.com/KayKit-Game-Assets/KayKit-Prototype-Bits-1.0/blob/bb159596f4f5106b663741d002c8eb45c80c0f41/addons/kaykit_prototype_bits/Assets/gltf/Primitive_Floor_Hole.gltf",
+      "gltfSha256": "8ae7efff70d7e2d1b62010fc806141498a8ed941f6b45e2523dfb5afa97549fe",
+      "binSha256": "da1a323372abdd9f03df17c4ba05beda9530c4f0ae0e0087e6f85b1915981f43",
+      "textures": {
+        "prototypebits_texture.png": "dec912e8cc8f8d09c29be48dda0daad90e653939c4e6fc799309ec1ae7a4cbcd"
+      },
+      "triangles": 32,
+      "size": [
+        4.0,
+        4.0,
+        1.0
+      ],
+      "geometrySha256": "8fc88fd04d395471e6475a112d0d75e75ad037c7579b01f89078dff64c76c7fe",
+      "vertices": 16,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kaykit-cidade-prototipos-cc0/proto.zip",
+        "offset": 208670,
+        "compressed": 27601,
+        "method": 8,
+        "bytes": 33420,
+        "sha256": "e75eb272d7f484b397800c9d4813251289a87e564fb933ff5fa2054f465fff4a"
+      }
+    },
+    {
+      "slug": "kaykit-proto-primitive-slope-half-innercorner",
+      "group": "proto",
+      "category": "3d",
+      "sourceUrl": "https://github.com/KayKit-Game-Assets/KayKit-Prototype-Bits-1.0/blob/bb159596f4f5106b663741d002c8eb45c80c0f41/addons/kaykit_prototype_bits/Assets/gltf/Primitive_Slope_Half_InnerCorner.gltf",
+      "gltfSha256": "67455b9c13ca29fb00159165d5d150a2e58283f6fdf590cb633eb30211975891",
+      "binSha256": "5156d0718d86f8f6bf4a2c69b733f8772b56cb9059cdcea451ea18459a23a1e6",
+      "textures": {
+        "prototypebits_texture.png": "dec912e8cc8f8d09c29be48dda0daad90e653939c4e6fc799309ec1ae7a4cbcd"
+      },
+      "triangles": 18,
+      "size": [
+        4.0,
+        4.0,
+        4.0
+      ],
+      "geometrySha256": "219a3a67e8f2672ddeb9a1fe1d47323a050adea5a3bd6c71d74297dd4434dfb6",
+      "vertices": 11,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kaykit-cidade-prototipos-cc0/proto.zip",
+        "offset": 236337,
+        "compressed": 27339,
+        "method": 8,
+        "bytes": 32636,
+        "sha256": "4a66f8022652e0573439e0144b6ee1a09c7bab1b69ca8716b297da8eafc80816"
+      }
+    },
+    {
+      "slug": "kaykit-proto-primitive-slope-outercorner",
+      "group": "proto",
+      "category": "3d",
+      "sourceUrl": "https://github.com/KayKit-Game-Assets/KayKit-Prototype-Bits-1.0/blob/bb159596f4f5106b663741d002c8eb45c80c0f41/addons/kaykit_prototype_bits/Assets/gltf/Primitive_Slope_OuterCorner.gltf",
+      "gltfSha256": "9de11adc4dca2bcc15c54842b72dbf044d816bc66ebb40b69436119b817c24aa",
+      "binSha256": "103493e5c95b13f51621432edb77398dd84bc3d424e8ba21cde634400cfc7939",
+      "textures": {
+        "prototypebits_texture.png": "dec912e8cc8f8d09c29be48dda0daad90e653939c4e6fc799309ec1ae7a4cbcd"
+      },
+      "triangles": 6,
+      "size": [
+        4.0,
+        4.0,
+        4.0
+      ],
+      "geometrySha256": "4b8c70fda2caa95bb0ef971a66e94cca0ee19964e97c67811fe0de02954d4ba0",
+      "vertices": 5,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kaykit-cidade-prototipos-cc0/proto.zip",
+        "offset": 263737,
+        "compressed": 27180,
+        "method": 8,
+        "bytes": 31976,
+        "sha256": "07046ebf0a1c13f055fe9665fb95cd5530b1bc21e7bf48cd3308422130a9b39e"
+      }
+    },
+    {
+      "slug": "kaykit-proto-primitive-stairs",
+      "group": "proto",
+      "category": "3d",
+      "sourceUrl": "https://github.com/KayKit-Game-Assets/KayKit-Prototype-Bits-1.0/blob/bb159596f4f5106b663741d002c8eb45c80c0f41/addons/kaykit_prototype_bits/Assets/gltf/Primitive_Stairs.gltf",
+      "gltfSha256": "00e2fbcf6fa00482601a42cf33c5d321a12259a5ff8c6ad32ca8ea5c1c11749d",
+      "binSha256": "d91608e22f14e9b4d54fe4dcce4c180828cec2d7a475a12a585f61bd643a1de3",
+      "textures": {
+        "prototypebits_texture.png": "dec912e8cc8f8d09c29be48dda0daad90e653939c4e6fc799309ec1ae7a4cbcd"
+      },
+      "triangles": 68,
+      "size": [
+        4.0,
+        4.0,
+        4.0
+      ],
+      "geometrySha256": "cf5f97c18eb2531fd1d5f988bfe0b8b410450f9b75b820bd5c762381a6ebfbbc",
+      "vertices": 36,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kaykit-cidade-prototipos-cc0/proto.zip",
+        "offset": 290967,
+        "compressed": 27848,
+        "method": 8,
+        "bytes": 35408,
+        "sha256": "9b21fdf205e6294a487ac62f2b6185a1eaa67b66b18c50464363efb6df82a9cf"
+      }
+    },
+    {
+      "slug": "kaykit-proto-primitive-wall-opencorner",
+      "group": "proto",
+      "category": "3d",
+      "sourceUrl": "https://github.com/KayKit-Game-Assets/KayKit-Prototype-Bits-1.0/blob/bb159596f4f5106b663741d002c8eb45c80c0f41/addons/kaykit_prototype_bits/Assets/gltf/Primitive_Wall_OpenCorner.gltf",
+      "gltfSha256": "d5619341322df6917c05018ca1a2242de9cedc011ecc61cdd25778eb0a6b3399",
+      "binSha256": "4ac658b8a3d9335b0607ddfdee96894a5d03282cda723b54e137ff8f4d2f045e",
+      "textures": {
+        "prototypebits_texture.png": "dec912e8cc8f8d09c29be48dda0daad90e653939c4e6fc799309ec1ae7a4cbcd"
+      },
+      "triangles": 20,
+      "size": [
+        4.0,
+        1.0,
+        4.0
+      ],
+      "geometrySha256": "86a6bbe6eddf9355a865a5298cf8099f1288b5e169964bf9ae12c14aab23c060",
+      "vertices": 12,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kaykit-cidade-prototipos-cc0/proto.zip",
+        "offset": 318874,
+        "compressed": 27435,
+        "method": 8,
+        "bytes": 32732,
+        "sha256": "fccc44de656b583a90047e26010ad71ef796642ff159ab20eabbd45db7f25dbf"
+      }
+    },
+    {
+      "slug": "kaykit-proto-primitive-window",
+      "group": "proto",
+      "category": "3d",
+      "sourceUrl": "https://github.com/KayKit-Game-Assets/KayKit-Prototype-Bits-1.0/blob/bb159596f4f5106b663741d002c8eb45c80c0f41/addons/kaykit_prototype_bits/Assets/gltf/Primitive_Window.gltf",
+      "gltfSha256": "70d73f8ed95b56be0d30ccc75f4c500a16e0e0e3f51ac7e356c90209d61d8fea",
+      "binSha256": "417ef9ed78bce21840c4f35f26d740fa47f42cbaf3b564157dbbe26e0f46c5e5",
+      "textures": {
+        "prototypebits_texture.png": "dec912e8cc8f8d09c29be48dda0daad90e653939c4e6fc799309ec1ae7a4cbcd"
+      },
+      "triangles": 32,
+      "size": [
+        4.0,
+        1.0,
+        4.0
+      ],
+      "geometrySha256": "cc984281e5e6303e136de98f7f8beb61a4fd01d68b1d0b0ed0d76a40b5fc4b1b",
+      "vertices": 16,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kaykit-cidade-prototipos-cc0/proto.zip",
+        "offset": 346359,
+        "compressed": 27512,
+        "method": 8,
+        "bytes": 33172,
+        "sha256": "c96fc2c245a214b4ca4c4678ff07a2a12ecbac7f359d737bed6ef0bb2ae2dc24"
+      }
+    },
+    {
+      "slug": "kaykit-proto-table-medium-long",
+      "group": "proto",
+      "category": "3d",
+      "sourceUrl": "https://github.com/KayKit-Game-Assets/KayKit-Prototype-Bits-1.0/blob/bb159596f4f5106b663741d002c8eb45c80c0f41/addons/kaykit_prototype_bits/Assets/gltf/table_medium_long.gltf",
+      "gltfSha256": "c8048c92e94824d564a526fec69e1afabde6c766b31cdddbd48276049fc7820f",
+      "binSha256": "3e496fbf429c23d9b53f3f204e5f7651862b19af7ea567d89b76554d848b429d",
+      "textures": {
+        "prototypebits_texture.png": "dec912e8cc8f8d09c29be48dda0daad90e653939c4e6fc799309ec1ae7a4cbcd"
+      },
+      "triangles": 152,
+      "size": [
+        3.0,
+        1.5,
+        1.0
+      ],
+      "geometrySha256": "173e5caf8b949af84ab1764417ece7649062fc2a66ae699654a3156acf24191d",
+      "vertices": 96,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kaykit-cidade-prototipos-cc0/proto.zip",
+        "offset": 373922,
+        "compressed": 29489,
+        "method": 8,
+        "bytes": 39876,
+        "sha256": "6495cbd96615be8ac69463180a087451e0f907f1a65104c2d8bda4c3237ae038"
+      }
+    },
+    {
+      "slug": "kaykit-proto-wall-window-closed",
+      "group": "proto",
+      "category": "3d",
+      "sourceUrl": "https://github.com/KayKit-Game-Assets/KayKit-Prototype-Bits-1.0/blob/bb159596f4f5106b663741d002c8eb45c80c0f41/addons/kaykit_prototype_bits/Assets/gltf/Wall_Window_Closed.gltf",
+      "gltfSha256": "376bbf09b6efd4a2d0a1baa54dd19ff43043d3bcb1c56cb59327dc946084f196",
+      "binSha256": "34d131456c38a8ed0a8857aba7a0dc1907ca752b97792e28e2fd68974a18a265",
+      "textures": {
+        "prototypebits_texture.png": "dec912e8cc8f8d09c29be48dda0daad90e653939c4e6fc799309ec1ae7a4cbcd"
+      },
+      "triangles": 220,
+      "size": [
+        4.0,
+        0.530001,
+        4.0
+      ],
+      "geometrySha256": "6a3371138a28bef42b7713237381df6aa4bfe3db6ca9c9b1ba02e54545f1950d",
+      "vertices": 140,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kaykit-cidade-prototipos-cc0/proto.zip",
+        "offset": 403463,
+        "compressed": 31135,
+        "method": 8,
+        "bytes": 43784,
+        "sha256": "cfb093446ec2b5f7b426f83ebbaa288d18205f63f4858592e4ec7495c7c9f432"
+      }
+    }
+  ]
+}

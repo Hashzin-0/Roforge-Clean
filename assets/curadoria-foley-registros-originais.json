@@ -1,0 +1,254 @@
+{
+  "schemaVersion": 1,
+  "verification": {
+    "baseline": "6a83b8e7e9157326f68b97c3ef4b234e55eb7eea",
+    "sfxCatalogRows": 255,
+    "historyDecoded": 181,
+    "method": "URLs, ações e nomes contrastados com o catálogo; integridade binária por SHA-256, PCM mono 16 kHz e triagem de proximidade por duração ativa, envelope RMS e distribuição espectral. A comparação acústica só cobre gravações disponíveis localmente.",
+    "compatibilityEvidence": "https://create.roblox.com/docs/pt-br/audio/assets",
+    "rawMedia": "MP3 públicos integrais do NPS/USGS e dois WAV originais do arquivo ZIP publicado pelo autor.",
+    "studio": "Sem AssetId, moderação ou playtest; formato, decodificação integral e entrega API verificados."
+  },
+  "items": [
+    {
+      "slug": "foley-registros-lago-lava",
+      "title": "Lago de lava em movimento",
+      "tag": "geologia",
+      "usage": "Use os estalos esparsos e o ruído contínuo como ambiente de um bioma vulcânico.",
+      "originalTitle": "Lava lake activity from inside Halemaʻumaʻu Crater",
+      "author": "U.S. Geological Survey",
+      "authorUrl": "https://www.usgs.gov/observatories/hvo",
+      "source": "https://www.usgs.gov/media/audio/lava-lake-activity-inside-halemaumau-crater",
+      "sourceMedia": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/atoms/audio/2011Feb14_Hmm%20vent%20sounds.mp3",
+      "license": "Public Domain",
+      "licenseEvidence": "https://www.usgs.gov/media/audio/lava-lake-activity-inside-halemaumau-crater",
+      "pageSha256": "0bc60a5db1284edf6c72532678adf97526abe2c4748a5a2a7bd43149633a293f",
+      "licenseEvidenceArtifactSha256": "0bc60a5db1284edf6c72532678adf97526abe2c4748a5a2a7bd43149633a293f",
+      "sha256": "23c3d75ff56f22d8a7bffd6960712453fd65aa391c656322e8112f075e23b382",
+      "bytes": 431216,
+      "path": "/assets/files/foley-registros-originais/foley-registros-lago-lava.mp3",
+      "format": "MP3",
+      "codec": "mp3",
+      "rate": 44100,
+      "channels": 2,
+      "archiveMember": null,
+      "archiveSha256": null,
+      "duration": 26.671,
+      "pcm16kSha256": "980785893d3fccebeed8c5d6db430cd20dc5e1144c7dcb2a93279e1e2c1388ae",
+      "nearest": [
+        [
+          0.7788,
+          "oga-audio-chuva-janela"
+        ],
+        [
+          0.7765,
+          "garsipal-cidade-futurista"
+        ],
+        [
+          0.7419,
+          "oga-audio-lareira-lenha"
+        ]
+      ]
+    },
+    {
+      "slug": "foley-registros-cascalho-submerso",
+      "title": "Cascalho rolando no leito de um rio",
+      "tag": "rio",
+      "usage": "Posicione o som junto ao leito em cenários submersos. É o choque das pedras captado por hidrofone, não uma gravação de correnteza feita no ar.",
+      "originalTitle": "Audio from hydrophone during bedload movement (High dB)",
+      "author": "U.S. Geological Survey",
+      "authorUrl": "https://www.usgs.gov/centers/oregon-water-science-center",
+      "source": "https://www.usgs.gov/media/audio/audio-hydrophone-during-bedload-movement-high-db",
+      "sourceMedia": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/media/audio/Hydrophone_highDecibles.mp3",
+      "license": "Public Domain",
+      "licenseEvidence": "https://www.usgs.gov/media/audio/audio-hydrophone-during-bedload-movement-high-db",
+      "pageSha256": "628d5489931f159dcfa84ff8445b47c9d21c1ef5b5a5f1eceba2cc8633d2333f",
+      "licenseEvidenceArtifactSha256": "628d5489931f159dcfa84ff8445b47c9d21c1ef5b5a5f1eceba2cc8633d2333f",
+      "sha256": "6475f6457a05c944b451e2c900af18de454d72416b3e73b84ce25bc7949e673e",
+      "bytes": 1958191,
+      "path": "/assets/files/foley-registros-originais/foley-registros-cascalho-submerso.mp3",
+      "format": "MP3",
+      "codec": "mp3",
+      "rate": 44100,
+      "channels": 2,
+      "archiveMember": null,
+      "archiveSha256": null,
+      "duration": 60.0043125,
+      "pcm16kSha256": "354e76eff65814e5a24b190ba4e08503c7bf14b486143275edc6f2e60aa897a5",
+      "nearest": [
+        [
+          0.6541,
+          "oga-audio-vento-puredata"
+        ],
+        [
+          0.6087,
+          "oculus-sfx-floresta-noturna"
+        ],
+        [
+          0.6047,
+          "foley-cotidiano-filme-35mm"
+        ]
+      ]
+    },
+    {
+      "slug": "foley-registros-limpa-neve",
+      "title": "Limpa-neve rotativo",
+      "tag": "veículo de serviço",
+      "usage": "Reproduza o ronco do mecanismo enquanto o veículo abre caminho na neve.",
+      "originalTitle": "Rotary Snowplow",
+      "author": "National Park Service",
+      "authorUrl": "https://www.nps.gov/subjects/sound/",
+      "source": "https://www.nps.gov/subjects/sound/sounds-snowplow.htm",
+      "sourceMedia": "https://www.nps.gov/nps-audiovideo/legacy/mp3/nri/avElement/nri-RotarySnowPlow.mp3",
+      "license": "Public Domain",
+      "licenseEvidence": "https://www.nps.gov/subjects/sound/gallery.htm",
+      "pageSha256": "9d1e69e7a130d0782e974dc1c8595d9a4d17d1a07b75d85eec538db0aef8bc43",
+      "licenseEvidenceArtifactSha256": "1c4cb1765a21f5ff7a00c564f2c0357bdd382590624b4658cad3146d88dd8bd9",
+      "sha256": "d86ea031d4ea439ef0dc408258d542de01f8b640cd5caaa8d72c4de014af63c8",
+      "bytes": 98287,
+      "path": "/assets/files/foley-registros-originais/foley-registros-limpa-neve.mp3",
+      "format": "MP3",
+      "codec": "mp3",
+      "rate": 44100,
+      "channels": 1,
+      "archiveMember": null,
+      "archiveSha256": null,
+      "duration": 5.9820625,
+      "pcm16kSha256": "47c95ff3659c7759ba563fede177f788f83ec89def77c02d31bcdc53c700fda4",
+      "nearest": [
+        [
+          0.7215,
+          "oga-objetos-civis-descarga-banheiro"
+        ],
+        [
+          0.6613,
+          "foleykit-mecha-car-start"
+        ],
+        [
+          0.6147,
+          "garsipal-energia-eletrica"
+        ]
+      ]
+    },
+    {
+      "slug": "foley-registros-aviao-helice",
+      "title": "Avião a hélice sobrevoando",
+      "tag": "aviação",
+      "usage": "Use a passagem do motor em hangares e pistas, como fonte posicionada no veículo.",
+      "originalTitle": "Propeller Plane",
+      "author": "National Park Service",
+      "authorUrl": "https://www.nps.gov/subjects/sound/",
+      "source": "https://www.nps.gov/subjects/sound/sounds-propeller.htm",
+      "sourceMedia": "https://www.nps.gov/nps-audiovideo/legacy/mp3/nri/avElement/nri-PropellerGOGA.mp3",
+      "license": "Public Domain",
+      "licenseEvidence": "https://www.nps.gov/subjects/sound/gallery.htm",
+      "pageSha256": "41311e1835ea256a645ca75714d81ec4c3b588cef8a3eb8c6a32a40097600aec",
+      "licenseEvidenceArtifactSha256": "1c4cb1765a21f5ff7a00c564f2c0357bdd382590624b4658cad3146d88dd8bd9",
+      "sha256": "ca4260d49fc4e83aad62c173785837ed7ba49bbc715ae4bc788765a8c1cade9e",
+      "bytes": 135216,
+      "path": "/assets/files/foley-registros-originais/foley-registros-aviao-helice.mp3",
+      "format": "MP3",
+      "codec": "mp3",
+      "rate": 44100,
+      "channels": 1,
+      "archiveMember": null,
+      "archiveSha256": null,
+      "duration": 8.2808125,
+      "pcm16kSha256": "820362ec1faf9bbf8d4beb982287bbbebf264922b8da8714264351478daab1ea",
+      "nearest": [
+        [
+          0.7762,
+          "kenney-racing-sfx"
+        ],
+        [
+          0.6304,
+          "foleykit-nature-thunder-clap"
+        ],
+        [
+          0.6166,
+          "foleykit-nature-bonfire"
+        ]
+      ]
+    },
+    {
+      "slug": "foley-registros-tampa-inspecao",
+      "title": "Abertura de tampa de inspeção",
+      "tag": "infraestrutura",
+      "usage": "Sincronize a abertura metálica com o acesso a dutos ou caixas subterrâneas do mapa.",
+      "originalTitle": "manhole_open.wav",
+      "author": "laleksic",
+      "authorUrl": "https://opengameart.org/users/laleksic",
+      "source": "https://opengameart.org/content/various-sound-effects",
+      "sourceMedia": "https://opengameart.org/sites/default/files/sounds_8.zip",
+      "license": "CC0-1.0",
+      "licenseEvidence": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "pageSha256": "c7b939f156b0c950d523ad1c4b4e0eb69f89cbd91a148d2a55cb0b1865e6db80",
+      "licenseEvidenceArtifactSha256": "c7b939f156b0c950d523ad1c4b4e0eb69f89cbd91a148d2a55cb0b1865e6db80",
+      "sha256": "f2b4f9c20fd863f2db5b97c9ee4c997692bf729b17c288c5b09df7d941eaec11",
+      "bytes": 81688,
+      "path": "/assets/files/foley-registros-originais/foley-registros-tampa-inspecao.wav",
+      "format": "WAV",
+      "codec": "pcm_s16le",
+      "rate": 48000,
+      "channels": 1,
+      "archiveMember": "manhole_open.wav",
+      "archiveSha256": "82c945e5f3c97e4d38dbf18fa27bcea78dbed73b4078c5bbafc04ad89b4096db",
+      "duration": 0.8504375,
+      "pcm16kSha256": "be30c5a94f63d8704e2ac8c695b8c64baa82e7ef506f46f97652958dc81529e8",
+      "nearest": [
+        [
+          0.7132,
+          "oculus-sfx-ovelha"
+        ],
+        [
+          0.6662,
+          "wyzowl-sfx-data-chart-reveal"
+        ],
+        [
+          0.6448,
+          "dustyroom-18"
+        ]
+      ]
+    },
+    {
+      "slug": "foley-registros-pedra-esmerilhada",
+      "title": "Atrito de esmerilhamento de pedra",
+      "tag": "oficina",
+      "usage": "Dê retorno sonoro ao lapidar ou polir pedras numa bancada; o atrito é diferente de uma batida única.",
+      "originalTitle": "grind_stone.wav",
+      "author": "laleksic",
+      "authorUrl": "https://opengameart.org/users/laleksic",
+      "source": "https://opengameart.org/content/various-sound-effects",
+      "sourceMedia": "https://opengameart.org/sites/default/files/sounds_8.zip",
+      "license": "CC0-1.0",
+      "licenseEvidence": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "pageSha256": "c7b939f156b0c950d523ad1c4b4e0eb69f89cbd91a148d2a55cb0b1865e6db80",
+      "licenseEvidenceArtifactSha256": "c7b939f156b0c950d523ad1c4b4e0eb69f89cbd91a148d2a55cb0b1865e6db80",
+      "sha256": "cf2f371486684639f6c2dca7642ae209130fcef391a0d9ec3d4a90541e0bf255",
+      "bytes": 134482,
+      "path": "/assets/files/foley-registros-originais/foley-registros-pedra-esmerilhada.wav",
+      "format": "WAV",
+      "codec": "pcm_s16le",
+      "rate": 48000,
+      "channels": 1,
+      "archiveMember": "grind_stone.wav",
+      "archiveSha256": "82c945e5f3c97e4d38dbf18fa27bcea78dbed73b4078c5bbafc04ad89b4096db",
+      "duration": 1.400375,
+      "pcm16kSha256": "0f7c4b10b8f089a6c3bbad8b87b6ae614c9715ac759376a63b2b75b526d52256",
+      "nearest": [
+        [
+          0.6701,
+          "oculus-sfx-ogro-risada"
+        ],
+        [
+          0.637,
+          "oculus-sfx-alavanca"
+        ],
+        [
+          0.6024,
+          "oculus-sfx-cavalo"
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,225 @@
+{
+  "schemaVersion": 1,
+  "catalogProfiles": [
+    {
+      "slug": "creatordocs-r6-r15-bancada-poses-limite",
+      "kind": "skill",
+      "title": "Comparar poses-limite de animações R6 e R15 sem impor a mesma junta",
+      "description": "Monte uma tabela de ensaio por intenção, folga e legibilidade com poses extremas apropriadas ao rig, não com cópia de ângulos.",
+      "tags": [
+        "roblox-studio",
+        "animacao",
+        "r6",
+        "r15",
+        "poses",
+        "qa-personagem"
+      ],
+      "category": "Produção Roblox Studio",
+      "license": "CC-BY-4.0",
+      "author": "Roforge / Roblox Creator Documentation Contributors",
+      "authorUrl": "https://github.com/Roblox/creator-docs",
+      "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/studio/rig-builder.md#L6-L8",
+      "curatedMarkdown": true,
+      "sourceRevision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+      "references": [
+        {
+          "path": "content/en-us/studio/rig-builder.md",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "bd40095e57c167f88090853998081ce05f16a674",
+          "sha256": "1ab9d9f8b61c6d338783d67f60eb2ebd233acf87300e7bb8e6fa95ba82c8c8c9",
+          "lineStart": 6,
+          "lineEnd": 8,
+          "sectionSha256": "fc31519fd23ff66e264923f3428b0ebab672e1158b7cc6d18a57b93c0c11d37e",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/studio/rig-builder.md#L6-L8",
+          "officialUrl": "https://create.roblox.com/docs/studio/rig-builder"
+        },
+        {
+          "path": "content/en-us/studio/rig-builder.md",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "bd40095e57c167f88090853998081ce05f16a674",
+          "sha256": "1ab9d9f8b61c6d338783d67f60eb2ebd233acf87300e7bb8e6fa95ba82c8c8c9",
+          "lineStart": 12,
+          "lineEnd": 16,
+          "sectionSha256": "6b6af9380fcec09b0982e9b7d4ad16090f8e43008db762ef9cec3f566ee17a96",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/studio/rig-builder.md#L12-L16",
+          "officialUrl": "https://create.roblox.com/docs/studio/rig-builder"
+        },
+        {
+          "path": "content/en-us/art/accessories/creating/test-poses.md",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "e8418844241a1836b3d90ae54b380dcf8442b435",
+          "sha256": "6e607f7d15f1e4bb3b579ccb1353311dc79724f477277f71dfadb75000592f46",
+          "lineStart": 27,
+          "lineEnd": 33,
+          "sectionSha256": "8da112f576ca412a045b9eeef1abaac15bb6eeb1b7d2d7f225e612230d1b8ae9",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/art/accessories/creating/test-poses.md#L27-L33",
+          "officialUrl": "https://create.roblox.com/docs/art/accessories/creating/test-poses"
+        }
+      ],
+      "rightsNoticeUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/README.md#licenses",
+      "licenseUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/LICENSE",
+      "licenseSha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "differentFrom": {
+        "creatordocs-r6-canais-poses-e-raiz": "Trata associação de nomes e ancestrais num canal mudo; este ensaio começa com a pose válida e compara o resultado visual.",
+        "creatordocs-r15-revisor-sequencia-canais-nativos": "Revisa validade estática de uma sequência R15. Aqui os quadros capturados na bancada são necessários para comparar as duas famílias.",
+        "creatordocs-animacao-adaptativa-rig": "Trata remapeamento para rig customizado. Este roteiro não retargeta nem copia ângulos; homologa duas execuções nativas por intenção."
+      },
+      "markers": [
+        "alvo de leitura",
+        "folga combinada",
+        "não aplicável",
+        "três vistas"
+      ],
+      "dedup": {
+        "method": "Jaccard de sequências de 4 palavras contra dossiês disponíveis; revisada a finalidade dos três vizinhos temáticos. Registro histórico roblox-tools inclui metadados quando não há corpo no diretório de produção.",
+        "skill": 167,
+        "agent": 131,
+        "ownCompared": 20,
+        "legacyProfiles": 28,
+        "nearest": [
+          {
+            "slug": "yamazaki-revisor-aparencia-interativa",
+            "score": 0.0
+          },
+          {
+            "slug": "vaultlint-revisor-preflight-roblox-doom",
+            "score": 0.0
+          },
+          {
+            "slug": "ui-reverse-engineering",
+            "score": 0.0
+          }
+        ]
+      },
+      "files": {
+        "LICENSE.txt": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+        "SKILL.md": "676134b3dcddec0bdeafe3b8467dcc8b833c77dd97b430c6597881e74d0205f1",
+        "SOURCE.md": "99c4a3bdd7de9e8b34f543664707378ab8fe2330f8bd1f7d92ca7db43d067f2e"
+      },
+      "executedInStudio": false
+    },
+    {
+      "slug": "creatordocs-revisor-r6-r15-estiramento-aderecos-pose",
+      "kind": "agent",
+      "title": "Revisor de adereços que se deslocam ou esticam em poses R6/R15",
+      "description": "Identifique se uma folga aparente vem do movimento do corpo, deslocamento rígido, deformação da camada, oclusão ou de um quadro faltante.",
+      "tags": [
+        "roblox-studio",
+        "animacao",
+        "r6",
+        "r15",
+        "adereco",
+        "qa-personagem"
+      ],
+      "category": "Produção Roblox Studio",
+      "license": "CC-BY-4.0",
+      "author": "Roforge / Roblox Creator Documentation Contributors",
+      "authorUrl": "https://github.com/Roblox/creator-docs",
+      "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/avatar/accessory-fitting-tool.md#L33-L36",
+      "curatedMarkdown": true,
+      "sourceRevision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+      "references": [
+        {
+          "path": "content/en-us/avatar/accessory-fitting-tool.md",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "f2492ad6864e681ac740e1f06b4cbdb2f665079c",
+          "sha256": "26f07414aadd77442e5a38f92d0f896448ec29cec21baa02839fccf8a1923d80",
+          "lineStart": 33,
+          "lineEnd": 36,
+          "sectionSha256": "3a70160f0fa0914ea5eed8b753efe9228bcb376248c0d26eb4c67a67d0f62f5d",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/avatar/accessory-fitting-tool.md#L33-L36",
+          "officialUrl": "https://create.roblox.com/docs/avatar/accessory-fitting-tool"
+        },
+        {
+          "path": "content/en-us/avatar/accessory-fitting-tool.md",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "f2492ad6864e681ac740e1f06b4cbdb2f665079c",
+          "sha256": "26f07414aadd77442e5a38f92d0f896448ec29cec21baa02839fccf8a1923d80",
+          "lineStart": 73,
+          "lineEnd": 78,
+          "sectionSha256": "3d094024bde0bf8aad81a3359ed50ff2548c12b99264a1e25cc72cb64aaccbe7",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/avatar/accessory-fitting-tool.md#L73-L78",
+          "officialUrl": "https://create.roblox.com/docs/avatar/accessory-fitting-tool"
+        },
+        {
+          "path": "content/en-us/avatar/accessory-fitting-tool.md",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "f2492ad6864e681ac740e1f06b4cbdb2f665079c",
+          "sha256": "26f07414aadd77442e5a38f92d0f896448ec29cec21baa02839fccf8a1923d80",
+          "lineStart": 117,
+          "lineEnd": 126,
+          "sectionSha256": "9fb9e7b46c71fdc5423a809a4059c94f2cfedbe24df2b8b2094a257bbb94c4de",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/avatar/accessory-fitting-tool.md#L117-L126",
+          "officialUrl": "https://create.roblox.com/docs/avatar/accessory-fitting-tool"
+        },
+        {
+          "path": "content/en-us/art/accessories/creating/test-poses.md",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "e8418844241a1836b3d90ae54b380dcf8442b435",
+          "sha256": "6e607f7d15f1e4bb3b579ccb1353311dc79724f477277f71dfadb75000592f46",
+          "lineStart": 27,
+          "lineEnd": 33,
+          "sectionSha256": "8da112f576ca412a045b9eeef1abaac15bb6eeb1b7d2d7f225e612230d1b8ae9",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/art/accessories/creating/test-poses.md#L27-L33",
+          "officialUrl": "https://create.roblox.com/docs/art/accessories/creating/test-poses"
+        },
+        {
+          "path": "content/en-us/studio/rig-builder.md",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "bd40095e57c167f88090853998081ce05f16a674",
+          "sha256": "1ab9d9f8b61c6d338783d67f60eb2ebd233acf87300e7bb8e6fa95ba82c8c8c9",
+          "lineStart": 12,
+          "lineEnd": 16,
+          "sectionSha256": "6b6af9380fcec09b0982e9b7d4ad16090f8e43008db762ef9cec3f566ee17a96",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/studio/rig-builder.md#L12-L16",
+          "officialUrl": "https://create.roblox.com/docs/studio/rig-builder"
+        }
+      ],
+      "rightsNoticeUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/README.md#licenses",
+      "licenseUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/LICENSE",
+      "licenseSha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "differentFrom": {
+        "creatordocs-avatar-diagnostico-camadas": "Ajusta gaiolas e empilhamento de roupa. Este parecer não corrige o asset; identifica se o defeito se repete na base, no deslocamento rígido ou no comprimento interno do extra.",
+        "creatordocs-avatar-fixacao-rigida": "Ajusta o Attachment de um item rígido. Aqui a evidência vem de marcas locais nas mesmas poses e também cobre uma casca visual que não é um Accessory.",
+        "animate-roblox-r6-revisor-apoio-e-emenda": "Revisa apoio e continuidade do loop. Aqui o foco é o vão e a forma do cosmético na trajetória da pose, não na emenda."
+      },
+      "markers": [
+        "três marcas",
+        "mesma pose no mesmo rig",
+        "intervalo entre amostras",
+        "sem prova de deformação"
+      ],
+      "dedup": {
+        "method": "Jaccard de sequências de 4 palavras contra dossiês disponíveis; revisada a finalidade dos três vizinhos temáticos. Registro histórico roblox-tools inclui metadados quando não há corpo no diretório de produção.",
+        "skill": 167,
+        "agent": 131,
+        "ownCompared": 20,
+        "legacyProfiles": 28,
+        "nearest": [
+          {
+            "slug": "creatordocs-avatar-diagnostico-camadas",
+            "score": 0.001294
+          },
+          {
+            "slug": "creatordocs-curve-editor-comparacao-clipes",
+            "score": 0.001276
+          },
+          {
+            "slug": "creatordocs-revisor-segmentos-fita",
+            "score": 0.001266
+          }
+        ]
+      },
+      "files": {
+        "AGENT.md": "bdf98297cdf4c1f3a6c2fd1709971d58aab3a122c1aac09fa9fb833ad4d9fab0",
+        "LICENSE.txt": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+        "SOURCE.md": "1c8d9a5b4c7766a0379d198b66c385f1cc70853ed49f1027e48a17c15c249ce4"
+      },
+      "executedInStudio": false
+    }
+  ],
+  "newConceptualSkills": 1,
+  "newConceptualAgents": 1,
+  "assetsCreated": 0,
+  "note": "Skill e agente documental para avaliação de poses-limite nativas R6/R15 e extras visuais, sem gerar ou executar animações. Prosa Creator Docs CC BY 4.0 por seção."
+}

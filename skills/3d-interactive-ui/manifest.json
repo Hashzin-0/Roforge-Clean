@@ -1,0 +1,49 @@
+{
+  "schemaVersion": "1.0",
+  "name": "3d-interactive-ui",
+  "displayName": "3D Interactive UI",
+  "version": "1.0.3",
+  "description": "Design Roblox physical and diegetic 3D interfaces with fixed-face SurfaceGui stations, Scriptable camera framing, independent avatar controls, camera-facing BillboardGui and secure world-space interaction. ViewportFrame item/creature viewers are handled by the dedicated 3D Item & Creature Viewer skill.",
+  "entrypoint": "SKILL.md",
+  "license": "MIT",
+  "compatibility": [
+    "Roblox Studio",
+    "Luau",
+    "Roforge UI document schema 1.0 (partial preview support)"
+  ],
+  "tags": [
+    "roblox",
+    "ui",
+    "3d",
+    "interactive",
+    "diegetic",
+    "surfacegui",
+    "billboardgui",
+    "camera-control",
+    "hub"
+  ],
+  "references": [
+    "references/container-selection.md",
+    "references/spatial-composition.md",
+    "references/interaction-and-input.md",
+    "references/camera-and-character-control.md",
+    "references/viewportframe-workflows.md",
+    "references/animation-performance.md",
+    "references/security-and-networking.md",
+    "references/reference-library.md",
+    "examples/README.md",
+    "examples/hub-station.md",
+    "checklist.md",
+    "SOURCES.md",
+    "evals/README.md",
+    "references/curated-references.md",
+    "references/curated-references.json"
+  ],
+  "evaluation": {
+    "cases": "evals/cases.json",
+    "runner": "../../scripts/skills/evaluate.mjs"
+  },
+  "validation": {
+    "runner": "../../scripts/skills/validate.mjs"
+  }
+}

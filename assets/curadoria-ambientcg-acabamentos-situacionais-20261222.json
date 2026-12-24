@@ -1,0 +1,3869 @@
+{
+  "schemaVersion": 1,
+  "baseline": "d1ae6d7d2937e7828518806a0cdb19fea31f9e84",
+  "verifiedAt": "2026-12-22",
+  "sourceApi": "https://ambientcg.com/api/v2/full_json?type=Material&limit=200&include=downloadData&sort=Latest",
+  "sourceLicense": "https://docs.ambientcg.com/license/",
+  "scope": "42 ZIPs 1K-JPG oficiais baixados; seleção de materiais distintos por cor, forma e papel de jogo. Nenhum mapa adicional é contado.",
+  "comparison": {
+    "referenceCount": 176,
+    "historicalScope": "Amostras oficiais de albedo e arquivos da triagem anterior; IDs e hashes contra catálogo e manifestos da base.",
+    "method": "pHash DCT 63 bits em 32×32 com rotações/reflexões e correlação normalizada; revisão visual por função e aparência.",
+    "nearDuplicateGate": "Rejeitar Hamming ≤ 8 com correlação ≥ 0,80; exclusões semânticas adicionais."
+  },
+  "items": [
+    {
+      "slug": "ambientcg-bamboo002c",
+      "assetId": "Bamboo002C",
+      "title": "Feixe de bambu envelhecido",
+      "category": "materials",
+      "theme": "natureza",
+      "author": "ambientCG",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://docs.ambientcg.com/license/",
+      "sourceUrl": "https://ambientcg.com/a/Bamboo002C",
+      "downloadUrl": "https://ambientcg.com/get?file=Bamboo002C_1K-JPG.zip",
+      "bytes": 5491096,
+      "sha256": "0cbfd4ffd949280baa694c6ca53dd47226d7cb0007d7de67951e74cea019b493",
+      "maps": {
+        "AmbientOcclusion": {
+          "file": "Bamboo002C_1K-JPG_AmbientOcclusion.jpg",
+          "bytes": 324105,
+          "sha256": "928821ae67ad5b53f6d8d3125e0231d4ccc6bad7585767a9d85a3aaab8234ff1",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Color": {
+          "file": "Bamboo002C_1K-JPG_Color.jpg",
+          "bytes": 1037016,
+          "sha256": "e168b28a7efe9f5dd00d660521156bf4931c89809a3cb1d3c9ab02424b488073",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Displacement": {
+          "file": "Bamboo002C_1K-JPG_Displacement.jpg",
+          "bytes": 295579,
+          "sha256": "246b5519699b1a5a2b89ea8b696c4741c464012944b3754527a33e3277fba9b7",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "NormalDX": {
+          "file": "Bamboo002C_1K-JPG_NormalDX.jpg",
+          "bytes": 888266,
+          "sha256": "86a950cb32e8c5ec7ba8de5526ee50eba064bd92ec22fd0c07c20c05cc69f622",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "NormalGL": {
+          "file": "Bamboo002C_1K-JPG_NormalGL.jpg",
+          "bytes": 889814,
+          "sha256": "1e56ce92021650365f03dcf3c945329642379e820d443de2b8f0c81b888f95c2",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Opacity": {
+          "file": "Bamboo002C_1K-JPG_Opacity.jpg",
+          "bytes": 51563,
+          "sha256": "48174698c365dad093a7607c7a0316e51a85f39b425b28b89236befea8a7d05d",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Roughness": {
+          "file": "Bamboo002C_1K-JPG_Roughness.jpg",
+          "bytes": 546312,
+          "sha256": "ff25bb56f4b7ec3f043744a8ecfbdfe2fa7d75d9584221244e23e12054ef6aa0",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        }
+      },
+      "supportingFilesNotExecuted": [
+        "Bamboo002C_1K-JPG.usdc",
+        "Bamboo002C_1K-JPG.blend",
+        "Bamboo002C_1K-JPG.mtlx",
+        "Bamboo002C_1K-JPG.tres",
+        "Bamboo002C.png"
+      ],
+      "previewPath": "public/assets/files/ambientcg-acabamentos-situacionais-cc0/ambientcg-bamboo002c.webp",
+      "previewSha256": "af6324ff715f6e2f3be8b0e4f0294d8cc924e0ffb5fd08076030068e26be82a2",
+      "previewType": "albedo",
+      "similarity": [
+        {
+          "assetId": "Fabric082A",
+          "hamming": 18,
+          "normalizedCorrelation": 0.0965,
+          "source": "histórico"
+        },
+        {
+          "assetId": "Chainmail004",
+          "hamming": 18,
+          "normalizedCorrelation": 0.016,
+          "source": "histórico"
+        },
+        {
+          "assetId": "Lava004",
+          "hamming": 18,
+          "normalizedCorrelation": -0.0063,
+          "source": "histórico"
+        },
+        {
+          "assetId": "Pathway001",
+          "hamming": 20,
+          "normalizedCorrelation": 0.3724,
+          "source": "candidato"
+        }
+      ],
+      "releaseDate": "2023-01-27",
+      "tileDimensions": [
+        1024,
+        1024
+      ],
+      "ancillaryMapDimensionsDiffer": [],
+      "use": "Hastes verticais justapostas com desgaste escuro; máscara para recorte na vedação de um cenário."
+    },
+    {
+      "slug": "ambientcg-bark005",
+      "assetId": "Bark005",
+      "title": "Casca lisa com cicatrizes pontuais",
+      "category": "materials",
+      "theme": "natureza",
+      "author": "ambientCG",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://docs.ambientcg.com/license/",
+      "sourceUrl": "https://ambientcg.com/a/Bark005",
+      "downloadUrl": "https://ambientcg.com/get?file=Bark005_1K-JPG.zip",
+      "bytes": 4295962,
+      "sha256": "3a6181f9b1f056d4807532ce456518d81ccd63d44532bd31320136bd9012ec84",
+      "maps": {
+        "AmbientOcclusion": {
+          "file": "Bark005_1K-JPG_AmbientOcclusion.jpg",
+          "bytes": 239303,
+          "sha256": "e6920d44b7af9ad44bed718828b9f05a44830c09519e5e36e1128e609e0e9e8d",
+          "dimensions": [
+            1024,
+            512
+          ]
+        },
+        "Color": {
+          "file": "Bark005_1K-JPG_Color.jpg",
+          "bytes": 549221,
+          "sha256": "960ce15cfe228c94b5b2199a60f0f676e34d1c6db2f00bb79740252e86f06705",
+          "dimensions": [
+            1024,
+            512
+          ]
+        },
+        "Displacement": {
+          "file": "Bark005_1K-JPG_Displacement.jpg",
+          "bytes": 162894,
+          "sha256": "8644e227186cbf8ceede45188c89dc80fbe28c77f6961496add7c4990421c597",
+          "dimensions": [
+            1024,
+            512
+          ]
+        },
+        "NormalDX": {
+          "file": "Bark005_1K-JPG_NormalDX.jpg",
+          "bytes": 832664,
+          "sha256": "c998c17d6e96f888443a0c3f106a80a5d298b6b1376788956ba4606be761467b",
+          "dimensions": [
+            1024,
+            512
+          ]
+        },
+        "NormalGL": {
+          "file": "Bark005_1K-JPG_NormalGL.jpg",
+          "bytes": 831792,
+          "sha256": "87dda0e86ebf15587c8c8eacb4e5c98f8c27cc729ae6468cc33550de0bce942b",
+          "dimensions": [
+            1024,
+            512
+          ]
+        },
+        "Roughness": {
+          "file": "Bark005_1K-JPG_Roughness.jpg",
+          "bytes": 296033,
+          "sha256": "a550927c1159c0abd1b881ef53dc0bd307bad2e0e1ab548f522d631f8a9fb76e",
+          "dimensions": [
+            1024,
+            512
+          ]
+        }
+      },
+      "supportingFilesNotExecuted": [
+        "Bark005_1K-JPG.usdc",
+        "Bark005_1K-JPG.blend",
+        "Bark005_1K-JPG.mtlx",
+        "Bark005_1K-JPG.tres",
+        "Bark005.png"
+      ],
+      "previewPath": "public/assets/files/ambientcg-acabamentos-situacionais-cc0/ambientcg-bark005.webp",
+      "previewSha256": "66248356c95a32cdbf49f79ed6f4554280bad66e9b44ff8166e7ebd51dd0bf99",
+      "previewType": "albedo",
+      "similarity": [
+        {
+          "assetId": "RoofingTiles014A",
+          "hamming": 18,
+          "normalizedCorrelation": 0.0454,
+          "source": "histórico"
+        },
+        {
+          "assetId": "Leaf003",
+          "hamming": 20,
+          "normalizedCorrelation": 0.2696,
+          "source": "candidato"
+        },
+        {
+          "assetId": "Rock056",
+          "hamming": 20,
+          "normalizedCorrelation": 0.2516,
+          "source": "candidato"
+        },
+        {
+          "assetId": "Sponge001",
+          "hamming": 20,
+          "normalizedCorrelation": 0.2343,
+          "source": "histórico"
+        }
+      ],
+      "releaseDate": "2018-07-04",
+      "tileDimensions": [
+        1024,
+        512
+      ],
+      "ancillaryMapDimensionsDiffer": [],
+      "use": "Faixa de casca cinza com textura de pequenas marcas, própria para faixa de tronco liso."
+    },
+    {
+      "slug": "ambientcg-ground075",
+      "assetId": "Ground075",
+      "title": "Grade de estacionamento tomada por musgo",
+      "category": "materials",
+      "theme": "natureza",
+      "author": "ambientCG",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://docs.ambientcg.com/license/",
+      "sourceUrl": "https://ambientcg.com/a/Ground075",
+      "downloadUrl": "https://ambientcg.com/get?file=Ground075_1K-JPG.zip",
+      "bytes": 10066007,
+      "sha256": "0fa1be63ae9323822ccae763c5156252720f152c14fdfeb3b32510a776ab7927",
+      "maps": {
+        "AmbientOcclusion": {
+          "file": "Ground075_1K-JPG_AmbientOcclusion.jpg",
+          "bytes": 911599,
+          "sha256": "303dad01080bcf2085769ee09319b09d2169699155f9c687142586d8827a2d16",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Color": {
+          "file": "Ground075_1K-JPG_Color.jpg",
+          "bytes": 2000710,
+          "sha256": "1570c0dd85e4d8102b2373c35f7b301906a63e9ccac9defc0a2506b5d46f16a0",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Displacement": {
+          "file": "Ground075_1K-JPG_Displacement.jpg",
+          "bytes": 556105,
+          "sha256": "f43110df5a0e9d6615f98a458e716cd9ed96a2f1b72acf4571ffd909458c46b9",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "NormalDX": {
+          "file": "Ground075_1K-JPG_NormalDX.jpg",
+          "bytes": 2096952,
+          "sha256": "941d7fba9b04d51171f7157620b99ffc4816b6778d651e274eca7855a050261f",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "NormalGL": {
+          "file": "Ground075_1K-JPG_NormalGL.jpg",
+          "bytes": 2099081,
+          "sha256": "b8c4874939c56873c01ccb63fc12f12ac61bfe7b15d119f309c15179a10e808e",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Roughness": {
+          "file": "Ground075_1K-JPG_Roughness.jpg",
+          "bytes": 749469,
+          "sha256": "543d22cc3a4e916cde466a668953b4a49e647024eae98c3c44a7c00003030748",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        }
+      },
+      "supportingFilesNotExecuted": [
+        "Ground075_1K-JPG.usdc",
+        "Ground075_1K-JPG.blend",
+        "Ground075_1K-JPG.mtlx",
+        "Ground075_1K-JPG.tres",
+        "Ground075.png"
+      ],
+      "previewPath": "public/assets/files/ambientcg-acabamentos-situacionais-cc0/ambientcg-ground075.webp",
+      "previewSha256": "3105f515443a8a098f53f5aac356328771024e9ea053d549b522448009846125",
+      "previewType": "albedo",
+      "similarity": [
+        {
+          "assetId": "Cardboard003",
+          "hamming": 18,
+          "normalizedCorrelation": 0.079,
+          "source": "candidato"
+        },
+        {
+          "assetId": "MetalPlates017A",
+          "hamming": 18,
+          "normalizedCorrelation": 0.0189,
+          "source": "candidato"
+        },
+        {
+          "assetId": "Ground083",
+          "hamming": 18,
+          "normalizedCorrelation": -0.0921,
+          "source": "candidato"
+        },
+        {
+          "assetId": "Pizza004",
+          "hamming": 20,
+          "normalizedCorrelation": 0.1315,
+          "source": "histórico"
+        }
+      ],
+      "releaseDate": "2024-04-22",
+      "tileDimensions": [
+        1024,
+        1024
+      ],
+      "ancillaryMapDimensionsDiffer": [],
+      "use": "Quadrícula de concreto permeável com vegetação nos vãos, para transição de pavimento a terreno."
+    },
+    {
+      "slug": "ambientcg-ground083",
+      "assetId": "Ground083",
+      "title": "Margem úmida mineral",
+      "category": "materials",
+      "theme": "natureza",
+      "author": "ambientCG",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://docs.ambientcg.com/license/",
+      "sourceUrl": "https://ambientcg.com/a/Ground083",
+      "downloadUrl": "https://ambientcg.com/get?file=Ground083_1K-JPG.zip",
+      "bytes": 9275069,
+      "sha256": "229ca99b1463a97d6fb884bfa7e04dd9261469edc944dd2265a912a1ddd31adf",
+      "maps": {
+        "AmbientOcclusion": {
+          "file": "Ground083_1K-JPG_AmbientOcclusion.jpg",
+          "bytes": 715549,
+          "sha256": "1e408ea69b438887dcf459a5f1824485925442ad37407fb66853a544cef3c89f",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Color": {
+          "file": "Ground083_1K-JPG_Color.jpg",
+          "bytes": 1550896,
+          "sha256": "903492720166100e9c67bf973ccc9de5485f280329003563e21a1288e7b7a7da",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Displacement": {
+          "file": "Ground083_1K-JPG_Displacement.jpg",
+          "bytes": 484511,
+          "sha256": "f11abec1d874f0e00c233ef2d9865f7708d3f17fc87ba935a9467964140dfae4",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "NormalDX": {
+          "file": "Ground083_1K-JPG_NormalDX.jpg",
+          "bytes": 2072341,
+          "sha256": "d76b360ddc7da705e31b7cf9989e2e39bd664617f2732c4b96831faee24f066c",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "NormalGL": {
+          "file": "Ground083_1K-JPG_NormalGL.jpg",
+          "bytes": 2070563,
+          "sha256": "7be856c33fc4b5f142a5307f8554f846eb1893001d33eba45348f548fc04ed38",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Roughness": {
+          "file": "Ground083_1K-JPG_Roughness.jpg",
+          "bytes": 777496,
+          "sha256": "f79c62409916e074d364d962fb8e312fb60fbc154192955be33449b91b48eeaa",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        }
+      },
+      "supportingFilesNotExecuted": [
+        "Ground083_1K-JPG.usdc",
+        "Ground083_1K-JPG.blend",
+        "Ground083_1K-JPG.mtlx",
+        "Ground083_1K-JPG.tres",
+        "Ground083.png"
+      ],
+      "previewPath": "public/assets/files/ambientcg-acabamentos-situacionais-cc0/ambientcg-ground083.webp",
+      "previewSha256": "084e62f35c81940b8fe2e97db4bc513f1533db392680c9ecfb267d23dee8ac04",
+      "previewType": "albedo",
+      "similarity": [
+        {
+          "assetId": "Grass008",
+          "hamming": 16,
+          "normalizedCorrelation": 0.0644,
+          "source": "histórico"
+        },
+        {
+          "assetId": "Plaster007",
+          "hamming": 18,
+          "normalizedCorrelation": 0.1262,
+          "source": "histórico"
+        },
+        {
+          "assetId": "Styrofoam005",
+          "hamming": 18,
+          "normalizedCorrelation": 0.0041,
+          "source": "histórico"
+        },
+        {
+          "assetId": "Concrete045",
+          "hamming": 18,
+          "normalizedCorrelation": -0.0457,
+          "source": "candidato"
+        }
+      ],
+      "releaseDate": "2024-10-26",
+      "tileDimensions": [
+        1024,
+        1024
+      ],
+      "ancillaryMapDimensionsDiffer": [],
+      "use": "Superfície plana de solo amarelo com granulação escura e rugosidade de margem molhada."
+    },
+    {
+      "slug": "ambientcg-leaf003",
+      "assetId": "Leaf003",
+      "title": "Par de ramos folhosos recortados",
+      "category": "materials",
+      "theme": "natureza",
+      "author": "ambientCG",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://docs.ambientcg.com/license/",
+      "sourceUrl": "https://ambientcg.com/a/Leaf003",
+      "downloadUrl": "https://ambientcg.com/get?file=Leaf003_1K-JPG.zip",
+      "bytes": 5808509,
+      "sha256": "68dfdf0ae89146d4cb80c29ee6cb8c86e4575efdb18b841f84dc7ee82178164f",
+      "maps": {
+        "AmbientOcclusion": {
+          "file": "Leaf003_1K-JPG_AmbientOcclusion.jpg",
+          "bytes": 320437,
+          "sha256": "34983b508c4ab60adaea014e10544f59b6929c952c76eb368685cdb908b95e3c",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Color": {
+          "file": "Leaf003_1K-JPG_Color.jpg",
+          "bytes": 495182,
+          "sha256": "96277beacf87fcea91c57d49df4c9bcd46f1ad0ab0688ca2949bfc29aec0a7ab",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Displacement": {
+          "file": "Leaf003_1K-JPG_Displacement.jpg",
+          "bytes": 209569,
+          "sha256": "f1ad39e3343f41eb6a74b62bfcc96610c8913f466981d051a343e4c019fbe3ad",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "NormalDX": {
+          "file": "Leaf003_1K-JPG_NormalDX.jpg",
+          "bytes": 1449678,
+          "sha256": "7eb196a243dc719a9a310986bc3e43e2324c48450e0e5843bb382e2370d8a744",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "NormalGL": {
+          "file": "Leaf003_1K-JPG_NormalGL.jpg",
+          "bytes": 1445985,
+          "sha256": "3f1a1332251a30622e2fe2b038ca4153bf4694dda44709c5840a0838c2e7d77d",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Opacity": {
+          "file": "Leaf003_1K-JPG_Opacity.jpg",
+          "bytes": 177467,
+          "sha256": "bb4c198d9df4e54e067c0da78315719a4f1542a6cefce95773ae18d34bc2b389",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Roughness": {
+          "file": "Leaf003_1K-JPG_Roughness.jpg",
+          "bytes": 424666,
+          "sha256": "ac371a1bc3b5df26675e17f36b49a3e7e96226bffc2eb86baeeda53626b8782d",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        }
+      },
+      "supportingFilesNotExecuted": [
+        "Leaf003_1K-JPG.usdc",
+        "Leaf003_1K-JPG.blend",
+        "Leaf003_1K-JPG.mtlx",
+        "Leaf003_1K-JPG.tres",
+        "Leaf003.png"
+      ],
+      "previewPath": "public/assets/files/ambientcg-acabamentos-situacionais-cc0/ambientcg-leaf003.webp",
+      "previewSha256": "1f73f40f6112d82d67e3511f105a3a8c2fe6910bbee30854ba561317fd04beb7",
+      "previewType": "albedo",
+      "similarity": [
+        {
+          "assetId": "Concrete049",
+          "hamming": 16,
+          "normalizedCorrelation": 0.0405,
+          "source": "histórico"
+        },
+        {
+          "assetId": "Bark005",
+          "hamming": 18,
+          "normalizedCorrelation": 0.2696,
+          "source": "candidato"
+        },
+        {
+          "assetId": "Metal064",
+          "hamming": 18,
+          "normalizedCorrelation": 0.1805,
+          "source": "histórico"
+        },
+        {
+          "assetId": "Bamboo002C",
+          "hamming": 20,
+          "normalizedCorrelation": 0.2666,
+          "source": "candidato"
+        }
+      ],
+      "releaseDate": "2018-07-24",
+      "tileDimensions": [
+        1024,
+        1024
+      ],
+      "ancillaryMapDimensionsDiffer": [],
+      "use": "Duas silhuetas de folhas compostas para recortes vegetais; aplique cada região com UV e alfa, não como piso."
+    },
+    {
+      "slug": "ambientcg-moss004",
+      "assetId": "Moss004",
+      "title": "Tapete de musgo escuro",
+      "category": "materials",
+      "theme": "natureza",
+      "author": "ambientCG",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://docs.ambientcg.com/license/",
+      "sourceUrl": "https://ambientcg.com/a/Moss004",
+      "downloadUrl": "https://ambientcg.com/get?file=Moss004_1K-JPG.zip",
+      "bytes": 9791460,
+      "sha256": "5426a7aa38d5383f77ad1b30a2351426a119e9695004548acdacac6aeec398fc",
+      "maps": {
+        "AmbientOcclusion": {
+          "file": "Moss004_1K-JPG_AmbientOcclusion.jpg",
+          "bytes": 863080,
+          "sha256": "557f94bde8b569440ec58f1b7038ab82016dc42273ccb72734e5aed236db6907",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Color": {
+          "file": "Moss004_1K-JPG_Color.jpg",
+          "bytes": 1719694,
+          "sha256": "2c8d9aabb0c7c697e78c110de07b8583f7102b1d878850a998495762897e53da",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Displacement": {
+          "file": "Moss004_1K-JPG_Displacement.jpg",
+          "bytes": 630187,
+          "sha256": "b3334015ccd95b6b6fbb4fe2b3caa55f6c09a19c90b92abde2ffd21a0a5c25b9",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "NormalDX": {
+          "file": "Moss004_1K-JPG_NormalDX.jpg",
+          "bytes": 2210474,
+          "sha256": "df97de2fa16ba9c55f1a8629417e8217d492fcb8114b3041e3e4b40d836707c6",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "NormalGL": {
+          "file": "Moss004_1K-JPG_NormalGL.jpg",
+          "bytes": 2210374,
+          "sha256": "25209b7e51efc9f89f4f95263846738f02f3764c59afe81217ab503dc0d9fe92",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Roughness": {
+          "file": "Moss004_1K-JPG_Roughness.jpg",
+          "bytes": 692170,
+          "sha256": "89da023d492091607689d82116a71ce3802472b048d1b4eafc1c2ad814237090",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        }
+      },
+      "supportingFilesNotExecuted": [
+        "Moss004_1K-JPG.usdc",
+        "Moss004_1K-JPG.blend",
+        "Moss004_1K-JPG.mtlx",
+        "Moss004_1K-JPG.tres",
+        "Moss004.png"
+      ],
+      "previewPath": "public/assets/files/ambientcg-acabamentos-situacionais-cc0/ambientcg-moss004.webp",
+      "previewSha256": "3b5c5a2ecd62605f74bd727941cbbe911a6b44d83127542dd9b161dbacfb2cb0",
+      "previewType": "albedo",
+      "similarity": [
+        {
+          "assetId": "Ground103",
+          "hamming": 20,
+          "normalizedCorrelation": 0.1308,
+          "source": "histórico"
+        },
+        {
+          "assetId": "GlazedTerracotta003",
+          "hamming": 20,
+          "normalizedCorrelation": 0.1125,
+          "source": "histórico"
+        },
+        {
+          "assetId": "Grass008",
+          "hamming": 20,
+          "normalizedCorrelation": 0.0975,
+          "source": "histórico"
+        },
+        {
+          "assetId": "Terrazzo016",
+          "hamming": 20,
+          "normalizedCorrelation": 0.0572,
+          "source": "candidato"
+        }
+      ],
+      "releaseDate": "2020-09-13",
+      "tileDimensions": [
+        1024,
+        1024
+      ],
+      "ancillaryMapDimensionsDiffer": [],
+      "use": "Cobertura aveludada verde com concentração irregular de tufos, para bases de árvores e pedras."
+    },
+    {
+      "slug": "ambientcg-pathway001",
+      "assetId": "Pathway001",
+      "title": "Faixa irregular de trilha pedregosa",
+      "category": "materials",
+      "theme": "natureza",
+      "author": "ambientCG",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://docs.ambientcg.com/license/",
+      "sourceUrl": "https://ambientcg.com/a/Pathway001",
+      "downloadUrl": "https://ambientcg.com/get?file=Pathway001_1K-JPG.zip",
+      "bytes": 4659998,
+      "sha256": "ace7bae123f9f6b7da353857e3ea03dd4a7638c7613d8b5f781e83c1d95bd257",
+      "maps": {
+        "AmbientOcclusion": {
+          "file": "Pathway001_1K-JPG_AmbientOcclusion.jpg",
+          "bytes": 229958,
+          "sha256": "a712b63beb14806ca6b150865460c433dd3227d241dc4d10301363d42ba4c6f6",
+          "dimensions": [
+            1024,
+            512
+          ]
+        },
+        "Color": {
+          "file": "Pathway001_1K-JPG_Color.jpg",
+          "bytes": 687879,
+          "sha256": "1756988f9b2295ec0fca8f919644a69accd61968080caf14aaf8afe110125805",
+          "dimensions": [
+            1024,
+            512
+          ]
+        },
+        "Displacement": {
+          "file": "Pathway001_1K-JPG_Displacement.jpg",
+          "bytes": 196220,
+          "sha256": "22e58047dbb65b4c14526efa2e6072a174fc41c7daa0df730f2d09e3337479c9",
+          "dimensions": [
+            1024,
+            512
+          ]
+        },
+        "NormalDX": {
+          "file": "Pathway001_1K-JPG_NormalDX.jpg",
+          "bytes": 830912,
+          "sha256": "4e6ad8053012f7b80f5cfe80d9b7dba8d4289b12a396cacfd5db17a47869aa51",
+          "dimensions": [
+            1024,
+            512
+          ]
+        },
+        "NormalGL": {
+          "file": "Pathway001_1K-JPG_NormalGL.jpg",
+          "bytes": 829534,
+          "sha256": "508b301c788696eb53e37214ad73d6e71ed7bda8ae662904b4eb4e022786a95a",
+          "dimensions": [
+            1024,
+            512
+          ]
+        },
+        "Opacity": {
+          "file": "Pathway001_1K-JPG_Opacity.jpg",
+          "bytes": 16875,
+          "sha256": "0ed54cacb8259275c69133654351963181efee0db6ea560725315b1ef8ffd241",
+          "dimensions": [
+            1024,
+            512
+          ]
+        },
+        "Roughness": {
+          "file": "Pathway001_1K-JPG_Roughness.jpg",
+          "bytes": 298108,
+          "sha256": "3d3e1b1590cd980558dd8fde5412df2d4385505c44a71572e83cf792df297a86",
+          "dimensions": [
+            1024,
+            512
+          ]
+        }
+      },
+      "supportingFilesNotExecuted": [
+        "Pathway001_1K-JPG.usdc",
+        "Pathway001_1K-JPG.blend",
+        "Pathway001_1K-JPG.mtlx",
+        "Pathway001_1K-JPG.tres",
+        "Pathway001.png"
+      ],
+      "previewPath": "public/assets/files/ambientcg-acabamentos-situacionais-cc0/ambientcg-pathway001.webp",
+      "previewSha256": "64a8219fa8a275ac9c84d80c7d7be27dd8dea4ea946363eeae6b33ae08515a22",
+      "previewType": "albedo",
+      "similarity": [
+        {
+          "assetId": "Concrete049",
+          "hamming": 18,
+          "normalizedCorrelation": 0.0151,
+          "source": "histórico"
+        },
+        {
+          "assetId": "Bamboo002C",
+          "hamming": 20,
+          "normalizedCorrelation": 0.3724,
+          "source": "candidato"
+        },
+        {
+          "assetId": "Clay005",
+          "hamming": 20,
+          "normalizedCorrelation": 0.1732,
+          "source": "histórico"
+        },
+        {
+          "assetId": "Rust006",
+          "hamming": 20,
+          "normalizedCorrelation": 0.1303,
+          "source": "histórico"
+        }
+      ],
+      "releaseDate": "2021-10-24",
+      "tileDimensions": [
+        1024,
+        512
+      ],
+      "ancillaryMapDimensionsDiffer": [],
+      "use": "Decal alongado de trilha com pedras incorporadas e máscara lateral, para sobrepor ao terreno."
+    },
+    {
+      "slug": "ambientcg-rock056",
+      "assetId": "Rock056",
+      "title": "Veio rochoso de ferrugem natural",
+      "category": "materials",
+      "theme": "natureza",
+      "author": "ambientCG",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://docs.ambientcg.com/license/",
+      "sourceUrl": "https://ambientcg.com/a/Rock056",
+      "downloadUrl": "https://ambientcg.com/get?file=Rock056_1K-JPG.zip",
+      "bytes": 5115664,
+      "sha256": "0f3d72d4a882d4d8ff5126c9159d86eea6929d5f96f6f4cce496b45fd89db40d",
+      "maps": {
+        "AmbientOcclusion": {
+          "file": "Rock056_1K-JPG_AmbientOcclusion.jpg",
+          "bytes": 346738,
+          "sha256": "dc57b3529baf309f7fb3efd3b9785cc3f8b9b8a99b1f681986e8edb4211588eb",
+          "dimensions": [
+            1024,
+            512
+          ]
+        },
+        "Color": {
+          "file": "Rock056_1K-JPG_Color.jpg",
+          "bytes": 824157,
+          "sha256": "b5cf1551c8fe51be895326f54d2cac3285c1c46f82b6b24dd88bb04337caaa21",
+          "dimensions": [
+            1024,
+            512
+          ]
+        },
+        "Displacement": {
+          "file": "Rock056_1K-JPG_Displacement.jpg",
+          "bytes": 136615,
+          "sha256": "d48e36c8c80105a0694828b5e4f910be37fb0753a0a7481b2316130eb3b4b576",
+          "dimensions": [
+            1024,
+            512
+          ]
+        },
+        "NormalDX": {
+          "file": "Rock056_1K-JPG_NormalDX.jpg",
+          "bytes": 961965,
+          "sha256": "b3f3dfb8ea0e46c9ac7cc97f8b7d414d8d03f4910d08e6c3512bf7b3a3b1ca49",
+          "dimensions": [
+            1024,
+            512
+          ]
+        },
+        "NormalGL": {
+          "file": "Rock056_1K-JPG_NormalGL.jpg",
+          "bytes": 962061,
+          "sha256": "30c776d1148e9f7ebb67a0b66212877d24a259b1143518883a85a88b3eba723a",
+          "dimensions": [
+            1024,
+            512
+          ]
+        },
+        "Roughness": {
+          "file": "Rock056_1K-JPG_Roughness.jpg",
+          "bytes": 316017,
+          "sha256": "13041b7c0be4d7378df4189bcbe7392a43b379502c5398e0afd5c6a1819710c6",
+          "dimensions": [
+            1024,
+            512
+          ]
+        }
+      },
+      "supportingFilesNotExecuted": [
+        "Rock056_1K-JPG.usdc",
+        "Rock056_1K-JPG.blend",
+        "Rock056_1K-JPG.mtlx",
+        "Rock056_1K-JPG.tres",
+        "Rock056.png"
+      ],
+      "previewPath": "public/assets/files/ambientcg-acabamentos-situacionais-cc0/ambientcg-rock056.webp",
+      "previewSha256": "fa6b40d7bdc641f715b3e4cbbeb6838bdafdbbddbda9f1f1b8ad50bb71e53b32",
+      "previewType": "albedo",
+      "similarity": [
+        {
+          "assetId": "Bark001",
+          "hamming": 16,
+          "normalizedCorrelation": 0.0226,
+          "source": "histórico"
+        },
+        {
+          "assetId": "PaintedMetal011",
+          "hamming": 18,
+          "normalizedCorrelation": 0.09,
+          "source": "histórico"
+        },
+        {
+          "assetId": "Fabric084",
+          "hamming": 18,
+          "normalizedCorrelation": -0.0015,
+          "source": "histórico"
+        },
+        {
+          "assetId": "Wallpaper001A",
+          "hamming": 20,
+          "normalizedCorrelation": 0.3902,
+          "source": "histórico"
+        }
+      ],
+      "releaseDate": "2024-06-28",
+      "tileDimensions": [
+        1024,
+        512
+      ],
+      "ancillaryMapDimensionsDiffer": [],
+      "use": "Faixa retangular de rocha de encosta com veios amarelo-ocre contrastando com terra."
+    },
+    {
+      "slug": "ambientcg-footsteps002",
+      "assetId": "Footsteps002",
+      "title": "Trilha de pegadas em areia",
+      "category": "materials",
+      "theme": "natureza",
+      "author": "ambientCG",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://docs.ambientcg.com/license/",
+      "sourceUrl": "https://ambientcg.com/a/Footsteps002",
+      "downloadUrl": "https://ambientcg.com/get?file=Footsteps002_1K-JPG.zip",
+      "bytes": 1587353,
+      "sha256": "b76070128c24ed1d3d8b803278dd54805744a68e1259241ecf5e8d0ba89ab88d",
+      "maps": {
+        "Color": {
+          "file": "Footsteps002_1K-JPG_Color.jpg",
+          "bytes": 60418,
+          "sha256": "0ae766663a52c96aee43a37f6aca0ea64d9a881269c280c674145c1cbf390b7c",
+          "dimensions": [
+            1024,
+            171
+          ]
+        },
+        "Displacement": {
+          "file": "Footsteps002_1K-JPG_Displacement.jpg",
+          "bytes": 30417,
+          "sha256": "fc4425ab79a6b40623bb4325ae5f9499832990068117c83118a61b0b2b68fe34",
+          "dimensions": [
+            1024,
+            171
+          ]
+        },
+        "NormalDX": {
+          "file": "Footsteps002_1K-JPG_NormalDX.jpg",
+          "bytes": 128545,
+          "sha256": "a292761488308858627e2b3aaa798dcc461a1e41b94bef5087c12ccea2b16889",
+          "dimensions": [
+            1024,
+            171
+          ]
+        },
+        "NormalGL": {
+          "file": "Footsteps002_1K-JPG_NormalGL.jpg",
+          "bytes": 131825,
+          "sha256": "8ca77c4338251662ee1fcdcae67242448e598ad039e35ae7ec843ca273e1bdd8",
+          "dimensions": [
+            1024,
+            171
+          ]
+        },
+        "Roughness": {
+          "file": "Footsteps002_1K-JPG_Roughness.jpg",
+          "bytes": 18543,
+          "sha256": "48549f3fa0ca0a0b3b7f82a724edbd7160cef3eb584795e96e37392cb4ac5fea",
+          "dimensions": [
+            1024,
+            171
+          ]
+        }
+      },
+      "supportingFilesNotExecuted": [
+        "Footsteps002_1K-JPG.usdc",
+        "Footsteps002_1K-JPG.blend",
+        "Footsteps002_1K-JPG.mtlx",
+        "Footsteps002_1K-JPG.tres",
+        "Footsteps002.png"
+      ],
+      "previewPath": "public/assets/files/ambientcg-acabamentos-situacionais-cc0/ambientcg-footsteps002.webp",
+      "previewSha256": "6347bb20a7cdaa7c9986ba0b8602fd581b37f6a7358eae056fcfd93a6039eebc",
+      "previewType": "albedo com iluminação derivada de NormalGL",
+      "similarity": [
+        {
+          "assetId": "Foam001",
+          "hamming": 18,
+          "normalizedCorrelation": 0.0476,
+          "source": "histórico"
+        },
+        {
+          "assetId": "Fingerprints009",
+          "hamming": 20,
+          "normalizedCorrelation": 0.0656,
+          "source": "histórico"
+        },
+        {
+          "assetId": "Gravel041",
+          "hamming": 20,
+          "normalizedCorrelation": 0.0166,
+          "source": "histórico"
+        },
+        {
+          "assetId": "Snow013",
+          "hamming": 20,
+          "normalizedCorrelation": 0.0137,
+          "source": "histórico"
+        }
+      ],
+      "releaseDate": "2022-10-09",
+      "tileDimensions": [
+        1024,
+        171
+      ],
+      "ancillaryMapDimensionsDiffer": [],
+      "use": "Faixa estreita de pegadas em baixo relevo; veja o normal sombreado antes de escolher a escala."
+    },
+    {
+      "slug": "ambientcg-flowerset001",
+      "assetId": "FlowerSet001",
+      "title": "Margaridas em atlas de recorte",
+      "category": "materials",
+      "theme": "natureza",
+      "author": "ambientCG",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://docs.ambientcg.com/license/",
+      "sourceUrl": "https://ambientcg.com/a/FlowerSet001",
+      "downloadUrl": "https://ambientcg.com/get?file=FlowerSet001_1K-JPG.zip",
+      "bytes": 3531290,
+      "sha256": "be4d1b8940617cb2d7b9a68d41214d527b79dc80f7803517bf5133310c7180f4",
+      "maps": {
+        "AmbientOcclusion": {
+          "file": "FlowerSet001_1K-JPG_AmbientOcclusion.jpg",
+          "bytes": 160043,
+          "sha256": "5128c6d534fcc9f4870818ff88da56fe90e8c8cf51cd0e8885ce7b27c02c39f3",
+          "dimensions": [
+            1024,
+            512
+          ]
+        },
+        "Color": {
+          "file": "FlowerSet001_1K-JPG_Color.jpg",
+          "bytes": 517666,
+          "sha256": "3fe758370faa20bc096975b980100a4077bbb9345c4c1c84d439136f2e7bee20",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Displacement": {
+          "file": "FlowerSet001_1K-JPG_Displacement.jpg",
+          "bytes": 146477,
+          "sha256": "d3f503dee6517a6ef096e6fe2f45f0862f55bd33f8c34d468e1e76cb39d4da51",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "NormalDX": {
+          "file": "FlowerSet001_1K-JPG_NormalDX.jpg",
+          "bytes": 595990,
+          "sha256": "3f280b3910392b439c2796023cceadd70570d6036e8b8fb32f769ca1a794bc5b",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "NormalGL": {
+          "file": "FlowerSet001_1K-JPG_NormalGL.jpg",
+          "bytes": 594632,
+          "sha256": "3b5778ed5bf3c904ab4dd45549a5392eaf6f76f49e0feaf0a500f23c3de886ea",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Opacity": {
+          "file": "FlowerSet001_1K-JPG_Opacity.jpg",
+          "bytes": 104095,
+          "sha256": "ae5c3cf6de7054e1845e70727bdd6964401b24a595ace7714a3168203829e86a",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Roughness": {
+          "file": "FlowerSet001_1K-JPG_Roughness.jpg",
+          "bytes": 181634,
+          "sha256": "68f18f550e9cc6fbe1100a2d0245270ec83052d82005ad14bb04b7408929ab36",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        }
+      },
+      "supportingFilesNotExecuted": [
+        "FlowerSet001_1K-JPG.usdc",
+        "FlowerSet001_1K-JPG.blend",
+        "FlowerSet001_1K-JPG.mtlx",
+        "FlowerSet001_1K-JPG.tres",
+        "FlowerSet001.png"
+      ],
+      "previewPath": "public/assets/files/ambientcg-acabamentos-situacionais-cc0/ambientcg-flowerset001.webp",
+      "previewSha256": "e308e9912fa413f6aa87492bc9051ce170cffefaefd5c8e6584011fe57c2d96a",
+      "previewType": "albedo",
+      "similarity": [
+        {
+          "assetId": "Rust005",
+          "hamming": 18,
+          "normalizedCorrelation": 0.0121,
+          "source": "histórico"
+        },
+        {
+          "assetId": "Tatami003",
+          "hamming": 20,
+          "normalizedCorrelation": 0.2941,
+          "source": "candidato"
+        },
+        {
+          "assetId": "Ground075",
+          "hamming": 20,
+          "normalizedCorrelation": 0.1595,
+          "source": "candidato"
+        },
+        {
+          "assetId": "Fence008A",
+          "hamming": 20,
+          "normalizedCorrelation": 0.1143,
+          "source": "histórico"
+        }
+      ],
+      "releaseDate": "2019-04-26",
+      "tileDimensions": [
+        1024,
+        1024
+      ],
+      "ancillaryMapDimensionsDiffer": [
+        "AmbientOcclusion"
+      ],
+      "use": "Seis vistas de flor agrupadas, um material com alfa para planos e billboards; não equivale a seis assets."
+    },
+    {
+      "slug": "ambientcg-stickset001",
+      "assetId": "StickSet001",
+      "title": "Fragmentos alongados de galhos",
+      "category": "materials",
+      "theme": "natureza",
+      "author": "ambientCG",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://docs.ambientcg.com/license/",
+      "sourceUrl": "https://ambientcg.com/a/StickSet001",
+      "downloadUrl": "https://ambientcg.com/get?file=StickSet001_1K-JPG.zip",
+      "bytes": 3759119,
+      "sha256": "54c003e78e7adaabda46c9f10843a0f858fdb864412f72b3489dac1c7edde8ae",
+      "maps": {
+        "Color": {
+          "file": "StickSet001_1K-JPG_Color.jpg",
+          "bytes": 591562,
+          "sha256": "d57acd135df94b75808f14b1ef60ac971203a513a8344573bfa7164d0af8ee15",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Displacement": {
+          "file": "StickSet001_1K-JPG_Displacement.jpg",
+          "bytes": 142208,
+          "sha256": "605e8ab754d26928f67c1e43f009003d9ac78cee732f9eeed7f3cbafc012b597",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "NormalDX": {
+          "file": "StickSet001_1K-JPG_NormalDX.jpg",
+          "bytes": 745606,
+          "sha256": "aa2a8d2823aeaa9d0739a523da4299d12e176539758ad9c230e99128855a7fb2",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "NormalGL": {
+          "file": "StickSet001_1K-JPG_NormalGL.jpg",
+          "bytes": 744536,
+          "sha256": "3f83c2c4073428d4cdd75d987581b80a39a0b205bcd146f68627ec671ee939b6",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Opacity": {
+          "file": "StickSet001_1K-JPG_Opacity.jpg",
+          "bytes": 103678,
+          "sha256": "50f062c43073f91130b70b2958903f84d43d3b728831325ca7b0b1329428656b",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Roughness": {
+          "file": "StickSet001_1K-JPG_Roughness.jpg",
+          "bytes": 170280,
+          "sha256": "d4ca68421b840754a258093acd8d804e11fd1b5df640e81d6f48c04bacd3f29e",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        }
+      },
+      "supportingFilesNotExecuted": [
+        "StickSet001_1K-JPG.usdc",
+        "StickSet001_1K-JPG.blend",
+        "StickSet001_1K-JPG.mtlx",
+        "StickSet001_1K-JPG.tres",
+        "StickSet001.png"
+      ],
+      "previewPath": "public/assets/files/ambientcg-acabamentos-situacionais-cc0/ambientcg-stickset001.webp",
+      "previewSha256": "4192aee98a5a01a83f5ed05fe0fd368275a9366ba5a36d1675d1135ba7b9057d",
+      "previewType": "albedo",
+      "similarity": [
+        {
+          "assetId": "Tiles141",
+          "hamming": 18,
+          "normalizedCorrelation": 0.1719,
+          "source": "histórico"
+        },
+        {
+          "assetId": "Metal046B",
+          "hamming": 18,
+          "normalizedCorrelation": 0.0917,
+          "source": "histórico"
+        },
+        {
+          "assetId": "Ground100",
+          "hamming": 18,
+          "normalizedCorrelation": 0.0487,
+          "source": "histórico"
+        },
+        {
+          "assetId": "Grass001",
+          "hamming": 20,
+          "normalizedCorrelation": 0.118,
+          "source": "histórico"
+        }
+      ],
+      "releaseDate": "2020-12-13",
+      "tileDimensions": [
+        1024,
+        1024
+      ],
+      "ancillaryMapDimensionsDiffer": [],
+      "use": "Atlas de gravetos silvestres com máscara; distribua por UV sem contar cada galho como pacote adicional."
+    },
+    {
+      "slug": "ambientcg-cardboard003",
+      "assetId": "Cardboard003",
+      "title": "Papelão ondulado esfolado",
+      "category": "materials",
+      "theme": "oficina",
+      "author": "ambientCG",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://docs.ambientcg.com/license/",
+      "sourceUrl": "https://ambientcg.com/a/Cardboard003",
+      "downloadUrl": "https://ambientcg.com/get?file=Cardboard003_1K-JPG.zip",
+      "bytes": 6128451,
+      "sha256": "f050ecedd762abe84a542a2c412d11c81f0c7ab8b0888ecabc61aa21c8e3515b",
+      "maps": {
+        "Color": {
+          "file": "Cardboard003_1K-JPG_Color.jpg",
+          "bytes": 1235692,
+          "sha256": "e7c87f4a2d1791d1b1f8b742b91f6dea8a86d5b7c61ed91f5bf7ec1291fb47ae",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Displacement": {
+          "file": "Cardboard003_1K-JPG_Displacement.jpg",
+          "bytes": 561414,
+          "sha256": "b62a65a32c24dae276bf1b3fce35e48620e4f2d3a93caa6c45eff1414bf1362c",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "NormalDX": {
+          "file": "Cardboard003_1K-JPG_NormalDX.jpg",
+          "bytes": 1217334,
+          "sha256": "9d5da6f0a4dc5223dc5fe741f92e30a59d821567328a37df351f851e9a4fc914",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "NormalGL": {
+          "file": "Cardboard003_1K-JPG_NormalGL.jpg",
+          "bytes": 1217793,
+          "sha256": "2b9dba40c83b1426fab0c879d74450987d8d7dd7de692d17b364b47af4bed162",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Roughness": {
+          "file": "Cardboard003_1K-JPG_Roughness.jpg",
+          "bytes": 562834,
+          "sha256": "c064915567b6d5370846c88b49c42dcb82a28a507ba394dcf0123ac0f0afafbc",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        }
+      },
+      "supportingFilesNotExecuted": [
+        "Cardboard003_1K-JPG.usdc",
+        "Cardboard003_1K-JPG.blend",
+        "Cardboard003_1K-JPG.mtlx",
+        "Cardboard003_1K-JPG.tres",
+        "Cardboard003.png"
+      ],
+      "previewPath": "public/assets/files/ambientcg-acabamentos-situacionais-cc0/ambientcg-cardboard003.webp",
+      "previewSha256": "74e8a313d4ade2e1ae1cf25af88fcdd2b0648fb5ea39f8f96a9f111a5b2d9ded",
+      "previewType": "albedo",
+      "similarity": [
+        {
+          "assetId": "Ground103",
+          "hamming": 18,
+          "normalizedCorrelation": 0.1672,
+          "source": "histórico"
+        },
+        {
+          "assetId": "Ground075",
+          "hamming": 18,
+          "normalizedCorrelation": 0.079,
+          "source": "candidato"
+        },
+        {
+          "assetId": "Carpet015",
+          "hamming": 18,
+          "normalizedCorrelation": 0.0513,
+          "source": "histórico"
+        },
+        {
+          "assetId": "Foil002",
+          "hamming": 18,
+          "normalizedCorrelation": 0.007,
+          "source": "candidato"
+        }
+      ],
+      "releaseDate": "2020-04-12",
+      "tileDimensions": [
+        1024,
+        1024
+      ],
+      "ancillaryMapDimensionsDiffer": [],
+      "use": "Fibras com abrasão pontual e grão ondulado, útil para caixas e painéis de cenografia feitos de papelão."
+    },
+    {
+      "slug": "ambientcg-facade011",
+      "assetId": "Facade011",
+      "title": "Janelas noturnas iluminadas",
+      "category": "materials",
+      "theme": "oficina",
+      "author": "ambientCG",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://docs.ambientcg.com/license/",
+      "sourceUrl": "https://ambientcg.com/a/Facade011",
+      "downloadUrl": "https://ambientcg.com/get?file=Facade011_1K-JPG.zip",
+      "bytes": 6074553,
+      "sha256": "9570707240c6229452b615d00f66b887996aae82ac2f783568d77eb8097bcd3a",
+      "maps": {
+        "Color": {
+          "file": "Facade011_1K-JPG_Color.jpg",
+          "bytes": 455826,
+          "sha256": "6261ebb2cdb0511ed6c0c0ba0374a1b018931ea2e289537c374f9b08c2e0c731",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Displacement": {
+          "file": "Facade011_1K-JPG_Displacement.jpg",
+          "bytes": 440446,
+          "sha256": "3449e944b37a67a5c50fee6a0ee95907167922d9a55383272989bf194e8383e3",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Emission": {
+          "file": "Facade011_1K-JPG_Emission.jpg",
+          "bytes": 397656,
+          "sha256": "4a383ad1a930fac7f1190ed96efe5a4d29cae13bb19650f1ed64eac297cb5931",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Metalness": {
+          "file": "Facade011_1K-JPG_Metalness.jpg",
+          "bytes": 425689,
+          "sha256": "536659293dd0d20568003322b41c28c7241c35956e87a9d8ba18be422291e84e",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "NormalDX": {
+          "file": "Facade011_1K-JPG_NormalDX.jpg",
+          "bytes": 1198012,
+          "sha256": "9fd9425ee9358ee4cd8342c842a86821a982bd855e81a5c66359cca864bf50fc",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "NormalGL": {
+          "file": "Facade011_1K-JPG_NormalGL.jpg",
+          "bytes": 1205392,
+          "sha256": "1dfd305f32bec9d86356bbc86fb3b41721af0734b2382780ae171e6af705e2e8",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Roughness": {
+          "file": "Facade011_1K-JPG_Roughness.jpg",
+          "bytes": 589767,
+          "sha256": "4785010ce41b6b3f271fa266624cbae20cfe1e7197813402840af9bc9eb5e835",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        }
+      },
+      "supportingFilesNotExecuted": [
+        "Facade011_1K-JPG.usdc",
+        "Facade011_1K-JPG.blend",
+        "Facade011_1K-JPG.mtlx",
+        "Facade011_1K-JPG.tres",
+        "Facade011.png"
+      ],
+      "previewPath": "public/assets/files/ambientcg-acabamentos-situacionais-cc0/ambientcg-facade011.webp",
+      "previewSha256": "15a511bccd4d75db559172056d8e89e5c429fafaf0533dff6b6d8c8c69941f0b",
+      "previewType": "albedo",
+      "similarity": [
+        {
+          "assetId": "Rock064",
+          "hamming": 16,
+          "normalizedCorrelation": 0.0681,
+          "source": "histórico"
+        },
+        {
+          "assetId": "Ground108",
+          "hamming": 20,
+          "normalizedCorrelation": 0.0916,
+          "source": "histórico"
+        },
+        {
+          "assetId": "Ice001",
+          "hamming": 20,
+          "normalizedCorrelation": 0.0813,
+          "source": "histórico"
+        },
+        {
+          "assetId": "Marble012",
+          "hamming": 20,
+          "normalizedCorrelation": 0.0741,
+          "source": "histórico"
+        }
+      ],
+      "releaseDate": "2019-01-08",
+      "tileDimensions": [
+        1024,
+        1024
+      ],
+      "ancillaryMapDimensionsDiffer": [],
+      "use": "Fachada escura com janelas em ilhas de pontos luminosos, e mapa emissivo separado para skyline."
+    },
+    {
+      "slug": "ambientcg-fence003",
+      "assetId": "Fence003",
+      "title": "Tela metálica em losangos",
+      "category": "materials",
+      "theme": "oficina",
+      "author": "ambientCG",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://docs.ambientcg.com/license/",
+      "sourceUrl": "https://ambientcg.com/a/Fence003",
+      "downloadUrl": "https://ambientcg.com/get?file=Fence003_1K-JPG.zip",
+      "bytes": 6676516,
+      "sha256": "235f74060d50f379ab0154d7130178fff65ceaf6a6f8e5615260d57ec0f3e1f2",
+      "maps": {
+        "Color": {
+          "file": "Fence003_1K-JPG_Color.jpg",
+          "bytes": 1159871,
+          "sha256": "15c0a68b7cd73b09c644118858f6834bf1c4f552edbd27ec4fc5aa1a4a4249d3",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Displacement": {
+          "file": "Fence003_1K-JPG_Displacement.jpg",
+          "bytes": 413389,
+          "sha256": "c5e318bdb747b5d1abf3f0b4455257530024c61a65473339295f43011a84d127",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Metalness": {
+          "file": "Fence003_1K-JPG_Metalness.jpg",
+          "bytes": 246614,
+          "sha256": "263ed72742ae8170b012b6f3488c2a610a2015b8eb7aff312bb3c07b377e1286",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "NormalDX": {
+          "file": "Fence003_1K-JPG_NormalDX.jpg",
+          "bytes": 1193851,
+          "sha256": "09854b4559473e6d63e7ec31f670e5809d43a0459895d7f9595c06984691045e",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "NormalGL": {
+          "file": "Fence003_1K-JPG_NormalGL.jpg",
+          "bytes": 1209320,
+          "sha256": "009c0fc00c6a68ca7cbd93f9c51b254efd975a1344e99968014023502b9bfbec",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Opacity": {
+          "file": "Fence003_1K-JPG_Opacity.jpg",
+          "bytes": 479339,
+          "sha256": "abd67c25d473e8101c2a867dfbd959d6361c4653b7839f2f8eb84cc96cfbd80f",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Roughness": {
+          "file": "Fence003_1K-JPG_Roughness.jpg",
+          "bytes": 655973,
+          "sha256": "8b68aef8eab3011db7dd6210bc1353cb80665f7719e361fcf03bdd46d42d054d",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        }
+      },
+      "supportingFilesNotExecuted": [
+        "Fence003_1K-JPG.usdc",
+        "Fence003_1K-JPG.blend",
+        "Fence003_1K-JPG.mtlx",
+        "Fence003_1K-JPG.tres",
+        "Fence003.png"
+      ],
+      "previewPath": "public/assets/files/ambientcg-acabamentos-situacionais-cc0/ambientcg-fence003.webp",
+      "previewSha256": "7ecc4fe52478b1b8e944cf82e39804e8a247d3dfc1d0e238e00c2d8251c76fb7",
+      "previewType": "albedo",
+      "similarity": [
+        {
+          "assetId": "PaintedPlaster017",
+          "hamming": 18,
+          "normalizedCorrelation": 0.0499,
+          "source": "histórico"
+        },
+        {
+          "assetId": "Paper003",
+          "hamming": 20,
+          "normalizedCorrelation": 0.0739,
+          "source": "histórico"
+        },
+        {
+          "assetId": "Fabric081C",
+          "hamming": 20,
+          "normalizedCorrelation": 0.0227,
+          "source": "histórico"
+        },
+        {
+          "assetId": "Fabric061",
+          "hamming": 20,
+          "normalizedCorrelation": -0.0084,
+          "source": "histórico"
+        }
+      ],
+      "releaseDate": "2019-05-24",
+      "tileDimensions": [
+        1024,
+        1024
+      ],
+      "ancillaryMapDimensionsDiffer": [],
+      "use": "Rede de fio em losangos pequenos com máscara de transparência; sem postes ou colisão."
+    },
+    {
+      "slug": "ambientcg-foil002",
+      "assetId": "Foil002",
+      "title": "Folha dourada amassada",
+      "category": "materials",
+      "theme": "oficina",
+      "author": "ambientCG",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://docs.ambientcg.com/license/",
+      "sourceUrl": "https://ambientcg.com/a/Foil002",
+      "downloadUrl": "https://ambientcg.com/get?file=Foil002_1K-JPG.zip",
+      "bytes": 7319381,
+      "sha256": "83703716bef962f671657a524fec12f80a2769d484015956bf74a49d7e30041d",
+      "maps": {
+        "AmbientOcclusion": {
+          "file": "Foil002_1K-JPG_AmbientOcclusion.jpg",
+          "bytes": 456046,
+          "sha256": "e2965fd2f161bf555ebb8a6739eaa62eda7e2e4f80ed8eeff9a590283934d623",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Color": {
+          "file": "Foil002_1K-JPG_Color.jpg",
+          "bytes": 521639,
+          "sha256": "d6ba0d226769de2c3064e4b47f5f69eb99f22433b9a1072f3365d52436ed023b",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Displacement": {
+          "file": "Foil002_1K-JPG_Displacement.jpg",
+          "bytes": 420511,
+          "sha256": "f56d598fe0fe845f64ef08644ca541eda4a5bbac4d6a0c473e7accbc1c532c34",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Metalness": {
+          "file": "Foil002_1K-JPG_Metalness.jpg",
+          "bytes": 5229,
+          "sha256": "bf330263a3129b164e9890e47144565a44be1e000910a8930260a91537175175",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "NormalDX": {
+          "file": "Foil002_1K-JPG_NormalDX.jpg",
+          "bytes": 1979541,
+          "sha256": "6387a1b858954d376f3ac9f94068d311989bc7152063f3a7eec1cd96c082b70f",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "NormalGL": {
+          "file": "Foil002_1K-JPG_NormalGL.jpg",
+          "bytes": 1978656,
+          "sha256": "1b55bbc52a2035baac7e30abbb26d541d6015d0b0071027931d9e0cd4eb37e09",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Roughness": {
+          "file": "Foil002_1K-JPG_Roughness.jpg",
+          "bytes": 383427,
+          "sha256": "f3812aa95fa9833dd13ddc99f3d24c5c8728c011e9c9d5993e590377bbfc8c61",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        }
+      },
+      "supportingFilesNotExecuted": [
+        "Foil002_1K-JPG.usdc",
+        "Foil002_1K-JPG.blend",
+        "Foil002_1K-JPG.mtlx",
+        "Foil002_1K-JPG.tres",
+        "Foil002.png"
+      ],
+      "previewPath": "public/assets/files/ambientcg-acabamentos-situacionais-cc0/ambientcg-foil002.webp",
+      "previewSha256": "a8af63032d538d17871e2552bbe016c77da1cf44e4c9f743a4f56f211639accf",
+      "previewType": "albedo com iluminação derivada de NormalGL",
+      "similarity": [
+        {
+          "assetId": "ThatchedRoof001A",
+          "hamming": 18,
+          "normalizedCorrelation": -0.0026,
+          "source": "histórico"
+        },
+        {
+          "assetId": "Wallpaper001A",
+          "hamming": 20,
+          "normalizedCorrelation": 0.094,
+          "source": "histórico"
+        },
+        {
+          "assetId": "Paper004",
+          "hamming": 20,
+          "normalizedCorrelation": 0.0306,
+          "source": "candidato"
+        },
+        {
+          "assetId": "Wood098",
+          "hamming": 20,
+          "normalizedCorrelation": 0.0209,
+          "source": "histórico"
+        }
+      ],
+      "releaseDate": "2023-09-25",
+      "tileDimensions": [
+        1024,
+        1024
+      ],
+      "ancillaryMapDimensionsDiffer": [],
+      "use": "Albedo quase uniforme com forte microrelevo no normal e metalness separado, para revestir pequenos detalhes."
+    },
+    {
+      "slug": "ambientcg-metalplates017a",
+      "assetId": "MetalPlates017A",
+      "title": "Grade octogonal metálica",
+      "category": "materials",
+      "theme": "oficina",
+      "author": "ambientCG",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://docs.ambientcg.com/license/",
+      "sourceUrl": "https://ambientcg.com/a/MetalPlates017A",
+      "downloadUrl": "https://ambientcg.com/get?file=MetalPlates017A_1K-JPG.zip",
+      "bytes": 7119737,
+      "sha256": "ca59e3371ed9014bc432054ca398f8488b075937881be5bd70f4638cb3efbce9",
+      "maps": {
+        "AmbientOcclusion": {
+          "file": "MetalPlates017A_1K-JPG_AmbientOcclusion.jpg",
+          "bytes": 652071,
+          "sha256": "bc6e063e01bf199476991dc4814d1d6ba43223eb5970c667a2eaf95e49283abc",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Color": {
+          "file": "MetalPlates017A_1K-JPG_Color.jpg",
+          "bytes": 478575,
+          "sha256": "fc640deac23b5614ba09ba6deed553be0094bde65e4fd6e2bf7243adc3d5f6d4",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Displacement": {
+          "file": "MetalPlates017A_1K-JPG_Displacement.jpg",
+          "bytes": 578519,
+          "sha256": "69b979b477bcb1ecb85e5827e527eacde9d14a57bbb72b4c42fdc003d25fa58e",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Metalness": {
+          "file": "MetalPlates017A_1K-JPG_Metalness.jpg",
+          "bytes": 165056,
+          "sha256": "6c2c953f4decdc2de58c3cee4fab241bd3d156f4c9ce316763b7944ddd77361f",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "NormalDX": {
+          "file": "MetalPlates017A_1K-JPG_NormalDX.jpg",
+          "bytes": 1691537,
+          "sha256": "e4173f5dd9f74d44dc9962c7e4cc02fa45ff9cbff44c1597b37547f4ee4f4dc1",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "NormalGL": {
+          "file": "MetalPlates017A_1K-JPG_NormalGL.jpg",
+          "bytes": 1690953,
+          "sha256": "fe711877c1b5c8f78805175d5d8e08c344a1e8fa794d92ed01cb075486d40d59",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Roughness": {
+          "file": "MetalPlates017A_1K-JPG_Roughness.jpg",
+          "bytes": 359598,
+          "sha256": "cd3431d702a02c3f0231d97aa545f5571e4e77df88016847d65df7778a8a9d48",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        }
+      },
+      "supportingFilesNotExecuted": [
+        "MetalPlates017A_1K-JPG.usdc",
+        "MetalPlates017A_1K-JPG.blend",
+        "MetalPlates017A_1K-JPG.mtlx",
+        "MetalPlates017A_1K-JPG.tres",
+        "MetalPlates017A.png"
+      ],
+      "previewPath": "public/assets/files/ambientcg-acabamentos-situacionais-cc0/ambientcg-metalplates017a.webp",
+      "previewSha256": "d9fc0f357a0c492ae9a8aea102425c50cb3d0bfd5dcebd19b3bcfe9447473452",
+      "previewType": "albedo",
+      "similarity": [
+        {
+          "assetId": "Ground075",
+          "hamming": 14,
+          "normalizedCorrelation": 0.0189,
+          "source": "candidato"
+        },
+        {
+          "assetId": "Rock064",
+          "hamming": 18,
+          "normalizedCorrelation": -0.014,
+          "source": "histórico"
+        },
+        {
+          "assetId": "Bamboo001C",
+          "hamming": 20,
+          "normalizedCorrelation": 0.0397,
+          "source": "histórico"
+        },
+        {
+          "assetId": "Fabric082A",
+          "hamming": 20,
+          "normalizedCorrelation": -0.0021,
+          "source": "histórico"
+        }
+      ],
+      "releaseDate": "2022-10-25",
+      "tileDimensions": [
+        1024,
+        1024
+      ],
+      "ancillaryMapDimensionsDiffer": [],
+      "use": "Octógonos entremeados de quadrados delimitam placas industriais ou corredores de ficção científica."
+    },
+    {
+      "slug": "ambientcg-pipe004",
+      "assetId": "Pipe004",
+      "title": "Camisa metálica com juntas diagonais",
+      "category": "materials",
+      "theme": "oficina",
+      "author": "ambientCG",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://docs.ambientcg.com/license/",
+      "sourceUrl": "https://ambientcg.com/a/Pipe004",
+      "downloadUrl": "https://ambientcg.com/get?file=Pipe004_1K-JPG.zip",
+      "bytes": 4151311,
+      "sha256": "10828f80433fcd647e8ff47d93d0ce39254bfd9c0a0dff563a2224b41e0aff6f",
+      "maps": {
+        "Color": {
+          "file": "Pipe004_1K-JPG_Color.jpg",
+          "bytes": 625734,
+          "sha256": "c0ba9ff1731ec06ee65fffd4b875c4d77a84761fd4003f989f346264ce77dd84",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Displacement": {
+          "file": "Pipe004_1K-JPG_Displacement.jpg",
+          "bytes": 262782,
+          "sha256": "a31ea88ffcf322279e9a8f41e71a1b39974446b7095553176b7ee4bf77fd8fd5",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Metalness": {
+          "file": "Pipe004_1K-JPG_Metalness.jpg",
+          "bytes": 80622,
+          "sha256": "07cff1ba6c3b3121196b058e67f9ae9d381f87375440986eaf00d2d781162e6d",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "NormalDX": {
+          "file": "Pipe004_1K-JPG_NormalDX.jpg",
+          "bytes": 768879,
+          "sha256": "10ce7c7acd090d0565f2a5200649794556ea2619f981efe0500ec8a5301d97e2",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "NormalGL": {
+          "file": "Pipe004_1K-JPG_NormalGL.jpg",
+          "bytes": 763740,
+          "sha256": "a4d4d75b489d657803411f653ca3479a5c5e3c03feebc5ce35734541e782ee86",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Roughness": {
+          "file": "Pipe004_1K-JPG_Roughness.jpg",
+          "bytes": 238192,
+          "sha256": "b17a3e1096120be6f3a3e0040cd1fc1ebc1fa3682369d933028f8319add79b75",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        }
+      },
+      "supportingFilesNotExecuted": [
+        "Pipe004_1K-JPG.usdc",
+        "Pipe004_1K-JPG.blend",
+        "Pipe004_1K-JPG.mtlx",
+        "Pipe004_1K-JPG.tres",
+        "Pipe004.png"
+      ],
+      "previewPath": "public/assets/files/ambientcg-acabamentos-situacionais-cc0/ambientcg-pipe004.webp",
+      "previewSha256": "0304251056ee4b9f950a9538e90313d9cec99c8ab521780b0f61e66a8458efb5",
+      "previewType": "albedo",
+      "similarity": [
+        {
+          "assetId": "Marble012",
+          "hamming": 18,
+          "normalizedCorrelation": 0.0903,
+          "source": "histórico"
+        },
+        {
+          "assetId": "Sticker001",
+          "hamming": 20,
+          "normalizedCorrelation": 0.3065,
+          "source": "candidato"
+        },
+        {
+          "assetId": "Paint002",
+          "hamming": 20,
+          "normalizedCorrelation": 0.2296,
+          "source": "candidato"
+        },
+        {
+          "assetId": "Pizza004",
+          "hamming": 20,
+          "normalizedCorrelation": 0.1296,
+          "source": "histórico"
+        }
+      ],
+      "releaseDate": "2019-02-12",
+      "tileDimensions": [
+        1024,
+        1024
+      ],
+      "ancillaryMapDimensionsDiffer": [],
+      "use": "Fios e juntas rasas quase diagonais para revestir tubo ou cilindro; não inclui malha."
+    },
+    {
+      "slug": "ambientcg-plastic015b",
+      "assetId": "Plastic015B",
+      "title": "Plástico azul com riscos finos",
+      "category": "materials",
+      "theme": "oficina",
+      "author": "ambientCG",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://docs.ambientcg.com/license/",
+      "sourceUrl": "https://ambientcg.com/a/Plastic015B",
+      "downloadUrl": "https://ambientcg.com/get?file=Plastic015B_1K-JPG.zip",
+      "bytes": 4579968,
+      "sha256": "21e7d87fe4411116ec2c62c7acc894c8117dc085ff0fa69867ff407e16088f9f",
+      "maps": {
+        "Color": {
+          "file": "Plastic015B_1K-JPG_Color.jpg",
+          "bytes": 442826,
+          "sha256": "159b939124ed6810b38c7b98dd594476c5383c6cf61af9fe422ba0d35be55815",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Displacement": {
+          "file": "Plastic015B_1K-JPG_Displacement.jpg",
+          "bytes": 538057,
+          "sha256": "6e5eb59ab655712a0283778a816bf2ccaa055d0959ff6ada9f61232fd17cdaa9",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "NormalDX": {
+          "file": "Plastic015B_1K-JPG_NormalDX.jpg",
+          "bytes": 884346,
+          "sha256": "04e58266d290abe704d51b9e750291d9a372c0e4d2c23a5ffa2823fa9481ee70",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "NormalGL": {
+          "file": "Plastic015B_1K-JPG_NormalGL.jpg",
+          "bytes": 887193,
+          "sha256": "aaefec2dcffb2997e041fc8aa115057d0972d87159ba9e0c32a4ca7c21d3f02e",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Roughness": {
+          "file": "Plastic015B_1K-JPG_Roughness.jpg",
+          "bytes": 492023,
+          "sha256": "0c4d8031dc5ed85d89957cd2be50f12c53ac4827a3de39c5670495c138197dd6",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        }
+      },
+      "supportingFilesNotExecuted": [
+        "Plastic015B_1K-JPG.usdc",
+        "Plastic015B_1K-JPG.blend",
+        "Plastic015B_1K-JPG.mtlx",
+        "Plastic015B_1K-JPG.tres",
+        "Plastic015B.png"
+      ],
+      "previewPath": "public/assets/files/ambientcg-acabamentos-situacionais-cc0/ambientcg-plastic015b.webp",
+      "previewSha256": "fa22f1fe733283ff14e4cd32b9a9a1dbb9fb409853f77d008f01f5b2c53b1702",
+      "previewType": "albedo",
+      "similarity": [
+        {
+          "assetId": "Rock051",
+          "hamming": 18,
+          "normalizedCorrelation": 0.0713,
+          "source": "histórico"
+        },
+        {
+          "assetId": "Cork004",
+          "hamming": 18,
+          "normalizedCorrelation": 0.0283,
+          "source": "histórico"
+        },
+        {
+          "assetId": "Gravel043",
+          "hamming": 20,
+          "normalizedCorrelation": 0.1013,
+          "source": "histórico"
+        },
+        {
+          "assetId": "PaintedPlaster017",
+          "hamming": 20,
+          "normalizedCorrelation": 0.0827,
+          "source": "histórico"
+        }
+      ],
+      "releaseDate": "2023-07-20",
+      "tileDimensions": [
+        1024,
+        1024
+      ],
+      "ancillaryMapDimensionsDiffer": [],
+      "use": "Polímero opaco com marcas superficiais em várias direções, para carenagens e caixas técnicas."
+    },
+    {
+      "slug": "ambientcg-sheetmetal004",
+      "assetId": "SheetMetal004",
+      "title": "Chapa com furos triangulares",
+      "category": "materials",
+      "theme": "oficina",
+      "author": "ambientCG",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://docs.ambientcg.com/license/",
+      "sourceUrl": "https://ambientcg.com/a/SheetMetal004",
+      "downloadUrl": "https://ambientcg.com/get?file=SheetMetal004_1K-JPG.zip",
+      "bytes": 5526560,
+      "sha256": "ec680402060f2b0db7d24a537e9829c98c50e3498fd2b8207a758b58538d506b",
+      "maps": {
+        "Color": {
+          "file": "SheetMetal004_1K-JPG_Color.jpg",
+          "bytes": 343010,
+          "sha256": "f47dd177027cd8619de0db7c7cc4153ff2b6f5084c19a5054188fa0e491a4cbd",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Displacement": {
+          "file": "SheetMetal004_1K-JPG_Displacement.jpg",
+          "bytes": 293715,
+          "sha256": "6cd05b9407b79c748b93ce698bb766bf6fd2cbd9a9c139811f66bc0e5f31ba7c",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Metalness": {
+          "file": "SheetMetal004_1K-JPG_Metalness.jpg",
+          "bytes": 290960,
+          "sha256": "15069dd7fad2bc5ae25431272ca73260de762691bd68d08f7d1c2e6dc60010a4",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "NormalDX": {
+          "file": "SheetMetal004_1K-JPG_NormalDX.jpg",
+          "bytes": 1186559,
+          "sha256": "7dfa01ca7432972d59efb07a6508b79e4e3983810457d5f411e6b7ac5e8ad7e7",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "NormalGL": {
+          "file": "SheetMetal004_1K-JPG_NormalGL.jpg",
+          "bytes": 1195939,
+          "sha256": "9424b1384b0e2c1668ca52c4b6da2f20f2a1e2bca0f22f822b5d9fb30402a9e5",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Opacity": {
+          "file": "SheetMetal004_1K-JPG_Opacity.jpg",
+          "bytes": 246692,
+          "sha256": "846e387fd71413bf67b3b5817251f609409803b3b54834b3025030267c3a9e6e",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Roughness": {
+          "file": "SheetMetal004_1K-JPG_Roughness.jpg",
+          "bytes": 517858,
+          "sha256": "e4a9f39b5f8fc84748f59cb71ce870e8cee904a04f133c73e12a9edb317e61f9",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        }
+      },
+      "supportingFilesNotExecuted": [
+        "SheetMetal004_1K-JPG.usdc",
+        "SheetMetal004_1K-JPG.blend",
+        "SheetMetal004_1K-JPG.mtlx",
+        "SheetMetal004_1K-JPG.tres",
+        "SheetMetal004.png"
+      ],
+      "previewPath": "public/assets/files/ambientcg-acabamentos-situacionais-cc0/ambientcg-sheetmetal004.webp",
+      "previewSha256": "881d616d9af9eb0abc2f5716e72d3fb02b0b9a21de503c9e9c40e892edfe38a2",
+      "previewType": "albedo",
+      "similarity": [
+        {
+          "assetId": "Grate002",
+          "hamming": 16,
+          "normalizedCorrelation": 0.0515,
+          "source": "histórico"
+        },
+        {
+          "assetId": "Metal064",
+          "hamming": 18,
+          "normalizedCorrelation": 0.0118,
+          "source": "histórico"
+        },
+        {
+          "assetId": "Chipboard004",
+          "hamming": 18,
+          "normalizedCorrelation": -0.0027,
+          "source": "histórico"
+        },
+        {
+          "assetId": "Fingerprints009",
+          "hamming": 20,
+          "normalizedCorrelation": 0.0591,
+          "source": "histórico"
+        }
+      ],
+      "releaseDate": "2019-12-23",
+      "tileDimensions": [
+        1024,
+        1024
+      ],
+      "ancillaryMapDimensionsDiffer": [],
+      "use": "Padrão escuro de furos triangulares repetidos com opacidade, para revestimentos perfurados."
+    },
+    {
+      "slug": "ambientcg-sticker001",
+      "assetId": "Sticker001",
+      "title": "Faixa zebrada de sinalização adesiva",
+      "category": "materials",
+      "theme": "oficina",
+      "author": "ambientCG",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://docs.ambientcg.com/license/",
+      "sourceUrl": "https://ambientcg.com/a/Sticker001",
+      "downloadUrl": "https://ambientcg.com/get?file=Sticker001_1K-JPG.zip",
+      "bytes": 3202828,
+      "sha256": "9d77840ba05cde01505408d1055f4cebd1a8d78ccbd10a6195735aa59d72af13",
+      "maps": {
+        "Color": {
+          "file": "Sticker001_1K-JPG_Color.jpg",
+          "bytes": 524680,
+          "sha256": "0936c1178f295e9c2dace41c1620bc8aedb58c176c2687ff6c669722954c4df6",
+          "dimensions": [
+            1024,
+            512
+          ]
+        },
+        "Displacement": {
+          "file": "Sticker001_1K-JPG_Displacement.jpg",
+          "bytes": 180139,
+          "sha256": "7fff038c9d74ba1a7faf1672856ae1bd0e1db3f467661b1dada49f66444669e8",
+          "dimensions": [
+            1024,
+            512
+          ]
+        },
+        "NormalDX": {
+          "file": "Sticker001_1K-JPG_NormalDX.jpg",
+          "bytes": 464030,
+          "sha256": "67292280d01ac560a0b8194b8a7f8b061d375fd70a3f1b9e842100b4d5017ac2",
+          "dimensions": [
+            1024,
+            512
+          ]
+        },
+        "NormalGL": {
+          "file": "Sticker001_1K-JPG_NormalGL.jpg",
+          "bytes": 457963,
+          "sha256": "e41ff68a93c284725d04853134e49a15cf20a3237a4b27bc741e337fc761629f",
+          "dimensions": [
+            1024,
+            512
+          ]
+        },
+        "Opacity": {
+          "file": "Sticker001_1K-JPG_Opacity.jpg",
+          "bytes": 16992,
+          "sha256": "2e91d8eb470c52cf0d762e68387a8f163dce4c557bb409e4b94f10611e4d1836",
+          "dimensions": [
+            1024,
+            512
+          ]
+        },
+        "Roughness": {
+          "file": "Sticker001_1K-JPG_Roughness.jpg",
+          "bytes": 164512,
+          "sha256": "74b0e223da58e92e723d1a62c52db14e2b5aadb2fb53c0cf1e3bd9a8a3293611",
+          "dimensions": [
+            1024,
+            512
+          ]
+        }
+      },
+      "supportingFilesNotExecuted": [
+        "Sticker001_1K-JPG.usdc",
+        "Sticker001_1K-JPG.blend",
+        "Sticker001_1K-JPG.mtlx",
+        "Sticker001_1K-JPG.tres",
+        "Sticker001.png"
+      ],
+      "previewPath": "public/assets/files/ambientcg-acabamentos-situacionais-cc0/ambientcg-sticker001.webp",
+      "previewSha256": "282dd1bef96643b2678f1caa4ae8f71af5bfdacc3b135ea7012df1f058b9cf0e",
+      "previewType": "albedo",
+      "similarity": [
+        {
+          "assetId": "SurfaceImperfections006",
+          "hamming": 14,
+          "normalizedCorrelation": 0.1515,
+          "source": "candidato"
+        },
+        {
+          "assetId": "Metal055A",
+          "hamming": 16,
+          "normalizedCorrelation": 0.1814,
+          "source": "histórico"
+        },
+        {
+          "assetId": "Pipe004",
+          "hamming": 18,
+          "normalizedCorrelation": 0.1585,
+          "source": "candidato"
+        },
+        {
+          "assetId": "TreeEnd003",
+          "hamming": 20,
+          "normalizedCorrelation": 0.4721,
+          "source": "histórico"
+        }
+      ],
+      "releaseDate": "2018-01-17",
+      "tileDimensions": [
+        1024,
+        512
+      ],
+      "ancillaryMapDimensionsDiffer": [],
+      "use": "Adesivo estreito com diagonais vermelhas e claras e máscara de recorte; para delimitação decorativa."
+    },
+    {
+      "slug": "ambientcg-concrete045",
+      "assetId": "Concrete045",
+      "title": "Concreto em faixas de forma",
+      "category": "materials",
+      "theme": "oficina",
+      "author": "ambientCG",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://docs.ambientcg.com/license/",
+      "sourceUrl": "https://ambientcg.com/a/Concrete045",
+      "downloadUrl": "https://ambientcg.com/get?file=Concrete045_1K-JPG.zip",
+      "bytes": 5618232,
+      "sha256": "d417cc3a2e4fb9064d65729633039b3733d4e436b9c48dd86856acf042b30632",
+      "maps": {
+        "AmbientOcclusion": {
+          "file": "Concrete045_1K-JPG_AmbientOcclusion.jpg",
+          "bytes": 355280,
+          "sha256": "d7b15f5d0f72a9d989a150a980f39c183ca4956c0bb3bbd6d2b1a54d6c248a4b",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Color": {
+          "file": "Concrete045_1K-JPG_Color.jpg",
+          "bytes": 878168,
+          "sha256": "408cd7f05194421e1884e40a087f7dd6e3ffa374f3176bbc5e443ac820796b88",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Displacement": {
+          "file": "Concrete045_1K-JPG_Displacement.jpg",
+          "bytes": 237453,
+          "sha256": "0f71218d5c1c04df10c68a653def435e295187cbbd39088b2380463e3ae9bdc5",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "NormalDX": {
+          "file": "Concrete045_1K-JPG_NormalDX.jpg",
+          "bytes": 1214176,
+          "sha256": "6b0ea79a96527f2a53dd18d349367b52d7edc94fe5fe1f2c12c047fc4f32384c",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "NormalGL": {
+          "file": "Concrete045_1K-JPG_NormalGL.jpg",
+          "bytes": 1213810,
+          "sha256": "1afdbc8c6a8f483aaf891e8506987a378a07fe3daa809405fc01cc658317d456",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Roughness": {
+          "file": "Concrete045_1K-JPG_Roughness.jpg",
+          "bytes": 351188,
+          "sha256": "9caf109c0bc7210427d8ec8e85a1115934b9a5cf02133534709364498c640a15",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        }
+      },
+      "supportingFilesNotExecuted": [
+        "Concrete045_1K-JPG.usdc",
+        "Concrete045_1K-JPG.blend",
+        "Concrete045_1K-JPG.mtlx",
+        "Concrete045_1K-JPG.tres",
+        "Concrete045.png"
+      ],
+      "previewPath": "public/assets/files/ambientcg-acabamentos-situacionais-cc0/ambientcg-concrete045.webp",
+      "previewSha256": "e8feee3ac8b40f2d1565488a85478f524ade9c82a164ffbd7807db0ee44dd1b8",
+      "previewType": "albedo",
+      "similarity": [
+        {
+          "assetId": "Ground083",
+          "hamming": 18,
+          "normalizedCorrelation": -0.0457,
+          "source": "candidato"
+        },
+        {
+          "assetId": "RoofingTiles014A",
+          "hamming": 20,
+          "normalizedCorrelation": 0.1111,
+          "source": "histórico"
+        },
+        {
+          "assetId": "Travertine009",
+          "hamming": 20,
+          "normalizedCorrelation": 0.0719,
+          "source": "histórico"
+        },
+        {
+          "assetId": "StickSet001",
+          "hamming": 20,
+          "normalizedCorrelation": 0.065,
+          "source": "candidato"
+        }
+      ],
+      "releaseDate": "2023-10-01",
+      "tileDimensions": [
+        1024,
+        1024
+      ],
+      "ancillaryMapDimensionsDiffer": [],
+      "use": "Marcas verticais contínuas em painéis de concreto desmoldado, para paredes técnicas."
+    },
+    {
+      "slug": "ambientcg-paintedplaster016",
+      "assetId": "PaintedPlaster016",
+      "title": "Reboco claro com alvenaria exposta",
+      "category": "materials",
+      "theme": "acabamentos",
+      "author": "ambientCG",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://docs.ambientcg.com/license/",
+      "sourceUrl": "https://ambientcg.com/a/PaintedPlaster016",
+      "downloadUrl": "https://ambientcg.com/get?file=PaintedPlaster016_1K-JPG.zip",
+      "bytes": 9361420,
+      "sha256": "7cb21ab2f0dbe7b599ba31c0140c0b85a100e30a0406e66502c18d067ec8f60e",
+      "maps": {
+        "AmbientOcclusion": {
+          "file": "PaintedPlaster016_1K-JPG_AmbientOcclusion.jpg",
+          "bytes": 759839,
+          "sha256": "636d66195a8f53313593601862511bdc827b42dde182f8b320d88608a3c9559b",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Color": {
+          "file": "PaintedPlaster016_1K-JPG_Color.jpg",
+          "bytes": 1183233,
+          "sha256": "90036ce402221a4abdd0e2ea81146349fa44714f732107973dac9ae895e0db95",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Displacement": {
+          "file": "PaintedPlaster016_1K-JPG_Displacement.jpg",
+          "bytes": 557684,
+          "sha256": "9037e7703d5401c92fb5e4003827f41deb2c8bf52468ba3df7d786b28c828a5f",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "NormalDX": {
+          "file": "PaintedPlaster016_1K-JPG_NormalDX.jpg",
+          "bytes": 2316291,
+          "sha256": "16b5de1eff0038bfba2762229a115115e70bd18ed3b8874921d3ba5e2c838517",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "NormalGL": {
+          "file": "PaintedPlaster016_1K-JPG_NormalGL.jpg",
+          "bytes": 2318542,
+          "sha256": "d6522f7ea4c94a7f37ce41bb936ac8543199fd24fc747b6a196a94e329224a02",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Roughness": {
+          "file": "PaintedPlaster016_1K-JPG_Roughness.jpg",
+          "bytes": 677423,
+          "sha256": "e6ff83aad8ac294e964c0d1eea9a9d62fd02e28db04d5e6d10ab9bb3a242d8d2",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        }
+      },
+      "supportingFilesNotExecuted": [
+        "PaintedPlaster016_1K-JPG.usdc",
+        "PaintedPlaster016_1K-JPG.blend",
+        "PaintedPlaster016_1K-JPG.mtlx",
+        "PaintedPlaster016_1K-JPG.tres",
+        "PaintedPlaster016.png"
+      ],
+      "previewPath": "public/assets/files/ambientcg-acabamentos-situacionais-cc0/ambientcg-paintedplaster016.webp",
+      "previewSha256": "ae5a8c2304e801503f3d6fe18da8ff82e1a003482edd6be42ae928be3364eb54",
+      "previewType": "albedo",
+      "similarity": [
+        {
+          "assetId": "SheetMetal004",
+          "hamming": 18,
+          "normalizedCorrelation": 0.0546,
+          "source": "candidato"
+        },
+        {
+          "assetId": "Wood092",
+          "hamming": 18,
+          "normalizedCorrelation": 0.005,
+          "source": "histórico"
+        },
+        {
+          "assetId": "Ground107",
+          "hamming": 20,
+          "normalizedCorrelation": 0.2022,
+          "source": "histórico"
+        },
+        {
+          "assetId": "Bricks108A",
+          "hamming": 20,
+          "normalizedCorrelation": 0.0733,
+          "source": "histórico"
+        }
+      ],
+      "releaseDate": "2020-07-12",
+      "tileDimensions": [
+        1024,
+        1024
+      ],
+      "ancillaryMapDimensionsDiffer": [],
+      "use": "Pedaços de reboco deixam ver blocos e argamassa para fachadas em deterioração."
+    },
+    {
+      "slug": "ambientcg-paintedwood002",
+      "assetId": "PaintedWood002",
+      "title": "Madeira verde com tinta gasta",
+      "category": "materials",
+      "theme": "acabamentos",
+      "author": "ambientCG",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://docs.ambientcg.com/license/",
+      "sourceUrl": "https://ambientcg.com/a/PaintedWood002",
+      "downloadUrl": "https://ambientcg.com/get?file=PaintedWood002_1K-JPG.zip",
+      "bytes": 8188644,
+      "sha256": "384402bc57ce7d6e066c9c871ed5432a33c7b7210fd9601a51c178fef09f0ea9",
+      "maps": {
+        "Color": {
+          "file": "PaintedWood002_1K-JPG_Color.jpg",
+          "bytes": 1884248,
+          "sha256": "bada00c25a619c7f71e9473eab904c8e7694cba719225fbdf13948f13d50df63",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Displacement": {
+          "file": "PaintedWood002_1K-JPG_Displacement.jpg",
+          "bytes": 585499,
+          "sha256": "37839151fb497f28f1b5b84472c538012113a1cc78423783dd6a3f4707fa1412",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "NormalDX": {
+          "file": "PaintedWood002_1K-JPG_NormalDX.jpg",
+          "bytes": 1833849,
+          "sha256": "97c9791be4133a8ebb78000f35f0fca2408e5c70ceb1ec28f4d3f4973ea02bee",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "NormalGL": {
+          "file": "PaintedWood002_1K-JPG_NormalGL.jpg",
+          "bytes": 1832033,
+          "sha256": "307fedc3f10167ad0e4bb2f9582c0fad31687068cef611d462ad811a259c5d43",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Roughness": {
+          "file": "PaintedWood002_1K-JPG_Roughness.jpg",
+          "bytes": 619769,
+          "sha256": "c38e1816f253b998370e1f92206f8ce4916257ecb9caf98dc18bcbee9211b0b0",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        }
+      },
+      "supportingFilesNotExecuted": [
+        "PaintedWood002_1K-JPG.usdc",
+        "PaintedWood002_1K-JPG.blend",
+        "PaintedWood002_1K-JPG.mtlx",
+        "PaintedWood002_1K-JPG.tres",
+        "PaintedWood002.png"
+      ],
+      "previewPath": "public/assets/files/ambientcg-acabamentos-situacionais-cc0/ambientcg-paintedwood002.webp",
+      "previewSha256": "72d66683c347ee8ae3000672f8487282e5e6ff3395b708c0cd17854880cfa085",
+      "previewType": "albedo",
+      "similarity": [
+        {
+          "assetId": "Bricks112A",
+          "hamming": 20,
+          "normalizedCorrelation": 0.156,
+          "source": "histórico"
+        },
+        {
+          "assetId": "Wicker013",
+          "hamming": 20,
+          "normalizedCorrelation": 0.1432,
+          "source": "candidato"
+        },
+        {
+          "assetId": "PaintedMetal004",
+          "hamming": 20,
+          "normalizedCorrelation": 0.109,
+          "source": "histórico"
+        },
+        {
+          "assetId": "Fabric085",
+          "hamming": 20,
+          "normalizedCorrelation": 0.0243,
+          "source": "histórico"
+        }
+      ],
+      "releaseDate": "2020-01-04",
+      "tileDimensions": [
+        1024,
+        1024
+      ],
+      "ancillaryMapDimensionsDiffer": [],
+      "use": "Veios por baixo de tinta verde erodida para portas de serviço e marcenaria antiga."
+    },
+    {
+      "slug": "ambientcg-roofingtiles005",
+      "assetId": "RoofingTiles005",
+      "title": "Ardósia escura em escamas",
+      "category": "materials",
+      "theme": "acabamentos",
+      "author": "ambientCG",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://docs.ambientcg.com/license/",
+      "sourceUrl": "https://ambientcg.com/a/RoofingTiles005",
+      "downloadUrl": "https://ambientcg.com/get?file=RoofingTiles005_1K-JPG.zip",
+      "bytes": 7922739,
+      "sha256": "3a06f9983ab1f022efaff2cccd8d6e7b7f434d92cbaf257976e3ca82fd05c935",
+      "maps": {
+        "Color": {
+          "file": "RoofingTiles005_1K-JPG_Color.jpg",
+          "bytes": 1106405,
+          "sha256": "a287a8dc12475949b68eb71c17f5a911f617a8c1a22e71e6c8295b3a541ff125",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Displacement": {
+          "file": "RoofingTiles005_1K-JPG_Displacement.jpg",
+          "bytes": 428140,
+          "sha256": "f2abdff29e6f839f37267f37a68bff994d1c3127bedd1f17fb02788b0412cf4e",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "NormalDX": {
+          "file": "RoofingTiles005_1K-JPG_NormalDX.jpg",
+          "bytes": 2055633,
+          "sha256": "d53128c357db1e266e84be46e01c4c70c2bb84ac66125cc3c95906b0215800f4",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "NormalGL": {
+          "file": "RoofingTiles005_1K-JPG_NormalGL.jpg",
+          "bytes": 2057390,
+          "sha256": "3d7edb74872536f62c34efc3c72b6083938b7a7bbd2bbc097817125d900fa967",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Roughness": {
+          "file": "RoofingTiles005_1K-JPG_Roughness.jpg",
+          "bytes": 825020,
+          "sha256": "f2203b400d32330136b613739d1e384aab5bfbfc35e7057fd4876154c08a09bf",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        }
+      },
+      "supportingFilesNotExecuted": [
+        "RoofingTiles005_1K-JPG.usdc",
+        "RoofingTiles005_1K-JPG.blend",
+        "RoofingTiles005_1K-JPG.mtlx",
+        "RoofingTiles005_1K-JPG.tres",
+        "RoofingTiles005.png"
+      ],
+      "previewPath": "public/assets/files/ambientcg-acabamentos-situacionais-cc0/ambientcg-roofingtiles005.webp",
+      "previewSha256": "3ea9d429d44cc3d513e4832afac76d8605ab4f593ae782716982566575fcbeef",
+      "previewType": "albedo",
+      "similarity": [
+        {
+          "assetId": "Bark016",
+          "hamming": 20,
+          "normalizedCorrelation": 0.1238,
+          "source": "histórico"
+        },
+        {
+          "assetId": "Travertine009",
+          "hamming": 20,
+          "normalizedCorrelation": 0.0769,
+          "source": "histórico"
+        },
+        {
+          "assetId": "Grass005",
+          "hamming": 20,
+          "normalizedCorrelation": 0.0679,
+          "source": "histórico"
+        },
+        {
+          "assetId": "Bricks106A",
+          "hamming": 20,
+          "normalizedCorrelation": 0.066,
+          "source": "histórico"
+        }
+      ],
+      "releaseDate": "2018-11-02",
+      "tileDimensions": [
+        1024,
+        1024
+      ],
+      "ancillaryMapDimensionsDiffer": [],
+      "use": "Cobertura com peças pequenas hexagonais de ardósia, marcas e musgo localizados."
+    },
+    {
+      "slug": "ambientcg-tatami003",
+      "assetId": "Tatami003",
+      "title": "Esteira marrom de trama contínua",
+      "category": "materials",
+      "theme": "acabamentos",
+      "author": "ambientCG",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://docs.ambientcg.com/license/",
+      "sourceUrl": "https://ambientcg.com/a/Tatami003",
+      "downloadUrl": "https://ambientcg.com/get?file=Tatami003_1K-JPG.zip",
+      "bytes": 8866141,
+      "sha256": "d09196f71b72b2be983f1fcfca0b594b981c7a9d256804f5d723b720555b2f3d",
+      "maps": {
+        "AmbientOcclusion": {
+          "file": "Tatami003_1K-JPG_AmbientOcclusion.jpg",
+          "bytes": 817462,
+          "sha256": "c038ced123cd3194a673dd857ba7ea47fe9a82cb52bb150b777ad3cda502b690",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Color": {
+          "file": "Tatami003_1K-JPG_Color.jpg",
+          "bytes": 1088529,
+          "sha256": "054cc4ad01369716f196e85682a130eef8f33c09f61a0ebbf3839f53ba414dd3",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Displacement": {
+          "file": "Tatami003_1K-JPG_Displacement.jpg",
+          "bytes": 774228,
+          "sha256": "003f5bbf08d1af7b1051be5656eb3bd087f1c9850aa45d9fd035fcd213afa8d9",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "NormalDX": {
+          "file": "Tatami003_1K-JPG_NormalDX.jpg",
+          "bytes": 1957891,
+          "sha256": "adc607e2fa5cdbc46cf44ad3ea65d5e99ae25be955bc62a466797f0d744d4c69",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "NormalGL": {
+          "file": "Tatami003_1K-JPG_NormalGL.jpg",
+          "bytes": 1963578,
+          "sha256": "d01a4d417d8088af2f8ccdf422054073acfad5f483a388e236e1d4c18c700dc5",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Roughness": {
+          "file": "Tatami003_1K-JPG_Roughness.jpg",
+          "bytes": 719324,
+          "sha256": "65807acebe2dc5c551e348b71741e24ea441ef294f3dcd1cc2ac79ba544a5167",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        }
+      },
+      "supportingFilesNotExecuted": [
+        "Tatami003_1K-JPG.usdc",
+        "Tatami003_1K-JPG.blend",
+        "Tatami003_1K-JPG.mtlx",
+        "Tatami003_1K-JPG.tres",
+        "Tatami003.png"
+      ],
+      "previewPath": "public/assets/files/ambientcg-acabamentos-situacionais-cc0/ambientcg-tatami003.webp",
+      "previewSha256": "e4c19a32a4287fb1d7d56fe5f2f56d35252de791543a8b4881d188971f578cc9",
+      "previewType": "albedo",
+      "similarity": [
+        {
+          "assetId": "PaintedPlaster017",
+          "hamming": 16,
+          "normalizedCorrelation": 0.1544,
+          "source": "histórico"
+        },
+        {
+          "assetId": "Rust005",
+          "hamming": 16,
+          "normalizedCorrelation": 0.1435,
+          "source": "histórico"
+        },
+        {
+          "assetId": "Cardboard003",
+          "hamming": 20,
+          "normalizedCorrelation": 0.2935,
+          "source": "candidato"
+        },
+        {
+          "assetId": "PaintedMetal011",
+          "hamming": 20,
+          "normalizedCorrelation": 0.231,
+          "source": "histórico"
+        }
+      ],
+      "releaseDate": "2023-10-18",
+      "tileDimensions": [
+        1024,
+        1024
+      ],
+      "ancillaryMapDimensionsDiffer": [],
+      "use": "Trama densa com orientação única para cobrir módulos de piso de madeira em interiores."
+    },
+    {
+      "slug": "ambientcg-tactilepaving006",
+      "assetId": "TactilePaving006",
+      "title": "Piso tátil com saliências redondas",
+      "category": "materials",
+      "theme": "acabamentos",
+      "author": "ambientCG",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://docs.ambientcg.com/license/",
+      "sourceUrl": "https://ambientcg.com/a/TactilePaving006",
+      "downloadUrl": "https://ambientcg.com/get?file=TactilePaving006_1K-JPG.zip",
+      "bytes": 9077768,
+      "sha256": "ca1431014704da804b35da2cd58509e615a2661ab3748425f69ef358ffe5136b",
+      "maps": {
+        "AmbientOcclusion": {
+          "file": "TactilePaving006_1K-JPG_AmbientOcclusion.jpg",
+          "bytes": 612498,
+          "sha256": "3241faf8ed5290750b37fe1298fea127ff09dd4dc3267d1638749880e76026dd",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Color": {
+          "file": "TactilePaving006_1K-JPG_Color.jpg",
+          "bytes": 1863853,
+          "sha256": "8388249db0a88a815d829ad68008d64f2f7c348a0b249cb5de79c7b232d65229",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Displacement": {
+          "file": "TactilePaving006_1K-JPG_Displacement.jpg",
+          "bytes": 457749,
+          "sha256": "880b75d972c6fe68a44e8fc0b91befd2a55b444af3de1ed92647c0d59d75f215",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "NormalDX": {
+          "file": "TactilePaving006_1K-JPG_NormalDX.jpg",
+          "bytes": 1988874,
+          "sha256": "e5832109e2d00f49479c1a15a51cf467e3bc62d0e168baf3109fba3309c1b3b3",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "NormalGL": {
+          "file": "TactilePaving006_1K-JPG_NormalGL.jpg",
+          "bytes": 1988641,
+          "sha256": "30850aa2d6421b80b3db63aa28e800249efff332a44008a0fd91f821213bf1f0",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Roughness": {
+          "file": "TactilePaving006_1K-JPG_Roughness.jpg",
+          "bytes": 571869,
+          "sha256": "51c85cd707324a0f7f30ac8e7233acf585a6951579b1006522cc19cb0ecb02b2",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        }
+      },
+      "supportingFilesNotExecuted": [
+        "TactilePaving006_1K-JPG.usdc",
+        "TactilePaving006_1K-JPG.blend",
+        "TactilePaving006_1K-JPG.mtlx",
+        "TactilePaving006_1K-JPG.tres",
+        "TactilePaving006.png"
+      ],
+      "previewPath": "public/assets/files/ambientcg-acabamentos-situacionais-cc0/ambientcg-tactilepaving006.webp",
+      "previewSha256": "07e20958443196b87e1974d5c5dcf7e57d23e8e541d9dc78a4d30dcf163e321d",
+      "previewType": "albedo",
+      "similarity": [
+        {
+          "assetId": "Grass003",
+          "hamming": 18,
+          "normalizedCorrelation": 0.0965,
+          "source": "histórico"
+        },
+        {
+          "assetId": "Bricks105",
+          "hamming": 20,
+          "normalizedCorrelation": 0.0704,
+          "source": "histórico"
+        },
+        {
+          "assetId": "Asphalt032",
+          "hamming": 20,
+          "normalizedCorrelation": 0.0679,
+          "source": "histórico"
+        },
+        {
+          "assetId": "Bricks112B",
+          "hamming": 20,
+          "normalizedCorrelation": 0.0569,
+          "source": "histórico"
+        }
+      ],
+      "releaseDate": "2022-03-27",
+      "tileDimensions": [
+        1024,
+        1024
+      ],
+      "ancillaryMapDimensionsDiffer": [],
+      "use": "Placas com pontos regulares em relevo; diferente das barras direcionais anteriormente catalogadas."
+    },
+    {
+      "slug": "ambientcg-terrazzo016",
+      "assetId": "Terrazzo016",
+      "title": "Granilite verde com incrustações",
+      "category": "materials",
+      "theme": "acabamentos",
+      "author": "ambientCG",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://docs.ambientcg.com/license/",
+      "sourceUrl": "https://ambientcg.com/a/Terrazzo016",
+      "downloadUrl": "https://ambientcg.com/get?file=Terrazzo016_1K-JPG.zip",
+      "bytes": 5834601,
+      "sha256": "08061e5fd0e58115f3b404171af587fc337c7b6284a18fd15d4b0701cc5ebc24",
+      "maps": {
+        "Color": {
+          "file": "Terrazzo016_1K-JPG_Color.jpg",
+          "bytes": 1683356,
+          "sha256": "9318dca5560ca85107a85c28a337479818b3e4666dd8e6c87b3a19577906ebd8",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Displacement": {
+          "file": "Terrazzo016_1K-JPG_Displacement.jpg",
+          "bytes": 695194,
+          "sha256": "4f53e8d50bb3f1458591aff3cd29980d52d86834b83633a521e3729e74112468",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "NormalDX": {
+          "file": "Terrazzo016_1K-JPG_NormalDX.jpg",
+          "bytes": 710446,
+          "sha256": "1a967aa1f43aad8ecea9366c79634421f7af27c52c56705c8e69e340ef9beb7e",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "NormalGL": {
+          "file": "Terrazzo016_1K-JPG_NormalGL.jpg",
+          "bytes": 708304,
+          "sha256": "831fc3a21ba289561190e0e9fd10bccbc6ef6ec94a46fe6af873e4b24859ca0e",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Roughness": {
+          "file": "Terrazzo016_1K-JPG_Roughness.jpg",
+          "bytes": 450708,
+          "sha256": "58a8ef126bb122ebf47771540fbb67e20f4683d2a61641197c4d51a7cfd762f3",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        }
+      },
+      "supportingFilesNotExecuted": [
+        "Terrazzo016_1K-JPG.usdc",
+        "Terrazzo016_1K-JPG.blend",
+        "Terrazzo016_1K-JPG.mtlx",
+        "Terrazzo016_1K-JPG.tres",
+        "Terrazzo016.png"
+      ],
+      "previewPath": "public/assets/files/ambientcg-acabamentos-situacionais-cc0/ambientcg-terrazzo016.webp",
+      "previewSha256": "2807e486c512fc1dbd0cea05f2ca45c3cf20421b7126ec5b395f1fac72afe4e7",
+      "previewType": "albedo",
+      "similarity": [
+        {
+          "assetId": "Concrete049",
+          "hamming": 18,
+          "normalizedCorrelation": 0.027,
+          "source": "histórico"
+        },
+        {
+          "assetId": "Moss004",
+          "hamming": 20,
+          "normalizedCorrelation": 0.0572,
+          "source": "candidato"
+        },
+        {
+          "assetId": "Sponge002",
+          "hamming": 20,
+          "normalizedCorrelation": 0.0567,
+          "source": "candidato"
+        },
+        {
+          "assetId": "Facade001",
+          "hamming": 20,
+          "normalizedCorrelation": 0.0411,
+          "source": "histórico"
+        }
+      ],
+      "releaseDate": "2021-08-22",
+      "tileDimensions": [
+        1024,
+        1024
+      ],
+      "ancillaryMapDimensionsDiffer": [],
+      "use": "Pedra aglomerada verde com lascas de formatos e cores variados para superfícies decorativas."
+    },
+    {
+      "slug": "ambientcg-tiles019",
+      "assetId": "Tiles019",
+      "title": "Mosaico miúdo azul-petróleo",
+      "category": "materials",
+      "theme": "acabamentos",
+      "author": "ambientCG",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://docs.ambientcg.com/license/",
+      "sourceUrl": "https://ambientcg.com/a/Tiles019",
+      "downloadUrl": "https://ambientcg.com/get?file=Tiles019_1K-JPG.zip",
+      "bytes": 8375729,
+      "sha256": "018b771b14f9f51c034788fb85e8042962885d8efc77becf227e3184d5da9545",
+      "maps": {
+        "AmbientOcclusion": {
+          "file": "Tiles019_1K-JPG_AmbientOcclusion.jpg",
+          "bytes": 483252,
+          "sha256": "21ef21fe348b3085542d98b6a96ee0f7c52a96fa86af08b41d640957bf783ef5",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Color": {
+          "file": "Tiles019_1K-JPG_Color.jpg",
+          "bytes": 1305429,
+          "sha256": "5dcdc86c1f16683f05fca21efa644f110f471832d3d99ff5a213a220ea4c9b77",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Displacement": {
+          "file": "Tiles019_1K-JPG_Displacement.jpg",
+          "bytes": 522637,
+          "sha256": "25c37b34bad73c92099f76ba238532b5e29635bd0642dbe5346256526aa243c1",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "NormalDX": {
+          "file": "Tiles019_1K-JPG_NormalDX.jpg",
+          "bytes": 1977591,
+          "sha256": "c7fff79369ec5d3c205914205f213c3d7614f95bc41540e89af97e6324106e42",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "NormalGL": {
+          "file": "Tiles019_1K-JPG_NormalGL.jpg",
+          "bytes": 1975642,
+          "sha256": "fe771276e001097bf7fdcc96a5dd66351583b303303f23f291353146506c0d2b",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Roughness": {
+          "file": "Tiles019_1K-JPG_Roughness.jpg",
+          "bytes": 662488,
+          "sha256": "0976a0b208890fcaeaf938711b9b52c1f51840fb8db021fe0bfaa8896352ba85",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        }
+      },
+      "supportingFilesNotExecuted": [
+        "Tiles019_1K-JPG.usdc",
+        "Tiles019_1K-JPG.blend",
+        "Tiles019_1K-JPG.mtlx",
+        "Tiles019_1K-JPG.tres",
+        "Tiles019.png"
+      ],
+      "previewPath": "public/assets/files/ambientcg-acabamentos-situacionais-cc0/ambientcg-tiles019.webp",
+      "previewSha256": "97aa60dc3b77ab690323e39497bb80b536edd943599bcfcbe3e60eb93d474cc4",
+      "previewType": "albedo",
+      "similarity": [
+        {
+          "assetId": "Leaf003",
+          "hamming": 18,
+          "normalizedCorrelation": 0.098,
+          "source": "candidato"
+        },
+        {
+          "assetId": "Bark005",
+          "hamming": 20,
+          "normalizedCorrelation": 0.1467,
+          "source": "candidato"
+        },
+        {
+          "assetId": "Marble016",
+          "hamming": 20,
+          "normalizedCorrelation": 0.0552,
+          "source": "histórico"
+        },
+        {
+          "assetId": "Rock063",
+          "hamming": 20,
+          "normalizedCorrelation": 0.0385,
+          "source": "histórico"
+        }
+      ],
+      "releaseDate": "2018-07-07",
+      "tileDimensions": [
+        1024,
+        1024
+      ],
+      "ancillaryMapDimensionsDiffer": [],
+      "use": "Azulejos pequenos de piscina com tons frios variados e rejunte bem definido."
+    },
+    {
+      "slug": "ambientcg-wallpaper002c",
+      "assetId": "Wallpaper002C",
+      "title": "Papel de parede manchado por bolor",
+      "category": "materials",
+      "theme": "acabamentos",
+      "author": "ambientCG",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://docs.ambientcg.com/license/",
+      "sourceUrl": "https://ambientcg.com/a/Wallpaper002C",
+      "downloadUrl": "https://ambientcg.com/get?file=Wallpaper002C_1K-JPG.zip",
+      "bytes": 7107682,
+      "sha256": "9c43900cd177c10b6ee356b997bcd3251d5ab8e72462348a724f60e4ca301c9b",
+      "maps": {
+        "Color": {
+          "file": "Wallpaper002C_1K-JPG_Color.jpg",
+          "bytes": 1007578,
+          "sha256": "3ec49797c56758499ac54a3e1bfeaf4599f5b9a3a1b76b293989970a8b577421",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Displacement": {
+          "file": "Wallpaper002C_1K-JPG_Displacement.jpg",
+          "bytes": 684497,
+          "sha256": "eb2e2582d42f26fe90242214b2a2ce1f2218387d718bbc282ad1cee0d7790066",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "NormalDX": {
+          "file": "Wallpaper002C_1K-JPG_NormalDX.jpg",
+          "bytes": 1747193,
+          "sha256": "75465d2d9e0e204147542461bb0373dbfd8020fcc6ca6c62ce34bab1ab70628e",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "NormalGL": {
+          "file": "Wallpaper002C_1K-JPG_NormalGL.jpg",
+          "bytes": 1736075,
+          "sha256": "3659ff17c8b3788f2e80e41ef60757c799920b15fe3949c64b592e5c64ba735d",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Roughness": {
+          "file": "Wallpaper002C_1K-JPG_Roughness.jpg",
+          "bytes": 481900,
+          "sha256": "5114e6fc9dbe9d06ac7d50ebea5c01bf1be3f7fea73b229b289c838501255907",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        }
+      },
+      "supportingFilesNotExecuted": [
+        "Wallpaper002C_1K-JPG.usdc",
+        "Wallpaper002C_1K-JPG.blend",
+        "Wallpaper002C_1K-JPG.mtlx",
+        "Wallpaper002C_1K-JPG.tres",
+        "Wallpaper002C.png"
+      ],
+      "previewPath": "public/assets/files/ambientcg-acabamentos-situacionais-cc0/ambientcg-wallpaper002c.webp",
+      "previewSha256": "9d836d4256c00eeeac6a112a20f5658d7802bcadb2bb59e21251943d0466f2ad",
+      "previewType": "albedo",
+      "similarity": [
+        {
+          "assetId": "Rock058",
+          "hamming": 20,
+          "normalizedCorrelation": 0.1005,
+          "source": "histórico"
+        },
+        {
+          "assetId": "Clay008",
+          "hamming": 20,
+          "normalizedCorrelation": 0.0854,
+          "source": "histórico"
+        },
+        {
+          "assetId": "Bricks112B",
+          "hamming": 20,
+          "normalizedCorrelation": 0.0755,
+          "source": "histórico"
+        },
+        {
+          "assetId": "RoofingTiles005",
+          "hamming": 20,
+          "normalizedCorrelation": 0.0432,
+          "source": "candidato"
+        }
+      ],
+      "releaseDate": "2022-12-18",
+      "tileDimensions": [
+        1024,
+        1024
+      ],
+      "ancillaryMapDimensionsDiffer": [],
+      "use": "Textura granular clara com manchas difusas para paredes internas úmidas."
+    },
+    {
+      "slug": "ambientcg-wicker013",
+      "assetId": "Wicker013",
+      "title": "Trama retangular de esteira de bambu",
+      "category": "materials",
+      "theme": "acabamentos",
+      "author": "ambientCG",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://docs.ambientcg.com/license/",
+      "sourceUrl": "https://ambientcg.com/a/Wicker013",
+      "downloadUrl": "https://ambientcg.com/get?file=Wicker013_1K-JPG.zip",
+      "bytes": 7589296,
+      "sha256": "c5a716e57e20a6f785342a2725cfec25a62b27f808dea76bcd878002b8a921e0",
+      "maps": {
+        "AmbientOcclusion": {
+          "file": "Wicker013_1K-JPG_AmbientOcclusion.jpg",
+          "bytes": 565289,
+          "sha256": "1e1b025599464b5a562cfd6673d9f1d2501bb5a91ee6404c41cd730c509bf00f",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Color": {
+          "file": "Wicker013_1K-JPG_Color.jpg",
+          "bytes": 1235588,
+          "sha256": "c91c172d05fdec3963086246e5a7c32f3dee5e3979dd0a231fde83daaec64965",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Displacement": {
+          "file": "Wicker013_1K-JPG_Displacement.jpg",
+          "bytes": 484639,
+          "sha256": "ab800466358f37a38b800f8a4af279fad199df7562076ac4a70101f7a062934c",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "NormalDX": {
+          "file": "Wicker013_1K-JPG_NormalDX.jpg",
+          "bytes": 1647808,
+          "sha256": "f0e3791a8fe78acc81a0cc742eaf691c7ef1dac470121972b075ad79480cc736",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "NormalGL": {
+          "file": "Wicker013_1K-JPG_NormalGL.jpg",
+          "bytes": 1642802,
+          "sha256": "56bd332b58a642b54c2229d1500e07ad5b1a3bf42c928e752ed00759e00dc07c",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Roughness": {
+          "file": "Wicker013_1K-JPG_Roughness.jpg",
+          "bytes": 549443,
+          "sha256": "b9bf286a6084b84db6246ea9dacf76a6794cdb566e10d40b9815172e20dd7977",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        }
+      },
+      "supportingFilesNotExecuted": [
+        "Wicker013_1K-JPG.usdc",
+        "Wicker013_1K-JPG.blend",
+        "Wicker013_1K-JPG.mtlx",
+        "Wicker013_1K-JPG.tres",
+        "Wicker013.png"
+      ],
+      "previewPath": "public/assets/files/ambientcg-acabamentos-situacionais-cc0/ambientcg-wicker013.webp",
+      "previewSha256": "33b062193a69bee18cd8ddb3e5fbf90e445f2d97aee55a55bea491e95c8eebe2",
+      "previewType": "albedo",
+      "similarity": [
+        {
+          "assetId": "Ground056",
+          "hamming": 18,
+          "normalizedCorrelation": 0.072,
+          "source": "histórico"
+        },
+        {
+          "assetId": "Grass007",
+          "hamming": 18,
+          "normalizedCorrelation": 0.021,
+          "source": "histórico"
+        },
+        {
+          "assetId": "PaintedWood002",
+          "hamming": 20,
+          "normalizedCorrelation": 0.1432,
+          "source": "candidato"
+        },
+        {
+          "assetId": "Bricks108A",
+          "hamming": 20,
+          "normalizedCorrelation": 0.0363,
+          "source": "histórico"
+        }
+      ],
+      "releaseDate": "2024-02-11",
+      "tileDimensions": [
+        1024,
+        1024
+      ],
+      "ancillaryMapDimensionsDiffer": [],
+      "use": "Varetas horizontais unidas em feixes, adequada a cestos, biombos e tampos leves."
+    },
+    {
+      "slug": "ambientcg-woodsiding013",
+      "assetId": "WoodSiding013",
+      "title": "Fachada de ripas sobrepostas",
+      "category": "materials",
+      "theme": "acabamentos",
+      "author": "ambientCG",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://docs.ambientcg.com/license/",
+      "sourceUrl": "https://ambientcg.com/a/WoodSiding013",
+      "downloadUrl": "https://ambientcg.com/get?file=WoodSiding013_1K-JPG.zip",
+      "bytes": 7049367,
+      "sha256": "f6389c9630f90c48ba3831369def19c5cacaa75c036ec5a6d7621eb23af8075a",
+      "maps": {
+        "AmbientOcclusion": {
+          "file": "WoodSiding013_1K-JPG_AmbientOcclusion.jpg",
+          "bytes": 731452,
+          "sha256": "c132a2a06a918d664056cec2e0f23b8f74d03a65cce439e09865ce9f7de4c53b",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Color": {
+          "file": "WoodSiding013_1K-JPG_Color.jpg",
+          "bytes": 1076071,
+          "sha256": "1d02899d68bdf1aa7b73580a8ec0cf666da3c5d85d74314223ee83ae1c2c35cb",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Displacement": {
+          "file": "WoodSiding013_1K-JPG_Displacement.jpg",
+          "bytes": 328864,
+          "sha256": "4184bd55f20cbf5ab1d461507377f776d5ad2c48a3f3dcf47ee1d3c9aa1c5b8f",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "NormalDX": {
+          "file": "WoodSiding013_1K-JPG_NormalDX.jpg",
+          "bytes": 1427647,
+          "sha256": "b5d2847a30c6a586202748fcf4deadad2fb184e0d657cf3a8f41384724248c7c",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "NormalGL": {
+          "file": "WoodSiding013_1K-JPG_NormalGL.jpg",
+          "bytes": 1419892,
+          "sha256": "4a69a76e6d7c66d5a82eceb9a597824415d424f6a90a3d45445057650824b161",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Roughness": {
+          "file": "WoodSiding013_1K-JPG_Roughness.jpg",
+          "bytes": 626255,
+          "sha256": "2b9ef2bb3a151df137a317736174be3909989ce309f3c660bce6c1a88ea80181",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        }
+      },
+      "supportingFilesNotExecuted": [
+        "WoodSiding013_1K-JPG.usdc",
+        "WoodSiding013_1K-JPG.blend",
+        "WoodSiding013_1K-JPG.mtlx",
+        "WoodSiding013_1K-JPG.tres",
+        "WoodSiding013.png"
+      ],
+      "previewPath": "public/assets/files/ambientcg-acabamentos-situacionais-cc0/ambientcg-woodsiding013.webp",
+      "previewSha256": "c9f7132e3e26f81e3f477ffb3399da40a42bb53a565d142bd190cfce7efd806a",
+      "previewType": "albedo",
+      "similarity": [
+        {
+          "assetId": "Sticker001",
+          "hamming": 16,
+          "normalizedCorrelation": 0.1161,
+          "source": "candidato"
+        },
+        {
+          "assetId": "Facade025A",
+          "hamming": 16,
+          "normalizedCorrelation": 0.012,
+          "source": "histórico"
+        },
+        {
+          "assetId": "Grass001",
+          "hamming": 18,
+          "normalizedCorrelation": 0.1187,
+          "source": "histórico"
+        },
+        {
+          "assetId": "StickSet001",
+          "hamming": 20,
+          "normalizedCorrelation": 0.1052,
+          "source": "candidato"
+        }
+      ],
+      "releaseDate": "2021-09-19",
+      "tileDimensions": [
+        1024,
+        1024
+      ],
+      "ancillaryMapDimensionsDiffer": [],
+      "use": "Fachada externa em camadas horizontais de madeira envelhecida, com depósitos escuros nas juntas."
+    },
+    {
+      "slug": "ambientcg-bricks087",
+      "assetId": "Bricks087",
+      "title": "Alvenaria medieval irregular",
+      "category": "materials",
+      "theme": "acabamentos",
+      "author": "ambientCG",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://docs.ambientcg.com/license/",
+      "sourceUrl": "https://ambientcg.com/a/Bricks087",
+      "downloadUrl": "https://ambientcg.com/get?file=Bricks087_1K-JPG.zip",
+      "bytes": 8234555,
+      "sha256": "b8492446d15fc3670bd8f5548a4bfaa40060bc3ea7f800379a4c7f75dfba7251",
+      "maps": {
+        "AmbientOcclusion": {
+          "file": "Bricks087_1K-JPG_AmbientOcclusion.jpg",
+          "bytes": 733661,
+          "sha256": "8086031ec6438d827ed980fc77752caaabd7c65c39fa72c33b3044173030e42d",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Color": {
+          "file": "Bricks087_1K-JPG_Color.jpg",
+          "bytes": 1458719,
+          "sha256": "8445e9eab7962b085c624dfda9062a99cd1143183d464a8278f7ecec995583a5",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Displacement": {
+          "file": "Bricks087_1K-JPG_Displacement.jpg",
+          "bytes": 419621,
+          "sha256": "8fc901fa1710a7068b354b496db86dcc1f12bca76cc69c88718c92dee0e99290",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "NormalDX": {
+          "file": "Bricks087_1K-JPG_NormalDX.jpg",
+          "bytes": 1736204,
+          "sha256": "bddcd5ce07d020a42e2a33a34387327ee198cc6b6b6d2a0aba7fb289bdc23eb2",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "NormalGL": {
+          "file": "Bricks087_1K-JPG_NormalGL.jpg",
+          "bytes": 1733189,
+          "sha256": "64344de32ae38eaa5ffa98c74af2538db420bf0f3accfe1d46b55f9605503cd7",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Roughness": {
+          "file": "Bricks087_1K-JPG_Roughness.jpg",
+          "bytes": 564636,
+          "sha256": "e3003d2e86b60663a9ee573250de74d52e0e125d846905ad44ed568a1bd78c12",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        }
+      },
+      "supportingFilesNotExecuted": [
+        "Bricks087_1K-JPG.usdc",
+        "Bricks087_1K-JPG.blend",
+        "Bricks087_1K-JPG.mtlx",
+        "Bricks087_1K-JPG.tres",
+        "Bricks087.png"
+      ],
+      "previewPath": "public/assets/files/ambientcg-acabamentos-situacionais-cc0/ambientcg-bricks087.webp",
+      "previewSha256": "2cd97d9b616265e7effb197761d085b7a70e55deac75bf3b8ccc334d7550cb47",
+      "previewType": "albedo",
+      "similarity": [
+        {
+          "assetId": "Grass007",
+          "hamming": 16,
+          "normalizedCorrelation": 0.0758,
+          "source": "histórico"
+        },
+        {
+          "assetId": "Grass005",
+          "hamming": 20,
+          "normalizedCorrelation": 0.0247,
+          "source": "histórico"
+        },
+        {
+          "assetId": "Metal032",
+          "hamming": 20,
+          "normalizedCorrelation": 0.0181,
+          "source": "histórico"
+        },
+        {
+          "assetId": "Wood095",
+          "hamming": 20,
+          "normalizedCorrelation": 0.0143,
+          "source": "histórico"
+        }
+      ],
+      "releaseDate": "2023-10-12",
+      "tileDimensions": [
+        1024,
+        1024
+      ],
+      "ancillaryMapDimensionsDiffer": [],
+      "use": "Pedras com alturas diferentes e argamassa em relevo, para muros antigos."
+    },
+    {
+      "slug": "ambientcg-fabric073",
+      "assetId": "Fabric073",
+      "title": "Tecido listrado azul e branco",
+      "category": "materials",
+      "theme": "acabamentos",
+      "author": "ambientCG",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://docs.ambientcg.com/license/",
+      "sourceUrl": "https://ambientcg.com/a/Fabric073",
+      "downloadUrl": "https://ambientcg.com/get?file=Fabric073_1K-JPG.zip",
+      "bytes": 9862473,
+      "sha256": "1eef0cf1d10d0a9edb5e0099a20b3bb848c2f8947dbe689265af1f7fb2bf07ea",
+      "maps": {
+        "Color": {
+          "file": "Fabric073_1K-JPG_Color.jpg",
+          "bytes": 1910529,
+          "sha256": "d6c36b82a3cf7e270609c1c7f51b5a155a2b8099373b479afe59b1ca2fb21466",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Displacement": {
+          "file": "Fabric073_1K-JPG_Displacement.jpg",
+          "bytes": 868443,
+          "sha256": "c300139cc5e9e5c9b97820c773a3ee26636ba39cee025aa5100dad0226b339ef",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "NormalDX": {
+          "file": "Fabric073_1K-JPG_NormalDX.jpg",
+          "bytes": 2389731,
+          "sha256": "e8cb29c6092dbdb7cd032671ea6a3d3f9c30a84d3aa6958d6ec0e7181f602544",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "NormalGL": {
+          "file": "Fabric073_1K-JPG_NormalGL.jpg",
+          "bytes": 2385991,
+          "sha256": "60a5e12d429b4375bc112ff1457788812e6dcc47fbefbf56f56e14cb32028577",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Roughness": {
+          "file": "Fabric073_1K-JPG_Roughness.jpg",
+          "bytes": 642554,
+          "sha256": "9f0d156e8be1d17feac430de6fc795f610f63d5ddbe0c2011f1f160b9f014bad",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        }
+      },
+      "supportingFilesNotExecuted": [
+        "Fabric073_1K-JPG.usdc",
+        "Fabric073_1K-JPG.blend",
+        "Fabric073_1K-JPG.mtlx",
+        "Fabric073_1K-JPG.tres",
+        "Fabric073.png"
+      ],
+      "previewPath": "public/assets/files/ambientcg-acabamentos-situacionais-cc0/ambientcg-fabric073.webp",
+      "previewSha256": "8a5d40289afba5d764111f7bcbea092e15916379466fb84257d57c484adec8a5",
+      "previewType": "albedo",
+      "similarity": [
+        {
+          "assetId": "Rust006",
+          "hamming": 18,
+          "normalizedCorrelation": 0.0061,
+          "source": "histórico"
+        },
+        {
+          "assetId": "Rock009",
+          "hamming": 20,
+          "normalizedCorrelation": 0.0368,
+          "source": "histórico"
+        },
+        {
+          "assetId": "RoofingTiles005",
+          "hamming": 20,
+          "normalizedCorrelation": 0.032,
+          "source": "candidato"
+        },
+        {
+          "assetId": "OfficeCeiling001",
+          "hamming": 20,
+          "normalizedCorrelation": 0.0146,
+          "source": "histórico"
+        }
+      ],
+      "releaseDate": "2022-08-28",
+      "tileDimensions": [
+        1024,
+        1024
+      ],
+      "ancillaryMapDimensionsDiffer": [],
+      "use": "Listras de trama apertada em duas tonalidades para estofados e toldos."
+    },
+    {
+      "slug": "ambientcg-woodfloor038",
+      "assetId": "WoodFloor038",
+      "title": "Parquet alaranjado em espinha",
+      "category": "materials",
+      "theme": "acabamentos",
+      "author": "ambientCG",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://docs.ambientcg.com/license/",
+      "sourceUrl": "https://ambientcg.com/a/WoodFloor038",
+      "downloadUrl": "https://ambientcg.com/get?file=WoodFloor038_1K-JPG.zip",
+      "bytes": 5868434,
+      "sha256": "c7032f1b3bd05b5e377a3b1549180eb3eb5044ddfa6f116621bf6fc76dc24aa9",
+      "maps": {
+        "AmbientOcclusion": {
+          "file": "WoodFloor038_1K-JPG_AmbientOcclusion.jpg",
+          "bytes": 338053,
+          "sha256": "b04a6623916a9cd76432bb154971263a1a8741cedca80c320ac7074b2d5c8cb5",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Color": {
+          "file": "WoodFloor038_1K-JPG_Color.jpg",
+          "bytes": 838313,
+          "sha256": "209f25235a7e98a48c82ce1249cfef7b730f716cded9491f50376cc3d7af225c",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Displacement": {
+          "file": "WoodFloor038_1K-JPG_Displacement.jpg",
+          "bytes": 512125,
+          "sha256": "73bfce8fa723aaaa64b5b75b1d5161d3cd0419fabb95a6faf643a19a1a07d72b",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "NormalDX": {
+          "file": "WoodFloor038_1K-JPG_NormalDX.jpg",
+          "bytes": 1203728,
+          "sha256": "37099d469fe276fbdf6a56d20ab0315e35ae07b27bac697f8e0135b0f8a7ee9a",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "NormalGL": {
+          "file": "WoodFloor038_1K-JPG_NormalGL.jpg",
+          "bytes": 1199007,
+          "sha256": "32f905ee0c9f7b3adf6e7a6f685beab29e0246ee1c692b7f704adeb302f9c911",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Roughness": {
+          "file": "WoodFloor038_1K-JPG_Roughness.jpg",
+          "bytes": 327915,
+          "sha256": "0faf18b9400b244a50903f5c5f8266b8762fc372075e8beafabc6b8a2321ef34",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        }
+      },
+      "supportingFilesNotExecuted": [
+        "WoodFloor038_1K-JPG.usdc",
+        "WoodFloor038_1K-JPG.blend",
+        "WoodFloor038_1K-JPG.mtlx",
+        "WoodFloor038_1K-JPG.tres",
+        "WoodFloor038.png"
+      ],
+      "previewPath": "public/assets/files/ambientcg-acabamentos-situacionais-cc0/ambientcg-woodfloor038.webp",
+      "previewSha256": "56f97109c199ec6a4865ceeb1bbc905f3a1de4d4f94031ecdd70be5f0c51892b",
+      "previewType": "albedo",
+      "similarity": [
+        {
+          "assetId": "CorrugatedSteel005",
+          "hamming": 16,
+          "normalizedCorrelation": 0.2194,
+          "source": "histórico"
+        },
+        {
+          "assetId": "Moss002",
+          "hamming": 20,
+          "normalizedCorrelation": 0.0921,
+          "source": "histórico"
+        },
+        {
+          "assetId": "DiamondPlate009",
+          "hamming": 20,
+          "normalizedCorrelation": 0.0778,
+          "source": "histórico"
+        },
+        {
+          "assetId": "Ground108",
+          "hamming": 20,
+          "normalizedCorrelation": 0.0591,
+          "source": "histórico"
+        }
+      ],
+      "releaseDate": "2020-06-14",
+      "tileDimensions": [
+        1024,
+        1024
+      ],
+      "ancillaryMapDimensionsDiffer": [],
+      "use": "Tábuas curtas em ângulo alternado, diferentes do parquet de trama geométrica maior."
+    }
+  ]
+}

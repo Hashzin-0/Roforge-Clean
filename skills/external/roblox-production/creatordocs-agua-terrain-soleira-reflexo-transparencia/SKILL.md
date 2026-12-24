@@ -1,0 +1,14 @@
+---
+name: creatordocs-agua-terrain-soleira-reflexo-transparencia
+description: "Use um marcador de superfície, outro submerso e duas vistas para separar reflexo, transparência e leitura da borda em Terrain."
+---
+
+# Manter a soleira da água legível com gráficos baixos no Roblox
+
+Em um viveiro cenográfico, duas passarelas chegam à mesma piscina rasa. Quem se aproxima deve distinguir a borda da área molhada; na vista rasante a água pode parecer piso ou espelho. Faça o ensaio só numa cópia local autorizada. Não publique, instale ferramentas ou altere a lógica da cena.
+
+1. Marque uma única soleira com uma borda fosca acima da superfície e um **marcador submerso** em posição registrada, suficientemente afastado da linha de água para não cruzá-la com ondas pequenas. Use dois fundos existentes, um claro e outro escuro, com posições de câmera marcadas, sem mudar céu, exposição, luz ou geometria entre pares. Fotografe também uma faixa seca fosca de material contrastante. Não trate a marcação como colisão nem como leitura da profundidade em studs.
+2. Use primeiro água sem ondulação no controle para que a forma da superfície não mude entre capturas. Compare **WaterReflectance** mais baixo e mais alto mantendo WaterTransparency e WaterColor; em outro par varie só **WaterTransparency**. As propriedades de Terrain são do lugar, não de cada piscina: faça os pares sucessivamente na mesma cópia, registre valores e restaure no fim. Um brilho alinhado ao céu ou um contraste fraco não prova que a borda ou o marcador submerso mudou de posição.
+3. Na **mesma soleira**, compare vista de aproximação e vista rasante em qualidade de editor baixa e alta, com as partículas desligadas. Depois confira o visual final com os efeitos decorativos solicitados. Algumas propriedades só se manifestam no playtest ou numa prévia de qualidade mais alta; ausência na prévia de baixa qualidade não é, por si só, falha em todos os clientes. Registre se foi prévia do Studio ou cliente de ensaio, além do dispositivo e do valor escolhido. Não codifique um nível fixo presumindo que todo dispositivo produz a mesma imagem.
+4. Exemplo hipotético: o reflexo ficou pouco visível, mas a faixa seca e a borda física continuam distintas nas duas vistas; a leitura de onde acaba o piso passa. Se a marca submersa some em cada fundo embora a borda continue clara, anote visibilidade submersa separada. Se, no caso ainda indefinido, a aparência de piso e água não se distingue sem reflexo, proponha uma aresta geométrica fosca com contraste de forma e tom; não obrigue o jogador a ver o espelho.
+5. Entregue: ângulo/fundo | modo/qualidade | refletância e transparência | leitura da borda | leitura submersa | evidência faltante. Uma borda legível **não comprova profundidade**, canais do terreno, colisão ou segurança de passagem.

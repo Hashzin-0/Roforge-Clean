@@ -1,0 +1,55 @@
+{
+  "schemaVersion": "1.0",
+  "name": "roblox-ui-architecture",
+  "displayName": "Roblox UI Architecture",
+  "version": "1.0.0",
+  "description": "Architecture and modular design for maintainable Roblox UI systems: feature boundaries, layers, navigation, state ownership, client-server contracts, lifecycle and framework selection.",
+  "entrypoint": "SKILL.md",
+  "license": "MIT",
+  "compatibility": [
+    "Roblox Studio",
+    "Luau",
+    "ScreenGui",
+    "PlayerGui",
+    "ModuleScript",
+    "RemoteEvent",
+    "optional Rojo"
+  ],
+  "tags": [
+    "roblox",
+    "ui",
+    "architecture",
+    "modularity",
+    "components",
+    "state-management",
+    "navigation",
+    "client-server",
+    "lifecycle"
+  ],
+  "references": [
+    "references/architecture-foundations.md",
+    "references/layers-navigation-and-routing.md",
+    "references/components-and-feature-modules.md",
+    "references/state-dataflow-and-network-boundary.md",
+    "references/lifecycle-bootstrap-and-cleanup.md",
+    "references/framework-selection-and-integration.md",
+    "references/testing-accessibility-and-performance.md",
+    "references/libraries-tools-and-inspiration.md",
+    "examples/README.md",
+    "examples/feature-based-ui-system.md",
+    "examples/navigation-and-modal-stack.md",
+    "examples/imperative-to-modular-migration.md",
+    "checklist.md",
+    "SOURCES.md",
+    "evals/README.md",
+    "references/curated-references.md",
+    "references/curated-references.json"
+  ],
+  "evaluation": {
+    "cases": "evals/cases.json",
+    "runner": "scripts/evaluate.mjs"
+  },
+  "validation": {
+    "runner": "scripts/validate.mjs"
+  }
+}

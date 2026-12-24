@@ -1,0 +1,98 @@
+{
+  "slug": "promise-luau-composicao-cancelamento-roblox",
+  "title": "Promise: composição e cancelamento de tarefas no Roblox",
+  "author": "Eryn L. K. (evaera) e colaboradores",
+  "license": "MIT",
+  "licenseEvidence": "https://github.com/evaera/roblox-lua-promise/blob/031d429c82ee458a849e79fa523523bd349d7695/LICENSE",
+  "sourceCommit": "031d429c82ee458a849e79fa523523bd349d7695",
+  "sourceTree": "https://github.com/evaera/roblox-lua-promise/tree/031d429c82ee458a849e79fa523523bd349d7695/docs",
+  "notice": "Cofre da documentação mantida por evaera sobre o modelo Promise em Luau: resolução/rejeição, encadeamento, cancelamento e limites em tarefas de jogo e animações. Conteúdo de referência em inglês. Nenhum módulo é instalado; exemplos são apenas texto e não foram executados.",
+  "evidenceOfScope": "https://github.com/evaera/roblox-lua-promise/blob/031d429c82ee458a849e79fa523523bd349d7695/LICENSE",
+  "sourceLicenseEvidence": [
+    "https://github.com/evaera/roblox-lua-promise/blob/031d429c82ee458a849e79fa523523bd349d7695/LICENSE"
+  ],
+  "sourceNoteCount": 3,
+  "documentFileCount": 5,
+  "accessoryFiles": 3,
+  "fileCount": 6,
+  "totalBytes": 33899,
+  "isTextOnly": true,
+  "draftVerificationZipSha256": "f9a73a7a8605b1b20aad705cc83adacd02d13599b620289274f308e725514f64",
+  "draftVerificationZipBytes": 14751,
+  "notes": [
+    {
+      "path": "01 Composição e propagação/whyusepromises.md",
+      "section": "01 Composição e propagação",
+      "title": "Why use Promises?",
+      "author": "Eryn L. K. (evaera) e colaboradores",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/evaera/roblox-lua-promise/blob/031d429c82ee458a849e79fa523523bd349d7695/LICENSE",
+      "sourceUrl": "https://github.com/evaera/roblox-lua-promise/blob/031d429c82ee458a849e79fa523523bd349d7695/docs/WhyUsePromises.md",
+      "sourceCommit": "031d429c82ee458a849e79fa523523bd349d7695",
+      "sourceBlobGitSha": "0d8895fd86220f15fb656a123d03dde15d57d9bc",
+      "sourceSha256": "659c1142cfe30641d39d8c49067968a547cd0098a8b44d8a472c63eef3383cb9",
+      "sha256": "7aa1c216e91b4579a9e71d148fa3988d821e60afd83d2be79757f82451f4407d",
+      "bytes": 17163,
+      "contentKind": "official-library-documentation",
+      "language": "en",
+      "navigationalEdits": {
+        "trechos de execução ou configuração omitidos": 4,
+        "exemplos preservados como texto": 6,
+        "links internos resolvidos": 1,
+        "links fora do recorte convertidos em texto": 1
+      },
+      "originalMetadata": {},
+      "referencesDeclared": [],
+      "creditedAuthor": null,
+      "originalOrigin": "official-library-documentation"
+    },
+    {
+      "path": "01 Composição e propagação/tour.md",
+      "section": "01 Composição e propagação",
+      "title": "Tour of Promises",
+      "author": "Eryn L. K. (evaera) e colaboradores",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/evaera/roblox-lua-promise/blob/031d429c82ee458a849e79fa523523bd349d7695/LICENSE",
+      "sourceUrl": "https://github.com/evaera/roblox-lua-promise/blob/031d429c82ee458a849e79fa523523bd349d7695/docs/Tour.md",
+      "sourceCommit": "031d429c82ee458a849e79fa523523bd349d7695",
+      "sourceBlobGitSha": "60a7e5c76ee6d58da41bc0457fc69b0747211958",
+      "sourceSha256": "d66973fec8db9ee359b66d525d57f53334e29a18c8e3a4cee27429a632754f72",
+      "sha256": "8522b06eb039f6883701d1c3015aa209644010c2a379e3283dacdd5ee4bf8e1d",
+      "bytes": 7720,
+      "contentKind": "official-library-documentation",
+      "language": "en",
+      "navigationalEdits": {
+        "exemplos preservados como texto": 10,
+        "links fora do recorte convertidos em texto": 9
+      },
+      "originalMetadata": {},
+      "referencesDeclared": [],
+      "creditedAuthor": null,
+      "originalOrigin": "official-library-documentation"
+    },
+    {
+      "path": "02 Casos de jogo e animação/examples.md",
+      "section": "02 Casos de jogo e animação",
+      "title": "Examples",
+      "author": "Eryn L. K. (evaera) e colaboradores",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/evaera/roblox-lua-promise/blob/031d429c82ee458a849e79fa523523bd349d7695/LICENSE",
+      "sourceUrl": "https://github.com/evaera/roblox-lua-promise/blob/031d429c82ee458a849e79fa523523bd349d7695/docs/Examples.md",
+      "sourceCommit": "031d429c82ee458a849e79fa523523bd349d7695",
+      "sourceBlobGitSha": "b0a7a4e01c171727a152a41073e9d0c7e4dce30b",
+      "sourceSha256": "8f4da4a6fde6af6aa2b86e55c303485e32b3cfe274bbd82f5a061ff044f6a71b",
+      "sha256": "b0e5cc9d07e71416feb727e7c7a9d6e537bd82533fc498c72d2ef33ccc42a18a",
+      "bytes": 3707,
+      "contentKind": "official-library-documentation",
+      "language": "en",
+      "navigationalEdits": {
+        "exemplos preservados como texto": 4,
+        "links fora do recorte convertidos em texto": 1
+      },
+      "originalMetadata": {},
+      "referencesDeclared": [],
+      "creditedAuthor": null,
+      "originalOrigin": "official-library-documentation"
+    }
+  ]
+}

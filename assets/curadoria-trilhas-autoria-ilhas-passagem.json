@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "items": [
+    {
+      "slug": "tanner-trilha-lost-islands",
+      "title": "Lost Islands",
+      "author": "Tanner Helland",
+      "authorUrl": "https://tannerhelland.com/music",
+      "source": "https://github.com/tannerhelland/free-music/blob/f6bfe16f49feab2181075ab86b13b24740592aa6/mp3/Lost%20Islands.mp3",
+      "downloadEvidence": "https://raw.githubusercontent.com/tannerhelland/free-music/f6bfe16f49feab2181075ab86b13b24740592aa6/mp3/Lost%20Islands.mp3",
+      "rightsEvidence": "https://github.com/tannerhelland/free-music/blob/f6bfe16f49feab2181075ab86b13b24740592aa6/LICENSE.md",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Lost Islands — Tanner Helland · https://github.com/tannerhelland/free-music/blob/f6bfe16f49feab2181075ab86b13b24740592aa6/mp3/Lost%20Islands.mp3 · CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) · áudio sem alterações.",
+      "usage": "Tema para revelar uma ilha ou acompanhar o começo de uma travessia.",
+      "style": "tema instrumental de exploração",
+      "format": "MP3",
+      "bytes": 2261830,
+      "duration": 94.07225,
+      "codec": "mp3",
+      "sampleRate": 44100,
+      "channels": 2,
+      "sha256": "aef5bdf16bca904153ea435a16437480c7e4f299c96f02274f94d178d5b2c657",
+      "loopSeamCertified": false,
+      "upstreamPath": "mp3/Lost Islands.mp3",
+      "audioProcessing": "Nenhum; arquivo original íntegro",
+      "licenseSourceSHA256": "10db8c902821b2ccdec6d0c58176467bebf6cd881eda9e28156eed5e1007589a",
+      "sourceCommit": "f6bfe16f49feab2181075ab86b13b24740592aa6",
+      "fingerprintFrames": 738,
+      "fingerprintSha256": "92b90b1b2c4d47b5ef9c9c33bff97670f343e9d8c55c337fe4adaa535a5cc561",
+      "nearest": [
+        {
+          "slug": "beatscribe-flauta",
+          "similarity": 0.61406,
+          "frameOffset": -689,
+          "frames": 40
+        },
+        {
+          "slug": "fma-temas-holiznacc0-cave-2",
+          "similarity": 0.57877,
+          "frameOffset": 1254,
+          "frames": 146
+        },
+        {
+          "slug": "oga-musica-bluebonnet",
+          "similarity": 0.57478,
+          "frameOffset": 835,
+          "frames": 168
+        },
+        {
+          "slug": "fma-musica-comfort-game-1",
+          "similarity": 0.57366,
+          "frameOffset": -598,
+          "frames": 140
+        }
+      ],
+      "path": "/assets/files/trilhas-autoria-ilhas-passagem/tanner-trilha-lost-islands.mp3",
+      "nativeStatus": "Arquivo bruto, sem AssetId, sem teste Studio; uma peça integral, não demonstrada como loop contínuo.",
+      "verifiedVersion": "Arquivo integral; decodificação estrita por FFmpeg e metadados com nome do autor e título da obra."
+    }
+  ],
+  "dedup": {
+    "catalogHead": "55fab4964e672694175fceadd172e09f59e5d4f6",
+    "catalogMusicRows": 108,
+    "exactHashRows": 108,
+    "fingerprintedRows": 92,
+    "tooShortForChromaprint": [
+      "beatscribe-aparece-chefe",
+      "beatscribe-carga",
+      "beatscribe-ecos",
+      "beatscribe-falha",
+      "beatscribe-fim-jogo",
+      "beatscribe-final-feliz",
+      "beatscribe-inicio-fase",
+      "beatscribe-marcha",
+      "beatscribe-noticia",
+      "beatscribe-orgao",
+      "beatscribe-revelacao",
+      "beatscribe-suspense",
+      "beatscribe-susto",
+      "beatscribe-tempo-acabando",
+      "beatscribe-tesouro",
+      "beatscribe-vitoria"
+    ],
+    "referenceFingerprints": 92,
+    "checkedNewTracks": 4,
+    "registrySourcePreviouslyPublished": false,
+    "method": "Fonte, título, compositor e composição conferidos. SHA-256 integral e Chromaprint/FFmpeg, alinhamento com busca de deslocamento e janelas de coincidência de pelo menos 32 frames; compara gravações disponíveis, não todo arranjo, remix ou reinterpretação.",
+    "threshold": 0.82
+  },
+  "doomNote": "Trilhas autorais - Descoberta das ilhas.md",
+  "compatibility": {
+    "studioTested": false,
+    "uploadedToRoblox": false,
+    "official": "https://create.roblox.com/docs/audio/assets"
+  }
+}

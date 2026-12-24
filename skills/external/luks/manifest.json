@@ -1,0 +1,512 @@
+{
+  "schemaVersion": "1.0",
+  "name": "luks-roblox-skills",
+  "displayName": "Luks — Coleção de Skills",
+  "version": "catalogued",
+  "description": "54 Skills de Blender, Roblox Studio, UI, PBR, animação e Luau, mais duas Skills transversais convertidas de TXT para Markdown.",
+  "entrypoint": "README.md",
+  "sourceType": "external",
+  "upstream": {
+    "author": "Luks",
+    "handle": "@lksaura",
+    "creditUrl": "https://discord.com/users/1554985376731500676",
+    "sourceFiles": [
+      "skills.zip",
+      "skill-copiar-referencia-ou-video.txt",
+      "DeepWork 2.5.txt"
+    ],
+    "redistributionStatus": "Permissão para inclusão e redistribuição confirmada pelo usuário nesta conversa. Nenhuma licença independente foi fornecida; não atribuir licença SPDX/MIT/CC sem declaração do autor."
+  },
+  "categories": [
+    {
+      "id": "blender-3d",
+      "label": "Blender 3D",
+      "count": 12
+    },
+    {
+      "id": "blender-roblox",
+      "label": "Blender → Roblox",
+      "count": 8
+    },
+    {
+      "id": "roblox-studio",
+      "label": "Roblox Studio",
+      "count": 11
+    },
+    {
+      "id": "texturas-pbr",
+      "label": "Texturas & PBR",
+      "count": 10
+    },
+    {
+      "id": "ui-e-menus",
+      "label": "UI & Menus",
+      "count": 6
+    },
+    {
+      "id": "cutscenes-animacoes",
+      "label": "Cutscenes & Animações",
+      "count": 4
+    },
+    {
+      "id": "programacao-luau",
+      "label": "Programação Luau",
+      "count": 4
+    },
+    {
+      "id": "pesquisa-e-investigacao",
+      "label": "Pesquisa & Investigação",
+      "count": 1
+    }
+  ],
+  "skills": [
+    {
+      "id": "01-blender-bpy-modern-scripting",
+      "name": "Blender Bpy Modern Scripting",
+      "category": "Blender 3D",
+      "categoryId": "blender-3d",
+      "path": "skills/external/luks/blender-3d/01-blender-bpy-modern-scripting.md",
+      "sourceFilename": "01-blender-bpy-modern-scripting.md"
+    },
+    {
+      "id": "02-blender-hard-surface-modeling",
+      "name": "Blender Hard Surface Modeling",
+      "category": "Blender 3D",
+      "categoryId": "blender-3d",
+      "path": "skills/external/luks/blender-3d/02-blender-hard-surface-modeling.md",
+      "sourceFilename": "02-blender-hard-surface-modeling.md"
+    },
+    {
+      "id": "03-blender-modifier-stack-discipline",
+      "name": "Blender Modifier Stack Discipline",
+      "category": "Blender 3D",
+      "categoryId": "blender-3d",
+      "path": "skills/external/luks/blender-3d/03-blender-modifier-stack-discipline.md",
+      "sourceFilename": "03-blender-modifier-stack-discipline.md"
+    },
+    {
+      "id": "04-blender-organic-sculpting-retopology",
+      "name": "Blender Organic Sculpting Retopology",
+      "category": "Blender 3D",
+      "categoryId": "blender-3d",
+      "path": "skills/external/luks/blender-3d/04-blender-organic-sculpting-retopology.md",
+      "sourceFilename": "04-blender-organic-sculpting-retopology.md"
+    },
+    {
+      "id": "05-blender-uv-unwrapping-texel-density",
+      "name": "Blender Uv Unwrapping Texel Density",
+      "category": "Blender 3D",
+      "categoryId": "blender-3d",
+      "path": "skills/external/luks/blender-3d/05-blender-uv-unwrapping-texel-density.md",
+      "sourceFilename": "05-blender-uv-unwrapping-texel-density.md"
+    },
+    {
+      "id": "06-blender-pbr-materials-shader-nodes",
+      "name": "Blender Pbr Materials Shader Nodes",
+      "category": "Blender 3D",
+      "categoryId": "blender-3d",
+      "path": "skills/external/luks/blender-3d/06-blender-pbr-materials-shader-nodes.md",
+      "sourceFilename": "06-blender-pbr-materials-shader-nodes.md"
+    },
+    {
+      "id": "07-blender-texture-baking-pipeline",
+      "name": "Blender Texture Baking Pipeline",
+      "category": "Blender 3D",
+      "categoryId": "blender-3d",
+      "path": "skills/external/luks/blender-3d/07-blender-texture-baking-pipeline.md",
+      "sourceFilename": "07-blender-texture-baking-pipeline.md"
+    },
+    {
+      "id": "08-blender-geometry-nodes-procedural",
+      "name": "Blender Geometry Nodes Procedural",
+      "category": "Blender 3D",
+      "categoryId": "blender-3d",
+      "path": "skills/external/luks/blender-3d/08-blender-geometry-nodes-procedural.md",
+      "sourceFilename": "08-blender-geometry-nodes-procedural.md"
+    },
+    {
+      "id": "09-blender-rigging-armature-weights",
+      "name": "Blender Rigging Armature Weights",
+      "category": "Blender 3D",
+      "categoryId": "blender-3d",
+      "path": "skills/external/luks/blender-3d/09-blender-rigging-armature-weights.md",
+      "sourceFilename": "09-blender-rigging-armature-weights.md"
+    },
+    {
+      "id": "10-blender-animation-keyframing-actions",
+      "name": "Blender Animation Keyframing Actions",
+      "category": "Blender 3D",
+      "categoryId": "blender-3d",
+      "path": "skills/external/luks/blender-3d/10-blender-animation-keyframing-actions.md",
+      "sourceFilename": "10-blender-animation-keyframing-actions.md"
+    },
+    {
+      "id": "11-blender-viewport-visual-qa-loop",
+      "name": "Blender Viewport Visual Qa Loop",
+      "category": "Blender 3D",
+      "categoryId": "blender-3d",
+      "path": "skills/external/luks/blender-3d/11-blender-viewport-visual-qa-loop.md",
+      "sourceFilename": "11-blender-viewport-visual-qa-loop.md"
+    },
+    {
+      "id": "12-blender-mesh-optimization-lod",
+      "name": "Blender Mesh Optimization Lod",
+      "category": "Blender 3D",
+      "categoryId": "blender-3d",
+      "path": "skills/external/luks/blender-3d/12-blender-mesh-optimization-lod.md",
+      "sourceFilename": "12-blender-mesh-optimization-lod.md"
+    },
+    {
+      "id": "13-roblox-blender-scale-axis-transforms",
+      "name": "Roblox Blender Scale Axis Transforms",
+      "category": "Blender → Roblox",
+      "categoryId": "blender-roblox",
+      "path": "skills/external/luks/blender-roblox/13-roblox-blender-scale-axis-transforms.md",
+      "sourceFilename": "13-roblox-blender-scale-axis-transforms.md"
+    },
+    {
+      "id": "14-roblox-fbx-glb-export-mastery",
+      "name": "Roblox Fbx Glb Export Mastery",
+      "category": "Blender → Roblox",
+      "categoryId": "blender-roblox",
+      "path": "skills/external/luks/blender-roblox/14-roblox-fbx-glb-export-mastery.md",
+      "sourceFilename": "14-roblox-fbx-glb-export-mastery.md"
+    },
+    {
+      "id": "15-roblox-triangle-budgets-validation",
+      "name": "Roblox Triangle Budgets Validation",
+      "category": "Blender → Roblox",
+      "categoryId": "blender-roblox",
+      "path": "skills/external/luks/blender-roblox/15-roblox-triangle-budgets-validation.md",
+      "sourceFilename": "15-roblox-triangle-budgets-validation.md"
+    },
+    {
+      "id": "16-roblox-surfaceappearance-pbr-setup",
+      "name": "Roblox Surfaceappearance Pbr Setup",
+      "category": "Blender → Roblox",
+      "categoryId": "blender-roblox",
+      "path": "skills/external/luks/blender-roblox/16-roblox-surfaceappearance-pbr-setup.md",
+      "sourceFilename": "16-roblox-surfaceappearance-pbr-setup.md"
+    },
+    {
+      "id": "17-roblox-r15-s15-skinned-meshes",
+      "name": "Roblox R15 S15 Skinned Meshes",
+      "category": "Blender → Roblox",
+      "categoryId": "blender-roblox",
+      "path": "skills/external/luks/blender-roblox/17-roblox-r15-s15-skinned-meshes.md",
+      "sourceFilename": "17-roblox-r15-s15-skinned-meshes.md"
+    },
+    {
+      "id": "18-roblox-ugc-accessories-caging",
+      "name": "Roblox Ugc Accessories Caging",
+      "category": "Blender → Roblox",
+      "categoryId": "blender-roblox",
+      "path": "skills/external/luks/blender-roblox/18-roblox-ugc-accessories-caging.md",
+      "sourceFilename": "18-roblox-ugc-accessories-caging.md"
+    },
+    {
+      "id": "19-roblox-dynamic-heads-facs-animation",
+      "name": "Roblox Dynamic Heads Facs Animation",
+      "category": "Blender → Roblox",
+      "categoryId": "blender-roblox",
+      "path": "skills/external/luks/blender-roblox/19-roblox-dynamic-heads-facs-animation.md",
+      "sourceFilename": "19-roblox-dynamic-heads-facs-animation.md"
+    },
+    {
+      "id": "20-roblox-collision-fidelity-physics-lod",
+      "name": "Roblox Collision Fidelity Physics Lod",
+      "category": "Blender → Roblox",
+      "categoryId": "blender-roblox",
+      "path": "skills/external/luks/blender-roblox/20-roblox-collision-fidelity-physics-lod.md",
+      "sourceFilename": "20-roblox-collision-fidelity-physics-lod.md"
+    },
+    {
+      "id": "21-roblox-studio-3d-importer-open-cloud",
+      "name": "Roblox Studio 3d Importer Open Cloud",
+      "category": "Roblox Studio",
+      "categoryId": "roblox-studio",
+      "path": "skills/external/luks/roblox-studio/21-roblox-studio-3d-importer-open-cloud.md",
+      "sourceFilename": "21-roblox-studio-3d-importer-open-cloud.md"
+    },
+    {
+      "id": "22-roblox-luau-strict-3d-integration",
+      "name": "Roblox Luau Strict 3d Integration",
+      "category": "Roblox Studio",
+      "categoryId": "roblox-studio",
+      "path": "skills/external/luks/roblox-studio/22-roblox-luau-strict-3d-integration.md",
+      "sourceFilename": "22-roblox-luau-strict-3d-integration.md"
+    },
+    {
+      "id": "23-roblox-lighting-environment-lookdev",
+      "name": "Roblox Lighting Environment Lookdev",
+      "category": "Roblox Studio",
+      "categoryId": "roblox-studio",
+      "path": "skills/external/luks/roblox-studio/23-roblox-lighting-environment-lookdev.md",
+      "sourceFilename": "23-roblox-lighting-environment-lookdev.md"
+    },
+    {
+      "id": "24-roblox-studio-mcp-end-to-end-pipeline",
+      "name": "Roblox Studio Mcp End To End Pipeline",
+      "category": "Roblox Studio",
+      "categoryId": "roblox-studio",
+      "path": "skills/external/luks/roblox-studio/24-roblox-studio-mcp-end-to-end-pipeline.md",
+      "sourceFilename": "24-roblox-studio-mcp-end-to-end-pipeline.md"
+    },
+    {
+      "id": "25-texture-stylized-handpainted-pbr",
+      "name": "Texture Stylized Handpainted Pbr",
+      "category": "Texturas & PBR",
+      "categoryId": "texturas-pbr",
+      "path": "skills/external/luks/texturas-pbr/25-texture-stylized-handpainted-pbr.md",
+      "sourceFilename": "25-texture-stylized-handpainted-pbr.md"
+    },
+    {
+      "id": "26-texture-metals-armor-weapons-pbr",
+      "name": "Texture Metals Armor Weapons Pbr",
+      "category": "Texturas & PBR",
+      "categoryId": "texturas-pbr",
+      "path": "skills/external/luks/texturas-pbr/26-texture-metals-armor-weapons-pbr.md",
+      "sourceFilename": "26-texture-metals-armor-weapons-pbr.md"
+    },
+    {
+      "id": "27-texture-wood-bark-planks-pbr",
+      "name": "Texture Wood Bark Planks Pbr",
+      "category": "Texturas & PBR",
+      "categoryId": "texturas-pbr",
+      "path": "skills/external/luks/texturas-pbr/27-texture-wood-bark-planks-pbr.md",
+      "sourceFilename": "27-texture-wood-bark-planks-pbr.md"
+    },
+    {
+      "id": "28-texture-stone-brick-terrain-pbr",
+      "name": "Texture Stone Brick Terrain Pbr",
+      "category": "Texturas & PBR",
+      "categoryId": "texturas-pbr",
+      "path": "skills/external/luks/texturas-pbr/28-texture-stone-brick-terrain-pbr.md",
+      "sourceFilename": "28-texture-stone-brick-terrain-pbr.md"
+    },
+    {
+      "id": "29-texture-crystals-glass-emissive-magic",
+      "name": "Texture Crystals Glass Emissive Magic",
+      "category": "Texturas & PBR",
+      "categoryId": "texturas-pbr",
+      "path": "skills/external/luks/texturas-pbr/29-texture-crystals-glass-emissive-magic.md",
+      "sourceFilename": "29-texture-crystals-glass-emissive-magic.md"
+    },
+    {
+      "id": "30-texture-fabric-leather-fur-clothing",
+      "name": "Texture Fabric Leather Fur Clothing",
+      "category": "Texturas & PBR",
+      "categoryId": "texturas-pbr",
+      "path": "skills/external/luks/texturas-pbr/30-texture-fabric-leather-fur-clothing.md",
+      "sourceFilename": "30-texture-fabric-leather-fur-clothing.md"
+    },
+    {
+      "id": "31-texture-trim-sheets-modular-atlases",
+      "name": "Texture Trim Sheets Modular Atlases",
+      "category": "Texturas & PBR",
+      "categoryId": "texturas-pbr",
+      "path": "skills/external/luks/texturas-pbr/31-texture-trim-sheets-modular-atlases.md",
+      "sourceFilename": "31-texture-trim-sheets-modular-atlases.md"
+    },
+    {
+      "id": "32-texture-procedural-nodes-to-bake-mastery",
+      "name": "Texture Procedural Nodes To Bake Mastery",
+      "category": "Texturas & PBR",
+      "categoryId": "texturas-pbr",
+      "path": "skills/external/luks/texturas-pbr/32-texture-procedural-nodes-to-bake-mastery.md",
+      "sourceFilename": "32-texture-procedural-nodes-to-bake-mastery.md"
+    },
+    {
+      "id": "33-texture-roblox-materialvariant-surfaceappearance",
+      "name": "Texture Roblox Materialvariant Surfaceappearance",
+      "category": "Texturas & PBR",
+      "categoryId": "texturas-pbr",
+      "path": "skills/external/luks/texturas-pbr/33-texture-roblox-materialvariant-surfaceappearance.md",
+      "sourceFilename": "33-texture-roblox-materialvariant-surfaceappearance.md"
+    },
+    {
+      "id": "34-texture-wear-dirt-edge-damage-masks",
+      "name": "Texture Wear Dirt Edge Damage Masks",
+      "category": "Texturas & PBR",
+      "categoryId": "texturas-pbr",
+      "path": "skills/external/luks/texturas-pbr/34-texture-wear-dirt-edge-damage-masks.md",
+      "sourceFilename": "34-texture-wear-dirt-edge-damage-masks.md"
+    },
+    {
+      "id": "35-roblox-ui-tile-grid-roube-um-ovo-style",
+      "name": "Roblox Ui Tile Grid Roube Um Ovo Style",
+      "category": "UI & Menus",
+      "categoryId": "ui-e-menus",
+      "path": "skills/external/luks/ui-e-menus/35-roblox-ui-tile-grid-roube-um-ovo-style.md",
+      "sourceFilename": "35-roblox-ui-tile-grid-roube-um-ovo-style.md"
+    },
+    {
+      "id": "36-roblox-ui-minimalist-clean-pet-simulator-style",
+      "name": "Roblox Ui Minimalist Clean Pet Simulator Style",
+      "category": "UI & Menus",
+      "categoryId": "ui-e-menus",
+      "path": "skills/external/luks/ui-e-menus/36-roblox-ui-minimalist-clean-pet-simulator-style.md",
+      "sourceFilename": "36-roblox-ui-minimalist-clean-pet-simulator-style.md"
+    },
+    {
+      "id": "37-roblox-blender-direct-import-editablemesh-opencloud",
+      "name": "Roblox Blender Direct Import Editablemesh Opencloud",
+      "category": "Roblox Studio",
+      "categoryId": "roblox-studio",
+      "path": "skills/external/luks/roblox-studio/37-roblox-blender-direct-import-editablemesh-opencloud.md",
+      "sourceFilename": "37-roblox-blender-direct-import-editablemesh-opencloud.md"
+    },
+    {
+      "id": "38-roblox-ui-shop-gamepass-monetization",
+      "name": "Roblox Ui Shop Gamepass Monetization",
+      "category": "UI & Menus",
+      "categoryId": "ui-e-menus",
+      "path": "skills/external/luks/ui-e-menus/38-roblox-ui-shop-gamepass-monetization.md",
+      "sourceFilename": "38-roblox-ui-shop-gamepass-monetization.md"
+    },
+    {
+      "id": "39-roblox-ui-inventory-hotbar-equipment",
+      "name": "Roblox Ui Inventory Hotbar Equipment",
+      "category": "UI & Menus",
+      "categoryId": "ui-e-menus",
+      "path": "skills/external/luks/ui-e-menus/39-roblox-ui-inventory-hotbar-equipment.md",
+      "sourceFilename": "39-roblox-ui-inventory-hotbar-equipment.md"
+    },
+    {
+      "id": "40-roblox-ui-hud-notifications-quests-popups",
+      "name": "Roblox Ui Hud Notifications Quests Popups",
+      "category": "UI & Menus",
+      "categoryId": "ui-e-menus",
+      "path": "skills/external/luks/ui-e-menus/40-roblox-ui-hud-notifications-quests-popups.md",
+      "sourceFilename": "40-roblox-ui-hud-notifications-quests-popups.md"
+    },
+    {
+      "id": "41-roblox-vfx-particles-beams-trails",
+      "name": "Roblox Vfx Particles Beams Trails",
+      "category": "Roblox Studio",
+      "categoryId": "roblox-studio",
+      "path": "skills/external/luks/roblox-studio/41-roblox-vfx-particles-beams-trails.md",
+      "sourceFilename": "41-roblox-vfx-particles-beams-trails.md"
+    },
+    {
+      "id": "42-roblox-weapons-tools-combat-viewmodel",
+      "name": "Roblox Weapons Tools Combat Viewmodel",
+      "category": "Roblox Studio",
+      "categoryId": "roblox-studio",
+      "path": "skills/external/luks/roblox-studio/42-roblox-weapons-tools-combat-viewmodel.md",
+      "sourceFilename": "42-roblox-weapons-tools-combat-viewmodel.md"
+    },
+    {
+      "id": "43-roblox-pets-eggs-hatching-system",
+      "name": "Roblox Pets Eggs Hatching System",
+      "category": "Roblox Studio",
+      "categoryId": "roblox-studio",
+      "path": "skills/external/luks/roblox-studio/43-roblox-pets-eggs-hatching-system.md",
+      "sourceFilename": "43-roblox-pets-eggs-hatching-system.md"
+    },
+    {
+      "id": "44-roblox-camera-juice-tweens-gamefeel",
+      "name": "Roblox Camera Juice Tweens Gamefeel",
+      "category": "Roblox Studio",
+      "categoryId": "roblox-studio",
+      "path": "skills/external/luks/roblox-studio/44-roblox-camera-juice-tweens-gamefeel.md",
+      "sourceFilename": "44-roblox-camera-juice-tweens-gamefeel.md"
+    },
+    {
+      "id": "45-roblox-datastore-profilestore-leaderstats",
+      "name": "Roblox Datastore Profilestore Leaderstats",
+      "category": "Roblox Studio",
+      "categoryId": "roblox-studio",
+      "path": "skills/external/luks/roblox-studio/45-roblox-datastore-profilestore-leaderstats.md",
+      "sourceFilename": "45-roblox-datastore-profilestore-leaderstats.md"
+    },
+    {
+      "id": "46-roblox-sound-design-audio-feedback",
+      "name": "Roblox Sound Design Audio Feedback",
+      "category": "Roblox Studio",
+      "categoryId": "roblox-studio",
+      "path": "skills/external/luks/roblox-studio/46-roblox-sound-design-audio-feedback.md",
+      "sourceFilename": "46-roblox-sound-design-audio-feedback.md"
+    },
+    {
+      "id": "47-roblox-cutscenes-cinematic-camera",
+      "name": "Roblox Cutscenes Cinematic Camera",
+      "category": "Cutscenes & Animações",
+      "categoryId": "cutscenes-animacoes",
+      "path": "skills/external/luks/cutscenes-animacoes/47-roblox-cutscenes-cinematic-camera.md",
+      "sourceFilename": "47-roblox-cutscenes-cinematic-camera.md"
+    },
+    {
+      "id": "48-roblox-cutscenes-npc-choreography-sequencer",
+      "name": "Roblox Cutscenes Npc Choreography Sequencer",
+      "category": "Cutscenes & Animações",
+      "categoryId": "cutscenes-animacoes",
+      "path": "skills/external/luks/cutscenes-animacoes/48-roblox-cutscenes-npc-choreography-sequencer.md",
+      "sourceFilename": "48-roblox-cutscenes-npc-choreography-sequencer.md"
+    },
+    {
+      "id": "49-roblox-animations-r15-rig-motor6d",
+      "name": "Roblox Animations R15 Rig Motor6d",
+      "category": "Cutscenes & Animações",
+      "categoryId": "cutscenes-animacoes",
+      "path": "skills/external/luks/cutscenes-animacoes/49-roblox-animations-r15-rig-motor6d.md",
+      "sourceFilename": "49-roblox-animations-r15-rig-motor6d.md"
+    },
+    {
+      "id": "50-roblox-animations-r6-classic-procedural",
+      "name": "Roblox Animations R6 Classic Procedural",
+      "category": "Cutscenes & Animações",
+      "categoryId": "cutscenes-animacoes",
+      "path": "skills/external/luks/cutscenes-animacoes/50-roblox-animations-r6-classic-procedural.md",
+      "sourceFilename": "50-roblox-animations-r6-classic-procedural.md"
+    },
+    {
+      "id": "51-roblox-luau-fundamentals-strict-types",
+      "name": "Roblox Luau Fundamentals Strict Types",
+      "category": "Programação Luau",
+      "categoryId": "programacao-luau",
+      "path": "skills/external/luks/programacao-luau/51-roblox-luau-fundamentals-strict-types.md",
+      "sourceFilename": "51-roblox-luau-fundamentals-strict-types.md"
+    },
+    {
+      "id": "52-roblox-luau-oop-modulescripts-architecture",
+      "name": "Roblox Luau Oop Modulescripts Architecture",
+      "category": "Programação Luau",
+      "categoryId": "programacao-luau",
+      "path": "skills/external/luks/programacao-luau/52-roblox-luau-oop-modulescripts-architecture.md",
+      "sourceFilename": "52-roblox-luau-oop-modulescripts-architecture.md"
+    },
+    {
+      "id": "53-roblox-luau-networking-remotes-security",
+      "name": "Roblox Luau Networking Remotes Security",
+      "category": "Programação Luau",
+      "categoryId": "programacao-luau",
+      "path": "skills/external/luks/programacao-luau/53-roblox-luau-networking-remotes-security.md",
+      "sourceFilename": "53-roblox-luau-networking-remotes-security.md"
+    },
+    {
+      "id": "54-roblox-luau-performance-parallel-buffers",
+      "name": "Roblox Luau Performance Parallel Buffers",
+      "category": "Programação Luau",
+      "categoryId": "programacao-luau",
+      "path": "skills/external/luks/programacao-luau/54-roblox-luau-performance-parallel-buffers.md",
+      "sourceFilename": "54-roblox-luau-performance-parallel-buffers.md"
+    },
+    {
+      "id": "copiar-referencias-e-videos",
+      "name": "Copiar Referências e Vídeos",
+      "category": "UI & Menus",
+      "categoryId": "ui-e-menus",
+      "path": "skills/external/luks/ui-e-menus/copiar-referencias-e-videos.md",
+      "sourceFilename": "skill-copiar-referencia-ou-video.txt"
+    },
+    {
+      "id": "deepwork-2-5",
+      "name": "DeepWork 2.5",
+      "category": "Pesquisa & Investigação",
+      "categoryId": "pesquisa-e-investigacao",
+      "path": "skills/external/luks/pesquisa-e-investigacao/deepwork-2-5.md",
+      "sourceFilename": "DeepWork 2.5.txt"
+    }
+  ]
+}

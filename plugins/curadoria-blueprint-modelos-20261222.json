@@ -1,0 +1,36 @@
+[
+  {
+    "slug": "ossienomae-blueprint",
+    "revision": "91d71dc76340710614a84a22bec436df7450bd68",
+    "originalXmlSha256": "d3bd38d33dd81f1465f97f0774b6b98207f8c46123133ed695f21c17c4f37115",
+    "artifactUrl": "https://github.com/OssieNomae/Blueprint/releases/download/1.2.2/Blueprint.rbxmx",
+    "pinnedSourceUrl": "https://github.com/OssieNomae/Blueprint/blob/91d71dc76340710614a84a22bec436df7450bd68/src/Blueprint.luau",
+    "rights": [
+      {
+        "component": "OssieNomae/Blueprint",
+        "revision": "91d71dc76340710614a84a22bec436df7450bd68",
+        "source": "https://github.com/OssieNomae/Blueprint/blob/91d71dc76340710614a84a22bec436df7450bd68/LICENSE.md",
+        "license": "MIT",
+        "notice": "LICENSE.txt",
+        "noticeSha256": "2283b888cebc6f753861fafbc7cbf47d4241841a04fc3879c2b1496edd38cea9",
+        "files": [
+          "Blueprint.rbxmx"
+        ]
+      }
+    ],
+    "sourceHashes": [
+      {
+        "path": "src/Blueprint.luau",
+        "companionRawSha256": "79448a4f850a3bc739eced3e5bab459c4976d638c978f6a14b3d050b7e449d9b",
+        "sha256": "f2afba95aa022797859e097ddad402175efe58470e7d861bd67ecda887bff64d",
+        "identicalAfterLineEndingNormalization": true
+      }
+    ],
+    "includedZipContents": [
+      "Blueprint.rbxmx",
+      "LICENSE.txt",
+      "ORIGEM.txt"
+    ],
+    "inspectedLines": 212
+  }
+]

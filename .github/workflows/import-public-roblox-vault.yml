@@ -1,0 +1,31 @@
+name: Import vetted public Roblox references into Doom Vault
+on:
+  pull_request:
+    branches: [main]
+    types: [opened, synchronize, reopened]
+    paths:
+      - scripts/import-public-roblox-vault.py
+      - .github/workflows/import-public-roblox-vault.yml
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: doom-import-${{ github.head_ref || github.ref_name }}
+  cancel-in-progress: false
+jobs:
+  import:
+    if: (github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository && github.head_ref == 'fix/anime-td-maps-kim-credit') || (github.event_name == 'workflow_dispatch' && github.ref_name == 'fix/anime-td-maps-kim-credit')
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: fix/anime-td-maps-kim-credit
+          fetch-depth: 1
+          persist-credentials: true
+      - name: Verify importer syntax
+        run: python3 -c "import ast; ast.parse(open('scripts/import-public-roblox-vault.py', encoding='utf-8').read())"
+      - name: Copy only verified and licensed public source files
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 -u scripts/import-public-roblox-vault.py

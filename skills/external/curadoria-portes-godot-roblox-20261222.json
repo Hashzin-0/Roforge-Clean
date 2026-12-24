@@ -1,0 +1,495 @@
+{
+  "schemaVersion": 1,
+  "baseline": "e28b28c756982ea98584fcb09c67c15e2d94a2f7",
+  "reviewed": 11,
+  "ported": 5,
+  "retiredWithoutReplacement": 5,
+  "keptEngineAgnostic": 1,
+  "removedActive": 10,
+  "addedActive": 5,
+  "netActive": -5,
+  "sourceFiles": {
+    "Roblox/creator-docs": {
+      "commit": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+      "files": {
+        "README.md": {
+          "bytes": 7681,
+          "sha256": "028c87b6046bead468b7b8d51ca3aa671694fc84e8a0994fd4904d30ebfc4cb7"
+        },
+        "LICENSE": {
+          "bytes": 18657,
+          "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+        },
+        "content/en-us/reference/engine/classes/PVInstance.yaml": {
+          "bytes": 6394,
+          "sha256": "b185af51e4554fd56cd25968c160248123330fed488d4a602901d78d9de30687"
+        },
+        "content/en-us/reference/engine/classes/AudioCompressor.yaml": {
+          "bytes": 8619,
+          "sha256": "490799e2692314acfc0221241f90bf26e0956ce9969e7df18a6e2fa80e7b7413"
+        },
+        "content/en-us/reference/engine/classes/Wire.yaml": {
+          "bytes": 5378,
+          "sha256": "0925d97194d0f0c211e911ed32b98a15327dde12e891767ca080fac14191cbb5"
+        },
+        "content/en-us/reference/engine/classes/ImageLabel.yaml": {
+          "bytes": 11583,
+          "sha256": "c6d304503c990788624a92f8a2f389e2133a1b573748bbb8fa4a894aa43f33c5"
+        },
+        "content/en-us/reference/engine/classes/GuiObject.yaml": {
+          "bytes": 67802,
+          "sha256": "54ffd4e91648397d402c5153890c5a89e750ed15f77993bd793aac7212a77430"
+        },
+        "content/en-us/reference/engine/classes/GuiBase2d.yaml": {
+          "bytes": 15308,
+          "sha256": "5da436ca6688fe84c75b8858c08252049e0bff4a96f0c23b5c0bf60add711b28"
+        },
+        "content/en-us/reference/engine/classes/ModuleScript.yaml": {
+          "bytes": 4472,
+          "sha256": "825f02f9025ffb852d76046db75bf1f67a7cf5cd7197c4a53a4072b1a596e472"
+        },
+        "content/en-us/reference/engine/classes/Instance.yaml": {
+          "bytes": 82682,
+          "sha256": "1f6cce181ce587c9fa005bcbf4019f2281fcaddcc9b3e187838d09ad17720099"
+        },
+        "content/en-us/reference/engine/datatypes/Random.yaml": {
+          "bytes": 5674,
+          "sha256": "3c7ca5f58870f14737fa1724ca02409ea9907658f7134a38d7562895a4177ae7"
+        },
+        "content/en-us/luau/tables.md": {
+          "bytes": 9487,
+          "sha256": "7a92cb0f1e97cd9ef447b20dd17381865b79ae038224b5d5a119deaa5e495cf4"
+        }
+      }
+    },
+    "godotengine/godot-docs": {
+      "commit": "2dde781dae037bfcdc6e540cbc726c3521030255",
+      "files": {
+        "README.md": {
+          "bytes": 3549,
+          "sha256": "b4d299c4a670255f16a203a192fa7c4e2f32521ea716e1cbbd09d6690c4fa18d"
+        },
+        "LICENSE.txt": {
+          "bytes": 19467,
+          "sha256": "e6bc9e9c474700b708f568bac9e5a8a9bcb2b1dad53442f5ba449fcb848b8e76"
+        },
+        "tutorials/2d/using_tilemaps.rst": {
+          "bytes": 19416,
+          "sha256": "1ea3cc0dc7b144e07f76699f87462dd83e7ba261aaecad1344a62eda48cf949f"
+        },
+        "tutorials/2d/using_tilesets.rst": {
+          "bytes": 29728,
+          "sha256": "afa0c195eb9f9b7e057c29c901e0574b6b83e79c68bd82b93fc36385c14bb2a1"
+        },
+        "tutorials/2d/2d_parallax.rst": {
+          "bytes": 12989,
+          "sha256": "a91eee253afbaf7821c92da3c9ea16bb73fa5fb27edf42900689b834ea75ec21"
+        },
+        "tutorials/audio/audio_effects.rst": {
+          "bytes": 8347,
+          "sha256": "ff77f37c89a00615b6e1a87e885f5aee723ddf05a2fc2499fb0082e4d69afff5"
+        },
+        "tutorials/scripting/resources.rst": {
+          "bytes": 15475,
+          "sha256": "7f6424c0052725b850d877c31abc0bb0b28e817d946c538beedede3332657523"
+        }
+      }
+    },
+    "pbzona/godot-skills": {
+      "commit": "0ad8f3c58d54580a57a1a6de3cd345a1d9376e3d",
+      "files": {
+        "LICENSE": {
+          "bytes": 1082,
+          "sha256": "7e1a5254aae8862d6a23c9833071ef58da8d815b583bb3f0713d2944b74d6c3d"
+        },
+        "skills/godot-procedural-generation/references/deterministic-pipelines.md": {
+          "bytes": 8798,
+          "sha256": "3d60417657d7785d07ff6853d73cf5c7c2f79801cdb83c255d27de2c12c6ad2b"
+        },
+        "skills/godot-procedural-generation/references/validation-and-seed-testing.md": {
+          "bytes": 6167,
+          "sha256": "7b2199ba16162a905a6a46ba70405609a849bdda9bbd282e4d8edbc2614fe005"
+        },
+        "skills/godot-procedural-generation/SKILL.md": {
+          "bytes": 7255,
+          "sha256": "59fd9bbc96e2ffa0dae50805b7a84bd16be0bb09925a024d805a4a58fd95a7a5"
+        },
+        "skills/godot-navigation-ai/SKILL.md": {
+          "bytes": 8528,
+          "sha256": "d67ab7c6019707fd076f587e89a7908e243d3f1928f7a4447bd44bf7e1d4ee32"
+        },
+        "skills/godot-mobile/SKILL.md": {
+          "bytes": 10512,
+          "sha256": "5a2bcf4443b0235cccb9b41b4efee1f5b0302e39fff8bad808e3cbfd3a473739"
+        },
+        "skills/godot-2d-gameplay/SKILL.md": {
+          "bytes": 8766,
+          "sha256": "ec3d05a9728780c51668012990fd045d3968e8947e6b6910efa01d8969477679"
+        },
+        "skills/godot-3d-gameplay/SKILL.md": {
+          "bytes": 9114,
+          "sha256": "58dbfe85159d00e4751d63cfda441fba62a23cc2d04ebc2941f459592ceab641"
+        },
+        "skills/godot-ui/SKILL.md": {
+          "bytes": 8601,
+          "sha256": "32cf8b859113bec183840c9063d2f51db13e15e59b3e1b5b3d2ea62257542f80"
+        },
+        "skills/game-balance/SKILL.md": {
+          "bytes": 14767,
+          "sha256": "3618444d97f447987cd8961f9cb416f0b76396787faef3d77ac73fe752d94675"
+        }
+      }
+    }
+  },
+  "items": [
+    {
+      "slug": "roblox-layout-semente-adjacencia-reproduzivel",
+      "replaces": "pbzona-godot-procedural-generation",
+      "marker": "Random.new",
+      "license": "MIT",
+      "sourceUrl": "https://github.com/pbzona/godot-skills/blob/0ad8f3c58d54580a57a1a6de3cd345a1d9376e3d/skills/godot-procedural-generation/SKILL.md",
+      "nativeEvidence": [
+        "content/en-us/reference/engine/datatypes/Random.yaml",
+        "content/en-us/reference/engine/classes/PVInstance.yaml"
+      ],
+      "filesSha256": {
+        "LICENSE.txt": "7e1a5254aae8862d6a23c9833071ef58da8d815b583bb3f0713d2944b74d6c3d",
+        "SKILL.md": "b96b6abe2bae92791d3d999b0943d182d2aa5a88fd561d248a591ae2ee51864d",
+        "SOURCE.md": "2cf5e31993355928924102c8c4faeb2baea771d143a96ce575b052714ea27bf6"
+      }
+    },
+    {
+      "slug": "roblox-grade-pecas-modulares-encaixes",
+      "replaces": "godot45-terreno-encaixe-bordas",
+      "marker": "PivotTo",
+      "license": "CC-BY-3.0",
+      "sourceUrl": "https://github.com/godotengine/godot-docs/blob/2dde781dae037bfcdc6e540cbc726c3521030255/tutorials/2d/using_tilemaps.rst",
+      "nativeEvidence": [
+        "content/en-us/reference/engine/classes/PVInstance.yaml",
+        "content/en-us/reference/engine/classes/Instance.yaml"
+      ],
+      "filesSha256": {
+        "LICENSE.txt": "e6bc9e9c474700b708f568bac9e5a8a9bcb2b1dad53442f5ba449fcb848b8e76",
+        "SKILL.md": "6bda36d5772ae0bc102f6abec037cc1dd7c60d20f0b4e35681d72eef661ce80b",
+        "SOURCE.md": "d2bc4f38479bec95bac8a37147ce54ac9447a216778b4e4f5718f46d023e886a"
+      }
+    },
+    {
+      "slug": "roblox-paralaxe-tile-imagem-sem-lacuna",
+      "replaces": "godot45-parallax-cobertura-emenda",
+      "marker": "TileSize",
+      "license": "CC-BY-3.0",
+      "sourceUrl": "https://github.com/godotengine/godot-docs/blob/2dde781dae037bfcdc6e540cbc726c3521030255/tutorials/2d/2d_parallax.rst",
+      "nativeEvidence": [
+        "content/en-us/reference/engine/classes/ImageLabel.yaml",
+        "content/en-us/reference/engine/classes/GuiObject.yaml",
+        "content/en-us/reference/engine/classes/GuiBase2d.yaml"
+      ],
+      "filesSha256": {
+        "LICENSE.txt": "e6bc9e9c474700b708f568bac9e5a8a9bcb2b1dad53442f5ba449fcb848b8e76",
+        "SKILL.md": "4a008eb9bcacc0e18e1d5b28ed1790bc48508b9a63759b0e66c9d5b759387811",
+        "SOURCE.md": "5b3c4ff7ba36e772d236995dec07760eecdfc355f8138a168f4235c6a8b33af5"
+      }
+    },
+    {
+      "slug": "roblox-audiocompressor-dialogo-sidechain",
+      "replaces": "godot45-dialogo-ducking-sidechain",
+      "marker": "Sidechain",
+      "license": "CC-BY-3.0",
+      "sourceUrl": "https://github.com/godotengine/godot-docs/blob/2dde781dae037bfcdc6e540cbc726c3521030255/tutorials/audio/audio_effects.rst",
+      "nativeEvidence": [
+        "content/en-us/reference/engine/classes/AudioCompressor.yaml",
+        "content/en-us/reference/engine/classes/Wire.yaml"
+      ],
+      "filesSha256": {
+        "LICENSE.txt": "e6bc9e9c474700b708f568bac9e5a8a9bcb2b1dad53442f5ba449fcb848b8e76",
+        "SKILL.md": "5511f14cdc7d42f7bae78d57c1c84138be37a18667dfed0a464bf353b0eb818a",
+        "SOURCE.md": "cd90af3b4d31eb217fca627bd9882a77c262479bc4d696c65d5ae5ec2ceb369e"
+      }
+    },
+    {
+      "slug": "roblox-config-compartilhada-estado-estacoes",
+      "replaces": "godot45-recurso-compartilhado-estado-local",
+      "marker": "ModuleScript",
+      "license": "CC-BY-3.0",
+      "sourceUrl": "https://github.com/godotengine/godot-docs/blob/2dde781dae037bfcdc6e540cbc726c3521030255/tutorials/scripting/resources.rst",
+      "nativeEvidence": [
+        "content/en-us/reference/engine/classes/ModuleScript.yaml",
+        "content/en-us/reference/engine/classes/Instance.yaml",
+        "content/en-us/luau/tables.md"
+      ],
+      "filesSha256": {
+        "LICENSE.txt": "e6bc9e9c474700b708f568bac9e5a8a9bcb2b1dad53442f5ba449fcb848b8e76",
+        "SKILL.md": "0fd69d8983b07f7d6c0f4f906befd8721e872b940fe5b83746f733cd0d733e61",
+        "SOURCE.md": "562327b29a3f0a3c67c6a3ecd70be8b7905feaa940e316b44f08a3872ac60459"
+      }
+    }
+  ],
+  "review": [
+    {
+      "original": {
+        "slug": "pbzona-godot-procedural-generation",
+        "kind": "skill",
+        "title": "Geração procedural determinística no Godot",
+        "category": "Desenvolvimento Godot",
+        "description": "Geração por semente, conectividade, restrições de salas e validação antes de montar a cena.",
+        "sourceUrl": "https://github.com/pbzona/godot-skills/blob/0ad8f3c58d54580a57a1a6de3cd345a1d9376e3d/skills/godot-procedural-generation/SKILL.md",
+        "license": "MIT",
+        "author": "godot-skills contributors",
+        "authorUrl": "https://github.com/pbzona",
+        "tags": [
+          "godot",
+          "geração procedural",
+          "gamedev"
+        ]
+      },
+      "state": "ported",
+      "replacement": "roblox-layout-semente-adjacencia-reproduzivel",
+      "reason": "Princípio preservado com procedimento, verificações e APIs nativas do Roblox. Original deslistado e arquivos legados mantidos."
+    },
+    {
+      "original": {
+        "slug": "godot45-terreno-encaixe-bordas",
+        "kind": "skill",
+        "title": "Corrigir bordas de terreno no TileMapLayer",
+        "description": "Diagnostique costuras e interseções ao pintar estrada e margem com a matriz de vizinhos do TileSet no Godot 4.5.",
+        "sourceUrl": "https://github.com/godotengine/godot-docs/blob/2dde781dae037bfcdc6e540cbc726c3521030255/tutorials/2d/using_tilemaps.rst",
+        "author": "Roforge / referências Juan Linietsky, Ariel Manzur e comunidade Godot",
+        "authorUrl": "https://github.com/godotengine/godot-docs",
+        "tags": [
+          "godot",
+          "godot 4.5",
+          "jogos",
+          "zh-CN",
+          "tilemaps",
+          "terreno",
+          "level-design"
+        ],
+        "license": "CC-BY-3.0",
+        "curatedMarkdown": true,
+        "category": "Desenvolvimento de jogos · Godot"
+      },
+      "state": "ported",
+      "replacement": "roblox-grade-pecas-modulares-encaixes",
+      "reason": "Princípio preservado com procedimento, verificações e APIs nativas do Roblox. Original deslistado e arquivos legados mantidos."
+    },
+    {
+      "original": {
+        "slug": "godot45-parallax-cobertura-emenda",
+        "kind": "skill",
+        "title": "Diagnosticar emendas e lacunas no Parallax2D",
+        "description": "Separe origem, período da imagem e cobertura de viewport para fundos 2D que rasgam na troca de resolução ou no zoom do Godot 4.5.",
+        "sourceUrl": "https://github.com/godotengine/godot-docs/blob/2dde781dae037bfcdc6e540cbc726c3521030255/tutorials/2d/2d_parallax.rst",
+        "author": "Roforge / referências Juan Linietsky, Ariel Manzur e comunidade Godot",
+        "authorUrl": "https://github.com/godotengine/godot-docs",
+        "tags": [
+          "godot",
+          "godot 4.5",
+          "jogos",
+          "zh-CN",
+          "parallax",
+          "cameras",
+          "fundos"
+        ],
+        "license": "CC-BY-3.0",
+        "curatedMarkdown": true,
+        "category": "Desenvolvimento de jogos · Godot"
+      },
+      "state": "ported",
+      "replacement": "roblox-paralaxe-tile-imagem-sem-lacuna",
+      "reason": "Princípio preservado com procedimento, verificações e APIs nativas do Roblox. Original deslistado e arquivos legados mantidos."
+    },
+    {
+      "original": {
+        "slug": "godot45-dialogo-ducking-sidechain",
+        "kind": "skill",
+        "title": "Abrir espaço para diálogos sem achatar a trilha",
+        "description": "Separe música e falas gravadas por barramento e use sidechain para reduzir a trilha durante diálogo no Godot 4.5.",
+        "sourceUrl": "https://github.com/godotengine/godot-docs/blob/2dde781dae037bfcdc6e540cbc726c3521030255/tutorials/audio/audio_effects.rst",
+        "author": "Roforge / referências Juan Linietsky, Ariel Manzur e comunidade Godot",
+        "authorUrl": "https://github.com/godotengine/godot-docs",
+        "tags": [
+          "godot",
+          "godot 4.5",
+          "jogos",
+          "ja",
+          "audio",
+          "mixagem",
+          "acessibilidade"
+        ],
+        "license": "CC-BY-3.0",
+        "curatedMarkdown": true,
+        "category": "Desenvolvimento de jogos · Godot"
+      },
+      "state": "ported",
+      "replacement": "roblox-audiocompressor-dialogo-sidechain",
+      "reason": "Princípio preservado com procedimento, verificações e APIs nativas do Roblox. Original deslistado e arquivos legados mantidos."
+    },
+    {
+      "original": {
+        "slug": "godot45-recurso-compartilhado-estado-local",
+        "kind": "skill",
+        "title": "Separar dados de recursos do estado por instância",
+        "description": "Corrija mudanças que vazam numa segunda placa ou cena porque duas instâncias de PackedScene usam o mesmo Resource no Godot 4.5.",
+        "sourceUrl": "https://github.com/godotengine/godot-docs/blob/2dde781dae037bfcdc6e540cbc726c3521030255/tutorials/scripting/resources.rst",
+        "author": "Roforge / referências Juan Linietsky, Ariel Manzur e comunidade Godot",
+        "authorUrl": "https://github.com/godotengine/godot-docs",
+        "tags": [
+          "godot",
+          "godot 4.5",
+          "jogos",
+          "ja",
+          "resources",
+          "cenas",
+          "estado"
+        ],
+        "license": "CC-BY-3.0",
+        "curatedMarkdown": true,
+        "category": "Desenvolvimento de jogos · Godot"
+      },
+      "state": "ported",
+      "replacement": "roblox-config-compartilhada-estado-estacoes",
+      "reason": "Princípio preservado com procedimento, verificações e APIs nativas do Roblox. Original deslistado e arquivos legados mantidos."
+    },
+    {
+      "original": {
+        "slug": "pbzona-godot-navigation-ai",
+        "kind": "skill",
+        "title": "Navegação e IA de movimento no Godot",
+        "category": "Desenvolvimento Godot",
+        "description": "Agentes, mapas de navegação, comandos RTS e verificação de desvio de obstáculos.",
+        "sourceUrl": "https://github.com/pbzona/godot-skills/blob/0ad8f3c58d54580a57a1a6de3cd345a1d9376e3d/skills/godot-navigation-ai/SKILL.md",
+        "license": "MIT",
+        "author": "godot-skills contributors",
+        "authorUrl": "https://github.com/pbzona",
+        "tags": [
+          "godot",
+          "navegação",
+          "gamedev"
+        ]
+      },
+      "state": "archived",
+      "reason": "Usa NavigationServer e agentes Godot. Os critérios isolados de stuck/replanejamento já estão melhor ancorados nas revisões Roblox existentes; não duplicar.",
+      "related": [
+        "aronov-npc-navegacao-recuperacao-review",
+        "aronov-streaming-vinculo-componente-review"
+      ]
+    },
+    {
+      "original": {
+        "slug": "pbzona-godot-mobile",
+        "kind": "skill",
+        "title": "Produção mobile no Godot",
+        "category": "Desenvolvimento Godot",
+        "description": "Viewports, safe areas, toque, ciclo de vida e verificação de builds móveis.",
+        "sourceUrl": "https://github.com/pbzona/godot-skills/blob/0ad8f3c58d54580a57a1a6de3cd345a1d9376e3d/skills/godot-mobile/SKILL.md",
+        "license": "MIT",
+        "author": "godot-skills contributors",
+        "authorUrl": "https://github.com/pbzona",
+        "tags": [
+          "godot",
+          "mobile",
+          "gamedev"
+        ]
+      },
+      "state": "archived",
+      "reason": "A rotina depende de input, viewport e export móvel Godot. Safe areas, toque/teclado e medição de desempenho já têm fluxos Roblox específicos.",
+      "related": [
+        "rodesigner-roblox-hud-touch-keyboard",
+        "emilian-roblox-performance-profiling"
+      ]
+    },
+    {
+      "original": {
+        "slug": "pbzona-godot-2d-gameplay",
+        "kind": "skill",
+        "title": "Física e controle 2D no Godot",
+        "category": "Desenvolvimento Godot",
+        "description": "Controle de plataforma, tilemaps, colisão e testes de movimento em jogos 2D.",
+        "sourceUrl": "https://github.com/pbzona/godot-skills/blob/0ad8f3c58d54580a57a1a6de3cd345a1d9376e3d/skills/godot-2d-gameplay/SKILL.md",
+        "license": "MIT",
+        "author": "godot-skills contributors",
+        "authorUrl": "https://github.com/pbzona",
+        "tags": [
+          "godot",
+          "2d",
+          "gamedev"
+        ]
+      },
+      "state": "archived",
+      "reason": "CharacterBody2D, física 2D e TileMap são o núcleo. Um controlador 2,5D Roblox precisaria de arquitetura e teste próprios; não houve equivalência nesta rodada.",
+      "related": []
+    },
+    {
+      "original": {
+        "slug": "pbzona-godot-3d-gameplay",
+        "kind": "skill",
+        "title": "Controladores e câmera 3D no Godot",
+        "category": "Desenvolvimento Godot",
+        "description": "Controladores, câmera, ambientes e depuração de física para jogos 3D.",
+        "sourceUrl": "https://github.com/pbzona/godot-skills/blob/0ad8f3c58d54580a57a1a6de3cd345a1d9376e3d/skills/godot-3d-gameplay/SKILL.md",
+        "license": "MIT",
+        "author": "godot-skills contributors",
+        "authorUrl": "https://github.com/pbzona",
+        "tags": [
+          "godot",
+          "3d",
+          "gamedev"
+        ]
+      },
+      "state": "archived",
+      "reason": "O roteiro depende de CharacterBody3D, Camera3D e pilha de cena Godot. Física e retorno de câmera já têm procedimentos nativos e específicos.",
+      "related": [
+        "gdev-roblox-physics",
+        "nevermore-camera-cinematografica-retorno",
+        "open-game-camera-anti-clip"
+      ]
+    },
+    {
+      "original": {
+        "slug": "pbzona-godot-ui",
+        "kind": "skill",
+        "title": "Interfaces e navegação por foco no Godot",
+        "category": "Desenvolvimento Godot",
+        "description": "Organização de Control nodes, containers, temas, foco e verificação de acessibilidade.",
+        "sourceUrl": "https://github.com/pbzona/godot-skills/blob/0ad8f3c58d54580a57a1a6de3cd345a1d9376e3d/skills/godot-ui/SKILL.md",
+        "license": "MIT",
+        "author": "godot-skills contributors",
+        "authorUrl": "https://github.com/pbzona",
+        "tags": [
+          "godot",
+          "ui",
+          "gamedev"
+        ]
+      },
+      "state": "archived",
+      "reason": "A árvore de Control, containers e foco é específica do motor. Em Roblox, paginação e navegação de entrada já têm fichas nativas; repetir seria expansão artificial.",
+      "related": [
+        "creatordocs-paginacao-foco-ui",
+        "focusnav-candidatos-retorno-apos-desmontagem",
+        "focusnav-dicas-de-acao-mapa-ativo"
+      ]
+    },
+    {
+      "original": {
+        "slug": "pbzona-game-balance",
+        "kind": "skill",
+        "title": "Balanceamento quantitativo de jogos",
+        "category": "Desenvolvimento Godot",
+        "description": "Modelagem de curvas, economia, probabilidade, simulação e validação com telemetria.",
+        "sourceUrl": "https://github.com/pbzona/godot-skills/blob/0ad8f3c58d54580a57a1a6de3cd345a1d9376e3d/skills/game-balance/SKILL.md",
+        "license": "MIT",
+        "author": "godot-skills contributors",
+        "authorUrl": "https://github.com/pbzona",
+        "tags": [
+          "godot",
+          "balanceamento",
+          "gamedev"
+        ]
+      },
+      "state": "kept-engine-agnostic",
+      "reason": "A ficha não depende de APIs ou runtime Godot; o nome do autor era a única âncora à engine. Curvas marginais, distribuições e desenho de experimentos são aplicáveis ao Roblox e complementam os guias econômicos. Mesmos bytes, slug e licença; só a categoria deixa de indicar Godot.",
+      "category": "Design de jogos · agnóstico"
+    }
+  ]
+}

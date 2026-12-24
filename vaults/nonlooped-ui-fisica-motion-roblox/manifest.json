@@ -1,0 +1,158 @@
+{
+  "slug": "nonlooped-ui-fisica-motion-roblox",
+  "title": "Interface física e motion nativo no Roblox",
+  "author": "nonlooped",
+  "license": "MIT",
+  "licenseEvidence": "https://github.com/nonlooped/roblox-suite/blob/dd9a1daa24519385a028c28784d264f1e92bd10a/LICENSE",
+  "sourceCommit": "dd9a1daa24519385a028c28784d264f1e92bd10a",
+  "sourceTree": "https://github.com/nonlooped/roblox-suite/tree/dd9a1daa24519385a028c28784d264f1e92bd10a/roblox-user-interfaces/references",
+  "notice": "Caderno de referências do nonlooped sobre painéis no mundo, HUD, prévias 3D, microinterações e sincronia visual. Usa contêineres nativos do Studio e separa efeitos de interface de partículas na cena. Não inclui skills de agente ou automações.",
+  "evidenceOfScope": "https://github.com/nonlooped/roblox-suite/blob/dd9a1daa24519385a028c28784d264f1e92bd10a/LICENSE",
+  "sourceLicenseEvidence": [
+    "https://github.com/nonlooped/roblox-suite/blob/dd9a1daa24519385a028c28784d264f1e92bd10a/LICENSE"
+  ],
+  "sourceNoteCount": 5,
+  "documentFileCount": 7,
+  "accessoryFiles": 3,
+  "fileCount": 8,
+  "totalBytes": 47574,
+  "isTextOnly": true,
+  "draftVerificationZipSha256": "d23153e23ed7ed89795797a9b252e8cb27fc33552b736f9f82dbd74d242334ab",
+  "draftVerificationZipBytes": 23744,
+  "notes": [
+    {
+      "path": "01 Interfaces no mundo e na tela/gui-containers.md",
+      "section": "01 Interfaces no mundo e na tela",
+      "title": "GUI containers (ScreenGui, CanvasGroup, SurfaceGui, BillboardGui, ScrollingFrame, ViewportFrame)",
+      "author": "nonlooped",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/nonlooped/roblox-suite/blob/dd9a1daa24519385a028c28784d264f1e92bd10a/LICENSE",
+      "sourceUrl": "https://github.com/nonlooped/roblox-suite/blob/dd9a1daa24519385a028c28784d264f1e92bd10a/roblox-user-interfaces/references/gui-containers.md",
+      "sourceCommit": "dd9a1daa24519385a028c28784d264f1e92bd10a",
+      "sourceBlobGitSha": "4341348bdb6cfd8514616e5cce59c08b08591a43",
+      "sourceSha256": "427c8ce34456d0ead2d928c2de0f10cdac5a24a18149cb19e291c2353ee0b391",
+      "sha256": "4e73a21c1f38dc289c4b4bedb22940678b50848b0dfdbf8d97bd680524b8e775",
+      "bytes": 8939,
+      "contentKind": "community-library-documentation",
+      "language": "en",
+      "navigationalEdits": {
+        "exemplos preservados como texto": 1
+      },
+      "originalMetadata": {
+        "last_reviewed": "2026-06-17"
+      },
+      "referencesDeclared": [
+        "https://create.roblox.com/docs/en-us/ui/on-screen-containers",
+        "https://create.roblox.com/docs/en-us/ui/in-experience-containers"
+      ],
+      "creditedAuthor": null,
+      "originalOrigin": "community-library-documentation"
+    },
+    {
+      "path": "01 Interfaces no mundo e na tela/particles-in-ui.md",
+      "section": "01 Interfaces no mundo e na tela",
+      "title": "Particles and effects inside UI",
+      "author": "nonlooped",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/nonlooped/roblox-suite/blob/dd9a1daa24519385a028c28784d264f1e92bd10a/LICENSE",
+      "sourceUrl": "https://github.com/nonlooped/roblox-suite/blob/dd9a1daa24519385a028c28784d264f1e92bd10a/roblox-user-interfaces/references/particles-in-ui.md",
+      "sourceCommit": "dd9a1daa24519385a028c28784d264f1e92bd10a",
+      "sourceBlobGitSha": "9e4a34aad3e5c943ba66d569be006ecd21587daf",
+      "sourceSha256": "d3cc805f66dff09d155255b3fb3981fc6c62ac6d2022968f84a3311e1fdac5d4",
+      "sha256": "e2dd4c9b6f2d95036b147858ab1bdc3886d4ac4ca63f59a409df190d546ac82d",
+      "bytes": 6106,
+      "contentKind": "community-library-documentation",
+      "language": "en",
+      "navigationalEdits": {},
+      "originalMetadata": {
+        "last_reviewed": "2026-06-17"
+      },
+      "referencesDeclared": [
+        "https://create.roblox.com/docs/en-us/ui/2D-particle-emitters"
+      ],
+      "creditedAuthor": null,
+      "originalOrigin": "community-library-documentation"
+    },
+    {
+      "path": "02 Animação e feedback/ui-tweens-and-sequences.md",
+      "section": "02 Animação e feedback",
+      "title": "UI tweens and animation sequences",
+      "author": "nonlooped",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/nonlooped/roblox-suite/blob/dd9a1daa24519385a028c28784d264f1e92bd10a/LICENSE",
+      "sourceUrl": "https://github.com/nonlooped/roblox-suite/blob/dd9a1daa24519385a028c28784d264f1e92bd10a/roblox-animation/references/ui-tweens-and-sequences.md",
+      "sourceCommit": "dd9a1daa24519385a028c28784d264f1e92bd10a",
+      "sourceBlobGitSha": "62ebbe0132104e5f60b2a0043da1a05be58e341b",
+      "sourceSha256": "8054acb4d61fbdd68f2f247aefb95e82eea7c47bffe4a917247cc7adbb46976e",
+      "sha256": "9ecb8d387288fccf9bf79682ce92dd268c59677f00c13e0cfa78522cd0d7b17d",
+      "bytes": 8230,
+      "contentKind": "community-library-documentation",
+      "language": "en",
+      "navigationalEdits": {
+        "exemplos preservados como texto": 3
+      },
+      "originalMetadata": {
+        "last_reviewed": "2026-06-17"
+      },
+      "referencesDeclared": [
+        "https://create.roblox.com/docs/ui/animation"
+      ],
+      "creditedAuthor": null,
+      "originalOrigin": "community-library-documentation"
+    },
+    {
+      "path": "02 Animação e feedback/integration-and-events.md",
+      "section": "02 Animação e feedback",
+      "title": "Integration, events, priorities, and cross-system patterns",
+      "author": "nonlooped",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/nonlooped/roblox-suite/blob/dd9a1daa24519385a028c28784d264f1e92bd10a/LICENSE",
+      "sourceUrl": "https://github.com/nonlooped/roblox-suite/blob/dd9a1daa24519385a028c28784d264f1e92bd10a/roblox-animation/references/integration-and-events.md",
+      "sourceCommit": "dd9a1daa24519385a028c28784d264f1e92bd10a",
+      "sourceBlobGitSha": "bab0fc3dc68aa76084c6365aff328cca7e985ad2",
+      "sourceSha256": "4f908d6936a53cf5d241d6113f8e599d9bc1bed13eb6309442cf42c78f74ef8d",
+      "sha256": "deacc25933daaa90a8017ae90c59c0099ae85381861d8b6656ea5436c15bc689",
+      "bytes": 7352,
+      "contentKind": "community-library-documentation",
+      "language": "en",
+      "navigationalEdits": {},
+      "originalMetadata": {
+        "last_reviewed": "2026-06-17"
+      },
+      "referencesDeclared": [
+        "https://create.roblox.com/docs/reference/engine/classes/RunService."
+      ],
+      "creditedAuthor": null,
+      "originalOrigin": "community-library-documentation"
+    },
+    {
+      "path": "02 Animação e feedback/3d-animations.md",
+      "section": "02 Animação e feedback",
+      "title": "3D animations (rigs, animator, tracks, IK, editor)",
+      "author": "nonlooped",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/nonlooped/roblox-suite/blob/dd9a1daa24519385a028c28784d264f1e92bd10a/LICENSE",
+      "sourceUrl": "https://github.com/nonlooped/roblox-suite/blob/dd9a1daa24519385a028c28784d264f1e92bd10a/roblox-animation/references/3d-animations.md",
+      "sourceCommit": "dd9a1daa24519385a028c28784d264f1e92bd10a",
+      "sourceBlobGitSha": "56c8238de20593d2e6f3d1468f5938532d7e4017",
+      "sourceSha256": "3fdc6feb28ecff96fc0c254c57e4c9345c6fb61c660eb76e6f28fcdf342da98f",
+      "sha256": "6f331cc5cea3f1782e1c72d2fd22ce21f2d428c35ed35adaab2c1c1e91552f68",
+      "bytes": 10394,
+      "contentKind": "community-library-documentation",
+      "language": "en",
+      "navigationalEdits": {
+        "exemplos com dependência externa omitidos": 1,
+        "exemplos preservados como texto": 1
+      },
+      "originalMetadata": {
+        "last_reviewed": "2026-06-17"
+      },
+      "referencesDeclared": [
+        "https://create.roblox.com/docs/animation",
+        "https://create.roblox.com/docs/en-us/characters/r6-only-to-r15-only"
+      ],
+      "creditedAuthor": null,
+      "originalOrigin": "community-library-documentation"
+    }
+  ]
+}

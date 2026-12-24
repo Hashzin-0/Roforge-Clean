@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "items": [
+    {
+      "slug": "oga-musica-reino-dos-elefantes",
+      "title": "Kingdom of a Million Elephants under a White Parasol",
+      "author": "Julie Damsgaard / Spring Spring",
+      "credit": "Produced by Julie Damsgaard/Spring Spring/Spring Enterprises @ https://spring-enterprises.neocities.org",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourcePage": "https://opengameart.org/content/kingdom-of-a-million-elephants-under-a-white-parasol",
+      "sourceUrl": "https://opengameart.org/sites/default/files/kingdom%20of%20a%20million%20elephants%20under%20a%20white%20parasol_4.ogg",
+      "sourceFile": "kingdom of a million elephants under a white parasol_4.ogg",
+      "sourcePageSha256": "ed4529073a67a912df8f2e31b537912784ee8256565414adb970b944d8a50f0c",
+      "sourceSha256": "2c138c24ecd6f3af12393e71f0a29ff2c38df0913cba222c62636d70bd445e5c",
+      "sourceBytes": 2251234,
+      "processing": "OGG Vorbis original, sem cortes, remux ou nova codificação.",
+      "channels": 2,
+      "sampleRate": 44100,
+      "durationSeconds": 92.571429,
+      "measuredPeak": 1.10464406,
+      "rms": 0.22627892,
+      "uri": "/assets/files/oga-musica-marimba-reino-cenario/oga-musica-reino-dos-elefantes.ogg",
+      "oggSHA256": "2c138c24ecd6f3af12393e71f0a29ff2c38df0913cba222c62636d70bd445e5c",
+      "bytes": 2251234,
+      "preservationFingerprintScore": 1.0,
+      "nearest": [
+        {
+          "reference": "comigo-suspended",
+          "similarity": 0.598852,
+          "offsetFrames": 7,
+          "comparedFrames": 98
+        },
+        {
+          "reference": "comigo-bugmintide",
+          "similarity": 0.592448,
+          "offsetFrames": -12,
+          "comparedFrames": 96
+        },
+        {
+          "reference": "ragnar-trilha-entreato-calmo",
+          "similarity": 0.570334,
+          "offsetFrames": -43,
+          "comparedFrames": 726
+        },
+        {
+          "reference": "fma-musica-comfort-game-1",
+          "similarity": 0.568526,
+          "offsetFrames": -179,
+          "comparedFrames": 726
+        }
+      ]
+    },
+    {
+      "slug": "oga-musica-krakatoa",
+      "title": "Krakatoa",
+      "author": "Joseph Gilbert (Kistol)",
+      "credit": "Music by Kistol, but credit is not required.",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourcePage": "https://opengameart.org/content/krakatoa",
+      "sourceUrl": "https://opengameart.org/sites/default/files/Krakatoa_0.ogg",
+      "sourceFile": "Krakatoa_0.ogg",
+      "sourcePageSha256": "51bd37486ccd6c179e486f95c2cf2f322c7dbdb349e26244eca354ff9e412d79",
+      "sourceSha256": "3edb66fab6fc80d1d285d274dc018d61f9bbe20ea0063509c8e3a2e772084a21",
+      "sourceBytes": 1136376,
+      "processing": "OGG Vorbis original, sem cortes, remux ou nova codificação.",
+      "channels": 2,
+      "sampleRate": 44100,
+      "durationSeconds": 72.0,
+      "measuredPeak": 0.86185455,
+      "rms": 0.18241088,
+      "uri": "/assets/files/oga-musica-marimba-reino-cenario/oga-musica-krakatoa.ogg",
+      "oggSHA256": "3edb66fab6fc80d1d285d274dc018d61f9bbe20ea0063509c8e3a2e772084a21",
+      "bytes": 1136376,
+      "preservationFingerprintScore": 1.0,
+      "nearest": [
+        {
+          "reference": "ambient-chip-estacao-submarina",
+          "similarity": 0.629875,
+          "offsetFrames": 28,
+          "comparedFrames": 532
+        },
+        {
+          "reference": "comigo-spacerangers",
+          "similarity": 0.6175,
+          "offsetFrames": 131,
+          "comparedFrames": 75
+        },
+        {
+          "reference": "oga-musica-fig-time",
+          "similarity": 0.614312,
+          "offsetFrames": 155,
+          "comparedFrames": 269
+        },
+        {
+          "reference": "oga-musica-magician-village-loop",
+          "similarity": 0.605505,
+          "offsetFrames": -22,
+          "comparedFrames": 109
+        }
+      ]
+    }
+  ],
+  "filter": {
+    "referenceFingerprints": 81,
+    "referenceCatalogFiles": 88,
+    "threshold": 0.82,
+    "scope": "Hashes de 88 originais/entregas históricas, fingerprints para faixas elegíveis; correlação Chromaprint 83% de sobreposição, até 180s por faixa, não comprova exaustividade; músicas completas, sem contabilizar arranjos ou cortes."
+  },
+  "mediaPolicy": "Sem upload nem teste real em Studio. A plataforma modera o envio. Verifique que sua conta tem permissões de publicação de áudio; a atribuição acompanha o catálogo, o manifesto e o arquivo CC BY."
+}

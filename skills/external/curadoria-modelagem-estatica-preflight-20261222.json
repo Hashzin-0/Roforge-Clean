@@ -1,0 +1,241 @@
+{
+  "schemaVersion": 1,
+  "catalogProfiles": [
+    {
+      "slug": "modelagem-blender-densidade-texel-por-eixo",
+      "kind": "skill",
+      "title": "Medir densidade UV por eixo em módulos Blender → Roblox",
+      "description": "Distingue esticamento anisotrópico de redução uniforme e fornece uma verificação com checker em painéis de escalas distintas.",
+      "tags": [
+        "roblox-studio",
+        "modelagem",
+        "uv",
+        "densidade-texel",
+        "blender"
+      ],
+      "category": "Modelagem 3D para Roblox Studio",
+      "license": "MIT",
+      "author": "Roforge",
+      "authorUrl": "https://github.com/Hashzin-0/Roforge",
+      "sourceUrl": "https://github.com/Hashzin-0/Roforge",
+      "curatedMarkdown": true,
+      "references": [
+        {
+          "sourceUrl": "https://docs.blender.org/manual/en/latest/modeling/meshes/uv/editing.html",
+          "documentSha256": "e37e2f665296ccad3f33a1712b1191f3b75c8adb17274ac51392dcde39293749"
+        },
+        {
+          "sourceUrl": "https://create.roblox.com/docs/studio/importer",
+          "documentSha256": "5cffb5d1bc040594310ceb12d1a57c6cef3461ef76c80b66a702502580e9bbbf"
+        }
+      ],
+      "markers": [
+        "64 px/m em U",
+        "128 px/m em V",
+        "Average Islands Scale"
+      ],
+      "distinctFrom": "Usa px/metragem por eixo, e não continuidade de faixa de trim ou transferência de material.",
+      "historicalProfilesCompared": 312,
+      "nearest": [
+        {
+          "slug": "creatordocs-audio-oclusao-ab",
+          "score": 0.001408
+        },
+        {
+          "slug": "fog-revisor-versoes-places",
+          "score": 0.001408
+        },
+        {
+          "slug": "creatordocs-revisor-densidade-surfacegui",
+          "score": 0.001266
+        }
+      ],
+      "studioTested": false,
+      "files": {
+        "LICENSE.txt": "0663f2b10598bea4e2f676e06e47ca318f8952ba30788b4ae59ae027cf5b18df",
+        "SOURCE.md": "01c4d38cf5abd8416a1501916d40071e7f1a3cf3c59968eea1bddca0665b315a",
+        "SKILL.md": "5b7488569c9ba058bfeefbc952cf77e1f7d38ba9cc571da3816f782b0c2b5cd5"
+      }
+    },
+    {
+      "slug": "modelagem-blender-tratar-bordas-abertas-peca-opaca",
+      "kind": "skill",
+      "title": "Reparar bordas abertas em um adereço opaco para o Roblox",
+      "description": "Diferencia malha sólida de abertura intencional; isola loops suspeitos e confirma um reparo local sem mudar a silhueta.",
+      "tags": [
+        "roblox-studio",
+        "manifold",
+        "malha",
+        "blender",
+        "estatico"
+      ],
+      "category": "Modelagem 3D para Roblox Studio",
+      "license": "MIT",
+      "author": "Roforge",
+      "authorUrl": "https://github.com/Hashzin-0/Roforge",
+      "sourceUrl": "https://github.com/Hashzin-0/Roforge",
+      "curatedMarkdown": true,
+      "references": [
+        {
+          "sourceUrl": "https://docs.blender.org/manual/en/latest/modeling/meshes/selecting/all_by_trait.html",
+          "documentSha256": "2468abaec98152800b8d595663868d45cbe32b0120b990b56595f2cee4fd3c79"
+        },
+        {
+          "sourceUrl": "https://create.roblox.com/docs/art/modeling/specifications",
+          "documentSha256": "886a738bc640580af2ae35a781535350417f2f7c1ac9b25962f7ed16d0505c9e"
+        },
+        {
+          "sourceUrl": "https://create.roblox.com/docs/studio/importer",
+          "documentSha256": "5cffb5d1bc040594310ceb12d1a57c6cef3461ef76c80b66a702502580e9bbbf"
+        }
+      ],
+      "markers": [
+        "Non-Manifold",
+        "dois polígonos",
+        "malha fechada"
+      ],
+      "distinctFrom": "O foco é fechamento topológico de peça opaca, não renderizar folhas dos dois lados.",
+      "historicalProfilesCompared": 312,
+      "nearest": [
+        {
+          "slug": "jashan-revisor-ausencia-valores-ui",
+          "score": 0.00189
+        },
+        {
+          "slug": "arcade-revisor-contorno-alpha",
+          "score": 0.001887
+        },
+        {
+          "slug": "gatekeeper-revisor-custo-sombras",
+          "score": 0.001733
+        }
+      ],
+      "studioTested": false,
+      "files": {
+        "LICENSE.txt": "0663f2b10598bea4e2f676e06e47ca318f8952ba30788b4ae59ae027cf5b18df",
+        "SOURCE.md": "98e7f8c06f1e4adcce27bed95d8813ef4d13c1d61abbf4ab8772c513c04fddc9",
+        "SKILL.md": "bd19af6eb37503acecac6fe3b371db54809df0e4dd31550f90e1034e912b1a24"
+      }
+    },
+    {
+      "slug": "modelagem-revisor-paridade-espelho-e-faces",
+      "kind": "agent",
+      "title": "Revisor de paridade de espelho em módulos estáticos",
+      "description": "Compara a cópia original, a espelhada e a cópia corrigida e atribui o diagnóstico ao espaço de transformação ou à orientação da malha.",
+      "tags": [
+        "roblox-studio",
+        "espelhamento",
+        "face-orientation",
+        "malha",
+        "blender"
+      ],
+      "category": "Modelagem 3D para Roblox Studio",
+      "license": "MIT",
+      "author": "Roforge",
+      "authorUrl": "https://github.com/Hashzin-0/Roforge",
+      "sourceUrl": "https://github.com/Hashzin-0/Roforge",
+      "curatedMarkdown": true,
+      "references": [
+        {
+          "sourceUrl": "https://docs.blender.org/manual/en/latest/scene_layout/object/editing/apply.html",
+          "documentSha256": "ba47188179fff8ad0c723341a43aecf3ba0bc8d2204338cd36dc451a839da3cf"
+        },
+        {
+          "sourceUrl": "https://docs.blender.org/manual/en/latest/modeling/meshes/editing/mesh/normals.html",
+          "documentSha256": "0d05c9aea5f1c29ff2fbbd8f61c38fa368929a4eab89a2a12c2a3af7610f028c"
+        },
+        {
+          "sourceUrl": "https://create.roblox.com/docs/reference/engine/classes/MeshPart",
+          "documentSha256": "74dd5a09ed7fea815d42cdadf1bff75526e4659bc1daba087c55ad673d82cdc1"
+        }
+      ],
+      "markers": [
+        "determinante",
+        "DoubleSided",
+        "hipóteses concorrentes"
+      ],
+      "distinctFrom": "A hipótese central é diferença de sinal de transformação e winding estático, não normal map nem alteração por EditableMesh.",
+      "historicalProfilesCompared": 312,
+      "nearest": [
+        {
+          "slug": "gatekeeper-revisor-paleta-entre-ambientes",
+          "score": 0.001812
+        },
+        {
+          "slug": "creatordocs-gaveta-batentes-lineares",
+          "score": 0.001513
+        },
+        {
+          "slug": "creatordocs-revisor-editablemesh-costura-normal-topologia",
+          "score": 0.001479
+        }
+      ],
+      "studioTested": false,
+      "files": {
+        "LICENSE.txt": "0663f2b10598bea4e2f676e06e47ca318f8952ba30788b4ae59ae027cf5b18df",
+        "AGENT.md": "40e0c97f77171db8f8a57e4de57ff634e0325aaa854848cab85a1380368af283",
+        "SOURCE.md": "e6c58370a9d9a8d814cdf7afd36be8da64882eaa30c350d0d2e45c35c76a9f51"
+      }
+    },
+    {
+      "slug": "modelagem-revisor-diagonal-ngon-exportado",
+      "kind": "agent",
+      "title": "Revisor de diagonais após triangulação de n-gons",
+      "description": "Investiga uma diagonal que aparece só no GLB/FBX, isolando a topologia do exportador em vez de mexer no material ou no LOD.",
+      "tags": [
+        "roblox-studio",
+        "triangulacao",
+        "ngon",
+        "malha",
+        "blender"
+      ],
+      "category": "Modelagem 3D para Roblox Studio",
+      "license": "MIT",
+      "author": "Roforge",
+      "authorUrl": "https://github.com/Hashzin-0/Roforge",
+      "sourceUrl": "https://github.com/Hashzin-0/Roforge",
+      "curatedMarkdown": true,
+      "references": [
+        {
+          "sourceUrl": "https://docs.blender.org/manual/en/latest/modeling/modifiers/generate/triangulate.html",
+          "documentSha256": "7c04af2163f1c0fd6ab77e61893797343a052a45e9d6ca75e379e6808a60d37f"
+        },
+        {
+          "sourceUrl": "https://create.roblox.com/docs/studio/importer",
+          "documentSha256": "5cffb5d1bc040594310ceb12d1a57c6cef3461ef76c80b66a702502580e9bbbf"
+        },
+        {
+          "sourceUrl": "https://create.roblox.com/docs/art/modeling/specifications",
+          "documentSha256": "886a738bc640580af2ae35a781535350417f2f7c1ac9b25962f7ed16d0505c9e"
+        }
+      ],
+      "markers": [
+        "diagonal explícita",
+        "n-gon",
+        "mesma iluminação"
+      ],
+      "distinctFrom": "Compara ordenação e diagonais de faces não planas na exportação, sem propor novo orçamento de polígono nem um teste de distância de renderização.",
+      "historicalProfilesCompared": 312,
+      "nearest": [
+        {
+          "slug": "creatordocs-blender-folhagem-verso-geometria",
+          "score": 0.003067
+        },
+        {
+          "slug": "roblox-audacity-mono-cancelamento-posicional",
+          "score": 0.001208
+        },
+        {
+          "slug": "rodesigner-roblox-match-flow",
+          "score": 0.0
+        }
+      ],
+      "studioTested": false,
+      "files": {
+        "LICENSE.txt": "0663f2b10598bea4e2f676e06e47ca318f8952ba30788b4ae59ae027cf5b18df",
+        "AGENT.md": "0730eee5cbe0475a57c5e171b33a57901f45a153fd8344da0f50c13626d705e2",
+        "SOURCE.md": "20b818ea0478500b454d13d23d57b406e73daa394944676e12afc1f4de1aa32d"
+      }
+    }
+  ]
+}

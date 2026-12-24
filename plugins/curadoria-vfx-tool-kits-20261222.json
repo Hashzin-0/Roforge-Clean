@@ -1,0 +1,95 @@
+[
+  {
+    "slug": "pizevfx-vfx-tool-kits",
+    "revision": "ead08372d3e47a4f4916f8efac26a892d20eb8a5",
+    "xmlSha256": "48dcb2c3bbd8228657f23e78a623077dc77683d3bad7aabf3d5bb10082af5127",
+    "artifactSource": "https://github.com/pize333/VFXTool-Kits/releases/download/v0.8.0/VFXToolKits-0.8.0.rbxmx",
+    "pinnedSourceUrl": "https://github.com/pize333/VFXTool-Kits/blob/ead08372d3e47a4f4916f8efac26a892d20eb8a5/src/VFXToolKits.plugin.lua",
+    "rights": [
+      {
+        "component": "pize333/VFXTool-Kits",
+        "revision": "ead08372d3e47a4f4916f8efac26a892d20eb8a5",
+        "source": "https://github.com/pize333/VFXTool-Kits/blob/ead08372d3e47a4f4916f8efac26a892d20eb8a5/LICENSE.md",
+        "license": "MIT",
+        "notice": "LICENSE.txt",
+        "noticeSha256": "02fb96a1836f1df0427fc49f336e7afccba42fb279e1bb00e32369aada7c5147",
+        "files": [
+          "VFXToolKits-0.8.0.rbxmx"
+        ]
+      }
+    ],
+    "sourceHashes": [
+      {
+        "path": "src/VFXToolKits.plugin.lua",
+        "sha256": "a404b635e46ef25243148320a76bc514f32661370667307ad558f4a951a0e959",
+        "companionRawSha256": "4aa6a0ea510d97c66cf8d91fd19a96e1699409d0fe71ec8ccacfb1fedcde3f22"
+      },
+      {
+        "path": "runtime/VFXRuntime.lua",
+        "sha256": "29e1da6040cd17bc0061ea30a9cf11b2905f3a32b69b86da829952a5c0a8e5b4",
+        "companionRawSha256": "780d7919118d4641ae5b7f884baa72a634a9571b493db6f9941f8b44f1a374f3"
+      },
+      {
+        "path": "runtime/Rock/Rock.luau",
+        "sha256": "495f6c51f0dc9e1356dad972a8657e5ae8929c21e35c9df20f30d3aad1a91d6d",
+        "companionRawSha256": "217d3bf86973f98b669a6baf05b951d8538eb16e929248f6ae7e8cd5e3ec737a"
+      },
+      {
+        "path": "runtime/Rock/Effects.luau",
+        "sha256": "2466d65d9e8e02fbf2260d01e7b179885f3be02c5bc4e86b9f6e30cf1d3f7237",
+        "companionRawSha256": "f881763b79f32d5f458193386f342f9c80b16335998a8735ba0075b2dced3630"
+      },
+      {
+        "path": "runtime/Rock/Library.luau",
+        "sha256": "8abd1db6dc38612c5a3b05fac4bdd0b6effc667452ee786c1fb47468f8214812",
+        "companionRawSha256": "9e6a6cc9105e3e4ebb92d92bb83f103fada608627090ad648b1aa43cdef4173c"
+      },
+      {
+        "path": "runtime/Rock/Motion.luau",
+        "sha256": "076fbcecb5d08155ecbf6555933c8a9991ca1157e1b7806334a5df53c14e126d",
+        "companionRawSha256": "284a96a8634f2869b42210fd5d452a82fefd094890460c8423763be945788a76"
+      },
+      {
+        "path": "runtime/Rock/Network.luau",
+        "sha256": "02062cb817af7690e1cc55ef4d5eda6c9fbcd881db148b626931a35468117d17",
+        "companionRawSha256": "1ff851d3eab1e0fe13fdea9761c7d0ca9278651963f0ac851e688609c572b484"
+      },
+      {
+        "path": "runtime/Rock/Pool.luau",
+        "sha256": "a88e1df16aebd5d9a73e1f81281bb23909867262b4a36e22744ff09938369de0",
+        "companionRawSha256": "eb2082ca6999b7339fb7e4c4a9f23bc981dac85a5990e06d60f10e3cb7dd49ae"
+      },
+      {
+        "path": "runtime/Rock/Presets.luau",
+        "sha256": "7f20fe62133596ae111fdfb649d4e1c6015a36bf61a75fd0c75fa20d57e95ef9",
+        "companionRawSha256": "ff722cdd35156944f2fcfb702d52d72bafe4c5803d6f61e8712c16952da09f5c"
+      },
+      {
+        "path": "runtime/Rock/Settings.luau",
+        "sha256": "6233e8d44790c02b288832febeb37de22136659ce3224045c0ffe34978a70343",
+        "companionRawSha256": "db6ac4a8b4ba6e8ad8ab6f57be18fca90cd88ea9e198f28ca8815f4b3c80a166"
+      },
+      {
+        "path": "runtime/Rock/Shapes.luau",
+        "sha256": "33f119dd464a943cb237c0e49673d697c2e34f1d3780d52b05c7e07d0cbc6baa",
+        "companionRawSha256": "455f9fba83b3db8b2d686d8d928a3561a6b50b743009c5502e2fec1cf45bdee1"
+      },
+      {
+        "path": "runtime/Rock/Surface.luau",
+        "sha256": "5fe82707078de007539799ee766750dc0b1acf9c5879841ca16f35b6ac665ed7",
+        "companionRawSha256": "38c4a5a19c501200a5caae7eafdf23e33af7c75872c71f18fca52b17cb84295b"
+      },
+      {
+        "path": "runtime/Rock/Types.luau",
+        "sha256": "5fd7f16b3c4c72d0344f20da49091da6a92ddb7f5e5c4f29b5bb4e375804e7e6",
+        "companionRawSha256": "8b844863ff5f127e0eaf6336ff4f8fe3b1bf4c40db45b491d96d7c346d44b03d"
+      }
+    ],
+    "includedZipContents": [
+      "LICENSE.txt",
+      "ORIGEM.txt",
+      "VFXToolKits-0.8.0.rbxmx"
+    ],
+    "inspectedLines": 5708
+  }
+]

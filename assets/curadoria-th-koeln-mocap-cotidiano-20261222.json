@@ -1,0 +1,554 @@
+{
+  "schemaVersion": 1,
+  "items": [
+    {
+      "slug": "th-koeln-mocap-cotidiano-bandeja-basquete",
+      "title": "Drible e bandeja de basquete",
+      "author": "TH Köln",
+      "capture": "Peter",
+      "tagsOriginal": [
+        "playing basketball",
+        "dribbling",
+        "layup"
+      ],
+      "motionSourceUrl": "https://mocap.web.th-koeln.de/mocap_data/Take_2016-01-05_03.36.20_PM.bvh",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "rightsEvidence": "https://mocap.web.th-koeln.de/about.php",
+      "sourceSearch": "https://mocap.web.th-koeln.de/webgl-search.php",
+      "sourceFilename": "Take_2016-01-05_03.36.20_PM.bvh",
+      "sourceSha256": "d37c9e303db5c25986c272d99423c2c0a1a3c5d48f5cf2bf6993101f5471f092",
+      "sourceBytes": 872352,
+      "license": "CC-BY-4.0",
+      "validation": {
+        "jointCount": 21,
+        "hierarchy": {
+          "Hips": null,
+          "Spine": "Hips",
+          "Spine1": "Spine",
+          "Neck": "Spine1",
+          "Head": "Neck",
+          "LeftShoulder": "Spine1",
+          "LeftArm": "LeftShoulder",
+          "LeftForeArm": "LeftArm",
+          "LeftHand": "LeftForeArm",
+          "RightShoulder": "Spine1",
+          "RightArm": "RightShoulder",
+          "RightForeArm": "RightArm",
+          "RightHand": "RightForeArm",
+          "LeftUpLeg": "Hips",
+          "LeftLeg": "LeftUpLeg",
+          "LeftFoot": "LeftLeg",
+          "LeftToeBase": "LeftFoot",
+          "RightUpLeg": "Hips",
+          "RightLeg": "RightUpLeg",
+          "RightFoot": "RightLeg",
+          "RightToeBase": "RightFoot"
+        },
+        "captureFrameCount": 1018,
+        "captureFrameTimeSeconds": 0.008333,
+        "clipSeconds": 8.47466,
+        "fbxFrameCount": 255,
+        "maxRoundtripJointOffsetMeters": 1.07e-06,
+        "maxTemplateJointOffsetMeters": 2.7e-07
+      },
+      "files": {
+        "Movimento.fbx": {
+          "bytes": 556444,
+          "sha256": "e4fdd4850971bf297d1a0977ccec81a08aeb2f025c15bab6248cf28a0eb32895"
+        },
+        "ReferenciaRig.fbx": {
+          "bytes": 78012,
+          "sha256": "6f2b0ab99c8ab4a0be9e6a42b3db5388cd7b8ece1b2813c499c9cd6909ae95ef"
+        }
+      },
+      "download": "/assets/files/th-koeln-mocap-cotidiano/th-koeln-mocap-cotidiano-bandeja-basquete.zip",
+      "preview": "/assets/files/th-koeln-mocap-cotidiano/th-koeln-mocap-cotidiano-bandeja-basquete.webp",
+      "zipSha256": "f006ba3f898dd9bd240fbe24175423e6e8ca0c0a1584e61ce26b234c34d363e8",
+      "zipBytes": 192465,
+      "previewSha256": "fb9f00094bb520c7f9249485bed63e023365c44a4154ff8dce47643730ed7cda",
+      "membersSha256": {
+        "Movimento.fbx": "e4fdd4850971bf297d1a0977ccec81a08aeb2f025c15bab6248cf28a0eb32895",
+        "ReferenciaRig.fbx": "6f2b0ab99c8ab4a0be9e6a42b3db5388cd7b8ece1b2813c499c9cd6909ae95ef",
+        "ORIGEM.txt": "342bde07e2d6eacd40e4a1ac3fc885bdab323e37c3d678a39af6fa4fff71a804",
+        "LEIA-ME.md": "70226fb9d3f940eda999241954da3a40661be3f041579cb9f4c5ccd550805c4e",
+        "CC-BY-4.0.txt": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+        "manifesto.json": "b9cc5dc463540724298d9c8c1b6c428f247bf27787f37235c3154b61c68cc3e4"
+      }
+    },
+    {
+      "slug": "th-koeln-mocap-cotidiano-saque-tenis",
+      "title": "Saque de tênis",
+      "author": "TH Köln",
+      "capture": "Dieter",
+      "tagsOriginal": [
+        "playing tennis",
+        "service"
+      ],
+      "motionSourceUrl": "https://mocap.web.th-koeln.de/mocap_data/Take_2016-01-06_10.18.20_AM.bvh",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "rightsEvidence": "https://mocap.web.th-koeln.de/about.php",
+      "sourceSearch": "https://mocap.web.th-koeln.de/webgl-search.php",
+      "sourceFilename": "Take_2016-01-06_10.18.20_AM.bvh",
+      "sourceSha256": "d8fc836e305b7c5910fc6588a2769893f32921fa8340b3d9abc8de10b23705b1",
+      "sourceBytes": 1024980,
+      "license": "CC-BY-4.0",
+      "validation": {
+        "jointCount": 21,
+        "hierarchy": {
+          "Hips": null,
+          "Spine": "Hips",
+          "Spine1": "Spine",
+          "Neck": "Spine1",
+          "Head": "Neck",
+          "LeftShoulder": "Spine1",
+          "LeftArm": "LeftShoulder",
+          "LeftForeArm": "LeftArm",
+          "LeftHand": "LeftForeArm",
+          "RightShoulder": "Spine1",
+          "RightArm": "RightShoulder",
+          "RightForeArm": "RightArm",
+          "RightHand": "RightForeArm",
+          "LeftUpLeg": "Hips",
+          "LeftLeg": "LeftUpLeg",
+          "LeftFoot": "LeftLeg",
+          "LeftToeBase": "LeftFoot",
+          "RightUpLeg": "Hips",
+          "RightLeg": "RightUpLeg",
+          "RightFoot": "RightLeg",
+          "RightToeBase": "RightFoot"
+        },
+        "captureFrameCount": 1206,
+        "captureFrameTimeSeconds": 0.008333,
+        "clipSeconds": 10.04127,
+        "fbxFrameCount": 302,
+        "maxRoundtripJointOffsetMeters": 8e-07,
+        "maxTemplateJointOffsetMeters": 2.4e-07
+      },
+      "files": {
+        "Movimento.fbx": {
+          "bytes": 621788,
+          "sha256": "b23ec9c2f9f8d974802ae837ca9910c268364a937634cc0dbd701bb205b5ffcf"
+        },
+        "ReferenciaRig.fbx": {
+          "bytes": 77836,
+          "sha256": "34cc7191742ce323ce65b6a461e14d62f3997fab9340a34f4dfa592e0ea83b89"
+        }
+      },
+      "download": "/assets/files/th-koeln-mocap-cotidiano/th-koeln-mocap-cotidiano-saque-tenis.zip",
+      "preview": "/assets/files/th-koeln-mocap-cotidiano/th-koeln-mocap-cotidiano-saque-tenis.webp",
+      "zipSha256": "aa1c322ee315c308c84fe22b2c9bcf45a112a051fd7434e2c4a687cc373423f8",
+      "zipBytes": 208201,
+      "previewSha256": "bdcde87fd7bb8849d4aed83e1f0c1822f6f7a463c564440147ccd02af8e76666",
+      "membersSha256": {
+        "Movimento.fbx": "b23ec9c2f9f8d974802ae837ca9910c268364a937634cc0dbd701bb205b5ffcf",
+        "ReferenciaRig.fbx": "34cc7191742ce323ce65b6a461e14d62f3997fab9340a34f4dfa592e0ea83b89",
+        "ORIGEM.txt": "41420f3d3e6b332f30a1dc1856117b5a887c2e3f4bd977156f396eb199f04081",
+        "LEIA-ME.md": "2883a537f894f63aeac9c755664ffe455454c362dbadfddbc84c4d26821d95a4",
+        "CC-BY-4.0.txt": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+        "manifesto.json": "69e2d8a2b9d1a7153a968a6c3d11f4644c446d7459624a77939bbf12ecdce840"
+      }
+    },
+    {
+      "slug": "th-koeln-mocap-cotidiano-cadeira-pensativa",
+      "title": "Assento pensativo com pernas cruzadas",
+      "author": "TH Köln",
+      "capture": "Paul",
+      "tagsOriginal": [
+        "sitting on chair",
+        "crossed leg",
+        "turning on chair",
+        "sitting and thinking"
+      ],
+      "motionSourceUrl": "https://mocap.web.th-koeln.de/mocap_data/Take2017-01-11_02.34.54PM.bvh",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "rightsEvidence": "https://mocap.web.th-koeln.de/about.php",
+      "sourceSearch": "https://mocap.web.th-koeln.de/webgl-search.php",
+      "sourceFilename": "Take2017-01-11_02.34.54PM.bvh",
+      "sourceSha256": "9e8a25a11a3e2145198c16fb5da83b9113beb8b389d30c79d97f933fec5fd351",
+      "sourceBytes": 2369036,
+      "license": "CC-BY-4.0",
+      "validation": {
+        "jointCount": 21,
+        "hierarchy": {
+          "Hips": null,
+          "Spine": "Hips",
+          "Spine1": "Spine",
+          "Neck": "Spine1",
+          "Head": "Neck",
+          "LeftShoulder": "Spine1",
+          "LeftArm": "LeftShoulder",
+          "LeftForeArm": "LeftArm",
+          "LeftHand": "LeftForeArm",
+          "RightShoulder": "Spine1",
+          "RightArm": "RightShoulder",
+          "RightForeArm": "RightArm",
+          "RightHand": "RightForeArm",
+          "LeftUpLeg": "Hips",
+          "LeftLeg": "LeftUpLeg",
+          "LeftFoot": "LeftLeg",
+          "LeftToeBase": "LeftFoot",
+          "RightUpLeg": "Hips",
+          "RightLeg": "RightUpLeg",
+          "RightFoot": "RightLeg",
+          "RightToeBase": "RightFoot"
+        },
+        "captureFrameCount": 2735,
+        "captureFrameTimeSeconds": 0.016667,
+        "clipSeconds": 45.56758,
+        "fbxFrameCount": 1368,
+        "maxRoundtripJointOffsetMeters": 6.1e-07,
+        "maxTemplateJointOffsetMeters": 2.7e-07
+      },
+      "files": {
+        "Movimento.fbx": {
+          "bytes": 2071500,
+          "sha256": "99464589a9b61fa63a4ad60e04a0ef6d5e24516e1bced85b38001b6dce490a43"
+        },
+        "ReferenciaRig.fbx": {
+          "bytes": 77516,
+          "sha256": "ea4e9832ad5c9b4808d7c2b6fc49d5e6d98e0c030aeb4264c180ec5bd0f8444c"
+        }
+      },
+      "download": "/assets/files/th-koeln-mocap-cotidiano/th-koeln-mocap-cotidiano-cadeira-pensativa.zip",
+      "preview": "/assets/files/th-koeln-mocap-cotidiano/th-koeln-mocap-cotidiano-cadeira-pensativa.webp",
+      "zipSha256": "d37c168d3af4c308f2e602c916f6de4ee6ecb0634d076f00b0f31a1a4a5dd264",
+      "zipBytes": 597190,
+      "previewSha256": "0d9a9da52a2159ca556a96eb06b0f516f65f1d21eb2f987bbbe09829161c752d",
+      "membersSha256": {
+        "Movimento.fbx": "99464589a9b61fa63a4ad60e04a0ef6d5e24516e1bced85b38001b6dce490a43",
+        "ReferenciaRig.fbx": "ea4e9832ad5c9b4808d7c2b6fc49d5e6d98e0c030aeb4264c180ec5bd0f8444c",
+        "ORIGEM.txt": "87a10e1df9982268879ad45e6ad7d146bb0663f29317bdfff2acfad9a3860d31",
+        "LEIA-ME.md": "b2ea622d9017617765a0944bd210896d326f49147685afa67655260fda9f83cc",
+        "CC-BY-4.0.txt": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+        "manifesto.json": "f7cea54b43e812b747bfb7e83df38faa6a2cb55500946e3ed680ab5cc80562ab"
+      }
+    },
+    {
+      "slug": "th-koeln-mocap-cotidiano-parada-maos",
+      "title": "Avanço em parada de mãos",
+      "author": "TH Köln",
+      "capture": "Herakles",
+      "tagsOriginal": [
+        "walking handstand",
+        "forward"
+      ],
+      "motionSourceUrl": "https://mocap.web.th-koeln.de/mocap_data/Take_2015-11-25_03.09.43_PM_hand.bvh",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "rightsEvidence": "https://mocap.web.th-koeln.de/about.php",
+      "sourceSearch": "https://mocap.web.th-koeln.de/webgl-search.php",
+      "sourceFilename": "Take_2015-11-25_03.09.43_PM_hand.bvh",
+      "sourceSha256": "fe99eceaefbc1368b4a26e4de0e983cd7123748b0634f581e691a63a7f3f7aaf",
+      "sourceBytes": 1931853,
+      "license": "CC-BY-4.0",
+      "validation": {
+        "jointCount": 21,
+        "hierarchy": {
+          "Hips": null,
+          "Spine": "Hips",
+          "Spine1": "Spine",
+          "Neck": "Spine1",
+          "Head": "Neck",
+          "LeftShoulder": "Spine1",
+          "LeftArm": "LeftShoulder",
+          "LeftForeArm": "LeftArm",
+          "LeftHand": "LeftForeArm",
+          "RightShoulder": "Spine1",
+          "RightArm": "RightShoulder",
+          "RightForeArm": "RightArm",
+          "RightHand": "RightForeArm",
+          "LeftUpLeg": "Hips",
+          "LeftLeg": "LeftUpLeg",
+          "LeftFoot": "LeftLeg",
+          "LeftToeBase": "LeftFoot",
+          "RightUpLeg": "Hips",
+          "RightLeg": "RightUpLeg",
+          "RightFoot": "RightLeg",
+          "RightToeBase": "RightFoot"
+        },
+        "captureFrameCount": 2231,
+        "captureFrameTimeSeconds": 0.008333,
+        "clipSeconds": 18.58259,
+        "fbxFrameCount": 558,
+        "maxRoundtripJointOffsetMeters": 9.1e-07,
+        "maxTemplateJointOffsetMeters": 2.7e-07
+      },
+      "files": {
+        "Movimento.fbx": {
+          "bytes": 972972,
+          "sha256": "17fa5c3d16a2e3de0d0f535dc4179aaab90f1b8e1250dc70636f9af19d4330fc"
+        },
+        "ReferenciaRig.fbx": {
+          "bytes": 77676,
+          "sha256": "551eecf32efdcd36ed4a7d987edd2e4047fa8ee5cdeb0bfd02fee87be280f422"
+        }
+      },
+      "download": "/assets/files/th-koeln-mocap-cotidiano/th-koeln-mocap-cotidiano-parada-maos.zip",
+      "preview": "/assets/files/th-koeln-mocap-cotidiano/th-koeln-mocap-cotidiano-parada-maos.webp",
+      "zipSha256": "b13d22483848bb5b357f7280f4e99cb61eb1edceac54d0debc2065d165d40abe",
+      "zipBytes": 305260,
+      "previewSha256": "6e786c2b1881fe38596e95aad9962a20d0080f524968a232cec4ad93ce98f219",
+      "membersSha256": {
+        "Movimento.fbx": "17fa5c3d16a2e3de0d0f535dc4179aaab90f1b8e1250dc70636f9af19d4330fc",
+        "ReferenciaRig.fbx": "551eecf32efdcd36ed4a7d987edd2e4047fa8ee5cdeb0bfd02fee87be280f422",
+        "ORIGEM.txt": "cc35fc2e414a5363ba3da11372abafb511270d1f46ae5513ee4d1203b85556e4",
+        "LEIA-ME.md": "d6a6bc2dae1db22ce872c1675699c41b4fd826b32fb5ceb65bb7e9ff93dab8e5",
+        "CC-BY-4.0.txt": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+        "manifesto.json": "28801cb5bfbcfe49191d24e4eeb20e7d4feb7350e188ff141246e77406c2378c"
+      }
+    },
+    {
+      "slug": "th-koeln-mocap-cotidiano-guia-turistico",
+      "title": "Guia indicando pontos de interesse",
+      "author": "TH Köln",
+      "capture": "Dschungel",
+      "tagsOriginal": [
+        "walking around",
+        "sightseeing",
+        "pointing and explaining"
+      ],
+      "motionSourceUrl": "https://mocap.web.th-koeln.de/mocap_data/Take2018-01-17_12.23.43AM.bvh",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "rightsEvidence": "https://mocap.web.th-koeln.de/about.php",
+      "sourceSearch": "https://mocap.web.th-koeln.de/webgl-search.php",
+      "sourceFilename": "Take2018-01-17_12.23.43AM.bvh",
+      "sourceSha256": "969ee483b9a8885c5ed012063f8d295592db4a72385d6e0fa5da12d687192ba6",
+      "sourceBytes": 879916,
+      "license": "CC-BY-4.0",
+      "validation": {
+        "jointCount": 21,
+        "hierarchy": {
+          "Hips": null,
+          "Spine": "Hips",
+          "Spine1": "Spine",
+          "Neck": "Spine1",
+          "Head": "Neck",
+          "LeftShoulder": "Spine1",
+          "LeftArm": "LeftShoulder",
+          "LeftForeArm": "LeftArm",
+          "LeftHand": "LeftForeArm",
+          "RightShoulder": "Spine1",
+          "RightArm": "RightShoulder",
+          "RightForeArm": "RightArm",
+          "RightHand": "RightForeArm",
+          "LeftUpLeg": "Hips",
+          "LeftLeg": "LeftUpLeg",
+          "LeftFoot": "LeftLeg",
+          "LeftToeBase": "LeftFoot",
+          "RightUpLeg": "Hips",
+          "RightLeg": "RightUpLeg",
+          "RightFoot": "RightLeg",
+          "RightToeBase": "RightFoot"
+        },
+        "captureFrameCount": 1511,
+        "captureFrameTimeSeconds": 0.0166667,
+        "clipSeconds": 25.16672,
+        "fbxFrameCount": 756,
+        "maxRoundtripJointOffsetMeters": 9.6e-07,
+        "maxTemplateJointOffsetMeters": 2e-07
+      },
+      "files": {
+        "Movimento.fbx": {
+          "bytes": 1244812,
+          "sha256": "dbc604b8b0ea3454ccaaf70bdc61f51416915e941893d05da8dde86d9d101f14"
+        },
+        "ReferenciaRig.fbx": {
+          "bytes": 77772,
+          "sha256": "8dabf55a8c30407aac6d30278558a3d6022fcdbb738b2e29de0bf9184e6cdd38"
+        }
+      },
+      "download": "/assets/files/th-koeln-mocap-cotidiano/th-koeln-mocap-cotidiano-guia-turistico.zip",
+      "preview": "/assets/files/th-koeln-mocap-cotidiano/th-koeln-mocap-cotidiano-guia-turistico.webp",
+      "zipSha256": "157aa825b84a0bfa465c9e2cadae980057dbe6a82aa4638fe8b86ccf2c292d15",
+      "zipBytes": 380283,
+      "previewSha256": "51d71ca6164a94ef248a37347a4b14b90b8c4029cb6cfb0b7ae7f79fb0df7afd",
+      "membersSha256": {
+        "Movimento.fbx": "dbc604b8b0ea3454ccaaf70bdc61f51416915e941893d05da8dde86d9d101f14",
+        "ReferenciaRig.fbx": "8dabf55a8c30407aac6d30278558a3d6022fcdbb738b2e29de0bf9184e6cdd38",
+        "ORIGEM.txt": "8bd030504f39915317002868e54e16e7b27ddc68ff8a5e38e246249f7641ab6b",
+        "LEIA-ME.md": "134f3abc38bf1521391e0949eb8e1f8d25c6b050f63716273f69662692aba592",
+        "CC-BY-4.0.txt": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+        "manifesto.json": "dc0554bc152637e58762d8b12129b4f6a8030084a179f4f997c02680e386253b"
+      }
+    },
+    {
+      "slug": "th-koeln-mocap-cotidiano-transpor-obstaculo",
+      "title": "Transposição lenta de obstáculo alto",
+      "author": "TH Köln",
+      "capture": "Dschungel",
+      "tagsOriginal": [
+        "climbing over obstacle",
+        "slow",
+        "high obstacle"
+      ],
+      "motionSourceUrl": "https://mocap.web.th-koeln.de/mocap_data/Take2018-01-17_12.06.43AM.bvh",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "rightsEvidence": "https://mocap.web.th-koeln.de/about.php",
+      "sourceSearch": "https://mocap.web.th-koeln.de/webgl-search.php",
+      "sourceFilename": "Take2018-01-17_12.06.43AM.bvh",
+      "sourceSha256": "bc88f87f6241170a493254967120fecb6e35168b9a24cc9f6e4b362147a70f07",
+      "sourceBytes": 276371,
+      "license": "CC-BY-4.0",
+      "validation": {
+        "jointCount": 21,
+        "hierarchy": {
+          "Hips": null,
+          "Spine": "Hips",
+          "Spine1": "Spine",
+          "Neck": "Spine1",
+          "Head": "Neck",
+          "LeftShoulder": "Spine1",
+          "LeftArm": "LeftShoulder",
+          "LeftForeArm": "LeftArm",
+          "LeftHand": "LeftForeArm",
+          "RightShoulder": "Spine1",
+          "RightArm": "RightShoulder",
+          "RightForeArm": "RightArm",
+          "RightHand": "RightForeArm",
+          "LeftUpLeg": "Hips",
+          "LeftLeg": "LeftUpLeg",
+          "LeftFoot": "LeftLeg",
+          "LeftToeBase": "LeftFoot",
+          "RightUpLeg": "Hips",
+          "RightLeg": "RightUpLeg",
+          "RightFoot": "RightLeg",
+          "RightToeBase": "RightFoot"
+        },
+        "captureFrameCount": 471,
+        "captureFrameTimeSeconds": 0.0166667,
+        "clipSeconds": 7.83335,
+        "fbxFrameCount": 236,
+        "maxRoundtripJointOffsetMeters": 1.05e-06,
+        "maxTemplateJointOffsetMeters": 2.9e-07
+      },
+      "files": {
+        "Movimento.fbx": {
+          "bytes": 528988,
+          "sha256": "87c03f52bfd6d8474325753676ddc0daa46abe7bf16ec0d90301dc60c207bb52"
+        },
+        "ReferenciaRig.fbx": {
+          "bytes": 77932,
+          "sha256": "79391521303c0e0114e868081a2f61145c9c2c296809afe013e250957e59b47f"
+        }
+      },
+      "download": "/assets/files/th-koeln-mocap-cotidiano/th-koeln-mocap-cotidiano-transpor-obstaculo.zip",
+      "preview": "/assets/files/th-koeln-mocap-cotidiano/th-koeln-mocap-cotidiano-transpor-obstaculo.webp",
+      "zipSha256": "74ad97a8af5fcdc124bfe20b22d495d37b97f8c74f48afa497b43ffb3e4ae661",
+      "zipBytes": 184189,
+      "previewSha256": "fa4f469d24697c75072262e0f56d0fb0bd07268161f57e6f33026b52775002ca",
+      "membersSha256": {
+        "Movimento.fbx": "87c03f52bfd6d8474325753676ddc0daa46abe7bf16ec0d90301dc60c207bb52",
+        "ReferenciaRig.fbx": "79391521303c0e0114e868081a2f61145c9c2c296809afe013e250957e59b47f",
+        "ORIGEM.txt": "b41d08931f502a791d5475c40d4e5ae22a6cc6f4d1d3ae3d0a5a225aee946189",
+        "LEIA-ME.md": "84828fd6a264edd7059d804c150f7a6b0b9d8dfe5701a4c404a49830843fd578",
+        "CC-BY-4.0.txt": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+        "manifesto.json": "467563912920f2c841b71f44bc894608c4e5eba0e66894cfd7bc8303cab93608"
+      }
+    },
+    {
+      "slug": "th-koeln-mocap-cotidiano-comemoracao-joelhos",
+      "title": "Comemoração com braços erguidos e joelhos dobrados",
+      "author": "TH Köln",
+      "capture": "Paul",
+      "tagsOriginal": [
+        "jubilating",
+        "raising arms above",
+        "bending to knees",
+        "champion",
+        "overwhelming joy"
+      ],
+      "motionSourceUrl": "https://mocap.web.th-koeln.de/mocap_data/Take2017-01-11_02.30.59PM.bvh",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "rightsEvidence": "https://mocap.web.th-koeln.de/about.php",
+      "sourceSearch": "https://mocap.web.th-koeln.de/webgl-search.php",
+      "sourceFilename": "Take2017-01-11_02.30.59PM.bvh",
+      "sourceSha256": "9faa1bf5da698c1c1bd989e65250573bb906fcc4ee66341467bd26c54ff5c4be",
+      "sourceBytes": 749931,
+      "license": "CC-BY-4.0",
+      "validation": {
+        "jointCount": 21,
+        "hierarchy": {
+          "Hips": null,
+          "Spine": "Hips",
+          "Spine1": "Spine",
+          "Neck": "Spine1",
+          "Head": "Neck",
+          "LeftShoulder": "Spine1",
+          "LeftArm": "LeftShoulder",
+          "LeftForeArm": "LeftArm",
+          "LeftHand": "LeftForeArm",
+          "RightShoulder": "Spine1",
+          "RightArm": "RightShoulder",
+          "RightForeArm": "RightArm",
+          "RightHand": "RightForeArm",
+          "LeftUpLeg": "Hips",
+          "LeftLeg": "LeftUpLeg",
+          "LeftFoot": "LeftLeg",
+          "LeftToeBase": "LeftFoot",
+          "RightUpLeg": "Hips",
+          "RightLeg": "RightUpLeg",
+          "RightFoot": "RightLeg",
+          "RightToeBase": "RightFoot"
+        },
+        "captureFrameCount": 868,
+        "captureFrameTimeSeconds": 0.016667,
+        "clipSeconds": 14.45029,
+        "fbxFrameCount": 435,
+        "maxRoundtripJointOffsetMeters": 8e-07,
+        "maxTemplateJointOffsetMeters": 2.7e-07
+      },
+      "files": {
+        "Movimento.fbx": {
+          "bytes": 802604,
+          "sha256": "0adf91c2c1e107e2f382f3962a7cfd4acf796c63061763eb1cee634c76559460"
+        },
+        "ReferenciaRig.fbx": {
+          "bytes": 77516,
+          "sha256": "c12fd5551b1d4d6078cd9a6d8e1fbcbe9e143dc34f047f4fdc64cf2d5347786f"
+        }
+      },
+      "download": "/assets/files/th-koeln-mocap-cotidiano/th-koeln-mocap-cotidiano-comemoracao-joelhos.zip",
+      "preview": "/assets/files/th-koeln-mocap-cotidiano/th-koeln-mocap-cotidiano-comemoracao-joelhos.webp",
+      "zipSha256": "95a51815f9d1827debc4451d63fa8002fee7a3fac83bd3f235cb4428afc5ff00",
+      "zipBytes": 258006,
+      "previewSha256": "4d8518d0772db8e104c7f4e2f41a119e2c24a7b1cb171c9596ce06c9fca5029c",
+      "membersSha256": {
+        "Movimento.fbx": "0adf91c2c1e107e2f382f3962a7cfd4acf796c63061763eb1cee634c76559460",
+        "ReferenciaRig.fbx": "c12fd5551b1d4d6078cd9a6d8e1fbcbe9e143dc34f047f4fdc64cf2d5347786f",
+        "ORIGEM.txt": "3cb7dc6d8be70494c74305772ee28906ca223b6698536a05736460c21ed71ab2",
+        "LEIA-ME.md": "80d2d4da96ecb98da132f8713742247b6fd400a973d2020a3e81f20963283ae8",
+        "CC-BY-4.0.txt": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+        "manifesto.json": "2f73d71fb212189e7d788e394b99decf59dd09b2ec32c29e4061488448607f09"
+      }
+    }
+  ],
+  "rights": {
+    "license": "CC-BY-4.0",
+    "licensePage": "https://mocap.web.th-koeln.de/about.php",
+    "licenseTextHash": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+    "sourceLicenseEvidenceHash": "a00552fb5ab41b8bb4b6307bfe79c448d7972b4646c8e301f985752719c6f640"
+  },
+  "historicalAnimationItemsReviewed": 281,
+  "candidateIndexRows": 511,
+  "nearestMotionPairs": [
+    {
+      "a": "th-koeln-mocap-cotidiano-bandeja-basquete",
+      "b": "th-koeln-mocap-cotidiano-saque-tenis",
+      "poseSignatureDistance": 2.157269
+    },
+    {
+      "a": "th-koeln-mocap-cotidiano-bandeja-basquete",
+      "b": "th-koeln-mocap-cotidiano-comemoracao-joelhos",
+      "poseSignatureDistance": 3.364401
+    },
+    {
+      "a": "th-koeln-mocap-cotidiano-saque-tenis",
+      "b": "th-koeln-mocap-cotidiano-comemoracao-joelhos",
+      "poseSignatureDistance": 3.45365
+    },
+    {
+      "a": "th-koeln-mocap-cotidiano-guia-turistico",
+      "b": "th-koeln-mocap-cotidiano-transpor-obstaculo",
+      "poseSignatureDistance": 3.533422
+    }
+  ]
+}

@@ -1,0 +1,224 @@
+{
+  "schemaVersion": 1,
+  "verification": {
+    "baseline": "96c07bca345237b0666fe79e889989516067ad89",
+    "sfxCatalogRows": 249,
+    "historyDecoded": 175,
+    "method": "Confronto de tema e URL com o catálogo; arquivos disponíveis decodificados a PCM mono 16 kHz, comparados por SHA-256 e proximidade entre duração ativa, envelope RMS e distribuição espectral. A busca acústica não cobre mídias históricas não disponíveis.",
+    "rawMedia": "Seis OGG Vorbis originais, inalterados. O número de tomadas ou repetições dentro de uma gravação não multiplica entradas.",
+    "studio": "Estrutura de áudio, canal, taxa, duração e integridade verificadas fora do Studio. Sem AssetId e sem playtest.",
+    "legalEvidenceSHA256": "9d2550a5b310f7e8355840485c239640d2ba26be2956b72d1596ef56405d9ed5"
+  },
+  "items": [
+    {
+      "slug": "foley-lazer-moedor-cafe",
+      "title": "Manivela de moedor de café antigo",
+      "tag": "cozinha",
+      "usage": "Em um simulador de cafeteria, alinhe a rotação da manivela com a moagem e interrompa o som ao soltar o objeto.",
+      "originalTitle": "Coffee grinder #2",
+      "author": "Joseph Sardin",
+      "authorUrl": "https://bigsoundbank.com/",
+      "source": "https://bigsoundbank.com/old-coffee-grinder-s0834.html",
+      "sourceMedia": "https://bigsoundbank.com/UPLOAD/ogg/0834.ogg",
+      "license": "CC0-1.0",
+      "licenseEvidence": "https://bigsoundbank.com/licenses.html",
+      "pageSha256": "0bff7f4c7d4fbc4b28e025ce3599f85939b193d5001170a2ecb9b8a03ef79a81",
+      "sha256": "10fb65d99a58b7930e3a84e2bd94a05776b1b84d4b5acbba0b67c0d527f251a5",
+      "bytes": 1158517,
+      "path": "/assets/files/foley-lazer-interacoes/foley-lazer-moedor-cafe.ogg",
+      "duration": 29.926,
+      "pcm16kSha256": "fa49ddf0f12f356a716f34ef9a381d4933051cc27306452bf14b8f09e4e68107",
+      "nearest": [
+        [
+          0.7314,
+          "oga-audio-chuva-janela"
+        ],
+        [
+          0.7065,
+          "garsipal-cidade-futurista"
+        ],
+        [
+          0.6878,
+          "bigsoundbank-sfx-irrigacao-rotativa"
+        ]
+      ],
+      "rate": 48000,
+      "channels": 1
+    },
+    {
+      "slug": "foley-lazer-encher-balao",
+      "title": "Balão de festa sendo inflado com a boca",
+      "tag": "festa",
+      "usage": "Sincronize os sopros com o aumento de tamanho do balão em uma atividade de decoração.",
+      "originalTitle": "Balloon, inflation #1",
+      "author": "Joseph Sardin",
+      "authorUrl": "https://bigsoundbank.com/",
+      "source": "https://bigsoundbank.com/balloon-inflation-1-s1129.html",
+      "sourceMedia": "https://bigsoundbank.com/UPLOAD/ogg/1129.ogg",
+      "license": "CC0-1.0",
+      "licenseEvidence": "https://bigsoundbank.com/licenses.html",
+      "pageSha256": "71b34fe2247d234bdb62f57ecd6e8b315987a68023c81f5ff46e85176adad8d8",
+      "sha256": "5b9c9043935e8dced54b02695565fba85b986acac91b6f51f4c4f13048b43c0c",
+      "bytes": 303105,
+      "path": "/assets/files/foley-lazer-interacoes/foley-lazer-encher-balao.ogg",
+      "duration": 9.7296875,
+      "pcm16kSha256": "6e24c3c80d17e36b1ca91b89e30dbaa83ac6847cafbc3bd4361441f1bfbf2fb2",
+      "nearest": [
+        [
+          0.728,
+          "foleykit-nature-bonfire"
+        ],
+        [
+          0.7128,
+          "foleykit-mecha-assembly-line"
+        ],
+        [
+          0.6866,
+          "foleykit-nature-blizzard"
+        ]
+      ],
+      "rate": 48000,
+      "channels": 1
+    },
+    {
+      "slug": "foley-lazer-mosquetao",
+      "title": "Conexão entre oito de escalada e mosquetão",
+      "tag": "esporte",
+      "usage": "Use o clique metálico como resposta ao encaixe do equipamento em uma atividade de escalada.",
+      "originalTitle": "Climbing carabiner #1",
+      "author": "Joseph Sardin",
+      "authorUrl": "https://bigsoundbank.com/",
+      "source": "https://bigsoundbank.com/climbing-carabiner-1-s1237.html",
+      "sourceMedia": "https://bigsoundbank.com/UPLOAD/ogg/1237.ogg",
+      "license": "CC0-1.0",
+      "licenseEvidence": "https://bigsoundbank.com/licenses.html",
+      "pageSha256": "5260a0bced56c1431cbfdd855f8e19c6351fd6b6a585891ba2a5915f3a82980c",
+      "sha256": "c6e338a97bdb415a20bc0b5b8eed4de358096c3cf424122f7caa040806f04aa7",
+      "bytes": 32976,
+      "path": "/assets/files/foley-lazer-interacoes/foley-lazer-mosquetao.ogg",
+      "duration": 0.9390625,
+      "pcm16kSha256": "2ae22cf250f1a5389e268eb5a1e5a44a172abd0b95d35a52badbce54381b92a5",
+      "nearest": [
+        [
+          0.4369,
+          "dustyroom-08"
+        ],
+        [
+          0.3852,
+          "bigsoundbank-sfx-corda-trepadeira"
+        ],
+        [
+          0.3621,
+          "oga-objetos-civis-louca"
+        ]
+      ],
+      "rate": 48000,
+      "channels": 1
+    },
+    {
+      "slug": "foley-lazer-badminton",
+      "title": "Contato entre raquete e peteca de badminton",
+      "tag": "esporte",
+      "usage": "Para um minigame de badminton, sincronize o contato da peteca com a raquete. Os quatro contatos formam uma única gravação.",
+      "originalTitle": "Badminton: racket shuttlecock",
+      "author": "Joseph Sardin",
+      "authorUrl": "https://bigsoundbank.com/",
+      "source": "https://bigsoundbank.com/badminton-racket-shuttlecock-s0537.html",
+      "sourceMedia": "https://bigsoundbank.com/UPLOAD/ogg/0537.ogg",
+      "license": "CC0-1.0",
+      "licenseEvidence": "https://bigsoundbank.com/licenses.html",
+      "pageSha256": "7b282c3d09db7b33c80415c447a8490ccbc978f41d4f56154f156aee8f4f295a",
+      "sha256": "ca65b3e750ca3c58fadc1a569fe2c649119e073474679c365d957fd1c0eab47e",
+      "bytes": 59565,
+      "path": "/assets/files/foley-lazer-interacoes/foley-lazer-badminton.ogg",
+      "duration": 9.6,
+      "pcm16kSha256": "7a75d98482ad5e52aef28f8d0452f186058e03617a6d94a737d380c87d8571c2",
+      "nearest": [
+        [
+          0.7055,
+          "foley-cotidiano-golfe"
+        ],
+        [
+          0.4623,
+          "foleykit-nature-blizzard"
+        ],
+        [
+          0.43,
+          "kenney-racing-sfx"
+        ]
+      ],
+      "rate": 48000,
+      "channels": 1
+    },
+    {
+      "slug": "foley-lazer-dados",
+      "title": "Dois dados rolando sobre mesa de madeira",
+      "tag": "jogo de mesa",
+      "usage": "Acompanhe a animação de dados em um jogo de tabuleiro; a gravação não determina o resultado.",
+      "originalTitle": "Two dice on wooden table",
+      "author": "Joseph Sardin",
+      "authorUrl": "https://bigsoundbank.com/",
+      "source": "https://bigsoundbank.com/two-dice-on-wooden-table-s0581.html",
+      "sourceMedia": "https://bigsoundbank.com/UPLOAD/ogg/0581.ogg",
+      "license": "CC0-1.0",
+      "licenseEvidence": "https://bigsoundbank.com/licenses.html",
+      "pageSha256": "77881af1d5c0296016044bae35283aefcfd85e3ca4038d6f7560331fbfa1d815",
+      "sha256": "7167b8eec617a0af2b0907acd60407f702c3156903e8beab7a324ada24dd6dc9",
+      "bytes": 796425,
+      "path": "/assets/files/foley-lazer-interacoes/foley-lazer-dados.ogg",
+      "duration": 27.312,
+      "pcm16kSha256": "8221117aa3317bc385c6163bc19334c4765aa7c8edca1a327541be02c00df753",
+      "nearest": [
+        [
+          0.709,
+          "foley-lazer-moedor-cafe"
+        ],
+        [
+          0.6505,
+          "oga-audio-chuva-janela"
+        ],
+        [
+          0.5946,
+          "bigsoundbank-sfx-talha-corrente"
+        ]
+      ],
+      "rate": 48000,
+      "channels": 1
+    },
+    {
+      "slug": "foley-lazer-fecho-velcro",
+      "title": "Fecho de fita de gancho e laço",
+      "tag": "vestuário",
+      "usage": "Dê retorno sonoro ao manusear a tira ajustável de uma bolsa ou peça de roupa.",
+      "originalTitle": "Velcro tape",
+      "author": "Joseph Sardin",
+      "authorUrl": "https://bigsoundbank.com/",
+      "source": "https://bigsoundbank.com/velcro-tape-s0629.html",
+      "sourceMedia": "https://bigsoundbank.com/UPLOAD/ogg/0629.ogg",
+      "license": "CC0-1.0",
+      "licenseEvidence": "https://bigsoundbank.com/licenses.html",
+      "pageSha256": "58934a6a19855b035984f29a14e48a60a44617ab85aaece9fc7ae23b8958819e",
+      "sha256": "6ed31fcf075e9c3d85893eb85a68be4f2716a14e16a6c9dd3fbc1e3a5c8d016d",
+      "bytes": 599866,
+      "path": "/assets/files/foley-lazer-interacoes/foley-lazer-fecho-velcro.ogg",
+      "duration": 18.8903125,
+      "pcm16kSha256": "3b5b7eea5e327655c35e7502c8fe41e672556561afc9e26ccc244b18dd4f1826",
+      "nearest": [
+        [
+          0.5198,
+          "bigsoundbank-sfx-talha-corrente"
+        ],
+        [
+          0.4167,
+          "foleykit-nature-beach-night"
+        ],
+        [
+          0.4032,
+          "garsipal-insetos-alienigenas"
+        ]
+      ],
+      "rate": 48000,
+      "channels": 1
+    }
+  ]
+}

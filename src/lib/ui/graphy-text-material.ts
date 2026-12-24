@@ -1,0 +1,108 @@
+import { createNodeForClass } from "./editor-document";
+import type { UiNode } from "./schema";
+
+import { type GraphyMaterialId } from "./graphy-text-types";
+export type { GraphyMaterialId } from "./graphy-text-types";
+
+type Material = {
+  label:string; category:"Metal"|"Energia"|"Cristal"|"Cor"; colors:readonly string[];
+  edge:string; depth:string; texture:"metal"|"fire"|"ice"|"space"|"smooth";
+};
+export const GRAPHY_MATERIALS: Record<GraphyMaterialId,Material> = {
+  gold:{label:"Gold",category:"Metal",colors:["#fff4aa","#e8a526","#fff6ba","#a65b0b","#ffdf67"],edge:"#8b490b",depth:"#63300b",texture:"metal"},
+  chrome:{label:"Chrome",category:"Metal",colors:["#ffffff","#697988","#eefaff","#26323e","#ffffff","#8395a7"],edge:"#475260",depth:"#202936",texture:"metal"},
+  silver:{label:"Silver",category:"Metal",colors:["#f9fcff","#a9b5c2","#ffffff","#778391","#dfe8f2"],edge:"#677585",depth:"#394450",texture:"metal"},
+  fire:{label:"Fire",category:"Energia",colors:["#fff3a0","#ffad12","#f3440a","#9e1508","#ffd343"],edge:"#a72c08",depth:"#611509",texture:"fire"},
+  volcano:{label:"Vulcano",category:"Energia",colors:["#ffdc73","#ff5812","#6e180d","#261110","#e7430b"],edge:"#de521e",depth:"#39130e",texture:"fire"},
+  ice:{label:"Frozen",category:"Cristal",colors:["#f5ffff","#a5edff","#329cd1","#e0fcff","#4fa5d8"],edge:"#5bc1e5",depth:"#175a89",texture:"ice"},
+  holographic:{label:"Holographic",category:"Cristal",colors:["#ff8deb","#8aeaff","#b9a1ff","#f8a7e9","#a2ffe3"],edge:"#8568d2",depth:"#4c347d",texture:"metal"},
+  neon:{label:"Neon",category:"Energia",colors:["#e0ffff","#20f9f0","#02a6f0","#bdfcff"],edge:"#00a4c8",depth:"#006384",texture:"smooth"},
+  amethyst:{label:"Amethyst",category:"Cristal",colors:["#f0c6ff","#a453e5","#f8daff","#63249a","#bf7fff"],edge:"#7030ad",depth:"#3d175c",texture:"metal"},
+  emerald:{label:"Emerald",category:"Cristal",colors:["#d5ffbf","#42d879","#08764a","#9fffc7"],edge:"#147b45",depth:"#10472e",texture:"ice"},
+  copper:{label:"Copper",category:"Metal",colors:["#ffe0aa","#c56b38","#ffd1a0","#783511","#e38c50"],edge:"#8b451f",depth:"#532a18",texture:"metal"},
+  obsidian:{label:"Obsidian",category:"Cristal",colors:["#b8a5df","#392d52","#100d1b","#77698e"],edge:"#4a3b63",depth:"#191321",texture:"ice"},
+  candy:{label:"Candy",category:"Cor",colors:["#fff4ff","#ff84c6","#e83391","#ffc7ea"],edge:"#bd3f89",depth:"#80245b",texture:"smooth"},
+  galaxy:{label:"Galaxy",category:"Energia",colors:["#a5c8ff","#6555c2","#240e50","#ef76d9","#98d8ff"],edge:"#6640ad",depth:"#26134f",texture:"space"},
+  bronze:{label:"Bronze",category:"Metal",colors:["#ffe2a7","#ae7030","#e2a858","#68401a"],edge:"#724418",depth:"#47290e",texture:"metal"},
+  prism:{label:"Prism",category:"Cor",colors:["#ff8a9c","#ffdd7e","#8af7b4","#74cfff","#c08bff"],edge:"#6e7ab5",depth:"#414577",texture:"smooth"}
+};
+export const GRAPHY_FONTS = ["GothamBlack","GothamBold","Gotham","SourceSansBold","SourceSans","Bangers","Arcade","SciFi","Antique","Fantasy","Code","Cartoon","Bodoni","Garamond","PatrickHand","PermanentMarker"] as const;
+
+export function materialGradient(id:GraphyMaterialId):string {
+  return "linear-gradient(180deg,"+GRAPHY_MATERIALS[id].colors.map((color,i,colors)=>color+" "+Math.round(i*100/(colors.length-1))+"%").join(",")+")";
+}
+export function graphyMaterialTextStyle(id:GraphyMaterialId) {
+  const material=GRAPHY_MATERIALS[id];
+  const textures:Record<Material["texture"],string> = {
+    smooth:"",
+    metal:'<filter id="n"><feTurbulence type="fractalNoise" baseFrequency=".04 .7" numOctaves="2" stitchTiles="stitch"/></filter><rect width="120" height="120" opacity=".17" filter="url(#n)"/>',
+    ice:'<filter id="n"><feTurbulence type="fractalNoise" baseFrequency=".25" numOctaves="4" stitchTiles="stitch"/></filter><rect width="120" height="120" opacity=".28" filter="url(#n)"/><path d="M0 35L30 8 48 40 70 15 100 42 120 20" fill="none" stroke="white" opacity=".55"/>',
+    fire:'<path d="M0 120V78Q10 86 13 55Q22 74 29 83Q39 69 42 35Q53 57 56 70Q72 55 74 20Q93 49 90 71Q105 61 110 42L120 66V120Z" fill="#ff971b" opacity=".62"/><path d="M0 120Q13 96 23 87Q26 104 40 109Q49 91 58 75Q65 101 78 108Q95 92 104 80Q112 103 120 107V120Z" fill="#fff29b" opacity=".72"/>',
+    space:'<filter id="n"><feTurbulence type="fractalNoise" baseFrequency=".07" numOctaves="3" stitchTiles="stitch"/></filter><rect width="120" height="120" opacity=".23" filter="url(#n)"/><path d="M18 15v9m-4-4h8M77 49v12m-6-6h12M103 9v6m-3-3h6" stroke="white" opacity=".9"/>'
+  };
+  const svg=textures[material.texture];
+  const texture=svg ? 'url("data:image/svg+xml,'+encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120">'+svg+'</svg>')+'")' : "";
+  return {
+    backgroundImage:[texture,materialGradient(id)].filter(Boolean).join(","),
+    backgroundSize:texture ? "120px 120px, 100% 100%" : "100% 100%",
+    backgroundBlendMode:"normal",
+    backgroundClip:"text" as const, WebkitBackgroundClip:"text" as const,
+    color:"transparent", WebkitTextFillColor:"transparent",
+    WebkitTextStroke:"0.5px "+material.edge,
+    filter:"drop-shadow(1px 2px 0 "+material.depth+") drop-shadow(1px 2px 0 "+material.depth+")"
+  };
+}
+const color=(hex:string)=>({type:"Color3" as const,r:parseInt(hex.slice(1,3),16)/255,g:parseInt(hex.slice(3,5),16)/255,b:parseInt(hex.slice(5,7),16)/255});
+const prefix="__GraphyText";
+function materialChildId(kind:string, id:string) {
+  let hash=2166136261;
+  for (const char of id) hash=Math.imul(hash ^ char.charCodeAt(0),16777619);
+  return prefix+"-"+kind+"-"+(hash>>>0).toString(36)+"-"+id.slice(0,60);
+}
+
+/** Native UIGradient and contextual UIStroke remain editable after Roblox export. */
+export function applyGraphyMaterial(node:UiNode, id:GraphyMaterialId|null):UiNode {
+  if (!["TextLabel","TextButton","TextBox"].includes(node.className)) throw new Error("Selecione um elemento de texto.");
+  const children=node.children.filter(child=>!node.editorData?.graphyText ||
+    !((child.className==="UIGradient" && child.name===prefix+"Gradient") ||
+      (child.className==="UIStroke" && child.name===prefix+"Stroke")));
+  if (!id) {
+    const original=node.editorData?.graphyText?.originalColor;
+    const editorData={...node.editorData};
+    delete editorData.graphyText;
+    return {...node,children,editorData,properties:{...node.properties,TextColor3:original ?? color("#ffffff")}};
+  }
+  if (children.some(child=>child.className==="UIGradient" && child.properties.Enabled!==false) ||
+      children.some(child=>child.className==="UIStroke" && child.properties.Enabled!==false &&
+        (child.properties.ApplyStrokeMode as {value?:string}|undefined)?.value!=="Border")) {
+    throw new Error("Desative o gradiente ou contorno de texto existente antes de aplicar um material.");
+  }
+  const material=GRAPHY_MATERIALS[id];
+  const gradient=createNodeForClass("UIGradient",materialChildId("gradient",node.id));
+  const stroke=createNodeForClass("UIStroke",materialChildId("stroke",node.id));
+  const original=node.editorData?.graphyText?.originalColor ??
+    (node.properties.TextColor3 && typeof node.properties.TextColor3==="object" && node.properties.TextColor3.type==="Color3" ? node.properties.TextColor3 : color("#ffffff"));
+  return {...node,properties:{...node.properties,TextColor3:color("#ffffff")},
+    editorData:{...node.editorData,graphyText:{material:id,originalColor:original}},
+    children:[...children,
+      {...gradient,name:prefix+"Gradient",properties:{...gradient.properties,Enabled:true,Rotation:90,
+        Color:{type:"ColorSequence",keypoints:material.colors.map((hex,i)=>{
+          const c=color(hex);return {time:i/(material.colors.length-1),color:{r:c.r,g:c.g,b:c.b}};
+        })},Transparency:{type:"NumberSequence",keypoints:[{time:0,value:0,envelope:0},{time:1,value:0,envelope:0}]}}},
+      {...stroke,name:prefix+"Stroke",properties:{...stroke.properties,Enabled:true,Color:color(material.edge),Thickness:1.5,
+        ApplyStrokeMode:{type:"EnumItem",enumType:"ApplyStrokeMode",value:"Contextual"}}}
+    ]};
+}
+
+export function replaceGraphyNode(root:UiNode, updated:UiNode):UiNode {
+  if (root.id===updated.id) return updated;
+  return {...root,children:root.children.map(child=>replaceGraphyNode(child,updated))};
+}
+
+export function graphyFontCss(font:string) {
+  const family = /Code|Mono|Arcade|Michroma/.test(font) ? "monospace" :
+    /Bodoni|Garamond|Antique|Fantasy|Merriweather|Gotisch|Fondamento|Elite/.test(font) ? "Georgia, serif" :
+    /Hand|Marker|Flower|Amatic|Kalam/.test(font) ? "cursive" : "system-ui, sans-serif";
+  return {fontFamily:family,fontWeight:/Black|ExtraBold|Bangers|Creepster|LuckiestGuy|FredokaOne/.test(font)?900:/Bold|Oswald/.test(font)?700:/Medium|Semibold/.test(font)?500:400,
+    fontStyle:(/Italic|Bangers|Creepster|Sarpanch/.test(font)?"italic":"normal") as "italic"|"normal"};
+}

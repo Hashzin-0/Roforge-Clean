@@ -1,0 +1,382 @@
+{
+  "schemaVersion": 1,
+  "catalogProfiles": [
+    {
+      "slug": "creatordocs-trail-textura-static-passo-fixo",
+      "kind": "skill",
+      "title": "Carimbar pegadas temporárias num piso Roblox",
+      "description": "Escolha como a textura do Trail fica no mundo durante e depois do movimento, sem prometer pegadas persistentes.",
+      "tags": [
+        "roblox-studio",
+        "trails",
+        "texturemode",
+        "feedback-corrida"
+      ],
+      "category": "Produção Roblox Studio",
+      "license": "CC-BY-4.0",
+      "author": "Roforge / Roblox Creator Documentation Contributors",
+      "authorUrl": "https://github.com/Roblox/creator-docs",
+      "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/enums/TextureMode.yaml#L15-L23",
+      "curatedMarkdown": true,
+      "sourceRevision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+      "references": [
+        {
+          "path": "content/en-us/reference/engine/enums/TextureMode.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "4da577a81085053741700f583f959561966808e2",
+          "sha256": "66ba73c17b5b5c2b3eb50a923bc34c2b1939596dcc0f9c2b82ccf61238576f7b",
+          "lineStart": 15,
+          "lineEnd": 23,
+          "sectionSha256": "6cf68de2648e81d6100bf76cdf767fcc4343e8ea105e2da63a92cc0d5ab70b77",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/enums/TextureMode.yaml#L15-L23",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/enums/TextureMode"
+        },
+        {
+          "path": "content/en-us/reference/engine/enums/TextureMode.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "4da577a81085053741700f583f959561966808e2",
+          "sha256": "66ba73c17b5b5c2b3eb50a923bc34c2b1939596dcc0f9c2b82ccf61238576f7b",
+          "lineStart": 27,
+          "lineEnd": 36,
+          "sectionSha256": "59efb046d7c77fc41e49bd8243d1564b0e27a2b6038bbcbfaab505e4631b77a0",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/enums/TextureMode.yaml#L27-L36",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/enums/TextureMode"
+        },
+        {
+          "path": "content/en-us/reference/engine/enums/TextureMode.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "4da577a81085053741700f583f959561966808e2",
+          "sha256": "66ba73c17b5b5c2b3eb50a923bc34c2b1939596dcc0f9c2b82ccf61238576f7b",
+          "lineStart": 40,
+          "lineEnd": 48,
+          "sectionSha256": "226556258320d5d0a2ba3dfbd50e207379d42323e43a4cd500c8b0254e6a05b3",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/enums/TextureMode.yaml#L40-L48",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/enums/TextureMode"
+        },
+        {
+          "path": "content/en-us/effects/trails.md",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "89a04d3d02870e8f3061f5d0e711249cfa508dbc",
+          "sha256": "75a559315299abbd835b53d55ef4a36bdcbdea82753c5d1242ed61db5bab9237",
+          "lineStart": 159,
+          "lineEnd": 171,
+          "sectionSha256": "546c23cb37ddec4e0226bc1602c4e59e2537e35d4d9b92e08d5eb7e577dbcfcb",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/effects/trails.md#L159-L171",
+          "officialUrl": "https://create.roblox.com/docs/effects/trails"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/Trail.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "213ed53916415280b846eb5e589356a4ee2a60a6",
+          "sha256": "ab793ac5eec5ddb20b1a08e4cdbd599e1a7d30146794c3064d2a37542ef161d9",
+          "lineStart": 437,
+          "lineEnd": 444,
+          "sectionSha256": "6c3d43f7521e53ebba6c1b8f67bc695ad9965722b906289a5935d266c69bafdb",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/Trail.yaml#L437-L444",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/Trail"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/Trail.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "213ed53916415280b846eb5e589356a4ee2a60a6",
+          "sha256": "ab793ac5eec5ddb20b1a08e4cdbd599e1a7d30146794c3064d2a37542ef161d9",
+          "lineStart": 459,
+          "lineEnd": 479,
+          "sectionSha256": "ac08461552ff28d9fdadb80ce1457d3fb8c4440114328c65e80bf1d5ac31969e",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/Trail.yaml#L459-L479",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/Trail"
+        }
+      ],
+      "rightsNoticeUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/README.md#licenses",
+      "licenseUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/LICENSE",
+      "licenseSha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "differentFrom": {
+        "creatordocs-vfx-trail-afunilamento-largura-contra-fade": "Controla seção por idade; a bancada atual não altera WidthScale nem a transparência.",
+        "creatordocs-revisor-segmentos-fita": "Revisa nascimento e cortes no histórico; aqui a variável é o referencial da textura.",
+        "creatordocs-beam-densidade-textura-sinalizacao": "No Trail, Static tem comportamento de carimbo que não existe no Beam."
+      },
+      "markers": [
+        "Static",
+        "marco do piso",
+        "não é um decalque persistente"
+      ],
+      "dedup": {
+        "method": "Jaccard de sequências de 4 palavras contra dossiês disponíveis; revisada a finalidade dos três vizinhos temáticos. Registro histórico roblox-tools inclui metadados quando não há corpo no diretório de produção.",
+        "skill": 148,
+        "agent": 114,
+        "ownCompared": 20,
+        "legacyProfiles": 28,
+        "nearest": [
+          {
+            "slug": "yamazaki-revisor-aparencia-interativa",
+            "score": 0.0
+          },
+          {
+            "slug": "ui-reverse-engineering",
+            "score": 0.0
+          },
+          {
+            "slug": "ui-motion-engine",
+            "score": 0.0
+          }
+        ]
+      },
+      "files": {
+        "LICENSE.txt": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+        "SKILL.md": "8d1839bce29bd829e7bc684208a81cb71337f2d4569c0124185eb571ac9dffcf",
+        "SOURCE.md": "e0d2af29e1a6094375126818897aeaa989076ffcff1d3040c543eae0171cc3cf"
+      },
+      "executedInStudio": false
+    },
+    {
+      "slug": "creatordocs-trail-facecamera-faixa-aerea-ou-piso",
+      "kind": "skill",
+      "title": "Escolher entre fita aérea e faixa no plano do piso",
+      "description": "Use vistas alta e rasante do mesmo Trail para distinguir projeção de perda real do feedback de corrida.",
+      "tags": [
+        "roblox-studio",
+        "trails",
+        "facecamera",
+        "trajetoria"
+      ],
+      "category": "Produção Roblox Studio",
+      "license": "CC-BY-4.0",
+      "author": "Roforge / Roblox Creator Documentation Contributors",
+      "authorUrl": "https://github.com/Roblox/creator-docs",
+      "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/effects/trails.md#L188-L190",
+      "curatedMarkdown": true,
+      "sourceRevision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+      "references": [
+        {
+          "path": "content/en-us/effects/trails.md",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "89a04d3d02870e8f3061f5d0e711249cfa508dbc",
+          "sha256": "75a559315299abbd835b53d55ef4a36bdcbdea82753c5d1242ed61db5bab9237",
+          "lineStart": 188,
+          "lineEnd": 190,
+          "sectionSha256": "54881f48ccf51ec7a5ec97fd5a39a95647561af30215e6e2d8ca30b6519ac255",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/effects/trails.md#L188-L190",
+          "officialUrl": "https://create.roblox.com/docs/effects/trails"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/Trail.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "213ed53916415280b846eb5e589356a4ee2a60a6",
+          "sha256": "ab793ac5eec5ddb20b1a08e4cdbd599e1a7d30146794c3064d2a37542ef161d9",
+          "lineStart": 10,
+          "lineEnd": 20,
+          "sectionSha256": "2b9c1e765c4e9aa73af242efbee73862e40b154e6ea87620dae8cc116ba4892e",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/Trail.yaml#L10-L20",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/Trail"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/Trail.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "213ed53916415280b846eb5e589356a4ee2a60a6",
+          "sha256": "ab793ac5eec5ddb20b1a08e4cdbd599e1a7d30146794c3064d2a37542ef161d9",
+          "lineStart": 159,
+          "lineEnd": 171,
+          "sectionSha256": "f0468564db63f256a8ccc1effc8c61c5dcd7712da4020562e5ef2244afbbd5a5",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/Trail.yaml#L159-L171",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/Trail"
+        }
+      ],
+      "rightsNoticeUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/README.md#licenses",
+      "licenseUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/LICENSE",
+      "licenseSha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "differentFrom": {
+        "creatordocs-vfx-trail-afunilamento-largura-contra-fade": "Compara largura e opacidade; aqui ambos ficam fixos e a variável é orientação renderizada.",
+        "creatordocs-trail-teleporte-limpo": "Trata descontinuidade; aqui só há percurso contínuo.",
+        "creatordocs-beam-densidade-textura-sinalizacao": "Usa FaceCamera em Beam como controle auxiliar; aqui a projeção é o requisito do Trail completo."
+      },
+      "markers": [
+        "FaceCamera",
+        "vista rasante",
+        "não segue relevo"
+      ],
+      "dedup": {
+        "method": "Jaccard de sequências de 4 palavras contra dossiês disponíveis; revisada a finalidade dos três vizinhos temáticos. Registro histórico roblox-tools inclui metadados quando não há corpo no diretório de produção.",
+        "skill": 148,
+        "agent": 114,
+        "ownCompared": 20,
+        "legacyProfiles": 28,
+        "nearest": [
+          {
+            "slug": "creatordocs-camera-angulo-invariante-proporcao",
+            "score": 0.001587
+          },
+          {
+            "slug": "creatordocs-meshpart-renderfidelity-silhueta-distancia",
+            "score": 0.001582
+          },
+          {
+            "slug": "creatordocs-vfx-trail-afunilamento-largura-contra-fade",
+            "score": 0.001555
+          }
+        ]
+      },
+      "files": {
+        "LICENSE.txt": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+        "SKILL.md": "37b2272a99f54c309653b28cc42196434d80d08f25801f086b7e2c0ce95b41af",
+        "SOURCE.md": "9bbabfe06bf411c14201a03488cbcf22da1a800615ba41b9b714ca0732434a51"
+      },
+      "executedInStudio": false
+    },
+    {
+      "slug": "creatordocs-revisor-trail-contraste-luz-mistura",
+      "kind": "agent",
+      "title": "Revisor de legibilidade de rastros em fundos claros e escuros",
+      "description": "Audite mistura do fundo e resposta à iluminação como causas distintas da perda de contraste num Trail.",
+      "tags": [
+        "roblox-studio",
+        "trails",
+        "revisao-vfx",
+        "contraste"
+      ],
+      "category": "Produção Roblox Studio",
+      "license": "CC-BY-4.0",
+      "author": "Roforge / Roblox Creator Documentation Contributors",
+      "authorUrl": "https://github.com/Roblox/creator-docs",
+      "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/Trail.yaml#L84-L93",
+      "curatedMarkdown": true,
+      "sourceRevision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+      "references": [
+        {
+          "path": "content/en-us/reference/engine/classes/Trail.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "213ed53916415280b846eb5e589356a4ee2a60a6",
+          "sha256": "ab793ac5eec5ddb20b1a08e4cdbd599e1a7d30146794c3064d2a37542ef161d9",
+          "lineStart": 84,
+          "lineEnd": 93,
+          "sectionSha256": "b474bd967fb82845e01386fb23088ee8300deeb37789c7f618a68b94251a33b2",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/Trail.yaml#L84-L93",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/Trail"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/Trail.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "213ed53916415280b846eb5e589356a4ee2a60a6",
+          "sha256": "ab793ac5eec5ddb20b1a08e4cdbd599e1a7d30146794c3064d2a37542ef161d9",
+          "lineStart": 218,
+          "lineEnd": 234,
+          "sectionSha256": "ab3347422483841d9301cacc7bd9f60e14045909e19449523906a1f771838ac2",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/Trail.yaml#L218-L234",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/Trail"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/Trail.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "213ed53916415280b846eb5e589356a4ee2a60a6",
+          "sha256": "ab793ac5eec5ddb20b1a08e4cdbd599e1a7d30146794c3064d2a37542ef161d9",
+          "lineStart": 249,
+          "lineEnd": 263,
+          "sectionSha256": "c953b39324a3543c3b583008615eb4cbba258d809146de7a0a59ba130d58dc28",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/Trail.yaml#L249-L263",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/Trail"
+        }
+      ],
+      "rightsNoticeUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/README.md#licenses",
+      "licenseUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/LICENSE",
+      "licenseSha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "differentFrom": {
+        "creatordocs-revisor-segmentos-fita": "Investiga criação ou vencimento; este agente começa com o segmento presente e compara mistura de cor.",
+        "creatordocs-vfx-bloom-limiar-raio-farol": "Calibra pós-processamento global; este parecer usa Bloom fixo ou desativado.",
+        "creatordocs-vfx-trail-afunilamento-largura-contra-fade": "WidthScale e Transparency ficam congelados no parecer de contraste."
+      },
+      "markers": [
+        "LightEmission",
+        "LightInfluence",
+        "não ilumina o ambiente"
+      ],
+      "dedup": {
+        "method": "Jaccard de sequências de 4 palavras contra dossiês disponíveis; revisada a finalidade dos três vizinhos temáticos. Registro histórico roblox-tools inclui metadados quando não há corpo no diretório de produção.",
+        "skill": 148,
+        "agent": 114,
+        "ownCompared": 20,
+        "legacyProfiles": 28,
+        "nearest": [
+          {
+            "slug": "creatordocs-revisor-vfx-leitura-estado-colorcorrection",
+            "score": 0.001575
+          },
+          {
+            "slug": "creatordocs-revisor-selecao-utf8",
+            "score": 0.001567
+          },
+          {
+            "slug": "creatordocs-revisor-audioequalizer-isolamento-banda",
+            "score": 0.001534
+          }
+        ]
+      },
+      "files": {
+        "AGENT.md": "c2fff483ce97fb56f00e3da94a06d06e1eb6c34d30ee545dc5e1fa29ea44d6fd",
+        "LICENSE.txt": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+        "SOURCE.md": "437b779cad9bc9ce9254b5552ec3d4df73c47dc76dc7ce3aa89dcbc4b24f48fb"
+      },
+      "executedInStudio": false
+    }
+  ],
+  "newConceptualSkills": 2,
+  "newConceptualAgents": 1,
+  "researchScope": [
+    {
+      "kind": "skills",
+      "status": "preparado",
+      "count": 2,
+      "basis": "Creator Hub pinado. Scenario Labs é referência de mercado, sem cabeçalhos, prompts ou runtime redistribuídos.",
+      "checked": [
+        "https://create.roblox.com/docs/effects/trails",
+        "https://github.com/scenario-labs/skills"
+      ]
+    },
+    {
+      "kind": "agents",
+      "status": "preparado",
+      "count": 1,
+      "basis": "Parecer original sobre luz/contraste, sem ferramentas ou execução.",
+      "checked": [
+        "https://create.roblox.com/docs/reference/engine/classes/Trail"
+      ]
+    },
+    {
+      "kind": "assets",
+      "status": "não importado neste pacote",
+      "count": 0,
+      "basis": "Footsteps005 é material procedural CC0 do chão, não Trail nativo. Free Game 3D Assets declara origem generativa em todos os seus decals; não foi importado.",
+      "checked": [
+        "https://ambientcg.com/view?id=Footsteps005",
+        "https://3d.freegameui.net/en/decals/category/footprints-tire-marks",
+        "https://3d.freegameui.net/en/terms"
+      ]
+    },
+    {
+      "kind": "vaults",
+      "status": "nenhum externo confirmado",
+      "count": 0,
+      "basis": "Buscas por vault/Obsidian e Roblox Studio VFX Trails não retornaram cofre específico com licença e conteúdo redistribuível verificáveis. Apenas índice Doom próprio atualizado.",
+      "checked": []
+    },
+    {
+      "kind": "plugins",
+      "status": "triado sem importação",
+      "count": 0,
+      "basis": "VFX Studio anuncia MIT no README, sem arquivo LICENSE visível no root examinado, e descreve atualização automática. Aguarda auditoria da revisão. EasyVFX já é fonte do catálogo; Sine VFX não teve licença de redistribuição confirmada.",
+      "checked": [
+        "https://github.com/itriedcoding/VFX",
+        "https://github.com/VuxSussy/EasyVFX",
+        "https://create.roblox.com/store/asset/96645663824840/Sine-VFX"
+      ]
+    },
+    {
+      "kind": "outros",
+      "status": "classificação sem importação",
+      "count": 0,
+      "basis": "GuiTrails se aplica a elementos ScreenGui, não ao Trail nativo no mundo.",
+      "checked": [
+        "https://github.com/brain-xiang/GuiTrails"
+      ]
+    }
+  ],
+  "note": "Recorte Trail nativo não ofensivo, prosa CC BY 4.0 e nenhuma execução de Studio."
+}

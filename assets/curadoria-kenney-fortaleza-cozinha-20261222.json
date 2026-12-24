@@ -1,0 +1,1363 @@
+{
+  "schemaVersion": 1,
+  "author": "Kenney",
+  "license": "CC0-1.0",
+  "sources": [
+    {
+      "pack": "castle-kit",
+      "sourceUrl": "https://opengameart.org/content/castle-kit",
+      "archiveUrl": "https://opengameart.org/sites/default/files/kenney_castle-kit.zip",
+      "archiveBytes": 2232589,
+      "archiveSha256": "921f3f73927bb23106cae34bc21d5ab4b033a9fc120475e96f714a406e3169df",
+      "licenseSha256": "aac944f18106b3a3e29c6fdeec02523d4cab4c735abc01f5a8fa88a79ae173ef",
+      "path": "public/assets/files/kenney-fortaleza-cozinha-cc0/castle-kit.zip",
+      "bytes": 55513,
+      "sha256": "649c8b3a9b1d220597cc567a657684529d101203ebb560fd3dc5c20ceeabe4f8",
+      "items": 11
+    },
+    {
+      "pack": "food-kit",
+      "sourceUrl": "https://opengameart.org/content/food-kit",
+      "archiveUrl": "https://opengameart.org/sites/default/files/kenney_food-kit.zip",
+      "archiveBytes": 4606270,
+      "archiveSha256": "cdad90853682499b94c9fda2f87678b24bfd8f3264e0ed323f6b6a27fd7c6f6f",
+      "licenseSha256": "32a081c2035dd4db47d850c83244da048165f0e53d71c076b76c1afc0590bc7f",
+      "path": "public/assets/files/kenney-fortaleza-cozinha-cc0/food-kit.zip",
+      "bytes": 172079,
+      "sha256": "936aa0f6c2a9436bd139f0e74853ac565ed6823792fc4c0ad5c5883338d033b1",
+      "items": 27
+    }
+  ],
+  "items": [
+    {
+      "slug": "kenney-castelo-bridge-draw",
+      "category": "3d",
+      "pack": "castle-kit",
+      "sourceUrl": "https://opengameart.org/content/castle-kit",
+      "sourcePath": "Models/GLB format/bridge-draw.glb",
+      "triangles": 40,
+      "size": [
+        1.002073,
+        0.831075,
+        0.1
+      ],
+      "geometrySha256": "76c070f3497ce6a4e986ddb192407a19157778a9689ae296bca39727624c5e19",
+      "vertices": 22,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-fortaleza-cozinha-cc0/castle-kit.zip",
+        "offset": 7626,
+        "compressed": 1307,
+        "method": 8,
+        "bytes": 5140,
+        "sha256": "9fbf9a309fed2063be177ef9518dd707787f8fa2b48d2eda8a52e59bb8829265",
+        "textures": [
+          {
+            "name": "Textures/colormap.png",
+            "path": "public/assets/files/kenney-fortaleza-cozinha-cc0/castle-kit.zip",
+            "offset": 487,
+            "compressed": 7094,
+            "method": 8,
+            "bytes": 7529,
+            "sha256": "66fd49be148f32e88f6c8cace67120250d1943a7856601158ad0ff24651db0b0"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "kenney-castelo-flag-pennant",
+      "category": "3d",
+      "pack": "castle-kit",
+      "sourceUrl": "https://opengameart.org/content/castle-kit",
+      "sourcePath": "Models/GLB format/flag-pennant.glb",
+      "triangles": 118,
+      "size": [
+        0.106376,
+        0.573888,
+        0.865614
+      ],
+      "geometrySha256": "8ff10ee5d2f7cb6af95f668aee27afb211d336504a09040ccfae09a411811145",
+      "vertices": 67,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-fortaleza-cozinha-cc0/castle-kit.zip",
+        "offset": 8979,
+        "compressed": 3579,
+        "method": 8,
+        "bytes": 13652,
+        "sha256": "741368448bd21991700a488dfc5125330594c4dccd9395feecaa6bbfa682b65d",
+        "textures": [
+          {
+            "name": "Textures/colormap.png",
+            "path": "public/assets/files/kenney-fortaleza-cozinha-cc0/castle-kit.zip",
+            "offset": 487,
+            "compressed": 7094,
+            "method": 8,
+            "bytes": 7529,
+            "sha256": "66fd49be148f32e88f6c8cace67120250d1943a7856601158ad0ff24651db0b0"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "kenney-castelo-tower-hexagon-top-wood",
+      "category": "3d",
+      "pack": "castle-kit",
+      "sourceUrl": "https://opengameart.org/content/castle-kit",
+      "sourcePath": "Models/GLB format/tower-hexagon-top-wood.glb",
+      "triangles": 164,
+      "size": [
+        0.864,
+        0.748246,
+        0.46
+      ],
+      "geometrySha256": "72b109978ab9339a27d9f606a6fce08b016fab04ad085d25a28bc0732a49c220",
+      "vertices": 84,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-fortaleza-cozinha-cc0/castle-kit.zip",
+        "offset": 16409,
+        "compressed": 2530,
+        "method": 8,
+        "bytes": 13852,
+        "sha256": "66c7697375b61acdc42cf90c16aaf1340a285a93402426098bc2ab9175bb7bbd",
+        "textures": [
+          {
+            "name": "Textures/colormap.png",
+            "path": "public/assets/files/kenney-fortaleza-cozinha-cc0/castle-kit.zip",
+            "offset": 487,
+            "compressed": 7094,
+            "method": 8,
+            "bytes": 7529,
+            "sha256": "66fd49be148f32e88f6c8cace67120250d1943a7856601158ad0ff24651db0b0"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "kenney-castelo-tower-square-top-roof-rounded",
+      "category": "3d",
+      "pack": "castle-kit",
+      "sourceUrl": "https://opengameart.org/content/castle-kit",
+      "sourcePath": "Models/GLB format/tower-square-top-roof-rounded.glb",
+      "triangles": 116,
+      "size": [
+        1.0,
+        1.0,
+        0.95
+      ],
+      "geometrySha256": "5764d0f055d6de64972e45c589f5db5ec0e092e15bf31c84f05b1262b223e486",
+      "vertices": 60,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-fortaleza-cozinha-cc0/castle-kit.zip",
+        "offset": 27866,
+        "compressed": 1949,
+        "method": 8,
+        "bytes": 11296,
+        "sha256": "2127ee2431efa89c4f40932093b43b9b724073a32fc7010547bd46bb58e4b04d",
+        "textures": [
+          {
+            "name": "Textures/colormap.png",
+            "path": "public/assets/files/kenney-fortaleza-cozinha-cc0/castle-kit.zip",
+            "offset": 487,
+            "compressed": 7094,
+            "method": 8,
+            "bytes": 7529,
+            "sha256": "66fd49be148f32e88f6c8cace67120250d1943a7856601158ad0ff24651db0b0"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "kenney-castelo-tower-square-mid-windows",
+      "category": "3d",
+      "pack": "castle-kit",
+      "sourceUrl": "https://opengameart.org/content/castle-kit",
+      "sourcePath": "Models/GLB format/tower-square-mid-windows.glb",
+      "triangles": 364,
+      "size": [
+        0.93,
+        0.93,
+        1.01
+      ],
+      "geometrySha256": "8aa8067dd4d4d8dad651840d94fdadcbbe59d65588827af3d1846f982c22df36",
+      "vertices": 184,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-fortaleza-cozinha-cc0/castle-kit.zip",
+        "offset": 23149,
+        "compressed": 4654,
+        "method": 8,
+        "bytes": 30852,
+        "sha256": "68c186f978135ba77969cdbee502a1c0d9d8f40bd01e8aa33b7cc6859a2ba766",
+        "textures": [
+          {
+            "name": "Textures/colormap.png",
+            "path": "public/assets/files/kenney-fortaleza-cozinha-cc0/castle-kit.zip",
+            "offset": 487,
+            "compressed": 7094,
+            "method": 8,
+            "bytes": 7529,
+            "sha256": "66fd49be148f32e88f6c8cace67120250d1943a7856601158ad0ff24651db0b0"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "kenney-castelo-tower-square-arch",
+      "category": "3d",
+      "pack": "castle-kit",
+      "sourceUrl": "https://opengameart.org/content/castle-kit",
+      "sourcePath": "Models/GLB format/tower-square-arch.glb",
+      "triangles": 308,
+      "size": [
+        0.93,
+        0.93,
+        1.01
+      ],
+      "geometrySha256": "a5751f72da05908ccc3220e6c55b3cf317448055a07814c3b05e5d8b99ecb321",
+      "vertices": 156,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-fortaleza-cozinha-cc0/castle-kit.zip",
+        "offset": 18990,
+        "compressed": 4101,
+        "method": 8,
+        "bytes": 29724,
+        "sha256": "90ccb41a792ea3c5b8c98a3f18b710b52ebfdcd1e389024168c5ac6e591dd564",
+        "textures": [
+          {
+            "name": "Textures/colormap.png",
+            "path": "public/assets/files/kenney-fortaleza-cozinha-cc0/castle-kit.zip",
+            "offset": 487,
+            "compressed": 7094,
+            "method": 8,
+            "bytes": 7529,
+            "sha256": "66fd49be148f32e88f6c8cace67120250d1943a7856601158ad0ff24651db0b0"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "kenney-castelo-wall-corner-half-tower",
+      "category": "3d",
+      "pack": "castle-kit",
+      "sourceUrl": "https://opengameart.org/content/castle-kit",
+      "sourcePath": "Models/GLB format/wall-corner-half-tower.glb",
+      "triangles": 632,
+      "size": [
+        1.5,
+        1.5,
+        1.44
+      ],
+      "geometrySha256": "9b9afa4641e35f1d45a123f6eae638d1abf7a49a58ccd7009af1cff4c3a09aec",
+      "vertices": 316,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-fortaleza-cozinha-cc0/castle-kit.zip",
+        "offset": 29871,
+        "compressed": 10622,
+        "method": 8,
+        "bytes": 80020,
+        "sha256": "95a7e63c7716d31a47ffe1fe423c4ed65a610bd802b1d4286d743c1248255ffe",
+        "textures": [
+          {
+            "name": "Textures/colormap.png",
+            "path": "public/assets/files/kenney-fortaleza-cozinha-cc0/castle-kit.zip",
+            "offset": 487,
+            "compressed": 7094,
+            "method": 8,
+            "bytes": 7529,
+            "sha256": "66fd49be148f32e88f6c8cace67120250d1943a7856601158ad0ff24651db0b0"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "kenney-castelo-wall-to-narrow",
+      "category": "3d",
+      "pack": "castle-kit",
+      "sourceUrl": "https://opengameart.org/content/castle-kit",
+      "sourcePath": "Models/GLB format/wall-to-narrow.glb",
+      "triangles": 214,
+      "size": [
+        1.0,
+        1.0,
+        1.31
+      ],
+      "geometrySha256": "4bc9f0964dd844d65fb809be3bc006cd9b0ce06b0231da6c8d3e24b95b3201d6",
+      "vertices": 118,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-fortaleza-cozinha-cc0/castle-kit.zip",
+        "offset": 51346,
+        "compressed": 3263,
+        "method": 8,
+        "bytes": 19776,
+        "sha256": "bb99eb1d5d93affcb2466f74d69a370c32ce5b62307a081fc5a12850e741c707",
+        "textures": [
+          {
+            "name": "Textures/colormap.png",
+            "path": "public/assets/files/kenney-fortaleza-cozinha-cc0/castle-kit.zip",
+            "offset": 487,
+            "compressed": 7094,
+            "method": 8,
+            "bytes": 7529,
+            "sha256": "66fd49be148f32e88f6c8cace67120250d1943a7856601158ad0ff24651db0b0"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "kenney-castelo-wall-narrow-wood-fence",
+      "category": "3d",
+      "pack": "castle-kit",
+      "sourceUrl": "https://opengameart.org/content/castle-kit",
+      "sourcePath": "Models/GLB format/wall-narrow-wood-fence.glb",
+      "triangles": 326,
+      "size": [
+        1.05,
+        1.0,
+        1.45
+      ],
+      "geometrySha256": "671696c97d907d85b5fb27b96b5366c5ea7f7fad6d55c3317dfe654e93691317",
+      "vertices": 224,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-fortaleza-cozinha-cc0/castle-kit.zip",
+        "offset": 46484,
+        "compressed": 4814,
+        "method": 8,
+        "bytes": 32988,
+        "sha256": "253d7f8fd3e9113ef5ae064eed49351b387532d83ccce284851d0a2190872fc6",
+        "textures": [
+          {
+            "name": "Textures/colormap.png",
+            "path": "public/assets/files/kenney-fortaleza-cozinha-cc0/castle-kit.zip",
+            "offset": 487,
+            "compressed": 7094,
+            "method": 8,
+            "bytes": 7529,
+            "sha256": "66fd49be148f32e88f6c8cace67120250d1943a7856601158ad0ff24651db0b0"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "kenney-castelo-wall-narrow-stairs-rail",
+      "category": "3d",
+      "pack": "castle-kit",
+      "sourceUrl": "https://opengameart.org/content/castle-kit",
+      "sourcePath": "Models/GLB format/wall-narrow-stairs-rail.glb",
+      "triangles": 430,
+      "size": [
+        0.995,
+        1.034254,
+        1.448292
+      ],
+      "geometrySha256": "bf0970404fb956a8c2a5fc8de2cf778bea7fa2fd89d528892f8635e2c2defac3",
+      "vertices": 215,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-fortaleza-cozinha-cc0/castle-kit.zip",
+        "offset": 40550,
+        "compressed": 5878,
+        "method": 8,
+        "bytes": 40896,
+        "sha256": "d1791d278f01ad436c7062f9807e6280f11070c47cbb40567ea280c859fe3a72",
+        "textures": [
+          {
+            "name": "Textures/colormap.png",
+            "path": "public/assets/files/kenney-fortaleza-cozinha-cc0/castle-kit.zip",
+            "offset": 487,
+            "compressed": 7094,
+            "method": 8,
+            "bytes": 7529,
+            "sha256": "66fd49be148f32e88f6c8cace67120250d1943a7856601158ad0ff24651db0b0"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "kenney-castelo-ground-hills",
+      "category": "3d",
+      "pack": "castle-kit",
+      "sourceUrl": "https://opengameart.org/content/castle-kit",
+      "sourcePath": "Models/GLB format/ground-hills.glb",
+      "triangles": 116,
+      "size": [
+        1.0,
+        1.0,
+        0.2883
+      ],
+      "geometrySha256": "34eee43df332d7845913b024f1604033f3e3cfdf0646481f8c4b4344ec4fc04c",
+      "vertices": 76,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-fortaleza-cozinha-cc0/castle-kit.zip",
+        "offset": 12604,
+        "compressed": 3749,
+        "method": 8,
+        "bytes": 12732,
+        "sha256": "2593ba3265f3ecdf2ee0a73580986ae6d9b76a536497356cdf093bb2735ecd6e",
+        "textures": [
+          {
+            "name": "Textures/colormap.png",
+            "path": "public/assets/files/kenney-fortaleza-cozinha-cc0/castle-kit.zip",
+            "offset": 487,
+            "compressed": 7094,
+            "method": 8,
+            "bytes": 7529,
+            "sha256": "66fd49be148f32e88f6c8cace67120250d1943a7856601158ad0ff24651db0b0"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "kenney-cozinha-bowl-cereal",
+      "category": "3d",
+      "pack": "food-kit",
+      "sourceUrl": "https://opengameart.org/content/food-kit",
+      "sourcePath": "Models/GLB format/bowl-cereal.glb",
+      "triangles": 120,
+      "size": [
+        0.502153,
+        0.634564,
+        0.419278
+      ],
+      "geometrySha256": "f6aca713b309385199d20149f4462095e716e8f2e8028d71896bc612f6cc0cff",
+      "vertices": 73,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-fortaleza-cozinha-cc0/food-kit.zip",
+        "offset": 13031,
+        "compressed": 3368,
+        "method": 8,
+        "bytes": 12468,
+        "sha256": "5b0fb4c50a4ef915f6136275714361ab7f46f4d865365d10439101f089bf693f",
+        "textures": [
+          {
+            "name": "Textures/colormap.png",
+            "path": "public/assets/files/kenney-fortaleza-cozinha-cc0/food-kit.zip",
+            "offset": 485,
+            "compressed": 10282,
+            "method": 8,
+            "bytes": 10715,
+            "sha256": "75baf74d9483a0fc56ac21ceba346fbe16fc24a2a1bf0524c53e6bbe802e1153"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "kenney-cozinha-burger-cheese",
+      "category": "3d",
+      "pack": "food-kit",
+      "sourceUrl": "https://opengameart.org/content/food-kit",
+      "sourcePath": "Models/GLB format/burger-cheese.glb",
+      "triangles": 226,
+      "size": [
+        0.378,
+        0.378,
+        0.22
+      ],
+      "geometrySha256": "2f75c8e91c9258aa32f4fbcd875bd3a80a80bbfc10db657a29f0a36b82ff9938",
+      "vertices": 76,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-fortaleza-cozinha-cc0/food-kit.zip",
+        "offset": 22913,
+        "compressed": 4984,
+        "method": 8,
+        "bytes": 25900,
+        "sha256": "1797e8031017d9d8ebdad93103f59e8ad56482b58665dcb2c6376172f997ef5b",
+        "textures": [
+          {
+            "name": "Textures/colormap.png",
+            "path": "public/assets/files/kenney-fortaleza-cozinha-cc0/food-kit.zip",
+            "offset": 485,
+            "compressed": 10282,
+            "method": 8,
+            "bytes": 10715,
+            "sha256": "75baf74d9483a0fc56ac21ceba346fbe16fc24a2a1bf0524c53e6bbe802e1153"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "kenney-cozinha-cake-birthday",
+      "category": "3d",
+      "pack": "food-kit",
+      "sourceUrl": "https://opengameart.org/content/food-kit",
+      "sourcePath": "Models/GLB format/cake-birthday.glb",
+      "triangles": 1146,
+      "size": [
+        0.6392,
+        0.6392,
+        0.363774
+      ],
+      "geometrySha256": "8620a73e3c9e80566e5ceb48624e9f931ad1807d855f683a753706aaa8bc8f05",
+      "vertices": 577,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-fortaleza-cozinha-cc0/food-kit.zip",
+        "offset": 27944,
+        "compressed": 25612,
+        "method": 8,
+        "bytes": 115324,
+        "sha256": "3102379c244fa77cdd4818c316037f576f3fb172d28f161ae9e8deead55dac69",
+        "textures": [
+          {
+            "name": "Textures/colormap.png",
+            "path": "public/assets/files/kenney-fortaleza-cozinha-cc0/food-kit.zip",
+            "offset": 485,
+            "compressed": 10282,
+            "method": 8,
+            "bytes": 10715,
+            "sha256": "75baf74d9483a0fc56ac21ceba346fbe16fc24a2a1bf0524c53e6bbe802e1153"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "kenney-cozinha-dim-sum",
+      "category": "3d",
+      "pack": "food-kit",
+      "sourceUrl": "https://opengameart.org/content/food-kit",
+      "sourcePath": "Models/GLB format/dim-sum.glb",
+      "triangles": 56,
+      "size": [
+        0.160734,
+        0.1856,
+        0.12
+      ],
+      "geometrySha256": "9e541c342df7a8b6753e019a53c6cf4edb272cd426276a28fbe59af32203c9bd",
+      "vertices": 30,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-fortaleza-cozinha-cc0/food-kit.zip",
+        "offset": 57991,
+        "compressed": 1998,
+        "method": 8,
+        "bytes": 7180,
+        "sha256": "ca9df635aea7e553de8b61ed40a8fa314c0e9769caa210d740ad75a21a4c5c80",
+        "textures": [
+          {
+            "name": "Textures/colormap.png",
+            "path": "public/assets/files/kenney-fortaleza-cozinha-cc0/food-kit.zip",
+            "offset": 485,
+            "compressed": 10282,
+            "method": 8,
+            "bytes": 10715,
+            "sha256": "75baf74d9483a0fc56ac21ceba346fbe16fc24a2a1bf0524c53e6bbe802e1153"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "kenney-cozinha-rice-ball",
+      "category": "3d",
+      "pack": "food-kit",
+      "sourceUrl": "https://opengameart.org/content/food-kit",
+      "sourcePath": "Models/GLB format/rice-ball.glb",
+      "triangles": 104,
+      "size": [
+        0.0812,
+        0.115204,
+        0.130935
+      ],
+      "geometrySha256": "87eaf9bc6f87e56b263420ef9efb6f441dbea7eec9f63ec45e1ac9a30b383854",
+      "vertices": 56,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-fortaleza-cozinha-cc0/food-kit.zip",
+        "offset": 129321,
+        "compressed": 1967,
+        "method": 8,
+        "bytes": 6200,
+        "sha256": "1c68253d36c0705da38a63226521be1f949bd9ce4b7ff8f8529878cd0aae6e08",
+        "textures": [
+          {
+            "name": "Textures/colormap.png",
+            "path": "public/assets/files/kenney-fortaleza-cozinha-cc0/food-kit.zip",
+            "offset": 485,
+            "compressed": 10282,
+            "method": 8,
+            "bytes": 10715,
+            "sha256": "75baf74d9483a0fc56ac21ceba346fbe16fc24a2a1bf0524c53e6bbe802e1153"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "kenney-cozinha-maki-salmon",
+      "category": "3d",
+      "pack": "food-kit",
+      "sourceUrl": "https://opengameart.org/content/food-kit",
+      "sourcePath": "Models/GLB format/maki-salmon.glb",
+      "triangles": 56,
+      "size": [
+        0.12,
+        0.103923,
+        0.07
+      ],
+      "geometrySha256": "d66d2d3f0467133765bfe73c0e69fe68ddb19153535cc2a8afad61c82b2c41ba",
+      "vertices": 30,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-fortaleza-cozinha-cc0/food-kit.zip",
+        "offset": 73017,
+        "compressed": 1570,
+        "method": 8,
+        "bytes": 6004,
+        "sha256": "aaf9e30eada4b6daa483c29ed6db0060b9e05c891a63d8a62671b66bb16535a5",
+        "textures": [
+          {
+            "name": "Textures/colormap.png",
+            "path": "public/assets/files/kenney-fortaleza-cozinha-cc0/food-kit.zip",
+            "offset": 485,
+            "compressed": 10282,
+            "method": 8,
+            "bytes": 10715,
+            "sha256": "75baf74d9483a0fc56ac21ceba346fbe16fc24a2a1bf0524c53e6bbe802e1153"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "kenney-cozinha-pizza",
+      "category": "3d",
+      "pack": "food-kit",
+      "sourceUrl": "https://opengameart.org/content/food-kit",
+      "sourcePath": "Models/GLB format/pizza.glb",
+      "triangles": 1208,
+      "size": [
+        0.8418,
+        0.8418,
+        0.04347
+      ],
+      "geometrySha256": "f5cab16114025f304ad68c29c30c071465fde959dbef9bad8558fca814c7f7be",
+      "vertices": 811,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-fortaleza-cozinha-cc0/food-kit.zip",
+        "offset": 92193,
+        "compressed": 23893,
+        "method": 8,
+        "bytes": 106780,
+        "sha256": "e98eda0a63421bc4e86f063ebd096a21e50254b169ddbba945d2473b59390951",
+        "textures": [
+          {
+            "name": "Textures/colormap.png",
+            "path": "public/assets/files/kenney-fortaleza-cozinha-cc0/food-kit.zip",
+            "offset": 485,
+            "compressed": 10282,
+            "method": 8,
+            "bytes": 10715,
+            "sha256": "75baf74d9483a0fc56ac21ceba346fbe16fc24a2a1bf0524c53e6bbe802e1153"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "kenney-cozinha-taco",
+      "category": "3d",
+      "pack": "food-kit",
+      "sourceUrl": "https://opengameart.org/content/food-kit",
+      "sourcePath": "Models/GLB format/taco.glb",
+      "triangles": 174,
+      "size": [
+        0.4256,
+        0.114,
+        0.262163
+      ],
+      "geometrySha256": "b4e5c057957bcd81a7df5a74830f7ed1b61b2ac0b7f94883da9e7c59ef6b9b42",
+      "vertices": 110,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-fortaleza-cozinha-cc0/food-kit.zip",
+        "offset": 146578,
+        "compressed": 4316,
+        "method": 8,
+        "bytes": 17476,
+        "sha256": "1fdbf0df44c90c04d82d9e88f3b6f4d95932e34af2cc90c34683ff8e43cfa4f9",
+        "textures": [
+          {
+            "name": "Textures/colormap.png",
+            "path": "public/assets/files/kenney-fortaleza-cozinha-cc0/food-kit.zip",
+            "offset": 485,
+            "compressed": 10282,
+            "method": 8,
+            "bytes": 10715,
+            "sha256": "75baf74d9483a0fc56ac21ceba346fbe16fc24a2a1bf0524c53e6bbe802e1153"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "kenney-cozinha-turkey",
+      "category": "3d",
+      "pack": "food-kit",
+      "sourceUrl": "https://opengameart.org/content/food-kit",
+      "sourcePath": "Models/GLB format/turkey.glb",
+      "triangles": 368,
+      "size": [
+        0.93481,
+        0.678998,
+        0.376899
+      ],
+      "geometrySha256": "39e6f11acef622ff48d0b1d471e535549c874269e72cf8ec11fce23b23832be4",
+      "vertices": 190,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-fortaleza-cozinha-cc0/food-kit.zip",
+        "offset": 150934,
+        "compressed": 9594,
+        "method": 8,
+        "bytes": 37192,
+        "sha256": "7d5edab26f512fdc8a5be1e31023b559b0755fcebff06ef766842e0dd356dbf5",
+        "textures": [
+          {
+            "name": "Textures/colormap.png",
+            "path": "public/assets/files/kenney-fortaleza-cozinha-cc0/food-kit.zip",
+            "offset": 485,
+            "compressed": 10282,
+            "method": 8,
+            "bytes": 10715,
+            "sha256": "75baf74d9483a0fc56ac21ceba346fbe16fc24a2a1bf0524c53e6bbe802e1153"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "kenney-cozinha-mussel-open",
+      "category": "3d",
+      "pack": "food-kit",
+      "sourceUrl": "https://opengameart.org/content/food-kit",
+      "sourcePath": "Models/GLB format/mussel-open.glb",
+      "triangles": 90,
+      "size": [
+        0.096098,
+        0.155358,
+        0.080364
+      ],
+      "geometrySha256": "4374d8db942b6517a15fbed4822221feec5257c10ba02d674d121d5833a73747",
+      "vertices": 33,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-fortaleza-cozinha-cc0/food-kit.zip",
+        "offset": 76808,
+        "compressed": 3333,
+        "method": 8,
+        "bytes": 10216,
+        "sha256": "9b4467fc4fdc5faa4b38336278384ff7362fb2f8388c4037f9e2cf54604d68ad",
+        "textures": [
+          {
+            "name": "Textures/colormap.png",
+            "path": "public/assets/files/kenney-fortaleza-cozinha-cc0/food-kit.zip",
+            "offset": 485,
+            "compressed": 10282,
+            "method": 8,
+            "bytes": 10715,
+            "sha256": "75baf74d9483a0fc56ac21ceba346fbe16fc24a2a1bf0524c53e6bbe802e1153"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "kenney-cozinha-corn-dog",
+      "category": "3d",
+      "pack": "food-kit",
+      "sourceUrl": "https://opengameart.org/content/food-kit",
+      "sourcePath": "Models/GLB format/corn-dog.glb",
+      "triangles": 64,
+      "size": [
+        0.604392,
+        0.108545,
+        0.094003
+      ],
+      "geometrySha256": "1b3a3328196ae6d08ce7709ded95548c528fe21588b61c28add41447abd8e5ca",
+      "vertices": 36,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-fortaleza-cozinha-cc0/food-kit.zip",
+        "offset": 53598,
+        "compressed": 2450,
+        "method": 8,
+        "bytes": 9152,
+        "sha256": "c7d58988b08d120385eb3a3d322e05e014aa1229729a7c3fed76b3784548df35",
+        "textures": [
+          {
+            "name": "Textures/colormap.png",
+            "path": "public/assets/files/kenney-fortaleza-cozinha-cc0/food-kit.zip",
+            "offset": 485,
+            "compressed": 10282,
+            "method": 8,
+            "bytes": 10715,
+            "sha256": "75baf74d9483a0fc56ac21ceba346fbe16fc24a2a1bf0524c53e6bbe802e1153"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "kenney-cozinha-salad",
+      "category": "3d",
+      "pack": "food-kit",
+      "sourceUrl": "https://opengameart.org/content/food-kit",
+      "sourcePath": "Models/GLB format/salad.glb",
+      "triangles": 170,
+      "size": [
+        0.502153,
+        0.579836,
+        0.273366
+      ],
+      "geometrySha256": "a4bb09155b9e4157fa68f0f1aeb6604420608552340a7c767c5463c70e9e601a",
+      "vertices": 96,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-fortaleza-cozinha-cc0/food-kit.zip",
+        "offset": 131327,
+        "compressed": 4313,
+        "method": 8,
+        "bytes": 17200,
+        "sha256": "efed57fb8b4263057e27137daf92171879f71a12036d18de58b357ccbac25aa6",
+        "textures": [
+          {
+            "name": "Textures/colormap.png",
+            "path": "public/assets/files/kenney-fortaleza-cozinha-cc0/food-kit.zip",
+            "offset": 485,
+            "compressed": 10282,
+            "method": 8,
+            "bytes": 10715,
+            "sha256": "75baf74d9483a0fc56ac21ceba346fbe16fc24a2a1bf0524c53e6bbe802e1153"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "kenney-cozinha-waffle",
+      "category": "3d",
+      "pack": "food-kit",
+      "sourceUrl": "https://opengameart.org/content/food-kit",
+      "sourcePath": "Models/GLB format/waffle.glb",
+      "triangles": 588,
+      "size": [
+        0.3204,
+        0.3204,
+        0.04005
+      ],
+      "geometrySha256": "7e5f81c62326b034781955ad7018fee0da43852f20f3a1836b530c683c31dbdc",
+      "vertices": 296,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-fortaleza-cozinha-cc0/food-kit.zip",
+        "offset": 160568,
+        "compressed": 7634,
+        "method": 8,
+        "bytes": 47924,
+        "sha256": "0d59883f629013b3e4c89dc4818755b4aaa968beaa8c8ec2a2e2bcbf9f52585b",
+        "textures": [
+          {
+            "name": "Textures/colormap.png",
+            "path": "public/assets/files/kenney-fortaleza-cozinha-cc0/food-kit.zip",
+            "offset": 485,
+            "compressed": 10282,
+            "method": 8,
+            "bytes": 10715,
+            "sha256": "75baf74d9483a0fc56ac21ceba346fbe16fc24a2a1bf0524c53e6bbe802e1153"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "kenney-cozinha-sundae",
+      "category": "3d",
+      "pack": "food-kit",
+      "sourceUrl": "https://opengameart.org/content/food-kit",
+      "sourcePath": "Models/GLB format/sundae.glb",
+      "triangles": 316,
+      "size": [
+        0.223189,
+        0.257716,
+        0.667883
+      ],
+      "geometrySha256": "8f9af06b5236ac500de4f1c789c034f93bcc28453c8b6f9f7023f9f033c3657d",
+      "vertices": 166,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-fortaleza-cozinha-cc0/food-kit.zip",
+        "offset": 139926,
+        "compressed": 6614,
+        "method": 8,
+        "bytes": 26416,
+        "sha256": "3c2aee04e5a74225a4566dca7cfa80b97ef87673d3fdcd40703d06de80b68797",
+        "textures": [
+          {
+            "name": "Textures/colormap.png",
+            "path": "public/assets/files/kenney-fortaleza-cozinha-cc0/food-kit.zip",
+            "offset": 485,
+            "compressed": 10282,
+            "method": 8,
+            "bytes": 10715,
+            "sha256": "75baf74d9483a0fc56ac21ceba346fbe16fc24a2a1bf0524c53e6bbe802e1153"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "kenney-cozinha-donut-sprinkles",
+      "category": "3d",
+      "pack": "food-kit",
+      "sourceUrl": "https://opengameart.org/content/food-kit",
+      "sourcePath": "Models/GLB format/donut-sprinkles.glb",
+      "triangles": 180,
+      "size": [
+        0.245059,
+        0.282969,
+        0.094992
+      ],
+      "geometrySha256": "466fc47ea12632abc26af91f13d32b08c2eff46a7452b6e0bcb17f8be30b0a12",
+      "vertices": 120,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-fortaleza-cozinha-cc0/food-kit.zip",
+        "offset": 60038,
+        "compressed": 5438,
+        "method": 8,
+        "bytes": 20008,
+        "sha256": "f45946b7e81221e9d45fdfab45ee89eeb095ff0d7fb6a3ad9988919cf587d3b7",
+        "textures": [
+          {
+            "name": "Textures/colormap.png",
+            "path": "public/assets/files/kenney-fortaleza-cozinha-cc0/food-kit.zip",
+            "offset": 485,
+            "compressed": 10282,
+            "method": 8,
+            "bytes": 10715,
+            "sha256": "75baf74d9483a0fc56ac21ceba346fbe16fc24a2a1bf0524c53e6bbe802e1153"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "kenney-cozinha-loaf-baguette",
+      "category": "3d",
+      "pack": "food-kit",
+      "sourceUrl": "https://opengameart.org/content/food-kit",
+      "sourcePath": "Models/GLB format/loaf-baguette.glb",
+      "triangles": 122,
+      "size": [
+        0.83,
+        0.25,
+        0.25
+      ],
+      "geometrySha256": "12f0b09bf87d608b36522e1fbc74727b9257d623c77b57b779a0a6177c456564",
+      "vertices": 63,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-fortaleza-cozinha-cc0/food-kit.zip",
+        "offset": 69286,
+        "compressed": 3686,
+        "method": 8,
+        "bytes": 12824,
+        "sha256": "c969ea026154653edc7062f1884ff2448a68fa0ec121012cfb1b4435eb2db1cf",
+        "textures": [
+          {
+            "name": "Textures/colormap.png",
+            "path": "public/assets/files/kenney-fortaleza-cozinha-cc0/food-kit.zip",
+            "offset": 485,
+            "compressed": 10282,
+            "method": 8,
+            "bytes": 10715,
+            "sha256": "75baf74d9483a0fc56ac21ceba346fbe16fc24a2a1bf0524c53e6bbe802e1153"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "kenney-cozinha-pineapple",
+      "category": "3d",
+      "pack": "food-kit",
+      "sourceUrl": "https://opengameart.org/content/food-kit",
+      "sourcePath": "Models/GLB format/pineapple.glb",
+      "triangles": 196,
+      "size": [
+        0.241165,
+        0.244764,
+        0.471591
+      ],
+      "geometrySha256": "c97e94c0504ecdf540de62711eed34fc5cd524b46a36a7e13ce73bc814f9d0ef",
+      "vertices": 96,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-fortaleza-cozinha-cc0/food-kit.zip",
+        "offset": 87216,
+        "compressed": 4938,
+        "method": 8,
+        "bytes": 20248,
+        "sha256": "dfa3b656350273eeddb92fd6a8bf6b90b3bae63b3285880eb66c8835e9c86b91",
+        "textures": [
+          {
+            "name": "Textures/colormap.png",
+            "path": "public/assets/files/kenney-fortaleza-cozinha-cc0/food-kit.zip",
+            "offset": 485,
+            "compressed": 10282,
+            "method": 8,
+            "bytes": 10715,
+            "sha256": "75baf74d9483a0fc56ac21ceba346fbe16fc24a2a1bf0524c53e6bbe802e1153"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "kenney-cozinha-pumpkin",
+      "category": "3d",
+      "pack": "food-kit",
+      "sourceUrl": "https://opengameart.org/content/food-kit",
+      "sourcePath": "Models/GLB format/pumpkin.glb",
+      "triangles": 188,
+      "size": [
+        0.418877,
+        0.418877,
+        0.229143
+      ],
+      "geometrySha256": "884ae325b2e02c475558ddf0c0eca98b1188bc3ec450f2911a2fa4caa66a76d4",
+      "vertices": 96,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-fortaleza-cozinha-cc0/food-kit.zip",
+        "offset": 122219,
+        "compressed": 7059,
+        "method": 8,
+        "bytes": 20436,
+        "sha256": "57f1667bfd266afd5eb650e81a7d207078f5d76cbd1a17351bf7503794f69592",
+        "textures": [
+          {
+            "name": "Textures/colormap.png",
+            "path": "public/assets/files/kenney-fortaleza-cozinha-cc0/food-kit.zip",
+            "offset": 485,
+            "compressed": 10282,
+            "method": 8,
+            "bytes": 10715,
+            "sha256": "75baf74d9483a0fc56ac21ceba346fbe16fc24a2a1bf0524c53e6bbe802e1153"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "kenney-cozinha-broccoli",
+      "category": "3d",
+      "pack": "food-kit",
+      "sourceUrl": "https://opengameart.org/content/food-kit",
+      "sourcePath": "Models/GLB format/broccoli.glb",
+      "triangles": 220,
+      "size": [
+        0.37518,
+        0.37518,
+        0.421668
+      ],
+      "geometrySha256": "548f48e4200a869ff0ad8fc04f25baf0625d4a133da807e3cb041fa433f78bd7",
+      "vertices": 125,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-fortaleza-cozinha-cc0/food-kit.zip",
+        "offset": 16441,
+        "compressed": 6425,
+        "method": 8,
+        "bytes": 20452,
+        "sha256": "ea4f789cf8ca924eba1f031d88e7984ff4705acdfb23977a1211cea9c77f2a41",
+        "textures": [
+          {
+            "name": "Textures/colormap.png",
+            "path": "public/assets/files/kenney-fortaleza-cozinha-cc0/food-kit.zip",
+            "offset": 485,
+            "compressed": 10282,
+            "method": 8,
+            "bytes": 10715,
+            "sha256": "75baf74d9483a0fc56ac21ceba346fbe16fc24a2a1bf0524c53e6bbe802e1153"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "kenney-cozinha-bottle-oil",
+      "category": "3d",
+      "pack": "food-kit",
+      "sourceUrl": "https://opengameart.org/content/food-kit",
+      "sourcePath": "Models/GLB format/bottle-oil.glb",
+      "triangles": 96,
+      "size": [
+        0.14,
+        0.14,
+        0.6218
+      ],
+      "geometrySha256": "365621bfc3dcacab2ef419229af02c3e00c250593c08305f4f532405b94dcecb",
+      "vertices": 56,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-fortaleza-cozinha-cc0/food-kit.zip",
+        "offset": 10811,
+        "compressed": 2175,
+        "method": 8,
+        "bytes": 10500,
+        "sha256": "a87a7a6146be0996b17aca3ccd011cfe0d045593db03f89829f88b6228b49d57",
+        "textures": [
+          {
+            "name": "Textures/colormap.png",
+            "path": "public/assets/files/kenney-fortaleza-cozinha-cc0/food-kit.zip",
+            "offset": 485,
+            "compressed": 10282,
+            "method": 8,
+            "bytes": 10715,
+            "sha256": "75baf74d9483a0fc56ac21ceba346fbe16fc24a2a1bf0524c53e6bbe802e1153"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "kenney-cozinha-honey",
+      "category": "3d",
+      "pack": "food-kit",
+      "sourceUrl": "https://opengameart.org/content/food-kit",
+      "sourcePath": "Models/GLB format/honey.glb",
+      "triangles": 140,
+      "size": [
+        0.32604,
+        0.32604,
+        0.316018
+      ],
+      "geometrySha256": "990f1f312d31a7edb80a7acc0a46fa04797bb13211b90419199296cb40af2982",
+      "vertices": 72,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-fortaleza-cozinha-cc0/food-kit.zip",
+        "offset": 65515,
+        "compressed": 3724,
+        "method": 8,
+        "bytes": 14888,
+        "sha256": "7a28a642f074e22c0a570789655fda0d7bd33727159ab23831ac7d22bf258a94",
+        "textures": [
+          {
+            "name": "Textures/colormap.png",
+            "path": "public/assets/files/kenney-fortaleza-cozinha-cc0/food-kit.zip",
+            "offset": 485,
+            "compressed": 10282,
+            "method": 8,
+            "bytes": 10715,
+            "sha256": "75baf74d9483a0fc56ac21ceba346fbe16fc24a2a1bf0524c53e6bbe802e1153"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "kenney-cozinha-pot-stew",
+      "category": "3d",
+      "pack": "food-kit",
+      "sourceUrl": "https://opengameart.org/content/food-kit",
+      "sourcePath": "Models/GLB format/pot-stew.glb",
+      "triangles": 370,
+      "size": [
+        0.657449,
+        0.822072,
+        0.3608
+      ],
+      "geometrySha256": "cfa80cd09d7bcb7a3d47f28aa5e1b6c7298995f5374e50b550451566ded86e70",
+      "vertices": 222,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-fortaleza-cozinha-cc0/food-kit.zip",
+        "offset": 116128,
+        "compressed": 6050,
+        "method": 8,
+        "bytes": 29560,
+        "sha256": "311ba282a85bd722b5093f512579a168e3da949617600196b60d782c11afd6b8",
+        "textures": [
+          {
+            "name": "Textures/colormap.png",
+            "path": "public/assets/files/kenney-fortaleza-cozinha-cc0/food-kit.zip",
+            "offset": 485,
+            "compressed": 10282,
+            "method": 8,
+            "bytes": 10715,
+            "sha256": "75baf74d9483a0fc56ac21ceba346fbe16fc24a2a1bf0524c53e6bbe802e1153"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "kenney-cozinha-steamer",
+      "category": "3d",
+      "pack": "food-kit",
+      "sourceUrl": "https://opengameart.org/content/food-kit",
+      "sourcePath": "Models/GLB format/steamer.glb",
+      "triangles": 492,
+      "size": [
+        0.64,
+        0.64,
+        0.6
+      ],
+      "geometrySha256": "5890480635cf07c6218043f0ab36a775e8ce0191013a3ffa16895165e84db24c",
+      "vertices": 260,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-fortaleza-cozinha-cc0/food-kit.zip",
+        "offset": 135681,
+        "compressed": 4205,
+        "method": 8,
+        "bytes": 45700,
+        "sha256": "a3611b750830f39a93e4657b3e53052b6b921897b0da27af9b1346e0bb615d9b",
+        "textures": [
+          {
+            "name": "Textures/colormap.png",
+            "path": "public/assets/files/kenney-fortaleza-cozinha-cc0/food-kit.zip",
+            "offset": 485,
+            "compressed": 10282,
+            "method": 8,
+            "bytes": 10715,
+            "sha256": "75baf74d9483a0fc56ac21ceba346fbe16fc24a2a1bf0524c53e6bbe802e1153"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "kenney-cozinha-pepper-mill",
+      "category": "3d",
+      "pack": "food-kit",
+      "sourceUrl": "https://opengameart.org/content/food-kit",
+      "sourcePath": "Models/GLB format/pepper-mill.glb",
+      "triangles": 252,
+      "size": [
+        0.158096,
+        0.158096,
+        0.54814
+      ],
+      "geometrySha256": "00fc1fa48d6d10e648bca5102662bf2c65e78231f74770411f7caa8bea3fed26",
+      "vertices": 128,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-fortaleza-cozinha-cc0/food-kit.zip",
+        "offset": 80186,
+        "compressed": 6987,
+        "method": 8,
+        "bytes": 25664,
+        "sha256": "7baa2a20d157cebf6a5be3a30550fb47bf2166523b824ba3c2130a1867ec3e3c",
+        "textures": [
+          {
+            "name": "Textures/colormap.png",
+            "path": "public/assets/files/kenney-fortaleza-cozinha-cc0/food-kit.zip",
+            "offset": 485,
+            "compressed": 10282,
+            "method": 8,
+            "bytes": 10715,
+            "sha256": "75baf74d9483a0fc56ac21ceba346fbe16fc24a2a1bf0524c53e6bbe802e1153"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "kenney-cozinha-whisk",
+      "category": "3d",
+      "pack": "food-kit",
+      "sourceUrl": "https://opengameart.org/content/food-kit",
+      "sourcePath": "Models/GLB format/whisk.glb",
+      "triangles": 150,
+      "size": [
+        0.72441,
+        0.157617,
+        0.157617
+      ],
+      "geometrySha256": "1d7b16748ab30944bc02cfce2fe77e0c4449d7cfb44b513c2a529f9184b00b1d",
+      "vertices": 66,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-fortaleza-cozinha-cc0/food-kit.zip",
+        "offset": 168241,
+        "compressed": 2094,
+        "method": 8,
+        "bytes": 10264,
+        "sha256": "4f165ee6affd4718255b36dc36d55282f926fe4801a9c87dbc8a7fbc1e6fe856",
+        "textures": [
+          {
+            "name": "Textures/colormap.png",
+            "path": "public/assets/files/kenney-fortaleza-cozinha-cc0/food-kit.zip",
+            "offset": 485,
+            "compressed": 10282,
+            "method": 8,
+            "bytes": 10715,
+            "sha256": "75baf74d9483a0fc56ac21ceba346fbe16fc24a2a1bf0524c53e6bbe802e1153"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "kenney-cozinha-mortar-pestle",
+      "category": "3d",
+      "pack": "food-kit",
+      "sourceUrl": "https://opengameart.org/content/food-kit",
+      "sourcePath": "Models/GLB format/mortar-pestle.glb",
+      "triangles": 56,
+      "size": [
+        0.114156,
+        0.131816,
+        0.340154
+      ],
+      "geometrySha256": "8266335da5375dae9e8c5921aaf4475f647597ca6e2210d58e501ed3f28edfe5",
+      "vertices": 30,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-fortaleza-cozinha-cc0/food-kit.zip",
+        "offset": 74634,
+        "compressed": 2129,
+        "method": 8,
+        "bytes": 7232,
+        "sha256": "ecdbff18acbdc41d7094635e15eabfd182a73ce0397633f0290865d007b9985c",
+        "textures": [
+          {
+            "name": "Textures/colormap.png",
+            "path": "public/assets/files/kenney-fortaleza-cozinha-cc0/food-kit.zip",
+            "offset": 485,
+            "compressed": 10282,
+            "method": 8,
+            "bytes": 10715,
+            "sha256": "75baf74d9483a0fc56ac21ceba346fbe16fc24a2a1bf0524c53e6bbe802e1153"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "kenney-cozinha-cutting-board-japanese",
+      "category": "3d",
+      "pack": "food-kit",
+      "sourceUrl": "https://opengameart.org/content/food-kit",
+      "sourcePath": "Models/GLB format/cutting-board-japanese.glb",
+      "triangles": 104,
+      "size": [
+        0.49,
+        0.84,
+        0.08
+      ],
+      "geometrySha256": "9058281469acb95e06d7aafd146b6073010165f0586b20af253ea741d2099467",
+      "vertices": 54,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-fortaleza-cozinha-cc0/food-kit.zip",
+        "offset": 56104,
+        "compressed": 1846,
+        "method": 8,
+        "bytes": 9864,
+        "sha256": "109f169c92c83869defb3e20108c26908d853927f373f39cac20dc37a1d9db5f",
+        "textures": [
+          {
+            "name": "Textures/colormap.png",
+            "path": "public/assets/files/kenney-fortaleza-cozinha-cc0/food-kit.zip",
+            "offset": 485,
+            "compressed": 10282,
+            "method": 8,
+            "bytes": 10715,
+            "sha256": "75baf74d9483a0fc56ac21ceba346fbe16fc24a2a1bf0524c53e6bbe802e1153"
+          }
+        ]
+      }
+    }
+  ]
+}

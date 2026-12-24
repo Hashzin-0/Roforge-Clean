@@ -1,0 +1,153 @@
+{
+  "schemaVersion": 1,
+  "sourceRepository": "https://github.com/godotengine/godot-docs",
+  "sourceCommit": "2dde781dae037bfcdc6e540cbc726c3521030255",
+  "sourceVersion": "4.5",
+  "translationRepository": "https://github.com/godotengine/godot-docs-l10n",
+  "translationCommit": "2ba6d25aa9e2aea28dd3bc147f02d27828a31462",
+  "sourceLanguage": "en",
+  "translationLanguages": [
+    "zh-CN",
+    "ja"
+  ],
+  "adaptationLanguage": "pt-BR",
+  "license": "CC-BY-3.0",
+  "sourceFiles": {
+    "LICENSE.txt": {
+      "bytes": 19467,
+      "sha256": "e6bc9e9c474700b708f568bac9e5a8a9bcb2b1dad53442f5ba449fcb848b8e76",
+      "gitBlob": "1a16e05564d2aaa880bbe9e506a0a0226d8742cc"
+    },
+    "README.md": {
+      "bytes": 3549,
+      "sha256": "b4d299c4a670255f16a203a192fa7c4e2f32521ea716e1cbbd09d6690c4fa18d",
+      "gitBlob": "8684a8ba9abb0f08c47399cdbf59bceb77e3a5c0"
+    },
+    "tutorials/2d/2d_parallax.rst": {
+      "bytes": 12989,
+      "sha256": "a91eee253afbaf7821c92da3c9ea16bb73fa5fb27edf42900689b834ea75ec21",
+      "gitBlob": "dd87bce176e15dbda16073d66f506f0d064fb0ad"
+    },
+    "tutorials/2d/using_tilemaps.rst": {
+      "bytes": 19416,
+      "sha256": "1ea3cc0dc7b144e07f76699f87462dd83e7ba261aaecad1344a62eda48cf949f",
+      "gitBlob": "c5fa6cdcf20de0ca607ea576da681f8771aa6dd4"
+    },
+    "tutorials/2d/using_tilesets.rst": {
+      "bytes": 29728,
+      "sha256": "afa0c195eb9f9b7e057c29c901e0574b6b83e79c68bd82b93fc36385c14bb2a1",
+      "gitBlob": "6ad3f302722094e6f3532befcd4d285d1d3a3697"
+    },
+    "tutorials/audio/audio_buses.rst": {
+      "bytes": 5126,
+      "sha256": "a8cd3797a1927f403c45646a50f198ceb21683bced3c0cb1bba91d938fe7df91",
+      "gitBlob": "af07a7c8bf0480b1e0d617907c90f11d5935781b"
+    },
+    "tutorials/audio/audio_effects.rst": {
+      "bytes": 8347,
+      "sha256": "ff77f37c89a00615b6e1a87e885f5aee723ddf05a2fc2499fb0082e4d69afff5",
+      "gitBlob": "e835f829096edfbd33c24830fa3fbe03c9fc8147"
+    },
+    "tutorials/scripting/resources.rst": {
+      "bytes": 15475,
+      "sha256": "7f6424c0052725b850d877c31abc0bb0b28e817d946c538beedede3332657523",
+      "gitBlob": "809c0a79f98563c7b4b67b76b0b3e034663e9652"
+    }
+  },
+  "translationFiles": {
+    "LICENSE.txt": {
+      "bytes": 19467,
+      "sha256": "e6bc9e9c474700b708f568bac9e5a8a9bcb2b1dad53442f5ba449fcb848b8e76",
+      "gitBlob": "1a16e05564d2aaa880bbe9e506a0a0226d8742cc"
+    },
+    "README.md": {
+      "bytes": 2217,
+      "sha256": "8f1011e15e713fc7016398c0095f8ea7fb4f9663037a1ace557e405ff961a273",
+      "gitBlob": "35a1a641ffb8ad1470926fbcdfc4ab5676115350"
+    },
+    "weblate/ja.po": {
+      "bytes": 8464213,
+      "sha256": "96bfbacf22d9238a69e33ca6e27d9d215dc22e2e31eb4fada615cbbb36c97c5a",
+      "gitBlob": "aa14b7dfa18247bddd0b02514c51072c69998247"
+    },
+    "weblate/zh_CN.po": {
+      "bytes": 9103386,
+      "sha256": "fb2692d485738208ef73ea57cc39d90f6088fbf79b3ec1ef31c7194fe2188a9a",
+      "gitBlob": "6ccd6600bc25a19616ca0fbe118c1ee3fb703267"
+    }
+  },
+  "items": [
+    {
+      "slug": "godot45-terreno-encaixe-bordas",
+      "sourcePaths": [
+        "tutorials/2d/using_tilemaps.rst",
+        "tutorials/2d/using_tilesets.rst"
+      ],
+      "language": "zh-CN",
+      "translationPath": "weblate/zh_CN.po",
+      "checkedTranslationsPerPage": {
+        "tutorials/2d/using_tilemaps.rst": 122,
+        "tutorials/2d/using_tilesets.rst": 147
+      },
+      "topicTranslationSha256": "2c17f3fd93f1cb4202b10dc3676e098cf02c2d7e002f19027cc8bb9bd870c97d",
+      "filesSha256": {
+        "LICENSE.txt": "e6bc9e9c474700b708f568bac9e5a8a9bcb2b1dad53442f5ba449fcb848b8e76",
+        "SKILL.md": "bc481e5f6bfa4ba561a7e6161ac991985c61539a3e6b73977a89b9e7fdcc55f9",
+        "SOURCE.md": "af62c4051a78be46fea9da3dcebcc5d49b51c1b3dc8b0a7c41c92719a933d141"
+      }
+    },
+    {
+      "slug": "godot45-parallax-cobertura-emenda",
+      "sourcePaths": [
+        "tutorials/2d/2d_parallax.rst"
+      ],
+      "language": "zh-CN",
+      "translationPath": "weblate/zh_CN.po",
+      "checkedTranslationsPerPage": {
+        "tutorials/2d/2d_parallax.rst": 64
+      },
+      "topicTranslationSha256": "ed8410e3e75f06a4bafa34a1e21858ab2e09714da7211ca50a766181555b1b12",
+      "filesSha256": {
+        "LICENSE.txt": "e6bc9e9c474700b708f568bac9e5a8a9bcb2b1dad53442f5ba449fcb848b8e76",
+        "SKILL.md": "3f2d1de0f650f6450b6ab37561371fc94c0383378c43a9b11c69b4becdec0823",
+        "SOURCE.md": "14e27eba83150cb14af8e958bdf4075b0e924c32e8ecf655426596d6ef8e035e"
+      }
+    },
+    {
+      "slug": "godot45-dialogo-ducking-sidechain",
+      "sourcePaths": [
+        "tutorials/audio/audio_effects.rst",
+        "tutorials/audio/audio_buses.rst"
+      ],
+      "language": "ja",
+      "translationPath": "weblate/ja.po",
+      "checkedTranslationsPerPage": {
+        "tutorials/audio/audio_effects.rst": 63,
+        "tutorials/audio/audio_buses.rst": 35
+      },
+      "topicTranslationSha256": "d7e6ce5ade7f0228d65c13fa79b73b7cd9f4f9a27568e893c041466103c81bae",
+      "filesSha256": {
+        "LICENSE.txt": "e6bc9e9c474700b708f568bac9e5a8a9bcb2b1dad53442f5ba449fcb848b8e76",
+        "SKILL.md": "b2500fab070343a43355468bf3b2389c560a6b7778573b1c412d3354fdae1acd",
+        "SOURCE.md": "96341ca8af9f6e2c6cd8677d2752d0bc927926b3c1c6d8030e8e2f49e32843bd"
+      }
+    },
+    {
+      "slug": "godot45-recurso-compartilhado-estado-local",
+      "sourcePaths": [
+        "tutorials/scripting/resources.rst"
+      ],
+      "language": "ja",
+      "translationPath": "weblate/ja.po",
+      "checkedTranslationsPerPage": {
+        "tutorials/scripting/resources.rst": 50
+      },
+      "topicTranslationSha256": "14fc3fccd11eba35eca9445c4baee92c1590ae8190200964a40ce1bdbd0cd296",
+      "filesSha256": {
+        "LICENSE.txt": "e6bc9e9c474700b708f568bac9e5a8a9bcb2b1dad53442f5ba449fcb848b8e76",
+        "SKILL.md": "1c904315a498f70eef55446039f176cb62e84d8840515f400468f55b9d1d8be9",
+        "SOURCE.md": "8136b6953b7f704273170b151aa4f74a993e1ad0238dfb68635b48437a8184dc"
+      }
+    }
+  ]
+}

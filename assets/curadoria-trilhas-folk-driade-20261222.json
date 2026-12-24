@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "items": [
+    {
+      "slug": "oga-musica-dryads-feast",
+      "title": "Dryad's Feast",
+      "author": "Tad and Hitctrl",
+      "credit": "Tad and Hitctrl",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourcePage": "https://opengameart.org/content/dryads-feast",
+      "sourceUrl": "https://opengameart.org/sites/default/files/Dryad%27s%20Fest_0.mp3",
+      "sourceFile": "Dryad's Fest_0.mp3",
+      "sourcePageSha256": "9ea9d58c0dfdaf16ddcef70fd2660957e74f5529ee6cad9a425846cebc27ac14",
+      "sourceSha256": "908ff3c90df18be7e7b0ae27869108208a5b4bdf230014d0b3d0d4eb21fe3386",
+      "sourceBytes": 8602975,
+      "processing": "Decodificação integral e reencodificação Vorbis estéreo a 44,1 kHz; ganho -1,5 dB, sem cortes, fade ou arranjo.",
+      "channels": 2,
+      "sampleRate": 44100,
+      "durationSeconds": 251.611429,
+      "measuredPeak": 0.79980892,
+      "rms": 0.08073728,
+      "uri": "/assets/files/oga-musica-folk-driade/oga-musica-dryads-feast.ogg",
+      "oggSHA256": "8985af70adcee0412b0bd34c2388ee501532c4ab94394b0118cfb06caf487167",
+      "bytes": 3324416,
+      "preservationFingerprintScore": 0.991838,
+      "nearest": [
+        {
+          "reference": "comigo-suspended",
+          "similarity": 0.572704,
+          "offsetFrames": 65,
+          "comparedFrames": 98
+        },
+        {
+          "reference": "oga-audio-castle-town",
+          "similarity": 0.570543,
+          "offsetFrames": -12,
+          "comparedFrames": 237
+        },
+        {
+          "reference": "comigo-staringatreflections",
+          "similarity": 0.563027,
+          "offsetFrames": 221,
+          "comparedFrames": 237
+        },
+        {
+          "reference": "oga-trilha-underwater-ambient-pad",
+          "similarity": 0.556416,
+          "offsetFrames": 53,
+          "comparedFrames": 113
+        }
+      ]
+    }
+  ],
+  "filter": {
+    "referenceFingerprints": 81,
+    "referenceCatalogFiles": 88,
+    "threshold": 0.82,
+    "scope": "Hashes de 88 originais/entregas históricas, fingerprints para faixas elegíveis; correlação Chromaprint 83% de sobreposição, até 180s por faixa, não comprova exaustividade; músicas completas, sem contabilizar arranjos ou cortes."
+  },
+  "mediaPolicy": "Sem upload nem teste real em Studio. A plataforma modera o envio. Verifique que sua conta tem permissões de publicação de áudio; a atribuição acompanha o catálogo, o manifesto e o arquivo CC BY."
+}

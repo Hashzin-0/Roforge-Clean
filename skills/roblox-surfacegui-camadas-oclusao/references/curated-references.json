@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "1.0",
+  "skill": "roblox-surfacegui-camadas-oclusao",
+  "curatedAt": "2026-12-22",
+  "entries": [
+    {
+      "id": "R01",
+      "title": "Ordem de SurfaceGuis no mesmo plano",
+      "author": "Roblox Corporation",
+      "sourceUrl": "https://create.roblox.com/docs/reference/engine/classes/SurfaceGui/ZOffset",
+      "mediaType": "documentation",
+      "studyFocus": "Distinguir contêiner acima de outro sem alterar profundidade física.",
+      "sourceStatus": "primary-doc-reviewed",
+      "permissionStatus": "redistribution-not-verified",
+      "reusePolicy": "external-reference-only"
+    },
+    {
+      "id": "R02",
+      "title": "ZIndex dentro do contêiner",
+      "author": "Roblox Corporation",
+      "sourceUrl": "https://create.roblox.com/docs/reference/engine/classes/GuiObject/ZIndex",
+      "mediaType": "documentation",
+      "studyFocus": "Distinguir ordem de desenho de ordenação do layout.",
+      "sourceStatus": "primary-doc-reviewed",
+      "permissionStatus": "redistribution-not-verified",
+      "reusePolicy": "external-reference-only"
+    }
+  ]
+}

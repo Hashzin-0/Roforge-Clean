@@ -1,0 +1,85 @@
+{
+  "slug": "replica-estado-assinado-roblox",
+  "title": "Replica: estado sob demanda para interfaces Roblox",
+  "author": "Mad Studio (loleris) e colaboradores do Replica",
+  "license": "Apache-2.0",
+  "licenseEvidence": "https://github.com/MadStudioRoblox/Replica/blob/9cae236aee840b1f436b6b1a63c76f4384e285b7/LICENSE",
+  "sourceCommit": "9cae236aee840b1f436b6b1a63c76f4384e285b7",
+  "sourceTree": "https://github.com/MadStudioRoblox/Replica/tree/9cae236aee840b1f436b6b1a63c76f4384e285b7",
+  "notice": "3 capítulos editoriais em português com autoria, licença e revisão da fonte em cada nota. Conteúdo somente textual; não é um vault publicado pelo autor original, não instala ferramentas e não teve playtest no Studio.",
+  "licenseSha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+  "sourceLicenseEvidence": [
+    "https://github.com/MadStudioRoblox/Replica/blob/9cae236aee840b1f436b6b1a63c76f4384e285b7/LICENSE",
+    "https://github.com/MadStudioRoblox/Replica/blob/9cae236aee840b1f436b6b1a63c76f4384e285b7/README.md"
+  ],
+  "sourceNoteCount": 3,
+  "documentFileCount": 5,
+  "accessoryFiles": 3,
+  "fileCount": 6,
+  "totalBytes": 19525,
+  "isTextOnly": true,
+  "draftVerificationZipSha256": "76a1cc9f2603f11f49171de6cb37b67ed73baf03b942e294ed6d3a0f80eb9111",
+  "draftVerificationZipBytes": 9594,
+  "notes": [
+    {
+      "path": "01 Leitura do estado/primeira-leitura-da-partida.md",
+      "section": "01 Leitura do estado",
+      "title": "A primeira pontuação chegou ou está só esperando a próxima mudança?",
+      "author": "Mad Studio (loleris) e colaboradores do Replica",
+      "license": "Apache-2.0",
+      "licenseEvidence": "https://github.com/MadStudioRoblox/Replica/blob/9cae236aee840b1f436b6b1a63c76f4384e285b7/LICENSE",
+      "sourceUrl": "https://github.com/MadStudioRoblox/Replica/blob/9cae236aee840b1f436b6b1a63c76f4384e285b7/docs/index.md",
+      "sourceCommit": "9cae236aee840b1f436b6b1a63c76f4384e285b7",
+      "sourceBlobGitSha": "c7caf79a510fbc7f6d355a5d32b46204e0ab6e3d",
+      "sourceSha256": "9ddbed5a87da465846a4b4cf02a0683aad0e75654aa866e5211b9156bd35ab37",
+      "sha256": "5c2bc2a11dbd11d64d8889c374c32b0aaca3256ec9a7c25a13e0feb076c23cce",
+      "bytes": 1963,
+      "contentKind": "editorial-adaptation-of-author-documentation",
+      "language": "pt-BR",
+      "selectedSections": [
+        "Basic example / Server-side",
+        "Basic example / Client-side"
+      ]
+    },
+    {
+      "path": "01 Leitura do estado/alteracao-de-campo-ou-grupo.md",
+      "section": "01 Leitura do estado",
+      "title": "Por que a contagem mudou, mas o texto não?",
+      "author": "Mad Studio (loleris) e colaboradores do Replica",
+      "license": "Apache-2.0",
+      "licenseEvidence": "https://github.com/MadStudioRoblox/Replica/blob/9cae236aee840b1f436b6b1a63c76f4384e285b7/LICENSE",
+      "sourceUrl": "https://github.com/MadStudioRoblox/Replica/blob/9cae236aee840b1f436b6b1a63c76f4384e285b7/src/ReplicatedStorage/ReplicaClient.luau",
+      "sourceCommit": "9cae236aee840b1f436b6b1a63c76f4384e285b7",
+      "sourceBlobGitSha": "8af4adfae07185b20839b95ae7471960e07627cd",
+      "sourceSha256": "072548abd6345d41d4a37aae8a2b014606842d0109148d0f523e62f2ae0cfefe",
+      "sha256": "29e967df09e79cdca38b9f1662b773a1e2d57f921109011aa2f56d6d08470d9d",
+      "bytes": 2010,
+      "contentKind": "editorial-adaptation-of-author-documentation",
+      "language": "pt-BR",
+      "selectedSections": [
+        "Comentário inicial / Methods / OnSet",
+        "Comentário inicial / Methods / OnChange"
+      ]
+    },
+    {
+      "path": "02 Mundo e ciclo de vida/placa-apos-streaming.md",
+      "section": "02 Mundo e ciclo de vida",
+      "title": "A placa voltou ao campo de visão: é a mesma leitura?",
+      "author": "Mad Studio (loleris) e colaboradores do Replica",
+      "license": "Apache-2.0",
+      "licenseEvidence": "https://github.com/MadStudioRoblox/Replica/blob/9cae236aee840b1f436b6b1a63c76f4384e285b7/LICENSE",
+      "sourceUrl": "https://github.com/MadStudioRoblox/Replica/blob/9cae236aee840b1f436b6b1a63c76f4384e285b7/src/ServerScriptService/ReplicaServer.luau",
+      "sourceCommit": "9cae236aee840b1f436b6b1a63c76f4384e285b7",
+      "sourceBlobGitSha": "28587cb28b826fd6e0913a31e2b2802d021804cc",
+      "sourceSha256": "1dbee69b9fe26562e4beac3d097fbd9489ce3f07e639d7dd6cc8e5097d59372b",
+      "sha256": "74316146c47f64702d7b93c752c686ef08b5c5d339720e92d86e3b4718212900",
+      "bytes": 2057,
+      "contentKind": "editorial-adaptation-of-author-documentation",
+      "language": "pt-BR",
+      "selectedSections": [
+        "Comentário inicial / BindToInstance",
+        "Comentário inicial / Replicate, Subscribe e Unsubscribe"
+      ]
+    }
+  ]
+}

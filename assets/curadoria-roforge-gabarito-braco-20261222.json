@@ -1,0 +1,44 @@
+{
+  "slug": "roforge-gabarito-topologia-braco-r6-r15",
+  "license": "MIT",
+  "author": "Roforge",
+  "oneLearningAsset": true,
+  "riggingKind": "Motor6D anatomy comparison",
+  "motor6dCount": 4,
+  "modelsCompared": 2,
+  "rig6": [
+    "Torso",
+    "Right Arm"
+  ],
+  "rig15": [
+    "UpperTorso",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+  ],
+  "referenceLengthStuds": 2.24,
+  "approxRelativeTipDifferenceStuds": 0.73831,
+  "anchoredParts": 5,
+  "parts": 9,
+  "luneRoundtripByteEqual": true,
+  "noScripts": true,
+  "studioTested": false,
+  "officialReferences": [
+    "https://create.roblox.com/docs/pt-br/characters/r6-only-to-r15-only",
+    "https://create.roblox.com/docs/avatar/character-bodies/specifications",
+    "https://create.roblox.com/docs/reference/engine/classes/Motor6D",
+    "https://create.roblox.com/docs/reference/engine/classes/JointInstance"
+  ],
+  "bytes": 3801,
+  "sha256": "1d5186c16093ee9161051714ed208312d5a452b49a1884412bb2889adef8c98e",
+  "file": "/assets/files/roforge-gabarito-braco/gabarito-braco-r6-r15.zip",
+  "preview": "/assets/files/roforge-gabarito-braco/gabarito-braco-r6-r15.webp",
+  "previewSha256": "5a74d28f7d2874e9516e5645aad6c4ea5ab8633b01398809ec1166fe4bdb14d3",
+  "membersSha256": {
+    "GabaritoBracoR6R15.rbxmx": "c76d35c886c8200cd788b1d0669d1b4916cf7acf241d4f7803cd2a2c445f3d56",
+    "LEIA-ME.md": "b0147cb90784715528a3267e4e569935d96e69ed1b527ec2714dd80f06c4a0bf",
+    "LICENCA-MIT.txt": "0663f2b10598bea4e2f676e06e47ca318f8952ba30788b4ae59ae027cf5b18df",
+    "MANIFESTO.json": "510123f7d0e0cad227fb03c70d3ad5a224ebd24880d6e143c494910736b8477f"
+  },
+  "apiReflectionSha256": "a54aff836124321fd6d4d5d8083a2113848e66b15c678eca0b0aa7a0a8b121b3"
+}

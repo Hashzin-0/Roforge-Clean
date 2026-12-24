@@ -1,0 +1,2454 @@
+[
+  {
+    "slug": "bioma-aquatico-lula-de-manto-rosa",
+    "category": "2d",
+    "title": "Lula de manto rosa",
+    "author": "PixelCampGames",
+    "sourceUrl": "https://pixelcampgames.itch.io/deep-sea-creatures",
+    "authorUrl": "https://pixelcampgames.itch.io/",
+    "sourceTitle": "Deep-sea Creatures",
+    "sourceFilename": "Deep-sea_Creatures.zip",
+    "sourceSha256": "fa6a833f5ebe0f56c966ec96e4affdc9b8285c639663145befd0ef033582f7c2",
+    "license": "CC-BY-SA-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "creationEvidence": "Declaração na página do criador: não foi usada IA generativa.",
+    "requiredCredit": "PixelCampGames",
+    "originalVectorEmbeddedLicense": null,
+    "mode": "pixel",
+    "changes": "Recortado da folha fonte e reempacotado sem alterar os pixels, com margem transparente e posição fixa.",
+    "studioTested": false,
+    "notes": [
+      "Rótulo em português descreve a silhueta, não confirma identificação de espécie. Os 400 ms são do arquivo Aseprite autoral (duas poses do conjunto), verificado sem executar fontes."
+    ],
+    "mediaFile": "sprite.png",
+    "mediaSha256": "b6c2523885326f701c60e91575d46801cb7ed5bfdbf73773459c4b4a5aaf5d66",
+    "media": {
+      "width": 128,
+      "height": 64,
+      "cell": [
+        64,
+        64
+      ],
+      "columns": 2,
+      "rows": 1,
+      "gutter": 8,
+      "frames": [
+        {
+          "index": 0,
+          "rect": [
+            0,
+            0,
+            64,
+            64
+          ],
+          "artRect": [
+            8,
+            8,
+            48,
+            48
+          ],
+          "origin": [
+            32,
+            32
+          ],
+          "source": {
+            "member": "DeepseaCreatures_spritesheet.png",
+            "rect": [
+              0,
+              240,
+              48,
+              48
+            ]
+          },
+          "pixelSha256": "02d8dde9075d4e5a79e29744927238df5e839b09b95edcaf938347181c0a3cf5"
+        },
+        {
+          "index": 1,
+          "rect": [
+            64,
+            0,
+            64,
+            64
+          ],
+          "artRect": [
+            72,
+            8,
+            48,
+            48
+          ],
+          "origin": [
+            32,
+            32
+          ],
+          "source": {
+            "member": "DeepseaCreatures_spritesheet.png",
+            "rect": [
+              48,
+              240,
+              48,
+              48
+            ]
+          },
+          "pixelSha256": "cf09e9345fc1e5a2f98d67c22dd9eb1453b808d9effa2cd7710a074841d6a693"
+        }
+      ],
+      "clips": [
+        {
+          "name": "Movimento",
+          "firstFrame": 0,
+          "count": 2,
+          "loop": true,
+          "durationsMs": [
+            400,
+            400
+          ]
+        }
+      ],
+      "timingOrigin": "autoral"
+    },
+    "file": "/assets/files/bioma-aquatico-arte/bioma-aquatico-lula-de-manto-rosa.zip",
+    "preview": "/assets/files/bioma-aquatico-arte/bioma-aquatico-lula-de-manto-rosa.webp",
+    "bytes": 4641,
+    "sha256": "ce956283fa18562eef8ae99fabcfea82ad3c0a24e09531347a440574ae038962",
+    "previewSha256": "786d5a8e9c7dfcc26194b96469a01c1a130fdad4a15c089f7a1896a666106f11",
+    "membersSha256": {
+      "sprite.png": "b6c2523885326f701c60e91575d46801cb7ed5bfdbf73773459c4b4a5aaf5d66",
+      "manifesto.json": "008d28176eecf662401ea1978f8a55e435404747340246bc2410f946ad1897e8",
+      "CREDITOS.txt": "078f00e84d78e9314ac6429e8cf5dd2fdb9442c4e8267876442cc90c60d44181",
+      "LICENSE.txt": "ea05a2935fbba83f610f0b6684693b76c4801ad720b1d8f394763fb928abd125",
+      "LEIA-ME.txt": "27344256a4837f3eb0508d6e34514cb2861df3e72fd5f2ffb2f59d6e179a0cf6"
+    }
+  },
+  {
+    "slug": "bioma-aquatico-ctenoforo-arco-iris",
+    "category": "2d",
+    "title": "Ctenóforo de faixas luminosas",
+    "author": "PixelCampGames",
+    "sourceUrl": "https://pixelcampgames.itch.io/deep-sea-creatures",
+    "authorUrl": "https://pixelcampgames.itch.io/",
+    "sourceTitle": "Deep-sea Creatures",
+    "sourceFilename": "Deep-sea_Creatures.zip",
+    "sourceSha256": "fa6a833f5ebe0f56c966ec96e4affdc9b8285c639663145befd0ef033582f7c2",
+    "license": "CC-BY-SA-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "creationEvidence": "Declaração na página do criador: não foi usada IA generativa.",
+    "requiredCredit": "PixelCampGames",
+    "originalVectorEmbeddedLicense": null,
+    "mode": "pixel",
+    "changes": "Recortado da folha fonte e reempacotado sem alterar os pixels, com margem transparente e posição fixa.",
+    "studioTested": false,
+    "notes": [
+      "Rótulo em português descreve a silhueta, não confirma identificação de espécie. Os 400 ms são do arquivo Aseprite autoral (duas poses do conjunto), verificado sem executar fontes."
+    ],
+    "mediaFile": "sprite.png",
+    "mediaSha256": "11ac07255ffd9eaa6e631c3893a6cd88cfcaa502d641169f25926333f35f47ef",
+    "media": {
+      "width": 128,
+      "height": 64,
+      "cell": [
+        64,
+        64
+      ],
+      "columns": 2,
+      "rows": 1,
+      "gutter": 8,
+      "frames": [
+        {
+          "index": 0,
+          "rect": [
+            0,
+            0,
+            64,
+            64
+          ],
+          "artRect": [
+            8,
+            8,
+            48,
+            48
+          ],
+          "origin": [
+            32,
+            32
+          ],
+          "source": {
+            "member": "DeepseaCreatures_spritesheet.png",
+            "rect": [
+              0,
+              528,
+              48,
+              48
+            ]
+          },
+          "pixelSha256": "ae8a507f6769d80311cbfe72613826da14e50a6e1e3ce7ea79c1b6ad84253299"
+        },
+        {
+          "index": 1,
+          "rect": [
+            64,
+            0,
+            64,
+            64
+          ],
+          "artRect": [
+            72,
+            8,
+            48,
+            48
+          ],
+          "origin": [
+            32,
+            32
+          ],
+          "source": {
+            "member": "DeepseaCreatures_spritesheet.png",
+            "rect": [
+              48,
+              528,
+              48,
+              48
+            ]
+          },
+          "pixelSha256": "698461310e0d287587fb75d22af1ebb24ff4db111442e0c6b408630342e5e217"
+        }
+      ],
+      "clips": [
+        {
+          "name": "Movimento",
+          "firstFrame": 0,
+          "count": 2,
+          "loop": true,
+          "durationsMs": [
+            400,
+            400
+          ]
+        }
+      ],
+      "timingOrigin": "autoral"
+    },
+    "file": "/assets/files/bioma-aquatico-arte/bioma-aquatico-ctenoforo-arco-iris.zip",
+    "preview": "/assets/files/bioma-aquatico-arte/bioma-aquatico-ctenoforo-arco-iris.webp",
+    "bytes": 4578,
+    "sha256": "5fca8c492ebb346f0108c38364249acc0c043d640986ee3adcd2057a9b32dfef",
+    "previewSha256": "99941dbf38bc02fbfa342f7b7c76fea480b12c7c0b81ba3ed04a6373ea0ec7d4",
+    "membersSha256": {
+      "sprite.png": "11ac07255ffd9eaa6e631c3893a6cd88cfcaa502d641169f25926333f35f47ef",
+      "manifesto.json": "551f766363d8719433c34793cf99177eee6e37c09623897771f2a6971560650c",
+      "CREDITOS.txt": "4bc35002cfc970dc7224996169e840a586d6e0718395d6626af7e2f47472f147",
+      "LICENSE.txt": "ea05a2935fbba83f610f0b6684693b76c4801ad720b1d8f394763fb928abd125",
+      "LEIA-ME.txt": "034a14459ec5041da67b1ace8d34b2f91977f944b0dbf8fda3896c9acca5ecd0"
+    }
+  },
+  {
+    "slug": "bioma-aquatico-crustaceo-de-antenas-longas",
+    "category": "2d",
+    "title": "Crustáceo de antenas longas",
+    "author": "PixelCampGames",
+    "sourceUrl": "https://pixelcampgames.itch.io/deep-sea-creatures",
+    "authorUrl": "https://pixelcampgames.itch.io/",
+    "sourceTitle": "Deep-sea Creatures",
+    "sourceFilename": "Deep-sea_Creatures.zip",
+    "sourceSha256": "fa6a833f5ebe0f56c966ec96e4affdc9b8285c639663145befd0ef033582f7c2",
+    "license": "CC-BY-SA-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "creationEvidence": "Declaração na página do criador: não foi usada IA generativa.",
+    "requiredCredit": "PixelCampGames",
+    "originalVectorEmbeddedLicense": null,
+    "mode": "pixel",
+    "changes": "Recortado da folha fonte e reempacotado sem alterar os pixels, com margem transparente e posição fixa.",
+    "studioTested": false,
+    "notes": [
+      "Rótulo em português descreve a silhueta, não confirma identificação de espécie. Os 400 ms são do arquivo Aseprite autoral (duas poses do conjunto), verificado sem executar fontes."
+    ],
+    "mediaFile": "sprite.png",
+    "mediaSha256": "b4b6ca3aa883f0f3528a7d6d5f5b12429a32d6d5202385b8f7a64c38be5b2d91",
+    "media": {
+      "width": 128,
+      "height": 64,
+      "cell": [
+        64,
+        64
+      ],
+      "columns": 2,
+      "rows": 1,
+      "gutter": 8,
+      "frames": [
+        {
+          "index": 0,
+          "rect": [
+            0,
+            0,
+            64,
+            64
+          ],
+          "artRect": [
+            8,
+            8,
+            48,
+            48
+          ],
+          "origin": [
+            32,
+            32
+          ],
+          "source": {
+            "member": "DeepseaCreatures_spritesheet.png",
+            "rect": [
+              0,
+              672,
+              48,
+              48
+            ]
+          },
+          "pixelSha256": "d89f9572a011218102727426fa9c6dc3edf0df2b2a923fbd5cfb7499ce5df9b1"
+        },
+        {
+          "index": 1,
+          "rect": [
+            64,
+            0,
+            64,
+            64
+          ],
+          "artRect": [
+            72,
+            8,
+            48,
+            48
+          ],
+          "origin": [
+            32,
+            32
+          ],
+          "source": {
+            "member": "DeepseaCreatures_spritesheet.png",
+            "rect": [
+              48,
+              672,
+              48,
+              48
+            ]
+          },
+          "pixelSha256": "af2f4e88e2f2579c215a14c4732986a3ad2ee9167673d57cb8e1b99702154a0f"
+        }
+      ],
+      "clips": [
+        {
+          "name": "Movimento",
+          "firstFrame": 0,
+          "count": 2,
+          "loop": true,
+          "durationsMs": [
+            400,
+            400
+          ]
+        }
+      ],
+      "timingOrigin": "autoral"
+    },
+    "file": "/assets/files/bioma-aquatico-arte/bioma-aquatico-crustaceo-de-antenas-longas.zip",
+    "preview": "/assets/files/bioma-aquatico-arte/bioma-aquatico-crustaceo-de-antenas-longas.webp",
+    "bytes": 4878,
+    "sha256": "8389ebab550d63c5eeef43602653a0179808fdb9c77fc57c2a5874265cdd06f9",
+    "previewSha256": "0b5a2bf85d2179ed80cf835d94c9f33f1d20d038dfca9649ba5b0da6863affa3",
+    "membersSha256": {
+      "sprite.png": "b4b6ca3aa883f0f3528a7d6d5f5b12429a32d6d5202385b8f7a64c38be5b2d91",
+      "manifesto.json": "ff10d9b0e5007057f516e788b1de0cefeaee60a37abaa84c297dc0239cfce8e7",
+      "CREDITOS.txt": "c96e659ff587cf8ccd25a51c0ad3a780780a4208f48d277d1bda86a2d3ecfd64",
+      "LICENSE.txt": "ea05a2935fbba83f610f0b6684693b76c4801ad720b1d8f394763fb928abd125",
+      "LEIA-ME.txt": "fd7db22d7b9bdef9dcbf5df44991644eed6c931acbd4b7a90eedf5ada731b86a"
+    }
+  },
+  {
+    "slug": "bioma-aquatico-colonia-tubular-rubra",
+    "category": "2d",
+    "title": "Colônia tubular de pontas rubras",
+    "author": "PixelCampGames",
+    "sourceUrl": "https://pixelcampgames.itch.io/deep-sea-creatures",
+    "authorUrl": "https://pixelcampgames.itch.io/",
+    "sourceTitle": "Deep-sea Creatures",
+    "sourceFilename": "Deep-sea_Creatures.zip",
+    "sourceSha256": "fa6a833f5ebe0f56c966ec96e4affdc9b8285c639663145befd0ef033582f7c2",
+    "license": "CC-BY-SA-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "creationEvidence": "Declaração na página do criador: não foi usada IA generativa.",
+    "requiredCredit": "PixelCampGames",
+    "originalVectorEmbeddedLicense": null,
+    "mode": "pixel",
+    "changes": "Recortado da folha fonte e reempacotado sem alterar os pixels, com margem transparente e posição fixa.",
+    "studioTested": false,
+    "notes": [
+      "Rótulo em português descreve a silhueta, não confirma identificação de espécie. Os 400 ms são do arquivo Aseprite autoral (duas poses do conjunto), verificado sem executar fontes."
+    ],
+    "mediaFile": "sprite.png",
+    "mediaSha256": "b75c4b5454edaf02b2ca863008e46689ab15898747b2e0a6a21dc08d106074f1",
+    "media": {
+      "width": 128,
+      "height": 64,
+      "cell": [
+        64,
+        64
+      ],
+      "columns": 2,
+      "rows": 1,
+      "gutter": 8,
+      "frames": [
+        {
+          "index": 0,
+          "rect": [
+            0,
+            0,
+            64,
+            64
+          ],
+          "artRect": [
+            8,
+            8,
+            48,
+            48
+          ],
+          "origin": [
+            32,
+            32
+          ],
+          "source": {
+            "member": "DeepseaCreatures_spritesheet.png",
+            "rect": [
+              0,
+              960,
+              48,
+              48
+            ]
+          },
+          "pixelSha256": "e0492ea70a433fcd1789a4df0c86384729b6a7914ee1ceb7f3cfd531f79cf94c"
+        },
+        {
+          "index": 1,
+          "rect": [
+            64,
+            0,
+            64,
+            64
+          ],
+          "artRect": [
+            72,
+            8,
+            48,
+            48
+          ],
+          "origin": [
+            32,
+            32
+          ],
+          "source": {
+            "member": "DeepseaCreatures_spritesheet.png",
+            "rect": [
+              48,
+              960,
+              48,
+              48
+            ]
+          },
+          "pixelSha256": "14e6590135e22ebe9b926e579b798d62a0add6b54012ae04111c8a7097178827"
+        }
+      ],
+      "clips": [
+        {
+          "name": "Movimento",
+          "firstFrame": 0,
+          "count": 2,
+          "loop": true,
+          "durationsMs": [
+            400,
+            400
+          ]
+        }
+      ],
+      "timingOrigin": "autoral"
+    },
+    "file": "/assets/files/bioma-aquatico-arte/bioma-aquatico-colonia-tubular-rubra.zip",
+    "preview": "/assets/files/bioma-aquatico-arte/bioma-aquatico-colonia-tubular-rubra.webp",
+    "bytes": 3805,
+    "sha256": "caea64a24d9595b541ce710c54047e6cb95c5a8492bfc8b59cbb8927bd5d6620",
+    "previewSha256": "297ddebb2a82ff482a22710133cfb830d155faa4be37870b906e91f7cf8df80d",
+    "membersSha256": {
+      "sprite.png": "b75c4b5454edaf02b2ca863008e46689ab15898747b2e0a6a21dc08d106074f1",
+      "manifesto.json": "805dab74f3bcafc9bb8efaffabe0d33619ef239164a5218babda85dc28aa44ba",
+      "CREDITOS.txt": "6fe0b2c4c254eae3ab3b45c629afe7d5cb11ce77f4649713dff00994a3f653d8",
+      "LICENSE.txt": "ea05a2935fbba83f610f0b6684693b76c4801ad720b1d8f394763fb928abd125",
+      "LEIA-ME.txt": "cb53f45007a63b1160d77d018d150184235df7fc4947c379da0e6dcb8d3475d7"
+    }
+  },
+  {
+    "slug": "bioma-aquatico-verme-marinho-em-espiral",
+    "category": "2d",
+    "title": "Verme marinho em espiral",
+    "author": "PixelCampGames",
+    "sourceUrl": "https://pixelcampgames.itch.io/deep-sea-creatures",
+    "authorUrl": "https://pixelcampgames.itch.io/",
+    "sourceTitle": "Deep-sea Creatures",
+    "sourceFilename": "Deep-sea_Creatures.zip",
+    "sourceSha256": "fa6a833f5ebe0f56c966ec96e4affdc9b8285c639663145befd0ef033582f7c2",
+    "license": "CC-BY-SA-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "creationEvidence": "Declaração na página do criador: não foi usada IA generativa.",
+    "requiredCredit": "PixelCampGames",
+    "originalVectorEmbeddedLicense": null,
+    "mode": "pixel",
+    "changes": "Recortado da folha fonte e reempacotado sem alterar os pixels, com margem transparente e posição fixa.",
+    "studioTested": false,
+    "notes": [
+      "Rótulo em português descreve a silhueta, não confirma identificação de espécie. Os 400 ms são do arquivo Aseprite autoral (duas poses do conjunto), verificado sem executar fontes."
+    ],
+    "mediaFile": "sprite.png",
+    "mediaSha256": "ed90371b971fdf5077f1d7f460503394c437ed3b2c0cac26404fc11de1548561",
+    "media": {
+      "width": 128,
+      "height": 64,
+      "cell": [
+        64,
+        64
+      ],
+      "columns": 2,
+      "rows": 1,
+      "gutter": 8,
+      "frames": [
+        {
+          "index": 0,
+          "rect": [
+            0,
+            0,
+            64,
+            64
+          ],
+          "artRect": [
+            8,
+            8,
+            48,
+            48
+          ],
+          "origin": [
+            32,
+            32
+          ],
+          "source": {
+            "member": "DeepseaCreatures_spritesheet.png",
+            "rect": [
+              0,
+              1104,
+              48,
+              48
+            ]
+          },
+          "pixelSha256": "8d735de183e0bc3f2a97a05a7abe3afe196fad76149b13a1defa6646ea211ba9"
+        },
+        {
+          "index": 1,
+          "rect": [
+            64,
+            0,
+            64,
+            64
+          ],
+          "artRect": [
+            72,
+            8,
+            48,
+            48
+          ],
+          "origin": [
+            32,
+            32
+          ],
+          "source": {
+            "member": "DeepseaCreatures_spritesheet.png",
+            "rect": [
+              48,
+              1104,
+              48,
+              48
+            ]
+          },
+          "pixelSha256": "10699c069e0c9ce5434f042edcc87462960bfff3f43267770f537bf0fc51930a"
+        }
+      ],
+      "clips": [
+        {
+          "name": "Movimento",
+          "firstFrame": 0,
+          "count": 2,
+          "loop": true,
+          "durationsMs": [
+            400,
+            400
+          ]
+        }
+      ],
+      "timingOrigin": "autoral"
+    },
+    "file": "/assets/files/bioma-aquatico-arte/bioma-aquatico-verme-marinho-em-espiral.zip",
+    "preview": "/assets/files/bioma-aquatico-arte/bioma-aquatico-verme-marinho-em-espiral.webp",
+    "bytes": 3414,
+    "sha256": "f2e99257cb3ffe7f2e2f8944aa0e53b41302cc43f1103786d5e3aebb2cbe5076",
+    "previewSha256": "853083175d08d54222aa0f66a5225c000aba6694dbdb46daf91a9428da09563a",
+    "membersSha256": {
+      "sprite.png": "ed90371b971fdf5077f1d7f460503394c437ed3b2c0cac26404fc11de1548561",
+      "manifesto.json": "a7f50c9e882016239b13f279599480c3e6d86081015a274e2ba2187b2e282399",
+      "CREDITOS.txt": "0ba4547bf7a799882ad266e929d28b598cfd3228838a6be82534ff07eac3a0b9",
+      "LICENSE.txt": "ea05a2935fbba83f610f0b6684693b76c4801ad720b1d8f394763fb928abd125",
+      "LEIA-ME.txt": "9be1c3c3d046213620a7f66066b115415a7f482bead10bf101ba27aab1ab2bb6"
+    }
+  },
+  {
+    "slug": "bioma-aquatico-nautilo-listrado",
+    "category": "2d",
+    "title": "Náutilo de concha listrada",
+    "author": "PixelCampGames",
+    "sourceUrl": "https://pixelcampgames.itch.io/deep-sea-creatures",
+    "authorUrl": "https://pixelcampgames.itch.io/",
+    "sourceTitle": "Deep-sea Creatures",
+    "sourceFilename": "Deep-sea_Creatures.zip",
+    "sourceSha256": "fa6a833f5ebe0f56c966ec96e4affdc9b8285c639663145befd0ef033582f7c2",
+    "license": "CC-BY-SA-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "creationEvidence": "Declaração na página do criador: não foi usada IA generativa.",
+    "requiredCredit": "PixelCampGames",
+    "originalVectorEmbeddedLicense": null,
+    "mode": "pixel",
+    "changes": "Recortado da folha fonte e reempacotado sem alterar os pixels, com margem transparente e posição fixa.",
+    "studioTested": false,
+    "notes": [
+      "Rótulo em português descreve a silhueta, não confirma identificação de espécie. Os 400 ms são do arquivo Aseprite autoral (duas poses do conjunto), verificado sem executar fontes."
+    ],
+    "mediaFile": "sprite.png",
+    "mediaSha256": "1935884d625f42e1e7b1d07a3bb11bbf338f9ba43eb43273217cca2207776af3",
+    "media": {
+      "width": 128,
+      "height": 64,
+      "cell": [
+        64,
+        64
+      ],
+      "columns": 2,
+      "rows": 1,
+      "gutter": 8,
+      "frames": [
+        {
+          "index": 0,
+          "rect": [
+            0,
+            0,
+            64,
+            64
+          ],
+          "artRect": [
+            8,
+            8,
+            48,
+            48
+          ],
+          "origin": [
+            32,
+            32
+          ],
+          "source": {
+            "member": "DeepseaCreatures_spritesheet.png",
+            "rect": [
+              0,
+              1200,
+              48,
+              48
+            ]
+          },
+          "pixelSha256": "d91cabfb2238919e7d5a93e3970d09711f078e84775185b058f2ee071af39a06"
+        },
+        {
+          "index": 1,
+          "rect": [
+            64,
+            0,
+            64,
+            64
+          ],
+          "artRect": [
+            72,
+            8,
+            48,
+            48
+          ],
+          "origin": [
+            32,
+            32
+          ],
+          "source": {
+            "member": "DeepseaCreatures_spritesheet.png",
+            "rect": [
+              48,
+              1200,
+              48,
+              48
+            ]
+          },
+          "pixelSha256": "66e331b05fb26c599a33e4741e8e260ae031ae4917a9912607d94d2bccc33a5b"
+        }
+      ],
+      "clips": [
+        {
+          "name": "Movimento",
+          "firstFrame": 0,
+          "count": 2,
+          "loop": true,
+          "durationsMs": [
+            400,
+            400
+          ]
+        }
+      ],
+      "timingOrigin": "autoral"
+    },
+    "file": "/assets/files/bioma-aquatico-arte/bioma-aquatico-nautilo-listrado.zip",
+    "preview": "/assets/files/bioma-aquatico-arte/bioma-aquatico-nautilo-listrado.webp",
+    "bytes": 3598,
+    "sha256": "42853a1fbfc8e1e3f596c4bdbd881a1f5b986858681dc212925d157e17efd7ba",
+    "previewSha256": "ffd5f864d85374c53d40b0e918147f65b5c6be0172e3c53f444a4e40636287b3",
+    "membersSha256": {
+      "sprite.png": "1935884d625f42e1e7b1d07a3bb11bbf338f9ba43eb43273217cca2207776af3",
+      "manifesto.json": "584717f22c031fc447c5dcb3494df14f25d797e4e38efcd6b5944fb1b90b7b18",
+      "CREDITOS.txt": "c13b128422b53f8f437e9de9477e7be3398e540edd497950a1bcd74a7e1668bd",
+      "LICENSE.txt": "ea05a2935fbba83f610f0b6684693b76c4801ad720b1d8f394763fb928abd125",
+      "LEIA-ME.txt": "1d9b4068339dea5ab37bb9216cb2d569a131f3e853395a3c0cbc9cd501b4b368"
+    }
+  },
+  {
+    "slug": "bioma-aquatico-gastropode-concha-metalica",
+    "category": "2d",
+    "title": "Gastrópode de pé escamoso",
+    "author": "RAPIDPUNCHES",
+    "sourceUrl": "https://rapidpunches.itch.io/scaly-foot-gastropod",
+    "authorUrl": "https://rapidpunches.itch.io/",
+    "sourceTitle": "Scaly Foot Gastropod",
+    "sourceFilename": "32bit-gastropod-scaly-foot-w-svg.zip",
+    "sourceSha256": "373e8c505684161ff2ee3f0cfa502ae971036169697368444ad5453b79b8ac25",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "creationEvidence": "Declaração na página do criador: não foi usada IA generativa.",
+    "requiredCredit": "RAPIDPUNCHES",
+    "originalVectorEmbeddedLicense": null,
+    "mode": "pixel",
+    "changes": "Recortado da folha fonte e reempacotado sem alterar os pixels, com margem transparente e posição fixa.",
+    "studioTested": false,
+    "notes": [
+      "As variações de paleta, velocidade, poses ampliadas e sons não foram importadas como itens."
+    ],
+    "mediaFile": "sprite.png",
+    "mediaSha256": "32de1eac652af3963f23ce0ee10c189a65970803ff55ed107ef8e3aa5e47c325",
+    "media": {
+      "width": 192,
+      "height": 96,
+      "cell": [
+        48,
+        48
+      ],
+      "columns": 4,
+      "rows": 2,
+      "gutter": 8,
+      "frames": [
+        {
+          "index": 0,
+          "rect": [
+            0,
+            0,
+            48,
+            48
+          ],
+          "artRect": [
+            8,
+            8,
+            32,
+            32
+          ],
+          "origin": [
+            24,
+            24
+          ],
+          "source": {
+            "member": "32bit-gastropod-scaly-foott.png",
+            "rect": [
+              0,
+              0,
+              32,
+              32
+            ]
+          },
+          "pixelSha256": "594d66dfa1cf58ee65583b5af6faec2b40b004b1b311abc71e1688309f987720"
+        },
+        {
+          "index": 1,
+          "rect": [
+            48,
+            0,
+            48,
+            48
+          ],
+          "artRect": [
+            56,
+            8,
+            32,
+            32
+          ],
+          "origin": [
+            24,
+            24
+          ],
+          "source": {
+            "member": "32bit-gastropod-scaly-foott.png",
+            "rect": [
+              0,
+              32,
+              32,
+              32
+            ]
+          },
+          "pixelSha256": "a25f08578461011a37e697ed948a9178b14944c3dafd90ee59d3e0ac60a308f2"
+        },
+        {
+          "index": 2,
+          "rect": [
+            96,
+            0,
+            48,
+            48
+          ],
+          "artRect": [
+            104,
+            8,
+            32,
+            32
+          ],
+          "origin": [
+            24,
+            24
+          ],
+          "source": {
+            "member": "32bit-gastropod-scaly-foott.png",
+            "rect": [
+              0,
+              64,
+              32,
+              32
+            ]
+          },
+          "pixelSha256": "122fd7de49c4509e29a998b3eeac86428bd9bdac3c9d413442cc36a0f217da99"
+        },
+        {
+          "index": 3,
+          "rect": [
+            144,
+            0,
+            48,
+            48
+          ],
+          "artRect": [
+            152,
+            8,
+            32,
+            32
+          ],
+          "origin": [
+            24,
+            24
+          ],
+          "source": {
+            "member": "32bit-gastropod-scaly-foott.png",
+            "rect": [
+              0,
+              96,
+              32,
+              32
+            ]
+          },
+          "pixelSha256": "34c63653a04bf702e84b2799fe3e30ff777c5474c897c26d96c03767d295c2f3"
+        },
+        {
+          "index": 4,
+          "rect": [
+            0,
+            48,
+            48,
+            48
+          ],
+          "artRect": [
+            8,
+            56,
+            32,
+            32
+          ],
+          "origin": [
+            24,
+            24
+          ],
+          "source": {
+            "member": "32bit-gastropod-scaly-foott.png",
+            "rect": [
+              0,
+              128,
+              32,
+              32
+            ]
+          },
+          "pixelSha256": "ca8b03f37acaa9a07e2b1398e17c44db785139927560ac8db6da3c9aa0191009"
+        },
+        {
+          "index": 5,
+          "rect": [
+            48,
+            48,
+            48,
+            48
+          ],
+          "artRect": [
+            56,
+            56,
+            32,
+            32
+          ],
+          "origin": [
+            24,
+            24
+          ],
+          "source": {
+            "member": "32bit-gastropod-scaly-foott.png",
+            "rect": [
+              0,
+              160,
+              32,
+              32
+            ]
+          },
+          "pixelSha256": "3ece4afab489b8d055ecd5ee265148f4f9f7b5705608b7df7efadbe55d3822f3"
+        }
+      ],
+      "clips": [
+        {
+          "name": "Movimento",
+          "firstFrame": 0,
+          "count": 6,
+          "loop": true,
+          "durationsMs": [
+            130,
+            130,
+            130,
+            130,
+            130,
+            130
+          ]
+        }
+      ],
+      "timingOrigin": "sugestão"
+    },
+    "file": "/assets/files/bioma-aquatico-arte/bioma-aquatico-gastropode-concha-metalica.zip",
+    "preview": "/assets/files/bioma-aquatico-arte/bioma-aquatico-gastropode-concha-metalica.webp",
+    "bytes": 5481,
+    "sha256": "a3bfb645269f7effba69dcb246df82271f9839d1151c2005171ec101fd2cd061",
+    "previewSha256": "5673e334c2479abfc2e4db4133676a6a9b3f474b8fda13e2b4187412d80c9de9",
+    "membersSha256": {
+      "sprite.png": "32de1eac652af3963f23ce0ee10c189a65970803ff55ed107ef8e3aa5e47c325",
+      "manifesto.json": "81e6c11551ae89d9511335e60152ee8854ff27224ec2c10441f0d2b5eb36176d",
+      "CREDITOS.txt": "d433d794b63cedd88f53d4a3b09b362c960201f3c437fa4153fe0c7257539e70",
+      "LICENSE.txt": "132575bf9d9af3d0bbf198c25ef04bf08a0c536a22d90029e50c3e52e12d3672",
+      "LEIA-ME.txt": "b3220443a4efa7cb74ff3b1ac7bcc19c0304ae53be80cf0233f2a6414b1d1122"
+    }
+  },
+  {
+    "slug": "bioma-aquatico-peixe-boi-amazonico",
+    "category": "2d",
+    "title": "Peixe-boi amazônico em nado",
+    "author": "RAPIDPUNCHES",
+    "sourceUrl": "https://rapidpunches.itch.io/amazonian-manatee",
+    "authorUrl": "https://rapidpunches.itch.io/",
+    "sourceTitle": "Amazonian Manatee",
+    "sourceFilename": "manatee-amazonian.zip",
+    "sourceSha256": "61413762e031ba0a46bdddde59d5972d8e7b2c1dc7643a999f25eb57361a9a93",
+    "license": "CC-BY-SA-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "creationEvidence": "Declaração na página do criador: não foi usada IA generativa.",
+    "requiredCredit": "RAPIDPUNCHES",
+    "originalVectorEmbeddedLicense": null,
+    "mode": "pixel",
+    "changes": "Recortado da folha fonte e reempacotado sem alterar os pixels, com margem transparente e posição fixa.",
+    "studioTested": false,
+    "notes": [
+      "As variações de paleta, velocidade, poses ampliadas e sons não foram importadas como itens."
+    ],
+    "mediaFile": "sprite.png",
+    "mediaSha256": "fb97ce5927efec799f6641c03f22d680837f33410778c40eae560f7ef0bdc1f0",
+    "media": {
+      "width": 192,
+      "height": 96,
+      "cell": [
+        48,
+        48
+      ],
+      "columns": 4,
+      "rows": 2,
+      "gutter": 8,
+      "frames": [
+        {
+          "index": 0,
+          "rect": [
+            0,
+            0,
+            48,
+            48
+          ],
+          "artRect": [
+            8,
+            8,
+            32,
+            32
+          ],
+          "origin": [
+            24,
+            24
+          ],
+          "source": {
+            "member": "manatee-amazonian.png",
+            "rect": [
+              0,
+              0,
+              32,
+              32
+            ]
+          },
+          "pixelSha256": "b148ec318e3b96989b0f40d191fc0eb45292906d221fa52f8c9051ea6544dd95"
+        },
+        {
+          "index": 1,
+          "rect": [
+            48,
+            0,
+            48,
+            48
+          ],
+          "artRect": [
+            56,
+            8,
+            32,
+            32
+          ],
+          "origin": [
+            24,
+            24
+          ],
+          "source": {
+            "member": "manatee-amazonian.png",
+            "rect": [
+              32,
+              0,
+              32,
+              32
+            ]
+          },
+          "pixelSha256": "0b61322a89900c1238ea6d6dc38273ea07a76780f2e2c49c94865909eb6257cf"
+        },
+        {
+          "index": 2,
+          "rect": [
+            96,
+            0,
+            48,
+            48
+          ],
+          "artRect": [
+            104,
+            8,
+            32,
+            32
+          ],
+          "origin": [
+            24,
+            24
+          ],
+          "source": {
+            "member": "manatee-amazonian.png",
+            "rect": [
+              64,
+              0,
+              32,
+              32
+            ]
+          },
+          "pixelSha256": "da5640502e033f8dee535d3715aac8dd0055a73b649f94eeb5ace06f111ea2f7"
+        },
+        {
+          "index": 3,
+          "rect": [
+            144,
+            0,
+            48,
+            48
+          ],
+          "artRect": [
+            152,
+            8,
+            32,
+            32
+          ],
+          "origin": [
+            24,
+            24
+          ],
+          "source": {
+            "member": "manatee-amazonian.png",
+            "rect": [
+              96,
+              0,
+              32,
+              32
+            ]
+          },
+          "pixelSha256": "da5640502e033f8dee535d3715aac8dd0055a73b649f94eeb5ace06f111ea2f7"
+        },
+        {
+          "index": 4,
+          "rect": [
+            0,
+            48,
+            48,
+            48
+          ],
+          "artRect": [
+            8,
+            56,
+            32,
+            32
+          ],
+          "origin": [
+            24,
+            24
+          ],
+          "source": {
+            "member": "manatee-amazonian.png",
+            "rect": [
+              128,
+              0,
+              32,
+              32
+            ]
+          },
+          "pixelSha256": "da5640502e033f8dee535d3715aac8dd0055a73b649f94eeb5ace06f111ea2f7"
+        },
+        {
+          "index": 5,
+          "rect": [
+            48,
+            48,
+            48,
+            48
+          ],
+          "artRect": [
+            56,
+            56,
+            32,
+            32
+          ],
+          "origin": [
+            24,
+            24
+          ],
+          "source": {
+            "member": "manatee-amazonian.png",
+            "rect": [
+              160,
+              0,
+              32,
+              32
+            ]
+          },
+          "pixelSha256": "b2e25d8f8062ea631194c0bacb451cc6d1aed630ac89e041304b1b03b99e3572"
+        },
+        {
+          "index": 6,
+          "rect": [
+            96,
+            48,
+            48,
+            48
+          ],
+          "artRect": [
+            104,
+            56,
+            32,
+            32
+          ],
+          "origin": [
+            24,
+            24
+          ],
+          "source": {
+            "member": "manatee-amazonian.png",
+            "rect": [
+              192,
+              0,
+              32,
+              32
+            ]
+          },
+          "pixelSha256": "b2e25d8f8062ea631194c0bacb451cc6d1aed630ac89e041304b1b03b99e3572"
+        }
+      ],
+      "clips": [
+        {
+          "name": "Movimento",
+          "firstFrame": 0,
+          "count": 7,
+          "loop": true,
+          "durationsMs": [
+            150,
+            150,
+            150,
+            150,
+            150,
+            150,
+            150
+          ]
+        }
+      ],
+      "timingOrigin": "sugestão"
+    },
+    "file": "/assets/files/bioma-aquatico-arte/bioma-aquatico-peixe-boi-amazonico.zip",
+    "preview": "/assets/files/bioma-aquatico-arte/bioma-aquatico-peixe-boi-amazonico.webp",
+    "bytes": 3963,
+    "sha256": "c7d47d29110f8df46ce1f1d846d7817ea9cbddb3cb011059b29e1bd7c2c4b1e1",
+    "previewSha256": "ca8196502a29c17e71e398c72abe8da69b66a9257f8b680f2279c4b28d8ab859",
+    "membersSha256": {
+      "sprite.png": "fb97ce5927efec799f6641c03f22d680837f33410778c40eae560f7ef0bdc1f0",
+      "manifesto.json": "f64e0b7fa4484888e87368d012aafdf0d97d1043ed1f09d5f20aa4ceba804bce",
+      "CREDITOS.txt": "bd4226c6cbd9ab1e5a51448cb167507c7eb09af0c3a14340363c62be60038d0e",
+      "LICENSE.txt": "571147317451defc9c7a10aad9aaab92457e0753c8b977c7bb6f33622e55f7d3",
+      "LEIA-ME.txt": "121df8ade40fc8651c45803a43dd453de1150d02d50b8cd286bcac4064b72ec1"
+    }
+  },
+  {
+    "slug": "bioma-aquatico-vaquita-marinha",
+    "category": "2d",
+    "title": "Vaquita do Golfo da Califórnia",
+    "author": "RAPIDPUNCHES",
+    "sourceUrl": "https://rapidpunches.itch.io/vaquita",
+    "authorUrl": "https://rapidpunches.itch.io/",
+    "sourceTitle": "Vaquita Porpoise",
+    "sourceFilename": "porpoise-vaquita.zip",
+    "sourceSha256": "550b39157650b0e071fde2130fff04b5ecf2a2cb807b7f8ddb38a3912594219a",
+    "license": "CC-BY-SA-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "creationEvidence": "Declaração na página do criador: não foi usada IA generativa.",
+    "requiredCredit": "RAPIDPUNCHES",
+    "originalVectorEmbeddedLicense": null,
+    "mode": "pixel",
+    "changes": "Recortado da folha fonte e reempacotado sem alterar os pixels, com margem transparente e posição fixa.",
+    "studioTested": false,
+    "notes": [
+      "As variações de paleta, velocidade, poses ampliadas e sons não foram importadas como itens."
+    ],
+    "mediaFile": "sprite.png",
+    "mediaSha256": "461de6bdf64e400cad22c1d95446ec105b6b06a35057d1c67e5d0a42faae47c2",
+    "media": {
+      "width": 144,
+      "height": 48,
+      "cell": [
+        48,
+        48
+      ],
+      "columns": 3,
+      "rows": 1,
+      "gutter": 8,
+      "frames": [
+        {
+          "index": 0,
+          "rect": [
+            0,
+            0,
+            48,
+            48
+          ],
+          "artRect": [
+            8,
+            8,
+            32,
+            32
+          ],
+          "origin": [
+            24,
+            24
+          ],
+          "source": {
+            "member": "porpoise-vaquita.png",
+            "rect": [
+              0,
+              0,
+              32,
+              32
+            ]
+          },
+          "pixelSha256": "2f6d4f7280d207e5edda3548b624d458e15b5f255e078aec6f5ff197db71bad1"
+        },
+        {
+          "index": 1,
+          "rect": [
+            48,
+            0,
+            48,
+            48
+          ],
+          "artRect": [
+            56,
+            8,
+            32,
+            32
+          ],
+          "origin": [
+            24,
+            24
+          ],
+          "source": {
+            "member": "porpoise-vaquita.png",
+            "rect": [
+              32,
+              0,
+              32,
+              32
+            ]
+          },
+          "pixelSha256": "c397a2786f9d35240071e3a88bde129f719351283fdec024004c5acdc9678f2c"
+        },
+        {
+          "index": 2,
+          "rect": [
+            96,
+            0,
+            48,
+            48
+          ],
+          "artRect": [
+            104,
+            8,
+            32,
+            32
+          ],
+          "origin": [
+            24,
+            24
+          ],
+          "source": {
+            "member": "porpoise-vaquita.png",
+            "rect": [
+              64,
+              0,
+              32,
+              32
+            ]
+          },
+          "pixelSha256": "35d3e29b1279aaa6072e44d447cc98dec9539143b910b3f5b4fcc7e0f5ec0a17"
+        }
+      ],
+      "clips": [
+        {
+          "name": "Movimento",
+          "firstFrame": 0,
+          "count": 3,
+          "loop": true,
+          "durationsMs": [
+            150,
+            150,
+            150
+          ]
+        }
+      ],
+      "timingOrigin": "sugestão"
+    },
+    "file": "/assets/files/bioma-aquatico-arte/bioma-aquatico-vaquita-marinha.zip",
+    "preview": "/assets/files/bioma-aquatico-arte/bioma-aquatico-vaquita-marinha.webp",
+    "bytes": 3162,
+    "sha256": "f536ffeabda0e0783ed8b6434c4bfb995f268960f91acb53ed4ff4ed2babae78",
+    "previewSha256": "873dcd1c590f0318cc8941f70f96fd5b2484b2f4fd68e6ce701a317909d3bc13",
+    "membersSha256": {
+      "sprite.png": "461de6bdf64e400cad22c1d95446ec105b6b06a35057d1c67e5d0a42faae47c2",
+      "manifesto.json": "2f5a2c2a3a8fd52d404b235b18ec7e290bc0545ef14e40dbe3e777b7d75ef17c",
+      "CREDITOS.txt": "d56b7d6ebffd1d351b2428e97931f68f221fe0d0c415303d3cef23887c8f3a8c",
+      "LICENSE.txt": "076c95c62b3549cc7c05e947db51489fe7c861fa5e2f1e835cdbfd89b1fd8aab",
+      "LEIA-ME.txt": "8ab068aacd2884748016cefca3fa60398f2498559cbdc410d9f4adaa41dd9b11"
+    }
+  },
+  {
+    "slug": "bioma-aquatico-agua-viva-de-campanula",
+    "category": "2d",
+    "title": "Água-viva de campânula larga",
+    "author": "RAPIDPUNCHES",
+    "sourceUrl": "https://rapidpunches.itch.io/primary-jellyfishes",
+    "authorUrl": "https://rapidpunches.itch.io/",
+    "sourceTitle": "Primary Jellyfishes",
+    "sourceFilename": "jellyfishes-primary-with-sounds.zip",
+    "sourceSha256": "bb9884e17b53d53481d77d5a571110f9685f3d435cd0cc8056b8f563204dda8f",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "creationEvidence": "Declaração na página do criador: não foi usada IA generativa.",
+    "requiredCredit": "RAPIDPUNCHES",
+    "originalVectorEmbeddedLicense": null,
+    "mode": "pixel",
+    "changes": "Recortado da folha fonte e reempacotado sem alterar os pixels, com margem transparente e posição fixa.",
+    "studioTested": false,
+    "notes": [
+      "As variações de paleta, velocidade, poses ampliadas e sons não foram importadas como itens."
+    ],
+    "mediaFile": "sprite.png",
+    "mediaSha256": "307fb161b228ad00d0982cb2c6ed071d13bbcff89f57d11525ff29b6c53901cd",
+    "media": {
+      "width": 192,
+      "height": 48,
+      "cell": [
+        48,
+        48
+      ],
+      "columns": 4,
+      "rows": 1,
+      "gutter": 8,
+      "frames": [
+        {
+          "index": 0,
+          "rect": [
+            0,
+            0,
+            48,
+            48
+          ],
+          "artRect": [
+            8,
+            8,
+            32,
+            32
+          ],
+          "origin": [
+            24,
+            24
+          ],
+          "source": {
+            "member": "jellyfish-large-Sheet.png",
+            "rect": [
+              0,
+              0,
+              32,
+              32
+            ]
+          },
+          "pixelSha256": "4d03eaef942768ccb576354c20e5e0540bd0b42906b1c9892b3b869b97d31f08"
+        },
+        {
+          "index": 1,
+          "rect": [
+            48,
+            0,
+            48,
+            48
+          ],
+          "artRect": [
+            56,
+            8,
+            32,
+            32
+          ],
+          "origin": [
+            24,
+            24
+          ],
+          "source": {
+            "member": "jellyfish-large-Sheet.png",
+            "rect": [
+              32,
+              0,
+              32,
+              32
+            ]
+          },
+          "pixelSha256": "07d7ee62388d09d5bc9a6c5d3cc58faec051ba2c6f2de9434c36de5fa50e1e35"
+        },
+        {
+          "index": 2,
+          "rect": [
+            96,
+            0,
+            48,
+            48
+          ],
+          "artRect": [
+            104,
+            8,
+            32,
+            32
+          ],
+          "origin": [
+            24,
+            24
+          ],
+          "source": {
+            "member": "jellyfish-large-Sheet.png",
+            "rect": [
+              64,
+              0,
+              32,
+              32
+            ]
+          },
+          "pixelSha256": "7d94d985c96d63dca578a566e2574d388ae5a48c0293c6fa814936ea4a8b52d2"
+        },
+        {
+          "index": 3,
+          "rect": [
+            144,
+            0,
+            48,
+            48
+          ],
+          "artRect": [
+            152,
+            8,
+            32,
+            32
+          ],
+          "origin": [
+            24,
+            24
+          ],
+          "source": {
+            "member": "jellyfish-large-Sheet.png",
+            "rect": [
+              96,
+              0,
+              32,
+              32
+            ]
+          },
+          "pixelSha256": "07d7ee62388d09d5bc9a6c5d3cc58faec051ba2c6f2de9434c36de5fa50e1e35"
+        }
+      ],
+      "clips": [
+        {
+          "name": "Movimento",
+          "firstFrame": 0,
+          "count": 4,
+          "loop": true,
+          "durationsMs": [
+            160,
+            160,
+            160,
+            160
+          ]
+        }
+      ],
+      "timingOrigin": "sugestão"
+    },
+    "file": "/assets/files/bioma-aquatico-arte/bioma-aquatico-agua-viva-de-campanula.zip",
+    "preview": "/assets/files/bioma-aquatico-arte/bioma-aquatico-agua-viva-de-campanula.webp",
+    "bytes": 3385,
+    "sha256": "b855e115f084c89a3b17d01fc7d2f1a818af4fbfd6747d9f28c3927c97b49722",
+    "previewSha256": "f4c66a02ae356018986364c30c4f3c8ebbfbc7e7805e8f0f12345960aa83923e",
+    "membersSha256": {
+      "sprite.png": "307fb161b228ad00d0982cb2c6ed071d13bbcff89f57d11525ff29b6c53901cd",
+      "manifesto.json": "76239ab8170afbb30f2be07e7b5cb52dadc300c740f29feaa4fce9b5c7296ae3",
+      "CREDITOS.txt": "aabee7d62a0cf56b0d58f2f962508970c0d786905cb7f1e15bb49cdb7827d8dc",
+      "LICENSE.txt": "6a2443086a433a1f7d505de87fd43d4db6cc1c7d10a9db1a20a54645d3dac5a2",
+      "LEIA-ME.txt": "9f3a7d1b9bcd60715ac5ed4b6c3d0292edbab17fb44226e72ac32d7b0f590ec5"
+    }
+  },
+  {
+    "slug": "bioma-aquatico-jacinto-dagua",
+    "category": "2d",
+    "title": "Jacinto-d’água em flor",
+    "author": "RAPIDPUNCHES",
+    "sourceUrl": "https://rapidpunches.itch.io/amazonian-manatee",
+    "authorUrl": "https://rapidpunches.itch.io/",
+    "sourceTitle": "Amazonian Manatee",
+    "sourceFilename": "manatee-amazonian.zip",
+    "sourceSha256": "61413762e031ba0a46bdddde59d5972d8e7b2c1dc7643a999f25eb57361a9a93",
+    "license": "CC-BY-SA-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "creationEvidence": "Declaração na página do criador: não foi usada IA generativa.",
+    "requiredCredit": "RAPIDPUNCHES",
+    "originalVectorEmbeddedLicense": null,
+    "mode": "pixel",
+    "changes": "Recortado da folha fonte e reempacotado sem alterar os pixels, com margem transparente e posição fixa.",
+    "studioTested": false,
+    "notes": [
+      "As variações de paleta, velocidade, poses ampliadas e sons não foram importadas como itens."
+    ],
+    "mediaFile": "sprite.png",
+    "mediaSha256": "e511c17961173c7c535d26123e040636bfc35ab2c24e97ad4ed7a6b29e01b28a",
+    "media": {
+      "width": 48,
+      "height": 48,
+      "cell": [
+        48,
+        48
+      ],
+      "columns": 1,
+      "rows": 1,
+      "gutter": 8,
+      "frames": [
+        {
+          "index": 0,
+          "rect": [
+            0,
+            0,
+            48,
+            48
+          ],
+          "artRect": [
+            12,
+            12,
+            24,
+            24
+          ],
+          "origin": [
+            24,
+            24
+          ],
+          "source": {
+            "member": "flower-water-hyacinth-plant.png",
+            "rect": [
+              0,
+              0,
+              24,
+              24
+            ]
+          },
+          "pixelSha256": "916a9c49e04f53b943db0a250645474b7c8424808189847d83430193c39f46f7"
+        }
+      ],
+      "clips": [],
+      "timingOrigin": "sem animação"
+    },
+    "file": "/assets/files/bioma-aquatico-arte/bioma-aquatico-jacinto-dagua.zip",
+    "preview": "/assets/files/bioma-aquatico-arte/bioma-aquatico-jacinto-dagua.webp",
+    "bytes": 2890,
+    "sha256": "c7e2edbf700ce6370a54ae2f1b681eb4b1442f103283a63d76ffc874bff55758",
+    "previewSha256": "e937a4f35dae0b311dd6fdc967b9b86002ed82ab18d58060de76ec87c73a1a97",
+    "membersSha256": {
+      "sprite.png": "e511c17961173c7c535d26123e040636bfc35ab2c24e97ad4ed7a6b29e01b28a",
+      "manifesto.json": "84363d50989c0c12dbb70f4fe9a4930e45b95898dbe2ba819a05c3db8a31522c",
+      "CREDITOS.txt": "0d9835be917890bad49492035e68c2eb2432b8a8e60476dfe3cc2ff8debbc0a7",
+      "LICENSE.txt": "571147317451defc9c7a10aad9aaab92457e0753c8b977c7bb6f33622e55f7d3",
+      "LEIA-ME.txt": "0c208769c85a1c06bf785673ded28f0bfd23ba36e9cbd4b89be4fce782820130"
+    }
+  },
+  {
+    "slug": "bioma-aquatico-coral-ramificado",
+    "category": "2d",
+    "title": "Coral ramificado de recife",
+    "author": "sporge",
+    "sourceUrl": "https://sporge.itch.io/coral-beach-2d-tileset",
+    "authorUrl": "https://sporge.itch.io/",
+    "sourceTitle": "Coral Beach 2D 32x32 Pixel Art Tileset",
+    "sourceFilename": "Tiles - Beach.png",
+    "sourceSha256": "89b6fbe37a5f78a61154cd7e1894b256e9010e3afa510076aa02a4c98dbd55ac",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "creationEvidence": "Declaração na página do criador: não foi usada IA generativa.",
+    "requiredCredit": "sporge",
+    "originalVectorEmbeddedLicense": null,
+    "mode": "pixel",
+    "changes": "Recortado da folha fonte e reempacotado sem alterar os pixels, com margem transparente e posição fixa.",
+    "studioTested": false,
+    "notes": [],
+    "mediaFile": "sprite.png",
+    "mediaSha256": "935d5582810533697e14f2b4673d22c541091eb06ada2dde915bcef63a0c4f75",
+    "media": {
+      "width": 64,
+      "height": 64,
+      "cell": [
+        64,
+        64
+      ],
+      "columns": 1,
+      "rows": 1,
+      "gutter": 8,
+      "frames": [
+        {
+          "index": 0,
+          "rect": [
+            0,
+            0,
+            64,
+            64
+          ],
+          "artRect": [
+            16,
+            8,
+            32,
+            48
+          ],
+          "origin": [
+            32,
+            32
+          ],
+          "source": {
+            "member": "Tiles - Beach.png",
+            "rect": [
+              32,
+              225,
+              32,
+              48
+            ]
+          },
+          "pixelSha256": "f9ef9a9f03f5d2fe682b2cc438917ef391e3216e39325938523fe5090b7c8fb1"
+        }
+      ],
+      "clips": [],
+      "timingOrigin": "sem animação"
+    },
+    "file": "/assets/files/bioma-aquatico-arte/bioma-aquatico-coral-ramificado.zip",
+    "preview": "/assets/files/bioma-aquatico-arte/bioma-aquatico-coral-ramificado.webp",
+    "bytes": 2986,
+    "sha256": "a1daf79397dc1ceb0886bef48c6d28e48c0772deac0648a925dda1bfd5190df5",
+    "previewSha256": "6da168fa0e255ae6719116306c82f3078e5c3c0f9b2aaf0df263184d1e63d83c",
+    "membersSha256": {
+      "sprite.png": "935d5582810533697e14f2b4673d22c541091eb06ada2dde915bcef63a0c4f75",
+      "manifesto.json": "5be42987e1f84f8247017f8b25fab4fd99727215e14bcc01bf183472696b20ef",
+      "CREDITOS.txt": "f45d727045b10b0d84c42f9b206ba72972e47034742e9ef84befe8328f3089f4",
+      "LICENSE.txt": "adac87d1b47177e3d5b59920322f33440e7a66a1982971ff2cb72dfd1bb79889",
+      "LEIA-ME.txt": "fdb4e5a1b8a68bd8563cd637707397060619db71050328792428c0c36eb99c92"
+    }
+  },
+  {
+    "slug": "bioma-aquatico-coral-em-pratos",
+    "category": "2d",
+    "title": "Coral em pratos sobrepostos",
+    "author": "sporge",
+    "sourceUrl": "https://sporge.itch.io/coral-beach-2d-tileset",
+    "authorUrl": "https://sporge.itch.io/",
+    "sourceTitle": "Coral Beach 2D 32x32 Pixel Art Tileset",
+    "sourceFilename": "Tiles - Beach.png",
+    "sourceSha256": "89b6fbe37a5f78a61154cd7e1894b256e9010e3afa510076aa02a4c98dbd55ac",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "creationEvidence": "Declaração na página do criador: não foi usada IA generativa.",
+    "requiredCredit": "sporge",
+    "originalVectorEmbeddedLicense": null,
+    "mode": "pixel",
+    "changes": "Recortado da folha fonte e reempacotado sem alterar os pixels, com margem transparente e posição fixa.",
+    "studioTested": false,
+    "notes": [],
+    "mediaFile": "sprite.png",
+    "mediaSha256": "3f4683836f17ed74ee32c35e6f0881c3c5ca502e60cee681af956e1d620e09ca",
+    "media": {
+      "width": 64,
+      "height": 64,
+      "cell": [
+        64,
+        64
+      ],
+      "columns": 1,
+      "rows": 1,
+      "gutter": 8,
+      "frames": [
+        {
+          "index": 0,
+          "rect": [
+            0,
+            0,
+            64,
+            64
+          ],
+          "artRect": [
+            16,
+            8,
+            32,
+            48
+          ],
+          "origin": [
+            32,
+            32
+          ],
+          "source": {
+            "member": "Tiles - Beach.png",
+            "rect": [
+              161,
+              224,
+              32,
+              48
+            ]
+          },
+          "pixelSha256": "c2829614b3c1ed96d8d6bbe7f9621552677b116d69cefed8d606fd2f5f4ff9aa"
+        }
+      ],
+      "clips": [],
+      "timingOrigin": "sem animação"
+    },
+    "file": "/assets/files/bioma-aquatico-arte/bioma-aquatico-coral-em-pratos.zip",
+    "preview": "/assets/files/bioma-aquatico-arte/bioma-aquatico-coral-em-pratos.webp",
+    "bytes": 2799,
+    "sha256": "5069e05c484f200581e30e043e9a872097d7952c03559e47c8aea9cc2ead822d",
+    "previewSha256": "d208222527f2375b6cc7f53ad35a0fc4805b101db06e008686666cd5e32501db",
+    "membersSha256": {
+      "sprite.png": "3f4683836f17ed74ee32c35e6f0881c3c5ca502e60cee681af956e1d620e09ca",
+      "manifesto.json": "0b659cb3254e5d42daa06e23c13d4848be06972374bda62d26b6b5a361dfe5e0",
+      "CREDITOS.txt": "9293d6e7e0b0f3f454ad2e54faee1f5e196237096b33ef1eb79b449060fe8c01",
+      "LICENSE.txt": "adac87d1b47177e3d5b59920322f33440e7a66a1982971ff2cb72dfd1bb79889",
+      "LEIA-ME.txt": "9a6c3f3948dfd9a1749f0370b2c6f8e19c1dc44e8290ee9cebf71fb40da7daa8"
+    }
+  },
+  {
+    "slug": "bioma-aquatico-anemona-violeta",
+    "category": "2d",
+    "title": "Anêmona violeta de tentáculos",
+    "author": "sporge",
+    "sourceUrl": "https://sporge.itch.io/coral-beach-2d-tileset",
+    "authorUrl": "https://sporge.itch.io/",
+    "sourceTitle": "Coral Beach 2D 32x32 Pixel Art Tileset",
+    "sourceFilename": "Tiles - Beach.png",
+    "sourceSha256": "89b6fbe37a5f78a61154cd7e1894b256e9010e3afa510076aa02a4c98dbd55ac",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "creationEvidence": "Declaração na página do criador: não foi usada IA generativa.",
+    "requiredCredit": "sporge",
+    "originalVectorEmbeddedLicense": null,
+    "mode": "pixel",
+    "changes": "Recortado da folha fonte e reempacotado sem alterar os pixels, com margem transparente e posição fixa.",
+    "studioTested": false,
+    "notes": [],
+    "mediaFile": "sprite.png",
+    "mediaSha256": "de8f613a47469c767ba63e10ce36fa3bc131103fca152d4a89a2d117acbed162",
+    "media": {
+      "width": 64,
+      "height": 64,
+      "cell": [
+        64,
+        64
+      ],
+      "columns": 1,
+      "rows": 1,
+      "gutter": 8,
+      "frames": [
+        {
+          "index": 0,
+          "rect": [
+            0,
+            0,
+            64,
+            64
+          ],
+          "artRect": [
+            16,
+            8,
+            32,
+            48
+          ],
+          "origin": [
+            32,
+            32
+          ],
+          "source": {
+            "member": "Tiles - Beach.png",
+            "rect": [
+              224,
+              224,
+              32,
+              48
+            ]
+          },
+          "pixelSha256": "a0755e5e852ffd588dbf27949f5a197fcfeb20743944c67e4f0a2384e33dd9f8"
+        }
+      ],
+      "clips": [],
+      "timingOrigin": "sem animação"
+    },
+    "file": "/assets/files/bioma-aquatico-arte/bioma-aquatico-anemona-violeta.zip",
+    "preview": "/assets/files/bioma-aquatico-arte/bioma-aquatico-anemona-violeta.webp",
+    "bytes": 2969,
+    "sha256": "8244f4a36967fa82e58df1e3bd356c20b2e882992d56731b1345779e10d4c1e7",
+    "previewSha256": "d3ec0934eaaf6b04ec8121c02a83b9be038607204fe881ba309dcb3f0a5dff9c",
+    "membersSha256": {
+      "sprite.png": "de8f613a47469c767ba63e10ce36fa3bc131103fca152d4a89a2d117acbed162",
+      "manifesto.json": "4b7d5021109ea404df404a9dbf2a3ec642bf14d590b80041cde8871f516a4f58",
+      "CREDITOS.txt": "5cb32083e4fd5c6e09be698c7140bcbff92c6cf7de250d66068a8cd11f841d0b",
+      "LICENSE.txt": "adac87d1b47177e3d5b59920322f33440e7a66a1982971ff2cb72dfd1bb79889",
+      "LEIA-ME.txt": "1709256e8a3758c27310164c72ef54ab469c2c8c0ee76af7615f0ea029d83ef5"
+    }
+  },
+  {
+    "slug": "bioma-aquatico-caranguejo-vista-superior",
+    "category": "2d",
+    "title": "Caranguejo costeiro visto de cima",
+    "author": "Camacebra Games",
+    "sourceUrl": "https://camacebra.itch.io/crab-pixel-art",
+    "authorUrl": "https://camacebra.itch.io/",
+    "sourceTitle": "Crab Enemy Pixel Art 16x16",
+    "sourceFilename": "Crab Enemy Camacebra Games.zip",
+    "sourceSha256": "c5cd2f6d2938d4fa8ffcedf93e3bd3c27accf8a42fe157e1450fd5b168583f5b",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "creationEvidence": "Declaração na página do criador: não foi usada IA generativa.",
+    "requiredCredit": "Camacebra Games",
+    "originalVectorEmbeddedLicense": null,
+    "mode": "pixel",
+    "changes": "Recortado da folha fonte e reempacotado sem alterar os pixels, com margem transparente e posição fixa.",
+    "studioTested": false,
+    "notes": [
+      "A página chama a arte de 16×16; os arquivos medidos têm margem e dimensões 18×18 ou 20×20. Nenhum frame de ataque importa para este pacote."
+    ],
+    "mediaFile": "sprite.png",
+    "mediaSha256": "f254accabd7b5e40cfc9baf97569f66e964fbe35f80433afafff76f48f161414",
+    "media": {
+      "width": 108,
+      "height": 108,
+      "cell": [
+        36,
+        36
+      ],
+      "columns": 3,
+      "rows": 3,
+      "gutter": 8,
+      "frames": [
+        {
+          "index": 0,
+          "rect": [
+            0,
+            0,
+            36,
+            36
+          ],
+          "artRect": [
+            9,
+            9,
+            18,
+            18
+          ],
+          "origin": [
+            18,
+            18
+          ],
+          "source": {
+            "member": "Crab Enemy Camacebra Games/Idle/Crab1.png",
+            "rect": [
+              0,
+              0,
+              18,
+              18
+            ]
+          },
+          "pixelSha256": "c657ec29a6e0b26669e5f661f8852457a21397898838caca5ed8e3eba074bb25"
+        },
+        {
+          "index": 1,
+          "rect": [
+            36,
+            0,
+            36,
+            36
+          ],
+          "artRect": [
+            45,
+            9,
+            18,
+            18
+          ],
+          "origin": [
+            18,
+            18
+          ],
+          "source": {
+            "member": "Crab Enemy Camacebra Games/Idle/Crab2.png",
+            "rect": [
+              0,
+              0,
+              18,
+              18
+            ]
+          },
+          "pixelSha256": "201b4ceec816de9639d3ce37f5ed19f074d52bfb4f5bcec5177696ab99ed2ed6"
+        },
+        {
+          "index": 2,
+          "rect": [
+            72,
+            0,
+            36,
+            36
+          ],
+          "artRect": [
+            81,
+            9,
+            18,
+            18
+          ],
+          "origin": [
+            18,
+            18
+          ],
+          "source": {
+            "member": "Crab Enemy Camacebra Games/Idle/Crab3.png",
+            "rect": [
+              0,
+              0,
+              18,
+              18
+            ]
+          },
+          "pixelSha256": "5809fced6dda0a27ec38e63cb605bea6be8c7b78de849b1c9c9573efb9fdaf1a"
+        },
+        {
+          "index": 3,
+          "rect": [
+            0,
+            36,
+            36,
+            36
+          ],
+          "artRect": [
+            9,
+            45,
+            18,
+            18
+          ],
+          "origin": [
+            18,
+            18
+          ],
+          "source": {
+            "member": "Crab Enemy Camacebra Games/Idle/Crab4.png",
+            "rect": [
+              0,
+              0,
+              18,
+              18
+            ]
+          },
+          "pixelSha256": "a95856065878174a884298de09739d36288f9035d8e99aa81b5be7dd063ab9be"
+        },
+        {
+          "index": 4,
+          "rect": [
+            36,
+            36,
+            36,
+            36
+          ],
+          "artRect": [
+            45,
+            45,
+            18,
+            18
+          ],
+          "origin": [
+            18,
+            18
+          ],
+          "source": {
+            "member": "Crab Enemy Camacebra Games/Idle/Crab5.png",
+            "rect": [
+              0,
+              0,
+              18,
+              18
+            ]
+          },
+          "pixelSha256": "c3f9256463522a2668e833b1c6270411a9a40b1b32beefa751e43daae308cff3"
+        },
+        {
+          "index": 5,
+          "rect": [
+            72,
+            36,
+            36,
+            36
+          ],
+          "artRect": [
+            80,
+            44,
+            20,
+            20
+          ],
+          "origin": [
+            18,
+            18
+          ],
+          "source": {
+            "member": "Crab Enemy Camacebra Games/Moving/CrabMoving1.png",
+            "rect": [
+              0,
+              0,
+              20,
+              20
+            ]
+          },
+          "pixelSha256": "5a21cc2864f665df59c00e34f196d21f9d04a67c0b71252002a5125815241408"
+        },
+        {
+          "index": 6,
+          "rect": [
+            0,
+            72,
+            36,
+            36
+          ],
+          "artRect": [
+            8,
+            80,
+            20,
+            20
+          ],
+          "origin": [
+            18,
+            18
+          ],
+          "source": {
+            "member": "Crab Enemy Camacebra Games/Moving/CrabMoving2.png",
+            "rect": [
+              0,
+              0,
+              20,
+              20
+            ]
+          },
+          "pixelSha256": "eb0c6921b42e111beb6eac6873c2076ad5ae0acc2ed0e850b5b6db6dc17d072f"
+        },
+        {
+          "index": 7,
+          "rect": [
+            36,
+            72,
+            36,
+            36
+          ],
+          "artRect": [
+            44,
+            80,
+            20,
+            20
+          ],
+          "origin": [
+            18,
+            18
+          ],
+          "source": {
+            "member": "Crab Enemy Camacebra Games/Moving/CrabMoving3.png",
+            "rect": [
+              0,
+              0,
+              20,
+              20
+            ]
+          },
+          "pixelSha256": "48a99316b4feeddcb4cefd7f795d2c18c9d09972d43139b473ffaeeb525e4330"
+        },
+        {
+          "index": 8,
+          "rect": [
+            72,
+            72,
+            36,
+            36
+          ],
+          "artRect": [
+            80,
+            80,
+            20,
+            20
+          ],
+          "origin": [
+            18,
+            18
+          ],
+          "source": {
+            "member": "Crab Enemy Camacebra Games/Moving/CrabMoving4.png",
+            "rect": [
+              0,
+              0,
+              20,
+              20
+            ]
+          },
+          "pixelSha256": "3bfe5c9a42b384405bb99090d507fe3f80bde8ee70e68160967b32d17cb2c753"
+        }
+      ],
+      "clips": [
+        {
+          "name": "Repouso",
+          "firstFrame": 0,
+          "count": 5,
+          "loop": true,
+          "durationsMs": [
+            180,
+            180,
+            180,
+            180,
+            180
+          ]
+        },
+        {
+          "name": "Deslocamento",
+          "firstFrame": 5,
+          "count": 4,
+          "loop": true,
+          "durationsMs": [
+            120,
+            120,
+            120,
+            120
+          ]
+        }
+      ],
+      "timingOrigin": "sugestão"
+    },
+    "file": "/assets/files/bioma-aquatico-arte/bioma-aquatico-caranguejo-vista-superior.zip",
+    "preview": "/assets/files/bioma-aquatico-arte/bioma-aquatico-caranguejo-vista-superior.webp",
+    "bytes": 4669,
+    "sha256": "17c48e0bc5af4e79a57d10bbbb426b929bf1b5e840d1b107e2345bc8e52c2ccd",
+    "previewSha256": "17f3d778ffb91660289fc0925830b36106eabd939088d3bc75e14e8933c8e816",
+    "membersSha256": {
+      "sprite.png": "f254accabd7b5e40cfc9baf97569f66e964fbe35f80433afafff76f48f161414",
+      "manifesto.json": "0af53bce4319dd3b703b0f7fb505f641b7b153795f47699fa618a57871fd23e5",
+      "CREDITOS.txt": "f6472b3da18d1fc0f89b6962b744d821dc4b8b5cdbfae5567d2ab2fb5b50cf39",
+      "LICENSE.txt": "a54e7c19197f0fe1340e2ea42802593a74d69f26ffac375965675393e7ff5175",
+      "LEIA-ME.txt": "085a4c17a7a5011e2809063c10314f1cb10f0a2a663ee1c8090dc14b41995fe6"
+    }
+  },
+  {
+    "slug": "bioma-aquatico-icone-disco-secchi",
+    "category": "icons",
+    "title": "Disco de Secchi: clareza da água",
+    "author": "Diana Kleine",
+    "sourceUrl": "https://ian.umces.edu/media-library/secchi-disk/",
+    "authorUrl": "https://ian.umces.edu/media-library/",
+    "sourceTitle": "Secchi disk",
+    "sourceFilename": "secchi-disk.svg",
+    "sourceSha256": "a64175054c7c2949fa91caf7c86cda640c38d37d4eac454a00b02d7e63e44b34",
+    "license": "CC-BY-SA-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "creationEvidence": "Ilustração vetorial identificada com autoria e data anterior à geração visual moderna; não assume um depoimento recente do autor sobre IA.",
+    "requiredCredit": "Diana Kleine, Marine Botany UQ (ian.umces.edu/media-library)",
+    "originalVectorEmbeddedLicense": "CC-BY-SA-3.0",
+    "mode": "vector",
+    "changes": "Rasterização em PNG RGBA, recorte do enquadramento e centralização em área transparente de 256×256. O SVG original verificado acompanha o arquivo.",
+    "studioTested": false,
+    "notes": [],
+    "mediaFile": "icone.png",
+    "mediaSha256": "85c166ca9a7280748b35e119a60c15c8d9adbe24bcb3aebd1d2fe6b2647fccfa",
+    "media": {
+      "width": 256,
+      "height": 256,
+      "artRect": [
+        39,
+        16,
+        177,
+        224
+      ],
+      "sourceKind": "SVG",
+      "sourceSvgSha256": "a64175054c7c2949fa91caf7c86cda640c38d37d4eac454a00b02d7e63e44b34",
+      "rasterTool": "Inkscape estático, seguido de ajuste de margem PIL"
+    },
+    "file": "/assets/files/bioma-aquatico-arte/bioma-aquatico-icone-disco-secchi.zip",
+    "preview": "/assets/files/bioma-aquatico-arte/bioma-aquatico-icone-disco-secchi.webp",
+    "bytes": 11751,
+    "sha256": "47c10501ee05c78c950b152ed4c652690a36d4317e1c3c83be943eafab406870",
+    "previewSha256": "f6df02c094adac4e6dbf844ff5b0bcb2bbdc729a6439bac2859c1bd7f6d91d1c",
+    "membersSha256": {
+      "icone.png": "85c166ca9a7280748b35e119a60c15c8d9adbe24bcb3aebd1d2fe6b2647fccfa",
+      "manifesto.json": "65b962a88cd76805a3de58d1b39859b21cb7ff3624225de62f94f490aebfb86c",
+      "CREDITOS.txt": "0d95a314ed9d3155b4207d44785733464e8839adf955917825d46cc11b371d0e",
+      "LICENSE.txt": "1e4e050978e94416d12dd1cd4c3ed789dfd3aad99d4fe29d67693b65a3223b76",
+      "LEIA-ME.txt": "9711457686f8363deed9ab1ffa3a16ab52187e9090ae6e2d8ed5b63d68c69d0c",
+      "original.svg": "a64175054c7c2949fa91caf7c86cda640c38d37d4eac454a00b02d7e63e44b34"
+    }
+  },
+  {
+    "slug": "bioma-aquatico-icone-rede-plancton",
+    "category": "icons",
+    "title": "Rede de plâncton: ponto de coleta",
+    "author": "Kim Kraeer; Lucy Van Essen-Fishman",
+    "sourceUrl": "https://ian.umces.edu/media-library/plankton-net/",
+    "authorUrl": "https://ian.umces.edu/media-library/",
+    "sourceTitle": "Plankton net",
+    "sourceFilename": "plankton-net.svg",
+    "sourceSha256": "9882b3e2dd1877b6f986131442e88c7f53fd32b1a911150bbedc5538a8326946",
+    "license": "CC-BY-SA-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "creationEvidence": "Ilustração vetorial identificada com autoria e data anterior à geração visual moderna; não assume um depoimento recente do autor sobre IA.",
+    "requiredCredit": "Kim Kraeer, Lucy Van Essen-Fishman, Integration and Application Network (ian.umces.edu/media-library)",
+    "originalVectorEmbeddedLicense": "CC-BY-SA-3.0",
+    "mode": "vector",
+    "changes": "Rasterização em PNG RGBA, recorte do enquadramento e centralização em área transparente de 256×256. O SVG original verificado acompanha o arquivo.",
+    "studioTested": false,
+    "notes": [],
+    "mediaFile": "icone.png",
+    "mediaSha256": "7d971765e3cfff3d08b203962433d08f591f0502d27ff3b9a7ff53165a2da9bb",
+    "media": {
+      "width": 256,
+      "height": 256,
+      "artRect": [
+        16,
+        93,
+        224,
+        69
+      ],
+      "sourceKind": "SVG",
+      "sourceSvgSha256": "9882b3e2dd1877b6f986131442e88c7f53fd32b1a911150bbedc5538a8326946",
+      "rasterTool": "Inkscape estático, seguido de ajuste de margem PIL"
+    },
+    "file": "/assets/files/bioma-aquatico-arte/bioma-aquatico-icone-rede-plancton.zip",
+    "preview": "/assets/files/bioma-aquatico-arte/bioma-aquatico-icone-rede-plancton.webp",
+    "bytes": 28954,
+    "sha256": "9b4f19b862fd9d5c69953a182089d1f4e726ac627533c6d53884e2ccd5aca5f4",
+    "previewSha256": "0d562f7fb1098894364acfe7a2a842c49f1a5fef33f889647c360c109ab2b94d",
+    "membersSha256": {
+      "icone.png": "7d971765e3cfff3d08b203962433d08f591f0502d27ff3b9a7ff53165a2da9bb",
+      "manifesto.json": "a0c6e994e90a8ccc0e31e92880604ecee0da297b06a025673883cdd4bf9b17a4",
+      "CREDITOS.txt": "216b68a5d88c2f329c192b56cda71a7959160428a7d9a426fed3ea0a1c86752c",
+      "LICENSE.txt": "e1fd74d4e84839b780ab309291088b4949c3de2cdf0c16094785bdb6d108bb0c",
+      "LEIA-ME.txt": "8f1af55a7db1dfe15c3bbf3599caeb2132cec5fb1a0bd87489117214fae33a29",
+      "original.svg": "9882b3e2dd1877b6f986131442e88c7f53fd32b1a911150bbedc5538a8326946"
+    }
+  },
+  {
+    "slug": "bioma-aquatico-icone-boia-alerta",
+    "category": "icons",
+    "title": "Boia de alerta do bioma",
+    "author": "Kim Kraeer; Lucy Van Essen-Fishman",
+    "sourceUrl": "https://ian.umces.edu/media-library/warning-buoy/",
+    "authorUrl": "https://ian.umces.edu/media-library/",
+    "sourceTitle": "Warning buoy",
+    "sourceFilename": "warning-buoy.svg",
+    "sourceSha256": "400eb152b614ec284479dc17c4900e4612f1c709d840a10a0c10cac91350811f",
+    "license": "CC-BY-SA-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "creationEvidence": "Ilustração vetorial identificada com autoria e data anterior à geração visual moderna; não assume um depoimento recente do autor sobre IA.",
+    "requiredCredit": "Kim Kraeer, Lucy Van Essen-Fishman, Integration and Application Network (ian.umces.edu/media-library)",
+    "originalVectorEmbeddedLicense": "CC-BY-SA-3.0",
+    "mode": "vector",
+    "changes": "Rasterização em PNG RGBA, recorte do enquadramento e centralização em área transparente de 256×256. O SVG original verificado acompanha o arquivo.",
+    "studioTested": false,
+    "notes": [],
+    "mediaFile": "icone.png",
+    "mediaSha256": "95a4ea501d073d74b61c8bdeb401ba2220eb2e78216616d0e6bccc69d735c67f",
+    "media": {
+      "width": 256,
+      "height": 256,
+      "artRect": [
+        28,
+        16,
+        199,
+        224
+      ],
+      "sourceKind": "SVG",
+      "sourceSvgSha256": "400eb152b614ec284479dc17c4900e4612f1c709d840a10a0c10cac91350811f",
+      "rasterTool": "Inkscape estático, seguido de ajuste de margem PIL"
+    },
+    "file": "/assets/files/bioma-aquatico-arte/bioma-aquatico-icone-boia-alerta.zip",
+    "preview": "/assets/files/bioma-aquatico-arte/bioma-aquatico-icone-boia-alerta.webp",
+    "bytes": 30098,
+    "sha256": "2d729ee2c467acaf75a4e177413aa0f9c759eb7ef3dfe91bd3325e7b75b1d5de",
+    "previewSha256": "49ea7ba24ddc3d4551f464af2f83779d456fe271a12c7c5ea773cf800ba602dd",
+    "membersSha256": {
+      "icone.png": "95a4ea501d073d74b61c8bdeb401ba2220eb2e78216616d0e6bccc69d735c67f",
+      "manifesto.json": "c2bb720b7ddb9782ff664228240cba91c3968eff6f05ff1633ed31bff1cc5e7c",
+      "CREDITOS.txt": "178c65b0545c8e7d523994a0485b7e7744232db61a2412e8c6c8c69f86fa4d53",
+      "LICENSE.txt": "458119f65615c6aee4940ad52ba456063c61f0316361640decb3c60ba62300be",
+      "LEIA-ME.txt": "98e0da23a0a20f2818bc5588e8de7fe51a7fb54ed4fcb1a9454a2385a18a8fdb",
+      "original.svg": "400eb152b614ec284479dc17c4900e4612f1c709d840a10a0c10cac91350811f"
+    }
+  },
+  {
+    "slug": "bioma-aquatico-icone-fanerogama-marinha",
+    "category": "icons",
+    "title": "Fanerógama marinha: habitat costeiro",
+    "author": "Brandon Seah (Kbseah)",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Seagrass_icon.svg",
+    "authorUrl": "https://commons.wikimedia.org/wiki/User:Kbseah",
+    "sourceTitle": "Seagrass icon.svg",
+    "sourceFilename": "Seagrass_icon.svg",
+    "sourceSha256": "42590382b7d6aa7363942a06856eb34eda0c345f98bedc3881effeea02e9d947",
+    "license": "CC-BY-SA-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "creationEvidence": "Ilustração vetorial identificada com autoria e data anterior à geração visual moderna; não assume um depoimento recente do autor sobre IA.",
+    "requiredCredit": "Brandon Seah (Kbseah), Wikimedia Commons",
+    "originalVectorEmbeddedLicense": null,
+    "mode": "vector",
+    "changes": "Rasterização em PNG RGBA, recorte do enquadramento e centralização em área transparente de 256×256. O SVG original verificado acompanha o arquivo.",
+    "studioTested": false,
+    "notes": [],
+    "mediaFile": "icone.png",
+    "mediaSha256": "edaa2526788918f19e1135918463b4579ea59748eb3b405760d351e822e15c1c",
+    "media": {
+      "width": 256,
+      "height": 256,
+      "artRect": [
+        16,
+        16,
+        224,
+        224
+      ],
+      "sourceKind": "SVG",
+      "sourceSvgSha256": "42590382b7d6aa7363942a06856eb34eda0c345f98bedc3881effeea02e9d947",
+      "rasterTool": "Inkscape estático, seguido de ajuste de margem PIL"
+    },
+    "file": "/assets/files/bioma-aquatico-arte/bioma-aquatico-icone-fanerogama-marinha.zip",
+    "preview": "/assets/files/bioma-aquatico-arte/bioma-aquatico-icone-fanerogama-marinha.webp",
+    "bytes": 30282,
+    "sha256": "94863aa456ae64fc59150fc15a94170f3237cf4042fbf01bbce7517f028014be",
+    "previewSha256": "36daf82e09759ec707bc5758babf7be97ddf6e4b5e0cdc1e15701ac0187b9a36",
+    "membersSha256": {
+      "icone.png": "edaa2526788918f19e1135918463b4579ea59748eb3b405760d351e822e15c1c",
+      "manifesto.json": "8fb230b3da96bf9fb84416c4f64652af7a0221b3d5177b82a616d8fab58379cb",
+      "CREDITOS.txt": "2d54e1e3291c084102b9ec00edf3ebb8458cb3baaea7c6bb39660de097cecb30",
+      "LICENSE.txt": "f97b4c14b76b46f0c7dbf74603216ddc5872b7db2efad9f9493a0522e31cb00a",
+      "LEIA-ME.txt": "9cf55c8ae56c4e86c4c79b24ffc07943710f39174f045d47e4dc5ef25d3ac27a",
+      "original.svg": "42590382b7d6aa7363942a06856eb34eda0c345f98bedc3881effeea02e9d947"
+    }
+  },
+  {
+    "slug": "bioma-aquatico-alga-saccharina",
+    "category": "2d",
+    "title": "Alga marinha Saccharina em lâmina",
+    "author": "Tim Carruthers",
+    "sourceUrl": "https://ian.umces.edu/media-library/saccharina-latissima-sugar-kelp/",
+    "authorUrl": "https://ian.umces.edu/media-library/",
+    "sourceTitle": "Saccharina latissima (Sugar Kelp)",
+    "sourceFilename": "saccharina-latissima-sugar-kelp.svg",
+    "sourceSha256": "98e4f68668b5caf4901759a3f9180b02779fcc6b2641fc60de374e965266820b",
+    "license": "CC-BY-SA-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "creationEvidence": "Ilustração vetorial identificada com autoria e data anterior à geração visual moderna; não assume um depoimento recente do autor sobre IA.",
+    "requiredCredit": "Tim Carruthers, Integration and Application Network (ian.umces.edu/media-library)",
+    "originalVectorEmbeddedLicense": "CC-BY-SA-3.0",
+    "mode": "vector",
+    "changes": "Rasterização em PNG RGBA, recorte do enquadramento e centralização em área transparente de 256×256. O SVG original verificado acompanha o arquivo.",
+    "studioTested": false,
+    "notes": [],
+    "mediaFile": "sprite.png",
+    "mediaSha256": "cc51ad5cfa3158a0cbae79316aa70ca0ddffb2de6f5f3054a6710be9a4723072",
+    "media": {
+      "width": 256,
+      "height": 256,
+      "artRect": [
+        16,
+        37,
+        224,
+        182
+      ],
+      "sourceKind": "SVG",
+      "sourceSvgSha256": "98e4f68668b5caf4901759a3f9180b02779fcc6b2641fc60de374e965266820b",
+      "rasterTool": "Inkscape estático, seguido de ajuste de margem PIL"
+    },
+    "file": "/assets/files/bioma-aquatico-arte/bioma-aquatico-alga-saccharina.zip",
+    "preview": "/assets/files/bioma-aquatico-arte/bioma-aquatico-alga-saccharina.webp",
+    "bytes": 46597,
+    "sha256": "932aebed3db551f840fcf9a8f80d00a9966c7e5f8c1f87b4f27c2b4315941dca",
+    "previewSha256": "59e2d27c32f0d31e7a4595636ebbc786b8d4fa2018844955206febc885ff681f",
+    "membersSha256": {
+      "sprite.png": "cc51ad5cfa3158a0cbae79316aa70ca0ddffb2de6f5f3054a6710be9a4723072",
+      "manifesto.json": "e77ef657aa82f9185685a58ab22871441f85f7f9f38db8d5dacdc98c148acfee",
+      "CREDITOS.txt": "42ab03c702a7c08498d548a6b5f4ea01a43f6d1dbfc81d6722a51fcde1fef1b9",
+      "LICENSE.txt": "cfa1448158effc232c1facd0d0bf6459fd52761686d44e48f851a40db920e2a7",
+      "LEIA-ME.txt": "1a620f42482a400fefd3b5eea9325f7eb152bc9d096e817cecd610be9fc2621c",
+      "original.svg": "98e4f68668b5caf4901759a3f9180b02779fcc6b2641fc60de374e965266820b"
+    }
+  }
+]

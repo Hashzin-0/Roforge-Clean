@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "sourceRepository": "https://github.com/Roblox/focus-navigation",
+  "sourceCommit": "7927deef4c89b1bf92e4c45c9215e9cae7036dfe",
+  "license": "MIT",
+  "sourceLanguage": "en",
+  "adaptationLanguage": "pt-BR",
+  "supplementalLanguages": [
+    "ja-JP",
+    "zh-CN"
+  ],
+  "sourceFiles": {
+    "LICENSE.txt": {
+      "bytes": 1061,
+      "sha256": "6eecccccfc59a37289b4fa923825707f1d4c0acda7f79db8c2a35d9afc3e75e8",
+      "gitBlob": "ea13c96e278ea99c4e403b2a52b3010e9f1c6e1d"
+    },
+    "README.md": {
+      "bytes": 2987,
+      "sha256": "896f123f2dbde6a177f261f64b74841cbe3e7f22fecbc8170d4ad6807ce0dce8",
+      "gitBlob": "b2926a0d0aeff4e09c35df8036c5a213e056e75a"
+    },
+    "docs/api-reference/event-propagation.md": {
+      "bytes": 6318,
+      "sha256": "ba9a2068ff407343b221651d37326819879d3928a3ab75172c65a54b15e06e58",
+      "gitBlob": "68ec73a6e8d84a7533dfdc6104ad4876b32fddc1"
+    },
+    "docs/api-reference/focus-behaviors.md": {
+      "bytes": 2764,
+      "sha256": "7250bbcd5eda8151a1454fcdec41048a5e9cce400c188b8b3367355cada984a2",
+      "gitBlob": "9df31ea5ccc3d3047256a037837ba861034fc944"
+    },
+    "docs/api-reference/focus-navigation.md": {
+      "bytes": 14217,
+      "sha256": "1f914f02e6737e466665ec98bf9b60941e2463cb8bc363a0e6818e25fd0bf466",
+      "gitBlob": "1db48417ca957bec7b5fc3595c31c8d45cd45753"
+    },
+    "docs/api-reference/input-handlers.md": {
+      "bytes": 4774,
+      "sha256": "0c837bedd2aec0b501215d324b193a06c6e9d5ad1d7ddfcc2b77b662e8b84bc4",
+      "gitBlob": "945583caf8663fa32f28ccb4baa3c378afe4ffdd"
+    },
+    "docs/api-reference/react-focus-navigation.md": {
+      "bytes": 19993,
+      "sha256": "d5ed94f89bc48598ee336533ca54f30e87681eccb9e94c7d42e5cf66f87b790d",
+      "gitBlob": "300dc112165eb525cb0731ed1d34685f36244abd"
+    }
+  },
+  "items": [
+    {
+      "slug": "focusnav-candidatos-retorno-apos-desmontagem",
+      "marker": "getTargets",
+      "sourcePath": "docs/api-reference/focus-navigation.md#gettargets",
+      "sourceFiles": [
+        "docs/api-reference/focus-navigation.md",
+        "docs/api-reference/focus-behaviors.md"
+      ],
+      "filesSha256": {
+        "LICENSE.txt": "6eecccccfc59a37289b4fa923825707f1d4c0acda7f79db8c2a35d9afc3e75e8",
+        "SKILL.md": "bd279e80646d87835fd008bad65a0a601912a0d87ebc236ce1d08a8e36142354",
+        "SOURCE.md": "08d007f875edee2e930ae15fd04319c3335b1a56cfa115b896ce30d8a501ff80"
+      }
+    },
+    {
+      "slug": "focusnav-dicas-de-acao-mapa-ativo",
+      "marker": "useActiveEventMap",
+      "sourcePath": "docs/api-reference/react-focus-navigation.md#useactiveeventmap",
+      "sourceFiles": [
+        "docs/api-reference/react-focus-navigation.md",
+        "docs/api-reference/focus-navigation.md"
+      ],
+      "filesSha256": {
+        "LICENSE.txt": "6eecccccfc59a37289b4fa923825707f1d4c0acda7f79db8c2a35d9afc3e75e8",
+        "SKILL.md": "309471996e65e7e80dc74121ea8c1930a964f80b9a3c823f68f635bb71d18a69",
+        "SOURCE.md": "a4febc6c2ed8d822d90976b912fe7a4f2fc990db3cb55ecb5c1f087ec3c6438e"
+      }
+    },
+    {
+      "slug": "focusnav-propagacao-editor-da-grade",
+      "marker": "Bubble",
+      "sourcePath": "docs/api-reference/event-propagation.md#eventphase",
+      "sourceFiles": [
+        "docs/api-reference/event-propagation.md",
+        "docs/api-reference/focus-navigation.md"
+      ],
+      "filesSha256": {
+        "LICENSE.txt": "6eecccccfc59a37289b4fa923825707f1d4c0acda7f79db8c2a35d9afc3e75e8",
+        "SKILL.md": "48ec3b514b027b600d18e0f87bfdaec2cb4064be59c5cfbd864b74eb09108040",
+        "SOURCE.md": "8abfcef30609e7f22e27ebf2962f0cd513e0b12f6b114567f9ae494399234e40"
+      }
+    },
+    {
+      "slug": "focusnav-auditar-press-hold-release",
+      "marker": "allowReleaseAfterHold",
+      "sourcePath": "docs/api-reference/input-handlers.md#handleinput",
+      "sourceFiles": [
+        "docs/api-reference/input-handlers.md"
+      ],
+      "filesSha256": {
+        "LICENSE.txt": "6eecccccfc59a37289b4fa923825707f1d4c0acda7f79db8c2a35d9afc3e75e8",
+        "SKILL.md": "f21542b7f47261b43182c434754acbac05d61bf90072db6357ec573673d97aa5",
+        "SOURCE.md": "08a210cade055f4adbf532a151fba1c641a953b9d6593521b306bcf686648adf"
+      }
+    }
+  ]
+}

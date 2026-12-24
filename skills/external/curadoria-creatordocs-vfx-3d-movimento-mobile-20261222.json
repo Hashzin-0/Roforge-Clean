@@ -1,0 +1,142 @@
+{
+  "schemaVersion": 1,
+  "catalogProfiles": [
+    {
+      "slug": "creatordocs-revisor-vfx-3d-sem-movimento-mobile",
+      "kind": "agent",
+      "title": "VFX 3D que preservam o significado com movimento reduzido no Roblox",
+      "description": "Revise se portais, auras e rastros mantêm instruções legíveis no celular, com preferência de movimento e qualidade gráfica testadas separadamente.",
+      "tags": [
+        "roblox-studio",
+        "vfx",
+        "acessibilidade",
+        "mobile",
+        "portal",
+        "aura",
+        "trails"
+      ],
+      "category": "Produção Roblox Studio",
+      "license": "CC-BY-4.0",
+      "author": "Roforge / Roblox Creator Documentation Contributors",
+      "authorUrl": "https://github.com/Roblox/creator-docs",
+      "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/performance-optimization/test-on-hardware.md#L8-L17",
+      "curatedMarkdown": true,
+      "sourceRevision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+      "references": [
+        {
+          "path": "content/en-us/performance-optimization/test-on-hardware.md",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "185340a6639519228de4f3b11d07814e49bb0ae2",
+          "sha256": "7f67b2648288951454f3962c994097b66c16153c840c15c563f3535926eb941c",
+          "lineStart": 8,
+          "lineEnd": 17,
+          "sectionSha256": "89564d7a3ffad358e445deb2cce5a69621e3901c29c8f2663e43f1f88e5e4f85",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/performance-optimization/test-on-hardware.md#L8-L17",
+          "officialUrl": "https://create.roblox.com/docs/performance-optimization/test-on-hardware"
+        },
+        {
+          "path": "content/en-us/performance-optimization/design.md",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "5ee29650885e34a05dda38e4cc420c6a025cdf3e",
+          "sha256": "49a9f9a19974fd51269f4a87b763b3a98d1e7b81285152ea40e4f06fe483d24b",
+          "lineStart": 26,
+          "lineEnd": 34,
+          "sectionSha256": "51e524bd8a120d78c65543585fcfbad77d29410fff854e7080454a40a9e02558",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/performance-optimization/design.md#L26-L34",
+          "officialUrl": "https://create.roblox.com/docs/performance-optimization/design"
+        },
+        {
+          "path": "content/en-us/production/publishing/accessibility.md",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "6a34ac3943c78f9a6e2a8d8addc134926fc5d0f4",
+          "sha256": "d9959cdb508bb87efa467fd6a4ab14a8385d73ed83ad817eba5ee1278e2a4799",
+          "lineStart": 41,
+          "lineEnd": 43,
+          "sectionSha256": "9b1e92d1e63c3447056efbc9c9e225b8fbe867d79f8b372fd251710e7ae0d469",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/production/publishing/accessibility.md#L41-L43",
+          "officialUrl": "https://create.roblox.com/docs/production/publishing/accessibility"
+        },
+        {
+          "path": "content/en-us/production/publishing/accessibility.md",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "6a34ac3943c78f9a6e2a8d8addc134926fc5d0f4",
+          "sha256": "d9959cdb508bb87efa467fd6a4ab14a8385d73ed83ad817eba5ee1278e2a4799",
+          "lineStart": 73,
+          "lineEnd": 74,
+          "sectionSha256": "bf20564876398c077b432ff73a84b09c4ac5987e2b6616c94d97f81f99fae04b",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/production/publishing/accessibility.md#L73-L74",
+          "officialUrl": "https://create.roblox.com/docs/production/publishing/accessibility"
+        },
+        {
+          "path": "content/en-us/production/publishing/accessibility.md",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "6a34ac3943c78f9a6e2a8d8addc134926fc5d0f4",
+          "sha256": "d9959cdb508bb87efa467fd6a4ab14a8385d73ed83ad817eba5ee1278e2a4799",
+          "lineStart": 179,
+          "lineEnd": 183,
+          "sectionSha256": "935119481f4482a60477d133a281ca54a278807bd1f6d809b1898ecd2c565765",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/production/publishing/accessibility.md#L179-L183",
+          "officialUrl": "https://create.roblox.com/docs/production/publishing/accessibility"
+        },
+        {
+          "path": "content/en-us/production/publishing/accessibility.md",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "6a34ac3943c78f9a6e2a8d8addc134926fc5d0f4",
+          "sha256": "d9959cdb508bb87efa467fd6a4ab14a8385d73ed83ad817eba5ee1278e2a4799",
+          "lineStart": 203,
+          "lineEnd": 203,
+          "sectionSha256": "063265d843d41e4856e4e729c6e4d5394621ef57f2f3bfbe52fe1e264535d53b",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/production/publishing/accessibility.md#L203-L203",
+          "officialUrl": "https://create.roblox.com/docs/production/publishing/accessibility"
+        }
+      ],
+      "rightsNoticeUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/README.md#licenses",
+      "licenseUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/LICENSE",
+      "licenseSha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "differentFrom": {
+        "creatordocs-revisor-aura-hud-foco-e-progresso": "Revisa troca de foco e estado de HUD 2D. Aqui a ancoragem e os sinais são no mundo 3D, verificados também no aparelho físico.",
+        "creatordocs-revisor-portal-intencao-contato-passagem": "Audita a origem temporal de uma confirmação de passagem; a revisão atual não modela travessia e testa se a informação sobrevive à perda de animação.",
+        "creatordocs-revisor-vfx-overdraw-por-enquadramento": "Diagnostica custo de transparência por enquadramento. Aqui o critério é interpretação e legibilidade, sem inferir desempenho pela aparência.",
+        "creatordocs-revisor-trail-contraste-luz-mistura": "Investiga mistura e iluminação de uma fita; este teste exige um sinal alternativo que independa da fita."
+      },
+      "markers": [
+        "matriz 2 × 2",
+        "aparelho físico",
+        "GuiService.ReducedMotionEnabled",
+        "SavedQualityLevel",
+        "evidência insuficiente"
+      ],
+      "dedup": {
+        "method": "Jaccard de sequências de 4 palavras contra dossiês disponíveis; revisada a finalidade dos três vizinhos temáticos. Registro histórico roblox-tools inclui metadados quando não há corpo no diretório de produção.",
+        "skill": 167,
+        "agent": 130,
+        "ownCompared": 20,
+        "legacyProfiles": 28,
+        "nearest": [
+          {
+            "slug": "bettersound-revisor-ambientacao-portas-e-passagens",
+            "score": 0.001152
+          },
+          {
+            "slug": "creatordocs-streaming-ciclo-cliente",
+            "score": 0.001114
+          },
+          {
+            "slug": "gltf20-glb-pacote-texturas-autocontido",
+            "score": 0.001106
+          }
+        ]
+      },
+      "files": {
+        "AGENT.md": "0b7c918fee3fb4543d6161f88d58b0a0da3c398ceddc05e2a4cd1b406c560892",
+        "LICENSE.txt": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+        "SOURCE.md": "fe2395299c9c336d156ebc5fe8ed88e2b414fac2b0dfc3fbff424c15f1f8bbf5"
+      },
+      "executedInStudio": false
+    }
+  ],
+  "newConceptualSkills": 0,
+  "newConceptualAgents": 1,
+  "assetsCreated": 0,
+  "note": "Um perfil documental em português de aceitação móvel e movimento reduzido para VFX 3D. Não inclui modelo, rastro, aura, portal, plugin, ferramenta nem cofre. Prosa oficial CC BY 4.0 e licença por seção."
+}

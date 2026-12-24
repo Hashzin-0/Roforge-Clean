@@ -1,0 +1,188 @@
+{
+  "schemaVersion": 1,
+  "items": [
+    {
+      "slug": "trilha-ekvelika-acordeao-servio",
+      "title": "Serbian accordion Improvisation",
+      "author": "EKVelika",
+      "authorUrl": "https://freesound.org/people/EKVelika/",
+      "style": "folk balcânico de acordeão",
+      "role": "Improviso do próprio músico em Bor (Sérvia), útil como apresentação completa e breve de um músico de rua na feira do mapa.",
+      "source": "https://freesound.org/people/EKVelika/sounds/426938/",
+      "sourceMedia": "https://cdn.freesound.org/previews/426/426938_1137749-hq.mp3",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "licenseSourceSHA256": "bd55e54ad1d4de01627766d5befe01803575165e1af8da497bfbb7f03aa14b15",
+      "sourceBytes": 1037645,
+      "sourceSha256": "43afc467d890df7e2c08cd0c2b44b3c742aacbda54e6384f50fbb81e1466d9bc",
+      "sourceAudioDecodedSeconds": 46.425417,
+      "sourceDurationPublishedSeconds": 46.425,
+      "publicListeningCopy": true,
+      "coverOmitted": false,
+      "converted": false,
+      "format": "MP3",
+      "bytes": 1037645,
+      "sha256": "43afc467d890df7e2c08cd0c2b44b3c742aacbda54e6384f50fbb81e1466d9bc",
+      "sampleRate": 44100,
+      "channels": 1,
+      "offlineLoopCheck": {
+        "method": "Inspeção offline de amostras PCM estéreo a 24 kHz: módulo do salto fim→início, comparação com p99 de deltas na vizinhança e RMS nos primeiros/últimos 100 ms. Não avalia continuidade de frase, pareamento de reverb percebido nem reprodução após upload.",
+        "decodedSeconds": 46.425417,
+        "edgeStepDbfs": -69.7,
+        "edgeWindowFirstRmsDbfs": -70.76,
+        "edgeWindowLastRmsDbfs": -80.44,
+        "edgeStepVsLocalP99": 0.0082,
+        "status": "não certificado",
+        "auditionInStudio": false,
+        "audioEdited": false,
+        "finding": "Não se identificou salto grande pelos critérios objetivos testados; ainda falta julgar ritmo, cauda e Studio."
+      },
+      "loopSeamCertified": false,
+      "medium": "MP3 HQ público na página da gravação, com duração integral; o WAV master não foi obtido.",
+      "fullDeliveryFingerprintSimilarity": 1.0,
+      "fingerprintFrames": 354,
+      "fingerprintSha256": "bc82efc2f8934677b9b0a55ebbf508e97428439f989d264eb4d40d1059b768f8",
+      "nearest": [
+        {
+          "slug": "beatscribe-flauta",
+          "similarity": 0.61094,
+          "frameOffset": -227,
+          "frames": 40
+        },
+        {
+          "slug": "oga-musica-magician-village-loop",
+          "similarity": 0.58934,
+          "frameOffset": 53,
+          "frames": 78
+        },
+        {
+          "slug": "comigo-suspended",
+          "similarity": 0.5878,
+          "frameOffset": 14,
+          "frames": 84
+        },
+        {
+          "slug": "comigo-thedivineelf",
+          "similarity": 0.58474,
+          "frameOffset": 3,
+          "frames": 170
+        }
+      ],
+      "queuedNearest": {
+        "slug": "trilha-zuleta-soft-calm",
+        "similarity": 0.56668
+      },
+      "path": "/assets/files/trilhas-diegeticas-palco-de-feira/trilha-ekvelika-acordeao-servio.mp3"
+    },
+    {
+      "slug": "trilha-christopher-seufert-coastal-mandolin",
+      "title": "Coastal Mandolin",
+      "author": "Christopher Seufert (mooncusser)",
+      "authorUrl": "https://freesound.org/people/mooncusser/",
+      "style": "folk marítimo de bandolim",
+      "role": "Peça completa de bandolim solo identificada pelo autor para uso num cais, pequeno palco de mercado ou feira ao ar livre.",
+      "source": "https://freesound.org/people/mooncusser/sounds/646002/",
+      "sourceMedia": "https://cdn.freesound.org/previews/646/646002_7099811-hq.mp3",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "licenseSourceSHA256": "cfdc263a6df2b63f17b6fe6256d5a9ad202c3e30c627983586045e080048e08e",
+      "sourceBytes": 1416302,
+      "sourceSha256": "74aef68eb67a9e0dc5943737b01a80b60e82627785b288c53f952381cd185b18",
+      "sourceAudioDecodedSeconds": 76.285708,
+      "sourceDurationPublishedSeconds": 76.285,
+      "publicListeningCopy": true,
+      "coverOmitted": false,
+      "converted": false,
+      "format": "MP3",
+      "bytes": 1416302,
+      "sha256": "74aef68eb67a9e0dc5943737b01a80b60e82627785b288c53f952381cd185b18",
+      "sampleRate": 44100,
+      "channels": 2,
+      "offlineLoopCheck": {
+        "method": "Inspeção offline de amostras PCM estéreo a 24 kHz: módulo do salto fim→início, comparação com p99 de deltas na vizinhança e RMS nos primeiros/últimos 100 ms. Não avalia continuidade de frase, pareamento de reverb percebido nem reprodução após upload.",
+        "decodedSeconds": 76.285708,
+        "edgeStepDbfs": -68.64,
+        "edgeWindowFirstRmsDbfs": -23.55,
+        "edgeWindowLastRmsDbfs": -44.47,
+        "edgeStepVsLocalP99": 0.0047,
+        "status": "não certificado",
+        "auditionInStudio": false,
+        "audioEdited": false,
+        "finding": "As bordas têm diferença de nível de mais de 10 dB nas janelas; não trate como repetição sem pausa."
+      },
+      "loopSeamCertified": false,
+      "medium": "MP3 HQ público na página da gravação, com duração integral; o WAV master não foi obtido.",
+      "fullDeliveryFingerprintSimilarity": 1.0,
+      "fingerprintFrames": 595,
+      "fingerprintSha256": "65c6afca28e887b43ba908e30a0b76e580d647c266a7202947345dafa4ab60f4",
+      "nearest": [
+        {
+          "slug": "beatscribe-flauta",
+          "similarity": 0.62969,
+          "frameOffset": -479,
+          "frames": 40
+        },
+        {
+          "slug": "abstraction-trilha-11f4db37c180",
+          "similarity": 0.59821,
+          "frameOffset": -406,
+          "frames": 189
+        },
+        {
+          "slug": "comigo-suspended",
+          "similarity": 0.59439,
+          "frameOffset": -148,
+          "frames": 98
+        },
+        {
+          "slug": "ambient-chip-interludio-contemplativo",
+          "similarity": 0.58604,
+          "frameOffset": -449,
+          "frames": 146
+        }
+      ],
+      "queuedNearest": {
+        "slug": "trilha-volvion-8-bit-bossfight",
+        "similarity": 0.570876
+      },
+      "path": "/assets/files/trilhas-diegeticas-palco-de-feira/trilha-christopher-seufert-coastal-mandolin.mp3"
+    }
+  ],
+  "dedup": {
+    "catalogHead": "9080d4b9442279d6ba51632d6a94a288362222bf",
+    "comparisonMissingRows": [],
+    "catalogMusicRows": 112,
+    "exactHashRows": 112,
+    "fingerprintedRows": 96,
+    "tooShortForChromaprint": [
+      "beatscribe-aparece-chefe",
+      "beatscribe-carga",
+      "beatscribe-ecos",
+      "beatscribe-falha",
+      "beatscribe-fim-jogo",
+      "beatscribe-final-feliz",
+      "beatscribe-inicio-fase",
+      "beatscribe-marcha",
+      "beatscribe-noticia",
+      "beatscribe-orgao",
+      "beatscribe-revelacao",
+      "beatscribe-suspense",
+      "beatscribe-susto",
+      "beatscribe-tempo-acabando",
+      "beatscribe-tesouro",
+      "beatscribe-vitoria"
+    ],
+    "referenceFingerprints": 96,
+    "checkedNewTracks": 5,
+    "registrySourcePreviouslyPublished": false,
+    "method": "Fonte, título, compositor e composição conferidos. SHA-256 integral e Chromaprint/FFmpeg, alinhamento com busca de deslocamento e janelas de coincidência de pelo menos 32 frames; compara gravações disponíveis, não todo arranjo, remix ou reinterpretação.",
+    "threshold": 0.82,
+    "queuedComparedTracks": 5
+  },
+  "doomNote": "Música diegética Roblox - Palco de feira.md",
+  "roblox": {
+    "imported": false,
+    "published": false,
+    "playtested": false
+  }
+}

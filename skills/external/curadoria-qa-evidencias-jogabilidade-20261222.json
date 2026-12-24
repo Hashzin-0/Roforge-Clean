@@ -1,0 +1,256 @@
+{
+  "schemaVersion": 1,
+  "catalogHead": "63e6a4eecf9db2dcef88b9beb109154bde597d14",
+  "language": "pt-BR",
+  "adaptations": true,
+  "catalogProfiles": [
+    {
+      "slug": "izzy-revisor-estados-interativos",
+      "kind": "agent",
+      "title": "Revisor de estados interativos no Roblox",
+      "license": "MIT",
+      "copyright": "Copyright (c) 2026 Izzy",
+      "licenseUrl": "https://github.com/isaiahagi/roblox-ui-skill/blob/9a15b5bd1d00e36e76fbd098138df356ba72ea56/LICENSE",
+      "licenseGitBlobSha1": "885aede4b93db2fd70167e1598c652347ce560f9",
+      "upstreamRepo": "isaiahagi/roblox-ui-skill",
+      "upstreamCommit": "9a15b5bd1d00e36e76fbd098138df356ba72ea56",
+      "sourceLanguage": "en",
+      "projectLanguage": "en",
+      "sourcePath": "agents/roblox-ui-critic.md",
+      "projectReadmeUrl": "https://github.com/isaiahagi/roblox-ui-skill/blob/9a15b5bd1d00e36e76fbd098138df356ba72ea56/README.md",
+      "sourceUrl": "https://github.com/isaiahagi/roblox-ui-skill/blob/9a15b5bd1d00e36e76fbd098138df356ba72ea56/agents/roblox-ui-critic.md",
+      "sourceGitBlobSha1": "c55ff766297ddcf10e32f6cb146c3da245bba124",
+      "sourceSha256": "7636c901010bff065c7fb031f64a5c66c7f452ee07a1a904e323a1ff3300d854",
+      "supplementarySources": [
+        {
+          "path": "skills/roblox-ui-review/references/rubric.md",
+          "url": "https://github.com/isaiahagi/roblox-ui-skill/blob/9a15b5bd1d00e36e76fbd098138df356ba72ea56/skills/roblox-ui-review/references/rubric.md",
+          "gitBlobSha1": "88598456c77829ad3b5b9a4cbdb25213fb2827c3",
+          "sha256": "22e503fce0a4a6331bf54b07dcf60b75bf8f9e90ded6cbc839427b0dd1859e62",
+          "license": "MIT",
+          "licenseUrl": "https://github.com/isaiahagi/roblox-ui-skill/blob/9a15b5bd1d00e36e76fbd098138df356ba72ea56/LICENSE"
+        }
+      ],
+      "qualityMarker": "matriz de escolha e resposta",
+      "closestCatalogEntries": [
+        "creatordocs-revisor-tamanho-texto",
+        "rodesigner-roblox-hud-touch-keyboard",
+        "andrian-revisor-montagem-interface"
+      ],
+      "distinctiveness": "Analisa a interpretação de feedback já entregue, não implementa entradas, escala tipográfica ou mapeia árvores de montagem.",
+      "files": {
+        "SOURCE.md": "6ca81ac9bc5ba0c87e813db1963c9434a111e17e1785e5dc8b52830244173d1d",
+        "LICENSE.txt": "32b3ad843d347caf79ecce6c7fd23fbedb2df82d64aeebd4de7bc13b7fd94a96",
+        "AGENT.md": "be274cf15a28552f745714002f3d68a25cb1bfc02a8dc843166ff98b8f597f54"
+      },
+      "lexicalDedup": {
+        "legacyAgentFilesChecked": 68,
+        "topLegacySlug": "fog-revisor-versoes-places",
+        "legacyTrigramJaccard": 0.0048,
+        "topInternalTrigramJaccard": 0.0037
+      }
+    },
+    {
+      "slug": "gatekeeper-revisor-contato-transicoes",
+      "kind": "agent",
+      "title": "Revisor do contato ao mudar de superfície",
+      "license": "MIT",
+      "copyright": "Copyright (c) 2026 PageMastr",
+      "licenseUrl": "https://github.com/PageMastr/Gatekeeper/blob/d7ae885982f3b2b96b8e1c0fc20d3ffcc65c7924/LICENSE",
+      "licenseGitBlobSha1": "bcd2046f0e12c02852f4f30271999e91d489fe4f",
+      "upstreamRepo": "PageMastr/Gatekeeper",
+      "upstreamCommit": "d7ae885982f3b2b96b8e1c0fc20d3ffcc65c7924",
+      "sourceLanguage": "en",
+      "projectLanguage": "en",
+      "sourcePath": ".claude/agents/gd-rigger.md",
+      "projectReadmeUrl": "https://github.com/PageMastr/Gatekeeper/blob/d7ae885982f3b2b96b8e1c0fc20d3ffcc65c7924/README.md",
+      "sourceUrl": "https://github.com/PageMastr/Gatekeeper/blob/d7ae885982f3b2b96b8e1c0fc20d3ffcc65c7924/.claude/agents/gd-rigger.md",
+      "sourceGitBlobSha1": "9a4ba5e5f31f88f6c9c8f547e9a7f871961ba6e6",
+      "sourceSha256": "de349bdd4e827698055004c5b6b7dfc4b6398fc8bf62102a65050410a23ad4df",
+      "supplementarySources": [],
+      "qualityMarker": "janela de compromisso do corpo",
+      "closestCatalogEntries": [
+        "open-game-ik-foot-locking",
+        "rgblox-revisor-contato-marcadores",
+        "creatordocs-ikcontrol-contato-mao-alvo"
+      ],
+      "distinctiveness": "Isola a transição de geometria e o início do apoio; não implementa IK, avalia marcas de eventos, nem escolhe pesos de deformação.",
+      "files": {
+        "SOURCE.md": "0e6eb319b73af3d5133ce47e6e26ae5e59062992a4ff172fd97eb7420233df8b",
+        "LICENSE.txt": "e46aa3a85967ebef268b46c23402be1b65d195f458931b49396b8735c7372737",
+        "AGENT.md": "eb13bf2fb23e30a43bad5157f6b4d7bd54ef9a1f6b0674fd63ad40201c22f464"
+      },
+      "lexicalDedup": {
+        "legacyAgentFilesChecked": 68,
+        "topLegacySlug": "blazium-export-evidencia-review",
+        "legacyTrigramJaccard": 0.0037,
+        "topInternalTrigramJaccard": 0.0037
+      }
+    },
+    {
+      "slug": "gatekeeper-revisor-custo-sombras",
+      "kind": "agent",
+      "title": "Revisor de evidência sobre o custo das sombras",
+      "license": "MIT",
+      "copyright": "Copyright (c) 2026 PageMastr",
+      "licenseUrl": "https://github.com/PageMastr/Gatekeeper/blob/d7ae885982f3b2b96b8e1c0fc20d3ffcc65c7924/LICENSE",
+      "licenseGitBlobSha1": "bcd2046f0e12c02852f4f30271999e91d489fe4f",
+      "upstreamRepo": "PageMastr/Gatekeeper",
+      "upstreamCommit": "d7ae885982f3b2b96b8e1c0fc20d3ffcc65c7924",
+      "sourceLanguage": "en",
+      "projectLanguage": "en",
+      "sourcePath": ".claude/agents/gd-perf.md",
+      "projectReadmeUrl": "https://github.com/PageMastr/Gatekeeper/blob/d7ae885982f3b2b96b8e1c0fc20d3ffcc65c7924/README.md",
+      "sourceUrl": "https://github.com/PageMastr/Gatekeeper/blob/d7ae885982f3b2b96b8e1c0fc20d3ffcc65c7924/.claude/agents/gd-perf.md",
+      "sourceGitBlobSha1": "4066a38a9d2587a86502d70730229ba4e48d4a85",
+      "sourceSha256": "aa49a169444e6d33829a383fb82347402e4a95bd2adef98cf36173cf61838988",
+      "supplementarySources": [],
+      "qualityMarker": "par de medições comparáveis",
+      "closestCatalogEntries": [
+        "donchitos-performance-analyst",
+        "emilian-roblox-performance-profiling",
+        "claudeblox-lighting-director"
+      ],
+      "distinctiveness": "Verifica causalidade de sombra em dois traços já observados; não otimiza a cena, opera profiler ou executa triagem genérica de performance.",
+      "files": {
+        "SOURCE.md": "e584520392ff2e66f8981bd0e7a9d4fde30f21f71e7008759eda63c8280c6136",
+        "LICENSE.txt": "e46aa3a85967ebef268b46c23402be1b65d195f458931b49396b8735c7372737",
+        "AGENT.md": "c28ce44971292073677fc9c8cff558074030180b38842410b6718dfe9c95c2af"
+      },
+      "lexicalDedup": {
+        "legacyAgentFilesChecked": 68,
+        "topLegacySlug": "creatordocs-revisor-tamanho-texto",
+        "legacyTrigramJaccard": 0.0038,
+        "topInternalTrigramJaccard": 0.0054
+      }
+    },
+    {
+      "slug": "gatekeeper-revisor-observaveis-qa",
+      "kind": "agent",
+      "title": "Revisor de observáveis em testes de jogabilidade",
+      "license": "MIT",
+      "copyright": "Copyright (c) 2026 PageMastr",
+      "licenseUrl": "https://github.com/PageMastr/Gatekeeper/blob/d7ae885982f3b2b96b8e1c0fc20d3ffcc65c7924/LICENSE",
+      "licenseGitBlobSha1": "bcd2046f0e12c02852f4f30271999e91d489fe4f",
+      "upstreamRepo": "PageMastr/Gatekeeper",
+      "upstreamCommit": "d7ae885982f3b2b96b8e1c0fc20d3ffcc65c7924",
+      "sourceLanguage": "en",
+      "projectLanguage": "en",
+      "sourcePath": ".claude/agents/gd-playtester.md",
+      "projectReadmeUrl": "https://github.com/PageMastr/Gatekeeper/blob/d7ae885982f3b2b96b8e1c0fc20d3ffcc65c7924/README.md",
+      "sourceUrl": "https://github.com/PageMastr/Gatekeeper/blob/d7ae885982f3b2b96b8e1c0fc20d3ffcc65c7924/.claude/agents/gd-playtester.md",
+      "sourceGitBlobSha1": "066e7a92eb289c421e189de6b53cb78f1e322c7e",
+      "sourceSha256": "1a3990f451e9e9a651deb79af05e4993ed64d90ecd018d37c95541113d4f1d0d",
+      "supplementarySources": [],
+      "qualityMarker": "quadro afirmação e contraprova",
+      "closestCatalogEntries": [
+        "donchitos-qa-lead",
+        "mrcalderon-playtest-analyst",
+        "stahura-revisor-jornadas-alcancaveis"
+      ],
+      "distinctiveness": "Revisa o valor probatório de uma condição específica, não constrói um plano de recuperação, não executa testes, nem analisa telemetria geral.",
+      "files": {
+        "SOURCE.md": "efe0dac72f10f33e21085f90e610ac2b9d515ac71f3aa6699b05ef851c93b1b5",
+        "LICENSE.txt": "e46aa3a85967ebef268b46c23402be1b65d195f458931b49396b8735c7372737",
+        "AGENT.md": "81b7c681e2fff96e21e8cd63a3c9f532e51aefa01eec2650f8fc6231612c513c"
+      },
+      "lexicalDedup": {
+        "legacyAgentFilesChecked": 68,
+        "topLegacySlug": "donchitos-ue-umg-specialist",
+        "legacyTrigramJaccard": 0.002,
+        "topInternalTrigramJaccard": 0.0037
+      }
+    },
+    {
+      "slug": "gatekeeper-revisor-paleta-entre-ambientes",
+      "kind": "agent",
+      "title": "Revisor da conservação de paleta entre ambientes",
+      "license": "MIT",
+      "copyright": "Copyright (c) 2026 PageMastr",
+      "licenseUrl": "https://github.com/PageMastr/Gatekeeper/blob/d7ae885982f3b2b96b8e1c0fc20d3ffcc65c7924/LICENSE",
+      "licenseGitBlobSha1": "bcd2046f0e12c02852f4f30271999e91d489fe4f",
+      "upstreamRepo": "PageMastr/Gatekeeper",
+      "upstreamCommit": "d7ae885982f3b2b96b8e1c0fc20d3ffcc65c7924",
+      "sourceLanguage": "en",
+      "projectLanguage": "en",
+      "sourcePath": ".claude/agents/gd-art-director.md",
+      "projectReadmeUrl": "https://github.com/PageMastr/Gatekeeper/blob/d7ae885982f3b2b96b8e1c0fc20d3ffcc65c7924/README.md",
+      "sourceUrl": "https://github.com/PageMastr/Gatekeeper/blob/d7ae885982f3b2b96b8e1c0fc20d3ffcc65c7924/.claude/agents/gd-art-director.md",
+      "sourceGitBlobSha1": "08769e4be8a5aa58bd303dbea26f0255e19fd7d6",
+      "sourceSha256": "0e579991ba3759c3724d41411c66890b0846c7753437beb5c858a4992a330f2a",
+      "supplementarySources": [],
+      "qualityMarker": "mapa de funções cromáticas",
+      "closestCatalogEntries": [
+        "claudeblox-lighting-director",
+        "rgblox-revisor-leitura-material-pbr",
+        "stahura-revisor-calibracao-visual-cega"
+      ],
+      "distinctiveness": "Detecta troca de função entre cores declaradas e lidas, não faz direção visual, inspeção PBR ou julgamento comparativo da qualidade geral.",
+      "files": {
+        "SOURCE.md": "e1b7e515556524366abe568048698f5c28b94a7c489f71afd2d23beb9029ba53",
+        "LICENSE.txt": "e46aa3a85967ebef268b46c23402be1b65d195f458931b49396b8735c7372737",
+        "AGENT.md": "e9b07f886d58a24e8ed9df3678b4af3e00c9a96e181afd378b7a643448d09cb4"
+      },
+      "lexicalDedup": {
+        "legacyAgentFilesChecked": 68,
+        "topLegacySlug": "andrian-revisor-montagem-interface",
+        "legacyTrigramJaccard": 0.0051,
+        "topInternalTrigramJaccard": 0.0054
+      }
+    },
+    {
+      "slug": "freakling-revisor-desvio-jogo-entregue",
+      "kind": "agent",
+      "title": "Revisor de divergências entre design e jogo entregue",
+      "license": "MIT",
+      "copyright": "Copyright (c) 2026 Vikingur Saemundsson",
+      "licenseUrl": "https://github.com/Freakling/Godot-Director/blob/9a2f61b35c77ae9a37aaeef9b4cf5ecdba25c453/LICENSE",
+      "licenseGitBlobSha1": "7eaf95f60e4547cf8ae6db7074c4461ea952b393",
+      "upstreamRepo": "Freakling/Godot-Director",
+      "upstreamCommit": "9a2f61b35c77ae9a37aaeef9b4cf5ecdba25c453",
+      "sourceLanguage": "en",
+      "projectLanguage": "en",
+      "sourcePath": "framework/.claude/agents/reviewer.md",
+      "projectReadmeUrl": "https://github.com/Freakling/Godot-Director/blob/9a2f61b35c77ae9a37aaeef9b4cf5ecdba25c453/README.md",
+      "sourceUrl": "https://github.com/Freakling/Godot-Director/blob/9a2f61b35c77ae9a37aaeef9b4cf5ecdba25c453/framework/.claude/agents/reviewer.md",
+      "sourceGitBlobSha1": "6e467df86b135158f2a2c189a39e1f62add314c0",
+      "sourceSha256": "d3908270a8dac68bccb5f211a803dab708ee18974c793af08209dc5f9176408a",
+      "supplementarySources": [
+        {
+          "path": "framework/.godot-director/procedures/drift-reset.md",
+          "url": "https://github.com/Freakling/Godot-Director/blob/9a2f61b35c77ae9a37aaeef9b4cf5ecdba25c453/framework/.godot-director/procedures/drift-reset.md",
+          "gitBlobSha1": "d2503aba0a6e8a1e0d67b8cc855728d726613e9f",
+          "sha256": "97cbebb3cc9d78e8e161ad0738bfdc6a8dc77ef1b79c1c054dacc97c4de62159",
+          "license": "MIT",
+          "licenseUrl": "https://github.com/Freakling/Godot-Director/blob/9a2f61b35c77ae9a37aaeef9b4cf5ecdba25c453/LICENSE"
+        },
+        {
+          "path": "framework/.godot-director/procedures/review.md",
+          "url": "https://github.com/Freakling/Godot-Director/blob/9a2f61b35c77ae9a37aaeef9b4cf5ecdba25c453/framework/.godot-director/procedures/review.md",
+          "gitBlobSha1": "ca49cd6b4402c70ced27b84366a7dd22c64a8f2f",
+          "sha256": "35ad78ffee662b9612b379b2135bc002f7bb462cf579996d97b4d61cbcd229b2",
+          "license": "MIT",
+          "licenseUrl": "https://github.com/Freakling/Godot-Director/blob/9a2f61b35c77ae9a37aaeef9b4cf5ecdba25c453/LICENSE"
+        }
+      ],
+      "qualityMarker": "registro de intenção e realidade",
+      "closestCatalogEntries": [
+        "hayukataishi-revisor-decisoes-marco",
+        "fog-revisor-rastreabilidade-vault",
+        "mrcalderon-playtest-analyst"
+      ],
+      "distinctiveness": "Compara comportamento entregue com a regra aprovada, não confirma decisões iniciais, não localiza fontes do vault e não reclassifica relatos como regressões.",
+      "files": {
+        "SOURCE.md": "1601cb5ad974c2cca4d2540c2e5dc72a9d2039db3cb7a7be1a247810c2cc2a01",
+        "LICENSE.txt": "e9bd671cdd162bd2616cedba551cfbed345d79c92f26feafa4dd1e32eea0987a",
+        "AGENT.md": "c371f2c226d5eac90f9cc52c475b8b16619603f402f418e74f9521db67fc095d"
+      },
+      "lexicalDedup": {
+        "legacyAgentFilesChecked": 68,
+        "topLegacySlug": "blazium-autowork-evidencia-review",
+        "legacyTrigramJaccard": 0.0035,
+        "topInternalTrigramJaccard": 0.0037
+      }
+    }
+  ]
+}

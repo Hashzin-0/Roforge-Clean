@@ -1,0 +1,16 @@
+{
+  "positive": [
+    {"id":"tween-menu","prompt":"Create an interruptible open and close animation for a Roblox settings menu using TweenService.","mustContain":["TweenService","ReducedMotionEnabled","Cancel"]},
+    {"id":"microinteraction","prompt":"Design button press, hover and gamepad focus microinteractions with consistent easing tokens.","mustContain":["microinteraction","easing","touch"]},
+    {"id":"reward-choreography","prompt":"Build a staggered reward reveal sequence with anticipation, parallel tweens, skip and cleanup.","mustContain":["stagger","Completed","server"]},
+    {"id":"spring-motion","prompt":"Compare TweenService with a custom spring-based UI animation for a draggable panel.","mustContain":["spring","TweenService","RunService"]}
+  ],
+  "negative": [
+    {"id":"responsive-layout","prompt":"Make this UI adapt to phone, tablet and desktop with safe areas and orientation changes.","mustNotContainSkill":true},
+    {"id":"inventory-system","prompt":"Architect a Pokémon inventory with ownership, sorting, filters and equip state.","mustNotContainSkill":true},
+    {"id":"creature-viewer","prompt":"Build a rotating 3D creature viewer with camera framing and lighting in a ViewportFrame.","mustNotContainSkill":true},
+    {"id":"reverse-engineering","prompt":"Reconstruct this screenshot as a Roblox interface and infer its component hierarchy.","mustNotContainSkill":true},
+    {"id":"ui-architecture","prompt":"Design the modular architecture and state boundaries for a complete Roblox UI system.","mustNotContainSkill":true}
+  ],
+  "requiredConcepts": ["tweenservice","reducedmotionenabled","playbackstate","cancellation","lifecycle","spring","canvasgroup","server"]
+}

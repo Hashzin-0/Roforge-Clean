@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "items": [
+    {
+      "slug": "trilha-mr-smith-pequenas-guitarras",
+      "title": "Pequeñas Guitarras",
+      "author": "Mr Smith",
+      "authorUrl": "https://freemusicarchive.org/music/mr-smith/",
+      "style": "folk acústico de guitelele",
+      "role": "Dueto acústico de guiteleles, sem bateria, para apresentação ao vivo numa varanda calma de artesãos.",
+      "source": "https://freemusicarchive.org/music/mr-smith/hope-lights-the-horizon/pequenas-guitarras/",
+      "sourceMedia": "https://files.freemusicarchive.org/storage-freemusicarchive-org/tracks/UAnb7XKYXc8p4bIseQdb3hN350BZeG4xIY0oIYjo.mp3",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "licenseSourceSHA256": "fb017b93f8fcc5f2d5b50081eb51aea46a7f31fe17718b0ca3af67554f25d4f8",
+      "sourceBytes": 5713546,
+      "sourceSha256": "0caeb3e056f7bfc376aeb9ca1d01378e5a2217ee13058fd1719b13b4e381e5f4",
+      "sourceAudioDecodedSeconds": 142.779792,
+      "sourceDurationPublishedSeconds": 142,
+      "publicListeningCopy": false,
+      "coverOmitted": false,
+      "converted": true,
+      "format": "OGG",
+      "bytes": 1486623,
+      "sha256": "4ce6f354ef761755a11f26e35d6d3640b32e00f49facd9d285e90f3fe6722a8e",
+      "sampleRate": 44100,
+      "channels": 2,
+      "offlineLoopCheck": {
+        "method": "Inspeção offline de amostras PCM estéreo a 24 kHz: módulo do salto fim→início, comparação com p99 de deltas na vizinhança e RMS nos primeiros/últimos 100 ms. Não avalia continuidade de frase, pareamento de reverb percebido nem reprodução após upload.",
+        "decodedSeconds": 142.779792,
+        "edgeStepDbfs": -92.37,
+        "edgeWindowFirstRmsDbfs": -52.57,
+        "edgeWindowLastRmsDbfs": -85.88,
+        "edgeStepVsLocalP99": 0.0011,
+        "status": "não certificado",
+        "auditionInStudio": false,
+        "audioEdited": false,
+        "finding": "As bordas têm diferença de nível de mais de 10 dB nas janelas; não trate como repetição sem pausa."
+      },
+      "loopSeamCertified": false,
+      "medium": "OGG Vorbis convertido do MP3 oficial sob CC0; sem corte, sem edição musical e sem capa.",
+      "fullDeliveryFingerprintSimilarity": 0.997019,
+      "fingerprintFrames": 1132,
+      "fingerprintSha256": "77ce7cb3e020a9d60be8adae61961fe3bbb4d1cbdb2a7c7fe558984b37be4415",
+      "nearest": [
+        {
+          "slug": "beatscribe-flauta",
+          "similarity": 0.64183,
+          "frameOffset": 1,
+          "frames": 39
+        },
+        {
+          "slug": "oga-musica-magician-village-loop",
+          "similarity": 0.63931,
+          "frameOffset": -836,
+          "frames": 131
+        },
+        {
+          "slug": "comigo-suspended",
+          "similarity": 0.63233,
+          "frameOffset": -860,
+          "frames": 98
+        },
+        {
+          "slug": "oga-trilha-unsolved-investigation",
+          "similarity": 0.60952,
+          "frameOffset": -914,
+          "frames": 218
+        }
+      ],
+      "queuedNearest": {
+        "slug": "trilha-zuleta-soft-calm",
+        "similarity": 0.60097
+      },
+      "path": "/assets/files/trilhas-diegeticas-varanda-dos-artesaos/trilha-mr-smith-pequenas-guitarras.ogg"
+    }
+  ],
+  "dedup": {
+    "catalogHead": "9080d4b9442279d6ba51632d6a94a288362222bf",
+    "comparisonMissingRows": [],
+    "catalogMusicRows": 112,
+    "exactHashRows": 112,
+    "fingerprintedRows": 96,
+    "tooShortForChromaprint": [
+      "beatscribe-aparece-chefe",
+      "beatscribe-carga",
+      "beatscribe-ecos",
+      "beatscribe-falha",
+      "beatscribe-fim-jogo",
+      "beatscribe-final-feliz",
+      "beatscribe-inicio-fase",
+      "beatscribe-marcha",
+      "beatscribe-noticia",
+      "beatscribe-orgao",
+      "beatscribe-revelacao",
+      "beatscribe-suspense",
+      "beatscribe-susto",
+      "beatscribe-tempo-acabando",
+      "beatscribe-tesouro",
+      "beatscribe-vitoria"
+    ],
+    "referenceFingerprints": 96,
+    "checkedNewTracks": 5,
+    "registrySourcePreviouslyPublished": false,
+    "method": "Fonte, título, compositor e composição conferidos. SHA-256 integral e Chromaprint/FFmpeg, alinhamento com busca de deslocamento e janelas de coincidência de pelo menos 32 frames; compara gravações disponíveis, não todo arranjo, remix ou reinterpretação.",
+    "threshold": 0.82,
+    "queuedComparedTracks": 5
+  },
+  "doomNote": "Música diegética Roblox - Varanda dos artesãos.md",
+  "roblox": {
+    "imported": false,
+    "published": false,
+    "playtested": false
+  }
+}

@@ -1,0 +1,80 @@
+[
+  {
+    "slug": "kingarif275-roui-toolkit",
+    "revision": "0e9cc74006a7c03fe5d9d8b184c87e27fd4784c2",
+    "xmlSha256": "970ab11999802e9c123a90ff61954b2f36d3af86412696cc2f89842cbefe39b9",
+    "artifactSource": "https://github.com/kingarif275/RoUI-Toolkit/tree/0e9cc74006a7c03fe5d9d8b184c87e27fd4784c2",
+    "pinnedSourceUrl": "https://github.com/kingarif275/RoUI-Toolkit/blob/0e9cc74006a7c03fe5d9d8b184c87e27fd4784c2/src/Plugin.server.luau",
+    "rights": [
+      {
+        "component": "kingarif275/RoUI-Toolkit",
+        "revision": "0e9cc74006a7c03fe5d9d8b184c87e27fd4784c2",
+        "source": "https://github.com/kingarif275/RoUI-Toolkit/blob/0e9cc74006a7c03fe5d9d8b184c87e27fd4784c2/LICENSE",
+        "license": "MIT",
+        "notice": "LICENSE.txt",
+        "noticeSha256": "34cb6766cc170e4969a144d17ea81dd43719e468700520038e0a5e5750b9d7ba",
+        "files": [
+          "RoUIToolkit.rbxmx"
+        ]
+      }
+    ],
+    "sourceHashes": [
+      {
+        "path": "src/Audit/AuditEngine.luau",
+        "sha256": "84698f6a28436ec78723fe2c9cbed899bf84e70e5be6565de28ffdd27c8b04f3",
+        "companionRawSha256": "d7baa2e1615d7bcdffc038040e3c9ccfc87437c17f7076a16f147af5a254898f"
+      },
+      {
+        "path": "src/Audit/Rules.luau",
+        "sha256": "9c78850772c7e8b9149e96ddbf49a078e8c160a79ee41302ad250fd62c78e6c0",
+        "companionRawSha256": "332d07ab917c5973dccb1d30cfac9ae6ba49bc707fb34734805bd75bc180c622"
+      },
+      {
+        "path": "src/Core/Types.luau",
+        "sha256": "1cfcc9720b242d7b37b7510c9fedb18b7512d5d5f6043bcbaafae9ffa65f4b8e",
+        "companionRawSha256": "2f14b9432a3f404b962dc2ac01a4327e7219acdd5abb6330045b03e5b85510ae"
+      },
+      {
+        "path": "src/Core/Version.luau",
+        "sha256": "20433aff9993f519c5062c50b9b415da09f7f8ebe415ab9b9c4a474ce9822cec",
+        "companionRawSha256": "7815383e0bb480fd34febe1b6dfdbc1d083912a067a08e6ecb0472ca3a67b71c"
+      },
+      {
+        "path": "src/Plugin.server.luau",
+        "sha256": "49aecfda017888e1e708a62d188575bb827044fbe8676525107cfa4b87cdf76a",
+        "companionRawSha256": "cfaf3fc30d2fc4971177f4cbc94aaf0a4af7b168e24d4f2103add4da5d89de0b"
+      },
+      {
+        "path": "src/Reports/ReportGenerator.luau",
+        "sha256": "7efcf02856cac98ab6a98c36cda9081be8346f5c459581d90385158084a9d32c",
+        "companionRawSha256": "74c5b8609b4c0cb3e3f6dc8f1ce6882f2c29727b259f11e41160a08ba8414101"
+      },
+      {
+        "path": "src/Services/ProjectScanner.luau",
+        "sha256": "1a60cad3126f25871a2026faa976f53e285755f2b403f45a92304f90bf85ffa3",
+        "companionRawSha256": "3fced6fb303484f3f810c2256c2e0b0f65b013fbc4246c16772f063cd8d90499"
+      },
+      {
+        "path": "src/UI/Theme.luau",
+        "sha256": "bb0f6ebdfcbc6587f06114e04b429c4c63872296a006b57f10fdaddee62fe4e1",
+        "companionRawSha256": "184fe327197867dc859b8aa0ca94e5338c3cd22514b239740642e51039d737bf"
+      },
+      {
+        "path": "src/UI/WidgetController.luau",
+        "sha256": "1baa70da51a9964829fb15334f3fc5f093238697dc3748a9584fb5179408a553",
+        "companionRawSha256": "29b62ab1b2f989487b62dde4d794c985deb7216889e395ebe670b91c47718650"
+      },
+      {
+        "path": "src/Utils/InstanceUtils.luau",
+        "sha256": "48a6f9632f76714623c13a07d9519c3397158c6757d89d54e45da286082045de",
+        "companionRawSha256": "aa9939fa2a0942086fa9fa9096703e594cb5dfc24763d8f27b62139df59d9c00"
+      }
+    ],
+    "includedZipContents": [
+      "LICENSE.txt",
+      "ORIGEM.txt",
+      "RoUIToolkit.rbxmx"
+    ],
+    "inspectedLines": 897
+  }
+]

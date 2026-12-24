@@ -1,0 +1,87 @@
+{
+  "slug": "gizmo2d-geometria-de-interface-roblox",
+  "title": "Gizmo2D: diagnóstico visual de interfaces Roblox",
+  "author": "jaipack17 e colaboradores de Gizmo2D",
+  "license": "MIT",
+  "licenseEvidence": "https://github.com/jaipack17/Gizmo2D/blob/9af0261b6b30fbb3185bc5b3c51139a92a16ebde/LICENSE",
+  "sourceCommit": "9af0261b6b30fbb3185bc5b3c51139a92a16ebde",
+  "sourceTree": "https://github.com/jaipack17/Gizmo2D/tree/9af0261b6b30fbb3185bc5b3c51139a92a16ebde",
+  "notice": "3 capítulos editoriais em português com autoria, licença e revisão da fonte em cada nota. Conteúdo somente textual; não é um vault publicado pelo autor original, não instala ferramentas e não teve playtest no Studio.",
+  "licenseSha256": "8674329abdfbdbd5e570476eca7ba23562df3226124c820a80a5476daa219001",
+  "sourceLicenseEvidence": [
+    "https://github.com/jaipack17/Gizmo2D/blob/9af0261b6b30fbb3185bc5b3c51139a92a16ebde/LICENSE",
+    "https://github.com/jaipack17/Gizmo2D/blob/9af0261b6b30fbb3185bc5b3c51139a92a16ebde/README.md"
+  ],
+  "sourceNoteCount": 3,
+  "documentFileCount": 5,
+  "accessoryFiles": 3,
+  "fileCount": 6,
+  "totalBytes": 8738,
+  "isTextOnly": true,
+  "draftVerificationZipSha256": "b19774d7fc60679ce56962de3d3b11af3aed0f83890078bfdeed7836c9f8d6d0",
+  "draftVerificationZipBytes": 6257,
+  "notes": [
+    {
+      "path": "01 Medidas no Canvas/retangulo-e-ancora.md",
+      "section": "01 Medidas no Canvas",
+      "title": "O marcador mede o centro ou o canto do card?",
+      "author": "jaipack17 e colaboradores de Gizmo2D",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/jaipack17/Gizmo2D/blob/9af0261b6b30fbb3185bc5b3c51139a92a16ebde/LICENSE",
+      "sourceUrl": "https://github.com/jaipack17/Gizmo2D/blob/9af0261b6b30fbb3185bc5b3c51139a92a16ebde/src/Gizmo.lua",
+      "sourceCommit": "9af0261b6b30fbb3185bc5b3c51139a92a16ebde",
+      "sourceBlobGitSha": "89d28cef493899521967acc5d1da2afdf5393977",
+      "sourceSha256": "cf485152cf0bfcea64b2894856d9d7f95704b12730f0187da1e5bfa058dbf760",
+      "sha256": "d8aba7966930243c172fa546056ac919fcca70ac7dfb3023f22f1c57be3efe6c",
+      "bytes": 1795,
+      "contentKind": "editorial-adaptation-of-author-documentation",
+      "language": "pt-BR",
+      "selectedSections": [
+        "Rectangle",
+        "Line",
+        "Point"
+      ]
+    },
+    {
+      "path": "01 Medidas no Canvas/origem-destino-e-distancia.md",
+      "section": "01 Medidas no Canvas",
+      "title": "O movimento foi mal medido ou só foi apresentado no lugar errado?",
+      "author": "jaipack17 e colaboradores de Gizmo2D",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/jaipack17/Gizmo2D/blob/9af0261b6b30fbb3185bc5b3c51139a92a16ebde/LICENSE",
+      "sourceUrl": "https://github.com/jaipack17/Gizmo2D/blob/9af0261b6b30fbb3185bc5b3c51139a92a16ebde/README.md",
+      "sourceCommit": "9af0261b6b30fbb3185bc5b3c51139a92a16ebde",
+      "sourceBlobGitSha": "8cfb60bc42c3fd5c9814c20f8935aa76e8343cd1",
+      "sourceSha256": "f19b7032966e1cd92a1c0142e39006a5076fa1e5fbdac3785463671c3b3646a9",
+      "sha256": "57095247ab007a76d453f6e4820b6b789d617b4321b07dea4e0b997745ba3866",
+      "bytes": 1867,
+      "contentKind": "editorial-adaptation-of-author-documentation",
+      "language": "pt-BR",
+      "selectedSections": [
+        "Line",
+        "Arrow",
+        "Point",
+        "Label"
+      ]
+    },
+    {
+      "path": "02 Legibilidade do diagnóstico/preenchimento-e-medida-independentes.md",
+      "section": "02 Legibilidade do diagnóstico",
+      "title": "Quando o gizmo encobre o problema que deveria mostrar?",
+      "author": "jaipack17 e colaboradores de Gizmo2D",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/jaipack17/Gizmo2D/blob/9af0261b6b30fbb3185bc5b3c51139a92a16ebde/LICENSE",
+      "sourceUrl": "https://github.com/jaipack17/Gizmo2D/blob/9af0261b6b30fbb3185bc5b3c51139a92a16ebde/src/Types.lua",
+      "sourceCommit": "9af0261b6b30fbb3185bc5b3c51139a92a16ebde",
+      "sourceBlobGitSha": "e6ce598e4073ceddc9712f723eb14836706b749a",
+      "sourceSha256": "882c04890ff41b3dcb2b82c936908b11f943f9e9354e5c6b2094a7bff9643106",
+      "sha256": "5179fe5e69692f59d9823f9fc6c98c034303da97e0e113626a9962669d1b8ca6",
+      "bytes": 1904,
+      "contentKind": "editorial-adaptation-of-author-documentation",
+      "language": "pt-BR",
+      "selectedSections": [
+        "Tipos Line, Rectangle e Label"
+      ]
+    }
+  ]
+}

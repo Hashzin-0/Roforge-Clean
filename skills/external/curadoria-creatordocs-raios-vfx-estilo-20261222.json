@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 1,
+  "catalogProfiles": [
+    {
+      "slug": "creatordocs-raio-vfx-linguagem-nucleo-penumbra",
+      "kind": "skill",
+      "title": "Estilizar raio ficcional: núcleo, penumbra e emendas do Beam",
+      "description": "Use hierarquia de largura, cor e transparência para dar unidade ao raio cenográfico sem alterar sua geometria ou depender de brilho.",
+      "tags": [
+        "roblox-studio",
+        "vfx",
+        "arte-tecnica",
+        "raio-cenografico",
+        "beam",
+        "gradiente"
+      ],
+      "category": "Produção Roblox Studio",
+      "license": "CC-BY-4.0",
+      "author": "Roforge / Roblox Creator Documentation Contributors",
+      "authorUrl": "https://github.com/Roblox/creator-docs",
+      "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/Beam.yaml#L583-L591",
+      "curatedMarkdown": true,
+      "sourceRevision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+      "references": [
+        {
+          "path": "content/en-us/reference/engine/classes/Beam.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "be957b55d1dc38bf776fdc169e300fac5c8a13f7",
+          "sha256": "03ce2fcd3a4333a6cc0163551f9cfed3b4a4b51d66721d88c79e3416ce066296",
+          "lineStart": 583,
+          "lineEnd": 591,
+          "sectionSha256": "aa4ceacb8c22d25e31530255d626e1dc283af8850211a0ac4848de6a755b6da0",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/Beam.yaml#L583-L591",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/Beam"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/Beam.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "be957b55d1dc38bf776fdc169e300fac5c8a13f7",
+          "sha256": "03ce2fcd3a4333a6cc0163551f9cfed3b4a4b51d66721d88c79e3416ce066296",
+          "lineStart": 271,
+          "lineEnd": 284,
+          "sectionSha256": "3f434a0fec726d1e9721b37c5870b9038677a917359bd1193866b44324936d9d",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/Beam.yaml#L271-L284",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/Beam"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/Beam.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "be957b55d1dc38bf776fdc169e300fac5c8a13f7",
+          "sha256": "03ce2fcd3a4333a6cc0163551f9cfed3b4a4b51d66721d88c79e3416ce066296",
+          "lineStart": 127,
+          "lineEnd": 141,
+          "sectionSha256": "7763690f678ad626b161e5a57848a607a896817e49fb4de8e2c129ea48b9968d",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/Beam.yaml#L127-L141",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/Beam"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/Beam.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "be957b55d1dc38bf776fdc169e300fac5c8a13f7",
+          "sha256": "03ce2fcd3a4333a6cc0163551f9cfed3b4a4b51d66721d88c79e3416ce066296",
+          "lineStart": 541,
+          "lineEnd": 547,
+          "sectionSha256": "c1c2a48979cdd51b628b9085c0cdd2b4afeea5a29f585f32990a569bc88acfb9",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/Beam.yaml#L541-L547",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/Beam"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/Beam.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "be957b55d1dc38bf776fdc169e300fac5c8a13f7",
+          "sha256": "03ce2fcd3a4333a6cc0163551f9cfed3b4a4b51d66721d88c79e3416ce066296",
+          "lineStart": 365,
+          "lineEnd": 371,
+          "sectionSha256": "ab9dd597d0b8ba4e4100b85119d08eb46dd116f52d874df298e165e4ea245e09",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/Beam.yaml#L365-L371",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/Beam"
+        }
+      ],
+      "rightsNoticeUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/README.md#licenses",
+      "licenseUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/LICENSE",
+      "licenseSha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "differentFrom": {
+        "creatordocs-vfx-bloom-limiar-raio-farol": "Ajusta raio do Bloom de um objeto estático; aqui a penumbra é desenhada sobre arestas e precisa manter as emendas mesmo sem Bloom.",
+        "creatordocs-beam-densidade-textura-sinalizacao": "Densidade de marcas por repetição não verifica continuidade tonal entre arestas nem hierarquia de camadas.",
+        "creatordocs-revisor-trail-contraste-luz-mistura": "Compara ambiente e mistura numa fita. Este workflow constrói núcleo, penumbra, proporções de ramos e ponto de transição comum."
+      },
+      "markers": [
+        "núcleo sem penumbra",
+        "emenda na bifurcação",
+        "gradiente ao longo",
+        "nenhuma luz real",
+        "com e sem Bloom"
+      ],
+      "executedInStudio": false,
+      "dedup": {
+        "method": "Inventário por título e descrição e corpos locais disponíveis; comparação textual Jaccard de sequências contíguas de 4 palavras, seguida de revisão de escopo.",
+        "skill": 174,
+        "agent": 133,
+        "ownCompared": 20,
+        "legacyProfiles": 28,
+        "nearest": [
+          {
+            "slug": "creatordocs-terrain-transecto-liquido-solido",
+            "score": 0.001087
+          },
+          {
+            "slug": "creatordocs-feedback-av-mesmo-evento-e-estado",
+            "score": 0.001081
+          },
+          {
+            "slug": "roblox-figma-contorno-proporcional-degrade",
+            "score": 0.000938
+          }
+        ]
+      },
+      "files": {
+        "LICENSE.txt": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+        "SKILL.md": "c866bb9c9d1cec2aa04798d213e5888cba2f239fcb666ed7bea3ce67a5887518",
+        "SOURCE.md": "b8f3bfe0bda72c49bfe09ad1c8a0078dacd02d3df0ef8eadbd8c0cedd268b4cc"
+      }
+    }
+  ],
+  "newConceptualSkills": 1,
+  "newConceptualAgents": 0,
+  "assetsCreated": 0,
+  "note": "Estilização documental de raio ficcional com grafo fixo, nenhum asset ou execução Studio."
+}

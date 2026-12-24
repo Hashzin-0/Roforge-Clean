@@ -1,0 +1,679 @@
+{
+  "schemaVersion": 1,
+  "sources": [
+    {
+      "author": "Wenrexa",
+      "page": "https://opengameart.org/content/assets-ui-minimalism-scifi",
+      "archiveUrl": "https://opengameart.org/sites/default/files/wenrexaassetsui_scifi.zip",
+      "archiveBytes": 6488362,
+      "archiveSha256": "3200ec3a03511beddd5ce09122a70f1a9d94de5c73f71213853582354a44c3c0",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "author": "Gabriel \"tiopalada\" Lima",
+      "page": "https://opengameart.org/content/tiny-rpg-dark-dwellers-gui",
+      "archiveUrl": "https://opengameart.org/sites/default/files/20251126darkdwellers_v_1_0.zip",
+      "archiveBytes": 159013,
+      "archiveSha256": "a9f414e2ef0526f4d1642aae30cea8a312b9b75b6e37fc74c00d04cee8625fae",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+  ],
+  "packs": [
+    {
+      "path": "public/assets/files/oga-interface-terminal-gotica-cc0/wen.zip",
+      "bytes": 262836,
+      "sha256": "3bf65ea83b7707aa939a09aaa1bf10dca2b0f4e605781ac25621861ec15026dd",
+      "itemCount": 7
+    },
+    {
+      "path": "public/assets/files/oga-interface-terminal-gotica-cc0/dark.zip",
+      "bytes": 36246,
+      "sha256": "8c15e6e871f2af81e381b7f554dee00184654d3bd3e556370934acec0bc95e70",
+      "itemCount": 8
+    }
+  ],
+  "items": [
+    {
+      "slug": "oga-wen-perfil-terminal",
+      "category": "ui",
+      "author": "Wenrexa",
+      "sourceUrl": "https://opengameart.org/content/assets-ui-minimalism-scifi",
+      "license": "CC0-1.0",
+      "bitmaps": [
+        {
+          "member": "PNG/Button09.png",
+          "sourcePath": "PNG/Button09.png",
+          "sha256": "a7e80fe69d35bf59ba1ff984c4b0604a711f2464623f39fbed586ebf5291a3bb",
+          "rgbaSha256": "e66ed5c614d64b6cd6de93175291d7fed8fe9450059633bcf4b5cb424a3e670e",
+          "dimensions": [
+            71,
+            46
+          ]
+        },
+        {
+          "member": "PNG/Button10.png",
+          "sourcePath": "PNG/Button10.png",
+          "sha256": "d87aaf5e7b39f501b8e6a23b38500307081e8014d57bb6af9cfe8da85652ac1c",
+          "rgbaSha256": "fefad3322a68873fa9bb852fa1ecec6c0db3380bd643290b38cd731db0be0409",
+          "dimensions": [
+            71,
+            46
+          ]
+        }
+      ],
+      "previewPath": "public/assets/files/oga-interface-terminal-gotica-cc0/oga-wen-perfil-terminal.webp",
+      "previewSha256": "b3c5785afed5b94147b6c64b4e5c72804e9c9f47f05ade1376274bb97e31f569",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-interface-terminal-gotica-cc0/wen.zip",
+        "offset": 57,
+        "compressed": 11792,
+        "method": 8,
+        "bytes": 11915,
+        "sha256": "b89b9437bcade38e351658cd95549c38f6f13312c8d9125389a697e35b907e68"
+      }
+    },
+    {
+      "slug": "oga-wen-adicao-hex",
+      "category": "ui",
+      "author": "Wenrexa",
+      "sourceUrl": "https://opengameart.org/content/assets-ui-minimalism-scifi",
+      "license": "CC0-1.0",
+      "bitmaps": [
+        {
+          "member": "PNG/Button07.png",
+          "sourcePath": "PNG/Button07.png",
+          "sha256": "ec9a82274667e47d4af7c11aa1cf7183548bd8806efe20215edbdd4df853ccfd",
+          "rgbaSha256": "3b04c15e30d9fbaa47fa4ca72b1a38c7e20d2fca892ebc37109d6b7ec84c4195",
+          "dimensions": [
+            134,
+            119
+          ]
+        },
+        {
+          "member": "PNG/Button08.png",
+          "sourcePath": "PNG/Button08.png",
+          "sha256": "0614242b9f5d965703e476bc305107e633a24a1523e0998f87e523b9109d6cc3",
+          "rgbaSha256": "b6dc630316918d7056ece277ce003f0afa4238a53f07df12d9a741de0dfeac9c",
+          "dimensions": [
+            134,
+            119
+          ]
+        }
+      ],
+      "previewPath": "public/assets/files/oga-interface-terminal-gotica-cc0/oga-wen-adicao-hex.webp",
+      "previewSha256": "b99b9fdbed060a38f942a1b22e0f853ec2a611ca1ea0b75a83be0e6b82c86030",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-interface-terminal-gotica-cc0/wen.zip",
+        "offset": 11901,
+        "compressed": 26044,
+        "method": 8,
+        "bytes": 26118,
+        "sha256": "4eea409c6b4c8d069366df240d4e9219a11352fbae027ecbfedfcc6f062f4d4f"
+      }
+    },
+    {
+      "slug": "oga-wen-grade-terminal",
+      "category": "ui",
+      "author": "Wenrexa",
+      "sourceUrl": "https://opengameart.org/content/assets-ui-minimalism-scifi",
+      "license": "CC0-1.0",
+      "bitmaps": [
+        {
+          "member": "PNG/Grid.png",
+          "sourcePath": "PNG/Grid.png",
+          "sha256": "ee9999a12c0d7421a0bb83f03e23ebd764e29900b53b93ac4045512f832d3482",
+          "rgbaSha256": "9d1ca24c177f3dbc392a3de3509cde02a13191578c0709337fdbbc7eaf791707",
+          "dimensions": [
+            454,
+            337
+          ]
+        }
+      ],
+      "previewPath": "public/assets/files/oga-interface-terminal-gotica-cc0/oga-wen-grade-terminal.webp",
+      "previewSha256": "4d891ae1c1dd215e1c842735c949d0a6c0e2f3a196fc32c4aa072d9d4ee3f34b",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-interface-terminal-gotica-cc0/wen.zip",
+        "offset": 38001,
+        "compressed": 24247,
+        "method": 8,
+        "bytes": 24274,
+        "sha256": "20432885c238f0d529e55bab470cfcc1deef9665fca255112c609691498f6969"
+      }
+    },
+    {
+      "slug": "oga-wen-paineis-terminal",
+      "category": "ui",
+      "author": "Wenrexa",
+      "sourceUrl": "https://opengameart.org/content/assets-ui-minimalism-scifi",
+      "license": "CC0-1.0",
+      "bitmaps": [
+        {
+          "member": "PNG/MainPanel01.png",
+          "sourcePath": "PNG/MainPanel01.png",
+          "sha256": "08d93153a7c1c876b7acbc0465b75bb14ba9ae272261f1160a19a78522f83185",
+          "rgbaSha256": "12875799d14eaabbd2362188e8f4961fb07c7183efe8ae82e6d94698f52a2865",
+          "dimensions": [
+            852,
+            527
+          ]
+        },
+        {
+          "member": "PNG/MainPanel02.png",
+          "sourcePath": "PNG/MainPanel02.png",
+          "sha256": "8643cf4a34a524bf3a97c726c0c8a19ec0faf5f554e24c2d58e91a6e0cb6544c",
+          "rgbaSha256": "badf2ba9bc3d812e385edecbe9d1709aac5b7337660742ba6d671e21bd5104a6",
+          "dimensions": [
+            302,
+            403
+          ]
+        },
+        {
+          "member": "PNG/MainPanel03.png",
+          "sourcePath": "PNG/MainPanel03.png",
+          "sha256": "aa0abab903c75b3ad85f89cbf99c52d013f3c2e646ab48d996ddba5ed3220ad8",
+          "rgbaSha256": "e224f00d0fbed28b5dfd10cbceb81c4ab4a17af99793cf340c66ed18b34f6b97",
+          "dimensions": [
+            302,
+            143
+          ]
+        }
+      ],
+      "previewPath": "public/assets/files/oga-interface-terminal-gotica-cc0/oga-wen-paineis-terminal.webp",
+      "previewSha256": "d28445ca741d681e09f415315eadfef601849db2511bbe93486bf836a5573a59",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-interface-terminal-gotica-cc0/wen.zip",
+        "offset": 62306,
+        "compressed": 179237,
+        "method": 8,
+        "bytes": 179321,
+        "sha256": "f385ab649f78a4cb9e63f5a196aeac9ef7bddff0eb81bc7fa7b4ea981b23b87a"
+      }
+    },
+    {
+      "slug": "oga-wen-alca-terminal",
+      "category": "ui",
+      "author": "Wenrexa",
+      "sourceUrl": "https://opengameart.org/content/assets-ui-minimalism-scifi",
+      "license": "CC0-1.0",
+      "bitmaps": [
+        {
+          "member": "PNG/Slider01.png",
+          "sourcePath": "PNG/Slider01.png",
+          "sha256": "57fb2bbb16ae275dc836c682d728873b82225291348ca254ecd2ba15b0d4835e",
+          "rgbaSha256": "3f2a23f2c4bb2710190521f082e3e81dbcecc285492751d0059d1ca77b73660a",
+          "dimensions": [
+            245,
+            18
+          ]
+        },
+        {
+          "member": "PNG/Slider02.png",
+          "sourcePath": "PNG/Slider02.png",
+          "sha256": "5cbd319ee992877132f0496de147af5cd5ed9475412241a2d1e4460179d908f1",
+          "rgbaSha256": "2da333cb0d9d1ea24ab77e69a89ef97b5b63a56290f357a07098160e1e71ff11",
+          "dimensions": [
+            22,
+            17
+          ]
+        }
+      ],
+      "previewPath": "public/assets/files/oga-interface-terminal-gotica-cc0/oga-wen-alca-terminal.webp",
+      "previewSha256": "8da971438ebd09c438d4aa9118e28472f3b8e717dc6bae1db7730b3924e17742",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-interface-terminal-gotica-cc0/wen.zip",
+        "offset": 241598,
+        "compressed": 8527,
+        "method": 8,
+        "bytes": 8647,
+        "sha256": "56933be47c63d29e708a6846af47bfd6b7cc65c6856d8c9f24ef2f6870a46e16"
+      }
+    },
+    {
+      "slug": "oga-wen-interruptor-terminal",
+      "category": "ui",
+      "author": "Wenrexa",
+      "sourceUrl": "https://opengameart.org/content/assets-ui-minimalism-scifi",
+      "license": "CC0-1.0",
+      "bitmaps": [
+        {
+          "member": "PNG/Switch03.png",
+          "sourcePath": "PNG/Switch03.png",
+          "sha256": "23479e8b1ff402eb7540acad2269265388931b08792ca78ad5393df1149b81c3",
+          "rgbaSha256": "2183851a5048dcddec9df1ac7249e346ae431e7eb08358a8a66dfd4bee2d4e6d",
+          "dimensions": [
+            66,
+            24
+          ]
+        },
+        {
+          "member": "PNG/Switch04.png",
+          "sourcePath": "PNG/Switch04.png",
+          "sha256": "d2c1c8840efdf3feeacd542c358d8a6283bd4f92be3c4af2023ad4d7d40895ce",
+          "rgbaSha256": "dface8560b9a44b36ce4c89f367133e7ee85951267bc12ddbd7fd5d3b0037f0f",
+          "dimensions": [
+            66,
+            24
+          ]
+        }
+      ],
+      "previewPath": "public/assets/files/oga-interface-terminal-gotica-cc0/oga-wen-interruptor-terminal.webp",
+      "previewSha256": "bca4cf9811797429e7f9a29e4db58932317bfbc2711c97f405168cd7f49b1216",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-interface-terminal-gotica-cc0/wen.zip",
+        "offset": 250187,
+        "compressed": 8685,
+        "method": 8,
+        "bytes": 8808,
+        "sha256": "55637cc5e49d16d32a494567d283f1dd3896157db60d774b722f74afe942dd6f"
+      }
+    },
+    {
+      "slug": "oga-wen-cabecalho-terminal",
+      "category": "ui",
+      "author": "Wenrexa",
+      "sourceUrl": "https://opengameart.org/content/assets-ui-minimalism-scifi",
+      "license": "CC0-1.0",
+      "bitmaps": [
+        {
+          "member": "PNG/TitlePanel01.png",
+          "sourcePath": "PNG/TitlePanel01.png",
+          "sha256": "8dbcde0be78e3dc18cbf4a546cc8f06a114544438c6cc82507a23dcf79089e66",
+          "rgbaSha256": "f3b56ae3d9bfacb389c5b293941ba15e9bf6fa51c74a61ad178ee1db6a94dfbb",
+          "dimensions": [
+            318,
+            20
+          ]
+        }
+      ],
+      "previewPath": "public/assets/files/oga-interface-terminal-gotica-cc0/oga-wen-cabecalho-terminal.webp",
+      "previewSha256": "5da7fda5f7deb854b53e9e0d884605f9937ad1dfdd77f10af2c9e65019cd6286",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-interface-terminal-gotica-cc0/wen.zip",
+        "offset": 258932,
+        "compressed": 3370,
+        "method": 8,
+        "bytes": 3417,
+        "sha256": "b1c45722a301d37c854d9717c161a7355045951a88ded05acc36731576f3f173"
+      }
+    },
+    {
+      "slug": "oga-dark-bussola",
+      "category": "ui",
+      "author": "Gabriel \"tiopalada\" Lima",
+      "sourceUrl": "https://opengameart.org/content/tiny-rpg-dark-dwellers-gui",
+      "license": "CC0-1.0",
+      "bitmaps": [
+        {
+          "member": "PNG/20251125compass.png",
+          "sourcePath": "20251125compass.png",
+          "sha256": "e2455716732058e10d491b96697383104460168143958ab65b433f2a30caa538",
+          "rgbaSha256": "6c5d1a509fd6af6d75a3a60a97b5f9aa0f7fe53544c770029565bd102f35cb9d",
+          "dimensions": [
+            79,
+            82
+          ]
+        }
+      ],
+      "previewPath": "public/assets/files/oga-interface-terminal-gotica-cc0/oga-dark-bussola.webp",
+      "previewSha256": "0b72901fa6b5dbb2fd981ff164edf38fae952fb1e7cf7f7df9f325d0f0f857a7",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-interface-terminal-gotica-cc0/dark.zip",
+        "offset": 50,
+        "compressed": 2721,
+        "method": 8,
+        "bytes": 2802,
+        "sha256": "d59d1f3ddeb36e0bdca6a2eae0b0cecb28755a6066402f16a8b0fc683d21b732"
+      }
+    },
+    {
+      "slug": "oga-dark-moldura-escalavel",
+      "category": "ui",
+      "author": "Gabriel \"tiopalada\" Lima",
+      "sourceUrl": "https://opengameart.org/content/tiny-rpg-dark-dwellers-gui",
+      "license": "CC0-1.0",
+      "bitmaps": [
+        {
+          "member": "PNG/20251029darkDwellers9SlicesA.png",
+          "sourcePath": "20251029darkDwellers9SlicesA.png",
+          "sha256": "185ed17aae157bb161c4c06fe92bf6c0c63f0c812696cf1d8c2668600cec8807",
+          "rgbaSha256": "3b879034136c79ca96ce2cf6f0992c0acc4ef904fde3a3b385ad6c77b587931a",
+          "dimensions": [
+            96,
+            96
+          ]
+        }
+      ],
+      "previewPath": "public/assets/files/oga-interface-terminal-gotica-cc0/oga-dark-moldura-escalavel.webp",
+      "previewSha256": "27ada4e6fc4aac2e5154031f354a8db159aa802ea18adefbf013e9e5fc9cf283",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-interface-terminal-gotica-cc0/dark.zip",
+        "offset": 2831,
+        "compressed": 1385,
+        "method": 8,
+        "bytes": 1449,
+        "sha256": "1a3c79aa6f47373fcc2631dfb159141b07da98e60a329014b00281f10052d308"
+      }
+    },
+    {
+      "slug": "oga-dark-retrato-ogiva",
+      "category": "ui",
+      "author": "Gabriel \"tiopalada\" Lima",
+      "sourceUrl": "https://opengameart.org/content/tiny-rpg-dark-dwellers-gui",
+      "license": "CC0-1.0",
+      "bitmaps": [
+        {
+          "member": "PNG/20251125portraitFrameA.png",
+          "sourcePath": "20251125portraitFrameA.png",
+          "sha256": "e101fec78ebf06f456120f4507bcd04a2aab6ace3497a954bcf4c51feac0470a",
+          "rgbaSha256": "8f1bc0b74652fdbde89ae95abe09de7c7e22a1b78f57acfdb2c195b29e8c7631",
+          "dimensions": [
+            66,
+            72
+          ]
+        }
+      ],
+      "previewPath": "public/assets/files/oga-interface-terminal-gotica-cc0/oga-dark-retrato-ogiva.webp",
+      "previewSha256": "a5378bb8cf27a261e1ad12f3c76d802f79a8c8cac0323ebac3b13d1f155bf6ac",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-interface-terminal-gotica-cc0/dark.zip",
+        "offset": 4272,
+        "compressed": 2948,
+        "method": 8,
+        "bytes": 3046,
+        "sha256": "76b4802346ef027d58114f2d2e710fb5abc3af7a0e32f0d1c3ab80ecf592cd7f"
+      }
+    },
+    {
+      "slug": "oga-dark-abas-verticais",
+      "category": "ui",
+      "author": "Gabriel \"tiopalada\" Lima",
+      "sourceUrl": "https://opengameart.org/content/tiny-rpg-dark-dwellers-gui",
+      "license": "CC0-1.0",
+      "bitmaps": [
+        {
+          "member": "PNG/20251117darkDwellersTabB1-Sheet.png",
+          "sourcePath": "20251117darkDwellersTabB1-Sheet.png",
+          "sha256": "f6cd8e98f910dabcbff3c99e35a839e0b2068ca7e38a4a457950824df9abaa0f",
+          "rgbaSha256": "1f411d85c310afce422d7460c011ecbb6f188acecd8a713646e9a84b89556749",
+          "dimensions": [
+            128,
+            96
+          ]
+        }
+      ],
+      "previewPath": "public/assets/files/oga-interface-terminal-gotica-cc0/oga-dark-abas-verticais.webp",
+      "previewSha256": "9bc47facd956da7ef8341b43bf54fff4ec8c082bd03ea82b8c61713fa3a65dbf",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-interface-terminal-gotica-cc0/dark.zip",
+        "offset": 7277,
+        "compressed": 2110,
+        "method": 8,
+        "bytes": 2175,
+        "sha256": "ac83bcd64f9704cd5405d35d286904e1f47fa9738ba61da68ad94e3bea05fc31"
+      }
+    },
+    {
+      "slug": "oga-dark-equipamento",
+      "category": "ui",
+      "author": "Gabriel \"tiopalada\" Lima",
+      "sourceUrl": "https://opengameart.org/content/tiny-rpg-dark-dwellers-gui",
+      "license": "CC0-1.0",
+      "bitmaps": [
+        {
+          "member": "PNG/20251124neckFrameC1-Sheet.png",
+          "sourcePath": "20251124neckFrameC1-Sheet.png",
+          "sha256": "9e092b0d0a85c4d8a69a53f27dd9cf8ed0b4593f9829422ede593acf2338bbe5",
+          "rgbaSha256": "f61c41acaabc6b76cd3ac12118a6b80bd5c1cff066fb4c6c1130e96907c83d31",
+          "dimensions": [
+            160,
+            32
+          ]
+        },
+        {
+          "member": "PNG/20251124pantsFrameC1-Sheet.png",
+          "sourcePath": "20251124pantsFrameC1-Sheet.png",
+          "sha256": "f1af484abeee06c27bb2ababeabaac055c0dc0cbd70226aadce7d094d76e5323",
+          "rgbaSha256": "3c5516d63cfddb485cae0a5e29a059b4d0b990717c72bdfa046ae8265c8be696",
+          "dimensions": [
+            160,
+            32
+          ]
+        },
+        {
+          "member": "PNG/20251124ringFrameC1-Sheet.png",
+          "sourcePath": "20251124ringFrameC1-Sheet.png",
+          "sha256": "a8b9145eddeb8e931f32cd1b9d337c68f95d038460e80377b8716b24e6b3fe59",
+          "rgbaSha256": "2df28a487d127e46675c3ff87d0ad044185ad2c4a042116efff84081583d1294",
+          "dimensions": [
+            160,
+            32
+          ]
+        },
+        {
+          "member": "PNG/20251124shieldFrameC1-Sheet.png",
+          "sourcePath": "20251124shieldFrameC1-Sheet.png",
+          "sha256": "99d53462736bc5290920794bef35a3189fe4ed0b699a38e0ba9179438e50fada",
+          "rgbaSha256": "05237c6588bfdda90d1775d8b433142824ae990c5e2547c9e266d48fba45d89f",
+          "dimensions": [
+            160,
+            32
+          ]
+        },
+        {
+          "member": "PNG/20251124weaponFrameC1-Sheet.png",
+          "sourcePath": "20251124weaponFrameC1-Sheet.png",
+          "sha256": "b716b8c864f57a22efb78c30b30e444c72472cf67d73efc2873c943153b3ac22",
+          "rgbaSha256": "7c049b12c587acfee2a7191dd25d79bcccd250c0f676ddc9e63fac31a420c24e",
+          "dimensions": [
+            160,
+            32
+          ]
+        },
+        {
+          "member": "PNG/20251124bootsFrameC1-Sheet.png",
+          "sourcePath": "20251124bootsFrameC1-Sheet.png",
+          "sha256": "9a18e78467a832ae8e30424ba23a0542859cf83c085c6e8110ff152cd711536c",
+          "rgbaSha256": "1dbaab9c81f7675af9f0e194560f967f00acf91100f98755a9905e76a497e859",
+          "dimensions": [
+            160,
+            32
+          ]
+        },
+        {
+          "member": "PNG/20251124chestFrameC1-Sheet.png",
+          "sourcePath": "20251124chestFrameC1-Sheet.png",
+          "sha256": "cb60e03f134e2f6015a24f2ee7b2f887330d1679738a584b7577202a05b8a55e",
+          "rgbaSha256": "668e84e082d07208e3d745d3871b6d042c62f90b9b2f23347bc02aca90771817",
+          "dimensions": [
+            160,
+            32
+          ]
+        },
+        {
+          "member": "PNG/20251124emptyFrameC1-Sheet.png",
+          "sourcePath": "20251124emptyFrameC1-Sheet.png",
+          "sha256": "c92a158f0db7be346eed8806c0aa78e5a4e0c070d1ad03dcebeee2132c038605",
+          "rgbaSha256": "a7b8fea1fcce634f270e30ba46d28f598e8e06f6c33741e5ee0379d2a4042e47",
+          "dimensions": [
+            160,
+            32
+          ]
+        },
+        {
+          "member": "PNG/20251124helmetFrameC1-Sheet.png",
+          "sourcePath": "20251124helmetFrameC1-Sheet.png",
+          "sha256": "883bf0c8af2b939fecf743b1430012353d1bd99618e10133cf5e9768197a75d6",
+          "rgbaSha256": "d30a813f51adf82882618fa17c12cb6539184bd746e95cf9f6927d16c4836ee2",
+          "dimensions": [
+            160,
+            32
+          ]
+        }
+      ],
+      "previewPath": "public/assets/files/oga-interface-terminal-gotica-cc0/oga-dark-equipamento.webp",
+      "previewSha256": "32f7789d451fa7d6c38640acd36321519dc96b5352c0f68c0d92af206de4da79",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-interface-terminal-gotica-cc0/dark.zip",
+        "offset": 9441,
+        "compressed": 13945,
+        "method": 8,
+        "bytes": 15501,
+        "sha256": "31b955c3430513ec7042ae486a3fdc653d3ad3c615a97d80717b95b7591bc148"
+      }
+    },
+    {
+      "slug": "oga-dark-utilitarios-dialogo",
+      "category": "ux",
+      "author": "Gabriel \"tiopalada\" Lima",
+      "sourceUrl": "https://opengameart.org/content/tiny-rpg-dark-dwellers-gui",
+      "license": "CC0-1.0",
+      "bitmaps": [
+        {
+          "member": "PNG/20251125closeButton1-Sheet.png",
+          "sourcePath": "20251125closeButton1-Sheet.png",
+          "sha256": "c35a6dd864df1405e7c6a169d044c13ea82afa7740183cbc1ea803d3f7dbfb30",
+          "rgbaSha256": "520e0ad354fbe99b79e3b8e4549dc5e5d13708fbb02bf9abd0b65f99cb2909f6",
+          "dimensions": [
+            128,
+            32
+          ]
+        },
+        {
+          "member": "PNG/20251125helpButton1-Sheet.png",
+          "sourcePath": "20251125helpButton1-Sheet.png",
+          "sha256": "cb297af05583ce35e25d8d77c84a4e74c0f5c294a792fc7b9435b94cd2049605",
+          "rgbaSha256": "35565417461582b1f04eeabebed4f3ec37470fabe9745549cdf7ad6e19b2e2be",
+          "dimensions": [
+            128,
+            32
+          ]
+        },
+        {
+          "member": "PNG/20251125optionsButton1-Sheet.png",
+          "sourcePath": "20251125optionsButton1-Sheet.png",
+          "sha256": "90fc1df98110cff3332e86dc01f412b0da8cf944bfbf5057d09225d8a7f4620b",
+          "rgbaSha256": "0afa4356ca98c4da18a03393752032406f710c5d6d678c47df7e72edc90dce60",
+          "dimensions": [
+            128,
+            32
+          ]
+        }
+      ],
+      "previewPath": "public/assets/files/oga-interface-terminal-gotica-cc0/oga-dark-utilitarios-dialogo.webp",
+      "previewSha256": "b6888d295f14dfae58f91830db81c60a415959f204fefbe527ee2ef7fa86dc6f",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-interface-terminal-gotica-cc0/dark.zip",
+        "offset": 23448,
+        "compressed": 4279,
+        "method": 8,
+        "bytes": 4728,
+        "sha256": "bc09f0c62e0eb28357c9dddefc261e7888305a608c7084d9eeb3ce8b542e0ed5"
+      }
+    },
+    {
+      "slug": "oga-dark-navegacao-cardinal",
+      "category": "ux",
+      "author": "Gabriel \"tiopalada\" Lima",
+      "sourceUrl": "https://opengameart.org/content/tiny-rpg-dark-dwellers-gui",
+      "license": "CC0-1.0",
+      "bitmaps": [
+        {
+          "member": "PNG/20251125downArrowButton1-Sheet.png",
+          "sourcePath": "20251125downArrowButton1-Sheet.png",
+          "sha256": "09926e77ab30327c6b536ad42dbab01aff6778d2a1b97af5d3e43f4b05d94f89",
+          "rgbaSha256": "557d62f83975d21d609269c8b4cc4dad9fae7b95e047ef8bd2d924791e05b932",
+          "dimensions": [
+            76,
+            18
+          ]
+        },
+        {
+          "member": "PNG/20251125leftArrowButton1-Sheet.png",
+          "sourcePath": "20251125leftArrowButton1-Sheet.png",
+          "sha256": "ccd3c10f350776541cd29455ea4c47d142d2f651c0d97853655c527040ac24a9",
+          "rgbaSha256": "075b1192d7eb0f7700a3c7ba2cb0a33cff6c74e27080975264d1a40f8b28e6f5",
+          "dimensions": [
+            76,
+            18
+          ]
+        },
+        {
+          "member": "PNG/20251125rightArrowButton1-Sheet.png",
+          "sourcePath": "20251125rightArrowButton1-Sheet.png",
+          "sha256": "0f98122c0073a3234147b8ac08c7a64d16bbb8f62458d8c3792634fcd3190cd2",
+          "rgbaSha256": "d10bcc71859b743013edb83498c406a68c26e1c441e5063eb5c3f780a78d46c7",
+          "dimensions": [
+            76,
+            18
+          ]
+        },
+        {
+          "member": "PNG/20251125upArrowButton1-Sheet.png",
+          "sourcePath": "20251125upArrowButton1-Sheet.png",
+          "sha256": "4bca4e2d20d62516323f68522c69c416e5fa2aa62ed3c8edb05153cda21e3eb6",
+          "rgbaSha256": "185ae06ba6af0e6af72a426456834fbbae8e16ca9febf6f5a183e1c4cdd162bc",
+          "dimensions": [
+            76,
+            18
+          ]
+        }
+      ],
+      "previewPath": "public/assets/files/oga-interface-terminal-gotica-cc0/oga-dark-navegacao-cardinal.webp",
+      "previewSha256": "e65dc5f087da54443077fbe5e52bab3aa64558de4e031fd4a89aaa196790f1f2",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-interface-terminal-gotica-cc0/dark.zip",
+        "offset": 27788,
+        "compressed": 3991,
+        "method": 8,
+        "bytes": 4622,
+        "sha256": "be3ae8518707146f965b81099033dff6fe7bd0f283663bb75cb0241d71198c3a"
+      }
+    },
+    {
+      "slug": "oga-dark-alvo-retangular",
+      "category": "ux",
+      "author": "Gabriel \"tiopalada\" Lima",
+      "sourceUrl": "https://opengameart.org/content/tiny-rpg-dark-dwellers-gui",
+      "license": "CC0-1.0",
+      "bitmaps": [
+        {
+          "member": "PNG/20251118darkDwellersCursourB1-Sheet.png",
+          "sourcePath": "20251118darkDwellersCursourB1-Sheet.png",
+          "sha256": "e6e5820c227f73cbaf360ee7b00e0618fa22b96afaba9883ef1a9e6e56196647",
+          "rgbaSha256": "0086613dfd196db79edeecff655ed17b9faf59021604ad8d3f5341faddcbbbee",
+          "dimensions": [
+            315,
+            64
+          ]
+        }
+      ],
+      "previewPath": "public/assets/files/oga-interface-terminal-gotica-cc0/oga-dark-alvo-retangular.webp",
+      "previewSha256": "2d44a3d7fe505827a1fc085bbddecdd240ef587b4ac1f0206b6ff018c2558e91",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-interface-terminal-gotica-cc0/dark.zip",
+        "offset": 31837,
+        "compressed": 3801,
+        "method": 8,
+        "bytes": 3864,
+        "sha256": "3994ad1ce544b264ba03021a5fe82bd02fa2f37d74515e2283e1fce11eb13f79"
+      }
+    }
+  ]
+}

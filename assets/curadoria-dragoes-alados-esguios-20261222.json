@@ -1,0 +1,86 @@
+[
+  {
+    "slug": "dragao-alado-esguio-lasqueti",
+    "category": "3d",
+    "author": "LasquetiSpice",
+    "authorUrl": "https://sketchfab.com/LasquetiSpice",
+    "titleOriginal": "Animated Dragon Three Motion Loops",
+    "sourceUrl": "https://sketchfab.com/3d-models/animated-dragon-three-motion-loops-eca98cf6cd084c1596cecf716e110c29",
+    "sourceArchiveSha256": "5f67fa70517cb0de57f559deb7e6f30bf37aad6cff88e59118c5889841d175cc",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "provenance": "Obra publicada em 2022 pelo autor; o GLB distribuído pelo SceneView inclui os créditos e o link da obra nos metadados originais. Método de produção não especificado; não se declara ausência verificada de IA.",
+    "notes": "Reempacotamento do GLB creditado; geometria, esqueleto e o clipe Flying foram preservados. O material especular legado foi traduzido para PBR básico (metálico zero e rugosidade fixa), a cor difusa e o normal ficaram no formato padrão, e o atlas de cor foi reduzido de 1024 para 768 px e o normal para 768 px, mantendo a mesma resolução entre os dois mapas. Removemos os mapas legados de especular/oclusão e os canais UV não usados.",
+    "studioTested": false,
+    "sourceMirror": "https://github.com/sceneview/sceneview.github.io/blob/main/web-demo/models/animated_dragon.glb",
+    "sourceMirrorNotice": "https://github.com/sceneview/sceneview.github.io/blob/main/playground.html",
+    "media": [
+      {
+        "file": "modelo.glb",
+        "format": "GLB",
+        "sha256": "ba31ca564f42f553a0f0cf34630c1ebf80dd780e4a85c05a80b68a7dc386d82c",
+        "binarySha256": "6da6d32562fc46c22afb1c82b8aa06cef38f5110f71592ad9fb5a626634eb9bb",
+        "joints": 220,
+        "maxInfluences": 4,
+        "triangles": 19542,
+        "openBoundaryEdges": 640,
+        "animations": [
+          "Flying"
+        ]
+      }
+    ],
+    "file": "/assets/files/dragoes-alados-esguios/dragao-alado-esguio-lasqueti.zip",
+    "preview": "/assets/files/dragoes-alados-esguios/dragao-alado-esguio-lasqueti.webp",
+    "bytes": 2616814,
+    "sha256": "d9241ea2b35b58c5472285f712d83de41d5d53a5c142c456084b6d8691ab8ad5",
+    "previewSha256": "04f7f911eda1cdba8ff0df91be8bbf9df5b62fca1651de115f698c4432b4a60c",
+    "membersSha256": {
+      "modelo.glb": "ba31ca564f42f553a0f0cf34630c1ebf80dd780e4a85c05a80b68a7dc386d82c",
+      "manifesto.json": "d09c735f60f4279d5bb3b1da5570e2fcc67350b134f3551fdfbc49d7765f69d3",
+      "CREDITOS.txt": "228bbd74506bacf1180f6da30fadc5768588033a9c9f8b627a705bdee10ef070",
+      "LICENSE.txt": "3c7e182dc78b459345dbffd4a06088257af106354bf5ece0b23712a5190e2e1f",
+      "LEIA-ME.txt": "3c872ba3af95e8774c126adb81c00314e14e7c063e59bb98bf2d3bda6a18acc6"
+    }
+  },
+  {
+    "slug": "dragao-alado-esguio-bone-psx",
+    "category": "3d",
+    "author": "Alex",
+    "authorUrl": "https://alxinc.itch.io/",
+    "titleOriginal": "Bone Dragon #sacritober Bones",
+    "sourceUrl": "https://alxinc.itch.io/bone-dragon",
+    "sourceArchiveSha256": "4e243a86dc50849bf428b4dfba4d448729efcd6d3b878745cd32bc3d0decdce3",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "provenance": "Projeto de Alex para a jam SACRITOBER de 2022. A página do autor identifica o asset como CC0 e declara que não foi feita arte com IA generativa.",
+    "notes": "Adaptado do FBX original com o atlas 256 px do autor embutido. Os valores UV de borda foram limitados ao espaço 0–1. O arquivo retém os ossos de deformação, mas não reproduz a configuração IK de autoria e não contém animações. A triangulação medida é 1.592; a ficha do autor arredonda/difere para 1.594.",
+    "studioTested": false,
+    "sourceMirror": null,
+    "sourceMirrorNotice": null,
+    "media": [
+      {
+        "file": "modelo.glb",
+        "format": "GLB",
+        "sha256": "918ede75a797b628d4830494451e98af6b26aebc0bbb572ac51dd8f88689202b",
+        "binarySha256": "7fab9838a77e931f599674170001934a14e9fe9584c1857e8fde1ee4503caebf",
+        "joints": 70,
+        "maxInfluences": 4,
+        "triangles": 1592,
+        "openBoundaryEdges": 263,
+        "animations": []
+      }
+    ],
+    "file": "/assets/files/dragoes-alados-esguios/dragao-alado-esguio-bone-psx.zip",
+    "preview": "/assets/files/dragoes-alados-esguios/dragao-alado-esguio-bone-psx.webp",
+    "bytes": 169392,
+    "sha256": "5fe604ce0d66e873efa8b84d922902b538501075c307466e0402e746f52f138c",
+    "previewSha256": "afdb0524cf33f618ce19ce436f261f74affaf5c2c332455e58130ef9da48df1b",
+    "membersSha256": {
+      "modelo.glb": "918ede75a797b628d4830494451e98af6b26aebc0bbb572ac51dd8f88689202b",
+      "manifesto.json": "cd2abe56a28b5dfdc64b2405f2ab7ffa5339f56f3cdafda0061fd94f785c576b",
+      "CREDITOS.txt": "c499abc631cff24093ee3eef4e46a1e6ad9aee5a5d0f7dc3ab3b0b64f9fa1ebc",
+      "LICENSE.txt": "2f00e5eee5b70a9bd8a235be2b0afb9c33d950a0d7e25d5b9cc9d105d2cc21f7",
+      "LEIA-ME.txt": "1159aa47d29adfacd337823492c33d37614655dab6c5f71c7250f93663ef425f"
+    }
+  }
+]

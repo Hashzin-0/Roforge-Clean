@@ -1,0 +1,355 @@
+{
+  "schemaVersion": 1,
+  "baseline": "3ffa1f2de8bea68579de8c1273e22c02d69a1977",
+  "robloxSpecs": "https://create.roblox.com/docs/art/modeling/specifications#animations",
+  "policy": "Uma família por modelagem e movimento auditado. Não contar recolorações, clipes da mesma fonte ou opções de câmera.",
+  "packs": [
+    {
+      "path": "public/assets/files/rigs-independentes-jogos/rigs.zip",
+      "bytes": 714687,
+      "sha256": "ad12ec7564bcfd7d052f7f897bb7b77b39b9ea6e9dc4334c1f4858b19be52157"
+    }
+  ],
+  "items": [
+    {
+      "slug": "j-toastie-rig-npc-trabalhador-cozinha",
+      "title": "Funcionário de cozinha",
+      "description": "NPC de comércio com roupa de cozinha, caminhada original, corpo e olhos em duas seções compartilhando o esqueleto.",
+      "author": "J-Toastie",
+      "authorUrl": "https://poly.pizza/u/J-Toastie",
+      "sourceUrl": "https://poly.pizza/m/6cjgeTS8Pl",
+      "sourceTitle": "Food Worker",
+      "license": "CC-BY-3.0",
+      "evidenceUrl": "https://poly.pizza/m/6cjgeTS8Pl",
+      "licenseEvidenceSha256": "ce22ec5c8e972a739c16a4a6dc7df9ff068fe74303c2768650b79ab0aedac959",
+      "sourceStats": {
+        "PolyPizzaTriangleCount": 4556
+      },
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "downloadOriginal": "https://static.poly.pizza/2e257932-f4fe-49ba-a974-a11b79b4d0fc.glb",
+      "sourceSha256": "f24b4160d77ec5ba42b9fad9b5674f04b22fb04d18900b9bfab3ed3c1f69837e",
+      "sourceBytes": 289680,
+      "originalClips": [
+        "Armature|Grounded",
+        "Armature|Idle",
+        "Armature|Jump",
+        "Armature|Sprint",
+        "Armature|Walk"
+      ],
+      "retainedClip": "Armature|Walk",
+      "durationSeconds": 2.5,
+      "channels": 13,
+      "skinCount": 2,
+      "jointCounts": [
+        27,
+        27
+      ],
+      "geometrySha256": "e934d6bf016e0d606e000a6a0bdbd1e57c8013b51774911c45903f19ba6ea06f",
+      "keySha256": "0a73eb9fdfc16103aee6cb63617d6a84fc83193840949149c3acfecfa33d6273",
+      "modification": "Mantidos malha, pesos, texturas e chaves da ação; removidas as outras ações e dados não usados. Créditos acrescentados aos metadados GLB.",
+      "sha256": "335a9235f5679fbf5a3e8c0400c12fcaca98e71b05675724e5a36cda07b5872b",
+      "bytes": 241568,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/rigs-independentes-jogos/rigs.zip",
+        "offset": 71,
+        "compressed": 119821,
+        "method": 8,
+        "bytes": 241568,
+        "sha256": "335a9235f5679fbf5a3e8c0400c12fcaca98e71b05675724e5a36cda07b5872b"
+      }
+    },
+    {
+      "slug": "j-toastie-rig-mao-dedos-articulados",
+      "title": "Mão com dedos articulados",
+      "description": "Mão estilizada com dedos flexionando, para visualização de inspeção, emotes de mão ou protótipo de interface diegética.",
+      "author": "J-Toastie",
+      "authorUrl": "https://poly.pizza/u/J-Toastie",
+      "sourceUrl": "https://poly.pizza/m/BEy8jbxm6A",
+      "sourceTitle": "Rigged Hand",
+      "license": "CC-BY-3.0",
+      "evidenceUrl": "https://poly.pizza/m/BEy8jbxm6A",
+      "licenseEvidenceSha256": "3a4a8a018e9193c96fc47c0003545bae77f1c649e59ea9dbe0ac447d7933568d",
+      "sourceStats": {
+        "PolyPizzaTriangleCount": 1518
+      },
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "downloadOriginal": "https://static.poly.pizza/a36ea2d8-8437-4215-98d3-2fa53be67d85.glb",
+      "sourceSha256": "32705e2ee2badc9df04886cc0705545d6640c34e927d4db67afff2802aec945e",
+      "sourceBytes": 91424,
+      "originalClips": [
+        "Scene"
+      ],
+      "retainedClip": "Scene",
+      "durationSeconds": 0.291667,
+      "channels": 19,
+      "skinCount": 1,
+      "jointCounts": [
+        20
+      ],
+      "geometrySha256": "60c0defc26b2a949f2c159e05a3a4552a3ae7293cd45d5b04184b72b43f97d3d",
+      "keySha256": "45647f2ebb0b277b1dd1477e8c2bbe184934311370e844a48bccc37d1b5ce7e6",
+      "modification": "Mantidos malha, pesos, texturas e chaves da ação; removidas as outras ações e dados não usados. Créditos acrescentados aos metadados GLB.",
+      "sha256": "ba8e236d990ebe68c3ddf9b13258ee025eea7c1b04bae4eaa4cf522e669d7e92",
+      "bytes": 90028,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/rigs-independentes-jogos/rigs.zip",
+        "offset": 119961,
+        "compressed": 50949,
+        "method": 8,
+        "bytes": 90028,
+        "sha256": "ba8e236d990ebe68c3ddf9b13258ee025eea7c1b04bae4eaa4cf522e669d7e92"
+      }
+    },
+    {
+      "slug": "j-toastie-rig-gato-quieto",
+      "title": "Gato doméstico em descanso",
+      "description": "Gato quadrúpede estilizado com movimento ambiente de repouso, para cenários habitados e animais companheiros.",
+      "author": "J-Toastie",
+      "authorUrl": "https://poly.pizza/u/J-Toastie",
+      "sourceUrl": "https://poly.pizza/m/DJ9rpAhrh3",
+      "sourceTitle": "Cat",
+      "license": "CC-BY-3.0",
+      "evidenceUrl": "https://poly.pizza/m/DJ9rpAhrh3",
+      "licenseEvidenceSha256": "0a2973c8ce83aece7b8b8d10a35b73dd89b1825ae028fb1a93682433c51378d9",
+      "sourceStats": {
+        "PolyPizzaTriangleCount": 1856
+      },
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "downloadOriginal": "https://static.poly.pizza/8b3fc8b2-7eae-4b19-8084-d2fbd725bc58.glb",
+      "sourceSha256": "2ed030946f552f2b46433294391628a37583ae74a496d3164c003e1f95b24e4e",
+      "sourceBytes": 280840,
+      "originalClips": [
+        "Cat.001|IdleCat"
+      ],
+      "retainedClip": "Cat.001|IdleCat",
+      "durationSeconds": 8.666667,
+      "channels": 7,
+      "skinCount": 1,
+      "jointCounts": [
+        22
+      ],
+      "geometrySha256": "c6b41c82e551c85b08ca6f7f96d64c47f6b72d959caa2b247e5a8b479537d6d9",
+      "keySha256": "ef47fb922355fc8c6f63e257b7d0e820d723045c7befc4b377437418bfbffb01",
+      "modification": "Mantidos malha, pesos, texturas e chaves da ação; removidas as outras ações e dados não usados. Créditos acrescentados aos metadados GLB.",
+      "sha256": "ee11547ee3de07837bceb1ea2461f56d919711fa2100fbc21ebae07647d72902",
+      "bytes": 279720,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/rigs-independentes-jogos/rigs.zip",
+        "offset": 170969,
+        "compressed": 95536,
+        "method": 8,
+        "bytes": 279720,
+        "sha256": "ee11547ee3de07837bceb1ea2461f56d919711fa2100fbc21ebae07647d72902"
+      }
+    },
+    {
+      "slug": "j-toastie-rig-gelatina-salta",
+      "title": "Gelatina com salto elástico",
+      "description": "Criatura gelatinosa de uma malha, com deformação de escala, rotação e deslocamento; sem esqueleto de skin.",
+      "author": "J-Toastie",
+      "authorUrl": "https://poly.pizza/u/J-Toastie",
+      "sourceUrl": "https://poly.pizza/m/SW5h0gbCtq",
+      "sourceTitle": "Slime Enemy",
+      "license": "CC-BY-3.0",
+      "evidenceUrl": "https://poly.pizza/m/SW5h0gbCtq",
+      "licenseEvidenceSha256": "de18cf73fbbf63f19a50349d7f0a9618b12bb2b71dd92fa52ae82b411ddac12c",
+      "sourceStats": {
+        "PolyPizzaTriangleCount": 956
+      },
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "downloadOriginal": "https://static.poly.pizza/f383ba4c-5096-4bb2-90a9-30617e45140e.glb",
+      "sourceSha256": "41bc3ada4901a7999bed0a864736e9117b33d44e1351ac6796f491d03313437f",
+      "sourceBytes": 30924,
+      "originalClips": [
+        "Slime|Death",
+        "Slime|Hop"
+      ],
+      "retainedClip": "Slime|Hop",
+      "durationSeconds": 0.458333,
+      "channels": 3,
+      "skinCount": 0,
+      "jointCounts": [],
+      "geometrySha256": "5ecac47bba76bf00d8a826eab633ba1b601f7f55997da6631b5af385eae5daf2",
+      "keySha256": "6a1d87c9c94d6a3239c7e1d365ee3b539f89bf31f0c96fb7f6519043bbb37f27",
+      "modification": "Mantidos malha, pesos, texturas e chaves da ação; removidas as outras ações e dados não usados. Créditos acrescentados aos metadados GLB.",
+      "sha256": "67c4b25e3c31e511eea2a88f70a60604a78bed05d80cd08f4c7f75ded3386ce4",
+      "bytes": 29704,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/rigs-independentes-jogos/rigs.zip",
+        "offset": 266567,
+        "compressed": 16020,
+        "method": 8,
+        "bytes": 29704,
+        "sha256": "67c4b25e3c31e511eea2a88f70a60604a78bed05d80cd08f4c7f75ded3386ce4"
+      }
+    },
+    {
+      "slug": "j-toastie-rig-cubo-caminha",
+      "title": "Cubo bípedo em passeio",
+      "description": "Personagem geométrico com pernas curtas e ciclo de caminhada de três juntas, para prototipagem de plataforma.",
+      "author": "J-Toastie",
+      "authorUrl": "https://poly.pizza/u/J-Toastie",
+      "sourceUrl": "https://poly.pizza/m/ozSIyRIcIj",
+      "sourceTitle": "Block Character",
+      "license": "CC-BY-3.0",
+      "evidenceUrl": "https://poly.pizza/m/ozSIyRIcIj",
+      "licenseEvidenceSha256": "3c69ec09e6b94a36e85ca6f8b49fc958a425ea10ebccfe94fcd24c275066469f",
+      "sourceStats": {
+        "PolyPizzaTriangleCount": 440
+      },
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "downloadOriginal": "https://static.poly.pizza/a2a784de-df3e-44b5-9daa-1e6d37da1f8f.glb",
+      "sourceSha256": "0044c2f1e343fbfc4d40f865e7a95676d6880d3057099c8eef0240b64bf91fe7",
+      "sourceBytes": 38652,
+      "originalClips": [
+        "Armature|Jump.001",
+        "Armature|Walk"
+      ],
+      "retainedClip": "Armature|Walk",
+      "durationSeconds": 0.5,
+      "channels": 5,
+      "skinCount": 1,
+      "jointCounts": [
+        3
+      ],
+      "geometrySha256": "3d0dc874c398cacc6c8d541a1a2af7756987c509c6cff386e7f1d4f160463a86",
+      "keySha256": "8e1f4e83c10d0764aa6fead7b8da0912a6593961bc3ec923fa8cb09e82276d77",
+      "modification": "Mantidos malha, pesos, texturas e chaves da ação; removidas as outras ações e dados não usados. Créditos acrescentados aos metadados GLB.",
+      "sha256": "8d0ec80a8ff4c9370769a9378875406f9c5019e2b57809673225ce9ec4e1efd8",
+      "bytes": 35160,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/rigs-independentes-jogos/rigs.zip",
+        "offset": 282647,
+        "compressed": 9823,
+        "method": 8,
+        "bytes": 35160,
+        "sha256": "8d0ec80a8ff4c9370769a9378875406f9c5019e2b57809673225ce9ec4e1efd8"
+      }
+    },
+    {
+      "slug": "chickensoft-rig-mascote-falando",
+      "title": "Chicken com bico articulado",
+      "description": "Mascote passariforme de formas arredondadas, com articulação do bico. A cena contém o modelo com uma só ação, não contém áudio.",
+      "author": "Chickensoft; modelo de Tibo",
+      "authorUrl": "https://github.com/chickensoft-games/Chicken",
+      "sourceUrl": "https://github.com/chickensoft-games/Chicken/blob/a36677354738ee0c1b37fbf0a732630f2672dc85/chickensoft_mascot_sandbox/components/chickensoft_skin/chickensoft_mascot.glb",
+      "sourceTitle": "Chickensoft Mascot Model",
+      "license": "CC-BY-4.0",
+      "evidenceUrl": "https://github.com/chickensoft-games/Chicken/blob/a36677354738ee0c1b37fbf0a732630f2672dc85/README.md",
+      "licenseEvidenceSha256": "6cfc409cc5e4f9935508ba03e0e49716f30057d68c8967b753a0d845b6a7e738",
+      "additionalEvidenceUrl": "https://github.com/chickensoft-games/Chicken/blob/a36677354738ee0c1b37fbf0a732630f2672dc85/LICENSE.md",
+      "animationLicense": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "downloadOriginal": "https://media.githubusercontent.com/media/chickensoft-games/Chicken/a36677354738ee0c1b37fbf0a732630f2672dc85/chickensoft_mascot_sandbox/components/chickensoft_skin/chickensoft_mascot.glb",
+      "sourceSha256": "fe5742ad31f95abe5c2de4b773db36e6cb40c672e160ff2ca088d1e576ce9f74",
+      "sourceBytes": 529292,
+      "originalClips": [
+        "beak_speak",
+        "blink",
+        "butt_slide",
+        "butt_slide_lean.L",
+        "butt_slide_lean.R",
+        "fall",
+        "idle",
+        "jump",
+        "run",
+        "walk",
+        "walk_lean.L",
+        "walk_lean.R",
+        "walk_strafe.L",
+        "walk_strafe.R"
+      ],
+      "retainedClip": "beak_speak",
+      "durationSeconds": 0.933333,
+      "channels": 84,
+      "skinCount": 1,
+      "jointCounts": [
+        28
+      ],
+      "geometrySha256": "35345ad449df0ea2c779e22357cc38d0a599f88947522a203fe41e39aebb70a7",
+      "keySha256": "08a8785895341b7e4421708a96a95c00d677cfa13c8645be06fa56f26596392c",
+      "modification": "Mantidos malha, pesos, texturas e chaves da ação; removidas as outras ações e dados não usados. Créditos acrescentados aos metadados GLB.",
+      "sha256": "460b0ae4949afa2307cf112b08ec62064718a35d095c2d6a0c9af2cb592b50ff",
+      "bytes": 193276,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/rigs-independentes-jogos/rigs.zip",
+        "offset": 292535,
+        "compressed": 87679,
+        "method": 8,
+        "bytes": 193276,
+        "sha256": "460b0ae4949afa2307cf112b08ec62064718a35d095c2d6a0c9af2cb592b50ff"
+      }
+    },
+    {
+      "slug": "gdquest-mannequiny-rig-aterrissagem",
+      "title": "Mannequiny: aterrissagem aérea",
+      "description": "Manequim de plataforma com pouso que absorve o aterrissar, para prototipar a transição entre queda e locomoção.",
+      "author": "GDQuest, Luciano Muñoz e contribuidores",
+      "authorUrl": "https://github.com/gdquest-demos/godot-3d-mannequin",
+      "sourceUrl": "https://github.com/gdquest-demos/godot-3d-mannequin/blob/d48a4fdb49a3930f38cdbeb854cf5be3ae4b6b2a/godot/assets/3d/mannequiny/mannequiny-0.3.0.glb",
+      "sourceTitle": "Mannequiny",
+      "license": "CC-BY-4.0",
+      "evidenceUrl": "https://github.com/gdquest-demos/godot-3d-mannequin/blob/d48a4fdb49a3930f38cdbeb854cf5be3ae4b6b2a/README.md",
+      "licenseEvidenceSha256": "c5905d4bbb3343da60df58d89ac06c4c0f2a2352c42f19d5be69820c86b73caa",
+      "additionalEvidenceUrl": "https://github.com/gdquest-demos/godot-3d-mannequin/releases",
+      "animationLicense": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "downloadOriginal": "https://raw.githubusercontent.com/gdquest-demos/godot-3d-mannequin/d48a4fdb49a3930f38cdbeb854cf5be3ae4b6b2a/godot/assets/3d/mannequiny/mannequiny-0.3.0.glb",
+      "sourceSha256": "8005cc2ab9221ad605be2d1cbb89eea894583e72bd5f50a5fbe40243a64f0493",
+      "sourceBytes": 1843984,
+      "originalClips": [
+        "air_jump_anticipation",
+        "dash",
+        "fight_kick",
+        "idle",
+        "air_land",
+        "fight_idle",
+        "air_jump",
+        "fight_punch",
+        "idle_to_fight",
+        "run"
+      ],
+      "retainedClip": "air_land",
+      "durationSeconds": 1.2,
+      "channels": 135,
+      "skinCount": 1,
+      "jointCounts": [
+        45
+      ],
+      "geometrySha256": "e637c785ccf462423da5994cdb8b0d0460a05026934c38eb4b614a8479069c40",
+      "keySha256": "cd0488430733d3d3e7545def77a57a07f5e71a6c18923749557a838eba3e2233",
+      "modification": "Mantidos malha, pesos, texturas e chaves da ação; removidas as outras ações e dados não usados. Créditos acrescentados aos metadados GLB.",
+      "sha256": "b491b5a0d2e34fcb0c1f6f6352085352748d956f3c8fcd7f1e038c67f60348d6",
+      "bytes": 1196376,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/rigs-independentes-jogos/rigs.zip",
+        "offset": 380283,
+        "compressed": 333815,
+        "method": 8,
+        "bytes": 1196376,
+        "sha256": "b491b5a0d2e34fcb0c1f6f6352085352748d956f3c8fcd7f1e038c67f60348d6"
+      }
+    }
+  ],
+  "validation": {
+    "blender": "4.3.2",
+    "poseSamplesPerItem": 9,
+    "evaluation": "Geometria bruta, textura e chaves comparadas byte a byte; poses importadas no Blender comparadas com GLB de referência de mesma ação (sem poda de acessores) para isolar a ordem dos clipes na importação.",
+    "maxVertexDeltaUnits": 0.0,
+    "robloxStudio": false,
+    "checks": [
+      "ZIP CRC/SHA-256",
+      "Blender sem autoexec",
+      "8 Vitest: catálogo, API de prévia/download, tamanho/hash e chunks MCP",
+      "ESLint",
+      "TypeScript sem emissão"
+    ]
+  }
+}

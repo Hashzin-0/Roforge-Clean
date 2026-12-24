@@ -1,0 +1,91 @@
+{
+  "slug": "creatorhub-cutscene-ui-handoff-acessivel",
+  "title": "Interface ao sair de cutscenes: transição acessível no Roblox",
+  "author": "Roblox Creator Documentation Contributors",
+  "license": "CC-BY-4.0",
+  "licenseEvidence": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/LICENSE",
+  "sourceCommit": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+  "sourceTree": "https://github.com/Roblox/creator-docs/tree/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us",
+  "sourceTrees": [
+    "https://github.com/Roblox/creator-docs/tree/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/ui",
+    "https://github.com/Roblox/creator-docs/tree/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/input"
+  ],
+  "notice": "3 capítulos editoriais em português com autoria, licença e revisão da fonte em cada nota. Conteúdo somente textual; não é um vault publicado pelo autor original, não instala ferramentas e não teve playtest no Studio.",
+  "licenseSha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+  "sourceLicenseEvidence": [
+    "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/LICENSE",
+    "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/README.md#licenses"
+  ],
+  "sourceNoteCount": 3,
+  "documentFileCount": 5,
+  "accessoryFiles": 3,
+  "fileCount": 6,
+  "totalBytes": 29288,
+  "isTextOnly": true,
+  "draftVerificationZipSha256": "45f137d95dd9847de2a5945bad8f3288831a9242ee22fd475060efb0f0f1f333",
+  "draftVerificationZipBytes": 13001,
+  "notes": [
+    {
+      "path": "01 Camadas e área segura/barras-nao-sao-controles.md",
+      "section": "01 Camadas e área segura",
+      "title": "O enquadramento ocupa a tela; onde ficam as ações?",
+      "author": "Roblox Creator Documentation Contributors",
+      "license": "CC-BY-4.0",
+      "licenseEvidence": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/LICENSE",
+      "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/ui/on-screen-containers.md",
+      "sourceCommit": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+      "sourceBlobGitSha": "d1be2eb071d1c8aef468cab72590b4e5e2d2f339",
+      "sourceSha256": "7db6023828b61b1eab1b18c6f6d287f9cb05eba9a0ac781af93f0b9713f38d33",
+      "sha256": "497c64d45ef00bec68b8aa5c7adbab622388c6b26152c0d909fe9046a4f66ffd",
+      "bytes": 2777,
+      "contentKind": "editorial-adaptation-of-author-documentation",
+      "language": "pt-BR",
+      "selectedSections": [
+        "Container properties",
+        "Screen insets",
+        "Display order"
+      ]
+    },
+    {
+      "path": "02 Objetivo recuperável/legenda-nao-e-missao.md",
+      "section": "02 Objetivo recuperável",
+      "title": "Quem pulou a abertura consegue agir sem ter lido a legenda?",
+      "author": "Roblox Creator Documentation Contributors",
+      "license": "CC-BY-4.0",
+      "licenseEvidence": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/LICENSE",
+      "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/ui/size-modifiers.md",
+      "sourceCommit": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+      "sourceBlobGitSha": "8e8f7fb928a50a04616f57f04f9feaaefd7cc5fc",
+      "sourceSha256": "442add765c5fb691f8a1aa3c0c0ddb9cb6a853aec70c17af2fc4dcc80444e028",
+      "sha256": "68b6bbca1c5fc06faa26557fd361225276469f773493e22a6dbe0aff8a0791cf",
+      "bytes": 2587,
+      "contentKind": "editorial-adaptation-of-author-documentation",
+      "language": "pt-BR",
+      "selectedSections": [
+        "Automatic sizing"
+      ]
+    },
+    {
+      "path": "03 Entrega da entrada/pular-nao-confirma-gameplay.md",
+      "section": "03 Entrega da entrada",
+      "title": "Soltar o mesmo botão não deve também ativar o jogo",
+      "author": "Roblox Creator Documentation Contributors",
+      "license": "CC-BY-4.0",
+      "licenseEvidence": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/LICENSE",
+      "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/input/input-action-system.md",
+      "sourceCommit": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+      "sourceBlobGitSha": "4e78467773c9b275e31d1296fce40451f0895d56",
+      "sourceSha256": "8b6399e4a8ec501a3bcd0ac747881a04ec21e752c685054911ec2702f5786060",
+      "sha256": "09c274323b449b6a8be7b8d29f0fb539fb8447384bb80682499e654088dc6d53",
+      "bytes": 3120,
+      "contentKind": "editorial-adaptation-of-author-documentation",
+      "language": "pt-BR",
+      "selectedSections": [
+        "Input contexts",
+        "Input actions",
+        "Input events",
+        "Context changes"
+      ]
+    }
+  ]
+}

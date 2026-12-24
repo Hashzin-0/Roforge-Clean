@@ -1,0 +1,371 @@
+{
+  "schemaVersion": 1,
+  "verification": {
+    "baseline": "4ab5ee08d6a3d65e2ed88852f478e13b1db12945",
+    "sfxCatalogRows": 267,
+    "historyTitlesDecoded": 193,
+    "historyFilesDecoded": 248,
+    "method": "Fonte, evento e tomada conferidos no catálogo; confronto de SHA-256 dos originais, PCM mono a 16 kHz, envelope RMS em 45 janelas e bandas de energia espectral. Só compara os arquivos recuperados; nenhum arquivo foi executado.",
+    "studio": "MP3 mono ou estéreo <=48 kHz, decodificação integral, API e integridade verificadas. Sem AssetId, upload ou playtest.",
+    "nearestWaveformMethod": "Verificação adicional das duas referências mais semelhantes por evento: correlação normalizada de até seis janelas de 1 s sobre todo o áudio, mono 8 kHz, em ambos os sentidos. É uma triagem de reutilização da gravação, não teste universal."
+  },
+  "items": [
+    {
+      "slug": "foley-jogo-oficina-cozinha-skate-concreto",
+      "title": "Skate passando sobre concreto",
+      "tag": "esporte",
+      "usage": "Dê presença ao skate numa pista urbana. Use a tomada curta para a passagem, não como loop contínuo de rodas.",
+      "originalTitle": "Skateboard.WAV",
+      "author": "14FPanskaBubik_Lukas",
+      "authorUrl": "https://freesound.org/people/14FPanskaBubik_Lukas/",
+      "source": "https://freesound.org/people/14FPanskaBubik_Lukas/sounds/418542/",
+      "sourceMedia": "https://cdn.freesound.org/previews/418/418542_8333239-hq.mp3",
+      "license": "CC0-1.0",
+      "licenseEvidence": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "pageSha256": "ee2030709cf33682f70dccc7b17067a245bdac13ed7a1464564e49968e170a08",
+      "sha256": "dcd2c898512a43216efeaec39ce519adb3d16b3929be1a935c35cc7bc9d8efb5",
+      "bytes": 162096,
+      "path": "/assets/files/foley-jogo-oficina-cozinha/foley-jogo-oficina-cozinha-skate-concreto.mp3",
+      "rate": 48000,
+      "channels": 2,
+      "durationListed": 7.75333,
+      "sourceVariant": "MP3 HQ público da página da gravação, duração integral; não é o arquivo master oferecido a usuários autenticados.",
+      "duration": 7.777,
+      "pcm16kSha256": "604498589e4896a0fc7198e4f05093dd98e8d1e46ff78195fc38779f9d03b03e",
+      "nearest": [
+        {
+          "similarity": 0.80373,
+          "slug": "foley-multifonte-raspagem-cordas"
+        },
+        {
+          "similarity": 0.7891,
+          "slug": "foleykit-mecha-car-start"
+        },
+        {
+          "similarity": 0.72745,
+          "slug": "kenney-fps-sfx"
+        },
+        {
+          "similarity": 0.71141,
+          "slug": "oculus-sfx-sussurro"
+        }
+      ],
+      "nearestWaveform": [
+        {
+          "reference": "foley-multifonte-raspagem-cordas",
+          "maxNormalizedWaveCorrelation": 0.09218
+        },
+        {
+          "reference": "foleykit-mecha-car-start",
+          "maxNormalizedWaveCorrelation": 0.11187
+        }
+      ]
+    },
+    {
+      "slug": "foley-jogo-oficina-cozinha-abridor-latas",
+      "title": "Abridor elétrico abrindo uma lata",
+      "tag": "cozinha",
+      "usage": "Sincronize a rotação do abridor com a animação de preparo em um simulador de cozinha.",
+      "originalTitle": "Electric Can Opener 01",
+      "author": "bernhoftbret",
+      "authorUrl": "https://freesound.org/people/bernhoftbret/",
+      "source": "https://freesound.org/people/bernhoftbret/sounds/827580/",
+      "sourceMedia": "https://cdn.freesound.org/previews/827/827580_12637308-hq.mp3",
+      "license": "CC0-1.0",
+      "licenseEvidence": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "pageSha256": "78945e5407b7461df7531480203538d52c330869bfee1bac24f31eb7e318b385",
+      "sha256": "74f06b6e0f15c558a8c3fae98076ba06e03b4d7f2258efaea812fc5f3ee3be5a",
+      "bytes": 508172,
+      "path": "/assets/files/foley-jogo-oficina-cozinha/foley-jogo-oficina-cozinha-abridor-latas.mp3",
+      "rate": 44100,
+      "channels": 2,
+      "durationListed": 27.0703,
+      "sourceVariant": "MP3 HQ público da página da gravação, duração integral; não é o arquivo master oferecido a usuários autenticados.",
+      "duration": 27.0900625,
+      "pcm16kSha256": "a56a621a9fe157d917599bd99eb68ff485a7e38a4aec925887a2c81b238b6ba2",
+      "nearest": [
+        {
+          "similarity": 0.80879,
+          "slug": "foley-lazer-moedor-cafe"
+        },
+        {
+          "similarity": 0.72336,
+          "slug": "foley-lazer-dados"
+        },
+        {
+          "similarity": 0.69696,
+          "slug": "oga-audio-chuva-janela"
+        },
+        {
+          "similarity": 0.65718,
+          "slug": "foley-oficios-transporte-cancela-ferroviaria"
+        }
+      ],
+      "nearestWaveform": [
+        {
+          "reference": "foley-lazer-moedor-cafe",
+          "maxNormalizedWaveCorrelation": 0.09583
+        },
+        {
+          "reference": "foley-lazer-dados",
+          "maxNormalizedWaveCorrelation": 0.15419
+        }
+      ]
+    },
+    {
+      "slug": "foley-jogo-oficina-cozinha-carrinho-mercado",
+      "title": "Retirar e estacionar carrinho de compras",
+      "tag": "comércio",
+      "usage": "Diferencie a liberação de um carrinho e seu encaixe de volta numa fileira, usando os trechos da gravação conforme a ação.",
+      "originalTitle": "taking and parking a shopping cart.flac",
+      "author": "qubodup",
+      "authorUrl": "https://freesound.org/people/qubodup/",
+      "source": "https://freesound.org/people/qubodup/sounds/185123/",
+      "sourceMedia": "https://cdn.freesound.org/previews/185/185123_71257-hq.mp3",
+      "license": "CC0-1.0",
+      "licenseEvidence": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "pageSha256": "0a6a10b302f5258d034b2bb5a8b4ec3d7bfd9498a9e2c157c18363a96394f3de",
+      "sha256": "902b65bf2db24aa387a4bc6d1d277ab4bdb36c79a9d5618119fe9b031ddeb471",
+      "bytes": 444768,
+      "path": "/assets/files/foley-jogo-oficina-cozinha/foley-jogo-oficina-cozinha-carrinho-mercado.mp3",
+      "rate": 48000,
+      "channels": 2,
+      "durationListed": 18.4022,
+      "sourceVariant": "MP3 HQ público da página da gravação, duração integral; não é o arquivo master oferecido a usuários autenticados.",
+      "duration": 18.409,
+      "pcm16kSha256": "f6ae308a9a41048ca0a251eb1472faf75d94efe62f2f205adf00be23cb9200ce",
+      "nearest": [
+        {
+          "similarity": 0.57802,
+          "slug": "foley-lazer-fecho-velcro"
+        },
+        {
+          "similarity": 0.57182,
+          "slug": "foleykit-nature-beach-night"
+        },
+        {
+          "similarity": 0.56779,
+          "slug": "foley-oficios-transporte-cancela-ferroviaria"
+        },
+        {
+          "similarity": 0.56461,
+          "slug": "foley-cotidiano-impressora"
+        }
+      ],
+      "nearestWaveform": [
+        {
+          "reference": "foley-lazer-fecho-velcro",
+          "maxNormalizedWaveCorrelation": 0.39237
+        },
+        {
+          "reference": "foleykit-nature-beach-night",
+          "maxNormalizedWaveCorrelation": 0.12162
+        }
+      ]
+    },
+    {
+      "slug": "foley-jogo-oficina-cozinha-bola-fliperama",
+      "title": "Bolinha rolando e caindo no alojamento do fliperama",
+      "tag": "arcade",
+      "usage": "Sincronize a sequência de toque, rolagem e queda com a entrada em jogo. A gravação usa uma bolinha de gude como foley de pinball.",
+      "originalTitle": "Ball in hole.wav",
+      "author": "NeatoEnt",
+      "authorUrl": "https://freesound.org/people/NeatoEnt/",
+      "source": "https://freesound.org/people/NeatoEnt/sounds/458136/",
+      "sourceMedia": "https://cdn.freesound.org/previews/458/458136_7254624-hq.mp3",
+      "license": "CC0-1.0",
+      "licenseEvidence": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "pageSha256": "ecca5827e1fdbc3b09f5d54ce1f5531c4ebe316404cef9c593a81ee00bba93ce",
+      "sha256": "c0c0a8eefcaf7c6277897ef8f0517e9c77ab74ab708b2c7acaa19c2c2ae4bdb0",
+      "bytes": 256737,
+      "path": "/assets/files/foley-jogo-oficina-cozinha/foley-jogo-oficina-cozinha-bola-fliperama.mp3",
+      "rate": 44100,
+      "channels": 1,
+      "durationListed": 11.4126,
+      "sourceVariant": "MP3 HQ público da página da gravação, duração integral; não é o arquivo master oferecido a usuários autenticados.",
+      "duration": 11.4165625,
+      "pcm16kSha256": "ad2a32271d6a273e2891087f8a71b8f85af4cae5c03f2729b3e8486814325a2f",
+      "nearest": [
+        {
+          "similarity": 0.78025,
+          "slug": "foleykit-nature-blizzard"
+        },
+        {
+          "similarity": 0.74278,
+          "slug": "fantasia-interface-sfx-rio-corrente"
+        },
+        {
+          "similarity": 0.73735,
+          "slug": "bigsoundbank-sfx-maquina-costura"
+        },
+        {
+          "similarity": 0.68356,
+          "slug": "foleykit-nature-bonfire"
+        }
+      ],
+      "nearestWaveform": [
+        {
+          "reference": "foleykit-nature-blizzard",
+          "maxNormalizedWaveCorrelation": 0.0736
+        },
+        {
+          "reference": "fantasia-interface-sfx-rio-corrente",
+          "maxNormalizedWaveCorrelation": 0.07263
+        }
+      ]
+    },
+    {
+      "slug": "foley-jogo-oficina-cozinha-casca-banana",
+      "title": "Abrir a casca de uma banana",
+      "tag": "cozinha",
+      "usage": "Use o pequeno rasgo da casca como retorno ao preparar uma fruta em um jogo de cozinha ou piquenique.",
+      "originalTitle": "Peeling_a_Banana.wav",
+      "author": "Nephthys0911",
+      "authorUrl": "https://freesound.org/people/Nephthys0911/",
+      "source": "https://freesound.org/people/Nephthys0911/sounds/353055/",
+      "sourceMedia": "https://cdn.freesound.org/previews/353/353055_6132348-hq.mp3",
+      "license": "CC0-1.0",
+      "licenseEvidence": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "pageSha256": "7606cfd9cba2e85076bbed7a1eaf2b6ab043ebdfcb213ce6d402a85624d3bb39",
+      "sha256": "b5d6781745883649fa286161722362869f12ab21c096a4bba73965a9d89c950f",
+      "bytes": 199872,
+      "path": "/assets/files/foley-jogo-oficina-cozinha/foley-jogo-oficina-cozinha-casca-banana.mp3",
+      "rate": 48000,
+      "channels": 2,
+      "durationListed": 8.24,
+      "sourceVariant": "MP3 HQ público da página da gravação, duração integral; não é o arquivo master oferecido a usuários autenticados.",
+      "duration": 8.257,
+      "pcm16kSha256": "9e3f9b3b68af83c2b731322aeb49967ce5acee16a652e80e717033f6584a1dce",
+      "nearest": [
+        {
+          "similarity": 0.62898,
+          "slug": "foley-cotidiano-torneira"
+        },
+        {
+          "similarity": 0.59859,
+          "slug": "bigsoundbank-sfx-frigideira-oleo"
+        },
+        {
+          "similarity": 0.56539,
+          "slug": "foley-jogo-oficina-cozinha-solda-eletrica"
+        },
+        {
+          "similarity": 0.55033,
+          "slug": "foleykit-nature-blizzard"
+        }
+      ],
+      "nearestWaveform": [
+        {
+          "reference": "foley-cotidiano-torneira",
+          "maxNormalizedWaveCorrelation": 0.11794
+        },
+        {
+          "reference": "bigsoundbank-sfx-frigideira-oleo",
+          "maxNormalizedWaveCorrelation": 0.06437
+        }
+      ]
+    },
+    {
+      "slug": "foley-jogo-oficina-cozinha-solda-eletrica",
+      "title": "Máquina de solda em atividade",
+      "tag": "oficina",
+      "usage": "Acione a gravação durante a animação de reparo de metal numa oficina de jogo.",
+      "originalTitle": "Welding machine.wav",
+      "author": "tosha73",
+      "authorUrl": "https://freesound.org/people/tosha73/",
+      "source": "https://freesound.org/people/tosha73/sounds/496210/",
+      "sourceMedia": "https://cdn.freesound.org/previews/496/496210_10725617-hq.mp3",
+      "license": "CC0-1.0",
+      "licenseEvidence": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "pageSha256": "03d2abb42b48bedbe97fe56122049697e3c6c08171609a60f47160ea81d55b77",
+      "sha256": "c49fff509f608541ae875b189eda579e65dc454941ab2211e8af06151f680dc3",
+      "bytes": 340335,
+      "path": "/assets/files/foley-jogo-oficina-cozinha/foley-jogo-oficina-cozinha-solda-eletrica.mp3",
+      "rate": 44100,
+      "channels": 1,
+      "durationListed": 11.1645,
+      "sourceVariant": "MP3 HQ público da página da gravação, duração integral; não é o arquivo master oferecido a usuários autenticados.",
+      "duration": 11.1815,
+      "pcm16kSha256": "d8d9a9b5083a2043ae34eed63ae434740c16ee1079b00c2062587221f68892a4",
+      "nearest": [
+        {
+          "similarity": 0.79936,
+          "slug": "oga-audio-grilos-noturnos"
+        },
+        {
+          "similarity": 0.78726,
+          "slug": "foleykit-nature-forest-dawn"
+        },
+        {
+          "similarity": 0.74794,
+          "slug": "foleykit-nature-blizzard"
+        },
+        {
+          "similarity": 0.69584,
+          "slug": "bigsoundbank-sfx-maquina-costura"
+        }
+      ],
+      "nearestWaveform": [
+        {
+          "reference": "oga-audio-grilos-noturnos",
+          "maxNormalizedWaveCorrelation": 0.06898
+        },
+        {
+          "reference": "foleykit-nature-forest-dawn",
+          "maxNormalizedWaveCorrelation": 0.06661
+        }
+      ]
+    },
+    {
+      "slug": "foley-jogo-oficina-cozinha-caixa-papelao",
+      "title": "Fechar abas de caixa de papelão",
+      "tag": "logística",
+      "usage": "Associe o fechamento da embalagem à preparação de um pedido em um simulador de estoque.",
+      "originalTitle": "closing cardboard box.wav",
+      "author": "Alejo902",
+      "authorUrl": "https://freesound.org/people/Alejo902/",
+      "source": "https://freesound.org/people/Alejo902/sounds/559301/",
+      "sourceMedia": "https://cdn.freesound.org/previews/559/559301_12494240-hq.mp3",
+      "license": "CC0-1.0",
+      "licenseEvidence": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "pageSha256": "3c399e8afa3e2d5e930a03fdf73ac7c89a65282106acc17eafc8b036788aea4f",
+      "sha256": "4f326e749dc3db689dcef40c6eb43be9c8d33f2238b966824a0ddec489d61e48",
+      "bytes": 32086,
+      "path": "/assets/files/foley-jogo-oficina-cozinha/foley-jogo-oficina-cozinha-caixa-papelao.mp3",
+      "rate": 44100,
+      "channels": 2,
+      "durationListed": 1.7,
+      "sourceVariant": "MP3 HQ público da página da gravação, duração integral; não é o arquivo master oferecido a usuários autenticados.",
+      "duration": 1.7251875,
+      "pcm16kSha256": "6c3908582600408de353ac3a62f06107ebab0f34c0fbb49f01bb16a5cd448242",
+      "nearest": [
+        {
+          "similarity": 0.75582,
+          "slug": "oculus-sfx-cavalo"
+        },
+        {
+          "similarity": 0.64409,
+          "slug": "oculus-sfx-ogro-risada"
+        },
+        {
+          "similarity": 0.62483,
+          "slug": "garsipal-escape-vapor"
+        },
+        {
+          "similarity": 0.62471,
+          "slug": "wyzowl-sfx-riser-2s-soft"
+        }
+      ],
+      "nearestWaveform": [
+        {
+          "reference": "oculus-sfx-cavalo",
+          "maxNormalizedWaveCorrelation": 0.05192
+        },
+        {
+          "reference": "oculus-sfx-ogro-risada",
+          "maxNormalizedWaveCorrelation": 0.0597
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "slug": "roblox-ts-contratos-do-compilador",
+  "title": "roblox-ts: contratos e diagnóstico de código para Roblox Studio",
+  "author": "Equipe roblox-ts e colaboradores",
+  "license": "MIT",
+  "licenseEvidence": "https://github.com/roblox-ts/roblox-ts/blob/d8509931256e1a58575dbde0960892b07d0750a3/LICENSE",
+  "sourceCommit": "d8509931256e1a58575dbde0960892b07d0750a3",
+  "sourceTree": "https://github.com/roblox-ts/roblox-ts/tree/d8509931256e1a58575dbde0960892b07d0750a3",
+  "notice": "3 capítulos editoriais em português com autoria, licença e revisão da fonte em cada nota. Conteúdo somente textual; não é um vault publicado pelo autor original, não instala ferramentas e não teve playtest no Studio.",
+  "licenseSha256": "c545213b28e043f6824dabb1043007265fd9f9be6c377e3a2e2ec359e10cd405",
+  "sourceLicenseEvidence": [
+    "https://github.com/roblox-ts/roblox-ts/blob/d8509931256e1a58575dbde0960892b07d0750a3/LICENSE",
+    "https://github.com/roblox-ts/roblox-ts/blob/d8509931256e1a58575dbde0960892b07d0750a3/README.md"
+  ],
+  "sourceNoteCount": 3,
+  "documentFileCount": 5,
+  "accessoryFiles": 3,
+  "fileCount": 6,
+  "totalBytes": 9067,
+  "isTextOnly": true,
+  "draftVerificationZipSha256": "a2b12e5d6b91c4c07c8eff70a0d70fa106ee8dfb1514000ebd663f58ab2a3d3c",
+  "draftVerificationZipBytes": 6406,
+  "notes": [
+    {
+      "path": "01 Fronteira TypeScript → Luau/dois-valores-ou-uma-tabela.md",
+      "section": "01 Fronteira TypeScript → Luau",
+      "title": "O módulo entrega duas informações ou um único recipiente?",
+      "author": "Equipe roblox-ts e colaboradores",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/roblox-ts/roblox-ts/blob/d8509931256e1a58575dbde0960892b07d0750a3/LICENSE",
+      "sourceUrl": "https://github.com/roblox-ts/roblox-ts/blob/d8509931256e1a58575dbde0960892b07d0750a3/docs/compiler.md",
+      "sourceCommit": "d8509931256e1a58575dbde0960892b07d0750a3",
+      "sourceBlobGitSha": "8d10abc9d17f7260b3a531a5e878786dff27f3b2",
+      "sourceSha256": "d4f521f42c0e8e25d8a946e86b1a97f872e24db279a1040f3566c3c90930bc19",
+      "sha256": "656f7d3cdcfdb3dc4d6761f8086fc4b9f33d9e907eee2d80ec3459bf00f54505",
+      "bytes": 1950,
+      "contentKind": "editorial-adaptation-of-author-documentation",
+      "language": "pt-BR",
+      "selectedSections": [
+        "Value Counts, Truthiness, and Indexing",
+        "LuaTuple return types"
+      ]
+    },
+    {
+      "path": "01 Fronteira TypeScript → Luau/ordem-de-avaliacao-visivel.md",
+      "section": "01 Fronteira TypeScript → Luau",
+      "title": "O efeito deve acontecer uma vez, no momento em que é esperado",
+      "author": "Equipe roblox-ts e colaboradores",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/roblox-ts/roblox-ts/blob/d8509931256e1a58575dbde0960892b07d0750a3/LICENSE",
+      "sourceUrl": "https://github.com/roblox-ts/roblox-ts/blob/d8509931256e1a58575dbde0960892b07d0750a3/docs/macro-evaluation.md",
+      "sourceCommit": "d8509931256e1a58575dbde0960892b07d0750a3",
+      "sourceBlobGitSha": "7f97abecaac62e43b3a8b851477a8c609287c33e",
+      "sourceSha256": "b3a8ed1d32f79481bd595239cc9f5db66e6493d8eff18ebeb22d07e229c50e2c",
+      "sha256": "ece121ba0446f1ab5f474e47a60076c57833017e33a251953b6fcbf178c852b2",
+      "bytes": 1940,
+      "contentKind": "editorial-adaptation-of-author-documentation",
+      "language": "pt-BR",
+      "selectedSections": [
+        "Macro contract",
+        "Luau evaluation order",
+        "Verification"
+      ]
+    },
+    {
+      "path": "02 Verificação de mudança/saidas-e-comportamentos.md",
+      "section": "02 Verificação de mudança",
+      "title": "Um snapshot de Luau não confirma sozinho que o jogo funciona",
+      "author": "Equipe roblox-ts e colaboradores",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/roblox-ts/roblox-ts/blob/d8509931256e1a58575dbde0960892b07d0750a3/LICENSE",
+      "sourceUrl": "https://github.com/roblox-ts/roblox-ts/blob/d8509931256e1a58575dbde0960892b07d0750a3/CONTRIBUTING.md",
+      "sourceCommit": "d8509931256e1a58575dbde0960892b07d0750a3",
+      "sourceBlobGitSha": "a3cec402db33a51334092d2e1dd6f71e07809975",
+      "sourceSha256": "70061d476379614cabc2f2edf52e77bc801628dba21af9f883890d51ca53d031",
+      "sha256": "4726a50d89d476aed75e3399027c98aff8fa28dbeec45a53b4cd4b23315e1cf7",
+      "bytes": 1908,
+      "contentKind": "editorial-adaptation-of-author-documentation",
+      "language": "pt-BR",
+      "selectedSections": [
+        "Running Tests",
+        "Writing Regression Tests"
+      ]
+    }
+  ]
+}

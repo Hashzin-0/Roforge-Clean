@@ -1,0 +1,279 @@
+{
+  "schemaVersion": 1,
+  "sources": [
+    {
+      "group": "rain",
+      "sourceUrl": "https://opengameart.org/content/rain-particle-animated",
+      "author": "donte",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "archiveUrl": "https://opengameart.org/sites/default/files/rain_drop.zip",
+      "archiveBytes": 2349,
+      "archiveSha256": "9c2e51086225f2584430bf0388d538d01a1edb03eaaf8a335b410d3af1acf21a"
+    },
+    {
+      "group": "fire",
+      "sourceUrl": "https://opengameart.org/content/fire-smoke-animations",
+      "author": "Reactorcore",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "archiveUrl": "https://opengameart.org/sites/default/files/rc_art_-_fire_smoke_animations.zip",
+      "archiveBytes": 229175,
+      "archiveSha256": "bae004c4570d4d148ed0660721f2f8566674ebf293aa7af76f0be900d68c3a2f"
+    },
+    {
+      "group": "orbs",
+      "sourceUrl": "https://opengameart.org/content/animated-pixel-elemental-spheres",
+      "author": "zonked",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+  ],
+  "packs": [
+    {
+      "path": "public/assets/files/oga-vfx-chuva-calor-cc0/rain.zip",
+      "bytes": 3395,
+      "sha256": "d48484278be6264f248ec05ab3d16c7f2de36e02e4891b67bdba18dacb7c7a8e",
+      "itemCount": 1
+    },
+    {
+      "path": "public/assets/files/oga-vfx-chuva-calor-cc0/fire.zip",
+      "bytes": 46267,
+      "sha256": "972a7841bd26eed5ca9f0cfe4ddbaad13fc03d9a274a7eaadaaa55463253a063",
+      "itemCount": 3
+    },
+    {
+      "path": "public/assets/files/oga-vfx-chuva-calor-cc0/orbs.zip",
+      "bytes": 41832,
+      "sha256": "c97d5045a962860262851235198729c570cfa05bb0ad1541c44850ef119906b3",
+      "itemCount": 5
+    }
+  ],
+  "items": [
+    {
+      "slug": "oga-vfx-chuva-gota",
+      "title": "Gota de chuva animada",
+      "category": "vfx",
+      "sourceUrl": "https://opengameart.org/content/rain-particle-animated",
+      "author": "donte",
+      "license": "CC0-1.0",
+      "sourcePath": "rain_drop_0..4.png",
+      "sheet": "chuva-atlas.png",
+      "sheetSha256": "110ea5ff0aad13a887973ba2badce5eb3e08d97b4bc78e0422314af24483b00d",
+      "rgbaSha256": "561664f79f2800c07a318965b738212a3f9510926f0c9756e4cf31eafcf6a669",
+      "frameCount": 5,
+      "frameSize": 40,
+      "previewPath": "public/assets/files/oga-vfx-chuva-calor-cc0/oga-vfx-chuva-gota.png",
+      "previewSha256": "110ea5ff0aad13a887973ba2badce5eb3e08d97b4bc78e0422314af24483b00d",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-vfx-chuva-calor-cc0/rain.zip",
+        "offset": 52,
+        "compressed": 3253,
+        "method": 8,
+        "bytes": 4002,
+        "sha256": "f9c9755f50f7e41555975c7afde0f49a6d9b3253891ebd90542035386dfa1784"
+      }
+    },
+    {
+      "slug": "oga-vfx-pluma-calor",
+      "title": "Pluma breve de calor",
+      "category": "vfx",
+      "sourceUrl": "https://opengameart.org/content/fire-smoke-animations",
+      "author": "Reactorcore",
+      "license": "CC0-1.0",
+      "sourcePath": "RC Art - Fire Smoke Animations/Sprites/FirePlume_RefSheet.png",
+      "sheet": "FirePlume_RefSheet.png",
+      "sheetSha256": "9f084b6cedcc220a549420a5d1b86c8fb3044b253516e1057ec3eb8a883fa538",
+      "rgbaSha256": "bde0d7a2a175144b28e2c991851e6627377286f1c3ee581309756c0178ae5ec6",
+      "frameCount": 17,
+      "frameSize": 20,
+      "previewPath": "public/assets/files/oga-vfx-chuva-calor-cc0/oga-vfx-pluma-calor.png",
+      "previewSha256": "50ddc8cdebd162c7953ae433c54c7fa706b0b986bb7a8ee48d24adf8fd5a73bd",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-vfx-chuva-calor-cc0/fire.zip",
+        "offset": 53,
+        "compressed": 4158,
+        "method": 8,
+        "bytes": 4224,
+        "sha256": "8da5e65fff40387ea113697c3e23376db1d70b565562fa4d69298427be91430e"
+      }
+    },
+    {
+      "slug": "oga-vfx-fumo-estilhacado",
+      "title": "Nuvem de fumaça fragmentada",
+      "category": "vfx",
+      "sourceUrl": "https://opengameart.org/content/fire-smoke-animations",
+      "author": "Reactorcore",
+      "license": "CC0-1.0",
+      "sourcePath": "RC Art - Fire Smoke Animations/Sprites/SmokeLarge_RefSheet.png",
+      "sheet": "SmokeLarge_RefSheet.png",
+      "sheetSha256": "8e9f40edc11a918ff77d3a61d2ccd8f72b7f21751d3c9db4c8fb348b399bc0e4",
+      "rgbaSha256": "f05b046cf3ff2c97503758fbc23ccbd0e4122e54e7a23f1637ffe06b9416b3fc",
+      "frameCount": 13,
+      "frameSize": 44,
+      "previewPath": "public/assets/files/oga-vfx-chuva-calor-cc0/oga-vfx-fumo-estilhacado.png",
+      "previewSha256": "75508f198dc49b0386b53313f8862514f187146b7d5f487d41f80b556bea84c5",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-vfx-chuva-calor-cc0/fire.zip",
+        "offset": 4269,
+        "compressed": 38409,
+        "method": 8,
+        "bytes": 38400,
+        "sha256": "6a51dd9458db1d914d63af34a5e848438ca8c5550ebf976dbf81f8e0c66091db"
+      }
+    },
+    {
+      "slug": "oga-vfx-nevoa-granular",
+      "title": "Névoa granular dispersa",
+      "category": "vfx",
+      "sourceUrl": "https://opengameart.org/content/fire-smoke-animations",
+      "author": "Reactorcore",
+      "license": "CC0-1.0",
+      "sourcePath": "RC Art - Fire Smoke Animations/Sprites/SmokeGas_RefSheet.png",
+      "sheet": "SmokeGas_RefSheet.png",
+      "sheetSha256": "ab6905a57e4c686085b73c89447eb55551e4b92e8b6c1068a39a53d08e71059e",
+      "rgbaSha256": "e55aad6756a0fb20ab1a15a421a9dc7ad771c432ed99c42e50d822179ed59cc3",
+      "frameCount": 13,
+      "frameSize": 22,
+      "previewPath": "public/assets/files/oga-vfx-chuva-calor-cc0/oga-vfx-nevoa-granular.png",
+      "previewSha256": "91188342a7839d861fe945fae58cd4d51840e95b59886cff2c5dc0dbbb2a9c54",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-vfx-chuva-calor-cc0/fire.zip",
+        "offset": 42734,
+        "compressed": 3296,
+        "method": 8,
+        "bytes": 3375,
+        "sha256": "846dbb1d36e8d09aabe0d46dad051b1096c13ed1f5b772e2437f5cc8a904d49d"
+      }
+    },
+    {
+      "slug": "oga-vfx-bolha-sabao",
+      "title": "Bolha de sabão com microbolhas",
+      "category": "vfx",
+      "sourceUrl": "https://opengameart.org/content/animated-pixel-elemental-spheres",
+      "author": "zonked",
+      "license": "CC0-1.0",
+      "sourcePath": "01-soap.png",
+      "sheet": "01-soap.png",
+      "sheetSha256": "5124fb590c787c6e0b4d7bd974121b325ed6aee0a7dfab3e22801af4bc796ca2",
+      "rgbaSha256": "d774bc1e4deaef25ce48c9899769f878ae8d6d2ef6a9cfed9f0f5a6531f69681",
+      "frameCount": 12,
+      "frameSize": 48,
+      "previewPath": "public/assets/files/oga-vfx-chuva-calor-cc0/oga-vfx-bolha-sabao.png",
+      "previewSha256": "90df0d0b759c90d95d01e59237591c8ed7132aed0348c5f71956b3fa4949f8ae",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-vfx-chuva-calor-cc0/orbs.zip",
+        "offset": 53,
+        "compressed": 8172,
+        "method": 8,
+        "bytes": 8221,
+        "sha256": "deff6b9bd3e7c2b4a7a042f40bbb10105591e7d7a15f1c27de4c5265ec2fe61c"
+      }
+    },
+    {
+      "slug": "oga-vfx-anel-gravidade",
+      "title": "Anel oscilante de gravidade",
+      "category": "vfx",
+      "sourceUrl": "https://opengameart.org/content/animated-pixel-elemental-spheres",
+      "author": "zonked",
+      "license": "CC0-1.0",
+      "sourcePath": "011-gravity.png",
+      "sheet": "011-gravity.png",
+      "sheetSha256": "d6823d8e0eb3be2ab6c66010b0024922c53f839c39abdb734422cd72a3751cec",
+      "rgbaSha256": "d1dc20b63da469a9dd8a22b2a413623aa7a485e51dbfc57dc8f576e739cbff6f",
+      "frameCount": 12,
+      "frameSize": 48,
+      "previewPath": "public/assets/files/oga-vfx-chuva-calor-cc0/oga-vfx-anel-gravidade.png",
+      "previewSha256": "54a6bea862b64a4d08bd3c6b319cd5b905b79ad1362272b75e96a9585444022c",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-vfx-chuva-calor-cc0/orbs.zip",
+        "offset": 8281,
+        "compressed": 7554,
+        "method": 8,
+        "bytes": 7604,
+        "sha256": "6e58606b3c9045d15bde3886f547cacec52e5aab8eb76a4f58a97f93feedc721"
+      }
+    },
+    {
+      "slug": "oga-vfx-pulso-sonoro",
+      "title": "Pulso de som em faixas",
+      "category": "vfx",
+      "sourceUrl": "https://opengameart.org/content/animated-pixel-elemental-spheres",
+      "author": "zonked",
+      "license": "CC0-1.0",
+      "sourcePath": "06-sound.png",
+      "sheet": "06-sound.png",
+      "sheetSha256": "1351390af6652f5f392e13585dfb3e61b4466e45ed91140fedada7ca77f0c1df",
+      "rgbaSha256": "bc580335c2e0f3edbdf7ca4c00023e7bb2e7d8311c4a9f6bcca013074f68fb53",
+      "frameCount": 12,
+      "frameSize": 48,
+      "previewPath": "public/assets/files/oga-vfx-chuva-calor-cc0/oga-vfx-pulso-sonoro.png",
+      "previewSha256": "05275440b667db89bd01cba78d1e5a79c80874551bdb93bf2e2a206146c9333e",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-vfx-chuva-calor-cc0/orbs.zip",
+        "offset": 15889,
+        "compressed": 6938,
+        "method": 8,
+        "bytes": 6987,
+        "sha256": "8391b6d26e495d4b9abb60cc016e4ffa41d5991a73e80b725ea9a0fa07eae36f"
+      }
+    },
+    {
+      "slug": "oga-vfx-gelo-cristal",
+      "title": "Esfera de gelo cristalizada",
+      "category": "vfx",
+      "sourceUrl": "https://opengameart.org/content/animated-pixel-elemental-spheres",
+      "author": "zonked",
+      "license": "CC0-1.0",
+      "sourcePath": "08-ice.png",
+      "sheet": "08-ice.png",
+      "sheetSha256": "748e5288f33a6920ebeb7f2e797e9141b836dbd40ff298003f158adcd1aecc2d",
+      "rgbaSha256": "f1d370edcd937a8fd7a5c25c20cff77ca69941c004856f50b90c9f8030c15bda",
+      "frameCount": 12,
+      "frameSize": 48,
+      "previewPath": "public/assets/files/oga-vfx-chuva-calor-cc0/oga-vfx-gelo-cristal.png",
+      "previewSha256": "c7dba1abd0a2a4123d6664079974b875e8735e9d6cf2740ff46c3fa0c7502701",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-vfx-chuva-calor-cc0/orbs.zip",
+        "offset": 22881,
+        "compressed": 12076,
+        "method": 8,
+        "bytes": 12126,
+        "sha256": "2da5f22370d9d517ae7a066a68f4188434395cce01af7e96c50bbc97729e55ad"
+      }
+    },
+    {
+      "slug": "oga-vfx-agua-rotativa",
+      "title": "Esfera de água com ondas",
+      "category": "vfx",
+      "sourceUrl": "https://opengameart.org/content/animated-pixel-elemental-spheres",
+      "author": "zonked",
+      "license": "CC0-1.0",
+      "sourcePath": "010-water.png",
+      "sheet": "010-water.png",
+      "sheetSha256": "e21419cd264958999ab8d84b2a21dc71e365469b37959ca574e0f19edf851953",
+      "rgbaSha256": "6d73b41352294f010c3d7d494fe1ccf6fe3e3ba82a451e80cd46cbc4bf9c2bac",
+      "frameCount": 12,
+      "frameSize": 48,
+      "previewPath": "public/assets/files/oga-vfx-chuva-calor-cc0/oga-vfx-agua-rotativa.png",
+      "previewSha256": "413e41df0e35b8fff521f423c999670cffe1da9cfd43cb05caa56e6489b824e3",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-vfx-chuva-calor-cc0/orbs.zip",
+        "offset": 35012,
+        "compressed": 6446,
+        "method": 8,
+        "bytes": 6494,
+        "sha256": "cf229e7c43708988ac6d221aed89fa0b55d808c72d1c3d9b86a88cd50f9887f9"
+      }
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "slug": "rigflip-chave-tempo-e-exportacao-r6",
+  "title": "RigFlip: quadros, pausas e exportação editável no R6",
+  "author": "animeyeeter123 e colaboradores de RigFlip",
+  "license": "MIT",
+  "licenseEvidence": "https://github.com/animeyeeter123/r6-flipbook/blob/7e2a74494f5e70941a2fc8076ea676286d5e6aef/LICENSE",
+  "sourceCommit": "7e2a74494f5e70941a2fc8076ea676286d5e6aef",
+  "sourceTree": "https://github.com/animeyeeter123/r6-flipbook/tree/7e2a74494f5e70941a2fc8076ea676286d5e6aef",
+  "notice": "3 capítulos editoriais em português com autoria, licença e revisão da fonte em cada nota. Conteúdo somente textual; não é um vault publicado pelo autor original, não instala ferramentas e não teve playtest no Studio.",
+  "licenseSha256": "f734667e563a243d473b6cfbaab8856c4a624f2c18059e5a45570a3db481612f",
+  "sourceLicenseEvidence": [
+    "https://github.com/animeyeeter123/r6-flipbook/blob/7e2a74494f5e70941a2fc8076ea676286d5e6aef/LICENSE",
+    "https://github.com/animeyeeter123/r6-flipbook/blob/7e2a74494f5e70941a2fc8076ea676286d5e6aef/README.md"
+  ],
+  "sourceNoteCount": 3,
+  "documentFileCount": 5,
+  "accessoryFiles": 3,
+  "fileCount": 6,
+  "totalBytes": 9036,
+  "isTextOnly": true,
+  "draftVerificationZipSha256": "66eebeeac43b197cc69dc214fd6431692fc6e14bdf538a3d635bbf86d2ee5bc0",
+  "draftVerificationZipBytes": 6367,
+  "notes": [
+    {
+      "path": "01 Autoria R6/silhueta-sem-punho-ou-cotovelo.md",
+      "section": "01 Autoria R6",
+      "title": "Como ler um gesto no R6 sem criar canais que o corpo não tem?",
+      "author": "animeyeeter123 e colaboradores de RigFlip",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/animeyeeter123/r6-flipbook/blob/7e2a74494f5e70941a2fc8076ea676286d5e6aef/LICENSE",
+      "sourceUrl": "https://github.com/animeyeeter123/r6-flipbook/blob/7e2a74494f5e70941a2fc8076ea676286d5e6aef/README.md",
+      "sourceCommit": "7e2a74494f5e70941a2fc8076ea676286d5e6aef",
+      "sourceBlobGitSha": "ec3a7c0553940e8ed83ada465e50caf78b828a4c",
+      "sourceSha256": "73dc597ec702f8502e7fd7b4fd830f78e0368752756a5c611e6332ca83735766",
+      "sha256": "426078f855bc2609f04a6d0ed3391d3c436b243e4abae27fcb8d42455ffab6da",
+      "bytes": 1907,
+      "contentKind": "editorial-adaptation-of-author-documentation",
+      "language": "pt-BR",
+      "selectedSections": [
+        "Funcionalidades de autoria quadro a quadro",
+        "Exportação em KeyframeSequence"
+      ]
+    },
+    {
+      "path": "01 Autoria R6/quadro-e-intervalo-de-pausa.md",
+      "section": "01 Autoria R6",
+      "title": "A pose precisa durar mais, não obrigatoriamente ter mais movimento",
+      "author": "animeyeeter123 e colaboradores de RigFlip",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/animeyeeter123/r6-flipbook/blob/7e2a74494f5e70941a2fc8076ea676286d5e6aef/LICENSE",
+      "sourceUrl": "https://github.com/animeyeeter123/r6-flipbook/blob/7e2a74494f5e70941a2fc8076ea676286d5e6aef/index.html",
+      "sourceCommit": "7e2a74494f5e70941a2fc8076ea676286d5e6aef",
+      "sourceBlobGitSha": "69374b1e063348a9cec0796f17f7b2aa307d2993",
+      "sourceSha256": "61102b8694110ec72e44cfd91b6035b569b75b72d902159fa00b134b49d82cb7",
+      "sha256": "d3fc52a6d098b3e78cf61e8b2d646eb3a21c477d1fc7d29ce78f51cadeec473b",
+      "bytes": 1992,
+      "contentKind": "editorial-adaptation-of-author-documentation",
+      "language": "pt-BR",
+      "selectedSections": [
+        "Interface de FPS",
+        "Controles de quadro e sustentação",
+        "Visualização de loop"
+      ]
+    },
+    {
+      "path": "02 Arquivo nativo/validar-sequencia-e-canais-r6.md",
+      "section": "02 Arquivo nativo",
+      "title": "No arquivo final, confira o tempo e a árvore separadamente",
+      "author": "animeyeeter123 e colaboradores de RigFlip",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/animeyeeter123/r6-flipbook/blob/7e2a74494f5e70941a2fc8076ea676286d5e6aef/LICENSE",
+      "sourceUrl": "https://github.com/animeyeeter123/r6-flipbook/blob/7e2a74494f5e70941a2fc8076ea676286d5e6aef/app.js",
+      "sourceCommit": "7e2a74494f5e70941a2fc8076ea676286d5e6aef",
+      "sourceBlobGitSha": "4147623b35b1f5e6664700c6ff5c02c7d2a1c908",
+      "sourceSha256": "a1c3a450f48e244a7258c7dd17c2a5fa09ac56a168cf027dd7fa4f498266f8bb",
+      "sha256": "eb31ede2a7fd3ff43cf4e6867804da0000aaeae4a22b70ef58fada4e01cf9249",
+      "bytes": 1905,
+      "contentKind": "editorial-adaptation-of-author-documentation",
+      "language": "pt-BR",
+      "selectedSections": [
+        "Definição de rig R6",
+        "buildRbxmx / nomes e árvore de Pose",
+        "buildRbxmx / Time e Loop"
+      ]
+    }
+  ]
+}

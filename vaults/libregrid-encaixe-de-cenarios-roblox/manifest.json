@@ -1,0 +1,88 @@
+{
+  "slug": "libregrid-encaixe-de-cenarios-roblox",
+  "title": "LibreGrid: encaixe e orientação de objetos no Roblox",
+  "author": "hazel e colaboradores de LibreGrid",
+  "license": "MIT",
+  "licenseEvidence": "https://github.com/completelyhazel/LibreGrid/blob/ded6e9370f209342169b2def4d7b3a780bf1b40e/LICENSE",
+  "sourceCommit": "ded6e9370f209342169b2def4d7b3a780bf1b40e",
+  "sourceTree": "https://github.com/completelyhazel/LibreGrid/tree/ded6e9370f209342169b2def4d7b3a780bf1b40e",
+  "notice": "3 capítulos editoriais em português com autoria, licença e revisão da fonte em cada nota. Conteúdo somente textual; não é um vault publicado pelo autor original, não instala ferramentas e não teve playtest no Studio.",
+  "licenseSha256": "d46085213a599bcc7521b150398dd8fe38e245a28d6e61ac22e37527bf432240",
+  "sourceLicenseEvidence": [
+    "https://github.com/completelyhazel/LibreGrid/blob/ded6e9370f209342169b2def4d7b3a780bf1b40e/LICENSE",
+    "https://github.com/completelyhazel/LibreGrid/blob/ded6e9370f209342169b2def4d7b3a780bf1b40e/README.md"
+  ],
+  "sourceNoteCount": 3,
+  "documentFileCount": 5,
+  "accessoryFiles": 3,
+  "fileCount": 6,
+  "totalBytes": 8915,
+  "isTextOnly": true,
+  "draftVerificationZipSha256": "5909ca970ecec33f824d06594c13dac906d046160a76c639624a1c71d71f2b0c",
+  "draftVerificationZipBytes": 6262,
+  "notes": [
+    {
+      "path": "01 Superfícies e prévias/espaco-sem-superficie.md",
+      "section": "01 Superfícies e prévias",
+      "title": "A prévia perdeu a superfície: ela ainda pode ser confirmada?",
+      "author": "hazel e colaboradores de LibreGrid",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/completelyhazel/LibreGrid/blob/ded6e9370f209342169b2def4d7b3a780bf1b40e/LICENSE",
+      "sourceUrl": "https://github.com/completelyhazel/LibreGrid/blob/ded6e9370f209342169b2def4d7b3a780bf1b40e/usage.md",
+      "sourceCommit": "ded6e9370f209342169b2def4d7b3a780bf1b40e",
+      "sourceBlobGitSha": "e2113eb73d096557e03db005c182dba17a2f1e68",
+      "sourceSha256": "c31bc5b3eb971cc550a8467dfbc33ad682513f69923a86be58ab209c1e074e12",
+      "sha256": "cac222b62fad9fe506f96a4ad61809f977692d957a1cc77742561df8fee8036b",
+      "bytes": 1838,
+      "contentKind": "editorial-adaptation-of-author-documentation",
+      "language": "pt-BR",
+      "selectedSections": [
+        "LibreGridConfiguration",
+        "GetCFrameFromRay",
+        "GetCFrameAtMousePosition"
+      ]
+    },
+    {
+      "path": "01 Superfícies e prévias/grade-de-blocos-ou-decoracao.md",
+      "section": "01 Superfícies e prévias",
+      "title": "A grade do bloco não é a regra de todas as peças",
+      "author": "hazel e colaboradores de LibreGrid",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/completelyhazel/LibreGrid/blob/ded6e9370f209342169b2def4d7b3a780bf1b40e/LICENSE",
+      "sourceUrl": "https://github.com/completelyhazel/LibreGrid/blob/ded6e9370f209342169b2def4d7b3a780bf1b40e/uses.md",
+      "sourceCommit": "ded6e9370f209342169b2def4d7b3a780bf1b40e",
+      "sourceBlobGitSha": "06575eaecf8d2c568dd34f0b994c2fa5d0976d99",
+      "sourceSha256": "7373849575ecc2b5e36f404db6ebcbff850b886835a1b2558ab7a9018e0846cd",
+      "sha256": "007bf14935fe8e82127b5ad01286be4db49f598fc491fdc2e385e3725231de30",
+      "bytes": 1898,
+      "contentKind": "editorial-adaptation-of-author-documentation",
+      "language": "pt-BR",
+      "selectedSections": [
+        "3D Studio-like placement system",
+        "Minecraft-ish block placement system",
+        "2D Furniture placement system"
+      ]
+    },
+    {
+      "path": "02 Dimensão e orientação/centro-e-extensao-real.md",
+      "section": "02 Dimensão e orientação",
+      "title": "A célula ficou alinhada, mas o objeto ficou parcialmente embutido?",
+      "author": "hazel e colaboradores de LibreGrid",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/completelyhazel/LibreGrid/blob/ded6e9370f209342169b2def4d7b3a780bf1b40e/LICENSE",
+      "sourceUrl": "https://github.com/completelyhazel/LibreGrid/blob/ded6e9370f209342169b2def4d7b3a780bf1b40e/src/LibreGrid.luau",
+      "sourceCommit": "ded6e9370f209342169b2def4d7b3a780bf1b40e",
+      "sourceBlobGitSha": "6ce364abf9c52b6c2817a5c41633869a5ad860b8",
+      "sourceSha256": "f7d7924ed44bc6a30897c4f7d572c2e69cafe978e3e2b34aba3b9aacb21ce102",
+      "sha256": "41b2599fee7fef19656fbfefcd90041c919c96d98e98d4b814af37268c4451f9",
+      "bytes": 1954,
+      "contentKind": "editorial-adaptation-of-author-documentation",
+      "language": "pt-BR",
+      "selectedSections": [
+        "Main",
+        "NormalOffset",
+        "RoundCFrame"
+      ]
+    }
+  ]
+}

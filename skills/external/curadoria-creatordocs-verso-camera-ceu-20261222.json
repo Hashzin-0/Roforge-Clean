@@ -1,0 +1,290 @@
+{
+  "schemaVersion": 1,
+  "catalogProfiles": [
+    {
+      "slug": "creatordocs-blender-folhagem-verso-geometria",
+      "kind": "skill",
+      "title": "Frente e verso da folhagem: do Blender ao Studio",
+      "description": "Separe descarte de verso numa folha plana de uma face invertida na casca de um prop, com uma bancada opaca e quatro observações.",
+      "tags": [
+        "roblox-studio",
+        "blender",
+        "malha",
+        "folhagem"
+      ],
+      "category": "Produção Roblox Studio",
+      "license": "CC-BY-4.0",
+      "author": "Roforge / Roblox Creator Documentation Contributors",
+      "authorUrl": "https://github.com/Roblox/creator-docs",
+      "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/MeshPart.yaml#L26-L32",
+      "curatedMarkdown": true,
+      "sourceRevision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+      "references": [
+        {
+          "path": "content/en-us/reference/engine/classes/MeshPart.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "758852727cf689bcae4e7139bed05f117267cc9c",
+          "sha256": "b8d4dabea775a6de8916eed16d88304fdf4c3bb3225f7548b45eab18d7c71052",
+          "lineStart": 26,
+          "lineEnd": 32,
+          "sectionSha256": "231dbe74959a9ee9a6ec731b1b1502118a1412af9130df3448b36a3f05f23d25",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/MeshPart.yaml#L26-L32",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/MeshPart/DoubleSided"
+        },
+        {
+          "path": "content/en-us/tutorials/curriculums/environmental-art/assemble-an-asset-library.md",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "743965abc17deeefd86a2aa6e1cae7909f0405f2",
+          "sha256": "4f67181cc820dfe3de9a831bae9cd596673b8ca84eff45442a53f219c9ebed70",
+          "lineStart": 193,
+          "lineEnd": 195,
+          "sectionSha256": "3b73c4364214f119cd42e38bf69dd69419cc0d9c464b5ed1154f2869a301c4b4",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/tutorials/curriculums/environmental-art/assemble-an-asset-library.md#L193-L195",
+          "officialUrl": "https://create.roblox.com/docs/tutorials/curriculums/environmental-art/assemble-an-asset-library"
+        },
+        {
+          "path": "content/en-us/tutorials/curriculums/environmental-art/assemble-an-asset-library.md",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "743965abc17deeefd86a2aa6e1cae7909f0405f2",
+          "sha256": "4f67181cc820dfe3de9a831bae9cd596673b8ca84eff45442a53f219c9ebed70",
+          "lineStart": 208,
+          "lineEnd": 208,
+          "sectionSha256": "6bf34bf2542a51e3677f2152d5430bc246e2d926c8340d2fc4eb556afe7db9b1",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/tutorials/curriculums/environmental-art/assemble-an-asset-library.md#L208-L208",
+          "officialUrl": "https://create.roblox.com/docs/tutorials/curriculums/environmental-art/assemble-an-asset-library"
+        }
+      ],
+      "rightsNoticeUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/README.md#licenses",
+      "licenseUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/LICENSE",
+      "licenseSha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "differentFrom": {
+        "rodesigner-roblox-fbx-roundtrip": "Calibra origem/pivô/cores do FBX; não distingue verso de card e exterior da casca.",
+        "roblox-blender-normalmap-y-uv-tangentes": "Diagnostica a direção de relevo em pixels existentes, não desaparecimento completo de triângulos.",
+        "rgblox-revisor-leitura-material-pbr": "Confere leitura de materiais; este procedimento usa malha opaca sem mapas para separar topologia de aparência."
+      },
+      "markers": [
+        "DoubleSided desligado",
+        "DoubleSided ligado",
+        "quatro observações"
+      ],
+      "dedup": {
+        "method": "Jaccard, quatro palavras normalizadas, mais comparação de finalidade",
+        "skill": 127,
+        "agent": 99,
+        "ownCompared": 20,
+        "nearest": [
+          {
+            "slug": "yamazaki-revisor-aparencia-interativa",
+            "score": 0.0
+          },
+          {
+            "slug": "toilanguyen-game-technical-director",
+            "score": 0.0
+          },
+          {
+            "slug": "toilanguyen-game-creative-director",
+            "score": 0.0
+          }
+        ]
+      },
+      "files": {
+        "SKILL.md": "9829220592b3944cc7926dc7f4721d4988c288b9fd4db38431c768fde52c507f",
+        "SOURCE.md": "4486a7f27f5196097f4406d044d59c0df4ce9a6a05b6b68cec39824c025b37aa",
+        "LICENSE.txt": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+      },
+      "executedInStudio": false
+    },
+    {
+      "slug": "creatordocs-camera-angulo-invariante-proporcao",
+      "kind": "skill",
+      "title": "Câmera em perspectiva: escolha o ângulo fixo ao girar a tela",
+      "description": "Compare modos de campo de visão numa câmera de cenário e documente o que permanece enquadrado em paisagem, quadrado e retrato.",
+      "tags": [
+        "roblox-studio",
+        "camera",
+        "perspectiva",
+        "enquadramento"
+      ],
+      "category": "Produção Roblox Studio",
+      "license": "CC-BY-4.0",
+      "author": "Roforge / Roblox Creator Documentation Contributors",
+      "authorUrl": "https://github.com/Roblox/creator-docs",
+      "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/enums/FieldOfViewMode.yaml#L24-L46",
+      "curatedMarkdown": true,
+      "sourceRevision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+      "references": [
+        {
+          "path": "content/en-us/reference/engine/enums/FieldOfViewMode.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "951e57c517669fbdb0c70f7236f708bbd936e273",
+          "sha256": "1eedc48be60a005b76d3d0f56e29374f3156f4bc4bfcf2dab51b20aade34b6c2",
+          "lineStart": 24,
+          "lineEnd": 46,
+          "sectionSha256": "88b232cdb953ad622c625a56713258b91885709a39494149d0bfb6042d8a52b1",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/enums/FieldOfViewMode.yaml#L24-L46",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/enums/FieldOfViewMode"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/Camera.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "3124575a666fd3001ca03f8323ac3e6068f127fe",
+          "sha256": "797daceb91e916d66c52f19afe7b9e9602533fde7a446c04f0491331af5757d2",
+          "lineStart": 301,
+          "lineEnd": 315,
+          "sectionSha256": "b792a056b22d5deb7bcbc71a9665cd8a455b3b984cbd916dd58bdc6549242ae8",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/Camera.yaml#L301-L315",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/Camera/FieldOfViewMode"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/Camera.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "3124575a666fd3001ca03f8323ac3e6068f127fe",
+          "sha256": "797daceb91e916d66c52f19afe7b9e9602533fde7a446c04f0491331af5757d2",
+          "lineStart": 477,
+          "lineEnd": 489,
+          "sectionSha256": "dbf3f10c5cc7e5e2b5f43ea2175cad96ce7b0e6fbb43c6b3dad588f5f201c69f",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/Camera.yaml#L477-L489",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/Camera/MaxAxisFieldOfView"
+        }
+      ],
+      "rightsNoticeUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/README.md#licenses",
+      "licenseUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/LICENSE",
+      "licenseSha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "differentFrom": {
+        "claudeblox-showcase-enquadramento-revisao": "Revisa material visual já fornecido; esta bancada mede o FOV invariante e o corte entre proporções.",
+        "nevermore-camera-cinematografica-retorno": "Devolve controle após cinematografia, não seleciona o eixo angular.",
+        "open-game-camera-anti-clip": "Corrige recorte por obstrução geométrica, que não é o corte das bordas do viewport."
+      },
+      "markers": [
+        "11,55 studs",
+        "20,53",
+        "6,50",
+        "MaxAxisFieldOfView"
+      ],
+      "dedup": {
+        "method": "Jaccard, quatro palavras normalizadas, mais comparação de finalidade",
+        "skill": 127,
+        "agent": 99,
+        "ownCompared": 20,
+        "nearest": [
+          {
+            "slug": "creatordocs-revisor-atmosfera-silhuetas",
+            "score": 0.001686
+          },
+          {
+            "slug": "creatordocs-avatar-diagnostico-camadas",
+            "score": 0.001529
+          },
+          {
+            "slug": "yamazaki-revisor-aparencia-interativa",
+            "score": 0.0
+          }
+        ]
+      },
+      "files": {
+        "SKILL.md": "6fa1b9aa76a7ca23660ded51a27d721a5e4452edf8b45dc0631de2fecc7534c5",
+        "SOURCE.md": "0a057bd9f8a2c1c00e781601ed3ba14905d48f18308ffb2b3a324a4eef14bdf9",
+        "LICENSE.txt": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+      },
+      "executedInStudio": false
+    },
+    {
+      "slug": "creatordocs-ceu-seis-faces-costuras",
+      "kind": "skill",
+      "title": "Céu cúbico: calibrar seis faces e separar o sol do panorama",
+      "description": "Faça o mapa de doze emendas do Sky antes de girar o panorama e confira quais elementos não acompanham a rotação global.",
+      "tags": [
+        "roblox-studio",
+        "ceu",
+        "cubemap",
+        "arte-ambiental"
+      ],
+      "category": "Produção Roblox Studio",
+      "license": "CC-BY-4.0",
+      "author": "Roforge / Roblox Creator Documentation Contributors",
+      "authorUrl": "https://github.com/Roblox/creator-docs",
+      "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/environment/skybox.md#L26-L39",
+      "curatedMarkdown": true,
+      "sourceRevision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+      "references": [
+        {
+          "path": "content/en-us/environment/skybox.md",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "58312b2ac4005d0f47645f5c8b683668c1e93c82",
+          "sha256": "5dfd06d4af6c779f050574fafd0bd7252bae29c400c7e58156fdd022bf93297d",
+          "lineStart": 26,
+          "lineEnd": 39,
+          "sectionSha256": "745bd0dc25ae1c7dea20f933b213c8ca993175af6efe2343981cf10b2ee17a25",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/environment/skybox.md#L26-L39",
+          "officialUrl": "https://create.roblox.com/docs/environment/skybox"
+        },
+        {
+          "path": "content/en-us/environment/skybox.md",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "58312b2ac4005d0f47645f5c8b683668c1e93c82",
+          "sha256": "5dfd06d4af6c779f050574fafd0bd7252bae29c400c7e58156fdd022bf93297d",
+          "lineStart": 54,
+          "lineEnd": 62,
+          "sectionSha256": "baca7751b0165dad9ed865b20985365087de5dd13cf0562995834250e2bd40b9",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/environment/skybox.md#L54-L62",
+          "officialUrl": "https://create.roblox.com/docs/environment/skybox"
+        },
+        {
+          "path": "content/en-us/environment/skybox.md",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "58312b2ac4005d0f47645f5c8b683668c1e93c82",
+          "sha256": "5dfd06d4af6c779f050574fafd0bd7252bae29c400c7e58156fdd022bf93297d",
+          "lineStart": 89,
+          "lineEnd": 94,
+          "sectionSha256": "58248ced07467628066596dbc420e0a60b337d90c554e5c494d2b1d26b8d0010",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/environment/skybox.md#L89-L94",
+          "officialUrl": "https://create.roblox.com/docs/environment/skybox"
+        }
+      ],
+      "rightsNoticeUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/README.md#licenses",
+      "licenseUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/LICENSE",
+      "licenseSha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "differentFrom": {
+        "open-game-day-night": "Orquestra o ciclo temporal; aqui o relógio fica fixo durante a inspeção das arestas.",
+        "creatordocs-nuvens-lookdev-contraste": "Ajusta contraste das nuvens dinâmicas, não o mapeamento do cubo Sky.",
+        "el4cteo-roblox-world-building": "Panorama de produção de mundos sem o percurso das 12 emendas e o controle sol pintado versus gerado."
+      },
+      "markers": [
+        "12 arestas únicas",
+        "SkyboxOrientation",
+        "CelestialBodiesShown"
+      ],
+      "dedup": {
+        "method": "Jaccard, quatro palavras normalizadas, mais comparação de finalidade",
+        "skill": 127,
+        "agent": 99,
+        "ownCompared": 20,
+        "nearest": [
+          {
+            "slug": "roblox-blender-export-motor6d-skinned",
+            "score": 0.002837
+          },
+          {
+            "slug": "yamazaki-revisor-aparencia-interativa",
+            "score": 0.0
+          },
+          {
+            "slug": "toilanguyen-game-technical-director",
+            "score": 0.0
+          }
+        ]
+      },
+      "files": {
+        "SKILL.md": "3dc42d6b9ad1853c1c8654c4160c728687db4e5fb1b4f3e9b256043c40c1cf70",
+        "SOURCE.md": "e8cc4cd7cbda058cab863d39d58d3ebf37e57ecbd84f125109ad2115632d3485",
+        "LICENSE.txt": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+      },
+      "executedInStudio": false
+    }
+  ],
+  "newConceptualSkills": 3,
+  "exclusions": [
+    "VideoFrame e densidade de SurfaceGui descartados por cobertura direta em perfis existentes."
+  ],
+  "note": "Adaptações documentais de prosa CC BY 4.0; não são plugins, agentes executáveis ou ativos nativos. Casos editoriais não são playtests."
+}

@@ -1,0 +1,196 @@
+[
+  {
+    "slug": "godot-curado-cel-rampeado",
+    "category": "shaders",
+    "author": "Rafael Bordoni",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/eldskald/godot4-cel-shader/blob/8129cec497e008ded7af44b323860163e6aa50db/LICENSE",
+    "licenseSha256": "c19d2be6731d53f104098470ae12a3463cc646e552c64ecef485fa98ca5b68e5",
+    "sourceUrl": "https://github.com/eldskald/godot4-cel-shader/blob/8129cec497e008ded7af44b323860163e6aa50db/src/cel-shader-base.gdshader",
+    "sourceCommit": "8129cec497e008ded7af44b323860163e6aa50db",
+    "file": "/assets/files/godot-shaders-funcoes-mit/godot-curado-cel-rampeado.zip",
+    "sha256": "682a647e25c0b63092109380a2a1e33d65ce31f86d5ebb164c0f2586ca78dfd1",
+    "bytes": 7908,
+    "parts": [
+      {
+        "filename": "cel-shader-base.gdshader",
+        "sourcePath": "src/cel-shader-base.gdshader",
+        "sourceGitBlob": "e7804bc85425a90ad32fdc3362eac33940b3154c",
+        "sha256": "ec816bcbc0c2d2de5a8840c97b53a5ce19a020ace3194d780126774789458d2f",
+        "shaderType": "spatial"
+      },
+      {
+        "filename": "outline.gdshader",
+        "sourcePath": "src/outline.gdshader",
+        "sourceGitBlob": "318bf0b644c8df4aaec7c09d5db03d6d8e2c5b28",
+        "sha256": "9330ff967a08bd8262ca5a5e1a5e72f14b75b58c24a68d014929628feeb6df68",
+        "shaderType": "spatial"
+      },
+      {
+        "filename": "includes/anisotropy.gdshaderinc",
+        "sourcePath": "src/includes/anisotropy.gdshaderinc",
+        "sourceGitBlob": "0c4973715f8c5fea92008ab034dc8ad6cde28e1c",
+        "sha256": "c6db63258ca1cb3e3a94cb829c11154b2d103069de42abe4d3ea0464442acc2e",
+        "shaderType": "include"
+      },
+      {
+        "filename": "includes/backlight.gdshaderinc",
+        "sourcePath": "src/includes/backlight.gdshaderinc",
+        "sourceGitBlob": "0d31286ecdf81803c20cabe9d7ed22083a5268ba",
+        "sha256": "76337b7488dfc16b1d58ee1f448d3a0c1aac0b712685f73a68b46ae765d55a97",
+        "shaderType": "include"
+      },
+      {
+        "filename": "includes/base-cel-shader.gdshaderinc",
+        "sourcePath": "src/includes/base-cel-shader.gdshaderinc",
+        "sourceGitBlob": "fd6a9e07e951dedec6197c740743a3bb8624357c",
+        "sha256": "3dab35a69ca42922cd8ada34769ea22f98fb5be04c56c4762988f00bbda575a2",
+        "shaderType": "include"
+      },
+      {
+        "filename": "includes/emission.gdshaderinc",
+        "sourcePath": "src/includes/emission.gdshaderinc",
+        "sourceGitBlob": "f10a33ea081f5c53c977ea89e49d65607db86c58",
+        "sha256": "9270c772c78ef9e2fd1aa4989e828ba37523592cc535748f5b8451666c730acc",
+        "shaderType": "include"
+      },
+      {
+        "filename": "includes/height-map.gdshaderinc",
+        "sourcePath": "src/includes/height-map.gdshaderinc",
+        "sourceGitBlob": "0360dbc159ddf6439f9a55f7388401e9f1b3c654",
+        "sha256": "4d10ee1beb228e885ce78a85689bd44663fab2bc22cff0a9cb1e4bc98b54db35",
+        "shaderType": "include"
+      },
+      {
+        "filename": "includes/normal-map.gdshaderinc",
+        "sourcePath": "src/includes/normal-map.gdshaderinc",
+        "sourceGitBlob": "c0fc8233abbd5ea74c306e15705ad557ab7c7362",
+        "sha256": "8fb676f0357e7cfb004e4774d46c262f8b8d5096dcd15e93e7bbfaf31e367756",
+        "shaderType": "include"
+      },
+      {
+        "filename": "includes/occlusion.gdshaderinc",
+        "sourcePath": "src/includes/occlusion.gdshaderinc",
+        "sourceGitBlob": "20e92a27e0cdbeed26bfbfd8039bfa2966764d38",
+        "sha256": "470b2680c82ec7cfac7a206ee2141516fd874f035fbee6fa5c544e0147c8ed10",
+        "shaderType": "include"
+      },
+      {
+        "filename": "includes/reflections.gdshaderinc",
+        "sourcePath": "src/includes/reflections.gdshaderinc",
+        "sourceGitBlob": "840ebf66dd1476413b5a1e3567f8d1824f64a931",
+        "sha256": "951ccd27b84619c69e67db00297bf754d0f31b5e8e111dd0893767440d04a852",
+        "shaderType": "include"
+      },
+      {
+        "filename": "includes/refraction.gdshaderinc",
+        "sourcePath": "src/includes/refraction.gdshaderinc",
+        "sourceGitBlob": "66bff75338050f76a753b374c097968bd7536f83",
+        "sha256": "e417f5a66c9e95d7dcbbb699863428ca087e5df69616796fc62179fd334d08b4",
+        "shaderType": "include"
+      },
+      {
+        "filename": "includes/transparency.gdshaderinc",
+        "sourcePath": "src/includes/transparency.gdshaderinc",
+        "sourceGitBlob": "42a35c41b6ae3cd6a8372d9f2d100adfe4e9428c",
+        "sha256": "3180087be5dc2038f507e5224f6bdb53e67946a0cf9959557d829c481b3a8b75",
+        "shaderType": "include"
+      }
+    ]
+  },
+  {
+    "slug": "godot-curado-sombra-2d-projetada",
+    "category": "shaders",
+    "author": "Joan Roig",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/joanroig/godot-shaders/blob/e8a50f8a876045a4357d26e4484514cba1764966/LICENSE",
+    "licenseSha256": "4439ea6f5b69c688d059967777d168bf55d207bf37cfe7daa738060b0f6aca6a",
+    "sourceUrl": "https://github.com/joanroig/godot-shaders/blob/e8a50f8a876045a4357d26e4484514cba1764966/dynamic-shadow-shader-for-2d-sprites/dynamic-shadow-shader-for-2d-sprites.gdshader",
+    "sourceCommit": "e8a50f8a876045a4357d26e4484514cba1764966",
+    "file": "/assets/files/godot-shaders-funcoes-mit/godot-curado-sombra-2d-projetada.zip",
+    "sha256": "eab99d1e0c26c3e48421ad4e6a94af3b28fa39f9e40e1714e4dd7cc29c8d22d3",
+    "bytes": 2811,
+    "parts": [
+      {
+        "filename": "dynamic-shadow-shader-for-2d-sprites.gdshader",
+        "sourcePath": "dynamic-shadow-shader-for-2d-sprites/dynamic-shadow-shader-for-2d-sprites.gdshader",
+        "sourceGitBlob": "cad4cf67b5fe213e0289a956797e34134a14ffc8",
+        "sha256": "fde63dcd116945dae97ab2f7284b57ef273be52ef5c7d1ca05ad833ba25b4f73",
+        "shaderType": "canvas_item"
+      }
+    ]
+  },
+  {
+    "slug": "godot-curado-refracao-silhueta",
+    "category": "shaders",
+    "author": "gamedevserj",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/gamedevserj/Godot-Shaders/blob/2ff00d21b0d8cd7d6cabb1a2be98d827565f1f6c/LICENSE",
+    "licenseSha256": "b2ac25424cd2a6e3d5fbcb1f5e6c579c2f45274091283fc93045ef43185ce461",
+    "sourceUrl": "https://github.com/gamedevserj/Godot-Shaders/blob/2ff00d21b0d8cd7d6cabb1a2be98d827565f1f6c/StealthCloakEffect/stealth_cloak_effect.gdshader",
+    "sourceCommit": "2ff00d21b0d8cd7d6cabb1a2be98d827565f1f6c",
+    "file": "/assets/files/godot-shaders-funcoes-mit/godot-curado-refracao-silhueta.zip",
+    "sha256": "fd5ea7757e8e231c2a72866c2091076bc5789f203382b59606dc88898eefe42c",
+    "bytes": 2336,
+    "parts": [
+      {
+        "filename": "stealth_cloak_effect.gdshader",
+        "sourcePath": "StealthCloakEffect/stealth_cloak_effect.gdshader",
+        "sourceGitBlob": "085e3387171192674a2ce4ac5c93d4b3b3005940",
+        "sha256": "b7697879d85b762fc0abf70f485b3baddb9aaada38bf34c6e270b04f75f57a12",
+        "shaderType": "canvas_item"
+      }
+    ]
+  },
+  {
+    "slug": "godot-curado-ponte-particulas",
+    "category": "shaders",
+    "author": "GDQuest e contribuidores",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/gdquest-demos/godot-shaders/blob/158a4905165afc27cd8f91e4b296aa7ba41c1df0/LICENSE",
+    "licenseSha256": "d895723e270f826dbec911c369998e6a9ae2f1e2fa20627002b251d9a3884df1",
+    "sourceUrl": "https://github.com/gdquest-demos/godot-shaders/blob/158a4905165afc27cd8f91e4b296aa7ba41c1df0/godot/Shaders/particle_bridge_particle.gdshader",
+    "sourceCommit": "158a4905165afc27cd8f91e4b296aa7ba41c1df0",
+    "file": "/assets/files/godot-shaders-funcoes-mit/godot-curado-ponte-particulas.zip",
+    "sha256": "c1132b0f8ced6540783af5d3fcb001f8990bd07ce9a6cb4be0ecc1a8a34c532e",
+    "bytes": 9010,
+    "parts": [
+      {
+        "filename": "particle_bridge_particle.gdshader",
+        "sourcePath": "godot/Shaders/particle_bridge_particle.gdshader",
+        "sourceGitBlob": "15339eaa0e9110977fff3dfb32af72e743dd17f6",
+        "sha256": "3547a2bd9b4c5343dedc3ae42166abb310d6064353b71ef79e70b80a75af6e78",
+        "shaderType": "particles"
+      },
+      {
+        "filename": "particle_bridge_spatial.gdshader",
+        "sourcePath": "godot/Shaders/particle_bridge_spatial.gdshader",
+        "sourceGitBlob": "ff7c82849148121b030fa89d2dd2a767cd765a5e",
+        "sha256": "7db21e2242c5d744d0e383bb0e43e06fef72d81135691731ea20fda967b1f20c",
+        "shaderType": "spatial"
+      }
+    ]
+  },
+  {
+    "slug": "godot-curado-brilho-pregravado",
+    "category": "shaders",
+    "author": "GDQuest e contribuidores",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/gdquest-demos/godot-shaders/blob/158a4905165afc27cd8f91e4b296aa7ba41c1df0/LICENSE",
+    "licenseSha256": "d895723e270f826dbec911c369998e6a9ae2f1e2fa20627002b251d9a3884df1",
+    "sourceUrl": "https://github.com/gdquest-demos/godot-shaders/blob/158a4905165afc27cd8f91e4b296aa7ba41c1df0/godot/Shaders/baked_sprite_glow.gdshader",
+    "sourceCommit": "158a4905165afc27cd8f91e4b296aa7ba41c1df0",
+    "file": "/assets/files/godot-shaders-funcoes-mit/godot-curado-brilho-pregravado.zip",
+    "sha256": "c9fb0393b478dd135b1318424e981a64a405ffce6c36e713e768f154c3ef00cf",
+    "bytes": 7845,
+    "parts": [
+      {
+        "filename": "baked_sprite_glow.gdshader",
+        "sourcePath": "godot/Shaders/baked_sprite_glow.gdshader",
+        "sourceGitBlob": "7832e586ef7eae9eba1f4e01ed94d0e013909080",
+        "sha256": "daf2e2d2370472ec69732990e45bac4818812cad88fc72183ff0cbb554985a51",
+        "shaderType": "canvas_item"
+      }
+    ]
+  }
+]

@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "kind": "vault",
+  "slug": "roforge-homologacao-malha-estatica-roblox",
+  "author": "Roforge",
+  "license": "MIT",
+  "licenseSha256": "0663f2b10598bea4e2f676e06e47ca318f8952ba30788b4ae59ae027cf5b18df",
+  "notes": [
+    {
+      "path": "00 Start Here/Home.md",
+      "author": "Roforge",
+      "license": "MIT",
+      "sha256": "ae5b5fa85cd0b83ff093b3db232116dbf1e2ac416628b79e7d5598afa2b704bf"
+    },
+    {
+      "path": "01 Contrato da malha/Medidas e contato.md",
+      "author": "Roforge",
+      "license": "MIT",
+      "sha256": "47134ddbf8ef3a594eb2b9a9a9c1c3cfd156769a0d108b4f4b6c0e54c2daee08"
+    },
+    {
+      "path": "01 Contrato da malha/Identidade do exportado.md",
+      "author": "Roforge",
+      "license": "MIT",
+      "sha256": "d5b2dc6e5530910b8ce62ad3f3455408602fdfcc009f5caa8a16ba898354c8bb"
+    },
+    {
+      "path": "02 Diagnóstico controlado/Isolar a camada do defeito.md",
+      "author": "Roforge",
+      "license": "MIT",
+      "sha256": "23186a738e2c6793b583a4c55f212ebef6a780b32b99b9bff4c52cc09eeb6e2a"
+    },
+    {
+      "path": "02 Diagnóstico controlado/Cena de prova reproduzível.md",
+      "author": "Roforge",
+      "license": "MIT",
+      "sha256": "7e35a2f3f711eb7d960ce2e745be5e8376fce732098f27e52ceff05b529082e0"
+    },
+    {
+      "path": "03 Aceite e regressão/Decisão e regressão.md",
+      "author": "Roforge",
+      "license": "MIT",
+      "sha256": "266d290fe05970af866f4d62b0703ab70a90227fd7d8da43d90cf91301bbbda4"
+    },
+    {
+      "path": "03 Aceite e regressão/Ficha copiável de aceitação.md",
+      "author": "Roforge",
+      "license": "MIT",
+      "sha256": "482fab966353a9751ba05d3db9707e72bfe5037d6a9d6cc76ef334d190795c15"
+    }
+  ],
+  "primaryReferences": [
+    "https://create.roblox.com/docs/art/modeling/specifications",
+    "https://create.roblox.com/docs/studio/importer",
+    "https://create.roblox.com/docs/reference/engine/classes/MeshPart",
+    "https://docs.blender.org/manual/en/latest/scene_layout/scene/properties.html#units",
+    "https://docs.blender.org/manual/en/latest/addons/import_export/scene_gltf2.html"
+  ],
+  "sourcePolicy": "Original editorial. Referências citadas, sem conteúdo copiado ou scripts.",
+  "distinctFrom": "Homologação com controles, mediação de evidências e ficha de aceite; não reempacota o vault de seleções e exportação, nem o guia Khronos."
+}

@@ -1,0 +1,57 @@
+[
+  {
+    "slug": "retro-platformer-crystal-caverns",
+    "sourceUrl": "https://github.com/stm1978/retro-platformer/blob/9835295888c7cb8afa795ca2a31707a65167c2ea/levels/level1.json",
+    "licenseUrl": "https://github.com/stm1978/retro-platformer/blob/9835295888c7cb8afa795ca2a31707a65167c2ea/README.md#licence",
+    "spdx": "CC0-1.0",
+    "grid": [
+      60,
+      12
+    ],
+    "sourceFiles": {
+      "level1.json": "4383d5d311cfe319f2b97dcca6e41c09f70b0c604aa412ec00115c11df931b39"
+    },
+    "file": "/assets/files/cc0-map-layouts/retro-platformer-crystal-caverns.zip",
+    "bytes": 983,
+    "sha256": "88bcb43f283a222675e9e50bfb722a449286c1a3002519779f3ace4be196985e",
+    "preview": "/assets/files/cc0-map-layouts/retro-platformer-crystal-caverns.png",
+    "previewSha256": "0b15fb95903b1004253d8c4cb8f95a495dc6eee3adbe9222f77e6257fff68354"
+  },
+  {
+    "slug": "retro-platformer-skyward-peaks",
+    "sourceUrl": "https://github.com/stm1978/retro-platformer/blob/9835295888c7cb8afa795ca2a31707a65167c2ea/levels/level2.json",
+    "licenseUrl": "https://github.com/stm1978/retro-platformer/blob/9835295888c7cb8afa795ca2a31707a65167c2ea/README.md#licence",
+    "spdx": "CC0-1.0",
+    "grid": [
+      60,
+      12
+    ],
+    "sourceFiles": {
+      "level2.json": "0fc8fcc261b1e91952c4969e7e3964c46d9dd174e008c1970e5f7a4166bdaef4"
+    },
+    "file": "/assets/files/cc0-map-layouts/retro-platformer-skyward-peaks.zip",
+    "bytes": 1022,
+    "sha256": "a5e62b1bbaff181a142eebacea0136b776ff79a8b967005710c8edb995710a5a",
+    "preview": "/assets/files/cc0-map-layouts/retro-platformer-skyward-peaks.png",
+    "previewSha256": "2e3463f3421f846cf071886b2e9942e758475e08b1af15db0cc0eb11bfbfd935"
+  },
+  {
+    "slug": "bowman-desert-tiled",
+    "sourceUrl": "https://github.com/jamesbowman/tiled-maps/blob/ffc49fa820a77811e3655eb1f60b58a8bdeb1f6c/gameart2d-desert.tmx",
+    "licenseUrl": "https://github.com/jamesbowman/tiled-maps/blob/ffc49fa820a77811e3655eb1f60b58a8bdeb1f6c/README.md#gameart2d-desert",
+    "spdx": "CC0-1.0",
+    "grid": [
+      120,
+      18
+    ],
+    "sourceFiles": {
+      "gameart2d-desert.tmx": "cbe5227fe71781838ecf1deed4934a4be2a486e0190d5f09fd18987ebd70ff1d",
+      "gameart2d-desert.png": "2b670717cf5a637807ded59454518e67346986270316de4d3824088125534142"
+    },
+    "file": "/assets/files/cc0-map-layouts/bowman-desert-tiled.zip",
+    "bytes": 200984,
+    "sha256": "2169696d1ee7d6f9d021b895b4dbb339ac9048334c248240653c0a50a8b047b8",
+    "preview": "/assets/files/cc0-map-layouts/bowman-desert-tiled.png",
+    "previewSha256": "5135bf45b2b82dab3ce14ebe28bdb0ad607c0d9bbb8597d8c4e724717bbfa35a"
+  }
+]

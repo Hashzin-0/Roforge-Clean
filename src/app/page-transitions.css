@@ -1,0 +1,19 @@
+/* The five bands follow the page transition in the supplied catalog preview. */
+.rf-page-curtain {
+ position:fixed;inset:0;z-index:10000;display:grid;grid-template-columns:repeat(5,1fr);
+ pointer-events:none;visibility:hidden;overflow:hidden;
+}
+.rf-page-curtain:not([data-phase=idle]) {visibility:visible}
+.rf-page-band {
+ background:#ff6a1f;transform:scaleY(0);transform-origin:bottom;
+}
+.rf-page-curtain[data-phase=reveal] .rf-page-band {transform-origin:top}
+.rf-page-curtain-label {
+ position:absolute;inset:0;display:grid;place-items:center;padding:24px;
+ text-align:center;overflow-wrap:anywhere;color:#211008;font-weight:900;
+ font-size:clamp(2rem,10vw,8rem);line-height:1;letter-spacing:-.045em;text-transform:uppercase;
+ opacity:0;transition:opacity .18s;
+}
+.rf-page-curtain[data-phase=cover] .rf-page-curtain-label {opacity:1;transition-delay:.28s}
+@media (prefers-reduced-motion:reduce) {.rf-page-curtain{display:none}}
+[data-motion=off] .rf-page-curtain {display:none}

@@ -1,0 +1,1028 @@
+[
+  {
+    "slug": "ui-opcoes-paineis-de-carvalho",
+    "title": "Formulário de opções em carvalho",
+    "category": "ui",
+    "license": "CC0-1.0",
+    "author": "Sheetwise Studio",
+    "sourceUrl": "https://sheetwise.itch.io/pocket-panels-oak-cream",
+    "source": {
+      "fileName": "Pocket-Panels-Oak-Cream-CC0.zip",
+      "archiveBytes": 37952,
+      "archiveSha256": "b6e5857a5334d20024acde592a90989c434f8f7bfb23ee2bf893db6df6f76efd",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "primaryUrl": "https://sheetwise.itch.io/pocket-panels-oak-cream",
+      "process": "Peças procedurais: o autor usou assistência de IA para escrever o código dos desenhos; não usou um modelo gerador de imagens.",
+      "originalNotice": "Pocket Panels Oak Cream/LICENSE.txt"
+    },
+    "images": [
+      {
+        "file": "panel_window.png",
+        "originalPath": "Pocket Panels Oak Cream/parts/1x/panel_window.png",
+        "width": 32,
+        "height": 32,
+        "sha256": "ec2751e9139516d6f210e6ff09d491860526c6ae80aa1845361d420d45e247b1",
+        "pixelsSha256": "bcdc3255f57ad63b1ac083a049c02e73da5d699c17276f81f4064ab64db0bc37",
+        "bytes": 314,
+        "sliceCenter": [
+          8,
+          8,
+          24,
+          24
+        ]
+      },
+      {
+        "file": "panel_inset.png",
+        "originalPath": "Pocket Panels Oak Cream/parts/1x/panel_inset.png",
+        "width": 12,
+        "height": 12,
+        "sha256": "a4ad6c60b981c850ef64abe8d83d5533840abc815477b3c111ddfdf998f74caf",
+        "pixelsSha256": "85dd541a1f29bfbb3fb4bf5922ba14dd16d73a32a2f2cb27b8b8a399e3a2405b",
+        "bytes": 138,
+        "sliceCenter": [
+          3,
+          3,
+          9,
+          9
+        ]
+      },
+      {
+        "file": "slider_track.png",
+        "originalPath": "Pocket Panels Oak Cream/parts/1x/slider_track.png",
+        "width": 32,
+        "height": 6,
+        "sha256": "69e3cf393fa011e2706d8ac3bd3078ea02bfbc0668e6df59072569db61586254",
+        "pixelsSha256": "b27653ab1ce491d1c305340544b9b1313d328dec3b8e54b4936a3c92c2b97b3a",
+        "bytes": 141,
+        "sliceCenter": [
+          3,
+          2,
+          29,
+          4
+        ]
+      },
+      {
+        "file": "slider_fill.png",
+        "originalPath": "Pocket Panels Oak Cream/parts/1x/slider_fill.png",
+        "width": 32,
+        "height": 6,
+        "sha256": "afeaa8368cb64c1e88f8ac21de4af59590a2a88a5c15ff4e1b053eca9920be73",
+        "pixelsSha256": "4816e9ddc0fecd139da2a6523cc9f618bc52428f17d0a19fbf4a6773acc3755e",
+        "bytes": 125,
+        "sliceCenter": [
+          3,
+          2,
+          29,
+          4
+        ]
+      },
+      {
+        "file": "slider_knob.png",
+        "originalPath": "Pocket Panels Oak Cream/parts/1x/slider_knob.png",
+        "width": 8,
+        "height": 12,
+        "sha256": "c132d9591009d06d9a4ea5e10b0bcf3010cea800760c021f552552d27e3b0611",
+        "pixelsSha256": "bed5a557eed5d118a9fa686d4513939c54ba80580de8d007b443fb7f72a72fc1",
+        "bytes": 155,
+        "sliceCenter": null
+      },
+      {
+        "file": "checkbox_off.png",
+        "originalPath": "Pocket Panels Oak Cream/parts/1x/checkbox_off.png",
+        "width": 10,
+        "height": 10,
+        "sha256": "3b1b6d4147d3f800076b2bbb35c9738492109e19894098d3e79c026732c42833",
+        "pixelsSha256": "ec23225d943558cebfa85762f833c04e4b58c40738c76faa7bb391f856280b73",
+        "bytes": 139,
+        "sliceCenter": null
+      },
+      {
+        "file": "checkbox_on.png",
+        "originalPath": "Pocket Panels Oak Cream/parts/1x/checkbox_on.png",
+        "width": 10,
+        "height": 10,
+        "sha256": "d9ff2bfd1de8acaeb9deec30125c5fc5a83078e10198c82007a75ea1788ed489",
+        "pixelsSha256": "56b17f6d73ad764775f877bfa218a332b24951926cf0de9c6f1301f81e8d40ad",
+        "bytes": 172,
+        "sliceCenter": null
+      },
+      {
+        "file": "radio_off.png",
+        "originalPath": "Pocket Panels Oak Cream/parts/1x/radio_off.png",
+        "width": 10,
+        "height": 10,
+        "sha256": "1594ca42bd4e557308a01d6c46ad761721028d02a5cf0589f124504fb8205f4c",
+        "pixelsSha256": "761d15897eac5351d47d134ab1e8d8a2e811c4d2513f2adbc4b27cf481d58bf7",
+        "bytes": 162,
+        "sliceCenter": null
+      },
+      {
+        "file": "radio_on.png",
+        "originalPath": "Pocket Panels Oak Cream/parts/1x/radio_on.png",
+        "width": 10,
+        "height": 10,
+        "sha256": "9510fbc4ae6531d70de8219cf53235231ba11cb5d17afe43a94e12e269eea8d1",
+        "pixelsSha256": "38f6814bb481925e8a489cf1a3538e7970d3d83a947f7900825fa05bb1e5aa81",
+        "bytes": 196,
+        "sliceCenter": null
+      },
+      {
+        "file": "button_medium_normal.png",
+        "originalPath": "Pocket Panels Oak Cream/parts/1x/button_medium_normal.png",
+        "width": 40,
+        "height": 18,
+        "sha256": "a1014ee20dc43a0bcf60ed8cff3383a2573f9222580a387e221ae5e5948c5ac2",
+        "pixelsSha256": "ed15058a001da046317dbc7fbd0d8b1c605b9b289445aa9df5e673f6345a9123",
+        "bytes": 170,
+        "sliceCenter": [
+          4,
+          3,
+          36,
+          14
+        ]
+      },
+      {
+        "file": "button_medium_pressed.png",
+        "originalPath": "Pocket Panels Oak Cream/parts/1x/button_medium_pressed.png",
+        "width": 40,
+        "height": 18,
+        "sha256": "aac8e616f3d5508a5e0a52304b92968508450e30351b84593d5a97c696077e8f",
+        "pixelsSha256": "4bf1e09ea583d9e06100767f6e7b778a6a1d8b3701a6eb809bca620a4562e9e5",
+        "bytes": 158,
+        "sliceCenter": [
+          4,
+          3,
+          36,
+          14
+        ]
+      },
+      {
+        "file": "button_medium_disabled.png",
+        "originalPath": "Pocket Panels Oak Cream/parts/1x/button_medium_disabled.png",
+        "width": 40,
+        "height": 18,
+        "sha256": "5a820d73c14947875ee58cb67682fc07e7aee83cdd35d041c8232a75f5a7dd2f",
+        "pixelsSha256": "04cf436c4798d2620e1ef8b5f2a48363e12791c744fad380a9465bbbfa8d5a9e",
+        "bytes": 165,
+        "sliceCenter": [
+          4,
+          3,
+          36,
+          14
+        ]
+      }
+    ],
+    "scene": [
+      {
+        "name": "Janela",
+        "file": "panel_window.png",
+        "rect": [
+          0,
+          0,
+          300,
+          168
+        ],
+        "className": "ImageLabel",
+        "pressedImage": null,
+        "hoverImage": null,
+        "frame": null
+      },
+      {
+        "name": "Grupo",
+        "file": "panel_inset.png",
+        "rect": [
+          18,
+          30,
+          264,
+          98
+        ],
+        "className": "ImageLabel",
+        "pressedImage": null,
+        "hoverImage": null,
+        "frame": null
+      },
+      {
+        "name": "Pista",
+        "file": "slider_track.png",
+        "rect": [
+          130,
+          48,
+          115,
+          10
+        ],
+        "className": "ImageLabel",
+        "pressedImage": null,
+        "hoverImage": null,
+        "frame": null
+      },
+      {
+        "name": "Volume",
+        "file": "slider_fill.png",
+        "rect": [
+          130,
+          48,
+          66,
+          10
+        ],
+        "className": "ImageLabel",
+        "pressedImage": null,
+        "hoverImage": null,
+        "frame": null
+      },
+      {
+        "name": "Alca",
+        "file": "slider_knob.png",
+        "rect": [
+          187,
+          43,
+          15,
+          20
+        ],
+        "className": "ImageButton",
+        "pressedImage": null,
+        "hoverImage": null,
+        "frame": null
+      },
+      {
+        "name": "Vibracao",
+        "file": "checkbox_on.png",
+        "rect": [
+          128,
+          68,
+          17,
+          17
+        ],
+        "className": "ImageButton",
+        "pressedImage": null,
+        "hoverImage": null,
+        "frame": null
+      },
+      {
+        "name": "ModoLivre",
+        "file": "radio_on.png",
+        "rect": [
+          128,
+          97,
+          16,
+          16
+        ],
+        "className": "ImageButton",
+        "pressedImage": null,
+        "hoverImage": null,
+        "frame": null
+      },
+      {
+        "name": "ModoGuiado",
+        "file": "radio_off.png",
+        "rect": [
+          201,
+          97,
+          16,
+          16
+        ],
+        "className": "ImageButton",
+        "pressedImage": null,
+        "hoverImage": null,
+        "frame": null
+      },
+      {
+        "name": "Aplicar",
+        "file": "button_medium_normal.png",
+        "rect": [
+          175,
+          135,
+          95,
+          24
+        ],
+        "className": "ImageButton",
+        "pressedImage": "button_medium_pressed.png",
+        "hoverImage": null,
+        "frame": null
+      }
+    ],
+    "labels": [
+      {
+        "name": "Titulo",
+        "text": "Opções",
+        "rect": [
+          75,
+          5,
+          150,
+          18
+        ],
+        "bright": false
+      },
+      {
+        "name": "Som",
+        "text": "Volume",
+        "rect": [
+          33,
+          44,
+          65,
+          17
+        ],
+        "bright": false
+      },
+      {
+        "name": "Vibrar",
+        "text": "Vibração",
+        "rect": [
+          30,
+          69,
+          73,
+          17
+        ],
+        "bright": false
+      },
+      {
+        "name": "Modo",
+        "text": "Modo",
+        "rect": [
+          38,
+          97,
+          50,
+          16
+        ],
+        "bright": false
+      },
+      {
+        "name": "Livre",
+        "text": "Livre",
+        "rect": [
+          146,
+          98,
+          46,
+          14
+        ],
+        "bright": false
+      },
+      {
+        "name": "Guiado",
+        "text": "Guiado",
+        "rect": [
+          219,
+          98,
+          51,
+          14
+        ],
+        "bright": false
+      },
+      {
+        "name": "Salvar",
+        "text": "Aplicar",
+        "rect": [
+          190,
+          140,
+          64,
+          14
+        ],
+        "bright": false
+      }
+    ],
+    "canvas": [
+      300,
+      168
+    ],
+    "animationStrip": null,
+    "sha256": "426482387a812e9f4990527c551826296bb533f1bd48e8e5f5272610f8d24af4",
+    "bytes": 12126,
+    "file": "/assets/files/interfaces-carvalho-pergaminho-toque/ui-opcoes-paineis-de-carvalho.zip",
+    "preview": "/assets/files/interfaces-carvalho-pergaminho-toque/ui-opcoes-paineis-de-carvalho.webp",
+    "previewSha256": "65f21c17a6ae3ced882947ec158d38b749413f03708d13c123dd31d29ef52d41",
+    "membersSha256": {
+      "panel_window.png": "ec2751e9139516d6f210e6ff09d491860526c6ae80aa1845361d420d45e247b1",
+      "panel_inset.png": "a4ad6c60b981c850ef64abe8d83d5533840abc815477b3c111ddfdf998f74caf",
+      "slider_track.png": "69e3cf393fa011e2706d8ac3bd3078ea02bfbc0668e6df59072569db61586254",
+      "slider_fill.png": "afeaa8368cb64c1e88f8ac21de4af59590a2a88a5c15ff4e1b053eca9920be73",
+      "slider_knob.png": "c132d9591009d06d9a4ea5e10b0bcf3010cea800760c021f552552d27e3b0611",
+      "checkbox_off.png": "3b1b6d4147d3f800076b2bbb35c9738492109e19894098d3e79c026732c42833",
+      "checkbox_on.png": "d9ff2bfd1de8acaeb9deec30125c5fc5a83078e10198c82007a75ea1788ed489",
+      "radio_off.png": "1594ca42bd4e557308a01d6c46ad761721028d02a5cf0589f124504fb8205f4c",
+      "radio_on.png": "9510fbc4ae6531d70de8219cf53235231ba11cb5d17afe43a94e12e269eea8d1",
+      "button_medium_normal.png": "a1014ee20dc43a0bcf60ed8cff3383a2573f9222580a387e221ae5e5948c5ac2",
+      "button_medium_pressed.png": "aac8e616f3d5508a5e0a52304b92968508450e30351b84593d5a97c696077e8f",
+      "button_medium_disabled.png": "5a820d73c14947875ee58cb67682fc07e7aee83cdd35d041c8232a75f5a7dd2f",
+      "manifesto.json": "52f2937985fb1e93d259053563eecb8f8e6afe4e0fe71960d857a47077ce3376",
+      "layout.rbxmx": "cb61cf0cd90cc28bc342d7dd6fc9d6e79196df26c382a28bafc07c9b920c74f6",
+      "LICENSE.txt": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "AVISO-ORIGINAL.txt": "1fcdab87acb4aca73d33fa9ce6f49f8246acc424d37c424fe6f57195cd56b829",
+      "CREDITOS.txt": "d6956618d6e5f4c2d167303edab0dc36b4f4fa457eb87cafa1a2a573fd9533cc",
+      "LEIA-ME.txt": "ca368c9f66335e320a1875aaa105c9439d11373ab717f5946d07f6e5f815b874"
+    }
+  },
+  {
+    "slug": "ui-dialogo-de-pergaminho-ramificado",
+    "title": "Conversa ramificada em pergaminho",
+    "category": "ui",
+    "license": "CC0-1.0",
+    "author": "Kestrelwick Studios",
+    "sourceUrl": "https://kestrelwick.itch.io/ui-lite-free-pixel-art-ui-kit-dialogue-box-sampler-buttons-bars-text-box",
+    "source": {
+      "fileName": "UI_Lite_Free_Pixel_UI.zip",
+      "archiveBytes": 15513,
+      "archiveSha256": "bcad5c13ed08e0d314d08e9a68a87612b0a5f944e4863142c0b0b0ef0f997138",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "primaryUrl": "https://kestrelwick.itch.io/ui-lite-free-pixel-art-ui-kit-dialogue-box-sampler-buttons-bars-text-box",
+      "process": "A equipe informa desenho procedural por código Python/Pillow escrito com IA e revisado por humanos, sem modelo gerador de imagens.",
+      "originalNotice": "UI_Lite_Free_Pixel_UI/LICENSE.txt"
+    },
+    "images": [
+      {
+        "file": "textbox_parchment_dialogue_304x56.png",
+        "originalPath": "UI_Lite_Free_Pixel_UI/dialogue-parchment/textbox_parchment_dialogue_304x56.png",
+        "width": 304,
+        "height": 56,
+        "sha256": "c81af787b495d64e25fb36244fb360a8bbac2e40fcfa113ba3897e7fccc97e50",
+        "pixelsSha256": "3117bfbb3917d86f9c260abff365d564a7239e6927c9eb03853b7fa224640004",
+        "bytes": 560,
+        "sliceCenter": null
+      },
+      {
+        "file": "nameplate_parchment_64.png",
+        "originalPath": "UI_Lite_Free_Pixel_UI/dialogue-parchment/nameplate_parchment_64.png",
+        "width": 64,
+        "height": 16,
+        "sha256": "ffe2d82a4eb5544ee584c499d8422a409aea5cca1e34da829ceb9ae6b30e17ee",
+        "pixelsSha256": "ac2c4ba094462b3d109a6f7da2a8f32c260e4681a3ea86a7b4bfbfa400452900",
+        "bytes": 231,
+        "sliceCenter": null
+      },
+      {
+        "file": "portrait_parchment_48.png",
+        "originalPath": "UI_Lite_Free_Pixel_UI/dialogue-parchment/portrait_parchment_48.png",
+        "width": 48,
+        "height": 48,
+        "sha256": "7d9eca00a2d3e5c8920111d7924d19b026a7df0bc0a3a2b391845f010e27357b",
+        "pixelsSha256": "c22e8f011b4b7c9dacc567109d904b7ea4a1606bfb68a2ef9d6e4b83a9bafdc8",
+        "bytes": 379,
+        "sliceCenter": null
+      },
+      {
+        "file": "button_parchment_normal_128.png",
+        "originalPath": "UI_Lite_Free_Pixel_UI/dialogue-parchment/button_parchment_normal_128.png",
+        "width": 128,
+        "height": 16,
+        "sha256": "318e4115f6348b3efa7190bcf71c0868ec44972406c7c900a771f644e30d80a5",
+        "pixelsSha256": "f2a58776d92ac2d71e94cc1e5c4b397732d19854b0169f384698b87a5461c604",
+        "bytes": 186,
+        "sliceCenter": null
+      },
+      {
+        "file": "button_parchment_disabled_128.png",
+        "originalPath": "UI_Lite_Free_Pixel_UI/dialogue-parchment/button_parchment_disabled_128.png",
+        "width": 128,
+        "height": 16,
+        "sha256": "cdc8fe942d23ca8a07fc2846799b5b8bf49e144644d26df65e114f8cad5f524f",
+        "pixelsSha256": "88cb56c90b74d5068c3957573c4ce755774d230fc63edabbfd608152a20fb69c",
+        "bytes": 184,
+        "sliceCenter": null
+      },
+      {
+        "file": "button_parchment_pressed_128.png",
+        "originalPath": "UI_Lite_Free_Pixel_UI/dialogue-parchment/button_parchment_pressed_128.png",
+        "width": 128,
+        "height": 16,
+        "sha256": "efe8e719eaff4f171da598792eb6b2f737eed214705033d6658cc49e770739bb",
+        "pixelsSha256": "a7d9234920f2cced7e44909f04154e3ded357eb40659d473c1539ff1c95795b7",
+        "bytes": 171,
+        "sliceCenter": null
+      },
+      {
+        "file": "button_parchment_hover_128.png",
+        "originalPath": "UI_Lite_Free_Pixel_UI/dialogue-parchment/button_parchment_hover_128.png",
+        "width": 128,
+        "height": 16,
+        "sha256": "a6451fb7b2a9441bba358af82769c6e195b3827845bf911b1528891f006e9ae1",
+        "pixelsSha256": "b976d38f7a9ab4e006a54b24cb3f4c6bdea0010d3d17048ad7883274d3bcf27f",
+        "bytes": 205,
+        "sliceCenter": null
+      },
+      {
+        "file": "next_arrow_parchment_bounce_strip.png",
+        "originalPath": "UI_Lite_Free_Pixel_UI/dialogue-parchment/next_arrow_parchment_bounce_strip.png",
+        "width": 54,
+        "height": 11,
+        "sha256": "80f8b70f3e02d4f60cb15e3992e5ca084c4c958142fdc44c42c4cc36ebb0cea2",
+        "pixelsSha256": "3f1d59e6c6c18775ca5ee692dd5119572f04fd70ed33c796d11f8930c9eb79cc",
+        "bytes": 219,
+        "sliceCenter": null
+      }
+    ],
+    "scene": [
+      {
+        "name": "Caixa",
+        "file": "textbox_parchment_dialogue_304x56.png",
+        "rect": [
+          8,
+          17,
+          304,
+          56
+        ],
+        "className": "ImageLabel",
+        "pressedImage": null,
+        "hoverImage": null,
+        "frame": null
+      },
+      {
+        "name": "Retrato",
+        "file": "portrait_parchment_48.png",
+        "rect": [
+          19,
+          21,
+          48,
+          48
+        ],
+        "className": "ImageLabel",
+        "pressedImage": null,
+        "hoverImage": null,
+        "frame": null
+      },
+      {
+        "name": "Nome",
+        "file": "nameplate_parchment_64.png",
+        "rect": [
+          75,
+          5,
+          64,
+          16
+        ],
+        "className": "ImageLabel",
+        "pressedImage": null,
+        "hoverImage": null,
+        "frame": null
+      },
+      {
+        "name": "Arquivo",
+        "file": "button_parchment_normal_128.png",
+        "rect": [
+          25,
+          82,
+          128,
+          16
+        ],
+        "className": "ImageButton",
+        "pressedImage": "button_parchment_pressed_128.png",
+        "hoverImage": "button_parchment_hover_128.png",
+        "frame": null
+      },
+      {
+        "name": "Mapa",
+        "file": "button_parchment_normal_128.png",
+        "rect": [
+          165,
+          82,
+          128,
+          16
+        ],
+        "className": "ImageButton",
+        "pressedImage": "button_parchment_pressed_128.png",
+        "hoverImage": "button_parchment_hover_128.png",
+        "frame": null
+      },
+      {
+        "name": "Continuar",
+        "file": "next_arrow_parchment_bounce_strip.png",
+        "rect": [
+          288,
+          52,
+          9,
+          11
+        ],
+        "className": "ImageLabel",
+        "pressedImage": null,
+        "hoverImage": null,
+        "frame": [
+          0,
+          0,
+          9,
+          11
+        ]
+      }
+    ],
+    "labels": [
+      {
+        "name": "Interlocutor",
+        "text": "Iara",
+        "rect": [
+          80,
+          7,
+          54,
+          12
+        ],
+        "bright": false
+      },
+      {
+        "name": "Pergunta",
+        "text": "Por onde começamos?",
+        "rect": [
+          81,
+          34,
+          195,
+          19
+        ],
+        "bright": false
+      },
+      {
+        "name": "OpcaoArquivo",
+        "text": "Pelo arquivo",
+        "rect": [
+          29,
+          84,
+          120,
+          12
+        ],
+        "bright": false
+      },
+      {
+        "name": "OpcaoMapa",
+        "text": "Pelo mapa",
+        "rect": [
+          169,
+          84,
+          120,
+          12
+        ],
+        "bright": false
+      }
+    ],
+    "canvas": [
+      320,
+      118
+    ],
+    "animationStrip": {
+      "file": "next_arrow_parchment_bounce_strip.png",
+      "frameWidth": 9,
+      "frameHeight": 11,
+      "frames": 6,
+      "axis": "horizontal"
+    },
+    "sha256": "b01d92d4278d07a3ba8bcdd253689aa8239c5074d306132b8e81de21b2ca7545",
+    "bytes": 11029,
+    "file": "/assets/files/interfaces-carvalho-pergaminho-toque/ui-dialogo-de-pergaminho-ramificado.zip",
+    "preview": "/assets/files/interfaces-carvalho-pergaminho-toque/ui-dialogo-de-pergaminho-ramificado.webp",
+    "previewSha256": "731f4ab679e525061aab5a67c674a7a407187688adf26e7bf9ee5a787321ce47",
+    "membersSha256": {
+      "textbox_parchment_dialogue_304x56.png": "c81af787b495d64e25fb36244fb360a8bbac2e40fcfa113ba3897e7fccc97e50",
+      "nameplate_parchment_64.png": "ffe2d82a4eb5544ee584c499d8422a409aea5cca1e34da829ceb9ae6b30e17ee",
+      "portrait_parchment_48.png": "7d9eca00a2d3e5c8920111d7924d19b026a7df0bc0a3a2b391845f010e27357b",
+      "button_parchment_normal_128.png": "318e4115f6348b3efa7190bcf71c0868ec44972406c7c900a771f644e30d80a5",
+      "button_parchment_disabled_128.png": "cdc8fe942d23ca8a07fc2846799b5b8bf49e144644d26df65e114f8cad5f524f",
+      "button_parchment_pressed_128.png": "efe8e719eaff4f171da598792eb6b2f737eed214705033d6658cc49e770739bb",
+      "button_parchment_hover_128.png": "a6451fb7b2a9441bba358af82769c6e195b3827845bf911b1528891f006e9ae1",
+      "next_arrow_parchment_bounce_strip.png": "80f8b70f3e02d4f60cb15e3992e5ca084c4c958142fdc44c42c4cc36ebb0cea2",
+      "manifesto.json": "0b69df68d6fe0bdfa65ff99a2c8332d770a00923e439cc84695cd834cb3eb72c",
+      "layout.rbxmx": "2e5fbd27dac1bea04b76501fa15a548abf37d652c827af636ea8ddcf35d7fff7",
+      "LICENSE.txt": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "AVISO-ORIGINAL.txt": "14360c4b24368aff6d9bb02c0a55d1c4bda6f6f80fc225212dabdca9630b5128",
+      "CREDITOS.txt": "4f1452933b767f1ee7685f2936c6277205f5784edb7c2f8a2a663c1a59af4a69",
+      "LEIA-ME.txt": "3967f20b7af68f441eddf55d07615ec8fe3c33f7fd27110100cc7bf7a555a98a"
+    }
+  },
+  {
+    "slug": "ui-comando-tatil-recarga-visual",
+    "title": "Comando tátil com recarga visual",
+    "category": "ui",
+    "license": "CC0-1.0",
+    "author": "Pixel Frog",
+    "sourceUrl": "https://pixelfrog-assets.itch.io/treasure-hunters",
+    "source": {
+      "fileName": "Treasure Hunters.zip",
+      "archiveBytes": 1397175,
+      "archiveSha256": "24411442b64cbe6c50048d34bfff41a7748cefc3f17de048aeb7ea5908542a35",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "primaryUrl": "https://pixelfrog-assets.itch.io/treasure-hunters",
+      "process": "O autor informa que não usou IA generativa. O layout da navegação é uma adaptação editorial para Roblox.",
+      "originalNotice": null
+    },
+    "images": [
+      {
+        "file": "baixo.png",
+        "originalPath": "Treasure Hunters/Wood and Paper UI/Sprites/Mobile Buttons/Mobile Buttons/1.png",
+        "width": 28,
+        "height": 28,
+        "sha256": "e01fa8326549f6bc6a39d8cd2c6c6d99258219ce98350c786255604c507984ef",
+        "pixelsSha256": "e62e29373561be267b3b553f41c2eaa95b8308f8cc89e1443cae3fabc85e15dd",
+        "bytes": 376,
+        "sliceCenter": null
+      },
+      {
+        "file": "cima.png",
+        "originalPath": "Treasure Hunters/Wood and Paper UI/Sprites/Mobile Buttons/Mobile Buttons/2.png",
+        "width": 28,
+        "height": 28,
+        "sha256": "ca8f963fb1f297bd8fb27ef38394cacd8ae304583e5fa116b94da8ccb0825a3e",
+        "pixelsSha256": "cf08768678f1e8ce8268a749f79261f776535f5480c322e5e798d159b1c5f737",
+        "bytes": 369,
+        "sliceCenter": null
+      },
+      {
+        "file": "esquerda.png",
+        "originalPath": "Treasure Hunters/Wood and Paper UI/Sprites/Mobile Buttons/Mobile Buttons/3.png",
+        "width": 28,
+        "height": 28,
+        "sha256": "9b69e0ef3132f761416b7e896eb6df7037266cf2fff7eb5f2c5f4c5550bf5d84",
+        "pixelsSha256": "709af1e848be62050ebe5465554a3043faa45dc41e95ade8d36fe72caac32aa8",
+        "bytes": 388,
+        "sliceCenter": null
+      },
+      {
+        "file": "direita.png",
+        "originalPath": "Treasure Hunters/Wood and Paper UI/Sprites/Mobile Buttons/Mobile Buttons/4.png",
+        "width": 28,
+        "height": 28,
+        "sha256": "58a2a4d1967692b23538fa64d6de34275d90d0bfd2b9f29f8a30e358de550331",
+        "pixelsSha256": "6f4e5ad3c810a1a63087bb23fed7684bf1d10fc24034188d60ac618bbab444e1",
+        "bytes": 381,
+        "sliceCenter": null
+      },
+      {
+        "file": "aceitar.png",
+        "originalPath": "Treasure Hunters/Wood and Paper UI/Sprites/Mobile Buttons/Mobile Buttons/5.png",
+        "width": 28,
+        "height": 28,
+        "sha256": "5d9c88529a2bd36fe3b8983c5559d747c863d36bb0da96fa392711598b26a5e0",
+        "pixelsSha256": "c3a3232f7b20b6527329edf1394d9ab5977c2bb0d144416487131823b9148ae6",
+        "bytes": 464,
+        "sliceCenter": null
+      },
+      {
+        "file": "voltar.png",
+        "originalPath": "Treasure Hunters/Wood and Paper UI/Sprites/Mobile Buttons/Mobile Buttons/6.png",
+        "width": 28,
+        "height": 28,
+        "sha256": "80ebb8c94cb641a628d3861c0093d2de5b386a08f4b158df4fcbe3d0089a8058",
+        "pixelsSha256": "9ab8d116d1eef5d512c1cce830a92a2a6807c6aa26fd8b80d5aad4cd2f225bec",
+        "bytes": 468,
+        "sliceCenter": null
+      },
+      {
+        "file": "recarga-01.png",
+        "originalPath": "Treasure Hunters/Wood and Paper UI/Sprites/Mobile Buttons/Mobile Buttons Cooldown/1.png",
+        "width": 26,
+        "height": 24,
+        "sha256": "1032dc33d717b8ba2c2fb00025eafb4f8a004cb92a54b07d4c9b05e1ae4dc17f",
+        "pixelsSha256": "900e0bf7054268a7327c33f3d3e7cb265fe7ff8f08dfd7b03abf5c3dc89d6504",
+        "bytes": 147,
+        "sliceCenter": null
+      },
+      {
+        "file": "recarga-02.png",
+        "originalPath": "Treasure Hunters/Wood and Paper UI/Sprites/Mobile Buttons/Mobile Buttons Cooldown/2.png",
+        "width": 26,
+        "height": 24,
+        "sha256": "613eacbb120a53032aca52d800e981acbf91a7f15b40de6dd57eee8195f1c590",
+        "pixelsSha256": "7942994965d2451553c5e13c0f03b7dfda4172c947e73361ec603d57eda50fc8",
+        "bytes": 141,
+        "sliceCenter": null
+      },
+      {
+        "file": "recarga-03.png",
+        "originalPath": "Treasure Hunters/Wood and Paper UI/Sprites/Mobile Buttons/Mobile Buttons Cooldown/3.png",
+        "width": 26,
+        "height": 24,
+        "sha256": "83ab6f5340bc5fee54192530723fc72bbd2ca095875d983970bfc95a7d6dee11",
+        "pixelsSha256": "007492803f6c437eca874d0b43afeaad1f94ec1a9e36a9010c6a397becb66fd3",
+        "bytes": 136,
+        "sliceCenter": null
+      },
+      {
+        "file": "recarga-04.png",
+        "originalPath": "Treasure Hunters/Wood and Paper UI/Sprites/Mobile Buttons/Mobile Buttons Cooldown/4.png",
+        "width": 26,
+        "height": 24,
+        "sha256": "871361342d81a3167ce0337ec87d68ebe9ab20aec0215e997a81aa05561e1049",
+        "pixelsSha256": "4c59c2d935f8836e8c45125cc44f441f3a0ef8f1f8481180134c0633a47a604f",
+        "bytes": 135,
+        "sliceCenter": null
+      },
+      {
+        "file": "recarga-05.png",
+        "originalPath": "Treasure Hunters/Wood and Paper UI/Sprites/Mobile Buttons/Mobile Buttons Cooldown/5.png",
+        "width": 26,
+        "height": 24,
+        "sha256": "dc5532ef4d9563e723fb8cb8e6e39030793f4715662621533c2d25addec819d0",
+        "pixelsSha256": "b751132f9f076e3f0f8851e158e900cb57502beb736cce8dc2498433ffb8bf3d",
+        "bytes": 136,
+        "sliceCenter": null
+      },
+      {
+        "file": "recarga-06.png",
+        "originalPath": "Treasure Hunters/Wood and Paper UI/Sprites/Mobile Buttons/Mobile Buttons Cooldown/6.png",
+        "width": 26,
+        "height": 24,
+        "sha256": "d49306b2664d77da0c36c8926eee06ff6915091a429e06dd2e2f3744dda03480",
+        "pixelsSha256": "fd281faeacdb9780ccc275753d028066fba43990c84de35efc092672c22f111e",
+        "bytes": 134,
+        "sliceCenter": null
+      },
+      {
+        "file": "recarga-07.png",
+        "originalPath": "Treasure Hunters/Wood and Paper UI/Sprites/Mobile Buttons/Mobile Buttons Cooldown/7.png",
+        "width": 26,
+        "height": 24,
+        "sha256": "3d4ea89ac9f47151d1257e5422751eda923f04144a5cc72c6a928f7cadb7d820",
+        "pixelsSha256": "a05b6d33c7d7bfe35e5d1c5f43064b2d985f90bc705b8dcf9a9d2b6e5a53e748",
+        "bytes": 135,
+        "sliceCenter": null
+      },
+      {
+        "file": "recarga-08.png",
+        "originalPath": "Treasure Hunters/Wood and Paper UI/Sprites/Mobile Buttons/Mobile Buttons Cooldown/8.png",
+        "width": 26,
+        "height": 24,
+        "sha256": "b271d93e2821c48c62fcc0241cf2e8cbe66acd94f47fc7958c691d41d69e0bca",
+        "pixelsSha256": "9a1b1f94a1fc73ea1bb8eda371cb89447bcba9aaea13053285c90a7b962b57ab",
+        "bytes": 134,
+        "sliceCenter": null
+      },
+      {
+        "file": "recarga-09.png",
+        "originalPath": "Treasure Hunters/Wood and Paper UI/Sprites/Mobile Buttons/Mobile Buttons Cooldown/9.png",
+        "width": 26,
+        "height": 24,
+        "sha256": "ef542fe24302699bbf11ac528b378ebed86187a7f87eaa776cba82c7ce0c7206",
+        "pixelsSha256": "a11afe43ddaf0385a6213922edf74d2ee0ee14fbbeda176093cebc462f38eb34",
+        "bytes": 133,
+        "sliceCenter": null
+      },
+      {
+        "file": "recarga-10.png",
+        "originalPath": "Treasure Hunters/Wood and Paper UI/Sprites/Mobile Buttons/Mobile Buttons Cooldown/10.png",
+        "width": 26,
+        "height": 24,
+        "sha256": "f9b00452543ece841a038b8de97b0aa622c86167187c4ab408509a7342507c71",
+        "pixelsSha256": "3f1f8b1c3aa27debfa4d052c145e6f65ffbd11598441be11e63c32db8c0e42ab",
+        "bytes": 129,
+        "sliceCenter": null
+      },
+      {
+        "file": "recarga-11.png",
+        "originalPath": "Treasure Hunters/Wood and Paper UI/Sprites/Mobile Buttons/Mobile Buttons Cooldown/11.png",
+        "width": 26,
+        "height": 24,
+        "sha256": "71785cd534b13648982dc9f3f001da4d7171ed4ad435f176a2f08a94b6702428",
+        "pixelsSha256": "e3c2a90dea43e735b7e84811d49c8f14e3febd92bc1a121d6d9e7f6027a4ba34",
+        "bytes": 127,
+        "sliceCenter": null
+      },
+      {
+        "file": "recarga-12.png",
+        "originalPath": "Treasure Hunters/Wood and Paper UI/Sprites/Mobile Buttons/Mobile Buttons Cooldown/12.png",
+        "width": 26,
+        "height": 24,
+        "sha256": "8f4448114f4093c2b920426cecaf5f7f1edde85d3e576d428bf02d4b198d34f0",
+        "pixelsSha256": "cb3e869b692e75f2e4c71ba4b84b8fd38172236dd782db5e40116f6be3cbbd4f",
+        "bytes": 116,
+        "sliceCenter": null
+      }
+    ],
+    "scene": [
+      {
+        "name": "Tecla_cima",
+        "file": "cima.png",
+        "rect": [
+          67,
+          13,
+          46,
+          46
+        ],
+        "className": "ImageButton",
+        "pressedImage": null,
+        "hoverImage": null,
+        "frame": null
+      },
+      {
+        "name": "Tecla_esquerda",
+        "file": "esquerda.png",
+        "rect": [
+          18,
+          61,
+          46,
+          46
+        ],
+        "className": "ImageButton",
+        "pressedImage": null,
+        "hoverImage": null,
+        "frame": null
+      },
+      {
+        "name": "Tecla_direita",
+        "file": "direita.png",
+        "rect": [
+          116,
+          61,
+          46,
+          46
+        ],
+        "className": "ImageButton",
+        "pressedImage": null,
+        "hoverImage": null,
+        "frame": null
+      },
+      {
+        "name": "Tecla_baixo",
+        "file": "baixo.png",
+        "rect": [
+          67,
+          109,
+          46,
+          46
+        ],
+        "className": "ImageButton",
+        "pressedImage": null,
+        "hoverImage": null,
+        "frame": null
+      },
+      {
+        "name": "Tecla_aceitar",
+        "file": "aceitar.png",
+        "rect": [
+          224,
+          37,
+          46,
+          46
+        ],
+        "className": "ImageButton",
+        "pressedImage": null,
+        "hoverImage": null,
+        "frame": null
+      },
+      {
+        "name": "Tecla_voltar",
+        "file": "voltar.png",
+        "rect": [
+          175,
+          88,
+          46,
+          46
+        ],
+        "className": "ImageButton",
+        "pressedImage": null,
+        "hoverImage": null,
+        "frame": null
+      },
+      {
+        "name": "RecargaExemplo",
+        "file": "recarga-07.png",
+        "rect": [
+          226,
+          38,
+          42,
+          40
+        ],
+        "className": "ImageLabel",
+        "pressedImage": null,
+        "hoverImage": null,
+        "frame": null
+      }
+    ],
+    "labels": [
+      {
+        "name": "Legenda",
+        "text": "Navegação",
+        "rect": [
+          175,
+          139,
+          114,
+          17
+        ],
+        "bright": true
+      }
+    ],
+    "canvas": [
+      320,
+      165
+    ],
+    "animationStrip": null,
+    "sha256": "bb406d838f91a4f2bf013f13ab9053bf9664d851aa9b6750ff7361b88e5c157c",
+    "bytes": 13655,
+    "file": "/assets/files/interfaces-carvalho-pergaminho-toque/ui-comando-tatil-recarga-visual.zip",
+    "preview": "/assets/files/interfaces-carvalho-pergaminho-toque/ui-comando-tatil-recarga-visual.webp",
+    "previewSha256": "772948a1fdbc6c9a548be8731bb71f98b72fe10a40a41599e3d31381e1bdc1c8",
+    "membersSha256": {
+      "baixo.png": "e01fa8326549f6bc6a39d8cd2c6c6d99258219ce98350c786255604c507984ef",
+      "cima.png": "ca8f963fb1f297bd8fb27ef38394cacd8ae304583e5fa116b94da8ccb0825a3e",
+      "esquerda.png": "9b69e0ef3132f761416b7e896eb6df7037266cf2fff7eb5f2c5f4c5550bf5d84",
+      "direita.png": "58a2a4d1967692b23538fa64d6de34275d90d0bfd2b9f29f8a30e358de550331",
+      "aceitar.png": "5d9c88529a2bd36fe3b8983c5559d747c863d36bb0da96fa392711598b26a5e0",
+      "voltar.png": "80ebb8c94cb641a628d3861c0093d2de5b386a08f4b158df4fcbe3d0089a8058",
+      "recarga-01.png": "1032dc33d717b8ba2c2fb00025eafb4f8a004cb92a54b07d4c9b05e1ae4dc17f",
+      "recarga-02.png": "613eacbb120a53032aca52d800e981acbf91a7f15b40de6dd57eee8195f1c590",
+      "recarga-03.png": "83ab6f5340bc5fee54192530723fc72bbd2ca095875d983970bfc95a7d6dee11",
+      "recarga-04.png": "871361342d81a3167ce0337ec87d68ebe9ab20aec0215e997a81aa05561e1049",
+      "recarga-05.png": "dc5532ef4d9563e723fb8cb8e6e39030793f4715662621533c2d25addec819d0",
+      "recarga-06.png": "d49306b2664d77da0c36c8926eee06ff6915091a429e06dd2e2f3744dda03480",
+      "recarga-07.png": "3d4ea89ac9f47151d1257e5422751eda923f04144a5cc72c6a928f7cadb7d820",
+      "recarga-08.png": "b271d93e2821c48c62fcc0241cf2e8cbe66acd94f47fc7958c691d41d69e0bca",
+      "recarga-09.png": "ef542fe24302699bbf11ac528b378ebed86187a7f87eaa776cba82c7ce0c7206",
+      "recarga-10.png": "f9b00452543ece841a038b8de97b0aa622c86167187c4ab408509a7342507c71",
+      "recarga-11.png": "71785cd534b13648982dc9f3f001da4d7171ed4ad435f176a2f08a94b6702428",
+      "recarga-12.png": "8f4448114f4093c2b920426cecaf5f7f1edde85d3e576d428bf02d4b198d34f0",
+      "manifesto.json": "50b532d5c968cd7ad36e8eeff95150e4ea02b76dffb33c8dccf40a9a37095e1e",
+      "layout.rbxmx": "fa17e8d90a71caba776acac4f433c9b923f296e98369dcb7ac98e8a72082e60e",
+      "LICENSE.txt": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "CREDITOS.txt": "7b67866267cd91247ef8732449988a4fcf9643552bf5813d03614c784ddef5cf",
+      "LEIA-ME.txt": "1e3770d8673b5b68a77af3366f4fc12ae878c34136e2d5d679c83ede819dc4b6"
+    }
+  }
+]

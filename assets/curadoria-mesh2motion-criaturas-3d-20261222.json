@@ -1,0 +1,464 @@
+{
+  "schemaVersion": 1,
+  "source": {
+    "url": "https://github.com/Mesh2Motion/mesh2motion-app",
+    "author": "Mesh2Motion",
+    "authorUrl": "https://mesh2motion.org/",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "appCommit": "342da14956893dab0d2a4687588c2ce09f423e01",
+    "appLicense": "https://github.com/Mesh2Motion/mesh2motion-app/blob/342da14956893dab0d2a4687588c2ce09f423e01/LICENSE-CC0.MD",
+    "appLicenseGitBlobSha1": "94ad1fbd6db91a77e2890ebf92c868a1201308a6",
+    "appLicenseSha256": "52fec1c484df708c16b4c27b2bf0d7f0d3994105c57adc4b9e6f95bcfd9de65f",
+    "artCommit": "5f5b23426cca0de00093cd6ac81797cf95644278",
+    "artLicense": "https://github.com/Mesh2Motion/mesh2motion-assets/blob/5f5b23426cca0de00093cd6ac81797cf95644278/LICENSE",
+    "artLicenseGitBlobSha1": "0e259d42c996742e9e3cba14c677129b2c1b6311",
+    "artLicenseSha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+    "docRoblox": "https://create.roblox.com/docs/studio/importer",
+    "docRobloxAnimacoes": "https://create.roblox.com/docs/onboarding/artists"
+  },
+  "counts": {
+    "families": 7,
+    "clips": 11,
+    "distinctSkinnedMeshes": 5
+  },
+  "pack": {
+    "path": "public/assets/files/mesh2motion-criaturas-cc0/movimentos.zip",
+    "bytes": 809850,
+    "sha256": "460741826757b93958200897bc2887d556cb5b0bd4b72b571d536f4857a0b57a",
+    "licenseEntry": "LICENSE-CC0.txt",
+    "sourceEntry": "FONTE-E-USO.txt"
+  },
+  "roblox": {
+    "avatarCompatibility": "custom-creature-rig",
+    "r6": false,
+    "r15": false,
+    "studioTested": false
+  },
+  "verification": {
+    "tool": "Blender 4.3.2",
+    "evaluatedFramesPerClip": 9,
+    "notes": "Importação local de GLB com scripts desabilitados; amostragem de deformação da malha; comparação dos nomes e durações, integridade de geometria e textura."
+  },
+  "deduplication": {
+    "catalogHead": "a8b4f2f6f251680343e5fc663a0b735bc32bf868",
+    "suppressions": [
+      "Não importar humanos de Mesh2Motion, incluindo fontes de Quaternius.",
+      "Nado de tubarão omitido pela proximidade de uso com a família legada de peixes/quaternius-fish-tubarao-duende.",
+      "Não contar a mesma malha duas vezes como modelo 3D; os dois comportamentos da raposa e as duas ações do cavalo são curvas diferentes.",
+      "Sem poses de referência, versões espelhadas, trocas de formato ou revisões duplicadas.",
+      "Nenhuma correspondência de fonte em assets/catalog.json, curadoria, inventário Doom e arquivos históricos compactados; criaturas 2D parecidas foram comparadas pelo movimento e pelo formato."
+    ]
+  },
+  "items": [
+    {
+      "slug": "mesh2motion-ave-ciclo-voo",
+      "rig": "bird",
+      "bones": 55,
+      "clips": [
+        {
+          "name": "Take_Off",
+          "sourceFile": "take-off.glb",
+          "sourceSha256": "c759b780bf6b4af25f71812c63a9878a6bf0ff481210c31f15c6ccf89398fe29",
+          "seconds": 1.3333333730697632,
+          "channels": 165,
+          "animatedChannels": 36,
+          "motionSha256": "b120d80a5fd15f640ca06af681816169c643048f99a0b948d24c3530d4317b88",
+          "sourcePath": "static/assets/bird/animations/take-off.glb",
+          "sourceUrl": "https://github.com/Mesh2Motion/mesh2motion-app/blob/342da14956893dab0d2a4687588c2ce09f423e01/static/assets/bird/animations/take-off.glb",
+          "sourceGitBlobSha1": "2fbacc8eb95de65ff0b5e180ecf0e9170b1b1e33",
+          "artSourceUrl": "https://github.com/Mesh2Motion/mesh2motion-assets/blob/5f5b23426cca0de00093cd6ac81797cf95644278/rigs/bird/animation-bird-take-off.blend",
+          "artSourceGitBlobSha1": "93a1ce4e83315a262dc3e3cb286f6b38d4b52595",
+          "blender": {
+            "movesMesh": true,
+            "maximumVertexMovement": 1.2744,
+            "meanVertexMovement": 0.6122,
+            "loopEndpointMeanDifference": 0.6122
+          }
+        },
+        {
+          "name": "Flap",
+          "sourceFile": "flap.glb",
+          "sourceSha256": "9e0eb76dbd17029af3eef85a10d0180da3c0f6faaac0baaf8f9b1a47db200cd8",
+          "seconds": 0.5416666865348816,
+          "channels": 165,
+          "animatedChannels": 24,
+          "motionSha256": "9990dcf675f85caabdc404b718b3c54da63d83371fb1e35229d7154d35e24d98",
+          "sourcePath": "static/assets/bird/animations/flap.glb",
+          "sourceUrl": "https://github.com/Mesh2Motion/mesh2motion-app/blob/342da14956893dab0d2a4687588c2ce09f423e01/static/assets/bird/animations/flap.glb",
+          "sourceGitBlobSha1": "bf65328557b4c1c4e8b42447ffe603d0b5c6351e",
+          "artSourceUrl": "https://github.com/Mesh2Motion/mesh2motion-assets/blob/5f5b23426cca0de00093cd6ac81797cf95644278/rigs/bird/animation-bird-flap.blend",
+          "artSourceGitBlobSha1": "ba7b7c59fe9505da7d9f01f0ca745c78a3b87537",
+          "blender": {
+            "movesMesh": true,
+            "maximumVertexMovement": 0.8516,
+            "meanVertexMovement": 0.1504,
+            "loopEndpointMeanDifference": 0.0095
+          }
+        },
+        {
+          "name": "Glide",
+          "sourceFile": "glide.glb",
+          "sourceSha256": "383c754618b6bf23ac1601ab824553aca99ce08172c05f86372404f40cffdcaa",
+          "seconds": 0.5416666865348816,
+          "channels": 165,
+          "animatedChannels": 19,
+          "motionSha256": "50b24765615db270115020a868237da219bbd9e7177374304a51413fb71a56ee",
+          "sourcePath": "static/assets/bird/animations/glide.glb",
+          "sourceUrl": "https://github.com/Mesh2Motion/mesh2motion-app/blob/342da14956893dab0d2a4687588c2ce09f423e01/static/assets/bird/animations/glide.glb",
+          "sourceGitBlobSha1": "e615e2aecf6aa86c2571a68b4a022708f45cdf50",
+          "artSourceUrl": "https://github.com/Mesh2Motion/mesh2motion-assets/blob/5f5b23426cca0de00093cd6ac81797cf95644278/rigs/bird/animation-bird-glide.blend",
+          "artSourceGitBlobSha1": "2f53d45a657dc12edfd6eb14a7d3bbf0e882b496",
+          "blender": {
+            "movesMesh": true,
+            "maximumVertexMovement": 0.0263,
+            "meanVertexMovement": 0.0056,
+            "loopEndpointMeanDifference": 0.0003
+          }
+        },
+        {
+          "name": "Land",
+          "sourceFile": "land.glb",
+          "sourceSha256": "03d71e61b51de312dab1beee46e503758d701f93980b1673a5f9f88e924cf0f0",
+          "seconds": 1.6666666269302368,
+          "channels": 165,
+          "animatedChannels": 36,
+          "motionSha256": "320dac7962c6ea674db639a20c479cdf926ee7b5b2773cd782da0c279a4fbf4c",
+          "sourcePath": "static/assets/bird/animations/land.glb",
+          "sourceUrl": "https://github.com/Mesh2Motion/mesh2motion-app/blob/342da14956893dab0d2a4687588c2ce09f423e01/static/assets/bird/animations/land.glb",
+          "sourceGitBlobSha1": "13f7d7b82709c01512ec264ccd356ba738bb6d92",
+          "artSourceUrl": "https://github.com/Mesh2Motion/mesh2motion-assets/blob/5f5b23426cca0de00093cd6ac81797cf95644278/rigs/bird/animation-bird-land.blend",
+          "artSourceGitBlobSha1": "39d228b78df7c32c655a1757f2f8ae7342cc4953",
+          "blender": {
+            "movesMesh": true,
+            "maximumVertexMovement": 0.5211,
+            "meanVertexMovement": 0.3186,
+            "loopEndpointMeanDifference": 0.3186
+          }
+        }
+      ],
+      "bytes": 323304,
+      "sha256": "f1b98dc657367359975930416fe29eb7b9869bb097b86b8e37f99147c670b2e8",
+      "model": {
+        "path": "static/assets/bird/model.glb",
+        "url": "https://github.com/Mesh2Motion/mesh2motion-app/blob/342da14956893dab0d2a4687588c2ce09f423e01/static/assets/bird/model.glb",
+        "gitBlobSha1": "89ad7d3495ac041547ebf5b896c63b3aab2e6b20",
+        "sha256": "dd13844423b47525481fed32233f590465ef73384a1c06ca1954e09316a848e6",
+        "triangles": 2166,
+        "embeddedImages": 1
+      },
+      "entryName": "ave-ciclo-voo.glb",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/mesh2motion-criaturas-cc0/movimentos.zip",
+        "offset": 3157,
+        "compressed": 112835,
+        "method": 8,
+        "bytes": 323304,
+        "sha256": "f1b98dc657367359975930416fe29eb7b9869bb097b86b8e37f99147c670b2e8"
+      }
+    },
+    {
+      "slug": "mesh2motion-raposa-convite-brincadeira",
+      "rig": "fox",
+      "bones": 53,
+      "clips": [
+        {
+          "name": "Play Bow",
+          "sourceFile": "play-bow.glb",
+          "sourceSha256": "b72c060154dc11b37239d0fdd2ffc03146c5d5738f1cee9a616a4fe4adddfcf7",
+          "seconds": 4.125,
+          "channels": 159,
+          "animatedChannels": 29,
+          "motionSha256": "4421b4a28f9be77ad085fdfd13b9d96a3a8ab8d49e067fe11f55393a1d7f9119",
+          "sourcePath": "static/assets/fox/animations/play-bow.glb",
+          "sourceUrl": "https://github.com/Mesh2Motion/mesh2motion-app/blob/342da14956893dab0d2a4687588c2ce09f423e01/static/assets/fox/animations/play-bow.glb",
+          "sourceGitBlobSha1": "427cbcd6d805159a40f717b65deda910d1ff838c",
+          "artSourceUrl": "https://github.com/Mesh2Motion/mesh2motion-assets/blob/5f5b23426cca0de00093cd6ac81797cf95644278/rigs/fox/animation-fox-play-bow.blend",
+          "artSourceGitBlobSha1": "d92675b6b39224a951d2efeab3ff501404dac089",
+          "blender": {
+            "movesMesh": true,
+            "maximumVertexMovement": 0.2464,
+            "meanVertexMovement": 0.1112,
+            "loopEndpointMeanDifference": 0.0807
+          }
+        }
+      ],
+      "bytes": 191604,
+      "sha256": "c7f8b719fa7391630dc4420e91d5c70fcd7e4c1d92e981d94bad6d730f73b42c",
+      "model": {
+        "path": "static/assets/fox/model.glb",
+        "url": "https://github.com/Mesh2Motion/mesh2motion-app/blob/342da14956893dab0d2a4687588c2ce09f423e01/static/assets/fox/model.glb",
+        "gitBlobSha1": "752d2e18c044fe4b28682d9280a1cba968745d8e",
+        "sha256": "b4aa9fdfeb70e248681a289da6fdee5bc0884ad42403222e95ec2303f48f2edb",
+        "triangles": 1654,
+        "embeddedImages": 1
+      },
+      "entryName": "raposa-convite-brincadeira.glb",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/mesh2motion-criaturas-cc0/movimentos.zip",
+        "offset": 116052,
+        "compressed": 97678,
+        "method": 8,
+        "bytes": 191604,
+        "sha256": "c7f8b719fa7391630dc4420e91d5c70fcd7e4c1d92e981d94bad6d730f73b42c"
+      }
+    },
+    {
+      "slug": "mesh2motion-raposa-higiene",
+      "rig": "fox",
+      "bones": 53,
+      "clips": [
+        {
+          "name": "Scratch_Ear",
+          "sourceFile": "scratch-ear.glb",
+          "sourceSha256": "14446de395015b5dddf7c7d1e97ec7e9abb130ce8239f28fbc2557a2f719e804",
+          "seconds": 3.3333332538604736,
+          "channels": 159,
+          "animatedChannels": 28,
+          "motionSha256": "56fc0bd04bcfcc8e12f830c5c0d42a0c107b37cf5de9d181f1101c003e82e0b3",
+          "sourcePath": "static/assets/fox/animations/scratch-ear.glb",
+          "sourceUrl": "https://github.com/Mesh2Motion/mesh2motion-app/blob/342da14956893dab0d2a4687588c2ce09f423e01/static/assets/fox/animations/scratch-ear.glb",
+          "sourceGitBlobSha1": "a098cbb0ad0d7c06e6e425ce9bc0de70f4b14425",
+          "artSourceUrl": "https://github.com/Mesh2Motion/mesh2motion-assets/blob/5f5b23426cca0de00093cd6ac81797cf95644278/rigs/fox/animation-fox-scratch-ear.blend",
+          "artSourceGitBlobSha1": "5608857e493618c35850332db9b6c7f28bd300f0",
+          "blender": {
+            "movesMesh": true,
+            "maximumVertexMovement": 0.375,
+            "meanVertexMovement": 0.1003,
+            "loopEndpointMeanDifference": 0.0001
+          }
+        },
+        {
+          "name": "Shake_Off",
+          "sourceFile": "shake-off.glb",
+          "sourceSha256": "4812ad4fb3434e41749344724d6de14c67d93e18de28ba2f2a7bbc4dd4fe7d0f",
+          "seconds": 3.7083332538604736,
+          "channels": 159,
+          "animatedChannels": 30,
+          "motionSha256": "aaed130ef09a8bfa165e942dbefef4dbbec2066c8fe03a45d4a302e764cb9385",
+          "sourcePath": "static/assets/fox/animations/shake-off.glb",
+          "sourceUrl": "https://github.com/Mesh2Motion/mesh2motion-app/blob/342da14956893dab0d2a4687588c2ce09f423e01/static/assets/fox/animations/shake-off.glb",
+          "sourceGitBlobSha1": "2a8b45e409694d9a3d37f9e94d456fbc313971ee",
+          "artSourceUrl": "https://github.com/Mesh2Motion/mesh2motion-assets/blob/5f5b23426cca0de00093cd6ac81797cf95644278/rigs/fox/animation-fox-shake-off.blend",
+          "artSourceGitBlobSha1": "341248249c6209774767b77b9ebc9d5f4659b058",
+          "blender": {
+            "movesMesh": true,
+            "maximumVertexMovement": 0.1718,
+            "meanVertexMovement": 0.0281,
+            "loopEndpointMeanDifference": 0.0
+          }
+        }
+      ],
+      "bytes": 262352,
+      "sha256": "ae1175e9d34ffcbac2c6e3c1bcf7f884c2c113405c72a9bbf12f975138600130",
+      "model": {
+        "path": "static/assets/fox/model.glb",
+        "url": "https://github.com/Mesh2Motion/mesh2motion-app/blob/342da14956893dab0d2a4687588c2ce09f423e01/static/assets/fox/model.glb",
+        "gitBlobSha1": "752d2e18c044fe4b28682d9280a1cba968745d8e",
+        "sha256": "b4aa9fdfeb70e248681a289da6fdee5bc0884ad42403222e95ec2303f48f2edb",
+        "triangles": 1654,
+        "embeddedImages": 1
+      },
+      "entryName": "raposa-higiene.glb",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/mesh2motion-criaturas-cc0/movimentos.zip",
+        "offset": 213778,
+        "compressed": 123275,
+        "method": 8,
+        "bytes": 262352,
+        "sha256": "ae1175e9d34ffcbac2c6e3c1bcf7f884c2c113405c72a9bbf12f975138600130"
+      }
+    },
+    {
+      "slug": "mesh2motion-cavalo-pastar",
+      "rig": "horse",
+      "bones": 56,
+      "clips": [
+        {
+          "name": "Eating",
+          "sourceFile": "eating.glb",
+          "sourceSha256": "b93645e5006db93e919e026264aaffaa9972a673b468a1f3fc1a7ddd29890d91",
+          "seconds": 2.633333444595337,
+          "channels": 168,
+          "animatedChannels": 23,
+          "motionSha256": "019ed5f24a263a1b8cc1d36f32b98ca794f2249998352fd69e7739cbaacd719c",
+          "sourcePath": "static/assets/horse/animations/eating.glb",
+          "sourceUrl": "https://github.com/Mesh2Motion/mesh2motion-app/blob/342da14956893dab0d2a4687588c2ce09f423e01/static/assets/horse/animations/eating.glb",
+          "sourceGitBlobSha1": "23fbf8be82fa8c30728607e9ee90a8cb1ab027b5",
+          "artSourceUrl": "https://github.com/Mesh2Motion/mesh2motion-assets/blob/5f5b23426cca0de00093cd6ac81797cf95644278/rigs/horse/animation-horse-eating.blend",
+          "artSourceGitBlobSha1": "42812adf174f7a29d458c9c2d57da451c18d2e3a",
+          "blender": {
+            "movesMesh": true,
+            "maximumVertexMovement": 0.0411,
+            "meanVertexMovement": 0.0077,
+            "loopEndpointMeanDifference": 0.0
+          }
+        }
+      ],
+      "bytes": 275916,
+      "sha256": "db4ae038d0617715393b14a8f3fc62b212c456568d4f916ee3305bf6ad04d50e",
+      "model": {
+        "path": "static/assets/horse/model.glb",
+        "url": "https://github.com/Mesh2Motion/mesh2motion-app/blob/342da14956893dab0d2a4687588c2ce09f423e01/static/assets/horse/model.glb",
+        "gitBlobSha1": "e80b56682d04bff15ca550b76bc462c7e2a68fe4",
+        "sha256": "7d783e721e611f3624bba5644907a7193c2c12266e328985ae1e4f5bab33af18",
+        "triangles": 3414,
+        "embeddedImages": 1
+      },
+      "entryName": "cavalo-pastar.glb",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/mesh2motion-criaturas-cc0/movimentos.zip",
+        "offset": 337100,
+        "compressed": 170018,
+        "method": 8,
+        "bytes": 275916,
+        "sha256": "db4ae038d0617715393b14a8f3fc62b212c456568d4f916ee3305bf6ad04d50e"
+      }
+    },
+    {
+      "slug": "mesh2motion-cavalo-levantar",
+      "rig": "horse",
+      "bones": 56,
+      "clips": [
+        {
+          "name": "lay_to_idle",
+          "sourceFile": "lay-to-idle.glb",
+          "sourceSha256": "d1ed0345b34af59ad4ecb79a2dc70895462ffd080593aae362d04ab3039c4708",
+          "seconds": 2.6666667461395264,
+          "channels": 168,
+          "animatedChannels": 34,
+          "motionSha256": "828d9112bf7fbd6fc5c9affd6c09d85a1df4e68072b02002b63ae46d56d345bd",
+          "sourcePath": "static/assets/horse/animations/lay-to-idle.glb",
+          "sourceUrl": "https://github.com/Mesh2Motion/mesh2motion-app/blob/342da14956893dab0d2a4687588c2ce09f423e01/static/assets/horse/animations/lay-to-idle.glb",
+          "sourceGitBlobSha1": "3f0def880e0f425c59ba47a67315eb846a44317b",
+          "artSourceUrl": "https://github.com/Mesh2Motion/mesh2motion-assets/blob/5f5b23426cca0de00093cd6ac81797cf95644278/rigs/horse/animation-horse-lay-to-idle.blend",
+          "artSourceGitBlobSha1": "0f4dbed32c2a7e64fb9a753e38e05aa1fa247995",
+          "blender": {
+            "movesMesh": true,
+            "maximumVertexMovement": 0.597,
+            "meanVertexMovement": 0.3089,
+            "loopEndpointMeanDifference": 0.3089
+          }
+        }
+      ],
+      "bytes": 295812,
+      "sha256": "a93385c5daa372e679053af7a91f47ea0866063b969e390454517674aba349cf",
+      "model": {
+        "path": "static/assets/horse/model.glb",
+        "url": "https://github.com/Mesh2Motion/mesh2motion-app/blob/342da14956893dab0d2a4687588c2ce09f423e01/static/assets/horse/model.glb",
+        "gitBlobSha1": "e80b56682d04bff15ca550b76bc462c7e2a68fe4",
+        "sha256": "7d783e721e611f3624bba5644907a7193c2c12266e328985ae1e4f5bab33af18",
+        "triangles": 3414,
+        "embeddedImages": 1
+      },
+      "entryName": "cavalo-levantar.glb",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/mesh2motion-criaturas-cc0/movimentos.zip",
+        "offset": 507167,
+        "compressed": 185813,
+        "method": 8,
+        "bytes": 295812,
+        "sha256": "a93385c5daa372e679053af7a91f47ea0866063b969e390454517674aba349cf"
+      }
+    },
+    {
+      "slug": "mesh2motion-serpente-ondulacao-lateral",
+      "rig": "snake",
+      "bones": 28,
+      "clips": [
+        {
+          "name": "Side winding",
+          "sourceFile": "sidewinding.glb",
+          "sourceSha256": "66aac3bac4e6d57c6f6d8d9b70bf89fafea6008467259a5fdf9634e8336d5459",
+          "seconds": 1.8333333730697632,
+          "channels": 84,
+          "animatedChannels": 22,
+          "motionSha256": "ab30b93fd7e07b30ed7f2fd9447105e2c5079b87f3f552e144487147244ed515",
+          "sourcePath": "static/assets/snake/animations/sidewinding.glb",
+          "sourceUrl": "https://github.com/Mesh2Motion/mesh2motion-app/blob/342da14956893dab0d2a4687588c2ce09f423e01/static/assets/snake/animations/sidewinding.glb",
+          "sourceGitBlobSha1": "ec315f60dfe5f246cd44b3156afdf67d9f19f479",
+          "artSourceUrl": "https://github.com/Mesh2Motion/mesh2motion-assets/blob/5f5b23426cca0de00093cd6ac81797cf95644278/rigs/snake/animation-snake-sidewinding.blend",
+          "artSourceGitBlobSha1": "2943dd10f4611ba43d711779b50b70edced6c769",
+          "blender": {
+            "movesMesh": true,
+            "maximumVertexMovement": 0.4274,
+            "meanVertexMovement": 0.2073,
+            "loopEndpointMeanDifference": 0.0152
+          }
+        }
+      ],
+      "bytes": 129016,
+      "sha256": "9f653158f316df83a0685b9094b981459b6aa8a896dd1825fa8bc00b717a3ada",
+      "model": {
+        "path": "static/assets/snake/model.glb",
+        "url": "https://github.com/Mesh2Motion/mesh2motion-app/blob/342da14956893dab0d2a4687588c2ce09f423e01/static/assets/snake/model.glb",
+        "gitBlobSha1": "4b44c32c306b963aeac6de64de26ffa715d51c35",
+        "sha256": "265ee01b665e21650ede581659fda432b7827ba59454cbac6975c2169f984091",
+        "triangles": 1130,
+        "embeddedImages": 1
+      },
+      "entryName": "serpente-ondulacao-lateral.glb",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/mesh2motion-criaturas-cc0/movimentos.zip",
+        "offset": 693040,
+        "compressed": 53936,
+        "method": 8,
+        "bytes": 129016,
+        "sha256": "9f653158f316df83a0685b9094b981459b6aa8a896dd1825fa8bc00b717a3ada"
+      }
+    },
+    {
+      "slug": "mesh2motion-aranha-salto",
+      "rig": "spider",
+      "bones": 56,
+      "clips": [
+        {
+          "name": "Jump",
+          "sourceFile": "jump.glb",
+          "sourceSha256": "a45a332b565e119f2eb8ee5843cb76ed0895087934c7ab428cdbb122cb8fb07a",
+          "seconds": 1.3333333730697632,
+          "channels": 168,
+          "animatedChannels": 31,
+          "motionSha256": "418fb8166e7f113dfac19c61d2df698798c586f11a6cb33216a6965382775a37",
+          "sourcePath": "static/assets/spider/animations/jump.glb",
+          "sourceUrl": "https://github.com/Mesh2Motion/mesh2motion-app/blob/342da14956893dab0d2a4687588c2ce09f423e01/static/assets/spider/animations/jump.glb",
+          "sourceGitBlobSha1": "2c0693195d1d4f163a7ae0af117102d0a24fffa0",
+          "artSourceUrl": "https://github.com/Mesh2Motion/mesh2motion-assets/blob/5f5b23426cca0de00093cd6ac81797cf95644278/rigs/spider/animation-spider-jump.blend",
+          "artSourceGitBlobSha1": "1676a643e4bb44d0b8fca97239fed3ada9891fab",
+          "blender": {
+            "movesMesh": true,
+            "maximumVertexMovement": 0.8227,
+            "meanVertexMovement": 0.5844,
+            "loopEndpointMeanDifference": 0.0
+          }
+        }
+      ],
+      "bytes": 131032,
+      "sha256": "1d2be82b78be9b51d1e564056330e89cdafde95246bfe6523cd93b3e54f998e5",
+      "model": {
+        "path": "static/assets/spider/model.glb",
+        "url": "https://github.com/Mesh2Motion/mesh2motion-app/blob/342da14956893dab0d2a4687588c2ce09f423e01/static/assets/spider/model.glb",
+        "gitBlobSha1": "a2ea240b7472579b2544f2467076f6c76b422a09",
+        "sha256": "568d6284001bab00890aedec598f9db101db9610247edbdc3733dded3438ed2a",
+        "triangles": 1600,
+        "embeddedImages": 1
+      },
+      "entryName": "aranha-salto.glb",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/mesh2motion-criaturas-cc0/movimentos.zip",
+        "offset": 747022,
+        "compressed": 61116,
+        "method": 8,
+        "bytes": 131032,
+        "sha256": "1d2be82b78be9b51d1e564056330e89cdafde95246bfe6523cd93b3e54f998e5"
+      }
+    }
+  ]
+}

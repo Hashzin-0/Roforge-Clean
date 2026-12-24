@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "1.0",
+  "name": "rbxui-studio",
+  "displayName": "RbxUiStudio (external)",
+  "version": "upstream-reference",
+  "description": "External Roblox UI design skill maintained by MarkRuiz00. This catalog entry links upstream and does not vendor its contents.",
+  "entrypoint": "README.md",
+  "sourceType": "external",
+  "upstream": {
+    "repository": "https://github.com/MarkRuiz00/RbxUiStudio",
+    "skill": "https://github.com/MarkRuiz00/RbxUiStudio/blob/main/SKILL.md",
+    "license": "MIT",
+    "referenceCommit": "55f51557983878a2689fbda761ad1b10539aafac",
+    "author": "MarkRuiz00"
+  },
+  "tags": ["roblox", "ui", "external-reference", "figma", "luau"],
+  "references": ["README.md"]
+}

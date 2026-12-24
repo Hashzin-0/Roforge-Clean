@@ -1,0 +1,460 @@
+{
+  "schemaVersion": 1,
+  "baseline": "bf1a33ccea6e897d3fe8fa81ca829e3eb12164a0",
+  "method": "Cruzamento por slug com manifestos de entrega; não declara o restante compatível, nem remove ou reclassifica os itens no catálogo.",
+  "counts": {
+    "shaders": 55,
+    "maps": 1,
+    "total": 56
+  },
+  "excluded": [
+    {
+      "slug": "gdquest-shader-bandeira",
+      "primaryCategory": "shaders",
+      "requiredFormat": ".gdshader",
+      "sourceManifest": "assets/curadoria-gdquest-shaders-20261221.json",
+      "evidencePath": "//github.com/gdquest-demos/godot-shaders/blob/158a4905165afc27cd8f91e4b296aa7ba41c1df0/godot/Shaders/flag_3d.gdshader",
+      "state": "excluded-from-roblox-target"
+    },
+    {
+      "slug": "gdquest-shader-brilho-especular",
+      "primaryCategory": "shaders",
+      "requiredFormat": ".gdshader",
+      "sourceManifest": "assets/curadoria-gdquest-shaders-20261221.json",
+      "evidencePath": "//github.com/gdquest-demos/godot-shaders/blob/158a4905165afc27cd8f91e4b296aa7ba41c1df0/godot/Shaders/SpecularControl.gdshader",
+      "state": "excluded-from-roblox-target"
+    },
+    {
+      "slug": "gdquest-shader-cachoeira",
+      "primaryCategory": "shaders",
+      "requiredFormat": ".gdshader",
+      "sourceManifest": "assets/curadoria-gdquest-shaders-20261221.json",
+      "evidencePath": "//github.com/gdquest-demos/godot-shaders/blob/158a4905165afc27cd8f91e4b296aa7ba41c1df0/godot/Shaders/stylized_waterfall.gdshader",
+      "state": "excluded-from-roblox-target"
+    },
+    {
+      "slug": "gdquest-shader-campo-forca",
+      "primaryCategory": "shaders",
+      "requiredFormat": ".gdshader",
+      "sourceManifest": "assets/curadoria-gdquest-shaders-20261221.json",
+      "evidencePath": "//github.com/gdquest-demos/godot-shaders/blob/158a4905165afc27cd8f91e4b296aa7ba41c1df0/godot/Shaders/force_field.gdshader",
+      "state": "excluded-from-roblox-target"
+    },
+    {
+      "slug": "gdquest-shader-contorno-sprite",
+      "primaryCategory": "shaders",
+      "requiredFormat": ".gdshader",
+      "sourceManifest": "assets/curadoria-gdquest-shaders-20261221.json",
+      "evidencePath": "//github.com/gdquest-demos/godot-shaders/blob/158a4905165afc27cd8f91e4b296aa7ba41c1df0/godot/Shaders/outline2D_inner_outer.gdshader",
+      "state": "excluded-from-roblox-target"
+    },
+    {
+      "slug": "gdquest-shader-cristal-fresnel",
+      "primaryCategory": "shaders",
+      "requiredFormat": ".gdshader",
+      "sourceManifest": "assets/curadoria-gdquest-shaders-20261221.json",
+      "evidencePath": "//github.com/gdquest-demos/godot-shaders/blob/158a4905165afc27cd8f91e4b296aa7ba41c1df0/godot/Shaders/fresnel_crystal.gdshader",
+      "state": "excluded-from-roblox-target"
+    },
+    {
+      "slug": "gdquest-shader-desfoque",
+      "primaryCategory": "shaders",
+      "requiredFormat": ".gdshader",
+      "sourceManifest": "assets/curadoria-gdquest-shaders-20261221.json",
+      "evidencePath": "//github.com/gdquest-demos/godot-shaders/blob/158a4905165afc27cd8f91e4b296aa7ba41c1df0/godot/Shaders/gaussian_blur.gdshader",
+      "state": "excluded-from-roblox-target"
+    },
+    {
+      "slug": "gdquest-shader-dissolucao",
+      "primaryCategory": "shaders",
+      "requiredFormat": ".gdshader",
+      "sourceManifest": "assets/curadoria-gdquest-shaders-20261221.json",
+      "evidencePath": "//github.com/gdquest-demos/godot-shaders/blob/158a4905165afc27cd8f91e4b296aa7ba41c1df0/godot/Shaders/dissolve2D.gdshader",
+      "state": "excluded-from-roblox-target"
+    },
+    {
+      "slug": "gdquest-shader-inversao-cores",
+      "primaryCategory": "shaders",
+      "requiredFormat": ".gdshader",
+      "sourceManifest": "assets/curadoria-gdquest-shaders-20261221.json",
+      "evidencePath": "//github.com/gdquest-demos/godot-shaders/blob/158a4905165afc27cd8f91e4b296aa7ba41c1df0/godot/Shaders/invert.gdshader",
+      "state": "excluded-from-roblox-target"
+    },
+    {
+      "slug": "gdquest-shader-liquido-recipiente",
+      "primaryCategory": "shaders",
+      "requiredFormat": ".gdshader",
+      "sourceManifest": "assets/curadoria-gdquest-shaders-20261221.json",
+      "evidencePath": "//github.com/gdquest-demos/godot-shaders/blob/158a4905165afc27cd8f91e4b296aa7ba41c1df0/godot/Shaders/stylized_liquid.gdshader",
+      "state": "excluded-from-roblox-target"
+    },
+    {
+      "slug": "gdquest-shader-mascara-esferica",
+      "primaryCategory": "shaders",
+      "requiredFormat": ".gdshader",
+      "sourceManifest": "assets/curadoria-gdquest-shaders-20261221.json",
+      "evidencePath": "//github.com/gdquest-demos/godot-shaders/blob/158a4905165afc27cd8f91e4b296aa7ba41c1df0/godot/Shaders/sphere_mask.gdshader",
+      "state": "excluded-from-roblox-target"
+    },
+    {
+      "slug": "gdquest-shader-matcap",
+      "primaryCategory": "shaders",
+      "requiredFormat": ".gdshader",
+      "sourceManifest": "assets/curadoria-gdquest-shaders-20261221.json",
+      "evidencePath": "//github.com/gdquest-demos/godot-shaders/blob/158a4905165afc27cd8f91e4b296aa7ba41c1df0/godot/Shaders/matcap.gdshader",
+      "state": "excluded-from-roblox-target"
+    },
+    {
+      "slug": "gdquest-shader-mistura-texturas",
+      "primaryCategory": "shaders",
+      "requiredFormat": ".gdshader",
+      "sourceManifest": "assets/curadoria-gdquest-shaders-20261221.json",
+      "evidencePath": "//github.com/gdquest-demos/godot-shaders/blob/158a4905165afc27cd8f91e4b296aa7ba41c1df0/godot/Shaders/texture_mix.gdshader",
+      "state": "excluded-from-roblox-target"
+    },
+    {
+      "slug": "gdquest-shader-neve",
+      "primaryCategory": "shaders",
+      "requiredFormat": ".gdshader",
+      "sourceManifest": "assets/curadoria-gdquest-shaders-20261221.json",
+      "evidencePath": "//github.com/gdquest-demos/godot-shaders/blob/158a4905165afc27cd8f91e4b296aa7ba41c1df0/godot/Shaders/interactive_snow.gdshader",
+      "state": "excluded-from-roblox-target"
+    },
+    {
+      "slug": "gdquest-shader-onda-distorcao",
+      "primaryCategory": "shaders",
+      "requiredFormat": ".gdshader",
+      "sourceManifest": "assets/curadoria-gdquest-shaders-20261221.json",
+      "evidencePath": "//github.com/gdquest-demos/godot-shaders/blob/158a4905165afc27cd8f91e4b296aa7ba41c1df0/godot/Shaders/shockwave.gdshader",
+      "state": "excluded-from-roblox-target"
+    },
+    {
+      "slug": "gdquest-shader-pontilhismo",
+      "primaryCategory": "shaders",
+      "requiredFormat": ".gdshader",
+      "sourceManifest": "assets/curadoria-gdquest-shaders-20261221.json",
+      "evidencePath": "//github.com/gdquest-demos/godot-shaders/blob/158a4905165afc27cd8f91e4b296aa7ba41c1df0/godot/Shaders/pointilism.gdshader",
+      "state": "excluded-from-roblox-target"
+    },
+    {
+      "slug": "gdquest-shader-ruido-voronoi",
+      "primaryCategory": "shaders",
+      "requiredFormat": ".gdshader",
+      "sourceManifest": "assets/curadoria-gdquest-shaders-20261221.json",
+      "evidencePath": "//github.com/gdquest-demos/godot-shaders/blob/158a4905165afc27cd8f91e4b296aa7ba41c1df0/godot/Shaders/voronoi_noise.gdshader",
+      "state": "excluded-from-roblox-target"
+    },
+    {
+      "slug": "gdquest-shader-sombra-nuvens",
+      "primaryCategory": "shaders",
+      "requiredFormat": ".gdshader",
+      "sourceManifest": "assets/curadoria-gdquest-shaders-20261221.json",
+      "evidencePath": "//github.com/gdquest-demos/godot-shaders/blob/158a4905165afc27cd8f91e4b296aa7ba41c1df0/godot/Shaders/clouds2D.gdshader",
+      "state": "excluded-from-roblox-target"
+    },
+    {
+      "slug": "gdquest-shader-tonalidade-direcional",
+      "primaryCategory": "shaders",
+      "requiredFormat": ".gdshader",
+      "sourceManifest": "assets/curadoria-gdquest-shaders-20261221.json",
+      "evidencePath": "//github.com/gdquest-demos/godot-shaders/blob/158a4905165afc27cd8f91e4b296aa7ba41c1df0/godot/Shaders/unlit_directional_tint.gdshader",
+      "state": "excluded-from-roblox-target"
+    },
+    {
+      "slug": "gdquest-shader-troca-paleta",
+      "primaryCategory": "shaders",
+      "requiredFormat": ".gdshader",
+      "sourceManifest": "assets/curadoria-gdquest-shaders-20261221.json",
+      "evidencePath": "//github.com/gdquest-demos/godot-shaders/blob/158a4905165afc27cd8f91e4b296aa7ba41c1df0/godot/Shaders/PalettSwap2D.gdshader",
+      "state": "excluded-from-roblox-target"
+    },
+    {
+      "slug": "gds-atmosfera-por-profundidade",
+      "primaryCategory": "shaders",
+      "requiredFormat": ".gdshader",
+      "sourceManifest": "assets/curadoria-godot-shaders-hud-ambiente-20261222.json",
+      "evidencePath": "shader.gdshader",
+      "state": "excluded-from-roblox-target"
+    },
+    {
+      "slug": "gds-ceu-panoramico-com-vento",
+      "primaryCategory": "shaders",
+      "requiredFormat": ".gdshader",
+      "sourceManifest": "assets/curadoria-godot-shaders-hud-ambiente-20261222.json",
+      "evidencePath": "//github.com/ELF32bit/godot-flowing-sky/blob/f223084f5922abaa81e0681911cca0f63049e91a/addons/flowing-sky/shaders/panorama.gdshader",
+      "state": "excluded-from-roblox-target"
+    },
+    {
+      "slug": "gds-fumaca-industrial",
+      "primaryCategory": "shaders",
+      "requiredFormat": ".gdshader",
+      "sourceManifest": "assets/curadoria-godot-shaders-hud-ambiente-20261222.json",
+      "evidencePath": "shader.gdshader",
+      "state": "excluded-from-roblox-target"
+    },
+    {
+      "slug": "gds-grade-pixel-tela",
+      "primaryCategory": "shaders",
+      "requiredFormat": ".gdshader",
+      "sourceManifest": "assets/curadoria-godot-shaders-hud-ambiente-20261222.json",
+      "evidencePath": "shader.gdshader",
+      "state": "excluded-from-roblox-target"
+    },
+    {
+      "slug": "gds-grao-de-filme",
+      "primaryCategory": "shaders",
+      "requiredFormat": ".gdshader",
+      "sourceManifest": "assets/curadoria-godot-shaders-hud-ambiente-20261222.json",
+      "evidencePath": "shader.gdshader",
+      "state": "excluded-from-roblox-target"
+    },
+    {
+      "slug": "gds-holograma-fresnel-3d",
+      "primaryCategory": "shaders",
+      "requiredFormat": ".gdshader",
+      "sourceManifest": "assets/curadoria-godot-shaders-hud-ambiente-20261222.json",
+      "evidencePath": "20Hologram.gdshader",
+      "state": "excluded-from-roblox-target"
+    },
+    {
+      "slug": "gds-rampa-de-luz-2d",
+      "primaryCategory": "shaders",
+      "requiredFormat": ".gdshader",
+      "sourceManifest": "assets/curadoria-godot-shaders-hud-ambiente-20261222.json",
+      "evidencePath": "shader.gdshader",
+      "state": "excluded-from-roblox-target"
+    },
+    {
+      "slug": "gds-reflexo-pixel-gradiente",
+      "primaryCategory": "shaders",
+      "requiredFormat": ".gdshader",
+      "sourceManifest": "assets/curadoria-godot-shaders-hud-ambiente-20261222.json",
+      "evidencePath": "shader.gdshader",
+      "state": "excluded-from-roblox-target"
+    },
+    {
+      "slug": "gds-transicao-mascara-formas",
+      "primaryCategory": "shaders",
+      "requiredFormat": ".gdshader",
+      "sourceManifest": "assets/curadoria-godot-shaders-hud-ambiente-20261222.json",
+      "evidencePath": "//github.com/Chris-Baker/universal-transition-shader/blob/b779db695690b6883ba31f0b285e57f76b209b00/transition.gdshader",
+      "state": "excluded-from-roblox-target"
+    },
+    {
+      "slug": "godot-curado-brilho-pregravado",
+      "primaryCategory": "shaders",
+      "requiredFormat": ".gdshader",
+      "sourceManifest": "assets/curadoria-godot-shaders-funcoes-20261221.json",
+      "evidencePath": "//github.com/gdquest-demos/godot-shaders/blob/158a4905165afc27cd8f91e4b296aa7ba41c1df0/godot/Shaders/baked_sprite_glow.gdshader",
+      "state": "excluded-from-roblox-target"
+    },
+    {
+      "slug": "godot-curado-cel-rampeado",
+      "primaryCategory": "shaders",
+      "requiredFormat": ".gdshader",
+      "sourceManifest": "assets/curadoria-godot-shaders-funcoes-20261221.json",
+      "evidencePath": "//github.com/eldskald/godot4-cel-shader/blob/8129cec497e008ded7af44b323860163e6aa50db/src/cel-shader-base.gdshader",
+      "state": "excluded-from-roblox-target"
+    },
+    {
+      "slug": "godot-curado-ponte-particulas",
+      "primaryCategory": "shaders",
+      "requiredFormat": ".gdshader",
+      "sourceManifest": "assets/curadoria-godot-shaders-funcoes-20261221.json",
+      "evidencePath": "//github.com/gdquest-demos/godot-shaders/blob/158a4905165afc27cd8f91e4b296aa7ba41c1df0/godot/Shaders/particle_bridge_particle.gdshader",
+      "state": "excluded-from-roblox-target"
+    },
+    {
+      "slug": "godot-curado-refracao-silhueta",
+      "primaryCategory": "shaders",
+      "requiredFormat": ".gdshader",
+      "sourceManifest": "assets/curadoria-godot-shaders-funcoes-20261221.json",
+      "evidencePath": "//github.com/gamedevserj/Godot-Shaders/blob/2ff00d21b0d8cd7d6cabb1a2be98d827565f1f6c/StealthCloakEffect/stealth_cloak_effect.gdshader",
+      "state": "excluded-from-roblox-target"
+    },
+    {
+      "slug": "godot-curado-sombra-2d-projetada",
+      "primaryCategory": "shaders",
+      "requiredFormat": ".gdshader",
+      "sourceManifest": "assets/curadoria-godot-shaders-funcoes-20261221.json",
+      "evidencePath": "//github.com/joanroig/godot-shaders/blob/e8a50f8a876045a4357d26e4484514cba1764966/dynamic-shadow-shader-for-2d-sprites/dynamic-shadow-shader-for-2d-sprites.gdshader",
+      "state": "excluded-from-roblox-target"
+    },
+    {
+      "slug": "godot-shader-agua-reflexiva-2d",
+      "primaryCategory": "shaders",
+      "requiredFormat": ".gdshader",
+      "sourceManifest": "assets/curadoria-shaders-godot-diferenciados-20261221.json",
+      "evidencePath": "WaterShader/water_shader.gdshader",
+      "state": "excluded-from-roblox-target"
+    },
+    {
+      "slug": "godot-shader-anel-indicador",
+      "primaryCategory": "shaders",
+      "requiredFormat": ".gdshader",
+      "sourceManifest": "assets/curadoria-shaders-godot-diferenciados-20261221.json",
+      "evidencePath": "RingShader/ring.gdshader",
+      "state": "excluded-from-roblox-target"
+    },
+    {
+      "slug": "godot-shader-estado-gelo",
+      "primaryCategory": "shaders",
+      "requiredFormat": ".gdshader",
+      "sourceManifest": "assets/curadoria-shaders-godot-diferenciados-20261221.json",
+      "evidencePath": "addons/vfx_library/shaders/frozen.gdshader",
+      "state": "excluded-from-roblox-target"
+    },
+    {
+      "slug": "godot-shader-estado-pedra",
+      "primaryCategory": "shaders",
+      "requiredFormat": ".gdshader",
+      "sourceManifest": "assets/curadoria-shaders-godot-diferenciados-20261221.json",
+      "evidencePath": "addons/vfx_library/shaders/petrify.gdshader",
+      "state": "excluded-from-roblox-target"
+    },
+    {
+      "slug": "godot-shader-lupa-distorcao",
+      "primaryCategory": "shaders",
+      "requiredFormat": ".gdshader",
+      "sourceManifest": "assets/curadoria-shaders-godot-diferenciados-20261221.json",
+      "evidencePath": "MagnifyingGlass/magnifying_glass.gdshader",
+      "state": "excluded-from-roblox-target"
+    },
+    {
+      "slug": "godot-shader-perspectiva-plana",
+      "primaryCategory": "shaders",
+      "requiredFormat": ".gdshader",
+      "sourceManifest": "assets/curadoria-shaders-godot-diferenciados-20261221.json",
+      "evidencePath": "FakePerspective/fake_perspective_v2.gdshader",
+      "state": "excluded-from-roblox-target"
+    },
+    {
+      "slug": "godot-shader-transicao-circular",
+      "primaryCategory": "shaders",
+      "requiredFormat": ".gdshader",
+      "sourceManifest": "assets/curadoria-shaders-godot-diferenciados-20261221.json",
+      "evidencePath": "CircularFadeOutShader/circular_fade_out_shader.gdshader",
+      "state": "excluded-from-roblox-target"
+    },
+    {
+      "slug": "godot-shader-vegetacao-oscilante",
+      "primaryCategory": "shaders",
+      "requiredFormat": ".gdshader",
+      "sourceManifest": "assets/curadoria-shaders-godot-diferenciados-20261221.json",
+      "evidencePath": "GrassSway/grass_sway_shader.gdshader",
+      "state": "excluded-from-roblox-target"
+    },
+    {
+      "slug": "godot-shader-vinheta-indicadora",
+      "primaryCategory": "shaders",
+      "requiredFormat": ".gdshader",
+      "sourceManifest": "assets/curadoria-shaders-godot-diferenciados-20261221.json",
+      "evidencePath": "addons/vfx_library/shaders/vignette.gdshader",
+      "state": "excluded-from-roblox-target"
+    },
+    {
+      "slug": "kiln-preenchimento-angular",
+      "primaryCategory": "shaders",
+      "requiredFormat": ".gdshader",
+      "sourceManifest": "assets/curadoria-shaders-godot-interface-20261221.json",
+      "evidencePath": "//github.com/jamespadgett/kiln-godot-shaders/blob/cc588b911ebed180a0642f30279cdd8f78107275/shaders/2d/radial_fill.gdshader",
+      "state": "excluded-from-roblox-target"
+    },
+    {
+      "slug": "kiln-projecao-holografica-2d",
+      "primaryCategory": "shaders",
+      "requiredFormat": ".gdshader",
+      "sourceManifest": "assets/curadoria-shaders-godot-interface-20261221.json",
+      "evidencePath": "//github.com/jamespadgett/kiln-godot-shaders/blob/cc588b911ebed180a0642f30279cdd8f78107275/shaders/2d/hologram.gdshader",
+      "state": "excluded-from-roblox-target"
+    },
+    {
+      "slug": "kiln-pulso-de-dano-2d",
+      "primaryCategory": "shaders",
+      "requiredFormat": ".gdshader",
+      "sourceManifest": "assets/curadoria-shaders-godot-interface-20261221.json",
+      "evidencePath": "//github.com/jamespadgett/kiln-godot-shaders/blob/cc588b911ebed180a0642f30279cdd8f78107275/shaders/2d/hit_flash.gdshader",
+      "state": "excluded-from-roblox-target"
+    },
+    {
+      "slug": "kiln-pulso-refracao-radial",
+      "primaryCategory": "shaders",
+      "requiredFormat": ".gdshader",
+      "sourceManifest": "assets/curadoria-shaders-godot-interface-20261221.json",
+      "evidencePath": "//github.com/jamespadgett/kiln-godot-shaders/blob/cc588b911ebed180a0642f30279cdd8f78107275/shaders/screen/shockwave.gdshader",
+      "state": "excluded-from-roblox-target"
+    },
+    {
+      "slug": "kiln-separacao-cromatica-tela",
+      "primaryCategory": "shaders",
+      "requiredFormat": ".gdshader",
+      "sourceManifest": "assets/curadoria-shaders-godot-interface-20261221.json",
+      "evidencePath": "//github.com/jamespadgett/kiln-godot-shaders/blob/cc588b911ebed180a0642f30279cdd8f78107275/shaders/screen/chromatic_aberration.gdshader",
+      "state": "excluded-from-roblox-target"
+    },
+    {
+      "slug": "miskatonic-aurora-volumetrica",
+      "primaryCategory": "shaders",
+      "requiredFormat": ".gdshader",
+      "sourceManifest": "assets/curadoria-miskatonic-shaders-20261221.json",
+      "evidencePath": "//github.com/miskatonicstudio/godot-experiments/blob/ff44c66e3ef24e565aa33ccf1ea3a163db047666/shaders/aurora_borealis/aurora_borealis.gdshader",
+      "state": "excluded-from-roblox-target"
+    },
+    {
+      "slug": "miskatonic-grade-hexagonal",
+      "primaryCategory": "shaders",
+      "requiredFormat": ".gdshader",
+      "sourceManifest": "assets/curadoria-miskatonic-shaders-20261221.json",
+      "evidencePath": "//github.com/miskatonicstudio/godot-experiments/blob/ff44c66e3ef24e565aa33ccf1ea3a163db047666/shaders/hexagon_pattern/hexagon_pattern.gdshader",
+      "state": "excluded-from-roblox-target"
+    },
+    {
+      "slug": "miskatonic-papel-queimando",
+      "primaryCategory": "shaders",
+      "requiredFormat": ".gdshader",
+      "sourceManifest": "assets/curadoria-miskatonic-shaders-20261221.json",
+      "evidencePath": "//github.com/miskatonicstudio/godot-experiments/blob/ff44c66e3ef24e565aa33ccf1ea3a163db047666/shaders/burning_paper/burning_paper.gdshader",
+      "state": "excluded-from-roblox-target"
+    },
+    {
+      "slug": "miskatonic-pulso-de-cabo",
+      "primaryCategory": "shaders",
+      "requiredFormat": ".gdshader",
+      "sourceManifest": "assets/curadoria-miskatonic-shaders-20261221.json",
+      "evidencePath": "//github.com/miskatonicstudio/godot-experiments/blob/ff44c66e3ef24e565aa33ccf1ea3a163db047666/shaders/electric_wire/wire.gdshader",
+      "state": "excluded-from-roblox-target"
+    },
+    {
+      "slug": "miskatonic-revelacao-uv",
+      "primaryCategory": "shaders",
+      "requiredFormat": ".gdshader",
+      "sourceManifest": "assets/curadoria-miskatonic-shaders-20261221.json",
+      "evidencePath": "//github.com/miskatonicstudio/godot-experiments/blob/ff44c66e3ef24e565aa33ccf1ea3a163db047666/shaders/uv_light/materials/2d_uv.gdshader",
+      "state": "excluded-from-roblox-target"
+    },
+    {
+      "slug": "miskatonic-scanner-pixelizado",
+      "primaryCategory": "shaders",
+      "requiredFormat": ".gdshader",
+      "sourceManifest": "assets/curadoria-miskatonic-shaders-20261221.json",
+      "evidencePath": "//github.com/miskatonicstudio/godot-experiments/blob/ff44c66e3ef24e565aa33ccf1ea3a163db047666/shaders/cyberpunk_scanner/cyberpunk_scanner.gdshader",
+      "state": "excluded-from-roblox-target"
+    },
+    {
+      "slug": "ninja-adventure-vila-abandonada",
+      "primaryCategory": "maps",
+      "requiredFormat": ".tscn",
+      "sourceManifest": "assets/curadoria-ninja-adventure-20261221.json",
+      "evidencePath": "//github.com/pixel-boy/NinjaAdventure/blob/6ac78232d5aedcc85ce5f27d060ea92366f7c24a/content/map/map_village.tscn",
+      "state": "excluded-from-roblox-target"
+    },
+    {
+      "slug": "retrotv-crt-curvatura-mascara",
+      "primaryCategory": "shaders",
+      "requiredFormat": ".gdshader",
+      "sourceManifest": "assets/curadoria-shaders-godot-interface-20261221.json",
+      "evidencePath": "//github.com/GlaireDaggers/Godot-RetroTV/blob/a5472a46738e292f766f7d765c2df7bddfebc12e/addons/godot_crt/Shaders/crt_screen.gdshader",
+      "state": "excluded-from-roblox-target"
+    }
+  ]
+}

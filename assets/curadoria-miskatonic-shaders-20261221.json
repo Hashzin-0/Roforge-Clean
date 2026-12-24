@@ -1,0 +1,136 @@
+[
+  {
+    "slug": "miskatonic-aurora-volumetrica",
+    "category": "shaders",
+    "sourceUrl": "https://github.com/miskatonicstudio/godot-experiments/blob/ff44c66e3ef24e565aa33ccf1ea3a163db047666/shaders/aurora_borealis/aurora_borealis.gdshader",
+    "sourceCommit": "ff44c66e3ef24e565aa33ccf1ea3a163db047666",
+    "licenseUrl": "https://github.com/miskatonicstudio/godot-experiments/blob/ff44c66e3ef24e565aa33ccf1ea3a163db047666/LICENSE",
+    "licenseSha256": "2b63d0a23fc47d047fb37e194cd54bba873e2bebcf9735a7cb5e3ae9378774a0",
+    "sources": [
+      {
+        "path": "shaders/aurora_borealis/aurora_borealis.gdshader",
+        "file": "aurora_borealis.gdshader",
+        "gitBlob": "ccff7323619e2f47efb150a6761976b9b3983e73",
+        "sha256": "35e175682ffbddd671d24d58a4e4a26cdd9b4a011ed61b29f4416dd9f1008cf3",
+        "shaderType": "spatial",
+        "bytes": 2430
+      }
+    ],
+    "zipSha256": "63d9c2f49e8e8152c9d00e5f581b46823c8b2ae2268382b608ccb7b1b188befc",
+    "sizeBytes": 2459,
+    "file": "/assets/files/miskatonic-shaders-mit/miskatonic-aurora-volumetrica.zip"
+  },
+  {
+    "slug": "miskatonic-papel-queimando",
+    "category": "shaders",
+    "sourceUrl": "https://github.com/miskatonicstudio/godot-experiments/blob/ff44c66e3ef24e565aa33ccf1ea3a163db047666/shaders/burning_paper/burning_paper.gdshader",
+    "sourceCommit": "ff44c66e3ef24e565aa33ccf1ea3a163db047666",
+    "licenseUrl": "https://github.com/miskatonicstudio/godot-experiments/blob/ff44c66e3ef24e565aa33ccf1ea3a163db047666/LICENSE",
+    "licenseSha256": "2b63d0a23fc47d047fb37e194cd54bba873e2bebcf9735a7cb5e3ae9378774a0",
+    "sources": [
+      {
+        "path": "shaders/burning_paper/burning_paper.gdshader",
+        "file": "burning_paper.gdshader",
+        "gitBlob": "570abadbae3a3478b4533725f16da527330447f6",
+        "sha256": "c8a142eb13937aabd30caf01450e9d8ffcdae46da27fe6f31c32391bdb38b2fa",
+        "shaderType": "spatial",
+        "bytes": 803
+      }
+    ],
+    "zipSha256": "6440478ac9ec38646f6105dba5424b0aa31462cf82f372e2717e5b0692884111",
+    "sizeBytes": 1822,
+    "file": "/assets/files/miskatonic-shaders-mit/miskatonic-papel-queimando.zip"
+  },
+  {
+    "slug": "miskatonic-scanner-pixelizado",
+    "category": "shaders",
+    "sourceUrl": "https://github.com/miskatonicstudio/godot-experiments/blob/ff44c66e3ef24e565aa33ccf1ea3a163db047666/shaders/cyberpunk_scanner/cyberpunk_scanner.gdshader",
+    "sourceCommit": "ff44c66e3ef24e565aa33ccf1ea3a163db047666",
+    "licenseUrl": "https://github.com/miskatonicstudio/godot-experiments/blob/ff44c66e3ef24e565aa33ccf1ea3a163db047666/LICENSE",
+    "licenseSha256": "2b63d0a23fc47d047fb37e194cd54bba873e2bebcf9735a7cb5e3ae9378774a0",
+    "sources": [
+      {
+        "path": "shaders/cyberpunk_scanner/cyberpunk_scanner.gdshader",
+        "file": "cyberpunk_scanner.gdshader",
+        "gitBlob": "82c083443e9a2c4ff89402409157c89f6c322346",
+        "sha256": "a3ef5a0f7854f1c46e2613c02f6e71f23d425707b0b513905c326b1744c0a29d",
+        "shaderType": "canvas_item",
+        "bytes": 2398
+      }
+    ],
+    "zipSha256": "be1b7fd31338ad8eb2862d10f3806d427b995618eee125ed9e944a05d85f4e23",
+    "sizeBytes": 2402,
+    "file": "/assets/files/miskatonic-shaders-mit/miskatonic-scanner-pixelizado.zip"
+  },
+  {
+    "slug": "miskatonic-pulso-de-cabo",
+    "category": "shaders",
+    "sourceUrl": "https://github.com/miskatonicstudio/godot-experiments/blob/ff44c66e3ef24e565aa33ccf1ea3a163db047666/shaders/electric_wire/wire.gdshader",
+    "sourceCommit": "ff44c66e3ef24e565aa33ccf1ea3a163db047666",
+    "licenseUrl": "https://github.com/miskatonicstudio/godot-experiments/blob/ff44c66e3ef24e565aa33ccf1ea3a163db047666/LICENSE",
+    "licenseSha256": "2b63d0a23fc47d047fb37e194cd54bba873e2bebcf9735a7cb5e3ae9378774a0",
+    "sources": [
+      {
+        "path": "shaders/electric_wire/wire.gdshader",
+        "file": "wire.gdshader",
+        "gitBlob": "3a50373b5b42f40d067a3fe9106e80dfede0a26e",
+        "sha256": "52dcebf0109cd52e7183c458f15b74fe3b9ae6bfb65ff67c85b26a955eae6bcf",
+        "shaderType": "spatial",
+        "bytes": 314
+      }
+    ],
+    "zipSha256": "ea8056abb12b63a84db5d80239bcc4a8b6982c3b12ff2ecd411406fda1ec2a54",
+    "sizeBytes": 1628,
+    "file": "/assets/files/miskatonic-shaders-mit/miskatonic-pulso-de-cabo.zip"
+  },
+  {
+    "slug": "miskatonic-grade-hexagonal",
+    "category": "shaders",
+    "sourceUrl": "https://github.com/miskatonicstudio/godot-experiments/blob/ff44c66e3ef24e565aa33ccf1ea3a163db047666/shaders/hexagon_pattern/hexagon_pattern.gdshader",
+    "sourceCommit": "ff44c66e3ef24e565aa33ccf1ea3a163db047666",
+    "licenseUrl": "https://github.com/miskatonicstudio/godot-experiments/blob/ff44c66e3ef24e565aa33ccf1ea3a163db047666/LICENSE",
+    "licenseSha256": "2b63d0a23fc47d047fb37e194cd54bba873e2bebcf9735a7cb5e3ae9378774a0",
+    "sources": [
+      {
+        "path": "shaders/hexagon_pattern/hexagon_pattern.gdshader",
+        "file": "hexagon_pattern.gdshader",
+        "gitBlob": "da0ef85ddb8927a51a96ec32d1d5ad0a39e82322",
+        "sha256": "787294eedb3870794457e110497733e413dfd8dcd0d3c16a4dc8ea35524d0f81",
+        "shaderType": "spatial",
+        "bytes": 1835
+      }
+    ],
+    "zipSha256": "9fb8964f7e77b4a0d186ea1e977f7dba315b10ad91b1fee3097191b22b493dbf",
+    "sizeBytes": 2166,
+    "file": "/assets/files/miskatonic-shaders-mit/miskatonic-grade-hexagonal.zip"
+  },
+  {
+    "slug": "miskatonic-revelacao-uv",
+    "category": "shaders",
+    "sourceUrl": "https://github.com/miskatonicstudio/godot-experiments/blob/ff44c66e3ef24e565aa33ccf1ea3a163db047666/shaders/uv_light/materials/2d_uv.gdshader",
+    "sourceCommit": "ff44c66e3ef24e565aa33ccf1ea3a163db047666",
+    "licenseUrl": "https://github.com/miskatonicstudio/godot-experiments/blob/ff44c66e3ef24e565aa33ccf1ea3a163db047666/LICENSE",
+    "licenseSha256": "2b63d0a23fc47d047fb37e194cd54bba873e2bebcf9735a7cb5e3ae9378774a0",
+    "sources": [
+      {
+        "path": "shaders/uv_light/materials/2d_uv.gdshader",
+        "file": "2d_uv.gdshader",
+        "gitBlob": "716c3e5879991b894f44f1912046ffc1711c4171",
+        "sha256": "931122d7044f4c3f615ff9d819e118604453c7c755ae75a13c15806128648de6",
+        "shaderType": "spatial",
+        "bytes": 401
+      },
+      {
+        "path": "shaders/uv_light/materials/3d_uv.gdshader",
+        "file": "3d_uv.gdshader",
+        "gitBlob": "f4a8eefde5b9c7cc7b0a04a82d090632b3b7a3d7",
+        "sha256": "74d8baad4a968bed0e48d73953b7a0293d6e5b28cabf93d2a15805f5af3c4cdb",
+        "shaderType": "spatial",
+        "bytes": 328
+      }
+    ],
+    "zipSha256": "7299cd2e162d2c919593e8abc7333c71a5c61f67fde5ae40d4c2c8d666fb4d47",
+    "sizeBytes": 2073,
+    "file": "/assets/files/miskatonic-shaders-mit/miskatonic-revelacao-uv.zip"
+  }
+]

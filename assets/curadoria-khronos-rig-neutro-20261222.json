@@ -1,0 +1,74 @@
+{
+  "slug": "khronos-simple-skin-rig-neutro",
+  "source": {
+    "name": "Simple Skin",
+    "dataset": "KhronosGroup/glTF-Sample-Assets",
+    "author": "Marco Hutter / Public 2017",
+    "revision": "6927e3f720516e33929f0361d564a2c075f4b3d2",
+    "sourceUrl": "https://github.com/KhronosGroup/glTF-Sample-Assets/blob/6927e3f720516e33929f0361d564a2c075f4b3d2/Models/SimpleSkin/README.md",
+    "rightsUrl": "https://github.com/KhronosGroup/glTF-Sample-Assets/blob/6927e3f720516e33929f0361d564a2c075f4b3d2/REUSE.toml#L759-L763",
+    "rightsSha256": "260464567d20643ba014b8b9d534e094e8450223068b4a4181505066b19c63ce",
+    "originalGltfSha256": "8d92e9888340eb98e82a65a1f8b037d9a1d9f09e5fd0b6ba6d40fd93700b3239",
+    "originalStaticBuffers": {
+      "SimpleSkin_geometry.bin": "35f0ca6bc07976c0aadc163d4737758989cfcc9870a99800004c4478fe698b63",
+      "SimpleSkin_skinningData.bin": "413bc8a8c0da673df767874e6f05f0b00c9261756a08586b9d555bd5535414b5",
+      "SimpleSkin_inverseBindMatrices.bin": "5844ab221cd2ad367420a248f6387b46e5f8498604427730a37ee96b4d4ec599"
+    },
+    "omitted": [
+      "SimpleSkin_animation.bin",
+      "animations",
+      "dois accessors e uma bufferView do clipe",
+      "screenshot demonstrativo"
+    ],
+    "changes": [
+      "GLB autônomo",
+      "nomes de referência para dois deformadores",
+      "RigRoot sem influência com matriz de bind identidade"
+    ],
+    "license": "CC0-1.0",
+    "licenseSha256": "a43fc2004d1e073f1107a1f6146664d08dae6cea93cb828742a4bec6da828e91",
+    "bytes": 1912,
+    "glbSha256": "a81dfaa0e765a79d5d9fe5daac3c0451e478b63dee430eccfdcb410c0f7c6d0b",
+    "vertices": 10,
+    "triangles": 8,
+    "deformingJoints": 2,
+    "nonDeformingRoot": 1,
+    "maxInfluences": 2,
+    "weightsRows": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.75,
+        0.25
+      ],
+      [
+        0.5,
+        0.5
+      ],
+      [
+        0.25,
+        0.75
+      ],
+      [
+        0.0,
+        1.0
+      ]
+    ],
+    "studioTested": false
+  },
+  "sourceUrl": "https://github.com/KhronosGroup/glTF-Sample-Assets/blob/6927e3f720516e33929f0361d564a2c075f4b3d2/Models/SimpleSkin/README.md",
+  "bytes": 5304,
+  "sha256": "ead34b7a2c8187cc3af912eebd1c53bb31f970e5b6da40847cb46653ba44b363",
+  "file": "/assets/files/rigging-simpleskin/simple-skin-rig-neutro.zip",
+  "preview": "/assets/files/rigging-simpleskin/esquema.png",
+  "previewSha256": "2a61cf6b91a3448f08f7c5b53bdbc499cbafde5c0f6154457e8b08ecf472a855",
+  "membersSha256": {
+    "modelo.glb": "a81dfaa0e765a79d5d9fe5daac3c0451e478b63dee430eccfdcb410c0f7c6d0b",
+    "README.txt": "8c852c4aeb4791dfcd806a7c78066fd938fc981081b501ad273840446b26a123",
+    "CREDITOS.txt": "e670299fb3823296db8af90dfb0c520d48bca7285695eb3103c547e644a28f9d",
+    "LICENSE.txt": "a43fc2004d1e073f1107a1f6146664d08dae6cea93cb828742a4bec6da828e91",
+    "manifesto.json": "b92206e7e8fe10977abae5d402c13f981ee09ab479bc63e32eb21dc30b8f7799"
+  }
+}

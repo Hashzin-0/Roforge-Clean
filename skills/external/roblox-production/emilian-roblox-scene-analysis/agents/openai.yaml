@@ -1,0 +1,13 @@
+interface:
+  display_name: "Roblox Scene Analysis"
+  short_description: "Analyze Roblox rendering and memory health"
+  default_prompt: "Use $roblox-scene-analysis to inspect this place for rendering, memory, and leak risks."
+
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "Roblox_Studio"
+      description: "Roblox Studio MCP server for SceneAnalysisService queries"
+
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,240 @@
+[
+  {
+    "slug": "grab3d-plataforma-lateral",
+    "category": "maps",
+    "sourceUrl": "https://grab3d.com/tilesets/cozy-platformer/",
+    "sourceArchive": "https://grab3d.com/dl/2d/cozy-platformer/cozy-platformer-tileset.zip",
+    "sourceArchiveSha256": "893b094c6d1ee63eef9b1b86b0bf31ea0d875022ca87b3e09ba59e49fb49625a",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "licenseSha256": "d311621772ae73d7196e8ed1d06d82bb1fca242824a39f9e0259be1683a3dd36",
+    "sourceMapSha256": "10f4d5c900388e1f3d2b1a974af6a92e8cfb48835507b724180aa8a27f070721",
+    "layoutSha256": "cb971005e8b3c24a59c7b61e7039d730105f6f2de6d6b3b38967797b115b9ca8",
+    "sourceMapPath": "cozy-platformer-tileset/tiled/example_1x.tmx",
+    "mapFilename": "tiled/example_1x.tmx",
+    "tilesWide": 32,
+    "tilesHigh": 12,
+    "tilePixels": 64,
+    "layers": 6,
+    "objectTiles": 20,
+    "collisionPolygons": 49,
+    "oneWayTiles": 6,
+    "pathExitTiles": 0,
+    "file": "/assets/files/grab3d-mapas-cc0/grab3d-plataforma-lateral.zip",
+    "bytes": 323927,
+    "sha256": "ecb690de4929b6d432510735db0e0c74c70d975e632efa61d2eadf5e955120fb",
+    "preview": "/assets/files/grab3d-mapas-cc0/grab3d-plataforma-lateral.png",
+    "previewSha256": "419b4df542314a33b0c95384d9579b33ad4e8b03d3f940c675432ea7cf5deeba",
+    "parts": [
+      {
+        "path": "LICENSE.txt",
+        "sha256": "d311621772ae73d7196e8ed1d06d82bb1fca242824a39f9e0259be1683a3dd36",
+        "bytes": 1051
+      },
+      {
+        "path": "png/1x/background/hills_far.png",
+        "sha256": "42584464d009e46ec5ef4b1f9ec6600b28d7faff27f5cef0fe8d2ce99a62fb4f",
+        "bytes": 28667
+      },
+      {
+        "path": "png/1x/background/hills_near.png",
+        "sha256": "5ed1f8f0d96f1bbdfaa8c66f4f0900b6bc59a5d3b25da008955c411db277ec37",
+        "bytes": 28876
+      },
+      {
+        "path": "png/1x/props/berry-bush.png",
+        "sha256": "8a00547d118a324da3614fdc474d5bb2e110dd62b5e143f4fae1e67c24175ddd",
+        "bytes": 10604
+      },
+      {
+        "path": "png/1x/props/bounce-mushroom.png",
+        "sha256": "382cf2bd3460359608ba6f33e77b4afe1c55e256efa428b02e7fac06a89e11d5",
+        "bytes": 17736
+      },
+      {
+        "path": "png/1x/props/bush.png",
+        "sha256": "5f587da9abc58fe94e584e8d8db9ca4ca58af088a79379db792d944486cd79a6",
+        "bytes": 14597
+      },
+      {
+        "path": "png/1x/props/checkpoint-flag.png",
+        "sha256": "ae58a3196e42501c562c8efb138061269463750884d97a57e7790981a005a477",
+        "bytes": 10275
+      },
+      {
+        "path": "png/1x/props/fern.png",
+        "sha256": "0f94b2f7f09241ffbb241ffdbd0e9870b771b9b06c48cf62052236887882d52f",
+        "bytes": 14420
+      },
+      {
+        "path": "png/1x/props/goal-finish-arch.png",
+        "sha256": "4cfeb610b4ad43f8a50c39dee5e6fa60fd1af54b4adf42affa06b18f4664b594",
+        "bytes": 49450
+      },
+      {
+        "path": "png/1x/props/grass-clump.png",
+        "sha256": "34fc2a57e7e715fda0f3f06ce0a683e0067365f836dec0a55d2a467c95e13e2a",
+        "bytes": 4461
+      },
+      {
+        "path": "png/1x/props/hanging-vine.png",
+        "sha256": "e50c76101a74dfc11f40864ca1b7e50d221814ae7efdb068c35b7b86802624df",
+        "bytes": 9887
+      },
+      {
+        "path": "png/1x/props/jump-pad.png",
+        "sha256": "310273cce8e49c2def4a690b59a7fde01698de9b682e90e1474fbd1e04914729",
+        "bytes": 6127
+      },
+      {
+        "path": "png/1x/props/lavender-bush.png",
+        "sha256": "8a739bc2330f207323d4a6e986b4e08e4109c5783a1c37e1db5417701392a998",
+        "bytes": 6529
+      },
+      {
+        "path": "png/1x/props/small-rock-set.png",
+        "sha256": "02a9e1d07a99e73420ee92af386c3a106015af25e2ce4c1db4b4913e28ee5e0c",
+        "bytes": 2854
+      },
+      {
+        "path": "png/1x/props/spike-trap-block.png",
+        "sha256": "91e4fe4073944fcb4357d3638546d13906d7056bd36b67bced1500cefacd6c48",
+        "bytes": 15420
+      },
+      {
+        "path": "png/1x/props/spinning-coin.png",
+        "sha256": "809491ca2107d82f9639d11af275b56bd3fe29e1556a8ac702ab4d5c2a5af69f",
+        "bytes": 3707
+      },
+      {
+        "path": "png/1x/props/star-pickup.png",
+        "sha256": "0c8475ed1c1994d4dfd86a884e0e54f7077fdc124706547a7f8f5acbb392c49c",
+        "bytes": 3709
+      },
+      {
+        "path": "png/1x/props/tree-stump.png",
+        "sha256": "8a31884b7349ff1685f49689183aff9a9c2497fe9a66da221542f6bdb6556380",
+        "bytes": 5709
+      },
+      {
+        "path": "png/1x/props/wooden-crate.png",
+        "sha256": "04601f9d0a2a72a34dd7ecfb9b3488b5d69f9921746a3f9f9f3a190ea0b89e20",
+        "bytes": 4803
+      },
+      {
+        "path": "sheets/1x/tileset.png",
+        "sha256": "f2372cbfcb128a52a351fbc95eb7cb571693b99aee24e6d96948c0b7943985d5",
+        "bytes": 83773
+      },
+      {
+        "path": "tiled/cozy-platformer-props_1x.tsx",
+        "sha256": "e9ab8895819876804c7b86b5345a855adf088a16f5a9fab04a41e18d80b4d428",
+        "bytes": 2934
+      },
+      {
+        "path": "tiled/cozy-platformer-tiles_1x.tsx",
+        "sha256": "09f32061d609dd99665c47beebef3466d5183abbce9ccd28c72c9f07c1b74af6",
+        "bytes": 14404
+      },
+      {
+        "path": "tiled/example_1x.tmx",
+        "sha256": "10f4d5c900388e1f3d2b1a974af6a92e8cfb48835507b724180aa8a27f070721",
+        "bytes": 4584
+      }
+    ]
+  },
+  {
+    "slug": "grab3d-caminhos-top-down",
+    "category": "maps",
+    "sourceUrl": "https://grab3d.com/tilesets/cozy-topdown-path/",
+    "sourceArchive": "https://grab3d.com/dl/2d/cozy-topdown-path/cozy-topdown-path-tileset.zip",
+    "sourceArchiveSha256": "397ebfde6fa3962a90215e31dffe334fc82f58127c57d3214cdedd16c1bcc6ac",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "licenseSha256": "258c3569f455d18bac074b473c45477c69d79553a30fb04889960901c9072ffa",
+    "sourceMapSha256": "ae4b66a011dbc7bdeed1d9ffad2199c16f3845dd8c0822827afe5f86b07057cd",
+    "layoutSha256": "0f864e7c9b24eaf685cfe1f53fcf87994669d0f1417e2534d00aba50e11bb6f9",
+    "sourceMapPath": "cozy-topdown-path-tileset/tiled/example_1x.tmx",
+    "mapFilename": "tiled/example_1x.tmx",
+    "tilesWide": 12,
+    "tilesHigh": 8,
+    "tilePixels": 64,
+    "layers": 2,
+    "objectTiles": 12,
+    "collisionPolygons": 0,
+    "oneWayTiles": 0,
+    "pathExitTiles": 15,
+    "file": "/assets/files/grab3d-mapas-cc0/grab3d-caminhos-top-down.zip",
+    "bytes": 179435,
+    "sha256": "eba0010715871fb4b49eed02ed27a695890ab370621aa0176934e51ad90e7f39",
+    "preview": "/assets/files/grab3d-mapas-cc0/grab3d-caminhos-top-down.png",
+    "previewSha256": "b785fcee2ef3568c696a5e2bfc6b43338565db3ebca449f15e3d7002d71219cb",
+    "parts": [
+      {
+        "path": "LICENSE.txt",
+        "sha256": "258c3569f455d18bac074b473c45477c69d79553a30fb04889960901c9072ffa",
+        "bytes": 907
+      },
+      {
+        "path": "png/1x/decor/apple-tree.png",
+        "sha256": "4607fcb96e9969f2317cc249e4dba975c457259914093a027c9da7dfd460a367",
+        "bytes": 29326
+      },
+      {
+        "path": "png/1x/decor/birch-tree.png",
+        "sha256": "0f552caedffc14cc0c21645c485eab4818f82ce8012b8923ebdb4c34cfea3fc7",
+        "bytes": 21219
+      },
+      {
+        "path": "png/1x/decor/boulder-rock-set.png",
+        "sha256": "ec0aa271fddfa715f88654e1bf082fef5b2f1730934613763b437e23db6515e9",
+        "bytes": 14698
+      },
+      {
+        "path": "png/1x/decor/bush.png",
+        "sha256": "23d34968c39573ed805a3be8ce8f996767004feffaa7c630de5152d04da8c00b",
+        "bytes": 7784
+      },
+      {
+        "path": "png/1x/decor/fallen-log.png",
+        "sha256": "e56d4a36a52d62988c7b53038f3db4bad673fdc47b99fd159f4dff63ac94f1fb",
+        "bytes": 4885
+      },
+      {
+        "path": "png/1x/decor/fern.png",
+        "sha256": "d78bddb7ab90ea45f7ffb7cb38a17ef0552e55559b890262c636758094a382cd",
+        "bytes": 7827
+      },
+      {
+        "path": "png/1x/decor/pine-tree.png",
+        "sha256": "6b660be686e60524eec98140c2b5c44e17f8efb758c7701428d89112d212db72",
+        "bytes": 25069
+      },
+      {
+        "path": "png/1x/decor/tree-stump.png",
+        "sha256": "d7441aed6c8898be1220cca0022ab2417bf1a065fde5a00b9c6ab61faaa9bd38",
+        "bytes": 5371
+      },
+      {
+        "path": "sheets/1x/tileset.png",
+        "sha256": "cc255d35c19b76c34457fa146a9bf79037568f8e6b6fc129a9c54bcc74a8680e",
+        "bytes": 59309
+      },
+      {
+        "path": "tiled/cozy-topdown-decor_1x.tsx",
+        "sha256": "b427134bb1155b57523c997c9688ba2848574935f482d0b6a429a931712bfa46",
+        "bytes": 1559
+      },
+      {
+        "path": "tiled/cozy-topdown-tiles_1x.tsx",
+        "sha256": "995c93a5def96d2cceeb0c4adc7b89a0c4b9e106659b20f8b18e381d7f8e3e22",
+        "bytes": 2879
+      },
+      {
+        "path": "tiled/example_1x.tmx",
+        "sha256": "ae4b66a011dbc7bdeed1d9ffad2199c16f3845dd8c0822827afe5f86b07057cd",
+        "bytes": 1783
+      }
+    ]
+  }
+]

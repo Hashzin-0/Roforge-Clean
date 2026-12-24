@@ -1,0 +1,964 @@
+{
+  "schemaVersion": 1,
+  "sources": [
+    {
+      "project": "Pixel Adventure 1",
+      "author": "Pixel Frog",
+      "sourceUrl": "https://opengameart.org/content/pixel-adventure-1",
+      "sourceZip": "https://opengameart.org/sites/default/files/Pixel%20Adventure%201.zip",
+      "sourceBytes": 206398,
+      "archiveSha256": "cf486d9505e17b294dc46f96071d7b677709dc64a2e1569f831a569b0cc0af05",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "authorReference": "https://pixelfrog-assets.itch.io/pixel-adventure-1",
+      "fps": 20
+    },
+    {
+      "project": "Pixel Adventure 2",
+      "author": "Pixel Frog",
+      "sourceUrl": "https://opengameart.org/content/pixel-adventure-2",
+      "sourceZip": "https://opengameart.org/sites/default/files/Pixel%20Adventure%202.zip",
+      "sourceBytes": 192740,
+      "archiveSha256": "0dcbbf0229338edd7eb0e8e7a24bab19bf8e006fc1d3ac513dc949399b3db546",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "authorReference": "https://pixelfrog-assets.itch.io/pixel-adventure-2",
+      "fps": 20
+    }
+  ],
+  "pack": {
+    "path": "public/assets/files/pixel-frog-movimentos-ccby/movimentos.zip",
+    "bytes": 112325,
+    "sha256": "4b3ed98f98ae2ea2792f662cde804bc6358c27324965b34cb084134f4b6b55de"
+  },
+  "items": [
+    {
+      "slug": "pixel-frog-mov-trampolim",
+      "title": "Trampolim em compressão",
+      "category": "animations",
+      "sourceIndex": 0,
+      "folder": "Traps/Trampoline",
+      "clips": [
+        {
+          "sourcePath": "Traps/Trampoline/Jump (28x28).png",
+          "filename": "Jump (28x28).png",
+          "clip": "Jump",
+          "frameWidth": 28,
+          "frameHeight": 28,
+          "frames": 8,
+          "bytes": 624,
+          "sha256": "360c33b01080999efe8d603db9a323716039b1db167fbc4ecdf2f3ba7c58891b"
+        }
+      ],
+      "previewClip": "Jump (28x28).png",
+      "previewSha256": "5fae98fe4378968f1444daf6ca0f5673b1d568432e4da59937fbf6f09cadd51f",
+      "sha256": "88c1ad78119919dcdbdde9eb83a03d74383b65d7866ceeeb35d283864b421b4d",
+      "bytes": 1729,
+      "previewUrl": "/assets/files/pixel-frog-movimentos-ccby/pixel-frog-mov-trampolim.webp",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/pixel-frog-movimentos-ccby/movimentos.zip",
+        "offset": 58,
+        "compressed": 1729,
+        "method": 0,
+        "bytes": 1729,
+        "sha256": "88c1ad78119919dcdbdde9eb83a03d74383b65d7866ceeeb35d283864b421b4d"
+      }
+    },
+    {
+      "slug": "pixel-frog-mov-ventoinha",
+      "title": "Ventoinha sopradora",
+      "category": "animations",
+      "sourceIndex": 0,
+      "folder": "Traps/Fan",
+      "clips": [
+        {
+          "sourcePath": "Traps/Fan/On (24x8).png",
+          "filename": "On (24x8).png",
+          "clip": "On",
+          "frameWidth": 24,
+          "frameHeight": 8,
+          "frames": 4,
+          "bytes": 392,
+          "sha256": "a83dab9b5cc406c18b4330f3dd06581ef8b5f7f4df7ef46b4d9b2aa74c1b7fb9"
+        }
+      ],
+      "previewClip": "On (24x8).png",
+      "previewSha256": "f827ee256aaa47305bb6657c8d0dd82e188b8f83c107d15ea5ba70260a67fe53",
+      "sha256": "9d20e505f5e5cdb6ab359ede4418c614da7690c5cd7490ca030fef8e39c97ce2",
+      "bytes": 1482,
+      "previewUrl": "/assets/files/pixel-frog-movimentos-ccby/pixel-frog-mov-ventoinha.webp",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/pixel-frog-movimentos-ccby/movimentos.zip",
+        "offset": 1845,
+        "compressed": 1482,
+        "method": 0,
+        "bytes": 1482,
+        "sha256": "9d20e505f5e5cdb6ab359ede4418c614da7690c5cd7490ca030fef8e39c97ce2"
+      }
+    },
+    {
+      "slug": "pixel-frog-mov-braseiro",
+      "title": "Braseiro de plataforma",
+      "category": "animations",
+      "sourceIndex": 0,
+      "folder": "Traps/Fire",
+      "clips": [
+        {
+          "sourcePath": "Traps/Fire/Hit (16x32).png",
+          "filename": "Hit (16x32).png",
+          "clip": "Hit",
+          "frameWidth": 16,
+          "frameHeight": 32,
+          "frames": 4,
+          "bytes": 464,
+          "sha256": "117df8388411ed96960c6a7b30cd4504b2ec8be97362860b70af4e97d6409b31"
+        },
+        {
+          "sourcePath": "Traps/Fire/On (16x32).png",
+          "filename": "On (16x32).png",
+          "clip": "On",
+          "frameWidth": 16,
+          "frameHeight": 32,
+          "frames": 3,
+          "bytes": 528,
+          "sha256": "5fa8a42abcc74bda2d2aac911ec2b77ce03bcc64ead23861d45972e16956ca43"
+        }
+      ],
+      "previewClip": "On (16x32).png",
+      "previewSha256": "32a2f1bf8d99d0796f71ecbd2ba3a7c4b722a7618e0fa3362cf8d6b452300fcf",
+      "sha256": "8ebb26d400a177c124f844d3dcbd1cf7ecfb6df4c92be8403bf7feb2bb978586",
+      "bytes": 2272,
+      "previewUrl": "/assets/files/pixel-frog-movimentos-ccby/pixel-frog-mov-braseiro.webp",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/pixel-frog-movimentos-ccby/movimentos.zip",
+        "offset": 3384,
+        "compressed": 2272,
+        "method": 0,
+        "bytes": 2272,
+        "sha256": "8ebb26d400a177c124f844d3dcbd1cf7ecfb6df4c92be8403bf7feb2bb978586"
+      }
+    },
+    {
+      "slug": "pixel-frog-mov-bloco-fragmentado",
+      "title": "Bloco que se fragmenta",
+      "category": "animations",
+      "sourceIndex": 0,
+      "folder": "Traps/Blocks",
+      "clips": [
+        {
+          "sourcePath": "Traps/Blocks/HitSide (22x22).png",
+          "filename": "HitSide (22x22).png",
+          "clip": "HitSide",
+          "frameWidth": 22,
+          "frameHeight": 22,
+          "frames": 3,
+          "bytes": 290,
+          "sha256": "0f63c2fa3a42830111e7ffdf6089a75c0ed69892deadf2df21dcf1e865054d41"
+        },
+        {
+          "sourcePath": "Traps/Blocks/HitTop (22x22).png",
+          "filename": "HitTop (22x22).png",
+          "clip": "HitTop",
+          "frameWidth": 22,
+          "frameHeight": 22,
+          "frames": 3,
+          "bytes": 292,
+          "sha256": "4e027936eca218ca607f08c9a56cc5558b2eb55f7f30cdb5904d93fbaa8761a9"
+        },
+        {
+          "sourcePath": "Traps/Blocks/Part 1 (22x22).png",
+          "filename": "Part 1 (22x22).png",
+          "clip": "Part 1",
+          "frameWidth": 22,
+          "frameHeight": 22,
+          "frames": 3,
+          "bytes": 296,
+          "sha256": "98824ebbae668e6f8f37fa0113942c4a66b00428d5d938e18dccc37b99eba74d"
+        },
+        {
+          "sourcePath": "Traps/Blocks/Part 2 (22x22).png",
+          "filename": "Part 2 (22x22).png",
+          "clip": "Part 2",
+          "frameWidth": 22,
+          "frameHeight": 22,
+          "frames": 3,
+          "bytes": 293,
+          "sha256": "1a9ab5531c612003a4aab8dcc3fd8c2824ff140dbbf6fdd18107c0285ea913cd"
+        }
+      ],
+      "previewClip": "HitTop (22x22).png",
+      "previewSha256": "8559a89e4fd2f41b4912458b305a653b825400d6b2fa057c059a668c34d1e875",
+      "sha256": "d7d609b83951fb5e446fcc14ad55bc9e223d6dfa89f00dfada44d2d68b708ab1",
+      "bytes": 2820,
+      "previewUrl": "/assets/files/pixel-frog-movimentos-ccby/pixel-frog-mov-bloco-fragmentado.webp",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/pixel-frog-movimentos-ccby/movimentos.zip",
+        "offset": 5722,
+        "compressed": 2820,
+        "method": 0,
+        "bytes": 2820,
+        "sha256": "d7d609b83951fb5e446fcc14ad55bc9e223d6dfa89f00dfada44d2d68b708ab1"
+      }
+    },
+    {
+      "slug": "pixel-frog-mov-rosto-compressor",
+      "title": "Compressor de pedra",
+      "category": "animations",
+      "sourceIndex": 0,
+      "folder": "Traps/Rock Head",
+      "clips": [
+        {
+          "sourcePath": "Traps/Rock Head/Blink (42x42).png",
+          "filename": "Blink (42x42).png",
+          "clip": "Blink",
+          "frameWidth": 42,
+          "frameHeight": 42,
+          "frames": 4,
+          "bytes": 1061,
+          "sha256": "c4ba5c51e198b841ae61b2cf76c9d12d080c0711368dcb0fb7b54f9baa60c8b2"
+        },
+        {
+          "sourcePath": "Traps/Rock Head/Bottom Hit (42x42).png",
+          "filename": "Bottom Hit (42x42).png",
+          "clip": "Bottom Hit",
+          "frameWidth": 42,
+          "frameHeight": 42,
+          "frames": 4,
+          "bytes": 1185,
+          "sha256": "09cc27bc21c1b6ae4a77690ff430c49f80c07455d915c3feb3e673a6d6ed3182"
+        },
+        {
+          "sourcePath": "Traps/Rock Head/Left Hit (42x42).png",
+          "filename": "Left Hit (42x42).png",
+          "clip": "Left Hit",
+          "frameWidth": 42,
+          "frameHeight": 42,
+          "frames": 4,
+          "bytes": 1192,
+          "sha256": "83e9a973fe1a88fc244549c56d366c191d3fe9219f0b0ee80500815621ac5e90"
+        },
+        {
+          "sourcePath": "Traps/Rock Head/Right Hit (42x42).png",
+          "filename": "Right Hit (42x42).png",
+          "clip": "Right Hit",
+          "frameWidth": 42,
+          "frameHeight": 42,
+          "frames": 4,
+          "bytes": 1185,
+          "sha256": "671a1132821fb6525a10af83b722bd6ddd9de30b20705052c63fe4464bddc5e3"
+        },
+        {
+          "sourcePath": "Traps/Rock Head/Top Hit (42x42).png",
+          "filename": "Top Hit (42x42).png",
+          "clip": "Top Hit",
+          "frameWidth": 42,
+          "frameHeight": 42,
+          "frames": 4,
+          "bytes": 1172,
+          "sha256": "8923d4fc083350e2c65fd249c33bd11604cfcd7cd336bd49109e205aadea7058"
+        }
+      ],
+      "previewClip": "Top Hit (42x42).png",
+      "previewSha256": "05040831a3eb2ed9fdd596fe30ec12bcf6b41b6c757b66d609247e89b37651e1",
+      "sha256": "446b83fbf46314293e835d5ded542c11f5e3d2dbca89715a441a982547eb32cc",
+      "bytes": 7638,
+      "previewUrl": "/assets/files/pixel-frog-movimentos-ccby/pixel-frog-mov-rosto-compressor.webp",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/pixel-frog-movimentos-ccby/movimentos.zip",
+        "offset": 8607,
+        "compressed": 7638,
+        "method": 0,
+        "bytes": 7638,
+        "sha256": "446b83fbf46314293e835d5ded542c11f5e3d2dbca89715a441a982547eb32cc"
+      }
+    },
+    {
+      "slug": "pixel-frog-mov-inicio-movel",
+      "title": "Plataforma de largada",
+      "category": "animations",
+      "sourceIndex": 0,
+      "folder": "Items/Checkpoints/Start",
+      "clips": [
+        {
+          "sourcePath": "Items/Checkpoints/Start/Start (Moving) (64x64).png",
+          "filename": "Start (Moving) (64x64).png",
+          "clip": "Start (Moving)",
+          "frameWidth": 64,
+          "frameHeight": 64,
+          "frames": 17,
+          "bytes": 2575,
+          "sha256": "44311719b2a81384fecdef540c101740819a295637626e35409dd135bc06eaff"
+        }
+      ],
+      "previewClip": "Start (Moving) (64x64).png",
+      "previewSha256": "3176b8369a1f3b5387382a7aeaae776d9ff0bf1057824ce99ea53a9f0aaaec72",
+      "sha256": "3a86df112551459fb98a906fcaccd2cda992e05f3a2ac9aab708bce119278903",
+      "bytes": 3723,
+      "previewUrl": "/assets/files/pixel-frog-movimentos-ccby/pixel-frog-mov-inicio-movel.webp",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/pixel-frog-movimentos-ccby/movimentos.zip",
+        "offset": 16306,
+        "compressed": 3723,
+        "method": 0,
+        "bytes": 3723,
+        "sha256": "3a86df112551459fb98a906fcaccd2cda992e05f3a2ac9aab708bce119278903"
+      }
+    },
+    {
+      "slug": "pixel-frog-mov-porco-irritado",
+      "title": "Porco que entra em disparada",
+      "category": "animations",
+      "sourceIndex": 1,
+      "folder": "Enemies/AngryPig",
+      "clips": [
+        {
+          "sourcePath": "Enemies/AngryPig/Hit 1 (36x30).png",
+          "filename": "Hit 1 (36x30).png",
+          "clip": "Hit 1",
+          "frameWidth": 36,
+          "frameHeight": 30,
+          "frames": 5,
+          "bytes": 1493,
+          "sha256": "5e8987a545000678d14146a1a407a89881443c373072a3a2106f8b8bd9164439"
+        },
+        {
+          "sourcePath": "Enemies/AngryPig/Hit 2 (36x30).png",
+          "filename": "Hit 2 (36x30).png",
+          "clip": "Hit 2",
+          "frameWidth": 36,
+          "frameHeight": 30,
+          "frames": 5,
+          "bytes": 1411,
+          "sha256": "bf8fbe48bc4b490ac599596095d38ca4fb90a72481aa5139ec53d8ce0d0106d2"
+        },
+        {
+          "sourcePath": "Enemies/AngryPig/Idle (36x30).png",
+          "filename": "Idle (36x30).png",
+          "clip": "Idle",
+          "frameWidth": 36,
+          "frameHeight": 30,
+          "frames": 9,
+          "bytes": 1675,
+          "sha256": "c5dca4b22a0984ffa8423e959a8289a7781f8a801f550ffbf910b3330235f316"
+        },
+        {
+          "sourcePath": "Enemies/AngryPig/Run (36x30).png",
+          "filename": "Run (36x30).png",
+          "clip": "Run",
+          "frameWidth": 36,
+          "frameHeight": 30,
+          "frames": 12,
+          "bytes": 2244,
+          "sha256": "adb327a811eac0b7d90b6322a8c5f583c9df7502311b3ac6eb8088c2d44ae4b3"
+        },
+        {
+          "sourcePath": "Enemies/AngryPig/Walk (36x30).png",
+          "filename": "Walk (36x30).png",
+          "clip": "Walk",
+          "frameWidth": 36,
+          "frameHeight": 30,
+          "frames": 16,
+          "bytes": 2554,
+          "sha256": "13c9a389b8c3642bde23b065f39a929c053ebdeb1179cc88c19f5cd7e6b846c0"
+        }
+      ],
+      "previewClip": "Run (36x30).png",
+      "previewSha256": "da61f07efc3b19e87bbeccea1ef7b3b15a58c3ab44252bff762d821f11490116",
+      "sha256": "ffb1289a4e1ea7340b6aa95195b8973ee86e799eef948ff473e7caa4ecc35d58",
+      "bytes": 11202,
+      "previewUrl": "/assets/files/pixel-frog-movimentos-ccby/pixel-frog-mov-porco-irritado.webp",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/pixel-frog-movimentos-ccby/movimentos.zip",
+        "offset": 20092,
+        "compressed": 11202,
+        "method": 0,
+        "bytes": 11202,
+        "sha256": "ffb1289a4e1ea7340b6aa95195b8973ee86e799eef948ff473e7caa4ecc35d58"
+      }
+    },
+    {
+      "slug": "pixel-frog-mov-morcego-teto",
+      "title": "Morcego que pousa no teto",
+      "category": "animations",
+      "sourceIndex": 1,
+      "folder": "Enemies/Bat",
+      "clips": [
+        {
+          "sourcePath": "Enemies/Bat/Ceiling In (46x30).png",
+          "filename": "Ceiling In (46x30).png",
+          "clip": "Ceiling In",
+          "frameWidth": 46,
+          "frameHeight": 30,
+          "frames": 7,
+          "bytes": 1699,
+          "sha256": "92219d0fbe1766f17b7c8d01c4b68e0d51d3a9002d232b1a88d9497a4e728d79"
+        },
+        {
+          "sourcePath": "Enemies/Bat/Ceiling Out (46x30).png",
+          "filename": "Ceiling Out (46x30).png",
+          "clip": "Ceiling Out",
+          "frameWidth": 46,
+          "frameHeight": 30,
+          "frames": 7,
+          "bytes": 1698,
+          "sha256": "8a2e8245288ee910fea67aff96c1c822f7d842813ad9eae453375aa1e7c54735"
+        },
+        {
+          "sourcePath": "Enemies/Bat/Flying (46x30).png",
+          "filename": "Flying (46x30).png",
+          "clip": "Flying",
+          "frameWidth": 46,
+          "frameHeight": 30,
+          "frames": 7,
+          "bytes": 1898,
+          "sha256": "fc62ba4d2037004ece0ef2ba722eca7ce2d5f8d49d43a6a5d1ff1378924b1770"
+        },
+        {
+          "sourcePath": "Enemies/Bat/Hit (46x30).png",
+          "filename": "Hit (46x30).png",
+          "clip": "Hit",
+          "frameWidth": 46,
+          "frameHeight": 30,
+          "frames": 5,
+          "bytes": 1437,
+          "sha256": "e1a64068e963bacb140c0519221b42a5966688403c6b70b67ef9c058e51a2ee9"
+        },
+        {
+          "sourcePath": "Enemies/Bat/Idle (46x30).png",
+          "filename": "Idle (46x30).png",
+          "clip": "Idle",
+          "frameWidth": 46,
+          "frameHeight": 30,
+          "frames": 12,
+          "bytes": 1455,
+          "sha256": "08e622b0d7e490f4801baf05b2189e347a2b33f28440271a2f1c7a34ea046575"
+        }
+      ],
+      "previewClip": "Ceiling In (46x30).png",
+      "previewSha256": "84215a624f6be3ae0476d3efcfd79d869b22e40364959e70bbd9ea88c3cecafb",
+      "sha256": "6f4b8d2b27cd4a39a51cb1d8e6a59b5e1391f0e0ea613dd1043be7e3718d2c01",
+      "bytes": 10043,
+      "previewUrl": "/assets/files/pixel-frog-movimentos-ccby/pixel-frog-mov-morcego-teto.webp",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/pixel-frog-movimentos-ccby/movimentos.zip",
+        "offset": 31355,
+        "compressed": 10043,
+        "method": 0,
+        "bytes": 10043,
+        "sha256": "6f4b8d2b27cd4a39a51cb1d8e6a59b5e1391f0e0ea613dd1043be7e3718d2c01"
+      }
+    },
+    {
+      "slug": "pixel-frog-mov-camaleao-lingua",
+      "title": "Camaleão de língua extensível",
+      "category": "animations",
+      "sourceIndex": 1,
+      "folder": "Enemies/Chameleon",
+      "clips": [
+        {
+          "sourcePath": "Enemies/Chameleon/Attack (84x38).png",
+          "filename": "Attack (84x38).png",
+          "clip": "Attack",
+          "frameWidth": 84,
+          "frameHeight": 38,
+          "frames": 10,
+          "bytes": 3490,
+          "sha256": "f3bb42f81aab3959953a0944165dc4dc51bf3d66e5dedb73d65306ae8c2206a1"
+        },
+        {
+          "sourcePath": "Enemies/Chameleon/Hit (84x38).png",
+          "filename": "Hit (84x38).png",
+          "clip": "Hit",
+          "frameWidth": 84,
+          "frameHeight": 38,
+          "frames": 5,
+          "bytes": 1844,
+          "sha256": "bd61780031484debfb670328ce8f55e0309ea725f53626c007531fd97898eef4"
+        },
+        {
+          "sourcePath": "Enemies/Chameleon/Idle (84x38).png",
+          "filename": "Idle (84x38).png",
+          "clip": "Idle",
+          "frameWidth": 84,
+          "frameHeight": 38,
+          "frames": 13,
+          "bytes": 2935,
+          "sha256": "15946a0f02d6b013a96c58ad0816a46b6036bcde5eea7c6e14c1454af77ffd13"
+        },
+        {
+          "sourcePath": "Enemies/Chameleon/Run (84x38).png",
+          "filename": "Run (84x38).png",
+          "clip": "Run",
+          "frameWidth": 84,
+          "frameHeight": 38,
+          "frames": 8,
+          "bytes": 2496,
+          "sha256": "0ea94b05d1f8d2f83aab98ef218422f93c329ee15b88596e005da5927c2e085e"
+        }
+      ],
+      "previewClip": "Attack (84x38).png",
+      "previewSha256": "9f0a4a7fbdb8dc97fa7a712b206f6c668ea398e5d6371f91ba3a17a0521d7ce6",
+      "sha256": "908460d2619d1d5f2040464e2b95f5494fa328858db6d1822a3550317a72cd1e",
+      "bytes": 12434,
+      "previewUrl": "/assets/files/pixel-frog-movimentos-ccby/pixel-frog-mov-camaleao-lingua.webp",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/pixel-frog-movimentos-ccby/movimentos.zip",
+        "offset": 41462,
+        "compressed": 12434,
+        "method": 0,
+        "bytes": 12434,
+        "sha256": "908460d2619d1d5f2040464e2b95f5494fa328858db6d1822a3550317a72cd1e"
+      }
+    },
+    {
+      "slug": "pixel-frog-mov-pato-antecipacao",
+      "title": "Pato que prepara o salto",
+      "category": "animations",
+      "sourceIndex": 1,
+      "folder": "Enemies/Duck",
+      "clips": [
+        {
+          "sourcePath": "Enemies/Duck/Hit (36x36).png",
+          "filename": "Hit (36x36).png",
+          "clip": "Hit",
+          "frameWidth": 36,
+          "frameHeight": 36,
+          "frames": 5,
+          "bytes": 1454,
+          "sha256": "10638ef8272aa2aff5097f2431d1c6001e98fab7ee3dbd463e99ace212e112f3"
+        },
+        {
+          "sourcePath": "Enemies/Duck/Idle (36x36).png",
+          "filename": "Idle (36x36).png",
+          "clip": "Idle",
+          "frameWidth": 36,
+          "frameHeight": 36,
+          "frames": 10,
+          "bytes": 1944,
+          "sha256": "e2e693fbe82cd59418c16922211f983456b533c0156b662feb73939211741638"
+        },
+        {
+          "sourcePath": "Enemies/Duck/Jump Anticipation (36x36).png",
+          "filename": "Jump Anticipation (36x36).png",
+          "clip": "Jump Anticipation",
+          "frameWidth": 36,
+          "frameHeight": 36,
+          "frames": 4,
+          "bytes": 1124,
+          "sha256": "6268a3d06a97e4ab0b15c674f94237539a8281ab48ff56120c06e57f47fe5e25"
+        }
+      ],
+      "previewClip": "Jump Anticipation (36x36).png",
+      "previewSha256": "60a2d323c05a6dbcecd5887e77f3f266a420f275d5d723013cdc0c4c18dc4001",
+      "sha256": "08f7beda480dcb7cbd8587c642b60bba98c400576def30a17756c0322f71fac9",
+      "bytes": 6034,
+      "previewUrl": "/assets/files/pixel-frog-movimentos-ccby/pixel-frog-mov-pato-antecipacao.webp",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/pixel-frog-movimentos-ccby/movimentos.zip",
+        "offset": 53961,
+        "compressed": 6034,
+        "method": 0,
+        "bytes": 6034,
+        "sha256": "08f7beda480dcb7cbd8587c642b60bba98c400576def30a17756c0322f71fac9"
+      }
+    },
+    {
+      "slug": "pixel-frog-mov-ave-aterrissagem",
+      "title": "Ave pesada em aterrissagem",
+      "category": "animations",
+      "sourceIndex": 1,
+      "folder": "Enemies/FatBird",
+      "clips": [
+        {
+          "sourcePath": "Enemies/FatBird/Fall (40x48).png",
+          "filename": "Fall (40x48).png",
+          "clip": "Fall",
+          "frameWidth": 40,
+          "frameHeight": 48,
+          "frames": 4,
+          "bytes": 1845,
+          "sha256": "c7bdf61f6c57c7942ddf29cb84196803919d11b39ac62c53e975b399edf5300b"
+        },
+        {
+          "sourcePath": "Enemies/FatBird/Ground (40x48).png",
+          "filename": "Ground (40x48).png",
+          "clip": "Ground",
+          "frameWidth": 40,
+          "frameHeight": 48,
+          "frames": 4,
+          "bytes": 1800,
+          "sha256": "9a1058ef382d9db37b5551b5a888d41094b1a79fb55017337095aa8754592bc2"
+        },
+        {
+          "sourcePath": "Enemies/FatBird/Hit (40x48).png",
+          "filename": "Hit (40x48).png",
+          "clip": "Hit",
+          "frameWidth": 40,
+          "frameHeight": 48,
+          "frames": 5,
+          "bytes": 1609,
+          "sha256": "550cc59005dc9028bfb04eb9b2f636df3375d181fe64d33909d634838d4d3116"
+        },
+        {
+          "sourcePath": "Enemies/FatBird/Idle (40x48).png",
+          "filename": "Idle (40x48).png",
+          "clip": "Idle",
+          "frameWidth": 40,
+          "frameHeight": 48,
+          "frames": 8,
+          "bytes": 2700,
+          "sha256": "c92f88f70485f3db3da39e519cd566aef4fdc131a83b1b1dba6aa48e2d1c6a70"
+        }
+      ],
+      "previewClip": "Ground (40x48).png",
+      "previewSha256": "0c4d0d560ce6beae71aa0736b3b6b528ebef59a474fc0a27bc2ea9207f503f80",
+      "sha256": "b7e3129e6f966ccb41418e9e8b6df4272ae732ae40f9a5f89c0dfee8bbaa51b1",
+      "bytes": 9604,
+      "previewUrl": "/assets/files/pixel-frog-movimentos-ccby/pixel-frog-mov-ave-aterrissagem.webp",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/pixel-frog-movimentos-ccby/movimentos.zip",
+        "offset": 60060,
+        "compressed": 9604,
+        "method": 0,
+        "bytes": 9604,
+        "sha256": "b7e3129e6f966ccb41418e9e8b6df4272ae732ae40f9a5f89c0dfee8bbaa51b1"
+      }
+    },
+    {
+      "slug": "pixel-frog-mov-fantasma-aparicao",
+      "title": "Fantasma que se materializa",
+      "category": "animations",
+      "sourceIndex": 1,
+      "folder": "Enemies/Ghost",
+      "clips": [
+        {
+          "sourcePath": "Enemies/Ghost/Appear (44x30).png",
+          "filename": "Appear (44x30).png",
+          "clip": "Appear",
+          "frameWidth": 44,
+          "frameHeight": 30,
+          "frames": 4,
+          "bytes": 869,
+          "sha256": "40fb2155cabb0fa433f6d1d6896b050e63f8f0cb7c27d440e882143636f832e7"
+        },
+        {
+          "sourcePath": "Enemies/Ghost/Desappear (44x30).png",
+          "filename": "Desappear (44x30).png",
+          "clip": "Desappear",
+          "frameWidth": 44,
+          "frameHeight": 30,
+          "frames": 4,
+          "bytes": 864,
+          "sha256": "a94f2face7b148074960175975c76894c34ef7978dfaebbac5f14dc2b1d550f1"
+        },
+        {
+          "sourcePath": "Enemies/Ghost/Idle (44x30).png",
+          "filename": "Idle (44x30).png",
+          "clip": "Idle",
+          "frameWidth": 44,
+          "frameHeight": 30,
+          "frames": 10,
+          "bytes": 1292,
+          "sha256": "0c50d0cadbdfeb8128dabfd652a3be3e2fee2f2d74155038b1d4045a1bbb7133"
+        }
+      ],
+      "previewClip": "Appear (44x30).png",
+      "previewSha256": "c72560012b14dbdb90af8e6d895d411836ef68dccf4010b3bc042c9066dc61c5",
+      "sha256": "a84fec72631d2753321a52abba12ca76c67b3fc134f420651db00e7a3c8c1e00",
+      "bytes": 4517,
+      "previewUrl": "/assets/files/pixel-frog-movimentos-ccby/pixel-frog-mov-fantasma-aparicao.webp",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/pixel-frog-movimentos-ccby/movimentos.zip",
+        "offset": 69730,
+        "compressed": 4517,
+        "method": 0,
+        "bytes": 4517,
+        "sha256": "a84fec72631d2753321a52abba12ca76c67b3fc134f420651db00e7a3c8c1e00"
+      }
+    },
+    {
+      "slug": "pixel-frog-mov-planta-semente",
+      "title": "Planta lançadora de sementes",
+      "category": "animations",
+      "sourceIndex": 1,
+      "folder": "Enemies/Plant",
+      "clips": [
+        {
+          "sourcePath": "Enemies/Plant/Attack (44x42).png",
+          "filename": "Attack (44x42).png",
+          "clip": "Attack",
+          "frameWidth": 44,
+          "frameHeight": 42,
+          "frames": 8,
+          "bytes": 3042,
+          "sha256": "5308ea1787d97f4f07d2838f497a4f0fb5bc1e21aa6997fd0230d32bb1512555"
+        },
+        {
+          "sourcePath": "Enemies/Plant/Hit (44x42).png",
+          "filename": "Hit (44x42).png",
+          "clip": "Hit",
+          "frameWidth": 44,
+          "frameHeight": 42,
+          "frames": 5,
+          "bytes": 1923,
+          "sha256": "f00d8bb1b6323e76e74adfc702a3c0a80d54347b701f83007ae56d7ae41446bf"
+        },
+        {
+          "sourcePath": "Enemies/Plant/Idle (44x42).png",
+          "filename": "Idle (44x42).png",
+          "clip": "Idle",
+          "frameWidth": 44,
+          "frameHeight": 42,
+          "frames": 11,
+          "bytes": 2711,
+          "sha256": "f3cb4bc313ebe9fdc2335c460b8f665110738a068eedd464217a678101cde6cf"
+        }
+      ],
+      "previewClip": "Attack (44x42).png",
+      "previewSha256": "f157dc6a3dd83ba8c811da473159a68773f0274803dca30b3ce98fc01088eb37",
+      "sha256": "43ff5614555dd4c746bb390e64c501a389295744fd56c73f73ec8120f36f2814",
+      "bytes": 9156,
+      "previewUrl": "/assets/files/pixel-frog-movimentos-ccby/pixel-frog-mov-planta-semente.webp",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/pixel-frog-movimentos-ccby/movimentos.zip",
+        "offset": 74310,
+        "compressed": 9156,
+        "method": 0,
+        "bytes": 9156,
+        "sha256": "43ff5614555dd4c746bb390e64c501a389295744fd56c73f73ec8120f36f2814"
+      }
+    },
+    {
+      "slug": "pixel-frog-mov-rinoceronte-parede",
+      "title": "Rinoceronte contra parede",
+      "category": "animations",
+      "sourceIndex": 1,
+      "folder": "Enemies/Rino",
+      "clips": [
+        {
+          "sourcePath": "Enemies/Rino/Hit (52x34).png",
+          "filename": "Hit (52x34).png",
+          "clip": "Hit",
+          "frameWidth": 52,
+          "frameHeight": 34,
+          "frames": 5,
+          "bytes": 1726,
+          "sha256": "0328172c0d9a373c82fcf8231f0d637b7dc59032adcfd7064b88b46350467c1d"
+        },
+        {
+          "sourcePath": "Enemies/Rino/Hit Wall (52x34).png",
+          "filename": "Hit Wall (52x34).png",
+          "clip": "Hit Wall",
+          "frameWidth": 52,
+          "frameHeight": 34,
+          "frames": 4,
+          "bytes": 1542,
+          "sha256": "5d895b5955172f6747f786bcf35c4ced27ce6fbf1e0a2bfddf414f2bcdd59ae8"
+        },
+        {
+          "sourcePath": "Enemies/Rino/Idle (52x34).png",
+          "filename": "Idle (52x34).png",
+          "clip": "Idle",
+          "frameWidth": 52,
+          "frameHeight": 34,
+          "frames": 11,
+          "bytes": 2349,
+          "sha256": "910d7452ecadf3da63c74073a6e2ce5223708f5a1af34337dc80992c17373b92"
+        },
+        {
+          "sourcePath": "Enemies/Rino/Run (52x34).png",
+          "filename": "Run (52x34).png",
+          "clip": "Run",
+          "frameWidth": 52,
+          "frameHeight": 34,
+          "frames": 6,
+          "bytes": 1671,
+          "sha256": "a0ab2337e38c7f9c22d3750405dc3efca63bf977d107f27d91d622038f30ff65"
+        }
+      ],
+      "previewClip": "Hit Wall (52x34).png",
+      "previewSha256": "7a5ffc1a9c048e70111767a0eab1cc9182d322ce32774a07b49b76f44578af5a",
+      "sha256": "87ed8a92f12bd662c970d9e8ea1dd869936f905bd2df75f7424240718470e62d",
+      "bytes": 8938,
+      "previewUrl": "/assets/files/pixel-frog-movimentos-ccby/pixel-frog-mov-rinoceronte-parede.webp",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/pixel-frog-movimentos-ccby/movimentos.zip",
+        "offset": 83533,
+        "compressed": 8938,
+        "method": 0,
+        "bytes": 8938,
+        "sha256": "87ed8a92f12bd662c970d9e8ea1dd869936f905bd2df75f7424240718470e62d"
+      }
+    },
+    {
+      "slug": "pixel-frog-mov-caracol-casco",
+      "title": "Caracol que se recolhe",
+      "category": "animations",
+      "sourceIndex": 1,
+      "folder": "Enemies/Snail",
+      "clips": [
+        {
+          "sourcePath": "Enemies/Snail/Hit (38x24).png",
+          "filename": "Hit (38x24).png",
+          "clip": "Hit",
+          "frameWidth": 38,
+          "frameHeight": 24,
+          "frames": 5,
+          "bytes": 1189,
+          "sha256": "cd3c2a3c6031a75d1f7068819e9c62f8fa426005fdb2fad1fb5f094eae4a42e2"
+        },
+        {
+          "sourcePath": "Enemies/Snail/Idle (38x24).png",
+          "filename": "Idle (38x24).png",
+          "clip": "Idle",
+          "frameWidth": 38,
+          "frameHeight": 24,
+          "frames": 15,
+          "bytes": 1566,
+          "sha256": "246e7bd913760d6976bec7a68157d4eed80dfff0267876de5dc0601789f1da31"
+        },
+        {
+          "sourcePath": "Enemies/Snail/Shell Idle (38x24).png",
+          "filename": "Shell Idle (38x24).png",
+          "clip": "Shell Idle",
+          "frameWidth": 38,
+          "frameHeight": 24,
+          "frames": 6,
+          "bytes": 989,
+          "sha256": "5c901262fa1a72c76f2ed5bbd6c60553de0721403f5a1639123895db3a211b3e"
+        },
+        {
+          "sourcePath": "Enemies/Snail/Shell Top Hit (38x24).png",
+          "filename": "Shell Top Hit (38x24).png",
+          "clip": "Shell Top Hit",
+          "frameWidth": 38,
+          "frameHeight": 24,
+          "frames": 5,
+          "bytes": 958,
+          "sha256": "b05ec33937732136fc12b9b87fb3c09897631f6eb52d5b194e6caac2289457d9"
+        },
+        {
+          "sourcePath": "Enemies/Snail/Shell Wall Hit (38x24).png",
+          "filename": "Shell Wall Hit (38x24).png",
+          "clip": "Shell Wall Hit",
+          "frameWidth": 38,
+          "frameHeight": 24,
+          "frames": 4,
+          "bytes": 829,
+          "sha256": "f1551bf148e7bfea1bfbce178cf354c0d78956a8b9c3b3141dd7a818bff2f9c1"
+        },
+        {
+          "sourcePath": "Enemies/Snail/Walk (38x24).png",
+          "filename": "Walk (38x24).png",
+          "clip": "Walk",
+          "frameWidth": 38,
+          "frameHeight": 24,
+          "frames": 10,
+          "bytes": 1515,
+          "sha256": "c7ef13f0da3ec07ee5d2865e20901e802d6d690878a71928366905a619795b56"
+        }
+      ],
+      "previewClip": "Shell Wall Hit (38x24).png",
+      "previewSha256": "c13e4cfb6149163914a6b70c6dded8f682160dfcf191e1a48a84b12257a9dcd5",
+      "sha256": "673e26420327f8a79dd840816be2c9d728d3b79b5345e97c963f1394daf3e8b5",
+      "bytes": 9100,
+      "previewUrl": "/assets/files/pixel-frog-movimentos-ccby/pixel-frog-mov-caracol-casco.webp",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/pixel-frog-movimentos-ccby/movimentos.zip",
+        "offset": 92533,
+        "compressed": 9100,
+        "method": 0,
+        "bytes": 9100,
+        "sha256": "673e26420327f8a79dd840816be2c9d728d3b79b5345e97c963f1394daf3e8b5"
+      }
+    },
+    {
+      "slug": "pixel-frog-mov-tartaruga-espinhos",
+      "title": "Tartaruga que ergue espinhos",
+      "category": "animations",
+      "sourceIndex": 1,
+      "folder": "Enemies/Turtle",
+      "clips": [
+        {
+          "sourcePath": "Enemies/Turtle/Hit (44x26).png",
+          "filename": "Hit (44x26).png",
+          "clip": "Hit",
+          "frameWidth": 44,
+          "frameHeight": 26,
+          "frames": 5,
+          "bytes": 1026,
+          "sha256": "7168695bbc1cc8cf37df8515e33f8523f3215ec58747c6247c8c30535da759e7"
+        },
+        {
+          "sourcePath": "Enemies/Turtle/Idle 1 (44x26).png",
+          "filename": "Idle 1 (44x26).png",
+          "clip": "Idle 1",
+          "frameWidth": 44,
+          "frameHeight": 26,
+          "frames": 14,
+          "bytes": 1791,
+          "sha256": "aa8d95f36149c9c824bf561b7976112dbf548fc8203d0ef6763458c2f68a0491"
+        },
+        {
+          "sourcePath": "Enemies/Turtle/Idle 2 (44x26).png",
+          "filename": "Idle 2 (44x26).png",
+          "clip": "Idle 2",
+          "frameWidth": 44,
+          "frameHeight": 26,
+          "frames": 14,
+          "bytes": 1321,
+          "sha256": "55c4241de005fea4bdf49e3084f7c0725b863302edaede7cc46293d483ac600b"
+        },
+        {
+          "sourcePath": "Enemies/Turtle/Spikes in (44x26).png",
+          "filename": "Spikes in (44x26).png",
+          "clip": "Spikes in",
+          "frameWidth": 44,
+          "frameHeight": 26,
+          "frames": 8,
+          "bytes": 1731,
+          "sha256": "1b5b170239bfaf9febb18dd08ae732598df88959b02950f8a6d17faec79ae810"
+        },
+        {
+          "sourcePath": "Enemies/Turtle/Spikes out (44x26).png",
+          "filename": "Spikes out (44x26).png",
+          "clip": "Spikes out",
+          "frameWidth": 44,
+          "frameHeight": 26,
+          "frames": 8,
+          "bytes": 1614,
+          "sha256": "1fc1287a65c4d12dea328470fe47241b5b77f6ed8608dff6a3d776fb275158ac"
+        }
+      ],
+      "previewClip": "Spikes out (44x26).png",
+      "previewSha256": "bffaade4e9871520dbe088f3d0c1ec7ac69daae041954c55538cbbbf096ccce9",
+      "sha256": "4d0137eaca07e0756dc56028c53cb4e27df1f04ab2bc90d4009100a1cd76079c",
+      "bytes": 9339,
+      "previewUrl": "/assets/files/pixel-frog-movimentos-ccby/pixel-frog-mov-tartaruga-espinhos.webp",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/pixel-frog-movimentos-ccby/movimentos.zip",
+        "offset": 101700,
+        "compressed": 9339,
+        "method": 0,
+        "bytes": 9339,
+        "sha256": "4d0137eaca07e0756dc56028c53cb4e27df1f04ab2bc90d4009100a1cd76079c"
+      }
+    }
+  ]
+}

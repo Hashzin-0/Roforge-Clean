@@ -1,0 +1,1448 @@
+{
+  "schemaVersion": 1,
+  "source": {
+    "url": "https://opengameart.org/content/1-bit-pack",
+    "archiveUrl": "https://opengameart.org/sites/default/files/1bitpack_kenney_1.1.zip",
+    "bytes": 697235,
+    "sha256": "7ca44530b7e04ec06c63fcd90a14fe60ce5a1f998a41f33e7408e57226570d8e",
+    "author": "Kenney",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "atlas": "Tilesheet/colored_transparent_packed.png",
+    "atlasSha256": "5788f0a9d6549c6bb3470a9538ebecf74b5f94a6b85adb5ddb6ed6d254485220",
+    "licenseSha256": "ecb50277ad7df30022cbea18a22fe485b025f89f2a35dceb29213fdc3306c9a0"
+  },
+  "existingNormalizedSilhouettesCompared": 102,
+  "packs": [
+    {
+      "path": "public/assets/files/kenney-1bit-cc0/2d.zip",
+      "bytes": 8398,
+      "sha256": "84170fe199179650f72ba6831332f8db174404cce228c78fa2d523e84ee07d65",
+      "category": "2d"
+    },
+    {
+      "path": "public/assets/files/kenney-1bit-cc0/icons.zip",
+      "bytes": 8043,
+      "sha256": "8f12f92177d511fdc37d8f54d539c49c1010e956538299e36a0053f33aad734c",
+      "category": "icons"
+    }
+  ],
+  "items": [
+    {
+      "slug": "kenney-1bit-mato-terreno",
+      "category": "2d",
+      "sourceUrl": "https://opengameart.org/content/1-bit-pack",
+      "column": 6,
+      "row": 0,
+      "pixelRect": [
+        96,
+        0,
+        16,
+        16
+      ],
+      "rgbaSha256": "f30c111a7e0ed9d1e1365ff1e31406f59df68ad5d629938bef0d5c350d7b051f",
+      "normalizedSilhouetteSha256": "37e413f16d9c4929001e89068d0119b749ee90051199f8c06d240052b9e039af",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-1bit-cc0/2d.zip",
+        "offset": 58,
+        "compressed": 140,
+        "method": 0,
+        "bytes": 140,
+        "sha256": "ab48c879464bd911c34b56ba7315902bb0c1d6ed9ed96f34e07a7c5edab063d5"
+      }
+    },
+    {
+      "slug": "kenney-1bit-pedrisco",
+      "category": "2d",
+      "sourceUrl": "https://opengameart.org/content/1-bit-pack",
+      "column": 2,
+      "row": 0,
+      "pixelRect": [
+        32,
+        0,
+        16,
+        16
+      ],
+      "rgbaSha256": "76641e9d603a64f08806ee9e87a7b0864798a646aca0a5c02c06b93fab40e8cb",
+      "normalizedSilhouetteSha256": "0b4b6b0283bc2048b5d031ba3def26b6716c7b49263b02d3a9d95bd44cb5b32a",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-1bit-cc0/2d.zip",
+        "offset": 252,
+        "compressed": 167,
+        "method": 0,
+        "bytes": 167,
+        "sha256": "6e330158a7c0ff7576167d38e207f2cb02c8990e4771f17251eb0f5314793fbc"
+      }
+    },
+    {
+      "slug": "kenney-1bit-piso-labirinto",
+      "category": "2d",
+      "sourceUrl": "https://opengameart.org/content/1-bit-pack",
+      "column": 16,
+      "row": 0,
+      "pixelRect": [
+        256,
+        0,
+        16,
+        16
+      ],
+      "rgbaSha256": "92bdf576da107ab1088877baeb440b22d78d99fc7d778af20064b023f5d38b28",
+      "normalizedSilhouetteSha256": "8ce9aafbcc03ad1f86669216ba418993f252d0ebd2f052343a537294abd9c93b",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-1bit-cc0/2d.zip",
+        "offset": 479,
+        "compressed": 162,
+        "method": 0,
+        "bytes": 162,
+        "sha256": "c31cbf49735f221e8de15e2419c355da52177ba51a20ba90ce36b1c65aed64f3"
+      }
+    },
+    {
+      "slug": "kenney-1bit-beiral-rochoso",
+      "category": "2d",
+      "sourceUrl": "https://opengameart.org/content/1-bit-pack",
+      "column": 19,
+      "row": 0,
+      "pixelRect": [
+        304,
+        0,
+        16,
+        16
+      ],
+      "rgbaSha256": "2e6b4edc0dcc60ad72824a96cbdf1c20598427dccc80c215a66369ea7cc62df9",
+      "normalizedSilhouetteSha256": "d8c2e31d5d1caaf9b52e19a206794f394ef3fc15f50cf452bc5f9d664f8eb06c",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-1bit-cc0/2d.zip",
+        "offset": 701,
+        "compressed": 133,
+        "method": 0,
+        "bytes": 133,
+        "sha256": "580f4c33c6e21163c4e8dec984c549adfb28ed4e055b75d9fb3b7f8aff7700db"
+      }
+    },
+    {
+      "slug": "kenney-1bit-espinhos-duplos",
+      "category": "2d",
+      "sourceUrl": "https://opengameart.org/content/1-bit-pack",
+      "column": 22,
+      "row": 0,
+      "pixelRect": [
+        352,
+        0,
+        16,
+        16
+      ],
+      "rgbaSha256": "895c16321cb4a2bcb4b81db18e69169f2d376d5649ef68352e417b27996cfa49",
+      "normalizedSilhouetteSha256": "58adc3f59d3af46b6adcae63c57a4eb56f5c695d5707ac74aefe3c9248705b7c",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-1bit-cc0/2d.zip",
+        "offset": 895,
+        "compressed": 120,
+        "method": 0,
+        "bytes": 120,
+        "sha256": "00f0ab7a9b4a331f5264e87e6c2ac7945277019700551003e544dc758deca2d9"
+      }
+    },
+    {
+      "slug": "kenney-1bit-arvore-copa-larga",
+      "category": "2d",
+      "sourceUrl": "https://opengameart.org/content/1-bit-pack",
+      "column": 5,
+      "row": 1,
+      "pixelRect": [
+        80,
+        16,
+        16,
+        16
+      ],
+      "rgbaSha256": "2debf569102a889be5eed4cb29b8e077a3248bc10bb0bcb2e5a1af9ed5ae9a05",
+      "normalizedSilhouetteSha256": "62ddac7c7c085938bf64ad724cbf95df251202289c491285a241163b66b17a45",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-1bit-cc0/2d.zip",
+        "offset": 1078,
+        "compressed": 130,
+        "method": 0,
+        "bytes": 130,
+        "sha256": "efd4e9a4b9a826e7ab384864db09e4db4160797ffcf5a0305acfc58d9b41a9cd"
+      }
+    },
+    {
+      "slug": "kenney-1bit-cacto-bracos",
+      "category": "2d",
+      "sourceUrl": "https://opengameart.org/content/1-bit-pack",
+      "column": 6,
+      "row": 1,
+      "pixelRect": [
+        96,
+        16,
+        16,
+        16
+      ],
+      "rgbaSha256": "5e52610aa32dc641361e705ff1f3bdd107c8d5e788ded9e27528b1f8b3546ee0",
+      "normalizedSilhouetteSha256": "7b173fa74db86d09d2c3e2921a09631378f83b87500059cfd7587c41e72ecb84",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-1bit-cc0/2d.zip",
+        "offset": 1266,
+        "compressed": 140,
+        "method": 0,
+        "bytes": 140,
+        "sha256": "cbe94a13985a656361eb29dd81e82ed29a45b17df56a3991b4211e25ca2a04c7"
+      }
+    },
+    {
+      "slug": "kenney-1bit-ramo-pendente",
+      "category": "2d",
+      "sourceUrl": "https://opengameart.org/content/1-bit-pack",
+      "column": 2,
+      "row": 2,
+      "pixelRect": [
+        32,
+        32,
+        16,
+        16
+      ],
+      "rgbaSha256": "ab3ab1bb32ac79eae65bdf3564c203c02c88d00a294505210e6d6afbd71cc9a2",
+      "normalizedSilhouetteSha256": "13393d76e34c2c8ccb20120dc7de6be201b4e288fe6245186777246c6f95907c",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-1bit-cc0/2d.zip",
+        "offset": 1465,
+        "compressed": 155,
+        "method": 0,
+        "bytes": 155,
+        "sha256": "2a307e5b7107067c52fff443960978f1c439c699f89cedfc1ddcb5a3543db101"
+      }
+    },
+    {
+      "slug": "kenney-1bit-pedra-baixa",
+      "category": "2d",
+      "sourceUrl": "https://opengameart.org/content/1-bit-pack",
+      "column": 5,
+      "row": 2,
+      "pixelRect": [
+        80,
+        32,
+        16,
+        16
+      ],
+      "rgbaSha256": "fa3232d2490591066a4c6c5b5d82e86bf43388727e1b6d24ecb72a8be62086bf",
+      "normalizedSilhouetteSha256": "ef6302dcf34c1b226216e1dab8ef6a0cdabb535c5988c55883b36b302ac3fc1b",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-1bit-cc0/2d.zip",
+        "offset": 1677,
+        "compressed": 153,
+        "method": 0,
+        "bytes": 153,
+        "sha256": "7b856f8d60067960a5420bd696a7038fa0156d2e98bca68e64048da65f62897f"
+      }
+    },
+    {
+      "slug": "kenney-1bit-palmeira",
+      "category": "2d",
+      "sourceUrl": "https://opengameart.org/content/1-bit-pack",
+      "column": 7,
+      "row": 2,
+      "pixelRect": [
+        112,
+        32,
+        16,
+        16
+      ],
+      "rgbaSha256": "a8ef96706b3e6ef7a200bc28d38c5d147fe4f1359054b09a6f9267e59f686c3f",
+      "normalizedSilhouetteSha256": "733c84934a57ffa360c77769e9445c3315a1fa8a30eaffe64b52267c3e139163",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-1bit-cc0/2d.zip",
+        "offset": 1884,
+        "compressed": 126,
+        "method": 0,
+        "bytes": 126,
+        "sha256": "dce042214b03aca0dc48acdd765da6a8b740ac4b5dfe49bd559722ce6835d3d0"
+      }
+    },
+    {
+      "slug": "kenney-1bit-cerca-madeira",
+      "category": "2d",
+      "sourceUrl": "https://opengameart.org/content/1-bit-pack",
+      "column": 1,
+      "row": 3,
+      "pixelRect": [
+        16,
+        48,
+        16,
+        16
+      ],
+      "rgbaSha256": "25df393af586e1a93a4f9a7caf3ace61442adc32c9424d7dfe52dd1a2a1c57d8",
+      "normalizedSilhouetteSha256": "7573f2e636b9579c30d7bb81c40acbf16c6a53e485f6ef5af4d0a587872efc70",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-1bit-cc0/2d.zip",
+        "offset": 2069,
+        "compressed": 126,
+        "method": 0,
+        "bytes": 126,
+        "sha256": "f9154404a9b12e9eac9c1768f34385f2d563d8dbc09abaecab3f8be41825a734"
+      }
+    },
+    {
+      "slug": "kenney-1bit-grade-ferro",
+      "category": "2d",
+      "sourceUrl": "https://opengameart.org/content/1-bit-pack",
+      "column": 6,
+      "row": 3,
+      "pixelRect": [
+        96,
+        48,
+        16,
+        16
+      ],
+      "rgbaSha256": "50ca2aa54cf803e432cd56c286b2b2326d970052cad874d82787af891920b438",
+      "normalizedSilhouetteSha256": "79e198171ad6c783dc7c865c4748a09308301f3b92cc2bf1d83fa705f0f85ec7",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-1bit-cc0/2d.zip",
+        "offset": 2252,
+        "compressed": 115,
+        "method": 0,
+        "bytes": 115,
+        "sha256": "0c304bf7d89e8798b6f86e1c05f4f30d98ca1d3024a8e3dfabf9af92935c7d3c"
+      }
+    },
+    {
+      "slug": "kenney-1bit-mola-aberta",
+      "category": "2d",
+      "sourceUrl": "https://opengameart.org/content/1-bit-pack",
+      "column": 22,
+      "row": 5,
+      "pixelRect": [
+        352,
+        80,
+        16,
+        16
+      ],
+      "rgbaSha256": "c89a784f4b4afb8d18046ffbae6aabf85f9f2d0a6985763a719dc37f39808396",
+      "normalizedSilhouetteSha256": "2edfc6c93ce15bbf253db774c1d975b071107341444cb6dce037e10db8f2e672",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-1bit-cc0/2d.zip",
+        "offset": 2424,
+        "compressed": 121,
+        "method": 0,
+        "bytes": 121,
+        "sha256": "fc0638afd2b1cd7aa9636626f690a4c726fa18405899acb877b34a86a1ce3e2c"
+      }
+    },
+    {
+      "slug": "kenney-1bit-trilho-curvo",
+      "category": "2d",
+      "sourceUrl": "https://opengameart.org/content/1-bit-pack",
+      "column": 1,
+      "row": 6,
+      "pixelRect": [
+        16,
+        96,
+        16,
+        16
+      ],
+      "rgbaSha256": "25e143bfcf75b879d588aeb5d874343057838c02f8f3a4be1e9a22f41ab6021f",
+      "normalizedSilhouetteSha256": "92e09894edb33ea5499f087c3a3e6c5b05f79d648c6c3a304511b9d7ae900788",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-1bit-cc0/2d.zip",
+        "offset": 2603,
+        "compressed": 129,
+        "method": 0,
+        "bytes": 129,
+        "sha256": "38ba84d931b908714dac879d6726b6356035a36434bb3cf057fab8183d41449e"
+      }
+    },
+    {
+      "slug": "kenney-1bit-escada-degraus",
+      "category": "2d",
+      "sourceUrl": "https://opengameart.org/content/1-bit-pack",
+      "column": 2,
+      "row": 6,
+      "pixelRect": [
+        32,
+        96,
+        16,
+        16
+      ],
+      "rgbaSha256": "b961682cc80e624348bef31bf32ba7c5996438f73b7e4c1100f9439e9e8ed5ba",
+      "normalizedSilhouetteSha256": "858e411581f2e0dc063c4b9e4bd30ecd5098895385cd6dc50ecbdb0aa831ed3c",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-1bit-cc0/2d.zip",
+        "offset": 2792,
+        "compressed": 145,
+        "method": 0,
+        "bytes": 145,
+        "sha256": "3ab489139355f3289d2525e2bfee54c9eabbd311c0a3477083edaa7c4176881a"
+      }
+    },
+    {
+      "slug": "kenney-1bit-estante-livros",
+      "category": "2d",
+      "sourceUrl": "https://opengameart.org/content/1-bit-pack",
+      "column": 5,
+      "row": 6,
+      "pixelRect": [
+        80,
+        96,
+        16,
+        16
+      ],
+      "rgbaSha256": "5ac93facea6ba5f3412cc938f6d95c83826efa7eca8fa16de1e23d506acd9ff2",
+      "normalizedSilhouetteSha256": "15943df787913899860aae095893adbc8a290c8d1578d83d85cb9b5cfb712a38",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-1bit-cc0/2d.zip",
+        "offset": 2997,
+        "compressed": 147,
+        "method": 0,
+        "bytes": 147,
+        "sha256": "893543e882aa525c3a36a83a064459292704734d477b2b8c17246801af6d7597"
+      }
+    },
+    {
+      "slug": "kenney-1bit-bau-fechado",
+      "category": "2d",
+      "sourceUrl": "https://opengameart.org/content/1-bit-pack",
+      "column": 8,
+      "row": 6,
+      "pixelRect": [
+        128,
+        96,
+        16,
+        16
+      ],
+      "rgbaSha256": "370e325c4c9beae269088ce60433e158c090625accec8d51d910088e8afe3e21",
+      "normalizedSilhouetteSha256": "17cb5600e5b03f77c1f69dafc7121962c7585e64ec362f2bb40e510505b7802b",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-1bit-cc0/2d.zip",
+        "offset": 3201,
+        "compressed": 166,
+        "method": 0,
+        "bytes": 166,
+        "sha256": "ca0d02f89b326e6e086552924eb73f4b5036927b76c5324a5461f0b43674df7d"
+      }
+    },
+    {
+      "slug": "kenney-1bit-armario-aparelho",
+      "category": "2d",
+      "sourceUrl": "https://opengameart.org/content/1-bit-pack",
+      "column": 12,
+      "row": 7,
+      "pixelRect": [
+        192,
+        112,
+        16,
+        16
+      ],
+      "rgbaSha256": "ba1e08d5e28689586efcedf5eeedf36068ae4832f89fdc63424364c531afc787",
+      "normalizedSilhouetteSha256": "0aa0a0ee416f79361b4cb0115ebe8ddf74c4d1e1f7615bf27d971811fe7c628f",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-1bit-cc0/2d.zip",
+        "offset": 3429,
+        "compressed": 125,
+        "method": 0,
+        "bytes": 125,
+        "sha256": "b3e7b04626f472562d511865f6576423dbb87a3dd2aac3b373dd1686c3b226e6"
+      }
+    },
+    {
+      "slug": "kenney-1bit-bandeira-mastro",
+      "category": "2d",
+      "sourceUrl": "https://opengameart.org/content/1-bit-pack",
+      "column": 17,
+      "row": 8,
+      "pixelRect": [
+        272,
+        128,
+        16,
+        16
+      ],
+      "rgbaSha256": "c4210f1b0542be282db55ff97463a48e3fdc8bb2a6497d1faa278ccaf1e527c4",
+      "normalizedSilhouetteSha256": "84daac8406ac0361c04452483bd21a8ab5ecc2d44e69896ef13fbfc3cbdf592c",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-1bit-cc0/2d.zip",
+        "offset": 3615,
+        "compressed": 129,
+        "method": 0,
+        "bytes": 129,
+        "sha256": "ed9ddc65ce8ae75cd60bf95b95d8dee588059a1c621133e4e43a399c788ceb85"
+      }
+    },
+    {
+      "slug": "kenney-1bit-comoda-gavetas",
+      "category": "2d",
+      "sourceUrl": "https://opengameart.org/content/1-bit-pack",
+      "column": 12,
+      "row": 8,
+      "pixelRect": [
+        192,
+        128,
+        16,
+        16
+      ],
+      "rgbaSha256": "5588fd64338294f54e4eb9c043154dbc7525cbc34732537abf46c532ceeff5e5",
+      "normalizedSilhouetteSha256": "4c618787d958a1debeee94fd428dd725ef0d0b1e678809a7835b75d2bcdce3ee",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-1bit-cc0/2d.zip",
+        "offset": 3804,
+        "compressed": 157,
+        "method": 0,
+        "bytes": 157,
+        "sha256": "40cee7787e99999f4d488e96dfa14bc7d7a6d24a50065684899c27927e07e12a"
+      }
+    },
+    {
+      "slug": "kenney-1bit-parede-tijolos",
+      "category": "2d",
+      "sourceUrl": "https://opengameart.org/content/1-bit-pack",
+      "column": 6,
+      "row": 11,
+      "pixelRect": [
+        96,
+        176,
+        16,
+        16
+      ],
+      "rgbaSha256": "8d4bcbc773fd3ea910fd41c04ead6c4ed479eb5edd709505977b3da8b59bbac2",
+      "normalizedSilhouetteSha256": "c4743537ed43b988950811b7c68763af772d20006a1adf6616b098b8ccd0668f",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-1bit-cc0/2d.zip",
+        "offset": 4021,
+        "compressed": 126,
+        "method": 0,
+        "bytes": 126,
+        "sha256": "3f347eb4d395f14f061958d1f6db5a763e63f21b802806c9109407c49f2a8cfe"
+      }
+    },
+    {
+      "slug": "kenney-1bit-cesto-alca",
+      "category": "2d",
+      "sourceUrl": "https://opengameart.org/content/1-bit-pack",
+      "column": 5,
+      "row": 14,
+      "pixelRect": [
+        80,
+        224,
+        16,
+        16
+      ],
+      "rgbaSha256": "18f790d803210c7924f0744bb830f9db0c302d2da79590f82bedb733119436de",
+      "normalizedSilhouetteSha256": "b0bd9f46b2fb1a1f55571e87306981a1096ad7601a0a60e83c3e6bb837e6d80c",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-1bit-cc0/2d.zip",
+        "offset": 4203,
+        "compressed": 163,
+        "method": 0,
+        "bytes": 163,
+        "sha256": "d0411b8248ddd4776e163bbb9c443e3eb7000084bcbc832a4a799b8bfe6605ca"
+      }
+    },
+    {
+      "slug": "kenney-1bit-pia-torneira",
+      "category": "2d",
+      "sourceUrl": "https://opengameart.org/content/1-bit-pack",
+      "column": 2,
+      "row": 14,
+      "pixelRect": [
+        32,
+        224,
+        16,
+        16
+      ],
+      "rgbaSha256": "30dd1ab4e90a53f1a26586b7b1f052c12190de73e63910358a37ece20f52119d",
+      "normalizedSilhouetteSha256": "9963e4d8f24926ef6d5cc9072dbf39a9459c8581f957fdabd4c3a07f2208ec02",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-1bit-cc0/2d.zip",
+        "offset": 4424,
+        "compressed": 147,
+        "method": 0,
+        "bytes": 147,
+        "sha256": "5ef112d73d1895bb1f30441cf70b8afd785aa6321ba710b630dbfaa2d4055633"
+      }
+    },
+    {
+      "slug": "kenney-1bit-personagem-capuz",
+      "category": "2d",
+      "sourceUrl": "https://opengameart.org/content/1-bit-pack",
+      "column": 24,
+      "row": 0,
+      "pixelRect": [
+        384,
+        0,
+        16,
+        16
+      ],
+      "rgbaSha256": "996d9ca78da5a991fb70345b9b454327260d2f2cf7b9cabfc5040b0ecaedf84c",
+      "normalizedSilhouetteSha256": "37cdf192bad9ab57a20b6bce9d034e0062e2aec2b3ae60b52f4cb4aaa857f956",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-1bit-cc0/2d.zip",
+        "offset": 4633,
+        "compressed": 158,
+        "method": 0,
+        "bytes": 158,
+        "sha256": "0cdbb92f29c3ac8d1084470b54d9b11943b8caedfa2044ad5c90ec0c090f147c"
+      }
+    },
+    {
+      "slug": "kenney-1bit-droid-arredondado",
+      "category": "2d",
+      "sourceUrl": "https://opengameart.org/content/1-bit-pack",
+      "column": 33,
+      "row": 1,
+      "pixelRect": [
+        528,
+        16,
+        16,
+        16
+      ],
+      "rgbaSha256": "5d0cf051403e42f9a758b8220b1467de8b5cd49bb5c93c6b5cd22a886d56477f",
+      "normalizedSilhouetteSha256": "2f2a9c982703f06e226485d07a02cdeb3c6a6eb6f4bfb0708234920a677ab7aa",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-1bit-cc0/2d.zip",
+        "offset": 4854,
+        "compressed": 171,
+        "method": 0,
+        "bytes": 171,
+        "sha256": "96419be83d6e621789eadc8eb5721527de65f1fe0970522f6b1c8f375c848879"
+      }
+    },
+    {
+      "slug": "kenney-1bit-inseto-asas",
+      "category": "2d",
+      "sourceUrl": "https://opengameart.org/content/1-bit-pack",
+      "column": 26,
+      "row": 5,
+      "pixelRect": [
+        416,
+        80,
+        16,
+        16
+      ],
+      "rgbaSha256": "60b52042da832045cccf2d7ee8e1c004476b84fcb4ecf2c9fa97e3833e32a9ae",
+      "normalizedSilhouetteSha256": "8e154b83fa29ab41fcb159159ae9b679efd40abcccc08145b1f95453169456c3",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-1bit-cc0/2d.zip",
+        "offset": 5082,
+        "compressed": 163,
+        "method": 0,
+        "bytes": 163,
+        "sha256": "cc675f1728b29e90495089ffbb03ba268d62160dbbf56e907b9b5b87b347941f"
+      }
+    },
+    {
+      "slug": "kenney-1bit-pato-lateral",
+      "category": "2d",
+      "sourceUrl": "https://opengameart.org/content/1-bit-pack",
+      "column": 25,
+      "row": 7,
+      "pixelRect": [
+        400,
+        112,
+        16,
+        16
+      ],
+      "rgbaSha256": "725c05a78086d754b6b7f5591df6faffacd7d3f0df509574b48c05c078ca7011",
+      "normalizedSilhouetteSha256": "8cbdfcad839e3d1d33d9275afae042e875e214764607b4d2ce0342f092a336c6",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-1bit-cc0/2d.zip",
+        "offset": 5303,
+        "compressed": 156,
+        "method": 0,
+        "bytes": 156,
+        "sha256": "788d4cfc1835f7dac7507a767bf72c9b67cb3d90fea926472304f0d531c93a60"
+      }
+    },
+    {
+      "slug": "kenney-1bit-javali-pixel",
+      "category": "2d",
+      "sourceUrl": "https://opengameart.org/content/1-bit-pack",
+      "column": 28,
+      "row": 7,
+      "pixelRect": [
+        448,
+        112,
+        16,
+        16
+      ],
+      "rgbaSha256": "754ac39021405b20a22a057b98b029d03aec9f440a1e3c5a640ae2ece16d75a4",
+      "normalizedSilhouetteSha256": "3208780fc2b36a6dd48f00d6c17ab03a0f7c13e556a5fdf4f7076039ced4c0f8",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-1bit-cc0/2d.zip",
+        "offset": 5517,
+        "compressed": 154,
+        "method": 0,
+        "bytes": 154,
+        "sha256": "50ea6b20de0bc7cde2beea4a18afc62412c65d64bf87975628390e31ec1fff75"
+      }
+    },
+    {
+      "slug": "kenney-1bit-lagarto-arqueado",
+      "category": "2d",
+      "sourceUrl": "https://opengameart.org/content/1-bit-pack",
+      "column": 31,
+      "row": 7,
+      "pixelRect": [
+        496,
+        112,
+        16,
+        16
+      ],
+      "rgbaSha256": "f9a49d841c525890976b6ae1be4d0049fe0cb6d122c581ec169d065aa990c8df",
+      "normalizedSilhouetteSha256": "32b039c7ffe58e994fcedbc930a21a5f06b3420069ba46cf1fe9a19dfd659e00",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-1bit-cc0/2d.zip",
+        "offset": 5733,
+        "compressed": 152,
+        "method": 0,
+        "bytes": 152,
+        "sha256": "86a623ac3c577651bea7e185f55df9eda6cfd3957e4da3fcfbb8f8987f83e478"
+      }
+    },
+    {
+      "slug": "kenney-1bit-cabeca-monstro",
+      "category": "2d",
+      "sourceUrl": "https://opengameart.org/content/1-bit-pack",
+      "column": 29,
+      "row": 8,
+      "pixelRect": [
+        464,
+        128,
+        16,
+        16
+      ],
+      "rgbaSha256": "98a32fe7524d471a4c119372eb97c1e88bae0f7067c847e074208c8612ebcf99",
+      "normalizedSilhouetteSha256": "bcb440c80396b6625b3f1de1a732bd561d106b36bc9e753a60095dbc1a3fe59a",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-1bit-cc0/2d.zip",
+        "offset": 5945,
+        "compressed": 182,
+        "method": 0,
+        "bytes": 182,
+        "sha256": "1706331cce83f9e0eab4159b49aee64d0a45bf36378515fcbc080877f76bebb4"
+      }
+    },
+    {
+      "slug": "kenney-1bit-coroa-tres-pontas",
+      "category": "icons",
+      "sourceUrl": "https://opengameart.org/content/1-bit-pack",
+      "column": 44,
+      "row": 2,
+      "pixelRect": [
+        704,
+        32,
+        16,
+        16
+      ],
+      "rgbaSha256": "da91ecbfb4b1551f05d6dba0259210690f08d3acc245bbe15c9faaac5ba7c12b",
+      "normalizedSilhouetteSha256": "d4a57b36439d8476c7e8b02d2ddd2806f689c17774b6420d321bfe3ac681a1ee",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-1bit-cc0/icons.zip",
+        "offset": 63,
+        "compressed": 169,
+        "method": 0,
+        "bytes": 169,
+        "sha256": "31cca61e2921d6f45f26cab11dd324eaa3b786df8f0da16d3734d249a9728ad0"
+      }
+    },
+    {
+      "slug": "kenney-1bit-frasco-pequeno",
+      "category": "icons",
+      "sourceUrl": "https://opengameart.org/content/1-bit-pack",
+      "column": 44,
+      "row": 4,
+      "pixelRect": [
+        704,
+        64,
+        16,
+        16
+      ],
+      "rgbaSha256": "51adbcafaa5f1c9734d92cbd4634254c4f8518fc57b1a61995cac89169744cef",
+      "normalizedSilhouetteSha256": "8bce00beb748aae1303c76573e5a03c8da6e489fc45849ea888c604132e34a3d",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-1bit-cc0/icons.zip",
+        "offset": 292,
+        "compressed": 153,
+        "method": 0,
+        "bytes": 153,
+        "sha256": "64cc55ecf806c38d092930adb6e28a80be997d57030f01613030bc5e273a9dde"
+      }
+    },
+    {
+      "slug": "kenney-1bit-regador-pixel",
+      "category": "icons",
+      "sourceUrl": "https://opengameart.org/content/1-bit-pack",
+      "column": 46,
+      "row": 3,
+      "pixelRect": [
+        736,
+        48,
+        16,
+        16
+      ],
+      "rgbaSha256": "0fa454a3dc03f1ad1c5c3f0c729e62aa7678ffb0e860dab4f8ff63d6c3fb4728",
+      "normalizedSilhouetteSha256": "00e9261fc6af8da65d2a3ba1faa5ebccf4e3ea30ae58fa6d461ae9bcea25999c",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-1bit-cc0/icons.zip",
+        "offset": 504,
+        "compressed": 160,
+        "method": 0,
+        "bytes": 160,
+        "sha256": "e5c01c980589f0d5d0c2195664932e329bccd0c92246ba3ca2f677e2c5d98410"
+      }
+    },
+    {
+      "slug": "kenney-1bit-vaso-vedado",
+      "category": "icons",
+      "sourceUrl": "https://opengameart.org/content/1-bit-pack",
+      "column": 45,
+      "row": 4,
+      "pixelRect": [
+        720,
+        64,
+        16,
+        16
+      ],
+      "rgbaSha256": "6a5c578c86ffc18cf2383ddd87658d724b52bb5d88c4e668591ef31732ac896f",
+      "normalizedSilhouetteSha256": "4e911b5cca1b7e0cb3d24563b837ca3c8a350e434a39ec26730a5c4724441c88",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-1bit-cc0/icons.zip",
+        "offset": 721,
+        "compressed": 150,
+        "method": 0,
+        "bytes": 150,
+        "sha256": "895df53a0fc24599ad221e4938445227d3bcde27fdee2b03ba8e3130457a4c05"
+      }
+    },
+    {
+      "slug": "kenney-1bit-mochila-pixel",
+      "category": "icons",
+      "sourceUrl": "https://opengameart.org/content/1-bit-pack",
+      "column": 47,
+      "row": 4,
+      "pixelRect": [
+        752,
+        64,
+        16,
+        16
+      ],
+      "rgbaSha256": "33769f5b145b38d858ad84f83ae012216e6f8e549080ae8d313e462332b012a7",
+      "normalizedSilhouetteSha256": "ed2338749d3f5a7426da32c326a726a78152e515e06f3b1cc5560d88203c4a98",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-1bit-cc0/icons.zip",
+        "offset": 930,
+        "compressed": 150,
+        "method": 0,
+        "bytes": 150,
+        "sha256": "6edc59884e5de69701b18aedc0f173b4dc0c4e827f4398a2633785569bba433f"
+      }
+    },
+    {
+      "slug": "kenney-1bit-botas-pixel",
+      "category": "icons",
+      "sourceUrl": "https://opengameart.org/content/1-bit-pack",
+      "column": 46,
+      "row": 5,
+      "pixelRect": [
+        736,
+        80,
+        16,
+        16
+      ],
+      "rgbaSha256": "8423b26a2119e6d08de0dc41e68cc6498962757c4c1bae59c416a668748f59ba",
+      "normalizedSilhouetteSha256": "6a9ed69fda61655c0e3c6577aaba4f755dd215221de50170a033924ab91ae9d9",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-1bit-cc0/icons.zip",
+        "offset": 1137,
+        "compressed": 163,
+        "method": 0,
+        "bytes": 163,
+        "sha256": "e2eae5c11c4e62be7ea74bb69eff650a2d739c07481c419d555028522da39744"
+      }
+    },
+    {
+      "slug": "kenney-1bit-livro-fechado",
+      "category": "icons",
+      "sourceUrl": "https://opengameart.org/content/1-bit-pack",
+      "column": 45,
+      "row": 5,
+      "pixelRect": [
+        720,
+        80,
+        16,
+        16
+      ],
+      "rgbaSha256": "a66c0a12b78d9e9fb82e474e866cff62658dc977505e1a491f4913e3f1a37c8e",
+      "normalizedSilhouetteSha256": "a2b8483a5855ac6a00b510ca2e269443d32e793135f4754c89a4f98440eb2777",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-1bit-cc0/icons.zip",
+        "offset": 1359,
+        "compressed": 139,
+        "method": 0,
+        "bytes": 139,
+        "sha256": "c7cb689e756c9f5bc9f898826d08e1083a08d13153ec292e7bec87819bae6671"
+      }
+    },
+    {
+      "slug": "kenney-1bit-pergaminho-pixel",
+      "category": "icons",
+      "sourceUrl": "https://opengameart.org/content/1-bit-pack",
+      "column": 47,
+      "row": 8,
+      "pixelRect": [
+        752,
+        128,
+        16,
+        16
+      ],
+      "rgbaSha256": "7ea0fed12bc620cdb9b7cd255b626a07a05a2fd0135d97f7a57c0ab396bcc0a2",
+      "normalizedSilhouetteSha256": "cbf7e3e2b07f5d61eb535de5187ddb02ba0c1837d99bbfa6d29b1fe663d2befc",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-1bit-cc0/icons.zip",
+        "offset": 1560,
+        "compressed": 133,
+        "method": 0,
+        "bytes": 133,
+        "sha256": "cef3c82ffe2d4fc3547f935429e3d69249beee5b9658bbfc0b067aa082b91956"
+      }
+    },
+    {
+      "slug": "kenney-1bit-chave-pixel",
+      "category": "icons",
+      "sourceUrl": "https://opengameart.org/content/1-bit-pack",
+      "column": 32,
+      "row": 11,
+      "pixelRect": [
+        512,
+        176,
+        16,
+        16
+      ],
+      "rgbaSha256": "b4371ee15f2d910f767fba72edc0a96728c8a6f255751c64abf7c6941f23d9c1",
+      "normalizedSilhouetteSha256": "10871d8c35671a324d0cefdd7fce28eeea825065fd7cccd17c565a644e403b67",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-1bit-cc0/icons.zip",
+        "offset": 1750,
+        "compressed": 131,
+        "method": 0,
+        "bytes": 131,
+        "sha256": "2278a933adc5b9ffd3662ff6da967520a8210d005d6c74977b96cd49e5610c11"
+      }
+    },
+    {
+      "slug": "kenney-1bit-ampulheta-pixel",
+      "category": "icons",
+      "sourceUrl": "https://opengameart.org/content/1-bit-pack",
+      "column": 39,
+      "row": 12,
+      "pixelRect": [
+        624,
+        192,
+        16,
+        16
+      ],
+      "rgbaSha256": "026f2f4a76bcaff3f9a976ec0b7e821525fe3f6581de0cc0473d0808288cd226",
+      "normalizedSilhouetteSha256": "784f5b4bf53b43e38b011b95e456dea1bec87d1849d794b7bd58142266a94ea8",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-1bit-cc0/icons.zip",
+        "offset": 1942,
+        "compressed": 131,
+        "method": 0,
+        "bytes": 131,
+        "sha256": "52d2a6151f00692f91f3102763da6fb493c5e1b5fd4f8d2af5952e9e72e7b4e7"
+      }
+    },
+    {
+      "slug": "kenney-1bit-queijo-fatia",
+      "category": "icons",
+      "sourceUrl": "https://opengameart.org/content/1-bit-pack",
+      "column": 34,
+      "row": 16,
+      "pixelRect": [
+        544,
+        256,
+        16,
+        16
+      ],
+      "rgbaSha256": "6facfa10ff43c2636c65456ca544271e4985a40042d036afbfb905870f7df67c",
+      "normalizedSilhouetteSha256": "031384a489260cdf9b9d054536718869953c1f6b284297976f35c4b98165ab9f",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-1bit-cc0/icons.zip",
+        "offset": 2131,
+        "compressed": 154,
+        "method": 0,
+        "bytes": 154,
+        "sha256": "48abdb48dbd3016ccb7216f709db284d4e160a8a566941a6053d0f066245a349"
+      }
+    },
+    {
+      "slug": "kenney-1bit-casa-pixel",
+      "category": "icons",
+      "sourceUrl": "https://opengameart.org/content/1-bit-pack",
+      "column": 41,
+      "row": 16,
+      "pixelRect": [
+        656,
+        256,
+        16,
+        16
+      ],
+      "rgbaSha256": "5b716d598d4f09baacc7924b72bd1b49572ce4db5ef10c88b49533383639bd96",
+      "normalizedSilhouetteSha256": "836277267d03aef4b7d67c44ee7cc2e97478655c3318d780b6966a84b151ccfd",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-1bit-cc0/icons.zip",
+        "offset": 2341,
+        "compressed": 132,
+        "method": 0,
+        "bytes": 132,
+        "sha256": "6704dcc565ca694e7ff66a81c83c064c47d50419c659a3417493aa47640c1b32"
+      }
+    },
+    {
+      "slug": "kenney-1bit-trofeu-pixel",
+      "category": "icons",
+      "sourceUrl": "https://opengameart.org/content/1-bit-pack",
+      "column": 40,
+      "row": 16,
+      "pixelRect": [
+        640,
+        256,
+        16,
+        16
+      ],
+      "rgbaSha256": "5d3c1c0c4385f59a49c6e9d91500b7bda4d0748ecacc3706ef18e629e3512103",
+      "normalizedSilhouetteSha256": "6d41e78ea1d8ae4bc01fd3e02e2b5823f4ab113e55fe3269e462a88e91ee4879",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-1bit-cc0/icons.zip",
+        "offset": 2531,
+        "compressed": 138,
+        "method": 0,
+        "bytes": 138,
+        "sha256": "ca24faa399119d7b28bb1d02b828a6df0bdc4ee7d2c9caf3e5dee905686d4878"
+      }
+    },
+    {
+      "slug": "kenney-1bit-alto-falante",
+      "category": "icons",
+      "sourceUrl": "https://opengameart.org/content/1-bit-pack",
+      "column": 38,
+      "row": 16,
+      "pixelRect": [
+        608,
+        256,
+        16,
+        16
+      ],
+      "rgbaSha256": "7aef04d71fdf630f660ff5ed96a0dd22ba051f773e12639ef0b4f2ac39e07429",
+      "normalizedSilhouetteSha256": "c80ae8f35c997f7169dddc53d8321dc89739dd839bdef3a38e9a728ee4dfa176",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-1bit-cc0/icons.zip",
+        "offset": 2727,
+        "compressed": 141,
+        "method": 0,
+        "bytes": 141,
+        "sha256": "34392d06f69f6d8ec73f19055077ae1e3b6d1bf30ded9e678e1166b92b3bb0f9"
+      }
+    },
+    {
+      "slug": "kenney-1bit-engrenagem-pixel",
+      "category": "icons",
+      "sourceUrl": "https://opengameart.org/content/1-bit-pack",
+      "column": 45,
+      "row": 16,
+      "pixelRect": [
+        720,
+        256,
+        16,
+        16
+      ],
+      "rgbaSha256": "b3054bf8a2a5db0575f78fc47fa9f5ee1289b4902ba639e610936d14e7027f3b",
+      "normalizedSilhouetteSha256": "64fd2c96e195555865e3ec68a2fcd0ae6235b98535be9429ab4b1c8b342d829e",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-1bit-cc0/icons.zip",
+        "offset": 2930,
+        "compressed": 144,
+        "method": 0,
+        "bytes": 144,
+        "sha256": "2d87f8a39452834242f6242415b02c0e582e2e307cd2dd1a7b78bdc147d0ebf3"
+      }
+    },
+    {
+      "slug": "kenney-1bit-grupo-pixel",
+      "category": "icons",
+      "sourceUrl": "https://opengameart.org/content/1-bit-pack",
+      "column": 44,
+      "row": 16,
+      "pixelRect": [
+        704,
+        256,
+        16,
+        16
+      ],
+      "rgbaSha256": "2188c04c536feb413ab00145d3c0eba5c9098c85668d16c224f7839819fcdf32",
+      "normalizedSilhouetteSha256": "cc00515ef270448240ba6699e0cf3d4c1497c294180a0c840f05ed8c73e8f850",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-1bit-cc0/icons.zip",
+        "offset": 3131,
+        "compressed": 147,
+        "method": 0,
+        "bytes": 147,
+        "sha256": "c9894e71692b6f8960017139aebf76fc86c0f06e2f96ffc77b55ff3a6dc1b191"
+      }
+    },
+    {
+      "slug": "kenney-1bit-ovo-pixel",
+      "category": "icons",
+      "sourceUrl": "https://opengameart.org/content/1-bit-pack",
+      "column": 34,
+      "row": 17,
+      "pixelRect": [
+        544,
+        272,
+        16,
+        16
+      ],
+      "rgbaSha256": "c0105cbcf4660b3e7c1c9c8465126ac261306ecafe5c283ebfdf37189e76fd2f",
+      "normalizedSilhouetteSha256": "3bb4ff993331f0951c580f98eabc47363f63decd469c030b0b7e18f2ec5c52d5",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-1bit-cc0/icons.zip",
+        "offset": 3333,
+        "compressed": 131,
+        "method": 0,
+        "bytes": 131,
+        "sha256": "61435ff56ef8bba179e782f595dac6b7a342fb8d60d0483b2223b973505eaeda"
+      }
+    },
+    {
+      "slug": "kenney-1bit-maca-pixel",
+      "category": "icons",
+      "sourceUrl": "https://opengameart.org/content/1-bit-pack",
+      "column": 33,
+      "row": 18,
+      "pixelRect": [
+        528,
+        288,
+        16,
+        16
+      ],
+      "rgbaSha256": "0d9bad29ffd9dc9e3361572e5007c27e00841858381ffd61b9245a1662150240",
+      "normalizedSilhouetteSha256": "084294169a815a104e3b0a8d74867bccbab4d256baada1b7128823a99126860f",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-1bit-cc0/icons.zip",
+        "offset": 3520,
+        "compressed": 138,
+        "method": 0,
+        "bytes": 138,
+        "sha256": "8f08fcf029f1faf96f2a6ade716a2eebb8eafcf443af1fa87b56022670e7fa36"
+      }
+    },
+    {
+      "slug": "kenney-1bit-pera-pixel",
+      "category": "icons",
+      "sourceUrl": "https://opengameart.org/content/1-bit-pack",
+      "column": 34,
+      "row": 18,
+      "pixelRect": [
+        544,
+        288,
+        16,
+        16
+      ],
+      "rgbaSha256": "f42d0469b8c7b657abfed52b0f8c362f59e54d60249f27a0645be4fba297282c",
+      "normalizedSilhouetteSha256": "f836b6362f64b467561c1f7768a59046e6669da75eb1bec71a28e6e69fb3a322",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-1bit-cc0/icons.zip",
+        "offset": 3714,
+        "compressed": 154,
+        "method": 0,
+        "bytes": 154,
+        "sha256": "cc643c09c89c9c2c5e6f3a1edafffd51168337b51dceeab389bfb1dafe9950e9"
+      }
+    },
+    {
+      "slug": "kenney-1bit-pocao-verde",
+      "category": "icons",
+      "sourceUrl": "https://opengameart.org/content/1-bit-pack",
+      "column": 33,
+      "row": 19,
+      "pixelRect": [
+        528,
+        304,
+        16,
+        16
+      ],
+      "rgbaSha256": "2587fc8a0c4c63b33fbc162211d92edbaf99ddada926153420e31b8b4f51d32a",
+      "normalizedSilhouetteSha256": "a1e50efa9c2c403c52fe5d76e4bd28f2b0024860f929ab91d423e99a69b79c4f",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-1bit-cc0/icons.zip",
+        "offset": 3925,
+        "compressed": 131,
+        "method": 0,
+        "bytes": 131,
+        "sha256": "347f9d39224c24ea8d1e8b7d455929d80e35ce0983701aa9b85b4e447b5b5c7c"
+      }
+    },
+    {
+      "slug": "kenney-1bit-cavalo-xadrez",
+      "category": "icons",
+      "sourceUrl": "https://opengameart.org/content/1-bit-pack",
+      "column": 47,
+      "row": 20,
+      "pixelRect": [
+        752,
+        320,
+        16,
+        16
+      ],
+      "rgbaSha256": "cbf592554d8892c03853d57a860ce77663220d5fdb63e9c1bbcfe3d9740f7ae1",
+      "normalizedSilhouetteSha256": "8cabacd77c2df6432bb55816f15fd82f5e2cc7cbe4cfdd80edcaa4cda5eb12bd",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-1bit-cc0/icons.zip",
+        "offset": 4115,
+        "compressed": 155,
+        "method": 0,
+        "bytes": 155,
+        "sha256": "2846ce478ed9062e4bf5cf5c9d46ee3052ae3639055c8ac1ced47390df1423c0"
+      }
+    },
+    {
+      "slug": "kenney-1bit-aviso-triangulo",
+      "category": "icons",
+      "sourceUrl": "https://opengameart.org/content/1-bit-pack",
+      "column": 38,
+      "row": 21,
+      "pixelRect": [
+        608,
+        336,
+        16,
+        16
+      ],
+      "rgbaSha256": "8d96aa31ea328a8f19343717b6e979fff4a911d3f02c806708bde049a19ac077",
+      "normalizedSilhouetteSha256": "9768b241e169300eb0fd4ea50de362cd10f57355ea24ca4df6e08eb391535350",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-1bit-cc0/icons.zip",
+        "offset": 4331,
+        "compressed": 157,
+        "method": 0,
+        "bytes": 157,
+        "sha256": "6670416f94ab6f4e4a841b23b0fdb1cacdf18af93a56081775ad6f9b380aca83"
+      }
+    },
+    {
+      "slug": "kenney-1bit-cursor-pixel",
+      "category": "icons",
+      "sourceUrl": "https://opengameart.org/content/1-bit-pack",
+      "column": 35,
+      "row": 10,
+      "pixelRect": [
+        560,
+        160,
+        16,
+        16
+      ],
+      "rgbaSha256": "6bf1215e38a7a405bd334cbd32cb3d136ed8c3b34d020f083450090153644bd2",
+      "normalizedSilhouetteSha256": "81697e51a1b71464f26d84a8263f395d3ae99d4b0c1416356799aa24782c2942",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-1bit-cc0/icons.zip",
+        "offset": 4546,
+        "compressed": 138,
+        "method": 0,
+        "bytes": 138,
+        "sha256": "e4369209d9f950918006c89ba48627ee51828449fb1a3ba544925ce9e1ea0713"
+      }
+    },
+    {
+      "slug": "kenney-1bit-coracao-pixel",
+      "category": "icons",
+      "sourceUrl": "https://opengameart.org/content/1-bit-pack",
+      "column": 38,
+      "row": 10,
+      "pixelRect": [
+        608,
+        160,
+        16,
+        16
+      ],
+      "rgbaSha256": "0e94dfa0eed204e11626e6cff882516f5a83e8e7791b50d33657ea852a325f6c",
+      "normalizedSilhouetteSha256": "b1b1dd8e8f83832caa96d42d8bcd7b5b0057a1827240c61b4806639274263c66",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-1bit-cc0/icons.zip",
+        "offset": 4743,
+        "compressed": 129,
+        "method": 0,
+        "bytes": 129,
+        "sha256": "5aaadbdc60d9aee1c8b4a817fc3567c6947b1d4697ee0433ffa113411965d1a5"
+      }
+    },
+    {
+      "slug": "kenney-1bit-nota-musical",
+      "category": "icons",
+      "sourceUrl": "https://opengameart.org/content/1-bit-pack",
+      "column": 39,
+      "row": 16,
+      "pixelRect": [
+        624,
+        256,
+        16,
+        16
+      ],
+      "rgbaSha256": "ca1fa0b420bf90efcc2f182478177cfbaf52806e43fc77a9040b9f9053534e54",
+      "normalizedSilhouetteSha256": "ab76cd40f314914bcd68a9c1651c09535ce9623062f91e13db7ef2e5c64301e6",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-1bit-cc0/icons.zip",
+        "offset": 4930,
+        "compressed": 143,
+        "method": 0,
+        "bytes": 143,
+        "sha256": "82a7b2cfc2cd104a7e7653767da5cfaf446a52fd318e899bb9a0a7d29d2426cd"
+      }
+    },
+    {
+      "slug": "kenney-1bit-disquete-pixel",
+      "category": "icons",
+      "sourceUrl": "https://opengameart.org/content/1-bit-pack",
+      "column": 42,
+      "row": 16,
+      "pixelRect": [
+        672,
+        256,
+        16,
+        16
+      ],
+      "rgbaSha256": "39c0e57e6f93e11995cc2af243c0feeb6d133c872cf4d96e917493d758c27388",
+      "normalizedSilhouetteSha256": "4618ce8174a64337a3bd341ffa8d44a411469c9a8030ac91558c8b5106698360",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-1bit-cc0/icons.zip",
+        "offset": 5133,
+        "compressed": 154,
+        "method": 0,
+        "bytes": 154,
+        "sha256": "ea407031d239e5631dc7383e2432de5976ba1a8a5b998f3e95c8344ce434cba0"
+      }
+    },
+    {
+      "slug": "kenney-1bit-osso-pixel",
+      "category": "icons",
+      "sourceUrl": "https://opengameart.org/content/1-bit-pack",
+      "column": 32,
+      "row": 12,
+      "pixelRect": [
+        512,
+        192,
+        16,
+        16
+      ],
+      "rgbaSha256": "9f865785efe1c1cfb4ac430c07ea33a0b45a3613389c5fbd4685f72585fbc0d7",
+      "normalizedSilhouetteSha256": "b68d0dea6e3dcef3a865077ef1860b2e50ae1982b058bab466c6b3430ba96f72",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-1bit-cc0/icons.zip",
+        "offset": 5343,
+        "compressed": 135,
+        "method": 0,
+        "bytes": 135,
+        "sha256": "87793700dbd2cbbd94c2db4047d3a061b7b5a32acee7b320772dfdf24ea6c046"
+      }
+    },
+    {
+      "slug": "kenney-1bit-seta-avancar",
+      "category": "icons",
+      "sourceUrl": "https://opengameart.org/content/1-bit-pack",
+      "column": 24,
+      "row": 20,
+      "pixelRect": [
+        384,
+        320,
+        16,
+        16
+      ],
+      "rgbaSha256": "e11b5de0c6040a4687ae84690b5f3d4f4750851b4ddbb89f591cf073598a7ca7",
+      "normalizedSilhouetteSha256": "adee88f75f9590c2ce2d8ad87e142e40545d8cf0c2911a75a5c6b6a02fe25e17",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-1bit-cc0/icons.zip",
+        "offset": 5536,
+        "compressed": 136,
+        "method": 0,
+        "bytes": 136,
+        "sha256": "20ae0a0eac00670c3665af8eeeaf25077ae6ad7a5d2a6c8a919d45bed41f7fc1"
+      }
+    },
+    {
+      "slug": "kenney-1bit-dado-seis",
+      "category": "icons",
+      "sourceUrl": "https://opengameart.org/content/1-bit-pack",
+      "column": 47,
+      "row": 15,
+      "pixelRect": [
+        752,
+        240,
+        16,
+        16
+      ],
+      "rgbaSha256": "786955a93392ae29e17b695395ace1dde0e11e97ca4658463f8f3327f89fe59c",
+      "normalizedSilhouetteSha256": "6ab82dfb03bf30a260412bee099771a2d4028488d42a23679e4d4bcaae54f5b9",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-1bit-cc0/icons.zip",
+        "offset": 5727,
+        "compressed": 139,
+        "method": 0,
+        "bytes": 139,
+        "sha256": "cbd74b8ab0a5a89dc2c68a913cb5d01c6e97d39db67afa22afff0628d06aba91"
+      }
+    }
+  ]
+}

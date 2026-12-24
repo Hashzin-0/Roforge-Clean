@@ -1,0 +1,620 @@
+{
+  "schemaVersion": 1,
+  "sources": [
+    {
+      "key": "earth-impact-magic-effect",
+      "url": "https://opengameart.org/content/earth-impact-magic-effect",
+      "archiveUrl": "https://opengameart.org/sites/default/files/Earth%20Impact%20-%20Magic%20Effect.zip",
+      "bytes": 582637,
+      "sha256": "242fe462db1a0f74c08f8bb6c52202aa846017b2d73059adbf2cb3d3e701a1b6",
+      "license": "CC0-1.0",
+      "author": "Cethiel"
+    },
+    {
+      "key": "fire-wrath-magic-effect",
+      "url": "https://opengameart.org/content/fire-wrath-magic-effect",
+      "archiveUrl": "https://opengameart.org/sites/default/files/Fire%20Wrath%20-%20Magic%20Effect.zip",
+      "bytes": 1632733,
+      "sha256": "d21ddd244ba1d0b5f2fa50d74d1427dd20695481b24a40dbdd517b8f96ceaf07",
+      "license": "CC0-1.0",
+      "author": "Cethiel"
+    }
+  ],
+  "items": [
+    {
+      "slug": "cethiel-terra-selo",
+      "category": "vfx",
+      "sourceGroup": 2,
+      "sourceUrl": "https://opengameart.org/content/earth-impact-magic-effect",
+      "author": "Cethiel",
+      "license": "CC0-1.0",
+      "atlas": "atlas.png",
+      "width": 462,
+      "height": 308,
+      "frameSize": [
+        150,
+        150
+      ],
+      "frames": [
+        {
+          "sourcePath": "2/Earth-Impact_06.png",
+          "sourceIndex": 6,
+          "sha256": "874ac35fa8469d2ded2f04500c7a70675cddd1b35c566bade9cd07302e293aae",
+          "rgbaSha256": "bf91f030a15ad4cb097b1c0975c02cae6bf9a5f8f2356461d2cc55803f4e25c7",
+          "rect": [
+            2,
+            2,
+            150,
+            150
+          ]
+        },
+        {
+          "sourcePath": "2/Earth-Impact_07.png",
+          "sourceIndex": 7,
+          "sha256": "d3ae84e7ca17b3290ee76f3888fd52274708e1088abfcda1be408e81a816b3bc",
+          "rgbaSha256": "8cbed21580c4a07a77c911d32a21932de3ef33bed7f3241e4e8cbf3211dd81ab",
+          "rect": [
+            156,
+            2,
+            150,
+            150
+          ]
+        },
+        {
+          "sourcePath": "2/Earth-Impact_08.png",
+          "sourceIndex": 8,
+          "sha256": "da880a80f66f7681791e2ab695602b25753e81825bef0faf9a82d09958f7ee24",
+          "rgbaSha256": "aa8401efcc2d990c6b9565d5979cebcaafffc90ac0e0a11abdf4f1622eaf7662",
+          "rect": [
+            310,
+            2,
+            150,
+            150
+          ]
+        },
+        {
+          "sourcePath": "2/Earth-Impact_09.png",
+          "sourceIndex": 9,
+          "sha256": "130dbd89b68d6e4aeba5b5caa7293921bf4ae2e63f7f6ff17004456808b0637f",
+          "rgbaSha256": "784c8de41e8abdb063e89c753229a80b78471f3707bc5e13ebe7690bc1d27826",
+          "rect": [
+            2,
+            156,
+            150,
+            150
+          ]
+        },
+        {
+          "sourcePath": "2/Earth-Impact_10.png",
+          "sourceIndex": 10,
+          "sha256": "d7098d3babb29be0041fd5b3ea19ce76a3bcd72d82a98c41386d9e6be923769b",
+          "rgbaSha256": "0061dab108c0915f5f411beb48d0832d9e90daa751fb966773063badcfac015f",
+          "rect": [
+            156,
+            156,
+            150,
+            150
+          ]
+        }
+      ],
+      "suggestedFramesPerSecond": 12,
+      "suggestedLoop": false,
+      "atlasSha256": "479bc8490a25c51a26488e74fc97b02bf56008beddeef5fef10f3fab8ceb17d5",
+      "path": "public/assets/files/cethiel-terra-fogo-cc0/cethiel-terra-selo.zip",
+      "bytes": 86145,
+      "sha256": "d3bc9b3729bc11cab3437f22dd3e6374dc085757ad16684bef9c4e4ce048c0a6",
+      "previewPath": "public/assets/files/cethiel-terra-fogo-cc0/cethiel-terra-selo.png",
+      "previewSha256": "d01e4ced9fc59c8a8be969873bc1a6cc5daba5b86ee9cb2b752899225e06d5d2"
+    },
+    {
+      "slug": "cethiel-terra-rachadura",
+      "category": "vfx",
+      "sourceGroup": 3,
+      "sourceUrl": "https://opengameart.org/content/earth-impact-magic-effect",
+      "author": "Cethiel",
+      "license": "CC0-1.0",
+      "atlas": "atlas.png",
+      "width": 462,
+      "height": 308,
+      "frameSize": [
+        150,
+        150
+      ],
+      "frames": [
+        {
+          "sourcePath": "3/Earth-Impact_11.png",
+          "sourceIndex": 11,
+          "sha256": "fe67aa7c925ca8acdca801ed50d394aaf09d9fa639cb3af6814c07b0bd8b87b0",
+          "rgbaSha256": "ca2168722fa50507d791588ad75720b8d397430b94e87ff3b6ce621c9924154e",
+          "rect": [
+            2,
+            2,
+            150,
+            150
+          ]
+        },
+        {
+          "sourcePath": "3/Earth-Impact_12.png",
+          "sourceIndex": 12,
+          "sha256": "1182921a516384a63d4f9ffd8655d043762696999b365567fef6750e3a8127bf",
+          "rgbaSha256": "730bf14e2273e4a9c9ff429f9b2f09b423c7b05cabea5e103127279818ba8ef2",
+          "rect": [
+            156,
+            2,
+            150,
+            150
+          ]
+        },
+        {
+          "sourcePath": "3/Earth-Impact_13.png",
+          "sourceIndex": 13,
+          "sha256": "386bb69b395f3548ccc41cb3b1e41b90c092d289e757db7538fe951ddbe2b411",
+          "rgbaSha256": "aabb4973924cb4fe8196402b0955cc5e2daf266eb4f32ef148d92bd9a18c1da3",
+          "rect": [
+            310,
+            2,
+            150,
+            150
+          ]
+        },
+        {
+          "sourcePath": "3/Earth-Impact_14.png",
+          "sourceIndex": 14,
+          "sha256": "8af3ec7ea8333ee435d25024c11df4da4dbd87c9b2b2e1d4230df1305584a844",
+          "rgbaSha256": "7200cf64e5c0e3a83d58e58f9740ac10f197e1878b36361d810ce63622e08783",
+          "rect": [
+            2,
+            156,
+            150,
+            150
+          ]
+        },
+        {
+          "sourcePath": "3/Earth-Impact_15.png",
+          "sourceIndex": 15,
+          "sha256": "4cffe3a38e479a3413d241b0db81935a315adf3b42d6c8fe1a964abc5f71f10c",
+          "rgbaSha256": "5e7d60e38e2ba2a8e5fa7e794cf7163e02359abba2a153b01843396d3cdfb9f6",
+          "rect": [
+            156,
+            156,
+            150,
+            150
+          ]
+        }
+      ],
+      "suggestedFramesPerSecond": 12,
+      "suggestedLoop": false,
+      "atlasSha256": "48d9918ea0a8ed831954451a0c531d5438d6b7fdaeca140a3b614927234ff1a8",
+      "path": "public/assets/files/cethiel-terra-fogo-cc0/cethiel-terra-rachadura.zip",
+      "bytes": 75292,
+      "sha256": "724040b815d43964fca24a80a34bfca723416abd95c18e7f5587d79d773beda7",
+      "previewPath": "public/assets/files/cethiel-terra-fogo-cc0/cethiel-terra-rachadura.png",
+      "previewSha256": "61349b4b399aced7c8aebfeddd86dbe6ea13451390d0051c9dec7ee14cb4626d"
+    },
+    {
+      "slug": "cethiel-terra-blocos",
+      "category": "vfx",
+      "sourceGroup": 5,
+      "sourceUrl": "https://opengameart.org/content/earth-impact-magic-effect",
+      "author": "Cethiel",
+      "license": "CC0-1.0",
+      "atlas": "atlas.png",
+      "width": 462,
+      "height": 308,
+      "frameSize": [
+        150,
+        150
+      ],
+      "frames": [
+        {
+          "sourcePath": "5/Earth-Impact_21.png",
+          "sourceIndex": 21,
+          "sha256": "e09005ccd290fe57a00c61a624f7ecfe83debc8833db08d2cd8a3dd2856335f6",
+          "rgbaSha256": "2c781b90984a5a24791c0a66efe69a41cf9a120417e364b807338507307ebc19",
+          "rect": [
+            2,
+            2,
+            150,
+            150
+          ]
+        },
+        {
+          "sourcePath": "5/Earth-Impact_22.png",
+          "sourceIndex": 22,
+          "sha256": "1c69bd916809e4dd9ecc8e257da1105aaa01caa881beeea85cb2aee949757c0d",
+          "rgbaSha256": "ea333d4ed6fefb4c9328abecb007d823f9d0b746fdbb500a9469198cc0624d1f",
+          "rect": [
+            156,
+            2,
+            150,
+            150
+          ]
+        },
+        {
+          "sourcePath": "5/Earth-Impact_23.png",
+          "sourceIndex": 23,
+          "sha256": "6f84b89d2a1965fbe658fd248585c85b2d3f3867ca4a37613c1991eef67a4bab",
+          "rgbaSha256": "c22b434163722153e3fb777fcbde047fa097baff363c68112fdf37c93e1074c4",
+          "rect": [
+            310,
+            2,
+            150,
+            150
+          ]
+        },
+        {
+          "sourcePath": "5/Earth-Impact_24.png",
+          "sourceIndex": 24,
+          "sha256": "9777faa4e69304826c0d2a767d5b4fe860bc608db8bc1a396fe6817fb5125a52",
+          "rgbaSha256": "1236f871b7444296ac210c6fdcbfc2ee6babd28242b4e714983447ab27e73826",
+          "rect": [
+            2,
+            156,
+            150,
+            150
+          ]
+        },
+        {
+          "sourcePath": "5/Earth-Impact_25.png",
+          "sourceIndex": 25,
+          "sha256": "2b001a39385c9d2f754161eb60e4e11f337e7f985a331dd1a8377a70dea94742",
+          "rgbaSha256": "515b62ad0938a93d659f014baede99fdb8a02fa26a754abe2c8a7a2d07b3ea19",
+          "rect": [
+            156,
+            156,
+            150,
+            150
+          ]
+        }
+      ],
+      "suggestedFramesPerSecond": 12,
+      "suggestedLoop": false,
+      "atlasSha256": "d7beeb3102a90f75d98d7a67f443005fa5b3411bc0791c2c8ac3681c51ff7e7e",
+      "path": "public/assets/files/cethiel-terra-fogo-cc0/cethiel-terra-blocos.zip",
+      "bytes": 57902,
+      "sha256": "025c1479adf12e8e844e57b7376fae5f3f71c2c69602bb09618eb8625c1dd18e",
+      "previewPath": "public/assets/files/cethiel-terra-fogo-cc0/cethiel-terra-blocos.png",
+      "previewSha256": "210b32603119076336fc49201ee1338f44f4cd2135b47f916c67e0261337bff9"
+    },
+    {
+      "slug": "cethiel-fogo-estrela",
+      "category": "vfx",
+      "sourceGroup": 1,
+      "sourceUrl": "https://opengameart.org/content/fire-wrath-magic-effect",
+      "author": "Cethiel",
+      "license": "CC0-1.0",
+      "atlas": "atlas.png",
+      "width": 612,
+      "height": 408,
+      "frameSize": [
+        200,
+        200
+      ],
+      "frames": [
+        {
+          "sourcePath": "SD/1/Fire-Wrath__01.png",
+          "sourceIndex": 1,
+          "sha256": "015b38192bc7f1f7b298f8651926716af20682d1f37edd2b8e1a6b70839266c8",
+          "rgbaSha256": "74773d7e294975cf692787826382af6225ee0f47f1e8e0c66c1398ad1ac816f5",
+          "rect": [
+            2,
+            2,
+            200,
+            200
+          ]
+        },
+        {
+          "sourcePath": "SD/1/Fire-Wrath__02.png",
+          "sourceIndex": 2,
+          "sha256": "eae21ecf977098430b55dea00c79e452a23ca15bae8dbe390b6e3f8185686a61",
+          "rgbaSha256": "37a54ad6ca86d3bfb68f3c37ebde2a9cdf234a630b3f5716a02861cc868fcdba",
+          "rect": [
+            206,
+            2,
+            200,
+            200
+          ]
+        },
+        {
+          "sourcePath": "SD/1/Fire-Wrath__03.png",
+          "sourceIndex": 3,
+          "sha256": "06a8d33a8dc59a1175df117b316bb6aaf7e1d3c770ca8f18cfb66923fae99db0",
+          "rgbaSha256": "643bfc7834df56250aec646990be5a9d8a97c768a49dd5eccc1c96edfaaf54c5",
+          "rect": [
+            410,
+            2,
+            200,
+            200
+          ]
+        },
+        {
+          "sourcePath": "SD/1/Fire-Wrath__04.png",
+          "sourceIndex": 4,
+          "sha256": "1d3793c8e6da02b360f00cb0697ab04a490ebd40aaa822fa2f7154c34c9eb4ee",
+          "rgbaSha256": "5042bdf554a40e5da85c30c6f8e53f42d508ff01f8ca07f863be3cd34c2bc090",
+          "rect": [
+            2,
+            206,
+            200,
+            200
+          ]
+        },
+        {
+          "sourcePath": "SD/1/Fire-Wrath__05.png",
+          "sourceIndex": 5,
+          "sha256": "bcfb4183ab2e18d5910605508b7c5b3581f860e5ae0aff99c4d0c73cca262499",
+          "rgbaSha256": "8b718288785439f7787705e60282b217e4be623fdbdb5d534d2fcdfa3d8b4ec0",
+          "rect": [
+            206,
+            206,
+            200,
+            200
+          ]
+        }
+      ],
+      "suggestedFramesPerSecond": 12,
+      "suggestedLoop": false,
+      "atlasSha256": "212052a563f918f9f40e74be2d0d307851d44aa6412970aebab508f614c75c26",
+      "path": "public/assets/files/cethiel-terra-fogo-cc0/cethiel-fogo-estrela.zip",
+      "bytes": 111752,
+      "sha256": "1f56ebc2a5c84167424ada784ead969a916967c5c756819492aadad5727c324d",
+      "previewPath": "public/assets/files/cethiel-terra-fogo-cc0/cethiel-fogo-estrela.png",
+      "previewSha256": "4b06296490bf72531df742c190774add90ab4bbe8a66197d03e6356dd9794253"
+    },
+    {
+      "slug": "cethiel-fogo-garras",
+      "category": "vfx",
+      "sourceGroup": 2,
+      "sourceUrl": "https://opengameart.org/content/fire-wrath-magic-effect",
+      "author": "Cethiel",
+      "license": "CC0-1.0",
+      "atlas": "atlas.png",
+      "width": 612,
+      "height": 408,
+      "frameSize": [
+        200,
+        200
+      ],
+      "frames": [
+        {
+          "sourcePath": "SD/2/Fire-Wrath__06.png",
+          "sourceIndex": 6,
+          "sha256": "15f2ac5ba6d70409cad35fa2b96fbd6336f054924e83c29ba6112146cbde1c14",
+          "rgbaSha256": "9407994d4eb0cf81605784b13140d3bac3769b6867a9792e3604a42818ee2880",
+          "rect": [
+            2,
+            2,
+            200,
+            200
+          ]
+        },
+        {
+          "sourcePath": "SD/2/Fire-Wrath__07.png",
+          "sourceIndex": 7,
+          "sha256": "0dc1f414bc704f45b007fa6e904f30f4bb0a599d887e768618c07bf392deda14",
+          "rgbaSha256": "1b3d125b7bfe87fe51776f5f0568b8bcd972af433795fd506c2808bb0ee3d6c2",
+          "rect": [
+            206,
+            2,
+            200,
+            200
+          ]
+        },
+        {
+          "sourcePath": "SD/2/Fire-Wrath__08.png",
+          "sourceIndex": 8,
+          "sha256": "ca87713cea072e17a726cf271c093f5b953e301300ed1e42b6e50e94e8c8cf5b",
+          "rgbaSha256": "d852cbbff5fd6716d402ed2a1d2415a06c2f4571a86ccc78dbcd5cf716aa32d1",
+          "rect": [
+            410,
+            2,
+            200,
+            200
+          ]
+        },
+        {
+          "sourcePath": "SD/2/Fire-Wrath__09.png",
+          "sourceIndex": 9,
+          "sha256": "d6770c3cc39728c71045566db956ca6c03eb5d22754074c6c21fe045ae89b2d1",
+          "rgbaSha256": "2553620f3afa6fb5fd3858c9b063c16921d650c5f4b0668ce1a07598a3472d2a",
+          "rect": [
+            2,
+            206,
+            200,
+            200
+          ]
+        },
+        {
+          "sourcePath": "SD/2/Fire-Wrath__10.png",
+          "sourceIndex": 10,
+          "sha256": "4395fb66b797079f7dff3110f8d13ccee1d17658700c8f4e3e961bb8b438f2e4",
+          "rgbaSha256": "49a3ae33f91ebdb28ac2effb6372de0888ad2163a0bb1ce607367e2109950f44",
+          "rect": [
+            206,
+            206,
+            200,
+            200
+          ]
+        }
+      ],
+      "suggestedFramesPerSecond": 12,
+      "suggestedLoop": false,
+      "atlasSha256": "f7cf39a4ece0b49fb044a3ccf1888a012c5ffad07254a35485be92fee12d6489",
+      "path": "public/assets/files/cethiel-terra-fogo-cc0/cethiel-fogo-garras.zip",
+      "bytes": 137684,
+      "sha256": "8ad8e7dabd62b656d23365f4502de920e12bab9349f6e05ca1414246694ee41f",
+      "previewPath": "public/assets/files/cethiel-terra-fogo-cc0/cethiel-fogo-garras.png",
+      "previewSha256": "388d359ddb325162afa189f2040bc100a342586189ce673828c796c57f1c5b0e"
+    },
+    {
+      "slug": "cethiel-fogo-orbita",
+      "category": "vfx",
+      "sourceGroup": 3,
+      "sourceUrl": "https://opengameart.org/content/fire-wrath-magic-effect",
+      "author": "Cethiel",
+      "license": "CC0-1.0",
+      "atlas": "atlas.png",
+      "width": 612,
+      "height": 408,
+      "frameSize": [
+        200,
+        200
+      ],
+      "frames": [
+        {
+          "sourcePath": "SD/3/Fire-Wrath__11.png",
+          "sourceIndex": 11,
+          "sha256": "e736b86a8bcfa04d48efe510dc477a634385b2526e0bbae792fc5c336a7e069e",
+          "rgbaSha256": "534ab163a8eaab8ed6121ac412c0a998e1d31754ab82bb28b9fc04c00b45903a",
+          "rect": [
+            2,
+            2,
+            200,
+            200
+          ]
+        },
+        {
+          "sourcePath": "SD/3/Fire-Wrath__12.png",
+          "sourceIndex": 12,
+          "sha256": "33baf6abc634fd0f5df2b8fde753e5d5edca57b4c5a3d2e1eba525014837484d",
+          "rgbaSha256": "9d3bff6381b3cc2e514a046a3ac34d2d7ba58e6bd1fd89900920b32866bb9585",
+          "rect": [
+            206,
+            2,
+            200,
+            200
+          ]
+        },
+        {
+          "sourcePath": "SD/3/Fire-Wrath__13.png",
+          "sourceIndex": 13,
+          "sha256": "41d7a9be03c05f54ca15167516718e7e4780e0fe55ab4953ee42c6c37416190a",
+          "rgbaSha256": "d0fdb95eb32aaec6902e74b095ea966f4bd8bb0a7c148b04f31b653e5bea2748",
+          "rect": [
+            410,
+            2,
+            200,
+            200
+          ]
+        },
+        {
+          "sourcePath": "SD/3/Fire-Wrath__14.png",
+          "sourceIndex": 14,
+          "sha256": "59592d3f3ccc854eef9d9efe5aab82c0db323d0525b557ea7632b71414abd10c",
+          "rgbaSha256": "2b209a6294805df827e92e5dc5f2f2b3656ec3ad646a0d5454663e83277058f9",
+          "rect": [
+            2,
+            206,
+            200,
+            200
+          ]
+        },
+        {
+          "sourcePath": "SD/3/Fire-Wrath__15.png",
+          "sourceIndex": 15,
+          "sha256": "e11c67a0aad99d388931f1fc686f8984e1ef3eb07825712f483305ad8c45a612",
+          "rgbaSha256": "b19186445ddaab38ce86b08315f2c1d4c10006ad519d64264229b87d0c11966a",
+          "rect": [
+            206,
+            206,
+            200,
+            200
+          ]
+        }
+      ],
+      "suggestedFramesPerSecond": 12,
+      "suggestedLoop": false,
+      "atlasSha256": "2f25c24ff421d03bebfdf6eaea155162d96291b5dad36e18017467b453b58960",
+      "path": "public/assets/files/cethiel-terra-fogo-cc0/cethiel-fogo-orbita.zip",
+      "bytes": 99701,
+      "sha256": "9ce360bb5689b4afa20f211b081774e3d142ae5f08d015d47f7fd5ca27cdd63d",
+      "previewPath": "public/assets/files/cethiel-terra-fogo-cc0/cethiel-fogo-orbita.png",
+      "previewSha256": "11855a43b3c8c0b7cc0310a96e280baa991ac7a217b8bd732b759dce0e48a247"
+    },
+    {
+      "slug": "cethiel-fogo-vortice",
+      "category": "vfx",
+      "sourceGroup": 4,
+      "sourceUrl": "https://opengameart.org/content/fire-wrath-magic-effect",
+      "author": "Cethiel",
+      "license": "CC0-1.0",
+      "atlas": "atlas.png",
+      "width": 612,
+      "height": 408,
+      "frameSize": [
+        200,
+        200
+      ],
+      "frames": [
+        {
+          "sourcePath": "SD/4/Fire-Wrath__16.png",
+          "sourceIndex": 16,
+          "sha256": "e37b92286765fbb1de462a30b2292e9cd4766a2647703331a808aac2fc08e008",
+          "rgbaSha256": "8439ff36e93bea07a8063ff2005a7fb21e144667bb6c6ee0c267d78988b50d97",
+          "rect": [
+            2,
+            2,
+            200,
+            200
+          ]
+        },
+        {
+          "sourcePath": "SD/4/Fire-Wrath__17.png",
+          "sourceIndex": 17,
+          "sha256": "9aef1bd1f549e93231130954660b0ceda69a31a8d94c9da7d07b6fd0dffd1e07",
+          "rgbaSha256": "451159ef2223937947f114fe6f390b318251f2d5a1db719f014218a6ce640bf2",
+          "rect": [
+            206,
+            2,
+            200,
+            200
+          ]
+        },
+        {
+          "sourcePath": "SD/4/Fire-Wrath__18.png",
+          "sourceIndex": 18,
+          "sha256": "9b74bf6dce535941b4836eccc01663996e03c9ec74951841fdb034ebb672568b",
+          "rgbaSha256": "62cc99d59d17b4476a451e1837126eac26e13ed1a1d3691a6bb562663d91b375",
+          "rect": [
+            410,
+            2,
+            200,
+            200
+          ]
+        },
+        {
+          "sourcePath": "SD/4/Fire-Wrath__19.png",
+          "sourceIndex": 19,
+          "sha256": "ca9b3a6651479af71c1db096ea316b56e428b95e925e153c98578f175f3bcc72",
+          "rgbaSha256": "c74444199493bb3038ae3a688fc311c47099eda53ed9093fe748ac967e164ef6",
+          "rect": [
+            2,
+            206,
+            200,
+            200
+          ]
+        },
+        {
+          "sourcePath": "SD/4/Fire-Wrath__20.png",
+          "sourceIndex": 20,
+          "sha256": "53d9d4f8094f531dc1ec0fd4f8abc02cc5da21ee9e9794871374dd451547db29",
+          "rgbaSha256": "76b20a450a610cf008261b44643c91d44e15bbcd58bf6bd278ea9d6ba32eb4b5",
+          "rect": [
+            206,
+            206,
+            200,
+            200
+          ]
+        }
+      ],
+      "suggestedFramesPerSecond": 12,
+      "suggestedLoop": false,
+      "atlasSha256": "9a55dabcf7d2026b5163fe0f49e2b15bd9c00277077d0b2d7e3c47c7c2a2314c",
+      "path": "public/assets/files/cethiel-terra-fogo-cc0/cethiel-fogo-vortice.zip",
+      "bytes": 146841,
+      "sha256": "41bcb290f331b041bc6790dcf2739a2fa63af55b1ae0302d0b8dedfa477ee4c3",
+      "previewPath": "public/assets/files/cethiel-terra-fogo-cc0/cethiel-fogo-vortice.png",
+      "previewSha256": "43eee97544febe970e11900120538173fd5db4cdbeca63683bfad8a2b08967e2"
+    }
+  ]
+}

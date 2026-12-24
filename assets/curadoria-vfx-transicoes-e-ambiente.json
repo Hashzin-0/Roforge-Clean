@@ -1,0 +1,1849 @@
+{
+  "schemaVersion": 1,
+  "verification": {
+    "baseline": "da28bcf8db4564e78405e32cc7e0afc850ebfc9c",
+    "curatedFamilies": 179,
+    "curatedFamiliesWithVisualReferences": 175,
+    "historicalEntries": 1279,
+    "curationManifestsChecked": 229,
+    "visualReferences": 701,
+    "method": "Nomes, fontes e hashes anteriores; comparação por diferença média de RGB em grades de 16 px sobre fundo cinza (três tempos de cada novo atlas). Família definida por comportamento, não por rotação, paleta, tamanho ou quadros. A comparação visual cobre apenas mídias e quadros recuperados.",
+    "studio": "Atlases RGBA inertes, geometria validada e quadros conferidos via pixel; importação/AssetId e execução no Studio não realizadas."
+  },
+  "items": [
+    {
+      "slug": "vfx-ui-amb-relogio-radial",
+      "title": "Cortina radial de relógio",
+      "tag": "transição de tela",
+      "description": "Revele a próxima tela num giro radial ao confirmar uma seleção.",
+      "provenance": {
+        "page": "https://opengameart.org/content/animated-transitions-pack",
+        "download": "https://opengameart.org/sites/default/files/sbs_-_animated_transitions_pack_0.zip",
+        "author": "Screaming Brain Studios",
+        "authorUrl": "https://opengameart.org/users/screaming-brain-studios",
+        "archiveOrOriginalSHA256": "1c61a2edf634ddcc56ac48c94dd2b9ee183260f4f17b36d34a5f4e7952ed5696",
+        "pageSHA256": "112609768d85795987a79ed8be2cca03d4a07705441a8cc686f4663778e84898",
+        "originalMembers": [
+          "Transitions/Clock01/Clock01-01-128x128.png",
+          "Transitions/Clock01/Clock01-02-128x128.png",
+          "Transitions/Clock01/Clock01-03-128x128.png",
+          "Transitions/Clock01/Clock01-04-128x128.png",
+          "Transitions/Clock01/Clock01-05-128x128.png",
+          "Transitions/Clock01/Clock01-06-128x128.png",
+          "Transitions/Clock01/Clock01-07-128x128.png",
+          "Transitions/Clock01/Clock01-08-128x128.png",
+          "Transitions/Clock01/Clock01-09-128x128.png",
+          "Transitions/Clock01/Clock01-10-128x128.png",
+          "Transitions/Clock01/Clock01-11-128x128.png",
+          "Transitions/Clock01/Clock01-12-128x128.png",
+          "Transitions/Clock01/Clock01-13-128x128.png",
+          "Transitions/Clock01/Clock01-14-128x128.png",
+          "Transitions/Clock01/Clock01-15-128x128.png",
+          "Transitions/Clock01/Clock01-16-128x128.png",
+          "Transitions/Clock01/Clock01-17-128x128.png"
+        ],
+        "license": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "conversion": "Canal cinza original invertido e usado como alfa (preto opaco, branco transparente), sobre RGB branco para tingimento. Sem cortes, repintura ou quadros extras."
+      },
+      "download": "/assets/files/vfx-transicoes-e-ambiente/vfx-ui-amb-relogio-radial.png",
+      "preview": "/assets/files/vfx-transicoes-e-ambiente/vfx-ui-amb-relogio-radial.webp",
+      "length": 3028,
+      "sha256": "1e7f708079b0a5cc7a8a2bde62622494354ff5e75d25c9dd54dc598a3d659dab",
+      "previewSHA256": "c93b8ecb26a71ca090be6cc5c494b2fbc66a50b1b7940ec52a2446259bc9bac1",
+      "clip": {
+        "cellWidth": 128,
+        "cellHeight": 128,
+        "atlasWidth": 640,
+        "atlasHeight": 512,
+        "columns": 5,
+        "rows": 4,
+        "count": 17,
+        "frames": [
+          {
+            "index": 0,
+            "x": 0,
+            "y": 0,
+            "rgbaSHA256": "71189f7fb6aed638640078fba3a35fda6c39c8962e74dcc75935aac948da9063",
+            "alphaSHA256": "0fbba07a833d4dcfc7024eaf313661a0ba8f80a05c6d29b8801c612e10e60dee"
+          },
+          {
+            "index": 1,
+            "x": 128,
+            "y": 0,
+            "rgbaSHA256": "a883697b2ae03f94205634e935ba9445b31ead83d7641c90c2d85b767c4c657f",
+            "alphaSHA256": "48c24c17e2b55fe04d371e59fc3f84571ea8aa0159119018f547a9e244090aa4"
+          },
+          {
+            "index": 2,
+            "x": 256,
+            "y": 0,
+            "rgbaSHA256": "78c2ef52059bf8e49f6ec18c914b2891b725b298e2797dbd5f91982bea2e107e",
+            "alphaSHA256": "97ef95210a755cc8f71cdc6fb037b8b6bfea1c144a19dd0dfe1e33600d11f240"
+          },
+          {
+            "index": 3,
+            "x": 384,
+            "y": 0,
+            "rgbaSHA256": "dfb5d40575b7077643d0f2a25a1ba599748fd302b2eccb3acb615d6fdc4d3544",
+            "alphaSHA256": "d7c0e7d59dc454887be56e077c00643c01f5436f89934f0d844d33cfca42dab3"
+          },
+          {
+            "index": 4,
+            "x": 512,
+            "y": 0,
+            "rgbaSHA256": "da08e51a6f4ae48446d60dfaa2cd54b7f12a546d4c03ce46afa7327fc07967e7",
+            "alphaSHA256": "3c8c5e2135b46d5e2ac6f27432ef1d5ce3807e2f4ccf6f5cd3550e1f85aa6e9d"
+          },
+          {
+            "index": 5,
+            "x": 0,
+            "y": 128,
+            "rgbaSHA256": "e57ac2fa508a97bf7ec15ec9c60a69fe4eab17292201f8f818dc8b7a5610a7af",
+            "alphaSHA256": "30978943380c6375bc0b669c7b8a56aff2445aef32225b8377ea7d37841077e3"
+          },
+          {
+            "index": 6,
+            "x": 128,
+            "y": 128,
+            "rgbaSHA256": "381406f81632c8b6bf78c78a26be77735bf0bc93b2f6c77c0e633eee9abe5016",
+            "alphaSHA256": "31e0211a710ac6d5463f71aae4754012d5441f6c8e78974aad43444b9504b6b7"
+          },
+          {
+            "index": 7,
+            "x": 256,
+            "y": 128,
+            "rgbaSHA256": "2e2fc0b44e757ea92fa59d6497c981ac2a74d724ab64e3f88e3343841339cc0d",
+            "alphaSHA256": "27b8b841c0cda3a35acc028061cbbaa8d71573a7ccf91b2fa7d798db61095030"
+          },
+          {
+            "index": 8,
+            "x": 384,
+            "y": 128,
+            "rgbaSHA256": "aa1b1346188124484d01ca6adcaf7bd6ed1ee05a44e85a16c72573e5c3c21de4",
+            "alphaSHA256": "0ebc0eddb39f5722f31730f9257fa0665327aa9449cbd93abf6b5f544cf0d230"
+          },
+          {
+            "index": 9,
+            "x": 512,
+            "y": 128,
+            "rgbaSHA256": "82f2cf10845c7f7c80df67128d0b472139ecd9c67c78d80c7e97af7b70b3ba29",
+            "alphaSHA256": "d64b93e6ab30c0f02882e594fa14c355c5741a30943a3bf352b2d53d5d2ff0e6"
+          },
+          {
+            "index": 10,
+            "x": 0,
+            "y": 256,
+            "rgbaSHA256": "42b2f95b94f4e7ed6ae3d79cd82c6fd5978d07e3a9735097cb36c1cd13308202",
+            "alphaSHA256": "e5217ca22f5bcfa5d94ab588b9d12195aa2ef9578a407638da99218b4cbe35f2"
+          },
+          {
+            "index": 11,
+            "x": 128,
+            "y": 256,
+            "rgbaSHA256": "2ca67136b8fdcb6481ee0afaaee88bdbdc82eb35217094c999c535637d2dd0fd",
+            "alphaSHA256": "221eb13d09c073c8d2c1633278d81f0d4019265876b5fce21b2f5e58577bf7dd"
+          },
+          {
+            "index": 12,
+            "x": 256,
+            "y": 256,
+            "rgbaSHA256": "2ce1c3671ae9e2655c0c524f551bc49b385616185795012bdf0a8599b30590c1",
+            "alphaSHA256": "edeed5f1b4cc37df43eabafd7f796bd45205e13e0807787a9999e1442c49ffa4"
+          },
+          {
+            "index": 13,
+            "x": 384,
+            "y": 256,
+            "rgbaSHA256": "b3363df4e3d6a39d41b16cdff75deeba3267e754c61bde49141bb42592839177",
+            "alphaSHA256": "1fa56a4fb75262f4c8e687e521b658efd92f95a19305563680ccd53e963a60e4"
+          },
+          {
+            "index": 14,
+            "x": 512,
+            "y": 256,
+            "rgbaSHA256": "1c4549e196883dc2bbcdec40506ee30c17b4457ce8d01fa12d83505fd87ad035",
+            "alphaSHA256": "d01382c692f5379ad2fb4e8193c176a4af0bd444ca75c6d6049fedeeebd3b863"
+          },
+          {
+            "index": 15,
+            "x": 0,
+            "y": 384,
+            "rgbaSHA256": "515a10d54275c2547a60da35591a3c20869ef28131cd6c06b7d749cdd30c276b",
+            "alphaSHA256": "6c6994b0d9ae6afdc779f5720b9a6af59c12f94bf39632e3e3df67db0d15f39e"
+          },
+          {
+            "index": 16,
+            "x": 128,
+            "y": 384,
+            "rgbaSHA256": "141f15a1790fdb06502147306e1f0b5fb30ef8301ac6bc1b176e4661be1cf651",
+            "alphaSHA256": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe"
+          }
+        ],
+        "usableCellsOnly": true,
+        "order": "row-major",
+        "suggestedFps": 20,
+        "loop": false,
+        "roblox": {
+          "ImageRectSize": [
+            128,
+            128
+          ],
+          "BackgroundTransparency": 1,
+          "ResampleMode": "Pixelated",
+          "ImageColor3": "tintable"
+        }
+      },
+      "nearestByFrame": [
+        {
+          "name": "oga-vfx-ritmo-faixas-esfumadas-esfericas",
+          "meanAbsolutePixelDifference": 42.457
+        },
+        {
+          "name": "easyvfx-lasca-alinhada",
+          "meanAbsolutePixelDifference": 42.918
+        },
+        {
+          "name": "easyvfx-lasca-alinhada",
+          "meanAbsolutePixelDifference": 42.93
+        },
+        {
+          "name": "rpicster-atlas-brilho",
+          "meanAbsolutePixelDifference": 43.152
+        },
+        {
+          "name": "kenney-particula-rastro-luminoso",
+          "meanAbsolutePixelDifference": 43.16
+        }
+      ],
+      "nearestBatchTemporal": [
+        {
+          "name": "vfx-ui-amb-iris-giratoria",
+          "meanAbsolutePixelDifference": 66.729
+        },
+        {
+          "name": "vfx-ui-amb-mosaico-blocos",
+          "meanAbsolutePixelDifference": 68.816
+        },
+        {
+          "name": "vfx-ui-amb-dissolver-graos",
+          "meanAbsolutePixelDifference": 71.874
+        },
+        {
+          "name": "vfx-ui-amb-degelo-vertical",
+          "meanAbsolutePixelDifference": 73.076
+        },
+        {
+          "name": "vfx-ui-amb-ampulheta-fluxo",
+          "meanAbsolutePixelDifference": 94.976
+        },
+        {
+          "name": "vfx-ui-amb-chama-cel-shading",
+          "meanAbsolutePixelDifference": 95.623
+        }
+      ]
+    },
+    {
+      "slug": "vfx-ui-amb-dissolver-graos",
+      "title": "Dissolução de tela em grãos",
+      "tag": "transição de tela",
+      "description": "Dissolva a tela anterior em pontos, com um fade simples como alternativa a movimento intenso.",
+      "provenance": {
+        "page": "https://opengameart.org/content/animated-transitions-pack",
+        "download": "https://opengameart.org/sites/default/files/sbs_-_animated_transitions_pack_0.zip",
+        "author": "Screaming Brain Studios",
+        "authorUrl": "https://opengameart.org/users/screaming-brain-studios",
+        "archiveOrOriginalSHA256": "1c61a2edf634ddcc56ac48c94dd2b9ee183260f4f17b36d34a5f4e7952ed5696",
+        "pageSHA256": "112609768d85795987a79ed8be2cca03d4a07705441a8cc686f4663778e84898",
+        "originalMembers": [
+          "Transitions/Dissolve01/Dissolve01-01-128x128.png",
+          "Transitions/Dissolve01/Dissolve01-02-128x128.png",
+          "Transitions/Dissolve01/Dissolve01-03-128x128.png",
+          "Transitions/Dissolve01/Dissolve01-04-128x128.png",
+          "Transitions/Dissolve01/Dissolve01-05-128x128.png",
+          "Transitions/Dissolve01/Dissolve01-06-128x128.png",
+          "Transitions/Dissolve01/Dissolve01-07-128x128.png",
+          "Transitions/Dissolve01/Dissolve01-08-128x128.png",
+          "Transitions/Dissolve01/Dissolve01-09-128x128.png",
+          "Transitions/Dissolve01/Dissolve01-10-128x128.png",
+          "Transitions/Dissolve01/Dissolve01-11-128x128.png",
+          "Transitions/Dissolve01/Dissolve01-12-128x128.png",
+          "Transitions/Dissolve01/Dissolve01-13-128x128.png",
+          "Transitions/Dissolve01/Dissolve01-14-128x128.png",
+          "Transitions/Dissolve01/Dissolve01-15-128x128.png",
+          "Transitions/Dissolve01/Dissolve01-16-128x128.png",
+          "Transitions/Dissolve01/Dissolve01-17-128x128.png"
+        ],
+        "license": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "conversion": "Canal cinza original invertido e usado como alfa (preto opaco, branco transparente), sobre RGB branco para tingimento. Sem cortes, repintura ou quadros extras."
+      },
+      "download": "/assets/files/vfx-transicoes-e-ambiente/vfx-ui-amb-dissolver-graos.png",
+      "preview": "/assets/files/vfx-transicoes-e-ambiente/vfx-ui-amb-dissolver-graos.webp",
+      "length": 31398,
+      "sha256": "3e492fede521a15671007484e01cd913fa94c9e10a029c291430744d817581ec",
+      "previewSHA256": "510f4ccbadd3242fbd6b50dd6c6cb171c5e0371c29517ab9e350b7a7cc0b64c9",
+      "clip": {
+        "cellWidth": 128,
+        "cellHeight": 128,
+        "atlasWidth": 640,
+        "atlasHeight": 512,
+        "columns": 5,
+        "rows": 4,
+        "count": 17,
+        "frames": [
+          {
+            "index": 0,
+            "x": 0,
+            "y": 0,
+            "rgbaSHA256": "71189f7fb6aed638640078fba3a35fda6c39c8962e74dcc75935aac948da9063",
+            "alphaSHA256": "0fbba07a833d4dcfc7024eaf313661a0ba8f80a05c6d29b8801c612e10e60dee"
+          },
+          {
+            "index": 1,
+            "x": 128,
+            "y": 0,
+            "rgbaSHA256": "2c68a5e2c8a01c74b60ce13f0623efc4e31825958990aded8057b5fd71acf883",
+            "alphaSHA256": "f8bc8a258bf5c110c423f5065925f6edcd0be6bf484cb32d60d6a57c5593c8be"
+          },
+          {
+            "index": 2,
+            "x": 256,
+            "y": 0,
+            "rgbaSHA256": "57e1b6d2c45481f197add89ae1dde94f708435c3b736a2387a8e385e44ce0206",
+            "alphaSHA256": "f349ad9c7189b1f3187d0a205be73db23d553911729c6aab8263acaf76b530e9"
+          },
+          {
+            "index": 3,
+            "x": 384,
+            "y": 0,
+            "rgbaSHA256": "89609451de0813209a9b58e58f61d1d9632d97450885e157fc0d5e82acedc1af",
+            "alphaSHA256": "56cc75dda3cbb337fde638d206398a8b30193c714867d0239cc314b72fe58cc1"
+          },
+          {
+            "index": 4,
+            "x": 512,
+            "y": 0,
+            "rgbaSHA256": "3d9d51c6e3b310ae1e8e7096894a214fffda5c893498efacb18a653b694228fd",
+            "alphaSHA256": "b2a7c0915af8bcec1fc5229bf6a1a03b9348cafa77cc68b11f46d5de19542c40"
+          },
+          {
+            "index": 5,
+            "x": 0,
+            "y": 128,
+            "rgbaSHA256": "267c74ded6ed1ae698f608039fc941cb81ebaed4e288926e90ae850639ba01ee",
+            "alphaSHA256": "543e2264ee026b0311cca379d07524446b1483dc84fd9c58e98f1e8ba491fb3a"
+          },
+          {
+            "index": 6,
+            "x": 128,
+            "y": 128,
+            "rgbaSHA256": "885dd503619a2f8677cc765f381d5a109bbba8b45f8a1193a771ee02edaed662",
+            "alphaSHA256": "84d4766ee392beda13741f46ba734ca8063a855e429d6c3d0ef4c538e2213615"
+          },
+          {
+            "index": 7,
+            "x": 256,
+            "y": 128,
+            "rgbaSHA256": "c688cf143bd9c19dd083de10e8cc9818fda34e5cc14ac00604fb24637c040114",
+            "alphaSHA256": "349305f366aff3176003bbbf13504d160264302b6f16790b51d2ef6cd98ed3a8"
+          },
+          {
+            "index": 8,
+            "x": 384,
+            "y": 128,
+            "rgbaSHA256": "6db36fcddc912ddad4e99c5946ff30299965321c506249faf634a4df021bc04a",
+            "alphaSHA256": "d40e3a3ad43c80201b363b1740b0d5c45bdcabea937eed749a3a68c9c638a9ec"
+          },
+          {
+            "index": 9,
+            "x": 512,
+            "y": 128,
+            "rgbaSHA256": "de412bfeb05cfdca256fa4618df8c0caf7a339cca1992e9af8f286243d47dbb0",
+            "alphaSHA256": "50116f353f32bee1d3fb8727477a57c915879c8e4e6cb67ed502da2f735489c5"
+          },
+          {
+            "index": 10,
+            "x": 0,
+            "y": 256,
+            "rgbaSHA256": "387e4238f5a4bb0c81afccceb5ff9b3231fa90be2e9c8ed78e657339cfe41472",
+            "alphaSHA256": "b5abdb3f2abbe9b0d2934ee61e3b313ce37f5cfeb9ee51c5d31a08a1882d277a"
+          },
+          {
+            "index": 11,
+            "x": 128,
+            "y": 256,
+            "rgbaSHA256": "64399cb1da8a9b14c18b94997eaa846b5dade817deb0e2f748e1404da324361e",
+            "alphaSHA256": "e24ffc60b675f661631cdb58a533002157768b8b759f55f2948ad0d930f83e19"
+          },
+          {
+            "index": 12,
+            "x": 256,
+            "y": 256,
+            "rgbaSHA256": "9dc62fe44dc3a4bef61e03712ce994063b2035a97a8255f10e5b835fcde37dd3",
+            "alphaSHA256": "e6acb70a4d808e85a155b71ea06bd6c582852bb7fcbd221c8df9a8067476b348"
+          },
+          {
+            "index": 13,
+            "x": 384,
+            "y": 256,
+            "rgbaSHA256": "54d7e5b98d55c733bb15f4c498ee8794c21bc03ae3bc062b5195ddc13abb4e5a",
+            "alphaSHA256": "93736344c2fac7e72f221315d8e676852b8b38e072cbe38b0118c8c19a44b363"
+          },
+          {
+            "index": 14,
+            "x": 512,
+            "y": 256,
+            "rgbaSHA256": "721eafe760b19e2fbeb46fc686bc2e38452d92e9b2c775fbecdf8b4417207855",
+            "alphaSHA256": "58bcee480679301d86cf5fead51caf55805a78403659d38958fb02d6fc6a7141"
+          },
+          {
+            "index": 15,
+            "x": 0,
+            "y": 384,
+            "rgbaSHA256": "7a17e70a4b681c37d0840c50f84a52ffd8b2d3ea23c22a584ce10b675cdbfc1b",
+            "alphaSHA256": "03e7d92157f241992d1ad723be7aa53035d1a3d7401912287c6edb0260bfbd68"
+          },
+          {
+            "index": 16,
+            "x": 128,
+            "y": 384,
+            "rgbaSHA256": "141f15a1790fdb06502147306e1f0b5fb30ef8301ac6bc1b176e4661be1cf651",
+            "alphaSHA256": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe"
+          }
+        ],
+        "usableCellsOnly": true,
+        "order": "row-major",
+        "suggestedFps": 20,
+        "loop": false,
+        "roblox": {
+          "ImageRectSize": [
+            128,
+            128
+          ],
+          "BackgroundTransparency": 1,
+          "ResampleMode": "Pixelated",
+          "ImageColor3": "tintable"
+        }
+      },
+      "nearestByFrame": [
+        {
+          "name": "pixor-flipbook-fonte-praca",
+          "meanAbsolutePixelDifference": 16.451
+        },
+        {
+          "name": "effekseer-onda-cartoon",
+          "meanAbsolutePixelDifference": 21.996
+        },
+        {
+          "name": "codemanu-vfx-constelacao",
+          "meanAbsolutePixelDifference": 23.694
+        },
+        {
+          "name": "pixor-flipbook-geiser-pulso",
+          "meanAbsolutePixelDifference": 24.091
+        },
+        {
+          "name": "codemanu-vfx-constelacao",
+          "meanAbsolutePixelDifference": 24.294
+        }
+      ],
+      "nearestBatchTemporal": [
+        {
+          "name": "vfx-ui-amb-degelo-vertical",
+          "meanAbsolutePixelDifference": 46.915
+        },
+        {
+          "name": "vfx-ui-amb-iris-giratoria",
+          "meanAbsolutePixelDifference": 62.835
+        },
+        {
+          "name": "vfx-ui-amb-relogio-radial",
+          "meanAbsolutePixelDifference": 71.874
+        },
+        {
+          "name": "vfx-ui-amb-mosaico-blocos",
+          "meanAbsolutePixelDifference": 72.797
+        },
+        {
+          "name": "vfx-ui-amb-chama-cel-shading",
+          "meanAbsolutePixelDifference": 84.513
+        },
+        {
+          "name": "vfx-ui-amb-ampulheta-fluxo",
+          "meanAbsolutePixelDifference": 90.203
+        }
+      ]
+    },
+    {
+      "slug": "vfx-ui-amb-degelo-vertical",
+      "title": "Degelo vertical irregular",
+      "tag": "transição de tela",
+      "description": "Faça a cobertura da tela descer em gotas com contornos irregulares numa mudança temática.",
+      "provenance": {
+        "page": "https://opengameart.org/content/animated-transitions-pack",
+        "download": "https://opengameart.org/sites/default/files/sbs_-_animated_transitions_pack_0.zip",
+        "author": "Screaming Brain Studios",
+        "authorUrl": "https://opengameart.org/users/screaming-brain-studios",
+        "archiveOrOriginalSHA256": "1c61a2edf634ddcc56ac48c94dd2b9ee183260f4f17b36d34a5f4e7952ed5696",
+        "pageSHA256": "112609768d85795987a79ed8be2cca03d4a07705441a8cc686f4663778e84898",
+        "originalMembers": [
+          "Transitions/Melt01/Melt01-01-128x128.png",
+          "Transitions/Melt01/Melt01-02-128x128.png",
+          "Transitions/Melt01/Melt01-03-128x128.png",
+          "Transitions/Melt01/Melt01-04-128x128.png",
+          "Transitions/Melt01/Melt01-05-128x128.png",
+          "Transitions/Melt01/Melt01-06-128x128.png",
+          "Transitions/Melt01/Melt01-07-128x128.png",
+          "Transitions/Melt01/Melt01-08-128x128.png",
+          "Transitions/Melt01/Melt01-09-128x128.png",
+          "Transitions/Melt01/Melt01-10-128x128.png",
+          "Transitions/Melt01/Melt01-11-128x128.png",
+          "Transitions/Melt01/Melt01-12-128x128.png",
+          "Transitions/Melt01/Melt01-13-128x128.png",
+          "Transitions/Melt01/Melt01-14-128x128.png",
+          "Transitions/Melt01/Melt01-15-128x128.png"
+        ],
+        "license": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "conversion": "Canal cinza original invertido e usado como alfa (preto opaco, branco transparente), sobre RGB branco para tingimento. Sem cortes, repintura ou quadros extras."
+      },
+      "download": "/assets/files/vfx-transicoes-e-ambiente/vfx-ui-amb-degelo-vertical.png",
+      "preview": "/assets/files/vfx-transicoes-e-ambiente/vfx-ui-amb-degelo-vertical.webp",
+      "length": 26862,
+      "sha256": "85bf1bc62c4e24b9c2577d3e20bcd82bf52a2b0bd96eb1987265cfca526c1e5a",
+      "previewSHA256": "08973b364bfce758c79808191913ca0863997965429a3d91c4b9ff7a5462144f",
+      "clip": {
+        "cellWidth": 128,
+        "cellHeight": 128,
+        "atlasWidth": 640,
+        "atlasHeight": 384,
+        "columns": 5,
+        "rows": 3,
+        "count": 15,
+        "frames": [
+          {
+            "index": 0,
+            "x": 0,
+            "y": 0,
+            "rgbaSHA256": "71189f7fb6aed638640078fba3a35fda6c39c8962e74dcc75935aac948da9063",
+            "alphaSHA256": "0fbba07a833d4dcfc7024eaf313661a0ba8f80a05c6d29b8801c612e10e60dee"
+          },
+          {
+            "index": 1,
+            "x": 128,
+            "y": 0,
+            "rgbaSHA256": "6b8660f5ce959967421859466f328b34c4706bb2a140c4dd62c8a859956678f2",
+            "alphaSHA256": "502fd824bb5e0d67ee8e7fa153320b9e529ea154fd6722c6b60de59e4ac61401"
+          },
+          {
+            "index": 2,
+            "x": 256,
+            "y": 0,
+            "rgbaSHA256": "0cf331b9c9d910ffd850c616f46923ad87c0fa77d4512b2d1f757344617e7426",
+            "alphaSHA256": "2718a54bae42f7cf6c0e979144ee9b802896c4ff69601e1b86a0e3e1d643bba5"
+          },
+          {
+            "index": 3,
+            "x": 384,
+            "y": 0,
+            "rgbaSHA256": "20802ce1c6d7d67255352b973d350b59c09ab658c81ae9c3113e5d0b21a4d205",
+            "alphaSHA256": "703f3dc5be38f71f02ff1006a3bc0241927c1f8cdc5974187bed706a20f9d05b"
+          },
+          {
+            "index": 4,
+            "x": 512,
+            "y": 0,
+            "rgbaSHA256": "439b7e0f89c7621ec5d5a966102a3a21afd41d427250d86089b0d296fcd2dea1",
+            "alphaSHA256": "f19e5b128e78f47069b9c998427312233f71dd14b8319b53b82d85362294d2ec"
+          },
+          {
+            "index": 5,
+            "x": 0,
+            "y": 128,
+            "rgbaSHA256": "ded7709e3d2028aeb8dfd90d924b1f564af17587a167c2b7ff512517f79871a4",
+            "alphaSHA256": "fc5336aa2d8bf5fc829ab02186041066f13bc2346e2a8a932509af57fbf5c1d0"
+          },
+          {
+            "index": 6,
+            "x": 128,
+            "y": 128,
+            "rgbaSHA256": "c373bba4793a8a11ff1f81f88ae4b83d32953d5bec41bdc7b97b8be886c92c61",
+            "alphaSHA256": "5062d09e3f6d22081a159e78884c102102485f9495263d61cbf58ac069e25b27"
+          },
+          {
+            "index": 7,
+            "x": 256,
+            "y": 128,
+            "rgbaSHA256": "be5f63830f664c11521c15b87bf7188005e282fa39726ede601061dfa9c40ecb",
+            "alphaSHA256": "e90d28779cad179ed1f2a019773f28cc9d32f19fd237e9a43c300494add40727"
+          },
+          {
+            "index": 8,
+            "x": 384,
+            "y": 128,
+            "rgbaSHA256": "3ca5ce81f83cef8f16c18c5499bd275afdd8f0426aa03f738af211f739e61299",
+            "alphaSHA256": "48eaf7781d63e11d43e1992ecb75ff6d574adfbb231bf95853111c3bad6ac8f9"
+          },
+          {
+            "index": 9,
+            "x": 512,
+            "y": 128,
+            "rgbaSHA256": "ea09d90a750110cf5258cb8820b8c50282c8ed2f9fe0bfc7d2c5bd188cdb6afc",
+            "alphaSHA256": "a956b9e3f171857e0ba074f06f669aa82859adeb0a6da0f563201bc277861ac3"
+          },
+          {
+            "index": 10,
+            "x": 0,
+            "y": 256,
+            "rgbaSHA256": "51258704a5d549187e37ab6f218200dbb31766869ba8cf8b40ee54b1245ed01e",
+            "alphaSHA256": "58b642c76014c5277954deab9e6272d4387b838aeb867f3d85f12302477c612e"
+          },
+          {
+            "index": 11,
+            "x": 128,
+            "y": 256,
+            "rgbaSHA256": "0ccd9484e9bf05093684be2bcec1ec81cc4d546253a85dd8b3dfe85b1f76a981",
+            "alphaSHA256": "a00f97ba37590b1b438e87a1fd8303b5661702ac6edf87b0cca1ffdc7d36649b"
+          },
+          {
+            "index": 12,
+            "x": 256,
+            "y": 256,
+            "rgbaSHA256": "4f1ee139eed47b9ab5948bcdccecd449f33216f637e50e9c647e5c4919166871",
+            "alphaSHA256": "b22116389983dc8a1be38c99bc6d1c565afdbb38fb657d0221657242d4480904"
+          },
+          {
+            "index": 13,
+            "x": 384,
+            "y": 256,
+            "rgbaSHA256": "151d2ddad14164325b25e707e20da066147e67df9d0b9a736f2d0cf6f64c088b",
+            "alphaSHA256": "c542eb7e3941b546fc0e1510e341b8b00f42f4f9d181c9f67818bccd4b2e16b4"
+          },
+          {
+            "index": 14,
+            "x": 512,
+            "y": 256,
+            "rgbaSHA256": "141f15a1790fdb06502147306e1f0b5fb30ef8301ac6bc1b176e4661be1cf651",
+            "alphaSHA256": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe"
+          }
+        ],
+        "usableCellsOnly": true,
+        "order": "row-major",
+        "suggestedFps": 20,
+        "loop": false,
+        "roblox": {
+          "ImageRectSize": [
+            128,
+            128
+          ],
+          "BackgroundTransparency": 1,
+          "ResampleMode": "Pixelated",
+          "ImageColor3": "tintable"
+        }
+      },
+      "nearestByFrame": [
+        {
+          "name": "effekseer-cristal-gelo",
+          "meanAbsolutePixelDifference": 28.943
+        },
+        {
+          "name": "pixelfx-teleporter-pad",
+          "meanAbsolutePixelDifference": 35.0
+        },
+        {
+          "name": "spritepilot-vfx-neve",
+          "meanAbsolutePixelDifference": 35.04
+        },
+        {
+          "name": "pixelfx-mana-burst",
+          "meanAbsolutePixelDifference": 35.255
+        },
+        {
+          "name": "pixelfx-ice-shatter",
+          "meanAbsolutePixelDifference": 35.257
+        }
+      ],
+      "nearestBatchTemporal": [
+        {
+          "name": "vfx-ui-amb-dissolver-graos",
+          "meanAbsolutePixelDifference": 46.915
+        },
+        {
+          "name": "vfx-ui-amb-iris-giratoria",
+          "meanAbsolutePixelDifference": 56.07
+        },
+        {
+          "name": "vfx-ui-amb-mosaico-blocos",
+          "meanAbsolutePixelDifference": 63.392
+        },
+        {
+          "name": "vfx-ui-amb-relogio-radial",
+          "meanAbsolutePixelDifference": 73.076
+        },
+        {
+          "name": "vfx-ui-amb-chama-cel-shading",
+          "meanAbsolutePixelDifference": 101.53
+        },
+        {
+          "name": "vfx-ui-amb-ampulheta-fluxo",
+          "meanAbsolutePixelDifference": 106.821
+        }
+      ]
+    },
+    {
+      "slug": "vfx-ui-amb-mosaico-blocos",
+      "title": "Revelação por blocos de mosaico",
+      "tag": "transição de tela",
+      "description": "Revele os setores de um mapa ou painel por blocos geométricos de tamanhos variados.",
+      "provenance": {
+        "page": "https://opengameart.org/content/animated-transitions-pack",
+        "download": "https://opengameart.org/sites/default/files/sbs_-_animated_transitions_pack_0.zip",
+        "author": "Screaming Brain Studios",
+        "authorUrl": "https://opengameart.org/users/screaming-brain-studios",
+        "archiveOrOriginalSHA256": "1c61a2edf634ddcc56ac48c94dd2b9ee183260f4f17b36d34a5f4e7952ed5696",
+        "pageSHA256": "112609768d85795987a79ed8be2cca03d4a07705441a8cc686f4663778e84898",
+        "originalMembers": [
+          "Transitions/Mosaic01/Mosaic01-01-128x128.png",
+          "Transitions/Mosaic01/Mosaic01-02-128x128.png",
+          "Transitions/Mosaic01/Mosaic01-03-128x128.png",
+          "Transitions/Mosaic01/Mosaic01-04-128x128.png",
+          "Transitions/Mosaic01/Mosaic01-05-128x128.png",
+          "Transitions/Mosaic01/Mosaic01-06-128x128.png",
+          "Transitions/Mosaic01/Mosaic01-07-128x128.png",
+          "Transitions/Mosaic01/Mosaic01-08-128x128.png",
+          "Transitions/Mosaic01/Mosaic01-09-128x128.png",
+          "Transitions/Mosaic01/Mosaic01-10-128x128.png",
+          "Transitions/Mosaic01/Mosaic01-11-128x128.png",
+          "Transitions/Mosaic01/Mosaic01-12-128x128.png",
+          "Transitions/Mosaic01/Mosaic01-13-128x128.png",
+          "Transitions/Mosaic01/Mosaic01-14-128x128.png",
+          "Transitions/Mosaic01/Mosaic01-15-128x128.png",
+          "Transitions/Mosaic01/Mosaic01-16-128x128.png",
+          "Transitions/Mosaic01/Mosaic01-17-128x128.png"
+        ],
+        "license": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "conversion": "Canal cinza original invertido e usado como alfa (preto opaco, branco transparente), sobre RGB branco para tingimento. Sem cortes, repintura ou quadros extras."
+      },
+      "download": "/assets/files/vfx-transicoes-e-ambiente/vfx-ui-amb-mosaico-blocos.png",
+      "preview": "/assets/files/vfx-transicoes-e-ambiente/vfx-ui-amb-mosaico-blocos.webp",
+      "length": 2250,
+      "sha256": "953f22f9909518ff86ffbca616d2b39653d6900c7e87c7de44fac5bb4a2c4f35",
+      "previewSHA256": "a3884aaf55d540c6b11defd13f16ca113d80c23ad1fa0e2c3672614f28f5c27b",
+      "clip": {
+        "cellWidth": 128,
+        "cellHeight": 128,
+        "atlasWidth": 640,
+        "atlasHeight": 512,
+        "columns": 5,
+        "rows": 4,
+        "count": 17,
+        "frames": [
+          {
+            "index": 0,
+            "x": 0,
+            "y": 0,
+            "rgbaSHA256": "71189f7fb6aed638640078fba3a35fda6c39c8962e74dcc75935aac948da9063",
+            "alphaSHA256": "0fbba07a833d4dcfc7024eaf313661a0ba8f80a05c6d29b8801c612e10e60dee"
+          },
+          {
+            "index": 1,
+            "x": 128,
+            "y": 0,
+            "rgbaSHA256": "71189f7fb6aed638640078fba3a35fda6c39c8962e74dcc75935aac948da9063",
+            "alphaSHA256": "0fbba07a833d4dcfc7024eaf313661a0ba8f80a05c6d29b8801c612e10e60dee"
+          },
+          {
+            "index": 2,
+            "x": 256,
+            "y": 0,
+            "rgbaSHA256": "08e401053cc83506eadf0574c1fd71db0c327700346121164a7253d672f4eac3",
+            "alphaSHA256": "b2b381014e9501c4414c1ce58024615cc254e30fbc2f912d36346f6416a4174b"
+          },
+          {
+            "index": 3,
+            "x": 384,
+            "y": 0,
+            "rgbaSHA256": "08e401053cc83506eadf0574c1fd71db0c327700346121164a7253d672f4eac3",
+            "alphaSHA256": "b2b381014e9501c4414c1ce58024615cc254e30fbc2f912d36346f6416a4174b"
+          },
+          {
+            "index": 4,
+            "x": 512,
+            "y": 0,
+            "rgbaSHA256": "f9e58ca21d418e9e44990151916536bf597f9ad48fe4330e122828d216db89a2",
+            "alphaSHA256": "00cfe6be0925e6bf21cd2b6ad6856912c3345304c267480341e6585dc701a5ce"
+          },
+          {
+            "index": 5,
+            "x": 0,
+            "y": 128,
+            "rgbaSHA256": "b37fe4ab772348e4189d8003a4b5009c5b406e80023cd0fd48da9035b69c7f74",
+            "alphaSHA256": "fbb84a40657fa2033b51229cf547e62a4e34fffc25c894e10676aace02d21445"
+          },
+          {
+            "index": 6,
+            "x": 128,
+            "y": 128,
+            "rgbaSHA256": "fc18070a3718a6af0ecc9808bdf36b848536a309eb4be1ff973a80551a0e0786",
+            "alphaSHA256": "acc19b83ac4971d00bcc6cdc11f52b90134fc1ab81bb47dae051599c67a4cea2"
+          },
+          {
+            "index": 7,
+            "x": 256,
+            "y": 128,
+            "rgbaSHA256": "fc18070a3718a6af0ecc9808bdf36b848536a309eb4be1ff973a80551a0e0786",
+            "alphaSHA256": "acc19b83ac4971d00bcc6cdc11f52b90134fc1ab81bb47dae051599c67a4cea2"
+          },
+          {
+            "index": 8,
+            "x": 384,
+            "y": 128,
+            "rgbaSHA256": "fc18070a3718a6af0ecc9808bdf36b848536a309eb4be1ff973a80551a0e0786",
+            "alphaSHA256": "acc19b83ac4971d00bcc6cdc11f52b90134fc1ab81bb47dae051599c67a4cea2"
+          },
+          {
+            "index": 9,
+            "x": 512,
+            "y": 128,
+            "rgbaSHA256": "bf5c2edf256d76c7175d4563e49f5662099f35aa0a4c25af9560600a9a0491a3",
+            "alphaSHA256": "05c95a60df46ed1bac948657108d3fc5222f184ceb7b4d0d8da6295a5ca40a96"
+          },
+          {
+            "index": 10,
+            "x": 0,
+            "y": 256,
+            "rgbaSHA256": "c07187d2638fe90d57ff4354c244ea5de88ddbe2ba95e598a44bc2a9df8cadc7",
+            "alphaSHA256": "ffcfccecc8ce98ae83ae9ea24eee66d76a246007b953523bd8794792dd295e73"
+          },
+          {
+            "index": 11,
+            "x": 128,
+            "y": 256,
+            "rgbaSHA256": "d8ec0f905a4ea1350f028506f7a883f5fbeb4bc2dd813dffe88f8a2e3502e47a",
+            "alphaSHA256": "c30598154e6d52c9976560f00262018cad2db647cda8e6c9d825bcb0f377044d"
+          },
+          {
+            "index": 12,
+            "x": 256,
+            "y": 256,
+            "rgbaSHA256": "db5cd9311563a84d1f9caf06c208f5bb024f9c20efb6a72db704606d1dba9139",
+            "alphaSHA256": "0c0599a548f6adc55536ef5afdfbfd528f0f6e903cd874deca8908421ed02d95"
+          },
+          {
+            "index": 13,
+            "x": 384,
+            "y": 256,
+            "rgbaSHA256": "93ac1bd3c62fd4306c2c7bd6fc21fce3529d704f36c92aa70413024dc70b96e9",
+            "alphaSHA256": "78d942b7fcba29983ec99de252a09e953ccf3e8637ae424e8089c5b750002807"
+          },
+          {
+            "index": 14,
+            "x": 512,
+            "y": 256,
+            "rgbaSHA256": "93ac1bd3c62fd4306c2c7bd6fc21fce3529d704f36c92aa70413024dc70b96e9",
+            "alphaSHA256": "78d942b7fcba29983ec99de252a09e953ccf3e8637ae424e8089c5b750002807"
+          },
+          {
+            "index": 15,
+            "x": 0,
+            "y": 384,
+            "rgbaSHA256": "520abf532e1b21f0d022603d8da5f90d157918a0f724f56addce20d561ae7345",
+            "alphaSHA256": "6477c95cbdb82c7883dc11fa5f11003a8b4ea8c14a9fb57e7c19a6b758059a10"
+          },
+          {
+            "index": 16,
+            "x": 128,
+            "y": 384,
+            "rgbaSHA256": "141f15a1790fdb06502147306e1f0b5fb30ef8301ac6bc1b176e4661be1cf651",
+            "alphaSHA256": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe"
+          }
+        ],
+        "usableCellsOnly": true,
+        "order": "row-major",
+        "suggestedFps": 20,
+        "loop": false,
+        "roblox": {
+          "ImageRectSize": [
+            128,
+            128
+          ],
+          "BackgroundTransparency": 1,
+          "ResampleMode": "Pixelated",
+          "ImageColor3": "tintable"
+        }
+      },
+      "nearestByFrame": [
+        {
+          "name": "effekseer-cristal-gelo",
+          "meanAbsolutePixelDifference": 40.254
+        },
+        {
+          "name": "historico-oga:opengameart-2d-art-22/spell-effects-by-starsteelgaming/Spell Effects/Thundersphere2.png",
+          "meanAbsolutePixelDifference": 56.361
+        },
+        {
+          "name": "historico-oga:opengameart-2d-art-22/spell-effects-by-starsteelgaming/Spell Effects/Thundersphere3.png",
+          "meanAbsolutePixelDifference": 56.702
+        },
+        {
+          "name": "historico-oga:opengameart-2d-art-22/spell-effects-by-starsteelgaming/Spell Effects/Thundersphere1.png",
+          "meanAbsolutePixelDifference": 57.928
+        },
+        {
+          "name": "historico-oga:opengameart-2d-art-22/spell-effects-by-starsteelgaming/Spell Effects/Thundersphere8.png",
+          "meanAbsolutePixelDifference": 59.174
+        }
+      ],
+      "nearestBatchTemporal": [
+        {
+          "name": "vfx-ui-amb-iris-giratoria",
+          "meanAbsolutePixelDifference": 57.507
+        },
+        {
+          "name": "vfx-ui-amb-degelo-vertical",
+          "meanAbsolutePixelDifference": 63.392
+        },
+        {
+          "name": "vfx-ui-amb-relogio-radial",
+          "meanAbsolutePixelDifference": 68.816
+        },
+        {
+          "name": "vfx-ui-amb-dissolver-graos",
+          "meanAbsolutePixelDifference": 72.797
+        },
+        {
+          "name": "vfx-ui-amb-ampulheta-fluxo",
+          "meanAbsolutePixelDifference": 118.657
+        },
+        {
+          "name": "vfx-ui-amb-chama-cel-shading",
+          "meanAbsolutePixelDifference": 123.249
+        }
+      ]
+    },
+    {
+      "slug": "vfx-ui-amb-iris-giratoria",
+      "title": "Íris quadrada em giro",
+      "tag": "transição de tela",
+      "description": "Abra uma janela quadrada que cresce e gira para revelar uma cena ou painel.",
+      "provenance": {
+        "page": "https://opengameart.org/content/animated-transitions-pack",
+        "download": "https://opengameart.org/sites/default/files/sbs_-_animated_transitions_pack_0.zip",
+        "author": "Screaming Brain Studios",
+        "authorUrl": "https://opengameart.org/users/screaming-brain-studios",
+        "archiveOrOriginalSHA256": "1c61a2edf634ddcc56ac48c94dd2b9ee183260f4f17b36d34a5f4e7952ed5696",
+        "pageSHA256": "112609768d85795987a79ed8be2cca03d4a07705441a8cc686f4663778e84898",
+        "originalMembers": [
+          "Transitions/Iris02/Iris02-01-128x128.png",
+          "Transitions/Iris02/Iris02-02-128x128.png",
+          "Transitions/Iris02/Iris02-03-128x128.png",
+          "Transitions/Iris02/Iris02-04-128x128.png",
+          "Transitions/Iris02/Iris02-05-128x128.png",
+          "Transitions/Iris02/Iris02-06-128x128.png",
+          "Transitions/Iris02/Iris02-07-128x128.png",
+          "Transitions/Iris02/Iris02-08-128x128.png",
+          "Transitions/Iris02/Iris02-09-128x128.png",
+          "Transitions/Iris02/Iris02-10-128x128.png",
+          "Transitions/Iris02/Iris02-11-128x128.png",
+          "Transitions/Iris02/Iris02-12-128x128.png",
+          "Transitions/Iris02/Iris02-13-128x128.png",
+          "Transitions/Iris02/Iris02-14-128x128.png",
+          "Transitions/Iris02/Iris02-15-128x128.png",
+          "Transitions/Iris02/Iris02-16-128x128.png"
+        ],
+        "license": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "conversion": "Canal cinza original invertido e usado como alfa (preto opaco, branco transparente), sobre RGB branco para tingimento. Sem cortes, repintura ou quadros extras."
+      },
+      "download": "/assets/files/vfx-transicoes-e-ambiente/vfx-ui-amb-iris-giratoria.png",
+      "preview": "/assets/files/vfx-transicoes-e-ambiente/vfx-ui-amb-iris-giratoria.webp",
+      "length": 4551,
+      "sha256": "63210d8693a7cf28be33159393ead725049767e3e85c55d7dcb829fd9e1b0ef4",
+      "previewSHA256": "ea3016d177da282802edc37cfa359f1fc6485586c6dc267be43367a8792bddd8",
+      "clip": {
+        "cellWidth": 128,
+        "cellHeight": 128,
+        "atlasWidth": 640,
+        "atlasHeight": 512,
+        "columns": 5,
+        "rows": 4,
+        "count": 16,
+        "frames": [
+          {
+            "index": 0,
+            "x": 0,
+            "y": 0,
+            "rgbaSHA256": "71189f7fb6aed638640078fba3a35fda6c39c8962e74dcc75935aac948da9063",
+            "alphaSHA256": "0fbba07a833d4dcfc7024eaf313661a0ba8f80a05c6d29b8801c612e10e60dee"
+          },
+          {
+            "index": 1,
+            "x": 128,
+            "y": 0,
+            "rgbaSHA256": "65cb1c1170c7f4c311b24c16732e4ab6aa5e5d04efe737e41568cf0e799724cb",
+            "alphaSHA256": "81e61ca0635ca14d0c74e46d67f5b5048e9ada3a1f5655ddf22264a81b842d8b"
+          },
+          {
+            "index": 2,
+            "x": 256,
+            "y": 0,
+            "rgbaSHA256": "696da590398810b57134e656ab13f64db4cb7ed7e5ed5a50e1bab93b172ed169",
+            "alphaSHA256": "95222ee740b026e767625c6e77ffd902ed6ffba229c5088fd3a5bf9ffae30afd"
+          },
+          {
+            "index": 3,
+            "x": 384,
+            "y": 0,
+            "rgbaSHA256": "880a046ea3155a9173c7e986dfe024ae8d8ded27e0de9d6a59bb86243931cb51",
+            "alphaSHA256": "639f73d88157ef4cb3ff8de4a32956edfce4100253df9fdbf20049416ab59296"
+          },
+          {
+            "index": 4,
+            "x": 512,
+            "y": 0,
+            "rgbaSHA256": "1b8f3f3a18d435dee317b08209c5cd28a3e8f4005a7d4f1f150f9c71f6f99daa",
+            "alphaSHA256": "d25714f3eab4dcf2274d1853be6f46fa085ff08c7233dfa30b9d637271393393"
+          },
+          {
+            "index": 5,
+            "x": 0,
+            "y": 128,
+            "rgbaSHA256": "01111f843beac4604935f3a690f6aa173d3be482bf83d9596f4871a81fe514f2",
+            "alphaSHA256": "7595dc86e8b21af6fc33544bd7020e4298bb676a92924411741326c142ca67ad"
+          },
+          {
+            "index": 6,
+            "x": 128,
+            "y": 128,
+            "rgbaSHA256": "87609a86299262bbfe2da25c9d2297dacf19abf82dd07ff9f43e5e22ed6540cc",
+            "alphaSHA256": "a8ffb1a7c5aa7d532ef1fd97d90cc21740f25b38a578bfa66178d6477da3378d"
+          },
+          {
+            "index": 7,
+            "x": 256,
+            "y": 128,
+            "rgbaSHA256": "4e86209fbc575e2c5471fd35292b322fff91681436c466407a27de972d2ebdf9",
+            "alphaSHA256": "1182fc2d277d313702def9ef9b918cb5c0c8a23384d6798f953886864750dc0e"
+          },
+          {
+            "index": 8,
+            "x": 384,
+            "y": 128,
+            "rgbaSHA256": "5c35ecf7dda85de10fa4757eabd9603f98ebc38b6535c4f055e9b96da9a2aec1",
+            "alphaSHA256": "cfae8e8bc447845cd75e71f407b28bed2e80e6e641932e19edf0657e35a36a51"
+          },
+          {
+            "index": 9,
+            "x": 512,
+            "y": 128,
+            "rgbaSHA256": "366bb6fe7d80781beeb426e13a8d47b5c9a9f80ee3d73efb277806254f6cb0cf",
+            "alphaSHA256": "a4243245b06e286d29d6d2987102ca651e75da5e5d94ead756dc8acbde61d0ae"
+          },
+          {
+            "index": 10,
+            "x": 0,
+            "y": 256,
+            "rgbaSHA256": "b71d8d77f3b684aefbbdabafb3ac61104d02cbec028a237c18374025d8301193",
+            "alphaSHA256": "b224b6c31ed4d4c4e96123709cb9d9c98b558eaa0113e4f474b205f54b0a72be"
+          },
+          {
+            "index": 11,
+            "x": 128,
+            "y": 256,
+            "rgbaSHA256": "ebb4bcacda686ddb50075d6d49aa759259329da8a6b94e40a7380ba8ae6c6e1f",
+            "alphaSHA256": "31f8254aaccc5631dd49d64e9edcc8f9b476841727e4c046fd82858ce2ba54ed"
+          },
+          {
+            "index": 12,
+            "x": 256,
+            "y": 256,
+            "rgbaSHA256": "45422d305a1244b73332b91df994419175d237bf6bbe0a3f2f6d766fb76037c4",
+            "alphaSHA256": "6c08ee097aabdb5a4312eaa894e58638e688d15bc1d486e03d100737eaf789d0"
+          },
+          {
+            "index": 13,
+            "x": 384,
+            "y": 256,
+            "rgbaSHA256": "dfa52ddcb35a0d9afef13c59f2ea2f6e70e86dbf1404e1216aff52f51e51e771",
+            "alphaSHA256": "0de354b646fa0409c71ea52091ee619f1024e50568cf4292c0a3c41411fcfbab"
+          },
+          {
+            "index": 14,
+            "x": 512,
+            "y": 256,
+            "rgbaSHA256": "141f15a1790fdb06502147306e1f0b5fb30ef8301ac6bc1b176e4661be1cf651",
+            "alphaSHA256": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe"
+          },
+          {
+            "index": 15,
+            "x": 0,
+            "y": 384,
+            "rgbaSHA256": "141f15a1790fdb06502147306e1f0b5fb30ef8301ac6bc1b176e4661be1cf651",
+            "alphaSHA256": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe"
+          }
+        ],
+        "usableCellsOnly": true,
+        "order": "row-major",
+        "suggestedFps": 20,
+        "loop": false,
+        "roblox": {
+          "ImageRectSize": [
+            128,
+            128
+          ],
+          "BackgroundTransparency": 1,
+          "ResampleMode": "Pixelated",
+          "ImageColor3": "tintable"
+        }
+      },
+      "nearestByFrame": [
+        {
+          "name": "oga-vfx-pluma-calor",
+          "meanAbsolutePixelDifference": 32.803
+        },
+        {
+          "name": "spellspark-raio-vertical-animado",
+          "meanAbsolutePixelDifference": 32.809
+        },
+        {
+          "name": "spellspark-cura-cruzes-ascendentes",
+          "meanAbsolutePixelDifference": 32.809
+        },
+        {
+          "name": "spellspark-arco-direcional",
+          "meanAbsolutePixelDifference": 32.809
+        },
+        {
+          "name": "codemanu-vfx-clarao-radial",
+          "meanAbsolutePixelDifference": 32.809
+        }
+      ],
+      "nearestBatchTemporal": [
+        {
+          "name": "vfx-ui-amb-degelo-vertical",
+          "meanAbsolutePixelDifference": 56.07
+        },
+        {
+          "name": "vfx-ui-amb-mosaico-blocos",
+          "meanAbsolutePixelDifference": 57.507
+        },
+        {
+          "name": "vfx-ui-amb-dissolver-graos",
+          "meanAbsolutePixelDifference": 62.835
+        },
+        {
+          "name": "vfx-ui-amb-relogio-radial",
+          "meanAbsolutePixelDifference": 66.729
+        },
+        {
+          "name": "vfx-ui-amb-ampulheta-fluxo",
+          "meanAbsolutePixelDifference": 98.534
+        },
+        {
+          "name": "vfx-ui-amb-chama-cel-shading",
+          "meanAbsolutePixelDifference": 109.685
+        }
+      ]
+    },
+    {
+      "slug": "vfx-ui-amb-ampulheta-fluxo",
+      "title": "Ampulheta com areia escoando",
+      "tag": "feedback de interface",
+      "description": "Mostre que uma ação está em andamento com a queda da areia. Preserve o texto de estado junto ao ícone.",
+      "provenance": {
+        "page": "https://opengameart.org/content/animated-hourglass",
+        "download": "https://opengameart.org/sites/default/files/hourglass_2.png",
+        "author": "Zoedoz",
+        "authorUrl": "https://opengameart.org/users/zoedoz",
+        "archiveOrOriginalSHA256": "eb7385877b3a7e39fc56fd17ba53fbb7f5d0ea4cbbae13b074986f23671a444d",
+        "pageSHA256": "731449e16a277295acdd58b859bd9466d8a9cea77e113d579c3c1c909da5122f",
+        "originalMembers": [
+          "hourglass_2.png"
+        ],
+        "license": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "conversion": "Spritesheet original de 15 quadros de 42 px reempacotado em linhas sem modificar pixels."
+      },
+      "download": "/assets/files/vfx-transicoes-e-ambiente/vfx-ui-amb-ampulheta-fluxo.png",
+      "preview": "/assets/files/vfx-transicoes-e-ambiente/vfx-ui-amb-ampulheta-fluxo.webp",
+      "length": 3320,
+      "sha256": "cc103ede287f6b0d36e2a6c96915f80c27ca650dd6a98c3b26c64f8dcfc4009c",
+      "previewSHA256": "0144ae62826469501516f0d92263596840c9ec3a4156041d41fd9dd628b76932",
+      "clip": {
+        "cellWidth": 42,
+        "cellHeight": 42,
+        "atlasWidth": 210,
+        "atlasHeight": 126,
+        "columns": 5,
+        "rows": 3,
+        "count": 15,
+        "frames": [
+          {
+            "index": 0,
+            "x": 0,
+            "y": 0,
+            "rgbaSHA256": "ba8af91e4370c78597e3f318aad02ce3047e772089c8007d1ab8a1202f5fb367",
+            "alphaSHA256": "e488b8c461c9ebf6a7b344920e816f432773876af12f16f2dd2e017f6dea0a34"
+          },
+          {
+            "index": 1,
+            "x": 42,
+            "y": 0,
+            "rgbaSHA256": "a5fb281cfdd1168dc163e1c1f9a4aec20d4a86c3159a5d27f2bb44a93d4e2813",
+            "alphaSHA256": "b4c733947cb95497a4d28fd39fc746f49e2ba3aee532df6872acadc158e7d05f"
+          },
+          {
+            "index": 2,
+            "x": 84,
+            "y": 0,
+            "rgbaSHA256": "27d0e8e4ec1682639cd0d3bb4340cb4d32a2d4d9b2f7256a528b50ddf191b7e3",
+            "alphaSHA256": "c0fdcbff26bc6122d0e74052dc82b58af540b531fed23c615d087251820b64bd"
+          },
+          {
+            "index": 3,
+            "x": 126,
+            "y": 0,
+            "rgbaSHA256": "d5c7120c7949f2c0fda13b7a2a7962c58ed9181da5e60170a8cbc18885cc3872",
+            "alphaSHA256": "d038091b9fc60d299e007d38cae900a0c0eb4cdefa1658773896c91a4d8fe1ce"
+          },
+          {
+            "index": 4,
+            "x": 168,
+            "y": 0,
+            "rgbaSHA256": "0ce23ebf05954fa8a609823732caa1fcee8d4521508442b3dcf66071ae3a6b5c",
+            "alphaSHA256": "f8659f98fcd9ea9ca6506de7640fc18c460e0f92bbce0071a185d5b6160beabf"
+          },
+          {
+            "index": 5,
+            "x": 0,
+            "y": 42,
+            "rgbaSHA256": "81553e2afae9de8dcf050195223e18ac313b01a1aead4e9bb6d1f7e749a1eb6f",
+            "alphaSHA256": "9ed952468c9e3e50fe96434d057123c2df1e2dcf43b9ec4de66e0ae033f94ae3"
+          },
+          {
+            "index": 6,
+            "x": 42,
+            "y": 42,
+            "rgbaSHA256": "d23f666e1cef9b471036a1189a34522ebdb15f9f614de8dfbafecbec9e9c3713",
+            "alphaSHA256": "01281fb00f09f8da4911751d5ab0e9918b37e6dab7f1aecedc3197165fe23fe9"
+          },
+          {
+            "index": 7,
+            "x": 84,
+            "y": 42,
+            "rgbaSHA256": "93594e1eeb2202cf283f5930c327523503715813731466ee154a7a42430f49d3",
+            "alphaSHA256": "830a06a66e1271e4174a0ec186a618ac949e6d47e387c55d001c2ab962248bad"
+          },
+          {
+            "index": 8,
+            "x": 126,
+            "y": 42,
+            "rgbaSHA256": "7adf4fcdd093789011cf2fc8ca9c7105d0c459e70ce7d4094a75d5383d76f1a8",
+            "alphaSHA256": "2071280d78f55212136a33737ac80e9b56cb0bcea22cae1d13d796a3b6b68fd9"
+          },
+          {
+            "index": 9,
+            "x": 168,
+            "y": 42,
+            "rgbaSHA256": "0c0b33cc4a074cc3ebf535349dfed8bfbb202fc7752b56a56867839e214c7e2a",
+            "alphaSHA256": "eff1b52bd4ae4de29fa48314ca051ae0a4f27ae4ef04b2d6f68b460ce8c9893b"
+          },
+          {
+            "index": 10,
+            "x": 0,
+            "y": 84,
+            "rgbaSHA256": "573eb0ad1d2659460da006b5975537136e498165c266753fc6bad22536cc0eab",
+            "alphaSHA256": "0476cba86c873c55294a1baf5768c8cd23e0dcee033396015834eed78358ecdb"
+          },
+          {
+            "index": 11,
+            "x": 42,
+            "y": 84,
+            "rgbaSHA256": "4ba1300e44b0677228b09b05c8b1c6393db56c500818f0731688b5575138ec4c",
+            "alphaSHA256": "c548a43661547361f84d46104a8da2a53cee94be056202d91236f30ff220f4ac"
+          },
+          {
+            "index": 12,
+            "x": 84,
+            "y": 84,
+            "rgbaSHA256": "1e9f90689cb4506d16da30cb020321b848a1c7b238b27626230f7ebbe2ac0c15",
+            "alphaSHA256": "2f99533f74dd5853c4fc5148ba02aac7367b5947a354684092bd1e163c3f1051"
+          },
+          {
+            "index": 13,
+            "x": 126,
+            "y": 84,
+            "rgbaSHA256": "2412056616de0408b3232b25d8fbd5ca6161cc9f370e9c41f5fd3b8d60d0e631",
+            "alphaSHA256": "17fd72f6b247f0a80e37cdd1a81cf0dace52f65e689127df067c84f68637a7f9"
+          },
+          {
+            "index": 14,
+            "x": 168,
+            "y": 84,
+            "rgbaSHA256": "cdacfa2d707d52791fe828a08e65f39e47541bccbb1b461e972007df86c639d4",
+            "alphaSHA256": "9b3383aa4798aa4266290d51cdd9767d149673c9e2492d6475ca9b59834701bb"
+          }
+        ],
+        "usableCellsOnly": true,
+        "order": "row-major",
+        "suggestedFps": 12,
+        "loop": true,
+        "roblox": {
+          "ImageRectSize": [
+            42,
+            42
+          ],
+          "BackgroundTransparency": 1,
+          "ResampleMode": "Pixelated",
+          "ImageColor3": "branco"
+        }
+      },
+      "nearestByFrame": [
+        {
+          "name": "historico-efeitos:fire_pillar/spritesheet.png",
+          "meanAbsolutePixelDifference": 10.216
+        },
+        {
+          "name": "niekack-vfx-fogos-festa",
+          "meanAbsolutePixelDifference": 10.262
+        },
+        {
+          "name": "spellspark-arco-direcional",
+          "meanAbsolutePixelDifference": 10.288
+        },
+        {
+          "name": "codemanu-vfx-vortice",
+          "meanAbsolutePixelDifference": 10.288
+        },
+        {
+          "name": "spellspark-raio-vertical-animado",
+          "meanAbsolutePixelDifference": 10.288
+        }
+      ],
+      "nearestBatchTemporal": [
+        {
+          "name": "vfx-ui-amb-chama-cel-shading",
+          "meanAbsolutePixelDifference": 32.069
+        },
+        {
+          "name": "vfx-ui-amb-dissolver-graos",
+          "meanAbsolutePixelDifference": 90.203
+        },
+        {
+          "name": "vfx-ui-amb-relogio-radial",
+          "meanAbsolutePixelDifference": 94.976
+        },
+        {
+          "name": "vfx-ui-amb-iris-giratoria",
+          "meanAbsolutePixelDifference": 98.534
+        },
+        {
+          "name": "vfx-ui-amb-degelo-vertical",
+          "meanAbsolutePixelDifference": 106.821
+        },
+        {
+          "name": "vfx-ui-amb-mosaico-blocos",
+          "meanAbsolutePixelDifference": 118.657
+        }
+      ]
+    },
+    {
+      "slug": "vfx-ui-amb-chama-cel-shading",
+      "title": "Chama cenográfica em cel shading",
+      "tag": "ambiente",
+      "description": "Mostre uma chama de lamparina ou fogueira como arte 2D, sem causar dano ou emitir luz dinâmica.",
+      "provenance": {
+        "page": "https://opengameart.org/content/2d-toon-fire-animation",
+        "download": "https://opengameart.org/sites/default/files/toonfirerenderfinal.zip",
+        "author": "NekotoArts",
+        "authorUrl": "https://opengameart.org/users/nekotoarts",
+        "archiveOrOriginalSHA256": "24c6fbaccfc0c36c550e9dbb5dc0d41cf741a62baca7d99265b976ad366d2abc",
+        "pageSHA256": "d480f459a8e1fdcafb4109f5bd2f7e826866dea43d879e60ae5251c4da31c21c",
+        "originalMembers": [
+          "0001.png",
+          "0002.png",
+          "0003.png",
+          "0004.png",
+          "0005.png",
+          "0006.png",
+          "0007.png",
+          "0008.png",
+          "0009.png",
+          "0010.png",
+          "0011.png",
+          "0012.png",
+          "0013.png",
+          "0014.png",
+          "0015.png",
+          "0016.png",
+          "0017.png",
+          "0018.png",
+          "0019.png",
+          "0020.png",
+          "0021.png",
+          "0022.png",
+          "0023.png",
+          "0024.png",
+          "0025.png",
+          "0026.png",
+          "0027.png",
+          "0028.png",
+          "0029.png",
+          "0030.png",
+          "0031.png",
+          "0032.png",
+          "0033.png",
+          "0034.png",
+          "0035.png",
+          "0036.png",
+          "0037.png",
+          "0038.png",
+          "0039.png",
+          "0040.png",
+          "0041.png",
+          "0042.png",
+          "0043.png",
+          "0044.png",
+          "0045.png",
+          "0046.png",
+          "0047.png",
+          "0048.png",
+          "0049.png",
+          "0050.png"
+        ],
+        "license": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "conversion": "Os 50 PNG RGBA foram reduzidos de 512 para 128 px (Lanczos) e arranjados em grade; não há arquivo Blender nem código."
+      },
+      "download": "/assets/files/vfx-transicoes-e-ambiente/vfx-ui-amb-chama-cel-shading.png",
+      "preview": "/assets/files/vfx-transicoes-e-ambiente/vfx-ui-amb-chama-cel-shading.webp",
+      "length": 382049,
+      "sha256": "e4dd2138d5b657c860ffae8f23bce101b16aa964dceaa7ccf4cf8eec0079073a",
+      "previewSHA256": "0b9ea5785677f248a05dfa92638f5030026a2da8c9ddc62b463078f999098497",
+      "clip": {
+        "cellWidth": 128,
+        "cellHeight": 128,
+        "atlasWidth": 1024,
+        "atlasHeight": 896,
+        "columns": 8,
+        "rows": 7,
+        "count": 50,
+        "frames": [
+          {
+            "index": 0,
+            "x": 0,
+            "y": 0,
+            "rgbaSHA256": "e75072fb97b62de09f72dbeefee611755150e1e249f846fee000c7caa7af88e6",
+            "alphaSHA256": "8e614b368ba9f2f80105882e82ca660e4136fb6d078e2748094dc804e2d753da"
+          },
+          {
+            "index": 1,
+            "x": 128,
+            "y": 0,
+            "rgbaSHA256": "d40413f858d3ea216cdaa8a3e1c89aff8556dd35f845cd3104621fa90eff3d4a",
+            "alphaSHA256": "a0759b28ab2a8816cab87f7962eefa9d99b3ff30c26ea0423d8baa5131fc2a78"
+          },
+          {
+            "index": 2,
+            "x": 256,
+            "y": 0,
+            "rgbaSHA256": "8f9e11ccba29b6a2fafe7dc5e9f9cd0a1ad3e621c1adc75661597236c1baffdf",
+            "alphaSHA256": "cd4a14f6c268cf3e6ba96f855b5574ecd589299a63e8ceacd1697519a8a106e7"
+          },
+          {
+            "index": 3,
+            "x": 384,
+            "y": 0,
+            "rgbaSHA256": "3d5d4582beadcc4f608db6342d787ad75d3b239df73275a5f6f26459553df946",
+            "alphaSHA256": "e864a8401043d701913e3d474780953012d521aa6e33e2574527a5e3efb79861"
+          },
+          {
+            "index": 4,
+            "x": 512,
+            "y": 0,
+            "rgbaSHA256": "bf7e900570e1db7956503d9063be071fc176c4ebf1e3451052adfc9f1265d83b",
+            "alphaSHA256": "5b3ba7e8cd1680be5cf1e0d9f368530f9031e2794e99e491c2aaab14358226d1"
+          },
+          {
+            "index": 5,
+            "x": 640,
+            "y": 0,
+            "rgbaSHA256": "7471bf97c5018d941af859ddd96f658d52ca82a3b5c3cef075f767600a9685c4",
+            "alphaSHA256": "d35780a4d0652c8a99460ce2789cf7e295f215472f27898759edc94d7dbb5e6f"
+          },
+          {
+            "index": 6,
+            "x": 768,
+            "y": 0,
+            "rgbaSHA256": "e13ca8a20a1d27f7ed262b4f869f689404ecf5b2e4696669206cc9f2c76bd4fc",
+            "alphaSHA256": "4c840658a0c42fedbc005469c9a3145eb2accc41f81e23b8db41fadf79aacc22"
+          },
+          {
+            "index": 7,
+            "x": 896,
+            "y": 0,
+            "rgbaSHA256": "41c36b50171ebdf0eae03974f1ff7ad4fa570cfc7dbe6a5d981285d01ead0154",
+            "alphaSHA256": "bc30fe289d46d47dbac9f36348a8dbc2536e0e720d57282c28cb32e09dc10e23"
+          },
+          {
+            "index": 8,
+            "x": 0,
+            "y": 128,
+            "rgbaSHA256": "972aca9b214ae588f89529d86a9cc6b2a71cd08b7e515f4ce2bdc168cba2e2e1",
+            "alphaSHA256": "b4793d84919681981c9563c79476e79c31c6377de4801eca9950a10f232e3332"
+          },
+          {
+            "index": 9,
+            "x": 128,
+            "y": 128,
+            "rgbaSHA256": "512fffd1503336bf4a87e142a9a93812c46bd8e1b58d7873409fa4c073cd40fc",
+            "alphaSHA256": "34a1440a47214cc3552e7e9f4ee27485db3adfa12172ff5d30e3de2d9cacdbb8"
+          },
+          {
+            "index": 10,
+            "x": 256,
+            "y": 128,
+            "rgbaSHA256": "420b10c30eb6236cf9070502dae20ef5349979139dfd31bd797d32a9ee0dab70",
+            "alphaSHA256": "7e3abe63765ba81997d9246a947ebc2ec56594bff1a03d2857e6681b2e772eea"
+          },
+          {
+            "index": 11,
+            "x": 384,
+            "y": 128,
+            "rgbaSHA256": "fdff4bc2ab4cc0b4ba406ae142d0a62974e471e7990f28ace8358f8380929b2a",
+            "alphaSHA256": "3cce5ce23986fcac55a7f7b4e967c571afdba0657d0211d9a6296e2f788b7ad8"
+          },
+          {
+            "index": 12,
+            "x": 512,
+            "y": 128,
+            "rgbaSHA256": "149177d875bcf7b397e205c2945438ab9f71628e36da78cb9d68950a2624b45d",
+            "alphaSHA256": "42b0ca9399a70d7aec729c4d3318c4112f5d121682b8e826099a9dae04f69d22"
+          },
+          {
+            "index": 13,
+            "x": 640,
+            "y": 128,
+            "rgbaSHA256": "70acc66d1b306e85c1026c6653b01ad2a5c01b24f3cbfff21181018c621bf8c4",
+            "alphaSHA256": "9bd3238a7ae748b5c58d1df3f2c83ae1ef70fb817b69e613966ea3ae5edb430e"
+          },
+          {
+            "index": 14,
+            "x": 768,
+            "y": 128,
+            "rgbaSHA256": "22378969b8047878c11f8ee9e3ed53ddd2b8b1685003f4f3a57845e956359a4a",
+            "alphaSHA256": "9addb88a4443ca23d652ac2f36d844d680e94bbe76a2acff8bd9d3fd42383e49"
+          },
+          {
+            "index": 15,
+            "x": 896,
+            "y": 128,
+            "rgbaSHA256": "4aaf93f1c8a496b2cec6282eb48edeafc6cff61ff2b9e58165eed9a94cf10833",
+            "alphaSHA256": "cc42b84155a7c13f4534b22d633419b58b79c24d3491c1797966bae154211109"
+          },
+          {
+            "index": 16,
+            "x": 0,
+            "y": 256,
+            "rgbaSHA256": "f10d395f94dd54e5e3ab0f96175848e4ddc7f2dab56ddef54a86a5069dc80a04",
+            "alphaSHA256": "f20cdd6c721ec946cb9dbac8bbdbd6e5138dbdf445980de191a83e9a2e10ed68"
+          },
+          {
+            "index": 17,
+            "x": 128,
+            "y": 256,
+            "rgbaSHA256": "bec0a31bcaae8646b6cc716757808b859c329c7546c69ba26ecc0f60c1f9e2fe",
+            "alphaSHA256": "7a740b14573e865e3ac94853eead3da2011e4bb98c4431583806d1958caca687"
+          },
+          {
+            "index": 18,
+            "x": 256,
+            "y": 256,
+            "rgbaSHA256": "e8ab95087c322564f1adcadd5bded6c16f5b360877097d182bcfb2cb7eb3dbd0",
+            "alphaSHA256": "d44680f9699bae71a69cdc295330b07258755ad311e0b39a8d989837e335a085"
+          },
+          {
+            "index": 19,
+            "x": 384,
+            "y": 256,
+            "rgbaSHA256": "95cbf69aeb7c43a4b51fdd783e24fc5cdc35427a64d7d1ed403ac69ebacdbee9",
+            "alphaSHA256": "d32d5129851312f7f09dcc3ea044dcfa6ac08033c1169ca22553ff3ec8129d2f"
+          },
+          {
+            "index": 20,
+            "x": 512,
+            "y": 256,
+            "rgbaSHA256": "f440ada247f23bf0b7eb6044110a22b4b424a6479d1eb05c0fe839ea167f0a3a",
+            "alphaSHA256": "27bd5439ff941f7eb5556bfbcaa4abb82d7610b9d2e67195048d5ba666b0ec5f"
+          },
+          {
+            "index": 21,
+            "x": 640,
+            "y": 256,
+            "rgbaSHA256": "ac271b1ab8d80c092c876684e1c282889078ef4f0b174c5edcc5ca0c09ad1a7c",
+            "alphaSHA256": "e28cfc40b16f417ac7dcc253394a8cfdb260676d6636f22b2c4128a7a3ca7045"
+          },
+          {
+            "index": 22,
+            "x": 768,
+            "y": 256,
+            "rgbaSHA256": "2d457981fd88a7a016fc621bf4a013487ac9712356c49f5719dbf7c3f602e398",
+            "alphaSHA256": "a670a981d9d73c9e13de36ac730f557cd5377dfd5dd4e299b58b3041bda568ac"
+          },
+          {
+            "index": 23,
+            "x": 896,
+            "y": 256,
+            "rgbaSHA256": "265dce3750dde639981285442af0233763da67bbdb9d2b3a8e302e0aeddf326b",
+            "alphaSHA256": "b8b5a004480c7b75420b9e12d12e6d6a24b476b1ce1cc82354fa95f338c89bc5"
+          },
+          {
+            "index": 24,
+            "x": 0,
+            "y": 384,
+            "rgbaSHA256": "b537354b63e737f104725c8005489b83e1b5d83ef622df41fe46d26a7b31e07b",
+            "alphaSHA256": "a4358b5082fc70a90c905200ab162c800b42eea172578cb81fda25f17d0f9918"
+          },
+          {
+            "index": 25,
+            "x": 128,
+            "y": 384,
+            "rgbaSHA256": "dc3ea499ad86ae4f047a5fc56323c7c609ebb35ea73ec902ca261515c43af531",
+            "alphaSHA256": "c58cc66098b051355410f190c678e131960df36a81b89ed5db97909ede5bf3ac"
+          },
+          {
+            "index": 26,
+            "x": 256,
+            "y": 384,
+            "rgbaSHA256": "4aa9991a3c1c8f53cd174ee6be178af7581c63533fbbb52d0ebb5f5864e260c5",
+            "alphaSHA256": "18ecbd84420dd1e7190e990bacf8ec2e878ed156463049a85bb8e6a006a255ac"
+          },
+          {
+            "index": 27,
+            "x": 384,
+            "y": 384,
+            "rgbaSHA256": "41b0f7df3866ee973ded5b07386503518d46fedb578ace3f4d46d38b9572a6e2",
+            "alphaSHA256": "bb10deed898c49473de98388a48b812df5bc69eeeddef4528bd185827876eeaf"
+          },
+          {
+            "index": 28,
+            "x": 512,
+            "y": 384,
+            "rgbaSHA256": "cc40a278086611ae511c63bb22c5ffa309acd12363dab725c1fc04fca4c09fbd",
+            "alphaSHA256": "a3bdf677db9a19315ead7b964fcedf563012f98901d5e15edd4940a260c03d5b"
+          },
+          {
+            "index": 29,
+            "x": 640,
+            "y": 384,
+            "rgbaSHA256": "99b96235d8c724a7820f8927a7c8066b1e4baf74a962a9ec35b5b0a5168802c0",
+            "alphaSHA256": "6274040e3b8c3ebe28565e5c799f37e672a7e0023e3834cafed465c01bffc6ad"
+          },
+          {
+            "index": 30,
+            "x": 768,
+            "y": 384,
+            "rgbaSHA256": "6f69c0ad7aa2db801740f436408a2aeb5e58b8612cf23d7ec2f99bffbb86af74",
+            "alphaSHA256": "1f58d6364c4abf883bdb744331f1f064c93107358157d0a8c2f4350788e6bc6f"
+          },
+          {
+            "index": 31,
+            "x": 896,
+            "y": 384,
+            "rgbaSHA256": "e40533c0907d44d4b1ee8b8ec8fba2345754808cf615ba7158821166e1b911dc",
+            "alphaSHA256": "0acc8b8cc6fed61a036de66662c77c175f4e0868d5cfefd7dc48ca2c1056cf54"
+          },
+          {
+            "index": 32,
+            "x": 0,
+            "y": 512,
+            "rgbaSHA256": "58ba6e03391dbda149249bfd47a10b8175890dd3201eebb510942cd96bbbd3ef",
+            "alphaSHA256": "386a7a375350efc1842df6eae5f2aac76dd1b350793d9d1ec6fa4a0224f9cb9a"
+          },
+          {
+            "index": 33,
+            "x": 128,
+            "y": 512,
+            "rgbaSHA256": "e37a0eaae97c133b9cdcf313831f5471e3021d8a78ebf9bba1e0ced74141f5c1",
+            "alphaSHA256": "db3bf350ab9d189d69c3ee643378ae7fb877501d33db6a08f4022c3df5c28d05"
+          },
+          {
+            "index": 34,
+            "x": 256,
+            "y": 512,
+            "rgbaSHA256": "db37559ad943bc141ff09a6dc8d49cd44dda780f3dac79e78a016e479f4daf65",
+            "alphaSHA256": "02e07529f54afb2566432d168d8b7ca1b119576209ae184b2ff265528e54b9a4"
+          },
+          {
+            "index": 35,
+            "x": 384,
+            "y": 512,
+            "rgbaSHA256": "b91281e67163f1a52e193ef226ea2e490690aa967fd55e4f88a1034c2edf4160",
+            "alphaSHA256": "e955034bf8a2a1252019dc60b62b9f97fe0d5d0f2743302dddee69ceee8604bb"
+          },
+          {
+            "index": 36,
+            "x": 512,
+            "y": 512,
+            "rgbaSHA256": "8ca60fbdf9636bc477e9a3ad90a0e1b95032209221d1ec7de2f4090be2f0d966",
+            "alphaSHA256": "533afa0aa2f08af21dc3be118b74dce6be7c007a6244a698d95425b86304c84c"
+          },
+          {
+            "index": 37,
+            "x": 640,
+            "y": 512,
+            "rgbaSHA256": "5cb5f10f5a1072e4e88145c1f3ef953232fb48a9271dfdb87bd0463d79d2ca22",
+            "alphaSHA256": "484ee7cc859a7e3af9784436815005b1e7f409d41ba92080290203bd11bf0273"
+          },
+          {
+            "index": 38,
+            "x": 768,
+            "y": 512,
+            "rgbaSHA256": "e47052664307c9f58deec15e868398e0eb184a61eb097285895de572d7fbbe1c",
+            "alphaSHA256": "bd27e988262f5e2dd6b98f9c88342dbb0d182c9ec1a40fd8ea8ea3bceda00a47"
+          },
+          {
+            "index": 39,
+            "x": 896,
+            "y": 512,
+            "rgbaSHA256": "ee4b877a54bcde4e7cc69544bfcdb231840290aa0e87c9d7bf6f54631e30b903",
+            "alphaSHA256": "4ce60e50165d326ccdc4a86ef264210986ffb1f1bd2b00d8391a2c7f2c9e242d"
+          },
+          {
+            "index": 40,
+            "x": 0,
+            "y": 640,
+            "rgbaSHA256": "2aa16e76de4c8dc73a5fd0f57e496912b0d8670e67fec8103c0e9c0758d8ea17",
+            "alphaSHA256": "2ee0304591aed989ba3b39d603fa03446d7b2ed7487a6b017344029a447643dc"
+          },
+          {
+            "index": 41,
+            "x": 128,
+            "y": 640,
+            "rgbaSHA256": "042337b43d5f9b4429502837811f205ac68c2f75c59cbaeb01ffee5b59131cb1",
+            "alphaSHA256": "c98eaabf1a330839bbd2f10b9aa13513ceb510758c9521fe5d9cff4f25514501"
+          },
+          {
+            "index": 42,
+            "x": 256,
+            "y": 640,
+            "rgbaSHA256": "abe987a3720ddd46f71b325504a15867b4282dde25b7888b8ab73dca314bbeea",
+            "alphaSHA256": "7fdd9ffdba48fdfa278c47517437f583df9c305c80636bdecc9b5c5903436f59"
+          },
+          {
+            "index": 43,
+            "x": 384,
+            "y": 640,
+            "rgbaSHA256": "508580317fe5d990445aa8be0e1e999516ceb2ec72d2c9fe9b9933df7cb28f42",
+            "alphaSHA256": "922bdaed8a3df2b09c1d058b7e2c709b0073b22004f871e858ede663bfe8fdd8"
+          },
+          {
+            "index": 44,
+            "x": 512,
+            "y": 640,
+            "rgbaSHA256": "f7ec428399542a005b45c97a38c155fea3078d61eaed2d426d30c1a4f784e07b",
+            "alphaSHA256": "30c052fd8d92fffc47f2dd1ea72b4e06218e8a14230d4b9ac623a45b0d4283bb"
+          },
+          {
+            "index": 45,
+            "x": 640,
+            "y": 640,
+            "rgbaSHA256": "5ded173a3f56bef85c5c1124d96aef95b82d8a03c7f5ae3b34be9506d88377f1",
+            "alphaSHA256": "6b8a4af1a669e5dca5156deb30ffcdd6f10e6ee7e5820ce0f95805f4d9d1f5aa"
+          },
+          {
+            "index": 46,
+            "x": 768,
+            "y": 640,
+            "rgbaSHA256": "25039bbe5ce362a65ad9c4d8ec122adc1804205c71e7fe7dac04e892aacc7f23",
+            "alphaSHA256": "6dea297d7a2f405da9623d1f3c8936fb70dda4ce51e106dfd7b02816a4218240"
+          },
+          {
+            "index": 47,
+            "x": 896,
+            "y": 640,
+            "rgbaSHA256": "79f77ecbddb8c49443f5b8bdcbb5dfff43dcccedef68e2e1a520603982fe8fd4",
+            "alphaSHA256": "96d1d5d8958cfdf18d90843c8619da5bde60d7860a4891794893caad797c4e29"
+          },
+          {
+            "index": 48,
+            "x": 0,
+            "y": 768,
+            "rgbaSHA256": "a48781ebf74b0970fa3cbdc0c755c63539183fef0977880c6954df27f753cce6",
+            "alphaSHA256": "7a94d3628ee8db8533961995e6d01b1f6fd675636e88f2ad0d0058bd0bb767e4"
+          },
+          {
+            "index": 49,
+            "x": 128,
+            "y": 768,
+            "rgbaSHA256": "72db83b3f6cdaf012c5910c694acf66254dcfc1fdb602af072ec9f5849eedf0a",
+            "alphaSHA256": "63093d374e0f8a3f081d2a80e5e81bd7eb83938277494f7fd577f8921e34c11e"
+          }
+        ],
+        "usableCellsOnly": true,
+        "order": "row-major",
+        "suggestedFps": 24,
+        "loop": true,
+        "roblox": {
+          "ImageRectSize": [
+            128,
+            128
+          ],
+          "BackgroundTransparency": 1,
+          "ResampleMode": "Default",
+          "ImageColor3": "branco"
+        }
+      },
+      "nearestByFrame": [
+        {
+          "name": "spritepilot-vfx-seta",
+          "meanAbsolutePixelDifference": 19.138
+        },
+        {
+          "name": "oga-vfx-historico-ruptura-volumetrica",
+          "meanAbsolutePixelDifference": 20.564
+        },
+        {
+          "name": "spritepilot-vfx-seta",
+          "meanAbsolutePixelDifference": 21.893
+        },
+        {
+          "name": "spritepilot-vfx-seta",
+          "meanAbsolutePixelDifference": 21.893
+        },
+        {
+          "name": "historico-efeitos:fire_pillar/spritesheet.png",
+          "meanAbsolutePixelDifference": 22.382
+        }
+      ],
+      "nearestBatchTemporal": [
+        {
+          "name": "vfx-ui-amb-ampulheta-fluxo",
+          "meanAbsolutePixelDifference": 32.069
+        },
+        {
+          "name": "vfx-ui-amb-dissolver-graos",
+          "meanAbsolutePixelDifference": 84.513
+        },
+        {
+          "name": "vfx-ui-amb-relogio-radial",
+          "meanAbsolutePixelDifference": 95.623
+        },
+        {
+          "name": "vfx-ui-amb-degelo-vertical",
+          "meanAbsolutePixelDifference": 101.53
+        },
+        {
+          "name": "vfx-ui-amb-iris-giratoria",
+          "meanAbsolutePixelDifference": 109.685
+        },
+        {
+          "name": "vfx-ui-amb-mosaico-blocos",
+          "meanAbsolutePixelDifference": 123.249
+        }
+      ]
+    }
+  ]
+}

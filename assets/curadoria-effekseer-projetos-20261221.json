@@ -1,0 +1,212 @@
+[
+  {
+    "slug": "effekseer-aura-prismatica",
+    "category": "vfx",
+    "sourceUrl": "https://github.com/effekseer/EffectMaterials/blob/162a780db4f967e6dbb0e2cf634520b5700a0a3f/Effects/ef_holy01.efkefc",
+    "sourcePath": "Effects/ef_holy01.efkefc",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sourceLicenseDeclaration": "https://github.com/effekseer/EffectMaterials/blob/162a780db4f967e6dbb0e2cf634520b5700a0a3f/README.md",
+    "author": "Effekseer",
+    "sourceCommit": "162a780db4f967e6dbb0e2cf634520b5700a0a3f",
+    "editor": "Effekseer 1.7",
+    "licenseEvidenceSha256": "174465db405d2dbe9c97b2d3c5b1df607bef6c1905e727dbfb23a641a4a71067",
+    "file": "/assets/files/effekseer-projetos-cc0/effekseer-aura-prismatica.zip",
+    "bytes": 175944,
+    "sha256": "53ecd94021ad1f846a815aa6ce1833a247a95c65601518b59341921ac06fcd77",
+    "effectSha256": "f1a80fa2be6fa28237196ea426eb2a48fb97a5bfffca2f4558507df6e5ab027a",
+    "project": "ef_holy01.efkefc",
+    "parts": [
+      {
+        "relativePath": "ef_holy01.efkefc",
+        "bytes": 13350,
+        "sha256": "f1a80fa2be6fa28237196ea426eb2a48fb97a5bfffca2f4558507df6e5ab027a"
+      },
+      {
+        "relativePath": "Textures/tx_glow01_128.png",
+        "bytes": 8514,
+        "sha256": "23c5878de6b2bd3968ff274eade735069f5ac1ae87862dfd8ee2321b9f9437b1"
+      },
+      {
+        "relativePath": "Textures/tx_glow02_128.png",
+        "bytes": 7225,
+        "sha256": "eb17f00bd8a651818ab3c3e2b6630814d50e313f672ed6b8b97bd904d5c349bd"
+      },
+      {
+        "relativePath": "Textures/tx_glow03_128.png",
+        "bytes": 8334,
+        "sha256": "5df415857d6f3fe0c0e5500f2df744639c7a76f1caf7976d7815b4da4ad60bf9"
+      },
+      {
+        "relativePath": "Textures/tx_prism_aura01.png",
+        "bytes": 120915,
+        "sha256": "ea03c78d21f7ae01f2d53defd9fe27cfba234a43c62bdaa030d5d8c1eb3c521b"
+      },
+      {
+        "relativePath": "Textures/tx_trail02_256_90.png",
+        "bytes": 27258,
+        "sha256": "8a5578192327681a18119c9e5e05b7097206f663d87483863f1b24ac901fe6d9"
+      }
+    ]
+  },
+  {
+    "slug": "effekseer-cristal-gelo",
+    "category": "vfx",
+    "sourceUrl": "https://github.com/effekseer/EffectMaterials/blob/162a780db4f967e6dbb0e2cf634520b5700a0a3f/Effects/ef_ice01.efkefc",
+    "sourcePath": "Effects/ef_ice01.efkefc",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sourceLicenseDeclaration": "https://github.com/effekseer/EffectMaterials/blob/162a780db4f967e6dbb0e2cf634520b5700a0a3f/README.md",
+    "author": "KTK_kumamoto",
+    "sourceCommit": "162a780db4f967e6dbb0e2cf634520b5700a0a3f",
+    "editor": "Effekseer 1.7",
+    "licenseEvidenceSha256": "174465db405d2dbe9c97b2d3c5b1df607bef6c1905e727dbfb23a641a4a71067",
+    "file": "/assets/files/effekseer-projetos-cc0/effekseer-cristal-gelo.zip",
+    "bytes": 912344,
+    "sha256": "8418d0b61b1c186c73b4f6395a3ac42b440fbc687b9ac951e9f63ffded6b7e96",
+    "effectSha256": "8c119ce489f93deae167e53f99699a21d46c423361abc34ad56d00a3d6331e48",
+    "project": "ef_ice01.efkefc",
+    "parts": [
+      {
+        "relativePath": "ef_ice01.efkefc",
+        "bytes": 12377,
+        "sha256": "8c119ce489f93deae167e53f99699a21d46c423361abc34ad56d00a3d6331e48"
+      },
+      {
+        "relativePath": "Materials/mt_ice01.efkmat",
+        "bytes": 11320,
+        "sha256": "f811e0fc5a119d8d67411c7ebcad4c58fd68c9403c4263a45d7fea5e72b6d9bb"
+      },
+      {
+        "relativePath": "Meshes/ms_ice01.efkmodel",
+        "bytes": 565944,
+        "sha256": "e1eb10feb42fe8ca05870690e697babf8aaf3ced3589e35a6f666c3b774a5f63"
+      },
+      {
+        "relativePath": "Meshes/ms_ice01.fbx",
+        "bytes": 233740,
+        "sha256": "b9ed1ddf9d58dfcdd03c0c5748522a2b3b12771719c730e826f59eb62f89dad7"
+      },
+      {
+        "relativePath": "Textures/tx_debris01_128.png",
+        "bytes": 8874,
+        "sha256": "1b1724be9d5d0da4b5c9fd795883d196a51d008ca6716a3f3dd3145f1cd4106d"
+      },
+      {
+        "relativePath": "Textures/tx_glow02_128.png",
+        "bytes": 7225,
+        "sha256": "eb17f00bd8a651818ab3c3e2b6630814d50e313f672ed6b8b97bd904d5c349bd"
+      },
+      {
+        "relativePath": "Textures/tx_ice01_256.png",
+        "bytes": 291390,
+        "sha256": "9e7926a47a64df695cae66981004b7d929dea50463bb7df2dfb19d8b669b8a07"
+      },
+      {
+        "relativePath": "Textures/tx_normal04_256.png",
+        "bytes": 143724,
+        "sha256": "fdc236ff58b41e2cd997e362358376be6fba1c0846db21b0ba74befc5c9dab45"
+      },
+      {
+        "relativePath": "Textures/tx_smoke02_256.png",
+        "bytes": 20304,
+        "sha256": "ece4ad282185dc37e996e2ee2a06e9aa9762a30c87997d7ab77c2bee53d78780"
+      },
+      {
+        "relativePath": "Textures/tx_star01_256.png",
+        "bytes": 19965,
+        "sha256": "e24bdbf716618e8e1df1234247c34050d24ee7d572069d5b207b6a00a1d5710b"
+      }
+    ]
+  },
+  {
+    "slug": "effekseer-impacto-distorcao",
+    "category": "vfx",
+    "sourceUrl": "https://github.com/effekseer/EffectMaterials/blob/162a780db4f967e6dbb0e2cf634520b5700a0a3f/Effects/ef_parts_hit01.efkefc",
+    "sourcePath": "Effects/ef_parts_hit01.efkefc",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sourceLicenseDeclaration": "https://github.com/effekseer/EffectMaterials/blob/162a780db4f967e6dbb0e2cf634520b5700a0a3f/README.md",
+    "author": "Effekseer",
+    "sourceCommit": "162a780db4f967e6dbb0e2cf634520b5700a0a3f",
+    "editor": "Effekseer 1.7",
+    "licenseEvidenceSha256": "174465db405d2dbe9c97b2d3c5b1df607bef6c1905e727dbfb23a641a4a71067",
+    "file": "/assets/files/effekseer-projetos-cc0/effekseer-impacto-distorcao.zip",
+    "bytes": 1128097,
+    "sha256": "a3091952ba78a5e945e75c8eaa4fe78fba9b6f1e3d1649c0765a6eea9627ede0",
+    "effectSha256": "00fdc845315e0a9c933133cc0a8cfe0ef7845d40faceca44761964906d4d195b",
+    "project": "ef_parts_hit01.efkefc",
+    "parts": [
+      {
+        "relativePath": "ef_parts_hit01.efkefc",
+        "bytes": 6069,
+        "sha256": "00fdc845315e0a9c933133cc0a8cfe0ef7845d40faceca44761964906d4d195b"
+      },
+      {
+        "relativePath": "Textures/tx_glow01_128.png",
+        "bytes": 8514,
+        "sha256": "23c5878de6b2bd3968ff274eade735069f5ac1ae87862dfd8ee2321b9f9437b1"
+      },
+      {
+        "relativePath": "Textures/tx_glow02_128.png",
+        "bytes": 7225,
+        "sha256": "eb17f00bd8a651818ab3c3e2b6630814d50e313f672ed6b8b97bd904d5c349bd"
+      },
+      {
+        "relativePath": "Textures/tx_hit01_256.png",
+        "bytes": 689574,
+        "sha256": "ba4b90ba6965184f877677f8644e8998bab82727b76eae64b1dfaa5532c72347"
+      },
+      {
+        "relativePath": "Textures/tx_normal04_256.png",
+        "bytes": 143724,
+        "sha256": "fdc236ff58b41e2cd997e362358376be6fba1c0846db21b0ba74befc5c9dab45"
+      },
+      {
+        "relativePath": "Textures/tx_shockring02_256.png",
+        "bytes": 26836,
+        "sha256": "0956d43d95a3a5036ecc90eb00955eda71f7433f5c81d016b83185bef4d7d499"
+      },
+      {
+        "relativePath": "Textures/tx_shockring03_256.png",
+        "bytes": 307913,
+        "sha256": "6d69face820a7d1e20123d689c75681166f5f60013402a286fcc97aa09e0eb0b"
+      }
+    ]
+  },
+  {
+    "slug": "effekseer-onda-cartoon",
+    "category": "vfx",
+    "sourceUrl": "https://github.com/effekseer/EffectMaterials/blob/162a780db4f967e6dbb0e2cf634520b5700a0a3f/Effects/ef_parts_hit02.efkefc",
+    "sourcePath": "Effects/ef_parts_hit02.efkefc",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sourceLicenseDeclaration": "https://github.com/effekseer/EffectMaterials/blob/162a780db4f967e6dbb0e2cf634520b5700a0a3f/README.md",
+    "author": "Effekseer",
+    "sourceCommit": "162a780db4f967e6dbb0e2cf634520b5700a0a3f",
+    "editor": "Effekseer 1.7",
+    "licenseEvidenceSha256": "174465db405d2dbe9c97b2d3c5b1df607bef6c1905e727dbfb23a641a4a71067",
+    "file": "/assets/files/effekseer-projetos-cc0/effekseer-onda-cartoon.zip",
+    "bytes": 57199,
+    "sha256": "3ed066ea65e1b107e9713caf71cc75db7b15e4a0d927eec5cb9147b9f6e79bcc",
+    "effectSha256": "3dcaa6251ed9b0b66cbbe0b5e6485779d2149688a151c5579278451502d22a49",
+    "project": "ef_parts_hit02.efkefc",
+    "parts": [
+      {
+        "relativePath": "ef_parts_hit02.efkefc",
+        "bytes": 4302,
+        "sha256": "3dcaa6251ed9b0b66cbbe0b5e6485779d2149688a151c5579278451502d22a49"
+      },
+      {
+        "relativePath": "Materials/mt_toon_shockwave01.efkmat",
+        "bytes": 15052,
+        "sha256": "8bf92697223df626922e1357fd3ab45ba9fba5ca3f9de6f2f9b7a66f37c2cb48"
+      },
+      {
+        "relativePath": "Textures/tx_aura01_256.png",
+        "bytes": 51886,
+        "sha256": "fe0c47d4c750e9dcecd848f7f70541f5614fadb560b582d8837e6061f456dbcf"
+      }
+    ]
+  }
+]

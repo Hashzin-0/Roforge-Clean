@@ -1,0 +1,358 @@
+{
+  "schemaVersion": 1,
+  "catalogProfiles": [
+    {
+      "slug": "creatordocs-revisor-cantos-ui-area-acionavel",
+      "kind": "agent",
+      "title": "Revisor da silhueta e do clique em cantos de UI Roblox",
+      "description": "Audita raio aparente, clique no objeto arredondado e vazamento visual de descendentes como três resultados diferentes.",
+      "tags": [
+        "roblox-studio",
+        "uicorner",
+        "hit-testing",
+        "interface"
+      ],
+      "category": "Produção Roblox Studio",
+      "license": "CC-BY-4.0",
+      "author": "Roforge / Roblox Creator Documentation Contributors",
+      "authorUrl": "https://github.com/Roblox/creator-docs",
+      "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/UICorner.yaml#L11-L27",
+      "curatedMarkdown": true,
+      "sourceRevision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+      "references": [
+        {
+          "path": "content/en-us/reference/engine/classes/UICorner.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "3bb90e519a8f9fee40750dd9670398cb0fefada0",
+          "sha256": "6307cd6b2c06c2e54e4b5306338d52e26d8bea3c4b6f7520e8a30625a4bdaa23",
+          "lineStart": 11,
+          "lineEnd": 27,
+          "sectionSha256": "4003814d6bb9362e60f8a16d0fb726c8370583af47b1245379725145b1525c6f",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/UICorner.yaml#L11-L27",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/UICorner"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/UICorner.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "3bb90e519a8f9fee40750dd9670398cb0fefada0",
+          "sha256": "6307cd6b2c06c2e54e4b5306338d52e26d8bea3c4b6f7520e8a30625a4bdaa23",
+          "lineStart": 33,
+          "lineEnd": 49,
+          "sectionSha256": "17d5053229d639fe9dc288cd19de4bd6eb0671785ea42d092d0f76e4946dc429",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/UICorner.yaml#L33-L49",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/UICorner"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/UICorner.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "3bb90e519a8f9fee40750dd9670398cb0fefada0",
+          "sha256": "6307cd6b2c06c2e54e4b5306338d52e26d8bea3c4b6f7520e8a30625a4bdaa23",
+          "lineStart": 105,
+          "lineEnd": 117,
+          "sectionSha256": "2a789fc9bc38ddf0e50df44f6b1bf6f90756de04915e44510c5f1f98f2b28e91",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/UICorner.yaml#L105-L117",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/UICorner"
+        }
+      ],
+      "rightsNoticeUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/README.md#licenses",
+      "licenseUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/LICENSE",
+      "licenseSha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "differentFrom": {
+        "creatordocs-revisor-composicao-canvasgroup": "Diagnostica composição e recorte por grupo; este agente audita o próprio objeto com UICorner e a entrada em seu contorno arredondado.",
+        "creatordocs-revisao-recortes-topbar": "Revisa margens de tela e barra de sistema; o defeito aqui mora na área local do controle.",
+        "andrian-revisor-montagem-interface": "Trata montagem geral de hierarquia; a aceitação aqui exige pares de clique e captura na geometria curva."
+      },
+      "markers": [
+        "controle isolado",
+        "12 px e 8 px",
+        "não recorta visualmente"
+      ],
+      "dedup": {
+        "method": "Jaccard de sequências de 4 palavras contra textos disponíveis e metadados do catálogo; três vizinhos funcionais revisados por perfil. Registro histórico roblox-tools inclui metadados quando não há corpo no diretório de produção.",
+        "skill": 136,
+        "agent": 102,
+        "ownCompared": 20,
+        "legacyProfiles": 28,
+        "nearest": [
+          {
+            "slug": "creatordocs-gaveta-batentes-lineares",
+            "score": 0.001285
+          },
+          {
+            "slug": "yamazaki-revisor-aparencia-interativa",
+            "score": 0.0
+          },
+          {
+            "slug": "ui-reverse-engineering",
+            "score": 0.0
+          }
+        ]
+      },
+      "files": {
+        "AGENT.md": "94b24a2471ebb33ad762c198c07b9767faeeee0a8e23161bc9667d24ff4d7541",
+        "LICENSE.txt": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+        "SOURCE.md": "95379854016183fda2214e4a0dc3e970ded54850a7c2e4ff8465bc62d6c98a6c"
+      },
+      "executedInStudio": false
+    },
+    {
+      "slug": "creatordocs-revisor-audioequalizer-isolamento-banda",
+      "kind": "agent",
+      "title": "Revisor de isolamento de banda no áudio modular Roblox",
+      "description": "Audita se o abafamento veio de uma banda do AudioEqualizer, de roteamento paralelo ou de mudança de volume geral.",
+      "tags": [
+        "roblox-studio",
+        "audioequalizer",
+        "equalizacao",
+        "audio"
+      ],
+      "category": "Produção Roblox Studio",
+      "license": "CC-BY-4.0",
+      "author": "Roforge / Roblox Creator Documentation Contributors",
+      "authorUrl": "https://github.com/Roblox/creator-docs",
+      "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/AudioEqualizer.yaml#L10-L15",
+      "curatedMarkdown": true,
+      "sourceRevision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+      "references": [
+        {
+          "path": "content/en-us/reference/engine/classes/AudioEqualizer.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "18b45e628126db6173c0df290e28cd18bd623762",
+          "sha256": "56423c4c061726ef9dcc9e11a8c6d244db000ab72b02dc64b1c0d0d709b8d584",
+          "lineStart": 10,
+          "lineEnd": 15,
+          "sectionSha256": "feb10911c3553e2e7711dc84f46973f06b2c30bb8421a04c471c158fb5d248b0",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/AudioEqualizer.yaml#L10-L15",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/AudioEqualizer"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/AudioEqualizer.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "18b45e628126db6173c0df290e28cd18bd623762",
+          "sha256": "56423c4c061726ef9dcc9e11a8c6d244db000ab72b02dc64b1c0d0d709b8d584",
+          "lineStart": 24,
+          "lineEnd": 28,
+          "sectionSha256": "383e4f8601f4d0b699dae549fb4980b1c6af649e11640be6f7330bcf5f72e968",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/AudioEqualizer.yaml#L24-L28",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/AudioEqualizer"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/AudioEqualizer.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "18b45e628126db6173c0df290e28cd18bd623762",
+          "sha256": "56423c4c061726ef9dcc9e11a8c6d244db000ab72b02dc64b1c0d0d709b8d584",
+          "lineStart": 43,
+          "lineEnd": 49,
+          "sectionSha256": "a26c3f60bb1d6051b82b244113803cc6cb74c714d1f2e2623cb3e4d8f7a61e79",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/AudioEqualizer.yaml#L43-L49",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/AudioEqualizer"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/AudioEqualizer.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "18b45e628126db6173c0df290e28cd18bd623762",
+          "sha256": "56423c4c061726ef9dcc9e11a8c6d244db000ab72b02dc64b1c0d0d709b8d584",
+          "lineStart": 64,
+          "lineEnd": 70,
+          "sectionSha256": "68ae2f39c4b942c5563083291f85c88677e6672343bf84871d6344ba484a8271",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/AudioEqualizer.yaml#L64-L70",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/AudioEqualizer"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/AudioEqualizer.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "18b45e628126db6173c0df290e28cd18bd623762",
+          "sha256": "56423c4c061726ef9dcc9e11a8c6d244db000ab72b02dc64b1c0d0d709b8d584",
+          "lineStart": 85,
+          "lineEnd": 91,
+          "sectionSha256": "52d523d316e0de39f270b565df0198b668d878ab0dbf44346eed0302aa39204a",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/AudioEqualizer.yaml#L85-L91",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/AudioEqualizer"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/AudioEqualizer.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "18b45e628126db6173c0df290e28cd18bd623762",
+          "sha256": "56423c4c061726ef9dcc9e11a8c6d244db000ab72b02dc64b1c0d0d709b8d584",
+          "lineStart": 106,
+          "lineEnd": 115,
+          "sectionSha256": "0a63ef490131ffe69c2eec372d62e8ce43c5b3859853f581532231587c408f7b",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/AudioEqualizer.yaml#L106-L115",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/AudioEqualizer"
+        }
+      ],
+      "rightsNoticeUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/README.md#licenses",
+      "licenseUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/LICENSE",
+      "licenseSha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "differentFrom": {
+        "creatordocs-soundgroup-restauracao-revisao": "Testa associação e restauração no mixer; aqui separam-se um filtro espectral e uma rota paralela do mesmo áudio.",
+        "creatordocs-revisor-direcao-audio": "Diagnostica atenuação com ângulo; mantemos emissor, ouvinte e distância invariantes.",
+        "claudeblox-sound-designer": "Trata direção sonora abrangente; o parecer novo exige comparação controlada por banda e topologia."
+      },
+      "markers": [
+        "250 Hz, 1 kHz e 6 kHz",
+        "Bypass",
+        "rota paralela"
+      ],
+      "dedup": {
+        "method": "Jaccard de sequências de 4 palavras contra textos disponíveis e metadados do catálogo; três vizinhos funcionais revisados por perfil. Registro histórico roblox-tools inclui metadados quando não há corpo no diretório de produção.",
+        "skill": 136,
+        "agent": 102,
+        "ownCompared": 20,
+        "legacyProfiles": 28,
+        "nearest": [
+          {
+            "slug": "tencent-revisor-fundos-rolagem",
+            "score": 0.001522
+          },
+          {
+            "slug": "gltf20-extensoes-obrigatorias-compatibilidade",
+            "score": 0.00142
+          },
+          {
+            "slug": "yamazaki-revisor-aparencia-interativa",
+            "score": 0.0
+          }
+        ]
+      },
+      "files": {
+        "AGENT.md": "e26aa90d8d92df79c098b1a6d62a456def228d3d1971be0384f86624656a5e18",
+        "LICENSE.txt": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+        "SOURCE.md": "9fd18b9109ea488eb4e72636ab4ca688e8341fbaeea267426c887d574f86f84d"
+      },
+      "executedInStudio": false
+    },
+    {
+      "slug": "creatordocs-revisor-matriz-colisao-mundo-partes",
+      "kind": "agent",
+      "title": "Revisor de colisões seletivas em cenários Roblox",
+      "description": "Confronta grupo por peça, registro no mundo em teste e comportamento físico para validar a matriz de uma passagem seletiva.",
+      "tags": [
+        "roblox-studio",
+        "worldroot",
+        "colisao",
+        "cenarios"
+      ],
+      "category": "Produção Roblox Studio",
+      "license": "CC-BY-4.0",
+      "author": "Roforge / Roblox Creator Documentation Contributors",
+      "authorUrl": "https://github.com/Roblox/creator-docs",
+      "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/WorldRoot.yaml#L190-L197",
+      "curatedMarkdown": true,
+      "sourceRevision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+      "references": [
+        {
+          "path": "content/en-us/reference/engine/classes/WorldRoot.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "253597241ef83a8182ae55512cae34a4ffd3dd7c",
+          "sha256": "c026c1e5820a2d34bd2f3b34d4dfb9b1435dc89534bb7e183041aacf111ff759",
+          "lineStart": 190,
+          "lineEnd": 197,
+          "sectionSha256": "2e2e25d28ee862a2aaff627c7571983db344507f2535dcf31b7694d1fa24266b",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/WorldRoot.yaml#L190-L197",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/WorldRoot"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/WorldRoot.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "253597241ef83a8182ae55512cae34a4ffd3dd7c",
+          "sha256": "c026c1e5820a2d34bd2f3b34d4dfb9b1435dc89534bb7e183041aacf111ff759",
+          "lineStart": 218,
+          "lineEnd": 225,
+          "sectionSha256": "eefb187122705480f325a16263d7005c226b2855382b6107788ebe3ad23db455",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/WorldRoot.yaml#L218-L225",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/WorldRoot"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/WorldRoot.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "253597241ef83a8182ae55512cae34a4ffd3dd7c",
+          "sha256": "c026c1e5820a2d34bd2f3b34d4dfb9b1435dc89534bb7e183041aacf111ff759",
+          "lineStart": 929,
+          "lineEnd": 936,
+          "sectionSha256": "7a6576f4182f9efd275955130f7e40e0c48658acd20a31a38c8da78b8110ded8",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/WorldRoot.yaml#L929-L936",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/WorldRoot"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/BasePart.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "bb506c1de4df5cedc6fd641070cefbf236f3c548",
+          "sha256": "db65bde126508eb6291759400824f72836c2070b7609cc44145556d5d1bcc15d",
+          "lineStart": 550,
+          "lineEnd": 565,
+          "sectionSha256": "5ed8ad939372f04b8720791d103b5fd092b07d2937f148acb07fef60ec3519a7",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/BasePart.yaml#L550-L565",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/BasePart"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/BasePart.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "bb506c1de4df5cedc6fd641070cefbf236f3c548",
+          "sha256": "db65bde126508eb6291759400824f72836c2070b7609cc44145556d5d1bcc15d",
+          "lineStart": 742,
+          "lineEnd": 748,
+          "sectionSha256": "7e2b690d5d814a689c1ca9c6235eece372fab3ef3e9dab61e7759da2e750684d",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/BasePart.yaml#L742-L748",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/BasePart"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/PhysicsService.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "347245a13e0653f4215e8987810e5316728e47fa",
+          "sha256": "b33b07b5136d3a764072c679a39892208ae24de27cbf9d5493aa78cde30c3a8b",
+          "lineStart": 34,
+          "lineEnd": 38,
+          "sectionSha256": "a6c0365e0061d5db9e7360de1555bbb858ac77dabb85927b460bc10d91ee4b4f",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/PhysicsService.yaml#L34-L38",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/PhysicsService"
+        }
+      ],
+      "rightsNoticeUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/README.md#licenses",
+      "licenseUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/LICENSE",
+      "licenseSha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "differentFrom": {
+        "fog-roblox-level-designer": "Desenha espaços e métricas de fase; a revisão aqui audita um par de grupos no mundo de simulação correto.",
+        "gatekeeper-revisor-contato-transicoes": "Verifica contato em mudanças de superfície; aqui as superfícies são fixas e seccionamos configuração, nome e comportamento.",
+        "mrcalderon-physics-programmer": "Perfil amplo de movimentação; esta ficha é um parecer sobre filtro de colisão e falsos positivos."
+      },
+      "markers": [
+        "registro no mesmo mundo",
+        "Default",
+        "CanCollide"
+      ],
+      "dedup": {
+        "method": "Jaccard de sequências de 4 palavras contra textos disponíveis e metadados do catálogo; três vizinhos funcionais revisados por perfil. Registro histórico roblox-tools inclui metadados quando não há corpo no diretório de produção.",
+        "skill": 136,
+        "agent": 102,
+        "ownCompared": 20,
+        "legacyProfiles": 28,
+        "nearest": [
+          {
+            "slug": "jashan-revisor-ausencia-valores-ui",
+            "score": 0.001689
+          },
+          {
+            "slug": "arcade-revisor-contorno-alpha",
+            "score": 0.001686
+          },
+          {
+            "slug": "gatekeeper-revisor-custo-sombras",
+            "score": 0.001563
+          }
+        ]
+      },
+      "files": {
+        "AGENT.md": "70c1a8b19261e964bd977ba2fcc681d22e6c35d44690fb756026b92e31221791",
+        "LICENSE.txt": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+        "SOURCE.md": "8d820eadcf98480d620c9738fc2146395eed6fcd61925ba8c27cd00095e5655a"
+      },
+      "executedInStudio": false
+    }
+  ],
+  "newConceptualAgents": 3,
+  "exclusions": [
+    "Sem arquivos de configuração, código, ferramentas, hooks, automação de Studio ou testes simulados apresentados como resultados."
+  ],
+  "note": "Perfis editoriais CC BY 4.0, distintos por objeto de revisão. Não são agentes oficiais da Roblox."
+}

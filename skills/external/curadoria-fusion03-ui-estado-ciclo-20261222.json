@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "sourceRepository": "https://github.com/dphfox/Fusion",
+  "sourceCommit": "77e603534ff4013f4049611826ff0309d6000b15",
+  "sourceRef": "v0.3-beta",
+  "sourceLanguage": "en",
+  "adaptationLanguage": "pt-BR",
+  "license": "MIT",
+  "sourceFiles": {
+    "LICENSE": {
+      "gitBlob": "3950de20cfaf83982df1b057b157a635917cdaa4",
+      "sha256": "3308e71d4639e47e8d129e2c9af3cd1f0ca3cb720ed27f886c1b577b3d5609ed",
+      "bytes": 1071
+    },
+    "docs/api-reference/memory/members/innerscope.md": {
+      "gitBlob": "d12bbc0004a9cab51eec40a5c0b4c8fb9e83c2f3",
+      "sha256": "255038a41f51386f22518c921d599c36a0a59030ff73b0187e3a28dcdb156491",
+      "bytes": 2099
+    },
+    "docs/api-reference/memory/types/scope.md": {
+      "gitBlob": "162590fd1615a442b45c9ee99a5856e8b7a71df1",
+      "sha256": "ea383d3a10ece75ef6c35014c6c3dd5c1c41f60bb736088f9ac86890ec68362c",
+      "bytes": 919
+    },
+    "docs/tutorials/animation/springs.md": {
+      "gitBlob": "ed53aa3a2a9cdc68fee54845c10e3107621db9ce",
+      "sha256": "25fdc8f16d9f8936f86c9cedcdc9153af3fa2d98854317ceddaf83b3c719d34c",
+      "bytes": 4244
+    },
+    "docs/tutorials/animation/tweens.md": {
+      "gitBlob": "aef01906275dd644be54465df4488d2be80d4c0f",
+      "sha256": "9b3812c28d4e7cd30030c2fe15ed254418ce2ae240da6a3aadecf038226b91fc",
+      "bytes": 4986
+    },
+    "docs/tutorials/fundamentals/computeds.md": {
+      "gitBlob": "b7c3b80278922d5b51b2af2e937c60d365596a8b",
+      "sha256": "26721b488837b6d01f18f55850dbb526baa059e6eff86d5b9cf9edcf432e3b10",
+      "bytes": 7236
+    },
+    "docs/tutorials/fundamentals/scopes.md": {
+      "gitBlob": "0fc6e1e0afd3a3bb4508ebd86e7e682301bda95d",
+      "sha256": "2e389c39878abe1b6e14a6f0bb881c8392e9b40eaad7b557cd0007b0ad809b4c",
+      "bytes": 8862
+    },
+    "docs/tutorials/tables/forkeys.md": {
+      "gitBlob": "33f6a8a70b8d00d4e4c97ebffc10bcdcdc731150",
+      "sha256": "cf438948b674bbfca7674a781a7a9e66ddaaacf8cb1025cc323bb4b6f65e1a13",
+      "bytes": 3870
+    },
+    "docs/tutorials/tables/forpairs.md": {
+      "gitBlob": "e9786ffc9337a67db8cf9a86903322564e41670c",
+      "sha256": "397a18ba0ec6ac24d9056671eeacc7c33178914adc0e5c8a1d852fcc5038f32b",
+      "bytes": 4164
+    },
+    "docs/tutorials/tables/forvalues.md": {
+      "gitBlob": "744836059dce8b6c240be02678f70f12bffb783a",
+      "sha256": "2c9ef9ef5ea434165ec107f8630a64b0439d75e595898830e5f27f9d9e6c19bc",
+      "bytes": 3595
+    },
+    "wally.toml": {
+      "gitBlob": "a5dd12911e82ff983c72345ef314541aad864867",
+      "sha256": "ff5b88392ea1fb1be60669c9b52d682c2535f59f52bbec0d12e73f0c2d3b0a66",
+      "bytes": 360
+    }
+  },
+  "items": [
+    {
+      "slug": "fusion03-painel-ciclo-escopo",
+      "sourcePaths": [
+        "docs/tutorials/fundamentals/scopes.md",
+        "docs/api-reference/memory/members/innerscope.md",
+        "docs/api-reference/memory/types/scope.md"
+      ],
+      "filesSha256": {
+        "LICENSE.txt": "3308e71d4639e47e8d129e2c9af3cd1f0ca3cb720ed27f886c1b577b3d5609ed",
+        "SKILL.md": "2beb8996052946bec5048866d6bc1402cd466b631f17ea4d0cee7a5e6d548b8d",
+        "SOURCE.md": "57bf1f3bc8444d92b38a03a9933c622605c93769d81b58c9a7e121fb918e3987"
+      }
+    },
+    {
+      "slug": "fusion03-estado-derivado-leitura",
+      "sourcePaths": [
+        "docs/tutorials/fundamentals/computeds.md"
+      ],
+      "filesSha256": {
+        "LICENSE.txt": "3308e71d4639e47e8d129e2c9af3cd1f0ca3cb720ed27f886c1b577b3d5609ed",
+        "SKILL.md": "6e597308176f289069fd7bd3b2a4b0eb846d37393b1d972708b8dd7d8a219c80",
+        "SOURCE.md": "f1be242a03cb12f507b2dfbebee12bbef223bdb14917c6bd992469a2d1fe8905"
+      }
+    },
+    {
+      "slug": "fusion03-inventario-reconciliar-linhas",
+      "sourcePaths": [
+        "docs/tutorials/tables/forpairs.md",
+        "docs/tutorials/tables/forkeys.md",
+        "docs/tutorials/tables/forvalues.md"
+      ],
+      "filesSha256": {
+        "LICENSE.txt": "3308e71d4639e47e8d129e2c9af3cd1f0ca3cb720ed27f886c1b577b3d5609ed",
+        "SKILL.md": "6648829a72750f63e6b1fa0a6feecc6234ca319e7262bf801652272f998629d9",
+        "SOURCE.md": "b5d6d848564940c47c8ff41aa5cd0386113bccb978b181bfb36c608c93a22844"
+      }
+    },
+    {
+      "slug": "fusion03-hud-animacao-desacoplada",
+      "sourcePaths": [
+        "docs/tutorials/animation/springs.md",
+        "docs/tutorials/animation/tweens.md"
+      ],
+      "filesSha256": {
+        "LICENSE.txt": "3308e71d4639e47e8d129e2c9af3cd1f0ca3cb720ed27f886c1b577b3d5609ed",
+        "SKILL.md": "033d5b6acba14ebcf5a4f4f43e9102185568edcebbacea0e8a3ce4b802037830",
+        "SOURCE.md": "77a724d2d041f996a1df384b8cc49f7710dfed1f4a22af8883a579066b694804"
+      }
+    }
+  ]
+}

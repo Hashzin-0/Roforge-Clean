@@ -1,0 +1,14 @@
+{
+  "skill": "anime-ui-systems",
+  "positive": [
+    {"id":"full-anime-game-ui","prompt":"Design a complete anime game UI with HUD, inventory, shop, quests, rewards and consistent navigation.","mustContain":["screen map","design tokens","component families","responsive"]},
+    {"id":"collection-product-system","prompt":"Create a complete connected anime creature collection interface with inventory, creature details, team selection and reward flow.","mustContain":["data-driven","server","ViewportFrame"]},
+    {"id":"system-redesign","prompt":"Redesign all connected screens of my anime Roblox game using one reusable design system.","mustContain":["screen map","semantic tokens","accessibility"]}
+  ],
+  "negative": [
+    {"id":"single-angular-popup","prompt":"Create one angular anime rewards popup with a slanted banner and trapezoid body.","mustNotContainSkill":true},
+    {"id":"physical-hologram","prompt":"Build a physical holographic terminal with SurfaceGui and Scriptable camera.","mustNotContainSkill":true},
+    {"id":"simple-flat-dialog","prompt":"Create a plain rectangular confirmation dialog with no anime styling or connected screens.","mustNotContainSkill":true}
+  ],
+  "requiredConcepts":["screen map","design tokens","server","responsive","accessibility","license","editable"]
+}

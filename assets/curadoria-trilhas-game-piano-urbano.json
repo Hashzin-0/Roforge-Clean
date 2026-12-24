@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "items": [
+    {
+      "slug": "oga-trilha-piano-hip-hop-tune",
+      "title": "Piano Hip Hop Tune",
+      "author": "Rami99",
+      "authorUrl": "https://opengameart.org/users/rami99",
+      "style": "hip-hop",
+      "usage": "Use a batida com piano, bateria e violino na exploração noturna de um mapa urbano.",
+      "source": "https://opengameart.org/content/piano-hip-hop-tune",
+      "sourceMedia": "https://opengameart.org/sites/default/files/piano1.ogg",
+      "license": "CC0-1.0",
+      "licenseEvidence": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sha256": "aa06d9b13dbed39835624cd240264fd72c8920682d515a8d9e9656ec8f30fea9",
+      "pageSha256": "b1d620b9c877e75d3fd6a458feaed8ffd6eb4c666a90c4c58845d9340e45db94",
+      "channels": 2,
+      "rate": 44100,
+      "format": "OGG",
+      "codec": "vorbis",
+      "duration": 91.44932,
+      "bytes": 1487820,
+      "fingerprintFrames": 717,
+      "fingerprintSha256": "a8a74cb2edd811bdc9c25de32b46c08c3b228f70740411acb16e04727db572c1",
+      "nearest": [
+        {
+          "slug": "comigo-suspended",
+          "similarity": 0.62146,
+          "frameOffset": 45,
+          "frames": 53
+        },
+        {
+          "slug": "beatscribe-flauta",
+          "similarity": 0.59922,
+          "frameOffset": -669,
+          "frames": 40
+        },
+        {
+          "slug": "ambient-chip-menu-retro",
+          "similarity": 0.58437,
+          "frameOffset": -291,
+          "frames": 70
+        },
+        {
+          "slug": "oga-musica-chimebyte",
+          "similarity": 0.58247,
+          "frameOffset": 158,
+          "frames": 144
+        }
+      ],
+      "path": "/assets/files/oga-trilhas-game-piano-urbano/oga-trilha-piano-hip-hop-tune.ogg"
+    }
+  ],
+  "dedup": {
+    "catalogHead": "bfafa071356c88d66d20391b4f38cd09d2627a68",
+    "catalogMusicRows": 96,
+    "fingerprintedRows": 88,
+    "referenceFingerprints": 88,
+    "checkedNewTracks": 7,
+    "sameSource": false,
+    "method": "Fonte, título, compositor e composição conferidos. SHA-256 integral e Chromaprint/FFmpeg, alinhamento com busca de deslocamento e janelas de coincidência de pelo menos 32 frames; compara gravações disponíveis, não todo arranjo, remix ou reinterpretação.",
+    "threshold": 0.82
+  },
+  "roblox": {
+    "documentation": "https://create.roblox.com/docs/pt-br/audio/assets",
+    "upload": false,
+    "studioPlaytest": false,
+    "media": "Originais OGG/MP3, sem modificação; validação de faixas inteiras e downloads."
+  }
+}

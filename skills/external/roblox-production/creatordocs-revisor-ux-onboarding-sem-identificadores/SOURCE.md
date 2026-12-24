@@ -1,0 +1,8 @@
+# Origem e licença
+
+Adaptação editorial em português por Roforge de conceitos descritos em inglês pelos colaboradores da Roblox Creator Documentation. Novos: bancada, controles, valores ilustrativos e diagnóstico. Não é um recurso oficial da Roblox. Não são incluídos mídia, código da Roblox ou componentes executáveis.
+
+- [Referência oficial](https://create.roblox.com/docs/production/game-design/onboarding-techniques) · [linhas utilizadas](https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/production/game-design/onboarding-techniques.md#L186-L196) · objeto Git: `af424ff203142de0a4f53fdbfc1e40410891e6a8` · SHA-256 do arquivo: `21b8b2fb3ca9e00ae13f2fcccedde687a832ddf966b8a698f41a890410a0338d` · SHA-256 das linhas: `f17ed956f32a494f4910cbabd304b0fea5574c4bb31c34f24b607fa21e19ad98`.
+- [Referência oficial](https://create.roblox.com/docs/production/game-design/ui-ux-design) · [linhas utilizadas](https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/production/game-design/ui-ux-design.md#L226-L237) · objeto Git: `35d45828d63590aca1b73c9a9677288aa269446b` · SHA-256 do arquivo: `4d54103ae12447ad871c015a2180badc61c318e80ad26098674663448ca01c9b` · SHA-256 das linhas: `3ff2c99a6dc1ad54aabb7b855f80a209b3b30b8c41c1040433ee20721f149fa7`.
+
+[Declaração da licença da prosa](https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/README.md#licenses) · [Texto CC BY 4.0](https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/LICENSE); cópia integral em LICENSE.txt. O procedimento e os exemplos também usam CC BY 4.0. Não houve execução no Roblox Studio.

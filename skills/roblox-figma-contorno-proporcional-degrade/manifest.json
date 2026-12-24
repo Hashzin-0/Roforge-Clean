@@ -1,0 +1,24 @@
+{
+  "schemaVersion": "1.0",
+  "name": "roblox-figma-contorno-proporcional-degrade",
+  "displayName": "Criar um contorno responsivo do Figma no Roblox",
+  "version": "1.0.0",
+  "description": "Converta a borda para UIStroke com espessura pelo menor eixo, posição e gradiente independente do preenchimento.",
+  "license": "MIT",
+  "entrypoint": "SKILL.md",
+  "compatibility": [
+    "Roblox Studio"
+  ],
+  "tags": [
+    "roblox",
+    "figma",
+    "uistroke",
+    "uigradient",
+    "responsivo",
+    "qa"
+  ],
+  "references": [
+    "SOURCE.md",
+    "references/curated-references.json"
+  ]
+}

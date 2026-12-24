@@ -1,0 +1,157 @@
+[
+  {
+    "slug": "roblox-ux-modo-manter-alternar",
+    "title": "Controles: manter ou alternar",
+    "key": "modo-manter-alternar",
+    "author": "grin",
+    "license": "MIT",
+    "sourceUrl": "https://github.com/gringames/apx-accessibility/blob/c284b31852bf45baae6b45051bee13441ce2279f/src/apx-accessibility/addons/same_controls_but_different/hold_toggle/HoldToggleSettings.tscn",
+    "licenseUrl": "https://github.com/gringames/apx-accessibility/blob/c284b31852bf45baae6b45051bee13441ce2279f/LICENSE",
+    "sourceCommit": "c284b31852bf45baae6b45051bee13441ce2279f",
+    "sourceSha256": "d493642c5c952c1b05a5b628e8f3af4aefd561104993960cb002d7a7cb3f4881",
+    "sourceGitBlob": "340a5e9ac494184643b1df253fa482eaec2b3e0a",
+    "modelMembers": {
+      "modelo.rbxmx": {
+        "classes": {
+          "ScreenGui": 1,
+          "Frame": 4,
+          "UICorner": 10,
+          "TextLabel": 10,
+          "TextButton": 6
+        },
+        "links": 14
+      }
+    },
+    "membersSha256": {
+      "modelo.rbxmx": "b1628b077a42480bc00b2e16e1151bd6fb3efc59c0fc3d0e84173966ae547a5b",
+      "teste-de-ux.json": "8b19639db500ce194df956b9da9854cd0a836b35ea07d6d2d2004c561dea8406",
+      "CREDITOS.txt": "6b28ce88390d95492081bdc3a1f958e43730b60a8320e4c5d7b49c59399bf482",
+      "LICENSE.txt": "a9744f57e37e25f248f48cbc24eae6d0c6a3c2ccf0963e1cb175425153effb1b",
+      "LEIA-ME.txt": "ca53f8903f7ac8511393051673ec5b1e0eb2497ca7f242bc16a21259fe8240d4"
+    },
+    "file": "/assets/files/roblox-ux-acessibilidade-mit/roblox-ux-modo-manter-alternar.zip",
+    "bytes": 4343,
+    "sha256": "b2559fbf137da54c9d93c3ab85bbf9b08263f81fdf60c9f99586987d888eadd3",
+    "preview": "/assets/files/roblox-ux-acessibilidade-mit/roblox-ux-modo-manter-alternar.webp",
+    "previewSha256": "c5048d78d6f74ae6a6027f7228ab9b2c11795f94f39ac2e7c421147bb4629e97"
+  },
+  {
+    "slug": "roblox-ux-hierarquia-sem-ornamentos",
+    "title": "Mesmo objetivo, menos distrações",
+    "key": "hierarquia-sem-ornamentos",
+    "author": "grin",
+    "license": "MIT",
+    "sourceUrl": "https://github.com/gringames/apx-accessibility/blob/c284b31852bf45baae6b45051bee13441ce2279f/src/apx-accessibility/samples/clear_channels/visual_complexity_sample.tscn",
+    "licenseUrl": "https://github.com/gringames/apx-accessibility/blob/c284b31852bf45baae6b45051bee13441ce2279f/LICENSE",
+    "sourceCommit": "c284b31852bf45baae6b45051bee13441ce2279f",
+    "sourceSha256": "3517544d795846acd90701c904a53909a99f1cf6eb0c90c87439038f0e0c948e",
+    "sourceGitBlob": "e93eaa5fc245692f6c301a36403486b3ca2ddb7f",
+    "modelMembers": {
+      "detalhado.rbxmx": {
+        "classes": {
+          "ScreenGui": 1,
+          "Frame": 9,
+          "UICorner": 10,
+          "TextLabel": 4,
+          "TextButton": 1
+        },
+        "links": 0
+      },
+      "reduzido.rbxmx": {
+        "classes": {
+          "ScreenGui": 1,
+          "Frame": 2,
+          "UICorner": 3,
+          "TextLabel": 4,
+          "TextButton": 1
+        },
+        "links": 0
+      }
+    },
+    "membersSha256": {
+      "detalhado.rbxmx": "a54d67999bd7bb6544be8369a50f4a01c0df27d9acc933c9702b07076d9aff06",
+      "reduzido.rbxmx": "72ea66f98e1a6fc87988bb22d9730abf27e5a26295086f39de4a456e610271df",
+      "teste-de-ux.json": "f81debe407381fe1427f710b816c14984a39460444a7f262547c47379c9fdb96",
+      "CREDITOS.txt": "c3e9e9a1ef9dc69301de1c7783e3c802c9951f98ccefb2d5cfa8687688a8cd2b",
+      "LICENSE.txt": "a9744f57e37e25f248f48cbc24eae6d0c6a3c2ccf0963e1cb175425153effb1b",
+      "LEIA-ME.txt": "945dc6c7dea0aa7c99b370b141027b265472290fd93491183020e24972c10353"
+    },
+    "file": "/assets/files/roblox-ux-acessibilidade-mit/roblox-ux-hierarquia-sem-ornamentos.zip",
+    "bytes": 5334,
+    "sha256": "2b717927fb1c949e2d8dc044a8f8d9a2509411d9951a5039583155a0c8b50ce7",
+    "preview": "/assets/files/roblox-ux-acessibilidade-mit/roblox-ux-hierarquia-sem-ornamentos.webp",
+    "previewSha256": "9ddb8a98b2a076363fc6518a35594edcd58a49f2550e0c665e5e1253a8424793"
+  },
+  {
+    "slug": "roblox-ux-retomada-de-progresso",
+    "title": "Retomar depois de voltar ao jogo",
+    "key": "retomada-de-progresso",
+    "author": "grin",
+    "license": "MIT",
+    "sourceUrl": "https://github.com/gringames/apx-accessibility/blob/c284b31852bf45baae6b45051bee13441ce2279f/src/apx-accessibility/addons/total_recall/objectives_reminder/ObjectiveDisplay.tscn",
+    "licenseUrl": "https://github.com/gringames/apx-accessibility/blob/c284b31852bf45baae6b45051bee13441ce2279f/LICENSE",
+    "sourceCommit": "c284b31852bf45baae6b45051bee13441ce2279f",
+    "sourceSha256": "bcc02689559aa9bd492d2c65317348e26fe4885350990435e9bcceada50ed818",
+    "sourceGitBlob": "93b25dd87eac83677c5d242a4463f7f680b9ba6e",
+    "modelMembers": {
+      "modelo.rbxmx": {
+        "classes": {
+          "ScreenGui": 1,
+          "Frame": 3,
+          "UICorner": 5,
+          "TextLabel": 9,
+          "TextButton": 2
+        },
+        "links": 2
+      }
+    },
+    "membersSha256": {
+      "modelo.rbxmx": "6e3679d79eb53db26179b91ec67c0671a81955aeb57e8d5ac974115568eb81ce",
+      "teste-de-ux.json": "cdad185ac3834410f073eca8cf373bdbdeb1fd6fa1ffa8bcbcef277529c99b4c",
+      "CREDITOS.txt": "65ea362e0dfbd92cf0423b3a8334717d1a029cf91305cde5dc2a25191bc27313",
+      "LICENSE.txt": "a9744f57e37e25f248f48cbc24eae6d0c6a3c2ccf0963e1cb175425153effb1b",
+      "LEIA-ME.txt": "aff8287687ff9a6bb6a5bef95acc4bae237027eaacf7a889c1741ed4f29459a7"
+    },
+    "file": "/assets/files/roblox-ux-acessibilidade-mit/roblox-ux-retomada-de-progresso.zip",
+    "bytes": 4203,
+    "sha256": "7c3c11cd5f7722345cb3b23e7e1d838d0be9e18545e5cf1f3abf847ed1e2398e",
+    "preview": "/assets/files/roblox-ux-acessibilidade-mit/roblox-ux-retomada-de-progresso.webp",
+    "previewSha256": "0c060bff71e193d1d7ff80b4358fb770a2ecfb879077c8283a0bd332038ce384"
+  },
+  {
+    "slug": "roblox-ux-foco-direcional-em-grade",
+    "title": "Foco direcional em grade irregular",
+    "key": "foco-direcional-em-grade",
+    "author": "Roblox Corporation",
+    "license": "MIT",
+    "sourceUrl": "https://github.com/Roblox/focus-navigation/blob/7927deef4c89b1bf92e4c45c9215e9cae7036dfe/modules/focus-navigation/src/__tests__/FocusNavigationService.spec.lua",
+    "licenseUrl": "https://github.com/Roblox/focus-navigation/blob/7927deef4c89b1bf92e4c45c9215e9cae7036dfe/LICENSE.txt",
+    "sourceCommit": "7927deef4c89b1bf92e4c45c9215e9cae7036dfe",
+    "sourceSha256": "5b6d84debf9420da5823305359c6acf18a3dadf4107606af4338c52d1528b21b",
+    "sourceGitBlob": "3dd1d132666aa7c348019c4853ee8b153342afb2",
+    "modelMembers": {
+      "modelo.rbxmx": {
+        "classes": {
+          "ScreenGui": 1,
+          "Frame": 1,
+          "UICorner": 6,
+          "TextLabel": 4,
+          "TextButton": 5
+        },
+        "links": 11
+      }
+    },
+    "membersSha256": {
+      "modelo.rbxmx": "0596aaea9bac94bccf25abc402896f2acf5c83269e292384e1c216acf3d07eeb",
+      "teste-de-ux.json": "14556550ef0ac47c2fce0df5ea1decc169b3e70201659487d354d6df199f8fc2",
+      "CREDITOS.txt": "2226278f7db9de0513d19c74f911bcae465f96391f28f76a56498ba679bd5b02",
+      "LICENSE.txt": "6eecccccfc59a37289b4fa923825707f1d4c0acda7f79db8c2a35d9afc3e75e8",
+      "LEIA-ME.txt": "489b6af55a51608a417e2becd80495294a02c19e9c81957b51e93d7c8f14fb8a"
+    },
+    "file": "/assets/files/roblox-ux-acessibilidade-mit/roblox-ux-foco-direcional-em-grade.zip",
+    "bytes": 4063,
+    "sha256": "36af7e93d5893e7036c05bc072abca7e6757be5982f999b15e080694b5c47eb1",
+    "preview": "/assets/files/roblox-ux-acessibilidade-mit/roblox-ux-foco-direcional-em-grade.webp",
+    "previewSha256": "87f9833632bf4312696d0e7aa6cb8fde3385b29b892fbdcb12e827838403bf73"
+  }
+]

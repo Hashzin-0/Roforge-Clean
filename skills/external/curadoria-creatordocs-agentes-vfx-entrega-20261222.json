@@ -1,0 +1,309 @@
+{
+  "schemaVersion": 1,
+  "catalogProfiles": [
+    {
+      "slug": "creatordocs-revisor-vfx-janelas-caudas-emissao-manual",
+      "kind": "agent",
+      "title": "Revisor de janelas de emissão e caudas de VFX",
+      "description": "Separa chamadas de emissão manual, duração já sorteada e cauda visível para explicar pulsos que se misturam em confirmações no Roblox.",
+      "tags": [
+        "roblox-studio",
+        "vfx",
+        "emissao-manual",
+        "timeline",
+        "particulas"
+      ],
+      "category": "Produção Roblox Studio",
+      "license": "CC-BY-4.0",
+      "author": "Roforge / Roblox Creator Documentation Contributors",
+      "authorUrl": "https://github.com/Roblox/creator-docs",
+      "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/ParticleEmitter.yaml#L190-L203",
+      "curatedMarkdown": true,
+      "sourceRevision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+      "references": [
+        {
+          "path": "content/en-us/reference/engine/classes/ParticleEmitter.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "518780d4c671e2b6847a887ed6b8925a3583600f",
+          "sha256": "264728c6bf21c548bb0bf01b9b462def46352b1570555b4b97200f557f2d608c",
+          "lineStart": 190,
+          "lineEnd": 203,
+          "sectionSha256": "fe97c678f7d1306fae0469d983b3c325312c4e99a8799d93eac83c115b83c9e7",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/ParticleEmitter.yaml#L190-L203",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/ParticleEmitter"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/ParticleEmitter.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "518780d4c671e2b6847a887ed6b8925a3583600f",
+          "sha256": "264728c6bf21c548bb0bf01b9b462def46352b1570555b4b97200f557f2d608c",
+          "lineStart": 424,
+          "lineEnd": 434,
+          "sectionSha256": "c8998143d514da8b5b6832d3e73834efa8123a42c4e3d0c28bbdf96aa18e60b7",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/ParticleEmitter.yaml#L424-L434",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/ParticleEmitter"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/ParticleEmitter.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "518780d4c671e2b6847a887ed6b8925a3583600f",
+          "sha256": "264728c6bf21c548bb0bf01b9b462def46352b1570555b4b97200f557f2d608c",
+          "lineStart": 1121,
+          "lineEnd": 1156,
+          "sectionSha256": "75c741393754f025743afb6e803b7dd4263737f270244439ffb4624676744f6d",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/ParticleEmitter.yaml#L1121-L1156",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/ParticleEmitter"
+        }
+      ],
+      "rightsNoticeUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/README.md#licenses",
+      "licenseUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/LICENSE",
+      "licenseSha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "differentFrom": {
+        "creatordocs-revisor-particulas-origem-volume-direcao": "Revisa posição e vetor de nascimento; aqui os tempos de disparo e expiração são o objeto de análise, não a forma.",
+        "creatordocs-flipbook-duracao-pulso-oneshot": "Dimensiona o ciclo de quadros; este parecer cruza eventos discretos sem depender de sprite sheet.",
+        "creatordocs-revisor-particulas-plataforma": "Analisa referência espacial móvel; aqui a mesma câmera e o emissor fixo são controles."
+      },
+      "markers": [
+        "9 a 21 partículas",
+        "0,32 s",
+        "Enabled não apaga",
+        "Não confunda partícula viva com pixel visível"
+      ],
+      "dedup": {
+        "method": "Jaccard de sequências de 4 palavras contra textos disponíveis e metadados do catálogo; três vizinhos funcionais revisados por perfil. Registro histórico roblox-tools inclui metadados quando não há corpo no diretório de produção.",
+        "skill": 145,
+        "agent": 111,
+        "ownCompared": 20,
+        "legacyProfiles": 28,
+        "nearest": [
+          {
+            "slug": "arcade-revisor-retomada-progresso",
+            "score": 0.001675
+          },
+          {
+            "slug": "creatordocs-revisor-segmentos-fita",
+            "score": 0.001475
+          },
+          {
+            "slug": "fusion03-inventario-reconciliar-linhas",
+            "score": 0.001357
+          }
+        ]
+      },
+      "files": {
+        "AGENT.md": "2dbc8903310a9198bf078aaa9636e08bf8776c43d20551f4687236c997be5068",
+        "LICENSE.txt": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+        "SOURCE.md": "dac078138c5318c1ec538a357885fdac04e396f4f73f027bf131e3a83d9fe734"
+      },
+      "executedInStudio": false
+    },
+    {
+      "slug": "creatordocs-revisor-vfx-overdraw-por-enquadramento",
+      "kind": "agent",
+      "title": "Revisor de sobreposição translúcida em VFX Roblox",
+      "description": "Distingue cobertura na tela, camadas de transparência e custo medido em efeitos que pesam só sob certos enquadramentos.",
+      "tags": [
+        "roblox-studio",
+        "vfx",
+        "render",
+        "overdraw",
+        "microprofiler"
+      ],
+      "category": "Produção Roblox Studio",
+      "license": "CC-BY-4.0",
+      "author": "Roforge / Roblox Creator Documentation Contributors",
+      "authorUrl": "https://github.com/Roblox/creator-docs",
+      "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/performance-optimization/improve.md#L315-L335",
+      "curatedMarkdown": true,
+      "sourceRevision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+      "references": [
+        {
+          "path": "content/en-us/performance-optimization/improve.md",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "1e54626d30247e143a5f3e4ce428de6e1fd3b07c",
+          "sha256": "dc2f9d664b3c97224db6ccabe8c899343792b39165871672ec4af5651a6f7087",
+          "lineStart": 315,
+          "lineEnd": 335,
+          "sectionSha256": "0581829688213de39a8dbaa0c094f79d9d24c20db35fd4115a65b8fc0a58cff2",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/performance-optimization/improve.md#L315-L335",
+          "officialUrl": "https://create.roblox.com/docs/performance-optimization/improve"
+        },
+        {
+          "path": "content/en-us/performance-optimization/improve.md",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "1e54626d30247e143a5f3e4ce428de6e1fd3b07c",
+          "sha256": "dc2f9d664b3c97224db6ccabe8c899343792b39165871672ec4af5651a6f7087",
+          "lineStart": 376,
+          "lineEnd": 385,
+          "sectionSha256": "ee3292d11094aa4e34c94c71b9f450b7333c30feb03de4b5e3e0891054db67a7",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/performance-optimization/improve.md#L376-L385",
+          "officialUrl": "https://create.roblox.com/docs/performance-optimization/improve"
+        },
+        {
+          "path": "content/en-us/performance-optimization/improve.md",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "1e54626d30247e143a5f3e4ce428de6e1fd3b07c",
+          "sha256": "dc2f9d664b3c97224db6ccabe8c899343792b39165871672ec4af5651a6f7087",
+          "lineStart": 437,
+          "lineEnd": 450,
+          "sectionSha256": "f5cb3943c870bc172dd656877f964c8f54a4706c0571c347b2e31e8d95d78f80",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/performance-optimization/improve.md#L437-L450",
+          "officialUrl": "https://create.roblox.com/docs/performance-optimization/improve"
+        }
+      ],
+      "rightsNoticeUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/README.md#licenses",
+      "licenseUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/LICENSE",
+      "licenseSha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "differentFrom": {
+        "claudeblox-vfx-ambientais-revisao": "Revisão ampla de efeitos de ambiente; este perfil isola o custo de pixels sobrepostos num par controlado de cenas.",
+        "gatekeeper-revisor-custo-sombras": "Investiga sombras a partir de evidência; este agente mantém sombras fixas e separa desenho, cobertura e tempo de renderização.",
+        "creatordocs-revisor-atmosfera-silhuetas": "Julga leitura com Atmosphere e distância; este agente avalia sobreposição de objetos parcialmente transparentes e não ajusta névoa global."
+      },
+      "markers": [
+        "2,4 ms",
+        "área projetada",
+        "mesma contagem não significa mesmo custo",
+        "hipótese de overdraw"
+      ],
+      "dedup": {
+        "method": "Jaccard de sequências de 4 palavras contra textos disponíveis e metadados do catálogo; três vizinhos funcionais revisados por perfil. Registro histórico roblox-tools inclui metadados quando não há corpo no diretório de produção.",
+        "skill": 145,
+        "agent": 111,
+        "ownCompared": 20,
+        "legacyProfiles": 28,
+        "nearest": [
+          {
+            "slug": "arcade-revisor-hipotese-diversao",
+            "score": 0.001709
+          },
+          {
+            "slug": "aronov-streaming-vinculo-componente-review",
+            "score": 0.001484
+          },
+          {
+            "slug": "creatordocs-revisao-recortes-topbar",
+            "score": 0.001359
+          }
+        ]
+      },
+      "files": {
+        "AGENT.md": "8d00885715313eb6d25b42bf63d02abc3eff8b8d7f4ba3f8ab1daf579e8ad385",
+        "LICENSE.txt": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+        "SOURCE.md": "b2c7bd0a838f505d7b43f1e2309476b109a3b66b79c32df9dd07092ed96b3502"
+      },
+      "executedInStudio": false
+    },
+    {
+      "slug": "creatordocs-revisor-vfx-leitura-estado-colorcorrection",
+      "kind": "agent",
+      "title": "Revisor de legibilidade sob correção de cor no Roblox",
+      "description": "Separa correção de cor do cenário e da câmera para checar se dois sinais de estado continuam distintos após o pós-processamento.",
+      "tags": [
+        "roblox-studio",
+        "vfx",
+        "legibilidade",
+        "colorcorrection",
+        "camera"
+      ],
+      "category": "Produção Roblox Studio",
+      "license": "CC-BY-4.0",
+      "author": "Roforge / Roblox Creator Documentation Contributors",
+      "authorUrl": "https://github.com/Roblox/creator-docs",
+      "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/ColorCorrectionEffect.yaml#L8-L28",
+      "curatedMarkdown": true,
+      "sourceRevision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+      "references": [
+        {
+          "path": "content/en-us/reference/engine/classes/ColorCorrectionEffect.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "7d0c707adba5ece3362f6c0b541c857554562a93",
+          "sha256": "2f10ff99c7cde52a4d329d0f011be963a317710ff0ca2afd1d27e43ece9f77c1",
+          "lineStart": 8,
+          "lineEnd": 28,
+          "sectionSha256": "e3a8bec51fb25afb2a07c68be95ed8ce378c2971c4a4ac9d93a0cc0cf893fc52",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/ColorCorrectionEffect.yaml#L8-L28",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/ColorCorrectionEffect"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/ColorCorrectionEffect.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "7d0c707adba5ece3362f6c0b541c857554562a93",
+          "sha256": "2f10ff99c7cde52a4d329d0f011be963a317710ff0ca2afd1d27e43ece9f77c1",
+          "lineStart": 57,
+          "lineEnd": 84,
+          "sectionSha256": "90067b268013bbbceabc80f5fc6137a6e5db9e6ac46a606fe882b9b5544a5f16",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/ColorCorrectionEffect.yaml#L57-L84",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/ColorCorrectionEffect"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/PostEffect.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "2a3463bc8cd5407b4c0d12f240f8f6fcb9d1ffb1",
+          "sha256": "7f3d5ee32e582857a45ea23969360a845d94de12ad2ddb793688f8e33cddce62",
+          "lineStart": 8,
+          "lineEnd": 25,
+          "sectionSha256": "b2ad26b176bbe97c736fc9def98f4987b7847f68b2feecf2175ce5e85c58b6f2",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/PostEffect.yaml#L8-L25",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/PostEffect"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/PostEffect.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "2a3463bc8cd5407b4c0d12f240f8f6fcb9d1ffb1",
+          "sha256": "7f3d5ee32e582857a45ea23969360a845d94de12ad2ddb793688f8e33cddce62",
+          "lineStart": 39,
+          "lineEnd": 46,
+          "sectionSha256": "7bbc2bcfba05152eab3aa9bc333fcb5912b728815847e243b107ef1f02a94c16",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/PostEffect.yaml#L39-L46",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/PostEffect"
+        }
+      ],
+      "rightsNoticeUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/README.md#licenses",
+      "licenseUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/LICENSE",
+      "licenseSha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "differentFrom": {
+        "creatordocs-revisor-atmosfera-silhuetas": "Audita silhueta numa atmosfera; este caso controla distância, trabalha com correções ativas e compara estados distintos.",
+        "claudeblox-vfx-ambientais-revisao": "Valida efeitos ambientais no conjunto; este agente exige um teste fatorial de duas correções e uma leitura independente da cor.",
+        "creatordocs-revisao-recortes-topbar": "Revisa recortes e hitboxes de GUI; aqui o HUD só é controle de escopo, não é objeto da revisão."
+      },
+      "markers": [
+        "quatro combinações",
+        "Lighting e CurrentCamera",
+        "mesmo contorno",
+        "não some os valores"
+      ],
+      "dedup": {
+        "method": "Jaccard de sequências de 4 palavras contra textos disponíveis e metadados do catálogo; três vizinhos funcionais revisados por perfil. Registro histórico roblox-tools inclui metadados quando não há corpo no diretório de produção.",
+        "skill": 145,
+        "agent": 111,
+        "ownCompared": 20,
+        "legacyProfiles": 28,
+        "nearest": [
+          {
+            "slug": "creatordocs-revisor-audio-distancia",
+            "score": 0.001592
+          },
+          {
+            "slug": "creatordocs-camera-angulo-invariante-proporcao",
+            "score": 0.001433
+          },
+          {
+            "slug": "yamazaki-revisor-aparencia-interativa",
+            "score": 0.0
+          }
+        ]
+      },
+      "files": {
+        "AGENT.md": "411280e03a653503b5e527b4008a0daf238dc1e7328293fb5c25156f8d4fef5d",
+        "LICENSE.txt": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+        "SOURCE.md": "8b32442ac68aaf2705fd387ecf5ae434b665453e83ffdff5a8e0d80aef7c875c"
+      },
+      "executedInStudio": false
+    }
+  ],
+  "newConceptualAgents": 3,
+  "exclusions": [
+    "Somente definição editorial e referências. Sem plugin, runtime, ferramentas, hooks, execução automatizada ou ativos."
+  ],
+  "note": "Três agentes de revisão VFX CC BY 4.0. Evidência ilustrativa e não executada no Studio."
+}

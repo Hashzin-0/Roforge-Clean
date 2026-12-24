@@ -1,0 +1,88 @@
+{
+  "slug": "curve-ritmo-e-trajetorias-roblox",
+  "title": "Curve: ritmo de câmera e trajetórias no Roblox Studio",
+  "author": "davness e colaboradores de Curve",
+  "license": "MIT",
+  "licenseEvidence": "https://github.com/ddavness/curve/blob/e1b5fdcd1de4830b23f331e3ad2e146c01a52343/LICENSE",
+  "sourceCommit": "e1b5fdcd1de4830b23f331e3ad2e146c01a52343",
+  "sourceTree": "https://github.com/ddavness/curve/tree/e1b5fdcd1de4830b23f331e3ad2e146c01a52343",
+  "notice": "3 capítulos editoriais em português com autoria, licença e revisão da fonte em cada nota. Conteúdo somente textual; não é um vault publicado pelo autor original, não instala ferramentas e não teve playtest no Studio.",
+  "licenseSha256": "1034be13cb07de4595987a91091d4637904a94ccd2a59e2b88e7aee0dfc20642",
+  "sourceLicenseEvidence": [
+    "https://github.com/ddavness/curve/blob/e1b5fdcd1de4830b23f331e3ad2e146c01a52343/LICENSE",
+    "https://github.com/ddavness/curve/blob/e1b5fdcd1de4830b23f331e3ad2e146c01a52343/README.md"
+  ],
+  "sourceNoteCount": 3,
+  "documentFileCount": 5,
+  "accessoryFiles": 3,
+  "fileCount": 6,
+  "totalBytes": 9148,
+  "isTextOnly": true,
+  "draftVerificationZipSha256": "0e6d12820885464691afc94d333a9781ef63df2240c2a5aead0fa6f6e86747c0",
+  "draftVerificationZipBytes": 6345,
+  "notes": [
+    {
+      "path": "01 Movimento e câmera/parametro-e-distancia.md",
+      "section": "01 Movimento e câmera",
+      "title": "Metade da duração percorre metade da trilha?",
+      "author": "davness e colaboradores de Curve",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/ddavness/curve/blob/e1b5fdcd1de4830b23f331e3ad2e146c01a52343/LICENSE",
+      "sourceUrl": "https://github.com/ddavness/curve/blob/e1b5fdcd1de4830b23f331e3ad2e146c01a52343/README.md",
+      "sourceCommit": "e1b5fdcd1de4830b23f331e3ad2e146c01a52343",
+      "sourceBlobGitSha": "4f85513e2d0fa3e40535be238ab3402f4a6f69fa",
+      "sourceSha256": "9d32bc89da9f09257663b3d9f287f48ff111b0dc7737d7d4097bcd822fab210a",
+      "sha256": "a18cfb2d0dd455a2d032cf9d1599f28d3ee93c35c62e83592d0f4325cc1c7056",
+      "bytes": 1941,
+      "contentKind": "editorial-adaptation-of-author-documentation",
+      "language": "pt-BR",
+      "selectedSections": [
+        "Descrição inicial",
+        "Curve Type Support/Roadmap",
+        "Notes sobre o comprimento da Bézier cúbica"
+      ]
+    },
+    {
+      "path": "01 Movimento e câmera/trajetoria-da-orbita-e-direcao.md",
+      "section": "01 Movimento e câmera",
+      "title": "Passar ao lado de um objeto não é o mesmo que olhar para ele",
+      "author": "davness e colaboradores de Curve",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/ddavness/curve/blob/e1b5fdcd1de4830b23f331e3ad2e146c01a52343/LICENSE",
+      "sourceUrl": "https://github.com/ddavness/curve/blob/e1b5fdcd1de4830b23f331e3ad2e146c01a52343/src/impl/Arc.luau",
+      "sourceCommit": "e1b5fdcd1de4830b23f331e3ad2e146c01a52343",
+      "sourceBlobGitSha": "1cc5eed32272e30b4bdfd0a10a19d5745aafc5d5",
+      "sourceSha256": "98fe25c0b6ffc7383b87eb5d8b103ff20f0bf8309e288dcff0686b674097436c",
+      "sha256": "750e94a47db01e1cbc06390373a5b9ff3c9b47f7501f4e4f7475c5d98d6cd8be",
+      "bytes": 1946,
+      "contentKind": "editorial-adaptation-of-author-documentation",
+      "language": "pt-BR",
+      "selectedSections": [
+        "Arc3:locationAt",
+        "Arc3.new",
+        "Arc3.banked"
+      ]
+    },
+    {
+      "path": "02 Interoperabilidade/orientacao-em-dupla-precisao.md",
+      "section": "02 Interoperabilidade",
+      "title": "A aproximação funciona no editor, mas que tipo ela entrega?",
+      "author": "davness e colaboradores de Curve",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/ddavness/curve/blob/e1b5fdcd1de4830b23f331e3ad2e146c01a52343/LICENSE",
+      "sourceUrl": "https://github.com/ddavness/curve/blob/e1b5fdcd1de4830b23f331e3ad2e146c01a52343/CHANGELOG.md",
+      "sourceCommit": "e1b5fdcd1de4830b23f331e3ad2e146c01a52343",
+      "sourceBlobGitSha": "0700b64751ba483ec73b24ba6b2c16e437fc375f",
+      "sourceSha256": "2106eb1689057a40359c24a37e3cdd711b105810b94a6885fea56fd72b606a79",
+      "sha256": "d9121018835e35ef300eddcaf8bd16042b23402d278d6ac8c6df97c4a8092744",
+      "bytes": 2070,
+      "contentKind": "editorial-adaptation-of-author-documentation",
+      "language": "pt-BR",
+      "selectedSections": [
+        "0.2.0 / CFrame64 and Vector64 libraries",
+        "0.2.0 / Changed",
+        "0.2.0 / Numerical Computation for Generic Curves"
+      ]
+    }
+  ]
+}

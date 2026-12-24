@@ -1,0 +1,239 @@
+{
+  "schemaVersion": 1,
+  "catalogProfiles": [
+    {
+      "slug": "creatordocs-raios-vfx-arvore-bezier-semente",
+      "kind": "skill",
+      "title": "Gerar uma árvore de raios cenográficos com Bézier e semente no Roblox",
+      "description": "Produza uma árvore de luz ficcional a partir de duas âncoras e registre os controles para repetir o resultado sem olhar a câmera.",
+      "tags": [
+        "roblox-studio",
+        "vfx",
+        "raio-cenografico",
+        "beam",
+        "bezier",
+        "geracao-procedural"
+      ],
+      "category": "Produção Roblox Studio",
+      "license": "CC-BY-4.0",
+      "author": "Roforge / Roblox Creator Documentation Contributors",
+      "authorUrl": "https://github.com/Roblox/creator-docs",
+      "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/effects/beams.md#L198-L205",
+      "curatedMarkdown": true,
+      "sourceRevision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+      "references": [
+        {
+          "path": "content/en-us/effects/beams.md",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "d4ae50c36bd31d3076babfc4ab2f3121e47d1941",
+          "sha256": "882948c0109117b25df26cde12c6c0c4b1a1401c003b2339d3ad098eb7faff9d",
+          "lineStart": 198,
+          "lineEnd": 205,
+          "sectionSha256": "80ff5431422eee122d23bd46859f6d801b10755b51959612af9b0e5cbc8d88df",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/effects/beams.md#L198-L205",
+          "officialUrl": "https://create.roblox.com/docs/effects/beams"
+        },
+        {
+          "path": "content/en-us/reference/engine/datatypes/Random.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "1d8da54af7a5e7b34ebd8b5642f5cd7876ef4009",
+          "sha256": "3c7ca5f58870f14737fa1724ca02409ea9907658f7134a38d7562895a4177ae7",
+          "lineStart": 15,
+          "lineEnd": 26,
+          "sectionSha256": "e486833afed4cc408cbe93f5df10d479bc10817188a6d97e62456387391c4e81",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/datatypes/Random.yaml#L15-L26",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/datatypes/Random"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/Beam.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "be957b55d1dc38bf776fdc169e300fac5c8a13f7",
+          "sha256": "03ce2fcd3a4333a6cc0163551f9cfed3b4a4b51d66721d88c79e3416ce066296",
+          "lineStart": 356,
+          "lineEnd": 371,
+          "sectionSha256": "cc65d8d68f3d9408a39fde04fac0292be81554430344b2ac6581c865a830f1d3",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/Beam.yaml#L356-L371",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/Beam"
+        }
+      ],
+      "rightsNoticeUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/README.md#licenses",
+      "licenseUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/LICENSE",
+      "licenseSha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "differentFrom": {
+        "creatordocs-beam-densidade-textura-sinalizacao": "Calibra o ritmo da textura de uma aresta; este roteiro gera uma estrutura ramificada.",
+        "roblox-layout-semente-adjacencia-reproduzivel": "Usa semente para salas; aqui persistimos grafo visual, eixos de controle e ordem de amostragem.",
+        "roblox-beam-curva-painel-giratorio": "Mantém uma curva sob rotação do painel; esta skill deriva os nós e as bifurcações em ordem determinística antes de mapear cada aresta.",
+        "creatordocs-vfx-bloom-limiar-raio-farol": "Ajusta o halo de um farol, não a geometria de uma árvore de luz."
+      },
+      "markers": [
+        "ordem estável",
+        "coincidir em posição",
+        "quatro controles",
+        "Manifesto de replay",
+        "grafo, não física"
+      ],
+      "executedInStudio": false,
+      "dedup": {
+        "method": "Inventário por título e descrição e corpos locais disponíveis; comparação textual Jaccard de sequências contíguas de 4 palavras, seguida de revisão de escopo.",
+        "skill": 174,
+        "agent": 133,
+        "ownCompared": 20,
+        "legacyProfiles": 28,
+        "nearest": [
+          {
+            "slug": "roblox-beam-curva-painel-giratorio",
+            "score": 0.001747
+          },
+          {
+            "slug": "creatordocs-meshpart-renderfidelity-silhueta-distancia",
+            "score": 0.001172
+          },
+          {
+            "slug": "roblox-blender-passada-costura-velocidade",
+            "score": 0.001155
+          }
+        ]
+      },
+      "files": {
+        "LICENSE.txt": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+        "SKILL.md": "b077190552e78584dad3e797a2f6a6000fd27b12d316149c1e6837a4b085af97",
+        "SOURCE.md": "dc965d0d615f4786eb133e84c5b57e991024a9c9a34c99e77dbdec451281a9b9"
+      }
+    },
+    {
+      "slug": "creatordocs-revisor-raio-beam-aa-geometria",
+      "kind": "agent",
+      "title": "Revisor de serrilhado, oclusão e reprodução de raios Beam no Roblox",
+      "description": "Audite a mesma árvore cenográfica em duas distâncias para separar facetas, fita de perfil, oclusão e cintilação de borda.",
+      "tags": [
+        "roblox-studio",
+        "vfx",
+        "raio-cenografico",
+        "beam",
+        "aa",
+        "reproducao"
+      ],
+      "category": "Produção Roblox Studio",
+      "license": "CC-BY-4.0",
+      "author": "Roforge / Roblox Creator Documentation Contributors",
+      "authorUrl": "https://github.com/Roblox/creator-docs",
+      "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/Beam.yaml#L356-L371",
+      "curatedMarkdown": true,
+      "sourceRevision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+      "references": [
+        {
+          "path": "content/en-us/reference/engine/classes/Beam.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "be957b55d1dc38bf776fdc169e300fac5c8a13f7",
+          "sha256": "03ce2fcd3a4333a6cc0163551f9cfed3b4a4b51d66721d88c79e3416ce066296",
+          "lineStart": 356,
+          "lineEnd": 371,
+          "sectionSha256": "cc65d8d68f3d9408a39fde04fac0292be81554430344b2ac6581c865a830f1d3",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/Beam.yaml#L356-L371",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/Beam"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/Beam.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "be957b55d1dc38bf776fdc169e300fac5c8a13f7",
+          "sha256": "03ce2fcd3a4333a6cc0163551f9cfed3b4a4b51d66721d88c79e3416ce066296",
+          "lineStart": 247,
+          "lineEnd": 256,
+          "sectionSha256": "bc236215ec2574d2eec24f755d93354df2313ba5f230a30a5540f8f941a09262",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/Beam.yaml#L247-L256",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/Beam"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/Camera.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "3124575a666fd3001ca03f8323ac3e6068f127fe",
+          "sha256": "797daceb91e916d66c52f19afe7b9e9602533fde7a446c04f0491331af5757d2",
+          "lineStart": 1415,
+          "lineEnd": 1431,
+          "sectionSha256": "625be99545f0b891f93f7dc3068304ecf739a706487c8ef797952af8668eedf4",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/Camera.yaml#L1415-L1431",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/Camera"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/Camera.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "3124575a666fd3001ca03f8323ac3e6068f127fe",
+          "sha256": "797daceb91e916d66c52f19afe7b9e9602533fde7a446c04f0491331af5757d2",
+          "lineStart": 1443,
+          "lineEnd": 1446,
+          "sectionSha256": "b244ce66fed41d4c2ae50e42a2b1a3cea45ce40aa01a48eb638b40c4ce7cc52c",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/Camera.yaml#L1443-L1446",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/Camera"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/Camera.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "3124575a666fd3001ca03f8323ac3e6068f127fe",
+          "sha256": "797daceb91e916d66c52f19afe7b9e9602533fde7a446c04f0491331af5757d2",
+          "lineStart": 614,
+          "lineEnd": 622,
+          "sectionSha256": "b4cd69815e4e1afc258ebff2305d722f0f6acd11c6f7e45f32030b66c201f646",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/Camera.yaml#L614-L622",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/Camera"
+        },
+        {
+          "path": "content/en-us/effects/beams.md",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "d4ae50c36bd31d3076babfc4ab2f3121e47d1941",
+          "sha256": "882948c0109117b25df26cde12c6c0c4b1a1401c003b2339d3ad098eb7faff9d",
+          "lineStart": 60,
+          "lineEnd": 62,
+          "sectionSha256": "2e1af799291268c39c9ad90685a680d85bea892a718c275198e55312ee3532dc",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/effects/beams.md#L60-L62",
+          "officialUrl": "https://create.roblox.com/docs/effects/beams"
+        }
+      ],
+      "rightsNoticeUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/README.md#licenses",
+      "licenseUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/LICENSE",
+      "licenseSha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "differentFrom": {
+        "creatordocs-revisor-vfx-overdraw-por-enquadramento": "Revisa cobertura e custo medido; aqui separam-se discretização e amostragem visual.",
+        "creatordocs-trail-facecamera-faixa-aerea-ou-piso": "Trata orientação de um Trail. Este parecer usa cubic, anteparo e comparação de AA.",
+        "creatordocs-revisor-vfx-3d-sem-movimento-mobile": "Verifica significado com movimento reduzido; aqui o objeto é a reprodução estática e temporal da borda."
+      },
+      "markers": [
+        "ponto na tela não é visibilidade",
+        "centro da curva",
+        "anti-aliasing",
+        "máximo observado",
+        "quadros consecutivos"
+      ],
+      "executedInStudio": false,
+      "dedup": {
+        "method": "Inventário por título e descrição e corpos locais disponíveis; comparação textual Jaccard de sequências contíguas de 4 palavras, seguida de revisão de escopo.",
+        "skill": 174,
+        "agent": 133,
+        "ownCompared": 20,
+        "legacyProfiles": 28,
+        "nearest": [
+          {
+            "slug": "matter084-ordem-de-portais",
+            "score": 0.001427
+          },
+          {
+            "slug": "creatordocs-billboard-deslocamento-camera-mundo",
+            "score": 0.001368
+          },
+          {
+            "slug": "creatordocs-revisor-vfx-3d-sem-movimento-mobile",
+            "score": 0.001078
+          }
+        ]
+      },
+      "files": {
+        "AGENT.md": "c5f1cc4dcd19a92766166975c2d3684ce14c38417b878bd2fa80c56e8c7e394c",
+        "LICENSE.txt": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+        "SOURCE.md": "48e4440b3a1123b81eb7c50588f43919ba251e718b063ee5a5b32e3dc7fb93dd"
+      }
+    }
+  ],
+  "newConceptualSkills": 1,
+  "newConceptualAgents": 1,
+  "assetsCreated": 0,
+  "note": "Geração procedural documental e revisão de render de raios cenográficos, sem executar efeitos nem contar assets."
+}

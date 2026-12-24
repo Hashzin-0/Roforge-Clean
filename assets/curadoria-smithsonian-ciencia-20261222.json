@@ -1,0 +1,691 @@
+{
+  "schemaVersion": 1,
+  "comparisonHead": "3ffa1f2de8bea68579de8c1273e22c02d69a1977",
+  "sourceDocumentation": "https://3d-api.si.edu/api-docs/",
+  "rightsGuidance": "https://www.si.edu/openaccess/faq",
+  "dedup": "Um pacote por objeto físico e uma forma por uso/corpo. IDs/SHA contra o catálogo histórico; IoU médio em cinco projeções no lote, sem afirmar deduplicação geométrica global.",
+  "excluded": [
+    "Wright Flyer completo indisponível na origem",
+    "Estereoscópio e cortadeira exibem marca do fabricante",
+    "Supernova acima do limite por primitiva",
+    "Objetos religiosos, restos humanos e artefatos militares não selecionados"
+  ],
+  "packs": [
+    {
+      "path": "public/assets/files/smithsonian-ciencia-cc0/instrumentos.zip",
+      "bytes": 1918918,
+      "sha256": "93db942f16a651a4e711ff8fdedab027603e8c4c16aa21ec1d769b673e4c938a",
+      "models": 4
+    },
+    {
+      "path": "public/assets/files/smithsonian-ciencia-cc0/fosseis.zip",
+      "bytes": 2074066,
+      "sha256": "231d59c03adee763c53b1666dfd05ddaa705aa6e738bbfecf4eca6d4540d5e1d",
+      "models": 4
+    },
+    {
+      "path": "public/assets/files/smithsonian-ciencia-cc0/bioformas.zip",
+      "bytes": 2822571,
+      "sha256": "df69acc851aca9d2a68a73c3d03d824d324860213482a82e438e94689279538e",
+      "models": 5
+    }
+  ],
+  "items": [
+    {
+      "slug": "smithsonian-telegrafo-morse",
+      "title": "Chave telegráfica Morse–Vail",
+      "originalName": "Morse-Vail Telegraph Key",
+      "role": "comunicação",
+      "collection": "National Museum of American History",
+      "sourceRecord": "nmah_1096762",
+      "packageId": "ed99f44d-3c60-4111-b666-e2908e1b64ef",
+      "sourceUrl": "https://3d.si.edu/object/3d/morse-vail-telegraph-key:ed99f44d-3c60-4111-b666-e2908e1b64ef",
+      "sourceFile": "https://3d-api.si.edu/content/document/3d_package:ed99f44d-3c60-4111-b666-e2908e1b64ef/morse-telegraph-key-20k-512-thumb.glb",
+      "sourceSearch": "https://3d-api.si.edu/api/v1.0/content/file/search?model_url=ed99f44d-3c60-4111-b666-e2908e1b64ef&file_type=glb&rows=55",
+      "sourceBytes": 154864,
+      "sourceSha256": "e39db50286254c107aba8fd214a997f71895e75b615d3a2eb843dd34e6c759b7",
+      "sourceTriangleCount": 20000,
+      "triangleCount": 20000,
+      "maxTrianglesPerPrimitive": 20000,
+      "geometrySha256": "cff725c032c2e34eec782089d246859bddc16350ae04d179407101d9dd26a66f",
+      "images": [
+        {
+          "sha256": "8d69bf19edadfd5f22c3bff952c2faff1afc704740722b868fb815f2e28cd98b",
+          "dimensions": [
+            512,
+            512
+          ]
+        },
+        {
+          "sha256": "1a33298528c62cc2de7b911101f75cb423f2fc4596a4c03fbaf8268b7fb3f852",
+          "dimensions": [
+            512,
+            512
+          ]
+        }
+      ],
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "licenseBasis": "Domínio público declarado pelo Smithsonian junto à mídia 3D na página da peça",
+      "credits": "Smithsonian Institution, National Museum of American History. Objeto de Alfred Vail e Samuel F. B. Morse. Registro nmah_1096762.",
+      "nearestSilhouette": {
+        "similarity": 0.5418,
+        "slug": "smithsonian-bateria-henry"
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/smithsonian-ciencia-cc0/instrumentos.zip",
+        "offset": 61,
+        "compressed": 458980,
+        "method": 8,
+        "bytes": 650824,
+        "sha256": "c860aa21e3461baf6eae88b6b5f91e7ae4f5da63af9042ea3ab4749d554835d6"
+      }
+    },
+    {
+      "slug": "smithsonian-bobina-page",
+      "title": "Bobina de indução de Page",
+      "originalName": "Page induction coil from US Patent #76,654",
+      "role": "eletricidade",
+      "collection": "National Museum of American History",
+      "sourceRecord": "nmah_703318",
+      "packageId": "40cf5b52-0b21-4063-95fc-aa07998eb4dd",
+      "sourceUrl": "https://3d.si.edu/object/3d/40cf5b52-0b21-4063-95fc-aa07998eb4dd",
+      "sourceFile": "https://3d-api.si.edu/content/document/3d_package:40cf5b52-0b21-4063-95fc-aa07998eb4dd/page-induction-coil-20k-512-thumb.glb",
+      "sourceSearch": "https://3d-api.si.edu/api/v1.0/content/file/search?model_url=40cf5b52-0b21-4063-95fc-aa07998eb4dd&file_type=glb&rows=55",
+      "sourceBytes": 194504,
+      "sourceSha256": "f8cf8489ecceddd5a4413c754129b9518208b3c09b7904959b6797a96997fc89",
+      "sourceTriangleCount": 20000,
+      "triangleCount": 20000,
+      "maxTrianglesPerPrimitive": 20000,
+      "geometrySha256": "ef472cabe0a2dd5efe2d838d4bd13ebf3531542916afdfe21c4859836684fe51",
+      "images": [
+        {
+          "sha256": "ed47849705a0ce7abfe180a8982d275449e338901c77f73c03385e72d904cf49",
+          "dimensions": [
+            512,
+            512
+          ]
+        },
+        {
+          "sha256": "7c05e34fc005ce5e61527d2d07ab2101b29de319171331c9eaf0bed5f76b2938",
+          "dimensions": [
+            512,
+            512
+          ]
+        }
+      ],
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "licenseBasis": "Domínio público declarado pelo Smithsonian junto à mídia 3D na página da peça",
+      "credits": "Smithsonian Institution, National Museum of American History. Registro nmah_703318.",
+      "nearestSilhouette": {
+        "similarity": 0.4674,
+        "slug": "smithsonian-briozoario-laminado"
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/smithsonian-ciencia-cc0/instrumentos.zip",
+        "offset": 459098,
+        "compressed": 511612,
+        "method": 8,
+        "bytes": 704972,
+        "sha256": "3035687c04a4f29b518f45d356d2054f9f4d0cdf809df752b31b3c2521881954"
+      }
+    },
+    {
+      "slug": "smithsonian-bateria-henry",
+      "title": "Bateria de cuba de Henry",
+      "originalName": "Henry trough battery",
+      "role": "energia",
+      "collection": "National Museum of American History",
+      "sourceRecord": "nmah_703292",
+      "packageId": "1f7d20f0-6b3f-4780-b754-91c2f9f91602",
+      "sourceUrl": "https://3d.si.edu/object/3d/henry-trough-battery:1f7d20f0-6b3f-4780-b754-91c2f9f91602",
+      "sourceFile": "https://3d-api.si.edu/content/document/3d_package:1f7d20f0-6b3f-4780-b754-91c2f9f91602/henry-trough-battery-20k-512-thumb.glb",
+      "sourceSearch": "https://3d-api.si.edu/api/v1.0/content/file/search?model_url=1f7d20f0-6b3f-4780-b754-91c2f9f91602&file_type=glb&rows=55",
+      "sourceBytes": 147712,
+      "sourceSha256": "66f02790ccf633cb2bccfa21a1ba41db29714f427744ec1b50c29e1125ea4fed",
+      "sourceTriangleCount": 20000,
+      "triangleCount": 20000,
+      "maxTrianglesPerPrimitive": 20000,
+      "geometrySha256": "d8f55a0b44983d5caa87e5943e01d4b57f2a703fe65a30859f24ac8b63400099",
+      "images": [
+        {
+          "sha256": "b0d6820c3094b077639dd713c36b0b509fbc58df081e9d2827d54ff28ae08fa1",
+          "dimensions": [
+            512,
+            512
+          ]
+        },
+        {
+          "sha256": "8ac86a0ac0a20099db1d6e0be5872c573346fa474d37b0fa0461e119c9bcfb20",
+          "dimensions": [
+            512,
+            512
+          ]
+        }
+      ],
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "licenseBasis": "Domínio público declarado pelo Smithsonian junto à mídia 3D na página da peça",
+      "credits": "Smithsonian Institution, National Museum of American History. Registro nmah_703292.",
+      "nearestSilhouette": {
+        "similarity": 0.6375,
+        "slug": "smithsonian-barnacles"
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/smithsonian-ciencia-cc0/instrumentos.zip",
+        "offset": 970769,
+        "compressed": 455303,
+        "method": 8,
+        "bytes": 624796,
+        "sha256": "8679e081d37b7012858dc84662dad29d79d15038102cf9374fcce40635847ffa"
+      }
+    },
+    {
+      "slug": "smithsonian-motor-davenport",
+      "title": "Motor elétrico de Davenport",
+      "originalName": "Davenport electric motor, US patent #132",
+      "role": "mecânica",
+      "collection": "National Museum of American History",
+      "sourceRecord": "nmah_703302",
+      "packageId": "a18922b9-a00f-4c9e-988a-f526382b15cc",
+      "sourceUrl": "https://3d.si.edu/object/3d/davenport-electric-motor-us-patent-132:a18922b9-a00f-4c9e-988a-f526382b15cc",
+      "sourceFile": "https://3d-api.si.edu/content/document/3d_package:a18922b9-a00f-4c9e-988a-f526382b15cc/davenport_electric_motor_patent_132-20k-thumb.glb",
+      "sourceSearch": "https://3d-api.si.edu/api/v1.0/content/file/search?model_url=a18922b9-a00f-4c9e-988a-f526382b15cc&file_type=glb&rows=55",
+      "sourceBytes": 188932,
+      "sourceSha256": "594678ffe9b504ee8325a301c3472fb8f8eec6c24a071a43e9ceda602a7277fd",
+      "sourceTriangleCount": 19998,
+      "triangleCount": 19998,
+      "maxTrianglesPerPrimitive": 19998,
+      "geometrySha256": "7d2e329617aac9f39313f5636981acad219882292ef090e4ef858dad44844678",
+      "images": [
+        {
+          "sha256": "1a8c0d5329c0a31247266a3e6c639271667aa860f39ec790a23977d2633620a3",
+          "dimensions": [
+            512,
+            512
+          ]
+        },
+        {
+          "sha256": "9f7307fc73b9619afb525a7af827e7322185f2cd2a6f8c0f002f97d5d1d26d16",
+          "dimensions": [
+            512,
+            512
+          ]
+        }
+      ],
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "licenseBasis": "Domínio público declarado pelo Smithsonian junto à mídia 3D na página da peça",
+      "credits": "Smithsonian Institution, National Museum of American History. Registro nmah_703302.",
+      "nearestSilhouette": {
+        "similarity": 0.4996,
+        "slug": "smithsonian-briozoario-laminado"
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/smithsonian-ciencia-cc0/instrumentos.zip",
+        "offset": 1426133,
+        "compressed": 491927,
+        "method": 8,
+        "bytes": 707320,
+        "sha256": "665a18d82386face69e9cd488e09ffd009663250bd7c4d31682153a2c74171a3"
+      }
+    },
+    {
+      "slug": "smithsonian-triceratops-montado",
+      "title": "Esqueleto de Triceratops montado",
+      "originalName": "Triceratops horridus Marsh, 1889",
+      "role": "paleontologia",
+      "collection": "National Museum of Natural History",
+      "sourceRecord": "nmnhpaleobiology_3572783",
+      "packageId": "d8c623be-4ebc-11ea-b77f-2e728ce88125",
+      "sourceUrl": "https://3d.si.edu/object/3d/triceratops-horridus-marsh-1889:d8c623be-4ebc-11ea-b77f-2e728ce88125",
+      "sourceFile": "https://3d-api.si.edu/content/document/3d_package:d8c623be-4ebc-11ea-b77f-2e728ce88125/Triceratops_20M-20k-512-thumb.glb",
+      "sourceSearch": "https://3d-api.si.edu/api/v1.0/content/file/search?model_url=d8c623be-4ebc-11ea-b77f-2e728ce88125&file_type=glb&rows=55",
+      "sourceBytes": 270996,
+      "sourceSha256": "31cc5bb6bfb825799a4505e025c82c36b98947ba47c8b6b89b659b5c8d88f418",
+      "sourceTriangleCount": 20000,
+      "triangleCount": 20000,
+      "maxTrianglesPerPrimitive": 20000,
+      "geometrySha256": "2396743e06017e57e2537d09032cee72af54a67aed5d579dce4d5ea1171d9574",
+      "images": [
+        {
+          "sha256": "6c5b91a1eac112d796690c29fa442ba2f5136431296d7be940ef56c6a6cd7dd9",
+          "dimensions": [
+            512,
+            512
+          ]
+        },
+        {
+          "sha256": "619e026c89a71ce7268b5644796ed70d45acb6d379415d913228671c9db4738b",
+          "dimensions": [
+            512,
+            512
+          ]
+        }
+      ],
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "licenseBasis": "Domínio público declarado pelo Smithsonian junto à mídia 3D na página da peça",
+      "credits": "Smithsonian Institution, National Museum of Natural History. Registro nmnhpaleobiology_3572783.",
+      "nearestSilhouette": {
+        "similarity": 0.3123,
+        "slug": "smithsonian-barnacles"
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/smithsonian-ciencia-cc0/fosseis.zip",
+        "offset": 65,
+        "compressed": 572309,
+        "method": 8,
+        "bytes": 888032,
+        "sha256": "c6e2bf539c4181a6fae0c4611de00aaf301fff52e34bcff0f1304f9590c5d6a0"
+      }
+    },
+    {
+      "slug": "smithsonian-mamute-lanoso",
+      "title": "Esqueleto de mamute-lanoso",
+      "originalName": "Mammuthus primigenius (Blumbach)",
+      "role": "paleontologia",
+      "collection": "National Museum of Natural History",
+      "sourceRecord": "nmnhpaleobiology_3447777",
+      "packageId": "341c96cd-f967-4540-8ed1-d3fc56d31f12",
+      "sourceUrl": "https://3d.si.edu/object/3d/mammuthus-primigenius-blumbach:341c96cd-f967-4540-8ed1-d3fc56d31f12",
+      "sourceFile": "https://3d-api.si.edu/content/document/3d_package:341c96cd-f967-4540-8ed1-d3fc56d31f12/woolly-mammoth-20k-512-thumb.glb",
+      "sourceSearch": "https://3d-api.si.edu/api/v1.0/content/file/search?model_url=341c96cd-f967-4540-8ed1-d3fc56d31f12&file_type=glb&rows=55",
+      "sourceBytes": 214776,
+      "sourceSha256": "235f06a68273772b500faa8748c13eafb1be17989fe602e8ae7abd8eefd57117",
+      "sourceTriangleCount": 20000,
+      "triangleCount": 20000,
+      "maxTrianglesPerPrimitive": 20000,
+      "geometrySha256": "5f15a16ab9e697c2492d72deafae4185d47a7cd75bf75b92134475cf4c3547d4",
+      "images": [
+        {
+          "sha256": "74d0a73646748c834cd146ad574241b4eb412e3d29bd7c30d2f760d1d7d1e767",
+          "dimensions": [
+            512,
+            512
+          ]
+        }
+      ],
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "licenseBasis": "Domínio público declarado pelo Smithsonian junto à mídia 3D na página da peça",
+      "credits": "Smithsonian Institution, National Museum of Natural History. Registro nmnhpaleobiology_3447777.",
+      "nearestSilhouette": {
+        "similarity": 0.3265,
+        "slug": "smithsonian-briozoario-laminado"
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/smithsonian-ciencia-cc0/fosseis.zip",
+        "offset": 572433,
+        "compressed": 535518,
+        "method": 8,
+        "bytes": 848816,
+        "sha256": "09899dfaba52659c5a9f9bb0a78445dbbb40f77c8a980ba6430be636e7a00636"
+      }
+    },
+    {
+      "slug": "smithsonian-arqueopterix",
+      "title": "Fóssil de Archaeopteryx em matriz rochosa",
+      "originalName": "Archaeopteryx siemensii Dames",
+      "role": "paleontologia",
+      "collection": "National Museum of Natural History",
+      "sourceRecord": "nmnhpaleobiology_3370783",
+      "packageId": "391660da-7c49-499c-91f5-88a298686c09",
+      "sourceUrl": "https://3d.si.edu/object/3d/391660da-7c49-499c-91f5-88a298686c09",
+      "sourceFile": "https://3d-api.si.edu/content/document/3d_package:391660da-7c49-499c-91f5-88a298686c09/PAL509743-20k-thumb.glb",
+      "sourceSearch": "https://3d-api.si.edu/api/v1.0/content/file/search?model_url=391660da-7c49-499c-91f5-88a298686c09&file_type=glb&rows=55",
+      "sourceBytes": 160256,
+      "sourceSha256": "064f1f363eac0e3fceab6af50239acb02495f250977fd400e12d99aee4738028",
+      "sourceTriangleCount": 19999,
+      "triangleCount": 19999,
+      "maxTrianglesPerPrimitive": 19999,
+      "geometrySha256": "68936ef21d3a429fbe9fea9294ab0b5c3031e8a9ff99d829263aae552d1dc511",
+      "images": [
+        {
+          "sha256": "bfd18807ec3d6126f3c065d01925de4078f46debce327cfd091e62d016ca7d41",
+          "dimensions": [
+            512,
+            512
+          ]
+        },
+        {
+          "sha256": "ba84bfdeef5a7f5245973ceaf29b50059740b8e7aec3892ccc03422210563fe4",
+          "dimensions": [
+            512,
+            512
+          ]
+        }
+      ],
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "licenseBasis": "Domínio público declarado pelo Smithsonian junto à mídia 3D na página da peça",
+      "credits": "Smithsonian Institution, National Museum of Natural History. Registro nmnhpaleobiology_3370783.",
+      "nearestSilhouette": {
+        "similarity": 0.4237,
+        "slug": "smithsonian-caranguejo-espinhoso"
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/smithsonian-ciencia-cc0/fosseis.zip",
+        "offset": 1108009,
+        "compressed": 470627,
+        "method": 8,
+        "bytes": 711600,
+        "sha256": "af8f37b673d75a50ce0a685af0076e8d48090e2fce91d583c9da562cbbbf28c3"
+      }
+    },
+    {
+      "slug": "smithsonian-caranguejo-espinhoso",
+      "title": "Caranguejo-espinhoso Lithodidae",
+      "originalName": "Lithodidae",
+      "role": "invertebrado marinho",
+      "collection": "National Museum of Natural History",
+      "sourceRecord": "nmnhinvertebratezoology_17124161",
+      "packageId": "451bcb49-01f9-4030-9d89-6f976b64572b",
+      "sourceUrl": "https://3d.si.edu/object/3d/451bcb49-01f9-4030-9d89-6f976b64572b",
+      "sourceFile": "https://3d-api.si.edu/content/document/3d_package:451bcb49-01f9-4030-9d89-6f976b64572b/Lithodidae-20k-thumb.glb",
+      "sourceSearch": "https://3d-api.si.edu/api/v1.0/content/file/search?model_url=451bcb49-01f9-4030-9d89-6f976b64572b&file_type=glb&rows=55",
+      "sourceBytes": 214844,
+      "sourceSha256": "561e77c4f078715960f595be113a748299b0dea96bbbb2b02e1f8fa5f00ab03e",
+      "sourceTriangleCount": 20000,
+      "triangleCount": 20000,
+      "maxTrianglesPerPrimitive": 20000,
+      "geometrySha256": "681ee54cd552040f9421abc25ebbe2e77f8e8f744d0b1a38ad0041140e9d80bd",
+      "images": [
+        {
+          "sha256": "98b8a5fd5a3698557fc49a9eb80833f754ffbac50778124a4e892ec18b42abf5",
+          "dimensions": [
+            512,
+            512
+          ]
+        },
+        {
+          "sha256": "8f35b85e0b0776a1d5dc3ef9f85618d1185c4db84662f737276a2a3e75409906",
+          "dimensions": [
+            512,
+            512
+          ]
+        }
+      ],
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "licenseBasis": "Domínio público declarado pelo Smithsonian junto à mídia 3D na página da peça",
+      "credits": "Smithsonian Institution, National Museum of Natural History. Registro nmnhinvertebratezoology_17124161.",
+      "nearestSilhouette": {
+        "similarity": 0.6713,
+        "slug": "smithsonian-briozoario-laminado"
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/smithsonian-ciencia-cc0/bioformas.zip",
+        "offset": 66,
+        "compressed": 538672,
+        "method": 8,
+        "bytes": 720996,
+        "sha256": "ffb122a972faadfc07d8d2da0b342567ab63554655036554297168bd4912aed5"
+      }
+    },
+    {
+      "slug": "smithsonian-coral-galhos",
+      "title": "Coral ramificado Acropora",
+      "originalName": "Acropora cervicornis",
+      "role": "recife",
+      "collection": "National Museum of Natural History",
+      "sourceRecord": null,
+      "packageId": "8e3e67d1-591a-4488-b437-dee35e796d9e",
+      "sourceUrl": "https://3d.si.edu/object/3d/acropora-cervicornis:8e3e67d1-591a-4488-b437-dee35e796d9e",
+      "sourceFile": "https://3d-api.si.edu/content/document/3d_package:8e3e67d1-591a-4488-b437-dee35e796d9e/Acropora_cervicornis-20k-thumb.glb",
+      "sourceSearch": "https://3d-api.si.edu/api/v1.0/content/file/search?model_url=8e3e67d1-591a-4488-b437-dee35e796d9e&file_type=glb&rows=55",
+      "sourceBytes": 205708,
+      "sourceSha256": "290a62bf5d4285c3d9c607fc0456633f1274889b567ffeffe707c898c8ca5d01",
+      "sourceTriangleCount": 20000,
+      "triangleCount": 20000,
+      "maxTrianglesPerPrimitive": 20000,
+      "geometrySha256": "65e099fb9b37c02d63bcda1055a05d3ead9475e78abaa647084394db789f775c",
+      "images": [
+        {
+          "sha256": "6fd296d1dcd9e87d6eface9ed357e082babfa4a6133cddf51f3c0cef37ee517d",
+          "dimensions": [
+            512,
+            512
+          ]
+        },
+        {
+          "sha256": "c7be1f7527216dc98585381e307075fb8220a0d6d04766f77aad901fb3b35213",
+          "dimensions": [
+            512,
+            512
+          ]
+        }
+      ],
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "licenseBasis": "Domínio público declarado pelo Smithsonian junto à mídia 3D na página da peça",
+      "credits": "Smithsonian Institution, National Museum of Natural History.",
+      "nearestSilhouette": {
+        "similarity": 0.4043,
+        "slug": "smithsonian-barnacles"
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/smithsonian-ciencia-cc0/bioformas.zip",
+        "offset": 538796,
+        "compressed": 537453,
+        "method": 8,
+        "bytes": 736632,
+        "sha256": "f32718c380f5d16c8ec7d4898611728d0102908051003d8c8791e6c0df3af12b"
+      }
+    },
+    {
+      "slug": "smithsonian-estrela-cesta",
+      "title": "Estrela-cesta de braços ramificados",
+      "originalName": "Astrophyton muricatum",
+      "role": "invertebrado marinho",
+      "collection": "National Museum of Natural History",
+      "sourceRecord": null,
+      "packageId": "220b1acf-257e-4362-b6e0-fd6c24d58f22",
+      "sourceUrl": "https://learninglab.si.edu/resources/view/7110339",
+      "sourceFile": "https://3d-api.si.edu/content/document/3d_package:220b1acf-257e-4362-b6e0-fd6c24d58f22/Astrophyton_muricatum-20k-thumb.glb",
+      "sourceSearch": "https://3d-api.si.edu/api/v1.0/content/file/search?model_url=220b1acf-257e-4362-b6e0-fd6c24d58f22&file_type=glb&rows=55",
+      "sourceBytes": 334972,
+      "sourceSha256": "0c5e52e6623f1c355847eaf34d7d2617ecd2df6ccb8638f1079e7e2d04b2b268",
+      "sourceTriangleCount": 19994,
+      "triangleCount": 19994,
+      "maxTrianglesPerPrimitive": 19994,
+      "geometrySha256": "8c6e0f80282f4bb693dc998d2b7f0385c0f7cb4b21d72bcb19e855679fbca438",
+      "images": [
+        {
+          "sha256": "57b021bfaea2dab70f420ceffe667d69e4437926349ff94a19e1f69d11aab76e",
+          "dimensions": [
+            512,
+            512
+          ]
+        },
+        {
+          "sha256": "0d24d0f2db43774da2b32ad1beb95716a14d679c8226d19d913df7e16f7fa654",
+          "dimensions": [
+            512,
+            512
+          ]
+        }
+      ],
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "licenseBasis": "CC0 no campo de uso da mídia 3D no Learning Lab",
+      "credits": "Smithsonian Institution, National Museum of Natural History.",
+      "nearestSilhouette": {
+        "similarity": 0.552,
+        "slug": "smithsonian-bateria-henry"
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/smithsonian-ciencia-cc0/bioformas.zip",
+        "offset": 1076308,
+        "compressed": 664747,
+        "method": 8,
+        "bytes": 1004492,
+        "sha256": "4edfe97a0b0ff8471f27b1f7ab75c0cba93e16123985d48c215a53e498c06f42"
+      }
+    },
+    {
+      "slug": "smithsonian-briozoario-laminado",
+      "title": "Briozoário laminado Aspidostoma",
+      "originalName": "Aspidostoma gigantea",
+      "role": "recife",
+      "collection": "National Museum of Natural History",
+      "sourceRecord": "nmnhinvertebratezoology_4431",
+      "packageId": "d5d45f1e-f302-453f-874f-330f7f497b2a",
+      "sourceUrl": "https://3d.si.edu/object/3d/d5d45f1e-f302-453f-874f-330f7f497b2a",
+      "sourceFile": "https://3d-api.si.edu/content/document/3d_package:d5d45f1e-f302-453f-874f-330f7f497b2a/Aspidostoma_gigantea-20k-thumb.glb",
+      "sourceSearch": "https://3d-api.si.edu/api/v1.0/content/file/search?model_url=d5d45f1e-f302-453f-874f-330f7f497b2a&file_type=glb&rows=55",
+      "sourceBytes": 226052,
+      "sourceSha256": "4354b02a27d152b449528e5898c477d9711a70621157f949f289bcee5af8f99d",
+      "sourceTriangleCount": 19999,
+      "triangleCount": 19999,
+      "maxTrianglesPerPrimitive": 19999,
+      "geometrySha256": "1fecc494e358c25fb28668cd469c3d0782644b21b05ccf544fea96bfecb42770",
+      "images": [
+        {
+          "sha256": "819303aa866ae787304ac7d3329e433bb6a1fb298af831107925dfee86d59d17",
+          "dimensions": [
+            512,
+            512
+          ]
+        },
+        {
+          "sha256": "8efa741645e2e0f1dc7ed6e084a65ec6996cc550e0c89020b1fb55b5c4b37cb8",
+          "dimensions": [
+            512,
+            512
+          ]
+        }
+      ],
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "licenseBasis": "Domínio público declarado pelo Smithsonian junto à mídia 3D na página da peça",
+      "credits": "Smithsonian Institution, National Museum of Natural History. Registro nmnhinvertebratezoology_4431.",
+      "nearestSilhouette": {
+        "similarity": 0.6713,
+        "slug": "smithsonian-caranguejo-espinhoso"
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/smithsonian-ciencia-cc0/bioformas.zip",
+        "offset": 1741120,
+        "compressed": 567150,
+        "method": 8,
+        "bytes": 753404,
+        "sha256": "7851551070070cbfd9f42541e1e4b99d244283a6524f973ed06adc7963911288"
+      }
+    },
+    {
+      "slug": "smithsonian-barnacles",
+      "title": "Fóssil de cracas sobre gastrópode",
+      "originalName": "Balanus sp Zullo: Barnacles on gastropod",
+      "role": "paleontologia marinha",
+      "collection": "National Museum of Natural History",
+      "sourceRecord": null,
+      "packageId": "b1a04138-3384-44f9-8ae2-6b8d18802f94",
+      "sourceUrl": "https://3d.si.edu/object/3d/balanus-sp-zullo-barnacles-gastropod:b1a04138-3384-44f9-8ae2-6b8d18802f94",
+      "sourceFile": "https://3d-api.si.edu/content/document/3d_package:b1a04138-3384-44f9-8ae2-6b8d18802f94/Balanus_sp_Zullo-20k-thumb.glb",
+      "sourceSearch": "https://3d-api.si.edu/api/v1.0/content/file/search?model_url=b1a04138-3384-44f9-8ae2-6b8d18802f94&file_type=glb&rows=55",
+      "sourceBytes": 171900,
+      "sourceSha256": "85d9a4f1d2913ffe38290724783c01c67549ef4d6bb03927848495b87dfff694",
+      "sourceTriangleCount": 20000,
+      "triangleCount": 20000,
+      "maxTrianglesPerPrimitive": 20000,
+      "geometrySha256": "2ffea166e6628c643b616e8ec9265eadd4977e162c7cdc4d6aa003f95422e960",
+      "images": [
+        {
+          "sha256": "916c45c864742adccfb096b7c3b595fdae6062a6ac950b0f81722fa6b04146b8",
+          "dimensions": [
+            512,
+            512
+          ]
+        },
+        {
+          "sha256": "26d7ed77ab32850c07216a92820f4c1544a2341549f3567f0b3d3277158a793a",
+          "dimensions": [
+            512,
+            512
+          ]
+        }
+      ],
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "licenseBasis": "Domínio público declarado pelo Smithsonian junto à mídia 3D na página da peça",
+      "credits": "Smithsonian Institution, National Museum of Natural History.",
+      "nearestSilhouette": {
+        "similarity": 0.6375,
+        "slug": "smithsonian-bateria-henry"
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/smithsonian-ciencia-cc0/fosseis.zip",
+        "offset": 1578691,
+        "compressed": 494538,
+        "method": 8,
+        "bytes": 651584,
+        "sha256": "dac1b4becaac95adb39c7cc7e331ad2dd20392a30ab3b9758d3fec6ffbcc9b27"
+      }
+    },
+    {
+      "slug": "smithsonian-orquidea-lycaste",
+      "title": "Flor de orquídea Lycaste",
+      "originalName": "Lycaste virginalis: Bloom",
+      "role": "botânica",
+      "collection": "Smithsonian Gardens",
+      "sourceRecord": "ofeo-sg_2018-1177A",
+      "packageId": "5ff6e90a-4ddb-4eea-a69c-40970f85fbcb",
+      "sourceUrl": "https://3d.si.edu/object/3d/lycaste-virginalis-bloom:5ff6e90a-4ddb-4eea-a69c-40970f85fbcb",
+      "sourceFile": "https://3d-api.si.edu/content/document/3d_package:5ff6e90a-4ddb-4eea-a69c-40970f85fbcb/Lycaste_virginalis-20k-thumb.glb",
+      "sourceSearch": "https://3d-api.si.edu/api/v1.0/content/file/search?model_url=5ff6e90a-4ddb-4eea-a69c-40970f85fbcb&file_type=glb&rows=55",
+      "sourceBytes": 191032,
+      "sourceSha256": "4da7e8c8aa8d83b070e11801b8fe6a9c3bd666c7bc9d6577d15b26f48316988e",
+      "sourceTriangleCount": 20000,
+      "triangleCount": 20000,
+      "maxTrianglesPerPrimitive": 20000,
+      "geometrySha256": "dd35e7c4026b37f2a5bca21facda317092f2276c254c67b3a6d76b572e13bf8e",
+      "images": [
+        {
+          "sha256": "57777a981c877a9fbeac9c42666e8a8df4869438ff9c0df0c8fcec6b60707e83",
+          "dimensions": [
+            512,
+            512
+          ]
+        },
+        {
+          "sha256": "476829b0cb2f47f3765e13ff02c1fede6bf7a4bca526d731010935f53288e891",
+          "dimensions": [
+            512,
+            512
+          ]
+        }
+      ],
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "licenseBasis": "Domínio público declarado pelo Smithsonian junto à mídia 3D na página da peça",
+      "credits": "Smithsonian Institution, Smithsonian Gardens. Registro ofeo-sg_2018-1177A.",
+      "nearestSilhouette": {
+        "similarity": 0.4598,
+        "slug": "smithsonian-briozoario-laminado"
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/smithsonian-ciencia-cc0/bioformas.zip",
+        "offset": 2308332,
+        "compressed": 513315,
+        "method": 8,
+        "bytes": 688732,
+        "sha256": "da2067faf73a5005bcee1d479034026523b9d0aa194e339904e7176c6b9eaa11"
+      }
+    }
+  ]
+}

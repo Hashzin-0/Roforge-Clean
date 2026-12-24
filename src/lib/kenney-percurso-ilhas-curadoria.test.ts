@@ -1,0 +1,31 @@
+import { createHash } from "node:crypto";
+import { readFile } from "node:fs/promises";
+import { NextRequest } from "next/server";
+import { expect, it } from "vitest";
+import batch from "../../assets/curadoria-kenney-percurso-ilhas-20261222.json";
+import { getAssetEntry } from "./resource-catalog";
+import { assetDownload } from "./server/catalog-domain-api";
+
+const digest = (data: Buffer) => createHash("sha256").update(data).digest("hex");
+it("entrega o percurso MIT completo com 18 Parts de plataformas e blocos", async () => {
+  const [row] = batch;
+  expect(batch).toHaveLength(1);
+  expect([row.platformCount, row.brickCount, row.markerCount]).toEqual([15, 3, 16]);
+  expect(row.partCount).toBe(row.platformCount + row.brickCount);
+  const entry = await getAssetEntry(row.slug);
+  expect(entry?.categories).toEqual(["maps"]);
+  expect(entry?.license).toBe("MIT");
+  expect(entry?.sourceUrl).toBe(row.sourceUrl);
+  expect(entry?.previewUrl).toBe(row.preview);
+  expect(entry?.downloadUrl).toBe(row.file);
+  expect(digest(await readFile("public" + row.preview))).toBe(row.previewSha256);
+  const url = "https://example.test/api/v3.5/assets/" + row.slug + "/download";
+  const response = await assetDownload(new NextRequest(url), row.slug);
+  expect(response.status).toBe(200);
+  expect(response.headers.get("content-type")).toBe("application/zip");
+  const zip = Buffer.from(await response.arrayBuffer());
+  expect(zip).toHaveLength(row.bytes);
+  expect(digest(zip)).toBe(row.sha256);
+  expect(zip.readUInt32LE(0)).toBe(0x04034b50);
+  for (const name of Object.keys(row.memberSha256)) expect(zip.includes(Buffer.from(name))).toBe(true);
+});

@@ -1,0 +1,126 @@
+[
+  {
+    "slug": "egomoose-ui-checkbox",
+    "category": "ui",
+    "sourceUrl": "https://github.com/EgoMoose/Rbx-Gui-Library/blob/37deb77e46be913f99ba2e39b0391c39dc9460e6/src/GuiLib/Defaults.rbxmx",
+    "author": "EgoMoose",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/EgoMoose/Rbx-Gui-Library/blob/37deb77e46be913f99ba2e39b0391c39dc9460e6/LICENSE",
+    "licenseSha256": "c961cfeffe8302bc8ca63371ae5f227a1de23de2308309114eac9b72e9a62eed",
+    "sourceCommit": "37deb77e46be913f99ba2e39b0391c39dc9460e6",
+    "sourceSha256": "34aa37c55c0b34372e160a179f2f4348d26a70c8b3ea72b2cfb3d9eafaeaae23",
+    "sourceNodes": [
+      "CheckboxLabel"
+    ],
+    "layoutSha256": "25205f65bbb8fa13c54d6a8777627689032eefc48c9535f3ae08f420027eeaab",
+    "instanceCount": 14,
+    "file": "/assets/files/egomoose-ui-estatica-mit/egomoose-ui-checkbox.zip",
+    "bytes": 3010,
+    "sha256": "4f8ae3180012cd3596d6f5a7f7ec1795a6ee66f47632ca57eb3ef2fc86779654",
+    "memberSha256": {
+      "Interface.rbxmx": "1974a9de73ae1e04fc48b6490f752709ade22e4a6b5c58482cf3e08e624172b7",
+      "LICENSE.txt": "c961cfeffe8302bc8ca63371ae5f227a1de23de2308309114eac9b72e9a62eed",
+      "LEIA-ME.txt": "873ccca5eb0ac0d034caebbd7dcd63888a20f435c84547f127cfbc581060aeda"
+    }
+  },
+  {
+    "slug": "egomoose-ui-radio",
+    "category": "ui",
+    "sourceUrl": "https://github.com/EgoMoose/Rbx-Gui-Library/blob/37deb77e46be913f99ba2e39b0391c39dc9460e6/src/GuiLib/Defaults.rbxmx",
+    "author": "EgoMoose",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/EgoMoose/Rbx-Gui-Library/blob/37deb77e46be913f99ba2e39b0391c39dc9460e6/LICENSE",
+    "licenseSha256": "c961cfeffe8302bc8ca63371ae5f227a1de23de2308309114eac9b72e9a62eed",
+    "sourceCommit": "37deb77e46be913f99ba2e39b0391c39dc9460e6",
+    "sourceSha256": "34aa37c55c0b34372e160a179f2f4348d26a70c8b3ea72b2cfb3d9eafaeaae23",
+    "sourceNodes": [
+      "RadioButtonLabel"
+    ],
+    "layoutSha256": "0a1f4ce4ea1f335ebf34944c48c4ff0cb91eab614f1c4226fc70e716d000564d",
+    "instanceCount": 22,
+    "file": "/assets/files/egomoose-ui-estatica-mit/egomoose-ui-radio.zip",
+    "bytes": 2980,
+    "sha256": "3e18e86ff00f2b2d07c45095fc72e79321b8087135d8f06a12a79ba69895d8ea",
+    "memberSha256": {
+      "Interface.rbxmx": "ec0c36a6ce6f45655b6ce0b166e27c7a901b6e122b77cd8274e081889e32ea1b",
+      "LICENSE.txt": "c961cfeffe8302bc8ca63371ae5f227a1de23de2308309114eac9b72e9a62eed",
+      "LEIA-ME.txt": "8cb23d756d9e570c5ba9556d82c38cbb091850be8e44cecb68a0186f0bd54cb6"
+    }
+  },
+  {
+    "slug": "egomoose-ui-slider",
+    "category": "ui",
+    "sourceUrl": "https://github.com/EgoMoose/Rbx-Gui-Library/blob/37deb77e46be913f99ba2e39b0391c39dc9460e6/src/GuiLib/Defaults.rbxmx",
+    "author": "EgoMoose",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/EgoMoose/Rbx-Gui-Library/blob/37deb77e46be913f99ba2e39b0391c39dc9460e6/LICENSE",
+    "licenseSha256": "c961cfeffe8302bc8ca63371ae5f227a1de23de2308309114eac9b72e9a62eed",
+    "sourceCommit": "37deb77e46be913f99ba2e39b0391c39dc9460e6",
+    "sourceSha256": "34aa37c55c0b34372e160a179f2f4348d26a70c8b3ea72b2cfb3d9eafaeaae23",
+    "sourceNodes": [
+      "SliderFrameX",
+      "SliderFrameY"
+    ],
+    "layoutSha256": "3d4ac1f200ffce376a140d00a073cff01dbcd3c12f97d9062840ada63ec9ef4f",
+    "instanceCount": 16,
+    "file": "/assets/files/egomoose-ui-estatica-mit/egomoose-ui-slider.zip",
+    "bytes": 2750,
+    "sha256": "1ee323eed2e60fc015de54d50eaa3181bca939f846a11cf2ed086542be49e427",
+    "memberSha256": {
+      "Interface.rbxmx": "fe4e800a65d2defdb5c3dc72313c280010f1780f68876513647795d65882b963",
+      "LICENSE.txt": "c961cfeffe8302bc8ca63371ae5f227a1de23de2308309114eac9b72e9a62eed",
+      "LEIA-ME.txt": "14533f330a4eafd8a7760c131b26380f6c7bb8a039d27fa81d946da9f2e079ee"
+    }
+  },
+  {
+    "slug": "egomoose-ui-dropdown",
+    "category": "ui",
+    "sourceUrl": "https://github.com/EgoMoose/Rbx-Gui-Library/blob/37deb77e46be913f99ba2e39b0391c39dc9460e6/src/GuiLib/Defaults.rbxmx",
+    "author": "EgoMoose",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/EgoMoose/Rbx-Gui-Library/blob/37deb77e46be913f99ba2e39b0391c39dc9460e6/LICENSE",
+    "licenseSha256": "c961cfeffe8302bc8ca63371ae5f227a1de23de2308309114eac9b72e9a62eed",
+    "sourceCommit": "37deb77e46be913f99ba2e39b0391c39dc9460e6",
+    "sourceSha256": "34aa37c55c0b34372e160a179f2f4348d26a70c8b3ea72b2cfb3d9eafaeaae23",
+    "sourceNodes": [
+      "DropdownButton",
+      "ListButton"
+    ],
+    "layoutSha256": "785a52d2ded7931eb24892b14562f9b8dc07d2e6870977ca70e7e34de917bacd",
+    "instanceCount": 13,
+    "file": "/assets/files/egomoose-ui-estatica-mit/egomoose-ui-dropdown.zip",
+    "bytes": 2793,
+    "sha256": "c248baa1ad7e7304ab32b470af9f1b95c3d63e8013173ed89522100cf64595e4",
+    "memberSha256": {
+      "Interface.rbxmx": "df4f6df338d9861547ad6042744cd6d4013b5d7632f7f1d54b35df48201a13c9",
+      "LICENSE.txt": "c961cfeffe8302bc8ca63371ae5f227a1de23de2308309114eac9b72e9a62eed",
+      "LEIA-ME.txt": "2e6da6c4f63ddd9f32922a3510e49dc53c4362f44306766b85a4b3bf67dc2b10"
+    }
+  },
+  {
+    "slug": "egomoose-ui-stepper",
+    "category": "ui",
+    "sourceUrl": "https://github.com/EgoMoose/Rbx-Gui-Library/blob/37deb77e46be913f99ba2e39b0391c39dc9460e6/src/GuiLib/Defaults.rbxmx",
+    "author": "EgoMoose",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/EgoMoose/Rbx-Gui-Library/blob/37deb77e46be913f99ba2e39b0391c39dc9460e6/LICENSE",
+    "licenseSha256": "c961cfeffe8302bc8ca63371ae5f227a1de23de2308309114eac9b72e9a62eed",
+    "sourceCommit": "37deb77e46be913f99ba2e39b0391c39dc9460e6",
+    "sourceSha256": "34aa37c55c0b34372e160a179f2f4348d26a70c8b3ea72b2cfb3d9eafaeaae23",
+    "sourceNodes": [
+      "IncrementButton",
+      "DecrementButton",
+      "Background"
+    ],
+    "layoutSha256": "dea33514ecb3c2682fda4df51a9106f5ba0b58bfb21ab6e19807779bc5863680",
+    "instanceCount": 13,
+    "file": "/assets/files/egomoose-ui-estatica-mit/egomoose-ui-stepper.zip",
+    "bytes": 2650,
+    "sha256": "c5d1802ae99dc12680f5561e22f9306a86e24233b11bdc05d037eaa1ce0b28a7",
+    "memberSha256": {
+      "Interface.rbxmx": "b34e99990888f906546462ed5287a902e16b4e29ebe11e0fb8ace507194f4b1a",
+      "LICENSE.txt": "c961cfeffe8302bc8ca63371ae5f227a1de23de2308309114eac9b72e9a62eed",
+      "LEIA-ME.txt": "e0690b218a2bdf02bc69faaff6b086427014403753002753ec98a317ef7119da"
+    }
+  }
+]

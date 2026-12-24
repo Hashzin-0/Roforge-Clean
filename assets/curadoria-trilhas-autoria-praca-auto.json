@@ -1,0 +1,156 @@
+{
+  "schemaVersion": 1,
+  "items": [
+    {
+      "slug": "magory-trilha-happy-flutes",
+      "title": "Happy Flutes",
+      "author": "Tomasz Kucza / Magory.net",
+      "authorUrl": "https://magory.net/",
+      "source": "https://magory.net/music-assets/",
+      "downloadEvidence": "https://magory.net/assets/MagoryNET-HappyFlutes.mp3",
+      "rightsEvidence": "https://magory.net/music-assets/",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Happy Flutes — Tomasz Kucza / Magory.net · https://magory.net/music-assets/ · CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) · áudio sem alterações.",
+      "usage": "Flautas e cordas dedilhadas para horta, feira tranquila ou roda de histórias.",
+      "style": "acústica pastoral",
+      "format": "MP3",
+      "bytes": 889801,
+      "duration": 45.432,
+      "codec": "mp3",
+      "sampleRate": 48000,
+      "channels": 2,
+      "sha256": "40cb712d9b0c1b6ba8c02338f845790252ea19214c3d0777e221a0024b116b7d",
+      "loopSeamCertified": false,
+      "upstreamPath": "MagoryNET-HappyFlutes.mp3",
+      "audioProcessing": "Nenhum; arquivo original íntegro",
+      "licenseSourceSHA256": "d5fb1ee68578d8229ff4f0bc6cce897324add25f0b9c2b0129db6bbd851eb1a8",
+      "derivedSourceNotice": "O autor identifica a improvisação de flauta sopranino por piermic, publicada em CC0, na origem da faixa.",
+      "underlyingSource": "https://freesound.org/people/piermic/sounds/324085/",
+      "underlyingSourceLicense": "CC0-1.0",
+      "fingerprintFrames": 345,
+      "fingerprintSha256": "d5ef7b27a10c7ca0b4159520f396ed3810753ea88fa512cb88faf103907d903a",
+      "nearest": [
+        {
+          "slug": "beatscribe-flauta",
+          "similarity": 0.65078,
+          "frameOffset": -173,
+          "frames": 40
+        },
+        {
+          "slug": "oga-musica-analog-beats",
+          "similarity": 0.60625,
+          "frameOffset": -190,
+          "frames": 155
+        },
+        {
+          "slug": "comigo-thedivineelf",
+          "similarity": 0.60579,
+          "frameOffset": 77,
+          "frames": 96
+        },
+        {
+          "slug": "fma-temas-peter-gresser-no-rocking-in-the-jazzhands-zone",
+          "similarity": 0.60365,
+          "frameOffset": -184,
+          "frames": 161
+        }
+      ],
+      "path": "/assets/files/trilhas-autoria-praca-auto/magory-trilha-happy-flutes.mp3",
+      "nativeStatus": "Arquivo bruto, sem AssetId, sem teste Studio; uma peça integral, não demonstrada como loop contínuo.",
+      "verifiedVersion": "Arquivo integral; decodificação estrita por FFmpeg e metadados com nome do autor e título da obra."
+    },
+    {
+      "slug": "tanner-trilha-honky-tonk-villain",
+      "title": "Honky-Tonk Villain",
+      "author": "Tanner Helland",
+      "authorUrl": "https://tannerhelland.com/music",
+      "source": "https://github.com/tannerhelland/free-music/blob/f6bfe16f49feab2181075ab86b13b24740592aa6/ogg/Honky-Tonk%20Villain.ogg",
+      "downloadEvidence": "https://raw.githubusercontent.com/tannerhelland/free-music/f6bfe16f49feab2181075ab86b13b24740592aa6/ogg/Honky-Tonk%20Villain.ogg",
+      "rightsEvidence": "https://github.com/tannerhelland/free-music/blob/f6bfe16f49feab2181075ab86b13b24740592aa6/LICENSE.md",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Honky-Tonk Villain — Tanner Helland · https://github.com/tannerhelland/free-music/blob/f6bfe16f49feab2181075ab86b13b24740592aa6/ogg/Honky-Tonk%20Villain.ogg · CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) · áudio sem alterações.",
+      "usage": "Piano sincopado para um salão de minijogos ou a apresentação de um personagem cômico.",
+      "style": "piano honky-tonk",
+      "format": "OGG",
+      "bytes": 1669111,
+      "duration": 59.757732,
+      "codec": "vorbis",
+      "sampleRate": 44100,
+      "channels": 2,
+      "sha256": "8b3be711a01ed17eb1382df26abaabac314c21b7ffb59a28ac54f817b913356e",
+      "loopSeamCertified": false,
+      "upstreamPath": "ogg/Honky-Tonk Villain.ogg",
+      "audioProcessing": "Nenhum; arquivo original íntegro",
+      "licenseSourceSHA256": "10db8c902821b2ccdec6d0c58176467bebf6cd881eda9e28156eed5e1007589a",
+      "sourceCommit": "f6bfe16f49feab2181075ab86b13b24740592aa6",
+      "fingerprintFrames": 461,
+      "fingerprintSha256": "82d3a48d9cf713dd84eeba7b59bf94421b0251084b4d703a73053693d6c00f39",
+      "nearest": [
+        {
+          "slug": "oga-musica-krakatoa",
+          "similarity": 0.58638,
+          "frameOffset": -321,
+          "frames": 140
+        },
+        {
+          "slug": "comigo-sewercity",
+          "similarity": 0.5854,
+          "frameOffset": -345,
+          "frames": 116
+        },
+        {
+          "slug": "abstraction-trilha-75394c5b688d",
+          "similarity": 0.5846,
+          "frameOffset": -280,
+          "frames": 181
+        },
+        {
+          "slug": "oga-musica-magician-village-loop",
+          "similarity": 0.58131,
+          "frameOffset": -363,
+          "frames": 98
+        }
+      ],
+      "path": "/assets/files/trilhas-autoria-praca-auto/tanner-trilha-honky-tonk-villain.ogg",
+      "nativeStatus": "Arquivo bruto, sem AssetId, sem teste Studio; uma peça integral, não demonstrada como loop contínuo.",
+      "verifiedVersion": "Arquivo integral; decodificação estrita por FFmpeg e metadados com nome do autor e título da obra."
+    }
+  ],
+  "dedup": {
+    "catalogHead": "55fab4964e672694175fceadd172e09f59e5d4f6",
+    "catalogMusicRows": 108,
+    "exactHashRows": 108,
+    "fingerprintedRows": 92,
+    "tooShortForChromaprint": [
+      "beatscribe-aparece-chefe",
+      "beatscribe-carga",
+      "beatscribe-ecos",
+      "beatscribe-falha",
+      "beatscribe-fim-jogo",
+      "beatscribe-final-feliz",
+      "beatscribe-inicio-fase",
+      "beatscribe-marcha",
+      "beatscribe-noticia",
+      "beatscribe-orgao",
+      "beatscribe-revelacao",
+      "beatscribe-suspense",
+      "beatscribe-susto",
+      "beatscribe-tempo-acabando",
+      "beatscribe-tesouro",
+      "beatscribe-vitoria"
+    ],
+    "referenceFingerprints": 92,
+    "checkedNewTracks": 4,
+    "registrySourcePreviouslyPublished": false,
+    "method": "Fonte, título, compositor e composição conferidos. SHA-256 integral e Chromaprint/FFmpeg, alinhamento com busca de deslocamento e janelas de coincidência de pelo menos 32 frames; compara gravações disponíveis, não todo arranjo, remix ou reinterpretação.",
+    "threshold": 0.82
+  },
+  "doomNote": "Trilhas autorais - Piano honky-tonk e flautas de feira.md",
+  "compatibility": {
+    "studioTested": false,
+    "uploadedToRoblox": false,
+    "official": "https://create.roblox.com/docs/audio/assets"
+  }
+}

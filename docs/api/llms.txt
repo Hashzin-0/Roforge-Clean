@@ -1,0 +1,23 @@
+# Roforge API — LLM guide
+System: /api/v0
+Users: /api/v1
+Documentation: /api/v0.5/docs
+Engine 2D: /api/v2
+Editor3D: /api/v2.2
+Catalog: /api/v3
+Assets: /api/v3.5
+
+Creation: POST /api/v2/ui/create or /api/v2.2/ui/create with {"name":"Example"}. Read response.data (UiDocument).
+Edits: POST /api/v2/ui/operations or /api/v2.2/ui/operations with {"document":..., "operations":[...]}.
+Use addNode(id, className, parentId), setProperty(nodeId, property, value), setMotion, setInteractions.
+Validation: POST /ui/validate; Export: POST /ui/export with {"document":...,"format":"rbxmx","mode":"static"}.
+Use typed Roblox values (UDim2, Color3, EnumItem). No authentication key. Respect rate limits and 8 MB body.
+Docs: /api/v0.5/docs/examples, /api/v0.5/docs/engine/2d and /api/v0.5/docs/engine/3d.
+Preview is a structured scene, not Roblox rendering; tests are static.
+
+Machine-readable JSON Schema: GET /api/v2/schemas and GET /api/v2.2/schemas (generated from Zod, with operation-specific variants).
+
+EditorJogo: /api/v2.5/game-editor (EM DESENVOLVIMENTO; HTTP 501)
+Geração3D: /api/v2.7/generate-3d (EM BREVE; HTTP 501)
+Desejos do usuário: GET/PUT/DELETE /api/v1/wishlist (JWT obrigatório). Lançamentos: POST /api/v1/releases (equipe autorizada).
+MCP: wishlist (consulta), wishlist_add, wishlist_remove. Descoberta por namespace: v2, v2.2, v2.5 e v2.7.

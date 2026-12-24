@@ -1,0 +1,337 @@
+{
+  "schemaVersion": 1,
+  "catalogProfiles": [
+    {
+      "slug": "creatordocs-revisor-composicao-canvasgroup",
+      "kind": "agent",
+      "title": "Revisor de composição e recorte por CanvasGroup",
+      "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/CanvasGroup.yaml#L58-L76",
+      "author": "Roforge / Roblox Creator Documentation Contributors",
+      "license": "CC-BY-4.0",
+      "sourceRevision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+      "licenseUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/LICENSE",
+      "licenseSha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "reference": {
+        "path": "content/en-us/reference/engine/classes/CanvasGroup.yaml",
+        "range": [
+          58,
+          76
+        ],
+        "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/CanvasGroup.yaml#L58-L76",
+        "primaryUrl": "https://create.roblox.com/docs/reference/engine/classes/CanvasGroup/GroupTransparency",
+        "sha256": "177b6a3c0633f0be6091e0904c6e9cb5c9ba7873e388cac34002b36b7bb453e3",
+        "blobSha1": "288151f532895440f0b4eabfba4add10b64b3acc",
+        "fragmentSha256": "08df6a27f397489d3403659909a0733a01b658b6c330819c4c7a98104845816c"
+      },
+      "references": [
+        {
+          "path": "content/en-us/reference/engine/classes/CanvasGroup.yaml",
+          "range": [
+            58,
+            76
+          ],
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/CanvasGroup.yaml#L58-L76",
+          "primaryUrl": "https://create.roblox.com/docs/reference/engine/classes/CanvasGroup/GroupTransparency",
+          "sha256": "177b6a3c0633f0be6091e0904c6e9cb5c9ba7873e388cac34002b36b7bb453e3",
+          "blobSha1": "288151f532895440f0b4eabfba4add10b64b3acc",
+          "fragmentSha256": "08df6a27f397489d3403659909a0733a01b658b6c330819c4c7a98104845816c"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/CanvasGroup.yaml",
+          "range": [
+            11,
+            31
+          ],
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/CanvasGroup.yaml#L11-L31",
+          "primaryUrl": "https://create.roblox.com/docs/reference/engine/classes/CanvasGroup",
+          "sha256": "177b6a3c0633f0be6091e0904c6e9cb5c9ba7873e388cac34002b36b7bb453e3",
+          "blobSha1": "288151f532895440f0b4eabfba4add10b64b3acc",
+          "fragmentSha256": "6f14d4b746ded3200f01f21469961e1069e54d95f4264b1dcaf2134abf6edcb7"
+        }
+      ],
+      "markers": [
+        "ZIndexBehavior.Sibling",
+        "GroupTransparency",
+        "0,75",
+        "textura vazia"
+      ],
+      "differentFrom": {
+        "creatordocs-revisao-recortes-topbar": "Viewport, topbar e hitbox não explicam clipping local de um contêiner composto.",
+        "creatordocs-revisor-densidade-surfacegui": "Densidade mundo/SurfaceGui não é o limite de um render composto de filhos.",
+        "andrian-revisor-montagem-interface": "Localização arquitetural do ScreenGui é distinta de composição e orçamento de textura."
+      },
+      "lexicalDedup": {
+        "metric": "jaccard-word-4grams-ptbr",
+        "inventoryAgentsChecked": 93,
+        "nearest": [
+          {
+            "slug": "tencent-revisor-fundos-rolagem",
+            "score": 0.003067
+          },
+          {
+            "slug": "arcade-revisor-contorno-alpha",
+            "score": 0.001678
+          },
+          {
+            "slug": "roagent-revisor-contextos-edicao-sessao",
+            "score": 0.00161
+          }
+        ]
+      },
+      "files": {
+        "AGENT.md": "591e113ca4992270a8c57426d95161e6f3076d3984fc4d851946d1dd7d53817d",
+        "SOURCE.md": "84af5890f3bface41bedd53dba27ca3db134ec75b2e44fd9bb2f32f5ce8c6062",
+        "LICENSE.txt": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+      },
+      "runtimeInStudio": false,
+      "embeddedTools": false
+    },
+    {
+      "slug": "creatordocs-revisor-pivo-modelo",
+      "kind": "agent",
+      "title": "Revisor de pivô efetivo de modelos artísticos",
+      "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/Model.yaml#L209-L249",
+      "author": "Roforge / Roblox Creator Documentation Contributors",
+      "license": "CC-BY-4.0",
+      "sourceRevision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+      "licenseUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/LICENSE",
+      "licenseSha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "reference": {
+        "path": "content/en-us/reference/engine/classes/Model.yaml",
+        "range": [
+          209,
+          249
+        ],
+        "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/Model.yaml#L209-L249",
+        "primaryUrl": "https://create.roblox.com/docs/reference/engine/classes/Model/WorldPivot",
+        "sha256": "6ea8ce0636606aae5a5e8f11f0f746d5d2f9e5fce3c932fce63469f8ce601dee",
+        "blobSha1": "481fda41450f035bb3fed9e68a82d059d2b3e622",
+        "fragmentSha256": "d46b48faa4f181cfddb7088049fa0c2a57fc990da4a21a295724cd4f4d1f63fd"
+      },
+      "references": [
+        {
+          "path": "content/en-us/reference/engine/classes/Model.yaml",
+          "range": [
+            209,
+            249
+          ],
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/Model.yaml#L209-L249",
+          "primaryUrl": "https://create.roblox.com/docs/reference/engine/classes/Model/WorldPivot",
+          "sha256": "6ea8ce0636606aae5a5e8f11f0f746d5d2f9e5fce3c932fce63469f8ce601dee",
+          "blobSha1": "481fda41450f035bb3fed9e68a82d059d2b3e622",
+          "fragmentSha256": "d46b48faa4f181cfddb7088049fa0c2a57fc990da4a21a295724cd4f4d1f63fd"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/Model.yaml",
+          "range": [
+            131,
+            178
+          ],
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/Model.yaml#L131-L178",
+          "primaryUrl": "https://create.roblox.com/docs/reference/engine/classes/Model/PrimaryPart",
+          "sha256": "6ea8ce0636606aae5a5e8f11f0f746d5d2f9e5fce3c932fce63469f8ce601dee",
+          "blobSha1": "481fda41450f035bb3fed9e68a82d059d2b3e622",
+          "fragmentSha256": "651cf1dc97fb13f2f0def8b0d616ed2b7d658b4eea2005dab7f61d0e2ef80ad8"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/BasePart.yaml",
+          "range": [
+            1482,
+            1509
+          ],
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/BasePart.yaml#L1482-L1509",
+          "primaryUrl": "https://create.roblox.com/docs/reference/engine/classes/BasePart/PivotOffset",
+          "sha256": "db65bde126508eb6291759400824f72836c2070b7609cc44145556d5d1bcc15d",
+          "blobSha1": "bb506c1de4df5cedc6fd641070cefbf236f3c548",
+          "fragmentSha256": "05d79890740a5e4c5535acb20a818021ea3525b42c4bdb68245e8bb8d980af85"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/PVInstance.yaml",
+          "range": [
+            97,
+            119
+          ],
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/PVInstance.yaml#L97-L119",
+          "primaryUrl": "https://create.roblox.com/docs/reference/engine/classes/PVInstance/GetPivot",
+          "sha256": "b185af51e4554fd56cd25968c160248123330fed488d4a602901d78d9de30687",
+          "blobSha1": "fb12ade8e18d799ea8c6601282c75c29149986ac",
+          "fragmentSha256": "2f3a212a06c8ce356eb3ec8fd1e6746915721c4bb9c186d3e6d02afb17b2cdba"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/PVInstance.yaml",
+          "range": [
+            120,
+            167
+          ],
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/PVInstance.yaml#L120-L167",
+          "primaryUrl": "https://create.roblox.com/docs/reference/engine/classes/PVInstance/PivotTo",
+          "sha256": "b185af51e4554fd56cd25968c160248123330fed488d4a602901d78d9de30687",
+          "blobSha1": "fb12ade8e18d799ea8c6601282c75c29149986ac",
+          "fragmentSha256": "8caabe2dd2c58b3fa77b630d426e04286a63e12943288b8db4e7ab2fdb2cb6c2"
+        }
+      ],
+      "markers": [
+        "WorldPivot",
+        "PrimaryPart",
+        "PivotOffset",
+        "marcadores travados"
+      ],
+      "differentFrom": {
+        "mrcalderon-cenario-transferencia-review": "A entrega de cenários testa importação geral; este papel discrimina a resolução do pivô e efeitos na base.",
+        "creatordocs-revisor-dobradica-referencial": "Attachments de dobradiça física não definem o pivô de um grupo artístico ancorado.",
+        "roagent-revisor-contextos-edicao-sessao": "A comparação cliente/servidor geral não determina a transformação geométrica de um modelo."
+      },
+      "lexicalDedup": {
+        "metric": "jaccard-word-4grams-ptbr",
+        "inventoryAgentsChecked": 93,
+        "nearest": [
+          {
+            "slug": "rgblox-revisor-leitura-material-pbr",
+            "score": 0.001366
+          },
+          {
+            "slug": "creatordocs-revisor-direcao-audio",
+            "score": 0.001259
+          },
+          {
+            "slug": "yamazaki-revisor-aparencia-interativa",
+            "score": 0.0
+          }
+        ]
+      },
+      "files": {
+        "AGENT.md": "581778fa19ac1746256d909831b149fd9906c7ade87b6fce99bb7c58cfa5c988",
+        "SOURCE.md": "e787ca7aa38f6ea74b393a6fda60273eb370e4425b4f88db0c3ab29a6f7315ea",
+        "LICENSE.txt": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+      },
+      "runtimeInStudio": false,
+      "embeddedTools": false
+    },
+    {
+      "slug": "creatordocs-revisor-entrega-haptica",
+      "kind": "agent",
+      "title": "Revisor de entrega tátil e alternativa visual",
+      "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/HapticEffect.yaml#L231-L249",
+      "author": "Roforge / Roblox Creator Documentation Contributors",
+      "license": "CC-BY-4.0",
+      "sourceRevision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+      "licenseUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/LICENSE",
+      "licenseSha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "reference": {
+        "path": "content/en-us/reference/engine/classes/HapticEffect.yaml",
+        "range": [
+          231,
+          249
+        ],
+        "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/HapticEffect.yaml#L231-L249",
+        "primaryUrl": "https://create.roblox.com/docs/reference/engine/classes/HapticEffect/Ended",
+        "sha256": "100e774541ad09c0c9605e51965d83e83b1dded99a41d7920fde5b16a810e981",
+        "blobSha1": "3f9e2e5a629404e1eba83e2c8d72136f97675f07",
+        "fragmentSha256": "1fcb43187a349a64dc15a2ac888513270f62f5e9c7e04d2ff42df04f42429310"
+      },
+      "references": [
+        {
+          "path": "content/en-us/reference/engine/classes/HapticEffect.yaml",
+          "range": [
+            231,
+            249
+          ],
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/HapticEffect.yaml#L231-L249",
+          "primaryUrl": "https://create.roblox.com/docs/reference/engine/classes/HapticEffect/Ended",
+          "sha256": "100e774541ad09c0c9605e51965d83e83b1dded99a41d7920fde5b16a810e981",
+          "blobSha1": "3f9e2e5a629404e1eba83e2c8d72136f97675f07",
+          "fragmentSha256": "1fcb43187a349a64dc15a2ac888513270f62f5e9c7e04d2ff42df04f42429310"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/HapticEffect.yaml",
+          "range": [
+            131,
+            147
+          ],
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/HapticEffect.yaml#L131-L147",
+          "primaryUrl": "https://create.roblox.com/docs/reference/engine/classes/HapticEffect/Play",
+          "sha256": "100e774541ad09c0c9605e51965d83e83b1dded99a41d7920fde5b16a810e981",
+          "blobSha1": "3f9e2e5a629404e1eba83e2c8d72136f97675f07",
+          "fragmentSha256": "664462d854c8491be7625ec2938577ea787de9d384a43ae0ed3ffc75fe4d1f65"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/HapticEffect.yaml",
+          "range": [
+            213,
+            229
+          ],
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/HapticEffect.yaml#L213-L229",
+          "primaryUrl": "https://create.roblox.com/docs/reference/engine/classes/HapticEffect/Stop",
+          "sha256": "100e774541ad09c0c9605e51965d83e83b1dded99a41d7920fde5b16a810e981",
+          "blobSha1": "3f9e2e5a629404e1eba83e2c8d72136f97675f07",
+          "fragmentSha256": "000ebe31583a5d33447cc81e9057147d83fa3f2590af9de41c7bfe81dff34950"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/HapticEffect.yaml",
+          "range": [
+            30,
+            49
+          ],
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/HapticEffect.yaml#L30-L49",
+          "primaryUrl": "https://create.roblox.com/docs/reference/engine/classes/HapticEffect/Looped",
+          "sha256": "100e774541ad09c0c9605e51965d83e83b1dded99a41d7920fde5b16a810e981",
+          "blobSha1": "3f9e2e5a629404e1eba83e2c8d72136f97675f07",
+          "fragmentSha256": "3cebc72fa0a27095cb45e7e0bc87f26cd858c25c4365773612c14c4b3f5da9dd"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/HapticEffect.yaml",
+          "range": [
+            11,
+            22
+          ],
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/HapticEffect.yaml#L11-L22",
+          "primaryUrl": "https://create.roblox.com/docs/reference/engine/classes/HapticEffect",
+          "sha256": "100e774541ad09c0c9605e51965d83e83b1dded99a41d7920fde5b16a810e981",
+          "blobSha1": "3f9e2e5a629404e1eba83e2c8d72136f97675f07",
+          "fragmentSha256": "760074976063baa4f6570955a133d870dec12b316664b60236c80483d98f317a"
+        }
+      ],
+      "markers": [
+        "HapticEffect",
+        "Ended",
+        "Looped",
+        "alternativa visível"
+      ],
+      "differentFrom": {
+        "donchitos-accessibility-specialist": "Avaliador geral de alternativas sensoriais não distingue a vida de um HapticEffect de hardware.",
+        "izzy-revisor-estados-interativos": "Identificar estados do botão não prova percepção física do feedback tátil.",
+        "rgblox-revisor-entrega-cues-sonoros": "Onset e cauda de uma forma de onda sonora não provam vibração percebida."
+      },
+      "lexicalDedup": {
+        "metric": "jaccard-word-4grams-ptbr",
+        "inventoryAgentsChecked": 93,
+        "nearest": [
+          {
+            "slug": "jashan-revisor-ausencia-valores-ui",
+            "score": 0.003472
+          },
+          {
+            "slug": "roagent-revisor-contextos-edicao-sessao",
+            "score": 0.001658
+          },
+          {
+            "slug": "rgblox-revisor-entrega-cues-sonoros",
+            "score": 0.00146
+          }
+        ]
+      },
+      "files": {
+        "AGENT.md": "52b5877bd547437c8298e5d46c402bb00a847765c83a7b9ed3b2ee035aa1f4d2",
+        "SOURCE.md": "7bcb171ef98fff63896455218a9cae6122072d1e30ce26a1d3942d73c44a4065",
+        "LICENSE.txt": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+      },
+      "runtimeInStudio": false,
+      "embeddedTools": false
+    }
+  ],
+  "exclusions": [
+    "Contorno UIStroke e degradê: fronteira já trabalhada pela skill de conversão responsiva.",
+    "O efeito de vibração não é comprovado por um retorno de chamada ou encerramento lógico.",
+    "A documentação YAML não é empacotada nem executada."
+  ]
+}

@@ -1,0 +1,232 @@
+{
+  "schemaVersion": 1,
+  "baseCommit": "e28b28c756982ea98584fcb09c67c15e2d94a2f7",
+  "policy": "Roblox Studio, desenvolvimento independente de engine ou pipeline 3D/design com uso concreto no Roblox",
+  "count": {
+    "retiredSlugs": 9,
+    "substitutes": 2,
+    "netActive": -7
+  },
+  "decisions": [
+    {
+      "slug": "donchitos-godot-shader-specialist",
+      "title": "Especialista em shaders Godot 4",
+      "decision": "somente-historico",
+      "rationale": "O núcleo usa linguagem e pipelines Godot; VFX ambientais, PBR e pós-processamento local já têm revisores ou receitas Roblox.",
+      "related": [
+        "claudeblox-vfx-ambientais-revisao",
+        "rgblox-revisor-leitura-material-pbr",
+        "creatordocs-camera-posprocessamento-local"
+      ],
+      "sourceUrl": "https://github.com/Donchitos/Claude-Code-Game-Studios/blob/abc0de79d6ceb0b5d7aa693945849b3937afbe6a/.claude/agents/godot-shader-specialist.md",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/Donchitos/Claude-Code-Game-Studios/blob/abc0de79d6ceb0b5d7aa693945849b3937afbe6a/LICENSE",
+      "localHistoricalFiles": {
+        "LICENSE.txt": "6ecc068715c0edffc4bc21e5dca450803e0a45af145f72221da23d14e7588359",
+        "AGENT.md": "a1dfbad09f249122833d5357b070dbeddc101d8b468cc970b4cf112ffae55917",
+        "SOURCE.md": "de9c883d5dc15a564f819355c9b84a65f438e2fd37a13b2a44b6cd5dd248661b"
+      },
+      "substitute": null
+    },
+    {
+      "slug": "donchitos-unity-addressables-specialist",
+      "title": "Revisor de carregamento Unity Addressables",
+      "decision": "substituido",
+      "rationale": "Porta só a distinção entre ciclo da operação e posse de instâncias, para prévias 3D descartáveis no Roblox. Não porta grupos, bundles, handles, APIs ou uma promessa de descarregar cache.",
+      "related": [
+        "creatordocs-revisor-preload-critico",
+        "aronov-streaming-vinculo-componente-review",
+        "mrcalderon-cenario-transferencia-review"
+      ],
+      "sourceUrl": "https://github.com/Donchitos/Claude-Code-Game-Studios/blob/abc0de79d6ceb0b5d7aa693945849b3937afbe6a/.claude/agents/unity-addressables-specialist.md",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/Donchitos/Claude-Code-Game-Studios/blob/abc0de79d6ceb0b5d7aa693945849b3937afbe6a/LICENSE",
+      "localHistoricalFiles": {
+        "LICENSE.txt": "6ecc068715c0edffc4bc21e5dca450803e0a45af145f72221da23d14e7588359",
+        "AGENT.md": "611ac322013a1a93dbf118c89e642adbe8ba9dc2514c6a14ef3e7a0ddf46838a",
+        "SOURCE.md": "6eb48ad4bc0d2d52ddc20c45ea1438f3e94a3f238b0190cdd5281874340f18bc"
+      },
+      "substitute": "donchitos-revisor-posse-previa-3d-roblox"
+    },
+    {
+      "slug": "donchitos-unity-dots-specialist",
+      "title": "Revisor de arquitetura Unity DOTS/ECS",
+      "decision": "somente-historico",
+      "rationale": "Chunks, arquétipos, jobs e buffers do DOTS não são APIs Roblox; a família Matter já oferece orientação concreta de ECS Roblox.",
+      "related": [
+        "matter084-patch-limpar-campo-opcional"
+      ],
+      "sourceUrl": "https://github.com/Donchitos/Claude-Code-Game-Studios/blob/abc0de79d6ceb0b5d7aa693945849b3937afbe6a/.claude/agents/unity-dots-specialist.md",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/Donchitos/Claude-Code-Game-Studios/blob/abc0de79d6ceb0b5d7aa693945849b3937afbe6a/LICENSE",
+      "localHistoricalFiles": {
+        "LICENSE.txt": "6ecc068715c0edffc4bc21e5dca450803e0a45af145f72221da23d14e7588359",
+        "AGENT.md": "1c001fadf27ae8d28485927a47eac9e9ef2a6515ebf1382f561bcedcf18d3607",
+        "SOURCE.md": "3bc807f7ad2cf17aecef87a16a83f29b2206abdcb977c50beaccdc91ad4621b1"
+      },
+      "substitute": null
+    },
+    {
+      "slug": "donchitos-ue-umg-specialist",
+      "title": "Revisor de foco e layout UMG/CommonUI",
+      "decision": "somente-historico",
+      "rationale": "Bindings e widgets dependem de UMG. Candidatos de retorno de foco e propagação direcional já têm guias Roblox; o revisor de console cobre a dimensão de evidência.",
+      "related": [
+        "focusnav-candidatos-retorno-apos-desmontagem",
+        "focusnav-propagacao-editor-da-grade",
+        "mrcalderon-console-gauntlet-review"
+      ],
+      "sourceUrl": "https://github.com/Donchitos/Claude-Code-Game-Studios/blob/abc0de79d6ceb0b5d7aa693945849b3937afbe6a/.claude/agents/ue-umg-specialist.md",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/Donchitos/Claude-Code-Game-Studios/blob/abc0de79d6ceb0b5d7aa693945849b3937afbe6a/LICENSE",
+      "localHistoricalFiles": {
+        "LICENSE.txt": "6ecc068715c0edffc4bc21e5dca450803e0a45af145f72221da23d14e7588359",
+        "AGENT.md": "7c5bde45ca88bf64f72e52e68ed3009eadc4ff9e7903dc5b6fa93ea7400b8223",
+        "SOURCE.md": "7541054bf7794e8d201a3ed90b9baab465d384f33ecc0972f6be1a7ebfec4546"
+      },
+      "substitute": null
+    },
+    {
+      "slug": "donchitos-ue-gas-specialist",
+      "title": "Revisor de habilidades e efeitos Unreal GAS",
+      "decision": "substituido",
+      "rationale": "Porta apenas sobreposição, expiração e recomposição de modificadores com exemplos sintéticos; não porta Unreal GAS, tags, rede ou sistemas de habilidades.",
+      "related": [
+        "fog-roblox-luau-gameplay-programmer",
+        "creatordocs-animacao-cancelamento-revisao",
+        "playtester-revisor-bases-tempo"
+      ],
+      "sourceUrl": "https://github.com/Donchitos/Claude-Code-Game-Studios/blob/abc0de79d6ceb0b5d7aa693945849b3937afbe6a/.claude/agents/ue-gas-specialist.md",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/Donchitos/Claude-Code-Game-Studios/blob/abc0de79d6ceb0b5d7aa693945849b3937afbe6a/LICENSE",
+      "localHistoricalFiles": {
+        "LICENSE.txt": "6ecc068715c0edffc4bc21e5dca450803e0a45af145f72221da23d14e7588359",
+        "AGENT.md": "38e1bb213297fe81cddb15b2d79af16957896c89545d0e76d5b48de3009f8878",
+        "SOURCE.md": "0684fc3c49be9f483f411dbe3b22b7a56ac6dde3f2738144de76a700be309fd1"
+      },
+      "substitute": "donchitos-revisor-modificadores-sobrepostos"
+    },
+    {
+      "slug": "donchitos-godot-gdextension-specialist",
+      "title": "Revisor de integração Godot GDExtension",
+      "decision": "somente-historico",
+      "rationale": "A ABI GDExtension, bindings e empacotamento de binários por plataforma não têm contraparte útil nesse recorte; a orientação genérica sobre medir antes de migrar já existe.",
+      "related": [
+        "donchitos-performance-analyst"
+      ],
+      "sourceUrl": "https://github.com/Donchitos/Claude-Code-Game-Studios/blob/abc0de79d6ceb0b5d7aa693945849b3937afbe6a/.claude/agents/godot-gdextension-specialist.md",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/Donchitos/Claude-Code-Game-Studios/blob/abc0de79d6ceb0b5d7aa693945849b3937afbe6a/LICENSE",
+      "localHistoricalFiles": {
+        "LICENSE.txt": "6ecc068715c0edffc4bc21e5dca450803e0a45af145f72221da23d14e7588359",
+        "AGENT.md": "699ffecd44280c025ae00f67906b10293a19f34fbf82617451249574272d9011",
+        "SOURCE.md": "2cb3842f0748e5dd81b2d074e5e1c33147a5fc144f591d17a09c18f3b882aadd"
+      },
+      "substitute": null
+    },
+    {
+      "slug": "blazium-luau-portabilidade-review",
+      "title": "Revisor de portabilidade Luau para Blazium",
+      "decision": "somente-historico",
+      "rationale": "A tarefa é sair de Roblox para Blazium e validar um novo host específico. Fronteiras de módulos Roblox não exigem portar informações de um host de fora do recorte.",
+      "related": [
+        "toilanguyen-game-technical-director",
+        "fog-roblox-luau-gameplay-programmer"
+      ],
+      "sourceUrl": "https://github.com/blazium-games/blazium-subagents/blob/b99f6ed1d21628de5a88264cff55152f2e75dc1e/agents/blazium-luau-specialist.md",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/blazium-games/blazium-subagents/blob/b99f6ed1d21628de5a88264cff55152f2e75dc1e/LICENSE",
+      "localHistoricalFiles": {
+        "LICENSE.txt": "b50b9f9985cea0bd63d38aa32b8e219f9fc8a2b59da322be5707fbc15aa66cc2",
+        "AGENT.md": "da58195bd4c7b1ab59f283468b20790b350e915c2ce3df5a8f889abc3457787f",
+        "SOURCE.md": "1fd57c5ddb42e2be916f24a5b4a3bfbf59658dfa17fbe09d141360943b9a1880"
+      },
+      "substitute": null
+    },
+    {
+      "slug": "blazium-export-evidencia-review",
+      "title": "Revisor de artefatos de exportação Blazium",
+      "decision": "somente-historico",
+      "rationale": "Templates de exportação Blazium, Web/threads e builds nativos não equivalem a abrir, importar ou usar recursos no Roblox. O catálogo já cobre a transferência de cenários e a conferência de FBX.",
+      "related": [
+        "mrcalderon-cenario-transferencia-review",
+        "rodesigner-roblox-fbx-roundtrip"
+      ],
+      "sourceUrl": "https://github.com/blazium-games/blazium-subagents/blob/b99f6ed1d21628de5a88264cff55152f2e75dc1e/agents/blazium-export-specialist.md",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/blazium-games/blazium-subagents/blob/b99f6ed1d21628de5a88264cff55152f2e75dc1e/LICENSE",
+      "localHistoricalFiles": {
+        "LICENSE.txt": "b50b9f9985cea0bd63d38aa32b8e219f9fc8a2b59da322be5707fbc15aa66cc2",
+        "AGENT.md": "fcd9316ff96dc5708d1d12f12fa184be58cf244db5bea42acab26ac384059b05",
+        "SOURCE.md": "61408ae62b2f4d66644c6bad0c0a1da0939d038704db202c781a6108f308aa90"
+      },
+      "substitute": null
+    },
+    {
+      "slug": "blazium-autowork-evidencia-review",
+      "title": "Revisor de evidências Autowork no Blazium",
+      "decision": "somente-historico",
+      "rationale": "Autowork, descoberta e runners de linguagens mistas dependem de Blazium. Suítes vazias, cobertura e asserções observáveis já têm revisores adequados.",
+      "related": [
+        "nixera-revisor-cobertura-contagem",
+        "gatekeeper-revisor-observaveis-qa",
+        "tencent-revisor-frescor-evidencias"
+      ],
+      "sourceUrl": "https://github.com/blazium-games/blazium-subagents/blob/b99f6ed1d21628de5a88264cff55152f2e75dc1e/agents/blazium-autowork-specialist.md",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/blazium-games/blazium-subagents/blob/b99f6ed1d21628de5a88264cff55152f2e75dc1e/LICENSE",
+      "localHistoricalFiles": {
+        "LICENSE.txt": "b50b9f9985cea0bd63d38aa32b8e219f9fc8a2b59da322be5707fbc15aa66cc2",
+        "AGENT.md": "ee1cbbbbd63040d6378622936b9995d8dab20a803474ed69dc63b840affc916c",
+        "SOURCE.md": "9d14d7da53071124fcd09840b740f507b641c0b2eb88b0e3b288c48ca9b984b2"
+      },
+      "substitute": null
+    }
+  ],
+  "substitutes": [
+    {
+      "slug": "donchitos-revisor-posse-previa-3d-roblox",
+      "replaces": "donchitos-unity-addressables-specialist",
+      "title": "Revisor de posse e descarte de prévias 3D no Roblox",
+      "scope": "roblox",
+      "sourceUrl": "https://github.com/Donchitos/Claude-Code-Game-Studios/blob/abc0de79d6ceb0b5d7aa693945849b3937afbe6a/.claude/agents/unity-addressables-specialist.md#L104-L112",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/Donchitos/Claude-Code-Game-Studios/blob/abc0de79d6ceb0b5d7aa693945849b3937afbe6a/LICENSE",
+      "sourceSha256": "cfd7d28d184aff327f3afdb9fe3d3b5bbedfcb3de8cc644980f24a41b0fdef03",
+      "sourceFragmentSha256": "a82929aad83cab1589b01a0b245e26f345246ff1b9c9c65c89a6336fc11b8969",
+      "qualityMarker": "Matriz de posse da prévia",
+      "related": [
+        "creatordocs-revisor-preload-critico",
+        "aronov-streaming-vinculo-componente-review",
+        "mrcalderon-cenario-transferencia-review"
+      ],
+      "files": {
+        "AGENT.md": "daaaa31090fef5a51714c94a6add67daf1c5440196fe65a92621135aa180b3f7",
+        "LICENSE.txt": "6ecc068715c0edffc4bc21e5dca450803e0a45af145f72221da23d14e7588359",
+        "SOURCE.md": "59698d2984fb774fc0c2269089096e76b041c51976df7cc35fd7219a10c71e76"
+      }
+    },
+    {
+      "slug": "donchitos-revisor-modificadores-sobrepostos",
+      "replaces": "donchitos-ue-gas-specialist",
+      "title": "Revisor de modificadores temporários sobrepostos em jogos",
+      "scope": "jogos",
+      "sourceUrl": "https://github.com/Donchitos/Claude-Code-Game-Studios/blob/abc0de79d6ceb0b5d7aa693945849b3937afbe6a/.claude/agents/ue-gas-specialist.md#L79-L88",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/Donchitos/Claude-Code-Game-Studios/blob/abc0de79d6ceb0b5d7aa693945849b3937afbe6a/LICENSE",
+      "sourceSha256": "6c812f5a42b0cd37e49c5c46999227cbe796a50ee0998114564058cf2997a6b6",
+      "sourceFragmentSha256": "e242bc7978fc8f7ef5991c2c3c674118b6ec058f57e29ee3bccb2a899864f644",
+      "qualityMarker": "Linha do tempo de composição",
+      "related": [
+        "fog-roblox-luau-gameplay-programmer",
+        "creatordocs-animacao-cancelamento-revisao",
+        "playtester-revisor-bases-tempo"
+      ],
+      "files": {
+        "AGENT.md": "76620f9ad25b6ee596625194fb6f4c2425888c78fdd0df0d61f8ba2aa4b3a37c",
+        "LICENSE.txt": "6ecc068715c0edffc4bc21e5dca450803e0a45af145f72221da23d14e7588359",
+        "SOURCE.md": "e8453fd7c46b6a217687c44513dca7e37307889949e76429fcb790752dff69d9"
+      }
+    }
+  ]
+}

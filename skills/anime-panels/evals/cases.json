@@ -1,0 +1,13 @@
+{
+  "skill": "anime-panels",
+  "positive": [
+    {"id":"rewards-angular","prompt":"Crie um Rewards popup anime com banner inclinado laranja e corpo trapezoidal em ImageLabels.","mustContain":["banner","ImageLabel","TextLabel"]},
+    {"id":"stats-dashboard","prompt":"Reconstrua um painel de stats anime com placas azuis, body assimétrico e tiles de métricas.","mustContain":["banner","ImageLabel","responsive"]},
+    {"id":"shop-panel","prompt":"Faça uma loja de jogo anime com header diagonal, corpo geométrico, cards e botões editáveis.","mustContain":["banner","ImageLabel","editable"]}
+  ],
+  "negative": [
+    {"id":"world-terminal","prompt":"Crie um terminal físico no mundo usando SurfaceGui e botões interativos.","mustNotContainSkill":true},
+    {"id":"plain-modal","prompt":"Crie um modal simples com fundo sólido e cantos arredondados, sem elementos decorativos especiais.","mustNotContainSkill":true}
+  ],
+  "requiredConcepts":["banner","ImageLabel","TextLabel","editable","responsive","hitbox","license"]
+}

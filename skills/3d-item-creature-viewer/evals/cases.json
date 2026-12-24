@@ -1,0 +1,129 @@
+{
+  "positive": [
+    {
+      "id": "animated-creature",
+      "prompt": "Build a ViewportFrame creature viewer with WorldModel, AnimationController and an idle animation.",
+      "mustContain": [
+        "ViewportFrame",
+        "WorldModel",
+        "AnimationController",
+        "Animator:LoadAnimation"
+      ]
+    },
+    {
+      "id": "camera-fit",
+      "prompt": "Fit creatures of very different sizes in a 3D model viewer, including long tails and horns.",
+      "mustContain": [
+        "GetBoundingBox",
+        "AbsoluteSize",
+        "FieldOfView",
+        "framing offset"
+      ]
+    },
+    {
+      "id": "orbit-controls",
+      "prompt": "Add mouse drag, touch drag, pinch zoom and reset to a 3D item viewer.",
+      "mustContain": [
+        "orbit",
+        "pitch",
+        "pinch",
+        "reset"
+      ]
+    },
+    {
+      "id": "static-item",
+      "prompt": "Show a static sword and armor model inside a ViewportFrame with proper lighting.",
+      "mustContain": [
+        "static",
+        "CurrentCamera",
+        "Ambient",
+        "LightDirection"
+      ]
+    },
+    {
+      "id": "performance-grid",
+      "prompt": "Optimize a collection screen with hundreds of creatures so it does not create hundreds of animated WorldModels.",
+      "mustContain": [
+        "WorldModel",
+        "lazy",
+        "thumbnails",
+        "destroy"
+      ]
+    },
+    {
+      "id": "rig-diagnostics",
+      "prompt": "My imported GLB pet has Bones and MeshParts but its animation does not play inside a ViewportFrame. Diagnose rig compatibility.",
+      "mustContain": [
+        "Bone",
+        "Motor6D",
+        "AnimationController",
+        "permission"
+      ]
+    },
+    {
+      "id": "materials",
+      "prompt": "Why does a PBR creature look different in ViewportFrame compared with Workspace?",
+      "mustContain": [
+        "SurfaceAppearance",
+        "MetalnessMap",
+        "shadows",
+        "post-processing"
+      ]
+    }
+  ],
+  "negative": [
+    {
+      "id": "inventory-domain",
+      "prompt": "Design a server-authoritative creature collection with ownership, storage boxes, egg hatching and DataStore persistence.",
+      "mustNotContainSkill": true
+    },
+    {
+      "id": "diegetic-hub",
+      "prompt": "Build a physical 3D hub terminal with a fixed SurfaceGui and Scriptable camera framing the avatar.",
+      "mustNotContainSkill": true
+    },
+    {
+      "id": "responsive-only",
+      "prompt": "Make my settings UI responsive on mobile using StyleQuery and safe areas.",
+      "mustNotContainSkill": true
+    },
+    {
+      "id": "motion-only",
+      "prompt": "Create a reusable TweenService choreography engine for UI panels.",
+      "mustNotContainSkill": true
+    },
+    {
+      "id": "reverse-engineering",
+      "prompt": "Recreate this screenshot of a Roblox inventory screen exactly.",
+      "mustNotContainSkill": true
+    },
+    {
+      "id": "global-ui-architecture",
+      "prompt": "Design the entire Roblox UI architecture and navigation framework.",
+      "mustNotContainSkill": true
+    }
+  ],
+  "requiredConcepts": [
+    "ViewportFrame",
+    "WorldModel",
+    "CurrentCamera",
+    "Animator:LoadAnimation",
+    "AnimationController",
+    "GetBoundingBox",
+    "ZoomToExtents",
+    "AbsoluteSize",
+    "FieldOfView",
+    "cleanup",
+    "PreloadAsync",
+    "SurfaceAppearance",
+    "MetalnessMap",
+    "orbit",
+    "pinch",
+    "static",
+    "lazy",
+    "thumbnails",
+    "destroy",
+    "animation permissions",
+    "approved preview key"
+  ]
+}

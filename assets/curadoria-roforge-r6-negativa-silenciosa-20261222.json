@@ -1,0 +1,67 @@
+{
+  "entries": [
+    {
+      "slug": "roforge-r6-gesto-negativa-silenciosa",
+      "title": "Negativa silenciosa · exercício R6 do Roforge",
+      "description": "Uma assinatura corporal de negação: três mudanças de olhar, amortecimento e recuperação em 1,08 s. Exercício nativo, original, sem loop nem movimento de raiz. Estrutura verificada offline; sem playtest no Studio.",
+      "categories": [
+        "r6",
+        "animations"
+      ],
+      "origin": "own",
+      "author": "Roforge",
+      "license": "CC0-1.0",
+      "sourceUrl": "https://create.roblox.com/docs/reference/engine/classes/Pose",
+      "tags": [
+        "R6",
+        "Roblox Studio",
+        "exercício autoral",
+        "gesto",
+        "KeyframeSequence"
+      ],
+      "format": "ZIP",
+      "sizeBytes": 5437,
+      "downloadUrl": "/assets/files/roforge-r6-exercicios/roforge-r6-gesto-negativa-silenciosa.zip",
+      "previewKind": "none"
+    }
+  ],
+  "externalClips": 0,
+  "originalExercises": 1,
+  "aiAssisted": true,
+  "licenseSha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+  "offlineRbxmlRoundtrip": true,
+  "catalogR6Compared": [
+    "kanzerog-r6-caminhada",
+    "kanzerog-r6-conjuracao",
+    "place1-slide-r6",
+    "blockrig-gesto-surpresa-bracos-abertos",
+    "blockrig-gesto-abatimento",
+    "blockrig-gesto-apontar-em-frente",
+    "blockrig-gesto-olhar-e-fala-para-cima",
+    "exptech-r6-moderna-em-diagonais",
+    "exptech-r6-passos-de-salsa",
+    "exptech-r6-passada-de-jazz"
+  ],
+  "zipSha256": "8e5746fdf900b5ba91c71ccb88e4a5ce5ec56a81dd97ae6a716d765576f2dcd5",
+  "contents": [
+    {
+      "path": "Negativa-silenciosa-R6.rbxmx",
+      "bytes": 41872,
+      "sha256": "1d07c7fd444447680ca66442da3604a4f1758567d8a94d38ca7e19a88fbeafe1"
+    }
+  ],
+  "timing": [
+    0,
+    0.16,
+    0.34,
+    0.52,
+    0.68,
+    0.85,
+    1.08
+  ],
+  "poses": 49,
+  "frames": 7,
+  "loop": false,
+  "duration": 1.08,
+  "executedInStudio": false
+}

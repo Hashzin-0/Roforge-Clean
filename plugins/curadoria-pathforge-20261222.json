@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 1,
+  "revision": "bb3e9823c22f800ab5538884effb805f10c05d6d",
+  "slug": "alexey-pentegov-pathforge",
+  "sourceProjectUrl": "https://github.com/AlexeyPentegov/roblox-path-forge/blob/bb3e9823c22f800ab5538884effb805f10c05d6d/plugin.project.json",
+  "projectSha256": "32be45cfef43d20c0ada2e29f80fc61a3ebbfd5731c38f7bb9123befeb9b6f13",
+  "sourceHashes": [
+    {
+      "path": "src/Plugin/init.server.luau",
+      "className": "Script",
+      "name": "Main",
+      "sha256SourceBytes": "4e91687b280d5dab2754de7f12162856378bdb4997b7b96cf6d710b162a703d3",
+      "sha256": "b6dd98b05f17813168c7876341f85c9ea793460d2cd60d3f76f747b703defc93"
+    },
+    {
+      "path": "src/Plugin/LiveRebuild.luau",
+      "className": "ModuleScript",
+      "name": "LiveRebuild",
+      "sha256SourceBytes": "22ee81170e367be347c579db433d0012614d021a1a8c128c3edadaa22bff3263",
+      "sha256": "cb4f0bdf90108b5b9b17a81cc36a098f6ca4f91bdc6e2c65dc99d578ebac788f"
+    },
+    {
+      "path": "src/Plugin/Preview.luau",
+      "className": "ModuleScript",
+      "name": "Preview",
+      "sha256SourceBytes": "86f446a9fc7157ad2d0f381616fb15e380f35cb53ef8eefa3f9cd3d57f3b3707",
+      "sha256": "af754e6903e55995435a07d19846c64c327f14f04f3d358b8dd280feb9aa6b11"
+    },
+    {
+      "path": "src/Plugin/Scene.luau",
+      "className": "ModuleScript",
+      "name": "Scene",
+      "sha256SourceBytes": "a8b7a5368b92cca045260b0aaf5232b7ad4ba028800ea8adfa43c78ab5b1f8eb",
+      "sha256": "acd3cd6f55cf87f19cbacbc1c15f85b0a1096c7596478b1ee69165ff0a4d10d7"
+    },
+    {
+      "path": "src/Plugin/Settings.luau",
+      "className": "ModuleScript",
+      "name": "Settings",
+      "sha256SourceBytes": "966042e53ef0a1e6d4724afb9abfd2db091abe9082b37e9da9947b09c566ff2d",
+      "sha256": "ed6a88ac9e67353dd85293ed5c5ac5af74fe525905a3bc012ad86c3515075382"
+    },
+    {
+      "path": "src/Plugin/Widget.luau",
+      "className": "ModuleScript",
+      "name": "Widget",
+      "sha256SourceBytes": "9f39f9d6a3bf55d00c2b039f744e11257dff08de812dfe2d31e7b5d063292dc9",
+      "sha256": "e48500bafcf3baaa56f40c0afd2b393e73c5713b4fca529e46fe6e7832199d3e"
+    },
+    {
+      "path": "src/PathForge/init.luau",
+      "className": "ModuleScript",
+      "name": "PathForge",
+      "sha256SourceBytes": "e1c058a69ddd1b7eebbcfdc11feada8950badb0fac09587962635526d55f2df9",
+      "sha256": "c3b756377446ba323119a0ecc82248220e2695b0a3fd4cd8a54fcce477238245"
+    },
+    {
+      "path": "src/PathForge/ArcLengthPath.luau",
+      "className": "ModuleScript",
+      "name": "ArcLengthPath",
+      "sha256SourceBytes": "1a18081bce378ccd9853c5abd40eaa1e60343883df0847b5e050e3c931c7367a",
+      "sha256": "400f1966f4c8875ae464e24264036e7ed1c2378ff1a6e395ff8fcf725e283119"
+    },
+    {
+      "path": "src/PathForge/Centerline.luau",
+      "className": "ModuleScript",
+      "name": "Centerline",
+      "sha256SourceBytes": "789e99e4f82dcb461e7d9123feeb3c903554681fa39d2eb52827103d81ce65ee",
+      "sha256": "5c6095732653de2c1abee2b14c6d9f75e1f7f1bb9182b35b527acc60eddd98d6"
+    },
+    {
+      "path": "src/PathForge/Config.luau",
+      "className": "ModuleScript",
+      "name": "Config",
+      "sha256SourceBytes": "f39646c8ff3cf9348ccdce9952a117497426b19d1f7434b0ee396bb60c178904",
+      "sha256": "3a1ba949399de28d7f774a802d12790f1ce27dfaf828855f869f65ae5fd2fe81"
+    },
+    {
+      "path": "src/PathForge/Paints.luau",
+      "className": "ModuleScript",
+      "name": "Paints",
+      "sha256SourceBytes": "ef9bf0c90d38aacd6098fe28acf8648799c9f2ca70aae0f49cc85e8ce853def4",
+      "sha256": "1cc38c8c46e5eadd34aa20574416987c909c142591ce1035d603948f52f6b785"
+    },
+    {
+      "path": "src/PathForge/Profiles.luau",
+      "className": "ModuleScript",
+      "name": "Profiles",
+      "sha256SourceBytes": "0235a47f2b6ba0156bf21a9478f53c2d3346fc4b6ca46131afe436762037b08d",
+      "sha256": "76920e2e837f78a2738c5e0faf4f64ab17c433cf7b788f0c69f160b968c5e647"
+    },
+    {
+      "path": "src/PathForge/Spline.luau",
+      "className": "ModuleScript",
+      "name": "Spline",
+      "sha256SourceBytes": "42a93931c33fa437f734a578469dfcacf4d2431ce0eefd4727f5d2256c0358cc",
+      "sha256": "8e34a9bcb31e782d73c8972afd63186a151e735a5d71eac4b24df2f5e333c61c"
+    },
+    {
+      "path": "src/PathForge/Track.luau",
+      "className": "ModuleScript",
+      "name": "Track",
+      "sha256SourceBytes": "6280de1df0d9fb6613292d322c805eec2e39c0d9e7b773fecbde16558f53337e",
+      "sha256": "9183b28636d3e48643345c2040cac42aa2688f401813965d745906038b3b94ce"
+    },
+    {
+      "path": "src/PathForge/Types.luau",
+      "className": "ModuleScript",
+      "name": "Types",
+      "sha256SourceBytes": "cd0ec0019c514c02e5d8c84361cdfeb4caff5e41a64ffcb59e52529aa58fa478",
+      "sha256": "8cb57cc5c50f041c537e667929e5eb948ed0f3758c3c533abf77f03de71d0e22"
+    }
+  ],
+  "localRequireCount": 24,
+  "packageMembers": {
+    "LICENSE.txt": "55bfc2c3902d14ca5b7640cf37becec27a841b879002853be65c689af7b3b7d1",
+    "ORIGEM.txt": "a39db90d834477475b0d8789059f6ca9838b0c54ea4fdfa703315722bc650810",
+    "PathForge.rbxmx": "f95ad2687f27e183b374dc74c310479f1be5f0fb60977687951520af789c20fc"
+  },
+  "standalonePlugin": true,
+  "upstreamRelease": false,
+  "studioTested": false,
+  "category": "Modelagem de percursos"
+}

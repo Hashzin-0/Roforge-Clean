@@ -1,0 +1,116 @@
+{
+  "slug": "testez-testes-especificacoes-luau-roblox",
+  "title": "TestEZ: especificações e testes locais no Roblox",
+  "author": "Roblox e colaboradores de TestEZ",
+  "license": "Apache-2.0",
+  "licenseEvidence": "https://github.com/Roblox/testez/blob/26a5247631279154c74425b94583c189b8447d0f/LICENSE",
+  "sourceCommit": "26a5247631279154c74425b94583c189b8447d0f",
+  "sourceTree": "https://github.com/Roblox/testez/tree/26a5247631279154c74425b94583c189b8447d0f",
+  "notice": "Guia da versão fixada do TestEZ, com a estrutura dos módulos de especificação, expectativas, foco temporário de grupos e as fases de descoberta, plano, execução e relatório. Não é compatibilidade prometida com um executor externo nem uma instalação de dependências.",
+  "evidenceOfScope": "https://github.com/Roblox/testez/blob/26a5247631279154c74425b94583c189b8447d0f/LICENSE",
+  "sourceLicenseEvidence": [
+    "https://github.com/Roblox/testez/blob/26a5247631279154c74425b94583c189b8447d0f/LICENSE"
+  ],
+  "sourceNoteCount": 4,
+  "documentFileCount": 6,
+  "accessoryFiles": 3,
+  "fileCount": 7,
+  "totalBytes": 33405,
+  "isTextOnly": true,
+  "draftVerificationZipSha256": "425759d2cf28a14d7bebd9bd699f45c3edca26af722737330f0059a676dba496",
+  "draftVerificationZipBytes": 14527,
+  "notes": [
+    {
+      "path": "01 Organização e assertions/writing-tests.md",
+      "section": "01 Organização e assertions",
+      "title": "Writing Tests",
+      "author": "Roblox e colaboradores de TestEZ",
+      "license": "Apache-2.0",
+      "licenseEvidence": "https://github.com/Roblox/testez/blob/26a5247631279154c74425b94583c189b8447d0f/LICENSE",
+      "sourceUrl": "https://github.com/Roblox/testez/blob/26a5247631279154c74425b94583c189b8447d0f/docs/getting-started/writing-tests.md",
+      "sourceCommit": "26a5247631279154c74425b94583c189b8447d0f",
+      "sourceBlobGitSha": "9aed0f17fba0fbb9b3e63983a1207951eb385b58",
+      "sourceSha256": "eaa6b84cdc8a4e7189badb30dd51a4f5bd9bdbdf9c7182775bb8cc72507f945d",
+      "sha256": "4b4172b53b28fe3631eb4cf3fc13c9d762a2063c731fde6e6af11b913e68b5cf",
+      "bytes": 2003,
+      "contentKind": "official-library-documentation",
+      "language": "en",
+      "navigationalEdits": {
+        "exemplos preservados como texto": 3
+      },
+      "originalMetadata": {},
+      "referencesDeclared": [],
+      "creditedAuthor": null,
+      "originalOrigin": "official-library-documentation"
+    },
+    {
+      "path": "01 Organização e assertions/api-reference.md",
+      "section": "01 Organização e assertions",
+      "title": "TestEZ API Reference",
+      "author": "Roblox e colaboradores de TestEZ",
+      "license": "Apache-2.0",
+      "licenseEvidence": "https://github.com/Roblox/testez/blob/26a5247631279154c74425b94583c189b8447d0f/LICENSE",
+      "sourceUrl": "https://github.com/Roblox/testez/blob/26a5247631279154c74425b94583c189b8447d0f/docs/api-reference.md",
+      "sourceCommit": "26a5247631279154c74425b94583c189b8447d0f",
+      "sourceBlobGitSha": "98eff735ca680a507d40cf3bcb303341f8148f11",
+      "sourceSha256": "0f478e1053a93627aeb994e5ed6701e07d6fbfdb88d8d6ac2a4c657e62c5f8b9",
+      "sha256": "ac6c278a8dbdfd956886fa6f730aecdbc5ff6984f1ef0abc727f516411a026bb",
+      "bytes": 9312,
+      "contentKind": "official-library-documentation",
+      "language": "en",
+      "navigationalEdits": {
+        "exemplos preservados como texto": 21
+      },
+      "originalMetadata": {},
+      "referencesDeclared": [],
+      "creditedAuthor": null,
+      "originalOrigin": "official-library-documentation"
+    },
+    {
+      "path": "02 Diagnóstico e plano/debugging-tests.md",
+      "section": "02 Diagnóstico e plano",
+      "title": "Debugging Tests",
+      "author": "Roblox e colaboradores de TestEZ",
+      "license": "Apache-2.0",
+      "licenseEvidence": "https://github.com/Roblox/testez/blob/26a5247631279154c74425b94583c189b8447d0f/LICENSE",
+      "sourceUrl": "https://github.com/Roblox/testez/blob/26a5247631279154c74425b94583c189b8447d0f/docs/getting-started/debugging-tests.md",
+      "sourceCommit": "26a5247631279154c74425b94583c189b8447d0f",
+      "sourceBlobGitSha": "46c0610c96384d9eef199b79e10b5afb1c9f1753",
+      "sourceSha256": "ce1d39dd008d1eaada157e82ffa4eb8d2e5f077b7918604fe172b3e46f615444",
+      "sha256": "fc0048a9d651bfc6a9654fdab7569bdc04927f1e402a97435dd4d06168de1f11",
+      "bytes": 2134,
+      "contentKind": "official-library-documentation",
+      "language": "en",
+      "navigationalEdits": {
+        "exemplos preservados como texto": 1
+      },
+      "originalMetadata": {},
+      "referencesDeclared": [],
+      "creditedAuthor": null,
+      "originalOrigin": "official-library-documentation"
+    },
+    {
+      "path": "02 Diagnóstico e plano/design.md",
+      "section": "02 Diagnóstico e plano",
+      "title": "TestEZ Design Notes",
+      "author": "Roblox e colaboradores de TestEZ",
+      "license": "Apache-2.0",
+      "licenseEvidence": "https://github.com/Roblox/testez/blob/26a5247631279154c74425b94583c189b8447d0f/LICENSE",
+      "sourceUrl": "https://github.com/Roblox/testez/blob/26a5247631279154c74425b94583c189b8447d0f/DESIGN.md",
+      "sourceCommit": "26a5247631279154c74425b94583c189b8447d0f",
+      "sourceBlobGitSha": "a5e841743ba9751c36737b00ab9d371c1578fa33",
+      "sourceSha256": "8394fafe2a3bd7cfc11b37ff5b8fb786d3205a4862ee6706a37e4d6fc1e4da35",
+      "sha256": "af461f36738ba30143d9964dab313ed63d98b94434cef3c6b1279ee64d0de693",
+      "bytes": 4037,
+      "contentKind": "official-library-documentation",
+      "language": "en",
+      "navigationalEdits": {
+        "exemplos preservados como texto": 1
+      },
+      "originalMetadata": {},
+      "referencesDeclared": [],
+      "creditedAuthor": null,
+      "originalOrigin": "official-library-documentation"
+    }
+  ]
+}

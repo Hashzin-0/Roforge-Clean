@@ -1,0 +1,214 @@
+[
+  {
+    "slug": "kenney-mapa-bairro-praca-conectada-roblox",
+    "category": "maps",
+    "mapStyle": "Bairro urbano, passeios e praça",
+    "author": "Kenney",
+    "license": "MIT",
+    "licenseEvidence": "https://github.com/KenneyNL/Starter-Kit-City-Builder/blob/4535092b740b378b700efd9df9e27a631815b84a/LICENSE.md",
+    "sourceCredits": "https://github.com/KenneyNL/Starter-Kit-City-Builder/blob/4535092b740b378b700efd9df9e27a631815b84a/README.md#license",
+    "sourceUrl": "https://github.com/KenneyNL/Starter-Kit-City-Builder/blob/4535092b740b378b700efd9df9e27a631815b84a/sample%20map/map.res",
+    "sourceSha256": "0c0a123ca38a8aa818829a17067784055c9ca29f9128164ccfc24322c531395c",
+    "sourceBlobGitSha": "23999a8b824d949b939a53918543f2273d369c41",
+    "sourceFiles": [
+      {
+        "path": "sample map/map.res",
+        "url": "https://github.com/KenneyNL/Starter-Kit-City-Builder/blob/4535092b740b378b700efd9df9e27a631815b84a/sample%20map/map.res",
+        "commit": "4535092b740b378b700efd9df9e27a631815b84a",
+        "sha256": "0c0a123ca38a8aa818829a17067784055c9ca29f9128164ccfc24322c531395c",
+        "blobGitSha": "23999a8b824d949b939a53918543f2273d369c41",
+        "bytes": 14103
+      },
+      {
+        "path": "scenes/main.tscn",
+        "url": "https://github.com/KenneyNL/Starter-Kit-City-Builder/blob/4535092b740b378b700efd9df9e27a631815b84a/scenes/main.tscn",
+        "commit": "4535092b740b378b700efd9df9e27a631815b84a",
+        "sha256": "c081c9c6bb3f47a305ea8f906ebcd84fb921683be35cbe18c49fb5ed645ac9f9",
+        "blobGitSha": "3a3b8bdfbf23d7154a1f4534aa12b5724992342b",
+        "bytes": 5922
+      },
+      {
+        "path": "LICENSE.md",
+        "url": "https://github.com/KenneyNL/Starter-Kit-City-Builder/blob/4535092b740b378b700efd9df9e27a631815b84a/LICENSE.md",
+        "commit": "4535092b740b378b700efd9df9e27a631815b84a",
+        "sha256": "8e99e4045f71bb96d77a1765c815511c63c9f9185bfada2b8917e041ced00754",
+        "blobGitSha": "d3cf80f38dd8c9949e4fa4499e2d32c3c104f1a9",
+        "bytes": 1062
+      },
+      {
+        "path": "README.md",
+        "url": "https://github.com/KenneyNL/Starter-Kit-City-Builder/blob/4535092b740b378b700efd9df9e27a631815b84a/README.md",
+        "commit": "4535092b740b378b700efd9df9e27a631815b84a",
+        "sha256": "0d6f9a90d2177658b56c47d4cbc4d759b151f8c3a09b24586da450c969de697d",
+        "blobGitSha": "2e705527b19fc6484dcf17eb9661cbcbc4772e72",
+        "bytes": 3353
+      },
+      {
+        "path": "models/road-straight.glb",
+        "url": "https://github.com/KenneyNL/Starter-Kit-City-Builder/blob/4535092b740b378b700efd9df9e27a631815b84a/models/road-straight.glb",
+        "commit": "4535092b740b378b700efd9df9e27a631815b84a",
+        "sha256": "008a6305de778439d1a99be78a3e0945c72a9bc9cc0bade1b51a666d5db01d0b",
+        "blobGitSha": "c4a234dec3f57da2fdbf59ab3a286eb161d124b1",
+        "bytes": 6148
+      },
+      {
+        "path": "models/road-straight-lightposts.glb",
+        "url": "https://github.com/KenneyNL/Starter-Kit-City-Builder/blob/4535092b740b378b700efd9df9e27a631815b84a/models/road-straight-lightposts.glb",
+        "commit": "4535092b740b378b700efd9df9e27a631815b84a",
+        "sha256": "fc5340621fefdd43ab0bbf4bdaa41de9822dc545ce787fbfd92b75ce85d51e62",
+        "blobGitSha": "02563f4a0a8293fe37b177ddc9d8683e52068740",
+        "bytes": 18216
+      },
+      {
+        "path": "models/road-corner.glb",
+        "url": "https://github.com/KenneyNL/Starter-Kit-City-Builder/blob/4535092b740b378b700efd9df9e27a631815b84a/models/road-corner.glb",
+        "commit": "4535092b740b378b700efd9df9e27a631815b84a",
+        "sha256": "85aec60d66c5084bb658274a1468139a5def1e9e9575c01286ed6c2069916789",
+        "blobGitSha": "995ac7a8b6eef978dc9180975cbb0a988acc7f11",
+        "bytes": 11096
+      },
+      {
+        "path": "models/road-split.glb",
+        "url": "https://github.com/KenneyNL/Starter-Kit-City-Builder/blob/4535092b740b378b700efd9df9e27a631815b84a/models/road-split.glb",
+        "commit": "4535092b740b378b700efd9df9e27a631815b84a",
+        "sha256": "31bf582953db8315edfade4ba49d81145a78bda9757b6442dc417e14cc84b5ff",
+        "blobGitSha": "305c836607b00281aa71f251d64ceb8115f5d821",
+        "bytes": 9400
+      },
+      {
+        "path": "models/road-intersection.glb",
+        "url": "https://github.com/KenneyNL/Starter-Kit-City-Builder/blob/4535092b740b378b700efd9df9e27a631815b84a/models/road-intersection.glb",
+        "commit": "4535092b740b378b700efd9df9e27a631815b84a",
+        "sha256": "0212ffe9945b933535503372855c54dee20d54ddfc07e1c72963e67558a14183",
+        "blobGitSha": "60b5c2fb571dd6289a5bf8d19baa47de4b001183",
+        "bytes": 13140
+      }
+    ],
+    "partCount": 684,
+    "sourceCellCount": 122,
+    "sourceTypes": {
+      "building-garage": 5,
+      "building-small-a": 5,
+      "building-small-b": 5,
+      "building-small-c": 3,
+      "building-small-d": 4,
+      "grass": 13,
+      "grass-trees": 8,
+      "grass-trees-tall": 6,
+      "pavement": 12,
+      "pavement-fountain": 1,
+      "road-corner": 7,
+      "road-intersection": 1,
+      "road-split": 8,
+      "road-straight": 41,
+      "road-straight-lightposts": 3
+    },
+    "roads": {
+      "cells": 60,
+      "reciprocalEdges": 61,
+      "components": [
+        58,
+        2
+      ],
+      "openEdges": [
+        {
+          "fromCell": [
+            -2,
+            -5
+          ],
+          "direction": "N",
+          "adjacent": "vazio"
+        },
+        {
+          "fromCell": [
+            -1,
+            -3
+          ],
+          "direction": "W",
+          "adjacent": "road-straight"
+        },
+        {
+          "fromCell": [
+            3,
+            1
+          ],
+          "direction": "N",
+          "adjacent": "road-split"
+        },
+        {
+          "fromCell": [
+            3,
+            1
+          ],
+          "direction": "W",
+          "adjacent": "building-small-b"
+        },
+        {
+          "fromCell": [
+            3,
+            2
+          ],
+          "direction": "S",
+          "adjacent": "pavement"
+        },
+        {
+          "fromCell": [
+            -7,
+            3
+          ],
+          "direction": "W",
+          "adjacent": "vazio"
+        },
+        {
+          "fromCell": [
+            9,
+            3
+          ],
+          "direction": "E",
+          "adjacent": "vazio"
+        },
+        {
+          "fromCell": [
+            8,
+            4
+          ],
+          "direction": "W",
+          "adjacent": "building-garage"
+        }
+      ]
+    },
+    "bounds": [
+      [
+        -180.0,
+        228.0
+      ],
+      [
+        -0.48,
+        16.7
+      ],
+      [
+        -132.0,
+        180.0
+      ]
+    ],
+    "geometrySha256": "6803149c13954baecd25f9d3cf7ca2534dd3f592a8f2285ff49400feae2890f8",
+    "file": "/assets/files/mapas-urbanos-kenney/kenney-mapa-bairro-praca-conectada-roblox.zip",
+    "preview": "/assets/files/mapas-urbanos-kenney/kenney-mapa-bairro-praca-conectada-roblox.png",
+    "bytes": 18045,
+    "sha256": "f81ff8e5179e331562172fc9b0226101924dcf1373d6ed65f2111d2688de4717",
+    "previewSha256": "5129bfa0d6951a579c67b43f46a585ceda6cef8e0cfa366684faed5773f484a0",
+    "memberSha256": {
+      "Mapa.rbxmx": "6803149c13954baecd25f9d3cf7ca2534dd3f592a8f2285ff49400feae2890f8",
+      "Layout.json": "f9b9cc432781a4f784dde37a04e34f2e0d67a5c10f85c7682b544a0ed0392eed",
+      "LICENSE.txt": "8e99e4045f71bb96d77a1765c815511c63c9f9185bfada2b8917e041ced00754",
+      "ORIGEM-E-USO.md": "87355f0604ec4e3666f803977eba958e3295c3f433007ec041cfbfd1f1b8dcc5"
+    },
+    "excludedNearDuplicate": {
+      "sourceRepo": "michiel-van-den-anker/Starter-Kit-Hexagon-World",
+      "pin": "88be809b3c6abb6bb5cd6c0dfd38fccf2cfaa9c6",
+      "sameCellsOf122": 122,
+      "status": "não contabilizado"
+    },
+    "sourceScope": "Mapa de exemplo original convertido em primitivas editáveis em uma grade de 24 studs; geometria GLB de referência para eixos apenas, sem asset upstream redistribuído nem runtime."
+  }
+]

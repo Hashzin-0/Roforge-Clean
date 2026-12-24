@@ -1,0 +1,85 @@
+{
+  "slug": "figrbx-hierarquia-e-texto-figma-roblox",
+  "title": "figrbx: da hierarquia de design à interface Roblox",
+  "author": "Colaboradores de figrbx (thynomex)",
+  "license": "MIT",
+  "licenseEvidence": "https://github.com/thynomex/figrbx/blob/4803ab81b2a1347dfee8d5c69f49287f24cbc20c/LICENSE",
+  "sourceCommit": "4803ab81b2a1347dfee8d5c69f49287f24cbc20c",
+  "sourceTree": "https://github.com/thynomex/figrbx/tree/4803ab81b2a1347dfee8d5c69f49287f24cbc20c",
+  "notice": "3 capítulos editoriais em português com autoria, licença e revisão da fonte em cada nota. Conteúdo somente textual; não é um vault publicado pelo autor original, não instala ferramentas e não teve playtest no Studio.",
+  "licenseSha256": "08e3449649fe74400483535394a73639b2d53147f10ff96ab319b514d1f9e629",
+  "sourceLicenseEvidence": [
+    "https://github.com/thynomex/figrbx/blob/4803ab81b2a1347dfee8d5c69f49287f24cbc20c/LICENSE",
+    "https://github.com/thynomex/figrbx/blob/4803ab81b2a1347dfee8d5c69f49287f24cbc20c/README.md"
+  ],
+  "sourceNoteCount": 3,
+  "documentFileCount": 5,
+  "accessoryFiles": 3,
+  "fileCount": 6,
+  "totalBytes": 8759,
+  "isTextOnly": true,
+  "draftVerificationZipSha256": "12b15506b465d187a2320a0a745572b1c1709eacc794c90d27c53549a79ebc35",
+  "draftVerificationZipBytes": 6206,
+  "notes": [
+    {
+      "path": "01 Revisão de layout/escala-e-refluxo-do-layout.md",
+      "section": "01 Revisão de layout",
+      "title": "A tela só encolheu ou se reorganizou?",
+      "author": "Colaboradores de figrbx (thynomex)",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/thynomex/figrbx/blob/4803ab81b2a1347dfee8d5c69f49287f24cbc20c/LICENSE",
+      "sourceUrl": "https://github.com/thynomex/figrbx/blob/4803ab81b2a1347dfee8d5c69f49287f24cbc20c/README.md",
+      "sourceCommit": "4803ab81b2a1347dfee8d5c69f49287f24cbc20c",
+      "sourceBlobGitSha": "9231108f76c645c0246dbdffe2c0cb94df8e64ed",
+      "sourceSha256": "7cafb372ed35fab8246070f132c458e1d1ba305b78e44e0247d4c3b01f5b5c04",
+      "sha256": "016263ee6246b84e0893d61660782b88d9ad2378a96790113843413c102208b6",
+      "bytes": 1801,
+      "contentKind": "editorial-adaptation-of-author-documentation",
+      "language": "pt-BR",
+      "selectedSections": [
+        "What transfers, and what does not"
+      ]
+    },
+    {
+      "path": "01 Revisão de layout/referencias-de-pixels.md",
+      "section": "01 Revisão de layout",
+      "title": "O quadro tem uma imagem faltante ou está só abaixo de outra camada?",
+      "author": "Colaboradores de figrbx (thynomex)",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/thynomex/figrbx/blob/4803ab81b2a1347dfee8d5c69f49287f24cbc20c/LICENSE",
+      "sourceUrl": "https://github.com/thynomex/figrbx/blob/4803ab81b2a1347dfee8d5c69f49287f24cbc20c/docs/schema.md",
+      "sourceCommit": "4803ab81b2a1347dfee8d5c69f49287f24cbc20c",
+      "sourceBlobGitSha": "5a756ab537693cf615912947c30e2b116c12308a",
+      "sourceSha256": "fa423cb553a56602cb9d306a35a20884e46eddfbfda9675ae4f97ad72bc4b797",
+      "sha256": "3c0f3b4603f3b3e177618f16a7268d03bd13e6a93f945464693f3c3cc24f3c25",
+      "bytes": 1888,
+      "contentKind": "editorial-adaptation-of-author-documentation",
+      "language": "pt-BR",
+      "selectedSections": [
+        "Document",
+        "Node",
+        "Paint"
+      ]
+    },
+    {
+      "path": "02 Texto e legibilidade/texto-editavel-ou-fixo.md",
+      "section": "02 Texto e legibilidade",
+      "title": "O preço é texto editável ou parte de uma imagem?",
+      "author": "Colaboradores de figrbx (thynomex)",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/thynomex/figrbx/blob/4803ab81b2a1347dfee8d5c69f49287f24cbc20c/LICENSE",
+      "sourceUrl": "https://github.com/thynomex/figrbx/blob/4803ab81b2a1347dfee8d5c69f49287f24cbc20c/packages/core/src/convert.ts",
+      "sourceCommit": "4803ab81b2a1347dfee8d5c69f49287f24cbc20c",
+      "sourceBlobGitSha": "e2a9e1e516d0077bfd1be6676ace20a07061b0a8",
+      "sourceSha256": "0780d0d0d6bdcf8ae470905c202da37ba0dc7771f228ec4a1799c05303e0c41a",
+      "sha256": "6c25f82fac10429993903288df6d158243802aa87e4475c28ae9c356d90111c7",
+      "bytes": 1939,
+      "contentKind": "editorial-adaptation-of-author-documentation",
+      "language": "pt-BR",
+      "selectedSections": [
+        "Text native and rasterization paths",
+        "Fallback when a baked image is absent"
+      ]
+    }
+  ]
+}

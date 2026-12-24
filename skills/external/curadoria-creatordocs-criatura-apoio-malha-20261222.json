@@ -1,0 +1,241 @@
+{
+  "schemaVersion": 1,
+  "catalogProfiles": [
+    {
+      "slug": "creatordocs-criatura-importar-base-escala-controles",
+      "kind": "skill",
+      "title": "Conferir apoio, escala e silhueta de uma criatura 3D no Roblox",
+      "description": "Use dois comprimentos, referências de orientação e uma marca de chão para não confundir escala, reposicionamento e pivô na importação.",
+      "tags": [
+        "roblox-studio",
+        "criatura-3d",
+        "roblox-studio",
+        "qa-modelo"
+      ],
+      "category": "Produção Roblox Studio",
+      "license": "CC-BY-4.0",
+      "author": "Roforge / Roblox Creator Documentation Contributors",
+      "authorUrl": "https://github.com/Roblox/creator-docs",
+      "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/studio/importer.md#L225-L230",
+      "curatedMarkdown": true,
+      "sourceRevision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+      "references": [
+        {
+          "path": "content/en-us/studio/importer.md",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "6d750d4a21a68b55c178497df498eece9cea1b22",
+          "sha256": "486fcd3ce87dc0aed81610736eec3cb4ab600b280af326a16584177522eb93ef",
+          "lineStart": 225,
+          "lineEnd": 230,
+          "sectionSha256": "97f97f5f9e05500318ce71ab5f5458aae7ab05b670f57b224cf6aa8ada0f5210",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/studio/importer.md#L225-L230",
+          "officialUrl": "https://create.roblox.com/docs/studio/importer"
+        },
+        {
+          "path": "content/en-us/studio/importer.md",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "6d750d4a21a68b55c178497df498eece9cea1b22",
+          "sha256": "486fcd3ce87dc0aed81610736eec3cb4ab600b280af326a16584177522eb93ef",
+          "lineStart": 237,
+          "lineEnd": 250,
+          "sectionSha256": "466972ebd9e00271664b35399d3af7ef25714bbd2b918248703956b942ae51e0",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/studio/importer.md#L237-L250",
+          "officialUrl": "https://create.roblox.com/docs/studio/importer"
+        },
+        {
+          "path": "content/en-us/studio/importer.md",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "6d750d4a21a68b55c178497df498eece9cea1b22",
+          "sha256": "486fcd3ce87dc0aed81610736eec3cb4ab600b280af326a16584177522eb93ef",
+          "lineStart": 303,
+          "lineEnd": 308,
+          "sectionSha256": "6cb8a29c9f28816230de04ba8bc404bed84da3778041f5145317f4cf81f6f023",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/studio/importer.md#L303-L308",
+          "officialUrl": "https://create.roblox.com/docs/studio/importer"
+        },
+        {
+          "path": "content/en-us/studio/importer.md",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "6d750d4a21a68b55c178497df498eece9cea1b22",
+          "sha256": "486fcd3ce87dc0aed81610736eec3cb4ab600b280af326a16584177522eb93ef",
+          "lineStart": 313,
+          "lineEnd": 327,
+          "sectionSha256": "e390c1d2d0924786ffdcf1b4424f8a927c5531a8e4b04938b25e02d18d135b07",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/studio/importer.md#L313-L327",
+          "officialUrl": "https://create.roblox.com/docs/studio/importer"
+        },
+        {
+          "path": "content/en-us/studio/pivot-tools.md",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "1166d2640d75d64e31c2acc51ca154c0eb0ae5b3",
+          "sha256": "5639238709932cfe9027b6923d1365b3c3dd8ed4ecd8371e9301a26a9f244921",
+          "lineStart": 78,
+          "lineEnd": 81,
+          "sectionSha256": "46704c09a3a0c8453f9ab332f2a590cfdad5f7ea94d089ac68d460957cf1ce8a",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/studio/pivot-tools.md#L78-L81",
+          "officialUrl": "https://create.roblox.com/docs/studio/pivot-tools"
+        }
+      ],
+      "rightsNoticeUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/README.md#licenses",
+      "licenseUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/LICENSE",
+      "licenseSha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "differentFrom": {
+        "creatordocs-revisor-pivo-modelo": "Audita pivô físico de um Model em geral; esta bancada exige o par de medições de importação, apoio e leitura da criatura na distância de uso.",
+        "gltf20-cena-transformacoes-pivo": "Trata transformações e hierarquia do GLB; aqui comparamos referências vistas na autoria e no modelo Roblox.",
+        "creatordocs-meshpart-renderfidelity-silhueta-distancia": "Isola RenderFidelity por distância; este roteiro congela qualidade e verifica unidade, orientação e ponto de apoio."
+      },
+      "markers": [
+        "marca de apoio",
+        "escala uniforme",
+        "Upload to Roblox"
+      ],
+      "dedup": {
+        "method": "Jaccard de sequências de 4 palavras contra dossiês disponíveis; revisada a finalidade dos três vizinhos temáticos. Registro histórico roblox-tools inclui metadados quando não há corpo no diretório de produção.",
+        "skill": 166,
+        "agent": 129,
+        "ownCompared": 20,
+        "legacyProfiles": 28,
+        "nearest": [
+          {
+            "slug": "creatordocs-cutscene-marcador-luz-entrega",
+            "score": 0.002611
+          },
+          {
+            "slug": "roblox-blender-icones-ortograficos-inventario",
+            "score": 0.001771
+          },
+          {
+            "slug": "ivar-revisor-referencias-funcoes-luau",
+            "score": 0.001404
+          }
+        ]
+      },
+      "files": {
+        "LICENSE.txt": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+        "SKILL.md": "89013fa9ad11d75e8f95ecc810b60d80f06a4ab7cc8ca8834fd3bd1aebfd6d75",
+        "SOURCE.md": "32e0d13d6cdd610ef9408ab0b81e402f7e8fc8a8bb5a12350f231ad1e5a64791"
+      },
+      "executedInStudio": false
+    },
+    {
+      "slug": "creatordocs-revisor-criatura-silhueta-malha-alfa-uv",
+      "kind": "agent",
+      "title": "Revisor de malha e materiais de criatura original para Roblox",
+      "description": "Separe defeito de silhueta, face ausente e falha de alfa ou UV antes de aprovar um asset estático de criatura.",
+      "tags": [
+        "roblox-studio",
+        "criatura-3d",
+        "review",
+        "malha-pbr"
+      ],
+      "category": "Produção Roblox Studio",
+      "license": "CC-BY-4.0",
+      "author": "Roforge / Roblox Creator Documentation Contributors",
+      "authorUrl": "https://github.com/Roblox/creator-docs",
+      "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/art/modeling/surface-appearance.md#L160-L169",
+      "curatedMarkdown": true,
+      "sourceRevision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+      "references": [
+        {
+          "path": "content/en-us/art/modeling/surface-appearance.md",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "852c13d95e99cd807d42c055f1e370369a301c75",
+          "sha256": "9dbb50fabe15dcc5ba4e77833effde38164de0bcf9355052f8c49b815f4effe7",
+          "lineStart": 160,
+          "lineEnd": 169,
+          "sectionSha256": "de1bc9667b0b339eb8f89d2e2b2e5fa6482f40bf643eb8038f6ab94835c09ab9",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/art/modeling/surface-appearance.md#L160-L169",
+          "officialUrl": "https://create.roblox.com/docs/art/modeling/surface-appearance"
+        },
+        {
+          "path": "content/en-us/art/modeling/surface-appearance.md",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "852c13d95e99cd807d42c055f1e370369a301c75",
+          "sha256": "9dbb50fabe15dcc5ba4e77833effde38164de0bcf9355052f8c49b815f4effe7",
+          "lineStart": 230,
+          "lineEnd": 234,
+          "sectionSha256": "fdf2388e14612301416363a4655cb6e0538c48cd4e43534bc3e83b568b22add6",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/art/modeling/surface-appearance.md#L230-L234",
+          "officialUrl": "https://create.roblox.com/docs/art/modeling/surface-appearance"
+        },
+        {
+          "path": "content/en-us/art/modeling/specifications.md",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "7aa390a61b64601178fa93ff538502ecd0e8d0a3",
+          "sha256": "5f9ff32485d456e1c182ca6f146f80f6c08962d99f6d0603437a1b4e9c1cfff9",
+          "lineStart": 25,
+          "lineEnd": 32,
+          "sectionSha256": "328bda3b1a739a34590ab1d4c08333414b09c00e3948af4844a3f97bc16b0db5",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/art/modeling/specifications.md#L25-L32",
+          "officialUrl": "https://create.roblox.com/docs/art/modeling/specifications"
+        },
+        {
+          "path": "content/en-us/art/modeling/texture-specifications.md",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "c2ff3dde09aeaf58027f2a3229657b1f8afae674",
+          "sha256": "b756da75898eddcbc8de0bb46b23509ede18a217bc6b182ac056fd077ed4556a",
+          "lineStart": 119,
+          "lineEnd": 125,
+          "sectionSha256": "d711a3a348b8b712c5604118934a8ccdb4011354da274c274cdb7cec2fcae317",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/art/modeling/texture-specifications.md#L119-L125",
+          "officialUrl": "https://create.roblox.com/docs/art/modeling/texture-specifications"
+        },
+        {
+          "path": "content/en-us/studio/importer.md",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "6d750d4a21a68b55c178497df498eece9cea1b22",
+          "sha256": "486fcd3ce87dc0aed81610736eec3cb4ab600b280af326a16584177522eb93ef",
+          "lineStart": 369,
+          "lineEnd": 381,
+          "sectionSha256": "c3ef195f8637acf9861198794f232b4ae7ad9a5d92ad195e1580bb10260b763d",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/studio/importer.md#L369-L381",
+          "officialUrl": "https://create.roblox.com/docs/studio/importer"
+        }
+      ],
+      "rightsNoticeUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/README.md#licenses",
+      "licenseUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/LICENSE",
+      "licenseSha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "differentFrom": {
+        "creatordocs-revisor-editablemesh-costura-normal-topologia": "Compara normais de canto de um EditableMesh; esta revisão separa aparência de material e integridade de malha importada da criatura inteira.",
+        "rgblox-revisor-leitura-material-pbr": "Revisa leitura PBR em escala; o agente atual exige um controle opaco e uma hipótese por lado antes de classificar a asa.",
+        "creatordocs-revisor-atmosfera-silhuetas": "Investiga névoa e silhueta no cenário; aqui o material e a geometria são o objeto isolado de revisão."
+      },
+      "markers": [
+        "controle opaco",
+        "Overlay",
+        "por malha"
+      ],
+      "dedup": {
+        "method": "Jaccard de sequências de 4 palavras contra dossiês disponíveis; revisada a finalidade dos três vizinhos temáticos. Registro histórico roblox-tools inclui metadados quando não há corpo no diretório de produção.",
+        "skill": 166,
+        "agent": 129,
+        "ownCompared": 20,
+        "legacyProfiles": 28,
+        "nearest": [
+          {
+            "slug": "rgblox-revisor-entrega-cues-sonoros",
+            "score": 0.001355
+          },
+          {
+            "slug": "creatordocs-ux-opacidade-preferencia-leitura",
+            "score": 0.00135
+          },
+          {
+            "slug": "creatordocs-camera-angulo-invariante-proporcao",
+            "score": 0.001333
+          }
+        ]
+      },
+      "files": {
+        "AGENT.md": "6f91dbea820a13202dc505eceb5f2ba3eb4ee2dfb79c67bfaa6172ba1cb0b21b",
+        "LICENSE.txt": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+        "SOURCE.md": "ee961cc8aae2e76b6fe92049c9523e537b323ee8e674172e993a28525705973e"
+      },
+      "executedInStudio": false
+    }
+  ],
+  "newConceptualSkills": 1,
+  "newConceptualAgents": 1,
+  "assetsCreated": 0,
+  "note": "Dois procedimentos documentais para revisão de criatura original Roblox. Não inclui modelo, imagens, rig, clipe ou reconstituição de personagem. Prosa oficial CC BY 4.0, licença e pin por seção."
+}

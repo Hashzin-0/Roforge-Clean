@@ -1,0 +1,13 @@
+interface:
+  display_name: "Roblox Prototyping"
+  short_description: "Prototype risky Roblox mechanics safely"
+  default_prompt: "Use $roblox-prototyping to build and evaluate the smallest safe Roblox prototype for this hypothesis."
+
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "Roblox_Studio"
+      description: "Roblox Studio MCP server for isolated prototype construction, execution, observation, and cleanup"
+
+policy:
+  allow_implicit_invocation: true

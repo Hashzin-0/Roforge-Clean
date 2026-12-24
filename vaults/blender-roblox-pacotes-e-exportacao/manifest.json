@@ -1,0 +1,87 @@
+{
+  "slug": "blender-roblox-pacotes-e-exportacao",
+  "title": "Blender → Roblox: seleção, exportação e versões de pacotes",
+  "author": "Roblox Corporation e colaboradores do Roblox Blender Plugin",
+  "license": "MIT",
+  "licenseEvidence": "https://github.com/Roblox/roblox-blender-plugin/blob/37a7306c7fe6395d5589000560aee46b380544b4/LICENSE.md",
+  "sourceCommit": "37a7306c7fe6395d5589000560aee46b380544b4",
+  "sourceTree": "https://github.com/Roblox/roblox-blender-plugin/tree/37a7306c7fe6395d5589000560aee46b380544b4",
+  "notice": "3 capítulos editoriais em português com autoria, licença e revisão da fonte em cada nota. Conteúdo somente textual; não é um vault publicado pelo autor original, não instala ferramentas e não teve playtest no Studio.",
+  "licenseSha256": "ef9ab6c354f3cd6ad6109f6460a69b22416778fe275530073d4cb5c6bef4c342",
+  "sourceLicenseEvidence": [
+    "https://github.com/Roblox/roblox-blender-plugin/blob/37a7306c7fe6395d5589000560aee46b380544b4/LICENSE.md",
+    "https://github.com/Roblox/roblox-blender-plugin/blob/37a7306c7fe6395d5589000560aee46b380544b4/README.md"
+  ],
+  "sourceNoteCount": 3,
+  "documentFileCount": 5,
+  "accessoryFiles": 3,
+  "fileCount": 6,
+  "totalBytes": 9389,
+  "isTextOnly": true,
+  "draftVerificationZipSha256": "d4a62bef1f3ac9f58fba05d366b127754f43a7b7bfdad98b7394d2043cb0b1c9",
+  "draftVerificationZipBytes": 6396,
+  "notes": [
+    {
+      "path": "01 Preparação no Blender/selecao-nao-e-o-arquivo.md",
+      "section": "01 Preparação no Blender",
+      "title": "O que da cena foi realmente selecionado para enviar?",
+      "author": "Roblox Corporation e colaboradores do Roblox Blender Plugin",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/Roblox/roblox-blender-plugin/blob/37a7306c7fe6395d5589000560aee46b380544b4/LICENSE.md",
+      "sourceUrl": "https://github.com/Roblox/roblox-blender-plugin/blob/37a7306c7fe6395d5589000560aee46b380544b4/lib/get_selected_objects.py",
+      "sourceCommit": "37a7306c7fe6395d5589000560aee46b380544b4",
+      "sourceBlobGitSha": "88f5521f4694f880581ac62680fbfbf97376b025",
+      "sourceSha256": "7be41872d7ad32f1566c4f8834b65bd9e8b1805416915acb495a5d70e15621e0",
+      "sha256": "cc2f66ef18c0b84688d44404d7d2ee5beeee05b4b9f959829e640a8468bb926e",
+      "bytes": 2041,
+      "contentKind": "editorial-adaptation-of-author-documentation",
+      "language": "pt-BR",
+      "selectedSections": [
+        "Docstring do módulo",
+        "get_selected_objects",
+        "Filtro de objetos e coleções"
+      ]
+    },
+    {
+      "path": "01 Preparação no Blender/fronteira-do-fbx.md",
+      "section": "01 Preparação no Blender",
+      "title": "Por que a exportação não se confunde com a cena inteira?",
+      "author": "Roblox Corporation e colaboradores do Roblox Blender Plugin",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/Roblox/roblox-blender-plugin/blob/37a7306c7fe6395d5589000560aee46b380544b4/LICENSE.md",
+      "sourceUrl": "https://github.com/Roblox/roblox-blender-plugin/blob/37a7306c7fe6395d5589000560aee46b380544b4/lib/export_fbx.py",
+      "sourceCommit": "37a7306c7fe6395d5589000560aee46b380544b4",
+      "sourceBlobGitSha": "4ce8237e7410752da48fd9d0519416bf76109a55",
+      "sourceSha256": "14d0b344941318ce8c0e3f5fd0cc46e78df86c0a7b7484a01176e1905c0a4c01",
+      "sha256": "cfdf82e84f4d1e2163bb938d6aa460e27b6e7c6e488932d2041b5f10c47cd6ab",
+      "bytes": 2069,
+      "contentKind": "editorial-adaptation-of-author-documentation",
+      "language": "pt-BR",
+      "selectedSections": [
+        "export_fbx: coleção de trabalho",
+        "export_fbx: parâmetros de FBX",
+        "export_fbx: restauração no finally"
+      ]
+    },
+    {
+      "path": "02 Entrega no Studio/versao-ou-novo-pacote.md",
+      "section": "02 Entrega no Studio",
+      "title": "Revisar um pacote não é criar uma cópia independente",
+      "author": "Roblox Corporation e colaboradores do Roblox Blender Plugin",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/Roblox/roblox-blender-plugin/blob/37a7306c7fe6395d5589000560aee46b380544b4/LICENSE.md",
+      "sourceUrl": "https://github.com/Roblox/roblox-blender-plugin/blob/37a7306c7fe6395d5589000560aee46b380544b4/README.md",
+      "sourceCommit": "37a7306c7fe6395d5589000560aee46b380544b4",
+      "sourceBlobGitSha": "c762492a51176f4339b7176e4b9cb130644c4982",
+      "sourceSha256": "6fb6b8752bf8c0e1fc7dccae4ed29d3580646e371fafb7b25b6b904da3b929c4",
+      "sha256": "01570ed664b4b0db294eae4b3a8ed88844f9f2b380896d7a6a3902a6a8fbf368",
+      "bytes": 2064,
+      "contentKind": "editorial-adaptation-of-author-documentation",
+      "language": "pt-BR",
+      "selectedSections": [
+        "Upload",
+        "Asset Versioning & Auto-Updating Changes"
+      ]
+    }
+  ]
+}

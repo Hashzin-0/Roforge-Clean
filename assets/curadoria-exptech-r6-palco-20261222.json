@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "source": {
+    "repo": "https://huggingface.co/datasets/exptech/g1-moves",
+    "commit": "9ed267dcd6d1938e31eb4068dfead483b76f817c",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "licEvidence": "https://huggingface.co/datasets/exptech/g1-moves/blob/9ed267dcd6d1938e31eb4068dfead483b76f817c/README.md#license",
+    "readmeSha256": "673070cd21a725428f19d73c648dd6243a8911ed69bca270d836fc8d7f907629",
+    "manifestSha256": "69b58916ecd22f237e6424c96f9299b15e7deef4db262d2fa50aefb2b07a846b",
+    "publication": "G1 Moves: Motion Capture Dataset, Mitch Chaiet / Experiential Tech",
+    "performer": "Jasmine Coro",
+    "categoryPolicy": "Somente capturas humanas civis; nenhum modelo, movimento sintético de controle ou técnica de luta."
+  },
+  "checks": {
+    "baseline": "891c0f46ff949d1ae6213229467ff263def65248",
+    "historicalAnimationMetadataReviewed": 275,
+    "nearestNewMotionPairs": [
+      {
+        "a": "exptech-r6-moderna-em-diagonais",
+        "b": "exptech-r6-passos-de-salsa",
+        "meanJointDegrees": 32.254
+      },
+      {
+        "a": "exptech-r6-moderna-em-diagonais",
+        "b": "exptech-r6-passada-de-jazz",
+        "meanJointDegrees": 41.001
+      },
+      {
+        "a": "exptech-r6-passos-de-salsa",
+        "b": "exptech-r6-passada-de-jazz",
+        "meanJointDegrees": 34.228
+      }
+    ],
+    "studio": "Não executado.",
+    "xmlPolicy": "RBXMX versão 4. Só KeyframeSequence, Keyframe e Pose; bases C0 normalizadas, nenhuma URI ativa ou código.",
+    "excluded": "B_HandsUp foi excluído por crédito divergente entre a ficha individual (Mitch Chaiet) e o manifesto geral (Jasmine Coro). Nenhum deles foi atribuído por inferência.",
+    "poseFidelity": "Comparada em desenho de duas vistas do BVH humano e proxy R6; não é teste no Studio ou validação física."
+  },
+  "items": [
+    {
+      "slug": "exptech-r6-moderna-em-diagonais",
+      "title": "Dança moderna em diagonais",
+      "license": "CC-BY-4.0",
+      "capture": "Jasmine Coro",
+      "publisher": "Mitch Chaiet / Experiential Tech",
+      "sourceUrl": "https://huggingface.co/datasets/exptech/g1-moves/tree/9ed267dcd6d1938e31eb4068dfead483b76f817c/dance/J_Dance1_Modern",
+      "description": "Palco expressivo: diagonais de braço, mudança de inclinação e apoio em base aberta",
+      "rbxmx": "moderna-em-diagonais-r6.rbxmx",
+      "rbxmxSHA256": "2b37589a16cbb994df6bb90e111c539f549de31e025c4535b6e1cf5ec110bce1",
+      "sourceBvhSHA256": "45e8b63aa6677599b8e26f23c99b661dc1abc5ce5aec5ac520f86b2189d67e65",
+      "sourceEntrySHA256": "efaed1921784c313cb0a2a8df6cd3d100ee6969a6ffaec13c3e9c3aced9fddf6",
+      "motionMetadataSHA256": "7367d280ddcbb7951adce02e3b6d3d9f34a1a0e2eb619684513d2b0e0b27a7a7",
+      "duration": 9.4000188,
+      "frames": 283,
+      "poseCount": 7,
+      "scalarError": 4.999558059215481e-11,
+      "fromTime": 4.750009,
+      "toTime": 14.150028,
+      "stepDegreesMax": 10.308797721719499,
+      "download": "/assets/files/exptech-r6-palco/exptech-r6-moderna-em-diagonais.zip",
+      "archiveSHA256": "5598e0c6d1a08c800c7fe94fddce4494a7b03371025d861b29caa581f7dc2838",
+      "bytes": 118354,
+      "preview": "/assets/files/exptech-r6-palco/exptech-r6-moderna-em-diagonais.webp",
+      "previewSHA256": "deb07c7fe6dfeb73ff57659c4ff269b3c0626959ffb85b97b14d112693ab1b97"
+    },
+    {
+      "slug": "exptech-r6-passos-de-salsa",
+      "title": "Passos de salsa no lugar",
+      "license": "CC-BY-4.0",
+      "capture": "Jasmine Coro",
+      "publisher": "Mitch Chaiet / Experiential Tech",
+      "sourceUrl": "https://huggingface.co/datasets/exptech/g1-moves/tree/9ed267dcd6d1938e31eb4068dfead483b76f817c/dance/J_Dance2_Salsa",
+      "description": "Cena social: série rítmica de trocas de peso e passos de dança latina",
+      "rbxmx": "passos-de-salsa-r6.rbxmx",
+      "rbxmxSHA256": "7bb66f52ddf2b4fe62b5a96a43b5739b4ea719640c05e2c51b2f6faa9f02ca3f",
+      "sourceBvhSHA256": "a73461e17dc470956f150e4921028cd0158590b2d20ff4a1efc83f02b29f684e",
+      "sourceEntrySHA256": "7305ffba5dc7d7145a51b06bda7dab32f368aae155f0f4f1ec4e524ec540466f",
+      "motionMetadataSHA256": "37c2b8bf53fed55a1c3a3d8f5c25f6525df71eb35f32bafce851228fb33d6044",
+      "duration": 8.833351,
+      "frames": 266,
+      "poseCount": 7,
+      "scalarError": 4.9995521611556626e-11,
+      "fromTime": 4.333342,
+      "toTime": 13.166693,
+      "stepDegreesMax": 14.135773893440644,
+      "download": "/assets/files/exptech-r6-palco/exptech-r6-passos-de-salsa.zip",
+      "archiveSHA256": "c1d8da536109f659358483b5e89e0a989a86c6449a3f36d4687335f8377f0d9b",
+      "bytes": 113528,
+      "preview": "/assets/files/exptech-r6-palco/exptech-r6-passos-de-salsa.webp",
+      "previewSHA256": "a6074072271a2f85abf66c59c04689266c93b292f2094823bfa101e836900f27"
+    },
+    {
+      "slug": "exptech-r6-passada-de-jazz",
+      "title": "Passada de jazz para palco",
+      "license": "CC-BY-4.0",
+      "capture": "Jasmine Coro",
+      "publisher": "Mitch Chaiet / Experiential Tech",
+      "sourceUrl": "https://huggingface.co/datasets/exptech/g1-moves/tree/9ed267dcd6d1938e31eb4068dfead483b76f817c/dance/J_ShortDance16_JazzWalk",
+      "description": "Entrada de palco: passadas cruzadas, mudança de altura e gesto assimétrico",
+      "rbxmx": "passada-de-jazz-r6.rbxmx",
+      "rbxmxSHA256": "2204afeb606bc02a0f627fa5308e98fcda5580e425a60ac0303588783f7540e7",
+      "sourceBvhSHA256": "df6e984f731b7b449122e7051175fc57d79e060957fa7e8a89adffbedd9e8ee7",
+      "sourceEntrySHA256": "55d3484badcff0ac59988e2b308b4e9a278e853888749f662558e680f5bd8a01",
+      "motionMetadataSHA256": "47e93d22deba2d63a9a00defff83bda7e057a66d42ef30fc1138b45c2c611aec",
+      "duration": 10.2000204,
+      "frames": 307,
+      "poseCount": 7,
+      "scalarError": 4.998462754812749e-11,
+      "fromTime": 0.05,
+      "toTime": 10.25002,
+      "stepDegreesMax": 16.717137895524765,
+      "download": "/assets/files/exptech-r6-palco/exptech-r6-passada-de-jazz.zip",
+      "archiveSHA256": "6298a73c095951e51db39171cb00360e36af0abada93a8fd81d21de4e5685e1b",
+      "bytes": 129026,
+      "preview": "/assets/files/exptech-r6-palco/exptech-r6-passada-de-jazz.webp",
+      "previewSHA256": "abcf9f13129d31b4423a7409803335e8f850834f2477960e20cabdcfd6876c61"
+    }
+  ]
+}

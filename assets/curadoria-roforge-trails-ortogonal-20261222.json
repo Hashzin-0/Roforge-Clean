@@ -1,0 +1,49 @@
+{
+  "slug": "roforge-trails-rastro-ortogonal",
+  "prototype": {
+    "sourceRevision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+    "sourceUrl": "https://create.roblox.com/docs/reference/engine/classes/Trail/Attachment0",
+    "sourcePinned": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/Trail.yaml#L26-L40",
+    "sourceDocSha256": "ab793ac5eec5ddb20b1a08e4cdbd599e1a7d30146794c3064d2a37542ef161d9",
+    "license": "CC-BY-4.0",
+    "licenseSha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+    "classes": {
+      "Model": 1,
+      "Part": 1,
+      "Attachment": 4,
+      "Trail": 2
+    },
+    "axes": {
+      "motion": [
+        0,
+        0,
+        1
+      ],
+      "TopPair": [
+        "RBX2",
+        "RBX3"
+      ],
+      "SidePair": [
+        "RBX4",
+        "RBX5"
+      ]
+    },
+    "orthogonal": true,
+    "trailBudget": 2,
+    "usesExternalAssets": false,
+    "studioTested": false,
+    "originalWork": "Composição original do Roforge, não uma cópia de asset do Creator Hub"
+  },
+  "sourceUrl": "https://create.roblox.com/docs/reference/engine/classes/Trail/Attachment0",
+  "bytes": 8521,
+  "sha256": "484b4275c53ebc7bf3993e0f84b67199b0d4dce38439ed0bee7db605fac37d75",
+  "file": "/assets/files/trails-rastro-cruzado/rastro-ortogonal.zip",
+  "preview": "/assets/files/trails-rastro-cruzado/esquema.png",
+  "previewSha256": "4ee3ff9e27da2635031388894e27864c077056a6ac66d677620c48122f0ceba8",
+  "membersSha256": {
+    "modelo.rbxmx": "4084aabcb658612518652340c481bb5c01b5781202b3d6534e2299cba4244434",
+    "LEIA-ME.md": "547cc207c82441303e263ec0a671022ee07baecfe8ad31247d58b26b807d54b8",
+    "LICENSE.txt": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+    "manifesto.json": "8ee8bbdb7a5a0c8d67d0f7feefbc7b24abe0a93d92c4f086856458b338850598"
+  }
+}

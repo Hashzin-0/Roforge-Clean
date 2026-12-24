@@ -1,0 +1,87 @@
+{
+  "slug": "rof-feedback-audiovisual-inventario",
+  "mediaLicense": "CC0-1.0",
+  "visual": {
+    "author": "Roforge",
+    "provenance": "desenho geométrico procedimental original; assistência de IA na criação do material explicitada",
+    "svgSha256": "d620f382b0ad65bf0364bc1bd0efae11336ce2c2972f4f43276ad153da3452a4",
+    "pngSha256": "1037587b5219b0a468209471cd662b498c0da1a04192fb030808d2c267782637"
+  },
+  "audio": [
+    {
+      "key": "confirmado",
+      "sourceUrl": "https://obsydianx.itch.io/interface-sfx-pack-1",
+      "sourcePath": "Ogg/Confirm_tones/style2/confirm_style_2_001.ogg",
+      "author": "ObsydianX",
+      "license": "CC0-1.0",
+      "sourceSha256": "272740c15267c9464f0c7d2c06f9fc39e40a71864c739e728d21f20313260f23",
+      "file": "confirmado.wav",
+      "sha256": "1f2d2b04d681c7a6fbcddd7ec2d000c545209b5ecc26c2d81347dc164f3cc5fd",
+      "frames": 13200,
+      "sampleRate": 48000,
+      "channels": 1,
+      "bits": 16,
+      "durationMs": 275.0,
+      "firstOnsetMs": 0,
+      "prominentOnsetMs": 5,
+      "peakRmsMs": 20,
+      "peakDbfs": -6.0,
+      "trimms": [
+        0.0,
+        275.0
+      ]
+    },
+    {
+      "key": "nao-salvo",
+      "sourceUrl": "https://obsydianx.itch.io/interface-sfx-pack-1",
+      "sourcePath": "Ogg/Error_tones/style4/error_style_4_001.ogg",
+      "author": "ObsydianX",
+      "license": "CC0-1.0",
+      "sourceSha256": "9f8c512ba2bb65878b6b5e7cee4967267c1a1784b9bcc896a149fb6ace55fbb3",
+      "file": "nao-salvo.wav",
+      "sha256": "b81835e334cb6f4adc8d35726cd60bd1d55e0979ac75edacb24445a0f05f6fa0",
+      "frames": 11520,
+      "sampleRate": 48000,
+      "channels": 1,
+      "bits": 16,
+      "durationMs": 240.0,
+      "firstOnsetMs": 5,
+      "prominentOnsetMs": 15,
+      "peakRmsMs": 50,
+      "peakDbfs": -6.0,
+      "trimms": [
+        10.0,
+        250.0
+      ]
+    }
+  ],
+  "trigger": "resolucao-local-confirmada-da-operacao",
+  "visualAtMs": 0,
+  "pendingSilent": true,
+  "fallBackWhenNotReady": "imagem-e-texto-imediatos-sem-som-tardio",
+  "measuredInRoblox": false,
+  "exampleLocalNoPlayback": true,
+  "license": "CC0-1.0",
+  "author": "Roforge (visual e contrato) / ObsydianX (sons)",
+  "category": "ux",
+  "sourceUrl": "https://obsydianx.itch.io/interface-sfx-pack-1",
+  "sourceArchiveSha256": "363431f4b1ff01d0400c217f582a82c0e87bdacee828df0b7b0f65bf668d8865",
+  "historicalUxRecords": 42,
+  "file": "/assets/files/feedback-audiovisual-inventario/rof-feedback-audiovisual-inventario.zip",
+  "bytes": 76502,
+  "sha256": "0192b42ef92404c6735412fc7098aaff8ad56f2083529ecd1cf01eadd370f35a",
+  "preview": "/assets/files/feedback-audiovisual-inventario/rof-feedback-audiovisual-inventario.webp",
+  "previewSha256": "6c3e5999ebaa7e64896ad7720996a0ac01543485e9b0069dd1afb7483a93ea90",
+  "membersSha256": {
+    "estudo-silencioso.html": "5740f3c1f9413fc8d81582cde285e57d3f21b661266c030b41a211365a0944a2",
+    "estados.svg": "d620f382b0ad65bf0364bc1bd0efae11336ce2c2972f4f43276ad153da3452a4",
+    "estados-roblox.png": "1037587b5219b0a468209471cd662b498c0da1a04192fb030808d2c267782637",
+    "manifesto.json": "c34ff039cd2703bda4fa78bd1854fbb088a8e9b55cb92375627264c3b8bd9cc3",
+    "LICENSE.txt": "5537d4d10b76b81b6e8dfd8b644480a4b1efa332fbb0cdb61126c5be781ef7b4",
+    "AVISO-AUDIO-ORIGINAL.txt": "8ad2914c6951a05e1babd8fb99bc9ab9544486a6e40ad9392946e00dd711395c",
+    "CREDITOS.txt": "addf0983cf54404ef8ab55567693423699a18c770259fd0aed6b7a93cc9784f5",
+    "LEIA-ME.txt": "abe8f4274ba38b0c01703214e76d550d4e95dc2d041181fca5b0673b95d7bdaf",
+    "confirmado.wav": "1f2d2b04d681c7a6fbcddd7ec2d000c545209b5ecc26c2d81347dc164f3cc5fd",
+    "nao-salvo.wav": "b81835e334cb6f4adc8d35726cd60bd1d55e0979ac75edacb24445a0f05f6fa0"
+  }
+}

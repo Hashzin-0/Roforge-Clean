@@ -1,0 +1,437 @@
+{
+  "schemaVersion": 1,
+  "source": {
+    "url": "https://opengameart.org/content/animal-enemies-10-pack",
+    "author": "OnixGames",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "archiveUrl": "https://opengameart.org/sites/default/files/animals.zip",
+    "bytes": 842989,
+    "sha256": "d5b942a2465b34c0b8f1fabe965a3d65ad0e1c67dd5001c044cc7a8c36ddc48a"
+  },
+  "items": [
+    {
+      "slug": "onixgames-abelha",
+      "category": "2d",
+      "sourceDirectory": "04 bee",
+      "path": "public/assets/files/onixgames-criaturas-cc0/onixgames-abelha.zip",
+      "bytes": 8874,
+      "sha256": "32c8624ec1acedeeae68f77f644c6ef02f067629234c1e8d2d75ecb4af7189fa",
+      "previewPath": "public/assets/files/onixgames-criaturas-cc0/onixgames-abelha.png",
+      "previewSha256": "1cabad00d5d1c21b933a7b2f9a4365bb2fcd2800e965c45b23d6f20e8d7baad8",
+      "frames": [
+        {
+          "sourcePath": "04 bee/1.png",
+          "path": "movimento/01.png",
+          "phase": "movimento",
+          "width": 32,
+          "height": 32,
+          "sha256": "b898acf5b0beb5a5fc79dd89ed1f8a2c8dd02665ae3d70566c11fa35a7e69477",
+          "bytes": 2366
+        },
+        {
+          "sourcePath": "04 bee/2.png",
+          "path": "movimento/02.png",
+          "phase": "movimento",
+          "width": 32,
+          "height": 32,
+          "sha256": "2fe6f70eac29d571c3facbe6fd67f0dd5ae5b520487ecd6070d0adc120de39be",
+          "bytes": 1883
+        },
+        {
+          "sourcePath": "04 bee/hit.png",
+          "path": "reacao/01.png",
+          "phase": "reacao",
+          "width": 32,
+          "height": 32,
+          "sha256": "711251ece3fc7cd0749819f7c290e4b548259b34f239a27984653b4f4ab005f1",
+          "bytes": 3397
+        }
+      ]
+    },
+    {
+      "slug": "onixgames-aranha",
+      "category": "2d",
+      "sourceDirectory": "05 spider",
+      "path": "public/assets/files/onixgames-criaturas-cc0/onixgames-aranha.zip",
+      "bytes": 29374,
+      "sha256": "37c82c4a83167f2399c241d4a7dc7752706dd5c3cf07c2b210f6dbb06a9b1abd",
+      "previewPath": "public/assets/files/onixgames-criaturas-cc0/onixgames-aranha.png",
+      "previewSha256": "58dbb765e3dbf3170b2aae1e60e86883b3920ae0176c061bf6f17229bd235013",
+      "frames": [
+        {
+          "sourcePath": "05 spider/1.png",
+          "path": "movimento/01.png",
+          "phase": "movimento",
+          "width": 64,
+          "height": 64,
+          "sha256": "d711dc622b2eb45993c0f1e64827cf6ed7935a6969441f3f3b541b4d5a0c61cc",
+          "bytes": 4632
+        },
+        {
+          "sourcePath": "05 spider/2.png",
+          "path": "movimento/02.png",
+          "phase": "movimento",
+          "width": 64,
+          "height": 64,
+          "sha256": "0af3d71ef80443ac8de979c539bda2b7914ef9ffef24ab9a010d76b9a6d5910b",
+          "bytes": 4716
+        },
+        {
+          "sourcePath": "05 spider/3.png",
+          "path": "movimento/03.png",
+          "phase": "movimento",
+          "width": 64,
+          "height": 64,
+          "sha256": "37e627352eda2ab557311ab90d708134ffde6545a40fe05c1cd5e4e682eaf547",
+          "bytes": 4813
+        },
+        {
+          "sourcePath": "05 spider/hit1.png",
+          "path": "reacao/01.png",
+          "phase": "reacao",
+          "width": 64,
+          "height": 64,
+          "sha256": "74d8d94b69d34f20a30eca4702d1bad6e44d9a11c1fd7f2416a26fd62b7817bb",
+          "bytes": 6805
+        },
+        {
+          "sourcePath": "05 spider/hit2.png",
+          "path": "reacao/02.png",
+          "phase": "reacao",
+          "width": 64,
+          "height": 64,
+          "sha256": "a3de74801696c14d0d1da6b50bb63c763b241eb30f694068d0b274cc0edf6628",
+          "bytes": 6856
+        }
+      ]
+    },
+    {
+      "slug": "onixgames-morcego",
+      "category": "2d",
+      "sourceDirectory": "06 bat",
+      "path": "public/assets/files/onixgames-criaturas-cc0/onixgames-morcego.zip",
+      "bytes": 55956,
+      "sha256": "a4de95986f2cc995f0d812d2e0747d4bf4198460e0fdd5bad5baba523ba44049",
+      "previewPath": "public/assets/files/onixgames-criaturas-cc0/onixgames-morcego.png",
+      "previewSha256": "e5321f8fdc9ad585152105d9c87242397d66ee487d4e9ab58c11e86b71fe8015",
+      "frames": [
+        {
+          "sourcePath": "06 bat/000.png",
+          "path": "movimento/01.png",
+          "phase": "movimento",
+          "width": 96,
+          "height": 43,
+          "sha256": "91e8156b08b6afdf0b39777426a8562a2676b048b85d85296ac22929ea898e53",
+          "bytes": 7361
+        },
+        {
+          "sourcePath": "06 bat/001.png",
+          "path": "movimento/02.png",
+          "phase": "movimento",
+          "width": 96,
+          "height": 43,
+          "sha256": "f760567badb5897c62d2e7dfe1d8bca385debaa548f91bcb837ba8a85d325be5",
+          "bytes": 7676
+        },
+        {
+          "sourcePath": "06 bat/002.png",
+          "path": "movimento/03.png",
+          "phase": "movimento",
+          "width": 96,
+          "height": 43,
+          "sha256": "affe5725d6765696fa055e4219f212dfe904f916ca2f39b5b492d0c240d83763",
+          "bytes": 7577
+        },
+        {
+          "sourcePath": "06 bat/003.png",
+          "path": "movimento/04.png",
+          "phase": "movimento",
+          "width": 96,
+          "height": 43,
+          "sha256": "7607478430d739116eb462b3394aaca2e450993a21af8069cd81e5ee4ec3c324",
+          "bytes": 7287
+        },
+        {
+          "sourcePath": "06 bat/004.png",
+          "path": "movimento/05.png",
+          "phase": "movimento",
+          "width": 96,
+          "height": 43,
+          "sha256": "7f6a400aa70e244abbd79bf47334ba9cd6e514966ff238dff14e2468683869d0",
+          "bytes": 6951
+        },
+        {
+          "sourcePath": "06 bat/hit-0.png",
+          "path": "reacao/01.png",
+          "phase": "reacao",
+          "width": 96,
+          "height": 48,
+          "sha256": "b781f91f37c587e608678563d9ccfe482ce17379e40bf5a995cce8a139ebbd90",
+          "bytes": 8627
+        },
+        {
+          "sourcePath": "06 bat/hit-1.png",
+          "path": "reacao/02.png",
+          "phase": "reacao",
+          "width": 96,
+          "height": 48,
+          "sha256": "c9cc90e57fb547ff96433536cee162c28e03a67a73939076d90c2f99cb05e73a",
+          "bytes": 8617
+        }
+      ]
+    },
+    {
+      "slug": "onixgames-rato",
+      "category": "2d",
+      "sourceDirectory": "07 rat",
+      "path": "public/assets/files/onixgames-criaturas-cc0/onixgames-rato.zip",
+      "bytes": 118861,
+      "sha256": "0d0e451b3c39240b6ae1762fbe351640f33ae4a56a4db5205f039000f6401ec2",
+      "previewPath": "public/assets/files/onixgames-criaturas-cc0/onixgames-rato.png",
+      "previewSha256": "449c6ab492e1f47661ad5c6467451af7e6816b31cd54aa61cc2f3bcd7fd8d351",
+      "frames": [
+        {
+          "sourcePath": "07 rat/000.png",
+          "path": "movimento/01.png",
+          "phase": "movimento",
+          "width": 96,
+          "height": 64,
+          "sha256": "8bc056233fcd105279112161ef89e6ade9c20fc8f801752eb7f8f4f6b5c2c756",
+          "bytes": 13836
+        },
+        {
+          "sourcePath": "07 rat/001.png",
+          "path": "movimento/02.png",
+          "phase": "movimento",
+          "width": 96,
+          "height": 64,
+          "sha256": "04d5581720f5ee9e4904c269cb8796e0aba44d9f70c224f451b5918e789d98fa",
+          "bytes": 13478
+        },
+        {
+          "sourcePath": "07 rat/002.png",
+          "path": "movimento/03.png",
+          "phase": "movimento",
+          "width": 96,
+          "height": 64,
+          "sha256": "c419d32793ff5a1cbe662d89bd250c208cbf9fa1bf1df917af0fe89585ab41a5",
+          "bytes": 13238
+        },
+        {
+          "sourcePath": "07 rat/003.png",
+          "path": "movimento/04.png",
+          "phase": "movimento",
+          "width": 96,
+          "height": 64,
+          "sha256": "567c0385582e6f1140e0b729b64d1bc340fdfcaa87e6f9a1ee205bf10a3b6315",
+          "bytes": 13611
+        },
+        {
+          "sourcePath": "07 rat/004.png",
+          "path": "movimento/05.png",
+          "phase": "movimento",
+          "width": 96,
+          "height": 64,
+          "sha256": "b0de14979074703bc24be4352e0970c56653141fc538e498f677f8809cbe5912",
+          "bytes": 10734
+        },
+        {
+          "sourcePath": "07 rat/hit1.png",
+          "path": "reacao/01.png",
+          "phase": "reacao",
+          "width": 96,
+          "height": 64,
+          "sha256": "33786758e07b2d96120de7443118e9f9dcf677b9f35b8da7b854ef1531245306",
+          "bytes": 26108
+        },
+        {
+          "sourcePath": "07 rat/hit2.png",
+          "path": "reacao/02.png",
+          "phase": "reacao",
+          "width": 96,
+          "height": 64,
+          "sha256": "55c3f959db263d0a78c1b96aa6351aaef4811d12708776aadcfcfd2ee6357a68",
+          "bytes": 25998
+        }
+      ]
+    },
+    {
+      "slug": "onixgames-papagaio",
+      "category": "2d",
+      "sourceDirectory": "09 parrot",
+      "path": "public/assets/files/onixgames-criaturas-cc0/onixgames-papagaio.zip",
+      "bytes": 71946,
+      "sha256": "573f8b8b062875c72c800ca704ae87158dcdab584031c6643d5711dda22b95f8",
+      "previewPath": "public/assets/files/onixgames-criaturas-cc0/onixgames-papagaio.png",
+      "previewSha256": "8d50e08da960e076d63fb3c18cf93b0e3c00ce60ac92ad6ad473a07039b27757",
+      "frames": [
+        {
+          "sourcePath": "09 parrot/01.png",
+          "path": "movimento/01.png",
+          "phase": "movimento",
+          "width": 96,
+          "height": 80,
+          "sha256": "6671330124b802017479d9721c8bbcae2d354eef0ddb0ae4128aeda3b202e94f",
+          "bytes": 8654
+        },
+        {
+          "sourcePath": "09 parrot/02.png",
+          "path": "movimento/02.png",
+          "phase": "movimento",
+          "width": 96,
+          "height": 80,
+          "sha256": "f54b5342650b66f3b7713af398ce8a205b0f45f73ea17d4ac18fcb4db3c65110",
+          "bytes": 8921
+        },
+        {
+          "sourcePath": "09 parrot/03.png",
+          "path": "movimento/03.png",
+          "phase": "movimento",
+          "width": 96,
+          "height": 80,
+          "sha256": "461a833fb2142eae2af20e14890cba43356dd4f299a29e8331377c334431a1d4",
+          "bytes": 9046
+        },
+        {
+          "sourcePath": "09 parrot/04.png",
+          "path": "movimento/04.png",
+          "phase": "movimento",
+          "width": 96,
+          "height": 80,
+          "sha256": "82657b1b11ab9915dbb95352e0faf7c89968ae35b48f544e9e0def10deb4a195",
+          "bytes": 9193
+        },
+        {
+          "sourcePath": "09 parrot/05.png",
+          "path": "movimento/05.png",
+          "phase": "movimento",
+          "width": 96,
+          "height": 80,
+          "sha256": "0a0440783f6fe055f492c9bcd422eb8b46669e9b028da816d9ec7c17770a9232",
+          "bytes": 9049
+        },
+        {
+          "sourcePath": "09 parrot/hit1.png",
+          "path": "reacao/01.png",
+          "phase": "reacao",
+          "width": 96,
+          "height": 80,
+          "sha256": "42d339364c9d55d806c0db312e58cc254349505c74fb40b704ac4ebed4bff2b1",
+          "bytes": 12608
+        },
+        {
+          "sourcePath": "09 parrot/parot2.png",
+          "path": "reacao/02.png",
+          "phase": "reacao",
+          "width": 96,
+          "height": 80,
+          "sha256": "6384f296ad6fdde319ca70717790ab50bc14c59e90b33a774e45d90a2e0d59f9",
+          "bytes": 12610
+        }
+      ]
+    },
+    {
+      "slug": "onixgames-raposa",
+      "category": "2d",
+      "sourceDirectory": "10 fox",
+      "path": "public/assets/files/onixgames-criaturas-cc0/onixgames-raposa.zip",
+      "bytes": 129107,
+      "sha256": "52230fefb1db1663c96e779d8c35f8ec1ed5376cadd0317b9f63e94fb989159a",
+      "previewPath": "public/assets/files/onixgames-criaturas-cc0/onixgames-raposa.png",
+      "previewSha256": "eb4cb1d79df7671ce6645f416212b9b38321b01bbce654ade69643e9708fbc00",
+      "frames": [
+        {
+          "sourcePath": "10 fox/000.png",
+          "path": "movimento/01.png",
+          "phase": "movimento",
+          "width": 128,
+          "height": 85,
+          "sha256": "089c04bfd705fbd910c355ac5a5b39bacc792f370a2a8e077fe0193176688426",
+          "bytes": 12045
+        },
+        {
+          "sourcePath": "10 fox/001.png",
+          "path": "movimento/02.png",
+          "phase": "movimento",
+          "width": 128,
+          "height": 85,
+          "sha256": "63e8755cd7fb645199f4e693f029085b9142dac09903a870564eea4bf34fdee9",
+          "bytes": 11855
+        },
+        {
+          "sourcePath": "10 fox/002.png",
+          "path": "movimento/03.png",
+          "phase": "movimento",
+          "width": 128,
+          "height": 85,
+          "sha256": "3a3b15410f38bedc6917a9de2a264f3fcadf76fef00a2cc2c3438c08ebb89162",
+          "bytes": 12289
+        },
+        {
+          "sourcePath": "10 fox/003.png",
+          "path": "movimento/04.png",
+          "phase": "movimento",
+          "width": 128,
+          "height": 85,
+          "sha256": "865d770f94ab4b829a7444745c141ef0cfff8300e68cebe66357ea0782e88ff9",
+          "bytes": 11782
+        },
+        {
+          "sourcePath": "10 fox/004.png",
+          "path": "movimento/05.png",
+          "phase": "movimento",
+          "width": 128,
+          "height": 85,
+          "sha256": "a656bdf1655090405dfb06728606fb0d1ed3b5ca3bd123ef676c99f9f76bc35d",
+          "bytes": 12725
+        },
+        {
+          "sourcePath": "10 fox/005.png",
+          "path": "movimento/06.png",
+          "phase": "movimento",
+          "width": 128,
+          "height": 85,
+          "sha256": "b50f6ebe09d8c7d85ea2d56c3b1dbdfb9c1484b392823680b03805f493ca2523",
+          "bytes": 12098
+        },
+        {
+          "sourcePath": "10 fox/006.png",
+          "path": "movimento/07.png",
+          "phase": "movimento",
+          "width": 128,
+          "height": 85,
+          "sha256": "f6e4ac6047b56f663628b7e88bf8df8aa876b9c434622a747f426a00492d5425",
+          "bytes": 11769
+        },
+        {
+          "sourcePath": "10 fox/007.png",
+          "path": "movimento/08.png",
+          "phase": "movimento",
+          "width": 128,
+          "height": 85,
+          "sha256": "5b112ebdc97d70c850aa122f379f40d4d81cb36581f95b595c7c79513ef428ce",
+          "bytes": 11752
+        },
+        {
+          "sourcePath": "10 fox/hit1.png",
+          "path": "reacao/01.png",
+          "phase": "reacao",
+          "width": 128,
+          "height": 96,
+          "sha256": "ea18f00c3b152ac6ea36b5d7a60d590486d22f47c330e08a26a15b7e6370a0d8",
+          "bytes": 15221
+        },
+        {
+          "sourcePath": "10 fox/hit2.png",
+          "path": "reacao/02.png",
+          "phase": "reacao",
+          "width": 128,
+          "height": 96,
+          "sha256": "1f369c00e51f4572077fdf9c6cfab492517704196e47580a4fec1d593c5f0932",
+          "bytes": 15227
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 1,
+  "category": "maps",
+  "studioTested": false,
+  "historyMapsMultiCategory": 129,
+  "registryCheck": "URLs de autor e títulos não constavam nos mapas do catálogo local.",
+  "comparisons64": [
+    {
+      "a": "albion",
+      "b": "yamato",
+      "maxAbsCorrelation": 0.2985
+    },
+    {
+      "a": "albion",
+      "b": "drummyfish-relevo-bacia-e-cristas",
+      "maxAbsCorrelation": 0.34108
+    },
+    {
+      "a": "yamato",
+      "b": "drummyfish-relevo-bacia-e-cristas",
+      "maxAbsCorrelation": 0.27179
+    }
+  ],
+  "assets": [
+    {
+      "slug": "nesogen-albion-estreitos-e-costa-terrain-roblox",
+      "source": {
+        "author": "Nesogen",
+        "credit": "Terrain: Nesogen (CC BY 4.0)",
+        "sourcePage": "https://nesogen.itch.io/albion-heightmap",
+        "originalArchive": "nesogen_albion_heightmap_v1.zip",
+        "archiveSha256": "5e06e6522de455b74a87eb465aedff5517c03d616676505288c9e6280bcc20cb",
+        "member": "albion_heightmap/albion_isles_height16.png",
+        "memberSha256": "16cc6a47f666637c9df24e85046f249725760354bec13a88204016244b24f508",
+        "sourceDimensions": [
+          8193,
+          8193
+        ],
+        "infoSha256": "87cc7d806d3937fda306234eaa180bca12e0592a58c0a15ef4c08ddaed041aca",
+        "readmeSha256": "9f5a2cabe2528fa7fd8db1d06e2f26455f6efbeb3fa47da3319d2f5f97c82dda",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "sourceSeaValue16": 38608,
+        "gameDimensions": [
+          768,
+          768
+        ],
+        "sourceHeightRangeM": [
+          -1942.69,
+          1354.9
+        ],
+        "suggestedRegionStuds": [
+          3072,
+          192,
+          3072
+        ],
+        "sourceOrientation": "Norte para cima no recorte do autor.",
+        "changes": "Redução de resolução, quantização de 16 para 8 bits e prévia hipsométrica própria; sem alterar orientação nem criar outro recorte.",
+        "docs": "https://create.roblox.com/docs/parts/terrain#heightmaps-and-colormaps"
+      },
+      "landFraction": 0.16243,
+      "width": 768,
+      "height": 768,
+      "correlationToBilinear": 0.9999608,
+      "shoreClassificationAgreement": 0.99854,
+      "sizeBytes": 125982,
+      "zipSha256": "1769bcefe8cfe3f42379bdc272182a9eaadc440b07eae0947fdd8e980de310c4",
+      "heightmapSha256": "3ecbb8810ad578d2edb3e42657ce6a8102b308edb0dfebff9d6257da310694bb",
+      "previewSha256": "e5e326a2aebb0eb33c07f9d28d64fa6c7bb6370f05f35462b0bd861790f5a103",
+      "file": "/assets/files/nesogen-terrenos-insulares/nesogen-albion-estreitos-e-costa-terrain-roblox.zip",
+      "preview": "/assets/files/nesogen-terrenos-insulares/nesogen-albion-estreitos-e-costa-terrain-roblox.webp"
+    },
+    {
+      "slug": "nesogen-yamato-cadeia-de-ilhas-terrain-roblox",
+      "source": {
+        "author": "Nesogen",
+        "credit": "Terrain: Nesogen (CC BY 4.0)",
+        "sourcePage": "https://nesogen.itch.io/yamato-heightmap",
+        "originalArchive": "nesogen_yamato_heightmap_v1.zip",
+        "archiveSha256": "2511a5d0bce748538016706f86238f29dccb9da8c52d5e4f78425b49a0c470d9",
+        "member": "yamato_heightmap/yamato_3x1_height16.png",
+        "memberSha256": "4680bb4992ecc182f6baa67d38c0915deab163dd6c1c5a25ce684944ed48c1a1",
+        "sourceDimensions": [
+          12289,
+          4097
+        ],
+        "infoSha256": "2e8cc88dcf59c411e65c41ef703fa8437147db68df007792b48128b25f75c298",
+        "readmeSha256": "81fd0ba4f0bf593585e554067cfeea40e102b4cd44d066fc61987f5cb86f5824",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "sourceSeaValue16": 40603,
+        "gameDimensions": [
+          1152,
+          384
+        ],
+        "sourceHeightRangeM": [
+          -6223.88,
+          3821.65
+        ],
+        "suggestedRegionStuds": [
+          4608,
+          256,
+          1536
+        ],
+        "sourceOrientation": "O autor girou o enquadramento 53°; o alto aponta aproximadamente para noroeste e a ponta esquerda para sudoeste.",
+        "changes": "Redução de resolução, quantização de 16 para 8 bits e prévia hipsométrica própria; sem alterar orientação nem criar outro recorte.",
+        "docs": "https://create.roblox.com/docs/parts/terrain#heightmaps-and-colormaps"
+      },
+      "landFraction": 0.20692,
+      "width": 1152,
+      "height": 384,
+      "correlationToBilinear": 0.9999749,
+      "shoreClassificationAgreement": 0.986733,
+      "sizeBytes": 113933,
+      "zipSha256": "e58b69aba9536b3b6c8caf344a3a5dc679aea52fed66312c2c502c71327dab32",
+      "heightmapSha256": "ab43ba3afa2358e075190fc4d214c659765995db6f54f1e8cfb635c9b653c4de",
+      "previewSha256": "586b9f88a317d90af2bc164a5b124fbb77fcea5b01fbd01203026328c139db51",
+      "file": "/assets/files/nesogen-terrenos-insulares/nesogen-yamato-cadeia-de-ilhas-terrain-roblox.zip",
+      "preview": "/assets/files/nesogen-terrenos-insulares/nesogen-yamato-cadeia-de-ilhas-terrain-roblox.webp"
+    }
+  ]
+}

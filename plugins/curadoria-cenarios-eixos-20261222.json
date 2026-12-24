@@ -1,0 +1,76 @@
+[
+  {
+    "slug": "ret-cenarios-blender",
+    "originalXmlSha256": "83a1ca0386e78fb8b184762be253a0c789e03fab3fa4554aaff4690fc121168e",
+    "artifactUrl": "https://github.com/advvvav/Roblox-Environment-Toolkit/blob/80d66ea109a543e973a3a4fbf29fa436f613ed8c/RET.rbxmx",
+    "revision": "80d66ea109a543e973a3a4fbf29fa436f613ed8c",
+    "rights": [
+      {
+        "component": "advvvav/Roblox-Environment-Toolkit",
+        "revision": "80d66ea109a543e973a3a4fbf29fa436f613ed8c",
+        "source": "https://github.com/advvvav/Roblox-Environment-Toolkit/blob/80d66ea109a543e973a3a4fbf29fa436f613ed8c/LICENSE",
+        "license": "MIT",
+        "notice": "LICENSE.txt",
+        "noticeSha256": "e991f1e51f4bd374723b04141cc3b0a8cafed465477416b8a3c6e017b06352fc",
+        "files": [
+          "RET.rbxmx"
+        ]
+      }
+    ],
+    "sourceHashes": [
+      {
+        "path": "RET.rbxmx#ProtectedString.Source",
+        "sha256": "e5a61949a2b899f72164f9ad906eccadd3526a8abf14542b12a5212e0961388f"
+      }
+    ],
+    "companionSource": {
+      "path": "studio/RET.lua",
+      "url": "https://github.com/advvvav/Roblox-Environment-Toolkit/blob/80d66ea109a543e973a3a4fbf29fa436f613ed8c/studio/RET.lua",
+      "normalizedSha256": "e5a61949a2b899f72164f9ad906eccadd3526a8abf14542b12a5212e0961388f",
+      "identicalToXml": true
+    },
+    "inspectedLines": 224,
+    "includedZipContents": [
+      "LICENSE.txt",
+      "ORIGEM.txt",
+      "RET.rbxmx"
+    ]
+  },
+  {
+    "slug": "pmpony-orientacao-de-eixos",
+    "originalXmlSha256": "d89cb16d5a2a37178679bb9c6ff765762d89f4b648fe0570c33e1ce356e6cf97",
+    "artifactUrl": "https://github.com/PMpony/roblox-show-front-direction/blob/eba8a82ab1acdf7c6763a420ce8cfb6264659b12/release/ShowFrontDirection.rbxmx",
+    "revision": "eba8a82ab1acdf7c6763a420ce8cfb6264659b12",
+    "rights": [
+      {
+        "component": "PMpony/roblox-show-front-direction",
+        "revision": "eba8a82ab1acdf7c6763a420ce8cfb6264659b12",
+        "source": "https://github.com/PMpony/roblox-show-front-direction/blob/eba8a82ab1acdf7c6763a420ce8cfb6264659b12/LICENSE",
+        "license": "MIT",
+        "notice": "LICENSE.txt",
+        "noticeSha256": "16819bdae701cb5fb79180739928cbade299fa478248652c80cae8b744497ea1",
+        "files": [
+          "ShowFrontDirection.rbxmx"
+        ]
+      }
+    ],
+    "sourceHashes": [
+      {
+        "path": "release/ShowFrontDirection.rbxmx#ProtectedString.Source",
+        "sha256": "36080b9e0cd55488454577b500f9616dfd8e3d80bbf20ad45410a190c5bd993e"
+      }
+    ],
+    "companionSource": {
+      "path": "src/ShowFrontDirection.luau",
+      "url": "https://github.com/PMpony/roblox-show-front-direction/blob/eba8a82ab1acdf7c6763a420ce8cfb6264659b12/src/ShowFrontDirection.luau",
+      "normalizedSha256": "f73224bcde067bf22af19c3e08268bc75fd380f100bbe06b846ea5761bde7699",
+      "identicalToXml": false
+    },
+    "inspectedLines": 1214,
+    "includedZipContents": [
+      "LICENSE.txt",
+      "ORIGEM.txt",
+      "ShowFrontDirection.rbxmx"
+    ]
+  }
+]

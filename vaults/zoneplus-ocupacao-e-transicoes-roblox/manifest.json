@@ -1,0 +1,87 @@
+{
+  "slug": "zoneplus-ocupacao-e-transicoes-roblox",
+  "title": "ZonePlus: ocupação e transições entre áreas no Roblox",
+  "author": "Ben Horton e colaboradores do ZonePlus",
+  "license": "MIT",
+  "licenseEvidence": "https://github.com/1ForeverHD/ZonePlus/blob/3bb4bdb5eb0bfef5f3dfa59b40dcd103f850c788/LICENSE",
+  "sourceCommit": "3bb4bdb5eb0bfef5f3dfa59b40dcd103f850c788",
+  "sourceTree": "https://github.com/1ForeverHD/ZonePlus/tree/3bb4bdb5eb0bfef5f3dfa59b40dcd103f850c788",
+  "notice": "3 capítulos editoriais em português com autoria, licença e revisão da fonte em cada nota. Conteúdo somente textual; não é um vault publicado pelo autor original, não instala ferramentas e não teve playtest no Studio.",
+  "sourceLicenseEvidence": [
+    "https://github.com/1ForeverHD/ZonePlus/blob/3bb4bdb5eb0bfef5f3dfa59b40dcd103f850c788/LICENSE",
+    "https://github.com/1ForeverHD/ZonePlus/blob/3bb4bdb5eb0bfef5f3dfa59b40dcd103f850c788/README.md"
+  ],
+  "sourceNoteCount": 3,
+  "documentFileCount": 5,
+  "accessoryFiles": 3,
+  "fileCount": 6,
+  "totalBytes": 8868,
+  "isTextOnly": true,
+  "draftVerificationZipSha256": "2e3d8ec6d846c36cde2be91f84f109751fa415fb352cc6730959e408ec8eed59",
+  "draftVerificationZipBytes": 6279,
+  "notes": [
+    {
+      "path": "01 Observação espacial/escolher-observador.md",
+      "section": "01 Observação espacial",
+      "title": "Quem precisa perceber que alguém entrou?",
+      "author": "Ben Horton e colaboradores do ZonePlus",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/1ForeverHD/ZonePlus/blob/3bb4bdb5eb0bfef5f3dfa59b40dcd103f850c788/LICENSE",
+      "sourceUrl": "https://github.com/1ForeverHD/ZonePlus/blob/3bb4bdb5eb0bfef5f3dfa59b40dcd103f850c788/docs/method.md",
+      "sourceCommit": "3bb4bdb5eb0bfef5f3dfa59b40dcd103f850c788",
+      "sourceBlobGitSha": "f058d9f3372257c1055cecf74a6053b880a9ec74",
+      "sourceSha256": "fffe7e5bd116c40177b6decede80ffd939527b059c66fc823d044a2f87106c8a",
+      "sha256": "ad07dcba851c5178fa00a348f68b540a4e7a52862e8e4d4757f453ac8659a5a4",
+      "bytes": 1909,
+      "contentKind": "editorial-adaptation-of-author-documentation",
+      "language": "pt-BR",
+      "selectedSections": [
+        "Detection",
+        "LocalPlayer",
+        "Players"
+      ]
+    },
+    {
+      "path": "01 Observação espacial/personagem-ou-peca.md",
+      "section": "01 Observação espacial",
+      "title": "O NPC atravessou a porta ou apenas seu acessório?",
+      "author": "Ben Horton e colaboradores do ZonePlus",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/1ForeverHD/ZonePlus/blob/3bb4bdb5eb0bfef5f3dfa59b40dcd103f850c788/LICENSE",
+      "sourceUrl": "https://github.com/1ForeverHD/ZonePlus/blob/3bb4bdb5eb0bfef5f3dfa59b40dcd103f850c788/docs/api/zone.md",
+      "sourceCommit": "3bb4bdb5eb0bfef5f3dfa59b40dcd103f850c788",
+      "sourceBlobGitSha": "10274435421ea0702c09f4f717dc8583abb36228",
+      "sourceSha256": "ffb7cf619da7100e3e790a126aa649220603de8498c94456241ff477663454f2",
+      "sha256": "e699c52d56f75e355ec301d6edf070ff06fab21d82ea91224a8c29f0bb1915d5",
+      "bytes": 1945,
+      "contentKind": "editorial-adaptation-of-author-documentation",
+      "language": "pt-BR",
+      "selectedSections": [
+        "trackItem",
+        "untrackItem",
+        "onItemEnter",
+        "onItemExit"
+      ]
+    },
+    {
+      "path": "02 Regras de transição/grupos-de-ambiencia.md",
+      "section": "02 Regras de transição",
+      "title": "Qual trilha deve tocar no limite entre duas salas?",
+      "author": "Ben Horton e colaboradores do ZonePlus",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/1ForeverHD/ZonePlus/blob/3bb4bdb5eb0bfef5f3dfa59b40dcd103f850c788/LICENSE",
+      "sourceUrl": "https://github.com/1ForeverHD/ZonePlus/blob/3bb4bdb5eb0bfef5f3dfa59b40dcd103f850c788/docs/api/zone_controller.md",
+      "sourceCommit": "3bb4bdb5eb0bfef5f3dfa59b40dcd103f850c788",
+      "sourceBlobGitSha": "1aeccc46b9e70e1550c6e799785ccfc0b845d65b",
+      "sourceSha256": "81e6517103d3b39ae3a99b7a9d796351839bf2cded087745c5bc1c49a4da4b40",
+      "sha256": "bdc7468f2bf866515f1af81a48a17535d743fb6ce0793c0925e690525ba9f5bf",
+      "bytes": 1934,
+      "contentKind": "editorial-adaptation-of-author-documentation",
+      "language": "pt-BR",
+      "selectedSections": [
+        "setGroup",
+        "getGroup"
+      ]
+    }
+  ]
+}

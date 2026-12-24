@@ -1,0 +1,198 @@
+{
+  "schemaVersion": 1,
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "sources": {
+    "sci-fi-top-down-centrifuge-space-station": {
+      "sourceUrl": "https://opengameart.org/content/sci-fi-top-down-centrifuge-space-station",
+      "author": "ChaosShark",
+      "date": "2015-06-01T10:38:14-07:00",
+      "sourceName": "Centrifugal Station 2nd generation hull.png",
+      "sourceFile": "https://opengameart.org/sites/default/files/Centrifugal%20Station%202nd%20generation%20hull.png",
+      "bytes": 13937,
+      "width": 550,
+      "height": 550,
+      "originalSha256": "3cba3bde454365f558980672f7d4a29f97b50d78ad9937fff50026e4ac145f44",
+      "license": "CC0-1.0"
+    },
+    "sci-fi-top-down-shipyard-space-station": {
+      "sourceUrl": "https://opengameart.org/content/sci-fi-top-down-shipyard-space-station",
+      "author": "ChaosShark",
+      "date": "2015-06-01T10:46:30-07:00",
+      "sourceName": "Shipyard Exterior.png",
+      "sourceFile": "https://opengameart.org/sites/default/files/Shipyard%20Exterior.png",
+      "bytes": 19849,
+      "width": 256,
+      "height": 512,
+      "originalSha256": "2f4ff655e1f02f3ada0c38217d391b270dd6610c523ad0256046074f49aac389",
+      "license": "CC0-1.0"
+    },
+    "space-cargo-hauler": {
+      "sourceUrl": "https://opengameart.org/content/space-cargo-hauler",
+      "author": "CodyS",
+      "date": "2016-05-29T18:41:22-07:00",
+      "sourceName": "space frieghter no back ground.png",
+      "sourceFile": "https://opengameart.org/sites/default/files/space%20frieghter%20no%20back%20ground.png",
+      "bytes": 5095,
+      "width": 256,
+      "height": 256,
+      "originalSha256": "fb3a0d8f73fd5c10c825ed66e511812b7be2505256150bee62a0f31591a4a1c6",
+      "license": "CC0-1.0"
+    },
+    "sci-fi-goodscommodities": {
+      "sourceUrl": "https://opengameart.org/content/sci-fi-goodscommodities",
+      "author": "ChaosShark",
+      "date": "2015-06-01T10:33:51-07:00",
+      "sourceName": "Goods Icons.png",
+      "sourceFile": "https://opengameart.org/sites/default/files/Goods%20Icons.png",
+      "bytes": 5245,
+      "width": 256,
+      "height": 32,
+      "originalSha256": "98a68f7b12491b63451e645672a26241f84a6e683ce6e457a36b76ff184c6289",
+      "license": "CC0-1.0"
+    }
+  },
+  "items": [
+    {
+      "slug": "oga-orbita-estacao-rotativa",
+      "title": "Estação rotativa vista de cima",
+      "category": "2d",
+      "sourceKey": "sci-fi-top-down-centrifuge-space-station",
+      "role": "sprite de estação compacta, com quatro braços e doca central",
+      "transform": "original sem alteração",
+      "downloadUrl": "/assets/files/oga-orbita-logistica-cc0/oga-orbita-estacao-rotativa.png",
+      "width": 550,
+      "height": 550,
+      "bytes": 13937,
+      "sha256": "3cba3bde454365f558980672f7d4a29f97b50d78ad9937fff50026e4ac145f44",
+      "removedOpaqueWhitePixels": 0
+    },
+    {
+      "slug": "oga-orbita-estaleiro-aberto",
+      "title": "Estaleiro orbital aberto",
+      "category": "2d",
+      "sourceKey": "sci-fi-top-down-shipyard-space-station",
+      "role": "sprite alongado com vão central para manobra e montagem",
+      "transform": "original sem alteração",
+      "downloadUrl": "/assets/files/oga-orbita-logistica-cc0/oga-orbita-estaleiro-aberto.png",
+      "width": 256,
+      "height": 512,
+      "bytes": 19849,
+      "sha256": "2f4ff655e1f02f3ada0c38217d391b270dd6610c523ad0256046074f49aac389",
+      "removedOpaqueWhitePixels": 0
+    },
+    {
+      "slug": "oga-orbita-cargueiro-corte",
+      "title": "Cargueiro isométrico em corte",
+      "category": "2d",
+      "sourceKey": "space-cargo-hauler",
+      "role": "duas vistas agrupadas: casco fechado e cabine exposta; fundo branco externo removido",
+      "transform": "remoção por conectividade apenas do branco externo; vistas interna/externa agrupadas",
+      "downloadUrl": "/assets/files/oga-orbita-logistica-cc0/oga-orbita-cargueiro-corte.png",
+      "width": 256,
+      "height": 256,
+      "bytes": 7216,
+      "sha256": "2cf4c6dcb0b0d52e180b9df8df197d0cda9f38c89b5d0961d43a1dc62d803b65",
+      "removedOpaqueWhitePixels": 55943
+    },
+    {
+      "slug": "oga-orbita-racao-embalada",
+      "title": "Ração embalada",
+      "category": "icons",
+      "sourceKey": "sci-fi-goodscommodities",
+      "role": "provisão de viagem com lacre alaranjado",
+      "transform": "recorte de célula 32×32; remoção da linha divisória branca",
+      "downloadUrl": "/assets/files/oga-orbita-logistica-cc0/oga-orbita-racao-embalada.png",
+      "width": 32,
+      "height": 32,
+      "bytes": 1572,
+      "sha256": "af57070f4d5c08bab5e950f4729c8e4232ab2ec316f682bc40bf7969e8fa8092",
+      "removedOpaqueWhitePixels": 124,
+      "originalCropBox": [
+        32,
+        0,
+        64,
+        32
+      ]
+    },
+    {
+      "slug": "oga-orbita-modulo-conexoes",
+      "title": "Módulo com quatro conexões",
+      "category": "icons",
+      "sourceKey": "sci-fi-goodscommodities",
+      "role": "componente de manutenção para inventário",
+      "transform": "recorte de célula 32×32; remoção da linha divisória branca",
+      "downloadUrl": "/assets/files/oga-orbita-logistica-cc0/oga-orbita-modulo-conexoes.png",
+      "width": 32,
+      "height": 32,
+      "bytes": 1665,
+      "sha256": "2d7eb78c05298aeb4c8d19d76beeebe13d44374819f196523cd888fad8c1322f",
+      "removedOpaqueWhitePixels": 124,
+      "originalCropBox": [
+        96,
+        0,
+        128,
+        32
+      ]
+    },
+    {
+      "slug": "oga-orbita-capsula-carga",
+      "title": "Cápsula amarela de carga",
+      "category": "icons",
+      "sourceKey": "sci-fi-goodscommodities",
+      "role": "contentor de carga ou reagente para inventário",
+      "transform": "recorte de célula 32×32; remoção da linha divisória branca",
+      "downloadUrl": "/assets/files/oga-orbita-logistica-cc0/oga-orbita-capsula-carga.png",
+      "width": 32,
+      "height": 32,
+      "bytes": 1421,
+      "sha256": "f541f7a1f5ba62aee61e2e890fd26f12cfdc266792d3580aca1d31a5a62cec95",
+      "removedOpaqueWhitePixels": 124,
+      "originalCropBox": [
+        128,
+        0,
+        160,
+        32
+      ]
+    },
+    {
+      "slug": "oga-orbita-robo-servico",
+      "title": "Robô de serviço",
+      "category": "icons",
+      "sourceKey": "sci-fi-goodscommodities",
+      "role": "unidade auxiliar com dois emissores verdes",
+      "transform": "recorte de célula 32×32; remoção da linha divisória branca",
+      "downloadUrl": "/assets/files/oga-orbita-logistica-cc0/oga-orbita-robo-servico.png",
+      "width": 32,
+      "height": 32,
+      "bytes": 1577,
+      "sha256": "c9d3fce92de0a2c53e3d2ac495a087f6d4191f7a3642b3197472f6fb0d51c110",
+      "removedOpaqueWhitePixels": 124,
+      "originalCropBox": [
+        160,
+        0,
+        192,
+        32
+      ]
+    },
+    {
+      "slug": "oga-orbita-radio-mesa",
+      "title": "Rádio de mesa com antena",
+      "category": "icons",
+      "sourceKey": "sci-fi-goodscommodities",
+      "role": "equipamento de comunicação com caixa acústica",
+      "transform": "recorte de célula 32×32; remoção da linha divisória branca",
+      "downloadUrl": "/assets/files/oga-orbita-logistica-cc0/oga-orbita-radio-mesa.png",
+      "width": 32,
+      "height": 32,
+      "bytes": 1564,
+      "sha256": "3388d109c9959bda3e5b3637c5e3611ddf38105b59d27b8e24522fbfaf4c853e",
+      "removedOpaqueWhitePixels": 124,
+      "originalCropBox": [
+        192,
+        0,
+        224,
+        32
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "slug": "drummyfish-relevo-bacia-e-cristas",
+  "category": "maps",
+  "rawCatalogMapsCompared": 104,
+  "source": {
+    "author": "Drummyfish",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Hand_made_terrain_heightmap.png",
+    "sourcePage": "https://commons.wikimedia.org/w/index.php?title=File:Hand_made_terrain_heightmap.png&oldid=1120918368",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sourceSha256": "695e79936674ec3ed8a4fc2b52d7cbba0d84b3c33ce13ae3f368db5fcc5c3427",
+    "sourceDimensions": [
+      7087,
+      7087
+    ],
+    "transformation": "Composite alpha on black, grayscale and resize to 512×512; no new layout, rotation or colormap",
+    "suggestedRegionStuds": {
+      "x": 2048,
+      "y": 256,
+      "z": 2048
+    },
+    "nativeDocs": "https://create.roblox.com/docs/parts/terrain#heightmaps-and-colormaps",
+    "heightCorrelationWithAreaResample": 0.99998359
+  },
+  "file": "/assets/files/drummyfish-relevo-estudio/drummyfish-relevo-bacia-e-cristas.zip",
+  "preview": "/assets/files/drummyfish-relevo-estudio/drummyfish-relevo-bacia-e-cristas.webp",
+  "sizeBytes": 79554,
+  "zipSha256": "5dff5f27fe869a66584bda9c63d2f6d2d892af2811d77bac4b577ddefdc075eb",
+  "heightmapSha256": "51ad293579d1664adde0984f14bde2838545f061f0ea11b6364f49ee7266d771",
+  "previewSha256": "f971c3ab996ccb2f6e5df7bc1fc28ef7e31756226d981de38eb53a5c7a741c42",
+  "dims": [
+    512,
+    512
+  ],
+  "studioTested": false
+}

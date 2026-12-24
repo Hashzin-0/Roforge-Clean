@@ -1,0 +1,113 @@
+{
+  "slug": "creatorhub-paineis-3d-roblox-hud-e-mundo",
+  "title": "Painéis 3D no Roblox: HUD, mundo e prévias",
+  "author": "Roblox Creator Documentation Contributors",
+  "license": "CC-BY-4.0",
+  "licenseEvidence": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/LICENSE",
+  "sourceCommit": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+  "sourceTree": "https://github.com/Roblox/creator-docs/tree/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us",
+  "notice": "Quatro capítulos editoriais com fontes e licença por nota. Apenas texto: não inclui mídia, código, perfil, plugin, configuração do Obsidian ou resultados de playtest.",
+  "licenseSha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+  "sourceLicenseEvidence": [
+    "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/LICENSE",
+    "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/README.md#licenses"
+  ],
+  "sourceNoteCount": 4,
+  "documentFileCount": 6,
+  "fileCount": 7,
+  "totalBytes": 31387,
+  "isTextOnly": true,
+  "draftVerificationZipSha256": "854ea60a5c2b6455502ef0169d8e016f2ea2215b1c45461b02402bceef298efa",
+  "draftVerificationZipBytes": 14433,
+  "notes": [
+    {
+      "path": "01 Endereço da interface/hud-nao-mora-no-console.md",
+      "section": "01 Endereço da interface",
+      "title": "O botão acompanha a pessoa ou faz parte do lugar?",
+      "author": "Roblox Creator Documentation Contributors",
+      "license": "CC-BY-4.0",
+      "licenseEvidence": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/LICENSE",
+      "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/ui/in-experience-containers.md",
+      "sourcePublicUrl": "https://create.roblox.com/docs/ui/in-experience-containers",
+      "sourceCommit": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+      "sourceBlobGitSha": "7f94ca00acf66a1099b810888af18e3fa980b590",
+      "sourceSha256": "b7ec0bca17e22deceaca72993b1dd70ea7015e47db81fb092dbb1c98ff32e3b4",
+      "sha256": "dd75bbad72c9d6f35539d293ce2fae2bcd88428fb02e1e67cd1f5a697689217a",
+      "bytes": 2631,
+      "contentKind": "editorial-adaptation-of-author-documentation",
+      "language": "pt-BR",
+      "selectedSections": [
+        "Surface UI",
+        "Occlusion mode",
+        "Distance visibility"
+      ]
+    },
+    {
+      "path": "02 Maquete no HUD/viewport-nao-e-interface-interativa.md",
+      "section": "02 Maquete no HUD",
+      "title": "O que a câmera de prévia desenha e onde a pessoa interage?",
+      "author": "Roblox Creator Documentation Contributors",
+      "license": "CC-BY-4.0",
+      "licenseEvidence": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/LICENSE",
+      "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/ViewportFrame.yaml",
+      "sourcePublicUrl": "https://create.roblox.com/docs/reference/engine/classes/ViewportFrame",
+      "sourceCommit": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+      "sourceBlobGitSha": "db2eb34386ca013556adeae3050e68eb74fa2bbd",
+      "sourceSha256": "9fb0391e6720b9f1cfb0ee755f3f72f02d3d41418451d8e958f4f3a298148df4",
+      "sha256": "d8428e78c45adffb13f4fbea3d9dabfc9ea09cde7e8e94d952c8b3cf0825869b",
+      "bytes": 2589,
+      "contentKind": "editorial-adaptation-of-author-documentation",
+      "language": "pt-BR",
+      "selectedSections": [
+        "ViewportFrame.CurrentCamera",
+        "ViewportFrame.Ambient"
+      ]
+    },
+    {
+      "path": "03 Espaço e proporção/escala-do-hud-e-da-face.md",
+      "section": "03 Espaço e proporção",
+      "title": "Como trocar de formato sem esticar controles ou a maquete?",
+      "author": "Roblox Creator Documentation Contributors",
+      "license": "CC-BY-4.0",
+      "licenseEvidence": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/LICENSE",
+      "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/ui/position-and-size.md",
+      "sourcePublicUrl": "https://create.roblox.com/docs/ui/position-and-size",
+      "sourceCommit": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+      "sourceBlobGitSha": "ceb0c9b81094315ff3802dbe4e2f244bb6da3afd",
+      "sourceSha256": "73c769c91ffe8b42c17d1cbb221b9e9a547a9bba476a67ba8bfa0e855d8d2e8a",
+      "sha256": "1d86546cc24e8472d4266d0f644dff5cc86f66eab0ad8d39a313f3c8b7475121",
+      "bytes": 2771,
+      "contentKind": "editorial-adaptation-of-author-documentation",
+      "language": "pt-BR",
+      "selectedSections": [
+        "Core properties",
+        "Position",
+        "Size",
+        "AnchorPoint",
+        "Reserved zones",
+        "Thumb zones"
+      ]
+    },
+    {
+      "path": "04 Foco entre suportes/foco-nao-cruza-uma-parede.md",
+      "section": "04 Foco entre suportes",
+      "title": "De onde vem e para onde volta a seleção ao fechar a ficha?",
+      "author": "Roblox Creator Documentation Contributors",
+      "license": "CC-BY-4.0",
+      "licenseEvidence": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/LICENSE",
+      "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/GuiBase2d.yaml",
+      "sourcePublicUrl": "https://create.roblox.com/docs/reference/engine/classes/GuiBase2d/SelectionChanged",
+      "sourceCommit": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+      "sourceBlobGitSha": "1647146a8d3ecf04462f74027582be461c683c37",
+      "sourceSha256": "5da436ca6688fe84c75b8858c08252049e0bff4a96f0c23b5c0bf60add711b28",
+      "sha256": "9796fa8d9b925043f566d248e5f15cc8d4e72668ff32a0c461dd8bdfa3cdf941",
+      "bytes": 2601,
+      "contentKind": "editorial-adaptation-of-author-documentation",
+      "language": "pt-BR",
+      "selectedSections": [
+        "GuiBase2d.SelectionGroup",
+        "GuiBase2d.SelectionChanged"
+      ]
+    }
+  ]
+}

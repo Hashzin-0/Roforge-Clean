@@ -1,0 +1,86 @@
+{
+  "slug": "creatorhub-legendas-e-areas-sonoras-roblox",
+  "title": "Legendas e áreas sonoras: testes de acessibilidade no Roblox",
+  "author": "Roblox Creator Documentation Contributors",
+  "license": "CC-BY-4.0",
+  "licenseEvidence": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/LICENSE",
+  "sourceCommit": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+  "sourceTree": "https://github.com/Roblox/creator-docs/tree/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us",
+  "notice": "Três capítulos editoriais com fontes e licença por nota. Apenas texto: não inclui mídia, código, perfil, plugin, configuração do Obsidian ou resultados de playtest.",
+  "licenseSha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+  "sourceLicenseEvidence": [
+    "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/LICENSE",
+    "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/README.md#licenses"
+  ],
+  "sourceNoteCount": 3,
+  "documentFileCount": 5,
+  "fileCount": 6,
+  "totalBytes": 28465,
+  "isTextOnly": true,
+  "draftVerificationZipSha256": "a4f971104d8c0a35ddc74edc2fbce97505f75e298ccb9a527824b1f051f6e2a7",
+  "draftVerificationZipBytes": 12648,
+  "notes": [
+    {
+      "path": "01 Pistas audíveis/estado-nao-e-volume.md",
+      "section": "01 Pistas audíveis",
+      "title": "Que pistas precisam de legenda quando o som não chega?",
+      "author": "Roblox Creator Documentation Contributors",
+      "license": "CC-BY-4.0",
+      "licenseEvidence": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/LICENSE",
+      "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/AudioEmitter.yaml",
+      "sourcePublicUrl": "https://create.roblox.com/docs/reference/engine/classes/AudioEmitter/GetAudibilityFor",
+      "sourceCommit": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+      "sourceBlobGitSha": "339bcb1e9ceb9a6d35976b32316c69b8ea692a1a",
+      "sourceSha256": "1dfa31c3e83d530f2a1af299e300d6c6c5e86bca66cf8f690b9a2a874cb13b81",
+      "sha256": "61471e4dace70f6e3bf32fc1b982373829f0b89c2e3feb876b665c80c5ad1fdc",
+      "bytes": 2581,
+      "contentKind": "editorial-adaptation-of-author-documentation",
+      "language": "pt-BR",
+      "selectedSections": [
+        "AudioEmitter:GetAudibilityFor"
+      ]
+    },
+    {
+      "path": "02 Bancada espacial/legendas-em-dois-clientes.md",
+      "section": "02 Bancada espacial",
+      "title": "O limite da área muda o áudio sem embaralhar as legendas?",
+      "author": "Roblox Creator Documentation Contributors",
+      "license": "CC-BY-4.0",
+      "licenseEvidence": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/LICENSE",
+      "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/studio/testing-modes.md",
+      "sourcePublicUrl": "https://create.roblox.com/docs/studio/testing-modes",
+      "sourceCommit": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+      "sourceBlobGitSha": "f353aac07c27f992dfcc4a99684c222031687d69",
+      "sourceSha256": "1409c2cee9293cc5f2635a7ae4573dc28c409f0f0357446009694493d45326c7",
+      "sha256": "db9da4404c6aef04ed9c65483f1a69c6c97a01be5499a2a6607187ae91134013",
+      "bytes": 2599,
+      "contentKind": "editorial-adaptation-of-author-documentation",
+      "language": "pt-BR",
+      "selectedSections": [
+        "Multi-client simulation",
+        "Device simulation",
+        "Network simulation"
+      ]
+    },
+    {
+      "path": "03 Legenda localizada/catalogar-cada-pista.md",
+      "section": "03 Legenda localizada",
+      "title": "A frase traduzida diz o que mudou sem adivinhar o ruído?",
+      "author": "Roblox Creator Documentation Contributors",
+      "license": "CC-BY-4.0",
+      "licenseEvidence": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/LICENSE",
+      "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/production/localization/manual-translations.md",
+      "sourcePublicUrl": "https://create.roblox.com/docs/production/localization/manual-translations",
+      "sourceCommit": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+      "sourceBlobGitSha": "ec908bce532f9a380856d802aaf1b4e030ce6446",
+      "sourceSha256": "6807071cd34669cad4ee5d86a4400e663c3ae9c92843d1fe930054f0f7f6ade8",
+      "sha256": "b4523f1d333e49ec63ee4bce2e65c358098846e31a4d7a69621d72a8d9d52419",
+      "bytes": 2740,
+      "contentKind": "editorial-adaptation-of-author-documentation",
+      "language": "pt-BR",
+      "selectedSections": [
+        "Cloud localization table"
+      ]
+    }
+  ]
+}

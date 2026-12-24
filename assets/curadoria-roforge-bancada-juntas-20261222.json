@@ -1,0 +1,48 @@
+{
+  "slug": "roforge-bancada-limites-juntas",
+  "author": "Roforge",
+  "license": "MIT",
+  "learningAsset": true,
+  "platform": "Roblox Studio",
+  "format": "RBXMX",
+  "noContentIds": true,
+  "noScripts": true,
+  "joints": [
+    {
+      "kind": "HingeConstraint",
+      "lower": -35,
+      "upper": 50,
+      "initialAxisAngle": 18,
+      "actuator": "None"
+    },
+    {
+      "kind": "BallSocketConstraint",
+      "cone": 30,
+      "twistLower": -20,
+      "twistUpper": 20,
+      "initialAxisAngle": 12
+    }
+  ],
+  "movableParts": 2,
+  "anchoredParts": 7,
+  "officialReferences": [
+    "https://create.roblox.com/docs/physics/mechanical-constraints",
+    "https://create.roblox.com/docs/reference/engine/classes/Attachment",
+    "https://create.roblox.com/docs/reference/engine/classes/HingeConstraint",
+    "https://create.roblox.com/docs/reference/engine/classes/BallSocketConstraint"
+  ],
+  "studioTested": false,
+  "bytes": 3804,
+  "sha256": "09445e942d6e55b4b5458cad8c7ac19284dc75c39e6d39554cab8f15610052f9",
+  "file": "/assets/files/roforge-rig-juntas-passivas/bancada-limites-juntas.zip",
+  "preview": "/assets/files/roforge-rig-juntas-passivas/bancada-limites-juntas.webp",
+  "previewSha256": "5b1742406fc44558fc1fcb3f81153c91751cb3efbc6d399e949b7ec46fa8c88a",
+  "membersSha256": {
+    "BancadaLimitesJuntas.rbxmx": "5b814af52b19bee24d3f97dfae9d145c56320d3c52b16c78862bb03ed40d0adf",
+    "LEIA-ME.md": "03412a2e114625ae498d43831c235b15e114869157fb828f7b2dc15ced52a947",
+    "LICENCA-MIT.txt": "0663f2b10598bea4e2f676e06e47ca318f8952ba30788b4ae59ae027cf5b18df",
+    "MANIFESTO.json": "23f49af636a5fa2ed4ece1014b9dee4a7dab574d49e19f2a57ce6a5c68c042df"
+  },
+  "apiReflectionSha256": "a54aff836124321fd6d4d5d8083a2113848e66b15c678eca0b0aa7a0a8b121b3",
+  "luneRoundTripIdentical": true
+}

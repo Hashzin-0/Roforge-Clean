@@ -1,0 +1,590 @@
+{
+  "schemaVersion": 1,
+  "licenseUrl": "https://polyhaven.com/license",
+  "apiUrl": "https://polyhaven.com/our-api",
+  "resolution": 384,
+  "comparedExistingPreviews": 23,
+  "items": [
+    {
+      "slug": "polyhaven-pbr-tatame-sem-borda",
+      "category": "materials",
+      "assetId": "tatami_mat_borderless",
+      "sourceUrl": "https://polyhaven.com/a/tatami_mat_borderless",
+      "authorRoles": {
+        "Charlotte Baglioni": "All"
+      },
+      "sourceFilesManifestUrl": "https://api.polyhaven.com/files/tatami_mat_borderless",
+      "sourceFilesManifestSha256": "692e1f8a3be9c63d7c850dffd23d35c8e86dc1fdc1cc3881f406a9c80cc01181",
+      "license": "CC0-1.0",
+      "maps": {
+        "color": {
+          "file": "Color.png",
+          "sourceUrl": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/tatami_mat_borderless/tatami_mat_borderless_diff_1k.jpg",
+          "sourceBytes": 563998,
+          "sourceMd5": "08e7c02f8896fa44d3610e7e8692e0c9",
+          "sourceSha256": "f79dd3ef6c1d7559f77dd48b853b727849d294d9512bdb2ea7f51259022b17fa",
+          "sha256": "739ab01226eebc82530bb4879b133dac025bd6b0fff5cc05c1b825e8b65b6772",
+          "size": [
+            384,
+            384
+          ],
+          "mode": "RGB"
+        },
+        "normal": {
+          "file": "NormalGL.png",
+          "sourceUrl": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/tatami_mat_borderless/tatami_mat_borderless_nor_gl_1k.jpg",
+          "sourceBytes": 655949,
+          "sourceMd5": "20284056b90d94ef6c84289e1d100a90",
+          "sourceSha256": "3307258dcdf8bd68d20a4779edf81a75c32e40c911de317007d6a9f3d69b6bd5",
+          "sha256": "b8b5fa59d068555f0b6a3917f3622a04d26b8c4bccbb9ce399709105d6a68ad3",
+          "size": [
+            384,
+            384
+          ],
+          "mode": "RGB"
+        },
+        "roughness": {
+          "file": "Roughness.png",
+          "sourceUrl": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/tatami_mat_borderless/tatami_mat_borderless_rough_1k.jpg",
+          "sourceBytes": 250851,
+          "sourceMd5": "3ead95cb7d0e62131694d76bf77227bf",
+          "sourceSha256": "128b66301ae846047277d2dfe5bd43e106de05a6455586a24cd3e443670dd778",
+          "sha256": "89ef115033a86bd57e6cc4c6f93a03d843adf60a55e8dd3fd1859a3f128182dc",
+          "size": [
+            384,
+            384
+          ],
+          "mode": "L"
+        }
+      },
+      "path": "public/assets/files/polyhaven-pbr-diversos-cc0/polyhaven-pbr-tatame-sem-borda.zip",
+      "bytes": 370528,
+      "sha256": "78aaf2150ad1406dca50fa2613c86cace90dd59a39039544dff580f77728c1f8",
+      "previewPath": "public/assets/files/polyhaven-pbr-diversos-cc0/polyhaven-pbr-tatame-sem-borda.webp",
+      "previewSha256": "950a89dadfa69dcf6e5b058c7c9b21bf02eaffb2b4adab327fec52ff182bbcdd"
+    },
+    {
+      "slug": "polyhaven-pbr-pvc-tanque-patinado",
+      "category": "materials",
+      "assetId": "weathered_pvc_tank",
+      "sourceUrl": "https://polyhaven.com/a/weathered_pvc_tank",
+      "authorRoles": {
+        "Amal Kumar": "All"
+      },
+      "sourceFilesManifestUrl": "https://api.polyhaven.com/files/weathered_pvc_tank",
+      "sourceFilesManifestSha256": "7329b2c71bd5d3675df015fb2ce003c801e4a975d7c25fbc89b94f6ef55a75cb",
+      "license": "CC0-1.0",
+      "maps": {
+        "color": {
+          "file": "Color.png",
+          "sourceUrl": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/weathered_pvc_tank/weathered_pvc_tank_diff_1k.jpg",
+          "sourceBytes": 545780,
+          "sourceMd5": "d4ab6e337ffe253d7f0232b6d64edeaf",
+          "sourceSha256": "051406ef9ffca8f4c0170fa70de74e4747f7629d745d36fad840d96b9b2b3b0f",
+          "sha256": "1f5f03c4010b5d14fe632bd3ce77bf91000c1b4c72f07988c08d6c1b9158e3b5",
+          "size": [
+            384,
+            384
+          ],
+          "mode": "RGB"
+        },
+        "normal": {
+          "file": "NormalGL.png",
+          "sourceUrl": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/weathered_pvc_tank/weathered_pvc_tank_nor_gl_1k.jpg",
+          "sourceBytes": 487219,
+          "sourceMd5": "abb7c85daf73601989d3c4d700cbc86d",
+          "sourceSha256": "c851714fc6fc44cddea2e60e435f1fa71af2752100c07a76c46850b6e6c35154",
+          "sha256": "77b27700c14bea647f5eea18ad3802877245859786642902c49610867ad0a80f",
+          "size": [
+            384,
+            384
+          ],
+          "mode": "RGB"
+        },
+        "roughness": {
+          "file": "Roughness.png",
+          "sourceUrl": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/weathered_pvc_tank/weathered_pvc_tank_rough_1k.jpg",
+          "sourceBytes": 305020,
+          "sourceMd5": "3b1285edcd893a5ce38b0be53a8afe74",
+          "sourceSha256": "c5b1e7a14fd8540bd66e6d24a8d4298a14fc7bc375061b364f2339f503b596d1",
+          "sha256": "35aa5d596cd99f05725a1d8b2a8e4c4b83bad0c989acfb85224b052eec6fa790",
+          "size": [
+            384,
+            384
+          ],
+          "mode": "L"
+        }
+      },
+      "path": "public/assets/files/polyhaven-pbr-diversos-cc0/polyhaven-pbr-pvc-tanque-patinado.zip",
+      "bytes": 315434,
+      "sha256": "e21f2b216df4b8fe0131e24c4d95297fb780142059106fee33bc470ecba347e8",
+      "previewPath": "public/assets/files/polyhaven-pbr-diversos-cc0/polyhaven-pbr-pvc-tanque-patinado.webp",
+      "previewSha256": "938b9336b1d85970af37bcc9aaaca5bca5869547231b6e56ee3436a630dd8187"
+    },
+    {
+      "slug": "polyhaven-pbr-solo-sulcos-paralelos",
+      "category": "materials",
+      "assetId": "farm_furrows",
+      "sourceUrl": "https://polyhaven.com/a/farm_furrows",
+      "authorRoles": {
+        "Amal Kumar": "All"
+      },
+      "sourceFilesManifestUrl": "https://api.polyhaven.com/files/farm_furrows",
+      "sourceFilesManifestSha256": "f38e392ac7240dc6b8ef71ddf3c152608234321d60c1bed94372216ffeb0935e",
+      "license": "CC0-1.0",
+      "maps": {
+        "color": {
+          "file": "Color.png",
+          "sourceUrl": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/farm_furrows/farm_furrows_diff_1k.jpg",
+          "sourceBytes": 717703,
+          "sourceMd5": "758240d6d0c7608caf20507498c382b9",
+          "sourceSha256": "991caba24cc555a968b98092bd0dd3a35da849e553012830062eab158c32bb22",
+          "sha256": "56691b1453c89e899bf4e3b8c3d6a6ca25fe25907adf50763b2f586ff13e5365",
+          "size": [
+            384,
+            384
+          ],
+          "mode": "RGB"
+        },
+        "normal": {
+          "file": "NormalGL.png",
+          "sourceUrl": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/farm_furrows/farm_furrows_nor_gl_1k.jpg",
+          "sourceBytes": 1247756,
+          "sourceMd5": "92b1de02166804ade573eb8179efc5f5",
+          "sourceSha256": "5e65f903ca3c4ab6199cb31b47fc76dbb247ea6e76027cc0708d72c166b20268",
+          "sha256": "9df820bccf061be61a15b46a6e7345e806587e8eec9ebe71c3f2ce58c6342793",
+          "size": [
+            384,
+            384
+          ],
+          "mode": "RGB"
+        },
+        "roughness": {
+          "file": "Roughness.png",
+          "sourceUrl": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/farm_furrows/farm_furrows_rough_1k.jpg",
+          "sourceBytes": 455217,
+          "sourceMd5": "dd942a76fad40b2c7c8bae5315f1c1df",
+          "sourceSha256": "00ce3484b9688847af234451c3b041d153ee8bb9e1ac1b50fafefb789ba668d8",
+          "sha256": "da405700cff49e65e0010db898a043588e5260423047ebc74790d9ba00627b7b",
+          "size": [
+            384,
+            384
+          ],
+          "mode": "L"
+        }
+      },
+      "path": "public/assets/files/polyhaven-pbr-diversos-cc0/polyhaven-pbr-solo-sulcos-paralelos.zip",
+      "bytes": 607665,
+      "sha256": "a2196378f4a5fce8001b30696893b6eeff9ac6ca4064bf36fc95efeda932cb03",
+      "previewPath": "public/assets/files/polyhaven-pbr-diversos-cc0/polyhaven-pbr-solo-sulcos-paralelos.webp",
+      "previewSha256": "612f0adcb6484730159b5aeb81d1c33c50417e267e551f838165aca32cfcf798"
+    },
+    {
+      "slug": "polyhaven-pbr-terracota-geometrica",
+      "category": "materials",
+      "assetId": "patterned_terracotta_tiling",
+      "sourceUrl": "https://polyhaven.com/a/patterned_terracotta_tiling",
+      "authorRoles": {
+        "Amal Kumar": "All"
+      },
+      "sourceFilesManifestUrl": "https://api.polyhaven.com/files/patterned_terracotta_tiling",
+      "sourceFilesManifestSha256": "db10f6498724f6c0a0e5549e25ce15256591aab20221f682599ad56da864cfd3",
+      "license": "CC0-1.0",
+      "maps": {
+        "color": {
+          "file": "Color.png",
+          "sourceUrl": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/patterned_terracotta_tiling/patterned_terracotta_tiling_diff_1k.jpg",
+          "sourceBytes": 515985,
+          "sourceMd5": "e9061d7c3c8046d46cb6f93fdd6bf3a1",
+          "sourceSha256": "b5f61a20b1eea8fdc940e3e9067c9b5884d4d897fab79750798a2a7077c10f6b",
+          "sha256": "8ed90bb393030e569593fb3e9ba4d1fcb9ea97e9ea2dbd927f5f223af43a16a7",
+          "size": [
+            384,
+            384
+          ],
+          "mode": "RGB"
+        },
+        "normal": {
+          "file": "NormalGL.png",
+          "sourceUrl": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/patterned_terracotta_tiling/patterned_terracotta_tiling_nor_gl_1k.jpg",
+          "sourceBytes": 449767,
+          "sourceMd5": "4430b551134e1661422a73cf055d863a",
+          "sourceSha256": "2394a72e10a976e89647b4d0eb0459d58a5522a868dfde5f932b826601d86f53",
+          "sha256": "cb282a7cec85f2f228908d8348c14d065c057edf95f49a2a9451d2481acabd2f",
+          "size": [
+            384,
+            384
+          ],
+          "mode": "RGB"
+        },
+        "roughness": {
+          "file": "Roughness.png",
+          "sourceUrl": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/patterned_terracotta_tiling/patterned_terracotta_tiling_rough_1k.jpg",
+          "sourceBytes": 513005,
+          "sourceMd5": "1762f88f532fbd58f8460f994bb4bbb8",
+          "sourceSha256": "b39e7d6c96464b0f1169073944ca9096d9fd50efae43051274375537a695b97e",
+          "sha256": "66d24ba75ef1767d7d6c925a6e93e0b4c1b84b2e62090c7f81097fa1f6b0e666",
+          "size": [
+            384,
+            384
+          ],
+          "mode": "L"
+        }
+      },
+      "path": "public/assets/files/polyhaven-pbr-diversos-cc0/polyhaven-pbr-terracota-geometrica.zip",
+      "bytes": 370146,
+      "sha256": "8e38f5996999a36c533bc1aa636cd41d61ad0e6af4838470d7340cd285617337",
+      "previewPath": "public/assets/files/polyhaven-pbr-diversos-cc0/polyhaven-pbr-terracota-geometrica.webp",
+      "previewSha256": "4494ac4955e940d1cac885d21a66fefc53b2ad701da54fed5f615fe865f5def1"
+    },
+    {
+      "slug": "polyhaven-pbr-tecido-jacquard-quatrefoil",
+      "category": "materials",
+      "assetId": "quatrefoil_jacquard_fabric",
+      "sourceUrl": "https://polyhaven.com/a/quatrefoil_jacquard_fabric",
+      "authorRoles": {
+        "colormass": "Photography",
+        "Rico Cilliers": "Processing"
+      },
+      "sourceFilesManifestUrl": "https://api.polyhaven.com/files/quatrefoil_jacquard_fabric",
+      "sourceFilesManifestSha256": "1cf91a3603ee4ac4ad0cd727cf6e6a92d9cf627c95d94b3d6495cdc6ebed5e3d",
+      "license": "CC0-1.0",
+      "maps": {
+        "color": {
+          "file": "Color.png",
+          "sourceUrl": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/quatrefoil_jacquard_fabric/quatrefoil_jacquard_fabric_diff_1k.jpg",
+          "sourceBytes": 581799,
+          "sourceMd5": "0321f1c1d7126400feb8cb2955561f62",
+          "sourceSha256": "674e9d4c2c116099b79ab364eb04e2101031745f2eb27e4a9e198a81e31c8cd7",
+          "sha256": "a196a078f83b888ea70a907a1853ea0aa991ae88a0edc72b1e6ddbeee96d2a3f",
+          "size": [
+            379,
+            384
+          ],
+          "mode": "RGB"
+        },
+        "normal": {
+          "file": "NormalGL.png",
+          "sourceUrl": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/quatrefoil_jacquard_fabric/quatrefoil_jacquard_fabric_nor_gl_1k.jpg",
+          "sourceBytes": 919702,
+          "sourceMd5": "e723cab89822a7af4c60501e3ea675e4",
+          "sourceSha256": "9320e4ce8f986d26d30711dbb654e8d88371dc1ea28337f7bb373b243ea30286",
+          "sha256": "8c1ad0d4492a532b64619f54d0d6265660138428edf81841b0e04606dc69950f",
+          "size": [
+            379,
+            384
+          ],
+          "mode": "RGB"
+        },
+        "roughness": {
+          "file": "Roughness.png",
+          "sourceUrl": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/quatrefoil_jacquard_fabric/quatrefoil_jacquard_fabric_rough_1k.jpg",
+          "sourceBytes": 909070,
+          "sourceMd5": "e189eb27984a0b1bc81d558b5354744d",
+          "sourceSha256": "87f300df50b8819d067fe3dbd9c995b123b333b29f923fb1c5ad291e0d7fd395",
+          "sha256": "b69c7965bc4dc4103f5cfba169bedd0bf252eed09b5eb37a83b5eaa55825afeb",
+          "size": [
+            379,
+            384
+          ],
+          "mode": "L"
+        }
+      },
+      "path": "public/assets/files/polyhaven-pbr-diversos-cc0/polyhaven-pbr-tecido-jacquard-quatrefoil.zip",
+      "bytes": 492219,
+      "sha256": "89cdb2ede12d44a25d4fb0d51ae3a6f6d036313985be1f927e78c91ea0793876",
+      "previewPath": "public/assets/files/polyhaven-pbr-diversos-cc0/polyhaven-pbr-tecido-jacquard-quatrefoil.webp",
+      "previewSha256": "9c8ef38e9c31b655bf1d040f157f2b457d5f6e6af0f42f99eb4856ebb0c1922b"
+    },
+    {
+      "slug": "polyhaven-pbr-casca-eucalipto",
+      "category": "materials",
+      "assetId": "eucalyptus_bark",
+      "sourceUrl": "https://polyhaven.com/a/eucalyptus_bark",
+      "authorRoles": {
+        "Charlotte Baglioni": "All"
+      },
+      "sourceFilesManifestUrl": "https://api.polyhaven.com/files/eucalyptus_bark",
+      "sourceFilesManifestSha256": "43c29e66b50ae5b363b8f493567b827d3f81bf9e84b992220a6ac6ea254d28d1",
+      "license": "CC0-1.0",
+      "maps": {
+        "color": {
+          "file": "Color.png",
+          "sourceUrl": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/eucalyptus_bark/eucalyptus_bark_diff_1k.jpg",
+          "sourceBytes": 799990,
+          "sourceMd5": "da262a341af2d32a93a24366feb6e884",
+          "sourceSha256": "f7edbe3c523b59c027c41fd354e56bcacd52161aaeae09997146c459ff154964",
+          "sha256": "0a77d978614f3a012f78a9e9f1097b94eebb0198d8b4ae6d7018bc3e4abe9a7d",
+          "size": [
+            384,
+            384
+          ],
+          "mode": "RGB"
+        },
+        "normal": {
+          "file": "NormalGL.png",
+          "sourceUrl": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/eucalyptus_bark/eucalyptus_bark_nor_gl_1k.jpg",
+          "sourceBytes": 1243029,
+          "sourceMd5": "3e430fb5f74a7ff5bc87e11061d52755",
+          "sourceSha256": "08d966ab3e5849fa35191ebd33f7dba2f706631cc69c0b365aff07528822663b",
+          "sha256": "fc18992e8937cce8b6f1c6de1aa82f4d2cbb335666d4f5923114875857c14e8f",
+          "size": [
+            384,
+            384
+          ],
+          "mode": "RGB"
+        },
+        "roughness": {
+          "file": "Roughness.png",
+          "sourceUrl": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/eucalyptus_bark/eucalyptus_bark_rough_1k.jpg",
+          "sourceBytes": 184106,
+          "sourceMd5": "a639c0dd8f1a2f1e65b5334676209ebc",
+          "sourceSha256": "412ee939ae93c0cb0569ca5ff3d1f3e4f90f4571155d7066beaf8962a461ec3b",
+          "sha256": "d2cb7564544381554e1c93b17caeab27c32ae0044c75eba7722a64619126c15b",
+          "size": [
+            384,
+            384
+          ],
+          "mode": "L"
+        }
+      },
+      "path": "public/assets/files/polyhaven-pbr-diversos-cc0/polyhaven-pbr-casca-eucalipto.zip",
+      "bytes": 586718,
+      "sha256": "71dc01cce963916d7b9c71248fdb58c9a4437fc7b1d22460fff301db00cc2702",
+      "previewPath": "public/assets/files/polyhaven-pbr-diversos-cc0/polyhaven-pbr-casca-eucalipto.webp",
+      "previewSha256": "1abec67d43c294df575db5c6921e29662a99ebd32e721f1382a77c1214fc5064"
+    },
+    {
+      "slug": "polyhaven-pbr-pavimento-concreto-losango",
+      "category": "materials",
+      "assetId": "diamond_concrete_pavers",
+      "sourceUrl": "https://polyhaven.com/a/diamond_concrete_pavers",
+      "authorRoles": {
+        "Charlotte Baglioni": "All"
+      },
+      "sourceFilesManifestUrl": "https://api.polyhaven.com/files/diamond_concrete_pavers",
+      "sourceFilesManifestSha256": "7123caca587c8f5193134b332a1d72901f95d118be851545470f70d1b4f8632d",
+      "license": "CC0-1.0",
+      "maps": {
+        "color": {
+          "file": "Color.png",
+          "sourceUrl": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/diamond_concrete_pavers/diamond_concrete_pavers_diff_1k.jpg",
+          "sourceBytes": 741446,
+          "sourceMd5": "000d41645568ff0e30e21c2a3039377c",
+          "sourceSha256": "bccd660bd5bdf42622d881cb907c2122e39e0e4d7cd0eecf06b9955a8b3edba3",
+          "sha256": "db188d4a3677c6aff78c2dd184a53892e11dfb8e3b4999f9be0d6e30f9efd47e",
+          "size": [
+            384,
+            384
+          ],
+          "mode": "RGB"
+        },
+        "normal": {
+          "file": "NormalGL.png",
+          "sourceUrl": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/diamond_concrete_pavers/diamond_concrete_pavers_nor_gl_1k.jpg",
+          "sourceBytes": 1015408,
+          "sourceMd5": "9d42e08caf9400178824e7e894362d28",
+          "sourceSha256": "303e3d6081e78ce1f2c9584d289ab5715ddc90961569dfa033d9dbb80d670040",
+          "sha256": "f125848099654e067aa55964b41245bf8cdaa1b5b9cf0e70bbabae141dcfa9aa",
+          "size": [
+            384,
+            384
+          ],
+          "mode": "RGB"
+        },
+        "roughness": {
+          "file": "Roughness.png",
+          "sourceUrl": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/diamond_concrete_pavers/diamond_concrete_pavers_rough_1k.jpg",
+          "sourceBytes": 358027,
+          "sourceMd5": "3c92a4aeab056dfaa338edd73acf7af4",
+          "sourceSha256": "13d7093907ac4096f789a53d56492012b57c7298b2f292b23e919747c34cdb76",
+          "sha256": "9f37f0d07656364418c472e9a77ed80f671a0fd63378dce537d7b15fe3327682",
+          "size": [
+            384,
+            384
+          ],
+          "mode": "L"
+        }
+      },
+      "path": "public/assets/files/polyhaven-pbr-diversos-cc0/polyhaven-pbr-pavimento-concreto-losango.zip",
+      "bytes": 545804,
+      "sha256": "96468c9e6502ba483d94925ae4fee64083849107b352897f52eabfc0616e4dac",
+      "previewPath": "public/assets/files/polyhaven-pbr-diversos-cc0/polyhaven-pbr-pavimento-concreto-losango.webp",
+      "previewSha256": "5cc1750621e988bb67d7e2e08ac3c363a01cb3566f49078b3938543ee7b44e4f"
+    },
+    {
+      "slug": "polyhaven-pbr-areia-praia-umida",
+      "category": "materials",
+      "assetId": "damp_beach_sand_02",
+      "sourceUrl": "https://polyhaven.com/a/damp_beach_sand_02",
+      "authorRoles": {
+        "Dimitrios Savva": "All"
+      },
+      "sourceFilesManifestUrl": "https://api.polyhaven.com/files/damp_beach_sand_02",
+      "sourceFilesManifestSha256": "076f516b9faf43ea26fe36aa859906d8b3c40066243a9c8c2a46c9361ae63c84",
+      "license": "CC0-1.0",
+      "maps": {
+        "color": {
+          "file": "Color.png",
+          "sourceUrl": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/damp_beach_sand_02/damp_beach_sand_02_diff_1k.jpg",
+          "sourceBytes": 748003,
+          "sourceMd5": "b00c2c1d1c4bc9169ba0ec6bf6d8e2dd",
+          "sourceSha256": "805e60b02106f73baeb0af15d593afe83a2e793d7c705d4c21df9ff68d980a5a",
+          "sha256": "624b4ad20946a5089f999fb65493ed2a0d46cb6e08c3bba61052d8000b4c1a11",
+          "size": [
+            384,
+            384
+          ],
+          "mode": "RGB"
+        },
+        "normal": {
+          "file": "NormalGL.png",
+          "sourceUrl": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/damp_beach_sand_02/damp_beach_sand_02_nor_gl_1k.jpg",
+          "sourceBytes": 687537,
+          "sourceMd5": "235aebd5e0b3187cddeb9100330979da",
+          "sourceSha256": "ccd70f84df7b2e7504ef91f115018463914f04f660f22e53d4c056c7f288754f",
+          "sha256": "12a0439d12f9e902f4be73e428f3fda35fafef6f97b0264f960fe5e3a4b7fd1e",
+          "size": [
+            384,
+            384
+          ],
+          "mode": "RGB"
+        },
+        "roughness": {
+          "file": "Roughness.png",
+          "sourceUrl": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/damp_beach_sand_02/damp_beach_sand_02_rough_1k.jpg",
+          "sourceBytes": 669918,
+          "sourceMd5": "e63768a1b0b0415d25bbd20a2d7fba04",
+          "sourceSha256": "e8664afafe3b08c23e13faf0f67a9727cb7e6e250c9bda791dd8a114201aa4fe",
+          "sha256": "6d63db2406a7ad95c14934ba570472929f2d6a2062eabd8ac32ed7f53a1808d4",
+          "size": [
+            384,
+            384
+          ],
+          "mode": "L"
+        }
+      },
+      "path": "public/assets/files/polyhaven-pbr-diversos-cc0/polyhaven-pbr-areia-praia-umida.zip",
+      "bytes": 454063,
+      "sha256": "75a34a00b4af9e5da0ae0e37be059fa1f6be2976e2dda59984509d5d6713d2de",
+      "previewPath": "public/assets/files/polyhaven-pbr-diversos-cc0/polyhaven-pbr-areia-praia-umida.webp",
+      "previewSha256": "fd3f82ccbdaf417ee928227b29acf2d4afbb0b4e3eb256e825102cee0edd8cfe"
+    },
+    {
+      "slug": "polyhaven-pbr-piso-seixos-variados",
+      "category": "materials",
+      "assetId": "multicolored_pebble_floor",
+      "sourceUrl": "https://polyhaven.com/a/multicolored_pebble_floor",
+      "authorRoles": {
+        "Dimitrios Savva": "All"
+      },
+      "sourceFilesManifestUrl": "https://api.polyhaven.com/files/multicolored_pebble_floor",
+      "sourceFilesManifestSha256": "339e5430bc3b042938905fd8f638211c83ab328aa2a7e29f8059f20f4f1fe41c",
+      "license": "CC0-1.0",
+      "maps": {
+        "color": {
+          "file": "Color.png",
+          "sourceUrl": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/multicolored_pebble_floor/multicolored_pebble_floor_diff_1k.jpg",
+          "sourceBytes": 893913,
+          "sourceMd5": "e0ed8d4b9c965ef308401663e558bf42",
+          "sourceSha256": "a1bd0095b38cc6f746f650130fd29b5963a0457b900be8576957dc03c96b3445",
+          "sha256": "665e89a2eb69c0acff85b8c60e5d4e33a137a59d8783769fd861de77056910ec",
+          "size": [
+            384,
+            384
+          ],
+          "mode": "RGB"
+        },
+        "normal": {
+          "file": "NormalGL.png",
+          "sourceUrl": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/multicolored_pebble_floor/multicolored_pebble_floor_nor_gl_1k.jpg",
+          "sourceBytes": 950092,
+          "sourceMd5": "2c764a8c679489ee1d9a6a1efe1ac0e0",
+          "sourceSha256": "878d602b3aefb6c6491a2b8e23390a1e6e1db7009b73115c8b24a48c76442964",
+          "sha256": "9a54e5442c8cad1f25b1f324fc4c7535cf97287f6edb9ddc883bb32607ce2135",
+          "size": [
+            384,
+            384
+          ],
+          "mode": "RGB"
+        },
+        "roughness": {
+          "file": "Roughness.png",
+          "sourceUrl": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/multicolored_pebble_floor/multicolored_pebble_floor_rough_1k.jpg",
+          "sourceBytes": 494584,
+          "sourceMd5": "85535a6bd4829f4d81bbef7987346ffe",
+          "sourceSha256": "fa15b0516cede47c0e46bbad559615e5c8ebbb9b416ab32b8ccba4c2a4e4d144",
+          "sha256": "6d64b57205990e2192a73e326fec0f0de92418417ce1acc81f6a39814c569459",
+          "size": [
+            384,
+            384
+          ],
+          "mode": "L"
+        }
+      },
+      "path": "public/assets/files/polyhaven-pbr-diversos-cc0/polyhaven-pbr-piso-seixos-variados.zip",
+      "bytes": 695672,
+      "sha256": "49af7d5b6b5fb8692eb3bc77f1ca331800217360f29e9d33b4d3d2e60385a3b2",
+      "previewPath": "public/assets/files/polyhaven-pbr-diversos-cc0/polyhaven-pbr-piso-seixos-variados.webp",
+      "previewSha256": "cb895fc39bb09d9d9ae84ede9c2442c9365dd4980b955bb5c7886f740ba4f875"
+    },
+    {
+      "slug": "polyhaven-pbr-parede-blocos-nervurados",
+      "category": "materials",
+      "assetId": "ribbed_block_wall",
+      "sourceUrl": "https://polyhaven.com/a/ribbed_block_wall",
+      "authorRoles": {
+        "Amal Kumar": "All"
+      },
+      "sourceFilesManifestUrl": "https://api.polyhaven.com/files/ribbed_block_wall",
+      "sourceFilesManifestSha256": "9bb4932fdf59be3bf2dcf2b79bb0d926ee0be1156a06e4a0937e50d728ede709",
+      "license": "CC0-1.0",
+      "maps": {
+        "color": {
+          "file": "Color.png",
+          "sourceUrl": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/ribbed_block_wall/ribbed_block_wall_diff_1k.jpg",
+          "sourceBytes": 604481,
+          "sourceMd5": "f929b173ebea4e0b5e9ead2076fb6b2b",
+          "sourceSha256": "ae64aed3325da61f830d9299b5d2d9fa55762514a6325054e31e9b54c7d6a743",
+          "sha256": "c1f2d3fd1d144d5c244fff42fbf6d7e3a2aa22792cdc393fcb353aea3952d793",
+          "size": [
+            384,
+            384
+          ],
+          "mode": "RGB"
+        },
+        "normal": {
+          "file": "NormalGL.png",
+          "sourceUrl": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/ribbed_block_wall/ribbed_block_wall_nor_gl_1k.jpg",
+          "sourceBytes": 927582,
+          "sourceMd5": "87db3e004eeda7631487b2dfada0d032",
+          "sourceSha256": "16576d0232b5d45fd3bb34fbcabb6a0552ff5bd830c390588d4f676bc7756562",
+          "sha256": "1b330f61e96e7512a76cb42742ee42338d7441b44984edad549c80de96e7ddf5",
+          "size": [
+            384,
+            384
+          ],
+          "mode": "RGB"
+        },
+        "roughness": {
+          "file": "Roughness.png",
+          "sourceUrl": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/ribbed_block_wall/ribbed_block_wall_rough_1k.jpg",
+          "sourceBytes": 284113,
+          "sourceMd5": "7c532d9ff66b362ef598b8b29474fb32",
+          "sourceSha256": "332a53608e29f2ab08a1d16deed9c6222e702cd524019281ca22af9c95237c64",
+          "sha256": "fa0b310d18b91e8e243d742d835a3def4840d089011533a4623274d531a17a41",
+          "size": [
+            384,
+            384
+          ],
+          "mode": "L"
+        }
+      },
+      "path": "public/assets/files/polyhaven-pbr-diversos-cc0/polyhaven-pbr-parede-blocos-nervurados.zip",
+      "bytes": 461706,
+      "sha256": "dcc198fada03009b6f7c7b8d6fc25a250c127bc366ecab1697228e138edcb917",
+      "previewPath": "public/assets/files/polyhaven-pbr-diversos-cc0/polyhaven-pbr-parede-blocos-nervurados.webp",
+      "previewSha256": "1bf0324bc1b3c332c47b61e35a0626219a114e79ee151469da96ebf98870fbba"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+---
+name: creatordocs-raios-vfx-arvore-bezier-semente
+description: "Produza uma árvore de luz ficcional a partir de duas âncoras e registre os controles para repetir o resultado sem olhar a câmera."
+---
+
+# Gerar uma árvore de raios cenográficos com Bézier e semente no Roblox
+
+Desenhe um raio fictício atrás do vidro de um planetário Roblox. O fenômeno não interage com pessoas, objetos ou regras do jogo: **grafo, não física**. Comece sem textura ou Bloom. Use uma folha de controle ou uma cópia local autorizada, sem baixar ou executar scripts de terceiros.
+
+1. **Tronco.** Marque A e B em coordenadas locais e uma direção transversal Y independente do eixo AB. Recuse A = B ou uma referência transversal paralela a AB. Para n trechos, coloque o ponto i na interpolação de A para B com t = i/n. Desloque só os interiores pela direção transversal, com amplitude limitada a Amax × 4t(1−t) e uma amostra de −1 a +1. Os extremos não se movem. Exemplo manual: A = (0; 0; 0), B = (12; 0; 0), n = 4 e Amax = 1,5; deslocamentos +1, −0,5 e +0,8 studs dão nós (3; 1; 0), (6; −0,5; 0), (9; 0,8; 0).
+2. **Ramos.** Percorra os nós internos em **ordem estável** (índice crescente); cada ramo começa num nó existente e recebe ID com a origem. Gere os pontos seguintes em referenciais locais com deslocamento e comprimento limitados. Pare no orçamento e na profundidade declarados. Exemplo: 4 arestas de tronco e dois ramos de duas arestas cada dão 8 arestas e 9 nós distintos quando não se reconectam. Rejeite arestas nulas, nós órfãos e ramos fora da caixa do efeito. Registre rejeições e não deixe a câmera alterar a ordem de amostragem.
+3. **Quatro controles por aresta.** No Beam, P0 e P3 são os anexos; P1 = P0 + s0 vezes o eixo X do Attachment0; P2 = P3 − s1 vezes o eixo X do Attachment1. Use controles menores ou zero se quiser uma aresta mais direta; para a continuação suave do tronco, alinhe as tangentes com sentidos coerentes no encontro. Se tronco e ramo divergem, as representações do nó podem **coincidir em posição**, mas as direções X dos anexos devem poder ser independentes. Não gire o anexo do tronco para ajustar só o ramo.
+4. **Manifesto de replay.** Guarde semente inteira, versão da regra, transformação do palco, A/B, ordem de visita, limites e lista final de nós, arestas e controles. Compare duas construções do mesmo manifesto com mesma versão. Para outra semente, extremos e limites continuam iguais, mesmo quando se escolhem novos pontos internos. Semente sozinha não é prova para versões diferentes; use a lista materializada para replay durável. O desenho do raio não muda a cada quadro renderizado.
+5. Entregue lista de arestas sem ciclos, com um pai por nó não raiz e caminhos até A; confira os quatro controles por aresta e as junções. Avalie geometria à parte do acabamento. Sem evidência do Studio, registre ensaio documental, não validação de render.

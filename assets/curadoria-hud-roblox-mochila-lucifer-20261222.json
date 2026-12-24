@@ -1,0 +1,325 @@
+[
+  {
+    "slug": "hud-studio-mochila-nativa",
+    "title": "Mochila Roblox: pilhas e barra rápida",
+    "category": "ui",
+    "author": "Mario Chao",
+    "sourceUrl": "https://github.com/MarioChao/backpack-ui/blob/6aa8c4b87267020022208584f0924e64a1d6a084/src/BackpackUI/Backpack_ScreenGui.rbxm",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/MarioChao/backpack-ui/blob/6aa8c4b87267020022208584f0924e64a1d6a084/LICENSE",
+    "file": "/assets/files/hud-roblox-mochila-lucifer/hud-studio-mochila-nativa.zip",
+    "bytes": 7427,
+    "sha256": "aa11064789ab3698399755f62587fde17983f095cf6208783bf4a8071b1f5e5d",
+    "preview": "/assets/files/hud-roblox-mochila-lucifer/hud-studio-mochila-nativa.webp",
+    "previewSha256": "a4665576c777d101934e731664fd88674b7c08a69aa4723017c6dedf54b59ad3",
+    "membersSha256": {
+      "mochila-estatica.rbxmx": "e9ec7970070ba937f6243c38e998b53b336525712ffeaaabfbc04896d7114b05",
+      "LICENSE.txt": "336274665bc8f7c7f83f6afd0694e3094ea21b1d6b5a2f82335035614d7a99eb",
+      "CREDITOS.txt": "28b195792941eb7e8e107a4a02ac92435ce8dfc10189a5fa54714f9a420100ed",
+      "LEIA-ME.txt": "9423ae377dfa1cd12e4b8690c49ba0b73403553417d90a08453ecd3b33f09bab",
+      "manifesto.json": "9d0ea9775a43a985466be0b62619b8b6433c4293c336731d1fa52a3c258de133"
+    },
+    "model": {
+      "file": "mochila-estatica.rbxmx",
+      "classes": {
+        "ScreenGui": 1,
+        "TextLabel": 34,
+        "UIPadding": 12,
+        "Frame": 23,
+        "UIListLayout": 1,
+        "UIStroke": 11,
+        "UICorner": 21,
+        "ScrollingFrame": 1,
+        "UIGridLayout": 1,
+        "TextButton": 9,
+        "TextBox": 1,
+        "UISizeConstraint": 1
+      },
+      "totalInstances": 116,
+      "upstreamAllowedInstances": 30,
+      "droppedClasses": {
+        "UIGradient": 3,
+        "ImageLabel": 1
+      },
+      "fixtures": {
+        "inventoryItemSlots": 8,
+        "staticHotbarSlots": 3,
+        "demoSelected": 1
+      },
+      "manualReview": true
+    },
+    "images": [],
+    "upstream": {
+      "sourcePath": "src/BackpackUI/Backpack_ScreenGui.rbxm",
+      "sha256": "645bcfc40baf1a5f0a1d849c23713017b132258ab2a3a0e1e074d97f35f31436",
+      "gitBlob": "b24248f684de5ee9d3051afda0a66aaffbb5a801",
+      "bytes": 22988,
+      "commit": "6aa8c4b87267020022208584f0924e64a1d6a084"
+    }
+  },
+  {
+    "slug": "hud-studio-lucifer-minimapa",
+    "title": "Minimapa circular em pixel art",
+    "category": "ui",
+    "author": "David (chroma_dave / Baldur)",
+    "sourceUrl": "https://foozlecc.itch.io/lucifer-rpg-ui",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "file": "/assets/files/hud-roblox-mochila-lucifer/hud-studio-lucifer-minimapa.zip",
+    "bytes": 6280,
+    "sha256": "7817352b8f07e663dce80f3397663f7aa4844cd867c70ba9202a649e37ed3ca3",
+    "preview": "/assets/files/hud-roblox-mochila-lucifer/hud-studio-lucifer-minimapa.webp",
+    "previewSha256": "ca740419d975cfb882d7a5e0001d4015bfe5a43ccd7484175a80c0813f29719c",
+    "membersSha256": {
+      "fundo.png": "a2458c95468ff65dbacc3fc7f3b805eddd7567ad9f736362ef861dbcafa7977a",
+      "moldura.png": "2d26ee11e557ed4d97f59bcfad3ec867c8366074c9833838332b7efa79ec8b23",
+      "LICENSE.txt": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "LEIA-ME.txt": "7c9996d9ae22fab53b8d91ffd6e16cfaa321a4803733f7b9ee9895ed81cdc117",
+      "CREDITOS.txt": "481f404187fd481667b139fd1f4c784ed84b2e9f77c207c635b2fac2b61af2f8",
+      "README-ORIGINAL.txt": "c54223e63c6487ba481841d0bea7597c1f5674637e4f7efc3bbfbb64e2c42d6c",
+      "manifesto.json": "423d34c923c5b021568f3f75d4ca52228662874de118bbe57ae45b7e0292c521"
+    },
+    "model": null,
+    "images": [
+      {
+        "file": "fundo.png",
+        "sourcePath": "Foozle_UI_0002_Lucifer_RPG_UI_Pixel_Art/HUD/Minimap/Png/MinimapBackground.png",
+        "sha256": "a2458c95468ff65dbacc3fc7f3b805eddd7567ad9f736362ef861dbcafa7977a",
+        "pixelSha256": "2b5165cd7202472ac0a1362ad9d8722748a841ba2d6c2e96efb30008872ae3dc",
+        "bytes": 333,
+        "width": 61,
+        "height": 55
+      },
+      {
+        "file": "moldura.png",
+        "sourcePath": "Foozle_UI_0002_Lucifer_RPG_UI_Pixel_Art/HUD/Minimap/Png/MinimapFrame.png",
+        "sha256": "2d26ee11e557ed4d97f59bcfad3ec867c8366074c9833838332b7efa79ec8b23",
+        "pixelSha256": "5590ab0370003739b3c589c90e275f39555aa86a169a1d9a48a31dc7f56c545b",
+        "bytes": 807,
+        "width": 61,
+        "height": 55
+      }
+    ],
+    "upstream": {
+      "archive": "Foozle_UI_0002_Lucifer_RPG_UI_Pixel_Art.zip",
+      "sha256": "c4cddb70ad02696bbe250c83e5e1f5ab248dd2d06adfb7ed2694f206454d16cf",
+      "bytes": 31018893,
+      "aliasEvidence": "https://itch.io/post/17557502",
+      "distributor": "Foozle"
+    }
+  },
+  {
+    "slug": "hud-studio-lucifer-rastreador-missao",
+    "title": "Rastreador compacto de missões",
+    "category": "ui",
+    "author": "David (chroma_dave / Baldur)",
+    "sourceUrl": "https://foozlecc.itch.io/lucifer-rpg-ui",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "file": "/assets/files/hud-roblox-mochila-lucifer/hud-studio-lucifer-rastreador-missao.zip",
+    "bytes": 5790,
+    "sha256": "e192812595d95fda31ee26690dfc490cf689437879a09a9497806c1c6f3c619c",
+    "preview": "/assets/files/hud-roblox-mochila-lucifer/hud-studio-lucifer-rastreador-missao.webp",
+    "previewSha256": "c8e80e80d3cf262ba67266db97e55b1383ced1780c01c6d0655e90cb499e3ef2",
+    "membersSha256": {
+      "cabecalho.png": "be2959ccaae10b557715b3e760b8b8ce5a84fcfb795249b53677caf7fb665f48",
+      "diminuir.png": "6dbeef61235eb7f62502a45ad69a9133b7f5d167735da829ae5c7c9ca701c972",
+      "ampliar.png": "6e9687b8bcb6d2219be0a1e317d480b01c4e57f7255298e533529fbdbdef0f28",
+      "LICENSE.txt": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "LEIA-ME.txt": "1755b66c470c6b370ca0629616bcafae88423600872d37b715dcc03a5d5b56e5",
+      "CREDITOS.txt": "481f404187fd481667b139fd1f4c784ed84b2e9f77c207c635b2fac2b61af2f8",
+      "README-ORIGINAL.txt": "c54223e63c6487ba481841d0bea7597c1f5674637e4f7efc3bbfbb64e2c42d6c",
+      "manifesto.json": "981846c0b6ce7f4a440062ad11d8b597a926860060170a1fc86e948b94f8f0f1"
+    },
+    "model": null,
+    "images": [
+      {
+        "file": "cabecalho.png",
+        "sourcePath": "Foozle_UI_0002_Lucifer_RPG_UI_Pixel_Art/HUD/Quests/Png/QuestPanel.png",
+        "sha256": "be2959ccaae10b557715b3e760b8b8ce5a84fcfb795249b53677caf7fb665f48",
+        "pixelSha256": "3214c2e1784fb681638c7ffce91e19b799cc16d321afabe80e582aa3ef57f3dd",
+        "bytes": 145,
+        "width": 48,
+        "height": 7
+      },
+      {
+        "file": "diminuir.png",
+        "sourcePath": "Foozle_UI_0002_Lucifer_RPG_UI_Pixel_Art/HUD/Quests/Png/Maximize or minimaze button1.png",
+        "sha256": "6dbeef61235eb7f62502a45ad69a9133b7f5d167735da829ae5c7c9ca701c972",
+        "pixelSha256": "0581436e4db7be3993f57d2d3e97e225d53580aab87f147c795729f5bc9ae95a",
+        "bytes": 149,
+        "width": 7,
+        "height": 7
+      },
+      {
+        "file": "ampliar.png",
+        "sourcePath": "Foozle_UI_0002_Lucifer_RPG_UI_Pixel_Art/HUD/Quests/Png/Maximize or minimaze button2.png",
+        "sha256": "6e9687b8bcb6d2219be0a1e317d480b01c4e57f7255298e533529fbdbdef0f28",
+        "pixelSha256": "34a5f67862663a8293259b6115878dc0bd0b730a6ae788b398173c2c454d9dd3",
+        "bytes": 140,
+        "width": 7,
+        "height": 7
+      }
+    ],
+    "upstream": {
+      "archive": "Foozle_UI_0002_Lucifer_RPG_UI_Pixel_Art.zip",
+      "sha256": "c4cddb70ad02696bbe250c83e5e1f5ab248dd2d06adfb7ed2694f206454d16cf",
+      "bytes": 31018893,
+      "aliasEvidence": "https://itch.io/post/17557502",
+      "distributor": "Foozle"
+    }
+  },
+  {
+    "slug": "hud-studio-lucifer-chat-dock",
+    "title": "Moldura pixel para painel de chat",
+    "category": "ui",
+    "author": "David (chroma_dave / Baldur)",
+    "sourceUrl": "https://foozlecc.itch.io/lucifer-rpg-ui",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "file": "/assets/files/hud-roblox-mochila-lucifer/hud-studio-lucifer-chat-dock.zip",
+    "bytes": 5318,
+    "sha256": "6c762c0889d93ebe577833f3ac98481d8cfc272e07b3096193873909737e8c38",
+    "preview": "/assets/files/hud-roblox-mochila-lucifer/hud-studio-lucifer-chat-dock.webp",
+    "previewSha256": "7d26da418a8e6ae067981d23afe39bcca46f96876769bdad5f63ff18f96ad45c",
+    "membersSha256": {
+      "fundo.png": "0e3cfeb6a94cb484e79a9f7b8435727c6abab56b09c487f827f978dbfa1432f2",
+      "LICENSE.txt": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "LEIA-ME.txt": "08d5a60882660e38ea56ff2b477de754b9d2090d160a83b286433f854045b2ab",
+      "CREDITOS.txt": "481f404187fd481667b139fd1f4c784ed84b2e9f77c207c635b2fac2b61af2f8",
+      "README-ORIGINAL.txt": "c54223e63c6487ba481841d0bea7597c1f5674637e4f7efc3bbfbb64e2c42d6c",
+      "manifesto.json": "3d63682171adf0eef7d4f8d9fc53cbeef47e5a378addd7136a97b0776b902097"
+    },
+    "model": null,
+    "images": [
+      {
+        "file": "fundo.png",
+        "sourcePath": "Foozle_UI_0002_Lucifer_RPG_UI_Pixel_Art/HUD/Chat/ChatBackground.png",
+        "sha256": "0e3cfeb6a94cb484e79a9f7b8435727c6abab56b09c487f827f978dbfa1432f2",
+        "pixelSha256": "9a54cbdf9850715471cf21c8f6617a745952614a67d0c17adf0396015595dee1",
+        "bytes": 390,
+        "width": 48,
+        "height": 48
+      }
+    ],
+    "upstream": {
+      "archive": "Foozle_UI_0002_Lucifer_RPG_UI_Pixel_Art.zip",
+      "sha256": "c4cddb70ad02696bbe250c83e5e1f5ab248dd2d06adfb7ed2694f206454d16cf",
+      "bytes": 31018893,
+      "aliasEvidence": "https://itch.io/post/17557502",
+      "distributor": "Foozle"
+    }
+  },
+  {
+    "slug": "hud-studio-lucifer-barra-chefe",
+    "title": "Faixa pixel de vida de chefe",
+    "category": "ui",
+    "author": "David (chroma_dave / Baldur)",
+    "sourceUrl": "https://foozlecc.itch.io/lucifer-rpg-ui",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "file": "/assets/files/hud-roblox-mochila-lucifer/hud-studio-lucifer-barra-chefe.zip",
+    "bytes": 5178,
+    "sha256": "7d51d521148ab1e153ae46ea0263aa008d9ad8e0e0989aae92957ae372fac027",
+    "preview": "/assets/files/hud-roblox-mochila-lucifer/hud-studio-lucifer-barra-chefe.webp",
+    "previewSha256": "0a3626f8ca8352cccaf03bd0a52cb886cd965f602d18e7b0b745fad9678cd6af",
+    "membersSha256": {
+      "atlas.png": "94fb4621b862bb1310f09df6ea6e17fa73014d08a0e6056105c8153fcfaa5cb1",
+      "LICENSE.txt": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "LEIA-ME.txt": "54c6c1cd1781d8792722484f8075ad2f6f78badc2b603b2630e34131c9cb98c5",
+      "CREDITOS.txt": "481f404187fd481667b139fd1f4c784ed84b2e9f77c207c635b2fac2b61af2f8",
+      "README-ORIGINAL.txt": "c54223e63c6487ba481841d0bea7597c1f5674637e4f7efc3bbfbb64e2c42d6c",
+      "manifesto.json": "bd912aeb35dce953bc96248726b55088b93b181ee32af5aa7a10eca53f68b2d0"
+    },
+    "model": null,
+    "images": [
+      {
+        "file": "atlas.png",
+        "sourcePath": "Foozle_UI_0002_Lucifer_RPG_UI_Pixel_Art/Boss Health Bar/BossHealthBar.png",
+        "sha256": "94fb4621b862bb1310f09df6ea6e17fa73014d08a0e6056105c8153fcfaa5cb1",
+        "pixelSha256": "c10b6e67b0bef46a0d550a36e62eb138ce951b04ccdc7874d3248fc8763d4166",
+        "bytes": 239,
+        "width": 76,
+        "height": 18
+      }
+    ],
+    "upstream": {
+      "archive": "Foozle_UI_0002_Lucifer_RPG_UI_Pixel_Art.zip",
+      "sha256": "c4cddb70ad02696bbe250c83e5e1f5ab248dd2d06adfb7ed2694f206454d16cf",
+      "bytes": 31018893,
+      "aliasEvidence": "https://itch.io/post/17557502",
+      "distributor": "Foozle"
+    }
+  },
+  {
+    "slug": "hud-studio-lucifer-bandeja-orbes",
+    "title": "Bandeja de atalhos com dois orbes",
+    "category": "ui",
+    "author": "David (chroma_dave / Baldur)",
+    "sourceUrl": "https://foozlecc.itch.io/lucifer-rpg-ui",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "file": "/assets/files/hud-roblox-mochila-lucifer/hud-studio-lucifer-bandeja-orbes.zip",
+    "bytes": 7084,
+    "sha256": "f61bd737cb5cf7e515a41517499e74ca6fbb2c1f9d8ee17e52ba348ce603c665",
+    "preview": "/assets/files/hud-roblox-mochila-lucifer/hud-studio-lucifer-bandeja-orbes.webp",
+    "previewSha256": "9cc8b962e4848387397a87f45cb5282753df090ad7e70e2e261bf4da3fa0461f",
+    "membersSha256": {
+      "bandeja.png": "7feb49618f6d0ea6077023bd64fc86342bbb4a45cb47bf7154647616dc9494dd",
+      "encaixe.png": "38c956d006981674b342951bc3fb02631ec2e9d6f6989af918971e45ce185924",
+      "trilho.png": "3d3109037aa14b0c14c23da63eba65249455fed39f793ec55267b9d62d65def6",
+      "preenchimento.png": "10f65481e479aad330b5fa3a1cf816b62ad905f659a67c5b989797705c11ea10",
+      "LICENSE.txt": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "LEIA-ME.txt": "bb97c1676ea87406abf40c9bac3f928708c914a6d601767ec9eef36439a0951f",
+      "CREDITOS.txt": "481f404187fd481667b139fd1f4c784ed84b2e9f77c207c635b2fac2b61af2f8",
+      "README-ORIGINAL.txt": "c54223e63c6487ba481841d0bea7597c1f5674637e4f7efc3bbfbb64e2c42d6c",
+      "manifesto.json": "dd0deacf9455293b81fdeffc8883c6ff505cf9704ed312b3116cd04a637f5b2d"
+    },
+    "model": null,
+    "images": [
+      {
+        "file": "bandeja.png",
+        "sourcePath": "Foozle_UI_0002_Lucifer_RPG_UI_Pixel_Art/HUD/Hotbar/Hotbar.png",
+        "sha256": "7feb49618f6d0ea6077023bd64fc86342bbb4a45cb47bf7154647616dc9494dd",
+        "pixelSha256": "b032ea0dfb5cbef3dcd5ed6181da3f994d73b82cf539bb103fc038da9046bc67",
+        "bytes": 1187,
+        "width": 198,
+        "height": 40
+      },
+      {
+        "file": "encaixe.png",
+        "sourcePath": "Foozle_UI_0002_Lucifer_RPG_UI_Pixel_Art/HUD/Hotbar/HotbarSkillBackground/Png/HotbarSkillBackground1.png",
+        "sha256": "38c956d006981674b342951bc3fb02631ec2e9d6f6989af918971e45ce185924",
+        "pixelSha256": "cfa19f0257b42b26504112b6414512f4eae1e1c751bc97bf40cd24131ceff3ef",
+        "bytes": 115,
+        "width": 14,
+        "height": 14
+      },
+      {
+        "file": "trilho.png",
+        "sourcePath": "Foozle_UI_0002_Lucifer_RPG_UI_Pixel_Art/HUD/Hotbar/LevelBar/Png/LevelBarBackground.png",
+        "sha256": "3d3109037aa14b0c14c23da63eba65249455fed39f793ec55267b9d62d65def6",
+        "pixelSha256": "3cdf0ded2a2ed046ee862b773f06cb30e506c4cc7cad981be86b1e130834151d",
+        "bytes": 95,
+        "width": 48,
+        "height": 3
+      },
+      {
+        "file": "preenchimento.png",
+        "sourcePath": "Foozle_UI_0002_Lucifer_RPG_UI_Pixel_Art/HUD/Hotbar/LevelBar/Png/LevelBar.png",
+        "sha256": "10f65481e479aad330b5fa3a1cf816b62ad905f659a67c5b989797705c11ea10",
+        "pixelSha256": "fb961ff78711a44c2b2969fdcfe224f6577d8a434a2f58fbcb5e4ec788a51a0d",
+        "bytes": 104,
+        "width": 48,
+        "height": 3
+      }
+    ],
+    "upstream": {
+      "archive": "Foozle_UI_0002_Lucifer_RPG_UI_Pixel_Art.zip",
+      "sha256": "c4cddb70ad02696bbe250c83e5e1f5ab248dd2d06adfb7ed2694f206454d16cf",
+      "bytes": 31018893,
+      "aliasEvidence": "https://itch.io/post/17557502",
+      "distributor": "Foozle"
+    }
+  }
+]

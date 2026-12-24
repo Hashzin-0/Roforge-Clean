@@ -1,0 +1,13 @@
+interface:
+  display_name: "Roblox Performance Profiling"
+  short_description: "Profile Roblox CPU, GPU, and memory costs"
+  default_prompt: "Use $roblox-performance-profiling to capture and analyze this Roblox performance problem."
+
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "Roblox_Studio"
+      description: "Roblox Studio MCP server for MicroProfiler and LibMP analysis"
+
+policy:
+  allow_implicit_invocation: true

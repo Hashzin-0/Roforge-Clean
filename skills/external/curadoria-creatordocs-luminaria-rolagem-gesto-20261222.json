@@ -1,0 +1,314 @@
+{
+  "schemaVersion": 1,
+  "catalogProfiles": [
+    {
+      "slug": "creatordocs-luminaria-face-alcance-abertura",
+      "kind": "skill",
+      "title": "Iluminar uma bancada pela face certa da luminária",
+      "description": "Separe face invertida, alcance curto e abertura estreita em uma luminária de área, antes de mudar as configurações globais de iluminação.",
+      "tags": [
+        "roblox-studio",
+        "surfacelight",
+        "cenografia",
+        "iluminacao"
+      ],
+      "category": "Produção Roblox Studio",
+      "license": "CC-BY-4.0",
+      "author": "Roforge / Roblox Creator Documentation Contributors",
+      "authorUrl": "https://github.com/Roblox/creator-docs",
+      "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/SurfaceLight.yaml#L12-L20",
+      "curatedMarkdown": true,
+      "sourceRevision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+      "references": [
+        {
+          "path": "content/en-us/reference/engine/classes/SurfaceLight.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "fb08e8d4f9f58ef2315422e601fd58c29f6e90bc",
+          "sha256": "c166eacde63d3f8f529ecd9098211294af74362b71912a2c3608b36a27efbe29",
+          "lineStart": 12,
+          "lineEnd": 20,
+          "sectionSha256": "735330548ecaf86478ea20f3a9e85cf69384b51e5cbc855712db030c1acb8188",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/SurfaceLight.yaml#L12-L20",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/SurfaceLight"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/SurfaceLight.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "fb08e8d4f9f58ef2315422e601fd58c29f6e90bc",
+          "sha256": "c166eacde63d3f8f529ecd9098211294af74362b71912a2c3608b36a27efbe29",
+          "lineStart": 35,
+          "lineEnd": 40,
+          "sectionSha256": "07a9922cc93cff46aacd68aba4fb2772f45780d59053b7ecdd658632e3c8cc61",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/SurfaceLight.yaml#L35-L40",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/SurfaceLight"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/SurfaceLight.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "fb08e8d4f9f58ef2315422e601fd58c29f6e90bc",
+          "sha256": "c166eacde63d3f8f529ecd9098211294af74362b71912a2c3608b36a27efbe29",
+          "lineStart": 55,
+          "lineEnd": 61,
+          "sectionSha256": "af093708258444d269ddc4c88b9b02b26724b7b031fef4b58be7b2aff3602474",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/SurfaceLight.yaml#L55-L61",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/SurfaceLight"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/SurfaceLight.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "fb08e8d4f9f58ef2315422e601fd58c29f6e90bc",
+          "sha256": "c166eacde63d3f8f529ecd9098211294af74362b71912a2c3608b36a27efbe29",
+          "lineStart": 74,
+          "lineEnd": 79,
+          "sectionSha256": "8b98ae60531e248ab9c795d81f76860538485377578e64a4f8141b26df06add4",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/SurfaceLight.yaml#L74-L79",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/SurfaceLight"
+        }
+      ],
+      "rightsNoticeUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/README.md#licenses",
+      "licenseUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/LICENSE",
+      "licenseSha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "differentFrom": {
+        "claudeblox-lighting-director": "Dirige a iluminação geral de uma cena; o procedimento novo isola uma luminária e três variáveis.",
+        "creatordocs-camera-posprocessamento-local": "Intervém no pós-processamento da câmera, não no emissor de uma face.",
+        "gatekeeper-revisor-custo-sombras": "Revisa custo e necessidade de sombras; aqui o custo não é o critério."
+      },
+      "markers": [
+        "Face = Bottom",
+        "4 e 10 studs",
+        "Attachment"
+      ],
+      "dedup": {
+        "method": "Jaccard de sequências de 4 palavras contra dossiês disponíveis; revisada a finalidade dos três vizinhos temáticos. Registro histórico roblox-tools inclui metadados quando não há corpo no diretório de produção.",
+        "skill": 133,
+        "agent": 102,
+        "ownCompared": 20,
+        "legacyProfiles": 28,
+        "nearest": [
+          {
+            "slug": "creatordocs-ikcontrol-contato-mao-alvo",
+            "score": 0.001486
+          },
+          {
+            "slug": "yamazaki-revisor-aparencia-interativa",
+            "score": 0.0
+          },
+          {
+            "slug": "ui-reverse-engineering",
+            "score": 0.0
+          }
+        ]
+      },
+      "files": {
+        "LICENSE.txt": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+        "SKILL.md": "1b1e71643a069c4fee11247e09cf5ce0e0834f36711183232602d634e0dbb536",
+        "SOURCE.md": "1f12e80fed59b4ee34f51822303117242485b994e3e793dafac6c1084f0587da"
+      },
+      "executedInStudio": false
+    },
+    {
+      "slug": "creatordocs-rolagem-calibrar-fim-lista",
+      "kind": "skill",
+      "title": "Remover o vazio após a última linha de uma lista rolável",
+      "description": "Compare a altura real do conteúdo, o piso do canvas e a janela visível antes de alterar a posição de rolagem.",
+      "tags": [
+        "roblox-studio",
+        "scrollingframe",
+        "interface",
+        "lista"
+      ],
+      "category": "Produção Roblox Studio",
+      "license": "CC-BY-4.0",
+      "author": "Roforge / Roblox Creator Documentation Contributors",
+      "authorUrl": "https://github.com/Roblox/creator-docs",
+      "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/ScrollingFrame.yaml#L23-L31",
+      "curatedMarkdown": true,
+      "sourceRevision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+      "references": [
+        {
+          "path": "content/en-us/reference/engine/classes/ScrollingFrame.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "3dbb358eb3066f1e71e5881079d0cea988d07977",
+          "sha256": "e08dcfb8d9de984ff41e7dca14e4972958cc9a3d48c04b3c3c8b75774b674e1a",
+          "lineStart": 23,
+          "lineEnd": 31,
+          "sectionSha256": "b6312c9a83bdc3a8bb5edcf431ef9620aa04e11b07b3e56c57769ac47f51e844",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/ScrollingFrame.yaml#L23-L31",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/ScrollingFrame"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/ScrollingFrame.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "3dbb358eb3066f1e71e5881079d0cea988d07977",
+          "sha256": "e08dcfb8d9de984ff41e7dca14e4972958cc9a3d48c04b3c3c8b75774b674e1a",
+          "lineStart": 48,
+          "lineEnd": 57,
+          "sectionSha256": "2160880eea1b62b2acb64deb0a09124174f5375fb0ba38a89f5c8732c134d67a",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/ScrollingFrame.yaml#L48-L57",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/ScrollingFrame"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/ScrollingFrame.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "3dbb358eb3066f1e71e5881079d0cea988d07977",
+          "sha256": "e08dcfb8d9de984ff41e7dca14e4972958cc9a3d48c04b3c3c8b75774b674e1a",
+          "lineStart": 74,
+          "lineEnd": 87,
+          "sectionSha256": "d9012d28f176181ea73a11d2fbded973b8e3f46044d42b62e33459d5cfad9e11",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/ScrollingFrame.yaml#L74-L87",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/ScrollingFrame"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/ScrollingFrame.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "3dbb358eb3066f1e71e5881079d0cea988d07977",
+          "sha256": "e08dcfb8d9de984ff41e7dca14e4972958cc9a3d48c04b3c3c8b75774b674e1a",
+          "lineStart": 150,
+          "lineEnd": 158,
+          "sectionSha256": "0b737f9be7bb2a505ffa1b5b8c10328486943349c18fab82f791bf58cb919bdc",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/ScrollingFrame.yaml#L150-L158",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/ScrollingFrame"
+        }
+      ],
+      "rightsNoticeUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/README.md#licenses",
+      "licenseUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/LICENSE",
+      "licenseSha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "differentFrom": {
+        "creatordocs-paginacao-foco-ui": "Troca páginas e foco, sem medir a extensão do conteúdo contínuo.",
+        "creatordocs-grade-quebra-medida": "Diagnostica quantas células cabem por linha; a bancada usa um eixo e itens de altura fixa.",
+        "tencent-revisor-fundos-rolagem": "Revisa a continuidade da arte de fundo, não a área rolável de uma lista."
+      },
+      "markers": [
+        "AbsoluteCanvasSize",
+        "AbsoluteWindowSize",
+        "112 pixels vazios"
+      ],
+      "dedup": {
+        "method": "Jaccard de sequências de 4 palavras contra dossiês disponíveis; revisada a finalidade dos três vizinhos temáticos. Registro histórico roblox-tools inclui metadados quando não há corpo no diretório de produção.",
+        "skill": 133,
+        "agent": 102,
+        "ownCompared": 20,
+        "legacyProfiles": 28,
+        "nearest": [
+          {
+            "slug": "yamazaki-revisor-aparencia-interativa",
+            "score": 0.0
+          },
+          {
+            "slug": "ui-reverse-engineering",
+            "score": 0.0
+          },
+          {
+            "slug": "ui-motion-engine",
+            "score": 0.0
+          }
+        ]
+      },
+      "files": {
+        "LICENSE.txt": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+        "SKILL.md": "ae27ed6895e05ea75b7675d9273ca37b355c417df1eec53b6a2001aa04f4e0ff",
+        "SOURCE.md": "4637af7fec9f305a8badbddd6376577ccd032112399013e5866fea69d00d342a"
+      },
+      "executedInStudio": false
+    },
+    {
+      "slug": "creatordocs-animator-prioridade-peso-por-junta",
+      "kind": "skill",
+      "title": "Manter a caminhada enquanto o personagem acena",
+      "description": "Localize as juntas disputadas entre um gesto e a locomoção; diferencie prioridade integral de mistura proporcional com pesos concorrentes.",
+      "tags": [
+        "roblox-studio",
+        "animator",
+        "prioridade",
+        "sobreposicao"
+      ],
+      "category": "Produção Roblox Studio",
+      "license": "CC-BY-4.0",
+      "author": "Roforge / Roblox Creator Documentation Contributors",
+      "authorUrl": "https://github.com/Roblox/creator-docs",
+      "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/enums/AnimationPriority.yaml#L11-L18",
+      "curatedMarkdown": true,
+      "sourceRevision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+      "references": [
+        {
+          "path": "content/en-us/reference/engine/enums/AnimationPriority.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "cd4f9b91f7b141331449e9201c08503d7a65fdad",
+          "sha256": "ea8bc54634f4d85a82c88e4105650af2d26afe955185982c21e8377fecd879d7",
+          "lineStart": 11,
+          "lineEnd": 18,
+          "sectionSha256": "c906187d5eb8de5baf600dd8557c0f9572b05cfce01547b97aad0f811ff87db1",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/enums/AnimationPriority.yaml#L11-L18",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/enums/AnimationPriority"
+        },
+        {
+          "path": "content/en-us/reference/engine/enums/AnimationPriority.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "cd4f9b91f7b141331449e9201c08503d7a65fdad",
+          "sha256": "ea8bc54634f4d85a82c88e4105650af2d26afe955185982c21e8377fecd879d7",
+          "lineStart": 20,
+          "lineEnd": 33,
+          "sectionSha256": "977e7b8e18a1bce17939bff5343bdb64da7368eb020f2ba1dc862d51e4da77ee",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/enums/AnimationPriority.yaml#L20-L33",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/enums/AnimationPriority"
+        },
+        {
+          "path": "content/en-us/reference/engine/enums/AnimationPriority.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "cd4f9b91f7b141331449e9201c08503d7a65fdad",
+          "sha256": "ea8bc54634f4d85a82c88e4105650af2d26afe955185982c21e8377fecd879d7",
+          "lineStart": 77,
+          "lineEnd": 81,
+          "sectionSha256": "aa4acd409aa0d5d30c05ecfb20ef8215e599d521020504189d3a35344153068a",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/enums/AnimationPriority.yaml#L77-L81",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/enums/AnimationPriority"
+        }
+      ],
+      "rightsNoticeUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/README.md#licenses",
+      "licenseUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/LICENSE",
+      "licenseSha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "differentFrom": {
+        "open-game-animation-blend": "Discute composição visual e deslocamento entre motores; a ficha isola o corte pela soma de pesos em cada junta do Animator Roblox.",
+        "creatordocs-animacao-cancelamento-revisao": "Investiga cancelamento e renascimento, não a sobreposição simultânea de faixas.",
+        "creatordocs-ikcontrol-contato-mao-alvo": "Ajusta um alvo IK; aqui o experimento compara clipes sem IK."
+      },
+      "markers": [
+        "mesmo Animator",
+        "ombro direito",
+        "3:1"
+      ],
+      "dedup": {
+        "method": "Jaccard de sequências de 4 palavras contra dossiês disponíveis; revisada a finalidade dos três vizinhos temáticos. Registro histórico roblox-tools inclui metadados quando não há corpo no diretório de produção.",
+        "skill": 133,
+        "agent": 102,
+        "ownCompared": 20,
+        "legacyProfiles": 28,
+        "nearest": [
+          {
+            "slug": "alterlab-posmortem-marcos-jogos",
+            "score": 0.001658
+          },
+          {
+            "slug": "alterlab-web3d-render-review",
+            "score": 0.0016
+          },
+          {
+            "slug": "rgblox-revisor-leitura-material-pbr",
+            "score": 0.001393
+          }
+        ]
+      },
+      "files": {
+        "LICENSE.txt": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+        "SKILL.md": "1226a8e989c4303e5e17b2706060680a5e9e595ece2d55475fda28080896989b",
+        "SOURCE.md": "ef93dd57175ac720b74ab72bc4eb18a2129fece0df40ca3d19b99f894d789bc0"
+      },
+      "executedInStudio": false
+    }
+  ],
+  "newConceptualSkills": 3,
+  "exclusions": [
+    "Sem plugins, mídias, clipes, scripts ou execução do Studio."
+  ],
+  "note": "Procedimentos editoriais CC BY 4.0. Uma unidade por fluxo distinto, não por arquivo ou variante."
+}

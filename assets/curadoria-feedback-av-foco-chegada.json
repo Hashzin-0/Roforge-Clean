@@ -1,0 +1,209 @@
+{
+  "category": "ux",
+  "slug": "rof-feedback-av-foco-e-chegada",
+  "states": [
+    {
+      "kind": "foco",
+      "status": "EM FOCO",
+      "caption": "Estação Norte",
+      "body": "Rota destacada. Você ainda não entrou.",
+      "event": "selection-gained-once",
+      "fact": "Mudança real para um GuiObject elegível no navegador (não cada frame ou mera rolagem). Em toque, use foco explícito do seu fluxo.",
+      "identity": "currentRouteId + local focus transition; não tocar ao reabrir com foco restaurado",
+      "free": "Contorno delimitado nos quatro cantos e texto “Em foco”; confirmação ainda ausente.",
+      "mutePriority": "decorativo; omitir ao restaurar foco, em repetição automática ou se a rota já foi confirmada."
+    },
+    {
+      "kind": "entrada-confirmada",
+      "status": "ENTRADA CONFIRMADA",
+      "caption": "Plataforma liberada",
+      "body": "Você entrou na rota Estação Norte.",
+      "event": "route-entry-confirmed",
+      "fact": "Confirmação real de entrada, correlacionada ao pedido em vigor e à rota certa; resposta negada, antiga ou duplicada não toca.",
+      "identity": "routeId + requestId + confirmação aceita",
+      "free": "Pórtico de chegada e texto persistente; não depende de alteração na cor.",
+      "mutePriority": "resultado mais importante que foco; se ambos chegam juntos, nunca tocar os dois sinais sobrepostos."
+    }
+  ],
+  "integration": {
+    "eventOwnsVisual": true,
+    "matchSameEventForAudio": true,
+    "modelInteractive": false,
+    "autoPlay": false,
+    "displayFirst": "Texto e geometria no mesmo momento lógico em que o fato é aceito; sem esperar duração do áudio ou animação.",
+    "mixNotes": "Valores por pista são pontos de partida; o toque de foco é mais baixo, o marco tem 170 ms de ataque na medição do arquivo. Use margem, teste em fone e celular e não atrase o rótulo para compensar. Nenhum ganho foi aplicado ao original.",
+    "sourceUnavailable": "Se o acessório sonoro ainda não pode tocar, descarte o som desse evento. Não atrase visual nem toque cue antigo depois.",
+    "muted": "Com volume de feedback desativado, rótulo, geometria e números têm o mesmo significado.",
+    "reduceMotion": "Contorno, ícone e texto fixos. O modelo já é estático; não há tremor, pulso ou tween embutido.",
+    "transport": "Ouça só no seu ensaio futuro; use AudioPlayer e saída não espacial, ou a configuração de UI da sua experiência. Não confunda reprodução local com mudança de estado de servidor."
+  },
+  "visual": {
+    "author": "Roforge",
+    "assistedDrawing": true,
+    "license": "CC0-1.0",
+    "pngs": [
+      {
+        "path": "sinal-foco.png",
+        "sha256": "c6e5597a3a7bcfd6c2c61d3792104382ebddd01cde83cdd40ebc513abe46bf8a"
+      },
+      {
+        "path": "sinal-entrada-confirmada.png",
+        "sha256": "6bd76aa59ec5ea12b9b6ace356dce045250232a3918f82aa64717d12cd2a2142"
+      }
+    ],
+    "modelSha256": "95f34f60710fd43c87c128e20536dea3a92891fa42d62ad6b203bee0bede5344",
+    "instances": 52
+  },
+  "audio": [
+    {
+      "originalTitle": "UI_Click.wav",
+      "sha256": "43fef59aa2e8c25a30022f1ebd66004abdd2d7968e3326fbf53d6baa7ecb4712",
+      "source": "https://freesound.org/people/finix473/sounds/546974/",
+      "author": "finix473",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "officialMedia": "https://cdn.freesound.org/previews/546/546974_12153167-hq.mp3",
+      "pageSHA256": "10477c6777ee542a3bd98eee18090c6c6e33c0171b609d1b51e51badb5d0af75",
+      "archiveSHA256": null,
+      "mediaVariant": "MP3 HQ público da página do autor, duração integral validada com tolerância para padding do codec; não é o master restrito à conta.",
+      "listedDurationSeconds": 0.345083,
+      "durationMs": 384.0,
+      "channels": 2,
+      "sampleRate": 48000,
+      "bytes": 10896,
+      "duration": 0.361,
+      "pcm16kSha256": "c077e95a3ac7c4adbcfb60d2193b594b030910988c74be6c081146648d0a948f",
+      "nearest": [
+        {
+          "similarity": 0.65307,
+          "slug": "saturalabs-sfx-confirmacao"
+        },
+        {
+          "similarity": 0.65207,
+          "slug": "rof-feedback-audiovisual-inventario"
+        },
+        {
+          "similarity": 0.60393,
+          "slug": "oculus-sfx-cao"
+        },
+        {
+          "similarity": 0.58054,
+          "slug": "kenney-fps-sfx"
+        }
+      ],
+      "nearestWaveNormalizedChecked": {
+        "rof-feedback-audiovisual-inventario": 0.4248,
+        "new-mha-confirm": 0.08247,
+        "new-plaster-alert": 0.04829,
+        "new-mouse-progress": 0.5846
+      },
+      "suggestedInitialVolume": 0.18,
+      "audioFile": "som-foco.mp3",
+      "event": "selection-gained-once",
+      "role": "foco",
+      "timingOffline": {
+        "decodedDurationMs": 345.083,
+        "firstRmsWindowMs": 0,
+        "prominentRmsWindowMs": 5,
+        "peakSampleDbfs": -2.58,
+        "pcm48kSHA256": "d3a6b0fe50ec5097df543b842fdfeec6896e2eeea5800321f5cc4517411f35ec"
+      }
+    },
+    {
+      "originalTitle": "Metallic UI select",
+      "sha256": "fe5374721bd56f2447d754f173943917be4da222615d3efcec20caa1e1b75020",
+      "source": "https://freesound.org/people/Mihacappy/sounds/829014/",
+      "author": "Mihacappy",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "officialMedia": "https://cdn.freesound.org/previews/829/829014_10594370-hq.mp3",
+      "pageSHA256": "9bfe16cd7ed5067fd7516d93c6ea4a1815cc4ede89e125c4338e99e1c83f751a",
+      "archiveSHA256": null,
+      "mediaVariant": "MP3 HQ público da página do autor, duração integral validada com tolerância para padding do codec; não é o master restrito à conta.",
+      "listedDurationSeconds": 0.368917,
+      "durationMs": 408.0,
+      "channels": 2,
+      "sampleRate": 48000,
+      "bytes": 8064,
+      "duration": 0.385,
+      "pcm16kSha256": "e88f152678268b010c83d5e920ae855b4f254f1b59dfba47667d609764521306",
+      "nearest": [
+        {
+          "similarity": 0.78562,
+          "slug": "warsong-foley-impacto-crocante"
+        },
+        {
+          "similarity": 0.71822,
+          "slug": "warsong-foley-impacto-crocante"
+        },
+        {
+          "similarity": 0.70888,
+          "slug": "kenney-city-builder-sfx"
+        },
+        {
+          "similarity": 0.70311,
+          "slug": "saturalabs-sfx-passo-madeira"
+        }
+      ],
+      "nearestWaveNormalizedChecked": {
+        "new-finix-focus": 0.08247,
+        "new-plaster-alert": 0.0731,
+        "new-mouse-progress": 0.03941
+      },
+      "suggestedInitialVolume": 0.55,
+      "audioFile": "som-entrada-confirmada.mp3",
+      "event": "route-entry-confirmed",
+      "role": "entrada-confirmada",
+      "timingOffline": {
+        "decodedDurationMs": 368.917,
+        "firstRmsWindowMs": 0,
+        "prominentRmsWindowMs": 10,
+        "peakSampleDbfs": -9.88,
+        "pcm48kSHA256": "07359e5039dc8d465495a12a1b81b4b8ed20f9efd70f3ff3786ee5a071386755"
+      }
+    }
+  ],
+  "referenceDocs": [
+    "https://create.roblox.com/docs/production/publishing/accessibility",
+    "https://create.roblox.com/docs/reference/engine/classes/GuiService",
+    "https://create.roblox.com/docs/reference/engine/classes/GuiObject",
+    "https://create.roblox.com/docs/audio/assets",
+    "https://create.roblox.com/docs/audio/objects"
+  ],
+  "robloxUpload": false,
+  "studioPlaytest": false,
+  "eventTests": "No ensaio, alterne A→B→A pressionando rápido, confirme B com A em foco e simule uma resposta antiga. Só confirme a rota exata do pedido aceito; navegar no menu não repete o sinal de resultado.",
+  "source": "https://freesound.org/people/finix473/sounds/546974/",
+  "license": "CC0-1.0",
+  "zip": "/assets/files/feedback-av-foco-chegada/rof-feedback-av-foco-e-chegada.zip",
+  "preview": "/assets/files/feedback-av-foco-chegada/rof-feedback-av-foco-e-chegada.webp",
+  "archiveBytes": 28955,
+  "archiveSha256": "27e605e34395e0aad31c2f19d0fadd01985f4d559c329ecf921df7bfa8dd8f51",
+  "previewSha256": "465a9bfc7b9608cf95b64c5ebf5f37aa77bd1768c786998fafb313e7ba19fa5b",
+  "members": {
+    "Painel-Feedback.rbxmx": "95f34f60710fd43c87c128e20536dea3a92891fa42d62ad6b203bee0bede5344",
+    "som-foco.mp3": "43fef59aa2e8c25a30022f1ebd66004abdd2d7968e3326fbf53d6baa7ecb4712",
+    "sinal-foco.png": "c6e5597a3a7bcfd6c2c61d3792104382ebddd01cde83cdd40ebc513abe46bf8a",
+    "som-entrada-confirmada.mp3": "fe5374721bd56f2447d754f173943917be4da222615d3efcec20caa1e1b75020",
+    "sinal-entrada-confirmada.png": "6bd76aa59ec5ea12b9b6ace356dce045250232a3918f82aa64717d12cd2a2142",
+    "CREDITOS.txt": "9dac8981ebc349a831131881fbef193efa91a44b4b62291b23076621ef30d9e0",
+    "LICENCA-CC0.txt": "5537d4d10b76b81b6e8dfd8b644480a4b1efa332fbb0cdb61126c5be781ef7b4",
+    "Plano-de-eventos.json": "d8d30d52c06fc302ea85501d4b6de7d8327dc5f1e1c1cdfb2a18e849ad6e263f",
+    "LEIA-ME.txt": "1ab7b9eeb0c53b9057e567021f86667edb4df138dbf917a088e900008c6d74d2"
+  },
+  "otherFeedback": {
+    "comparedUIUXVFXRows": 378,
+    "priorInventory": "Interface antiga: HTML silencioso, resposta de inventário; novos kits: ScreenGui editável, navegação e quadro de metas, novos quatro sons.",
+    "exclusions": "Não conta dois PNGs, duas pistas, formas, o ScreenGui ou as variações como famílias separadas; um kit por problema."
+  },
+  "dedup": {
+    "baseline": "f11ddf404bba429e6b7e14b951d8bb4665baf964",
+    "sfxCatalogRows": 277,
+    "historyTitlesDecoded": 204,
+    "otherUXAudioDecoded": 1,
+    "historyFilesDecoded": 260,
+    "method": "Fonte, evento e tomada conferidos no catálogo; confronto de SHA-256 dos originais, PCM mono a 16 kHz, envelope RMS em 45 janelas e bandas de energia espectral. Só compara os arquivos recuperados; nenhum arquivo foi executado.",
+    "studio": "MP3 mono ou estéreo <=48 kHz, decodificação integral, API e integridade verificadas. Sem AssetId, upload ou playtest.",
+    "waveform": "Correlação normalizada em +/- deslocamento nas 5 janelas de maior energia (0,2 a 0,525 segundos de áudio) só para vizinhos com mídia local e amostras novas. Para curadoria de tomadas, não prova ausência de remix."
+  }
+}

@@ -1,0 +1,186 @@
+{
+  "version": 1,
+  "curated": "2026-12-22",
+  "repoBase": "c9504aa0bb0188e3bbcebb9f17da2c6faed9b6f0",
+  "productionCatalogChange": 0,
+  "ownSkillAdditions": 2,
+  "otherKindChanges": 0,
+  "authorship": "Roforge; original Portuguese procedures; no third-party text, figures, media, or code redistributed",
+  "license": "MIT",
+  "platform": "Roblox Studio",
+  "creatorDocsRevision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+  "creatorDocsRepository": "https://github.com/Roblox/creator-docs",
+  "sources": {
+    "tracks_menu_mix.html": {
+      "url": "https://manual.audacityteam.org/man/tracks_menu_mix.html",
+      "language": "en",
+      "bytes": 23024,
+      "sha256": "e29e105c0e2268584f709665057afec3356840720dfb8bbf0d5c3cbf02ec5a09",
+      "delivery": "reference-only"
+    },
+    "invert.html": {
+      "url": "https://manual.audacityteam.org/man/invert.html",
+      "language": "en",
+      "bytes": 13468,
+      "sha256": "42a2097944577849abb8c30acea5b500cefc470681c384981ccc45ae01e27d4d",
+      "delivery": "reference-only"
+    },
+    "file-png-export.html": {
+      "url": "https://docs.gimp.org/3.0/en_GB/file-png-export.html",
+      "language": "en-GB",
+      "bytes": 13223,
+      "sha256": "46669e7dd3fd65b20bba0d2e433b72fc28365753b8a1f047c52c161ee3b2c65a",
+      "delivery": "reference-only"
+    },
+    "pt-BR-file-png-export.html": {
+      "url": "https://docs.gimp.org/3.0/pt_BR/file-png-export.html",
+      "language": "pt-BR",
+      "bytes": 13978,
+      "sha256": "dd377b8874d63c07945a8ddb48cea1f746ebd2579bd6571d7eec4826a58982ea",
+      "delivery": "reference-only"
+    },
+    "objects.md": {
+      "url": "https://raw.githubusercontent.com/Roblox/creator-docs/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/audio/objects.md",
+      "language": "en",
+      "bytes": 33721,
+      "sha256": "4a02eedc8377b020e698e28e50cf4dc5b04627bbbc6c5e1236f5cc25165e4fca",
+      "delivery": "reference-only"
+    },
+    "assets.md": {
+      "url": "https://raw.githubusercontent.com/Roblox/creator-docs/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/audio/assets.md",
+      "language": "en",
+      "bytes": 8159,
+      "sha256": "4f4eb6c02a1723ad48ad1b3fbd21d45d90f7320e9a1315e27f02a25bfd407644",
+      "delivery": "reference-only"
+    },
+    "surface-appearance.md": {
+      "url": "https://raw.githubusercontent.com/Roblox/creator-docs/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/art/modeling/surface-appearance.md",
+      "language": "en",
+      "bytes": 34334,
+      "sha256": "9dbb50fabe15dcc5ba4e77833effde38164de0bcf9355052f8c49b815f4effe7",
+      "delivery": "reference-only"
+    },
+    "SurfaceAppearance.yaml": {
+      "url": "https://raw.githubusercontent.com/Roblox/creator-docs/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/SurfaceAppearance.yaml",
+      "language": "en",
+      "bytes": 18878,
+      "sha256": "053467db3143e34239a1d8bca8c6dd2755eefc875d58685ffefa4bce9a796837",
+      "delivery": "reference-only"
+    },
+    "AlphaMode.yaml": {
+      "url": "https://raw.githubusercontent.com/Roblox/creator-docs/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/enums/AlphaMode.yaml",
+      "language": "en",
+      "bytes": 1535,
+      "sha256": "729a3327302ed4f03ad4cce721f847708260f3fbead71e7540676093fdc18d2d",
+      "delivery": "reference-only"
+    }
+  },
+  "items": [
+    {
+      "slug": "roblox-audacity-mono-cancelamento-posicional",
+      "title": "Corrigir cancelamento em efeitos mono no Roblox com Audacity",
+      "description": "Compare a média dos canais e o ataque isolado no Audacity antes de validar um efeito audível em AudioEmitter no Studio.",
+      "tool": "Audacity",
+      "goal": "isolamento do cancelamento estéreo na preparação de um efeito posicional mono",
+      "tags": [
+        "roblox",
+        "audio-posicional",
+        "audacity",
+        "mono",
+        "qa"
+      ],
+      "api": [
+        "AudioPlayer",
+        "Wire",
+        "AudioEmitter"
+      ],
+      "checked": [
+        "tracks_menu_mix.html",
+        "invert.html",
+        "objects.md",
+        "assets.md"
+      ],
+      "excludedOverlap": [
+        "rodesigner-roblox-audio: costuras e janelas de loop e mixagem geral",
+        "creatordocs-revisor-audio-distancia: validação da curva de atenuação",
+        "creatordocs-audio-oclusao-ab: propagação e oclusão acústica",
+        "rgblox-revisor-entrega-cues-sonoros: sincronização e entrega de cue"
+      ],
+      "modelControls": [
+        {
+          "left": 0.4,
+          "right": -0.4,
+          "mean": 0.0
+        },
+        {
+          "left": 0.4,
+          "right": 0.4,
+          "mean": 0.4
+        }
+      ],
+      "filesSha256": {
+        "LICENSE.txt": "0663f2b10598bea4e2f676e06e47ca318f8952ba30788b4ae59ae027cf5b18df",
+        "SKILL.md": "c8ac667e618bc5cfe145ef8e86773a2cf3bc2c7411a8104503a6b9423662e49c",
+        "SOURCE.md": "6c365e62c9802b2b5eadb9201235cfd879c366dd81008ac97492a9944b33c3a0",
+        "manifest.json": "b2d5b468e212d19a51b169d56bec74dd324d32543492f700010f3cfac1d49664",
+        "references/curated-references.json": "3bf3f28bf87771debd4fc4d4d368202132721e7d0705709e349d00673501ecd0"
+      },
+      "origin": "own",
+      "validation": "catalog, byte identity and analytical control; no Studio or DCC runtime test"
+    },
+    {
+      "slug": "roblox-gimp-tintmask-rgb-oculto",
+      "title": "Preparar uma textura TintMask no GIMP para Roblox",
+      "description": "Preserve o RGB não tingido em um PNG de uma camada e comprove no Studio que só as áreas desejadas de um MeshPart trocam de cor.",
+      "tool": "GIMP 3.0",
+      "goal": "preparação e verificação de RGB sob alpha zero para tinta seletiva de um único mapa reutilizável",
+      "tags": [
+        "roblox",
+        "gimp",
+        "tintmask",
+        "surfaceappearance",
+        "pbr",
+        "qa"
+      ],
+      "api": [
+        "ColorMap",
+        "SurfaceAppearance.Color",
+        "Enum.AlphaMode.TintMask"
+      ],
+      "checked": [
+        "file-png-export.html",
+        "pt-BR-file-png-export.html",
+        "surface-appearance.md",
+        "SurfaceAppearance.yaml",
+        "AlphaMode.yaml"
+      ],
+      "excludedOverlap": [
+        "Luks 16 e 33: PBR geral, Overlay e Transparency, sem exportação de RGB oculto ou TintMask",
+        "arcade-revisor-contorno-alpha: avaliação de bordas de sprites 2D, não mapa PBR ou cor de equipe"
+      ],
+      "modelControls": [
+        {
+          "alpha": 0,
+          "tint": "none"
+        },
+        {
+          "alpha": 128,
+          "tint": "partial"
+        },
+        {
+          "alpha": 255,
+          "tint": "max"
+        }
+      ],
+      "filesSha256": {
+        "LICENSE.txt": "0663f2b10598bea4e2f676e06e47ca318f8952ba30788b4ae59ae027cf5b18df",
+        "SKILL.md": "248304f289103ce0b0663de16d0c770a7c8fdbf84e026423364df05c0ea06dbf",
+        "SOURCE.md": "b4f0c313b64ffb1bfc19bdf6bc6fd892dc83fdeec7765764eda3756d9f93ab99",
+        "manifest.json": "27ab3ae6b3ae49d35fc58b8a8cab483c5100bcd8b5398b046621318290f0dfcf",
+        "references/curated-references.json": "bac4e37c69ccfe7e85987f72188b2f2093c2c18ee27783854ea05393a1c21b68"
+      },
+      "origin": "own",
+      "validation": "catalog, byte identity and analytical control; no Studio or DCC runtime test"
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "schemaVersion": 1,
+  "baseHead": "993da253a1232688337c3dd65a791052401acfdb",
+  "date": "2026-12-22",
+  "upstreamCommit": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+  "proseLicense": "CC-BY-4.0",
+  "licenseSha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+  "readmeSha256": "028c87b6046bead468b7b8d51ca3aa671694fc84e8a0994fd4904d30ebfc4cb7",
+  "catalogProfiles": [
+    {
+      "slug": "creatordocs-revisor-direcao-audio",
+      "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/AudioEmitter.yaml#L444-L494",
+      "license": "CC-BY-4.0",
+      "copyright": "Roblox Creator Documentation Contributors",
+      "sourceGitBlobSha1": "339bcb1e9ceb9a6d35976b32316c69b8ea692a1a",
+      "sourceSha256": "1dfa31c3e83d530f2a1af299e300d6c6c5e86bca66cf8f690b9a2a874cb13b81",
+      "sourceFragmentSha256": "4d0f5efd9fb8c4f7380297dfb8d1a4ccaea949b88060b2b8b6c8333e24d63e92",
+      "qualityMarker": "SetAngleAttenuation",
+      "markers": [
+        "LookVector",
+        "AudioEmitter",
+        "AudioListener",
+        "GetAudibilityFor",
+        "GetAngleAttenuation",
+        "SetAngleAttenuation"
+      ],
+      "reference": {
+        "path": "content/en-us/reference/engine/classes/AudioEmitter.yaml",
+        "full": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/AudioEmitter.yaml",
+        "url": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/AudioEmitter.yaml#L444-L494",
+        "hub": "https://create.roblox.com/docs/reference/engine/classes/AudioEmitter/SetAngleAttenuation",
+        "sourceSha256": "1dfa31c3e83d530f2a1af299e300d6c6c5e86bca66cf8f690b9a2a874cb13b81",
+        "gitBlobSha1": "339bcb1e9ceb9a6d35976b32316c69b8ea692a1a",
+        "fragmentSha256": "4d0f5efd9fb8c4f7380297dfb8d1a4ccaea949b88060b2b8b6c8333e24d63e92"
+      },
+      "references": [
+        {
+          "path": "content/en-us/reference/engine/classes/AudioListener.yaml",
+          "full": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/AudioListener.yaml",
+          "url": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/AudioListener.yaml",
+          "hub": "https://create.roblox.com/docs/reference/engine/classes/AudioListener/GetAudibilityFor",
+          "sourceSha256": "35fdd56f64dc858ee0181628a1c41ba8a7df33aecf7b5a17067bb6b88d1f9abe",
+          "gitBlobSha1": "7e00411b965fc4f816c85c9846644c71fb7f1827",
+          "fragmentSha256": "35fdd56f64dc858ee0181628a1c41ba8a7df33aecf7b5a17067bb6b88d1f9abe"
+        }
+      ],
+      "lexicalDedup": {
+        "legacyAgentFilesChecked": 91,
+        "closest": "creatordocs-revisor-particulas-plataforma",
+        "score": 0.00233
+      },
+      "functionalDedup": {
+        "previous": [
+          "creatordocs-revisor-audio-distancia: fonte/queda no Sound legado, não ângulo de áudio modular",
+          "creatordocs-audio-oclusao-ab: paredes e propagação sob alterador de acústica",
+          "roblox-audacity-mono-cancelamento-posicional: origem do arquivo e cancelamento de canal, não ângulo"
+        ],
+        "different": "responsabilidade pelo comportamento direcional num par emissor-ouvinte com distância congelada"
+      },
+      "files": {
+        "AGENT.md": "297473a87328cc2b58c3d11541276c74bb8856f0cbcf77c986e52e55a3dcfae9",
+        "LICENSE.txt": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+        "SOURCE.md": "4b3e3fd0ce208ef8d8fa88f254e3fe2f9cc781e41f507df2212fc3558425c511"
+      }
+    },
+    {
+      "slug": "creatordocs-revisor-label-rtl-misto",
+      "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/TextLabel.yaml#L454-L480",
+      "license": "CC-BY-4.0",
+      "copyright": "Roblox Creator Documentation Contributors",
+      "sourceGitBlobSha1": "35de9d73175e5d8c40a934ca5233979a222cdb6b",
+      "sourceSha256": "2591bdc586ffd70b3792fa6705e26b5a64867446d9a155fed0c4b8e78d468991",
+      "sourceFragmentSha256": "926496af0d62c271891256db7641dab1ff594f2d02bc669844dda6d402d6b489",
+      "qualityMarker": "TextDirection",
+      "markers": [
+        "TextDirection",
+        "TextXAlignment",
+        "RightToLeft",
+        "LeftToRight",
+        "Auto",
+        "B-12"
+      ],
+      "reference": {
+        "path": "content/en-us/reference/engine/classes/TextLabel.yaml",
+        "full": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/TextLabel.yaml",
+        "url": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/TextLabel.yaml#L454-L480",
+        "hub": "https://create.roblox.com/docs/reference/engine/classes/TextLabel/TextDirection",
+        "sourceSha256": "2591bdc586ffd70b3792fa6705e26b5a64867446d9a155fed0c4b8e78d468991",
+        "gitBlobSha1": "35de9d73175e5d8c40a934ca5233979a222cdb6b",
+        "fragmentSha256": "926496af0d62c271891256db7641dab1ff594f2d02bc669844dda6d402d6b489"
+      },
+      "references": [
+        {
+          "path": "content/en-us/reference/engine/enums/TextDirection.yaml",
+          "full": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/enums/TextDirection.yaml",
+          "url": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/enums/TextDirection.yaml",
+          "hub": "https://create.roblox.com/docs/reference/engine/enums/TextDirection",
+          "sourceSha256": "11eccfcebed64b960a99385d4a5f4f05f2f8de136be826c45acbe572bf5fcbba",
+          "gitBlobSha1": "fa16cd704c8cb2f5f9bb6b5896c271aa71a2b47d",
+          "fragmentSha256": "11eccfcebed64b960a99385d4a5f4f05f2f8de136be826c45acbe572bf5fcbba"
+        },
+        {
+          "path": "content/en-us/reference/engine/enums/TextXAlignment.yaml",
+          "full": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/enums/TextXAlignment.yaml",
+          "url": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/enums/TextXAlignment.yaml",
+          "hub": "https://create.roblox.com/docs/reference/engine/enums/TextXAlignment",
+          "sourceSha256": "05424b6cbd58f4b7b32e089c6484fc956d665669a781b37427d1b37a925ff39a",
+          "gitBlobSha1": "c4507ba9a70c4211d743aa6c0165a5e1f8c3183b",
+          "fragmentSha256": "05424b6cbd58f4b7b32e089c6484fc956d665669a781b37427d1b37a925ff39a"
+        }
+      ],
+      "lexicalDedup": {
+        "legacyAgentFilesChecked": 91,
+        "closest": "yamazaki-revisor-aparencia-interativa",
+        "score": 0.0
+      },
+      "functionalDedup": {
+        "previous": [
+          "donchitos-localization-lead: política geral de localização e RTL, sem propriedades/controle de ordem Roblox",
+          "creatordocs-revisor-tamanho-texto: truncamento, wrapping e altura; não semântica bidirecional",
+          "rodesigner-roblox-ui-typography: fontes e linguagens, não ordem de código em texto misto"
+        ],
+        "different": "aceite semântico de ordem RTL/LTR distinto do alinhamento da caixa, tradução e foco"
+      },
+      "files": {
+        "AGENT.md": "d9e4cd466f5d2443e97cbb5434a8112524af4d9ee1d6b40f7387af78ad63e58a",
+        "LICENSE.txt": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+        "SOURCE.md": "e44d8c5b15c96426693dc4381693048768e295338d5995d172e96fed5c8d670d"
+      }
+    }
+  ],
+  "soundControls": {
+    "curve": [
+      {
+        "angle": 0,
+        "gain": 1
+      },
+      {
+        "angle": 90,
+        "gain": 0.4
+      },
+      {
+        "angle": 180,
+        "gain": 0.1
+      }
+    ],
+    "sample": 45,
+    "interpolated": 0.7,
+    "otherDistanceFactor": 0.8,
+    "otherListenerAngleFactor": 0.5,
+    "exampleCombined": 0.28,
+    "observedInStudio": false
+  },
+  "textControls": {
+    "syntheticArabic": "المحطة (B-12)",
+    "syntheticHebrew": "תחנה (B-12)",
+    "code": "B-12",
+    "clock": "02:45",
+    "variants": [
+      "base",
+      "text-direction-only",
+      "alignment-only",
+      "independent-labels"
+    ],
+    "nativeReadingReview": "pending"
+  }
+}

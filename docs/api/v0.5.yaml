@@ -1,0 +1,430 @@
+openapi: 3.1.0
+info:
+  title: Roforge Documentation
+  version: 1.0.0
+  description: Contrato público de v0.5. Limites e validação aplicam-se às rotas.
+servers:
+  - url: /api/v0.5
+paths:
+  /docs:
+    get:
+      summary: Índice documental
+      responses:
+        "200":
+          description: Resposta bem-sucedida
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"data":{"type":"object","properties":{"namespaces":{"type":"array","items":{"type":"object","properties":{"version":{"type":"string"},"domain":{"type":"string"},"description":{"type":"string"}}}},"documentation":{"type":"array","items":{"type":"object","properties":{"slug":{"type":"string"},"title":{"type":"string"},"path":{"type":"string"}}}}}}}}
+        "400": { description: Parâmetros inválidos }
+        "404": { description: Recurso inexistente }
+        "429": { description: Limite de uso }
+  /docs/search:
+    get:
+      summary: Pesquisa de documentação
+      parameters:
+        - in: query
+          name: q
+          required: false
+          schema: {"type":"string","maxLength":100}
+      responses:
+        "200":
+          description: Resposta bem-sucedida
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"data":{"type":"object","properties":{"results":{"type":"array","items":{"type":"object","properties":{"slug":{"type":"string"},"title":{"type":"string"},"path":{"type":"string"}}}},"count":{"type":"integer"}}}}}
+        "400": { description: Parâmetros inválidos }
+        "404": { description: Recurso inexistente }
+        "429": { description: Limite de uso }
+  /docs/openapi:
+    get:
+      summary: Índice de OpenAPI
+      responses:
+        "200":
+          description: Resposta bem-sucedida
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"data":{"type":"object","properties":{"versions":{"type":"array","items":{"type":"string"}},"base":{"type":"string"}}}}}
+        "400": { description: Parâmetros inválidos }
+        "404": { description: Recurso inexistente }
+        "429": { description: Limite de uso }
+  /docs/openapi/{version}:
+    get:
+      summary: Contrato YAML da versão
+      parameters:
+        - in: path
+          name: version
+          required: true
+          schema: {"type":"string","enum":["v0","v0.5","v1","v2","v2.2","v2.5","v2.7","v3","v3.5"]}
+      responses:
+        "200":
+          description: Resposta bem-sucedida
+          content:
+            application/yaml:
+              schema: {"type":"string","description":"Raw OpenAPI YAML content; Content-Type application/yaml."}
+        "400": { description: Parâmetros inválidos }
+        "404": { description: Recurso inexistente }
+        "429": { description: Limite de uso }
+  /docs/schemas:
+    get:
+      summary: Descoberta de schemas
+      responses:
+        "200":
+          description: Resposta bem-sucedida
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"data":{"type":"object","properties":{"document":{"type":"object"},"engineOperations":{"type":"object"},"engine3dOperations":{"type":"object"},"gameEditor":{"type":"object"},"generation3d":{"type":"object"},"capabilities":{"type":"object"}}}}}
+        "400": { description: Parâmetros inválidos }
+        "404": { description: Recurso inexistente }
+        "429": { description: Limite de uso }
+  /docs/examples:
+    get:
+      summary: Exemplos JSON
+      responses:
+        "200":
+          description: Resposta bem-sucedida
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"data":{"type":"object","properties":{"create2d":{"type":"object"},"create3d":{"type":"object"},"operations2d":{"type":"object"},"gameEditor":{"type":"object"},"generation3d":{"type":"object"},"spatial":{"type":"object"},"export":{"type":"object"}}}}}
+        "400": { description: Parâmetros inválidos }
+        "404": { description: Recurso inexistente }
+        "429": { description: Limite de uso }
+  /docs/roblox:
+    get:
+      summary: Referências oficiais Roblox
+      responses:
+        "200":
+          description: Resposta bem-sucedida
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"data":{"type":"object","properties":{"references":{"type":"array","items":{"type":"object","properties":{"title":{"type":"string"},"url":{"type":"string","format":"uri"}}}},"note":{"type":"string"}}}}}
+        "400": { description: Parâmetros inválidos }
+        "404": { description: Recurso inexistente }
+        "429": { description: Limite de uso }
+  /docs/engine/2d:
+    get:
+      summary: Guia da Engine 2D
+      responses:
+        "200":
+          description: Resposta bem-sucedida
+          content:
+            text/markdown:
+              schema: {"type":"string","description":"Raw Markdown guide; Content-Type text/markdown."}
+        "400": { description: Parâmetros inválidos }
+        "404": { description: Recurso inexistente }
+        "429": { description: Limite de uso }
+  /docs/engine/3d:
+    get:
+      summary: Guia da Engine 3D
+      responses:
+        "200":
+          description: Resposta bem-sucedida
+          content:
+            text/markdown:
+              schema: {"type":"string","description":"Raw Markdown guide; Content-Type text/markdown."}
+        "400": { description: Parâmetros inválidos }
+        "404": { description: Recurso inexistente }
+        "429": { description: Limite de uso }
+  /docs/llms.txt:
+    get:
+      summary: Guia conciso para LLMs
+      responses:
+        "200":
+          description: Resposta bem-sucedida
+          content:
+            text/plain:
+              schema: {"type":"string","description":"Plain text guide for LLMs; Content-Type text/plain."}
+        "400": { description: Parâmetros inválidos }
+        "404": { description: Recurso inexistente }
+        "429": { description: Limite de uso }
+  /docs/llms-full.txt:
+    get:
+      summary: Guia completo para LLMs
+      responses:
+        "200":
+          description: Resposta bem-sucedida
+          content:
+            text/plain:
+              schema: {"type":"string","description":"Full plain text guide for LLMs; Content-Type text/plain."}
+        "400": { description: Parâmetros inválidos }
+        "404": { description: Recurso inexistente }
+        "429": { description: Limite de uso }
+  /docs/changelog:
+    get:
+      summary: Alterações da API
+      responses:
+        "200":
+          description: Resposta bem-sucedida
+          content:
+            text/markdown:
+              schema: {"type":"string","description":"Raw Markdown changelog; Content-Type text/markdown."}
+        "400": { description: Parâmetros inválidos }
+        "404": { description: Recurso inexistente }
+        "429": { description: Limite de uso }
+components:
+  schemas:
+    DirectiveSummary:
+      type: object
+      required: [slug, title, description, scope, origin, author, sourceUrl, sourceLabel, tags, characters, downloadUrl]
+      properties:
+        slug: { type: string }
+        title: { type: string }
+        description: { type: string }
+        scope: { type: string, enum: [geral, projeto] }
+        origin: { type: string, enum: [own, external, partner] }
+        author: { type: string }
+        authorUrl: { type: string, format: uri }
+        sourceUrl: { type: string, format: uri }
+        sourceLabel: { type: string }
+        license: { type: string }
+        tags: { type: array, items: { type: string } }
+        characters: { type: integer, minimum: 0 }
+        downloadUrl: { type: string }
+    DirectiveDetail:
+      allOf:
+        - { $ref: "#/components/schemas/DirectiveSummary" }
+        - type: object
+          required: [content]
+          properties:
+            content: { type: string, maxLength: 7999 }
+    UiDocument:
+      type: object
+      additionalProperties: false
+      required: [schemaVersion, name, root]
+      properties:
+        schemaVersion: { const: "1.0" }
+        name: { type: string, minLength: 1, maxLength: 100 }
+        root: { $ref: "#/components/schemas/UiNode" }
+        tokens:
+          type: array
+          maxItems: 100
+          items: { $ref: "#/components/schemas/UiDesignToken" }
+        componentDefinitions:
+          type: array
+          maxItems: 25
+          items: { $ref: "#/components/schemas/UiComponentDefinition" }
+        responsive:
+          type: array
+          maxItems: 250
+          description: Regras responsivas por largura da viewport e orientação.
+          items:
+            type: object
+            additionalProperties: false
+            required: [nodeId, minWidth, maxWidth, orientation, properties]
+            properties:
+              nodeId: { type: string, minLength: 1, maxLength: 100 }
+              minWidth: { type: integer, minimum: 0, maximum: 8192 }
+              maxWidth: { type: integer, minimum: 1, maximum: 8192 }
+              orientation: { type: string, enum: [any, portrait, landscape] }
+              properties:
+                type: object
+                additionalProperties: false
+                properties:
+                  Position: { $ref: "#/components/schemas/UDim2" }
+                  Size: { $ref: "#/components/schemas/UDim2" }
+                  AnchorPoint: { $ref: "#/components/schemas/Vector2" }
+                  Visible: { type: boolean }
+        interactions:
+          type: array
+          maxItems: 250
+          description: Ações locais de apresentação entre GuiButtons e GuiObjects; não executam transações de jogo.
+          items:
+            type: object
+            additionalProperties: false
+            required: [nodeId, targetId, kind]
+            properties:
+              nodeId: { type: string, minLength: 1, maxLength: 100 }
+              targetId: { type: string, minLength: 1, maxLength: 100 }
+              kind: { type: string, enum: [show, hide, toggleVisible, setText] }
+              text: { type: string, maxLength: 120 }
+        motion:
+          type: array
+          maxItems: 250
+          items:
+            type: object
+            additionalProperties: false
+            required: [nodeId, trigger, property, value, duration]
+            properties:
+              nodeId: { type: string, minLength: 1, maxLength: 100 }
+              trigger: { type: string, enum: [Activated, MouseEnter, MouseLeave] }
+              property: { type: string, enum: [BackgroundTransparency, ImageTransparency, TextTransparency, Rotation] }
+              value: { type: number, minimum: -360, maximum: 360 }
+              duration: { type: number, minimum: 0, maximum: 30 }
+              easing: { type: string, enum: [Linear, Sine, Quad, Cubic, Quart, Quint, Back, Bounce, Elastic] }
+              direction: { type: string, enum: [In, Out, InOut] }
+              delay: { type: number, minimum: 0, maximum: 30 }
+              keyframes:
+                type: array
+                minItems: 2
+                maxItems: 16
+                description: Tempos normalizados entre 0 e 1, em ordem crescente, com valor final consistente com value.
+                items:
+                  type: object
+                  additionalProperties: false
+                  required: [time, value]
+                  properties:
+                    time: { type: number, minimum: 0, maximum: 1 }
+                    value: { type: number, minimum: -360, maximum: 360 }
+
+              soundId: { type: string, pattern: "^[0-9]{1,20}$" }
+              volume: { type: number, minimum: 0, maximum: 1 }
+    UiDesignToken:
+      type: object
+      additionalProperties: false
+      required: [id, name, value]
+      properties:
+        id: { type: string, minLength: 1, maxLength: 100 }
+        name: { type: string, minLength: 1, maxLength: 80 }
+        value: { $ref: "#/components/schemas/RobloxPropertyValue" }
+    UiComponentDefinition:
+      type: object
+      additionalProperties: false
+      required: [id, name, variants]
+      properties:
+        id: { type: string, minLength: 1, maxLength: 100 }
+        name: { type: string, minLength: 1, maxLength: 80 }
+        variants:
+          type: array
+          minItems: 1
+          maxItems: 12
+          items:
+            type: object
+            additionalProperties: false
+            required: [id, name, root]
+            properties:
+              id: { type: string, minLength: 1, maxLength: 100 }
+              name: { type: string, minLength: 1, maxLength: 80 }
+              root: { $ref: "#/components/schemas/UiNode" }
+    UiNode:
+      type: object
+      additionalProperties: false
+      required: [id, className, name]
+      properties:
+        id: { type: string, minLength: 1, maxLength: 100 }
+        className: { type: string, minLength: 1, maxLength: 80 }
+        name: { type: string, minLength: 1, maxLength: 100 }
+        properties:
+          type: object
+          additionalProperties:
+            $ref: "#/components/schemas/RobloxPropertyValue"
+        children:
+          type: array
+          maxItems: 250
+          items: { $ref: "#/components/schemas/UiNode" }
+        editorData:
+          type: object
+          additionalProperties: false
+          properties:
+            vectorShape: { type: object, description: "Geometria vetorial validada pelo editor" }
+            uploadedImage: { type: object, description: "Imagem PNG/JPEG inspecionada" }
+            componentRef:
+              type: object
+              additionalProperties: false
+              required: [definitionId, variantId]
+              properties:
+                definitionId: { type: string, minLength: 1, maxLength: 100 }
+                variantId: { type: string, minLength: 1, maxLength: 100 }
+            tokenBindings:
+              type: object
+              additionalProperties: { type: string, minLength: 1, maxLength: 100 }
+    RobloxPropertyValue:
+      oneOf:
+        - { type: string }
+        - { type: number }
+        - { type: boolean }
+        - { $ref: "#/components/schemas/UDim" }
+        - { $ref: "#/components/schemas/UDim2" }
+        - { $ref: "#/components/schemas/Vector2" }
+        - { $ref: "#/components/schemas/Color3" }
+        - { $ref: "#/components/schemas/EnumItem" }
+        - { $ref: "#/components/schemas/NumberSequence" }
+        - { $ref: "#/components/schemas/ColorSequence" }
+    UDim:
+      type: object
+      additionalProperties: false
+      required: [type, scale, offset]
+      properties:
+        type: { const: "UDim" }
+        scale: { type: number }
+        offset: { type: number }
+    UDim2:
+      type: object
+      additionalProperties: false
+      required: [type, x, y]
+      properties:
+        type: { const: "UDim2" }
+        x: { $ref: "#/components/schemas/UDimComponents" }
+        y: { $ref: "#/components/schemas/UDimComponents" }
+    UDimComponents:
+      type: object
+      additionalProperties: false
+      required: [scale, offset]
+      properties:
+        scale: { type: number }
+        offset: { type: number }
+    Vector2:
+      type: object
+      additionalProperties: false
+      required: [type, x, y]
+      properties:
+        type: { const: "Vector2" }
+        x: { type: number }
+        y: { type: number }
+    Color3:
+      type: object
+      additionalProperties: false
+      required: [type, r, g, b]
+      properties:
+        type: { const: "Color3" }
+        r: { type: number, minimum: 0, maximum: 1 }
+        g: { type: number, minimum: 0, maximum: 1 }
+        b: { type: number, minimum: 0, maximum: 1 }
+    EnumItem:
+      type: object
+      additionalProperties: false
+      required: [type, enumType, value]
+      properties:
+        type: { const: "EnumItem" }
+        enumType: { type: string, pattern: "^[A-Za-z_][A-Za-z0-9_]*$" }
+        value: { type: string, pattern: "^[A-Za-z_][A-Za-z0-9_]*$" }
+    NumberSequence:
+      type: object
+      additionalProperties: false
+      required: [type, keypoints]
+      properties:
+        type: { const: "NumberSequence" }
+        keypoints:
+          type: array
+          minItems: 2
+          maxItems: 20
+          items:
+            type: object
+            additionalProperties: false
+            required: [time, value]
+            properties:
+              time: { type: number, minimum: 0, maximum: 1 }
+              value: { type: number }
+              envelope: { type: number, minimum: 0, default: 0 }
+    ColorSequence:
+      type: object
+      additionalProperties: false
+      required: [type, keypoints]
+      properties:
+        type: { const: "ColorSequence" }
+        keypoints:
+          type: array
+          minItems: 2
+          maxItems: 20
+          items:
+            type: object
+            additionalProperties: false
+            required: [time, color]
+            properties:
+              time: { type: number, minimum: 0, maximum: 1 }
+              color:
+                type: object
+                additionalProperties: false
+                required: [r, g, b]
+                properties:
+                  r: { type: number, minimum: 0, maximum: 1 }
+                  g: { type: number, minimum: 0, maximum: 1 }
+                  b: { type: number, minimum: 0, maximum: 1 }

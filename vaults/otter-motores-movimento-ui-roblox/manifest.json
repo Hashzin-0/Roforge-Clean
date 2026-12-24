@@ -1,0 +1,120 @@
+{
+  "slug": "otter-motores-movimento-ui-roblox",
+  "title": "Otter: motores e objetivos de animação de UI no Roblox",
+  "author": "Roblox Corporation e colaboradores de Otter",
+  "license": "MIT",
+  "licenseEvidence": "https://github.com/Roblox/otter/blob/0f708f43fd7037418974934ee0a668c1c807015e/LICENSE",
+  "sourceCommit": "0f708f43fd7037418974934ee0a668c1c807015e",
+  "sourceTree": "https://github.com/Roblox/otter/tree/0f708f43fd7037418974934ee0a668c1c807015e/docs",
+  "notice": "Cofre de consulta da biblioteca Otter, da Roblox: motores simples e agrupados, objetivos de mola e salto imediato, duração do vínculo e integração com componentes React no Studio. Os exemplos são documentação estática.",
+  "evidenceOfScope": "https://github.com/Roblox/otter/blob/0f708f43fd7037418974934ee0a668c1c807015e/LICENSE",
+  "sourceLicenseEvidence": [
+    "https://github.com/Roblox/otter/blob/0f708f43fd7037418974934ee0a668c1c807015e/LICENSE"
+  ],
+  "sourceNoteCount": 4,
+  "documentFileCount": 6,
+  "accessoryFiles": 3,
+  "fileCount": 7,
+  "totalBytes": 28348,
+  "isTextOnly": true,
+  "draftVerificationZipSha256": "52cbca3c80efd3a1102db589765ca53c4ee23cec3b287214638893d2fc4e1e21",
+  "draftVerificationZipBytes": 12898,
+  "notes": [
+    {
+      "path": "01 Motores e resposta/motors.md",
+      "section": "01 Motores e resposta",
+      "title": "Motors",
+      "author": "Roblox Corporation e colaboradores de Otter",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/Roblox/otter/blob/0f708f43fd7037418974934ee0a668c1c807015e/LICENSE",
+      "sourceUrl": "https://github.com/Roblox/otter/blob/0f708f43fd7037418974934ee0a668c1c807015e/docs/usage/motors.md",
+      "sourceCommit": "0f708f43fd7037418974934ee0a668c1c807015e",
+      "sourceBlobGitSha": "9b1e31349ba54b732201bf14688955633f8bb2f0",
+      "sourceSha256": "45fb7bf06e9a929bbbfc39e6ef13d595b9e7635c31cba4de9a5ae0e7cdcfcd10",
+      "sha256": "76fa13b87b1a11e110f0648e5cdc437ec8b32a3861bc1ab4c04148f17862e826",
+      "bytes": 4281,
+      "contentKind": "official-library-documentation",
+      "language": "en",
+      "navigationalEdits": {
+        "exemplos preservados como texto": 4,
+        "links fora do recorte convertidos em texto": 1
+      },
+      "originalMetadata": {},
+      "referencesDeclared": [],
+      "creditedAuthor": null,
+      "originalOrigin": "official-library-documentation"
+    },
+    {
+      "path": "01 Motores e resposta/goals.md",
+      "section": "01 Motores e resposta",
+      "title": "Goals",
+      "author": "Roblox Corporation e colaboradores de Otter",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/Roblox/otter/blob/0f708f43fd7037418974934ee0a668c1c807015e/LICENSE",
+      "sourceUrl": "https://github.com/Roblox/otter/blob/0f708f43fd7037418974934ee0a668c1c807015e/docs/usage/goals.md",
+      "sourceCommit": "0f708f43fd7037418974934ee0a668c1c807015e",
+      "sourceBlobGitSha": "84651092118240b64ab06dc49076fd545da4341a",
+      "sourceSha256": "7b93543423a622aa066f7f1282a3d28956df5652cb5173464e386e5e59cda572",
+      "sha256": "7ac97ff80585e687e41db4092c9e5a4d44d7393e39a03724c9cb58b2814356f7",
+      "bytes": 2910,
+      "contentKind": "official-library-documentation",
+      "language": "en",
+      "navigationalEdits": {
+        "links internos resolvidos": 1,
+        "links fora do recorte convertidos em texto": 2
+      },
+      "originalMetadata": {},
+      "referencesDeclared": [],
+      "creditedAuthor": null,
+      "originalOrigin": "official-library-documentation"
+    },
+    {
+      "path": "02 Vinculação de UI/react.md",
+      "section": "02 Vinculação de UI",
+      "title": "Using Otter with React",
+      "author": "Roblox Corporation e colaboradores de Otter",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/Roblox/otter/blob/0f708f43fd7037418974934ee0a668c1c807015e/LICENSE",
+      "sourceUrl": "https://github.com/Roblox/otter/blob/0f708f43fd7037418974934ee0a668c1c807015e/docs/usage/react.md",
+      "sourceCommit": "0f708f43fd7037418974934ee0a668c1c807015e",
+      "sourceBlobGitSha": "6057e839056ac97ac73e5dc93cf8b6d05cc24a18",
+      "sourceSha256": "0707832831bd7df3e02546422694e6aaa63caa3c29dcb6ac9597af18c4275f3c",
+      "sha256": "4a7950b45866b1b13d8e4d916fc78f7ad26ef5b352890b5bc7d64f9cdbd596c6",
+      "bytes": 7890,
+      "contentKind": "official-library-documentation",
+      "language": "en",
+      "navigationalEdits": {
+        "exemplos preservados como texto": 4,
+        "instalação e configuração da dependência omitidas": 1
+      },
+      "originalMetadata": {},
+      "referencesDeclared": [],
+      "creditedAuthor": null,
+      "originalOrigin": "official-library-documentation"
+    },
+    {
+      "path": "02 Vinculação de UI/api-reference.md",
+      "section": "02 Vinculação de UI",
+      "title": "Otter and ReactOtter API Reference",
+      "author": "Roblox Corporation e colaboradores de Otter",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/Roblox/otter/blob/0f708f43fd7037418974934ee0a668c1c807015e/LICENSE",
+      "sourceUrl": "https://github.com/Roblox/otter/blob/0f708f43fd7037418974934ee0a668c1c807015e/docs/api-reference.md",
+      "sourceCommit": "0f708f43fd7037418974934ee0a668c1c807015e",
+      "sourceBlobGitSha": "c63e8141924cec3d980f67e5104935502956f34b",
+      "sourceSha256": "48609a51ea900d90910c79e8ad24b7779df67459d2bf6d3f2cbbb395ddb401f4",
+      "sha256": "6f49d358f0b6743864294ec29335abd3e837bda394baa13297586f612b84896a",
+      "bytes": 7852,
+      "contentKind": "official-library-documentation",
+      "language": "en",
+      "navigationalEdits": {
+        "exemplos preservados como texto": 21,
+        "links internos resolvidos": 2
+      },
+      "originalMetadata": {},
+      "referencesDeclared": [],
+      "creditedAuthor": null,
+      "originalOrigin": "official-library-documentation"
+    }
+  ]
+}

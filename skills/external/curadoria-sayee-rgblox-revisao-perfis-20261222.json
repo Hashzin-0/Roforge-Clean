@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 1,
+  "catalogHead": "d01109a45a37d03fd307094b42d097cbfe1ffc91",
+  "language": "pt-BR",
+  "adaptations": true,
+  "catalogProfiles": [
+    {
+      "slug": "sayee-revisor-fronteiras-terreno",
+      "kind": "agent",
+      "title": "Revisor de fronteiras de terreno por setor",
+      "upstreamRepo": "sayee-444/roblox-agents",
+      "upstreamCommit": "c70c57114a2455c615b9a8bd178165719618393f",
+      "sourcePath": "plugins/roblox-world/agents/world.md",
+      "sourceUrl": "https://github.com/sayee-444/roblox-agents/blob/c70c57114a2455c615b9a8bd178165719618393f/plugins/roblox-world/agents/world.md",
+      "sourceGitBlobSha1": "a13ac86fcb3985f171f3795d307b212b328e862b",
+      "sourceSha256": "b0366dc1222a56dd0c785623f885323de64200387bfbb0b4efb94de2d23ba52f",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/sayee-444/roblox-agents/blob/c70c57114a2455c615b9a8bd178165719618393f/LICENSE",
+      "licenseGitBlobSha1": "fbd7f9c9aa2a97b84babd1dd69fcadf4400dcd63",
+      "copyright": "Copyright (c) 2026 sayee-444",
+      "qualityMarker": "matriz de fronteiras",
+      "closestCatalogEntries": [
+        "open-game-terrain-surface",
+        "el4cteo-roblox-world-building",
+        "claudeblox-infraestrutura-cenario-revisao"
+      ],
+      "distinctiveness": "Complementa as skills de reparo de terreno e construção por volumes: o produto é uma matriz de evidência entre revisões, sem gerar nem corrigir o cenário nem revisar continuidade estética.",
+      "files": {
+        "AGENT.md": "ead4534ef37f520a60b8079194f83ce4c90a75b399e76bfba96706d46557a654",
+        "LICENSE.txt": "9da21f094e8e81607d5d43d69db6223723bf766b61e9389187402e5e8ab21ca5",
+        "SOURCE.md": "6383efcc5297833df7f34d689999e0c80df9ace509783ff219ef323f6eda4612"
+      }
+    },
+    {
+      "slug": "rgblox-revisor-leitura-material-pbr",
+      "kind": "agent",
+      "title": "Revisor de leitura de material PBR no jogo",
+      "upstreamRepo": "RidTheWann/RGblox",
+      "upstreamCommit": "f3de45c33431cc09fb0c22b678101b47e79c879e",
+      "sourcePath": "plugins/rgblox/agents/model-critic.md",
+      "sourceUrl": "https://github.com/RidTheWann/RGblox/blob/f3de45c33431cc09fb0c22b678101b47e79c879e/plugins/rgblox/agents/model-critic.md",
+      "sourceGitBlobSha1": "2f772f7ba3ea4d742d74d3d27533c9cf5417ec69",
+      "sourceSha256": "7c75503a7bdfe298336c592ebfbe93cfc09762ccfce9a99eee55b76ff9c1cd3f",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/RidTheWann/RGblox/blob/f3de45c33431cc09fb0c22b678101b47e79c879e/LICENSE",
+      "licenseGitBlobSha1": "842e99fa6e7d1255a5d7962b5755309e6fafbaf7",
+      "copyright": "Copyright (c) 2026 RidTheWann",
+      "qualityMarker": "quadro de leitura por escala",
+      "closestCatalogEntries": [
+        "fog-roblox-technical-artist",
+        "alterlab-web3d-render-review",
+        "creatordocs-revisor-atmosfera-silhuetas"
+      ],
+      "distinctiveness": "Não configura SurfaceAppearance nem revisa sombras e silhuetas gerais; usa pares por escala e iluminação para atribuir erro a uma superfície específica sem confundir a prévia com o jogo.",
+      "files": {
+        "AGENT.md": "aed29128e0f50b046dcdf2f426f4bb3ee29b4f331442bf8cbc27519e82430cee",
+        "LICENSE.txt": "dcd27571a8512acf98f557d3c9bc410afe80d103fe3e41d572e1d25b5723f5c7",
+        "SOURCE.md": "7e9182793ae5491ecc80a77b19dd416106911465140a8360d822be16ffdadb0b"
+      }
+    },
+    {
+      "slug": "rgblox-revisor-contato-marcadores",
+      "kind": "agent",
+      "title": "Revisor de quadros de contato em animações Roblox",
+      "upstreamRepo": "RidTheWann/RGblox",
+      "upstreamCommit": "f3de45c33431cc09fb0c22b678101b47e79c879e",
+      "sourcePath": "plugins/rgblox/agents/anim-critic.md",
+      "sourceUrl": "https://github.com/RidTheWann/RGblox/blob/f3de45c33431cc09fb0c22b678101b47e79c879e/plugins/rgblox/agents/anim-critic.md",
+      "sourceGitBlobSha1": "c99cc2f0944defe611a5477134a3c1c29eff5218",
+      "sourceSha256": "d9c4f0e7a2362eec2537c35464fa1fb25af8d517d2dd21b0e54f4dd183ef4b2a",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/RidTheWann/RGblox/blob/f3de45c33431cc09fb0c22b678101b47e79c879e/LICENSE",
+      "licenseGitBlobSha1": "842e99fa6e7d1255a5d7962b5755309e6fafbaf7",
+      "copyright": "Copyright (c) 2026 RidTheWann",
+      "qualityMarker": "linha do tempo de contatos",
+      "closestCatalogEntries": [
+        "open-game-ik-foot-locking",
+        "gdev-roblox-characters",
+        "creatordocs-animacao-cancelamento-revisao"
+      ],
+      "distinctiveness": "Não implementa IK, o Animator ou cancelamento. Entrega a diferença temporal entre pose visível e marcador de feedback, com base de tempo e evidência ausente.",
+      "files": {
+        "AGENT.md": "68d56713db1873cff065827ce5d822f2253901d961444d9a5ee0c5e0fd953cd5",
+        "LICENSE.txt": "dcd27571a8512acf98f557d3c9bc410afe80d103fe3e41d572e1d25b5723f5c7",
+        "SOURCE.md": "b62de7251d3c19ec40dd4117c64c4699d8a9f725d7d8b079995918398ffe772b"
+      }
+    },
+    {
+      "slug": "rgblox-revisor-entrega-cues-sonoros",
+      "kind": "agent",
+      "title": "Revisor de entrega de sinais sonoros curtos",
+      "upstreamRepo": "RidTheWann/RGblox",
+      "upstreamCommit": "f3de45c33431cc09fb0c22b678101b47e79c879e",
+      "sourcePath": "plugins/rgblox/agents/sound-critic.md",
+      "sourceUrl": "https://github.com/RidTheWann/RGblox/blob/f3de45c33431cc09fb0c22b678101b47e79c879e/plugins/rgblox/agents/sound-critic.md",
+      "sourceGitBlobSha1": "f31ade014ea5ffc46cf90c8e1da18402f1a27d91",
+      "sourceSha256": "58c4f783856c49b9cd7829c5edb266ce836e5624f76c3157cc0aa4098e492f78",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/RidTheWann/RGblox/blob/f3de45c33431cc09fb0c22b678101b47e79c879e/LICENSE",
+      "licenseGitBlobSha1": "842e99fa6e7d1255a5d7962b5755309e6fafbaf7",
+      "copyright": "Copyright (c) 2026 RidTheWann",
+      "qualityMarker": "mapa de ataque, cauda e repetição",
+      "closestCatalogEntries": [
+        "claudeblox-sound-designer",
+        "creatordocs-soundgroup-restauracao-revisao",
+        "creatordocs-revisor-audio-distancia"
+      ],
+      "distinctiveness": "Não projeta o mix, não corrige SoundGroups e não avalia atenuação. Classifica o que se pode inferir de medições de cada arquivo e o que uma escuta comparativa ainda deve demonstrar.",
+      "files": {
+        "AGENT.md": "55496f674db219f3656b06412f8b3a3225f4144dc805ff15b20b019b07e549d5",
+        "LICENSE.txt": "dcd27571a8512acf98f557d3c9bc410afe80d103fe3e41d572e1d25b5723f5c7",
+        "SOURCE.md": "f46ecd451ebb133ba923abaa54e8f547aaa5f2da84009f5e2405af867ce18a3f"
+      }
+    }
+  ]
+}

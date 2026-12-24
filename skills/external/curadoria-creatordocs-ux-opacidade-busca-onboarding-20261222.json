@@ -1,0 +1,308 @@
+{
+  "schemaVersion": 1,
+  "catalogProfiles": [
+    {
+      "slug": "creatordocs-ux-opacidade-preferencia-leitura",
+      "kind": "skill",
+      "title": "Adaptar o fundo da interface para leitura sem esconder o mundo inteiro",
+      "description": "Use a preferência de opacidade do jogador nos painéis de leitura e verifique o contraste em fundos claros, escuros e em movimento.",
+      "tags": [
+        "roblox-studio",
+        "ux-design",
+        "acessibilidade",
+        "contraste"
+      ],
+      "category": "Produção Roblox Studio",
+      "license": "CC-BY-4.0",
+      "author": "Roforge / Roblox Creator Documentation Contributors",
+      "authorUrl": "https://github.com/Roblox/creator-docs",
+      "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/GuiService.yaml#L225-L243",
+      "curatedMarkdown": true,
+      "sourceRevision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+      "references": [
+        {
+          "path": "content/en-us/reference/engine/classes/GuiService.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "b0ad0d43c3f60fc1b43b8729bfa7214c0ac9f884",
+          "sha256": "18f796a94cedf61d46ca3d843df500000f2d883471087b45f5f32943bb5d9fe1",
+          "lineStart": 225,
+          "lineEnd": 243,
+          "sectionSha256": "c74e726ea1ca676b5cff92d1fac4a8aeb9559b779d99d36e99dc741c4d632065",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/GuiService.yaml#L225-L243",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/GuiService"
+        },
+        {
+          "path": "content/en-us/production/publishing/accessibility.md",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "6a34ac3943c78f9a6e2a8d8addc134926fc5d0f4",
+          "sha256": "d9959cdb508bb87efa467fd6a4ab14a8385d73ed83ad817eba5ee1278e2a4799",
+          "lineStart": 94,
+          "lineEnd": 103,
+          "sectionSha256": "e119af8a19fcff25cbe42859a04ef2833ce98cc19f1c111d88dfc5ff7079b044",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/production/publishing/accessibility.md#L94-L103",
+          "officialUrl": "https://create.roblox.com/docs/production/publishing/accessibility"
+        }
+      ],
+      "rightsNoticeUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/README.md#licenses",
+      "licenseUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/LICENSE",
+      "licenseSha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "differentFrom": {
+        "creatordocs-revisor-tamanho-texto": "Avalia escalonamento tipográfico; aqui o ajuste é do fundo da leitura sem mudar fonte.",
+        "creatordocs-aura-hud-foco-sem-cauda": "Comunica estado de uma aura sem depender de VFX; aqui a configuração muda a opacidade do painel.",
+        "creatordocs-revisor-composicao-canvasgroup": "Isola recorte e composição de um grupo; aqui não se aplica transparência ao grupo com texto."
+      },
+      "markers": [
+        "PreferredTransparency",
+        "0,21",
+        "transparência de base"
+      ],
+      "dedup": {
+        "method": "Jaccard de sequências de 4 palavras contra dossiês disponíveis; revisada a finalidade dos três vizinhos temáticos. Registro histórico roblox-tools inclui metadados quando não há corpo no diretório de produção.",
+        "skill": 157,
+        "agent": 122,
+        "ownCompared": 20,
+        "legacyProfiles": 28,
+        "nearest": [
+          {
+            "slug": "creatordocs-trail-teleporte-limpo",
+            "score": 0.001437
+          },
+          {
+            "slug": "creatordocs-rolagem-calibrar-fim-lista",
+            "score": 0.001393
+          },
+          {
+            "slug": "yamazaki-revisor-aparencia-interativa",
+            "score": 0.0
+          }
+        ]
+      },
+      "files": {
+        "LICENSE.txt": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+        "SKILL.md": "dd65b80497a0e7e8325143acd1dbe4385fc47d24652d4fe1fdbeb9ac41368bae",
+        "SOURCE.md": "fd59be0e69d391cb2292fe01de5bc5a7a9fc020f832717c235fd165dcc4b5b94"
+      },
+      "executedInStudio": false
+    },
+    {
+      "slug": "creatordocs-ux-busca-rascunho-confirmar-multientrada",
+      "kind": "skill",
+      "title": "Manter busca de catálogo editável sem disparar ao perder foco",
+      "description": "Defina estados claros de rascunho e busca aplicada para teclado físico, teclado virtual e controle sem duplicar envios.",
+      "tags": [
+        "roblox-studio",
+        "ux-design",
+        "textbox",
+        "multiplataforma"
+      ],
+      "category": "Produção Roblox Studio",
+      "license": "CC-BY-4.0",
+      "author": "Roforge / Roblox Creator Documentation Contributors",
+      "authorUrl": "https://github.com/Roblox/creator-docs",
+      "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/TextBox.yaml#L74-L80",
+      "curatedMarkdown": true,
+      "sourceRevision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+      "references": [
+        {
+          "path": "content/en-us/reference/engine/classes/TextBox.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "553f06ce8caf26de34b2f5abd76643e07f37784e",
+          "sha256": "e6397a7a79a5c19b410e14132381523c7414d30522977899c982816ad457e842",
+          "lineStart": 74,
+          "lineEnd": 80,
+          "sectionSha256": "4285e27c9a1ae2ca17dc4ed07bb7bf68f070e32009565f0e2c8ade3d51a59630",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/TextBox.yaml#L74-L80",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/TextBox"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/TextBox.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "553f06ce8caf26de34b2f5abd76643e07f37784e",
+          "sha256": "e6397a7a79a5c19b410e14132381523c7414d30522977899c982816ad457e842",
+          "lineStart": 480,
+          "lineEnd": 486,
+          "sectionSha256": "f56941b5f9ce1bbb0e366ccad939e47c92559eb4c977d75256ce642bbc3c6c12",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/TextBox.yaml#L480-L486",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/TextBox"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/TextBox.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "553f06ce8caf26de34b2f5abd76643e07f37784e",
+          "sha256": "e6397a7a79a5c19b410e14132381523c7414d30522977899c982816ad457e842",
+          "lineStart": 993,
+          "lineEnd": 1014,
+          "sectionSha256": "7f6284a37953e30e4f5ce83ee2a7e45be99c20a0195ec6598e3a330004af76b5",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/TextBox.yaml#L993-L1014",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/TextBox"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/TextBox.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "553f06ce8caf26de34b2f5abd76643e07f37784e",
+          "sha256": "e6397a7a79a5c19b410e14132381523c7414d30522977899c982816ad457e842",
+          "lineStart": 1026,
+          "lineEnd": 1032,
+          "sectionSha256": "bdf6776f0c699049ad1313e4be8e5e59b64dd8bf179d793a570e73feb2f8824b",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/TextBox.yaml#L1026-L1032",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/TextBox"
+        }
+      ],
+      "rightsNoticeUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/README.md#licenses",
+      "licenseUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/LICENSE",
+      "licenseSha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "differentFrom": {
+        "focusnav-dicas-de-acao-mapa-ativo": "Atualiza dicas e ícones do mapa de ações; aqui a questão é quando efetivamente aplicar o filtro.",
+        "creatordocs-revisor-selecao-utf8": "Audita faixa de seleção em Unicode; esta ficha trata fluxo de busca/confirmação e perda de foco.",
+        "creatordocs-revisor-tweenbase-conclusao-obsoleta-painel": "Revisa conclusão de transição visual; aqui o estado em disputa é termo de busca editado/aplicado, sem tween."
+      },
+      "markers": [
+        "rascunho",
+        "FocusLost",
+        "uma confirmação"
+      ],
+      "dedup": {
+        "method": "Jaccard de sequências de 4 palavras contra dossiês disponíveis; revisada a finalidade dos três vizinhos temáticos. Registro histórico roblox-tools inclui metadados quando não há corpo no diretório de produção.",
+        "skill": 157,
+        "agent": 122,
+        "ownCompared": 20,
+        "legacyProfiles": 28,
+        "nearest": [
+          {
+            "slug": "yamazaki-revisor-aparencia-interativa",
+            "score": 0.0
+          },
+          {
+            "slug": "ui-reverse-engineering",
+            "score": 0.0
+          },
+          {
+            "slug": "ui-motion-engine",
+            "score": 0.0
+          }
+        ]
+      },
+      "files": {
+        "LICENSE.txt": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+        "SKILL.md": "f6fc14a829a47c2007abb096fb717814f9e2dad6c6aa588be1adc41c683d39ce",
+        "SOURCE.md": "4d6c18d1db4cd0b0e15dd28b049eed2fa8b0452bcd3fd083d7dc656f8882e5d6"
+      },
+      "executedInStudio": false
+    },
+    {
+      "slug": "creatordocs-revisor-ux-onboarding-sem-identificadores",
+      "kind": "agent",
+      "title": "Revisor de onboarding por tarefa e nível de ajuda",
+      "description": "Separa conclusão espontânea, assistida e abandono num teste formativo de interface Roblox sem registrar dados pessoais.",
+      "tags": [
+        "roblox-studio",
+        "ux-research",
+        "onboarding",
+        "teste-formativo"
+      ],
+      "category": "Produção Roblox Studio",
+      "license": "CC-BY-4.0",
+      "author": "Roforge / Roblox Creator Documentation Contributors",
+      "authorUrl": "https://github.com/Roblox/creator-docs",
+      "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/production/game-design/onboarding-techniques.md#L186-L196",
+      "curatedMarkdown": true,
+      "sourceRevision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+      "references": [
+        {
+          "path": "content/en-us/production/game-design/onboarding-techniques.md",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "af424ff203142de0a4f53fdbfc1e40410891e6a8",
+          "sha256": "21b8b2fb3ca9e00ae13f2fcccedde687a832ddf966b8a698f41a890410a0338d",
+          "lineStart": 186,
+          "lineEnd": 196,
+          "sectionSha256": "f17ed956f32a494f4910cbabd304b0fea5574c4bb31c34f24b607fa21e19ad98",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/production/game-design/onboarding-techniques.md#L186-L196",
+          "officialUrl": "https://create.roblox.com/docs/production/game-design/onboarding-techniques"
+        },
+        {
+          "path": "content/en-us/production/game-design/ui-ux-design.md",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "35d45828d63590aca1b73c9a9677288aa269446b",
+          "sha256": "4d54103ae12447ad871c015a2180badc61c318e80ad26098674663448ca01c9b",
+          "lineStart": 226,
+          "lineEnd": 237,
+          "sectionSha256": "3ff2c99a6dc1ad54aabb7b855f80a209b3b30b8c41c1040433ee20721f149fa7",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/production/game-design/ui-ux-design.md#L226-L237",
+          "officialUrl": "https://create.roblox.com/docs/production/game-design/ui-ux-design"
+        }
+      ],
+      "rightsNoticeUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/README.md#licenses",
+      "licenseUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/LICENSE",
+      "licenseSha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "differentFrom": {
+        "gatekeeper-revisor-observaveis-qa": "Registra observáveis de jogabilidade em geral; esta ficha classifica ajuda, conclusão e denominador de teste de primeiro uso.",
+        "hessel-revisor-ensino-item-chave": "Verifica ensino de itens-chave no design; aqui a tarefa abstrata é localizar o próximo objetivo e há comparação estruturada por entrada.",
+        "fog-roblox-ux-designer": "Perfil amplo de UX; este parecer é um controle formativo sem IDs, comparação de ordem e sem causalidade de retenção."
+      },
+      "markers": [
+        "assistida",
+        "denominador",
+        "sem identificadores"
+      ],
+      "dedup": {
+        "method": "Jaccard de sequências de 4 palavras contra dossiês disponíveis; revisada a finalidade dos três vizinhos temáticos. Registro histórico roblox-tools inclui metadados quando não há corpo no diretório de produção.",
+        "skill": 157,
+        "agent": 122,
+        "ownCompared": 20,
+        "legacyProfiles": 28,
+        "nearest": [
+          {
+            "slug": "tencent-revisor-projecao-niveis",
+            "score": 0.001684
+          },
+          {
+            "slug": "yamazaki-revisor-aparencia-interativa",
+            "score": 0.0
+          },
+          {
+            "slug": "ui-reverse-engineering",
+            "score": 0.0
+          }
+        ]
+      },
+      "files": {
+        "AGENT.md": "02ee2206ea396c6077ae2f419d3f55be641eb392d0fcef27bd4bcc315674acb5",
+        "LICENSE.txt": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+        "SOURCE.md": "b5a89a308550821decc2e7dcd23a14c10628540e6878216c61172517957530a5"
+      },
+      "executedInStudio": false
+    }
+  ],
+  "newConceptualSkills": 2,
+  "newConceptualAgents": 1,
+  "researchScope": [
+    {
+      "kind": "skills",
+      "count": 2,
+      "basis": "Fundo adaptado por preferência e busca com confirmação única; bancadas novas sobre Creator Hub pinado."
+    },
+    {
+      "kind": "agents",
+      "count": 1,
+      "basis": "Leitura de evidência agregada sem identificadores, sem scripts ou coleta."
+    },
+    {
+      "kind": "assets",
+      "count": 0,
+      "basis": "Fichas anteriores de UX já existentes não são recontadas. Um novo instrumento de comparação de versões fica em pacote separado."
+    },
+    {
+      "kind": "vaults",
+      "count": 0,
+      "basis": "Roblox Obsidian Vault (Filhao2019) combina texto MIT, mídia CC BY 4.0 e referências/conteúdos de terceiros. Não se presume licença MIT para todo o cofre.",
+      "source": "https://github.com/Filhao2019/Roblox-Obsidian-Vault/tree/d8d1a62c33034ceacf6b03ed7e1b25dce7e7e320"
+    },
+    {
+      "kind": "plugins",
+      "count": 0,
+      "basis": "KSA Accessibility Preflight já consta no catálogo. Roblox UI Checker declara MIT; versão/release e cadeia ainda não confirmadas. FocusFlow do Creator Store não teve redistribuição confirmada.",
+      "source": "https://github.com/Cliking2/Roblox-UI-Checker"
+    }
+  ],
+  "note": "UX Roblox Studio, casos editoriais CC BY 4.0 sem Studio real ou uso de dados pessoais de jogadores."
+}

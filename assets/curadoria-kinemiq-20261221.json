@@ -1,0 +1,390 @@
+[
+  {
+    "slug": "kinemiq-danca",
+    "sourceUrl": "https://github.com/Kinemiq/free-game-animations/releases/tag/v1.0",
+    "sourceArchive": "KinemIQ_Free_Animations_CC0_GLB.zip",
+    "archiveSha256": "64ca5ab4a92c9da079c5e88ca509391b0a58a24ccf2a1307b16e2f0fc6b23ffc",
+    "readmeSha256": "52b2a2ad3ffd1dc670b56fc175d83d71124e8f926af9c176d0509ba2ee208170",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "rig": {
+      "file": "/assets/files/kinemiq-cc0/kinemiq-manequim-referencia.glb",
+      "sha256": "3d1306e089f6374dc48fa6eb1354e94bd2ef4a8b1a90886ae23821cbfda93d3d",
+      "bones": 66
+    },
+    "file": "/assets/files/kinemiq-cc0/kinemiq-danca.glb",
+    "bytes": 93028,
+    "sha256": "0df403ae1568c87117b054786b0dd5d6fa42c89a21719bf669db94aff9979a1c",
+    "parts": [
+      {
+        "sourcePath": "GLB/Action_dance.glb",
+        "sha256": "0df403ae1568c87117b054786b0dd5d6fa42c89a21719bf669db94aff9979a1c",
+        "motionSha256": "bd4b890a336e537df5da1ec2d836530072d57067952d2f85dadd4c4d9400335d",
+        "seconds": 1,
+        "channels": 67,
+        "animatedChannels": 52
+      }
+    ]
+  },
+  {
+    "slug": "kinemiq-interagir",
+    "sourceUrl": "https://github.com/Kinemiq/free-game-animations/releases/tag/v1.0",
+    "sourceArchive": "KinemIQ_Free_Animations_CC0_GLB.zip",
+    "archiveSha256": "64ca5ab4a92c9da079c5e88ca509391b0a58a24ccf2a1307b16e2f0fc6b23ffc",
+    "readmeSha256": "52b2a2ad3ffd1dc670b56fc175d83d71124e8f926af9c176d0509ba2ee208170",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "rig": {
+      "file": "/assets/files/kinemiq-cc0/kinemiq-manequim-referencia.glb",
+      "sha256": "3d1306e089f6374dc48fa6eb1354e94bd2ef4a8b1a90886ae23821cbfda93d3d",
+      "bones": 66
+    },
+    "file": "/assets/files/kinemiq-cc0/kinemiq-interagir.glb",
+    "bytes": 133140,
+    "sha256": "6a96164d72a8108b6243fbdb8e587556ef7f3284f8412c697af919aed5a9d676",
+    "parts": [
+      {
+        "sourcePath": "GLB/Action_interact.glb",
+        "sha256": "6a96164d72a8108b6243fbdb8e587556ef7f3284f8412c697af919aed5a9d676",
+        "motionSha256": "7e7b3334463c0145eeebd14cfac0ea201481db80481670074697cf114c3c17fc",
+        "seconds": 2,
+        "channels": 67,
+        "animatedChannels": 35
+      }
+    ]
+  },
+  {
+    "slug": "kinemiq-pegar-mesa",
+    "sourceUrl": "https://github.com/Kinemiq/free-game-animations/releases/tag/v1.0",
+    "sourceArchive": "KinemIQ_Free_Animations_CC0_GLB.zip",
+    "archiveSha256": "64ca5ab4a92c9da079c5e88ca509391b0a58a24ccf2a1307b16e2f0fc6b23ffc",
+    "readmeSha256": "52b2a2ad3ffd1dc670b56fc175d83d71124e8f926af9c176d0509ba2ee208170",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "rig": {
+      "file": "/assets/files/kinemiq-cc0/kinemiq-manequim-referencia.glb",
+      "sha256": "3d1306e089f6374dc48fa6eb1354e94bd2ef4a8b1a90886ae23821cbfda93d3d",
+      "bones": 66
+    },
+    "file": "/assets/files/kinemiq-cc0/kinemiq-pegar-mesa.glb",
+    "bytes": 86132,
+    "sha256": "5fdd3c2a8476c74119b4a5f1e56c74f5b3410338d8103144052a0fa7de41e2c4",
+    "parts": [
+      {
+        "sourcePath": "GLB/Action_pick_up_from_a_table.glb",
+        "sha256": "5fdd3c2a8476c74119b4a5f1e56c74f5b3410338d8103144052a0fa7de41e2c4",
+        "motionSha256": "844abdffd6a29c5c0d990cc7212908d0cf0402441d49c3a42ff19932cb01a199",
+        "seconds": 0.8,
+        "channels": 67,
+        "animatedChannels": 46
+      }
+    ]
+  },
+  {
+    "slug": "kinemiq-sentar-levantar",
+    "sourceUrl": "https://github.com/Kinemiq/free-game-animations/releases/tag/v1.0",
+    "sourceArchive": "KinemIQ_Free_Animations_CC0_GLB.zip",
+    "archiveSha256": "64ca5ab4a92c9da079c5e88ca509391b0a58a24ccf2a1307b16e2f0fc6b23ffc",
+    "readmeSha256": "52b2a2ad3ffd1dc670b56fc175d83d71124e8f926af9c176d0509ba2ee208170",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "rig": {
+      "file": "/assets/files/kinemiq-cc0/kinemiq-manequim-referencia.glb",
+      "sha256": "3d1306e089f6374dc48fa6eb1354e94bd2ef4a8b1a90886ae23821cbfda93d3d",
+      "bones": 66
+    },
+    "file": "/assets/files/kinemiq-cc0/kinemiq-sentar-levantar.zip",
+    "bytes": 94424,
+    "sha256": "af251cc0a47926d7d9fb2e755b11442d88f727c476a108d4972e93de3593fdae",
+    "parts": [
+      {
+        "sourcePath": "GLB/Action_sit_down.glb",
+        "sha256": "1f671d94f97e6ce3aae431d23e4607c8247d54bc6b0014d349aab578a737340b",
+        "motionSha256": "d8ef7058167b8295149acd2476ae2f3fccdc227866f14e4332d3d97bc8ae5022",
+        "seconds": 1.3,
+        "channels": 67,
+        "animatedChannels": 53
+      },
+      {
+        "sourcePath": "GLB/Action_stand_up_from_sitting.glb",
+        "sha256": "886b2e809a9a0887f033d4088b46d64d7261b58707b0dcc438f8ea3c98a9e94a",
+        "motionSha256": "3a8c50d14107a2ac3ac87fa78eab312f697b60d0bc7c74ee8d329d8ddd684831",
+        "seconds": 1.033,
+        "channels": 67,
+        "animatedChannels": 53
+      }
+    ]
+  },
+  {
+    "slug": "kinemiq-rolar",
+    "sourceUrl": "https://github.com/Kinemiq/free-game-animations/releases/tag/v1.0",
+    "sourceArchive": "KinemIQ_Free_Animations_CC0_GLB.zip",
+    "archiveSha256": "64ca5ab4a92c9da079c5e88ca509391b0a58a24ccf2a1307b16e2f0fc6b23ffc",
+    "readmeSha256": "52b2a2ad3ffd1dc670b56fc175d83d71124e8f926af9c176d0509ba2ee208170",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "rig": {
+      "file": "/assets/files/kinemiq-cc0/kinemiq-manequim-referencia.glb",
+      "sha256": "3d1306e089f6374dc48fa6eb1354e94bd2ef4a8b1a90886ae23821cbfda93d3d",
+      "bones": 66
+    },
+    "file": "/assets/files/kinemiq-cc0/kinemiq-rolar.glb",
+    "bytes": 111592,
+    "sha256": "050adfb075510242762cba02b4305df8fe052b0b425997e238fb1b8c47095b76",
+    "parts": [
+      {
+        "sourcePath": "GLB/Dodge_roll.glb",
+        "sha256": "050adfb075510242762cba02b4305df8fe052b0b425997e238fb1b8c47095b76",
+        "motionSha256": "9325cfb9301c1ba8f15c28496cc00422cf96f509be7e308310e6c39a913dd846",
+        "seconds": 1.433,
+        "channels": 67,
+        "animatedChannels": 52
+      }
+    ]
+  },
+  {
+    "slug": "kinemiq-conversa",
+    "sourceUrl": "https://github.com/Kinemiq/free-game-animations/releases/tag/v1.0",
+    "sourceArchive": "KinemIQ_Free_Animations_CC0_GLB.zip",
+    "archiveSha256": "64ca5ab4a92c9da079c5e88ca509391b0a58a24ccf2a1307b16e2f0fc6b23ffc",
+    "readmeSha256": "52b2a2ad3ffd1dc670b56fc175d83d71124e8f926af9c176d0509ba2ee208170",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "rig": {
+      "file": "/assets/files/kinemiq-cc0/kinemiq-manequim-referencia.glb",
+      "sha256": "3d1306e089f6374dc48fa6eb1354e94bd2ef4a8b1a90886ae23821cbfda93d3d",
+      "bones": 66
+    },
+    "file": "/assets/files/kinemiq-cc0/kinemiq-conversa.glb",
+    "bytes": 171656,
+    "sha256": "f8f0835fd7d26498dc144ec7b33f83a1a7b0bf204cab9040c419e1ef1cf873c0",
+    "parts": [
+      {
+        "sourcePath": "GLB/Idle_talking.glb",
+        "sha256": "f8f0835fd7d26498dc144ec7b33f83a1a7b0bf204cab9040c419e1ef1cf873c0",
+        "motionSha256": "8ff608a2e99fac5c8d7c116da9a3cb66b3a7a8635096aa8318a4b63a8a0bd41d",
+        "seconds": 2.933,
+        "channels": 67,
+        "animatedChannels": 44
+      }
+    ]
+  },
+  {
+    "slug": "kinemiq-agachado",
+    "sourceUrl": "https://github.com/Kinemiq/free-game-animations/releases/tag/v1.0",
+    "sourceArchive": "KinemIQ_Free_Animations_CC0_GLB.zip",
+    "archiveSha256": "64ca5ab4a92c9da079c5e88ca509391b0a58a24ccf2a1307b16e2f0fc6b23ffc",
+    "readmeSha256": "52b2a2ad3ffd1dc670b56fc175d83d71124e8f926af9c176d0509ba2ee208170",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "rig": {
+      "file": "/assets/files/kinemiq-cc0/kinemiq-manequim-referencia.glb",
+      "sha256": "3d1306e089f6374dc48fa6eb1354e94bd2ef4a8b1a90886ae23821cbfda93d3d",
+      "bones": 66
+    },
+    "file": "/assets/files/kinemiq-cc0/kinemiq-agachado.glb",
+    "bytes": 171732,
+    "sha256": "a975bd615c924b49541972de76aecbcd94ae516490a5138fccbe240e31adf701",
+    "parts": [
+      {
+        "sourcePath": "GLB/Idle_crouching.glb",
+        "sha256": "a975bd615c924b49541972de76aecbcd94ae516490a5138fccbe240e31adf701",
+        "motionSha256": "bf91234f735a8d6b3b41ef70a37282a5184e92dba2a990a148ba005716eac31d",
+        "seconds": 2.933,
+        "channels": 67,
+        "animatedChannels": 45
+      }
+    ]
+  },
+  {
+    "slug": "kinemiq-salto",
+    "sourceUrl": "https://github.com/Kinemiq/free-game-animations/releases/tag/v1.0",
+    "sourceArchive": "KinemIQ_Free_Animations_CC0_GLB.zip",
+    "archiveSha256": "64ca5ab4a92c9da079c5e88ca509391b0a58a24ccf2a1307b16e2f0fc6b23ffc",
+    "readmeSha256": "52b2a2ad3ffd1dc670b56fc175d83d71124e8f926af9c176d0509ba2ee208170",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "rig": {
+      "file": "/assets/files/kinemiq-cc0/kinemiq-manequim-referencia.glb",
+      "sha256": "3d1306e089f6374dc48fa6eb1354e94bd2ef4a8b1a90886ae23821cbfda93d3d",
+      "bones": 66
+    },
+    "file": "/assets/files/kinemiq-cc0/kinemiq-salto.zip",
+    "bytes": 176391,
+    "sha256": "372c525f34a6afd5eb35243fda3e6b027658a3c8add2a28d096023a75c761bae",
+    "parts": [
+      {
+        "sourcePath": "GLB/Jump_take_off.glb",
+        "sha256": "a210e6bff6e9de6571d08b96c4c6797992a5d3cb7f77fb9191a0a6775452e642",
+        "motionSha256": "144d6120d330ed8184dfb43d79bc1e78d37717307a33e4b6f9be12e476549f66",
+        "seconds": 1.233,
+        "channels": 67,
+        "animatedChannels": 48
+      },
+      {
+        "sourcePath": "GLB/Jump_in_the_air.glb",
+        "sha256": "9d06a413a8f196a51b96bde20d41344f8a51c03b6a014582aab862f266e91de2",
+        "motionSha256": "2f8ba7df141fee4f71752484ea60a0e55dd4219fb191eb8f4a21a323104f5e8c",
+        "seconds": 2.5,
+        "channels": 67,
+        "animatedChannels": 48
+      },
+      {
+        "sourcePath": "GLB/Jump_landing.glb",
+        "sha256": "17bc8dc499983f1de5bd4117bcab42810e63a51dd27ac526911a73d54dfa1621",
+        "motionSha256": "779b69d58eda85295d81ba27829591d478610f0697c4a2bda46d8b394f08603b",
+        "seconds": 1.233,
+        "channels": 67,
+        "animatedChannels": 50
+      }
+    ]
+  },
+  {
+    "slug": "kinemiq-escalar",
+    "sourceUrl": "https://github.com/Kinemiq/free-game-animations/releases/tag/v1.0",
+    "sourceArchive": "KinemIQ_Free_Animations_CC0_GLB.zip",
+    "archiveSha256": "64ca5ab4a92c9da079c5e88ca509391b0a58a24ccf2a1307b16e2f0fc6b23ffc",
+    "readmeSha256": "52b2a2ad3ffd1dc670b56fc175d83d71124e8f926af9c176d0509ba2ee208170",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "rig": {
+      "file": "/assets/files/kinemiq-cc0/kinemiq-manequim-referencia.glb",
+      "sha256": "3d1306e089f6374dc48fa6eb1354e94bd2ef4a8b1a90886ae23821cbfda93d3d",
+      "bones": 66
+    },
+    "file": "/assets/files/kinemiq-cc0/kinemiq-escalar.glb",
+    "bytes": 79412,
+    "sha256": "80ac0c8d4f513e4ba2ec0b3713232f2357bdd5bb23b92c69a82bdb961b404d9c",
+    "parts": [
+      {
+        "sourcePath": "GLB/Move_climb_up_1_m.glb",
+        "sha256": "80ac0c8d4f513e4ba2ec0b3713232f2357bdd5bb23b92c69a82bdb961b404d9c",
+        "motionSha256": "f27cdb074d5bb82566f50732e4071dbc0bb39f299abddc4aaba887245c535837",
+        "seconds": 0.633,
+        "channels": 67,
+        "animatedChannels": 51
+      }
+    ]
+  },
+  {
+    "slug": "kinemiq-erguer-chao",
+    "sourceUrl": "https://github.com/Kinemiq/free-game-animations/releases/tag/v1.0",
+    "sourceArchive": "KinemIQ_Free_Animations_CC0_GLB.zip",
+    "archiveSha256": "64ca5ab4a92c9da079c5e88ca509391b0a58a24ccf2a1307b16e2f0fc6b23ffc",
+    "readmeSha256": "52b2a2ad3ffd1dc670b56fc175d83d71124e8f926af9c176d0509ba2ee208170",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "rig": {
+      "file": "/assets/files/kinemiq-cc0/kinemiq-manequim-referencia.glb",
+      "sha256": "3d1306e089f6374dc48fa6eb1354e94bd2ef4a8b1a90886ae23821cbfda93d3d",
+      "bones": 66
+    },
+    "file": "/assets/files/kinemiq-cc0/kinemiq-erguer-chao.glb",
+    "bytes": 113276,
+    "sha256": "c73f732d845d57bff54ac07bf034310582b37c7ee3ecaaeb63bc6ae4780ec714",
+    "parts": [
+      {
+        "sourcePath": "GLB/Move_get_up_from_the_ground.glb",
+        "sha256": "c73f732d845d57bff54ac07bf034310582b37c7ee3ecaaeb63bc6ae4780ec714",
+        "motionSha256": "d2c67274e214f1206b657e4432e374855568437fa4342cb2ac42d65dca5b0ab0",
+        "seconds": 1.5,
+        "channels": 67,
+        "animatedChannels": 52
+      }
+    ]
+  },
+  {
+    "slug": "kinemiq-corrida",
+    "sourceUrl": "https://github.com/Kinemiq/free-game-animations/releases/tag/v1.0",
+    "sourceArchive": "KinemIQ_Free_Animations_CC0_GLB.zip",
+    "archiveSha256": "64ca5ab4a92c9da079c5e88ca509391b0a58a24ccf2a1307b16e2f0fc6b23ffc",
+    "readmeSha256": "52b2a2ad3ffd1dc670b56fc175d83d71124e8f926af9c176d0509ba2ee208170",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "rig": {
+      "file": "/assets/files/kinemiq-cc0/kinemiq-manequim-referencia.glb",
+      "sha256": "3d1306e089f6374dc48fa6eb1354e94bd2ef4a8b1a90886ae23821cbfda93d3d",
+      "bones": 66
+    },
+    "file": "/assets/files/kinemiq-cc0/kinemiq-corrida.glb",
+    "bytes": 79420,
+    "sha256": "26a64e3b949e49565f8d89dee7af78e92e301ee54d526d2a8dc27d0c3501805e",
+    "parts": [
+      {
+        "sourcePath": "GLB/Run_sprint.glb",
+        "sha256": "26a64e3b949e49565f8d89dee7af78e92e301ee54d526d2a8dc27d0c3501805e",
+        "motionSha256": "3b76d89bfbe3fcdf998db2466f782e520361fb400e4ba03df36e51601f81162f",
+        "seconds": 0.633,
+        "channels": 67,
+        "animatedChannels": 50
+      }
+    ]
+  },
+  {
+    "slug": "kinemiq-caminhada",
+    "sourceUrl": "https://github.com/Kinemiq/free-game-animations/releases/tag/v1.0",
+    "sourceArchive": "KinemIQ_Free_Animations_CC0_GLB.zip",
+    "archiveSha256": "64ca5ab4a92c9da079c5e88ca509391b0a58a24ccf2a1307b16e2f0fc6b23ffc",
+    "readmeSha256": "52b2a2ad3ffd1dc670b56fc175d83d71124e8f926af9c176d0509ba2ee208170",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "rig": {
+      "file": "/assets/files/kinemiq-cc0/kinemiq-manequim-referencia.glb",
+      "sha256": "3d1306e089f6374dc48fa6eb1354e94bd2ef4a8b1a90886ae23821cbfda93d3d",
+      "bones": 66
+    },
+    "file": "/assets/files/kinemiq-cc0/kinemiq-caminhada.glb",
+    "bytes": 106244,
+    "sha256": "24413d093c5affdfd60706282bcfcace7a4aa6446f8d2ccc4513d1e7e2bacc45",
+    "parts": [
+      {
+        "sourcePath": "GLB/Walk_forwards.glb",
+        "sha256": "24413d093c5affdfd60706282bcfcace7a4aa6446f8d2ccc4513d1e7e2bacc45",
+        "motionSha256": "f8bc49a5e4b7646516454e1327c1334f17fd423e4f611626cc15be31259e1999",
+        "seconds": 1.3,
+        "channels": 67,
+        "animatedChannels": 52
+      }
+    ]
+  },
+  {
+    "slug": "kinemiq-transportar",
+    "sourceUrl": "https://github.com/Kinemiq/free-game-animations/releases/tag/v1.0",
+    "sourceArchive": "KinemIQ_Free_Animations_CC0_GLB.zip",
+    "archiveSha256": "64ca5ab4a92c9da079c5e88ca509391b0a58a24ccf2a1307b16e2f0fc6b23ffc",
+    "readmeSha256": "52b2a2ad3ffd1dc670b56fc175d83d71124e8f926af9c176d0509ba2ee208170",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "rig": {
+      "file": "/assets/files/kinemiq-cc0/kinemiq-manequim-referencia.glb",
+      "sha256": "3d1306e089f6374dc48fa6eb1354e94bd2ef4a8b1a90886ae23821cbfda93d3d",
+      "bones": 66
+    },
+    "file": "/assets/files/kinemiq-cc0/kinemiq-transportar.glb",
+    "bytes": 133176,
+    "sha256": "6c545eb477e8a2cb890084629c9978db2a9f15984068ac0aba571ec424e46ce6",
+    "parts": [
+      {
+        "sourcePath": "GLB/Walk_carrying.glb",
+        "sha256": "6c545eb477e8a2cb890084629c9978db2a9f15984068ac0aba571ec424e46ce6",
+        "motionSha256": "5d2d4a8ca1db1e2b684d3d18586ba93632631a732a4585c0be6c92665f3011ea",
+        "seconds": 2,
+        "channels": 67,
+        "animatedChannels": 48
+      }
+    ]
+  },
+  {
+    "slug": "kinemiq-passo-zumbi",
+    "sourceUrl": "https://github.com/Kinemiq/free-game-animations/releases/tag/v1.0",
+    "sourceArchive": "KinemIQ_Free_Animations_CC0_GLB.zip",
+    "archiveSha256": "64ca5ab4a92c9da079c5e88ca509391b0a58a24ccf2a1307b16e2f0fc6b23ffc",
+    "readmeSha256": "52b2a2ad3ffd1dc670b56fc175d83d71124e8f926af9c176d0509ba2ee208170",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "rig": {
+      "file": "/assets/files/kinemiq-cc0/kinemiq-manequim-referencia.glb",
+      "sha256": "3d1306e089f6374dc48fa6eb1354e94bd2ef4a8b1a90886ae23821cbfda93d3d",
+      "bones": 66
+    },
+    "file": "/assets/files/kinemiq-cc0/kinemiq-passo-zumbi.glb",
+    "bytes": 104844,
+    "sha256": "84fb7e8e355a090853cf8ed87776bfbd36d8f8c00ea6306d09c6e45e31051bfd",
+    "parts": [
+      {
+        "sourcePath": "GLB/Walk_zombie_forwards.glb",
+        "sha256": "84fb7e8e355a090853cf8ed87776bfbd36d8f8c00ea6306d09c6e45e31051bfd",
+        "motionSha256": "8cc6bc9317daafef42a7aa6845e308e142067743a416f453c81b102b57889ae9",
+        "seconds": 1.267,
+        "channels": 67,
+        "animatedChannels": 53
+      }
+    ]
+  }
+]

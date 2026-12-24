@@ -1,0 +1,174 @@
+{
+  "schemaVersion": 1,
+  "curated": "2026-12-22",
+  "platform": "Roblox Studio",
+  "ownSkillAdditions": 2,
+  "productionCatalogChange": 0,
+  "otherKindChanges": 0,
+  "creatorDocsRevision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+  "license": "MIT",
+  "sources": {
+    "SurfaceGui.yaml": {
+      "url": "https://raw.githubusercontent.com/Roblox/creator-docs/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/SurfaceGui.yaml",
+      "bytes": 11354,
+      "sha256": "f81867f935a2f332b8688372ff6e6217ba85bd025c5b0868bd4072e7de2a7d6e",
+      "delivery": "reference-only"
+    },
+    "GuiObject.yaml": {
+      "url": "https://raw.githubusercontent.com/Roblox/creator-docs/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/GuiObject.yaml",
+      "bytes": 67802,
+      "sha256": "54ffd4e91648397d402c5153890c5a89e750ed15f77993bd793aac7212a77430",
+      "delivery": "reference-only"
+    },
+    "ZIndexBehavior.yaml": {
+      "url": "https://raw.githubusercontent.com/Roblox/creator-docs/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/enums/ZIndexBehavior.yaml",
+      "bytes": 939,
+      "sha256": "6725d02cd777ab87b4cdb589ecaf17690dc9836643996156cc81bae646830a9f",
+      "delivery": "reference-only"
+    },
+    "Tool.yaml": {
+      "url": "https://raw.githubusercontent.com/Roblox/creator-docs/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/Tool.yaml",
+      "bytes": 14249,
+      "sha256": "bc4b46bc647727b287b890a88a59937dded4091f574ab82b3337c6f2392bd3e0",
+      "delivery": "reference-only"
+    },
+    "GuiButton.yaml": {
+      "url": "https://raw.githubusercontent.com/Roblox/creator-docs/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/GuiButton.yaml",
+      "bytes": 15037,
+      "sha256": "1fae0c2cfe6022e3ee9481123ba03bc34f7136667f3b2a1890df7430deef89f7",
+      "delivery": "reference-only"
+    },
+    "in-experience-containers.md": {
+      "url": "https://raw.githubusercontent.com/Roblox/creator-docs/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/ui/in-experience-containers.md",
+      "bytes": 11533,
+      "sha256": "b7ec0bca17e22deceaca72993b1dd70ea7015e47db81fb092dbb1c98ff32e3b4",
+      "delivery": "reference-only"
+    }
+  },
+  "items": [
+    {
+      "slug": "roblox-surfacegui-camadas-oclusao",
+      "title": "Organizar as camadas de um console 3D no Roblox",
+      "description": "Separe a ordem de filhos, de SurfaceGuis na mesma face e da geometria do mundo antes de ajustar uma camada do painel.",
+      "goal": "saber qual das três ordens mudou, com diagnóstico por camada e anteparo sem tocar a geometria",
+      "api": [
+        "GuiObject.ZIndex",
+        "ZIndexBehavior",
+        "ZOffset",
+        "AlwaysOnTop",
+        "LayoutOrder"
+      ],
+      "checked": [
+        "SurfaceGui.yaml",
+        "GuiObject.yaml",
+        "ZIndexBehavior.yaml",
+        "in-experience-containers.md"
+      ],
+      "excludedOverlap": [
+        "3d-interactive-ui: seleção de contêiner e câmera, não uma matriz ZIndex/ZOffset/oclusão",
+        "W14 densidade de SurfaceGui: outra autoridade de canvas; resolução fica fixa",
+        "W13 Beam: luz no ambiente e trajetória, não empilhamento na face"
+      ],
+      "tags": [
+        "roblox",
+        "ui-3d",
+        "surfacegui",
+        "oclusao",
+        "qa"
+      ],
+      "filesSha256": {
+        "LICENSE.txt": "0663f2b10598bea4e2f676e06e47ca318f8952ba30788b4ae59ae027cf5b18df",
+        "SKILL.md": "a0d937cc53cc096e3a5901d3b3f01cc5e532ad5b2f11473d5ba725a15129b067",
+        "SOURCE.md": "328b0e2443fbfb68f56760bb24d45fd53398f7d53f8283f405fceeb50b7812e7",
+        "manifest.json": "fb8979cad8f4a18369e756033cc58d17b27d8bf3bdb977ccdca8d72e989fc2a7",
+        "references/curated-references.json": "9bbcc3bdbbf728fc6ae15816c99e456bf76f33f3749d41fb683173eb471d270d"
+      },
+      "origin": "own",
+      "validation": "documentation and fixture only; no Studio runtime, visual check or input"
+    },
+    {
+      "slug": "roblox-console-ferramenta-entrada",
+      "title": "Separar entrada do console 3D e do pincel equipado",
+      "description": "Compare botão físico e Tool equipado no Roblox, e valide por dispositivo sem confundir clique, toque e autorização de pintar.",
+      "goal": "um gesto escolhe a cor ou aplica pintura de forma verificável, não os dois",
+      "api": [
+        "PlayerGui",
+        "Adornee",
+        "CanQuery",
+        "GuiButton.Activated",
+        "Tool.Activated",
+        "ManualActivationOnly",
+        "ToolPunchThroughDistance"
+      ],
+      "checked": [
+        "SurfaceGui.yaml",
+        "Tool.yaml",
+        "GuiButton.yaml",
+        "in-experience-containers.md"
+      ],
+      "excludedOverlap": [
+        "3d-interactive-ui: requisitos básicos de input, sem controle de botão versus ferramenta equipada",
+        "interactive-ui-behavior: modos gerais e foco, não limiar espacial de Tool",
+        "W11 revisor de ponteiro câmera: projeção, não encaminhamento de ação"
+      ],
+      "tags": [
+        "roblox",
+        "ui-3d",
+        "surfacegui",
+        "tool",
+        "input",
+        "qa"
+      ],
+      "filesSha256": {
+        "LICENSE.txt": "0663f2b10598bea4e2f676e06e47ca318f8952ba30788b4ae59ae027cf5b18df",
+        "SKILL.md": "468154fbdf9832deec242f5fb154b96b1a0667a6fd26dd050b3886c89c9c0c44",
+        "SOURCE.md": "9bc3b6553dcf4d12c7fdacadf0da439bdb4f1533a2208e94853dcffd0e31055f",
+        "manifest.json": "30fb79eb54808f2e303c5a5bba2a8e5ccc40fb26c36c2d70892be039437ae235",
+        "references/curated-references.json": "90ddb4a1e101757cd2e3f601d97fbb11af5202ff5f15c2196084cdee3b363612"
+      },
+      "origin": "own",
+      "validation": "documentation and fixture only; no Studio runtime, visual check or input"
+    }
+  ],
+  "acceptance": {
+    "layers": [
+      {
+        "scope": "siblings",
+        "property": "GuiObject.ZIndex",
+        "changesGeometry": false
+      },
+      {
+        "scope": "containers-on-same-face",
+        "property": "ZOffset",
+        "changesGeometry": false
+      },
+      {
+        "scope": "world-occlusion",
+        "property": "AlwaysOnTop",
+        "changesGeometry": false
+      }
+    ],
+    "input": [
+      {
+        "control": "mouse-console-no-tool",
+        "canPaint": false,
+        "canSelect": true
+      },
+      {
+        "control": "mouse-console-near-tool",
+        "canPaint": false,
+        "canSelect": true
+      },
+      {
+        "control": "mouse-authorized-paint-target",
+        "canPaint": true,
+        "canSelect": false
+      },
+      {
+        "control": "touch",
+        "requiresSeparateObservation": true
+      }
+    ],
+    "studioOutcome": "pending"
+  }
+}

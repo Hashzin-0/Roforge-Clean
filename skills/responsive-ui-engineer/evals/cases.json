@@ -1,0 +1,17 @@
+{
+  "positive":[
+    {"id":"responsive-hud","prompt":"Make this Roblox HUD responsive for phone portrait, landscape and desktop.","mustContain":["composition","reflow","CoreUISafeInsets","Device Emulator"]},
+    {"id":"stylequery-breakpoints","prompt":"Use StyleQuery and StyleSheet to adapt a panel by container width and viewport size.","mustContain":["StyleQuery","MinSize","ViewportDisplaySize","StyleSheet"]},
+    {"id":"safe-area","prompt":"Fix buttons hidden by mobile notches and Roblox topbar using ScreenInsets.","mustContain":["ScreenInsets","CoreUISafeInsets","TopbarSafeInsets"]},
+    {"id":"input-adaptation","prompt":"Adapt the same UI for touch, keyboard mouse and gamepad based on PreferredInput.","mustContain":["PreferredInput","Touch","Gamepad","Keyboard/mouse"]},
+    {"id":"accessible-text","prompt":"Make labels adapt to PreferredTextSize and long localized strings without unreadable TextScaled.","mustContain":["PreferredTextSize","AutomaticSize","TextWrapped","TextScaled"]}
+  ],
+  "negative":[
+    {"id":"motion-only","prompt":"Build a TweenService motion engine with spring animation and cancelable transitions.","mustNotContainSkill":true},
+    {"id":"inventory-domain","prompt":"Design inventory data ownership, item sorting, persistence, trading and equip rules.","mustNotContainSkill":true},
+    {"id":"3d-viewer","prompt":"Create a ViewportFrame creature viewer with camera orbit and lighting.","mustNotContainSkill":true},
+    {"id":"reverse-engineering","prompt":"Rebuild this UI screenshot pixel by pixel in Roblox Studio.","mustNotContainSkill":true},
+    {"id":"broad-architecture","prompt":"Design the entire UI architecture, routing and component contracts for my Roblox game.","mustNotContainSkill":true}
+  ],
+  "requiredConcepts":["StyleQuery","StyleSheet","ScreenInsets","CoreUISafeInsets","PreferredInput","PreferredTextSize","ViewportDisplaySize","AutomaticSize","UIAspectRatioConstraint","UISizeConstraint","UIFlexItem","Device Emulator","Controller Emulator","reflow"]
+}

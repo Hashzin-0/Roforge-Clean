@@ -1,0 +1,260 @@
+{
+  "schemaVersion": 1,
+  "catalogHead": "35f4223d00dc069a6b424e7f9aa352bc78e55e1b",
+  "language": "pt-BR",
+  "adaptations": true,
+  "catalogProfiles": [
+    {
+      "slug": "nixera-revisor-ordem-entregas",
+      "kind": "agent",
+      "title": "Revisor da ordem de entregas no Roblox",
+      "upstreamRepo": "Nixera-Studio/roblox-ai-studio",
+      "upstreamCommit": "c88d2e57a5ca52381b49f488ee13a0fd7c3beae9",
+      "sourcePath": "backend/src/agents/specialists.ts#L46-L55",
+      "sourceUrl": "https://github.com/Nixera-Studio/roblox-ai-studio/blob/c88d2e57a5ca52381b49f488ee13a0fd7c3beae9/backend/src/agents/specialists.ts#L46-L55",
+      "sourceLanguage": "en",
+      "sourceRole": "planner",
+      "sourceGitBlobSha1": "0044c039bf9f1adb78bebb40a1519fc9ee9ec4da",
+      "sourceSha256": "2bd67217967c4bb5da8657b0d9a7aa0704a2cc46259ca250ff2956eb09e2e4e4",
+      "sourceFragmentSha256": "4dbb19b9c7d55075cfa6651467f63e46435eebfb4d1b572a1e65f6b44dc4892a",
+      "sourceLines": [
+        46,
+        55
+      ],
+      "license": "MIT",
+      "licenseUrl": "https://github.com/Nixera-Studio/roblox-ai-studio/blob/c88d2e57a5ca52381b49f488ee13a0fd7c3beae9/LICENSE",
+      "licenseSha256": "87c6ec4244be0a2d5d6dcefcc36345eb27d9384b7e8bdf368614fe50ffb2293b",
+      "licenseGitBlobSha1": "b63cab9054ceadf3c79c9192741b8a2cbbf3e8ab",
+      "copyright": "Copyright (c) 2026 AI Studio contributors",
+      "qualityMarker": "matriz de entrega e dependência",
+      "provenanceMethod": "Git HEAD público + árvore de arquivo codeload fixada pelo commit; blobs calculados dos bytes originais",
+      "closestCatalogEntries": [
+        "donchitos-producer",
+        "hayukataishi-revisor-decisoes-marco",
+        "andrian-revisor-montagem-interface"
+      ],
+      "distinctiveness": "Identifica se as saídas dependem de uma fronteira comum para integração; não estima cronograma, aprova requisitos ou mapeia a árvore da interface.",
+      "files": {
+        "AGENT.md": "b979ecf741aa273f04eab25a24261cf93fa4cccb9b0fa573920d5ede20bb249e",
+        "LICENSE.txt": "87c6ec4244be0a2d5d6dcefcc36345eb27d9384b7e8bdf368614fe50ffb2293b",
+        "SOURCE.md": "bb0c362d26cdc00e2fd808aee11a719993c5df2ec5b7179e47bdf6516e676c7f"
+      },
+      "lexicalDedup": {
+        "legacyAgentFilesChecked": 80,
+        "topLegacySlug": "izzy-revisor-estados-interativos",
+        "legacyTrigramJaccard": 0.0077,
+        "topInternalTrigramJaccard": 0.0103
+      }
+    },
+    {
+      "slug": "nixera-revisor-cobertura-contagem",
+      "kind": "agent",
+      "title": "Revisor da contagem e alcance dos testes Roblox",
+      "upstreamRepo": "Nixera-Studio/roblox-ai-studio",
+      "upstreamCommit": "c88d2e57a5ca52381b49f488ee13a0fd7c3beae9",
+      "sourcePath": "backend/src/agents/specialists.ts#L75-L91",
+      "sourceUrl": "https://github.com/Nixera-Studio/roblox-ai-studio/blob/c88d2e57a5ca52381b49f488ee13a0fd7c3beae9/backend/src/agents/specialists.ts#L75-L91",
+      "sourceLanguage": "en",
+      "sourceRole": "tester",
+      "sourceGitBlobSha1": "0044c039bf9f1adb78bebb40a1519fc9ee9ec4da",
+      "sourceSha256": "2bd67217967c4bb5da8657b0d9a7aa0704a2cc46259ca250ff2956eb09e2e4e4",
+      "sourceFragmentSha256": "af8c134613125bb6def1d5c48359b223165811c7328316e16d9ebee1c1ee260b",
+      "sourceLines": [
+        75,
+        91
+      ],
+      "license": "MIT",
+      "licenseUrl": "https://github.com/Nixera-Studio/roblox-ai-studio/blob/c88d2e57a5ca52381b49f488ee13a0fd7c3beae9/LICENSE",
+      "licenseSha256": "87c6ec4244be0a2d5d6dcefcc36345eb27d9384b7e8bdf368614fe50ffb2293b",
+      "licenseGitBlobSha1": "b63cab9054ceadf3c79c9192741b8a2cbbf3e8ab",
+      "copyright": "Copyright (c) 2026 AI Studio contributors",
+      "qualityMarker": "tabela de casos e execução",
+      "provenanceMethod": "Git HEAD público + árvore de arquivo codeload fixada pelo commit; blobs calculados dos bytes originais",
+      "closestCatalogEntries": [
+        "donchitos-qa-lead",
+        "gatekeeper-revisor-observaveis-qa",
+        "tencent-revisor-frescor-evidencias"
+      ],
+      "distinctiveness": "Concilia contagem dos casos executados e os que faltam; não formula observáveis de uma asserção, nem aplica critérios de vigência de uma build.",
+      "files": {
+        "AGENT.md": "6763f87f39b63c16ec9488da1071b98f5c43ac86f0f4c6cc49aa36702c2f76b0",
+        "LICENSE.txt": "87c6ec4244be0a2d5d6dcefcc36345eb27d9384b7e8bdf368614fe50ffb2293b",
+        "SOURCE.md": "ed2ffc5debc8df73ed1faabfc93bdcde05b367bb634a0d831446c7eccdd8651d"
+      },
+      "lexicalDedup": {
+        "legacyAgentFilesChecked": 80,
+        "topLegacySlug": "roagent-revisor-contextos-edicao-sessao",
+        "legacyTrigramJaccard": 0.006,
+        "topInternalTrigramJaccard": 0.0084
+      }
+    },
+    {
+      "slug": "jashan-revisor-ausencia-valores-ui",
+      "kind": "agent",
+      "title": "Revisor de valores ausentes na apresentação Roblox",
+      "upstreamRepo": "JashanMaan28/roblox-agent-kit",
+      "upstreamCommit": "be1f2b79fa8950e5cff3f9528bb6c66349607d46",
+      "sourcePath": "agents/roblox-reviewer.md#L40-L46",
+      "sourceUrl": "https://github.com/JashanMaan28/roblox-agent-kit/blob/be1f2b79fa8950e5cff3f9528bb6c66349607d46/agents/roblox-reviewer.md#L40-L46",
+      "sourceLanguage": "en",
+      "sourceRole": "roblox-reviewer: typing and correctness",
+      "sourceGitBlobSha1": "5ada3d23a2fd2e401bb8d7aa17b342ceeff0128b",
+      "sourceSha256": "4a7599a722282d0d613c76e251ac6147ce573aec78d6dab3673f920d5273ece9",
+      "sourceFragmentSha256": "e42df2b378e11efe4930e105f89ccd04c47639240d520cbd435695e62b286422",
+      "sourceLines": [
+        40,
+        46
+      ],
+      "license": "MIT",
+      "licenseUrl": "https://github.com/JashanMaan28/roblox-agent-kit/blob/be1f2b79fa8950e5cff3f9528bb6c66349607d46/LICENSE",
+      "licenseSha256": "dc7c091a7cd686cf446e89cde57c553349157703cf6a994fc9a07140fc433f51",
+      "licenseGitBlobSha1": "86c4b0c691095cd3d418f7d83aa2d8cd37d06788",
+      "copyright": "Copyright (c) 2026 Jashanpreet Singh",
+      "qualityMarker": "quadro ausência, vazio e padrão",
+      "provenanceMethod": "Git HEAD público + árvore de arquivo codeload fixada pelo commit; blobs calculados dos bytes originais",
+      "closestCatalogEntries": [
+        "luumen-luau-types",
+        "izzy-revisor-estados-interativos",
+        "andrian-revisor-montagem-interface"
+      ],
+      "distinctiveness": "Apura significado do opcional apresentado ao jogador; não ensina tipos, revisa foco ou procura nós na hierarquia.",
+      "files": {
+        "AGENT.md": "1eaedfc901dd942289cd585712e8535574aa9edc5ca32f0882847d7e9c0617be",
+        "LICENSE.txt": "dc7c091a7cd686cf446e89cde57c553349157703cf6a994fc9a07140fc433f51",
+        "SOURCE.md": "3bf3b235b5e1c9dab59a2088d08862acd4be8dd6a67650a05b9ea05092482438"
+      },
+      "lexicalDedup": {
+        "legacyAgentFilesChecked": 80,
+        "topLegacySlug": "gatekeeper-revisor-paleta-entre-ambientes",
+        "legacyTrigramJaccard": 0.0059,
+        "topInternalTrigramJaccard": 0.0043
+      }
+    },
+    {
+      "slug": "arcade-revisor-contorno-alpha",
+      "kind": "agent",
+      "title": "Revisor de bordas transparentes de sprites 2D",
+      "upstreamRepo": "takeshijuan/arcade-relay",
+      "upstreamCommit": "b2472fa7acb24c6ce8b8d2ad9c88f36a5d90aeee",
+      "sourcePath": ".claude/agents/art-reviewer.md",
+      "sourceUrl": "https://github.com/takeshijuan/arcade-relay/blob/b2472fa7acb24c6ce8b8d2ad9c88f36a5d90aeee/.claude/agents/art-reviewer.md",
+      "sourceLanguage": "ja-JP",
+      "sourceRole": "art-reviewer",
+      "sourceGitBlobSha1": "42f4418211c8229bd9f3197d8cd1e9d93fd00803",
+      "sourceSha256": "b933fb56d625eac9ba92d02e1c762bd3394bdfd9a6fa6cd8dd9286d187b0a1a8",
+      "sourceFragmentSha256": "b933fb56d625eac9ba92d02e1c762bd3394bdfd9a6fa6cd8dd9286d187b0a1a8",
+      "sourceLines": [
+        1,
+        102
+      ],
+      "license": "MIT",
+      "licenseUrl": "https://github.com/takeshijuan/arcade-relay/blob/b2472fa7acb24c6ce8b8d2ad9c88f36a5d90aeee/LICENSE",
+      "licenseSha256": "3e442f67954225848b9881a74a75d730cbe7c9f0e42abadf2568d54c546b3b47",
+      "licenseGitBlobSha1": "70a67287ab700f59ef05921ebdd93e03c2072c82",
+      "copyright": "Copyright (c) 2026 ArcadeRelay contributors",
+      "qualityMarker": "comparação de borda em dois fundos",
+      "provenanceMethod": "Git HEAD público + árvore de arquivo codeload fixada pelo commit; blobs calculados dos bytes originais",
+      "closestCatalogEntries": [
+        "mrcalderon-2d-artist",
+        "roagent-revisor-captura-e-oclusao",
+        "tencent-revisor-fundos-rolagem"
+      ],
+      "distinctiveness": "Inspeciona somente borda e alfa na mesma imagem em dois fundos e escalas, não estilo geral, oclusão ou continuidade de panos de fundo.",
+      "files": {
+        "AGENT.md": "7b41eaf2fc7a21a7eb5b78ea7df32115ca17312fdad9dd698141c4492f4f58c3",
+        "LICENSE.txt": "3e442f67954225848b9881a74a75d730cbe7c9f0e42abadf2568d54c546b3b47",
+        "SOURCE.md": "078bcf138d3e45ce4371cafea05f337c3c4aea6e9763e8c72a279c8a4beedd29"
+      },
+      "lexicalDedup": {
+        "legacyAgentFilesChecked": 80,
+        "topLegacySlug": "gatekeeper-revisor-custo-sombras",
+        "legacyTrigramJaccard": 0.0058,
+        "topInternalTrigramJaccard": 0.0043
+      }
+    },
+    {
+      "slug": "arcade-revisor-hipotese-diversao",
+      "kind": "agent",
+      "title": "Revisor de hipóteses de diversão no protótipo",
+      "upstreamRepo": "takeshijuan/arcade-relay",
+      "upstreamCommit": "b2472fa7acb24c6ce8b8d2ad9c88f36a5d90aeee",
+      "sourcePath": ".claude/agents/design-reviewer.md",
+      "sourceUrl": "https://github.com/takeshijuan/arcade-relay/blob/b2472fa7acb24c6ce8b8d2ad9c88f36a5d90aeee/.claude/agents/design-reviewer.md",
+      "sourceLanguage": "ja-JP",
+      "sourceRole": "design-reviewer",
+      "sourceGitBlobSha1": "2369304915cc80bd4412d4031e9bac963e7e8e09",
+      "sourceSha256": "c886a5118bf2b54ffb4ea33041e7b08634459271343478076691d65f0e843c82",
+      "sourceFragmentSha256": "c886a5118bf2b54ffb4ea33041e7b08634459271343478076691d65f0e843c82",
+      "sourceLines": [
+        1,
+        81
+      ],
+      "license": "MIT",
+      "licenseUrl": "https://github.com/takeshijuan/arcade-relay/blob/b2472fa7acb24c6ce8b8d2ad9c88f36a5d90aeee/LICENSE",
+      "licenseSha256": "3e442f67954225848b9881a74a75d730cbe7c9f0e42abadf2568d54c546b3b47",
+      "licenseGitBlobSha1": "70a67287ab700f59ef05921ebdd93e03c2072c82",
+      "copyright": "Copyright (c) 2026 ArcadeRelay contributors",
+      "qualityMarker": "quadro hipótese e sinal contrário",
+      "provenanceMethod": "Git HEAD público + árvore de arquivo codeload fixada pelo commit; blobs calculados dos bytes originais",
+      "closestCatalogEntries": [
+        "donchitos-prototyper",
+        "toilanguyen-game-creative-director",
+        "stahura-revisor-jornadas-alcancaveis"
+      ],
+      "distinctiveness": "Apura sinais observáveis pró/contra uma hipótese de interesse, não produz o protótipo, escolhe direção criativa, nem resolve alcance documental de uma jornada.",
+      "files": {
+        "AGENT.md": "0bcb294dd5c31731bb63e1a0d476fc42a954ee7932011fb768b9e05fe63f4acd",
+        "LICENSE.txt": "3e442f67954225848b9881a74a75d730cbe7c9f0e42abadf2568d54c546b3b47",
+        "SOURCE.md": "b2cbfbeeba8b8f9613ae6b4bcd2327b8e0990866e38a730dc9eda5cba661f8b6"
+      },
+      "lexicalDedup": {
+        "legacyAgentFilesChecked": 80,
+        "topLegacySlug": "gatekeeper-revisor-paleta-entre-ambientes",
+        "legacyTrigramJaccard": 0.0059,
+        "topInternalTrigramJaccard": 0.0041
+      }
+    },
+    {
+      "slug": "arcade-revisor-retomada-progresso",
+      "kind": "agent",
+      "title": "Revisor de retomada de progresso entre sessões",
+      "upstreamRepo": "takeshijuan/arcade-relay",
+      "upstreamCommit": "b2472fa7acb24c6ce8b8d2ad9c88f36a5d90aeee",
+      "sourcePath": ".claude/agents/qa-lead.md",
+      "sourceUrl": "https://github.com/takeshijuan/arcade-relay/blob/b2472fa7acb24c6ce8b8d2ad9c88f36a5d90aeee/.claude/agents/qa-lead.md",
+      "sourceLanguage": "ja-JP",
+      "sourceRole": "qa-lead",
+      "sourceGitBlobSha1": "97b9437b7334979a161af98316f883ef9f1a6dd9",
+      "sourceSha256": "5862b70263d0054f22934ffb0c70db3c34a27c580261e63e1bb3ac937243eec0",
+      "sourceFragmentSha256": "5862b70263d0054f22934ffb0c70db3c34a27c580261e63e1bb3ac937243eec0",
+      "sourceLines": [
+        1,
+        94
+      ],
+      "license": "MIT",
+      "licenseUrl": "https://github.com/takeshijuan/arcade-relay/blob/b2472fa7acb24c6ce8b8d2ad9c88f36a5d90aeee/LICENSE",
+      "licenseSha256": "3e442f67954225848b9881a74a75d730cbe7c9f0e42abadf2568d54c546b3b47",
+      "licenseGitBlobSha1": "70a67287ab700f59ef05921ebdd93e03c2072c82",
+      "copyright": "Copyright (c) 2026 ArcadeRelay contributors",
+      "qualityMarker": "linha de estado antes e depois da retomada",
+      "provenanceMethod": "Git HEAD público + árvore de arquivo codeload fixada pelo commit; blobs calculados dos bytes originais",
+      "closestCatalogEntries": [
+        "rodesigner-roblox-data-saves",
+        "stahura-revisor-jornadas-alcancaveis",
+        "roagent-revisor-contextos-edicao-sessao"
+      ],
+      "distinctiveness": "Compara duas sessões para prova funcional da retomada de progresso; não edita dados, audita caminhos no papel ou compara edição/cliente/servidor no mesmo teste.",
+      "files": {
+        "AGENT.md": "2ac57dd2e5c6f66ae1481aebb842f5d88bc5c37716bab27ac598926f5d7aeb45",
+        "LICENSE.txt": "3e442f67954225848b9881a74a75d730cbe7c9f0e42abadf2568d54c546b3b47",
+        "SOURCE.md": "9e4151689319eb702e6b52feb3e114a5156f83bd8495ecd3e5490fa1b6d26bde"
+      },
+      "lexicalDedup": {
+        "legacyAgentFilesChecked": 80,
+        "topLegacySlug": "andrian-revisor-montagem-interface",
+        "legacyTrigramJaccard": 0.0108,
+        "topInternalTrigramJaccard": 0.0103
+      }
+    }
+  ]
+}

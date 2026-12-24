@@ -1,0 +1,114 @@
+{
+  "catalogProfiles": [
+    {
+      "slug": "obsidiannotes-indice-portavel-de-producao-roblox",
+      "kind": "skill",
+      "title": "Montar um índice portátil de documentação Roblox",
+      "description": "Organize referências, decisões e evidências da mesma feature para navegar no Obsidian e no GitHub sem depender de plugins ou de nomes ambíguos.",
+      "tags": [
+        "roblox-studio",
+        "obsidian",
+        "doom",
+        "documentação",
+        "procedência"
+      ],
+      "category": "Produção Roblox Studio",
+      "license": "MIT",
+      "author": "Roforge / Mark Rogers e colaboradores de obsidian-notes",
+      "authorUrl": "https://github.com/m4bwav/obsidian-notes",
+      "sourceUrl": "https://github.com/m4bwav/obsidian-notes/blob/1403e9e86b6f3c39d95a5e60de20def72087d0f9/skills/obsidian-notes/SKILL.md#L26-L35",
+      "curatedMarkdown": true,
+      "sourceRevision": "1403e9e86b6f3c39d95a5e60de20def72087d0f9",
+      "rightsUrl": "https://github.com/m4bwav/obsidian-notes/blob/1403e9e86b6f3c39d95a5e60de20def72087d0f9/LICENSE",
+      "startLine": 26,
+      "endLine": 35,
+      "sourceGitBlob": "67ce2b5a2b9f2254dd77f5d386bf42f92aefec11",
+      "sourceSha256": "50440eb4cef290e3140859d5eb647d6d14c778a5fd9e56a3fdb374f9da40604e",
+      "sourceSectionSha256": "c050bfc6fa16aee3e7a26844c8e3da4e85e1124c1ae3365c24c6804d24fbc211",
+      "licenseSha256": "0f911415121dac441ce1367ad34bcc0ded24eee1f7cdf2a316e1e9801568f464",
+      "files": {
+        "SKILL.md": "10bd23b22ee0df7c965ab1a80477a409222e6e394e0f650cac357dc823f62ad9",
+        "SOURCE.md": "4cb2780512cebb3918342ee0afc12f9918fe551f12566a401a337f6c86d4d195",
+        "LICENSE.txt": "0f911415121dac441ce1367ad34bcc0ded24eee1f7cdf2a316e1e9801568f464"
+      },
+      "markers": [
+        "Índice primeiro",
+        "Caminho e maiúsculas",
+        "Fonte não é aprovação"
+      ],
+      "executedInStudio": false,
+      "dedup": {
+        "compared": 334,
+        "nearest": [
+          [
+            0.004975124378109453,
+            "creatordocs-animacao-cancelamento-revisao"
+          ],
+          [
+            0.0031496062992125984,
+            "creatordocs-streaming-ciclo-cliente"
+          ],
+          [
+            0.0017793594306049821,
+            "ivar-revisor-referencias-funcoes-luau"
+          ]
+        ]
+      }
+    },
+    {
+      "slug": "vaultlint-revisor-preflight-roblox-doom",
+      "kind": "agent",
+      "title": "Revisor documental de links antes de integrar ao Doom",
+      "description": "Audita notas Roblox autorizadas e separa alvo inexistente, âncora quebrada, referência ambígua e ausência de licença sem editar ou restaurar nada.",
+      "tags": [
+        "roblox-studio",
+        "obsidian",
+        "doom",
+        "documentação",
+        "procedência"
+      ],
+      "category": "Produção Roblox Studio",
+      "license": "MIT",
+      "author": "Roforge / Angel Valle Jr. e colaboradores de vaultlint",
+      "authorUrl": "https://github.com/avjcodes/vaultlint",
+      "sourceUrl": "https://github.com/avjcodes/vaultlint/blob/4ef813a1e700a65d85d97774be66d93a7ca70b4b/README.md#L5-L13",
+      "curatedMarkdown": true,
+      "sourceRevision": "4ef813a1e700a65d85d97774be66d93a7ca70b4b",
+      "rightsUrl": "https://github.com/avjcodes/vaultlint/blob/4ef813a1e700a65d85d97774be66d93a7ca70b4b/LICENSE",
+      "startLine": 5,
+      "endLine": 13,
+      "sourceGitBlob": "e1a435b3cec3ffd3599a1783d86c961a446cfd41",
+      "sourceSha256": "221af811256632940b949dcb77ed0b0e681b7b9106c883a60d0290eca7c880b9",
+      "sourceSectionSha256": "c162429db397409176ac1d74c575b643c5cfc727a0a3a1a68708480642e0823c",
+      "licenseSha256": "1a46bbe5a1b6e05d79355c1a8034a62c41918591e03f327713d2f9fed5a9c329",
+      "files": {
+        "AGENT.md": "883a891bf64d0c7da66db84d2074fa0ed29dd6c7b4d16401128a4c312eb9db4a",
+        "SOURCE.md": "f4bdbf51692f5522f14b8a97985363f3e3a4da54b0af480075ff9d4f81f10ac5",
+        "LICENSE.txt": "1a46bbe5a1b6e05d79355c1a8034a62c41918591e03f327713d2f9fed5a9c329"
+      },
+      "markers": [
+        "Destino ausente",
+        "Órfã não é apagável",
+        "Relatório somente leitura"
+      ],
+      "executedInStudio": false,
+      "dedup": {
+        "compared": 334,
+        "nearest": [
+          [
+            0.0035587188612099642,
+            "aronov-npc-navegacao-recuperacao-review"
+          ],
+          [
+            0.0032733224222585926,
+            "creatordocs-revisor-aura-hud-foco-e-progresso"
+          ],
+          [
+            0.0020325203252032522,
+            "creatordocs-revisor-icone-padronizacao-e-leitura"
+          ]
+        ]
+      }
+    }
+  ]
+}

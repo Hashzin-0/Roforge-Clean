@@ -1,0 +1,13 @@
+interface:
+  display_name: "Roblox Unit Testing"
+  short_description: "Write and run deterministic Luau unit tests"
+  default_prompt: "Use $roblox-unit-testing to add or run contract-focused Luau unit tests for this module."
+
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "Roblox_Studio"
+      description: "Roblox Studio MCP server for Luau test authoring and execution"
+
+policy:
+  allow_implicit_invocation: true

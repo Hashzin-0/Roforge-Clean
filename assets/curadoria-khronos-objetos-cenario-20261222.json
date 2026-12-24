@@ -1,0 +1,459 @@
+{
+  "schemaVersion": 1,
+  "sourceRepository": "https://github.com/KhronosGroup/glTF-Sample-Assets",
+  "sourceCommit": "6927e3f720516e33929f0361d564a2c075f4b3d2",
+  "items": [
+    {
+      "slug": "khronos-janela-trincada",
+      "category": "3d",
+      "title": "Janela de guilhotina com vidro trincado",
+      "sourceModel": "GlassBrokenWindow",
+      "sourceUrl": "https://github.com/KhronosGroup/glTF-Sample-Assets/blob/6927e3f720516e33929f0361d564a2c075f4b3d2/Models/GlassBrokenWindow/glTF-Binary/GlassBrokenWindow.glb",
+      "sourceGitBlob": "2ee43b1c7bb054d71726bc0163e11316daf76061",
+      "sourceBytes": 1076624,
+      "sourceSha256": "66c4261fc0f5fe77f11a4f457b61774e5c7f43f9a382b49720cef0e128738416",
+      "licenseUrl": "https://github.com/KhronosGroup/glTF-Sample-Assets/blob/6927e3f720516e33929f0361d564a2c075f4b3d2/Models/GlassBrokenWindow/LICENSE.md",
+      "sourceLicenseSha256": "92873069253a4a3f3ed22746e3b703b626a2475f6e3082504b24b118ea2dadab",
+      "license": "CC-BY-4.0",
+      "credits": [
+        {
+          "artist": "Eric Chadwick",
+          "year": 2023,
+          "owner": "Wayfair",
+          "what": "Entire asset",
+          "spdx": "CC-BY-4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/legalcode"
+        }
+      ],
+      "edits": "Texturas maiores reduzidas a 512 px, sem alterar os vértices.",
+      "meshCount": 3,
+      "triangleCount": 987,
+      "vertexCount": 984,
+      "textureChanges": [
+        {
+          "sourcePixels": [
+            1024,
+            1024
+          ],
+          "deliveredPixels": [
+            512,
+            512
+          ],
+          "sourceSha256": "862eca745f3fce1e8ae5ae57def16b6f2a545c15d0553d7a8903273fa27e8136",
+          "deliveredSha256": "3d4973edc29b8fc136dd8ba89e324cd7f773e228e8ab9459e499e493f402c28d",
+          "normalMap": true
+        },
+        {
+          "sourcePixels": [
+            1024,
+            1024
+          ],
+          "deliveredPixels": [
+            512,
+            512
+          ],
+          "sourceSha256": "a7ac11cd2553de8e115f2c6df40889bd08b1b508a84139b0d623b2ec06fe99aa",
+          "deliveredSha256": "1cffcb9a87c65abe04fddce7e1f80f1216c19d7e9da023eb954b0043953b5c55",
+          "normalMap": false
+        },
+        {
+          "sourcePixels": [
+            1024,
+            1024
+          ],
+          "deliveredPixels": [
+            512,
+            512
+          ],
+          "sourceSha256": "1d0f741258cccebcdd47bb98f22c40765b128bcdcb34043c9f11cc6d9f86c5f9",
+          "deliveredSha256": "afa314eab1d0603ea173794fcc43523d568c4c3169d9b0e1bd4d1d275bed23a6",
+          "normalMap": false
+        },
+        {
+          "sourcePixels": [
+            1024,
+            1024
+          ],
+          "deliveredPixels": [
+            512,
+            512
+          ],
+          "sourceSha256": "1de237f17c66bfa9b1ef37d684e1380d83cc549762c71f7c20d109afdd0f7d66",
+          "deliveredSha256": "422d8aaf712a2dc6aa3099ed1f0dcc09fcef23e5bce5a23145f80a4999482d6d",
+          "normalMap": false
+        },
+        {
+          "sourcePixels": [
+            256,
+            256
+          ],
+          "deliveredPixels": [
+            256,
+            256
+          ],
+          "sourceSha256": "f3069fe3bffccc53acda21afe762911d14c33f4c7eef09ebaa9f5102edbdbbd4",
+          "deliveredSha256": "f3069fe3bffccc53acda21afe762911d14c33f4c7eef09ebaa9f5102edbdbbd4",
+          "normalMap": false
+        }
+      ],
+      "materialExtensions": [
+        "KHR_materials_transmission"
+      ],
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/khronos-objetos-cenario/modelos.zip",
+        "offset": 57,
+        "compressed": 288554,
+        "method": 8,
+        "bytes": 314060,
+        "sha256": "5adc15a9d014cfb6b474a24139ef3c25d8d14c798f07790a6e8380c827851181"
+      },
+      "geometrySha256": "4baa1c7e63ce3b119e562335d1e6dbe0ccd14bbf65faa6ce623b2e0524ebeeed",
+      "blenderValidation": {
+        "meshObjects": 3,
+        "triangles": 987,
+        "imagesDecoded": 5,
+        "vertices": 984
+      }
+    },
+    {
+      "slug": "khronos-vaso-arranjo-floral",
+      "category": "3d",
+      "title": "Arranjo floral em vaso transparente",
+      "sourceModel": "GlassVaseFlowers",
+      "sourceUrl": "https://github.com/KhronosGroup/glTF-Sample-Assets/blob/6927e3f720516e33929f0361d564a2c075f4b3d2/Models/GlassVaseFlowers/glTF-Binary/GlassVaseFlowers.glb",
+      "sourceGitBlob": "3be38c754941576462ff7baa71d438c101fe2bec",
+      "sourceBytes": 1819824,
+      "sourceSha256": "faa2e19329961652b585cc62132ef50b1d95dca8a6a2fd63409158e680563761",
+      "licenseUrl": "https://github.com/KhronosGroup/glTF-Sample-Assets/blob/6927e3f720516e33929f0361d564a2c075f4b3d2/Models/GlassVaseFlowers/LICENSE.md",
+      "sourceLicenseSha256": "e34640bf1d808120087059dfceda5dc2bce8db73ec70dcd332c1e3f4d17b2d10",
+      "license": "CC0-1.0",
+      "credits": [
+        {
+          "artist": "Eric Chadwick",
+          "year": "2023",
+          "owner": "Public",
+          "what": "Glass vase",
+          "spdx": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/legalcode"
+        },
+        {
+          "artist": "Rico Cilliers",
+          "year": "2023",
+          "owner": "Public",
+          "what": "Flowers",
+          "spdx": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/legalcode"
+        }
+      ],
+      "edits": "Texturas maiores reduzidas a 512 px, sem alterar os vértices. Selecionado o vaso com transparência alfa e suas flores; removida a montagem repetida com material transmissivo.",
+      "meshCount": 2,
+      "triangleCount": 7018,
+      "vertexCount": 4275,
+      "textureChanges": [
+        {
+          "sourcePixels": [
+            1024,
+            1024
+          ],
+          "deliveredPixels": [
+            512,
+            512
+          ],
+          "sourceSha256": "e1caf926a6e1ecef06bf97a6e03e0c2a40e554cc2f6999e5a98f3978ffd86fd5",
+          "deliveredSha256": "6b38246d88b03d11939eb239c61527824d59b2b403906923a1f6f25f0afbda3e",
+          "normalMap": true
+        },
+        {
+          "sourcePixels": [
+            1024,
+            1024
+          ],
+          "deliveredPixels": [
+            512,
+            512
+          ],
+          "sourceSha256": "bbc0594ed1155d041cc90cf7bf5f2d1224052938aa4fdbb7ae3cc693cba8e63e",
+          "deliveredSha256": "e3c1a8e672f8b9d092503c1eb12a1744704ca05531e0773633e85ec6b8076ebc",
+          "normalMap": false
+        },
+        {
+          "sourcePixels": [
+            1024,
+            1024
+          ],
+          "deliveredPixels": [
+            512,
+            512
+          ],
+          "sourceSha256": "840dc796c179fe5e902dbd02ff849beb2945a80f665c9df8e0e4c7121fdacea7",
+          "deliveredSha256": "3625155da9de715808f8885d3474ce54c3d621757f16095ccdd8cf02d1a9d440",
+          "normalMap": false
+        }
+      ],
+      "materialExtensions": [],
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/khronos-objetos-cenario/modelos.zip",
+        "offset": 289535,
+        "compressed": 672568,
+        "method": 8,
+        "bytes": 734380,
+        "sha256": "a3fb2aa23e735e9df94a4747a4935be763d087fd6159550ed2b484bdc2d83470"
+      },
+      "geometrySha256": "b50fff940c08ae0e62ac6f860a3bc34dfdbb2217761ac86c646a4dc4ad54531f",
+      "blenderValidation": {
+        "meshObjects": 2,
+        "triangles": 7018,
+        "imagesDecoded": 3,
+        "vertices": 4275
+      }
+    },
+    {
+      "slug": "khronos-cadeira-damasco",
+      "category": "3d",
+      "title": "Cadeira oval de veludo adamascado",
+      "sourceModel": "ChairDamaskPurplegold",
+      "sourceUrl": "https://github.com/KhronosGroup/glTF-Sample-Assets/blob/6927e3f720516e33929f0361d564a2c075f4b3d2/Models/ChairDamaskPurplegold/glTF-Binary/ChairDamaskPurplegold.glb",
+      "sourceGitBlob": "0f40b383c76e90b4e3fbc7410a870d75112de65d",
+      "sourceBytes": 2028924,
+      "sourceSha256": "9862ff753f25ca6738bf5924afbfde01b794fae73db3f94bcd8cdc7cc570d9bb",
+      "licenseUrl": "https://github.com/KhronosGroup/glTF-Sample-Assets/blob/6927e3f720516e33929f0361d564a2c075f4b3d2/Models/ChairDamaskPurplegold/LICENSE.md",
+      "sourceLicenseSha256": "b2f3fb5c0a3b0d7da0887e7da1ceb88e51f89d3a0d8869478c61352be0b1d030",
+      "license": "CC-BY-4.0",
+      "credits": [
+        {
+          "artist": "Eric Chadwick",
+          "year": "2021",
+          "owner": "Wayfair",
+          "what": "Models and Textures",
+          "spdx": "CC-BY-4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/legalcode"
+        }
+      ],
+      "edits": "Texturas maiores reduzidas a 512 px, sem alterar os vértices. Etiqueta de demonstração removida, incluindo seu material e imagem exclusivos.",
+      "meshCount": 10,
+      "triangleCount": 9952,
+      "vertexCount": 6250,
+      "textureChanges": [
+        {
+          "sourcePixels": [
+            512,
+            512
+          ],
+          "deliveredPixels": [
+            512,
+            512
+          ],
+          "sourceSha256": "78c7f4fa334223d0aa6dacb8d5044d9f63d84eb3d2e95881e578d53d4c3413ed",
+          "deliveredSha256": "78c7f4fa334223d0aa6dacb8d5044d9f63d84eb3d2e95881e578d53d4c3413ed",
+          "normalMap": true
+        },
+        {
+          "sourcePixels": [
+            512,
+            512
+          ],
+          "deliveredPixels": [
+            512,
+            512
+          ],
+          "sourceSha256": "348dce9735542af0f94108f268e249e7623ff13e34c30d759f2a484ba436d6d5",
+          "deliveredSha256": "348dce9735542af0f94108f268e249e7623ff13e34c30d759f2a484ba436d6d5",
+          "normalMap": false
+        },
+        {
+          "sourcePixels": [
+            512,
+            512
+          ],
+          "deliveredPixels": [
+            512,
+            512
+          ],
+          "sourceSha256": "6f985ac8ec698cab1ae7aeeb87d139b604d6169a516ca46593481ea25d0dcc10",
+          "deliveredSha256": "6f985ac8ec698cab1ae7aeeb87d139b604d6169a516ca46593481ea25d0dcc10",
+          "normalMap": false
+        },
+        {
+          "sourcePixels": [
+            512,
+            512
+          ],
+          "deliveredPixels": [
+            512,
+            512
+          ],
+          "sourceSha256": "048ac9e59d05b196bee1bdadfdf6a77589ee327fb3070bb4d773a760a60d3d49",
+          "deliveredSha256": "048ac9e59d05b196bee1bdadfdf6a77589ee327fb3070bb4d773a760a60d3d49",
+          "normalMap": false
+        },
+        {
+          "sourcePixels": [
+            128,
+            128
+          ],
+          "deliveredPixels": [
+            128,
+            128
+          ],
+          "sourceSha256": "4080414c4130c5faab79cd55bd2f749a1f788fc07b27fc9a146e4d79c759eb7f",
+          "deliveredSha256": "4080414c4130c5faab79cd55bd2f749a1f788fc07b27fc9a146e4d79c759eb7f",
+          "normalMap": false
+        },
+        {
+          "sourcePixels": [
+            512,
+            512
+          ],
+          "deliveredPixels": [
+            512,
+            512
+          ],
+          "sourceSha256": "8c2aa11647349bc357a64c0705348018a43e5a28a0b38b3037ac0b6c1eed2a65",
+          "deliveredSha256": "8c2aa11647349bc357a64c0705348018a43e5a28a0b38b3037ac0b6c1eed2a65",
+          "normalMap": true
+        },
+        {
+          "sourcePixels": [
+            512,
+            512
+          ],
+          "deliveredPixels": [
+            512,
+            512
+          ],
+          "sourceSha256": "a950098aaac0f86bae73a104a42deaa083afa023bb7c9e510c61a406c8c52594",
+          "deliveredSha256": "a950098aaac0f86bae73a104a42deaa083afa023bb7c9e510c61a406c8c52594",
+          "normalMap": false
+        },
+        {
+          "sourcePixels": [
+            512,
+            512
+          ],
+          "deliveredPixels": [
+            512,
+            512
+          ],
+          "sourceSha256": "d1525d1098930be141bf97527eaad08881c043641ebe1e43c091ebd443f40248",
+          "deliveredSha256": "d1525d1098930be141bf97527eaad08881c043641ebe1e43c091ebd443f40248",
+          "normalMap": false
+        }
+      ],
+      "materialExtensions": [
+        "KHR_materials_sheen",
+        "KHR_materials_specular",
+        "KHR_texture_transform"
+      ],
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/khronos-objetos-cenario/modelos.zip",
+        "offset": 963149,
+        "compressed": 1625755,
+        "method": 8,
+        "bytes": 1729604,
+        "sha256": "9bf8821fca864563c6fad66cb49911946923731d2a378096bbbde4844787630e"
+      },
+      "geometrySha256": "8fd58846ae6c727fcbe84c2e7e19879f959913889c9a27ce15d73f0038aec1f7",
+      "blenderValidation": {
+        "meshObjects": 10,
+        "triangles": 9952,
+        "imagesDecoded": 8,
+        "vertices": 6250
+      }
+    },
+    {
+      "slug": "khronos-peixe-barramundi",
+      "category": "3d",
+      "title": "Peixe barramundi texturizado",
+      "sourceModel": "BarramundiFish",
+      "sourceUrl": "https://github.com/KhronosGroup/glTF-Sample-Assets/blob/6927e3f720516e33929f0361d564a2c075f4b3d2/Models/BarramundiFish/glTF-Binary/BarramundiFish.glb",
+      "sourceGitBlob": "145f6e0fa39dbd0393e3002edb49907943f176d4",
+      "sourceBytes": 12488144,
+      "sourceSha256": "ecc3bafb6b00f2c8b810863c388e3768a7b7ea0d0335e8cb8c574c266e571f4a",
+      "licenseUrl": "https://github.com/KhronosGroup/glTF-Sample-Assets/blob/6927e3f720516e33929f0361d564a2c075f4b3d2/Models/BarramundiFish/LICENSE.md",
+      "sourceLicenseSha256": "668819801937f5b3c4602ca744ddf06ef104e809b36795954ccb9072581a1f08",
+      "license": "CC0-1.0",
+      "credits": [
+        {
+          "artist": "Microsoft",
+          "year": "2017",
+          "owner": "Public",
+          "what": "Everything",
+          "spdx": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/legalcode"
+        }
+      ],
+      "edits": "Texturas maiores reduzidas a 512 px, sem alterar os vértices.",
+      "meshCount": 1,
+      "triangleCount": 3864,
+      "vertexCount": 2188,
+      "textureChanges": [
+        {
+          "sourcePixels": [
+            2048,
+            2048
+          ],
+          "deliveredPixels": [
+            512,
+            512
+          ],
+          "sourceSha256": "c80f0a2b9752fb6fe1eda851afdad071b289982be036c1e6ee621592d64547c6",
+          "deliveredSha256": "5695dafdf19d7846cc6ff4b8448014cac9c6b2981ccd4eb5e8b3609be0c57051",
+          "normalMap": false
+        },
+        {
+          "sourcePixels": [
+            2048,
+            2048
+          ],
+          "deliveredPixels": [
+            512,
+            512
+          ],
+          "sourceSha256": "4a89d8a0bf9d960e17177411fb846eb9acbb737ab3c6c7716a8d97672e22fafc",
+          "deliveredSha256": "ee4dcfa139647102b0cb429d3232345f142ef4fa709786647b5b5388d227a50a",
+          "normalMap": false
+        },
+        {
+          "sourcePixels": [
+            2048,
+            2048
+          ],
+          "deliveredPixels": [
+            512,
+            512
+          ],
+          "sourceSha256": "089f8ff777a1ab63ceb26f5b77bc758ff9db944b59f579dc3aee4143e3bc8f9d",
+          "deliveredSha256": "4e6e553a6032c0a70dd3bcae5ca43d8c8bfd4320cf535544bc8ee61e698d0740",
+          "normalMap": true
+        }
+      ],
+      "materialExtensions": [],
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/khronos-objetos-cenario/modelos.zip",
+        "offset": 2589891,
+        "compressed": 907866,
+        "method": 8,
+        "bytes": 943152,
+        "sha256": "578856ef3056ba0f37a4d30b23c1a1342d049cc8da6855cdd7ead2a9ac8e91c6"
+      },
+      "geometrySha256": "1382349e4fe1e045e5099d0b9f91fe83a1b3644f7c9612a931554ac9d39291f7",
+      "blenderValidation": {
+        "meshObjects": 1,
+        "triangles": 3864,
+        "imagesDecoded": 3,
+        "vertices": 2188
+      }
+    }
+  ],
+  "packs": [
+    {
+      "path": "public/assets/files/khronos-objetos-cenario/modelos.zip",
+      "sha256": "e9330e82f292a411f5bb0a0694767898d37f431e9c555442d2b875dcb40b407d",
+      "bytes": 3499611
+    }
+  ]
+}

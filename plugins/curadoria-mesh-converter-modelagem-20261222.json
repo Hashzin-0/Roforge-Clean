@@ -1,0 +1,29 @@
+[
+  {
+    "slug": "kipuki-mesh-converter-studio",
+    "revision": "822eaaf703dbf0f33fc5d3562d26abb2df10676f",
+    "license": "MIT",
+    "sourceSnapshotUrl": "https://codeload.github.com/kipuki/roblox-mesh-converter-plugin/zip/822eaaf703dbf0f33fc5d3562d26abb2df10676f",
+    "sourceSnapshotSha256": "7fdec8911a8750e224f22e2f50b456da6789b31c194b84c3623305332de3b4cd",
+    "membersSha256": {
+      "MeshConverterPlugin.rbxmx": "8fcc227cf7826e39f2954ae30a18698f488f39c611a74c91b7583a4b6a1fed9a",
+      "LICENSE.txt": "b77e0decd6f138e5137a838dcc90912329fb8fd63da8cfc5f5e7fb034f620b3a",
+      "LEIA-ME.md": "56ea3b88fc7d00ad0751380b1d2611af83fc4e2670a2ebe79586fe345a7d2c38",
+      "README-UPSTREAM.md": "1ff1795eb09c77a0652c84d3cd8e873cb21f39ee62ba6ca777625d169d5283f7",
+      "init.server.luau": "93b086abfe53bd933bbd5f0be3757794ec713bb0665f6a6724580fc3cf4054d1",
+      "MeshConverter.luau": "77570c9fa42f73af7443be2a24c20b9824b4ed2bab9a38d2d942d8a846f23441",
+      "ORIGEM.txt": "120f47eedec4999692a671017f15eb5d1955b43c4283d4d3133f4644380466fb"
+    },
+    "xmlSourceHashes": {
+      "init.server.luau": "93b086abfe53bd933bbd5f0be3757794ec713bb0665f6a6724580fc3cf4054d1",
+      "MeshConverter.luau": "77570c9fa42f73af7443be2a24c20b9824b4ed2bab9a38d2d942d8a846f23441"
+    },
+    "ranStudio": false,
+    "ranPlugin": false,
+    "inspectedBehavior": [
+      "CreateMeshPartAsync",
+      "move filhos",
+      "substitui instância"
+    ]
+  }
+]

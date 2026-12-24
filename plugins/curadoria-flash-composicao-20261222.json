@@ -1,0 +1,378 @@
+[
+  {
+    "slug": "flash-materials-studio",
+    "originalXmlSha256": "3ecd8e785998384c812a571633c1643dd29bcbd7a66d8e3c79145a1b789da405",
+    "artifactUrl": "https://github.com/flshmodels/flash-materials/blob/4ebdf2af70491a0074e061af819970b3eab03827/FlashMaterials.rbxmx",
+    "revision": "4ebdf2af70491a0074e061af819970b3eab03827",
+    "rights": [
+      {
+        "component": "flshmodels/flash-materials",
+        "revision": "4ebdf2af70491a0074e061af819970b3eab03827",
+        "source": "https://github.com/flshmodels/flash-materials/blob/4ebdf2af70491a0074e061af819970b3eab03827/LICENSE",
+        "notice": "LICENSE.txt",
+        "noticeSha256": "9ced3df7057435e775e14300040c17c3446766993e56d7a30a5a662ad42116ba"
+      }
+    ],
+    "sourceHashes": [
+      {
+        "path": "src/Plugin.server.luau",
+        "sha256": "d1ac1d36b570a5d770339973d9d33312e9e7f1796b5789fe071225ee56ebc9f1"
+      },
+      {
+        "path": "src/Adapter.luau",
+        "sha256": "15f0cab04a269587855d4479a097c9feb04fa7eabcdf277daac6ba3f3dd94567"
+      },
+      {
+        "path": "src/Rules.luau",
+        "sha256": "af6436b47d08732ef0b01e407c203a698701c701af4e1e23643d445ffb24c954"
+      },
+      {
+        "path": "src/Scope.luau",
+        "sha256": "35019ba83894a92470f5f955e0879257e66703b3f5e0f74db25e5a6a1e998012"
+      },
+      {
+        "path": "src/Transaction.luau",
+        "sha256": "1ae22677a9b63f5a6099eab88e378eb007ff165b7f584324dbf90e135bb41251"
+      },
+      {
+        "path": "src/Ui.luau",
+        "sha256": "263c680ec3aac576c215bf87a7737fdea45df2e986bd028b34098f02d5b66af3"
+      }
+    ],
+    "inspectedLines": 341,
+    "includedZipContents": [
+      "FlashMaterials.rbxmx",
+      "LICENSE.txt",
+      "ORIGEM.txt"
+    ]
+  },
+  {
+    "slug": "flash-rename-studio",
+    "originalXmlSha256": "c51154b282b30d8bf42333d81c1fff554e771ca26252a269e4da1465baf43378",
+    "artifactUrl": "https://github.com/flshmodels/flash-rename/blob/4344aea93021797ff7114a0703ebacc4db7d28a3/FlashRename.rbxmx",
+    "revision": "4344aea93021797ff7114a0703ebacc4db7d28a3",
+    "rights": [
+      {
+        "component": "flshmodels/flash-rename",
+        "revision": "4344aea93021797ff7114a0703ebacc4db7d28a3",
+        "source": "https://github.com/flshmodels/flash-rename/blob/4344aea93021797ff7114a0703ebacc4db7d28a3/LICENSE",
+        "notice": "LICENSE.txt",
+        "noticeSha256": "9ced3df7057435e775e14300040c17c3446766993e56d7a30a5a662ad42116ba"
+      }
+    ],
+    "sourceHashes": [
+      {
+        "path": "src/Plugin.server.luau",
+        "sha256": "61549dba1744021865f60c67f02f9069c72ae87ef013c147c46677da5432e11a"
+      },
+      {
+        "path": "src/Adapter.luau",
+        "sha256": "bc28c2b7ea18ea5ef2cdb2ef4928eb98b32d4e2a44f5555974337e56222f44c0"
+      },
+      {
+        "path": "src/Rules.luau",
+        "sha256": "35a654605c5632806a95d7eb9987b08c48bec0e48cbd392c1ba17caee0f5c8fd"
+      },
+      {
+        "path": "src/Transaction.luau",
+        "sha256": "1ae22677a9b63f5a6099eab88e378eb007ff165b7f584324dbf90e135bb41251"
+      },
+      {
+        "path": "src/Ui.luau",
+        "sha256": "263c680ec3aac576c215bf87a7737fdea45df2e986bd028b34098f02d5b66af3"
+      }
+    ],
+    "inspectedLines": 321,
+    "includedZipContents": [
+      "FlashRename.rbxmx",
+      "LICENSE.txt",
+      "ORIGEM.txt"
+    ]
+  },
+  {
+    "slug": "flash-paths-studio",
+    "originalXmlSha256": "408b1def29b7c909e551c38a2f75fe4c98f632a2b84e8ba608932f61ebc05797",
+    "artifactUrl": "https://github.com/flshmodels/flash-paths/blob/863ea4f02b543679c69d626b1fe22756d5ff6269/FlashPaths.rbxmx",
+    "revision": "863ea4f02b543679c69d626b1fe22756d5ff6269",
+    "rights": [
+      {
+        "component": "flshmodels/flash-paths",
+        "revision": "863ea4f02b543679c69d626b1fe22756d5ff6269",
+        "source": "https://github.com/flshmodels/flash-paths/blob/863ea4f02b543679c69d626b1fe22756d5ff6269/LICENSE",
+        "notice": "LICENSE.txt",
+        "noticeSha256": "9ced3df7057435e775e14300040c17c3446766993e56d7a30a5a662ad42116ba"
+      }
+    ],
+    "sourceHashes": [
+      {
+        "path": "src/Plugin.server.luau",
+        "sha256": "53760c408e47f0d18f5f5e73048706eaccd25114ddc219c4b1ea4f10ec1844fe"
+      },
+      {
+        "path": "src/Adapter.luau",
+        "sha256": "e4a695823d24fb6181bde606a0ac86430f41372144a64a8dc559e2d3bca694b8"
+      },
+      {
+        "path": "src/Rules.luau",
+        "sha256": "a4f8fc337c89556a812532538721caf1ad7b2fb5284645731c29a49a16f2bc4a"
+      },
+      {
+        "path": "src/Ui.luau",
+        "sha256": "263c680ec3aac576c215bf87a7737fdea45df2e986bd028b34098f02d5b66af3"
+      }
+    ],
+    "inspectedLines": 255,
+    "includedZipContents": [
+      "FlashPaths.rbxmx",
+      "LICENSE.txt",
+      "ORIGEM.txt"
+    ]
+  },
+  {
+    "slug": "rules-of-third-studio",
+    "originalXmlSha256": "60f37a87f5469c98191505739e221c46809af0a1a3e4d3af3779499585b914be",
+    "artifactUrl": "https://github.com/ShortAspect/RulesOfThird/releases/download/1.0.0/RulesOfThird.rbxmx",
+    "revision": "9d9f6524263525f39255470ba24fb1e19083550d",
+    "rights": [
+      {
+        "component": "ShortAspect/RulesOfThird",
+        "revision": "9d9f6524263525f39255470ba24fb1e19083550d",
+        "source": "https://github.com/ShortAspect/RulesOfThird/blob/9d9f6524263525f39255470ba24fb1e19083550d/LICENSE.txt",
+        "notice": "LICENSE.txt",
+        "noticeSha256": "cc2b43970789b19103e5013ad173687c65fa09bacc5accc56d26b5101b48d1ac"
+      },
+      {
+        "component": "Elttob · Fusion",
+        "revision": "398b20c66d114d97d86c0c1d4e6d8d3a168b9d23",
+        "source": "https://github.com/dphfox/Fusion/blob/398b20c66d114d97d86c0c1d4e6d8d3a168b9d23/LICENSE",
+        "notice": "LICENSE-Fusion.txt",
+        "noticeSha256": "70852333ae39e80b088cd16f239ad92f34e77548a0b2e2269e85f61f5e37e292"
+      },
+      {
+        "component": "Quenty · Maid",
+        "revision": "d06e276dc6111e17c3c25d3e58768eb4e6bdc333",
+        "source": "https://github.com/Quenty/NevermoreEngine/blob/d06e276dc6111e17c3c25d3e58768eb4e6bdc333/LICENSE.md",
+        "notice": "LICENSE-Maid.txt",
+        "noticeSha256": "60e26acda133f119f8ba79f4c49192be17f587c2bb4092ff3649b99786a4b3a3"
+      }
+    ],
+    "sourceHashes": [
+      {
+        "path": "src/Assets/Frame.lua",
+        "sha256": "cd562d424b8ee5a112d76d42d0f82f569b08fd84b72d7e27b08084a04b958976"
+      },
+      {
+        "path": "src/Assets/Stroke.lua",
+        "sha256": "eb26338282fa4431d384f4c39c7706d82931cbb5a24ad5c33b807d4dfae39f47"
+      },
+      {
+        "path": "src/Main.client.lua",
+        "sha256": "123ea8abbcef161a05953befd03ac9374b7cce76c9e32d5bd2aaf4536af3048b"
+      },
+      {
+        "path": "src/Packages/Fusion/init.lua",
+        "sha256": "f253d448d156a987b7eca9c55c9492957f75f78d8c4f811086c26ccb5afb2543"
+      },
+      {
+        "path": "src/Packages/Fusion/Animation/Spring.lua",
+        "sha256": "81832470876238589bfa607bd34029f2878ab05e3320c2f984767ea4792302e4"
+      },
+      {
+        "path": "src/Packages/Fusion/Animation/SpringScheduler.lua",
+        "sha256": "c295a94782b43e95fee262d506049691a4c3817b21225439158b71ec53d69da1"
+      },
+      {
+        "path": "src/Packages/Fusion/Animation/Tween.lua",
+        "sha256": "b42f5d91da0db729c8c8b9bc6541df25a4d29f3e88408950b2598a5df07adfa3"
+      },
+      {
+        "path": "src/Packages/Fusion/Animation/TweenScheduler.lua",
+        "sha256": "5f4b983a21a80b3c1d53521a68ab11f0736b974b8fd03577555f6dff6007d27d"
+      },
+      {
+        "path": "src/Packages/Fusion/Animation/getTweenRatio.lua",
+        "sha256": "858e3dcdb82c4b6c3134c5e371be94af43406ff120cc91d1882aa6666b99e275"
+      },
+      {
+        "path": "src/Packages/Fusion/Animation/lerpType.lua",
+        "sha256": "f7f986ebe5fe8a59e10b008acde3afa663942cda20166e980e6dd5fa9e62b85a"
+      },
+      {
+        "path": "src/Packages/Fusion/Animation/packType.lua",
+        "sha256": "36175ee77495e678ae9b4a694c9aa1889276adce57a8b2fa2d70274543921fdc"
+      },
+      {
+        "path": "src/Packages/Fusion/Animation/springCoefficients.lua",
+        "sha256": "52918d1bad1b1f1738f4c980316217b05071677ff0ee56bac1435e50d81096d6"
+      },
+      {
+        "path": "src/Packages/Fusion/Animation/unpackType.lua",
+        "sha256": "bbfdaccc30e8b2cc272819e8a1eb4d493f3eab0c3a00c30d9874e284019c83c4"
+      },
+      {
+        "path": "src/Packages/Fusion/Colour/Oklab.lua",
+        "sha256": "047d6e705ea3c5d1b591a47934ed42583530107f538a369e596b69a4ba4effa8"
+      },
+      {
+        "path": "src/Packages/Fusion/Dependencies/captureDependencies.lua",
+        "sha256": "8a75a4d1402a334482a2111296cbc0065e6f9978a5f0d49879b0e6478497f60a"
+      },
+      {
+        "path": "src/Packages/Fusion/Dependencies/initDependency.lua",
+        "sha256": "9d39bd952db2a3a24e58c781611e207bedb782e1f4e4fc32388fed0bece1e77d"
+      },
+      {
+        "path": "src/Packages/Fusion/Dependencies/sharedState.lua",
+        "sha256": "15166be99184a3f3acc0e3701498860ce63a4a933fd41eb697cc11d32f619879"
+      },
+      {
+        "path": "src/Packages/Fusion/Dependencies/updateAll.lua",
+        "sha256": "b4a97b759b7801cf3e235e5b3e16d1fbdffb01aa73b141eaad82deb791800a8b"
+      },
+      {
+        "path": "src/Packages/Fusion/Dependencies/useDependency.lua",
+        "sha256": "4769e0cf3c124095d89a331d0a1f2545df3f62d8d8c10a4b8222634983fe47a8"
+      },
+      {
+        "path": "src/Packages/Fusion/Instances/Children.lua",
+        "sha256": "001bdd6588182967193a61e7ba090aaebe256fd35101b5e00baa1348309c4541"
+      },
+      {
+        "path": "src/Packages/Fusion/Instances/Cleanup.lua",
+        "sha256": "c8217675c72aa9754e42129c6a441edc0b4fc166e716a2a3fdcb5d9abbe8f5ee"
+      },
+      {
+        "path": "src/Packages/Fusion/Instances/Hydrate.lua",
+        "sha256": "8555b19e7c24857d1dcd262163cb8f9d19b0e9a0ee12b62688ff9caf154efa77"
+      },
+      {
+        "path": "src/Packages/Fusion/Instances/New.lua",
+        "sha256": "ff6b3a4dd7e83560a4d368836efa66448062e42a38983b65633064dd5ec6e909"
+      },
+      {
+        "path": "src/Packages/Fusion/Instances/OnChange.lua",
+        "sha256": "1f42d5338284360638b3f75aa2c7231bb0cc139dfd6dbdf58c62755af000322a"
+      },
+      {
+        "path": "src/Packages/Fusion/Instances/OnEvent.lua",
+        "sha256": "dd0adb1b4cc05a5f766dfff0717f35213a09c429b960444d13466996438f7ed0"
+      },
+      {
+        "path": "src/Packages/Fusion/Instances/Out.lua",
+        "sha256": "759191a20adfba7b570e59af93536808d92c2007582b3ddc443b0de282b136f0"
+      },
+      {
+        "path": "src/Packages/Fusion/Instances/Ref.lua",
+        "sha256": "34943d8111eff80586eb9a228d8cd65600d6fd9029fb1dd226fbaa69e16e1a61"
+      },
+      {
+        "path": "src/Packages/Fusion/Instances/applyInstanceProps.lua",
+        "sha256": "b93afa01d787c974654dc761c0b932c450c98069a714e30fe484bf93d7e80d7a"
+      },
+      {
+        "path": "src/Packages/Fusion/Instances/defaultProps.lua",
+        "sha256": "310f2f6b8d21c3a34b585fbcf5228dd2b828336b692ed6e1e8b82e5bd0b524b2"
+      },
+      {
+        "path": "src/Packages/Fusion/Logging/logError.lua",
+        "sha256": "6718a9e10d20039be480bf7c42c230f4101624e770ddb9150ee9cec6fe0229eb"
+      },
+      {
+        "path": "src/Packages/Fusion/Logging/logErrorNonFatal.lua",
+        "sha256": "8e33b5d7e72988a036b80fe06e58142841576bbdae2e02bd023009c291c55af3"
+      },
+      {
+        "path": "src/Packages/Fusion/Logging/logWarn.lua",
+        "sha256": "3da79398921831cf44f3523beab078920a49d41462ea58b826bcd68135219722"
+      },
+      {
+        "path": "src/Packages/Fusion/Logging/messages.lua",
+        "sha256": "1043cee1a20a41c165c3daca81b717368e6004fdf435026db0dfbd953d576a12"
+      },
+      {
+        "path": "src/Packages/Fusion/Logging/parseError.lua",
+        "sha256": "e1d57f01ca90eaeae918a7f146c8ed2d5b5a0e4ba3b4f022844a34a6354e6282"
+      },
+      {
+        "path": "src/Packages/Fusion/PubTypes.lua",
+        "sha256": "38c1ad7d122b4203aa6865121bc038a73be0646961c210d9af62c98045e38ae7"
+      },
+      {
+        "path": "src/Packages/Fusion/State/Computed.lua",
+        "sha256": "7a7749b1eec58d0d799bfa3990fd2e4e4458b22baffcb25f939b4d228ee0beb9"
+      },
+      {
+        "path": "src/Packages/Fusion/State/ForKeys.lua",
+        "sha256": "a439aa7fe81d07bafbdc16491ad00373796177620d2ddae166547476bfa10dd9"
+      },
+      {
+        "path": "src/Packages/Fusion/State/ForPairs.lua",
+        "sha256": "89e0e838e75b3b9162780a7500d391b495ed92552a9dd73b76a8602c628c6bd1"
+      },
+      {
+        "path": "src/Packages/Fusion/State/ForValues.lua",
+        "sha256": "74cabbeb0e4794b8d4d404dbf5062736d284d276a41e316d31b9b11549933574"
+      },
+      {
+        "path": "src/Packages/Fusion/State/Observer.lua",
+        "sha256": "bba2cc924d5ce8146f6c596744b5fe6cb7d5d61b69f83eb652dc46fa73f98633"
+      },
+      {
+        "path": "src/Packages/Fusion/State/Value.lua",
+        "sha256": "1b57d8af392c3137a230fc78e843860e20dccb8ae8b28137eef44bfeeb42f5eb"
+      },
+      {
+        "path": "src/Packages/Fusion/State/unwrap.lua",
+        "sha256": "284a3134d07f35a893e1973aaceda563f25e90439897b2191e0a9aaf53b8423a"
+      },
+      {
+        "path": "src/Packages/Fusion/Types.lua",
+        "sha256": "bd7097827ab272e7b42482626d64d363d1837223f2f3da889515194c3d9e4fb4"
+      },
+      {
+        "path": "src/Packages/Fusion/Utility/None.lua",
+        "sha256": "d8a384abcf704979d307f5df6b1b0db2b9c4b8461af8a0d27801463139b4f985"
+      },
+      {
+        "path": "src/Packages/Fusion/Utility/cleanup.lua",
+        "sha256": "daadc0c30fbbd1c9c876711d5fbfe81dedd91e78c6bf6df30c9ab65686c11281"
+      },
+      {
+        "path": "src/Packages/Fusion/Utility/doNothing.lua",
+        "sha256": "877271689e008b943762f435c81c6aefc5b97081d9a8bed823efc13e312d0ed6"
+      },
+      {
+        "path": "src/Packages/Fusion/Utility/isSimilar.lua",
+        "sha256": "436a068c8e6264f0042593adac4e4b0f81b91c55e0ff978ac3b84851269ba236"
+      },
+      {
+        "path": "src/Packages/Fusion/Utility/needsDestruction.lua",
+        "sha256": "e2823a9380ddf9e73e4155ba841859a9efa5144d505c9c14a2f04c4666286d2f"
+      },
+      {
+        "path": "src/Packages/Fusion/Utility/restrictRead.lua",
+        "sha256": "1ef160826e0dede18db907650ff42e04122bad3c03be277e9bd872cc77268952"
+      },
+      {
+        "path": "src/Packages/Fusion/Utility/xtypeof.lua",
+        "sha256": "205dd6434fc7f853f1aab7582edc2b0d27eb7f9e533a4e4ddce9a3b82cb85ec5"
+      },
+      {
+        "path": "src/Packages/FusionTypes.lua",
+        "sha256": "11c22c87375d85f60325e86849ea523d20c66349c1910ffdea0664bbb46880ae"
+      },
+      {
+        "path": "src/Packages/Maid.lua",
+        "sha256": "96e5e92cdebceef95ecf04b7e575de3d7b723bb6ae1aba16c9e73e6d14222151"
+      }
+    ],
+    "inspectedLines": 4706,
+    "includedZipContents": [
+      "LICENSE-Fusion.txt",
+      "LICENSE-Maid.txt",
+      "LICENSE.txt",
+      "ORIGEM.txt",
+      "RulesOfThird.rbxmx"
+    ]
+  }
+]

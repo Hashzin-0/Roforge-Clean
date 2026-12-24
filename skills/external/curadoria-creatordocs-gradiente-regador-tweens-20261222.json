@@ -1,0 +1,358 @@
+{
+  "schemaVersion": 1,
+  "catalogProfiles": [
+    {
+      "slug": "creatordocs-revisor-uigradient-costura-filhos-responsiva",
+      "kind": "agent",
+      "title": "Revisor de continuidade de degradê em componentes Roblox",
+      "description": "Separa escopo local, deslocamento proporcional e custo de remontar a sequência quando o brilho não alinha entre elementos responsivos.",
+      "tags": [
+        "roblox-studio",
+        "uigradient",
+        "costura",
+        "responsividade"
+      ],
+      "category": "Produção Roblox Studio",
+      "license": "CC-BY-4.0",
+      "author": "Roforge / Roblox Creator Documentation Contributors",
+      "authorUrl": "https://github.com/Roblox/creator-docs",
+      "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/UIGradient.yaml#L11-L20",
+      "curatedMarkdown": true,
+      "sourceRevision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+      "references": [
+        {
+          "path": "content/en-us/reference/engine/classes/UIGradient.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "8fb8ee9cd9d3a83123c794c9e8eb1209ce32ba6b",
+          "sha256": "4a17b875a64ba21596661c17b0abd12d46866ebb58a2393f65f17d1b3f77d1a1",
+          "lineStart": 11,
+          "lineEnd": 20,
+          "sectionSha256": "20c240a2b45657be1733c546c81f7f08d04f915516b9719d7a062a57b200d3d8",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/UIGradient.yaml#L11-L20",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/UIGradient"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/UIGradient.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "8fb8ee9cd9d3a83123c794c9e8eb1209ce32ba6b",
+          "sha256": "4a17b875a64ba21596661c17b0abd12d46866ebb58a2393f65f17d1b3f77d1a1",
+          "lineStart": 25,
+          "lineEnd": 30,
+          "sectionSha256": "11591797e18fff5b3b3c27f126629edc1ddae8275473d96f148c9f8adad498ac",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/UIGradient.yaml#L25-L30",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/UIGradient"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/UIGradient.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "8fb8ee9cd9d3a83123c794c9e8eb1209ce32ba6b",
+          "sha256": "4a17b875a64ba21596661c17b0abd12d46866ebb58a2393f65f17d1b3f77d1a1",
+          "lineStart": 32,
+          "lineEnd": 56,
+          "sectionSha256": "b1e2e0ebae534090c7a4775ea19d471e52253180f887806c1473bd899fe08e70",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/UIGradient.yaml#L32-L56",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/UIGradient"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/UIGradient.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "8fb8ee9cd9d3a83123c794c9e8eb1209ce32ba6b",
+          "sha256": "4a17b875a64ba21596661c17b0abd12d46866ebb58a2393f65f17d1b3f77d1a1",
+          "lineStart": 108,
+          "lineEnd": 120,
+          "sectionSha256": "52242a0461dab7b61172f42a77d47d659ed53b7276688779be4c038706e5d9ac",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/UIGradient.yaml#L108-L120",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/UIGradient"
+        }
+      ],
+      "rightsNoticeUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/README.md#licenses",
+      "licenseUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/LICENSE",
+      "licenseSha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "differentFrom": {
+        "creatordocs-revisor-composicao-canvasgroup": "Trata composição de grupo e recorte; a evidência aqui é o espaço local de cada gradiente, sem efeito de CanvasGroup.",
+        "creatordocs-uistyle-contrato-temas-roblox": "Define tema e aplicação geral de regras; este parecer isola mudança por frame e desalinhamento em pixels.",
+        "creatordocs-revisor-cantos-ui-area-acionavel": "Separa silhueta e entrada de cantos; este agente não julga a área de clique, só o degradê."
+      },
+      "markers": [
+        "não herda o degradê",
+        "100 px e 50 px",
+        "paradas de cor"
+      ],
+      "dedup": {
+        "method": "Jaccard de sequências de 4 palavras contra textos disponíveis e metadados do catálogo; três vizinhos funcionais revisados por perfil. Registro histórico roblox-tools inclui metadados quando não há corpo no diretório de produção.",
+        "skill": 139,
+        "agent": 105,
+        "ownCompared": 20,
+        "legacyProfiles": 28,
+        "nearest": [
+          {
+            "slug": "roblox-blender-export-motor6d-skinned",
+            "score": 0.004292
+          },
+          {
+            "slug": "creatordocs-path2d-percurso-responsivo",
+            "score": 0.001664
+          },
+          {
+            "slug": "creatordocs-highlight-escultura-contorno-oclusao",
+            "score": 0.001399
+          }
+        ]
+      },
+      "files": {
+        "AGENT.md": "c0536841eb329b7b37db0f8ff77d3ab90801c9655f2ebba058fd59506bd88b41",
+        "LICENSE.txt": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+        "SOURCE.md": "efa2bc7452bdba01da2a10034dd6aa5e71051ddce963dd440e90e5369080fc4c"
+      },
+      "executedInStudio": false
+    },
+    {
+      "slug": "creatordocs-revisor-tool-regador-punho-encaixe",
+      "kind": "agent",
+      "title": "Revisor de equipagem e encaixe de adereço na mão Roblox",
+      "description": "Distingue objeto não equipado, Handle ausente e orientação de Grip incorreta em um regador cenográfico de avatar.",
+      "tags": [
+        "roblox-studio",
+        "tool",
+        "handle",
+        "adereco"
+      ],
+      "category": "Produção Roblox Studio",
+      "license": "CC-BY-4.0",
+      "author": "Roforge / Roblox Creator Documentation Contributors",
+      "authorUrl": "https://github.com/Roblox/creator-docs",
+      "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/Tool.yaml#L11-L20",
+      "curatedMarkdown": true,
+      "sourceRevision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+      "references": [
+        {
+          "path": "content/en-us/reference/engine/classes/Tool.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "7d9bc07fadd6a5168264394085f911aa74ff85d4",
+          "sha256": "bc4b46bc647727b287b890a88a59937dded4091f574ab82b3337c6f2392bd3e0",
+          "lineStart": 11,
+          "lineEnd": 20,
+          "sectionSha256": "f8e2cfdfa5ed7dc725224696b5c236893c76b8b72ef02170c3f9a16814affee8",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/Tool.yaml#L11-L20",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/Tool"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/Tool.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "7d9bc07fadd6a5168264394085f911aa74ff85d4",
+          "sha256": "bc4b46bc647727b287b890a88a59937dded4091f574ab82b3337c6f2392bd3e0",
+          "lineStart": 85,
+          "lineEnd": 92,
+          "sectionSha256": "20355bbcb118abc225925ac8dcb665648888d583c251df28622d3710eab65553",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/Tool.yaml#L85-L92",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/Tool"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/Tool.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "7d9bc07fadd6a5168264394085f911aa74ff85d4",
+          "sha256": "bc4b46bc647727b287b890a88a59937dded4091f574ab82b3337c6f2392bd3e0",
+          "lineStart": 257,
+          "lineEnd": 264,
+          "sectionSha256": "ff1b4cbe48eaf3ea0dc38036c7ad02e3f03b150e94e0863b0d65ab77463de346",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/Tool.yaml#L257-L264",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/Tool"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/Tool.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "7d9bc07fadd6a5168264394085f911aa74ff85d4",
+          "sha256": "bc4b46bc647727b287b890a88a59937dded4091f574ab82b3337c6f2392bd3e0",
+          "lineStart": 270,
+          "lineEnd": 271,
+          "sectionSha256": "21aee14cdfeb2c8fd459f2d98d59776d656de01a6105ff42f988c629515b5067",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/Tool.yaml#L270-L271",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/Tool"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/Tool.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "7d9bc07fadd6a5168264394085f911aa74ff85d4",
+          "sha256": "bc4b46bc647727b287b890a88a59937dded4091f574ab82b3337c6f2392bd3e0",
+          "lineStart": 408,
+          "lineEnd": 420,
+          "sectionSha256": "68bd38e9583bf9beb54ff346d2af40c37c919f01d1b82139d2004493d88dcb45",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/Tool.yaml#L408-L420",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/Tool"
+        }
+      ],
+      "rightsNoticeUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/README.md#licenses",
+      "licenseUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/LICENSE",
+      "licenseSha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "differentFrom": {
+        "creatordocs-avatar-fixacao-rigida": "Testa um Accessory com pontos de fixação ao corpo; aqui é um Tool controlado por equipagem com Handle e Grip.",
+        "creatordocs-revisor-pivo-modelo": "Trata rotação e posicionamento de modelo inteiro no editor; o parecer compara a mesma peça equipada em pose neutra.",
+        "creatordocs-ikcontrol-contato-mao-alvo": "Corrige contato por alvo IK; aqui as juntas de animação ficam fixas e se avalia se a ferramenta está disponível e alinhada."
+      },
+      "markers": [
+        "RequiresHandle",
+        "GarrafaPrincipal",
+        "orientação sem translação"
+      ],
+      "dedup": {
+        "method": "Jaccard de sequências de 4 palavras contra textos disponíveis e metadados do catálogo; três vizinhos funcionais revisados por perfil. Registro histórico roblox-tools inclui metadados quando não há corpo no diretório de produção.",
+        "skill": 139,
+        "agent": 105,
+        "ownCompared": 20,
+        "legacyProfiles": 28,
+        "nearest": [
+          {
+            "slug": "andrian-revisor-montagem-interface",
+            "score": 0.001486
+          },
+          {
+            "slug": "yamazaki-revisor-aparencia-interativa",
+            "score": 0.0
+          },
+          {
+            "slug": "ui-reverse-engineering",
+            "score": 0.0
+          }
+        ]
+      },
+      "files": {
+        "AGENT.md": "8e5d759a497bd2e1deea2a1dc6bc2280eaf2da5df94e45e16ddbe61378293967",
+        "LICENSE.txt": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+        "SOURCE.md": "14a94ebec06e520ff55a56a4e0433ab16f814c277eb6cacc9ae24ff108d08fa5"
+      },
+      "executedInStudio": false
+    },
+    {
+      "slug": "creatordocs-revisor-tweenbase-conclusao-obsoleta-painel",
+      "kind": "agent",
+      "title": "Revisor de conclusões obsoletas em transições de painel Roblox",
+      "description": "Audita por que uma animação cancelada ainda marca a interface como aberta ou fechada depois de uma nova intenção.",
+      "tags": [
+        "roblox-studio",
+        "tweenbase",
+        "painel",
+        "transicoes"
+      ],
+      "category": "Produção Roblox Studio",
+      "license": "CC-BY-4.0",
+      "author": "Roforge / Roblox Creator Documentation Contributors",
+      "authorUrl": "https://github.com/Roblox/creator-docs",
+      "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/TweenBase.yaml#L49-L62",
+      "curatedMarkdown": true,
+      "sourceRevision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+      "references": [
+        {
+          "path": "content/en-us/reference/engine/classes/TweenBase.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "4165578e0a51c3412a54425d8ddf92531f58ba98",
+          "sha256": "e20237eb6219bdeea711c39311abd6e5e69a3d9cb3557fb23988760f1d24fd29",
+          "lineStart": 49,
+          "lineEnd": 62,
+          "sectionSha256": "9dd8d6f7168ba7d3d2859e02ae5939be8e522c8841783f1b90fd1ffd3fe54e57",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/TweenBase.yaml#L49-L62",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/TweenBase"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/TweenBase.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "4165578e0a51c3412a54425d8ddf92531f58ba98",
+          "sha256": "e20237eb6219bdeea711c39311abd6e5e69a3d9cb3557fb23988760f1d24fd29",
+          "lineStart": 74,
+          "lineEnd": 84,
+          "sectionSha256": "03485a3c7381468f544ebe58cba7621b7499048d753f26b93fa118b1820c90b2",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/TweenBase.yaml#L74-L84",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/TweenBase"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/TweenBase.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "4165578e0a51c3412a54425d8ddf92531f58ba98",
+          "sha256": "e20237eb6219bdeea711c39311abd6e5e69a3d9cb3557fb23988760f1d24fd29",
+          "lineStart": 106,
+          "lineEnd": 119,
+          "sectionSha256": "65620a862ec925b9e67640ec961167ff94add3c0f1d7a5c0850cd7c3c5fe0949",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/TweenBase.yaml#L106-L119",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/TweenBase"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/TweenBase.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "4165578e0a51c3412a54425d8ddf92531f58ba98",
+          "sha256": "e20237eb6219bdeea711c39311abd6e5e69a3d9cb3557fb23988760f1d24fd29",
+          "lineStart": 133,
+          "lineEnd": 143,
+          "sectionSha256": "57c7eca9a98b33284f547eabed00ec81d8354f23f0047f4010cc6890b0c31a8e",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/TweenBase.yaml#L133-L143",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/TweenBase"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/TweenService.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "d8336fef85bb3e874abef2ec5faef2c788bb9e16",
+          "sha256": "d1182d67cfe2c79baa0a7cefe53632cd147576974d890b5660a3c1a741eb7e49",
+          "lineStart": 27,
+          "lineEnd": 35,
+          "sectionSha256": "1ebc0b9527292e9073087fc8a68fa92aba9d584de130c051bda7510007041f2a",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/TweenService.yaml#L27-L35",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/TweenService"
+        },
+        {
+          "path": "content/en-us/reference/engine/enums/PlaybackState.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "6a0e4f0ce02072fd6469d01bce06a7a4b3803b88",
+          "sha256": "4d7862b1c4d1e00fbf9ffd1a9de6e853313d3ecc40401bded2cadbf35cc80ebf",
+          "lineStart": 46,
+          "lineEnd": 58,
+          "sectionSha256": "ca62721dcbea4d18dbf5786c2b2ee3d8897a9e4890f45990de419378d3835c4f",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/enums/PlaybackState.yaml#L46-L58",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/enums/PlaybackState"
+        }
+      ],
+      "rightsNoticeUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/README.md#licenses",
+      "licenseUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/LICENSE",
+      "licenseSha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "differentFrom": {
+        "creatordocs-animacao-cancelamento-revisao": "Trata AnimationTrack e respawn; este parecer audita TweenBase para propriedades UI e resultado de conclusão.",
+        "fusion03-hud-animacao-desacoplada": "Separa estado e animação no HUD de forma mais geral; aqui o contrato exige conflito por propriedade e distingue estados de PlaybackState.",
+        "rodesigner-roblox-cinematics": "Orquestra câmera e cenas, incluindo cancelamento; esta ficha avalia a validade de conclusões da UI em trilha fornecida, sem coordenar uma cena."
+      },
+      "markers": [
+        "Cancelled não é sucesso",
+        "mesmo alvo e propriedade",
+        "não restaura a propriedade"
+      ],
+      "dedup": {
+        "method": "Jaccard de sequências de 4 palavras contra textos disponíveis e metadados do catálogo; três vizinhos funcionais revisados por perfil. Registro histórico roblox-tools inclui metadados quando não há corpo no diretório de produção.",
+        "skill": 139,
+        "agent": 105,
+        "ownCompared": 20,
+        "legacyProfiles": 28,
+        "nearest": [
+          {
+            "slug": "creatordocs-audioanalyzer-medidor-interface",
+            "score": 0.001751
+          },
+          {
+            "slug": "open-game-durability-economy",
+            "score": 0.001502
+          },
+          {
+            "slug": "jest-roblox-alerta-tempo-por-quadro",
+            "score": 0.001497
+          }
+        ]
+      },
+      "files": {
+        "AGENT.md": "09d03efbcbbfbc83440eb1e77a5ae76c269a792489a04f2b6e04a205029d4577",
+        "LICENSE.txt": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+        "SOURCE.md": "9d27afc753a4724fdec85244b6a81edfd23fad58636ecf631be3f961345d2f81"
+      },
+      "executedInStudio": false
+    }
+  ],
+  "newConceptualAgents": 3,
+  "exclusions": [
+    "Sem scripts, ferramentas, permissões, hooks, execução automática ou evidência fabricada de Studio."
+  ],
+  "note": "Três definições editoriais CC BY 4.0, distintas por objeto de revisão. Não são agentes oficiais da Roblox."
+}

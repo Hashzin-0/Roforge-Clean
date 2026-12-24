@@ -1,0 +1,52 @@
+{
+  "schemaVersion": "1.0",
+  "name": "game-shop-economy-ui",
+  "displayName": "Game Shop & Economy UI",
+  "version": "1.0.0",
+  "description": "Trustworthy Roblox storefronts and economy interfaces for soft currency, Developer Products, Game Passes, subscriptions, offers, receipts and transaction feedback.",
+  "entrypoint": "SKILL.md",
+  "license": "MIT",
+  "compatibility": [
+    "Roblox Studio",
+    "Luau",
+    "MarketplaceService",
+    "PolicyService",
+    "existing profile/ledger services"
+  ],
+  "tags": [
+    "roblox",
+    "ui",
+    "shop",
+    "economy",
+    "monetization",
+    "developer-products",
+    "game-passes",
+    "subscriptions",
+    "receipts",
+    "pricing",
+    "policy"
+  ],
+  "references": [
+    "references/shop-domain-and-catalog.md",
+    "references/marketplace-primitives-and-pricing.md",
+    "references/receipts-entitlements-and-reconciliation.md",
+    "references/economy-policy-and-transaction-ui.md",
+    "references/testing-accessibility-and-assets.md",
+    "examples/README.md",
+    "examples/storefront-catalog.md",
+    "examples/soft-currency-checkout.md",
+    "examples/robux-product-purchase.md",
+    "checklist.md",
+    "SOURCES.md",
+    "evals/README.md",
+    "references/curated-references.md",
+    "references/curated-references.json"
+  ],
+  "evaluation": {
+    "cases": "evals/cases.json",
+    "runner": "scripts/evaluate.mjs"
+  },
+  "validation": {
+    "runner": "scripts/validate.mjs"
+  }
+}

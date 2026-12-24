@@ -1,0 +1,119 @@
+{
+  "skill": "3d-interactive-ui",
+  "positive": [
+    {
+      "id": "surface-terminal",
+      "prompt": "Crie um terminal físico com SurfaceGui fixo à face do monitor; quando eu olhar de lado, a tela deve continuar presa ao painel.",
+      "mustContain": [
+        "SurfaceGui",
+        "fixed",
+        "Face",
+        "CanQuery"
+      ]
+    },
+    {
+      "id": "billboard-marker",
+      "prompt": "Faça um BillboardGui acima do NPC que sempre fique de frente para a câmera quando eu andar ao redor dele.",
+      "mustContain": [
+        "BillboardGui",
+        "camera",
+        "Adornee",
+        "Active"
+      ]
+    },
+    {
+      "id": "kiosk-camera",
+      "prompt": "Ao interagir com o terminal SurfaceGui, trave a câmera numa posição cinematográfica e impeça o personagem de andar até fechar.",
+      "mustContain": [
+        "Scriptable",
+        "CameraType",
+        "movement",
+        "restore",
+        "SurfaceGui"
+      ]
+    },
+    {
+      "id": "hub-station",
+      "prompt": "Crie um hub 3D com um painel SurfaceGui fixo à esquerda, meu avatar visível à direita, câmera fixa enquadrando os dois e bloqueio de walk/run, mas mantendo idle e gestos.",
+      "mustContain": [
+        "SurfaceGui",
+        "Scriptable",
+        "movement lock",
+        "idle",
+        "avatar",
+        "restore"
+      ]
+    },
+    {
+      "id": "avatar-facing",
+      "prompt": "Ao abrir o painel, faça o avatar virar para o terminal sem confundir isso com travar a câmera.",
+      "mustContain": [
+        "AutoRotate",
+        "character",
+        "camera-and-character-control"
+      ]
+    },
+    {
+      "id": "physical-display",
+      "prompt": "Crie uma estação de inspeção física com SurfaceGui preso à face do console e câmera fixa no espaço do jogo.",
+      "mustContain": [
+        "SurfaceGui",
+        "fixed",
+        "camera",
+        "CanQuery"
+      ]
+    },
+    {
+      "id": "hologram-console",
+      "prompt": "Construa um painel holográfico diegético no espaço do jogo, com animações e interação multiplayer.",
+      "mustContain": [
+        "diegetic",
+        "interaction",
+        "server",
+        "performance"
+      ]
+    }
+  ],
+  "negative": [
+    {
+      "id": "flat-anime-panel",
+      "prompt": "Crie um popup convencional com banner inclinado e corpo trapezoidal usando ImageLabels.",
+      "mustNotContainSkill": true
+    },
+    {
+      "id": "ordinary-hud",
+      "prompt": "Ajuste apenas a cor e o tamanho de um TextLabel no ScreenGui.",
+      "mustNotContainSkill": true
+    },
+    {
+      "id": "static-illustration",
+      "prompt": "Coloque um ícone estático de robô no canto do HUD, sem rotação, sem interação e sem visualizador.",
+      "mustNotContainSkill": true
+    },
+    {
+      "id": "viewport-model-viewer",
+      "prompt": "Create a 3D creature model viewer inside a ViewportFrame with orbit camera and idle animation.",
+      "mustNotContainSkill": true
+    }
+  ],
+  "requiredConcepts": [
+    "SurfaceGui",
+    "BillboardGui",
+    "PlayerGui",
+    "Adornee",
+    "CanQuery",
+    "Scriptable",
+    "CameraType",
+    "AutoRotate",
+    "fixed",
+    "camera-facing",
+    "movement",
+    "restore",
+    "mobile",
+    "gamepad",
+    "hub",
+    "movement lock",
+    "idle",
+    "avatar"
+  ]
+}

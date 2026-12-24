@@ -1,0 +1,464 @@
+{
+  "schemaVersion": 1,
+  "authors": [
+    {
+      "source": "https://opengameart.org/content/100-cc0-sfx",
+      "author": "rubberduck",
+      "authorUrl": "https://opengameart.org/users/rubberduck",
+      "legal": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "download": "https://opengameart.org/sites/default/files/100-CC0-SFX_0.zip",
+      "sourceSHA256": "a5c135878c132f1c59cca54e60061c296cd0ac27ad031ca2c41b8cd5cab3c706",
+      "sourceBytes": 2921904,
+      "pageSHA256": "3cbca96529d4c0dfe68f74f92ca273359e9f01225fffbb7fe8e5eee3c8fdd6dd",
+      "scope": "O autor identifica como gravações realizadas com Android e licencia o pacote inteiro em CC0. Somente os membros identificados no manifesto são usados."
+    },
+    {
+      "source": "https://opengameart.org/content/bicycle-sounds",
+      "author": "AntumDeluge",
+      "authorUrl": "https://opengameart.org/users/antumdeluge",
+      "legal": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "download": "https://opengameart.org/sites/default/files/bicycle_sounds.zip",
+      "sourceSHA256": "b4824b58fd198fbbc6482c602a1001c01d0f8e08dc7663a21d8db21ae03141eb",
+      "sourceBytes": 244097,
+      "pageSHA256": "33ee8ae4443e9177878c43b3d6bf8d865de4bb4efa359750b323e6dbdebe9ea3",
+      "scope": "Autor e licença indicados na ficha e no LICENSE.txt do ZIP. O efeito dos raios foi gravado passando um objeto sobre os raios. WAV e OGG duplicados não são contados."
+    },
+    {
+      "source": "https://opengameart.org/content/rotating-bicycle-bell",
+      "author": "AntumDeluge",
+      "authorUrl": "https://opengameart.org/users/antumdeluge",
+      "legal": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "download": "https://opengameart.org/sites/default/files/bicycle-1.wav",
+      "sourceSHA256": "b153454003b7bd494cf486d1129cd66d6bdbee5e572ead34f8680a3df43142a0",
+      "sourceBytes": 64602,
+      "pageSHA256": "14b75a85380172523d0ebd5fe70c4eeb772b1f1e8cddaaa8bf3c7ed520b20dbf",
+      "scope": "Ficha do mesmo autor para a campainha rotativa; somente OGG que consta no ZIP do próprio autor é entregue, não duas campainhas."
+    },
+    {
+      "source": "https://opengameart.org/content/ticking-clock",
+      "author": "bart",
+      "authorUrl": "https://opengameart.org/users/bart",
+      "legal": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "download": "https://opengameart.org/sites/default/files/ticking_clock.wav",
+      "sourceSHA256": "dc4dc1bf2c4bbeee5fd0841a87610ed19d851a92abc973ce0f5ff3caec40d537",
+      "sourceBytes": 2822588,
+      "pageSHA256": "ee8be3968b16a6a5ca735d4c41c5f90f940d84e48c636f0339c69d24b8b49697",
+      "scope": "Autor credita a gravação publicada como ciclo de oito batidas e oferece CC0. A prévia/entrega OGG é uma versão compacta da faixa completa, sem cortes ou alteração de velocidade."
+    }
+  ],
+  "verification": {
+    "baseline": "9c37e68a4ff3011c8662dfec39b2c21846125a6e",
+    "sfxCatalogRows": 232,
+    "historyDecoded": 154,
+    "liveBrief": "SHA-256 de arquivo e PCM, duração ativa, envelope 40 janelas, bandas do espectro e forma de onda mono 16kHz. Não é deduplicação auditiva universal. SFX históricos conferidos por metadados; somente os explicitamente decodificados integraram o confronto acústico.",
+    "excluded": "Sinos genéricos, impactos, fechadura, caixas, variantes de mola, louça, porta, descarga, tomadas sem nome e sons repetidos de vidro foram deixados fora. Não entram efeitos de armas. Conversões, pares e outros takes não contam novamente.",
+    "studio": "Validado fluxo Vorbis 1–2 canais, <=48kHz, <7min/<20 MB e leitura integral. Sem teste no Studio ou envio para Roblox.",
+    "originalClockSHA256": "dc4dc1bf2c4bbeee5fd0841a87610ed19d851a92abc973ce0f5ff3caec40d537"
+  },
+  "items": [
+    {
+      "slug": "oga-objetos-civis-porta-microondas",
+      "title": "Porta de micro-ondas: abrir e fechar",
+      "domain": "cozinha",
+      "usage": "Aplicar em dois estados de um eletrodoméstico interativo, sem confundir com o sinal de cozimento concluído",
+      "author": "rubberduck",
+      "source": "https://opengameart.org/content/100-cc0-sfx",
+      "sourceMedia": "https://opengameart.org/sites/default/files/100-CC0-SFX_0.zip",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "preview": "/assets/files/sons-objetos-civis-oga/oga-objetos-civis-porta-microondas.ogg",
+      "download": "/assets/files/sons-objetos-civis-oga/oga-objetos-civis-porta-microondas.zip",
+      "previewSha256": "30dab76dc8bbbd770840594ecc826e0e1cc8574ea84c2e3cb2891bf48c54a0b6",
+      "bytes": 24722,
+      "sha256": "abacd92a9e8d698ca6ba6ac4288eb179edca7ecb567c3571bf5f9d65eadb3ef2",
+      "items": [
+        {
+          "member": "microwave_door_open.ogg",
+          "fileName": "microwave_door_open.ogg",
+          "sourceSHA256": "30dab76dc8bbbd770840594ecc826e0e1cc8574ea84c2e3cb2891bf48c54a0b6",
+          "sourceBytes": 14881,
+          "bytes": 14881,
+          "sha256": "30dab76dc8bbbd770840594ecc826e0e1cc8574ea84c2e3cb2891bf48c54a0b6",
+          "normalizedPCM16kFloatSHA256": "31bde1db772a55853bd3762ccebda188576ed03a57e95fd71d6054075dd42487",
+          "seconds": 0.747271,
+          "channels": 2,
+          "rate": 48000,
+          "peak": 0.7159444,
+          "rms": 0.034358,
+          "transformation": "cópia byte a byte do OGG autoral",
+          "nearest": {
+            "slug": "wyzowl-sfx-props-zip",
+            "envelope": 0.72761,
+            "spectrum": 0.8797,
+            "durationRatio": 0.97702,
+            "waveform": 0.06081
+          }
+        },
+        {
+          "member": "microwave_door_close.ogg",
+          "fileName": "microwave_door_close.ogg",
+          "sourceSHA256": "5bd10f6deec1cdf6eff3531370b611454a0c9bba266d9531cbbf7c5fa4970ac0",
+          "sourceBytes": 13194,
+          "bytes": 13194,
+          "sha256": "5bd10f6deec1cdf6eff3531370b611454a0c9bba266d9531cbbf7c5fa4970ac0",
+          "normalizedPCM16kFloatSHA256": "acc4331da9222e67b9cd7ed032f46c8f441603c4efb7aace89fdf55da98a9782",
+          "seconds": 0.724646,
+          "channels": 2,
+          "rate": 48000,
+          "peak": 0.8796684,
+          "rms": 0.0464478,
+          "transformation": "cópia byte a byte do OGG autoral",
+          "nearest": {
+            "slug": "subspace-retro-fanfarra-fase",
+            "envelope": 0.56283,
+            "spectrum": 0.8567,
+            "durationRatio": 0.99454,
+            "waveform": 0.04545
+          }
+        }
+      ]
+    },
+    {
+      "slug": "oga-objetos-civis-descarga-banheiro",
+      "title": "Descarga de banheiro",
+      "domain": "edificação",
+      "usage": "Acionar o efeito hidráulico de um sanitário em cenários de escola, prédio ou casa",
+      "author": "rubberduck",
+      "source": "https://opengameart.org/content/100-cc0-sfx",
+      "sourceMedia": "https://opengameart.org/sites/default/files/100-CC0-SFX_0.zip",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "preview": "/assets/files/sons-objetos-civis-oga/oga-objetos-civis-descarga-banheiro.ogg",
+      "download": "/assets/files/sons-objetos-civis-oga/oga-objetos-civis-descarga-banheiro.ogg",
+      "previewSha256": "502393b0cf4ef7be08eee5955d0c451e42f9b192b181fecd1f28ada0329c2257",
+      "bytes": 291328,
+      "sha256": "502393b0cf4ef7be08eee5955d0c451e42f9b192b181fecd1f28ada0329c2257",
+      "items": [
+        {
+          "member": "toilet_01.ogg",
+          "fileName": "toilet_01.ogg",
+          "sourceSHA256": "502393b0cf4ef7be08eee5955d0c451e42f9b192b181fecd1f28ada0329c2257",
+          "sourceBytes": 291328,
+          "bytes": 291328,
+          "sha256": "502393b0cf4ef7be08eee5955d0c451e42f9b192b181fecd1f28ada0329c2257",
+          "normalizedPCM16kFloatSHA256": "27c8f950764143cd3f94cdbb9ace7397f61aa0586c3816b39b5ef257dbad99c9",
+          "seconds": 7.016438,
+          "channels": 2,
+          "rate": 48000,
+          "peak": 0.6449407,
+          "rms": 0.0440903,
+          "transformation": "cópia byte a byte do OGG autoral",
+          "nearest": {
+            "slug": "subspace-retro-despressurizacao",
+            "envelope": 0.88318,
+            "spectrum": 0.92565,
+            "durationRatio": 0.88347,
+            "waveform": 0.04358
+          }
+        }
+      ]
+    },
+    {
+      "slug": "oga-objetos-civis-louca",
+      "title": "Louça em movimento",
+      "domain": "cozinha",
+      "usage": "Sonorizar a manipulação de louças numa bancada de restaurante, em vez de um objeto quebrando",
+      "author": "rubberduck",
+      "source": "https://opengameart.org/content/100-cc0-sfx",
+      "sourceMedia": "https://opengameart.org/sites/default/files/100-CC0-SFX_0.zip",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "preview": "/assets/files/sons-objetos-civis-oga/oga-objetos-civis-louca.ogg",
+      "download": "/assets/files/sons-objetos-civis-oga/oga-objetos-civis-louca.ogg",
+      "previewSha256": "9c37a0fd53d0e0c6349df181973a4c7deab40fc37c27e291dfc54830faa1e42c",
+      "bytes": 35324,
+      "sha256": "9c37a0fd53d0e0c6349df181973a4c7deab40fc37c27e291dfc54830faa1e42c",
+      "items": [
+        {
+          "member": "dishes_01.ogg",
+          "fileName": "dishes_01.ogg",
+          "sourceSHA256": "9c37a0fd53d0e0c6349df181973a4c7deab40fc37c27e291dfc54830faa1e42c",
+          "sourceBytes": 35324,
+          "bytes": 35324,
+          "sha256": "9c37a0fd53d0e0c6349df181973a4c7deab40fc37c27e291dfc54830faa1e42c",
+          "normalizedPCM16kFloatSHA256": "8d332d10387d4aa70c61bcaafcd3ed0c72b65a7abd4b0a0d1bee15ed0509f181",
+          "seconds": 0.793688,
+          "channels": 2,
+          "rate": 48000,
+          "peak": 1.0058635,
+          "rms": 0.0780666,
+          "transformation": "cópia byte a byte do OGG autoral",
+          "nearest": {
+            "slug": "subspace-retro-fanfarra-fase",
+            "envelope": 0.67872,
+            "spectrum": 0.77106,
+            "durationRatio": 0.9565,
+            "waveform": 0.05746
+          }
+        }
+      ]
+    },
+    {
+      "slug": "oga-objetos-civis-gongo",
+      "title": "Ressonância de gongo",
+      "domain": "palco",
+      "usage": "Marcar uma entrada no palco ou uma mudança de rodada com uma ressonância longa",
+      "author": "rubberduck",
+      "source": "https://opengameart.org/content/100-cc0-sfx",
+      "sourceMedia": "https://opengameart.org/sites/default/files/100-CC0-SFX_0.zip",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "preview": "/assets/files/sons-objetos-civis-oga/oga-objetos-civis-gongo.ogg",
+      "download": "/assets/files/sons-objetos-civis-oga/oga-objetos-civis-gongo.ogg",
+      "previewSha256": "4780a38e91688b59899b3679cf3534b4b75654b45a177af9d9fb681c447f7f9a",
+      "bytes": 55320,
+      "sha256": "4780a38e91688b59899b3679cf3534b4b75654b45a177af9d9fb681c447f7f9a",
+      "items": [
+        {
+          "member": "gong_01.ogg",
+          "fileName": "gong_01.ogg",
+          "sourceSHA256": "4780a38e91688b59899b3679cf3534b4b75654b45a177af9d9fb681c447f7f9a",
+          "sourceBytes": 55320,
+          "bytes": 55320,
+          "sha256": "4780a38e91688b59899b3679cf3534b4b75654b45a177af9d9fb681c447f7f9a",
+          "normalizedPCM16kFloatSHA256": "2492dc717be914b555fe2b99f75a8aa5b22a1bd2a192164b693a25f224648614",
+          "seconds": 1.424313,
+          "channels": 2,
+          "rate": 48000,
+          "peak": 1.0119572,
+          "rms": 0.0931835,
+          "transformation": "cópia byte a byte do OGG autoral",
+          "nearest": {
+            "slug": "subspace-retro-queda-recuo",
+            "envelope": 0.98542,
+            "spectrum": 0.86942,
+            "durationRatio": 0.89666,
+            "waveform": 0.12024
+          }
+        }
+      ]
+    },
+    {
+      "slug": "oga-objetos-civis-mola-real",
+      "title": "Vibração de mola física",
+      "domain": "mecanismo",
+      "usage": "Reproduzir a vibração mecânica de uma mola de cenário, sem depender do som sintético de uma animação de interface",
+      "author": "rubberduck",
+      "source": "https://opengameart.org/content/100-cc0-sfx",
+      "sourceMedia": "https://opengameart.org/sites/default/files/100-CC0-SFX_0.zip",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "preview": "/assets/files/sons-objetos-civis-oga/oga-objetos-civis-mola-real.ogg",
+      "download": "/assets/files/sons-objetos-civis-oga/oga-objetos-civis-mola-real.ogg",
+      "previewSha256": "d672b3d444685f29dab4229c2d09bb5f59e0f31e92ceac8773e24beddf506155",
+      "bytes": 51221,
+      "sha256": "d672b3d444685f29dab4229c2d09bb5f59e0f31e92ceac8773e24beddf506155",
+      "items": [
+        {
+          "member": "spring_01.ogg",
+          "fileName": "spring_01.ogg",
+          "sourceSHA256": "d672b3d444685f29dab4229c2d09bb5f59e0f31e92ceac8773e24beddf506155",
+          "sourceBytes": 51221,
+          "bytes": 51221,
+          "sha256": "d672b3d444685f29dab4229c2d09bb5f59e0f31e92ceac8773e24beddf506155",
+          "normalizedPCM16kFloatSHA256": "1806ebedef2573e31a8e38cea0002f3df0715d2d061cc8f33063153bccdf012e",
+          "seconds": 1.300542,
+          "channels": 2,
+          "rate": 48000,
+          "peak": 0.9518945,
+          "rms": 0.0412208,
+          "transformation": "cópia byte a byte do OGG autoral",
+          "nearest": {
+            "slug": "subspace-retro-alarme-fase",
+            "envelope": 0.76351,
+            "spectrum": 0.92382,
+            "durationRatio": 0.93231,
+            "waveform": 0.06775
+          }
+        }
+      ]
+    },
+    {
+      "slug": "oga-objetos-civis-porta-rangendo",
+      "title": "Rangido de abertura de porta",
+      "domain": "edificação",
+      "usage": "Sonorizar a dobradiça de um acesso antigo em uma biblioteca ou oficina",
+      "author": "rubberduck",
+      "source": "https://opengameart.org/content/100-cc0-sfx",
+      "sourceMedia": "https://opengameart.org/sites/default/files/100-CC0-SFX_0.zip",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "preview": "/assets/files/sons-objetos-civis-oga/oga-objetos-civis-porta-rangendo.ogg",
+      "download": "/assets/files/sons-objetos-civis-oga/oga-objetos-civis-porta-rangendo.ogg",
+      "previewSha256": "a1a7fd61ccd03dd58151f5429d6447ad80c2f31c3e357c4756609a0c6c945391",
+      "bytes": 110059,
+      "sha256": "a1a7fd61ccd03dd58151f5429d6447ad80c2f31c3e357c4756609a0c6c945391",
+      "items": [
+        {
+          "member": "door_01.ogg",
+          "fileName": "door_01.ogg",
+          "sourceSHA256": "a1a7fd61ccd03dd58151f5429d6447ad80c2f31c3e357c4756609a0c6c945391",
+          "sourceBytes": 110059,
+          "bytes": 110059,
+          "sha256": "a1a7fd61ccd03dd58151f5429d6447ad80c2f31c3e357c4756609a0c6c945391",
+          "normalizedPCM16kFloatSHA256": "22d237ba98f6fe74db5698895a1a065e4e1a541567564cbfdda8ffdebe5071eb",
+          "seconds": 2.780458,
+          "channels": 2,
+          "rate": 48000,
+          "peak": 0.289451,
+          "rms": 0.0422753,
+          "transformation": "cópia byte a byte do OGG autoral",
+          "nearest": {
+            "slug": "foley-multifonte-mergulho-guitarra",
+            "envelope": 0.91455,
+            "spectrum": 0.82234,
+            "durationRatio": 0.85918,
+            "waveform": 0.06366
+          }
+        }
+      ]
+    },
+    {
+      "slug": "oga-objetos-civis-raios-bicicleta",
+      "title": "Objeto passando pelos raios da roda",
+      "domain": "bicicleta",
+      "usage": "Representar numa oficina o atrito ritmado de um objeto sobre os raios da bicicleta",
+      "author": "AntumDeluge",
+      "source": "https://opengameart.org/content/bicycle-sounds",
+      "sourceMedia": "https://opengameart.org/sites/default/files/bicycle_sounds.zip",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "preview": "/assets/files/sons-objetos-civis-oga/oga-objetos-civis-raios-bicicleta.ogg",
+      "download": "/assets/files/sons-objetos-civis-oga/oga-objetos-civis-raios-bicicleta.ogg",
+      "previewSha256": "e7bd7a119545dc9e78590bd11a36c50ddcd27e6a7185e3eaccf40a269623b2fe",
+      "bytes": 16284,
+      "sha256": "e7bd7a119545dc9e78590bd11a36c50ddcd27e6a7185e3eaccf40a269623b2fe",
+      "items": [
+        {
+          "member": "bicycle_spokes-1.ogg",
+          "fileName": "bicycle_spokes-1.ogg",
+          "sourceSHA256": "e7bd7a119545dc9e78590bd11a36c50ddcd27e6a7185e3eaccf40a269623b2fe",
+          "sourceBytes": 16284,
+          "bytes": 16284,
+          "sha256": "e7bd7a119545dc9e78590bd11a36c50ddcd27e6a7185e3eaccf40a269623b2fe",
+          "normalizedPCM16kFloatSHA256": "e8d1e01c7e61fcd7ebfa56d7eb35c18add64bcb9f5e5ac99b6da757bb99e2458",
+          "seconds": 1.158118,
+          "channels": 1,
+          "rate": 44100,
+          "peak": 0.5528753,
+          "rms": 0.0851743,
+          "transformation": "cópia byte a byte do OGG autoral",
+          "nearest": {
+            "slug": "wyzowl-sfx-appear-materialise",
+            "envelope": 0.88126,
+            "spectrum": 0.88423,
+            "durationRatio": 0.96487,
+            "waveform": 0.03863
+          }
+        }
+      ]
+    },
+    {
+      "slug": "oga-objetos-civis-sinais-bicicleta",
+      "title": "Avisos de bicicleta: buzina e campainha",
+      "domain": "bicicleta",
+      "usage": "Dar ao ciclista um sinal audível no circuito; buzina e campainha rotativa são opções de uma única família de sinalização",
+      "author": "AntumDeluge",
+      "source": "https://opengameart.org/content/bicycle-sounds",
+      "sourceMedia": "https://opengameart.org/sites/default/files/bicycle_sounds.zip",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "preview": "/assets/files/sons-objetos-civis-oga/oga-objetos-civis-sinais-bicicleta.ogg",
+      "download": "/assets/files/sons-objetos-civis-oga/oga-objetos-civis-sinais-bicicleta.zip",
+      "previewSha256": "18ea2c8ffd23deffbfad28eb397424f8555e6f68ce00b1f9fc4b1a556024fc7a",
+      "bytes": 26430,
+      "sha256": "0d5bacb37be4351cf996f408f98c26b3e8f73086065dc47c5e584f41808d7376",
+      "items": [
+        {
+          "member": "bicycle_horn-1.ogg",
+          "fileName": "bicycle_horn-1.ogg",
+          "sourceSHA256": "18ea2c8ffd23deffbfad28eb397424f8555e6f68ce00b1f9fc4b1a556024fc7a",
+          "sourceBytes": 12411,
+          "bytes": 12411,
+          "sha256": "18ea2c8ffd23deffbfad28eb397424f8555e6f68ce00b1f9fc4b1a556024fc7a",
+          "normalizedPCM16kFloatSHA256": "f2cdcb61f05d1dcc38f0db571dacfe18491f0ba983a8046cfdcd3248d34ee14c",
+          "seconds": 0.707029,
+          "channels": 1,
+          "rate": 44100,
+          "peak": 0.5083735,
+          "rms": 0.1646287,
+          "transformation": "cópia byte a byte do OGG autoral",
+          "nearest": {
+            "slug": "wyzowl-sfx-data-chart-reveal",
+            "envelope": 0.78593,
+            "spectrum": 0.90082,
+            "durationRatio": 0.88627,
+            "waveform": 0.06476
+          }
+        },
+        {
+          "member": "rotating_bicycle_bell-1.ogg",
+          "fileName": "rotating_bicycle_bell-1.ogg",
+          "sourceSHA256": "9e1944db5543e17cb401e4d30accf08491e42de76542a0e48c5ab0e975020495",
+          "sourceBytes": 15242,
+          "bytes": 15242,
+          "sha256": "9e1944db5543e17cb401e4d30accf08491e42de76542a0e48c5ab0e975020495",
+          "normalizedPCM16kFloatSHA256": "12d932e59b281ca03e825f9e9c2600b7bc8e7b1d30fa7e4b3e6fdac99bd80dfd",
+          "seconds": 1.344966,
+          "channels": 1,
+          "rate": 44100,
+          "peak": 0.3550134,
+          "rms": 0.1040863,
+          "transformation": "cópia byte a byte do OGG autoral",
+          "nearest": {
+            "slug": "wyzowl-sfx-appear-materialise",
+            "envelope": 0.77529,
+            "spectrum": 0.61464,
+            "durationRatio": 0.98626,
+            "waveform": 0.04047
+          }
+        }
+      ]
+    },
+    {
+      "slug": "oga-objetos-civis-relogio-tique-taque",
+      "title": "Tique-taque de relógio: ciclo de oito batidas",
+      "domain": "relojoaria",
+      "usage": "Associar um pulso regular ao relógio de parede, sem o confundir com dar corda no mecanismo",
+      "author": "bart",
+      "source": "https://opengameart.org/content/ticking-clock",
+      "sourceMedia": "https://opengameart.org/sites/default/files/ticking_clock.wav",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "preview": "/assets/files/sons-objetos-civis-oga/oga-objetos-civis-relogio-tique-taque.ogg",
+      "download": "/assets/files/sons-objetos-civis-oga/oga-objetos-civis-relogio-tique-taque.ogg",
+      "previewSha256": "21e9de08282e66a1684f054e84d68bd196ae056eab539ebfd0c755b72180cbc0",
+      "bytes": 199787,
+      "sha256": "21e9de08282e66a1684f054e84d68bd196ae056eab539ebfd0c755b72180cbc0",
+      "items": [
+        {
+          "member": "ticking_clock.wav",
+          "fileName": "ticking_clock.ogg",
+          "sourceSHA256": "dc4dc1bf2c4bbeee5fd0841a87610ed19d851a92abc973ce0f5ff3caec40d537",
+          "sourceBytes": 2822588,
+          "bytes": 199787,
+          "sha256": "21e9de08282e66a1684f054e84d68bd196ae056eab539ebfd0c755b72180cbc0",
+          "normalizedPCM16kFloatSHA256": "90e2d7026e047516b72640a99056799360d1f782d464f2d7aaee34fbdd972965",
+          "seconds": 8.0,
+          "channels": 2,
+          "rate": 44100,
+          "peak": 0.5307777,
+          "rms": 0.0214333,
+          "transformation": "OGG Vorbis q6, áudio inteiro",
+          "nearest": {
+            "slug": "soundkit-aplausos-estadio",
+            "envelope": 0.74083,
+            "spectrum": 0.84271,
+            "durationRatio": 0.74937,
+            "waveform": 0.05685
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,681 @@
+{
+  "schemaVersion": 1,
+  "provider": "BigSoundBank / LaSonothèque",
+  "providerLicenseUrl": "https://bigsoundbank.com/licenses.html",
+  "providerLicensePageSha256": "dd11e7de4d6d4e9a06b96f9fd9f6e43ff92fc87d6d769c9354d9df814772e480",
+  "creativeCommons": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "robloxAudioRequirements": "https://create.roblox.com/docs/pt-br/audio/assets",
+  "verification": {
+    "existingCatalogSnapshot": "c9504aa0bb0188e3bbcebb9f17da2c6faed9b6f0",
+    "catalogSoundEntriesReviewed": 206,
+    "historicalAudioDecoded": 97,
+    "sourceRule": "Verificado item por item: página nomeia autor e descreve liberação CC0, expressa redistribuição na FAQ e publica OGG original em schema.org com tamanho igual ao corpo baixado.",
+    "comparison": "SHA-256 de bytes originais e PCM normalizado e triagem de envelope temporal, energia por banda e duração ativa nos primeiros 35 s. Comparada a prévias históricas acessíveis e outros candidatos. Não é cobertura integral de áudio do catálogo.",
+    "technical": "OGG Vorbis completo decodificado sem erro em FFmpeg; 1 fluxo, 1–2 canais, duração inferior a 7 minutos, taxa até 48 kHz, menos de 20 MB por item. Sem dependência de plugin, script ou motor. Não testado/publicado no Roblox Studio.",
+    "omitted": [
+      {
+        "sourceId": "0845",
+        "reason": "Mugido imitado em foley pelo autor; preferido o registro de gado no item 0546."
+      },
+      {
+        "sourceId": "1045",
+        "reason": "Três rebotes de balão; não duplicar outra família de quiques nesta seleção."
+      },
+      {
+        "sourceId": "1493",
+        "reason": "Acionamento de cilindro próximo demais da família histórica de hidráulica/atuadores."
+      },
+      {
+        "sourceId": "0504",
+        "reason": "Textura de maquinário estacionário próxima das faixas históricas de ciclo de máquina e de outros efeitos desta seleção."
+      },
+      {
+        "sourceId": "3218",
+        "reason": "Torrente de montanha excluída para não repetir a camada hidroacústica dominante na roda d’água."
+      },
+      {
+        "sourceId": "1098",
+        "reason": "Acima de 20 MB na variante OGG do autor; não confundir com áudio apto a Studio."
+      }
+    ],
+    "cueTypeCounts": {
+      "trilhos": 1,
+      "objeto": 3,
+      "esporte": 2,
+      "oficina": 2,
+      "fauna": 2,
+      "cozinha": 1
+    },
+    "scope": "Entrega A: conjunto disjunto. Os arquivos de outros recortes da curadoria não entram nesta contagem."
+  },
+  "items": [
+    {
+      "slug": "bigsoundbank-sfx-locomotiva-vapor",
+      "ptBrTitle": "Partida de locomotiva a vapor",
+      "publisher": "BigSoundBank / LaSonothèque",
+      "author": "Joseph Sardin",
+      "authorUrl": "https://josephsardin.fr/",
+      "sourceCredit": "Joseph SARDIN",
+      "originalTitle": "Locomotive à vapeur, starting",
+      "sourceDate": "2023-10-16T00:00:00+02:00",
+      "sourceId": "3021",
+      "sourceUnderLicense": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://bigsoundbank.com/locomotive-a-vapeur-starting-s3021.html",
+      "sourcePageSha256": "6e6de179909c59f9e95ebe5d7fd7daf7dc6932f617e738a7ec617942eea9f905",
+      "sourceUrlFr": "https://lasonotheque.org/locomotive-a-vapeur-demarrage-s3021.html",
+      "officialOggUrl": "https://bigsoundbank.com/UPLOAD/ogg/3021.ogg",
+      "ratingsReportedAtSource": 0,
+      "suggestedUse": "Partida de trem histórico em jogo de transporte",
+      "cueType": "trilhos",
+      "path": "/assets/files/bigsoundbank-foley-cc0/bigsoundbank-sfx-locomotiva-vapor.ogg",
+      "bytes": 595708,
+      "sha256": "196b5a0df2b21f5044ca734501125993c008dc4aec75f6abc45af922045c54a2",
+      "normalizedPcm35sSha256": "93e1c26f96ee153c4054ca3298d11c0c9bc8d3cb060344253c14110bdce2220c",
+      "codec": "vorbis",
+      "channels": 2,
+      "sampleRate": 48000,
+      "durationSeconds": 39.416812,
+      "samplesPerChannel": 1892007,
+      "peak": 0.993102,
+      "rms": 0.044539,
+      "nearestCompared": [
+        {
+          "slug": "oga-audio-chuva-janela",
+          "envelope": 0.74315,
+          "spectrum": 0.9055,
+          "activeDurationRatio": 0.77095
+        },
+        {
+          "slug": "garsipal-mundo-alienigena",
+          "envelope": 0.70646,
+          "spectrum": 0.71266,
+          "activeDurationRatio": 0.9791
+        },
+        {
+          "slug": "oga-audio-lareira-lenha",
+          "envelope": 0.67212,
+          "spectrum": 0.64231,
+          "activeDurationRatio": 0.8677
+        },
+        {
+          "slug": "garsipal-aves-na-cidade",
+          "envelope": 0.57876,
+          "spectrum": 0.63804,
+          "activeDurationRatio": 0.96356
+        }
+      ]
+    },
+    {
+      "slug": "bigsoundbank-sfx-corda-relogio",
+      "ptBrTitle": "Dar corda em relógio mecânico",
+      "publisher": "BigSoundBank / LaSonothèque",
+      "author": "Joseph Sardin",
+      "authorUrl": "https://josephsardin.fr/",
+      "sourceCredit": "Joseph SARDIN",
+      "originalTitle": "Winder #10",
+      "sourceDate": "2022-09-05T00:00:00+02:00",
+      "sourceId": "2671",
+      "sourceUnderLicense": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://bigsoundbank.com/winder-10-s2671.html",
+      "sourcePageSha256": "2f44bf7b66da94c4499ec27d86bbd3497f65c7c6156585ff5997a774bf45f5d9",
+      "sourceUrlFr": "https://lasonotheque.org/remontoir-10-s2671.html",
+      "officialOggUrl": "https://bigsoundbank.com/UPLOAD/ogg/2671.ogg",
+      "ratingsReportedAtSource": 1,
+      "suggestedUse": "Armar temporizador de puzzle ou equipamento antigo",
+      "cueType": "objeto",
+      "path": "/assets/files/bigsoundbank-foley-cc0/bigsoundbank-sfx-corda-relogio.ogg",
+      "bytes": 47370,
+      "sha256": "e0bf3c3730f16781e2d432d8a1c74c1f307ac927fcabce72174f319addfb94e4",
+      "normalizedPcm35sSha256": "7d38fab980fa2378efcad6bdb3ea2b5c8696790290560d9fd0465e5c353361c4",
+      "codec": "vorbis",
+      "channels": 1,
+      "sampleRate": 48000,
+      "durationSeconds": 5.209937,
+      "samplesPerChannel": 250077,
+      "peak": 0.838387,
+      "rms": 0.018724,
+      "nearestCompared": [
+        {
+          "slug": "garsipal-energia-eletrica",
+          "envelope": 0.61684,
+          "spectrum": 0.87648,
+          "activeDurationRatio": 0.84499
+        },
+        {
+          "slug": "foleykit-nature-big-splash",
+          "envelope": 0.54435,
+          "spectrum": 0.82319,
+          "activeDurationRatio": 0.7544
+        },
+        {
+          "slug": "foleykit-mecha-airlock",
+          "envelope": 0.62249,
+          "spectrum": 0.7376,
+          "activeDurationRatio": 0.73539
+        },
+        {
+          "slug": "foley-multifonte-raspagem-cordas",
+          "envelope": 0.60327,
+          "spectrum": 0.62294,
+          "activeDurationRatio": 0.85275
+        }
+      ]
+    },
+    {
+      "slug": "bigsoundbank-sfx-pingue-pongue-quique",
+      "ptBrTitle": "Quique de bola leve de pingue-pongue",
+      "publisher": "BigSoundBank / LaSonothèque",
+      "author": "Joseph Sardin",
+      "authorUrl": "https://josephsardin.fr/",
+      "sourceCredit": "Joseph SARDIN",
+      "originalTitle": "Ping-pong ball, bounce #1",
+      "sourceDate": "2020-12-08T00:00:00+01:00",
+      "sourceId": "2236",
+      "sourceUnderLicense": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://bigsoundbank.com/ping-pong-ball-bounce-1-s2236.html",
+      "sourcePageSha256": "f35b88e756f997f3b1838deb0589032d21e52f4eb1c87fa87c605a471f71f197",
+      "sourceUrlFr": "https://lasonotheque.org/balle-de-ping-pong-rebond-1-s2236.html",
+      "officialOggUrl": "https://bigsoundbank.com/UPLOAD/ogg/2236.ogg",
+      "ratingsReportedAtSource": 2,
+      "suggestedUse": "Rebote oco e concreto em minijogo de mesa",
+      "cueType": "esporte",
+      "path": "/assets/files/bigsoundbank-foley-cc0/bigsoundbank-sfx-pingue-pongue-quique.ogg",
+      "bytes": 107297,
+      "sha256": "b05ac235852c8068b25e4adad898dcd1dd47441e48f2d0026dc7f4ac59e96464",
+      "normalizedPcm35sSha256": "73d4b8dda2d45fe49917d73351af98c93ca23f50ac8512926d36469f83b2e991",
+      "codec": "vorbis",
+      "channels": 1,
+      "sampleRate": 48000,
+      "durationSeconds": 5.280188,
+      "samplesPerChannel": 253449,
+      "peak": 0.869512,
+      "rms": 0.014415,
+      "nearestCompared": [
+        {
+          "slug": "foley-multifonte-raspagem-cordas",
+          "envelope": 0.79736,
+          "spectrum": 0.77583,
+          "activeDurationRatio": 0.91137
+        },
+        {
+          "slug": "garsipal-energia-eletrica",
+          "envelope": 0.78198,
+          "spectrum": 0.90486,
+          "activeDurationRatio": 0.79064
+        },
+        {
+          "slug": "bigsoundbank-sfx-corda-relogio",
+          "envelope": 0.56606,
+          "spectrum": 0.89789,
+          "activeDurationRatio": 0.93568
+        },
+        {
+          "slug": "foleykit-nature-big-splash",
+          "envelope": 0.64861,
+          "spectrum": 0.89852,
+          "activeDurationRatio": 0.80626
+        }
+      ]
+    },
+    {
+      "slug": "bigsoundbank-sfx-maquina-costura",
+      "ptBrTitle": "Máquina de costura rápida",
+      "publisher": "BigSoundBank / LaSonothèque",
+      "author": "Joseph Sardin",
+      "authorUrl": "https://josephsardin.fr/",
+      "sourceCredit": "Joseph SARDIN",
+      "originalTitle": "Sewing machine, fast speed",
+      "sourceDate": "2018-10-25T22:16:10+02:00",
+      "sourceId": "1116",
+      "sourceUnderLicense": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://bigsoundbank.com/sewing-machine-fast-speed-s1116.html",
+      "sourcePageSha256": "e6c9d6d37c8954d98246ddec3aad45f0c20e2820249531d8879cc39d062ba2bc",
+      "sourceUrlFr": "https://lasonotheque.org/machine-a-coudre-vitesse-rapide-s1116.html",
+      "officialOggUrl": "https://bigsoundbank.com/UPLOAD/ogg/1116.ogg",
+      "ratingsReportedAtSource": 5,
+      "suggestedUse": "Indicar criação de tecido ou roupas",
+      "cueType": "oficina",
+      "path": "/assets/files/bigsoundbank-foley-cc0/bigsoundbank-sfx-maquina-costura.ogg",
+      "bytes": 408774,
+      "sha256": "9053c314193d35e97d54d1d122fd0d5a6910c92d84a636618605ae0f6bfe6a6f",
+      "normalizedPcm35sSha256": "822f96d5257db8063aa68b92df39f4acda941104b4aeeb14bc5c41b33b6662fe",
+      "codec": "vorbis",
+      "channels": 1,
+      "sampleRate": 48000,
+      "durationSeconds": 10.588229,
+      "samplesPerChannel": 508235,
+      "peak": 0.873774,
+      "rms": 0.07934,
+      "nearestCompared": [
+        {
+          "slug": "foleykit-nature-blizzard",
+          "envelope": 0.95386,
+          "spectrum": 0.96468,
+          "activeDurationRatio": 0.97214
+        },
+        {
+          "slug": "foleykit-nature-bonfire",
+          "envelope": 0.95472,
+          "spectrum": 0.84073,
+          "activeDurationRatio": 0.97214
+        },
+        {
+          "slug": "foleykit-nature-forest-dawn",
+          "envelope": 0.91799,
+          "spectrum": 0.9476,
+          "activeDurationRatio": 0.85722
+        },
+        {
+          "slug": "foleykit-mecha-assembly-line",
+          "envelope": 0.94807,
+          "spectrum": 0.74824,
+          "activeDurationRatio": 0.97214
+        }
+      ]
+    },
+    {
+      "slug": "bigsoundbank-sfx-serrote-madeira",
+      "ptBrTitle": "Serrote cortando madeira",
+      "publisher": "BigSoundBank / LaSonothèque",
+      "author": "Joseph Sardin",
+      "authorUrl": "https://josephsardin.fr/",
+      "sourceCredit": "Joseph SARDIN",
+      "originalTitle": "Saw Wood",
+      "sourceDate": "2012-11-09T08:00:00+01:00",
+      "sourceId": "0559",
+      "sourceUnderLicense": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://bigsoundbank.com/saw-wood-s0559.html",
+      "sourcePageSha256": "b361feff2025f922bc563676e026a3f875973a7666264c58c1e826ac70e1f41b",
+      "sourceUrlFr": "https://lasonotheque.org/scie-sur-bois-s0559.html",
+      "officialOggUrl": "https://bigsoundbank.com/UPLOAD/ogg/0559.ogg",
+      "ratingsReportedAtSource": 34,
+      "suggestedUse": "Feedback de processamento de madeira",
+      "cueType": "oficina",
+      "path": "/assets/files/bigsoundbank-foley-cc0/bigsoundbank-sfx-serrote-madeira.ogg",
+      "bytes": 377805,
+      "sha256": "a03fa6c8665ea6ee9f4e3acc72402a4ff6c83311aa8ceda7c292949205eea8c3",
+      "normalizedPcm35sSha256": "08908f459df286deaad19fd366c9744bcd29bb783f08b8fee48fd2183e79fa73",
+      "codec": "vorbis",
+      "channels": 1,
+      "sampleRate": 48000,
+      "durationSeconds": 12.624,
+      "samplesPerChannel": 605952,
+      "peak": 0.994712,
+      "rms": 0.059521,
+      "nearestCompared": [
+        {
+          "slug": "foleykit-nature-forest-dawn",
+          "envelope": 0.7541,
+          "spectrum": 0.89362,
+          "activeDurationRatio": 0.97263
+        },
+        {
+          "slug": "foleykit-nature-blizzard",
+          "envelope": 0.77658,
+          "spectrum": 0.97389,
+          "activeDurationRatio": 0.81052
+        },
+        {
+          "slug": "bigsoundbank-sfx-maquina-costura",
+          "envelope": 0.73814,
+          "spectrum": 0.96199,
+          "activeDurationRatio": 0.83376
+        },
+        {
+          "slug": "foleykit-nature-beach-night",
+          "envelope": 0.72221,
+          "spectrum": 0.94017,
+          "activeDurationRatio": 0.77111
+        }
+      ]
+    },
+    {
+      "slug": "bigsoundbank-sfx-gato-ronrona",
+      "ptBrTitle": "Ronronar de gato",
+      "publisher": "BigSoundBank / LaSonothèque",
+      "author": "Joseph Sardin",
+      "authorUrl": "https://josephsardin.fr/",
+      "sourceCredit": "Joseph SARDIN",
+      "originalTitle": "Cat Purr",
+      "sourceDate": "2010-02-17T08:00:00+01:00",
+      "sourceId": "0436",
+      "sourceUnderLicense": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://bigsoundbank.com/cat-purr-s0436.html",
+      "sourcePageSha256": "47ff6bf95912298c9737af5ce5f11bc9f59027066ceea24eacb554af74bf513f",
+      "sourceUrlFr": "https://lasonotheque.org/ronronnement-de-chat-s0436.html",
+      "officialOggUrl": "https://bigsoundbank.com/UPLOAD/ogg/0436.ogg",
+      "ratingsReportedAtSource": 156,
+      "suggestedUse": "Resposta de animal doméstico a afago",
+      "cueType": "fauna",
+      "path": "/assets/files/bigsoundbank-foley-cc0/bigsoundbank-sfx-gato-ronrona.ogg",
+      "bytes": 325047,
+      "sha256": "575e675ea4cdbefb46e6b8e9344b04412d43bc4da068c3788b546dae27796f53",
+      "normalizedPcm35sSha256": "68af742db10ce65bdf196dee0bc691a5eb712ddb0e4f30115e7c9ca33430ef30",
+      "codec": "vorbis",
+      "channels": 1,
+      "sampleRate": 44100,
+      "durationSeconds": 10.13551,
+      "samplesPerChannel": 446976,
+      "peak": 0.85644,
+      "rms": 0.071333,
+      "nearestCompared": [
+        {
+          "slug": "foleykit-nature-bonfire",
+          "envelope": 0.92559,
+          "spectrum": 0.82605,
+          "activeDurationRatio": 0.99309
+        },
+        {
+          "slug": "garsipal-camara-fria",
+          "envelope": 0.91925,
+          "spectrum": 0.90319,
+          "activeDurationRatio": 0.8835
+        },
+        {
+          "slug": "foleykit-mecha-assembly-line",
+          "envelope": 0.92149,
+          "spectrum": 0.74504,
+          "activeDurationRatio": 0.99309
+        },
+        {
+          "slug": "bigsoundbank-sfx-maquina-costura",
+          "envelope": 0.88111,
+          "spectrum": 0.66713,
+          "activeDurationRatio": 0.96542
+        }
+      ]
+    },
+    {
+      "slug": "bigsoundbank-sfx-balcao-campainha",
+      "ptBrTitle": "Campainha de recepção",
+      "publisher": "BigSoundBank / LaSonothèque",
+      "author": "Joseph Sardin",
+      "authorUrl": "https://josephsardin.fr/",
+      "sourceCredit": "Joseph SARDIN",
+      "originalTitle": "Counter bell #1",
+      "sourceDate": "2011-05-15T09:00:00+02:00",
+      "sourceId": "0479",
+      "sourceUnderLicense": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://bigsoundbank.com/counter-bell-s0479.html",
+      "sourcePageSha256": "4cf5ef0f4cbc270cfe4a726c609ca3471e9284b2ff9d8f0d95e53771bd0b6660",
+      "sourceUrlFr": "https://lasonotheque.org/sonnette-de-comptoir-s0479.html",
+      "officialOggUrl": "https://bigsoundbank.com/UPLOAD/ogg/0479.ogg",
+      "ratingsReportedAtSource": 141,
+      "suggestedUse": "Chamar atendimento em pousada, balcão ou NPC",
+      "cueType": "objeto",
+      "path": "/assets/files/bigsoundbank-foley-cc0/bigsoundbank-sfx-balcao-campainha.ogg",
+      "bytes": 202246,
+      "sha256": "f255a49792b7e2d359ced034e7dff5134221eb300a8ad84d832289ea3a737fc9",
+      "normalizedPcm35sSha256": "b68d65923d34d4aba606f2905be3a3702fdcfcc017d2df7e66e9b453dc24eb14",
+      "codec": "vorbis",
+      "channels": 1,
+      "sampleRate": 48000,
+      "durationSeconds": 12.96,
+      "samplesPerChannel": 622080,
+      "peak": 0.987177,
+      "rms": 0.017508,
+      "nearestCompared": [
+        {
+          "slug": "foleykit-mecha-chain-drop",
+          "envelope": 0.8567,
+          "spectrum": 0.42942,
+          "activeDurationRatio": 0.95751
+        },
+        {
+          "slug": "wyzowl-sfx-celebration-confetti",
+          "envelope": 0.80545,
+          "spectrum": 0.56462,
+          "activeDurationRatio": 0.60398
+        },
+        {
+          "slug": "wyzowl-sfx-money-coins-pour",
+          "envelope": 0.69022,
+          "spectrum": 0.39183,
+          "activeDurationRatio": 0.85475
+        },
+        {
+          "slug": "wyzowl-sfx-writing-chalk-write",
+          "envelope": 0.58837,
+          "spectrum": 0.39787,
+          "activeDurationRatio": 0.86192
+        }
+      ]
+    },
+    {
+      "slug": "bigsoundbank-sfx-quadra-derrapar",
+      "ptBrTitle": "Tênis derrapando na quadra",
+      "publisher": "BigSoundBank / LaSonothèque",
+      "author": "ThibaudVaerman",
+      "authorUrl": "https://bigsoundbank.com/gnashing-basketball-s0938.html",
+      "sourceCredit": "ThibaudVaerman",
+      "originalTitle": "Gnashing basketball",
+      "sourceDate": "2016-05-09T20:02:52+02:00",
+      "sourceId": "0938",
+      "sourceUnderLicense": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://bigsoundbank.com/gnashing-basketball-s0938.html",
+      "sourcePageSha256": "29048db9119b851cc16ca6bffc34b6c874b3104a5b544e77afb6f5522e46859b",
+      "sourceUrlFr": "https://lasonotheque.org/grincements-basket-s0938.html",
+      "officialOggUrl": "https://bigsoundbank.com/UPLOAD/ogg/0938.ogg",
+      "ratingsReportedAtSource": 21,
+      "suggestedUse": "Reforçar mudança brusca de direção em quadra coberta",
+      "cueType": "esporte",
+      "path": "/assets/files/bigsoundbank-foley-cc0/bigsoundbank-sfx-quadra-derrapar.ogg",
+      "bytes": 344299,
+      "sha256": "d3461047e4b3306186d065404ff3a88a01e57c1776b147b488b268c415ec7825",
+      "normalizedPcm35sSha256": "b2c4d7e8b9e1dd0bda77a4c73ab1c81575fa29d739d7a4e0a6539d1ad0bbb5e0",
+      "codec": "vorbis",
+      "channels": 1,
+      "sampleRate": 48000,
+      "durationSeconds": 11.156292,
+      "samplesPerChannel": 535502,
+      "peak": 0.803423,
+      "rms": 0.054186,
+      "nearestCompared": [
+        {
+          "slug": "oga-audio-grilos-noturnos",
+          "envelope": 0.61384,
+          "spectrum": 0.60714,
+          "activeDurationRatio": 0.94179
+        },
+        {
+          "slug": "foleykit-nature-blizzard",
+          "envelope": 0.61581,
+          "spectrum": 0.53099,
+          "activeDurationRatio": 0.92718
+        },
+        {
+          "slug": "bigsoundbank-sfx-maquina-costura",
+          "envelope": 0.49299,
+          "spectrum": 0.53246,
+          "activeDurationRatio": 0.95375
+        },
+        {
+          "slug": "foleykit-mecha-assembly-line",
+          "envelope": 0.60218,
+          "spectrum": 0.44609,
+          "activeDurationRatio": 0.92718
+        }
+      ]
+    },
+    {
+      "slug": "bigsoundbank-sfx-corda-trepadeira",
+      "ptBrTitle": "Corda de arvorismo rangendo",
+      "publisher": "BigSoundBank / LaSonothèque",
+      "author": "Joseph Sardin e Axeline T.",
+      "authorUrl": "https://josephsardin.fr/",
+      "sourceCredit": "Joseph SARDIN & Axeline T.",
+      "originalTitle": "Rope #1",
+      "sourceDate": "2025-09-01T00:00:00+02:00",
+      "sourceId": "3420",
+      "sourceUnderLicense": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://bigsoundbank.com/rope-1-s3420.html",
+      "sourcePageSha256": "f1a47e329d4aee53c4afb81739c0e9473e31aaaefa293d5a51eef664e4319269",
+      "sourceUrlFr": "https://lasonotheque.org/corde-1-s3420.html",
+      "officialOggUrl": "https://bigsoundbank.com/UPLOAD/ogg/3420.ogg",
+      "ratingsReportedAtSource": 0,
+      "suggestedUse": "Tensão numa ponte suspensa ou obstáculo de cordas",
+      "cueType": "objeto",
+      "path": "/assets/files/bigsoundbank-foley-cc0/bigsoundbank-sfx-corda-trepadeira.ogg",
+      "bytes": 16829,
+      "sha256": "ff4df27ca9e360aebc5845a82d61bf9af970ce41d7be9d4181400372f9918e40",
+      "normalizedPcm35sSha256": "26fc2c73af3a51ded56fb3e100cf3433b3a7deba029774e7bdf574504b6f45d0",
+      "codec": "vorbis",
+      "channels": 1,
+      "sampleRate": 48000,
+      "durationSeconds": 1.030583,
+      "samplesPerChannel": 49468,
+      "peak": 0.825341,
+      "rms": 0.026495,
+      "nearestCompared": [
+        {
+          "slug": "wyzowl-sfx-props-zip",
+          "envelope": 0.67627,
+          "spectrum": 0.94279,
+          "activeDurationRatio": 0.91458
+        },
+        {
+          "slug": "wyzowl-sfx-foley-glass-slide",
+          "envelope": 0.68123,
+          "spectrum": 0.91234,
+          "activeDurationRatio": 0.87425
+        },
+        {
+          "slug": "wyzowl-sfx-data-chart-reveal",
+          "envelope": 0.68594,
+          "spectrum": 0.86847,
+          "activeDurationRatio": 0.85374
+        },
+        {
+          "slug": "wyzowl-sfx-writing-eraser",
+          "envelope": 0.59892,
+          "spectrum": 0.86482,
+          "activeDurationRatio": 0.87144
+        }
+      ]
+    },
+    {
+      "slug": "bigsoundbank-sfx-vaca-mugido",
+      "ptBrTitle": "Mugido de vaca",
+      "publisher": "BigSoundBank / LaSonothèque",
+      "author": "Joseph Sardin",
+      "authorUrl": "https://josephsardin.fr/",
+      "sourceCredit": "Joseph SARDIN",
+      "originalTitle": "Cow Moos #1",
+      "sourceDate": "2012-08-15T09:00:00+02:00",
+      "sourceId": "0546",
+      "sourceUnderLicense": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://bigsoundbank.com/cow-moos-s0546.html",
+      "sourcePageSha256": "349bf95dbb6901b2c94457e175fd8e471f094359c302e362df283cf1c56f4453",
+      "sourceUrlFr": "https://lasonotheque.org/vache-qui-meugle-s0546.html",
+      "officialOggUrl": "https://bigsoundbank.com/UPLOAD/ogg/0546.ogg",
+      "ratingsReportedAtSource": 696,
+      "suggestedUse": "Sinalizar a presença de gado em piquete ou estábulo",
+      "cueType": "fauna",
+      "path": "/assets/files/bigsoundbank-foley-cc0/bigsoundbank-sfx-vaca-mugido.ogg",
+      "bytes": 441095,
+      "sha256": "2fbd857b33347c0590abcb47d9aaa5ad12c2da2b198b19269a95614bd7a2b34b",
+      "normalizedPcm35sSha256": "48b6142d94617b53ce9fb93c85155554d6a0379271a7a53b0bba5bc5e1275542",
+      "codec": "vorbis",
+      "channels": 1,
+      "sampleRate": 48000,
+      "durationSeconds": 14.291771,
+      "samplesPerChannel": 686005,
+      "peak": 0.915585,
+      "rms": 0.134307,
+      "nearestCompared": [
+        {
+          "slug": "foleykit-nature-forest-dawn",
+          "envelope": 0.64053,
+          "spectrum": 0.72886,
+          "activeDurationRatio": 0.90276
+        },
+        {
+          "slug": "foleykit-nature-beach-night",
+          "envelope": 0.63817,
+          "spectrum": 0.78481,
+          "activeDurationRatio": 0.83078
+        },
+        {
+          "slug": "foley-multifonte-trovao-gravado",
+          "envelope": 0.71798,
+          "spectrum": 0.66556,
+          "activeDurationRatio": 0.86238
+        },
+        {
+          "slug": "foleykit-nature-blizzard",
+          "envelope": 0.65568,
+          "spectrum": 0.82142,
+          "activeDurationRatio": 0.7523
+        }
+      ]
+    },
+    {
+      "slug": "bigsoundbank-sfx-frigideira-oleo",
+      "ptBrTitle": "Alimento fritando na frigideira",
+      "publisher": "BigSoundBank / LaSonothèque",
+      "author": "Joseph Sardin",
+      "authorUrl": "https://josephsardin.fr/",
+      "sourceCredit": "Joseph SARDIN",
+      "originalTitle": "Frying in the Pan #1",
+      "sourceDate": "2006-12-01T08:00:00+01:00",
+      "sourceId": "0143",
+      "sourceUnderLicense": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://bigsoundbank.com/frying-in-the-pan-1-s0143.html",
+      "sourcePageSha256": "920943736f5495656664b063215364a3e08bf807d1d7857d76f869c116382069",
+      "sourceUrlFr": "https://lasonotheque.org/friture-a-la-poele-1-s0143.html",
+      "officialOggUrl": "https://bigsoundbank.com/UPLOAD/ogg/0143.ogg",
+      "ratingsReportedAtSource": 9,
+      "suggestedUse": "Sinal contínuo de preparo em jogo de cozinha",
+      "cueType": "cozinha",
+      "path": "/assets/files/bigsoundbank-foley-cc0/bigsoundbank-sfx-frigideira-oleo.ogg",
+      "bytes": 273244,
+      "sha256": "b98d24987848abcba15fa9048ae2372e5315ac65227c9718ffdaf8ec773eccb2",
+      "normalizedPcm35sSha256": "a9a47a0cb7aec57b6a656764a7f6c1a276a1f86d5eb260585d2bef0963de3438",
+      "codec": "vorbis",
+      "channels": 1,
+      "sampleRate": 44100,
+      "durationSeconds": 6.530612,
+      "samplesPerChannel": 288000,
+      "peak": 0.696039,
+      "rms": 0.038453,
+      "nearestCompared": [
+        {
+          "slug": "garsipal-energia-eletrica",
+          "envelope": 0.98187,
+          "spectrum": 0.90682,
+          "activeDurationRatio": 0.91027
+        },
+        {
+          "slug": "foley-multifonte-moedas-chacoalhando",
+          "envelope": 0.81687,
+          "spectrum": 0.93511,
+          "activeDurationRatio": 0.81383
+        },
+        {
+          "slug": "foleykit-trailer-tension-ticks",
+          "envelope": 0.69251,
+          "spectrum": 0.95305,
+          "activeDurationRatio": 0.9077
+        },
+        {
+          "slug": "foleykit-nature-blizzard",
+          "envelope": 0.98655,
+          "spectrum": 0.80786,
+          "activeDurationRatio": 0.64277
+        }
+      ]
+    }
+  ],
+  "shipment": "A"
+}

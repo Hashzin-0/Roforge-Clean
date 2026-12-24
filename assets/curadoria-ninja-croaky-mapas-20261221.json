@@ -1,0 +1,783 @@
+[
+  {
+    "slug": "ninja-croaky-galerias",
+    "category": "maps",
+    "author": "EZHILARASAN",
+    "license": "MIT",
+    "artLicense": "CC0-1.0",
+    "licenses": {
+      "maps": "https://github.com/ezhildev/Ninja-croaky/blob/a735f7dba34534d074e400b932acecfd088c33e5/LICENSE",
+      "pixelFrog": "https://pixelfrog-assets.itch.io/pixel-adventure-1",
+      "essssam": "https://essssam.itch.io/rocky-roads"
+    },
+    "sourceCommit": "a735f7dba34534d074e400b932acecfd088c33e5",
+    "sourceUrl": "https://github.com/ezhildev/Ninja-croaky/blob/a735f7dba34534d074e400b932acecfd088c33e5/scr/maps/level_3.tmx",
+    "path": "scr/maps/level_3.tmx",
+    "width": 48,
+    "height": 27,
+    "tilePixels": 16,
+    "layers": [
+      {
+        "name": "background",
+        "nonEmptyTiles": 50
+      },
+      {
+        "name": "platforms",
+        "nonEmptyTiles": 389
+      },
+      {
+        "name": "static_spikes",
+        "nonEmptyTiles": 5
+      },
+      {
+        "name": "non_active_spikes",
+        "nonEmptyTiles": 9
+      },
+      {
+        "name": "active_spikes",
+        "nonEmptyTiles": 15
+      },
+      {
+        "name": "coins",
+        "nonEmptyTiles": 12
+      },
+      {
+        "name": "end_point",
+        "nonEmptyTiles": 1
+      }
+    ],
+    "solidTiles": 389,
+    "memberSha256": {
+      "scr/image/Background/Blue.png": "a37af35c2a8f30600b6831fccf7b4853969e74f0c4f582ca12f9379798e67409",
+      "scr/image/Background/Brown.png": "af7d8115068459f4ffb5a47eca92c994bbddd73ce194d822536bb865c8a2df78",
+      "scr/image/Background/Gray.png": "b4edcb870085fdd1eb3d3c3b78da4080f2ba3dabd9782e742743e945d3284a51",
+      "scr/image/Background/Green.png": "8ab934c8757e168bc897aacb0ea3fe5982384fe6b10386df3280088f1c94741b",
+      "scr/image/Background/Pink.png": "a4a712574922381f28aaf0a18c2f193c11b7847491639ba7a611a479e590fd8d",
+      "scr/image/Background/Purple.png": "d233dfcbf68a36477d552e6459acd0b7c3d1a9e36dd85a99bcb9291c074d600c",
+      "scr/image/Background/Yellow.png": "10a5c9ff221f448468af6bb9d567e927f5a1ace01c9100d54dc153fdb88a5244",
+      "scr/image/Endpoint/Idle.png": "99fd9012b3935a91f580922c051ca2cbe86fe85c1ca5d8a1dbf09fc161f3e309",
+      "scr/image/Gold Coin/Coin/01.png": "7e97cf232dd4f8ccf1dd38821b6148c897898d035396df2bede3c06c4ac29d27",
+      "scr/image/Obstacle/spikes.png": "e4a82ec0d20f767f4608dada30ae36cc3564b3d163cdc865cd120eca8bb50368",
+      "scr/image/Obstacle/static_spikes.png": "2ac00698d048ef4b41ccf05dd5409b57a4013ea2c5e8e75d1ceea91b341c3e6e",
+      "scr/image/Terrain/Terrain (16x16).png": "3fb1a76c7cc102116562f9533d51386b8e63616aa0e228f359001dbb7479eaab",
+      "scr/maps/Backgrounds.tsx": "1a612523c89da01bd8d510c37829055870513a3ca4aec7f8abc245b79ba45eb7",
+      "scr/maps/Terrain.tsx": "a61fb63f95f73b85346b4a20a176192d4baf18d9114908756a0aac5f60f56990",
+      "scr/maps/coin.tsx": "dc276b47011ab1be001ef4b21178553e14a3dcb481d4db630028f78eac4a1437",
+      "scr/maps/end_point.tsx": "2abaadce7fbce6ea6be75f49d0768dfda23d39491aca0357c4fdaaedc6e76ff1",
+      "scr/maps/level_3.tmx": "7c3636533a508ec25b757f48ed914d8c08ed054ab9141ae8c1f3b7ccfc186a64",
+      "scr/maps/spikes.tsx": "dcbf371eec6a23873c4ea911dee99183ec3ced21bfbf60f4e7c9cc9687470ea6",
+      "scr/maps/static_spikes.tsx": "b4c8bdbeaeb63f2841f6273f420544fc71ff618f67ce5290070722ac936105e3",
+      "LICENSE-MAPS-MIT.txt": "f92300da0b1b2c03a16f9febf32163a3fa7b83cdf45d66630c9a39b4488d31d5",
+      "ATTRIBUTION.md": "85bb4efffee4a7a1b24064b21b3273fc1e08d21c9aae00456cc887bc4e6885d0"
+    },
+    "file": "/assets/files/ninja-croaky-mapas/ninja-croaky-galerias.zip",
+    "bytes": 19858,
+    "sha256": "bb5a0a327b44bd0fc52c6c593d73d61b1c7405e485767285ed5f3d70a01ff31e",
+    "preview": "/assets/files/ninja-croaky-mapas/ninja-croaky-galerias.webp",
+    "previewSha256": "47ac16cd02b24ed5272e16a19d7e62a1fde26cf02872be3fbb9bb77b388badb2"
+  },
+  {
+    "slug": "ninja-croaky-travessia-fragil",
+    "category": "maps",
+    "author": "EZHILARASAN",
+    "license": "MIT",
+    "artLicense": "CC0-1.0",
+    "licenses": {
+      "maps": "https://github.com/ezhildev/Ninja-croaky/blob/a735f7dba34534d074e400b932acecfd088c33e5/LICENSE",
+      "pixelFrog": "https://pixelfrog-assets.itch.io/pixel-adventure-1",
+      "essssam": "https://essssam.itch.io/rocky-roads"
+    },
+    "sourceCommit": "a735f7dba34534d074e400b932acecfd088c33e5",
+    "sourceUrl": "https://github.com/ezhildev/Ninja-croaky/blob/a735f7dba34534d074e400b932acecfd088c33e5/scr/maps/level_4.tmx",
+    "path": "scr/maps/level_4.tmx",
+    "width": 48,
+    "height": 27,
+    "tilePixels": 16,
+    "layers": [
+      {
+        "name": "background",
+        "nonEmptyTiles": 50
+      },
+      {
+        "name": "platforms",
+        "nonEmptyTiles": 170
+      },
+      {
+        "name": "static_spikes",
+        "nonEmptyTiles": 30
+      },
+      {
+        "name": "falling_platforms",
+        "nonEmptyTiles": 20
+      },
+      {
+        "name": "coins",
+        "nonEmptyTiles": 24
+      },
+      {
+        "name": "end_point",
+        "nonEmptyTiles": 1
+      }
+    ],
+    "solidTiles": 170,
+    "memberSha256": {
+      "scr/image/Background/Blue.png": "a37af35c2a8f30600b6831fccf7b4853969e74f0c4f582ca12f9379798e67409",
+      "scr/image/Background/Brown.png": "af7d8115068459f4ffb5a47eca92c994bbddd73ce194d822536bb865c8a2df78",
+      "scr/image/Background/Gray.png": "b4edcb870085fdd1eb3d3c3b78da4080f2ba3dabd9782e742743e945d3284a51",
+      "scr/image/Background/Green.png": "8ab934c8757e168bc897aacb0ea3fe5982384fe6b10386df3280088f1c94741b",
+      "scr/image/Background/Pink.png": "a4a712574922381f28aaf0a18c2f193c11b7847491639ba7a611a479e590fd8d",
+      "scr/image/Background/Purple.png": "d233dfcbf68a36477d552e6459acd0b7c3d1a9e36dd85a99bcb9291c074d600c",
+      "scr/image/Background/Yellow.png": "10a5c9ff221f448468af6bb9d567e927f5a1ace01c9100d54dc153fdb88a5244",
+      "scr/image/Endpoint/Idle.png": "99fd9012b3935a91f580922c051ca2cbe86fe85c1ca5d8a1dbf09fc161f3e309",
+      "scr/image/FallingPlatforms/Off.png": "ff64796ba4d0a81063d7a724dd2b6a44d8bd8aaae7a57fc413e112a633b73254",
+      "scr/image/Gold Coin/Coin/01.png": "7e97cf232dd4f8ccf1dd38821b6148c897898d035396df2bede3c06c4ac29d27",
+      "scr/image/Obstacle/spikes.png": "e4a82ec0d20f767f4608dada30ae36cc3564b3d163cdc865cd120eca8bb50368",
+      "scr/image/Obstacle/static_spikes.png": "2ac00698d048ef4b41ccf05dd5409b57a4013ea2c5e8e75d1ceea91b341c3e6e",
+      "scr/image/Terrain/Terrain (16x16).png": "3fb1a76c7cc102116562f9533d51386b8e63616aa0e228f359001dbb7479eaab",
+      "scr/maps/Backgrounds.tsx": "1a612523c89da01bd8d510c37829055870513a3ca4aec7f8abc245b79ba45eb7",
+      "scr/maps/Terrain.tsx": "a61fb63f95f73b85346b4a20a176192d4baf18d9114908756a0aac5f60f56990",
+      "scr/maps/coin.tsx": "dc276b47011ab1be001ef4b21178553e14a3dcb481d4db630028f78eac4a1437",
+      "scr/maps/end_point.tsx": "2abaadce7fbce6ea6be75f49d0768dfda23d39491aca0357c4fdaaedc6e76ff1",
+      "scr/maps/falling_platform.tsx": "fce64e7591dda90f312416b2904f8472eb64196e4e0df1126f9023e317de61a0",
+      "scr/maps/level_4.tmx": "17186552db7632c8df1fec0ab9a3930c7ea34bf9fa559ace73a708f9fdc9c487",
+      "scr/maps/spikes.tsx": "dcbf371eec6a23873c4ea911dee99183ec3ced21bfbf60f4e7c9cc9687470ea6",
+      "scr/maps/static_spikes.tsx": "b4c8bdbeaeb63f2841f6273f420544fc71ff618f67ce5290070722ac936105e3",
+      "LICENSE-MAPS-MIT.txt": "f92300da0b1b2c03a16f9febf32163a3fa7b83cdf45d66630c9a39b4488d31d5",
+      "ATTRIBUTION.md": "29eed964f9f17590266134302591f7b4ce1ddfc15309053d5bba4b8bc5abed65"
+    },
+    "file": "/assets/files/ninja-croaky-mapas/ninja-croaky-travessia-fragil.zip",
+    "bytes": 20361,
+    "sha256": "c64d70bf4bf8c1110f4efadbc1610dce6bdb5cf1e4e033adb2e8e8482fa91694",
+    "preview": "/assets/files/ninja-croaky-mapas/ninja-croaky-travessia-fragil.webp",
+    "previewSha256": "dde0ea465848971153d73cefdb817d0ee00d5fac74073abbf47fe1a440856c8c"
+  },
+  {
+    "slug": "ninja-croaky-pilares",
+    "category": "maps",
+    "author": "EZHILARASAN",
+    "license": "MIT",
+    "artLicense": "CC0-1.0",
+    "licenses": {
+      "maps": "https://github.com/ezhildev/Ninja-croaky/blob/a735f7dba34534d074e400b932acecfd088c33e5/LICENSE",
+      "pixelFrog": "https://pixelfrog-assets.itch.io/pixel-adventure-1",
+      "essssam": "https://essssam.itch.io/rocky-roads"
+    },
+    "sourceCommit": "a735f7dba34534d074e400b932acecfd088c33e5",
+    "sourceUrl": "https://github.com/ezhildev/Ninja-croaky/blob/a735f7dba34534d074e400b932acecfd088c33e5/scr/maps/level_5.tmx",
+    "path": "scr/maps/level_5.tmx",
+    "width": 48,
+    "height": 27,
+    "tilePixels": 16,
+    "layers": [
+      {
+        "name": "background",
+        "nonEmptyTiles": 50
+      },
+      {
+        "name": "platforms",
+        "nonEmptyTiles": 349
+      },
+      {
+        "name": "falling_platforms",
+        "nonEmptyTiles": 3
+      },
+      {
+        "name": "static_spikes",
+        "nonEmptyTiles": 25
+      },
+      {
+        "name": "non_active_spikes",
+        "nonEmptyTiles": 9
+      },
+      {
+        "name": "active_spikes",
+        "nonEmptyTiles": 3
+      },
+      {
+        "name": "coins",
+        "nonEmptyTiles": 3
+      },
+      {
+        "name": "end_point",
+        "nonEmptyTiles": 1
+      }
+    ],
+    "solidTiles": 349,
+    "memberSha256": {
+      "scr/image/Background/Blue.png": "a37af35c2a8f30600b6831fccf7b4853969e74f0c4f582ca12f9379798e67409",
+      "scr/image/Background/Brown.png": "af7d8115068459f4ffb5a47eca92c994bbddd73ce194d822536bb865c8a2df78",
+      "scr/image/Background/Gray.png": "b4edcb870085fdd1eb3d3c3b78da4080f2ba3dabd9782e742743e945d3284a51",
+      "scr/image/Background/Green.png": "8ab934c8757e168bc897aacb0ea3fe5982384fe6b10386df3280088f1c94741b",
+      "scr/image/Background/Pink.png": "a4a712574922381f28aaf0a18c2f193c11b7847491639ba7a611a479e590fd8d",
+      "scr/image/Background/Purple.png": "d233dfcbf68a36477d552e6459acd0b7c3d1a9e36dd85a99bcb9291c074d600c",
+      "scr/image/Background/Yellow.png": "10a5c9ff221f448468af6bb9d567e927f5a1ace01c9100d54dc153fdb88a5244",
+      "scr/image/Endpoint/Idle.png": "99fd9012b3935a91f580922c051ca2cbe86fe85c1ca5d8a1dbf09fc161f3e309",
+      "scr/image/FallingPlatforms/Off.png": "ff64796ba4d0a81063d7a724dd2b6a44d8bd8aaae7a57fc413e112a633b73254",
+      "scr/image/Gold Coin/Coin/01.png": "7e97cf232dd4f8ccf1dd38821b6148c897898d035396df2bede3c06c4ac29d27",
+      "scr/image/Obstacle/spikes.png": "e4a82ec0d20f767f4608dada30ae36cc3564b3d163cdc865cd120eca8bb50368",
+      "scr/image/Obstacle/static_spikes.png": "2ac00698d048ef4b41ccf05dd5409b57a4013ea2c5e8e75d1ceea91b341c3e6e",
+      "scr/image/Terrain/Terrain (16x16).png": "3fb1a76c7cc102116562f9533d51386b8e63616aa0e228f359001dbb7479eaab",
+      "scr/maps/Backgrounds.tsx": "1a612523c89da01bd8d510c37829055870513a3ca4aec7f8abc245b79ba45eb7",
+      "scr/maps/Terrain.tsx": "a61fb63f95f73b85346b4a20a176192d4baf18d9114908756a0aac5f60f56990",
+      "scr/maps/coin.tsx": "dc276b47011ab1be001ef4b21178553e14a3dcb481d4db630028f78eac4a1437",
+      "scr/maps/end_point.tsx": "2abaadce7fbce6ea6be75f49d0768dfda23d39491aca0357c4fdaaedc6e76ff1",
+      "scr/maps/falling_platform.tsx": "fce64e7591dda90f312416b2904f8472eb64196e4e0df1126f9023e317de61a0",
+      "scr/maps/level_5.tmx": "699142eed4a5127022ec37fd9cbee665ac5de2a858a04083ce6445d729737fda",
+      "scr/maps/spikes.tsx": "dcbf371eec6a23873c4ea911dee99183ec3ced21bfbf60f4e7c9cc9687470ea6",
+      "scr/maps/static_spikes.tsx": "b4c8bdbeaeb63f2841f6273f420544fc71ff618f67ce5290070722ac936105e3",
+      "LICENSE-MAPS-MIT.txt": "f92300da0b1b2c03a16f9febf32163a3fa7b83cdf45d66630c9a39b4488d31d5",
+      "ATTRIBUTION.md": "19e463497194e70624c3957fd9fc62eb89ab1c02e2c9ff3a0954e331f8a05bbe"
+    },
+    "file": "/assets/files/ninja-croaky-mapas/ninja-croaky-pilares.zip",
+    "bytes": 20567,
+    "sha256": "327da8d0de6ec31b1988cb3d1f57ffca7675bab44866baf997923b075ee04081",
+    "preview": "/assets/files/ninja-croaky-mapas/ninja-croaky-pilares.webp",
+    "previewSha256": "e8bd11eff5290fca753464555d0f2184662366335746b1a2cfd64bee4d69e998"
+  },
+  {
+    "slug": "ninja-croaky-ilhas",
+    "category": "maps",
+    "author": "EZHILARASAN",
+    "license": "MIT",
+    "artLicense": "CC0-1.0",
+    "licenses": {
+      "maps": "https://github.com/ezhildev/Ninja-croaky/blob/a735f7dba34534d074e400b932acecfd088c33e5/LICENSE",
+      "pixelFrog": "https://pixelfrog-assets.itch.io/pixel-adventure-1",
+      "essssam": "https://essssam.itch.io/rocky-roads"
+    },
+    "sourceCommit": "a735f7dba34534d074e400b932acecfd088c33e5",
+    "sourceUrl": "https://github.com/ezhildev/Ninja-croaky/blob/a735f7dba34534d074e400b932acecfd088c33e5/scr/maps/level_7.tmx",
+    "path": "scr/maps/level_7.tmx",
+    "width": 48,
+    "height": 27,
+    "tilePixels": 16,
+    "layers": [
+      {
+        "name": "background",
+        "nonEmptyTiles": 50
+      },
+      {
+        "name": "platforms",
+        "nonEmptyTiles": 576
+      },
+      {
+        "name": "falling_platforms",
+        "nonEmptyTiles": 10
+      },
+      {
+        "name": "static_spikes",
+        "nonEmptyTiles": 32
+      },
+      {
+        "name": "non_active_spikes",
+        "nonEmptyTiles": 8
+      },
+      {
+        "name": "active_spikes",
+        "nonEmptyTiles": 8
+      },
+      {
+        "name": "coins",
+        "nonEmptyTiles": 4
+      },
+      {
+        "name": "end_point",
+        "nonEmptyTiles": 1
+      }
+    ],
+    "solidTiles": 576,
+    "memberSha256": {
+      "scr/image/Background/Blue.png": "a37af35c2a8f30600b6831fccf7b4853969e74f0c4f582ca12f9379798e67409",
+      "scr/image/Background/Brown.png": "af7d8115068459f4ffb5a47eca92c994bbddd73ce194d822536bb865c8a2df78",
+      "scr/image/Background/Gray.png": "b4edcb870085fdd1eb3d3c3b78da4080f2ba3dabd9782e742743e945d3284a51",
+      "scr/image/Background/Green.png": "8ab934c8757e168bc897aacb0ea3fe5982384fe6b10386df3280088f1c94741b",
+      "scr/image/Background/Pink.png": "a4a712574922381f28aaf0a18c2f193c11b7847491639ba7a611a479e590fd8d",
+      "scr/image/Background/Purple.png": "d233dfcbf68a36477d552e6459acd0b7c3d1a9e36dd85a99bcb9291c074d600c",
+      "scr/image/Background/Yellow.png": "10a5c9ff221f448468af6bb9d567e927f5a1ace01c9100d54dc153fdb88a5244",
+      "scr/image/Endpoint/Idle.png": "99fd9012b3935a91f580922c051ca2cbe86fe85c1ca5d8a1dbf09fc161f3e309",
+      "scr/image/FallingPlatforms/Off.png": "ff64796ba4d0a81063d7a724dd2b6a44d8bd8aaae7a57fc413e112a633b73254",
+      "scr/image/Gold Coin/Coin/01.png": "7e97cf232dd4f8ccf1dd38821b6148c897898d035396df2bede3c06c4ac29d27",
+      "scr/image/Obstacle/spikes.png": "e4a82ec0d20f767f4608dada30ae36cc3564b3d163cdc865cd120eca8bb50368",
+      "scr/image/Obstacle/static_spikes.png": "2ac00698d048ef4b41ccf05dd5409b57a4013ea2c5e8e75d1ceea91b341c3e6e",
+      "scr/image/Terrain/Terrain (16x16).png": "3fb1a76c7cc102116562f9533d51386b8e63616aa0e228f359001dbb7479eaab",
+      "scr/maps/Backgrounds.tsx": "1a612523c89da01bd8d510c37829055870513a3ca4aec7f8abc245b79ba45eb7",
+      "scr/maps/Terrain.tsx": "a61fb63f95f73b85346b4a20a176192d4baf18d9114908756a0aac5f60f56990",
+      "scr/maps/coin.tsx": "dc276b47011ab1be001ef4b21178553e14a3dcb481d4db630028f78eac4a1437",
+      "scr/maps/end_point.tsx": "2abaadce7fbce6ea6be75f49d0768dfda23d39491aca0357c4fdaaedc6e76ff1",
+      "scr/maps/falling_platform.tsx": "fce64e7591dda90f312416b2904f8472eb64196e4e0df1126f9023e317de61a0",
+      "scr/maps/level_7.tmx": "c488f895b7aec6b2c0135a9066f60742cdefe4747895febac0aa76214abddb5e",
+      "scr/maps/spikes.tsx": "dcbf371eec6a23873c4ea911dee99183ec3ced21bfbf60f4e7c9cc9687470ea6",
+      "scr/maps/static_spikes.tsx": "b4c8bdbeaeb63f2841f6273f420544fc71ff618f67ce5290070722ac936105e3",
+      "LICENSE-MAPS-MIT.txt": "f92300da0b1b2c03a16f9febf32163a3fa7b83cdf45d66630c9a39b4488d31d5",
+      "ATTRIBUTION.md": "84d62f44add7a6f3a5a12ad044cc2a38a4a2e9e4181de1d24aca6d414f5888fa"
+    },
+    "file": "/assets/files/ninja-croaky-mapas/ninja-croaky-ilhas.zip",
+    "bytes": 20586,
+    "sha256": "1c04c604833a5cfd7d20a91c156c2f0cee3df6ba18b5d44e243f12273df6cabb",
+    "preview": "/assets/files/ninja-croaky-mapas/ninja-croaky-ilhas.webp",
+    "previewSha256": "c6b24cfe99a53472ec96cef00bb811885a51b38462225a8af4d1b9e25a44771f"
+  },
+  {
+    "slug": "ninja-croaky-serras-em-subida",
+    "category": "maps",
+    "author": "EZHILARASAN",
+    "license": "MIT",
+    "artLicense": "CC0-1.0",
+    "licenses": {
+      "maps": "https://github.com/ezhildev/Ninja-croaky/blob/a735f7dba34534d074e400b932acecfd088c33e5/LICENSE",
+      "pixelFrog": "https://pixelfrog-assets.itch.io/pixel-adventure-1",
+      "essssam": "https://essssam.itch.io/rocky-roads"
+    },
+    "sourceCommit": "a735f7dba34534d074e400b932acecfd088c33e5",
+    "sourceUrl": "https://github.com/ezhildev/Ninja-croaky/blob/a735f7dba34534d074e400b932acecfd088c33e5/scr/maps/level_8.tmx",
+    "path": "scr/maps/level_8.tmx",
+    "width": 48,
+    "height": 27,
+    "tilePixels": 16,
+    "layers": [
+      {
+        "name": "background",
+        "nonEmptyTiles": 50
+      },
+      {
+        "name": "platforms",
+        "nonEmptyTiles": 560
+      },
+      {
+        "name": "falling_platforms",
+        "nonEmptyTiles": 5
+      },
+      {
+        "name": "active_spikes",
+        "nonEmptyTiles": 5
+      },
+      {
+        "name": "static_spikes",
+        "nonEmptyTiles": 40
+      },
+      {
+        "name": "saw",
+        "nonEmptyTiles": 5
+      },
+      {
+        "name": "coins",
+        "nonEmptyTiles": 5
+      },
+      {
+        "name": "end_point",
+        "nonEmptyTiles": 1
+      }
+    ],
+    "solidTiles": 560,
+    "memberSha256": {
+      "scr/image/Background/Blue.png": "a37af35c2a8f30600b6831fccf7b4853969e74f0c4f582ca12f9379798e67409",
+      "scr/image/Background/Brown.png": "af7d8115068459f4ffb5a47eca92c994bbddd73ce194d822536bb865c8a2df78",
+      "scr/image/Background/Gray.png": "b4edcb870085fdd1eb3d3c3b78da4080f2ba3dabd9782e742743e945d3284a51",
+      "scr/image/Background/Green.png": "8ab934c8757e168bc897aacb0ea3fe5982384fe6b10386df3280088f1c94741b",
+      "scr/image/Background/Pink.png": "a4a712574922381f28aaf0a18c2f193c11b7847491639ba7a611a479e590fd8d",
+      "scr/image/Background/Purple.png": "d233dfcbf68a36477d552e6459acd0b7c3d1a9e36dd85a99bcb9291c074d600c",
+      "scr/image/Background/Yellow.png": "10a5c9ff221f448468af6bb9d567e927f5a1ace01c9100d54dc153fdb88a5244",
+      "scr/image/Endpoint/Idle.png": "99fd9012b3935a91f580922c051ca2cbe86fe85c1ca5d8a1dbf09fc161f3e309",
+      "scr/image/FallingPlatforms/Off.png": "ff64796ba4d0a81063d7a724dd2b6a44d8bd8aaae7a57fc413e112a633b73254",
+      "scr/image/Gold Coin/Coin/01.png": "7e97cf232dd4f8ccf1dd38821b6148c897898d035396df2bede3c06c4ac29d27",
+      "scr/image/MovingPlatforms/moving_platforms.png": "2ac98ed7d0c723707af667cdd1f9edf184519f7c3eb796c5840685ffbab6f354",
+      "scr/image/Obstacle/spikes.png": "e4a82ec0d20f767f4608dada30ae36cc3564b3d163cdc865cd120eca8bb50368",
+      "scr/image/Obstacle/static_spikes.png": "2ac00698d048ef4b41ccf05dd5409b57a4013ea2c5e8e75d1ceea91b341c3e6e",
+      "scr/image/Saw/saw.png": "eaa10a06c10ade360d1f5a2dde32f6cd14898232875dedaeeb5badf9d82b78e5",
+      "scr/image/Terrain/Terrain (16x16).png": "3fb1a76c7cc102116562f9533d51386b8e63616aa0e228f359001dbb7479eaab",
+      "scr/maps/Backgrounds.tsx": "1a612523c89da01bd8d510c37829055870513a3ca4aec7f8abc245b79ba45eb7",
+      "scr/maps/Terrain.tsx": "a61fb63f95f73b85346b4a20a176192d4baf18d9114908756a0aac5f60f56990",
+      "scr/maps/coin.tsx": "dc276b47011ab1be001ef4b21178553e14a3dcb481d4db630028f78eac4a1437",
+      "scr/maps/end_point.tsx": "2abaadce7fbce6ea6be75f49d0768dfda23d39491aca0357c4fdaaedc6e76ff1",
+      "scr/maps/falling_platform.tsx": "fce64e7591dda90f312416b2904f8472eb64196e4e0df1126f9023e317de61a0",
+      "scr/maps/level_8.tmx": "62c4d1ad15e4eca3e9ebf54a1e6fd61353f8b7f2bba08b80cb2cb6ef73e8d2cb",
+      "scr/maps/moving_platforms.tsx": "e747ae5c996f0ad5363dd66b71c47bd170fdaf983c7d0ea2b417b23f29d9f883",
+      "scr/maps/saw.tsx": "8541456fe25f38d1e1d2d7158ce9a1f83ba0b2aea71f97c336eee478fbc3ab49",
+      "scr/maps/spikes.tsx": "dcbf371eec6a23873c4ea911dee99183ec3ced21bfbf60f4e7c9cc9687470ea6",
+      "scr/maps/static_spikes.tsx": "b4c8bdbeaeb63f2841f6273f420544fc71ff618f67ce5290070722ac936105e3",
+      "LICENSE-MAPS-MIT.txt": "f92300da0b1b2c03a16f9febf32163a3fa7b83cdf45d66630c9a39b4488d31d5",
+      "ATTRIBUTION.md": "02ce1bd8429f2addb458c591f93a0b0b01959ab1af6a15c1a76645bcc87b4f30"
+    },
+    "file": "/assets/files/ninja-croaky-mapas/ninja-croaky-serras-em-subida.zip",
+    "bytes": 24451,
+    "sha256": "83fbaf3474e2e1171513d4a7d9fce357034f398b4b5d5f7f96e7ac5117ae7584",
+    "preview": "/assets/files/ninja-croaky-mapas/ninja-croaky-serras-em-subida.webp",
+    "previewSha256": "420a91ba3ba5bfcd6ee218b2607e84f250e0cbb5ac0d9c2bc77c938f6cd4e1ef"
+  },
+  {
+    "slug": "ninja-croaky-corredor-duplo",
+    "category": "maps",
+    "author": "EZHILARASAN",
+    "license": "MIT",
+    "artLicense": "CC0-1.0",
+    "licenses": {
+      "maps": "https://github.com/ezhildev/Ninja-croaky/blob/a735f7dba34534d074e400b932acecfd088c33e5/LICENSE",
+      "pixelFrog": "https://pixelfrog-assets.itch.io/pixel-adventure-1",
+      "essssam": "https://essssam.itch.io/rocky-roads"
+    },
+    "sourceCommit": "a735f7dba34534d074e400b932acecfd088c33e5",
+    "sourceUrl": "https://github.com/ezhildev/Ninja-croaky/blob/a735f7dba34534d074e400b932acecfd088c33e5/scr/maps/level_9.tmx",
+    "path": "scr/maps/level_9.tmx",
+    "width": 48,
+    "height": 27,
+    "tilePixels": 16,
+    "layers": [
+      {
+        "name": "background",
+        "nonEmptyTiles": 50
+      },
+      {
+        "name": "saw",
+        "nonEmptyTiles": 2
+      },
+      {
+        "name": "saw",
+        "nonEmptyTiles": 2
+      },
+      {
+        "name": "platforms",
+        "nonEmptyTiles": 574
+      },
+      {
+        "name": "falling_platforms",
+        "nonEmptyTiles": 6
+      },
+      {
+        "name": "moving_platforms",
+        "nonEmptyTiles": 1
+      },
+      {
+        "name": "static_spikes",
+        "nonEmptyTiles": 30
+      },
+      {
+        "name": "coins",
+        "nonEmptyTiles": 6
+      },
+      {
+        "name": "end_point",
+        "nonEmptyTiles": 1
+      }
+    ],
+    "solidTiles": 574,
+    "memberSha256": {
+      "scr/image/Background/Blue.png": "a37af35c2a8f30600b6831fccf7b4853969e74f0c4f582ca12f9379798e67409",
+      "scr/image/Background/Brown.png": "af7d8115068459f4ffb5a47eca92c994bbddd73ce194d822536bb865c8a2df78",
+      "scr/image/Background/Gray.png": "b4edcb870085fdd1eb3d3c3b78da4080f2ba3dabd9782e742743e945d3284a51",
+      "scr/image/Background/Green.png": "8ab934c8757e168bc897aacb0ea3fe5982384fe6b10386df3280088f1c94741b",
+      "scr/image/Background/Pink.png": "a4a712574922381f28aaf0a18c2f193c11b7847491639ba7a611a479e590fd8d",
+      "scr/image/Background/Purple.png": "d233dfcbf68a36477d552e6459acd0b7c3d1a9e36dd85a99bcb9291c074d600c",
+      "scr/image/Background/Yellow.png": "10a5c9ff221f448468af6bb9d567e927f5a1ace01c9100d54dc153fdb88a5244",
+      "scr/image/Endpoint/Idle.png": "99fd9012b3935a91f580922c051ca2cbe86fe85c1ca5d8a1dbf09fc161f3e309",
+      "scr/image/FallingPlatforms/Off.png": "ff64796ba4d0a81063d7a724dd2b6a44d8bd8aaae7a57fc413e112a633b73254",
+      "scr/image/Gold Coin/Coin/01.png": "7e97cf232dd4f8ccf1dd38821b6148c897898d035396df2bede3c06c4ac29d27",
+      "scr/image/MovingPlatforms/moving_platforms.png": "2ac98ed7d0c723707af667cdd1f9edf184519f7c3eb796c5840685ffbab6f354",
+      "scr/image/Obstacle/spikes.png": "e4a82ec0d20f767f4608dada30ae36cc3564b3d163cdc865cd120eca8bb50368",
+      "scr/image/Obstacle/static_spikes.png": "2ac00698d048ef4b41ccf05dd5409b57a4013ea2c5e8e75d1ceea91b341c3e6e",
+      "scr/image/Saw/saw.png": "eaa10a06c10ade360d1f5a2dde32f6cd14898232875dedaeeb5badf9d82b78e5",
+      "scr/image/Terrain/Terrain (16x16).png": "3fb1a76c7cc102116562f9533d51386b8e63616aa0e228f359001dbb7479eaab",
+      "scr/maps/Backgrounds.tsx": "1a612523c89da01bd8d510c37829055870513a3ca4aec7f8abc245b79ba45eb7",
+      "scr/maps/Terrain.tsx": "a61fb63f95f73b85346b4a20a176192d4baf18d9114908756a0aac5f60f56990",
+      "scr/maps/coin.tsx": "dc276b47011ab1be001ef4b21178553e14a3dcb481d4db630028f78eac4a1437",
+      "scr/maps/end_point.tsx": "2abaadce7fbce6ea6be75f49d0768dfda23d39491aca0357c4fdaaedc6e76ff1",
+      "scr/maps/falling_platform.tsx": "fce64e7591dda90f312416b2904f8472eb64196e4e0df1126f9023e317de61a0",
+      "scr/maps/level_9.tmx": "96237e4a964cf9cb71effd1ce78a39431605f6842be9bef480724edd5815bf24",
+      "scr/maps/moving_platforms.tsx": "e747ae5c996f0ad5363dd66b71c47bd170fdaf983c7d0ea2b417b23f29d9f883",
+      "scr/maps/saw.tsx": "8541456fe25f38d1e1d2d7158ce9a1f83ba0b2aea71f97c336eee478fbc3ab49",
+      "scr/maps/spikes.tsx": "dcbf371eec6a23873c4ea911dee99183ec3ced21bfbf60f4e7c9cc9687470ea6",
+      "scr/maps/static_spikes.tsx": "b4c8bdbeaeb63f2841f6273f420544fc71ff618f67ce5290070722ac936105e3",
+      "LICENSE-MAPS-MIT.txt": "f92300da0b1b2c03a16f9febf32163a3fa7b83cdf45d66630c9a39b4488d31d5",
+      "ATTRIBUTION.md": "20594c56e2f122f08cd04ba4165086b420060ee7ad7736a5882d824b339a304a"
+    },
+    "file": "/assets/files/ninja-croaky-mapas/ninja-croaky-corredor-duplo.zip",
+    "bytes": 24585,
+    "sha256": "716a9c2c71284b8ac279adcb638b472ae51636cc0d7ced1a7a4f97c019a4d748",
+    "preview": "/assets/files/ninja-croaky-mapas/ninja-croaky-corredor-duplo.webp",
+    "previewSha256": "45f993a2182264226fd78f7fde5123306f715afef3d83b93b2844de16120b1ef"
+  },
+  {
+    "slug": "ninja-croaky-torres-labirinto",
+    "category": "maps",
+    "author": "EZHILARASAN",
+    "license": "MIT",
+    "artLicense": "CC0-1.0",
+    "licenses": {
+      "maps": "https://github.com/ezhildev/Ninja-croaky/blob/a735f7dba34534d074e400b932acecfd088c33e5/LICENSE",
+      "pixelFrog": "https://pixelfrog-assets.itch.io/pixel-adventure-1",
+      "essssam": "https://essssam.itch.io/rocky-roads"
+    },
+    "sourceCommit": "a735f7dba34534d074e400b932acecfd088c33e5",
+    "sourceUrl": "https://github.com/ezhildev/Ninja-croaky/blob/a735f7dba34534d074e400b932acecfd088c33e5/scr/maps/level_10.tmx",
+    "path": "scr/maps/level_10.tmx",
+    "width": 48,
+    "height": 27,
+    "tilePixels": 16,
+    "layers": [
+      {
+        "name": "background",
+        "nonEmptyTiles": 50
+      },
+      {
+        "name": "saw",
+        "nonEmptyTiles": 4
+      },
+      {
+        "name": "saw",
+        "nonEmptyTiles": 2
+      },
+      {
+        "name": "platforms",
+        "nonEmptyTiles": 610
+      },
+      {
+        "name": "falling_platforms",
+        "nonEmptyTiles": 14
+      },
+      {
+        "name": "static_spikes",
+        "nonEmptyTiles": 24
+      },
+      {
+        "name": "non_active_spikes",
+        "nonEmptyTiles": 8
+      },
+      {
+        "name": "coins",
+        "nonEmptyTiles": 4
+      },
+      {
+        "name": "end_point",
+        "nonEmptyTiles": 1
+      }
+    ],
+    "solidTiles": 610,
+    "memberSha256": {
+      "scr/image/Background/Blue.png": "a37af35c2a8f30600b6831fccf7b4853969e74f0c4f582ca12f9379798e67409",
+      "scr/image/Background/Brown.png": "af7d8115068459f4ffb5a47eca92c994bbddd73ce194d822536bb865c8a2df78",
+      "scr/image/Background/Gray.png": "b4edcb870085fdd1eb3d3c3b78da4080f2ba3dabd9782e742743e945d3284a51",
+      "scr/image/Background/Green.png": "8ab934c8757e168bc897aacb0ea3fe5982384fe6b10386df3280088f1c94741b",
+      "scr/image/Background/Pink.png": "a4a712574922381f28aaf0a18c2f193c11b7847491639ba7a611a479e590fd8d",
+      "scr/image/Background/Purple.png": "d233dfcbf68a36477d552e6459acd0b7c3d1a9e36dd85a99bcb9291c074d600c",
+      "scr/image/Background/Yellow.png": "10a5c9ff221f448468af6bb9d567e927f5a1ace01c9100d54dc153fdb88a5244",
+      "scr/image/Endpoint/Idle.png": "99fd9012b3935a91f580922c051ca2cbe86fe85c1ca5d8a1dbf09fc161f3e309",
+      "scr/image/FallingPlatforms/Off.png": "ff64796ba4d0a81063d7a724dd2b6a44d8bd8aaae7a57fc413e112a633b73254",
+      "scr/image/Gold Coin/Coin/01.png": "7e97cf232dd4f8ccf1dd38821b6148c897898d035396df2bede3c06c4ac29d27",
+      "scr/image/MovingPlatforms/moving_platforms.png": "2ac98ed7d0c723707af667cdd1f9edf184519f7c3eb796c5840685ffbab6f354",
+      "scr/image/Obstacle/spikes.png": "e4a82ec0d20f767f4608dada30ae36cc3564b3d163cdc865cd120eca8bb50368",
+      "scr/image/Obstacle/static_spikes.png": "2ac00698d048ef4b41ccf05dd5409b57a4013ea2c5e8e75d1ceea91b341c3e6e",
+      "scr/image/Saw/saw.png": "eaa10a06c10ade360d1f5a2dde32f6cd14898232875dedaeeb5badf9d82b78e5",
+      "scr/image/Terrain/Terrain (16x16).png": "3fb1a76c7cc102116562f9533d51386b8e63616aa0e228f359001dbb7479eaab",
+      "scr/maps/Backgrounds.tsx": "1a612523c89da01bd8d510c37829055870513a3ca4aec7f8abc245b79ba45eb7",
+      "scr/maps/Terrain.tsx": "a61fb63f95f73b85346b4a20a176192d4baf18d9114908756a0aac5f60f56990",
+      "scr/maps/coin.tsx": "dc276b47011ab1be001ef4b21178553e14a3dcb481d4db630028f78eac4a1437",
+      "scr/maps/end_point.tsx": "2abaadce7fbce6ea6be75f49d0768dfda23d39491aca0357c4fdaaedc6e76ff1",
+      "scr/maps/falling_platform.tsx": "fce64e7591dda90f312416b2904f8472eb64196e4e0df1126f9023e317de61a0",
+      "scr/maps/level_10.tmx": "9c0ed7110a4ce37792ae8348ec402a2174f8e63a935e60282bef00f6850d94ad",
+      "scr/maps/moving_platforms.tsx": "e747ae5c996f0ad5363dd66b71c47bd170fdaf983c7d0ea2b417b23f29d9f883",
+      "scr/maps/saw.tsx": "8541456fe25f38d1e1d2d7158ce9a1f83ba0b2aea71f97c336eee478fbc3ab49",
+      "scr/maps/spikes.tsx": "dcbf371eec6a23873c4ea911dee99183ec3ced21bfbf60f4e7c9cc9687470ea6",
+      "scr/maps/static_spikes.tsx": "b4c8bdbeaeb63f2841f6273f420544fc71ff618f67ce5290070722ac936105e3",
+      "LICENSE-MAPS-MIT.txt": "f92300da0b1b2c03a16f9febf32163a3fa7b83cdf45d66630c9a39b4488d31d5",
+      "ATTRIBUTION.md": "46523ed609c7095235e45995d68b115fb4713f029c9eb06e0d4c63f0a5389fb3"
+    },
+    "file": "/assets/files/ninja-croaky-mapas/ninja-croaky-torres-labirinto.zip",
+    "bytes": 24701,
+    "sha256": "3ccd286525f50ce5a19395e7fe6861e77d7436d4de1b46a651830c6951eec7bb",
+    "preview": "/assets/files/ninja-croaky-mapas/ninja-croaky-torres-labirinto.webp",
+    "previewSha256": "1d6d6fbefaaafbe2cf49804543239473267cc0445b10e37b5a279ea85f4030ff"
+  },
+  {
+    "slug": "ninja-croaky-camara-verde",
+    "category": "maps",
+    "author": "EZHILARASAN",
+    "license": "MIT",
+    "artLicense": "CC0-1.0",
+    "licenses": {
+      "maps": "https://github.com/ezhildev/Ninja-croaky/blob/a735f7dba34534d074e400b932acecfd088c33e5/LICENSE",
+      "pixelFrog": "https://pixelfrog-assets.itch.io/pixel-adventure-1",
+      "essssam": "https://essssam.itch.io/rocky-roads"
+    },
+    "sourceCommit": "a735f7dba34534d074e400b932acecfd088c33e5",
+    "sourceUrl": "https://github.com/ezhildev/Ninja-croaky/blob/a735f7dba34534d074e400b932acecfd088c33e5/scr/maps/level_11.tmx",
+    "path": "scr/maps/level_11.tmx",
+    "width": 48,
+    "height": 27,
+    "tilePixels": 16,
+    "layers": [
+      {
+        "name": "background",
+        "nonEmptyTiles": 50
+      },
+      {
+        "name": "saw",
+        "nonEmptyTiles": 8
+      },
+      {
+        "name": "saw",
+        "nonEmptyTiles": 2
+      },
+      {
+        "name": "moving_platforms",
+        "nonEmptyTiles": 4
+      },
+      {
+        "name": "moving_platforms",
+        "nonEmptyTiles": 3
+      },
+      {
+        "name": "platforms",
+        "nonEmptyTiles": 819
+      },
+      {
+        "name": "falling_platforms",
+        "nonEmptyTiles": 12
+      },
+      {
+        "name": "static_spikes",
+        "nonEmptyTiles": 6
+      },
+      {
+        "name": "static_spikes",
+        "nonEmptyTiles": 6
+      },
+      {
+        "name": "active_spikes",
+        "nonEmptyTiles": 8
+      },
+      {
+        "name": "coins",
+        "nonEmptyTiles": 10
+      },
+      {
+        "name": "end_point",
+        "nonEmptyTiles": 1
+      }
+    ],
+    "solidTiles": 819,
+    "memberSha256": {
+      "scr/image/Background/Blue.png": "a37af35c2a8f30600b6831fccf7b4853969e74f0c4f582ca12f9379798e67409",
+      "scr/image/Background/Brown.png": "af7d8115068459f4ffb5a47eca92c994bbddd73ce194d822536bb865c8a2df78",
+      "scr/image/Background/Gray.png": "b4edcb870085fdd1eb3d3c3b78da4080f2ba3dabd9782e742743e945d3284a51",
+      "scr/image/Background/Green.png": "8ab934c8757e168bc897aacb0ea3fe5982384fe6b10386df3280088f1c94741b",
+      "scr/image/Background/Pink.png": "a4a712574922381f28aaf0a18c2f193c11b7847491639ba7a611a479e590fd8d",
+      "scr/image/Background/Purple.png": "d233dfcbf68a36477d552e6459acd0b7c3d1a9e36dd85a99bcb9291c074d600c",
+      "scr/image/Background/Yellow.png": "10a5c9ff221f448468af6bb9d567e927f5a1ace01c9100d54dc153fdb88a5244",
+      "scr/image/Endpoint/Idle.png": "99fd9012b3935a91f580922c051ca2cbe86fe85c1ca5d8a1dbf09fc161f3e309",
+      "scr/image/FallingPlatforms/Off.png": "ff64796ba4d0a81063d7a724dd2b6a44d8bd8aaae7a57fc413e112a633b73254",
+      "scr/image/Gold Coin/Coin/01.png": "7e97cf232dd4f8ccf1dd38821b6148c897898d035396df2bede3c06c4ac29d27",
+      "scr/image/MovingPlatforms/moving_platforms.png": "2ac98ed7d0c723707af667cdd1f9edf184519f7c3eb796c5840685ffbab6f354",
+      "scr/image/Obstacle/spikes.png": "e4a82ec0d20f767f4608dada30ae36cc3564b3d163cdc865cd120eca8bb50368",
+      "scr/image/Obstacle/static_spikes.png": "2ac00698d048ef4b41ccf05dd5409b57a4013ea2c5e8e75d1ceea91b341c3e6e",
+      "scr/image/Saw/saw.png": "eaa10a06c10ade360d1f5a2dde32f6cd14898232875dedaeeb5badf9d82b78e5",
+      "scr/image/Terrain/Terrain (16x16).png": "3fb1a76c7cc102116562f9533d51386b8e63616aa0e228f359001dbb7479eaab",
+      "scr/maps/Backgrounds.tsx": "1a612523c89da01bd8d510c37829055870513a3ca4aec7f8abc245b79ba45eb7",
+      "scr/maps/Terrain.tsx": "a61fb63f95f73b85346b4a20a176192d4baf18d9114908756a0aac5f60f56990",
+      "scr/maps/coin.tsx": "dc276b47011ab1be001ef4b21178553e14a3dcb481d4db630028f78eac4a1437",
+      "scr/maps/end_point.tsx": "2abaadce7fbce6ea6be75f49d0768dfda23d39491aca0357c4fdaaedc6e76ff1",
+      "scr/maps/falling_platform.tsx": "fce64e7591dda90f312416b2904f8472eb64196e4e0df1126f9023e317de61a0",
+      "scr/maps/level_11.tmx": "fd94bc644abb9a4696532fd108eeb340ddbefe84c4097468e6e1cef9a1343e55",
+      "scr/maps/moving_platforms.tsx": "e747ae5c996f0ad5363dd66b71c47bd170fdaf983c7d0ea2b417b23f29d9f883",
+      "scr/maps/saw.tsx": "8541456fe25f38d1e1d2d7158ce9a1f83ba0b2aea71f97c336eee478fbc3ab49",
+      "scr/maps/spikes.tsx": "dcbf371eec6a23873c4ea911dee99183ec3ced21bfbf60f4e7c9cc9687470ea6",
+      "scr/maps/static_spikes.tsx": "b4c8bdbeaeb63f2841f6273f420544fc71ff618f67ce5290070722ac936105e3",
+      "LICENSE-MAPS-MIT.txt": "f92300da0b1b2c03a16f9febf32163a3fa7b83cdf45d66630c9a39b4488d31d5",
+      "ATTRIBUTION.md": "7bc33be9a8e73f78b1c821d3724605069a92a260cd83ee5e55cfb83502cde715"
+    },
+    "file": "/assets/files/ninja-croaky-mapas/ninja-croaky-camara-verde.zip",
+    "bytes": 24817,
+    "sha256": "c8da7dafc67f6a7e7c967fc8d63af570449ce45b82d425c3cc751e31c56c4cab",
+    "preview": "/assets/files/ninja-croaky-mapas/ninja-croaky-camara-verde.webp",
+    "previewSha256": "0da43e764fe0dbed16178c01fca85c73bc6a47c0740c49889bb144f8c3c46a5e"
+  },
+  {
+    "slug": "ninja-croaky-tuneis",
+    "category": "maps",
+    "author": "EZHILARASAN",
+    "license": "MIT",
+    "artLicense": "CC0-1.0",
+    "licenses": {
+      "maps": "https://github.com/ezhildev/Ninja-croaky/blob/a735f7dba34534d074e400b932acecfd088c33e5/LICENSE",
+      "pixelFrog": "https://pixelfrog-assets.itch.io/pixel-adventure-1",
+      "essssam": "https://essssam.itch.io/rocky-roads"
+    },
+    "sourceCommit": "a735f7dba34534d074e400b932acecfd088c33e5",
+    "sourceUrl": "https://github.com/ezhildev/Ninja-croaky/blob/a735f7dba34534d074e400b932acecfd088c33e5/scr/maps/level_12.tmx",
+    "path": "scr/maps/level_12.tmx",
+    "width": 48,
+    "height": 27,
+    "tilePixels": 16,
+    "layers": [
+      {
+        "name": "background",
+        "nonEmptyTiles": 45
+      },
+      {
+        "name": "platforms",
+        "nonEmptyTiles": 1272
+      },
+      {
+        "name": "falling_platforms",
+        "nonEmptyTiles": 5
+      },
+      {
+        "name": "static_spikes",
+        "nonEmptyTiles": 13
+      },
+      {
+        "name": "static_spikes",
+        "nonEmptyTiles": 21
+      },
+      {
+        "name": "static_spikes",
+        "nonEmptyTiles": 32
+      },
+      {
+        "name": "non_active_spikes",
+        "nonEmptyTiles": 7
+      },
+      {
+        "name": "active_spikes",
+        "nonEmptyTiles": 3
+      },
+      {
+        "name": "coins",
+        "nonEmptyTiles": 6
+      },
+      {
+        "name": "end_point",
+        "nonEmptyTiles": 1
+      }
+    ],
+    "solidTiles": 1272,
+    "memberSha256": {
+      "scr/image/Background/Blue.png": "a37af35c2a8f30600b6831fccf7b4853969e74f0c4f582ca12f9379798e67409",
+      "scr/image/Background/Brown.png": "af7d8115068459f4ffb5a47eca92c994bbddd73ce194d822536bb865c8a2df78",
+      "scr/image/Background/Gray.png": "b4edcb870085fdd1eb3d3c3b78da4080f2ba3dabd9782e742743e945d3284a51",
+      "scr/image/Background/Green.png": "8ab934c8757e168bc897aacb0ea3fe5982384fe6b10386df3280088f1c94741b",
+      "scr/image/Background/Pink.png": "a4a712574922381f28aaf0a18c2f193c11b7847491639ba7a611a479e590fd8d",
+      "scr/image/Background/Purple.png": "d233dfcbf68a36477d552e6459acd0b7c3d1a9e36dd85a99bcb9291c074d600c",
+      "scr/image/Background/Yellow.png": "10a5c9ff221f448468af6bb9d567e927f5a1ace01c9100d54dc153fdb88a5244",
+      "scr/image/Endpoint/Idle.png": "99fd9012b3935a91f580922c051ca2cbe86fe85c1ca5d8a1dbf09fc161f3e309",
+      "scr/image/FallingPlatforms/Off.png": "ff64796ba4d0a81063d7a724dd2b6a44d8bd8aaae7a57fc413e112a633b73254",
+      "scr/image/Gold Coin/Coin/01.png": "7e97cf232dd4f8ccf1dd38821b6148c897898d035396df2bede3c06c4ac29d27",
+      "scr/image/Obstacle/spikes.png": "e4a82ec0d20f767f4608dada30ae36cc3564b3d163cdc865cd120eca8bb50368",
+      "scr/image/Obstacle/static_spikes.png": "2ac00698d048ef4b41ccf05dd5409b57a4013ea2c5e8e75d1ceea91b341c3e6e",
+      "scr/image/Terrain/Terrain (16x16).png": "3fb1a76c7cc102116562f9533d51386b8e63616aa0e228f359001dbb7479eaab",
+      "scr/maps/Backgrounds.tsx": "1a612523c89da01bd8d510c37829055870513a3ca4aec7f8abc245b79ba45eb7",
+      "scr/maps/Terrain.tsx": "a61fb63f95f73b85346b4a20a176192d4baf18d9114908756a0aac5f60f56990",
+      "scr/maps/coin.tsx": "dc276b47011ab1be001ef4b21178553e14a3dcb481d4db630028f78eac4a1437",
+      "scr/maps/end_point.tsx": "2abaadce7fbce6ea6be75f49d0768dfda23d39491aca0357c4fdaaedc6e76ff1",
+      "scr/maps/falling_platform.tsx": "fce64e7591dda90f312416b2904f8472eb64196e4e0df1126f9023e317de61a0",
+      "scr/maps/level_12.tmx": "9ba4bbf4c251bfb934cc3db35894eeb63f27f198e564eeefa34372331af4b151",
+      "scr/maps/spikes.tsx": "dcbf371eec6a23873c4ea911dee99183ec3ced21bfbf60f4e7c9cc9687470ea6",
+      "scr/maps/static_spikes.tsx": "b4c8bdbeaeb63f2841f6273f420544fc71ff618f67ce5290070722ac936105e3",
+      "LICENSE-MAPS-MIT.txt": "f92300da0b1b2c03a16f9febf32163a3fa7b83cdf45d66630c9a39b4488d31d5",
+      "ATTRIBUTION.md": "8c2c8fa00dcd83fc9ee911ad76312ff9a9b9788d10baea8f787781563905c81b"
+    },
+    "file": "/assets/files/ninja-croaky-mapas/ninja-croaky-tuneis.zip",
+    "bytes": 20759,
+    "sha256": "bda49f734cd4b6b790e9f67d96940370f22de3b10eb96cfb0af0c992873accf7",
+    "preview": "/assets/files/ninja-croaky-mapas/ninja-croaky-tuneis.webp",
+    "previewSha256": "4464fc0c17d635306b7524bfd946f9e6d287f691aa2d4b8c51b19993875c590d"
+  }
+]

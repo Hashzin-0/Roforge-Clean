@@ -1,0 +1,104 @@
+/* Shared resource presentation. SVG outlines remain available without border-shape. */
+.rf-surface.rf-presented-card {
+ --rf-edge:#a46b42; --rf-card-ink:#f2e6d6;
+ position:relative; display:flex; flex-direction:column; gap:12px;
+ padding:34px 16px 16px; min-width:0; min-height:0;
+ overflow:visible; color:var(--rf-card-ink);
+ border:1px solid var(--rf-edge); border-radius:16px 6px 16px 6px;
+ corner-shape:squircle bevel squircle bevel;
+ background:linear-gradient(135deg,#30251b,#1a1712 72%);
+ transform:perspective(1000px) rotateX(var(--rf-rx,0deg)) rotateY(var(--rf-ry,0deg));
+ transition:transform .42s cubic-bezier(.16,1,.3,1),filter .35s;
+}
+.rf-surface.rf-presented-card.contour-card-ready {border-color:transparent;background:transparent}
+.rf-presented-card .rf-surface-outline path {fill:#241d16;stroke:#a46b42;stroke-width:1.6}
+.rf-presented-card .rf-surface-depth {transform:translateY(4px)}
+.rf-presented-card:hover .rf-surface-outline path,.rf-presented-card:focus-within .rf-surface-outline path {stroke:#ffac65}
+.rf-presented-card .rf-seals {top:1px;right:17px;max-width:calc(100% - 34px)}
+.rf-presented-card .rf-seal {
+ border-radius:9px 3px 9px 3px;corner-shape:bevel squircle bevel squircle;
+ font-size:12px;padding:6px 9px;line-height:1.2;
+ animation:none;
+}
+.rf-presented-card[data-card-visible=true] .rf-seal {animation:rf-card-seal .75s cubic-bezier(.16,1,.3,1) both}
+.rf-presented-card .rf-seal-tip {font-size:12px;line-height:1.4}
+@keyframes rf-card-seal {
+ 0% {opacity:0;transform:translateY(-12px) rotateX(65deg) scale(.8);filter:brightness(2)}
+ 55% {opacity:1;transform:translateY(2px) rotateX(-12deg) scale(1.05);filter:brightness(1.5)}
+ 100% {opacity:1;transform:none;filter:none}
+}
+.rf-card-preview {
+ position:relative; isolation:isolate; overflow:hidden; width:100%; aspect-ratio:16/9;
+ min-height:120px; background:#171411; border:1px solid #59412c;
+ border-radius:13px 5px 13px 5px;corner-shape:squircle bevel squircle bevel;
+}
+.rf-preview-art {position:absolute;inset:-4%;transform:translate3d(var(--rf-card-x,0px),var(--rf-card-y,0px),0) scale(1.02);transition:transform .55s cubic-bezier(.16,1,.3,1)}
+.rf-preview-image {width:100%;height:100%;object-fit:cover;display:block}
+.rf-preview-geometry {
+ position:absolute;inset:0;display:grid;place-items:center;overflow:hidden;color:#efad6c;
+ background:radial-gradient(ellipse at 48% 45%,#754322 0,#372319 35%,#171310 80%);
+}
+.rf-preview-geometry::before {
+ content:"";position:absolute;inset:0;
+ background-image:linear-gradient(#e9ad6c14 1px,transparent 1px),linear-gradient(90deg,#e9ad6c14 1px,transparent 1px);
+ background-size:22px 22px;transform:perspective(180px) rotateX(22deg) scale(1.4);
+}
+.rf-preview-geometry i {position:absolute;width:36%;aspect-ratio:1;border:1px solid #ffb66b65;border-radius:30%;corner-shape:bevel;transform:rotate(45deg) scale(.9)}
+.rf-preview-geometry i:nth-child(2){transform:rotate(45deg) scale(1.3);opacity:.65}
+.rf-preview-geometry i:nth-child(3){transform:rotate(45deg) scale(1.7);opacity:.3}
+.rf-preview-geometry svg {position:relative;filter:drop-shadow(0 4px 9px #0009);transition:transform .5s}
+.rf-presented-card:hover .rf-preview-geometry svg,.rf-presented-card:focus-within .rf-preview-geometry svg {transform:translateZ(16px) rotate(-5deg) scale(1.08)}
+.rf-preview-link {position:absolute;inset:0;z-index:1}
+.rf-preview-author {position:absolute;top:0;left:0;z-index:2;padding:5px 8px 8px 5px;background:#221911e8;border:1px solid #ae7548;border-top:0;border-left:0;border-radius:0 0 12px 0;corner-shape:bevel}
+.rf-preview-avatar {width:34px;height:34px;display:grid;place-items:center;border-radius:50%;border:1px solid #c28c59;background:#493222;color:#ffe0b5;font-size:12px;font-weight:700;overflow:hidden}
+.rf-preview-avatar img {width:100%;height:100%;object-fit:cover}
+.rf-preview-tags {position:absolute;right:0;top:0;z-index:2;display:flex;flex-direction:column;align-items:flex-end;gap:4px;max-width:42%;max-height:100%;overflow:auto;scrollbar-width:thin;padding:3px 0 5px 5px}
+.rf-preview-tags span {max-width:100%;overflow-wrap:anywhere;padding:4px 8px 4px 11px;color:#d6e3c1;background:#283523ed;border:1px solid #657657;border-right:0;font-size:11px;font-weight:600;line-height:1.25;border-radius:8px 0 0 8px;corner-shape:bevel}
+.rf-presented-card .rf-resource-main,.rf-presented-card .catalog-card-main,.rf-presented-card .adaptive-resource-tile {min-width:0;flex:1}
+.rf-presented-card .rf-signals {display:flex;align-items:center;flex-wrap:wrap;gap:6px;margin:0;padding:0}
+.rf-presented-card .rf-signal,.rf-presented-card .community-usage-indicator {
+ display:inline-flex;align-items:center;justify-content:center;gap:5px;
+ min-height:28px;padding:4px 8px;border:1px solid #65503b;
+ border-radius:9px 3px 9px 3px;corner-shape:bevel squircle bevel squircle;
+ background:#302319;color:#e3c7a6;font-size:12px;line-height:1.2;
+ transition:transform .3s cubic-bezier(.16,1,.3,1),background .3s,border-color .3s;
+}
+.rf-presented-card .rf-signal.positive {color:#b9dc94}
+.rf-presented-card .rf-signal.negative {color:#edaa98}
+.rf-presented-card .rf-signal.hype {color:#ffb476}
+.rf-presented-card .community-usage-indicator {color:#a8c7ec;border-color:#50657d;background:#202936}
+.rf-presented-card .rf-signal:hover,.rf-presented-card .rf-signal[aria-pressed=true] {transform:translateY(-3px);background:#49301e;border-color:currentColor}
+.rf-presented-card .rf-resource-bottom {display:flex;flex-wrap:wrap;gap:8px}
+.rf-presented-card .cinema-resource {padding:0;min-height:0}
+.rf-presented-card .cinema-resource-content {gap:10px}
+.rf-presented-card .rf-resource-main h2,.rf-presented-card .rf-resource-main h3,
+.rf-presented-card .catalog-card-main h3 {font-size:1.2rem;line-height:1.25;margin:8px 0}
+.rf-presented-card .rf-resource-main p,.rf-presented-card .catalog-card-main p {font-size:.95rem;line-height:1.5;color:#bfb2a1}
+.rf-catalog-reference .rf-presented-card.cd {overflow:visible;border-radius:16px 6px 16px 6px}
+.rf-catalog-reference .rf-presented-card.cd .bd {padding:0;gap:12px}
+.rf-catalog-reference .rf-presented-card.cd::after {z-index:0}
+@supports (border-shape:polygon(0 0,100% 0,100% 100%,0 100%)) {
+ .rf-surface.rf-presented-card.contour-card-ready {border-shape:var(--card-contour)}
+ .rf-presented-card .rf-seal,.rf-preview-tags span {border-shape:polygon(7px 0,100% 0,100% calc(100% - 7px),calc(100% - 7px) 100%,0 100%,0 7px)}
+}
+@media (prefers-reduced-motion:reduce) {
+ .rf-presented-card *, .rf-presented-card {animation-duration:.01ms!important;transition-duration:.01ms!important}
+ .rf-surface.rf-presented-card,.rf-preview-art {transform:none!important}
+}
+[data-motion=off] .rf-surface.rf-presented-card,[data-motion=off] .rf-preview-art {transform:none!important}
+[data-motion=off] .rf-presented-card * {animation:none!important;transition:none!important}
+.rf-surface.rf-presented-card .rf-resource-main,
+.rf-surface.rf-presented-card .catalog-card-main,
+.rf-surface.rf-presented-card .adaptive-resource-tile,
+.rf-surface.rf-presented-card .catalog-card-footer,
+.rf-surface.rf-presented-card .rf-resource-bottom {
+ padding:0;
+}
+.rf-surface.rf-presented-card .adaptive-resource-tile {
+ min-height:0;border:0;border-radius:0;background:none;box-shadow:none;animation:none;transform:none;
+}
+.rf-catalog-reference .rf-presented-card .rf-seals {top:1px;right:17px}
+.rf-catalog-reference .rf-presented-card[data-card-visible=true] .rf-seal {
+ animation:rf-card-seal .75s cubic-bezier(.16,1,.3,1) both;
+}
+.rf-presented-card .rf-signal-message {flex-basis:100%;font-size:12px;color:#ffd39b}

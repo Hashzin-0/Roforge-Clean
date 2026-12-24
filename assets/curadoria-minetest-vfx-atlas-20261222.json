@@ -1,0 +1,166 @@
+[
+  {
+    "slug": "vfx-minetest-agua-em-repouso",
+    "title": "Água em repouso",
+    "author": "RealBadAngel",
+    "license": "CC-BY-SA-3.0",
+    "source": {
+      "repo": "luanti-org/minetest_game",
+      "revision": "2617ea9081882955f16a98bb0298fab656e351eb",
+      "file": "mods/default/textures/default_water_source_animated.png",
+      "sha256": "6c09523837dcb8646565616cd52ca0f1cd1b0a9f9d7312ca6066b649812dcc1b",
+      "fileUrl": "https://github.com/luanti-org/minetest_game/blob/2617ea9081882955f16a98bb0298fab656e351eb/mods/default/textures/default_water_source_animated.png",
+      "creditsUrl": "https://github.com/luanti-org/minetest_game/blob/2617ea9081882955f16a98bb0298fab656e351eb/mods/default/README.md",
+      "animationUrl": "https://github.com/luanti-org/minetest_game/blob/2617ea9081882955f16a98bb0298fab656e351eb/mods/default/nodes.lua",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    "clip": {
+      "frameCount": 16,
+      "cellWidth": 16,
+      "cellHeight": 16,
+      "columns": 4,
+      "rows": 4,
+      "durationSeconds": 2.0,
+      "order": "row-major",
+      "loop": true,
+      "atlasSha256": "97778a1a71b57ec2774351e2805a5ced271b061e820e91753d118b0262e782df",
+      "frameRgbaSha256": [
+        "7eaf932f6fab2e5e632fd6f628a6fdb352ac5131f17ed800e5afeae593839a4a",
+        "8f4b3ef0a5f6ee0e0842b75da811e87f58492cf726ff4a9d75f5d1fdd5f0108e",
+        "a5d11ee236dec82d3862f5bbd00f0c631621a565e2a4944747ee97c36f085f9b",
+        "c516557959a1b0e5a1770395343b86b141e9635458ca4b75905d6da6fff5b9d7",
+        "c606f80f7c493e0a674826317d54d52effc603f5a2f4fbe49b3c4d959d4a5410",
+        "651caf765b9ad237e0f4ff3eab6c31218c400c064cc7dcdaee9008e1e9568ca0",
+        "3fd8dd3a824d74fe04b1eda16ff1e10dd59de31e33cffd0e56633bab3cc027de",
+        "3fd8dd3a824d74fe04b1eda16ff1e10dd59de31e33cffd0e56633bab3cc027de",
+        "3fd8dd3a824d74fe04b1eda16ff1e10dd59de31e33cffd0e56633bab3cc027de",
+        "9a1a1dd4bcddb0c5025cf14534828d1da9bcc707f36141943052501f48d3837c",
+        "5e911ce987a5d3b10051ad64475d785d1a29b1f1ed376f3056feb6fa4b843482",
+        "6822346291463ac982f8145ee2addfb66f232022c64be04b0812cdb952f1120d",
+        "11f05e0ee4d02b23e6d1557b036394852a0992a4620423a35c98d79fa8d2ec9c",
+        "40f5ce5151d7ce4d958dfa47bf84ec8dcc5abe058cf31f426b908a02cf5e9ba4",
+        "31415f381b47501d92b1161f8b10690a179e304e88106aa5e3855fee5efda308",
+        "70cae07096bcb5a0bc1bdb957f17073449e43ae532d13f700b8697eddf95463d"
+      ]
+    },
+    "file": "/assets/files/minetest-vfx-atlas/vfx-minetest-agua-em-repouso.zip",
+    "preview": "/assets/files/minetest-vfx-atlas/vfx-minetest-agua-em-repouso.webp",
+    "sha256": "4d9db7577f8b6fe8c856323ce1bb2e159876ec77f61937c20f5da0cacd6e8142",
+    "bytes": 13578,
+    "previewSha256": "4e3e326d5700372946e856d882be13068824abc863ec1b714f939a913ca4fbfd",
+    "membersSha256": {
+      "atlas.png": "97778a1a71b57ec2774351e2805a5ced271b061e820e91753d118b0262e782df",
+      "original.png": "6c09523837dcb8646565616cd52ca0f1cd1b0a9f9d7312ca6066b649812dcc1b",
+      "manifesto.json": "5a4f2b4fda5bc15e7e1f1e97b5a4f66ad9caf6224619802c138b64925d0abe4a",
+      "CREDITOS.txt": "ce7ef9cae59eb5dfe23f9e269108b88ac423353e2a85356ca507bb6de4ee29fd",
+      "LEIA-ME.txt": "4861cfa32d825db59352f667073ede58d8194d71f0184b4a1e31e116bbf5e4aa",
+      "LICENSE.txt": "3f941b3b89cf7b8370ceb83cc76d2120d471b58735d8ca60238a751a48d7f72f"
+    }
+  },
+  {
+    "slug": "vfx-minetest-lava-em-fluxo",
+    "title": "Lava em fluxo",
+    "author": "BlockMen",
+    "license": "CC-BY-SA-3.0",
+    "source": {
+      "repo": "luanti-org/minetest_game",
+      "revision": "2617ea9081882955f16a98bb0298fab656e351eb",
+      "file": "mods/default/textures/default_lava_flowing_animated.png",
+      "sha256": "27bce2b47d0a7e7ae84b7f922bcb89691aa10847a09a008f14eb30fb728fc41a",
+      "fileUrl": "https://github.com/luanti-org/minetest_game/blob/2617ea9081882955f16a98bb0298fab656e351eb/mods/default/textures/default_lava_flowing_animated.png",
+      "creditsUrl": "https://github.com/luanti-org/minetest_game/blob/2617ea9081882955f16a98bb0298fab656e351eb/mods/default/README.md",
+      "animationUrl": "https://github.com/luanti-org/minetest_game/blob/2617ea9081882955f16a98bb0298fab656e351eb/mods/default/nodes.lua",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    "clip": {
+      "frameCount": 16,
+      "cellWidth": 16,
+      "cellHeight": 16,
+      "columns": 4,
+      "rows": 4,
+      "durationSeconds": 3.3,
+      "order": "row-major",
+      "loop": true,
+      "atlasSha256": "d6df664b21cdc6a3ce55dacaaef6eec5cfb6bd7aaa37c68362972d83c05aa12c",
+      "frameRgbaSha256": [
+        "d876baae3432b53cdd10bb29abb36364af754f08e2d3ee555cac9f4feaf8adc5",
+        "a3178f5471ac5a3fd8041a1ac76f885ed898b5707543ee440989cadbcbb5a49b",
+        "0c426523e9e551070edecdd01b928d6a2a2fd01e59bd5aaadcc159a23d6663f1",
+        "028cccf383d85f14dee1cf14fa4eb2f917d8dd3c172a9bcc11236373044cd85c",
+        "49174d8a78c5db837ec99d97c671feba032f6a33ae094791fa710f23c416a968",
+        "ad64530050d0c49499ebf2fd2c93054e933bfcdb9991873e6f76163955a23d06",
+        "dbcb89b2d330a902e708e91189c007bd1dc18447690b1950da6e40ada8f2bf8a",
+        "b298a922e4e342f047bd19ef93497ebf2f6f63209442ab7cdebc83d17c9de33a",
+        "2194047c533ff6dc7d993257c1b770c8da4bc1d8270964b3f10e73529211d2c2",
+        "a24bba77a04b14321085f36189fdef466c6883fbc8eee58ccd97901079dd438d",
+        "899133901908f75dd0e7ae4f59efef65a4ba81bf10ada7e87ae56c16c5851e2a",
+        "a77926d022049f55617bf19ea38602e571ce3fd1991b14dbf8802c887fdcc10a",
+        "7705e8a061ebc4d44a325b2380cf34fea8909411061c8e1c38e22c106790ce52",
+        "2092be86c7d99edb9ab9c7a4500801a221d78f1c2571bc38e0622465bd3dc5ae",
+        "4d3284cd66decd70bf57904dcd8114d642a9c6e1a34ff24c3e1fc01ed54ebefc",
+        "81c92bef2d79180c43d4eb75f965b8bdd2bbf6d28f5e5981eb0d982e7e9c2466"
+      ]
+    },
+    "file": "/assets/files/minetest-vfx-atlas/vfx-minetest-lava-em-fluxo.zip",
+    "preview": "/assets/files/minetest-vfx-atlas/vfx-minetest-lava-em-fluxo.webp",
+    "sha256": "ce9d40e5feb31bc966c758d7f707c40802ce8433db2e982c446407e731cf276f",
+    "bytes": 17644,
+    "previewSha256": "a73278b635e7adebcc11f932b04fbd478da3fdf4484439b60520c9394f7d2254",
+    "membersSha256": {
+      "atlas.png": "d6df664b21cdc6a3ce55dacaaef6eec5cfb6bd7aaa37c68362972d83c05aa12c",
+      "original.png": "27bce2b47d0a7e7ae84b7f922bcb89691aa10847a09a008f14eb30fb728fc41a",
+      "manifesto.json": "84c3217b002f328f086d8dfcf5a2e19d2993c0c000a66742b768008374e58ed3",
+      "CREDITOS.txt": "31f19ee33a08ec8cfdb66ca58d7bd85cb9ffc6b53992e598909e6b1683127d26",
+      "LEIA-ME.txt": "adb07a4b7f6bfb56544aa67841b859bd8e0b61a2b84b0bcb1655e27567db67df",
+      "LICENSE.txt": "3f941b3b89cf7b8370ceb83cc76d2120d471b58735d8ca60238a751a48d7f72f"
+    }
+  },
+  {
+    "slug": "vfx-minetest-vagalume-no-frasco",
+    "title": "Vaga-lume no frasco",
+    "author": "Shara RedCat e Vanessa Ezekowitz",
+    "license": "CC-BY-SA-3.0",
+    "source": {
+      "repo": "luanti-org/minetest_game",
+      "revision": "2617ea9081882955f16a98bb0298fab656e351eb",
+      "file": "mods/fireflies/textures/fireflies_bottle_animated.png",
+      "sha256": "1508305edd696d8f068d382e4b12f8d6e7f10a20ac1d6af29105385fdd6bbbbe",
+      "fileUrl": "https://github.com/luanti-org/minetest_game/blob/2617ea9081882955f16a98bb0298fab656e351eb/mods/fireflies/textures/fireflies_bottle_animated.png",
+      "creditsUrl": "https://github.com/luanti-org/minetest_game/blob/2617ea9081882955f16a98bb0298fab656e351eb/mods/fireflies/README.md",
+      "animationUrl": "https://github.com/luanti-org/minetest_game/blob/2617ea9081882955f16a98bb0298fab656e351eb/mods/fireflies/init.lua",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    "clip": {
+      "frameCount": 6,
+      "cellWidth": 16,
+      "cellHeight": 16,
+      "columns": 4,
+      "rows": 2,
+      "durationSeconds": 1.5,
+      "order": "row-major",
+      "loop": true,
+      "atlasSha256": "769f00d31d72c3241f0ce4da067bccd3a3311b29791957312b3e355e816dbafb",
+      "frameRgbaSha256": [
+        "57cc6dbd8b80af28ca07647f6106ca6c32e75c0385aa2d24713214b68c525867",
+        "f585b87b0b8ea1bf1c219f3d63d915667ac8a0d14c7a163d5f426fe49a0d632c",
+        "ffeb1fa85e9f0ab4a82956c27cc4107626f436996a87e86746535d18637e7676",
+        "807f0c2b2af45e032aed84325b99fdaa0dda1a31d30d4c69a5a39d4237a870cf",
+        "ffeb1fa85e9f0ab4a82956c27cc4107626f436996a87e86746535d18637e7676",
+        "f585b87b0b8ea1bf1c219f3d63d915667ac8a0d14c7a163d5f426fe49a0d632c"
+      ]
+    },
+    "file": "/assets/files/minetest-vfx-atlas/vfx-minetest-vagalume-no-frasco.zip",
+    "preview": "/assets/files/minetest-vfx-atlas/vfx-minetest-vagalume-no-frasco.webp",
+    "sha256": "6435e53d6cb6b00f05ee20ede2192f8b001dc3d4f083f78c060cdc1c5eb6a37b",
+    "bytes": 10524,
+    "previewSha256": "ae66270044eeab5d948da48a3b4b617d672cd8bc10240f3e5f88991bd6598146",
+    "membersSha256": {
+      "atlas.png": "769f00d31d72c3241f0ce4da067bccd3a3311b29791957312b3e355e816dbafb",
+      "original.png": "1508305edd696d8f068d382e4b12f8d6e7f10a20ac1d6af29105385fdd6bbbbe",
+      "manifesto.json": "ed2969fcdc051f095554553d6095857ff58f4d80c9e3edfba76c7ab8a7ba0cac",
+      "CREDITOS.txt": "1c606f95fb8cbd4fafbaf9e540aef38d50c616d63794b0a8cae15853299e0f66",
+      "LEIA-ME.txt": "f7ca99b4a48fe563ec2a433967ecd7debfe53fa6b828174f950a2eaaccfc52fa",
+      "LICENSE.txt": "3f941b3b89cf7b8370ceb83cc76d2120d471b58735d8ca60238a751a48d7f72f"
+    }
+  }
+]

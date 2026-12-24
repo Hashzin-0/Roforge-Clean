@@ -1,0 +1,681 @@
+{
+  "schemaVersion": 1,
+  "baseline": "0aea2ea196fea15a29d057b7044c223708dd66b4",
+  "source": {
+    "repository": "https://github.com/rai-opensource/hold",
+    "commit": "f80b04d384d4ec8922c88deada878c88597a3cf9",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://github.com/rai-opensource/hold/blob/f80b04d384d4ec8922c88deada878c88597a3cf9/LICENSE",
+    "licenseSha256": "9e5f1b3c610b9c2da5c313bf81d577a7d1acec686bdb0384edefa6df0f90cd94",
+    "performerCredit": "Jonathan Foster (segundo o README da fonte)",
+    "dataset": "HOLD: Humanoid Omniskill Loco-manipulation Dataset"
+  },
+  "motionCriterion": "Distância média de juntas humanas em 32 instantes reamostrados apenas para triagem, após alinhamento à posição inicial e orientação inicial do ombro, mantendo translação. O BVH final mantém cada linha original do intervalo, sem reamostragem.",
+  "packs": [
+    {
+      "path": "public/assets/files/hold-bvh-expressoes-ccby/clipes-1.zip",
+      "bytes": 721027,
+      "sha256": "27c1a3f89d05092c029497b15b2f4935b56663b55ea9969727aca32ba824fd7c"
+    },
+    {
+      "path": "public/assets/files/hold-bvh-expressoes-ccby/clipes-2.zip",
+      "bytes": 717336,
+      "sha256": "5e31b72ddce712026d1de9dcf9f282524faeb1a272bcec2a5c1d9297a64978d6"
+    },
+    {
+      "path": "public/assets/files/hold-bvh-expressoes-ccby/clipes-3.zip",
+      "bytes": 521236,
+      "sha256": "74af7746eb85ab7eeb6da82a6623d8119e3d4ffd426fed8f2b958cb2841c4e38"
+    }
+  ],
+  "items": [
+    {
+      "slug": "hold-bvh-ombro-caixa",
+      "title": "Caixa deslocada com o ombro",
+      "category": "animations",
+      "sourceUrl": "https://github.com/rai-opensource/hold/blob/f80b04d384d4ec8922c88deada878c88597a3cf9/data/bvh/100_percent_scale/J2_Shoulder_Push.bvh",
+      "mediaUrl": "https://media.githubusercontent.com/media/rai-opensource/hold/f80b04d384d4ec8922c88deada878c88597a3cf9/data/bvh/100_percent_scale/J2_Shoulder_Push.bvh",
+      "sourcePointerUrl": "https://raw.githubusercontent.com/rai-opensource/hold/f80b04d384d4ec8922c88deada878c88597a3cf9/data/bvh/100_percent_scale/J2_Shoulder_Push.bvh",
+      "durationSeconds": 7.9916,
+      "role": "O personagem se aproxima, apoia o ombro e desloca uma caixa. A tomada mantém também os marcadores de canto da caixa; sem modelo da caixa.",
+      "sha256": "49c03e2483a411876d5e23c74a562c20ba765be8f4d4e6658d61be39a3fd265b",
+      "bytes": 275128,
+      "previewUrl": "/assets/files/hold-bvh-expressoes-ccby/hold-bvh-ombro-caixa.webp",
+      "previewSha256": "432af78a0e3666fed262817d66f0b177dfb04c2659e666513885c068c328b16b",
+      "sourceCommit": "f80b04d384d4ec8922c88deada878c88597a3cf9",
+      "author": "RAI Institute e Boston Dynamics",
+      "license": "CC-BY-4.0",
+      "sourcePath": "data/bvh/100_percent_scale/J2_Shoulder_Push.bvh",
+      "sourceSha256": "1ce5de02df75dae704c5c1c19145f78409fd88e3221124c086c4d79b711d5504",
+      "sourceSize": 1714230,
+      "sourceFrames": 1600,
+      "startFrameInclusive": 312,
+      "endFrameExclusive": 1271,
+      "frames": 959,
+      "frameTime": 0.008342,
+      "channels": 120,
+      "joints": 38,
+      "clipSha256": "948c4caebe39bf22679129818f4523b4cb4cdfb33cbde123b72d080c760a4213",
+      "clipBytes": 1032520,
+      "measurements": {
+        "hipVerticalRangeMeters": 0.0651,
+        "rootMaxOffsetMeters": 5.1238,
+        "planarPathMeters": 5.6459
+      },
+      "nearestMotion": {
+        "slug": "hold-bvh-curva-trajeto-cerrada",
+        "meanAlignedJointDistanceMeters": 1.70967
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/hold-bvh-expressoes-ccby/clipes-1.zip",
+        "offset": 54,
+        "compressed": 275128,
+        "method": 0,
+        "bytes": 275128,
+        "sha256": "49c03e2483a411876d5e23c74a562c20ba765be8f4d4e6658d61be39a3fd265b"
+      },
+      "blenderValidation": {
+        "version": "4.3.2",
+        "armatures": 1,
+        "poseSamples": 5,
+        "joints": 38,
+        "frames": 959
+      }
+    },
+    {
+      "slug": "hold-bvh-passo-alcance-duas-maos",
+      "title": "Passo e alcance com as duas mãos",
+      "category": "animations",
+      "sourceUrl": "https://github.com/rai-opensource/hold/blob/f80b04d384d4ec8922c88deada878c88597a3cf9/data/bvh/100_percent_scale/BimanualARStepAndReach_002.bvh",
+      "mediaUrl": "https://media.githubusercontent.com/media/rai-opensource/hold/f80b04d384d4ec8922c88deada878c88597a3cf9/data/bvh/100_percent_scale/BimanualARStepAndReach_002.bvh",
+      "sourcePointerUrl": "https://raw.githubusercontent.com/rai-opensource/hold/f80b04d384d4ec8922c88deada878c88597a3cf9/data/bvh/100_percent_scale/BimanualARStepAndReach_002.bvh",
+      "durationSeconds": 9.3913,
+      "role": "Aproximação, ajuste dos braços em alturas diferentes e alcance alto com as duas mãos, seguido de soltura.",
+      "sha256": "d6dfe2f80e120ae67f0c732f563e7d14f461d39e5af569b7655290ac2a097291",
+      "bytes": 278683,
+      "previewUrl": "/assets/files/hold-bvh-expressoes-ccby/hold-bvh-passo-alcance-duas-maos.webp",
+      "previewSha256": "56c687b0655e638b9740a5dacfbbaa89e80e423018c6dc16b5322182f480b86d",
+      "sourceCommit": "f80b04d384d4ec8922c88deada878c88597a3cf9",
+      "author": "RAI Institute e Boston Dynamics",
+      "license": "CC-BY-4.0",
+      "sourcePath": "data/bvh/100_percent_scale/BimanualARStepAndReach_002.bvh",
+      "sourceSha256": "f02937daf43fd699929da8a4f80d6893843065dbc4d3f82d24caaa027dbe18fa",
+      "sourceSize": 32944126,
+      "sourceFrames": 40824,
+      "startFrameInclusive": 24361,
+      "endFrameExclusive": 25489,
+      "frames": 1128,
+      "frameTime": 0.008333,
+      "channels": 90,
+      "joints": 29,
+      "clipSha256": "a43468226a570413c5c15bfc65f1cc13ed1f88d35f447907f7d5f411decdc3e8",
+      "clipBytes": 908949,
+      "measurements": {
+        "hipVerticalRangeMeters": 0.0245,
+        "rootMaxOffsetMeters": 0.9299,
+        "planarPathMeters": 3.0861
+      },
+      "nearestMotion": {
+        "slug": "hold-bvh-pivotar-passos-curtos",
+        "meanAlignedJointDistanceMeters": 0.60765
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/hold-bvh-expressoes-ccby/clipes-1.zip",
+        "offset": 275248,
+        "compressed": 278683,
+        "method": 0,
+        "bytes": 278683,
+        "sha256": "d6dfe2f80e120ae67f0c732f563e7d14f461d39e5af569b7655290ac2a097291"
+      },
+      "blenderValidation": {
+        "version": "4.3.2",
+        "armatures": 1,
+        "poseSamples": 5,
+        "joints": 29,
+        "frames": 1128
+      }
+    },
+    {
+      "slug": "hold-bvh-abrir-alcance-amplo",
+      "title": "Sustentação bimanual alta",
+      "category": "animations",
+      "sourceUrl": "https://github.com/rai-opensource/hold/blob/f80b04d384d4ec8922c88deada878c88597a3cf9/data/bvh/100_percent_scale/BiWideAR_000.bvh",
+      "mediaUrl": "https://media.githubusercontent.com/media/rai-opensource/hold/f80b04d384d4ec8922c88deada878c88597a3cf9/data/bvh/100_percent_scale/BiWideAR_000.bvh",
+      "sourcePointerUrl": "https://raw.githubusercontent.com/rai-opensource/hold/f80b04d384d4ec8922c88deada878c88597a3cf9/data/bvh/100_percent_scale/BiWideAR_000.bvh",
+      "durationSeconds": 5.4914,
+      "role": "Com base quase fixa, mantém e ajusta as duas mãos sobre a cabeça, depois baixa os braços.",
+      "sha256": "936f72da26877a248d18b13267a8e308a3e96eaeb111bd85e61d7f7997debe6f",
+      "bytes": 166782,
+      "previewUrl": "/assets/files/hold-bvh-expressoes-ccby/hold-bvh-abrir-alcance-amplo.webp",
+      "previewSha256": "9ed4ac95b1616b32248d407d2f4d0cc6743cd194b94342b7de5ea59aabdbaeca",
+      "sourceCommit": "f80b04d384d4ec8922c88deada878c88597a3cf9",
+      "author": "RAI Institute e Boston Dynamics",
+      "license": "CC-BY-4.0",
+      "sourcePath": "data/bvh/100_percent_scale/BiWideAR_000.bvh",
+      "sourceSha256": "ac261c4f2ab7b74da4b1471c9ccb2b42b1c278b13b9cccd88cb84865af76e78f",
+      "sourceSize": 35216508,
+      "sourceFrames": 43912,
+      "startFrameInclusive": 9240,
+      "endFrameExclusive": 9900,
+      "frames": 660,
+      "frameTime": 0.008333,
+      "channels": 90,
+      "joints": 29,
+      "clipSha256": "6399d07f74596496677b056408f297c5eb61d3bb7bdbd3badd8975d7091cfe4f",
+      "clipBytes": 533993,
+      "measurements": {
+        "hipVerticalRangeMeters": 0.0731,
+        "rootMaxOffsetMeters": 0.1391,
+        "planarPathMeters": 0.5561
+      },
+      "nearestMotion": {
+        "slug": "hold-bvh-pivotar-passos-curtos",
+        "meanAlignedJointDistanceMeters": 0.24754
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/hold-bvh-expressoes-ccby/clipes-1.zip",
+        "offset": 553993,
+        "compressed": 166782,
+        "method": 0,
+        "bytes": 166782,
+        "sha256": "936f72da26877a248d18b13267a8e308a3e96eaeb111bd85e61d7f7997debe6f"
+      },
+      "blenderValidation": {
+        "version": "4.3.2",
+        "armatures": 1,
+        "poseSamples": 5,
+        "joints": 29,
+        "frames": 660
+      }
+    },
+    {
+      "slug": "hold-bvh-re-diagonal",
+      "title": "Deslocamento de ré em diagonal",
+      "category": "animations",
+      "sourceUrl": "https://github.com/rai-opensource/hold/blob/f80b04d384d4ec8922c88deada878c88597a3cf9/data/bvh/100_percent_scale/Backward_Walk_Strafe_Take_002.bvh",
+      "mediaUrl": "https://media.githubusercontent.com/media/rai-opensource/hold/f80b04d384d4ec8922c88deada878c88597a3cf9/data/bvh/100_percent_scale/Backward_Walk_Strafe_Take_002.bvh",
+      "sourcePointerUrl": "https://raw.githubusercontent.com/rai-opensource/hold/f80b04d384d4ec8922c88deada878c88597a3cf9/data/bvh/100_percent_scale/Backward_Walk_Strafe_Take_002.bvh",
+      "durationSeconds": 4.9915,
+      "role": "Marcha de ré com translação lateral e o peito ainda voltado à frente, sem loop de caminhada normal.",
+      "sha256": "a990d296636218b1b1988d9251dc829c06700d3cab9564d0a4812ee7cec0176e",
+      "bytes": 154223,
+      "previewUrl": "/assets/files/hold-bvh-expressoes-ccby/hold-bvh-re-diagonal.webp",
+      "previewSha256": "85b178460f97d1dfe067ba61245d5fdbb7b312f8c1fd718fc954544ec519c1df",
+      "sourceCommit": "f80b04d384d4ec8922c88deada878c88597a3cf9",
+      "author": "RAI Institute e Boston Dynamics",
+      "license": "CC-BY-4.0",
+      "sourcePath": "data/bvh/100_percent_scale/Backward_Walk_Strafe_Take_002.bvh",
+      "sourceSha256": "8b28d97af1d527c1cea4a8219898d5e9e168ba5d38860b9209a922f7af966cdf",
+      "sourceSize": 783499,
+      "sourceFrames": 984,
+      "startFrameInclusive": 120,
+      "endFrameExclusive": 720,
+      "frames": 600,
+      "frameTime": 0.008333,
+      "channels": 90,
+      "joints": 29,
+      "clipSha256": "2aa284907a3fcadd54c70c015395d115779e81e5f9213e55c5cc10969bb711c7",
+      "clipBytes": 479753,
+      "measurements": {
+        "hipVerticalRangeMeters": 0.0472,
+        "rootMaxOffsetMeters": 3.8181,
+        "planarPathMeters": 3.8827
+      },
+      "nearestMotion": {
+        "slug": "hold-bvh-caminhada-para-trote",
+        "meanAlignedJointDistanceMeters": 1.25162
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/hold-bvh-expressoes-ccby/clipes-2.zip",
+        "offset": 54,
+        "compressed": 154223,
+        "method": 0,
+        "bytes": 154223,
+        "sha256": "a990d296636218b1b1988d9251dc829c06700d3cab9564d0a4812ee7cec0176e"
+      },
+      "blenderValidation": {
+        "version": "4.3.2",
+        "armatures": 1,
+        "poseSamples": 5,
+        "joints": 29,
+        "frames": 600
+      }
+    },
+    {
+      "slug": "hold-bvh-salto-passo-lateral",
+      "title": "Passada lateral em ritmo rápido",
+      "category": "animations",
+      "sourceUrl": "https://github.com/rai-opensource/hold/blob/f80b04d384d4ec8922c88deada878c88597a3cf9/data/bvh/100_percent_scale/sprint_sidestep.bvh",
+      "mediaUrl": "https://media.githubusercontent.com/media/rai-opensource/hold/f80b04d384d4ec8922c88deada878c88597a3cf9/data/bvh/100_percent_scale/sprint_sidestep.bvh",
+      "sourcePointerUrl": "https://raw.githubusercontent.com/rai-opensource/hold/f80b04d384d4ec8922c88deada878c88597a3cf9/data/bvh/100_percent_scale/sprint_sidestep.bvh",
+      "durationSeconds": 3.9915,
+      "role": "Passagens laterais amplas e rápidas, encadeadas sem virar o torso na direção do percurso.",
+      "sha256": "996f7ad7acbbc554068007f7e254bb330255dbf2ad6ae9cc962007450c5e4869",
+      "bytes": 127212,
+      "previewUrl": "/assets/files/hold-bvh-expressoes-ccby/hold-bvh-salto-passo-lateral.webp",
+      "previewSha256": "e62ed7b14bb6958aa676b2c67b6f730de74a04a2ed115792281a31c86a1d0a81",
+      "sourceCommit": "f80b04d384d4ec8922c88deada878c88597a3cf9",
+      "author": "RAI Institute e Boston Dynamics",
+      "license": "CC-BY-4.0",
+      "sourcePath": "data/bvh/100_percent_scale/sprint_sidestep.bvh",
+      "sourceSha256": "3df903940964ff44101a1b372cfcc51c7c1121f7a991586a083002038370eee5",
+      "sourceSize": 2324483,
+      "sourceFrames": 2900,
+      "startFrameInclusive": 840,
+      "endFrameExclusive": 1320,
+      "frames": 480,
+      "frameTime": 0.008333,
+      "channels": 90,
+      "joints": 29,
+      "clipSha256": "b38eee06c0c0b0fce9e55223988ba13a0f6ecbf4a2cfba3825358550706a04b5",
+      "clipBytes": 389204,
+      "measurements": {
+        "hipVerticalRangeMeters": 0.2591,
+        "rootMaxOffsetMeters": 6.5323,
+        "planarPathMeters": 6.5778
+      },
+      "nearestMotion": {
+        "slug": "hold-bvh-retomar-equilibrio",
+        "meanAlignedJointDistanceMeters": 3.36194
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/hold-bvh-expressoes-ccby/clipes-2.zip",
+        "offset": 154339,
+        "compressed": 127212,
+        "method": 0,
+        "bytes": 127212,
+        "sha256": "996f7ad7acbbc554068007f7e254bb330255dbf2ad6ae9cc962007450c5e4869"
+      },
+      "blenderValidation": {
+        "version": "4.3.2",
+        "armatures": 1,
+        "poseSamples": 5,
+        "joints": 29,
+        "frames": 480
+      }
+    },
+    {
+      "slug": "hold-bvh-retomar-equilibrio",
+      "title": "Passo reativo de equilíbrio",
+      "category": "animations",
+      "sourceUrl": "https://github.com/rai-opensource/hold/blob/f80b04d384d4ec8922c88deada878c88597a3cf9/data/bvh/100_percent_scale/push_recover_from_stand.bvh",
+      "mediaUrl": "https://media.githubusercontent.com/media/rai-opensource/hold/f80b04d384d4ec8922c88deada878c88597a3cf9/data/bvh/100_percent_scale/push_recover_from_stand.bvh",
+      "sourcePointerUrl": "https://raw.githubusercontent.com/rai-opensource/hold/f80b04d384d4ec8922c88deada878c88597a3cf9/data/bvh/100_percent_scale/push_recover_from_stand.bvh",
+      "durationSeconds": 2.9915,
+      "role": "Reação curta de desequilíbrio em pé, apoio com passo e estabilização.",
+      "sha256": "e3ad46a42e88d7b931ae004c8a0a10f29720adca2701ce97a7c37b0a7c2a8785",
+      "bytes": 92679,
+      "previewUrl": "/assets/files/hold-bvh-expressoes-ccby/hold-bvh-retomar-equilibrio.webp",
+      "previewSha256": "dbdb399c52464b3f408c59984f0d6a11a502a001f68c58a7b6c61e687a400139",
+      "sourceCommit": "f80b04d384d4ec8922c88deada878c88597a3cf9",
+      "author": "RAI Institute e Boston Dynamics",
+      "license": "CC-BY-4.0",
+      "sourcePath": "data/bvh/100_percent_scale/push_recover_from_stand.bvh",
+      "sourceSha256": "52283f223f36a88a6866aea51adefab0ac0584d7dab6e3090ca778f0ade554f0",
+      "sourceSize": 14561184,
+      "sourceFrames": 18052,
+      "startFrameInclusive": 17461,
+      "endFrameExclusive": 17821,
+      "frames": 360,
+      "frameTime": 0.008333,
+      "channels": 90,
+      "joints": 29,
+      "clipSha256": "25a00a681caf8c4253ff5768b6abf8852cb4864187fee13dccf30a89d3ab35a6",
+      "clipBytes": 294807,
+      "measurements": {
+        "hipVerticalRangeMeters": 0.0608,
+        "rootMaxOffsetMeters": 0.4519,
+        "planarPathMeters": 0.5605
+      },
+      "nearestMotion": {
+        "slug": "hold-bvh-pivotar-passos-curtos",
+        "meanAlignedJointDistanceMeters": 0.288
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/hold-bvh-expressoes-ccby/clipes-2.zip",
+        "offset": 281612,
+        "compressed": 92679,
+        "method": 0,
+        "bytes": 92679,
+        "sha256": "e3ad46a42e88d7b931ae004c8a0a10f29720adca2701ce97a7c37b0a7c2a8785"
+      },
+      "blenderValidation": {
+        "version": "4.3.2",
+        "armatures": 1,
+        "poseSamples": 5,
+        "joints": 29,
+        "frames": 360
+      }
+    },
+    {
+      "slug": "hold-bvh-arrancar-passos-curtos",
+      "title": "Arranque com passos curtos",
+      "category": "animations",
+      "sourceUrl": "https://github.com/rai-opensource/hold/blob/f80b04d384d4ec8922c88deada878c88597a3cf9/data/bvh/100_percent_scale/shuffle_start.bvh",
+      "mediaUrl": "https://media.githubusercontent.com/media/rai-opensource/hold/f80b04d384d4ec8922c88deada878c88597a3cf9/data/bvh/100_percent_scale/shuffle_start.bvh",
+      "sourcePointerUrl": "https://raw.githubusercontent.com/rai-opensource/hold/f80b04d384d4ec8922c88deada878c88597a3cf9/data/bvh/100_percent_scale/shuffle_start.bvh",
+      "durationSeconds": 3.9915,
+      "role": "Transferência de peso e começo de locomoção com passos curtos, sem oscilação ampla de braços.",
+      "sha256": "3a7baa5801ba6ae54ddefa8e5b28b5628d95db9eebf55bf80f2bf285f7df7762",
+      "bytes": 121406,
+      "previewUrl": "/assets/files/hold-bvh-expressoes-ccby/hold-bvh-arrancar-passos-curtos.webp",
+      "previewSha256": "0e999c5d22c2903cfc0b3a152c5b174bf43b2d04cf0a3a47c67ca1312fe4fd7c",
+      "sourceCommit": "f80b04d384d4ec8922c88deada878c88597a3cf9",
+      "author": "RAI Institute e Boston Dynamics",
+      "license": "CC-BY-4.0",
+      "sourcePath": "data/bvh/100_percent_scale/shuffle_start.bvh",
+      "sourceSha256": "6fb5fa4a92f151135fd94d55666abee544e17a4adc9180bb9da2216576665aa7",
+      "sourceSize": 29328025,
+      "sourceFrames": 36884,
+      "startFrameInclusive": 360,
+      "endFrameExclusive": 840,
+      "frames": 480,
+      "frameTime": 0.008333,
+      "channels": 90,
+      "joints": 29,
+      "clipSha256": "61e82a449f2b5142ef869bb4f000ab32e719f925b2079b393b5114fca5bc62ca",
+      "clipBytes": 386533,
+      "measurements": {
+        "hipVerticalRangeMeters": 0.0084,
+        "rootMaxOffsetMeters": 0.5481,
+        "planarPathMeters": 0.7512
+      },
+      "nearestMotion": {
+        "slug": "hold-bvh-pivotar-passos-curtos",
+        "meanAlignedJointDistanceMeters": 0.21582
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/hold-bvh-expressoes-ccby/clipes-2.zip",
+        "offset": 374356,
+        "compressed": 121406,
+        "method": 0,
+        "bytes": 121406,
+        "sha256": "3a7baa5801ba6ae54ddefa8e5b28b5628d95db9eebf55bf80f2bf285f7df7762"
+      },
+      "blenderValidation": {
+        "version": "4.3.2",
+        "armatures": 1,
+        "poseSamples": 5,
+        "joints": 29,
+        "frames": 480
+      }
+    },
+    {
+      "slug": "hold-bvh-pivotar-passos-curtos",
+      "title": "Pivô com passos curtos",
+      "category": "animations",
+      "sourceUrl": "https://github.com/rai-opensource/hold/blob/f80b04d384d4ec8922c88deada878c88597a3cf9/data/bvh/100_percent_scale/shuffle_turn_in_place.bvh",
+      "mediaUrl": "https://media.githubusercontent.com/media/rai-opensource/hold/f80b04d384d4ec8922c88deada878c88597a3cf9/data/bvh/100_percent_scale/shuffle_turn_in_place.bvh",
+      "sourcePointerUrl": "https://raw.githubusercontent.com/rai-opensource/hold/f80b04d384d4ec8922c88deada878c88597a3cf9/data/bvh/100_percent_scale/shuffle_turn_in_place.bvh",
+      "durationSeconds": 2.9915,
+      "role": "Pequenos apoios mudam a orientação do corpo, quase sem translação no chão.",
+      "sha256": "d1e7c00093113c7c8316bf2974ecd4ef20ff69a21a51f24bc851199084b097f7",
+      "bytes": 92279,
+      "previewUrl": "/assets/files/hold-bvh-expressoes-ccby/hold-bvh-pivotar-passos-curtos.webp",
+      "previewSha256": "6c8de755eb2a1b94036ffbc5ef8e67d77135b78fd3e424fb3bac7ad96801d988",
+      "sourceCommit": "f80b04d384d4ec8922c88deada878c88597a3cf9",
+      "author": "RAI Institute e Boston Dynamics",
+      "license": "CC-BY-4.0",
+      "sourcePath": "data/bvh/100_percent_scale/shuffle_turn_in_place.bvh",
+      "sourceSha256": "7087b1c65a9686fcadc2468b471756bb2486e708c75a4ecb9777005e180b401e",
+      "sourceSize": 18685545,
+      "sourceFrames": 23168,
+      "startFrameInclusive": 21661,
+      "endFrameExclusive": 22021,
+      "frames": 360,
+      "frameTime": 0.008333,
+      "channels": 90,
+      "joints": 29,
+      "clipSha256": "37e32580f3ed3d318c82f836a3ed1d64dec7f9f6cc645f038f4037344a44742f",
+      "clipBytes": 294593,
+      "measurements": {
+        "hipVerticalRangeMeters": 0.0041,
+        "rootMaxOffsetMeters": 0.1147,
+        "planarPathMeters": 0.3363
+      },
+      "nearestMotion": {
+        "slug": "hold-bvh-arrancar-passos-curtos",
+        "meanAlignedJointDistanceMeters": 0.21582
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/hold-bvh-expressoes-ccby/clipes-2.zip",
+        "offset": 495826,
+        "compressed": 92279,
+        "method": 0,
+        "bytes": 92279,
+        "sha256": "d1e7c00093113c7c8316bf2974ecd4ef20ff69a21a51f24bc851199084b097f7"
+      },
+      "blenderValidation": {
+        "version": "4.3.2",
+        "armatures": 1,
+        "poseSamples": 5,
+        "joints": 29,
+        "frames": 360
+      }
+    },
+    {
+      "slug": "hold-bvh-agachamento-exercicio",
+      "title": "Agachamento de exercício",
+      "category": "animations",
+      "sourceUrl": "https://github.com/rai-opensource/hold/blob/f80b04d384d4ec8922c88deada878c88597a3cf9/data/bvh/100_percent_scale/squating_000.bvh",
+      "mediaUrl": "https://media.githubusercontent.com/media/rai-opensource/hold/f80b04d384d4ec8922c88deada878c88597a3cf9/data/bvh/100_percent_scale/squating_000.bvh",
+      "sourcePointerUrl": "https://raw.githubusercontent.com/rai-opensource/hold/f80b04d384d4ec8922c88deada878c88597a3cf9/data/bvh/100_percent_scale/squating_000.bvh",
+      "durationSeconds": 4.1915,
+      "role": "Desce, volta à posição em pé e mantém pouca translação do quadril; não é caminhada agachada.",
+      "sha256": "6b59bee882225afb2b4807f94bc2f153a0384b82704299f0b96409f308dbdf85",
+      "bytes": 128679,
+      "previewUrl": "/assets/files/hold-bvh-expressoes-ccby/hold-bvh-agachamento-exercicio.webp",
+      "previewSha256": "e176ca788252e6d5340a04e2a989a3a40ac5c6b17a22f4482473159f34fe0b90",
+      "sourceCommit": "f80b04d384d4ec8922c88deada878c88597a3cf9",
+      "author": "RAI Institute e Boston Dynamics",
+      "license": "CC-BY-4.0",
+      "sourcePath": "data/bvh/100_percent_scale/squating_000.bvh",
+      "sourceSha256": "069dd01dfd2995adf0e8c4948c774ed74c7d8055e8fcb238e14f015bb2e225f5",
+      "sourceSize": 6556551,
+      "sourceFrames": 8151,
+      "startFrameInclusive": 1248,
+      "endFrameExclusive": 1752,
+      "frames": 504,
+      "frameTime": 0.008333,
+      "channels": 90,
+      "joints": 29,
+      "clipSha256": "22415eeb83bedf982bc36f599e053f10f39bc5a5263cb364791fda37fc66fc4d",
+      "clipBytes": 411198,
+      "measurements": {
+        "hipVerticalRangeMeters": 0.3795,
+        "rootMaxOffsetMeters": 0.2544,
+        "planarPathMeters": 0.529
+      },
+      "nearestMotion": {
+        "slug": "hold-bvh-alcance-profundo-direita",
+        "meanAlignedJointDistanceMeters": 0.27774
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/hold-bvh-expressoes-ccby/clipes-2.zip",
+        "offset": 588169,
+        "compressed": 128679,
+        "method": 0,
+        "bytes": 128679,
+        "sha256": "6b59bee882225afb2b4807f94bc2f153a0384b82704299f0b96409f308dbdf85"
+      },
+      "blenderValidation": {
+        "version": "4.3.2",
+        "armatures": 1,
+        "poseSamples": 5,
+        "joints": 29,
+        "frames": 504
+      }
+    },
+    {
+      "slug": "hold-bvh-alcance-profundo-direita",
+      "title": "Alcance profundo à direita",
+      "category": "animations",
+      "sourceUrl": "https://github.com/rai-opensource/hold/blob/f80b04d384d4ec8922c88deada878c88597a3cf9/data/bvh/100_percent_scale/natural_reach_3rd_depth_right_side_09.bvh",
+      "mediaUrl": "https://media.githubusercontent.com/media/rai-opensource/hold/f80b04d384d4ec8922c88deada878c88597a3cf9/data/bvh/100_percent_scale/natural_reach_3rd_depth_right_side_09.bvh",
+      "sourcePointerUrl": "https://raw.githubusercontent.com/rai-opensource/hold/f80b04d384d4ec8922c88deada878c88597a3cf9/data/bvh/100_percent_scale/natural_reach_3rd_depth_right_side_09.bvh",
+      "durationSeconds": 4.9915,
+      "role": "O braço cruza na direção do alvo à direita, com inclinação do tronco e pouco deslocamento do quadril.",
+      "sha256": "15d1d47f1baeade45c6c1d9da1339901b9261c36bdfed4540575141884fad2e0",
+      "bytes": 151941,
+      "previewUrl": "/assets/files/hold-bvh-expressoes-ccby/hold-bvh-alcance-profundo-direita.webp",
+      "previewSha256": "4431d4e90418858e516f11f28a7c05ac8646380182d4e836e9d9d9b114b629b0",
+      "sourceCommit": "f80b04d384d4ec8922c88deada878c88597a3cf9",
+      "author": "RAI Institute e Boston Dynamics",
+      "license": "CC-BY-4.0",
+      "sourcePath": "data/bvh/100_percent_scale/natural_reach_3rd_depth_right_side_09.bvh",
+      "sourceSha256": "c32716e76202cb2c3765112fa898d8de51174fce3c542c54c196b389298b956d",
+      "sourceSize": 16963381,
+      "sourceFrames": 21100,
+      "startFrameInclusive": 18121,
+      "endFrameExclusive": 18721,
+      "frames": 600,
+      "frameTime": 0.008333,
+      "channels": 90,
+      "joints": 29,
+      "clipSha256": "ece130e7f6d20687e6efeadb023fcfa2cbc1b4a07a809828c2ad400f417e648c",
+      "clipBytes": 487565,
+      "measurements": {
+        "hipVerticalRangeMeters": 0.2118,
+        "rootMaxOffsetMeters": 0.2208,
+        "planarPathMeters": 0.6958
+      },
+      "nearestMotion": {
+        "slug": "hold-bvh-pivotar-passos-curtos",
+        "meanAlignedJointDistanceMeters": 0.23513
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/hold-bvh-expressoes-ccby/clipes-3.zip",
+        "offset": 67,
+        "compressed": 151941,
+        "method": 0,
+        "bytes": 151941,
+        "sha256": "15d1d47f1baeade45c6c1d9da1339901b9261c36bdfed4540575141884fad2e0"
+      },
+      "blenderValidation": {
+        "version": "4.3.2",
+        "armatures": 1,
+        "poseSamples": 5,
+        "joints": 29,
+        "frames": 600
+      }
+    },
+    {
+      "slug": "hold-bvh-caminhada-para-trote",
+      "title": "Transição de marcha para trote",
+      "category": "animations",
+      "sourceUrl": "https://github.com/rai-opensource/hold/blob/f80b04d384d4ec8922c88deada878c88597a3cf9/data/bvh/100_percent_scale/Walk_Jog_Random_Take_001.bvh",
+      "mediaUrl": "https://media.githubusercontent.com/media/rai-opensource/hold/f80b04d384d4ec8922c88deada878c88597a3cf9/data/bvh/100_percent_scale/Walk_Jog_Random_Take_001.bvh",
+      "sourcePointerUrl": "https://raw.githubusercontent.com/rai-opensource/hold/f80b04d384d4ec8922c88deada878c88597a3cf9/data/bvh/100_percent_scale/Walk_Jog_Random_Take_001.bvh",
+      "durationSeconds": 5.9998,
+      "role": "A tomada combina passadas mais lentas, aceleração a trote e mudança de direção sem troca abrupta de pose.",
+      "sha256": "e8083ec1953c4de452550b0532f2a91b2cf725fe7eea84796a8d880e30c01d2d",
+      "bytes": 183985,
+      "previewUrl": "/assets/files/hold-bvh-expressoes-ccby/hold-bvh-caminhada-para-trote.webp",
+      "previewSha256": "3413d1616f76f5ca24e9f7d4f382e8fa9069119ca3d2871b933ed602a97f7160",
+      "sourceCommit": "f80b04d384d4ec8922c88deada878c88597a3cf9",
+      "author": "RAI Institute e Boston Dynamics",
+      "license": "CC-BY-4.0",
+      "sourcePath": "data/bvh/100_percent_scale/Walk_Jog_Random_Take_001.bvh",
+      "sourceSha256": "cbc1307292d5886d59effaf6c4da024d84ac3c6fd95083386f0ed17ee30d794d",
+      "sourceSize": 11385792,
+      "sourceFrames": 14216,
+      "startFrameInclusive": 12060,
+      "endFrameExclusive": 12781,
+      "frames": 721,
+      "frameTime": 0.008333,
+      "channels": 90,
+      "joints": 29,
+      "clipSha256": "4c8b46bbcd66622a2adc9335569d087ea426744e63b6c24780acca8396c274fb",
+      "clipBytes": 582263,
+      "measurements": {
+        "hipVerticalRangeMeters": 0.0759,
+        "rootMaxOffsetMeters": 6.5209,
+        "planarPathMeters": 6.6214
+      },
+      "nearestMotion": {
+        "slug": "hold-bvh-re-diagonal",
+        "meanAlignedJointDistanceMeters": 1.25162
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/hold-bvh-expressoes-ccby/clipes-3.zip",
+        "offset": 152071,
+        "compressed": 183985,
+        "method": 0,
+        "bytes": 183985,
+        "sha256": "e8083ec1953c4de452550b0532f2a91b2cf725fe7eea84796a8d880e30c01d2d"
+      },
+      "blenderValidation": {
+        "version": "4.3.2",
+        "armatures": 1,
+        "poseSamples": 5,
+        "joints": 29,
+        "frames": 721
+      }
+    },
+    {
+      "slug": "hold-bvh-curva-trajeto-cerrada",
+      "title": "Curva cerrada em corrida",
+      "category": "animations",
+      "sourceUrl": "https://github.com/rai-opensource/hold/blob/f80b04d384d4ec8922c88deada878c88597a3cf9/data/bvh/100_percent_scale/u4_mixed_sharp_000.bvh",
+      "mediaUrl": "https://media.githubusercontent.com/media/rai-opensource/hold/f80b04d384d4ec8922c88deada878c88597a3cf9/data/bvh/100_percent_scale/u4_mixed_sharp_000.bvh",
+      "sourcePointerUrl": "https://raw.githubusercontent.com/rai-opensource/hold/f80b04d384d4ec8922c88deada878c88597a3cf9/data/bvh/100_percent_scale/u4_mixed_sharp_000.bvh",
+      "durationSeconds": 5.9914,
+      "role": "Trajetória em velocidade alta com curva e mudança de apoio; útil para a tomada inteira, não como ciclo de corrida.",
+      "sha256": "d787e5aad3d32e39bc9f7111c00d32591a2ecae7491e81fc453efb6269dc2b25",
+      "bytes": 184852,
+      "previewUrl": "/assets/files/hold-bvh-expressoes-ccby/hold-bvh-curva-trajeto-cerrada.webp",
+      "previewSha256": "363583f56e5ed6a46bb6e07211c8d24351cb6b0f978917023eb12947772c8d89",
+      "sourceCommit": "f80b04d384d4ec8922c88deada878c88597a3cf9",
+      "author": "RAI Institute e Boston Dynamics",
+      "license": "CC-BY-4.0",
+      "sourcePath": "data/bvh/100_percent_scale/u4_mixed_sharp_000.bvh",
+      "sourceSha256": "726dfb9c0e33ed56e5e7e7a2cd3887dcad41d4d47ea36942df7d5ed5d51e40c8",
+      "sourceSize": 5820257,
+      "sourceFrames": 7253,
+      "startFrameInclusive": 120,
+      "endFrameExclusive": 840,
+      "frames": 720,
+      "frameTime": 0.008333,
+      "channels": 90,
+      "joints": 29,
+      "clipSha256": "dbeb14cee945ab902c68c39179c503d62d7878cef6f2b9c7069291d3f162d688",
+      "clipBytes": 580110,
+      "measurements": {
+        "hipVerticalRangeMeters": 0.2129,
+        "rootMaxOffsetMeters": 8.1035,
+        "planarPathMeters": 12.3386
+      },
+      "nearestMotion": {
+        "slug": "hold-bvh-ombro-caixa",
+        "meanAlignedJointDistanceMeters": 1.70967
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/hold-bvh-expressoes-ccby/clipes-3.zip",
+        "offset": 336120,
+        "compressed": 184852,
+        "method": 0,
+        "bytes": 184852,
+        "sha256": "d787e5aad3d32e39bc9f7111c00d32591a2ecae7491e81fc453efb6269dc2b25"
+      },
+      "blenderValidation": {
+        "version": "4.3.2",
+        "armatures": 1,
+        "poseSamples": 5,
+        "joints": 29,
+        "frames": 720
+      }
+    }
+  ]
+}

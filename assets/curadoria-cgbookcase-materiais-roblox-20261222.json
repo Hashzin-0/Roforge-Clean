@@ -1,0 +1,1107 @@
+{
+  "schemaVersion": 1,
+  "items": [
+    {
+      "slug": "cgbookcase-pbr-flocos-cereais",
+      "category": "materials",
+      "style": "alimentação e fachadas de loja",
+      "author": "Dorian Zgraggen (cgbookcase)",
+      "authorUrl": "https://www.dorianzgraggen.com/projects/cgbookcase/",
+      "license": "CC0-1.0",
+      "sourceUrl": "https://www.cgbookcase.com/textures/corn-flakes-01",
+      "sourceDownload": "https://cgbookcase-volume.b-cdn.net/t/CornFlakes01_MR_1K.zip",
+      "licenseEvidence": "https://www.cgbookcase.com/textures",
+      "authorLicenseEvidence": "https://www.dorianzgraggen.com/projects/cgbookcase/",
+      "originalZipSize": 7445137,
+      "sourceZipSha256": "96aa54ec4c234f4546061c6c8b37905f3c211f70788620e2edcf311b656627b8",
+      "sourceWidth": 1024,
+      "sourceHeight": 1024,
+      "originalMaps": [
+        {
+          "file": "CornFlakes01_1K_AO.png",
+          "bytes": 741196,
+          "sha256": "529b0bef58f7f26349b8bab41ab130ffaaf559fa0ff551bae4a1212327ae8e66",
+          "mode": "RGBA"
+        },
+        {
+          "file": "CornFlakes01_1K_BaseColor.png",
+          "bytes": 2520912,
+          "sha256": "113a96ef8e1d14ce00c23557676c97569a134ba2b8f91617083503e0d09e2cc6",
+          "mode": "RGBA"
+        },
+        {
+          "file": "CornFlakes01_1K_Height.png",
+          "bytes": 536752,
+          "sha256": "58114c53d0a39ccc242d9c81ecf4d242f5cd89739a36e873fdc839f793149777",
+          "mode": "RGBA"
+        },
+        {
+          "file": "CornFlakes01_1K_Normal.png",
+          "bytes": 2785872,
+          "sha256": "2ceef9c48b56b0b1143f1e537068f85a7c8e371634a52abdef01f12a5ed4cc6d",
+          "mode": "RGBA"
+        },
+        {
+          "file": "CornFlakes01_1K_Roughness.png",
+          "bytes": 890773,
+          "sha256": "2d74b6e683ba85fe8c0c54e9e09c2b07404bd6bd67454c29478260bd12a4172e",
+          "mode": "RGBA"
+        }
+      ],
+      "maps": [
+        {
+          "file": "ColorMap.png",
+          "studioProperty": "ColorMap",
+          "role": "basecolor",
+          "colorSpace": "sRGB",
+          "source": "CornFlakes01_1K_BaseColor.png",
+          "sourceSha256": "113a96ef8e1d14ce00c23557676c97569a134ba2b8f91617083503e0d09e2cc6",
+          "bytes": 238717,
+          "sha256": "b9a6ef7bef73f76b149079d28ce88bbabcd58b18f173d3383457dd5bd59b139c",
+          "mode": "RGB",
+          "width": 384,
+          "height": 384
+        },
+        {
+          "file": "NormalMap.png",
+          "studioProperty": "NormalMap",
+          "role": "normal",
+          "colorSpace": "linear OpenGL +Y",
+          "source": "CornFlakes01_1K_Normal.png",
+          "sourceSha256": "2ceef9c48b56b0b1143f1e537068f85a7c8e371634a52abdef01f12a5ed4cc6d",
+          "bytes": 254147,
+          "sha256": "c5cf8189db69ebd827f0575577fbed1c1701042a6d7f5d386c9bd722426034ae",
+          "mode": "RGB",
+          "width": 384,
+          "height": 384
+        },
+        {
+          "file": "RoughnessMap.png",
+          "studioProperty": "RoughnessMap",
+          "role": "roughness",
+          "colorSpace": "linear grayscale",
+          "source": "CornFlakes01_1K_Roughness.png",
+          "sourceSha256": "2d74b6e683ba85fe8c0c54e9e09c2b07404bd6bd67454c29478260bd12a4172e",
+          "bytes": 80407,
+          "sha256": "c3209ae9d2c4aabe385f89587501377618e939ca2ecd99ce758d2c91e3dbf643",
+          "mode": "L",
+          "width": 384,
+          "height": 384
+        }
+      ],
+      "materialSize": 384,
+      "omittedMaps": [
+        "CornFlakes01_1K_AO.png",
+        "CornFlakes01_1K_Height.png"
+      ],
+      "mapsProfile": "RGB color; tangent OpenGL +Y normal; scalar L roughness/metalness",
+      "seamProbe": {
+        "description": "razão média da discontinuidade de borda e diferenças internas no albedo; medida, não teste Studio",
+        "xY": [
+          1.297,
+          0.811
+        ],
+        "jointMarked": false
+      },
+      "dedup": {
+        "priorReviewed": {
+          "priorCompared": 39,
+          "candidatesCompared": 12,
+          "closestPrior": [
+            [
+              0.1569,
+              "ambientcg-tiles140"
+            ],
+            [
+              0.1501,
+              "ambientcg-tiles144"
+            ],
+            [
+              0.15,
+              "ambientcg-clay008"
+            ]
+          ],
+          "closestCandidate": [
+            [
+              0.1542,
+              "copper-tiles-01"
+            ],
+            [
+              0.1346,
+              "dark-wooden-parquet-flooring-01"
+            ],
+            [
+              0.1278,
+              "rusty-corrugated-metal-panel-01"
+            ]
+          ]
+        },
+        "semantic": "Entre acessórios alimentares existentes, não há uma superfície de flocos contínua; o relevo serve à massa decorativa, não a item 2D.",
+        "previousCatalogMaterials": 291,
+        "missingHistoricalPublicPreviews": 8
+      },
+      "bytes": 577335,
+      "sha256": "0af7fdb21af19298db3087005fbaf0240c42206bc6084db22288a95d5347fce5",
+      "previewSha256": "028b84587d71ae6b52b0e40c1fee2f68fa6cf9c80b4543a0bbe3ce1382d54358",
+      "memberSha256": {
+        "ColorMap.png": "b9a6ef7bef73f76b149079d28ce88bbabcd58b18f173d3383457dd5bd59b139c",
+        "NormalMap.png": "c5cf8189db69ebd827f0575577fbed1c1701042a6d7f5d386c9bd722426034ae",
+        "RoughnessMap.png": "c3209ae9d2c4aabe385f89587501377618e939ca2ecd99ce758d2c91e3dbf643",
+        "ORIGEM-E-USO.md": "973fcab39818816d80677562dfc0b47ee403e5566d39482603f0078535f5f2a5",
+        "CC0-1.0.txt": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+      },
+      "file": "/assets/files/cgbookcase-materiais-roblox/cgbookcase-pbr-flocos-cereais.zip",
+      "preview": "/assets/files/cgbookcase-materiais-roblox/cgbookcase-pbr-flocos-cereais.webp"
+    },
+    {
+      "slug": "cgbookcase-pbr-cobre-modulos-retangulares",
+      "category": "materials",
+      "style": "revestimento metálico",
+      "author": "Dorian Zgraggen (cgbookcase)",
+      "authorUrl": "https://www.dorianzgraggen.com/projects/cgbookcase/",
+      "license": "CC0-1.0",
+      "sourceUrl": "https://www.cgbookcase.com/textures/copper-tiles-01",
+      "sourceDownload": "https://cgbookcase-volume.b-cdn.net/t/CopperTiles01_MR_1K.zip",
+      "licenseEvidence": "https://www.cgbookcase.com/textures",
+      "authorLicenseEvidence": "https://www.dorianzgraggen.com/projects/cgbookcase/",
+      "originalZipSize": 981781,
+      "sourceZipSha256": "e5dacb68ac4ef3be32d7803ab7346f43a98c6e9509896261969daf60974c3fee",
+      "sourceWidth": 1024,
+      "sourceHeight": 1024,
+      "originalMaps": [
+        {
+          "file": "CopperTiles01_1K_AO.png",
+          "bytes": 100758,
+          "sha256": "8cddde77b82bacfa2d1ea7fa1f10c33ed70e40f8094669a4d7b6206a54941868",
+          "mode": "RGBA"
+        },
+        {
+          "file": "CopperTiles01_1K_BaseColor.png",
+          "bytes": 26860,
+          "sha256": "417afd3e7e33b85688dda608b545c53c754bf194b3d7a0cd886b15b313bf8f8a",
+          "mode": "RGBA"
+        },
+        {
+          "file": "CopperTiles01_1K_Height.png",
+          "bytes": 94177,
+          "sha256": "94cfa414bb386e04aecb2279c9096ddbb1f6139ec07a00321c201da9fe490d11",
+          "mode": "RGBA"
+        },
+        {
+          "file": "CopperTiles01_1K_Metallic.png",
+          "bytes": 112756,
+          "sha256": "a1019122b6247f751dd408f3fe2245cdfa9b7053bf6f47fbd91b7e28f6336ab2",
+          "mode": "RGBA"
+        },
+        {
+          "file": "CopperTiles01_1K_Normal.png",
+          "bytes": 251229,
+          "sha256": "9d76f808cc404969547657d98e521222b30d02a45d52ca742f90d47ba7b98d58",
+          "mode": "RGBA"
+        },
+        {
+          "file": "CopperTiles01_1K_Roughness.png",
+          "bytes": 452166,
+          "sha256": "17966b9fc4a744746a3d17aeb244523a9a80aec0a13d759a6288b7965b5668d0",
+          "mode": "RGBA"
+        }
+      ],
+      "maps": [
+        {
+          "file": "ColorMap.png",
+          "studioProperty": "ColorMap",
+          "role": "basecolor",
+          "colorSpace": "sRGB",
+          "source": "CopperTiles01_1K_BaseColor.png",
+          "sourceSha256": "417afd3e7e33b85688dda608b545c53c754bf194b3d7a0cd886b15b313bf8f8a",
+          "bytes": 6573,
+          "sha256": "bca187d59e1ec89091d6933f6887b9df8a5cf84ea4868f9503617c272c9c02f2",
+          "mode": "RGB",
+          "width": 384,
+          "height": 384
+        },
+        {
+          "file": "NormalMap.png",
+          "studioProperty": "NormalMap",
+          "role": "normal",
+          "colorSpace": "linear OpenGL +Y",
+          "source": "CopperTiles01_1K_Normal.png",
+          "sourceSha256": "9d76f808cc404969547657d98e521222b30d02a45d52ca742f90d47ba7b98d58",
+          "bytes": 31793,
+          "sha256": "9670edf3bb0d0af9a4e26e44b4e79a10bf7f1403c9a167541b733e2104c600ec",
+          "mode": "RGB",
+          "width": 384,
+          "height": 384
+        },
+        {
+          "file": "RoughnessMap.png",
+          "studioProperty": "RoughnessMap",
+          "role": "roughness",
+          "colorSpace": "linear grayscale",
+          "source": "CopperTiles01_1K_Roughness.png",
+          "sourceSha256": "17966b9fc4a744746a3d17aeb244523a9a80aec0a13d759a6288b7965b5668d0",
+          "bytes": 49107,
+          "sha256": "f305f4d89b5259b45d4efb4f02aa8df23ead1acf7382fcbd725aba2c997eb504",
+          "mode": "L",
+          "width": 384,
+          "height": 384
+        },
+        {
+          "file": "MetalnessMap.png",
+          "studioProperty": "MetalnessMap",
+          "role": "metallic",
+          "colorSpace": "linear grayscale",
+          "source": "CopperTiles01_1K_Metallic.png",
+          "sourceSha256": "a1019122b6247f751dd408f3fe2245cdfa9b7053bf6f47fbd91b7e28f6336ab2",
+          "bytes": 14052,
+          "sha256": "bd4545b6f377372b13625cbb82f1ae6675c11d31238a832494450a7707c3b682",
+          "mode": "L",
+          "width": 384,
+          "height": 384
+        }
+      ],
+      "materialSize": 384,
+      "omittedMaps": [
+        "CopperTiles01_1K_AO.png",
+        "CopperTiles01_1K_Height.png"
+      ],
+      "mapsProfile": "RGB color; tangent OpenGL +Y normal; scalar L roughness/metalness",
+      "seamProbe": {
+        "description": "razão média da discontinuidade de borda e diferenças internas no albedo; medida, não teste Studio",
+        "xY": [
+          15.425,
+          17.336
+        ],
+        "jointMarked": true
+      },
+      "dedup": {
+        "priorReviewed": {
+          "priorCompared": 39,
+          "candidatesCompared": 12,
+          "closestPrior": [
+            [
+              0.2475,
+              "ambientcg-clay008"
+            ],
+            [
+              0.2388,
+              "ambientcg-moss004"
+            ],
+            [
+              0.2367,
+              "ambientcg-clay005"
+            ]
+          ],
+          "closestCandidate": [
+            [
+              0.2411,
+              "rusty-corrugated-metal-panel-01"
+            ],
+            [
+              0.1723,
+              "dark-wooden-parquet-flooring-01"
+            ],
+            [
+              0.1542,
+              "corn-flakes-01"
+            ]
+          ]
+        },
+        "semantic": "Ao contrário de chapas perfuradas e folha dourada amassada, a leitura vem de módulos retangulares inteiros e um mapa Metallic do autor.",
+        "previousCatalogMaterials": 291,
+        "missingHistoricalPublicPreviews": 8
+      },
+      "bytes": 105439,
+      "sha256": "4c6e4f473d1339f93ee19e2bc8935c88680a1e5cad97bf46ad0c5139f68811e5",
+      "previewSha256": "50efbf41fe34410e05013beb97721069069d402aefb9bf632339001a6d132e5e",
+      "memberSha256": {
+        "ColorMap.png": "bca187d59e1ec89091d6933f6887b9df8a5cf84ea4868f9503617c272c9c02f2",
+        "NormalMap.png": "9670edf3bb0d0af9a4e26e44b4e79a10bf7f1403c9a167541b733e2104c600ec",
+        "RoughnessMap.png": "f305f4d89b5259b45d4efb4f02aa8df23ead1acf7382fcbd725aba2c997eb504",
+        "MetalnessMap.png": "bd4545b6f377372b13625cbb82f1ae6675c11d31238a832494450a7707c3b682",
+        "ORIGEM-E-USO.md": "843ad6f7c48a05e9cbd855da56bbfe2543ac85a1e4e9ecaddaf341f4661d84f9",
+        "CC0-1.0.txt": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+      },
+      "file": "/assets/files/cgbookcase-materiais-roblox/cgbookcase-pbr-cobre-modulos-retangulares.zip",
+      "preview": "/assets/files/cgbookcase-materiais-roblox/cgbookcase-pbr-cobre-modulos-retangulares.webp"
+    },
+    {
+      "slug": "cgbookcase-pbr-ladrilho-azul-trama",
+      "category": "materials",
+      "style": "cerâmica modular",
+      "author": "Dorian Zgraggen (cgbookcase)",
+      "authorUrl": "https://www.dorianzgraggen.com/projects/cgbookcase/",
+      "license": "CC0-1.0",
+      "sourceUrl": "https://www.cgbookcase.com/textures/basket-weave-tiles-01",
+      "sourceDownload": "https://cgbookcase-volume.b-cdn.net/t/BasketWeaveTiles01_MR_1K.zip",
+      "licenseEvidence": "https://www.cgbookcase.com/textures",
+      "authorLicenseEvidence": "https://www.dorianzgraggen.com/projects/cgbookcase/",
+      "originalZipSize": 6202761,
+      "sourceZipSha256": "08332566c06a094dd297216b40236b3a34f947b1ee6d4dc697d55f5622f017cf",
+      "sourceWidth": 1024,
+      "sourceHeight": 1024,
+      "originalMaps": [
+        {
+          "file": "BasketWeaveTiles01_1K_AO.png",
+          "bytes": 704313,
+          "sha256": "27356ae4fcac138c4cb225cdabb696addd0805d2cbc75e50897ffe7451330206",
+          "mode": "RGBA"
+        },
+        {
+          "file": "BasketWeaveTiles01_1K_BaseColor.png",
+          "bytes": 1611963,
+          "sha256": "7bed11953d130c1d44ffcccfcbe122edde77da9f0eddd4895b9b196cca98d87b",
+          "mode": "RGBA"
+        },
+        {
+          "file": "BasketWeaveTiles01_1K_Height.png",
+          "bytes": 864151,
+          "sha256": "6e8c0ae654bed7119eb013d419ebd4016d79f3ce19821e9c2c70fd590d153639",
+          "mode": "RGBA"
+        },
+        {
+          "file": "BasketWeaveTiles01_1K_Normal.png",
+          "bytes": 2251018,
+          "sha256": "3c2b01906368882bebd6133af1d571af18b0256cfc398d024329ae9a18be3ee1",
+          "mode": "RGBA"
+        },
+        {
+          "file": "BasketWeaveTiles01_1K_Roughness.png",
+          "bytes": 779079,
+          "sha256": "ba295bdf9e5ff0e31cc31c148da2c5282c74c6ec456963bba94bb9a60ed7ceb1",
+          "mode": "RGBA"
+        }
+      ],
+      "maps": [
+        {
+          "file": "ColorMap.png",
+          "studioProperty": "ColorMap",
+          "role": "basecolor",
+          "colorSpace": "sRGB",
+          "source": "BasketWeaveTiles01_1K_BaseColor.png",
+          "sourceSha256": "7bed11953d130c1d44ffcccfcbe122edde77da9f0eddd4895b9b196cca98d87b",
+          "bytes": 225884,
+          "sha256": "0131057a01769ba9e4331f1757bf9d94217345a65f5eb4d8cefde6f57d4cfdd3",
+          "mode": "RGB",
+          "width": 384,
+          "height": 384
+        },
+        {
+          "file": "NormalMap.png",
+          "studioProperty": "NormalMap",
+          "role": "normal",
+          "colorSpace": "linear OpenGL +Y",
+          "source": "BasketWeaveTiles01_1K_Normal.png",
+          "sourceSha256": "3c2b01906368882bebd6133af1d571af18b0256cfc398d024329ae9a18be3ee1",
+          "bytes": 227500,
+          "sha256": "eb31245149a574f66aa073b1aaaa3a0f3891d72347b7d9564e4ba28a6bd5cf39",
+          "mode": "RGB",
+          "width": 384,
+          "height": 384
+        },
+        {
+          "file": "RoughnessMap.png",
+          "studioProperty": "RoughnessMap",
+          "role": "roughness",
+          "colorSpace": "linear grayscale",
+          "source": "BasketWeaveTiles01_1K_Roughness.png",
+          "sourceSha256": "ba295bdf9e5ff0e31cc31c148da2c5282c74c6ec456963bba94bb9a60ed7ceb1",
+          "bytes": 66863,
+          "sha256": "2afb7899b77077b46d441e2a026a77896fc2df6d5ad03414e904e0600e880245",
+          "mode": "L",
+          "width": 384,
+          "height": 384
+        }
+      ],
+      "materialSize": 384,
+      "omittedMaps": [
+        "BasketWeaveTiles01_1K_AO.png",
+        "BasketWeaveTiles01_1K_Height.png"
+      ],
+      "mapsProfile": "RGB color; tangent OpenGL +Y normal; scalar L roughness/metalness",
+      "seamProbe": {
+        "description": "razão média da discontinuidade de borda e diferenças internas no albedo; medida, não teste Studio",
+        "xY": [
+          1.143,
+          0.992
+        ],
+        "jointMarked": false
+      },
+      "dedup": {
+        "priorReviewed": {
+          "priorCompared": 39,
+          "candidatesCompared": 12,
+          "closestPrior": [
+            [
+              0.1342,
+              "polyhaven-pbr-terracota-geometrica"
+            ],
+            [
+              0.1187,
+              "ambientcg-tiles141"
+            ],
+            [
+              0.1,
+              "kenney-retro-textures-liminal-metal-structure-bolts"
+            ]
+          ],
+          "closestCandidate": [
+            [
+              0.1698,
+              "paving-stone-10"
+            ],
+            [
+              0.118,
+              "dark-ocean-tiles-01"
+            ],
+            [
+              0.1043,
+              "dark-wooden-parquet-flooring-01"
+            ]
+          ]
+        },
+        "semantic": "A trama ortogonal de peças em pares não é passagem tátil, losango de concreto, terracota geométrica ou repetição de azulejos quadrados simples.",
+        "previousCatalogMaterials": 291,
+        "missingHistoricalPublicPreviews": 8
+      },
+      "bytes": 524755,
+      "sha256": "b1285113dc9a6d2810578fb09e22bbe684a270ed11960cb88d643e27581e5056",
+      "previewSha256": "ad60d327a37136930f7a6b96f1e6fd2344d90360833a59f21e1860b80eb8cdb1",
+      "memberSha256": {
+        "ColorMap.png": "0131057a01769ba9e4331f1757bf9d94217345a65f5eb4d8cefde6f57d4cfdd3",
+        "NormalMap.png": "eb31245149a574f66aa073b1aaaa3a0f3891d72347b7d9564e4ba28a6bd5cf39",
+        "RoughnessMap.png": "2afb7899b77077b46d441e2a026a77896fc2df6d5ad03414e904e0600e880245",
+        "ORIGEM-E-USO.md": "42d0ddb8264a64d07340a3ab96f6165502c6dd478c92efbb09c86a92faedd40c",
+        "CC0-1.0.txt": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+      },
+      "file": "/assets/files/cgbookcase-materiais-roblox/cgbookcase-pbr-ladrilho-azul-trama.zip",
+      "preview": "/assets/files/cgbookcase-materiais-roblox/cgbookcase-pbr-ladrilho-azul-trama.webp"
+    },
+    {
+      "slug": "cgbookcase-pbr-placas-estofadas",
+      "category": "materials",
+      "style": "painéis macios",
+      "author": "Dorian Zgraggen (cgbookcase)",
+      "authorUrl": "https://www.dorianzgraggen.com/projects/cgbookcase/",
+      "license": "CC0-1.0",
+      "sourceUrl": "https://www.cgbookcase.com/textures/faux-leather-tiles-01",
+      "sourceDownload": "https://cgbookcase-volume.b-cdn.net/t/FauxLeatherTiles01_MR_1K.zip",
+      "licenseEvidence": "https://www.cgbookcase.com/textures",
+      "authorLicenseEvidence": "https://www.dorianzgraggen.com/projects/cgbookcase/",
+      "originalZipSize": 2543050,
+      "sourceZipSha256": "5f49c28fb64d5e66fb96c5310397c603d9dd83700e6dfac311c1fef97e43dc52",
+      "sourceWidth": 1024,
+      "sourceHeight": 1024,
+      "originalMaps": [
+        {
+          "file": "FauxLeatherTiles01_1K_AO.png",
+          "bytes": 648064,
+          "sha256": "d05e9bb3a5a0d32b9516760e738f6bd98077d74df52c614692ceda6a4afed427",
+          "mode": "RGBA"
+        },
+        {
+          "file": "FauxLeatherTiles01_1K_BaseColor.png",
+          "bytes": 25777,
+          "sha256": "d1597ede3bd4cfa4d882849dda43ad149f435106126404580140115e4f78a462",
+          "mode": "RGBA"
+        },
+        {
+          "file": "FauxLeatherTiles01_1K_Height.png",
+          "bytes": 472051,
+          "sha256": "bc32a226cc10c5146869a277c321daf2e29ee043c2cfd64ed0637a689e0a58c3",
+          "mode": "RGBA"
+        },
+        {
+          "file": "FauxLeatherTiles01_1K_Normal.png",
+          "bytes": 967106,
+          "sha256": "eb31c00f4e9e098922c5de38afea862e0e73d0c055bf5b25d50944fe74abba2f",
+          "mode": "RGBA"
+        },
+        {
+          "file": "FauxLeatherTiles01_1K_Roughness.png",
+          "bytes": 486003,
+          "sha256": "6ef5b5f4661f16fecc90854a55bde2445b78c91fd86b4a830c8aed4708ab3810",
+          "mode": "RGBA"
+        }
+      ],
+      "maps": [
+        {
+          "file": "ColorMap.png",
+          "studioProperty": "ColorMap",
+          "role": "basecolor",
+          "colorSpace": "sRGB",
+          "source": "FauxLeatherTiles01_1K_BaseColor.png",
+          "sourceSha256": "d1597ede3bd4cfa4d882849dda43ad149f435106126404580140115e4f78a462",
+          "bytes": 6353,
+          "sha256": "b0081c45a7e756d03c5ed1d0966b3dd332c8932fe884414cacdc88c76a8d2ccb",
+          "mode": "RGB",
+          "width": 384,
+          "height": 384
+        },
+        {
+          "file": "NormalMap.png",
+          "studioProperty": "NormalMap",
+          "role": "normal",
+          "colorSpace": "linear OpenGL +Y",
+          "source": "FauxLeatherTiles01_1K_Normal.png",
+          "sourceSha256": "eb31c00f4e9e098922c5de38afea862e0e73d0c055bf5b25d50944fe74abba2f",
+          "bytes": 93865,
+          "sha256": "6bccd1d5b4e1a15690a85dc1bdc47445e63addbcc1c45be2fd468f0b0db46767",
+          "mode": "RGB",
+          "width": 384,
+          "height": 384
+        },
+        {
+          "file": "RoughnessMap.png",
+          "studioProperty": "RoughnessMap",
+          "role": "roughness",
+          "colorSpace": "linear grayscale",
+          "source": "FauxLeatherTiles01_1K_Roughness.png",
+          "sourceSha256": "6ef5b5f4661f16fecc90854a55bde2445b78c91fd86b4a830c8aed4708ab3810",
+          "bytes": 45004,
+          "sha256": "e59cf2566a5aae0d08c1dab25bda128d1a00c3fac21be8c5094c4df284306cc3",
+          "mode": "L",
+          "width": 384,
+          "height": 384
+        }
+      ],
+      "materialSize": 384,
+      "omittedMaps": [
+        "FauxLeatherTiles01_1K_AO.png",
+        "FauxLeatherTiles01_1K_Height.png"
+      ],
+      "mapsProfile": "RGB color; tangent OpenGL +Y normal; scalar L roughness/metalness",
+      "seamProbe": {
+        "description": "razão média da discontinuidade de borda e diferenças internas no albedo; medida, não teste Studio",
+        "xY": [
+          29.086,
+          21.25
+        ],
+        "jointMarked": true
+      },
+      "dedup": {
+        "priorReviewed": {
+          "priorCompared": 39,
+          "candidatesCompared": 12,
+          "closestPrior": [
+            [
+              0.1545,
+              "polyhaven-pbr-pavimento-concreto-losango"
+            ],
+            [
+              0.1284,
+              "kenney-retro-textures-liminal-metal-structure-bolts"
+            ],
+            [
+              0.0938,
+              "ambientcg-pavingstones152"
+            ]
+          ],
+          "closestCandidate": [
+            [
+              0.1013,
+              "dark-wooden-parquet-flooring-01"
+            ],
+            [
+              0.0977,
+              "rusty-corrugated-metal-panel-01"
+            ],
+            [
+              0.0733,
+              "stacked-wood-01"
+            ]
+          ]
+        },
+        "semantic": "Não é a costura corrida do couro castanho histórico; o desenho é um mosaico quadriculado independente.",
+        "previousCatalogMaterials": 291,
+        "missingHistoricalPublicPreviews": 8
+      },
+      "bytes": 148486,
+      "sha256": "209d19da221e81b9197b60587adfed75af314d22915562cba79e969389c29f1b",
+      "previewSha256": "960c1d725f27bd0bd98ed00d42a3c52471a326888e33de42266b17a125751130",
+      "memberSha256": {
+        "ColorMap.png": "b0081c45a7e756d03c5ed1d0966b3dd332c8932fe884414cacdc88c76a8d2ccb",
+        "NormalMap.png": "6bccd1d5b4e1a15690a85dc1bdc47445e63addbcc1c45be2fd468f0b0db46767",
+        "RoughnessMap.png": "e59cf2566a5aae0d08c1dab25bda128d1a00c3fac21be8c5094c4df284306cc3",
+        "ORIGEM-E-USO.md": "0637298f395d151fd307624710d0f0172ae9be6bac1f5ee35efbb3faae7cbcfb",
+        "CC0-1.0.txt": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+      },
+      "file": "/assets/files/cgbookcase-materiais-roblox/cgbookcase-pbr-placas-estofadas.zip",
+      "preview": "/assets/files/cgbookcase-materiais-roblox/cgbookcase-pbr-placas-estofadas.webp"
+    },
+    {
+      "slug": "cgbookcase-pbr-cascalho-vegetacao-rasteira",
+      "category": "materials",
+      "style": "solo misto",
+      "author": "Dorian Zgraggen (cgbookcase)",
+      "authorUrl": "https://www.dorianzgraggen.com/projects/cgbookcase/",
+      "license": "CC0-1.0",
+      "sourceUrl": "https://www.cgbookcase.com/textures/grass-gravel-01",
+      "sourceDownload": "https://cgbookcase-volume.b-cdn.net/t/GrassGravel01_MR_1K.zip",
+      "licenseEvidence": "https://www.cgbookcase.com/textures",
+      "authorLicenseEvidence": "https://www.dorianzgraggen.com/projects/cgbookcase/",
+      "originalZipSize": 9652809,
+      "sourceZipSha256": "b0d940ccfaa8d391d6cb2778601f577630d1f55a2382082fd0757a3cb46eb982",
+      "sourceWidth": 1024,
+      "sourceHeight": 1024,
+      "originalMaps": [
+        {
+          "file": "GrassGravel01_1K_Height.png",
+          "bytes": 787900,
+          "sha256": "d5ece554b14ce164b1db553593aa95f7516c7698a38e53ad34f684381cc1c740",
+          "mode": "RGBA"
+        },
+        {
+          "file": "GrassGravel01_1K_Normal.png",
+          "bytes": 3510978,
+          "sha256": "6eefdac5671a76d821dd3d3911313fd2b3bc42fba06b77ebde346fe5a8e6f329",
+          "mode": "RGBA"
+        },
+        {
+          "file": "GrassGravel01_1K_AO.png",
+          "bytes": 981213,
+          "sha256": "36b905a78af66bed73ae1f6c7fe2a7484e170602200347669cc2bc80d37b6e33",
+          "mode": "RGBA"
+        },
+        {
+          "file": "GrassGravel01_1K_BaseColor.png",
+          "bytes": 3262981,
+          "sha256": "581cd717d9423901389ed2b968498f9a654ec88e40ff0a94c50640b2b58de2a0",
+          "mode": "RGBA"
+        },
+        {
+          "file": "GrassGravel01_1K_Roughness.png",
+          "bytes": 1107633,
+          "sha256": "80838101ef72598006348bfb505d816867470ec845dd4473fcc577061d815077",
+          "mode": "RGBA"
+        }
+      ],
+      "maps": [
+        {
+          "file": "ColorMap.png",
+          "studioProperty": "ColorMap",
+          "role": "basecolor",
+          "colorSpace": "sRGB",
+          "source": "GrassGravel01_1K_BaseColor.png",
+          "sourceSha256": "581cd717d9423901389ed2b968498f9a654ec88e40ff0a94c50640b2b58de2a0",
+          "bytes": 367309,
+          "sha256": "bfa1f276cb3caf4d9a7cc11443e62e803e6d174dcd28d0e9849ba17e998742de",
+          "mode": "RGB",
+          "width": 384,
+          "height": 384
+        },
+        {
+          "file": "NormalMap.png",
+          "studioProperty": "NormalMap",
+          "role": "normal",
+          "colorSpace": "linear OpenGL +Y",
+          "source": "GrassGravel01_1K_Normal.png",
+          "sourceSha256": "6eefdac5671a76d821dd3d3911313fd2b3bc42fba06b77ebde346fe5a8e6f329",
+          "bytes": 393139,
+          "sha256": "5c1712a0b7cd1c1064c4b5c16027f4515c4e1223734f601022d5d1b195703cb1",
+          "mode": "RGB",
+          "width": 384,
+          "height": 384
+        },
+        {
+          "file": "RoughnessMap.png",
+          "studioProperty": "RoughnessMap",
+          "role": "roughness",
+          "colorSpace": "linear grayscale",
+          "source": "GrassGravel01_1K_Roughness.png",
+          "sourceSha256": "80838101ef72598006348bfb505d816867470ec845dd4473fcc577061d815077",
+          "bytes": 102841,
+          "sha256": "1977adcd960a7466a594f4abd70d201c4c5bbbf767c82c64df7c704970e5505e",
+          "mode": "L",
+          "width": 384,
+          "height": 384
+        }
+      ],
+      "materialSize": 384,
+      "omittedMaps": [
+        "GrassGravel01_1K_Height.png",
+        "GrassGravel01_1K_AO.png"
+      ],
+      "mapsProfile": "RGB color; tangent OpenGL +Y normal; scalar L roughness/metalness",
+      "seamProbe": {
+        "description": "razão média da discontinuidade de borda e diferenças internas no albedo; medida, não teste Studio",
+        "xY": [
+          0.929,
+          0.965
+        ],
+        "jointMarked": false
+      },
+      "dedup": {
+        "priorReviewed": {
+          "priorCompared": 39,
+          "candidatesCompared": 12,
+          "closestPrior": [
+            [
+              0.1762,
+              "ambientcg-treeend003"
+            ],
+            [
+              0.176,
+              "ambientcg-clay008"
+            ],
+            [
+              0.1728,
+              "ambientcg-clay005"
+            ]
+          ],
+          "closestCandidate": [
+            [
+              0.1654,
+              "rusty-corrugated-metal-panel-01"
+            ],
+            [
+              0.1462,
+              "copper-tiles-01"
+            ],
+            [
+              0.1288,
+              "dark-wooden-parquet-flooring-01"
+            ]
+          ]
+        },
+        "semantic": "Distingue cascalho rolado de praia e folhas caídas sobre cascalho pelo estado de vegetação fixa em ilhas, sem o padrão de grade do estacionamento musgoso.",
+        "previousCatalogMaterials": 291,
+        "missingHistoricalPublicPreviews": 8
+      },
+      "bytes": 867963,
+      "sha256": "c9a6ed5d82268f58255174cb21effe719a8ac79cdc5109b3038f8b623bfcf120",
+      "previewSha256": "2281f536635a5cce5894c4eda6398b183a348642c9189fcaf60244594d60d41f",
+      "memberSha256": {
+        "ColorMap.png": "bfa1f276cb3caf4d9a7cc11443e62e803e6d174dcd28d0e9849ba17e998742de",
+        "NormalMap.png": "5c1712a0b7cd1c1064c4b5c16027f4515c4e1223734f601022d5d1b195703cb1",
+        "RoughnessMap.png": "1977adcd960a7466a594f4abd70d201c4c5bbbf767c82c64df7c704970e5505e",
+        "ORIGEM-E-USO.md": "0950fecd98adf23cf9e70ab0ac880b085fd7851dfb2a52e9c34b8e774cce1133",
+        "CC0-1.0.txt": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+      },
+      "file": "/assets/files/cgbookcase-materiais-roblox/cgbookcase-pbr-cascalho-vegetacao-rasteira.zip",
+      "preview": "/assets/files/cgbookcase-materiais-roblox/cgbookcase-pbr-cascalho-vegetacao-rasteira.webp"
+    },
+    {
+      "slug": "cgbookcase-pbr-mosaico-metal-ziguezague",
+      "category": "materials",
+      "style": "painéis de chapa",
+      "author": "Dorian Zgraggen (cgbookcase)",
+      "authorUrl": "https://www.dorianzgraggen.com/projects/cgbookcase/",
+      "license": "CC0-1.0",
+      "sourceUrl": "https://www.cgbookcase.com/textures/metal-weave-01",
+      "sourceDownload": "https://cgbookcase-volume.b-cdn.net/t/MetalWeave01_MR_1K.zip",
+      "licenseEvidence": "https://www.cgbookcase.com/textures",
+      "authorLicenseEvidence": "https://www.dorianzgraggen.com/projects/cgbookcase/",
+      "originalZipSize": 2586602,
+      "sourceZipSha256": "a979c1db7d9ea9c55c312499de36643eaceb02c7e41611bbbe0b6db2ed5ef789",
+      "sourceWidth": 1024,
+      "sourceHeight": 1024,
+      "originalMaps": [
+        {
+          "file": "MetalWeave01_1K_BaseColor.png",
+          "bytes": 758157,
+          "sha256": "5add1edadb74c638d5ad707c8f1701afb1037aa2339ea2b75554fa794d5f8e93",
+          "mode": "RGBA"
+        },
+        {
+          "file": "MetalWeave01_1K_Height.png",
+          "bytes": 72204,
+          "sha256": "f3e6fc103872374ace37f61a8628d9e55b16ecd6cd075b1896bfbc96a5383db0",
+          "mode": "RGBA"
+        },
+        {
+          "file": "MetalWeave01_1K_Metallic.png",
+          "bytes": 509335,
+          "sha256": "5d91043dc730301622bb66793ab4c27b0387fc991620a14c6de8af72cd4f7cfe",
+          "mode": "RGBA"
+        },
+        {
+          "file": "MetalWeave01_1K_Normal.png",
+          "bytes": 568505,
+          "sha256": "a1e70715f15d1d08be4bbb59cf61e1e745b36031c0bba24739a0416d05180e57",
+          "mode": "RGBA"
+        },
+        {
+          "file": "MetalWeave01_1K_Roughness.png",
+          "bytes": 742041,
+          "sha256": "1249579ed62e63a2edd5e53bc9fd6b0b49c6e19788f20b205395b58b9d94c4a4",
+          "mode": "RGBA"
+        }
+      ],
+      "maps": [
+        {
+          "file": "ColorMap.png",
+          "studioProperty": "ColorMap",
+          "role": "basecolor",
+          "colorSpace": "sRGB",
+          "source": "MetalWeave01_1K_BaseColor.png",
+          "sourceSha256": "5add1edadb74c638d5ad707c8f1701afb1037aa2339ea2b75554fa794d5f8e93",
+          "bytes": 130150,
+          "sha256": "ee01d78574fec8414dce4a378151a31296bedb0141598640a686c04b8187bc6d",
+          "mode": "RGB",
+          "width": 384,
+          "height": 384
+        },
+        {
+          "file": "NormalMap.png",
+          "studioProperty": "NormalMap",
+          "role": "normal",
+          "colorSpace": "linear OpenGL +Y",
+          "source": "MetalWeave01_1K_Normal.png",
+          "sourceSha256": "a1e70715f15d1d08be4bbb59cf61e1e745b36031c0bba24739a0416d05180e57",
+          "bytes": 55092,
+          "sha256": "00baeee49a9559fab0986fb792bffa7e9bbcd720386646385d871b3b3c9f0ea9",
+          "mode": "RGB",
+          "width": 384,
+          "height": 384
+        },
+        {
+          "file": "RoughnessMap.png",
+          "studioProperty": "RoughnessMap",
+          "role": "roughness",
+          "colorSpace": "linear grayscale",
+          "source": "MetalWeave01_1K_Roughness.png",
+          "sourceSha256": "1249579ed62e63a2edd5e53bc9fd6b0b49c6e19788f20b205395b58b9d94c4a4",
+          "bytes": 76514,
+          "sha256": "ace830ee0f3334efd0aed8729bd9f8e78f8e8ed5116fcc076d99dc74101322f6",
+          "mode": "L",
+          "width": 384,
+          "height": 384
+        },
+        {
+          "file": "MetalnessMap.png",
+          "studioProperty": "MetalnessMap",
+          "role": "metallic",
+          "colorSpace": "linear grayscale",
+          "source": "MetalWeave01_1K_Metallic.png",
+          "sourceSha256": "5d91043dc730301622bb66793ab4c27b0387fc991620a14c6de8af72cd4f7cfe",
+          "bytes": 57824,
+          "sha256": "fc1394421014d344ac398373d49546d671e27b492f50bbffe4e9c1cd2b35c98b",
+          "mode": "L",
+          "width": 384,
+          "height": 384
+        }
+      ],
+      "materialSize": 384,
+      "omittedMaps": [
+        "MetalWeave01_1K_Height.png"
+      ],
+      "mapsProfile": "RGB color; tangent OpenGL +Y normal; scalar L roughness/metalness",
+      "seamProbe": {
+        "description": "razão média da discontinuidade de borda e diferenças internas no albedo; medida, não teste Studio",
+        "xY": [
+          2.368,
+          3.326
+        ],
+        "jointMarked": false
+      },
+      "dedup": {
+        "priorReviewed": {
+          "priorCompared": 39,
+          "candidatesCompared": 12,
+          "closestPrior": [
+            [
+              0.2143,
+              "lazy-pbr-snow01"
+            ],
+            [
+              0.1623,
+              "ambientcg-paintedmetal011"
+            ],
+            [
+              0.1566,
+              "ambientcg-treeend003"
+            ]
+          ],
+          "closestCandidate": [
+            [
+              0.145,
+              "rusty-corrugated-metal-panel-01"
+            ],
+            [
+              0.134,
+              "dark-wooden-parquet-flooring-01"
+            ],
+            [
+              0.1126,
+              "copper-tiles-01"
+            ]
+          ]
+        },
+        "semantic": "As juntas em degraus diferem da trama perpendicular cerâmica e não há o recorte vazado das grades octogonais/triangulares.",
+        "previousCatalogMaterials": 291,
+        "missingHistoricalPublicPreviews": 8
+      },
+      "bytes": 324204,
+      "sha256": "21699791610ea91c9948ffb91656981d00b0918fa78a5268f2bd9a01b072b367",
+      "previewSha256": "4c7eb4b9f2715c5fe4322476e5583b12242bde89295b69f7bcfd27a8221084d2",
+      "memberSha256": {
+        "ColorMap.png": "ee01d78574fec8414dce4a378151a31296bedb0141598640a686c04b8187bc6d",
+        "NormalMap.png": "00baeee49a9559fab0986fb792bffa7e9bbcd720386646385d871b3b3c9f0ea9",
+        "RoughnessMap.png": "ace830ee0f3334efd0aed8729bd9f8e78f8e8ed5116fcc076d99dc74101322f6",
+        "MetalnessMap.png": "fc1394421014d344ac398373d49546d671e27b492f50bbffe4e9c1cd2b35c98b",
+        "ORIGEM-E-USO.md": "40252abc7b344851194e5bb4889218e819f62f6dbe5038d96a0cf6b4c1110466",
+        "CC0-1.0.txt": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+      },
+      "file": "/assets/files/cgbookcase-materiais-roblox/cgbookcase-pbr-mosaico-metal-ziguezague.zip",
+      "preview": "/assets/files/cgbookcase-materiais-roblox/cgbookcase-pbr-mosaico-metal-ziguezague.webp"
+    },
+    {
+      "slug": "cgbookcase-pbr-trama-textil-vermelha",
+      "category": "materials",
+      "style": "tecido denso",
+      "author": "Dorian Zgraggen (cgbookcase)",
+      "authorUrl": "https://www.dorianzgraggen.com/projects/cgbookcase/",
+      "license": "CC0-1.0",
+      "sourceUrl": "https://www.cgbookcase.com/textures/fabric-04",
+      "sourceDownload": "https://cgbookcase-volume.b-cdn.net/t/Fabric04_MR_1K.zip",
+      "licenseEvidence": "https://www.cgbookcase.com/textures",
+      "authorLicenseEvidence": "https://www.dorianzgraggen.com/projects/cgbookcase/",
+      "originalZipSize": 6323931,
+      "sourceZipSha256": "f3f86a2d4da3009d877ae7f2853766cac6d56c1c715f1b2027cab9e1972ab718",
+      "sourceWidth": 1024,
+      "sourceHeight": 1024,
+      "originalMaps": [
+        {
+          "file": "Fabric04_1K_BaseColor.png",
+          "bytes": 1037987,
+          "sha256": "fb1a95cf0523cd5e2a56566d2447e3d82f075ec114d9a08f5195326926b68a2f",
+          "mode": "RGBA"
+        },
+        {
+          "file": "Fabric04_1K_Height.png",
+          "bytes": 1358981,
+          "sha256": "8bf85d9724a4c56f318cdf6ace6be930253d2ebfd9a7398a46c5b2deda0ff710",
+          "mode": "RGBA"
+        },
+        {
+          "file": "Fabric04_1K_Normal.png",
+          "bytes": 3409476,
+          "sha256": "214116d72c13d421c339501acb4a5ffa94db5b9c7e1c938e35f513a8feeaf676",
+          "mode": "RGBA"
+        },
+        {
+          "file": "Fabric04_1K_Roughness.png",
+          "bytes": 518615,
+          "sha256": "fe1ae53c1635e4c8eb298a5a30fdaacdafb5c7923f1a99df545eca32b09afba1",
+          "mode": "RGBA"
+        }
+      ],
+      "maps": [
+        {
+          "file": "ColorMap.png",
+          "studioProperty": "ColorMap",
+          "role": "basecolor",
+          "colorSpace": "sRGB",
+          "source": "Fabric04_1K_BaseColor.png",
+          "sourceSha256": "fb1a95cf0523cd5e2a56566d2447e3d82f075ec114d9a08f5195326926b68a2f",
+          "bytes": 209990,
+          "sha256": "213a6f01c9851c73c1faa9f671370d4522eab4604c6c3651dbcf955b1408c4d7",
+          "mode": "RGB",
+          "width": 384,
+          "height": 384
+        },
+        {
+          "file": "NormalMap.png",
+          "studioProperty": "NormalMap",
+          "role": "normal",
+          "colorSpace": "linear OpenGL +Y",
+          "source": "Fabric04_1K_Normal.png",
+          "sourceSha256": "214116d72c13d421c339501acb4a5ffa94db5b9c7e1c938e35f513a8feeaf676",
+          "bytes": 383649,
+          "sha256": "eaf347470403ab8600ed7278463b28d93aacff7e62d9e3407762c95c09b41a51",
+          "mode": "RGB",
+          "width": 384,
+          "height": 384
+        },
+        {
+          "file": "RoughnessMap.png",
+          "studioProperty": "RoughnessMap",
+          "role": "roughness",
+          "colorSpace": "linear grayscale",
+          "source": "Fabric04_1K_Roughness.png",
+          "sourceSha256": "fe1ae53c1635e4c8eb298a5a30fdaacdafb5c7923f1a99df545eca32b09afba1",
+          "bytes": 41395,
+          "sha256": "19f8a3e0ad8a68e932b46487115ae2ced429c003de72dc180da8e51a664f616a",
+          "mode": "L",
+          "width": 384,
+          "height": 384
+        }
+      ],
+      "materialSize": 384,
+      "omittedMaps": [
+        "Fabric04_1K_Height.png"
+      ],
+      "mapsProfile": "RGB color; tangent OpenGL +Y normal; scalar L roughness/metalness",
+      "seamProbe": {
+        "description": "razão média da discontinuidade de borda e diferenças internas no albedo; medida, não teste Studio",
+        "xY": [
+          0.196,
+          0.169
+        ],
+        "jointMarked": false
+      },
+      "dedup": {
+        "priorReviewed": {
+          "priorCompared": 39,
+          "candidatesCompared": 12,
+          "closestPrior": [
+            [
+              0.1082,
+              "polyhaven-material-couro-costurado"
+            ],
+            [
+              0.1009,
+              "ambientcg-paintedmetal011"
+            ],
+            [
+              0.0954,
+              "lazy-pbr-grass01"
+            ]
+          ],
+          "closestCandidate": [
+            [
+              0.0901,
+              "dark-wooden-parquet-flooring-01"
+            ],
+            [
+              0.0882,
+              "rusty-corrugated-metal-panel-01"
+            ],
+            [
+              0.0873,
+              "copper-tiles-01"
+            ]
+          ]
+        },
+        "semantic": "Não é recoloração da toalha felpuda, da trama fina cinza ou do tecido em listras já no catálogo: o padrão exposto é uma microtrama diagonal.",
+        "previousCatalogMaterials": 291,
+        "missingHistoricalPublicPreviews": 8
+      },
+      "bytes": 639628,
+      "sha256": "9fa22b477421f9497873362e130173c766f44aaff5689da9780803d757710f85",
+      "previewSha256": "e48f03116cf3a26b579b0c231e1f5ee110f7bf571a2d97c48094e1a11602bfbf",
+      "memberSha256": {
+        "ColorMap.png": "213a6f01c9851c73c1faa9f671370d4522eab4604c6c3651dbcf955b1408c4d7",
+        "NormalMap.png": "eaf347470403ab8600ed7278463b28d93aacff7e62d9e3407762c95c09b41a51",
+        "RoughnessMap.png": "19f8a3e0ad8a68e932b46487115ae2ced429c003de72dc180da8e51a664f616a",
+        "ORIGEM-E-USO.md": "e2eabc5d589838b275c2a6b9bb2ae11ade18fd592a37632b12bb03fdcc183dea",
+        "CC0-1.0.txt": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+      },
+      "file": "/assets/files/cgbookcase-materiais-roblox/cgbookcase-pbr-trama-textil-vermelha.zip",
+      "preview": "/assets/files/cgbookcase-materiais-roblox/cgbookcase-pbr-trama-textil-vermelha.webp"
+    }
+  ],
+  "primaryLicense": "https://www.cgbookcase.com/textures",
+  "protocol": "dedup por catalog e correlação circular de 64x64 em rotação/espelho; revisão editorial com exclusão de variantes",
+  "excluded": {
+    "stacked-wood-01": "similar à pilha de lenha já no catálogo",
+    "dark-wooden-parquet-flooring-01": "parquet já representado",
+    "paving-stone-10": "pavimento genérico sobreposto",
+    "rusty-corrugated-metal-panel-01": "chapa corrugada com alternativas no acervo",
+    "dark-ocean-tiles-01": "padrão regular perto de pisos disponíveis",
+    "basic-carpet-01": "tecido básico sem diferenciação suficiente",
+    "birch-bark-01": "o pacote individual não foi obtido",
+    "snow-covered-path-01": "o pacote individual não foi obtido"
+  }
+}

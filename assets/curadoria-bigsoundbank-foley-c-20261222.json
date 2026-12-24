@@ -1,0 +1,164 @@
+{
+  "schemaVersion": 1,
+  "provider": "BigSoundBank / LaSonothèque",
+  "providerLicenseUrl": "https://bigsoundbank.com/licenses.html",
+  "providerLicensePageSha256": "dd11e7de4d6d4e9a06b96f9fd9f6e43ff92fc87d6d769c9354d9df814772e480",
+  "creativeCommons": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "robloxAudioRequirements": "https://create.roblox.com/docs/pt-br/audio/assets",
+  "verification": {
+    "existingCatalogSnapshot": "c9504aa0bb0188e3bbcebb9f17da2c6faed9b6f0",
+    "catalogSoundEntriesReviewed": 206,
+    "historicalAudioDecoded": 97,
+    "sourceRule": "Verificado item por item: página nomeia autor e descreve liberação CC0, expressa redistribuição na FAQ e publica OGG original em schema.org com tamanho igual ao corpo baixado.",
+    "comparison": "SHA-256 de bytes originais e PCM normalizado e triagem de envelope temporal, energia por banda e duração ativa nos primeiros 35 s. Comparada a prévias históricas acessíveis e outros candidatos. Não é cobertura integral de áudio do catálogo.",
+    "technical": "OGG Vorbis completo decodificado sem erro em FFmpeg; 1 fluxo, 1–2 canais, duração inferior a 7 minutos, taxa até 48 kHz, menos de 20 MB por item. Sem dependência de plugin, script ou motor. Não testado/publicado no Roblox Studio.",
+    "omitted": [
+      {
+        "sourceId": "0845",
+        "reason": "Mugido imitado em foley pelo autor; preferido o registro de gado no item 0546."
+      },
+      {
+        "sourceId": "1045",
+        "reason": "Três rebotes de balão; não duplicar outra família de quiques nesta seleção."
+      },
+      {
+        "sourceId": "1493",
+        "reason": "Acionamento de cilindro próximo demais da família histórica de hidráulica/atuadores."
+      },
+      {
+        "sourceId": "0504",
+        "reason": "Textura de maquinário estacionário próxima das faixas históricas de ciclo de máquina e de outros efeitos desta seleção."
+      },
+      {
+        "sourceId": "3218",
+        "reason": "Torrente de montanha excluída para não repetir a camada hidroacústica dominante na roda d’água."
+      },
+      {
+        "sourceId": "1098",
+        "reason": "Acima de 20 MB na variante OGG do autor; não confundir com áudio apto a Studio."
+      }
+    ],
+    "cueTypeCounts": {
+      "agricultura": 1,
+      "transporte": 1
+    },
+    "scope": "Entrega C: conjunto disjunto. Os arquivos de outros recortes da curadoria não entram nesta contagem."
+  },
+  "items": [
+    {
+      "slug": "bigsoundbank-sfx-moinho-roda",
+      "ptBrTitle": "Roda hidráulica em rotação",
+      "publisher": "BigSoundBank / LaSonothèque",
+      "author": "Pierre Sibanarco",
+      "authorUrl": "https://www.youtube.com/c/PierreSIBANARCO",
+      "sourceCredit": "Pierre SIBANARCO",
+      "originalTitle": "Watermill",
+      "sourceDate": "2022-08-29T00:00:00+02:00",
+      "sourceId": "2768",
+      "sourceUnderLicense": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://bigsoundbank.com/mill-wheel-bladed-s2768.html",
+      "sourcePageSha256": "6ebe8a4a384278a331e54acca698a869b13e89675eb73c5e061a59dd3cea55e4",
+      "sourceUrlFr": "https://lasonotheque.org/roue-de-moulin-a-pales-s2768.html",
+      "officialOggUrl": "https://bigsoundbank.com/UPLOAD/ogg/2768.ogg",
+      "ratingsReportedAtSource": 2,
+      "suggestedUse": "Simular produção rural movida por água",
+      "cueType": "agricultura",
+      "path": "/assets/files/bigsoundbank-foley-cc0/bigsoundbank-sfx-moinho-roda.ogg",
+      "bytes": 2332655,
+      "sha256": "60d61a33a0588a1656bd6ba49577a4f83ca033083efcc73e434640bd3847c856",
+      "normalizedPcm35sSha256": "6fa5f10753270a74ac3e83cbf536b102fbbc652cf1d588a940c56d68839d2f1a",
+      "codec": "vorbis",
+      "channels": 2,
+      "sampleRate": 48000,
+      "durationSeconds": 167.694104,
+      "samplesPerChannel": 8049317,
+      "peak": 0.96027,
+      "rms": 0.068181,
+      "nearestCompared": [
+        {
+          "slug": "garsipal-mundo-alienigena",
+          "envelope": 0.99664,
+          "spectrum": 0.834,
+          "activeDurationRatio": 0.98414
+        },
+        {
+          "slug": "oga-audio-vento-puredata",
+          "envelope": 0.98737,
+          "spectrum": 0.71177,
+          "activeDurationRatio": 1.0
+        },
+        {
+          "slug": "oga-audio-chuva-janela",
+          "envelope": 0.98932,
+          "spectrum": 0.95186,
+          "activeDurationRatio": 0.74286
+        },
+        {
+          "slug": "garsipal-cidade-futurista",
+          "envelope": 0.97829,
+          "spectrum": 0.74758,
+          "activeDurationRatio": 0.85711
+        }
+      ]
+    },
+    {
+      "slug": "bigsoundbank-sfx-elevador-cabine",
+      "ptBrTitle": "Viagem em cabine de elevador",
+      "publisher": "BigSoundBank / LaSonothèque",
+      "author": "Joseph Sardin",
+      "authorUrl": "https://josephsardin.fr/",
+      "sourceCredit": "Joseph SARDIN",
+      "originalTitle": "Elevator, 6 floors",
+      "sourceDate": "2020-01-09T18:25:47+01:00",
+      "sourceId": "1712",
+      "sourceUnderLicense": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://bigsoundbank.com/elevator-6-floors-s1712.html",
+      "sourcePageSha256": "481740cbd25d8db0d3f0cc076712769f25d703013d6e03f356570f4a0a9e9ae4",
+      "sourceUrlFr": "https://lasonotheque.org/ascenseur-6-etages-s1712.html",
+      "officialOggUrl": "https://bigsoundbank.com/UPLOAD/ogg/1712.ogg",
+      "ratingsReportedAtSource": 1,
+      "suggestedUse": "Motor e percurso vertical entre andares",
+      "cueType": "transporte",
+      "path": "/assets/files/bigsoundbank-foley-cc0/bigsoundbank-sfx-elevador-cabine.ogg",
+      "bytes": 2519041,
+      "sha256": "2180cca7fdd66afaf8ca8083ad7feea2106d6045c238459cae10cb13b1196d64",
+      "normalizedPcm35sSha256": "d0aa65610b2bf77f6031e02d104098de99d461151f992d2937cf06d80557fc2e",
+      "codec": "vorbis",
+      "channels": 2,
+      "sampleRate": 48000,
+      "durationSeconds": 41.495146,
+      "samplesPerChannel": 1991767,
+      "peak": 1.006304,
+      "rms": 0.022601,
+      "nearestCompared": [
+        {
+          "slug": "garsipal-mundo-alienigena",
+          "envelope": 0.68039,
+          "spectrum": 0.95799,
+          "activeDurationRatio": 0.99235
+        },
+        {
+          "slug": "bigsoundbank-sfx-moinho-roda",
+          "envelope": 0.68,
+          "spectrum": 0.89357,
+          "activeDurationRatio": 0.97661
+        },
+        {
+          "slug": "garsipal-ambiente-inquietante",
+          "envelope": 0.69386,
+          "spectrum": 0.86999,
+          "activeDurationRatio": 0.97662
+        },
+        {
+          "slug": "garsipal-cidade-futurista",
+          "envelope": 0.64558,
+          "spectrum": 0.92559,
+          "activeDurationRatio": 0.87764
+        }
+      ]
+    }
+  ],
+  "shipment": "C"
+}

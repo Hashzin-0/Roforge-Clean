@@ -1,0 +1,55 @@
+{
+  "schemaVersion": "1.0",
+  "name": "game-inventory-architect",
+  "displayName": "Game Inventory Architect",
+  "version": "1.0.0",
+  "description": "Server-authoritative Roblox inventory, item ownership, collections, creatures, eggs, equipment, persistence, transactions and secure replication.",
+  "entrypoint": "SKILL.md",
+  "license": "MIT",
+  "compatibility": [
+    "Roblox Studio",
+    "Luau",
+    "DataStoreService",
+    "MemoryStoreService",
+    "ProfileStore optional"
+  ],
+  "tags": [
+    "roblox",
+    "game-systems",
+    "inventory",
+    "items",
+    "collection",
+    "creatures",
+    "eggs",
+    "equipment",
+    "datastore",
+    "persistence",
+    "security",
+    "trading"
+  ],
+  "references": [
+    "references/domain-model.md",
+    "references/persistence-and-session-ownership.md",
+    "references/secure-mutations-and-transactions.md",
+    "references/creature-collection-and-eggs.md",
+    "references/equipment-tools-and-loadouts.md",
+    "references/ui-data-contracts-and-performance.md",
+    "references/economy-trading-and-monetization.md",
+    "references/libraries-assets-and-inspiration.md",
+    "examples/README.md",
+    "examples/creature-collection-model.md",
+    "examples/transactional-consume-equip.md",
+    "checklist.md",
+    "SOURCES.md",
+    "evals/README.md",
+    "references/curated-references.md",
+    "references/curated-references.json"
+  ],
+  "evaluation": {
+    "cases": "evals/cases.json",
+    "runner": "scripts/evaluate.mjs"
+  },
+  "validation": {
+    "runner": "scripts/validate.mjs"
+  }
+}

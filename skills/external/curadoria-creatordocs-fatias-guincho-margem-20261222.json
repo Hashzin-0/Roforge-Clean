@@ -1,0 +1,278 @@
+{
+  "schemaVersion": 1,
+  "catalogProfiles": [
+    {
+      "slug": "creatordocs-moldura-nove-fatias-assimetrica",
+      "kind": "skill",
+      "title": "Moldura 9-slice: offsets assimétricos no Roblox Studio",
+      "description": "Converta margens da imagem em SliceCenter e verifique cantos rígidos ao estender um painel para títulos de tamanhos diferentes.",
+      "tags": [
+        "roblox-studio",
+        "ui",
+        "nove-fatias",
+        "image-label"
+      ],
+      "category": "Produção Roblox Studio",
+      "license": "CC-BY-4.0",
+      "author": "Roforge / Roblox Creator Documentation Contributors",
+      "authorUrl": "https://github.com/Roblox/creator-docs",
+      "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/ui/9-slice.md#L75-L113",
+      "curatedMarkdown": true,
+      "sourceRevision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+      "references": [
+        {
+          "path": "content/en-us/ui/9-slice.md",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "d6bd569508dbe8d868ea880d60945c6e95a2b42d",
+          "sha256": "ae211fad6f78610ec1f979db7facc27f1250e4b0e49c8da24770b579115ea607",
+          "lineStart": 75,
+          "lineEnd": 113,
+          "sectionSha256": "40c9ed27a0471fd1d720ca814b1eaa2b0f4722da771124f4a353b375079faace",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/ui/9-slice.md#L75-L113",
+          "officialUrl": "https://create.roblox.com/docs/ui/9-slice"
+        },
+        {
+          "path": "content/en-us/ui/9-slice.md",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "d6bd569508dbe8d868ea880d60945c6e95a2b42d",
+          "sha256": "ae211fad6f78610ec1f979db7facc27f1250e4b0e49c8da24770b579115ea607",
+          "lineStart": 20,
+          "lineEnd": 51,
+          "sectionSha256": "6f8d32f277f8f055e394e95e3e1ac4fa5330468919d1c40be173d7a2637cd9c3",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/ui/9-slice.md#L20-L51",
+          "officialUrl": "https://create.roblox.com/docs/ui/9-slice"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/ImageLabel.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "c06ccb4773771a926f132195db16b5c983ef49ae",
+          "sha256": "c6d304503c990788624a92f8a2f389e2133a1b573748bbb8fa4a894aa43f33c5",
+          "lineStart": 299,
+          "lineEnd": 311,
+          "sectionSha256": "de75cdaefd30182a9a0417434ac2da4e2e039d3a900ebf308a1b26e6dd63237c",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/ImageLabel.yaml#L299-L311",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/ImageLabel/SliceScale"
+        }
+      ],
+      "rightsNoticeUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/README.md#licenses",
+      "licenseUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/LICENSE",
+      "licenseSha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "differentFrom": {
+        "mrcalderon-2d-artist": "Revisão genérica cita nove fatias, mas não ensina a converter medidas da borda para o retângulo absoluto com margens diferentes.",
+        "open-game-sprite-atlas": "Planeja atlas e regiões; aqui a entrega é uma faixa de cantos rígidos testada em dois formatos do mesmo painel.",
+        "roblox-figma-contorno-proporcional-degrade": "Gera contorno vetorial com UIStroke; a moldura utiliza um único PNG 9-slice."
+      },
+      "markers": [
+        "(79, 51)",
+        "176 × 88",
+        "SliceScale"
+      ],
+      "dedup": {
+        "method": "Jaccard, quatro palavras normalizadas, mais comparação de finalidade",
+        "skill": 124,
+        "agent": 96,
+        "ownCompared": 20,
+        "nearest": [
+          {
+            "slug": "creatordocs-curve-editor-comparacao-clipes",
+            "score": 0.001383
+          },
+          {
+            "slug": "yamazaki-revisor-aparencia-interativa",
+            "score": 0.0
+          },
+          {
+            "slug": "toilanguyen-game-technical-director",
+            "score": 0.0
+          }
+        ]
+      },
+      "files": {
+        "SKILL.md": "af1683186aaa691e36029217db5dcd0486673a2c38b399d5ebffdcb95ea21369",
+        "SOURCE.md": "9bbde4bdbc001716d64b724d0e5e9ea5e2e6cf803b511225ee8fb379f88da078",
+        "LICENSE.txt": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+      },
+      "executedInStudio": false
+    },
+    {
+      "slug": "creatordocs-guincho-cenografico-folga-alvo",
+      "kind": "skill",
+      "title": "Guincho cenográfico: folga, alvo e curso de uma cesta",
+      "description": "Calibre o RopeConstraint de uma cesta de cenário. Distinga limite passivo, alvo do guincho e distância observada na mesma simulação.",
+      "tags": [
+        "roblox-studio",
+        "fisica",
+        "cenario",
+        "ropeconstraint"
+      ],
+      "category": "Produção Roblox Studio",
+      "license": "CC-BY-4.0",
+      "author": "Roforge / Roblox Creator Documentation Contributors",
+      "authorUrl": "https://github.com/Roblox/creator-docs",
+      "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/physics/constraints/rope.md#L10-L22",
+      "curatedMarkdown": true,
+      "sourceRevision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+      "references": [
+        {
+          "path": "content/en-us/physics/constraints/rope.md",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "92166373b7a8d3b775f7dcbaa957a83bff6d970e",
+          "sha256": "3e2d09530261c841dce9283ea5da7b2bb46b8c2d26047dd21200cecba8c6b294",
+          "lineStart": 10,
+          "lineEnd": 22,
+          "sectionSha256": "013b9ae300d17c00caa731135c229119a82960a0bba0d05ff18acd72297e9729",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/physics/constraints/rope.md#L10-L22",
+          "officialUrl": "https://create.roblox.com/docs/physics/constraints/rope"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/RopeConstraint.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "47725f6950e04c6fb313aa8ab69121c1f6223fc1",
+          "sha256": "5c71d826e696875cc2f1c7b2638ce7106bc112c317ef92026c5b91cb85d24f0b",
+          "lineStart": 42,
+          "lineEnd": 65,
+          "sectionSha256": "782ffbb0e4945117265363a932037cbd086c6ad005a61bd2520c167d59485298",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/RopeConstraint.yaml#L42-L65",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/RopeConstraint/CurrentDistance"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/RopeConstraint.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "47725f6950e04c6fb313aa8ab69121c1f6223fc1",
+          "sha256": "5c71d826e696875cc2f1c7b2638ce7106bc112c317ef92026c5b91cb85d24f0b",
+          "lineStart": 194,
+          "lineEnd": 230,
+          "sectionSha256": "d57d85f278c54afaa9c82dbf8fcbb57492505f829a3cea746611737c414c1f2a",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/RopeConstraint.yaml#L194-L230",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/RopeConstraint/WinchSpeed"
+        }
+      ],
+      "rightsNoticeUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/README.md#licenses",
+      "licenseUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/LICENSE",
+      "licenseSha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "differentFrom": {
+        "creatordocs-gaveta-batentes-lineares": "O servo de gaveta desliza num eixo com batentes; a corda admite folga e mede a separação dos attachments.",
+        "open-game-moving-platform": "Gerencia aderência/velocidade de passageiros, não a distância do guincho.",
+        "creatordocs-revisor-dobradica-referencial": "Trata o referencial angular de dobradiça, não recolhimento e extensão de corda."
+      },
+      "markers": [
+        "WinchTarget = 8",
+        "WinchTarget = 11",
+        "CurrentDistance"
+      ],
+      "dedup": {
+        "method": "Jaccard, quatro palavras normalizadas, mais comparação de finalidade",
+        "skill": 124,
+        "agent": 96,
+        "ownCompared": 20,
+        "nearest": [
+          {
+            "slug": "nixera-revisor-cobertura-contagem",
+            "score": 0.003252
+          },
+          {
+            "slug": "creatordocs-revisor-tamanho-texto",
+            "score": 0.001616
+          },
+          {
+            "slug": "gltf20-cena-transformacoes-pivo",
+            "score": 0.001333
+          }
+        ]
+      },
+      "files": {
+        "SKILL.md": "ca3f2042e9cb717b25c996b9f17e3519abe5252d115b6a5e39f1b5657997f2ba",
+        "SOURCE.md": "34dab502eed66fc9787e0b52aa94044278b729329fbaaa1f4d598ed73dc8b3ab",
+        "LICENSE.txt": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+      },
+      "executedInStudio": false
+    },
+    {
+      "slug": "creatordocs-terrain-transecto-liquido-solido",
+      "kind": "skill",
+      "title": "Terrain: corte de margem com canais de água e solo",
+      "description": "Compare os canais líquido e sólido de um trecho de praia em grade de 4 studs, sem repintar nem confundir o material com água.",
+      "tags": [
+        "roblox-studio",
+        "terrain",
+        "voxel",
+        "agua"
+      ],
+      "category": "Produção Roblox Studio",
+      "license": "CC-BY-4.0",
+      "author": "Roforge / Roblox Creator Documentation Contributors",
+      "authorUrl": "https://github.com/Roblox/creator-docs",
+      "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/Terrain.yaml#L823-L837",
+      "curatedMarkdown": true,
+      "sourceRevision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+      "references": [
+        {
+          "path": "content/en-us/reference/engine/classes/Terrain.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "596faa8a36e0a195be247d51555ce9a8db7deb88",
+          "sha256": "ee402c05ba24a33db2e8168246485bce34bd0f5747ac5a4eae6ebd813c6ee9ef",
+          "lineStart": 823,
+          "lineEnd": 837,
+          "sectionSha256": "1207026722336705451aee63a08aaffb1c2581c1e7e534214545265c785cd882",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/Terrain.yaml#L823-L837",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/Terrain/ReadVoxelChannels"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/Terrain.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "596faa8a36e0a195be247d51555ce9a8db7deb88",
+          "sha256": "ee402c05ba24a33db2e8168246485bce34bd0f5747ac5a4eae6ebd813c6ee9ef",
+          "lineStart": 863,
+          "lineEnd": 885,
+          "sectionSha256": "725724b8ee4d89b0c31727f2e5665dab1d975d89688b370c15447baf45969be8",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/Terrain.yaml#L863-L885",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/Terrain/ReadVoxelChannels"
+        }
+      ],
+      "rightsNoticeUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/README.md#licenses",
+      "licenseUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/LICENSE",
+      "licenseSha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "differentFrom": {
+        "creatordocs-terreno-fonte-alinhada": "Trata importação de mapa de alturas/cores; este corte lê canais de um Terrain já pronto.",
+        "sayee-revisor-fronteiras-terreno": "Verifica costuras entre setores; aqui o produto é um corte local, com ar, água e solo no mesmo grid.",
+        "open-game-terrain-surface": "Configura resposta de gameplay por superfície, sem distinguir ocupações líquidas e sólidas do Terrain."
+      },
+      "markers": [
+        "(-8, -4, 4)",
+        "5 × 3 × 3 = 45",
+        "LiquidOccupancy"
+      ],
+      "dedup": {
+        "method": "Jaccard, quatro palavras normalizadas, mais comparação de finalidade",
+        "skill": 124,
+        "agent": 96,
+        "ownCompared": 20,
+        "nearest": [
+          {
+            "slug": "gltf20-orcamento-triangulos-e-instancias",
+            "score": 0.001264
+          },
+          {
+            "slug": "roblox-paralaxe-tile-imagem-sem-lacuna",
+            "score": 0.001256
+          },
+          {
+            "slug": "yamazaki-revisor-aparencia-interativa",
+            "score": 0.0
+          }
+        ]
+      },
+      "files": {
+        "SKILL.md": "6bedc6470eff7ba7b374668bae2c8f9f3e9f8572f86382378f59ed662c821cfc",
+        "SOURCE.md": "3bd4373872424d3fc5978ac72dc8433861e2d883af5c0382db8a59a1d0355b95",
+        "LICENSE.txt": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+      },
+      "executedInStudio": false
+    }
+  ],
+  "newConceptualSkills": 3,
+  "exclusions": [
+    "Introdução musical e LoopRegion descartadas: rodesigner-roblox-audio já explica esse fluxo e a prova de costura."
+  ],
+  "note": "Adaptações documentais de prosa CC BY 4.0; não são plugins, agentes executáveis ou ativos nativos. Casos editoriais não são playtests."
+}

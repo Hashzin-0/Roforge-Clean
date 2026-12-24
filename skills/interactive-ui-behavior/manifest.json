@@ -1,0 +1,57 @@
+{
+  "schemaVersion": "1.0",
+  "name": "interactive-ui-behavior",
+  "displayName": "Interactive UI Behavior",
+  "version": "1.0.0",
+  "description": "Reliable Roblox UI interaction engineering: input semantics, state transitions, focus, gestures, feedback, concurrency and cleanup.",
+  "entrypoint": "SKILL.md",
+  "license": "MIT",
+  "compatibility": [
+    "Roblox Studio",
+    "Luau with --!strict",
+    "GuiObject",
+    "GuiButton",
+    "UIDragDetector",
+    "GuiService",
+    "Input Action System"
+  ],
+  "tags": [
+    "roblox",
+    "ui",
+    "interaction",
+    "input",
+    "state-machine",
+    "button",
+    "focus",
+    "gamepad",
+    "touch",
+    "drag",
+    "gesture",
+    "accessibility"
+  ],
+  "references": [
+    "references/button-states-and-activation.md",
+    "references/input-routing-and-contexts.md",
+    "references/focus-selection-and-navigation.md",
+    "references/drag-gesture-and-drop.md",
+    "references/async-feedback-and-optimistic-ui.md",
+    "references/lifecycle-concurrency-and-safety.md",
+    "references/testing-and-accessibility.md",
+    "references/libraries-and-inspiration.md",
+    "examples/stateful-action-button.md",
+    "examples/draggable-slider.md",
+    "examples/contextual-menu-and-focus.md",
+    "checklist.md",
+    "SOURCES.md",
+    "evals/README.md",
+    "references/curated-references.md",
+    "references/curated-references.json"
+  ],
+  "evaluation": {
+    "cases": "evals/cases.json",
+    "runner": "scripts/evaluate.mjs"
+  },
+  "validation": {
+    "runner": "scripts/validate.mjs"
+  }
+}

@@ -1,0 +1,97 @@
+[
+  {
+    "slug": "stravant-material-flip",
+    "releaseAssetId": 126497355,
+    "releaseArtifact": "https://github.com/stravant/roblox-materialflip/releases/download/v1.1.0/MaterialFlip.1.1.0.rbxmx",
+    "releaseDigest": null,
+    "originalXmlSha256": "0a8efa658cf858fd7539cc3f8e282a4df812932b898f7f9f15ba0152c0790025",
+    "studioServices": [
+      "ChangeHistoryService",
+      "CoreGui"
+    ],
+    "visibleExternalIconReferences": [
+      "rbxassetid://4524030533"
+    ],
+    "modules": [
+      "Packages.createSharedToolbar",
+      "script.Parent._Index[\"stravant_create-shared-toolbar@0.1.0\"][\"create-shared-toolbar\"]"
+    ],
+    "sources": {
+      "CONTRIBUTING": {
+        "path": "extra/CONTRIBUTING.lua",
+        "prop": "string",
+        "upstreamSha256": "51548e9709ac5032a2edc57785850746fae0d7b90e99e74266f33addbea3cfef",
+        "normalizedSha256": "51548e9709ac5032a2edc57785850746fae0d7b90e99e74266f33addbea3cfef"
+      },
+      "LICENSE": {
+        "path": "extra/LICENSE.lua",
+        "prop": "string",
+        "upstreamSha256": "954c6dc4430babccf4ba20938ebe767d974783983ab5261c71eb8523eb2db3ba",
+        "normalizedSha256": "954c6dc4430babccf4ba20938ebe767d974783983ab5261c71eb8523eb2db3ba"
+      },
+      "create-shared-toolbar": {
+        "path": "Packages/_Index/stravant_create-shared-toolbar@0.1.0/create-shared-toolbar/src/init.lua",
+        "prop": "string",
+        "upstreamSha256": "6cdc4dce1502aa62b37e522bbce3b05060d5aee82df5fbf3afa51db7550656fb",
+        "normalizedSha256": "1c97b3e3279612e6a29ff2936bfd6de9e849f302e14eebd6ecac6390ef3dfa31"
+      },
+      "createSharedToolbar": {
+        "path": "Packages/createSharedToolbar.lua",
+        "prop": "string",
+        "upstreamSha256": "928ec87438d8bd83a3a1de270994b5b5425f06db71f3a4ba30f9dee8aae65415",
+        "normalizedSha256": "549be86d84cedd16957bbc6bc94ee3bef9b9573192ec706a4a713906c19f8a3d"
+      },
+      "main": {
+        "path": "src/main.server.lua",
+        "prop": "string",
+        "upstreamSha256": "f19243cdb3ef2ae1550637b437fb60a8e5408e7218030b731af789e4dabfd249",
+        "normalizedSha256": "f19243cdb3ef2ae1550637b437fb60a8e5408e7218030b731af789e4dabfd249"
+      }
+    },
+    "explicitStudioNetworkActions": [],
+    "thirdPartyLicenses": [
+      {
+        "name": "LICENSE-create-shared-toolbar.txt",
+        "bytes": 1068,
+        "sha256": "b8ec96f1c0e40438cc63d51dfbfab4a6c55cc130ed09814fcaa9e86c1c2e3d35",
+        "url": "https://raw.githubusercontent.com/stravant/roblox-materialflip/76aa1a250b44b9103e389caebcc58d62eb49a6cc/Packages/_Index/stravant_create-shared-toolbar@0.1.0/create-shared-toolbar/LICENSE"
+      }
+    ],
+    "scanner": "Roforge publication audit, static only",
+    "studio": "not-tested",
+    "antivirus": "not-run"
+  },
+  {
+    "slug": "mass-animation-uploader",
+    "releaseAssetId": 441283891,
+    "releaseArtifact": "https://github.com/SeasonedRiceFarmer/Mass-Animation-Uploader/releases/download/v1.0.0/MassAnimationUpload.rbxmx",
+    "releaseDigest": "sha256:b858b5b53bdf46d6ec03b88cb35874124454e727bb5ee12a4bdb1c8085850109",
+    "originalXmlSha256": "b858b5b53bdf46d6ec03b88cb35874124454e727bb5ee12a4bdb1c8085850109",
+    "studioServices": [
+      "AssetService",
+      "GroupService",
+      "Selection",
+      "ServerStorage"
+    ],
+    "visibleExternalIconReferences": [
+      "rbxassetid://81635857323026"
+    ],
+    "modules": [],
+    "sources": {
+      "Uploader": {
+        "path": "BulkAnimUploader.lua",
+        "prop": "ProtectedString",
+        "upstreamSha256": "c07bfdade77a46a50877d438783dd0915c62ad60d92983d103e906a70257d1b4",
+        "normalizedSha256": "c817f85d1a2c7729299ac180a1950010634d4ff2133c73038b21de85f6fc89d3"
+      }
+    },
+    "explicitStudioNetworkActions": [
+      "CreateAssetAsync",
+      "GetGroupInfoAsync"
+    ],
+    "thirdPartyLicenses": [],
+    "scanner": "Roforge publication audit, static only",
+    "studio": "not-tested",
+    "antivirus": "not-run"
+  }
+]

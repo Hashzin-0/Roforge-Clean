@@ -1,0 +1,481 @@
+{
+  "evidence": {
+    "modelCount": 10,
+    "historicalVfxEntries": 186,
+    "apiUrl": "https://raw.githubusercontent.com/MaximumADHD/Roblox-Client-Tracker/roblox/API-Dump.json",
+    "apiSha256": "a54aff836124321fd6d4d5d8083a2113848e66b15c678eca0b0aa7a0a8b121b3",
+    "lune": "0.11.2",
+    "luneReleaseDigest": "319d7ffaca3a0c18ce3bea918f05a9c4d92baec66b9dde4b497d528bdead6b7e",
+    "xmlDocs": "https://github.com/rojo-rbx/rbx-dom/blob/master/docs/xml.md",
+    "nativeTextureEvidence": "https://devforum.roblox.com/t/the-smoke-texture-i-was-using-is-gone/45917/13",
+    "policy": "Somente composição local. Uma família por recurso. Nenhum script, variante ou ID de mercado."
+  },
+  "items": [
+    {
+      "slug": "roforge-vfx-cenografia-nativa-balizamento-pedestre",
+      "name": "Balizamento pedestre de esquina",
+      "family": "Sinalização",
+      "originOfWork": "Composição original Roforge",
+      "classes": {
+        "Attachment": 20,
+        "Beam": 10,
+        "Model": 1,
+        "Part": 1
+      },
+      "visibleBudget": {
+        "systemRate": 0,
+        "estimatedMaxLiveParticles": 0,
+        "peakLifetime": 0
+      },
+      "textureReferences": [],
+      "officialReferences": {
+        "Attachment": "https://create.roblox.com/docs/reference/engine/classes/Attachment",
+        "Beam": "https://create.roblox.com/docs/reference/engine/classes/Beam"
+      },
+      "license": "MIT",
+      "licenseSha256": "0663f2b10598bea4e2f676e06e47ca318f8952ba30788b4ae59ae027cf5b18df",
+      "modelSha256": "f76d100774c70580f1003b2c9e7a90b57fdb923329de85d6d9b7eab0325be775",
+      "modelBytes": 22372,
+      "configurationSignature": "a8cc2b1ffbeca4b5b73ab5b2f49169f91699b96b7c3182d2f767ded7a47f36b8",
+      "verification": {
+        "typedProperties": "Propriedades e enumerações verificadas no API dump",
+        "roundTrip": "Lune v0.11.2 / rbx-dom, regravação byte a byte",
+        "studio": "Não executado",
+        "visual": "Prévia esquemática"
+      },
+      "download": "/assets/files/roforge-vfx-cenografia-nativa/roforge-vfx-cenografia-nativa-balizamento-pedestre.zip",
+      "preview": "/assets/files/roforge-vfx-cenografia-nativa/roforge-vfx-cenografia-nativa-balizamento-pedestre.webp",
+      "zipBytes": 4135,
+      "zipSha256": "b4c1b7e9715382154821b2a38414e81402ed29461ce0f9744a2e1f6f12e281e4",
+      "previewSha256": "8ffd43ce617424f6f9e544164c72c93bf032349df4c25cde7ae7b01e832a1775",
+      "membersSha256": {
+        "efeito.rbxmx": "f76d100774c70580f1003b2c9e7a90b57fdb923329de85d6d9b7eab0325be775",
+        "LICENSE.txt": "0663f2b10598bea4e2f676e06e47ca318f8952ba30788b4ae59ae027cf5b18df",
+        "CREDITOS.txt": "1afcbf71fc6f297d5f6f17aed5059abe1e44403f2e6c5f41f473e7c4337b7323",
+        "LEIA-ME.md": "df045f9cfa374b66f84c612ba19c0471c46f522c88637b216c90da4924499321",
+        "manifesto.json": "0cb1325e4aec34d5580146050030536223e2c513b67ac6827909e73e01c354aa"
+      }
+    },
+    {
+      "slug": "roforge-vfx-cenografia-nativa-iluminacao-vitrine-tres-pontos",
+      "name": "Iluminação de vitrine em três pontos",
+      "family": "Vitrine",
+      "originOfWork": "Composição original Roforge",
+      "classes": {
+        "Model": 1,
+        "Part": 3,
+        "SpotLight": 2,
+        "SurfaceLight": 1
+      },
+      "visibleBudget": {
+        "systemRate": 0,
+        "estimatedMaxLiveParticles": 0,
+        "peakLifetime": 0
+      },
+      "textureReferences": [],
+      "officialReferences": {
+        "SpotLight": "https://create.roblox.com/docs/reference/engine/classes/SpotLight",
+        "SurfaceLight": "https://create.roblox.com/docs/reference/engine/classes/SurfaceLight"
+      },
+      "license": "MIT",
+      "licenseSha256": "0663f2b10598bea4e2f676e06e47ca318f8952ba30788b4ae59ae027cf5b18df",
+      "modelSha256": "9d70b5f1ca17b03260e5f23a7ab7d7acac759ddef8776110841edd355653f63f",
+      "modelBytes": 5378,
+      "configurationSignature": "0fa5dfa9ba52e9c13db692e001592f53add8ba59f9e4a9fb84790d0cb746fada",
+      "verification": {
+        "typedProperties": "Propriedades e enumerações verificadas no API dump",
+        "roundTrip": "Lune v0.11.2 / rbx-dom, regravação byte a byte",
+        "studio": "Não executado",
+        "visual": "Prévia esquemática"
+      },
+      "download": "/assets/files/roforge-vfx-cenografia-nativa/roforge-vfx-cenografia-nativa-iluminacao-vitrine-tres-pontos.zip",
+      "preview": "/assets/files/roforge-vfx-cenografia-nativa/roforge-vfx-cenografia-nativa-iluminacao-vitrine-tres-pontos.webp",
+      "zipBytes": 3520,
+      "zipSha256": "f53e7b14cd72a78808fd1453bd801a6e6e2222d05601c4aee12cc247d5273f96",
+      "previewSha256": "96e1e004355217715ebb469c67be3823edef6402b2776ed8a785c3da56df2b4b",
+      "membersSha256": {
+        "efeito.rbxmx": "9d70b5f1ca17b03260e5f23a7ab7d7acac759ddef8776110841edd355653f63f",
+        "LICENSE.txt": "0663f2b10598bea4e2f676e06e47ca318f8952ba30788b4ae59ae027cf5b18df",
+        "CREDITOS.txt": "99448b832be1f35076531a8d06cc3680c4e1cc94c3f5d14e3a8d7fa5386019c7",
+        "LEIA-ME.md": "f03751b0582207c50d0018599e7fc254194c75916ef99e9198839e60c88eaa4f",
+        "manifesto.json": "8e4ad166efc5e3136ab7b2c6c808b9bea16c6e4636b24f6094b85722e9da830b"
+      }
+    },
+    {
+      "slug": "roforge-vfx-cenografia-nativa-cordao-luzes-catenaria",
+      "name": "Cordão de lanternas em catenária",
+      "family": "Decoração",
+      "originOfWork": "Composição original Roforge",
+      "classes": {
+        "Attachment": 2,
+        "Beam": 1,
+        "Model": 1,
+        "Part": 8,
+        "PointLight": 4
+      },
+      "visibleBudget": {
+        "systemRate": 0,
+        "estimatedMaxLiveParticles": 0,
+        "peakLifetime": 0
+      },
+      "textureReferences": [],
+      "officialReferences": {
+        "Attachment": "https://create.roblox.com/docs/reference/engine/classes/Attachment",
+        "Beam": "https://create.roblox.com/docs/reference/engine/classes/Beam",
+        "PointLight": "https://create.roblox.com/docs/reference/engine/classes/PointLight"
+      },
+      "license": "MIT",
+      "licenseSha256": "0663f2b10598bea4e2f676e06e47ca318f8952ba30788b4ae59ae027cf5b18df",
+      "modelSha256": "ec26ec750a7b19c77a53e63641d807d503571c3054d60739af40d8613a848de1",
+      "modelBytes": 13040,
+      "configurationSignature": "030c3a3fce905280a95b6a42242997d557e05199edc3b65a35087f87baacf419",
+      "verification": {
+        "typedProperties": "Propriedades e enumerações verificadas no API dump",
+        "roundTrip": "Lune v0.11.2 / rbx-dom, regravação byte a byte",
+        "studio": "Não executado",
+        "visual": "Prévia esquemática"
+      },
+      "download": "/assets/files/roforge-vfx-cenografia-nativa/roforge-vfx-cenografia-nativa-cordao-luzes-catenaria.zip",
+      "preview": "/assets/files/roforge-vfx-cenografia-nativa/roforge-vfx-cenografia-nativa-cordao-luzes-catenaria.webp",
+      "zipBytes": 3720,
+      "zipSha256": "e8060961bcc43190528c6fb80be949e502212e273d157a1d3b74ea8a3223efa8",
+      "previewSha256": "32368bd037b3c7a6a1fd8d2b31859685737da457c930c894f284071c287e4104",
+      "membersSha256": {
+        "efeito.rbxmx": "ec26ec750a7b19c77a53e63641d807d503571c3054d60739af40d8613a848de1",
+        "LICENSE.txt": "0663f2b10598bea4e2f676e06e47ca318f8952ba30788b4ae59ae027cf5b18df",
+        "CREDITOS.txt": "295d678164fb3ec92a80bbe5aa070b3b1dd5cc231e718103a556572be91ebbfc",
+        "LEIA-ME.md": "49ebef1fb9eb92084571fd04696e324bfa516480d4cb1d9493480d5a775f2ac7",
+        "manifesto.json": "aa0f256768ceb1af2cafc11eac12b95a1586167ccedadaeae2fd759740c408c6"
+      }
+    },
+    {
+      "slug": "roforge-vfx-cenografia-nativa-aurora-cortina-palco",
+      "name": "Cortina de aurora para palco",
+      "family": "Cenário",
+      "originOfWork": "Composição original Roforge",
+      "classes": {
+        "Attachment": 8,
+        "Beam": 4,
+        "Model": 1,
+        "Part": 1
+      },
+      "visibleBudget": {
+        "systemRate": 0,
+        "estimatedMaxLiveParticles": 0,
+        "peakLifetime": 0
+      },
+      "textureReferences": [],
+      "officialReferences": {
+        "Attachment": "https://create.roblox.com/docs/reference/engine/classes/Attachment",
+        "Beam": "https://create.roblox.com/docs/reference/engine/classes/Beam"
+      },
+      "license": "MIT",
+      "licenseSha256": "0663f2b10598bea4e2f676e06e47ca318f8952ba30788b4ae59ae027cf5b18df",
+      "modelSha256": "01caf39dc50867f6664d53c20ddfc2d86b3eaf5c6f165b6611e0373d97ac86c3",
+      "modelBytes": 10099,
+      "configurationSignature": "8f82f44e439a0fcc870d1960d40b29e7b8c78a919cc292a7c9dc7a472c268d84",
+      "verification": {
+        "typedProperties": "Propriedades e enumerações verificadas no API dump",
+        "roundTrip": "Lune v0.11.2 / rbx-dom, regravação byte a byte",
+        "studio": "Não executado",
+        "visual": "Prévia esquemática"
+      },
+      "download": "/assets/files/roforge-vfx-cenografia-nativa/roforge-vfx-cenografia-nativa-aurora-cortina-palco.zip",
+      "preview": "/assets/files/roforge-vfx-cenografia-nativa/roforge-vfx-cenografia-nativa-aurora-cortina-palco.webp",
+      "zipBytes": 3658,
+      "zipSha256": "97b35de4eed3239f2bac55dd0ce6662cd6696c75dd34e6331e1a20f167260fe7",
+      "previewSha256": "7bf0adbda6e7cb40856afd1f6191bae83e7a9c1fd92f5ed57385949bc2b8e47c",
+      "membersSha256": {
+        "efeito.rbxmx": "01caf39dc50867f6664d53c20ddfc2d86b3eaf5c6f165b6611e0373d97ac86c3",
+        "LICENSE.txt": "0663f2b10598bea4e2f676e06e47ca318f8952ba30788b4ae59ae027cf5b18df",
+        "CREDITOS.txt": "9e5afa8210dd1891e046f49a7edc383259052f8af9c2027eb95c45b6f6f60f5e",
+        "LEIA-ME.md": "c136d1c262195ef15e067862bbf97e8e10287bf66465239cbbaf4e7f5013314c",
+        "manifesto.json": "6178aad36842cb24c0680119db3a89e93f3ecce8a38bc514c92b15f30aaeafd3"
+      }
+    },
+    {
+      "slug": "roforge-vfx-cenografia-nativa-planetario-orbita-com-marcadores",
+      "name": "Órbita cenográfica de planetário",
+      "family": "Interpretação",
+      "originOfWork": "Composição original Roforge",
+      "classes": {
+        "Attachment": 8,
+        "Beam": 4,
+        "Model": 1,
+        "Part": 6,
+        "PointLight": 1
+      },
+      "visibleBudget": {
+        "systemRate": 0,
+        "estimatedMaxLiveParticles": 0,
+        "peakLifetime": 0
+      },
+      "textureReferences": [],
+      "officialReferences": {
+        "Attachment": "https://create.roblox.com/docs/reference/engine/classes/Attachment",
+        "Beam": "https://create.roblox.com/docs/reference/engine/classes/Beam",
+        "PointLight": "https://create.roblox.com/docs/reference/engine/classes/PointLight"
+      },
+      "license": "MIT",
+      "licenseSha256": "0663f2b10598bea4e2f676e06e47ca318f8952ba30788b4ae59ae027cf5b18df",
+      "modelSha256": "e0a1b2feb821acaea033ff7bc38d77ace8c635b0dafec6a5cf5d9ae5d1be565e",
+      "modelBytes": 15901,
+      "configurationSignature": "c4a66735c0efa33fba226cf06fc7387dcf2411b832aa3adf1038de5b0ecb4389",
+      "verification": {
+        "typedProperties": "Propriedades e enumerações verificadas no API dump",
+        "roundTrip": "Lune v0.11.2 / rbx-dom, regravação byte a byte",
+        "studio": "Não executado",
+        "visual": "Prévia esquemática"
+      },
+      "download": "/assets/files/roforge-vfx-cenografia-nativa/roforge-vfx-cenografia-nativa-planetario-orbita-com-marcadores.zip",
+      "preview": "/assets/files/roforge-vfx-cenografia-nativa/roforge-vfx-cenografia-nativa-planetario-orbita-com-marcadores.webp",
+      "zipBytes": 3978,
+      "zipSha256": "5301da24be148f09fbaf57447edcf0ba26b549a3c1c7630344c4327bdf95aae6",
+      "previewSha256": "a0bf3dfbb46b50cd087984fb931d6c65f2fce01303ffdbbfc9115e1e9b8ed053",
+      "membersSha256": {
+        "efeito.rbxmx": "e0a1b2feb821acaea033ff7bc38d77ace8c635b0dafec6a5cf5d9ae5d1be565e",
+        "LICENSE.txt": "0663f2b10598bea4e2f676e06e47ca318f8952ba30788b4ae59ae027cf5b18df",
+        "CREDITOS.txt": "236ffad79d355f09a296ed796d1e65838661476b7ca6b673e4f6ab76f4ad8925",
+        "LEIA-ME.md": "9d9b278b98bd875e792d003302bcda4acf57957d1b24b364bc3d8cc0460cc155",
+        "manifesto.json": "281b4cf23dc6da820d86380d29ede7bd51fe254b5a05afeed7367bf069998f5f"
+      }
+    },
+    {
+      "slug": "roforge-vfx-cenografia-nativa-claraboia-raios-de-poeira",
+      "name": "Raios difusos de claraboia",
+      "family": "Atmosfera",
+      "originOfWork": "Composição original Roforge",
+      "classes": {
+        "Attachment": 8,
+        "Beam": 4,
+        "Model": 1,
+        "Part": 2,
+        "ParticleEmitter": 1
+      },
+      "visibleBudget": {
+        "systemRate": 11.0,
+        "estimatedMaxLiveParticles": 39,
+        "peakLifetime": 3.5
+      },
+      "textureReferences": [
+        "rbxasset://textures/particles/sparkles_main.dds"
+      ],
+      "officialReferences": {
+        "Attachment": "https://create.roblox.com/docs/reference/engine/classes/Attachment",
+        "Beam": "https://create.roblox.com/docs/reference/engine/classes/Beam",
+        "ParticleEmitter": "https://create.roblox.com/docs/reference/engine/classes/ParticleEmitter"
+      },
+      "license": "MIT",
+      "licenseSha256": "0663f2b10598bea4e2f676e06e47ca318f8952ba30788b4ae59ae027cf5b18df",
+      "modelSha256": "69d0ed32a19835d5a7b905295c5e7f165a48a4354d98040bc3a2c9f348353f48",
+      "modelBytes": 12955,
+      "configurationSignature": "e01d3de0df2aaa8ff9177b0ad89301983aa7e099a3fabf51b760aa797f03115e",
+      "verification": {
+        "typedProperties": "Propriedades e enumerações verificadas no API dump",
+        "roundTrip": "Lune v0.11.2 / rbx-dom, regravação byte a byte",
+        "studio": "Não executado",
+        "visual": "Prévia esquemática"
+      },
+      "download": "/assets/files/roforge-vfx-cenografia-nativa/roforge-vfx-cenografia-nativa-claraboia-raios-de-poeira.zip",
+      "preview": "/assets/files/roforge-vfx-cenografia-nativa/roforge-vfx-cenografia-nativa-claraboia-raios-de-poeira.webp",
+      "zipBytes": 4327,
+      "zipSha256": "b0a7911b4c7ddb06a36331bd9be8073f0522538f64c8afdb07ace4228a142ef1",
+      "previewSha256": "d8064c760ac51a838ee14e6a213228b528687906a2b987fa41db228edc5ae8de",
+      "membersSha256": {
+        "efeito.rbxmx": "69d0ed32a19835d5a7b905295c5e7f165a48a4354d98040bc3a2c9f348353f48",
+        "LICENSE.txt": "0663f2b10598bea4e2f676e06e47ca318f8952ba30788b4ae59ae027cf5b18df",
+        "CREDITOS.txt": "7e186497287a396386244bced03c1f9fda1a8043694aba0cc8e09547322e4e85",
+        "LEIA-ME.md": "1f65fa149b23510b1e95535fcccfb87abaedc3316ad956c4cc8da3ed68d63fe1",
+        "manifesto.json": "c13fd1177a05031093828609a92042894bf57ae2f3f2032644ee370b417d5d80"
+      }
+    },
+    {
+      "slug": "roforge-vfx-cenografia-nativa-vapor-respiro-oficina",
+      "name": "Respiro de vapor de oficina",
+      "family": "Vapor",
+      "originOfWork": "Composição original Roforge",
+      "classes": {
+        "Attachment": 1,
+        "Model": 1,
+        "Part": 1,
+        "ParticleEmitter": 2
+      },
+      "visibleBudget": {
+        "systemRate": 20.0,
+        "estimatedMaxLiveParticles": 39,
+        "peakLifetime": 2.3
+      },
+      "textureReferences": [
+        "rbxasset://textures/particles/smoke_main.dds"
+      ],
+      "officialReferences": {
+        "Attachment": "https://create.roblox.com/docs/reference/engine/classes/Attachment",
+        "ParticleEmitter": "https://create.roblox.com/docs/reference/engine/classes/ParticleEmitter"
+      },
+      "license": "MIT",
+      "licenseSha256": "0663f2b10598bea4e2f676e06e47ca318f8952ba30788b4ae59ae027cf5b18df",
+      "modelSha256": "948c065aeae8538b9d6921d9bc4c08ed03d44669c2adb1b42fbae58688cb4f91",
+      "modelBytes": 4835,
+      "configurationSignature": "adc254348ec27eef2215632b971849868585049a32ecf3613237505a72f8370e",
+      "verification": {
+        "typedProperties": "Propriedades e enumerações verificadas no API dump",
+        "roundTrip": "Lune v0.11.2 / rbx-dom, regravação byte a byte",
+        "studio": "Não executado",
+        "visual": "Prévia esquemática"
+      },
+      "download": "/assets/files/roforge-vfx-cenografia-nativa/roforge-vfx-cenografia-nativa-vapor-respiro-oficina.zip",
+      "preview": "/assets/files/roforge-vfx-cenografia-nativa/roforge-vfx-cenografia-nativa-vapor-respiro-oficina.webp",
+      "zipBytes": 3832,
+      "zipSha256": "7de05089a8e22f608eae2b40c17d89e756e70f5412a9e34afe4b76e9445f5bf6",
+      "previewSha256": "76841fcac5c6fd33505477667c21cde7dc6cc01ed3bc86a1f232dace14eec0a9",
+      "membersSha256": {
+        "efeito.rbxmx": "948c065aeae8538b9d6921d9bc4c08ed03d44669c2adb1b42fbae58688cb4f91",
+        "LICENSE.txt": "0663f2b10598bea4e2f676e06e47ca318f8952ba30788b4ae59ae027cf5b18df",
+        "CREDITOS.txt": "738fe2aa018ec3d1f45225f393a777d44bdce9d55037fbf8290e9502054bd758",
+        "LEIA-ME.md": "30539692a46ccf5a64c649cdbd1fa85d178f7ca1814be127f47122fa14571383",
+        "manifesto.json": "ea425954ae40aed2170607e2285593d0f2b98730a6d2b9dbfa71dd28889691d5"
+      }
+    },
+    {
+      "slug": "roforge-vfx-cenografia-nativa-bioluminescencia-canteiro",
+      "name": "Bioluminescência de canteiro noturno",
+      "family": "Flora",
+      "originOfWork": "Composição original Roforge",
+      "classes": {
+        "Model": 1,
+        "Part": 2,
+        "ParticleEmitter": 1,
+        "PointLight": 1
+      },
+      "visibleBudget": {
+        "systemRate": 10.0,
+        "estimatedMaxLiveParticles": 48,
+        "peakLifetime": 4.8
+      },
+      "textureReferences": [
+        "rbxasset://textures/particles/sparkles_main.dds"
+      ],
+      "officialReferences": {
+        "ParticleEmitter": "https://create.roblox.com/docs/reference/engine/classes/ParticleEmitter",
+        "PointLight": "https://create.roblox.com/docs/reference/engine/classes/PointLight"
+      },
+      "license": "MIT",
+      "licenseSha256": "0663f2b10598bea4e2f676e06e47ca318f8952ba30788b4ae59ae027cf5b18df",
+      "modelSha256": "73031f2943304099c7f9a9579d743777211ab28456d5d5f5d17e383c77bf10f6",
+      "modelBytes": 4481,
+      "configurationSignature": "06b72fd256148557a74e8602c8bbc14817c03875fd7283bfdee34bc686a12718",
+      "verification": {
+        "typedProperties": "Propriedades e enumerações verificadas no API dump",
+        "roundTrip": "Lune v0.11.2 / rbx-dom, regravação byte a byte",
+        "studio": "Não executado",
+        "visual": "Prévia esquemática"
+      },
+      "download": "/assets/files/roforge-vfx-cenografia-nativa/roforge-vfx-cenografia-nativa-bioluminescencia-canteiro.zip",
+      "preview": "/assets/files/roforge-vfx-cenografia-nativa/roforge-vfx-cenografia-nativa-bioluminescencia-canteiro.webp",
+      "zipBytes": 3847,
+      "zipSha256": "744b201f74922ca76c0e2bef4d37f2bd74a957a9540adaa6c38308be8ca80ee9",
+      "previewSha256": "56175098b0023eac3f137f19c28eb53ccac49b2c42c5a198a075ba13bdc5267d",
+      "membersSha256": {
+        "efeito.rbxmx": "73031f2943304099c7f9a9579d743777211ab28456d5d5f5d17e383c77bf10f6",
+        "LICENSE.txt": "0663f2b10598bea4e2f676e06e47ca318f8952ba30788b4ae59ae027cf5b18df",
+        "CREDITOS.txt": "af9c56f786048fec2b65801b1024bca229400a868d1cd1ad1e0166d67d998981",
+        "LEIA-ME.md": "10f9b8412a9366baf054cf87b83c415f6db248db82f410de8a128b60d78dac6e",
+        "manifesto.json": "3493bb55f92de2b6d1e7db04968b865b835c32d58eb79e470865f14b7f14ad9e"
+      }
+    },
+    {
+      "slug": "roforge-vfx-cenografia-nativa-cortina-microgotas-jardim",
+      "name": "Cortina de microgotas para jardim",
+      "family": "Água",
+      "originOfWork": "Composição original Roforge",
+      "classes": {
+        "Model": 1,
+        "Part": 2,
+        "ParticleEmitter": 1,
+        "PointLight": 1
+      },
+      "visibleBudget": {
+        "systemRate": 29.0,
+        "estimatedMaxLiveParticles": 30,
+        "peakLifetime": 1.01
+      },
+      "textureReferences": [
+        "rbxasset://textures/particles/sparkles_main.dds"
+      ],
+      "officialReferences": {
+        "ParticleEmitter": "https://create.roblox.com/docs/reference/engine/classes/ParticleEmitter",
+        "PointLight": "https://create.roblox.com/docs/reference/engine/classes/PointLight"
+      },
+      "license": "MIT",
+      "licenseSha256": "0663f2b10598bea4e2f676e06e47ca318f8952ba30788b4ae59ae027cf5b18df",
+      "modelSha256": "5f77e5342fde3978ba69f096a45849de43267c0fc8a883a832037ca829745188",
+      "modelBytes": 4521,
+      "configurationSignature": "b8f3208f2e6d6233babb4f117022c1131ced099020053baac199beccb19ed737",
+      "verification": {
+        "typedProperties": "Propriedades e enumerações verificadas no API dump",
+        "roundTrip": "Lune v0.11.2 / rbx-dom, regravação byte a byte",
+        "studio": "Não executado",
+        "visual": "Prévia esquemática"
+      },
+      "download": "/assets/files/roforge-vfx-cenografia-nativa/roforge-vfx-cenografia-nativa-cortina-microgotas-jardim.zip",
+      "preview": "/assets/files/roforge-vfx-cenografia-nativa/roforge-vfx-cenografia-nativa-cortina-microgotas-jardim.webp",
+      "zipBytes": 3826,
+      "zipSha256": "34bf59a4c64c4bce06e9e57b45982f9566fd4669b8ac1f3a7cafb6e96498796e",
+      "previewSha256": "4d6f578a595548b60b820e051484ed3eeade31c0320fd2864e2c76100bf3a595",
+      "membersSha256": {
+        "efeito.rbxmx": "5f77e5342fde3978ba69f096a45849de43267c0fc8a883a832037ca829745188",
+        "LICENSE.txt": "0663f2b10598bea4e2f676e06e47ca318f8952ba30788b4ae59ae027cf5b18df",
+        "CREDITOS.txt": "3174d6e222095ee5029ef84ece6a5723a269662b55ce903d1e641cc9bf1a597e",
+        "LEIA-ME.md": "16060e02d59b0853b748546a265e3c64bfe1e88238cb7487c1d46d7dc79954c5",
+        "manifesto.json": "00aa1c99b7df05b2830ee47fbb14d9e249ba38f4229c646f0438743c50d16b63"
+      }
+    },
+    {
+      "slug": "roforge-vfx-cenografia-nativa-terminal-medidor-segmentado",
+      "name": "Medidor físico segmentado de terminal",
+      "family": "Interface 3D",
+      "originOfWork": "Composição original Roforge",
+      "classes": {
+        "Attachment": 14,
+        "Beam": 7,
+        "Model": 1,
+        "Part": 2,
+        "PointLight": 1
+      },
+      "visibleBudget": {
+        "systemRate": 0,
+        "estimatedMaxLiveParticles": 0,
+        "peakLifetime": 0
+      },
+      "textureReferences": [],
+      "officialReferences": {
+        "Attachment": "https://create.roblox.com/docs/reference/engine/classes/Attachment",
+        "Beam": "https://create.roblox.com/docs/reference/engine/classes/Beam",
+        "PointLight": "https://create.roblox.com/docs/reference/engine/classes/PointLight"
+      },
+      "license": "MIT",
+      "licenseSha256": "0663f2b10598bea4e2f676e06e47ca318f8952ba30788b4ae59ae027cf5b18df",
+      "modelSha256": "8ec0dcd85d63798d428159f1714d8c9e310bdeea2211ac93ac896a0117c3fd70",
+      "modelBytes": 17222,
+      "configurationSignature": "f43354fdf62919a5d7d3bb957d4f38c7f50413066b746dee67edb31a5d5247e3",
+      "verification": {
+        "typedProperties": "Propriedades e enumerações verificadas no API dump",
+        "roundTrip": "Lune v0.11.2 / rbx-dom, regravação byte a byte",
+        "studio": "Não executado",
+        "visual": "Prévia esquemática"
+      },
+      "download": "/assets/files/roforge-vfx-cenografia-nativa/roforge-vfx-cenografia-nativa-terminal-medidor-segmentado.zip",
+      "preview": "/assets/files/roforge-vfx-cenografia-nativa/roforge-vfx-cenografia-nativa-terminal-medidor-segmentado.webp",
+      "zipBytes": 3942,
+      "zipSha256": "5e03776f50751453ac7ca56ba856c389e6d055abdd06b2366dd329c528262b88",
+      "previewSha256": "79b0cbe44761e34def64ee6129165f7aeb963142e069bca174c403c527ac9a76",
+      "membersSha256": {
+        "efeito.rbxmx": "8ec0dcd85d63798d428159f1714d8c9e310bdeea2211ac93ac896a0117c3fd70",
+        "LICENSE.txt": "0663f2b10598bea4e2f676e06e47ca318f8952ba30788b4ae59ae027cf5b18df",
+        "CREDITOS.txt": "79217b72a4592839ed2bd91e6296fd84392693ec8effa1e8e77a864202a268fa",
+        "LEIA-ME.md": "4ab48a0d90f6a2fdba6422705ece7bd4ed6cafcc7119ea180336e0bc4b1fad21",
+        "manifesto.json": "8789fd48bffe6b0239fef3152122d1b0c6b554df70f0905cd69b2d08a4e72d86"
+      }
+    }
+  ]
+}

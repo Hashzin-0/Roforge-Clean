@@ -1,0 +1,179 @@
+{
+  "schemaVersion": 1,
+  "curated": "2026-12-22",
+  "platform": "Roblox Studio",
+  "ownSkillAdditions": 1,
+  "productionCatalogChange": 0,
+  "otherKindChanges": 0,
+  "creatorDocsRevision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+  "license": "MIT",
+  "sourceStatus": "primary official technical docs as links; no text/figures/assets/samples redistributed",
+  "sources": {
+    "camera-pt.html": {
+      "url": "https://docs.blender.org/manual/pt/4.5/render/cameras.html",
+      "language": "pt",
+      "bytes": 430432,
+      "sha256": "762664d219b35277f7bb40768e3b41ec9c601263bedc9e12cba1e4762ff5a9db",
+      "delivery": "reference-only"
+    },
+    "projections-ja.html": {
+      "url": "https://docs.blender.org/manual/ja/4.5/editors/3dview/navigate/projections.html",
+      "language": "ja",
+      "bytes": 443627,
+      "sha256": "9b8047471d4beecddb3adf32a0ffe4749b8c8c58d2f052bb70c4006d2bc97176",
+      "delivery": "reference-only"
+    },
+    "film.html": {
+      "url": "https://docs.blender.org/manual/en/4.5/render/eevee/render_settings/film.html",
+      "language": "en",
+      "bytes": 413863,
+      "sha256": "51687ba4091c9f53e2f90d35c7c7e63a8fde8ae661d7b6e0d57c1deb77cd7a82",
+      "delivery": "reference-only"
+    },
+    "image-formats.html": {
+      "url": "https://docs.blender.org/manual/en/4.5/files/media/image_formats.html",
+      "language": "en",
+      "bytes": 430585,
+      "sha256": "f514e3e7da86f406abdaad19419dd98a178629fccd5c5a38991df1e6a5f079ff",
+      "delivery": "reference-only"
+    },
+    "ImageLabel.yaml": {
+      "url": "https://raw.githubusercontent.com/Roblox/creator-docs/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/ImageLabel.yaml",
+      "language": "en",
+      "bytes": 11583,
+      "sha256": "c6d304503c990788624a92f8a2f389e2133a1b573748bbb8fa4a894aa43f33c5",
+      "delivery": "reference-only"
+    },
+    "ScaleType.yaml": {
+      "url": "https://raw.githubusercontent.com/Roblox/creator-docs/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/enums/ScaleType.yaml",
+      "language": "en",
+      "bytes": 1985,
+      "sha256": "f4eb88185e5e8c565cd740943ef804eaf96ef6fd420edcd882e949276e9c0e5d",
+      "delivery": "reference-only"
+    }
+  },
+  "items": [
+    {
+      "slug": "roblox-blender-icones-ortograficos-inventario",
+      "origin": "own",
+      "tool": "Blender 4.5 LTS",
+      "goal": "enquadrar e validar PNGs de ícones estáticos a partir de modelos em uma bancada ortográfica",
+      "apis": [
+        "ImageLabel",
+        "ImageRectSize",
+        "ImageRectOffset",
+        "ScaleType.Fit",
+        "IsLoaded"
+      ],
+      "validation": "Roforge catalog, analytical controls and package only; no Blender or Roblox Studio run",
+      "unrelatedExisting": [
+        "open-game-sprite-atlas: empacotamento/recortes de mídia já feita",
+        "3d-item-creature-viewer: visualização ao vivo 3D",
+        "rodesigner-roblox-fbx-roundtrip e glTF: transporte de malhas",
+        "roblox-blender-previa-gif-tempo-paleta: tempo e animação de prévia"
+      ],
+      "filesSha256": {
+        "LICENSE.txt": "0663f2b10598bea4e2f676e06e47ca318f8952ba30788b4ae59ae027cf5b18df",
+        "SKILL.md": "b7b52e56f219fb2a71697c36e11e44b8db217faf16c0000999b91d2bd41d5002",
+        "SOURCE.md": "cf332bbc5bf67e5f0c3ae0a3bc381d2e6aefa7df098a5dfc98fa2a72db91b56e",
+        "manifest.json": "fe7f4fdda25c208bf54e066e57cd2cfbf2aafaae51eaa2e9bcc8c2ed2a630975",
+        "references/curated-references.json": "ac3e149ecbdd8ecde21628bf80d0dad54cb5fdfca1cdee0b2a09304e8013e339"
+      }
+    }
+  ],
+  "designControls": {
+    "canvasPx": 256,
+    "alphaCutoff": 16,
+    "minMarginPx": 24,
+    "spanMin": 136,
+    "spanMax": 208,
+    "controlSlotPx": [
+      48,
+      96
+    ],
+    "boxes": [
+      {
+        "name": "tall",
+        "bounds": [
+          46,
+          24,
+          210,
+          224
+        ],
+        "passes": true
+      },
+      {
+        "name": "wide",
+        "bounds": [
+          24,
+          40,
+          232,
+          203
+        ],
+        "passes": true
+      },
+      {
+        "name": "asymmetric",
+        "bounds": [
+          40,
+          30,
+          220,
+          225
+        ],
+        "passes": true
+      },
+      {
+        "name": "cropping",
+        "bounds": [
+          24,
+          34,
+          251,
+          222
+        ],
+        "passes": false
+      },
+      {
+        "name": "too-small",
+        "bounds": [
+          100,
+          100,
+          150,
+          150
+        ],
+        "passes": false
+      }
+    ],
+    "fitCases": [
+      {
+        "slot": [
+          48,
+          48
+        ],
+        "expected": [
+          48,
+          48
+        ]
+      },
+      {
+        "slot": [
+          96,
+          48
+        ],
+        "expected": [
+          48,
+          48
+        ]
+      },
+      {
+        "slot": [
+          48,
+          96
+        ],
+        "expected": [
+          48,
+          48
+        ]
+      }
+    ]
+  }
+}

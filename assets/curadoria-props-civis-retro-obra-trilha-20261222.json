@@ -1,0 +1,908 @@
+[
+  {
+    "slug": "prop-civil-retro-obra-cadeira-quebrada",
+    "title": "Cadeira de madeira com encosto quebrado",
+    "category": "3d",
+    "family": "daniel",
+    "author": "Daniel Jurys",
+    "sourceUrl": "https://daniel-jurys.itch.io/psx-derelict-furniture",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "file": "/assets/files/props-civis-retro-obra-trilha/prop-civil-retro-obra-cadeira-quebrada.zip",
+    "bytes": 18057,
+    "sha256": "682ebb851a0fe3ed4dfaf8ee43394367d1b74f71563f30014e32ddc2c10381fc",
+    "preview": "/assets/files/props-civis-retro-obra-trilha/prop-civil-retro-obra-cadeira-quebrada.webp",
+    "previewSha256": "acacef2a322487397499277ea68c5befa29d4ff6cc9e92658d088e3222fc9301",
+    "source": {
+      "author": "Daniel Jurys",
+      "theme": "mobiliário retrô",
+      "url": "https://daniel-jurys.itch.io/psx-derelict-furniture",
+      "archive": "PSX-Derelict-Furniture-Standard.zip",
+      "archiveSha256": "a15c3bec66bc13f32a8989b7db11d99dae4cf58a18d5d7fdf8a0c9902d302f36",
+      "archiveBytes": 1846518,
+      "declaredNoGenerativeAi": true,
+      "family": "daniel",
+      "sourcePath": "PSX-Derelict-Furniture-Standard/glb/chair.glb",
+      "sourceSha256": "758315c4c5d4b475f735666f306b8549b063f605d32615e6893f23cde254f894",
+      "sourceBytes": 25096,
+      "slug": "cadeira-quebrada",
+      "title": "Cadeira de madeira com encosto quebrado",
+      "description": "Móvel de sala retrô, com textura de baixa resolução, com encosto irregular e assento desbotado.",
+      "transform": "GLB do autor, preservado byte a byte.",
+      "deliverSha256": "758315c4c5d4b475f735666f306b8549b063f605d32615e6893f23cde254f894",
+      "deliverBytes": 25096,
+      "glb": {
+        "primitiveTriangleCounts": [
+          348
+        ],
+        "triangles": 348,
+        "textureCount": 1,
+        "materialCount": 1,
+        "extensionsUsed": [],
+        "binaryBytes": 23732,
+        "accessors": 4
+      }
+    },
+    "blender": {
+      "slug": "cadeira-quebrada",
+      "meshObjects": 1,
+      "triangles": 348,
+      "bounds": [
+        [
+          -0.2500000298023224,
+          -0.2500000298023224,
+          -0.0004931092262268066
+        ],
+        [
+          0.2500000298023224,
+          0.2500000298023224,
+          1.024999976158142
+        ]
+      ],
+      "dimensions": [
+        0.5000000596046448,
+        0.5000000596046448,
+        1.025493085384369
+      ],
+      "worldUnits": "Blender import world units; verify Studio scale, not a scale certification",
+      "degenerateTriangles": 0,
+      "topology": [
+        {
+          "object": "Chair",
+          "boundaryOrNonManifoldEdges": 0,
+          "zeroAreaFacesAfterWeld": 0
+        }
+      ],
+      "blenderVersion": "4.3.2"
+    },
+    "conversion": null,
+    "membersSha256": {
+      "modelo.glb": "758315c4c5d4b475f735666f306b8549b063f605d32615e6893f23cde254f894",
+      "LICENSE.txt": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "manifesto.json": "a5435b86793ef4ce5f2605e197097b6ea9c299e5cb035ed7a6240a1266d1e0dd",
+      "CREDITOS.txt": "bd69532d42d1de72f205ecfb52c32bd8624048d8ba360c080b72301d4ad25fa6",
+      "LEIA-ME.txt": "0c6e89b6a3b2d0426aa4ce5d9a51e84eba073d3b7a28bccfd47f1a77e99034d4"
+    }
+  },
+  {
+    "slug": "prop-civil-retro-obra-geladeira-enferrujada",
+    "title": "Geladeira antiga com pátina",
+    "category": "3d",
+    "family": "daniel",
+    "author": "Daniel Jurys",
+    "sourceUrl": "https://daniel-jurys.itch.io/psx-derelict-furniture",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "file": "/assets/files/props-civis-retro-obra-trilha/prop-civil-retro-obra-geladeira-enferrujada.zip",
+    "bytes": 32860,
+    "sha256": "ebfc622829822f5717b26f0804aa7bb857ced50706afd986fb7fcad12b1b37ff",
+    "preview": "/assets/files/props-civis-retro-obra-trilha/prop-civil-retro-obra-geladeira-enferrujada.webp",
+    "previewSha256": "d29cf9562c2ab8f514e34ac18a7cae53fb9de3450b20e2ea99bc2e5c9c6c8534",
+    "source": {
+      "author": "Daniel Jurys",
+      "theme": "mobiliário retrô",
+      "url": "https://daniel-jurys.itch.io/psx-derelict-furniture",
+      "archive": "PSX-Derelict-Furniture-Standard.zip",
+      "archiveSha256": "a15c3bec66bc13f32a8989b7db11d99dae4cf58a18d5d7fdf8a0c9902d302f36",
+      "archiveBytes": 1846518,
+      "declaredNoGenerativeAi": true,
+      "family": "daniel",
+      "sourcePath": "PSX-Derelict-Furniture-Standard/glb/fridge.glb",
+      "sourceSha256": "34c39d37007b424e23cf5804dfbb93747d2791a5a9886fea1a611c9692ff67ec",
+      "sourceBytes": 29324,
+      "slug": "geladeira-enferrujada",
+      "title": "Geladeira antiga com pátina",
+      "description": "Peça decorativa de cozinha com porta fechada, manchas de ferrugem estilizadas e sem marca.",
+      "transform": "GLB do autor, preservado byte a byte.",
+      "deliverSha256": "34c39d37007b424e23cf5804dfbb93747d2791a5a9886fea1a611c9692ff67ec",
+      "deliverBytes": 29324,
+      "glb": {
+        "primitiveTriangleCounts": [
+          12
+        ],
+        "triangles": 12,
+        "textureCount": 1,
+        "materialCount": 1,
+        "extensionsUsed": [],
+        "binaryBytes": 27992,
+        "accessors": 4
+      }
+    },
+    "blender": {
+      "slug": "geladeira-enferrujada",
+      "meshObjects": 1,
+      "triangles": 12,
+      "bounds": [
+        [
+          -0.42000001668930054,
+          -0.4899999797344208,
+          0.0
+        ],
+        [
+          0.42000001668930054,
+          0.4899999797344208,
+          1.9000000953674316
+        ]
+      ],
+      "dimensions": [
+        0.8400000333786011,
+        0.9799999594688416,
+        1.9000000953674316
+      ],
+      "worldUnits": "Blender import world units; verify Studio scale, not a scale certification",
+      "degenerateTriangles": 0,
+      "topology": [
+        {
+          "object": "Fridge",
+          "boundaryOrNonManifoldEdges": 0,
+          "zeroAreaFacesAfterWeld": 0
+        }
+      ],
+      "blenderVersion": "4.3.2"
+    },
+    "conversion": null,
+    "membersSha256": {
+      "modelo.glb": "34c39d37007b424e23cf5804dfbb93747d2791a5a9886fea1a611c9692ff67ec",
+      "LICENSE.txt": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "manifesto.json": "09c6a6a317fc4d766fa73be24d65a89cb26313a2903bb2f7b0e8670b96467d70",
+      "CREDITOS.txt": "3b621b30d0a8e4a445c7423ab65fee1899138327e250fb83c30c5f91ad5cb1dc",
+      "LEIA-ME.txt": "3aac0e5e0cc2d52cce5c64140a78e6356bfcb9fa698a6841d4027563569a453d"
+    }
+  },
+  {
+    "slug": "prop-civil-retro-obra-colchao-retro",
+    "title": "Colchão de quarto em estilo retrô",
+    "category": "3d",
+    "family": "daniel",
+    "author": "Daniel Jurys",
+    "sourceUrl": "https://daniel-jurys.itch.io/psx-derelict-furniture",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "file": "/assets/files/props-civis-retro-obra-trilha/prop-civil-retro-obra-colchao-retro.zip",
+    "bytes": 45510,
+    "sha256": "02e48c100d6e129a2f164a63fe8597e15d1af514f207c1680195db147069f6cb",
+    "preview": "/assets/files/props-civis-retro-obra-trilha/prop-civil-retro-obra-colchao-retro.webp",
+    "previewSha256": "9e3249be9dc999a9256df80e97a3b05e816258a6768f007f54b72c1901512589",
+    "source": {
+      "author": "Daniel Jurys",
+      "theme": "mobiliário retrô",
+      "url": "https://daniel-jurys.itch.io/psx-derelict-furniture",
+      "archive": "PSX-Derelict-Furniture-Standard.zip",
+      "archiveSha256": "a15c3bec66bc13f32a8989b7db11d99dae4cf58a18d5d7fdf8a0c9902d302f36",
+      "archiveBytes": 1846518,
+      "declaredNoGenerativeAi": true,
+      "family": "daniel",
+      "sourcePath": "PSX-Derelict-Furniture-Standard/glb/mattress.glb",
+      "sourceSha256": "11b7294cca198ea5798683e232f71817d9f737c00a8597ae21180e4bc3893078",
+      "sourceBytes": 44760,
+      "slug": "colchao-retro",
+      "title": "Colchão de quarto em estilo retrô",
+      "description": "Peça estofada de canto macio com losangos acolchoados, para cenários de casa.",
+      "transform": "GLB do autor, preservado byte a byte.",
+      "deliverSha256": "11b7294cca198ea5798683e232f71817d9f737c00a8597ae21180e4bc3893078",
+      "deliverBytes": 44760,
+      "glb": {
+        "primitiveTriangleCounts": [
+          44
+        ],
+        "triangles": 44,
+        "textureCount": 1,
+        "materialCount": 1,
+        "extensionsUsed": [],
+        "binaryBytes": 43420,
+        "accessors": 4
+      }
+    },
+    "blender": {
+      "slug": "colchao-retro",
+      "meshObjects": 1,
+      "triangles": 44,
+      "bounds": [
+        [
+          -0.9120000004768372,
+          -0.5320000052452087,
+          0.0
+        ],
+        [
+          0.9120000004768372,
+          0.5320000052452087,
+          0.15200001001358032
+        ]
+      ],
+      "dimensions": [
+        1.8240000009536743,
+        1.0640000104904175,
+        0.15200001001358032
+      ],
+      "worldUnits": "Blender import world units; verify Studio scale, not a scale certification",
+      "degenerateTriangles": 0,
+      "topology": [
+        {
+          "object": "Mattress",
+          "boundaryOrNonManifoldEdges": 0,
+          "zeroAreaFacesAfterWeld": 0
+        }
+      ],
+      "blenderVersion": "4.3.2"
+    },
+    "conversion": null,
+    "membersSha256": {
+      "modelo.glb": "11b7294cca198ea5798683e232f71817d9f737c00a8597ae21180e4bc3893078",
+      "LICENSE.txt": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "manifesto.json": "c9bd0e552730db6527cc3907c8d7823464df83d714ffcf112e125d565c2e9a60",
+      "CREDITOS.txt": "0ac02f57d66f65d3e522a6a007468f3fc1dbe0c632062501ca6cbaa33bdd5a6d",
+      "LEIA-ME.txt": "f5d268d975aed7d94de6487fa952298d8964e09a10cb544b22978071029a9443"
+    }
+  },
+  {
+    "slug": "prop-civil-retro-obra-estante-irregular",
+    "title": "Estante de madeira com prateleiras irregulares",
+    "category": "3d",
+    "family": "daniel",
+    "author": "Daniel Jurys",
+    "sourceUrl": "https://daniel-jurys.itch.io/psx-derelict-furniture",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "file": "/assets/files/props-civis-retro-obra-trilha/prop-civil-retro-obra-estante-irregular.zip",
+    "bytes": 23129,
+    "sha256": "f72f2bba335500d8898de488fbc0d62a496e254043fee222ae57097e5dd35351",
+    "preview": "/assets/files/props-civis-retro-obra-trilha/prop-civil-retro-obra-estante-irregular.webp",
+    "previewSha256": "6a81a9c2a21e505e8e33155668cf0056c7ebc9777bb977ab3fef160cab9378a7",
+    "source": {
+      "author": "Daniel Jurys",
+      "theme": "mobiliário retrô",
+      "url": "https://daniel-jurys.itch.io/psx-derelict-furniture",
+      "archive": "PSX-Derelict-Furniture-Standard.zip",
+      "archiveSha256": "a15c3bec66bc13f32a8989b7db11d99dae4cf58a18d5d7fdf8a0c9902d302f36",
+      "archiveBytes": 1846518,
+      "declaredNoGenerativeAi": true,
+      "family": "daniel",
+      "sourcePath": "PSX-Derelict-Furniture-Standard/glb/shelf.glb",
+      "sourceSha256": "e92fe67e3bcf8f5b052e3aee82e5395d1858c7942277d6dfad36bb6a3a2a549f",
+      "sourceBytes": 25976,
+      "slug": "estante-irregular",
+      "title": "Estante de madeira com prateleiras irregulares",
+      "description": "Móvel baixo de armazenamento com tábuas desgastadas e perfil assimétrico.",
+      "transform": "GLB do autor, preservado byte a byte.",
+      "deliverSha256": "e92fe67e3bcf8f5b052e3aee82e5395d1858c7942277d6dfad36bb6a3a2a549f",
+      "deliverBytes": 25976,
+      "glb": {
+        "primitiveTriangleCounts": [
+          224
+        ],
+        "triangles": 224,
+        "textureCount": 1,
+        "materialCount": 1,
+        "extensionsUsed": [],
+        "binaryBytes": 24664,
+        "accessors": 4
+      }
+    },
+    "blender": {
+      "slug": "estante-irregular",
+      "meshObjects": 1,
+      "triangles": 224,
+      "bounds": [
+        [
+          -0.19999998807907104,
+          -0.5,
+          0.0
+        ],
+        [
+          0.19999998807907104,
+          0.5,
+          1.5999999046325684
+        ]
+      ],
+      "dimensions": [
+        0.3999999761581421,
+        1.0,
+        1.5999999046325684
+      ],
+      "worldUnits": "Blender import world units; verify Studio scale, not a scale certification",
+      "degenerateTriangles": 0,
+      "topology": [
+        {
+          "object": "Shelf",
+          "boundaryOrNonManifoldEdges": 0,
+          "zeroAreaFacesAfterWeld": 0
+        }
+      ],
+      "blenderVersion": "4.3.2"
+    },
+    "conversion": null,
+    "membersSha256": {
+      "modelo.glb": "e92fe67e3bcf8f5b052e3aee82e5395d1858c7942277d6dfad36bb6a3a2a549f",
+      "LICENSE.txt": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "manifesto.json": "905c228b45c8d616d862248ec50181ba928b41c868ee4b7a68204107f7aee8ce",
+      "CREDITOS.txt": "05276a7867a9b155fe9afc927cf4aa6f8798daaf2d8d71da5f925188a5c036f3",
+      "LEIA-ME.txt": "50daf0f5c2644c438692fd7e542dd06786b674afbbd6b4ceb275ddd348da8827"
+    }
+  },
+  {
+    "slug": "prop-civil-retro-obra-vaso-planta-seca",
+    "title": "Vaso baixo com folhagem gasta",
+    "category": "3d",
+    "family": "daniel",
+    "author": "Daniel Jurys",
+    "sourceUrl": "https://daniel-jurys.itch.io/psx-derelict-furniture",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "file": "/assets/files/props-civis-retro-obra-trilha/prop-civil-retro-obra-vaso-planta-seca.zip",
+    "bytes": 18737,
+    "sha256": "987aa653b6869b3f2bcf5115bb041bc3b0e12bf17cedcfb1c2486ba188587958",
+    "preview": "/assets/files/props-civis-retro-obra-trilha/prop-civil-retro-obra-vaso-planta-seca.webp",
+    "previewSha256": "8a49363a91cf42051b766faa11d1990e808423af80b1d5f8a6a165beeb372a9e",
+    "source": {
+      "author": "Daniel Jurys",
+      "theme": "mobiliário retrô",
+      "url": "https://daniel-jurys.itch.io/psx-derelict-furniture",
+      "archive": "PSX-Derelict-Furniture-Standard.zip",
+      "archiveSha256": "a15c3bec66bc13f32a8989b7db11d99dae4cf58a18d5d7fdf8a0c9902d302f36",
+      "archiveBytes": 1846518,
+      "declaredNoGenerativeAi": true,
+      "family": "daniel",
+      "sourcePath": "PSX-Derelict-Furniture-Standard/glb/vase.glb",
+      "sourceSha256": "aeb035e55d94d056685bc8a977b9c205df1f1c72dc9bf5aeb62f80f75e995a06",
+      "sourceBytes": 19796,
+      "slug": "vaso-planta-seca",
+      "title": "Vaso baixo com folhagem gasta",
+      "description": "Adereço de interior com vaso de tom terroso e folhagem opaca de aparência envelhecida, para vestir um cenário.",
+      "transform": "GLB do autor, preservado byte a byte.",
+      "deliverSha256": "aeb035e55d94d056685bc8a977b9c205df1f1c72dc9bf5aeb62f80f75e995a06",
+      "deliverBytes": 19796,
+      "glb": {
+        "primitiveTriangleCounts": [
+          242
+        ],
+        "triangles": 242,
+        "textureCount": 1,
+        "materialCount": 1,
+        "extensionsUsed": [],
+        "binaryBytes": 18436,
+        "accessors": 4
+      }
+    },
+    "blender": {
+      "slug": "vaso-planta-seca",
+      "meshObjects": 1,
+      "triangles": 242,
+      "bounds": [
+        [
+          -0.18015125393867493,
+          -0.17549262940883636,
+          -7.450580596923828e-09
+        ],
+        [
+          0.12400339543819427,
+          0.20275752246379852,
+          0.2885266840457916
+        ]
+      ],
+      "dimensions": [
+        0.3041546493768692,
+        0.3782501518726349,
+        0.2885266914963722
+      ],
+      "worldUnits": "Blender import world units; verify Studio scale, not a scale certification",
+      "degenerateTriangles": 0,
+      "topology": [
+        {
+          "object": "Vase",
+          "boundaryOrNonManifoldEdges": 0,
+          "zeroAreaFacesAfterWeld": 0
+        }
+      ],
+      "blenderVersion": "4.3.2"
+    },
+    "conversion": null,
+    "membersSha256": {
+      "modelo.glb": "aeb035e55d94d056685bc8a977b9c205df1f1c72dc9bf5aeb62f80f75e995a06",
+      "LICENSE.txt": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "manifesto.json": "bdbbf7af5cfb541eb2439f017ae9f42a9503d8862ec21e81bb9fb6812a7fc21f",
+      "CREDITOS.txt": "07e5614be2b5c0b56f108d93028ba9a637d9275934ab55f90d8644babf793522",
+      "LEIA-ME.txt": "0400d26a7831298d41ef97845614d24ffd46415f9455c74fa2af6caeb1fbf704"
+    }
+  },
+  {
+    "slug": "prop-civil-retro-obra-travessa-wicket",
+    "title": "Travessa de wicket de críquete",
+    "category": "3d",
+    "family": "nrgs",
+    "author": "nrgs (NRG Studios)",
+    "sourceUrl": "https://nrgs.itch.io/lp-cricket-model-pack",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "file": "/assets/files/props-civis-retro-obra-trilha/prop-civil-retro-obra-travessa-wicket.zip",
+    "bytes": 106501,
+    "sha256": "88ec3c3da8a97b8e9994638d5f67df35b6ee81cde6b0510be9193873475ff4e0",
+    "preview": "/assets/files/props-civis-retro-obra-trilha/prop-civil-retro-obra-travessa-wicket.webp",
+    "previewSha256": "301aa9e67e9ca234d23ae44943992f5b49e36a088301e165dea691b7c573b346",
+    "source": {
+      "author": "nrgs (NRG Studios)",
+      "theme": "esporte recreativo",
+      "url": "https://nrgs.itch.io/lp-cricket-model-pack",
+      "archive": "Cricket_LP_model_pack_free_version.zip",
+      "archiveSha256": "a83db3df61fe356d496d9cf12526ec2d4f5e7a968022034ebb661690d597b4ca",
+      "archiveBytes": 5372434,
+      "declaredNoGenerativeAi": true,
+      "family": "nrgs",
+      "sourcePath": "Cricket/models/cricket_glTF/cricket_bail.glb",
+      "sourceSha256": "fb01e954712fe9330e18522ed48dceedb1761b9322ca33a515c835fc239eb263",
+      "sourceBytes": 114444,
+      "slug": "travessa-wicket",
+      "title": "Travessa de wicket de críquete",
+      "description": "Travessa de madeira para montar o wicket de um minijogo de críquete, sem interação incluída.",
+      "transform": "GLB do autor, preservado byte a byte.",
+      "sourceNotice": "Cricket/README.txt",
+      "deliverSha256": "fb01e954712fe9330e18522ed48dceedb1761b9322ca33a515c835fc239eb263",
+      "deliverBytes": 114444,
+      "glb": {
+        "primitiveTriangleCounts": [
+          380
+        ],
+        "triangles": 380,
+        "textureCount": 1,
+        "materialCount": 1,
+        "extensionsUsed": [],
+        "binaryBytes": 113024,
+        "accessors": 4
+      }
+    },
+    "blender": {
+      "slug": "travessa-wicket",
+      "meshObjects": 1,
+      "triangles": 380,
+      "bounds": [
+        [
+          -0.06171699985861778,
+          -0.013000000268220901,
+          -0.013000001199543476
+        ],
+        [
+          0.06171662360429764,
+          0.013000000268220901,
+          0.013000001199543476
+        ]
+      ],
+      "dimensions": [
+        0.12343362346291542,
+        0.026000000536441803,
+        0.026000002399086952
+      ],
+      "worldUnits": "Blender import world units; verify Studio scale, not a scale certification",
+      "degenerateTriangles": 0,
+      "topology": [
+        {
+          "object": "bail-col",
+          "boundaryOrNonManifoldEdges": 0,
+          "zeroAreaFacesAfterWeld": 0
+        }
+      ],
+      "blenderVersion": "4.3.2"
+    },
+    "conversion": null,
+    "membersSha256": {
+      "modelo.glb": "fb01e954712fe9330e18522ed48dceedb1761b9322ca33a515c835fc239eb263",
+      "LICENSE.txt": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "manifesto.json": "1382cd89e2813ff1bfde2acc327a7ea48da1a9c568626a91cec84e1795968a37",
+      "AVISO-ORIGINAL.txt": "86db4ef87095d67a2f4975b385ff8112f69be625544ef9a7fc366e99117105c3",
+      "CREDITOS.txt": "7136858ee1e21bb826821ed444888f9dff4c947b6a5925f0e9451f8fb264e73b",
+      "LEIA-ME.txt": "d09019d81224206ad817c4669efe26db4ef332f087a61d3481eb1617e80a1206"
+    }
+  },
+  {
+    "slug": "prop-civil-retro-obra-carrinho-mao",
+    "title": "Carrinho de mão de obra",
+    "category": "3d",
+    "family": "ankers",
+    "author": "Anker's Assets",
+    "sourceUrl": "https://ankersassets.itch.io/low-poly-construction-pack",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "file": "/assets/files/props-civis-retro-obra-trilha/prop-civil-retro-obra-carrinho-mao.zip",
+    "bytes": 42427,
+    "sha256": "fae83b854d0d1ab1a54e506b5fb0016193980c21f2f1aac1cd2fef9dadedde92",
+    "preview": "/assets/files/props-civis-retro-obra-trilha/prop-civil-retro-obra-carrinho-mao.webp",
+    "previewSha256": "7827fce16fd8c55b9ca7112b405e7eaf930135899489357a984d5d177c9b483a",
+    "source": {
+      "author": "Anker's Assets",
+      "theme": "obras civis",
+      "url": "https://ankersassets.itch.io/low-poly-construction-pack",
+      "archive": "Low Poly Construction.zip",
+      "archiveSha256": "f2728591f07f501980751b9616124f14c20d19586e35f0614f5ca969f5ac5db6",
+      "archiveBytes": 2457738,
+      "declaredNoGenerativeAi": true,
+      "family": "ankers",
+      "sourcePath": "Low Poly Construction/Wheelbarrow.fbx",
+      "sourceSha256": "a03138072515c0bc5d3976bf1b56e42928e9d6e758a89050bdc7ec6049e1efe3",
+      "sourceBytes": 62460,
+      "slug": "carrinho-mao",
+      "title": "Carrinho de mão de obra",
+      "description": "Peça civil de transporte com caçamba, roda e alças, sem simulação de carga.",
+      "transform": "Seleção de um modelo FBX, recentrado e exportado como GLB pelo Blender; materiais próprios mantidos.",
+      "deliverSha256": "79fa65e4f61107aae06febf6b9fe930594fe1ae52506ebe8e99662b325bc4ca9",
+      "deliverBytes": 104392,
+      "glb": {
+        "primitiveTriangleCounts": [
+          78,
+          998,
+          452
+        ],
+        "triangles": 1528,
+        "textureCount": 0,
+        "materialCount": 3,
+        "extensionsUsed": [],
+        "binaryBytes": 101264,
+        "accessors": 12
+      }
+    },
+    "blender": {
+      "slug": "carrinho-mao",
+      "meshObjects": 1,
+      "triangles": 1528,
+      "bounds": [
+        [
+          -0.5416505336761475,
+          -1.2301084995269775,
+          -5.960464477539063e-08
+        ],
+        [
+          0.5416505336761475,
+          1.2301082611083984,
+          0.988602340221405
+        ]
+      ],
+      "dimensions": [
+        1.083301067352295,
+        2.460216760635376,
+        0.9886023998260498
+      ],
+      "worldUnits": "Blender import world units; verify Studio scale, not a scale certification",
+      "degenerateTriangles": 0,
+      "topology": [
+        {
+          "object": "Wheelbarrow",
+          "boundaryOrNonManifoldEdges": 0,
+          "zeroAreaFacesAfterWeld": 0
+        }
+      ],
+      "blenderVersion": "4.3.2"
+    },
+    "conversion": {
+      "slug": "carrinho-mao",
+      "sourceNodes": [
+        "Wheelbarrow"
+      ],
+      "dimensions": [
+        1.083301067352295,
+        2.460216760635376,
+        0.9886024594306946
+      ],
+      "version": "4.3.2",
+      "recenterOffset": [
+        0.0,
+        0.3700047433376312,
+        -0.424546480178833
+      ]
+    },
+    "membersSha256": {
+      "modelo.glb": "79fa65e4f61107aae06febf6b9fe930594fe1ae52506ebe8e99662b325bc4ca9",
+      "LICENSE.txt": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "manifesto.json": "e16a29781e21d52666b32b7c7b11acb90d93e82c1c0335e975ac6bad1d0bd21f",
+      "CREDITOS.txt": "ab0ff59a4f54672bb8acb44728e83d2792b1e623ce23d6bb9bfe11c1dfad7128",
+      "LEIA-ME.txt": "bf353936691ae3ff56215114d53ab38c160ae2ae5fb1560d82b96f76b0ec7283"
+    }
+  },
+  {
+    "slug": "prop-civil-retro-obra-refletor-obra",
+    "title": "Refletor portátil de obra",
+    "category": "3d",
+    "family": "ankers",
+    "author": "Anker's Assets",
+    "sourceUrl": "https://ankersassets.itch.io/low-poly-construction-pack",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "file": "/assets/files/props-civis-retro-obra-trilha/prop-civil-retro-obra-refletor-obra.zip",
+    "bytes": 24805,
+    "sha256": "167c58950e8d32746a9f028ef17e6b706ac054dfd62d5ea75aac873ab1330a67",
+    "preview": "/assets/files/props-civis-retro-obra-trilha/prop-civil-retro-obra-refletor-obra.webp",
+    "previewSha256": "1074943bbd1ee563f1e49d2b2ca148f9138ba9dd23794ddc04a62175c283fd10",
+    "source": {
+      "author": "Anker's Assets",
+      "theme": "obras civis",
+      "url": "https://ankersassets.itch.io/low-poly-construction-pack",
+      "archive": "Low Poly Construction.zip",
+      "archiveSha256": "f2728591f07f501980751b9616124f14c20d19586e35f0614f5ca969f5ac5db6",
+      "archiveBytes": 2457738,
+      "declaredNoGenerativeAi": true,
+      "family": "ankers",
+      "sourcePath": "Low Poly Construction/Work Light A.fbx",
+      "sourceSha256": "7368892899fe8c08d23acc88b16f397c34369140422e1008aad88e7d278fa1a4",
+      "sourceBytes": 43644,
+      "slug": "refletor-obra",
+      "title": "Refletor portátil de obra",
+      "description": "Modelo de luz de trabalho com suporte próprio, sem emissão nem lógica de acionamento incluídas.",
+      "transform": "Seleção de um modelo FBX, recentrado e exportado como GLB pelo Blender; materiais próprios mantidos.",
+      "deliverSha256": "46d4aef6d204062622d6730d4e3e6eab3a2541105c90aef721bb830d2d2020e8",
+      "deliverBytes": 71440,
+      "glb": {
+        "primitiveTriangleCounts": [
+          264,
+          706,
+          2
+        ],
+        "triangles": 972,
+        "textureCount": 0,
+        "materialCount": 3,
+        "extensionsUsed": [],
+        "binaryBytes": 68296,
+        "accessors": 12
+      }
+    },
+    "blender": {
+      "slug": "refletor-obra",
+      "meshObjects": 1,
+      "triangles": 972,
+      "bounds": [
+        [
+          -0.25387609004974365,
+          -0.3902795612812042,
+          5.960464477539063e-08
+        ],
+        [
+          0.25387609004974365,
+          0.390279620885849,
+          0.8947022557258606
+        ]
+      ],
+      "dimensions": [
+        0.5077521800994873,
+        0.7805591821670532,
+        0.8947021961212158
+      ],
+      "worldUnits": "Blender import world units; verify Studio scale, not a scale certification",
+      "degenerateTriangles": 0,
+      "topology": [
+        {
+          "object": "Work LIght A",
+          "boundaryOrNonManifoldEdges": 0,
+          "zeroAreaFacesAfterWeld": 0
+        }
+      ],
+      "blenderVersion": "4.3.2"
+    },
+    "conversion": {
+      "slug": "refletor-obra",
+      "sourceNodes": [
+        "Work LIght A"
+      ],
+      "dimensions": [
+        0.5077521800994873,
+        0.7805591821670532,
+        0.8947022557258606
+      ],
+      "version": "4.3.2",
+      "recenterOffset": [
+        0.026842579245567322,
+        -0.0015232264995574951,
+        -0.23954276740550995
+      ]
+    },
+    "membersSha256": {
+      "modelo.glb": "46d4aef6d204062622d6730d4e3e6eab3a2541105c90aef721bb830d2d2020e8",
+      "LICENSE.txt": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "manifesto.json": "fedc3b0e89cb1fb45263806f8a347dabfc97caefd66ebae02c1168128e5d4803",
+      "CREDITOS.txt": "1f504b2914c8904a66a5ff09bd23a729dc5637007c0b9f41b1c6c3b9ee688b20",
+      "LEIA-ME.txt": "eb3c5ab1c1a8eaf1653ea1126a8d374fac213e5ece1506c16fb58ffb879b1ab3"
+    }
+  },
+  {
+    "slug": "prop-civil-retro-obra-radio-obra",
+    "title": "Rádio portátil de canteiro",
+    "category": "3d",
+    "family": "ankers",
+    "author": "Anker's Assets",
+    "sourceUrl": "https://ankersassets.itch.io/low-poly-construction-pack",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "file": "/assets/files/props-civis-retro-obra-trilha/prop-civil-retro-obra-radio-obra.zip",
+    "bytes": 10007,
+    "sha256": "3c21db57c83433424e15376c339c2fed4fe4668740b51aae57afb3bc0feae043",
+    "preview": "/assets/files/props-civis-retro-obra-trilha/prop-civil-retro-obra-radio-obra.webp",
+    "previewSha256": "8a351157c4193d3b928324ebfab0a417782a3f3a8cd7b009c9a88c9407a03fdf",
+    "source": {
+      "author": "Anker's Assets",
+      "theme": "obras civis",
+      "url": "https://ankersassets.itch.io/low-poly-construction-pack",
+      "archive": "Low Poly Construction.zip",
+      "archiveSha256": "f2728591f07f501980751b9616124f14c20d19586e35f0614f5ca969f5ac5db6",
+      "archiveBytes": 2457738,
+      "declaredNoGenerativeAi": true,
+      "family": "ankers",
+      "sourcePath": "Low Poly Construction/Radio.fbx",
+      "sourceSha256": "b280acf8dc6c6c0d905299621a14d7134e73da792da113d4bbb50a57eefe8ffa",
+      "sourceBytes": 21420,
+      "slug": "radio-obra",
+      "title": "Rádio portátil de canteiro",
+      "description": "Adereço estático com carcaça, antena e botão para cenários de obra, sem áudio nem marca.",
+      "transform": "Seleção de um modelo FBX, recentrado e exportado como GLB pelo Blender; materiais próprios mantidos.",
+      "deliverSha256": "d3dadf8f03e7ce04e04456dfe6d30d3d8fd9bdb1db56c752c7f09104e0ed2ccc",
+      "deliverBytes": 15824,
+      "glb": {
+        "primitiveTriangleCounts": [
+          150,
+          2,
+          44
+        ],
+        "triangles": 196,
+        "textureCount": 0,
+        "materialCount": 3,
+        "extensionsUsed": [],
+        "binaryBytes": 12696,
+        "accessors": 12
+      }
+    },
+    "blender": {
+      "slug": "radio-obra",
+      "meshObjects": 1,
+      "triangles": 196,
+      "bounds": [
+        [
+          -0.04765808582305908,
+          -0.0689995139837265,
+          1.4901161193847656e-08
+        ],
+        [
+          0.04765808582305908,
+          0.06899955868721008,
+          0.46424978971481323
+        ]
+      ],
+      "dimensions": [
+        0.09531617164611816,
+        0.13799907267093658,
+        0.46424977481365204
+      ],
+      "worldUnits": "Blender import world units; verify Studio scale, not a scale certification",
+      "degenerateTriangles": 0,
+      "topology": [
+        {
+          "object": "Radio",
+          "boundaryOrNonManifoldEdges": 0,
+          "zeroAreaFacesAfterWeld": 0
+        }
+      ],
+      "blenderVersion": "4.3.2"
+    },
+    "conversion": {
+      "slug": "radio-obra",
+      "sourceNodes": [
+        "Radio"
+      ],
+      "dimensions": [
+        0.09531617164611816,
+        0.13799911737442017,
+        0.46424978971481323
+      ],
+      "version": "4.3.2",
+      "recenterOffset": [
+        -0.008154379203915596,
+        0.0014020390808582306,
+        -0.2301972508430481
+      ]
+    },
+    "membersSha256": {
+      "modelo.glb": "d3dadf8f03e7ce04e04456dfe6d30d3d8fd9bdb1db56c752c7f09104e0ed2ccc",
+      "LICENSE.txt": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "manifesto.json": "8b8d2b9d7389353cbfcddf1eb4ba41f40ed44b84729059e88ba502f4ddff3431",
+      "CREDITOS.txt": "92aa2e0d2d651ab6452177257b46ece44d84e7dd13190413a26594df5bfa30f8",
+      "LEIA-ME.txt": "441572467f1e851a1cb3586383396fa1599d5c444ddd454a18bdb6125ebc1cdc"
+    }
+  },
+  {
+    "slug": "prop-civil-retro-obra-placa-direcional",
+    "title": "Placa de trilha em madeira",
+    "category": "3d",
+    "family": "signs",
+    "author": "saadstorm",
+    "sourceUrl": "https://saadstorm.itch.io/sign-posts",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "file": "/assets/files/props-civis-retro-obra-trilha/prop-civil-retro-obra-placa-direcional.zip",
+    "bytes": 6189,
+    "sha256": "6d74557c6cc59a655d3ac11016b34d71ec39c9b255750376fe5bdb6f1dac2c83",
+    "preview": "/assets/files/props-civis-retro-obra-trilha/prop-civil-retro-obra-placa-direcional.webp",
+    "previewSha256": "0be251da10e4114a86a86595c95f7d9ff7941aa251f3bc32201b927d156b7e2c",
+    "source": {
+      "author": "saadstorm",
+      "theme": "sinalização ambiental",
+      "url": "https://saadstorm.itch.io/sign-posts",
+      "archive": "sign_post_1.glb",
+      "archiveSha256": "a288660ecea73b1a6d590c38158fcef6662f8b6684a4c253dfd0ce25d9f2746a",
+      "archiveBytes": 3436,
+      "declaredNoGenerativeAi": true,
+      "family": "signs",
+      "sourcePath": "sign_post_1.glb",
+      "sourceSha256": "a288660ecea73b1a6d590c38158fcef6662f8b6684a4c253dfd0ce25d9f2746a",
+      "sourceBytes": 3436,
+      "slug": "placa-direcional",
+      "title": "Placa de trilha em madeira",
+      "description": "Marcador ambiental com grafismos decorativos, para indicar uma trilha ou rota em jogo.",
+      "transform": "GLB do autor, preservado byte a byte.",
+      "deliverSha256": "a288660ecea73b1a6d590c38158fcef6662f8b6684a4c253dfd0ce25d9f2746a",
+      "deliverBytes": 3436,
+      "glb": {
+        "primitiveTriangleCounts": [
+          24
+        ],
+        "triangles": 24,
+        "textureCount": 1,
+        "materialCount": 1,
+        "extensionsUsed": [],
+        "binaryBytes": 2020,
+        "accessors": 4
+      }
+    },
+    "blender": {
+      "slug": "placa-direcional",
+      "meshObjects": 1,
+      "triangles": 24,
+      "bounds": [
+        [
+          -0.30000004172325134,
+          -0.02726643532514572,
+          -0.500221848487854
+        ],
+        [
+          0.30000004172325134,
+          0.02726643532514572,
+          0.9999999403953552
+        ]
+      ],
+      "dimensions": [
+        0.6000000834465027,
+        0.05453287065029144,
+        1.5002217888832092
+      ],
+      "worldUnits": "Blender import world units; verify Studio scale, not a scale certification",
+      "degenerateTriangles": 0,
+      "topology": [
+        {
+          "object": "Base",
+          "boundaryOrNonManifoldEdges": 0,
+          "zeroAreaFacesAfterWeld": 0
+        }
+      ],
+      "blenderVersion": "4.3.2"
+    },
+    "conversion": null,
+    "membersSha256": {
+      "modelo.glb": "a288660ecea73b1a6d590c38158fcef6662f8b6684a4c253dfd0ce25d9f2746a",
+      "LICENSE.txt": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "manifesto.json": "06e764fb4049fdac8cadea393ddf72d8abdbd3bc852de0fe66c7d47b8aac809e",
+      "CREDITOS.txt": "dfc885618eb489d0564964074cf329614af0bfdc97ec787b0a7a5d49e7a9999d",
+      "LEIA-ME.txt": "752d6bf039db23f8caac897166667ddf931a66f7447354bd11673a2b9acb1d15"
+    }
+  }
+]

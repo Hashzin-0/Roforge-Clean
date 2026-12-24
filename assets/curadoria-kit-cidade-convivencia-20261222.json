@@ -1,0 +1,146 @@
+{
+  "sourceCommit": "4545073dfe82620e6ebaf4173121d79f39f48e3f",
+  "sourceCatalogUrl": "https://github.com/kayquer/kit-cidade-lowpoly/blob/4545073dfe82620e6ebaf4173121d79f39f48e3f/models/catalogo.json",
+  "sourceLicenseUrl": "https://github.com/kayquer/kit-cidade-lowpoly/blob/4545073dfe82620e6ebaf4173121d79f39f48e3f/LICENSE",
+  "sourceCitationUrl": "https://github.com/kayquer/kit-cidade-lowpoly/blob/4545073dfe82620e6ebaf4173121d79f39f48e3f/CITATION.cff",
+  "license": "CC0-1.0",
+  "licenseFile": "/assets/files/kit-cidade-convivencia-cc0/LICENSE.txt",
+  "licenseSha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+  "citationFile": "/assets/files/kit-cidade-convivencia-cc0/CITATION.cff",
+  "citationSha256": "d036cc24e2891fad4b8af777ee49f558344e09ff5b88c0a1990d953672cc335d",
+  "originalGlbs": true,
+  "studioTested": false,
+  "dedup": {
+    "sourcePathAgainstCatalog": true,
+    "fileAndPositionsAgainstManifests": 281,
+    "sixIsometricPreviewsCompared": true
+  },
+  "items": [
+    {
+      "slug": "kit-cidade-convivencia-feira-livre",
+      "category": "3d",
+      "sourcePath": "models/comercial/feira_livre.glb",
+      "sourceUrl": "https://github.com/kayquer/kit-cidade-lowpoly/blob/4545073dfe82620e6ebaf4173121d79f39f48e3f/models/comercial/feira_livre.glb",
+      "title": "Feira livre",
+      "file": "/assets/files/kit-cidade-convivencia-cc0/kit-cidade-convivencia-feira-livre.glb",
+      "preview": "/assets/files/kit-cidade-convivencia-cc0/kit-cidade-convivencia-feira-livre.webp",
+      "bytes": 94832,
+      "sha256": "0fae83e93e9f7ab1f66559f24b3e4889d97a0242e7905ab59abc52ac0f6e397f",
+      "previewSha256": "c25da83a7201fc6a289b36c40d6b40b7d67fe7bec1597c6a8746a2dee96b6239",
+      "positionSha256": "abe93fca1776f755b629b50c57e764f858509aa9f4bc6bc8d96b02f0f7ab52cf",
+      "triangles": 1444,
+      "vertices": 2980,
+      "dimensions": [
+        3.9,
+        3.9,
+        1.2
+      ],
+      "meshes": 1
+    },
+    {
+      "slug": "kit-cidade-convivencia-praca-pedagio",
+      "category": "3d",
+      "sourcePath": "models/ruas/praca_pedagio.glb",
+      "sourceUrl": "https://github.com/kayquer/kit-cidade-lowpoly/blob/4545073dfe82620e6ebaf4173121d79f39f48e3f/models/ruas/praca_pedagio.glb",
+      "title": "Praça de pedágio",
+      "file": "/assets/files/kit-cidade-convivencia-cc0/kit-cidade-convivencia-praca-pedagio.glb",
+      "preview": "/assets/files/kit-cidade-convivencia-cc0/kit-cidade-convivencia-praca-pedagio.webp",
+      "bytes": 62184,
+      "sha256": "1e9d15f705bc7b15419ec6e5ea83a30b978b2e08617f2b95d7a90812bd475b6c",
+      "previewSha256": "b6c1259196a6458d7192792e465f95fdbb1f5432b73745468f0d33623a5886e8",
+      "positionSha256": "d28615cee292d3368305c537805444d3654aca37da5d5a0b61858a8e5bd84ae1",
+      "triangles": 924,
+      "vertices": 1944,
+      "dimensions": [
+        2.0,
+        2.0,
+        1.08
+      ],
+      "meshes": 1
+    },
+    {
+      "slug": "kit-cidade-convivencia-quiosque-churrasqueira",
+      "category": "3d",
+      "sourcePath": "models/anexos/quiosque_churrasqueira.glb",
+      "sourceUrl": "https://github.com/kayquer/kit-cidade-lowpoly/blob/4545073dfe82620e6ebaf4173121d79f39f48e3f/models/anexos/quiosque_churrasqueira.glb",
+      "title": "Quiosque com churrasqueira",
+      "file": "/assets/files/kit-cidade-convivencia-cc0/kit-cidade-convivencia-quiosque-churrasqueira.glb",
+      "preview": "/assets/files/kit-cidade-convivencia-cc0/kit-cidade-convivencia-quiosque-churrasqueira.webp",
+      "bytes": 54512,
+      "sha256": "503337452568def59991333ccf42a04ad8600ef59622b6da0c6e516694ce27a0",
+      "previewSha256": "9e3bd8072c35326d9bad0f1bced744ac96be985a2e5c5cedb65bf715ea17ee02",
+      "positionSha256": "3810cebe20e2661d79fc320cbcd071f8f75328b4a126e9790dcb3e023377e0f0",
+      "triangles": 796,
+      "vertices": 1698,
+      "dimensions": [
+        1.36,
+        1.12,
+        1.15
+      ],
+      "meshes": 1
+    },
+    {
+      "slug": "kit-cidade-convivencia-igreja-matriz",
+      "category": "3d",
+      "sourcePath": "models/publicos/igreja_matriz.glb",
+      "sourceUrl": "https://github.com/kayquer/kit-cidade-lowpoly/blob/4545073dfe82620e6ebaf4173121d79f39f48e3f/models/publicos/igreja_matriz.glb",
+      "title": "Igreja matriz",
+      "file": "/assets/files/kit-cidade-convivencia-cc0/kit-cidade-convivencia-igreja-matriz.glb",
+      "preview": "/assets/files/kit-cidade-convivencia-cc0/kit-cidade-convivencia-igreja-matriz.webp",
+      "bytes": 78980,
+      "sha256": "1fcba3ad65567c7a183e2ccca9840f02f2e3d8336dc0b384ab29192764d7692f",
+      "previewSha256": "f9c28a39726098c61aede34e1a9cb3fab3dc5d73edb7f208e913be7858c22950",
+      "positionSha256": "9d88b5a86e0c3ed99672c4c8df27d534b876868fac6266f6281dc25b5b63f8eb",
+      "triangles": 1200,
+      "vertices": 2492,
+      "dimensions": [
+        4.0,
+        4.0,
+        2.64
+      ],
+      "meshes": 1
+    },
+    {
+      "slug": "kit-cidade-convivencia-parque-linear",
+      "category": "3d",
+      "sourcePath": "models/parques/parque_linear.glb",
+      "sourceUrl": "https://github.com/kayquer/kit-cidade-lowpoly/blob/4545073dfe82620e6ebaf4173121d79f39f48e3f/models/parques/parque_linear.glb",
+      "title": "Parque linear",
+      "file": "/assets/files/kit-cidade-convivencia-cc0/kit-cidade-convivencia-parque-linear.glb",
+      "preview": "/assets/files/kit-cidade-convivencia-cc0/kit-cidade-convivencia-parque-linear.webp",
+      "bytes": 66752,
+      "sha256": "c89fd9ec5e4ed1479cff01099f75ee150840f57ed9f57d6e5df35641ad51070e",
+      "previewSha256": "dbccaa167882abf3e3638ced96cb49ad162a9baf3bef0f60a3b48623b8b06d80",
+      "positionSha256": "c5c3228a545b0a79d7afef7abe9095f4d0070866a45e3cc51e3253b2e32bdd16",
+      "triangles": 900,
+      "vertices": 2094,
+      "dimensions": [
+        6.0,
+        6.0,
+        1.365
+      ],
+      "meshes": 1
+    },
+    {
+      "slug": "kit-cidade-convivencia-palafitas",
+      "category": "3d",
+      "sourcePath": "models/residencial/palafitas.glb",
+      "sourceUrl": "https://github.com/kayquer/kit-cidade-lowpoly/blob/4545073dfe82620e6ebaf4173121d79f39f48e3f/models/residencial/palafitas.glb",
+      "title": "Casas sobre palafitas",
+      "file": "/assets/files/kit-cidade-convivencia-cc0/kit-cidade-convivencia-palafitas.glb",
+      "preview": "/assets/files/kit-cidade-convivencia-cc0/kit-cidade-convivencia-palafitas.webp",
+      "bytes": 87672,
+      "sha256": "f2a44d768e7d3fd6368338933ba28af8c9c3af27b77a2fdd4aa50ac2bc3fa635",
+      "previewSha256": "a51116451f966acc12a19819b1022753ab0c64f510da72e6affe2aa08ac553e6",
+      "positionSha256": "d4f05b6a1953bcf78449bf5339bd10c791dad426f00d84aa5b29d99e7f9fae25",
+      "triangles": 1378,
+      "vertices": 2784,
+      "dimensions": [
+        2.0,
+        2.0,
+        1.0
+      ],
+      "meshes": 1
+    }
+  ]
+}

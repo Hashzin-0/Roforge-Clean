@@ -1,0 +1,219 @@
+{
+  "schemaVersion": 1,
+  "source": {
+    "author": "Popiz",
+    "url": "https://opengameart.org/content/creature-pack",
+    "archiveUrl": "https://opengameart.org/sites/default/files/creatures.zip",
+    "archiveBytes": 328118,
+    "archiveSha256": "988cb5e5144616664198f4599823d879da05ecfc2c495f72cba3a2370e8b9cd8",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "pack": {
+    "path": "public/assets/files/popiz-criaturas-cc0/criaturas.zip",
+    "bytes": 145655,
+    "sha256": "3b9b2ae42b78cea8f93ce6961517f08c33db0f622c25be2cf243c84319bf4d9f"
+  },
+  "items": [
+    {
+      "slug": "popiz-criatura-viscosa",
+      "title": "Criatura viscosa verde",
+      "category": "2d",
+      "sourceMember": "blob.zip",
+      "frames": [
+        {
+          "path": "walk1.png",
+          "originalSha256": "4de51895efef9a5c1278ac137562ae90cd6bb36de64c35db5269871c8205ddde",
+          "rgbaSha256": "28b53d1a6b2a909ea106dc2c5387bc7e274a0ab46bdb8b500e3138addcc3733b",
+          "frame": 1
+        },
+        {
+          "path": "walk2.png",
+          "originalSha256": "6d17f269e627ff6c6553e2861c4d78a2e792209ca007a1314292a93c9bd916c6",
+          "rgbaSha256": "823002fd760e6207379237aaec8818838b9b3c3b03aad8d947f457ff0a10019f",
+          "frame": 2
+        },
+        {
+          "path": "walk3.png",
+          "originalSha256": "d0c8b0c099af983965bf45df3a74619e0dd8fae514977eb0e8cc174913b26295",
+          "rgbaSha256": "418ca18c86f2a5f65db09f27e26d3dfbd1d9bbbff744a7872b3b3dd45bea5015",
+          "frame": 3
+        },
+        {
+          "path": "walk4.png",
+          "originalSha256": "ec5b45ee9c8c1bcf8fb50845e1269b7bce689da7295c1d1cd3b0815ed1d2b4bd",
+          "rgbaSha256": "15d92c6e8f699d6043a017112d1e255fbb109da10dffecd2c2571cb108844537",
+          "frame": 4
+        }
+      ],
+      "atlasSha256": "c4b4fd97589cbe9161b5907e5d5c168d3200d957d8c61a65c3d67c206284d99f",
+      "atlasSize": [
+        256,
+        64
+      ],
+      "previewPath": "public/assets/files/popiz-criaturas-cc0/popiz-criatura-viscosa.png",
+      "previewSha256": "b3d71c30a20d2b94d7b21cdbedb19abc3898cfe134fc45d4a593c89f81d4cd49",
+      "bytes": 51247,
+      "sha256": "d7954cfe593dadb07be2cca147918c1ce59e387fbaa2b831d2b51628d9eae378",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/popiz-criaturas-cc0/criaturas.zip",
+        "offset": 56,
+        "compressed": 42690,
+        "method": 8,
+        "bytes": 51247,
+        "sha256": "d7954cfe593dadb07be2cca147918c1ce59e387fbaa2b831d2b51628d9eae378"
+      }
+    },
+    {
+      "slug": "popiz-criatura-chifruda",
+      "title": "Criatura chifruda ereta",
+      "category": "2d",
+      "sourceMember": "demon.zip",
+      "frames": [
+        {
+          "path": "walk1.png",
+          "originalSha256": "fccd88d00f0756dd0b64b0fe4a6fa749e1eda45c7a4352a19dca34d4be3ba135",
+          "rgbaSha256": "00a0119682e27c935a892316a76a88242c51e4f6bcfe667415d447d40a340693",
+          "frame": 1
+        },
+        {
+          "path": "walk2.png",
+          "originalSha256": "3ff7c5bda1ec9c41f5a5b989d1177c3bdcdea9b157a6fc207fc37fbc64f8c0c9",
+          "rgbaSha256": "f412f5fa8562f6d0371c11592ded4253d88f21c558bae96d4d8cf3805850c158",
+          "frame": 2
+        },
+        {
+          "path": "walk3.png",
+          "originalSha256": "2a0ec7ddf13a4848916aae120b48f1ca32a438d0896d30d857032cbc38c0a9c5",
+          "rgbaSha256": "85982b20cb29514e8819a44af043987974f5a49c1310260dbf76fb5e247f59f7",
+          "frame": 3
+        },
+        {
+          "path": "walk4.png",
+          "originalSha256": "8c81b1e67f32d8bcc470b16a6224482ebb7c229816fa6b161d68260224a21f83",
+          "rgbaSha256": "5ca005627a1c6232d3ef2680d415a81016ea6b6298bf95d3058bb4e2c37417ef",
+          "frame": 4
+        }
+      ],
+      "atlasSha256": "e685fa40319ad54ecb91106b311bc72a078f3dd7418da2616b4bfe37a659a921",
+      "atlasSize": [
+        256,
+        64
+      ],
+      "previewPath": "public/assets/files/popiz-criaturas-cc0/popiz-criatura-chifruda.png",
+      "previewSha256": "243f293c501f24ea88d2e97d25dce0c9cf0b75e944a5bb379c05fa43b6d0a044",
+      "bytes": 46136,
+      "sha256": "e88d2fa9a16a42edfced220c30d6d4d5f9438d4915de27c620b21dbb9a13b6be",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/popiz-criaturas-cc0/criaturas.zip",
+        "offset": 42803,
+        "compressed": 37589,
+        "method": 8,
+        "bytes": 46136,
+        "sha256": "e88d2fa9a16a42edfced220c30d6d4d5f9438d4915de27c620b21dbb9a13b6be"
+      }
+    },
+    {
+      "slug": "popiz-explorador-goblin",
+      "title": "Explorador goblin",
+      "category": "2d",
+      "sourceMember": "gunblin.zip",
+      "frames": [
+        {
+          "path": "walk1.png",
+          "originalSha256": "6a15e79948bea7d070f25755612ed6f469b05012df74ca52f1985b3da8ecce61",
+          "rgbaSha256": "a71937865fcd2913b93a75f08e0fb7d5869885ffbaab38a571fd17cad7a241ea",
+          "frame": 1
+        },
+        {
+          "path": "walk2.png",
+          "originalSha256": "a586139cbd831e843ca255bfaff59a4c078fc87bbfbf1ce065c3a72ffdf025db",
+          "rgbaSha256": "630e519531fb97fece0c309fd680a6179531055673d9b2eceb29872eddcb9e17",
+          "frame": 2
+        },
+        {
+          "path": "walk3.png",
+          "originalSha256": "30968074c3ab5b041b3a1e9bd4a9c3cdef3f748f3fc28b967048cfe0d1f57318",
+          "rgbaSha256": "d68cce21e6c94f20f82de95625b7c09deb43b18bf9a9f3f882b4fc5b00d0c3ef",
+          "frame": 3
+        },
+        {
+          "path": "walk4.png",
+          "originalSha256": "3257467f10f1fb4294c7c0949750d632f11b16a872c075d7df6222fce915931b",
+          "rgbaSha256": "6f4f294499ce09af4cc2af19958ff185c60c584b611b6b4b225c64c7a11dc5fc",
+          "frame": 4
+        }
+      ],
+      "atlasSha256": "4df94423051fee6de503a2e7bcb8dfd0185237f1a787900a630ab635d939f014",
+      "atlasSize": [
+        256,
+        64
+      ],
+      "previewPath": "public/assets/files/popiz-criaturas-cc0/popiz-explorador-goblin.png",
+      "previewSha256": "46a6b9a38ca5882e0c251c23ccb314984ed4c8ef7066805d6cf0421db7fc5bda",
+      "bytes": 43832,
+      "sha256": "3313815e83158374219196ad3fccaa17bd2149daf7c355ea22aa0797fb18d97a",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/popiz-criaturas-cc0/criaturas.zip",
+        "offset": 80449,
+        "compressed": 35295,
+        "method": 8,
+        "bytes": 43832,
+        "sha256": "3313815e83158374219196ad3fccaa17bd2149daf7c355ea22aa0797fb18d97a"
+      }
+    },
+    {
+      "slug": "popiz-figura-caricata",
+      "title": "Figura caricata de roupa urbana",
+      "category": "2d",
+      "sourceMember": "hobo.zip",
+      "frames": [
+        {
+          "path": "hobo/walk1.png",
+          "originalSha256": "2a8233eebcb1a2c70170fefb1e164618d2102493f37d718c66a5a806865893b2",
+          "rgbaSha256": "a12d3f979b784f4367999e841ea41dd7784e25f39ae6269b363ab5a8a1394a0f",
+          "frame": 1
+        },
+        {
+          "path": "hobo/walk2.png",
+          "originalSha256": "7a9b26a8051ad1619c72f1cad43620ae409ba8882713163b488e68472e52a608",
+          "rgbaSha256": "cd5791e118a32e6353f7d30b0a080bba9b3f23c74d0f25d428d963c667ebac83",
+          "frame": 2
+        },
+        {
+          "path": "hobo/walk3.png",
+          "originalSha256": "a77c80a90884801284cd479f044777ffa436889a36a4682dbdf85f49a91b76a2",
+          "rgbaSha256": "92557985db512f2e81803dac25384d8c83d6a91bb7ee9d468fd9fca373a3f0f4",
+          "frame": 3
+        },
+        {
+          "path": "hobo/walk4.png",
+          "originalSha256": "30500ba41aed5b33d9042a1001f92e860e5bc6650cd69559e6baf4fe3e50a9f4",
+          "rgbaSha256": "7ddecdd4a9763511c2df0e8852999b7f84338dadbd0f932b5965344ab45e6e62",
+          "frame": 4
+        }
+      ],
+      "atlasSha256": "1b88f92ac98f7099305d66603a5f33ea377821971ff83ecd33c90c939736df0b",
+      "atlasSize": [
+        256,
+        64
+      ],
+      "previewPath": "public/assets/files/popiz-criaturas-cc0/popiz-figura-caricata.png",
+      "previewSha256": "f87107caa08534ba3999a1cd016f0d66ef9e70590809c986190de1581b3ff2f3",
+      "bytes": 38152,
+      "sha256": "d196baf27a29b987a23d3c99bebe87687e81efa062a8f4b0c4efaf82c6a8d5e9",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/popiz-criaturas-cc0/criaturas.zip",
+        "offset": 115799,
+        "compressed": 29545,
+        "method": 8,
+        "bytes": 38152,
+        "sha256": "d196baf27a29b987a23d3c99bebe87687e81efa062a8f4b0c4efaf82c6a8d5e9"
+      }
+    }
+  ]
+}

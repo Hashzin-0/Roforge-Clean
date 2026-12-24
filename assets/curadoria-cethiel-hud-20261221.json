@@ -1,0 +1,371 @@
+{
+  "schemaVersion": 1,
+  "source": {
+    "url": "https://opengameart.org/content/ui-set-1",
+    "author": "Cethiel",
+    "archiveUrl": "https://opengameart.org/sites/default/files/HUD.zip",
+    "bytes": 341438,
+    "sha256": "22a4fa56b6f90cd93804c463d3a5d0fa5716678f9bc9793b062ef41d227d5a62",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sourcePngs": 64
+  },
+  "items": [
+    {
+      "slug": "cethiel-hud-experiencia",
+      "category": "ui",
+      "sourceUrl": "https://opengameart.org/content/ui-set-1",
+      "path": "public/assets/files/cethiel-hud-cc0/cethiel-hud-experiencia.zip",
+      "file": "/assets/files/cethiel-hud-cc0/cethiel-hud-experiencia.zip",
+      "bytes": 1593,
+      "sha256": "3f959d040a09e02398c7b0c1d1a73ef6ac1f72619392aff71be657a1002ed9c5",
+      "previewPath": "public/assets/files/cethiel-hud-cc0/cethiel-hud-experiencia.png",
+      "previewSha256": "7e743dc76117aff352bd41679c82ea4d4cce8e4efb69a96a4edb1a4fdd52562b",
+      "bitmaps": [
+        {
+          "sourcePath": "Bars/Exp/Simple Blank.png",
+          "sourceSha256": "f24e59588fe4370d7d4e689ebd21d746de73a5a277ae5e8e9485172a7be6b3d1",
+          "member": "trilho.png",
+          "sha256": "aa4c5f626ea5394ebc340e930ab571dc3504ede7327333d39a06d80a234bd7f1",
+          "rgbaSha256": "f8e2ee3b8ef9ffa48ffcf2d98df1c8b23fa68435fd4ae9dc2a8a2ed315a2503e",
+          "originalSize": [
+            565,
+            21
+          ],
+          "pixelRect": [
+            0,
+            0,
+            565,
+            21
+          ],
+          "width": 565,
+          "height": 21
+        },
+        {
+          "sourcePath": "Bars/Exp/1.png",
+          "sourceSha256": "d1a375b8eea818411030532753fba75ecef098c084e4d6e7d4689130d6d8fcad",
+          "member": "preenchimento.png",
+          "sha256": "1ebf95cdc037def1b21e80f5793b69255b4b28cf0eeb944aa8628369538a9b1a",
+          "rgbaSha256": "db9145a8b313cec787cc88d79b07fe09d6cb3b19b72779ade1f180a2596c4329",
+          "originalSize": [
+            562,
+            19
+          ],
+          "pixelRect": [
+            0,
+            0,
+            562,
+            19
+          ],
+          "width": 562,
+          "height": 19
+        }
+      ]
+    },
+    {
+      "slug": "cethiel-hud-rolagem-modular",
+      "category": "ui",
+      "sourceUrl": "https://opengameart.org/content/ui-set-1",
+      "path": "public/assets/files/cethiel-hud-cc0/cethiel-hud-rolagem-modular.zip",
+      "file": "/assets/files/cethiel-hud-cc0/cethiel-hud-rolagem-modular.zip",
+      "bytes": 11098,
+      "sha256": "8a1bbb60f6b7799b5079f5321b9e6c97348ddcf61edaa2272f3e9928b73e57ed",
+      "previewPath": "public/assets/files/cethiel-hud-cc0/cethiel-hud-rolagem-modular.png",
+      "previewSha256": "12df54375c94584589fb7ee92214409653ba6bb2ade1de70c12dcd8796b706b8",
+      "bitmaps": [
+        {
+          "sourcePath": "Bars/Others/Horizontal/Arrow_Left_0.png",
+          "sourceSha256": "e68f6c4c4d6f2dc1d17aaf3ad0406b7128f9b2d9bf39e7911798329ba3ce34ef",
+          "member": "h-esquerda.png",
+          "sha256": "ba94d366af74cc8fecaf5dc13fda9be894baf267eeda8fdf983e344c097dea79",
+          "rgbaSha256": "aa87d0815fa374e666576eb5e4e4018cf958cdb04009f89ab29940ff47422f5c",
+          "originalSize": [
+            39,
+            55
+          ],
+          "pixelRect": [
+            0,
+            0,
+            39,
+            55
+          ],
+          "width": 39,
+          "height": 55
+        },
+        {
+          "sourcePath": "Bars/Others/Horizontal/Arrow_Right_0.png",
+          "sourceSha256": "4fc2cbb1755020b557562537b664f6d7cf85db632dd2b9c3f3224f78ad33c531",
+          "member": "h-direita.png",
+          "sha256": "6cd953e320755375f4cb566f33150d40a6e79933e960d664125671b50f2e1506",
+          "rgbaSha256": "acb93b2d43cf206406f44af992a55bb686b2dba04f5a48b6f2db73523d6e5ed0",
+          "originalSize": [
+            39,
+            55
+          ],
+          "pixelRect": [
+            0,
+            0,
+            39,
+            55
+          ],
+          "width": 39,
+          "height": 55
+        },
+        {
+          "sourcePath": "Bars/Others/Horizontal/Left_0.png",
+          "sourceSha256": "f1138314a7d71c1320faad876d276a5a66deedb3d500a3077b6db66af817cea9",
+          "member": "h-tampa-inicial.png",
+          "sha256": "d2d402ba19a1ac6172b847accb9d7698d4cad2fd2c42466720f4f08c287e6045",
+          "rgbaSha256": "4f575105d6e4665b661e14f0d62b5b63c66176dd367af26f76a5374d1b17619a",
+          "originalSize": [
+            15,
+            55
+          ],
+          "pixelRect": [
+            0,
+            0,
+            15,
+            55
+          ],
+          "width": 15,
+          "height": 55
+        },
+        {
+          "sourcePath": "Bars/Others/Horizontal/Modulable_0.png",
+          "sourceSha256": "49f213c964391fffd2d33e2e8d1ffc36b3d63eb8df2e4fe993d98e3096cf8355",
+          "member": "h-meio.png",
+          "sha256": "83edefeb32bdd5ce465e3bb5480cb3eb1781534f717d37152867ad6ed0e09614",
+          "rgbaSha256": "24985d127aa6aa2633fc5674e852abd01934ff93c592d7c144d992455d3ff4a8",
+          "originalSize": [
+            491,
+            55
+          ],
+          "pixelRect": [
+            0,
+            0,
+            491,
+            55
+          ],
+          "width": 491,
+          "height": 55
+        },
+        {
+          "sourcePath": "Bars/Others/Horizontal/Right_0.png",
+          "sourceSha256": "e5d8110cbae4a845f567ffb840a775f926c79a1d09e69d0fdcab52f7e80a3fcd",
+          "member": "h-tampa-final.png",
+          "sha256": "db6dc5776ebf93693325a3aa887a2fdbc105d54a3a33d71adb59c75dd5b61cd5",
+          "rgbaSha256": "4935aa5923ff56c8385f18feece2447f4f6a07f76e1e6955686220af73b0b921",
+          "originalSize": [
+            15,
+            55
+          ],
+          "pixelRect": [
+            0,
+            0,
+            15,
+            55
+          ],
+          "width": 15,
+          "height": 55
+        },
+        {
+          "sourcePath": "Bars/Others/Horizontal/Switch_0.png",
+          "sourceSha256": "44259d061527076c010be362e775ea5f88cc211868b6fb13926f24a10fa26b5c",
+          "member": "h-puxador.png",
+          "sha256": "f2cd72a48e6e4195db8f24abeacc7a8f821df8abf22da3367ee27406dad57a02",
+          "rgbaSha256": "1634458ffcb872a903b2ff22e2143489a658f09c595efbab2ba99cbd200fb0eb",
+          "originalSize": [
+            53,
+            53
+          ],
+          "pixelRect": [
+            0,
+            0,
+            53,
+            53
+          ],
+          "width": 53,
+          "height": 53
+        },
+        {
+          "sourcePath": "Bars/Others/Vertical/Arrow_Down_0.png",
+          "sourceSha256": "41a447c58d1d9e964742519f35874587ef66c69a3e487a2f56fe10a1856c2f16",
+          "member": "v-baixo.png",
+          "sha256": "14e7c3037d9e36d44fe5a609cb2660afdce5b3d61162bd08ecf8d0318fba1e0a",
+          "rgbaSha256": "719307fd36e7a426edb0cbe11df0b7bfd9d7467a16aadb6a7a3f0f25d681b2f9",
+          "originalSize": [
+            55,
+            39
+          ],
+          "pixelRect": [
+            0,
+            0,
+            55,
+            39
+          ],
+          "width": 55,
+          "height": 39
+        },
+        {
+          "sourcePath": "Bars/Others/Vertical/Arrow_Up_0.png",
+          "sourceSha256": "2108bd0a43a2f21a8c18fcfa84ee0b8fc7f007ab00bfa77799200eca872a354b",
+          "member": "v-cima.png",
+          "sha256": "d46b524cfdcd0f375a1963b02a32b8ac4a669e8fc3f53d6c4550e4851af72a29",
+          "rgbaSha256": "c5e891c1d489a0546eba2c2a7c28eeafdaa80ef88e55f79e20eff80f3d667f47",
+          "originalSize": [
+            55,
+            39
+          ],
+          "pixelRect": [
+            0,
+            0,
+            55,
+            39
+          ],
+          "width": 55,
+          "height": 39
+        },
+        {
+          "sourcePath": "Bars/Others/Vertical/Down_0.png",
+          "sourceSha256": "a51c6714a8ee5f0a52e3a0681e32eff7b3e312bf865c6229394f0c3d7f6072e3",
+          "member": "v-tampa-final.png",
+          "sha256": "10d779decf8fa3549351870fadc9c98aae0c4478cd5f33afd6bae4fd5de2052d",
+          "rgbaSha256": "792a72e8f8a942e8b7aada8a2fbe9d1d6af181ec5e0a21dda1026d902c4499ba",
+          "originalSize": [
+            55,
+            15
+          ],
+          "pixelRect": [
+            0,
+            0,
+            55,
+            15
+          ],
+          "width": 55,
+          "height": 15
+        },
+        {
+          "sourcePath": "Bars/Others/Vertical/Modulable_0.png",
+          "sourceSha256": "fa80547d0c297ec2aa536854d4f63f651e129a46f3319054772a934c52e67eae",
+          "member": "v-meio.png",
+          "sha256": "d6f42434a278ffcb966ee0f0e733e5ae75341e7d8e94f5103de3253394fe6c97",
+          "rgbaSha256": "08eed3672fa3a494dd8abb52e97d8f4b7c2756c706bb47bd683f9585bb12feb3",
+          "originalSize": [
+            55,
+            491
+          ],
+          "pixelRect": [
+            0,
+            0,
+            55,
+            491
+          ],
+          "width": 55,
+          "height": 491
+        },
+        {
+          "sourcePath": "Bars/Others/Vertical/Up_0.png",
+          "sourceSha256": "e4eafb6aa4419c2252fba0b6c31b1f31f40dc6b71083bd302f79069467c345a5",
+          "member": "v-tampa-inicial.png",
+          "sha256": "0155a9e589553b71cd74441a29e06604169b1ed5534c6e7a790c8eb72a7607ab",
+          "rgbaSha256": "123889967e9faf122b87dea70eb2705be5b8554b4e307e513df30f82e9920574",
+          "originalSize": [
+            55,
+            15
+          ],
+          "pixelRect": [
+            0,
+            0,
+            55,
+            15
+          ],
+          "width": 55,
+          "height": 15
+        }
+      ]
+    },
+    {
+      "slug": "cethiel-hud-salvar-disco",
+      "category": "ui",
+      "sourceUrl": "https://opengameart.org/content/ui-set-1",
+      "path": "public/assets/files/cethiel-hud-cc0/cethiel-hud-salvar-disco.zip",
+      "file": "/assets/files/cethiel-hud-cc0/cethiel-hud-salvar-disco.zip",
+      "bytes": 8989,
+      "sha256": "d04b285977d73f03cc77adf8cdf3fca701e5ac78728fc42103dced962edf3db0",
+      "previewPath": "public/assets/files/cethiel-hud-cc0/cethiel-hud-salvar-disco.png",
+      "previewSha256": "5d8fc5bb9889c46f445ce1fca347ab0723662dc0a8f79ee716b242a051f258ba",
+      "bitmaps": [
+        {
+          "sourcePath": "Buttons/Save_0.png",
+          "sourceSha256": "1d1138db83d6fb5767c9098727dd270b0034214cfa9e7c80b060f7fc9d7f59c3",
+          "member": "normal.png",
+          "sha256": "46c88f21cc90ea36b2f3942eaeb3b96a401f416d71b12acc19c6eaace990baa6",
+          "rgbaSha256": "c18a74891ac7a0cd4fcdea1e4f40a032debbddc2c7262fe82b514dca16c66e39",
+          "originalSize": [
+            61,
+            65
+          ],
+          "pixelRect": [
+            0,
+            0,
+            61,
+            65
+          ],
+          "width": 61,
+          "height": 65
+        },
+        {
+          "sourcePath": "Buttons/Save_1.png",
+          "sourceSha256": "88a2118f9e42fd9c58e7571d5b7fd31d100d474bda621bd79197098cbe811c44",
+          "member": "realce.png",
+          "sha256": "9ad6889d034359a8b47ffcf2dc5fb9fa2b81b2e8121fc50925a40443b943fbe7",
+          "rgbaSha256": "8707f67dbc94d3969e825b7f346c14db5e3ebd95e87a20328bd67982f7c9804a",
+          "originalSize": [
+            61,
+            65
+          ],
+          "pixelRect": [
+            0,
+            0,
+            61,
+            65
+          ],
+          "width": 61,
+          "height": 65
+        }
+      ]
+    },
+    {
+      "slug": "cethiel-hud-cursor",
+      "category": "ux",
+      "sourceUrl": "https://opengameart.org/content/ui-set-1",
+      "path": "public/assets/files/cethiel-hud-cc0/cethiel-hud-cursor.zip",
+      "file": "/assets/files/cethiel-hud-cc0/cethiel-hud-cursor.zip",
+      "bytes": 2502,
+      "sha256": "c41ab99487f79863762f77164d4dd974b5b8d7bbf279810c63c96fc0e12e2156",
+      "previewPath": "public/assets/files/cethiel-hud-cc0/cethiel-hud-cursor.png",
+      "previewSha256": "459749c9bd730415849500f019503795c7281ffe7c761119c50de98059ad7c21",
+      "bitmaps": [
+        {
+          "sourcePath": "Buttons/Mouse Pointer.png",
+          "sourceSha256": "cb1a1e96d10ce3b309b104e25ba1c4e7d4f72e686d2c817d2a9d90a7313a7c99",
+          "member": "cursor.png",
+          "sha256": "bde4aa6872cc11c1ebf4ce270195a4c316e732420e6a800323104fc22fffea09",
+          "rgbaSha256": "6b05e8af539bff47765c2187eb725c98432d19f2dfd7ce3bf38751f6e09c8e52",
+          "originalSize": [
+            38,
+            61
+          ],
+          "pixelRect": [
+            0,
+            0,
+            38,
+            61
+          ],
+          "width": 38,
+          "height": 61
+        }
+      ]
+    }
+  ]
+}

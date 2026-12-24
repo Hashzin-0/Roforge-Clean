@@ -1,0 +1,71 @@
+[
+  {
+    "slug": "ggaming-viewport-board",
+    "revision": "4427fb47fae738bc891f555057cb965556becff4",
+    "xmlSha256": "4162a47e6542ce6c3e4369c46942d8d825f672ada7632e90978c73bea2f90bd1",
+    "rojoXmlSha256": "59c12e6e6dbdf4b4d55e810010b72b338e06b8fa407644700314d87a6d7ee0fe",
+    "artifactSource": "https://github.com/Ggaming5005/ViewportBoard/releases/tag/v0.1.0",
+    "pinnedSourceUrl": "https://github.com/Ggaming5005/ViewportBoard/blob/4427fb47fae738bc891f555057cb965556becff4/src/init.server.luau",
+    "rights": [
+      {
+        "component": "Ggaming5005/ViewportBoard",
+        "revision": "4427fb47fae738bc891f555057cb965556becff4",
+        "source": "https://github.com/Ggaming5005/ViewportBoard/blob/4427fb47fae738bc891f555057cb965556becff4/LICENSE",
+        "license": "MIT",
+        "notice": "LICENSE.txt",
+        "noticeSha256": "c45d3165addd74a619b0598498c528b03465687a22bbeecf054c8616796d1cb3",
+        "files": [
+          "ViewportBoard.rbxmx"
+        ]
+      }
+    ],
+    "sourceHashes": [
+      {
+        "path": "src/init.server.luau",
+        "sha256": "c326c00d0426758af6407a40fb7dec57c082cd9a578653a421f5cfc36d1257e7",
+        "companionRawSha256": "9402b2a7c16822bdfb7bd49fcb13f74838fe76cad5f25b2e656be7ac5a4768e8"
+      },
+      {
+        "path": "src/App.luau",
+        "sha256": "d832a902a9de22a99d0300f904de88f9a8f9dfe3cd85161faa6608a978fc0937",
+        "companionRawSha256": "cfba4db23fbd5e30e5eac67d5e48f080bc6468f4bf685fcc25aface0feea39e6"
+      },
+      {
+        "path": "src/Batch.luau",
+        "sha256": "87b9fb4b77ce2851e7ae6a7aabe92aab922d1287837e41a108f91c3dc74cf3b5",
+        "companionRawSha256": "12995d2ce40bd0b39223d6abeac3a1aad2b9636143fdc432afeae120347b0c6b"
+      },
+      {
+        "path": "src/Board.luau",
+        "sha256": "62e399bf8e5a128fe92826eba6b3fb7483c72ef471fcd3ff27d1316d323df51d",
+        "companionRawSha256": "f3da0c5a9d675d23e557b9b8668bd84b9e4ee752336976e1dccaa3012ce6ad74"
+      },
+      {
+        "path": "src/Layout.luau",
+        "sha256": "e66eedf29cf5b512b9465cd1cf1b5b9a3692b19f6b16eaf86ec703e6b073db98",
+        "companionRawSha256": "0409c0ad75df65acc48cc8e3ce0d546f15cf3c27c59461fc5d19026ba007cfa0"
+      },
+      {
+        "path": "src/Native.luau",
+        "sha256": "ce48d78de250338ee484c0418798208a3092408e891615df0ecea9641698fee5",
+        "companionRawSha256": "98d00b74cafff6d48a74cfd0a962b54dba303c2a7120fb2c447a36a7a1a7cdc8"
+      },
+      {
+        "path": "src/Theme.luau",
+        "sha256": "6eb5a12423a80c3d46fc70ea1a33db8692209f7c56e3edf787ad690642cdafff",
+        "companionRawSha256": "5e235d5423c7de021aa108c56b502eca2f80b8e0256416a4d2121f45990e0d3b"
+      },
+      {
+        "path": "src/View.luau",
+        "sha256": "b323088d4951018e49c7bd99e710a6338ce96cc406315d758924932ec590a47e",
+        "companionRawSha256": "dd0f30d56a7a3338ed434868ad585a5e1119cc2920a380d9dddb9e3828205a94"
+      }
+    ],
+    "includedZipContents": [
+      "LICENSE.txt",
+      "ORIGEM.txt",
+      "ViewportBoard.rbxmx"
+    ],
+    "inspectedLines": 1159
+  }
+]

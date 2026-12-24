@@ -1,0 +1,1306 @@
+{
+  "schemaVersion": 1,
+  "author": "Frakassets / Pixor",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "providerLicense": "https://pixor.art/pt-br/library/license/",
+  "providerLicensePageSHA256": "62e13fbace90664a0709d24bc2bdcf07a3c2e324b4a4945ac5fd116873eb03c0",
+  "studioGuide": "https://create.roblox.com/docs/pt-br/effects/particle-emitters#flipbooks",
+  "verification": {
+    "catalogHead": "bf1a33ccea6e897d3fe8fa81ca829e3eb12164a0",
+    "historicalPreviewFilesCompared": 199,
+    "historicalVfxAnimationMetadata": 385,
+    "referenceMethod": "Máscara alfa alinhada à área visível e reduzida a 32x32, até três quadros por prévia histórica e quatro na vista frontal. IoU auxilia inspeção visual e semântica, não é prova de equivalência de movimento. Cores e ângulos não contam como outros ativos.",
+    "finalContent": "PNGs RGBA8; recortes rearranjados sem alterar pixels, com 2px transparentes. Sem código, plugins ou outra engine.",
+    "rights": "Cada ficha identifica CC0 para o sprite e a política da biblioteca explicitamente permite redistribuição e modificação.",
+    "omitted": [
+      {
+        "sourceId": "campfire",
+        "reason": "Fogueira ambiente já coberta funcionalmente."
+      },
+      {
+        "sourceId": "campfire-flames-vdb",
+        "reason": "Variação da família de chama ambiente já representada."
+      },
+      {
+        "sourceId": "torch-held",
+        "reason": "Não recontar chama apenas por mudar suporte."
+      },
+      {
+        "sourceId": "torch-ground",
+        "reason": "Variação de chama em suporte vertical."
+      },
+      {
+        "sourceId": "mana-well",
+        "reason": "Função e forma próximas da fonte decorativa e do poço; mantidos só os visualmente distintos."
+      },
+      {
+        "sourceId": "waterfall",
+        "reason": "Queda vertical com silhueta e poça semelhantes à peça lava-fall."
+      }
+    ]
+  },
+  "items": [
+    {
+      "slug": "pixor-flipbook-fonte-praca",
+      "ptBrTitle": "Fonte de praça com jatos em arco",
+      "author": "Frakassets / Pixor",
+      "license": "CC0-1.0",
+      "primaryCategory": "vfx",
+      "source": {
+        "key": "fountain",
+        "source": "https://pixor.art/library/elements/fountain/",
+        "sheet": "https://pixor.art/library/files/fountain/fountain-selout-96.png",
+        "sheetSha256": "95082e28fd8020605f8dd0a802ca740d6f5eead3152a02997865584bfbfb6126",
+        "pageSha256": "393de48f2580a67b16e06ecfab1382e78fc6619a0edce517664a047f7025f21c",
+        "cycleMs": "1000ms"
+      },
+      "suggestedUse": "Jatos em arco contínuo sobre fonte octogonal, para praças e jardins",
+      "sourceRGBAWidth": 1152,
+      "sourceRGBAHeight": 768,
+      "sourceCell": 96,
+      "frameCountPerView": 12,
+      "viewCount": 8,
+      "allDirectionalFrames": 96,
+      "durationMs": 1000,
+      "frameTimingsMs": [
+        83,
+        84,
+        83,
+        83,
+        84,
+        83,
+        83,
+        84,
+        83,
+        83,
+        84,
+        83
+      ],
+      "thinAtlasSummaries": [
+        {
+          "side": "South",
+          "action": "Flow",
+          "file": "flipbook-south.png",
+          "grid": [
+            4,
+            3
+          ],
+          "width": 400,
+          "height": 300,
+          "durationMs": 1000,
+          "sha256": "46b59f3784a9150c09e0ab6b7016093e41b23c58050d8185023a7d5cce974b30",
+          "uniqueFrameCount": 12
+        },
+        {
+          "side": "Southeast",
+          "action": "Flow",
+          "file": "flipbook-southeast.png",
+          "grid": [
+            4,
+            3
+          ],
+          "width": 400,
+          "height": 300,
+          "durationMs": 1000,
+          "sha256": "4f8bd1d3c03709eb8d468618852c2a564e3c032e663d7ec4ca99b8784dee5298",
+          "uniqueFrameCount": 12
+        },
+        {
+          "side": "East",
+          "action": "Flow",
+          "file": "flipbook-east.png",
+          "grid": [
+            4,
+            3
+          ],
+          "width": 400,
+          "height": 300,
+          "durationMs": 1000,
+          "sha256": "6eb30db9a8aa894975af27a54ed150d1c82a8e7ed2317625ca891ac847445086",
+          "uniqueFrameCount": 12
+        },
+        {
+          "side": "Northeast",
+          "action": "Flow",
+          "file": "flipbook-northeast.png",
+          "grid": [
+            4,
+            3
+          ],
+          "width": 400,
+          "height": 300,
+          "durationMs": 1000,
+          "sha256": "4b59abc36a09a777bda66f20f2ea63284031e9b2fc3335e47f56a076bbe8713d",
+          "uniqueFrameCount": 12
+        },
+        {
+          "side": "North",
+          "action": "Flow",
+          "file": "flipbook-north.png",
+          "grid": [
+            4,
+            3
+          ],
+          "width": 400,
+          "height": 300,
+          "durationMs": 1000,
+          "sha256": "938a67c961206ba2ef38e73ad87c3d2a380a69bdd48145c76e3233d1b465a3fd",
+          "uniqueFrameCount": 12
+        },
+        {
+          "side": "Northwest",
+          "action": "Flow",
+          "file": "flipbook-northwest.png",
+          "grid": [
+            4,
+            3
+          ],
+          "width": 400,
+          "height": 300,
+          "durationMs": 1000,
+          "sha256": "e8aa3a53192676fcc0080f575519efe52d717da376641ae8d3debe596464c367",
+          "uniqueFrameCount": 12
+        },
+        {
+          "side": "West",
+          "action": "Flow",
+          "file": "flipbook-west.png",
+          "grid": [
+            4,
+            3
+          ],
+          "width": 400,
+          "height": 300,
+          "durationMs": 1000,
+          "sha256": "abb5a50f98796012a7dc57e2728816a626a8445e7cafb80193c8abe57584d322",
+          "uniqueFrameCount": 12
+        },
+        {
+          "side": "Southwest",
+          "action": "Flow",
+          "file": "flipbook-southwest.png",
+          "grid": [
+            4,
+            3
+          ],
+          "width": 400,
+          "height": 300,
+          "durationMs": 1000,
+          "sha256": "c1899c113affa924d58d62a9631788b0b91b94ce9006ac9e6dffed5727ad9538",
+          "uniqueFrameCount": 12
+        }
+      ],
+      "flipbookColumns": 4,
+      "flipbookRows": 3,
+      "bytes": 191192,
+      "sha256": "adfc4a35ae573daaf0ac49d2ab31148309f720809df53bb149aa261da927d8e5",
+      "download": "/assets/files/pixor-flipbooks-cc0/pixor-flipbook-fonte-praca.zip",
+      "preview": "/assets/files/pixor-flipbooks-cc0/pixor-flipbook-fonte-praca.webp",
+      "previewSha256": "391de879698119021948e93847c8b061299af19c56da4db99fdbbfc5c6ec0f0f",
+      "atlasSHA256": "1bb9606a7f24d61d944feee222f4c88b24e1288293fe09ef980d459f3cd536ca",
+      "licenseNoticeSHA256": "e840bcf43803b0413791ee4adbc4e2c0d4a987aab74a917524387778bbb8e798",
+      "historicalMatches": [
+        {
+          "slug": "kenney-mascara-escotilha",
+          "alphaIoU": 0.97303
+        },
+        {
+          "slug": "spritepilot-vfx-confirmacao",
+          "alphaIoU": 0.95909
+        },
+        {
+          "slug": "rpicster-brilho-suave",
+          "alphaIoU": 0.92694
+        },
+        {
+          "slug": "kenney-particula-halo-difuso",
+          "alphaIoU": 0.92694
+        },
+        {
+          "slug": "superpowers-escudo-espacial",
+          "alphaIoU": 0.91781
+        }
+      ]
+    },
+    {
+      "slug": "pixor-flipbook-geiser-pulso",
+      "ptBrTitle": "Gêiser em pulso vertical",
+      "author": "Frakassets / Pixor",
+      "license": "CC0-1.0",
+      "primaryCategory": "vfx",
+      "source": {
+        "key": "geyser",
+        "source": "https://pixor.art/library/elements/geyser/",
+        "sheet": "https://pixor.art/library/files/geyser/geyser-selout-72.png",
+        "sheetSha256": "bb1053d52db6be13b97f128833e948d3b7476a1991b97e52c122411bf8dee3e7",
+        "pageSha256": "d751032cffb8cb5f3ced99602609059c5bb16b6a3dfe12eb8b374852bdedbd8f",
+        "cycleMs": "1000ms"
+      },
+      "suggestedUse": "Coluna súbita de água com gotas para obstáculo de zona termal",
+      "sourceRGBAWidth": 864,
+      "sourceRGBAHeight": 576,
+      "sourceCell": 72,
+      "frameCountPerView": 12,
+      "viewCount": 8,
+      "allDirectionalFrames": 96,
+      "durationMs": 1000,
+      "frameTimingsMs": [
+        83,
+        84,
+        83,
+        83,
+        84,
+        83,
+        83,
+        84,
+        83,
+        83,
+        84,
+        83
+      ],
+      "thinAtlasSummaries": [
+        {
+          "side": "South",
+          "action": "Erupt",
+          "file": "flipbook-south.png",
+          "grid": [
+            4,
+            3
+          ],
+          "width": 304,
+          "height": 228,
+          "durationMs": 1000,
+          "sha256": "a031bf3baa2970dd3c160d638f05734c5681c7a52d56fe8e1e9a0d1b09d9bd7e",
+          "uniqueFrameCount": 12
+        },
+        {
+          "side": "Southeast",
+          "action": "Erupt",
+          "file": "flipbook-southeast.png",
+          "grid": [
+            4,
+            3
+          ],
+          "width": 304,
+          "height": 228,
+          "durationMs": 1000,
+          "sha256": "73a80d8fe12de340170d9028ac2e47178a9f60751a332cfd1db142eb77edf91b",
+          "uniqueFrameCount": 12
+        },
+        {
+          "side": "East",
+          "action": "Erupt",
+          "file": "flipbook-east.png",
+          "grid": [
+            4,
+            3
+          ],
+          "width": 304,
+          "height": 228,
+          "durationMs": 1000,
+          "sha256": "ada17c57a8d91feaccfe743fc7380cfd1b407a61711a30ff96ca372423bc6f27",
+          "uniqueFrameCount": 12
+        },
+        {
+          "side": "Northeast",
+          "action": "Erupt",
+          "file": "flipbook-northeast.png",
+          "grid": [
+            4,
+            3
+          ],
+          "width": 304,
+          "height": 228,
+          "durationMs": 1000,
+          "sha256": "1a6512dfd2537fd65ab8763eddc81570d190a4d4d04c19aa0fa28e54f72af527",
+          "uniqueFrameCount": 12
+        },
+        {
+          "side": "North",
+          "action": "Erupt",
+          "file": "flipbook-north.png",
+          "grid": [
+            4,
+            3
+          ],
+          "width": 304,
+          "height": 228,
+          "durationMs": 1000,
+          "sha256": "453115d5b1006cacf10a0afca1dffce2ea7666ce8c526ab789f08b9cba8d492f",
+          "uniqueFrameCount": 12
+        },
+        {
+          "side": "Northwest",
+          "action": "Erupt",
+          "file": "flipbook-northwest.png",
+          "grid": [
+            4,
+            3
+          ],
+          "width": 304,
+          "height": 228,
+          "durationMs": 1000,
+          "sha256": "1b6197337eb0cc63239c36b8441b6ce8e38e1fd5f6c1f571ead36973190eaed6",
+          "uniqueFrameCount": 12
+        },
+        {
+          "side": "West",
+          "action": "Erupt",
+          "file": "flipbook-west.png",
+          "grid": [
+            4,
+            3
+          ],
+          "width": 304,
+          "height": 228,
+          "durationMs": 1000,
+          "sha256": "c1c24ea1671ceaf4aebc4b7fa7297f44ab9561fc1c09786f856ca24c77f58c94",
+          "uniqueFrameCount": 12
+        },
+        {
+          "side": "Southwest",
+          "action": "Erupt",
+          "file": "flipbook-southwest.png",
+          "grid": [
+            4,
+            3
+          ],
+          "width": 304,
+          "height": 228,
+          "durationMs": 1000,
+          "sha256": "a43d5b0363500258cbc745641a935fb866ce08f7422bb11455e2e80ad782e43d",
+          "uniqueFrameCount": 12
+        }
+      ],
+      "flipbookColumns": 4,
+      "flipbookRows": 3,
+      "bytes": 90865,
+      "sha256": "4399a05c616a0c33333029e9fdfc5c8e924a250f539c3e5f7248bc14d6c1071a",
+      "download": "/assets/files/pixor-flipbooks-cc0/pixor-flipbook-geiser-pulso.zip",
+      "preview": "/assets/files/pixor-flipbooks-cc0/pixor-flipbook-geiser-pulso.webp",
+      "previewSha256": "a0181b7676b3a555e97287586847bf2e9bdb57f97a9b0bf820e59d7c909dea4e",
+      "atlasSHA256": "9a85cc580ec3f0777fe9a0164b62994e465b5d258677bef2c02ee1c7d1d3a2f9",
+      "licenseNoticeSHA256": "80395c64602e19f37cd029338a89e005b9d51b81fcb1342cb0303cf8d730703d",
+      "historicalMatches": [
+        {
+          "slug": "niekack-vfx-gel-espalha",
+          "alphaIoU": 0.8164
+        },
+        {
+          "slug": "oga-vfx-historico-tocha-espectral",
+          "alphaIoU": 0.80529
+        },
+        {
+          "slug": "superpowers-escudo-espacial",
+          "alphaIoU": 0.79731
+        },
+        {
+          "slug": "rpicster-brilho-suave",
+          "alphaIoU": 0.79394
+        },
+        {
+          "slug": "kenney-particula-halo-difuso",
+          "alphaIoU": 0.79394
+        }
+      ]
+    },
+    {
+      "slug": "pixor-flipbook-cascata-lava",
+      "ptBrTitle": "Cascata de lava em cânion",
+      "author": "Frakassets / Pixor",
+      "license": "CC0-1.0",
+      "primaryCategory": "vfx",
+      "source": {
+        "key": "lava-fall",
+        "source": "https://pixor.art/library/elements/lava-fall/",
+        "sheet": "https://pixor.art/library/files/lava-fall/lava-fall-selout-72.png",
+        "sheetSha256": "614349c4eccd21d37a2964ee7a728ec16e5e218238a754ada8655a00ddc364ed",
+        "pageSha256": "64f337a7c487f5976859492a97f5948b7f6df3d26b4b8eca32da6a8b0cf7aec3",
+        "cycleMs": "1000ms"
+      },
+      "suggestedUse": "Queda de lava entre rochas e acúmulo alaranjado na base",
+      "sourceRGBAWidth": 864,
+      "sourceRGBAHeight": 576,
+      "sourceCell": 72,
+      "frameCountPerView": 12,
+      "viewCount": 8,
+      "allDirectionalFrames": 96,
+      "durationMs": 1000,
+      "frameTimingsMs": [
+        83,
+        84,
+        83,
+        83,
+        84,
+        83,
+        83,
+        84,
+        83,
+        83,
+        84,
+        83
+      ],
+      "thinAtlasSummaries": [
+        {
+          "side": "South",
+          "action": "Flow",
+          "file": "flipbook-south.png",
+          "grid": [
+            4,
+            3
+          ],
+          "width": 304,
+          "height": 228,
+          "durationMs": 1000,
+          "sha256": "2aeecd875a55668ee80470a3be747cc04f68b5c5a2a41e51ce9ad8ba17c1c06a",
+          "uniqueFrameCount": 12
+        },
+        {
+          "side": "Southeast",
+          "action": "Flow",
+          "file": "flipbook-southeast.png",
+          "grid": [
+            4,
+            3
+          ],
+          "width": 304,
+          "height": 228,
+          "durationMs": 1000,
+          "sha256": "97608c86b157dc24d56c25251b6b8ade1d2a3908604055fcce9c26401b22ed4e",
+          "uniqueFrameCount": 12
+        },
+        {
+          "side": "East",
+          "action": "Flow",
+          "file": "flipbook-east.png",
+          "grid": [
+            4,
+            3
+          ],
+          "width": 304,
+          "height": 228,
+          "durationMs": 1000,
+          "sha256": "93b6ae7b19db65c71c4ab56977ee4765107cc43165392a43317c21cec7316945",
+          "uniqueFrameCount": 12
+        },
+        {
+          "side": "Northeast",
+          "action": "Flow",
+          "file": "flipbook-northeast.png",
+          "grid": [
+            4,
+            3
+          ],
+          "width": 304,
+          "height": 228,
+          "durationMs": 1000,
+          "sha256": "ce91042b1bd1ec2e5892f4747544f84ff41d6655fae84f5366475347300a66f4",
+          "uniqueFrameCount": 6
+        },
+        {
+          "side": "North",
+          "action": "Flow",
+          "file": "flipbook-north.png",
+          "grid": [
+            4,
+            3
+          ],
+          "width": 304,
+          "height": 228,
+          "durationMs": 1000,
+          "sha256": "4f74bf432114d66a8443950744b891ffe8f46cec369341fa035eb7d6f4f4db90",
+          "uniqueFrameCount": 3
+        },
+        {
+          "side": "Northwest",
+          "action": "Flow",
+          "file": "flipbook-northwest.png",
+          "grid": [
+            4,
+            3
+          ],
+          "width": 304,
+          "height": 228,
+          "durationMs": 1000,
+          "sha256": "2eec66c58412db8f608a474f052b4a350ef73f2f632c586ca014d156d0bfef0f",
+          "uniqueFrameCount": 3
+        },
+        {
+          "side": "West",
+          "action": "Flow",
+          "file": "flipbook-west.png",
+          "grid": [
+            4,
+            3
+          ],
+          "width": 304,
+          "height": 228,
+          "durationMs": 1000,
+          "sha256": "6e4f1a81801fbad954bcabc98a3fb597ec5bef9655815c50ed98b34afcd43440",
+          "uniqueFrameCount": 12
+        },
+        {
+          "side": "Southwest",
+          "action": "Flow",
+          "file": "flipbook-southwest.png",
+          "grid": [
+            4,
+            3
+          ],
+          "width": 304,
+          "height": 228,
+          "durationMs": 1000,
+          "sha256": "c996746dadb750b7ef16db758b1968ffe68382853c2c9b43e601aa24d2565389",
+          "uniqueFrameCount": 12
+        }
+      ],
+      "flipbookColumns": 4,
+      "flipbookRows": 3,
+      "bytes": 48320,
+      "sha256": "5571371c77597515758663116445954297a725e75248fccf7c25909df311fc0c",
+      "download": "/assets/files/pixor-flipbooks-cc0/pixor-flipbook-cascata-lava.zip",
+      "preview": "/assets/files/pixor-flipbooks-cc0/pixor-flipbook-cascata-lava.webp",
+      "previewSha256": "f4fbfb1b60988e78f005268091eefa776a99ecc6438c10c9a0c0cc4c7b54afcd",
+      "atlasSHA256": "1ae7f81e9d4d1267f17d1ec98965f03309222168542afa01838221a2c6f0079a",
+      "licenseNoticeSHA256": "80aa0553a859b07b619d3f3f06eb888efb2b0657eb25cca38f354173e6c858dd",
+      "historicalMatches": [
+        {
+          "slug": "kenney-particula-particula-coracao",
+          "alphaIoU": 0.84893
+        },
+        {
+          "slug": "kenney-mascara-escotilha",
+          "alphaIoU": 0.82848
+        },
+        {
+          "slug": "spritepilot-vfx-porta",
+          "alphaIoU": 0.82812
+        },
+        {
+          "slug": "spritepilot-vfx-confirmacao",
+          "alphaIoU": 0.81447
+        },
+        {
+          "slug": "pixor-flipbook-fonte-praca",
+          "alphaIoU": 0.81049
+        }
+      ]
+    },
+    {
+      "slug": "pixor-flipbook-torvelinho-poeira",
+      "ptBrTitle": "Torvelinho com anel de poeira",
+      "author": "Frakassets / Pixor",
+      "license": "CC0-1.0",
+      "primaryCategory": "vfx",
+      "source": {
+        "key": "tornado",
+        "source": "https://pixor.art/library/elements/tornado/",
+        "sheet": "https://pixor.art/library/files/tornado/tornado-selout-72.png",
+        "sheetSha256": "476449981214f1c28cda6095003afb13d4ebf2e71179a867c19dda49833e010e",
+        "pageSha256": "dbda96b5882eb30834384f829ecba2c07e49b6af9800ee20d797dc331e150b14",
+        "cycleMs": "500ms"
+      },
+      "suggestedUse": "Vórtice afunilado com poeira na base para clima e zonas áridas",
+      "sourceRGBAWidth": 432,
+      "sourceRGBAHeight": 576,
+      "sourceCell": 72,
+      "frameCountPerView": 6,
+      "viewCount": 8,
+      "allDirectionalFrames": 48,
+      "durationMs": 500,
+      "frameTimingsMs": [
+        83,
+        84,
+        83,
+        83,
+        84,
+        83
+      ],
+      "thinAtlasSummaries": [
+        {
+          "side": "South",
+          "action": "Spin",
+          "file": "flipbook-south.png",
+          "grid": [
+            3,
+            2
+          ],
+          "width": 228,
+          "height": 152,
+          "durationMs": 500,
+          "sha256": "92e38a0bdc54449a22b314b6198cfca90f1704cd4e0aa2fe6ef1b9f35e84d533",
+          "uniqueFrameCount": 6
+        },
+        {
+          "side": "Southeast",
+          "action": "Spin",
+          "file": "flipbook-southeast.png",
+          "grid": [
+            3,
+            2
+          ],
+          "width": 228,
+          "height": 152,
+          "durationMs": 500,
+          "sha256": "b90368a68366d499db802e094a988a88679fa80ce23a9c8c61837c80bb60a7d4",
+          "uniqueFrameCount": 6
+        },
+        {
+          "side": "East",
+          "action": "Spin",
+          "file": "flipbook-east.png",
+          "grid": [
+            3,
+            2
+          ],
+          "width": 228,
+          "height": 152,
+          "durationMs": 500,
+          "sha256": "9e103caea3dae9dbe16feab79230d3069bd80b2810f2f3f208366a4157fdafe7",
+          "uniqueFrameCount": 6
+        },
+        {
+          "side": "Northeast",
+          "action": "Spin",
+          "file": "flipbook-northeast.png",
+          "grid": [
+            3,
+            2
+          ],
+          "width": 228,
+          "height": 152,
+          "durationMs": 500,
+          "sha256": "39ad06658cd37924e37b5ef0b315e9960b65ba1260c75e27218cd2cea59f281d",
+          "uniqueFrameCount": 6
+        },
+        {
+          "side": "North",
+          "action": "Spin",
+          "file": "flipbook-north.png",
+          "grid": [
+            3,
+            2
+          ],
+          "width": 228,
+          "height": 152,
+          "durationMs": 500,
+          "sha256": "190d2d8f62b83ad6808d7b1bc25f581c9184caeb38fc1894545d4388c0600baa",
+          "uniqueFrameCount": 6
+        },
+        {
+          "side": "Northwest",
+          "action": "Spin",
+          "file": "flipbook-northwest.png",
+          "grid": [
+            3,
+            2
+          ],
+          "width": 228,
+          "height": 152,
+          "durationMs": 500,
+          "sha256": "dc59cd011091e37ca619ceef093fe9876fcb4f6016983c3c0c8a4fc955f86c67",
+          "uniqueFrameCount": 6
+        },
+        {
+          "side": "West",
+          "action": "Spin",
+          "file": "flipbook-west.png",
+          "grid": [
+            3,
+            2
+          ],
+          "width": 228,
+          "height": 152,
+          "durationMs": 500,
+          "sha256": "c4b5df00d394ea13ed3b2f5007c3aff6371060361b3ec96ed960449a328b03d8",
+          "uniqueFrameCount": 6
+        },
+        {
+          "side": "Southwest",
+          "action": "Spin",
+          "file": "flipbook-southwest.png",
+          "grid": [
+            3,
+            2
+          ],
+          "width": 228,
+          "height": 152,
+          "durationMs": 500,
+          "sha256": "0c1591865f9a18404f9f23acf768470020d4040e7e355da8c470f5268344d1df",
+          "uniqueFrameCount": 6
+        }
+      ],
+      "flipbookColumns": 3,
+      "flipbookRows": 2,
+      "bytes": 46495,
+      "sha256": "36916d89dcc4abaa3b4c87ba03a5f7ae5c2412de2440501ae5e13cd9bd691e5d",
+      "download": "/assets/files/pixor-flipbooks-cc0/pixor-flipbook-torvelinho-poeira.zip",
+      "preview": "/assets/files/pixor-flipbooks-cc0/pixor-flipbook-torvelinho-poeira.webp",
+      "previewSha256": "8efba5204f4ce205d959c6538e2714aa567e3e54027a3d4f52653664efdeb2da",
+      "atlasSHA256": "4643fa69d7347ecd7511d4a2fdff2a6411185589ca47ad57ed6967f780311f80",
+      "licenseNoticeSHA256": "fde614caaf377beb6e6996e2aba72b8b7fff38fbf656c4f78273836daaa0ad11",
+      "historicalMatches": [
+        {
+          "slug": "pixel-frog-mov-ventoinha",
+          "alphaIoU": 0.76792
+        },
+        {
+          "slug": "kenney-mascara-escotilha",
+          "alphaIoU": 0.69811
+        },
+        {
+          "slug": "pixel-frog-mov-fantasma-aparicao",
+          "alphaIoU": 0.69424
+        },
+        {
+          "slug": "pixor-flipbook-fonte-praca",
+          "alphaIoU": 0.68992
+        },
+        {
+          "slug": "spritepilot-vfx-confirmacao",
+          "alphaIoU": 0.68694
+        }
+      ]
+    },
+    {
+      "slug": "pixor-flipbook-meteoro-cauda",
+      "ptBrTitle": "Meteoro com cauda incandescente",
+      "author": "Frakassets / Pixor",
+      "license": "CC0-1.0",
+      "primaryCategory": "vfx",
+      "source": {
+        "key": "meteor",
+        "source": "https://pixor.art/library/elements/meteor/",
+        "sheet": "https://pixor.art/library/files/meteor/meteor-selout-56.png",
+        "sheetSha256": "d07a6b9f327d88ee8c1574db9f92c5dc9ab664f040a5cc37f6688d5515b12b5d",
+        "pageSha256": "ae4c6125602d530b80631ee719a35363ced20dc0c9c5668c3b901c5fcb93a4d0",
+        "cycleMs": "500ms"
+      },
+      "suggestedUse": "Rastro luminoso de meteoro para passagem no céu",
+      "sourceRGBAWidth": 336,
+      "sourceRGBAHeight": 448,
+      "sourceCell": 56,
+      "frameCountPerView": 6,
+      "viewCount": 8,
+      "allDirectionalFrames": 48,
+      "durationMs": 500,
+      "frameTimingsMs": [
+        83,
+        84,
+        83,
+        83,
+        84,
+        83
+      ],
+      "thinAtlasSummaries": [
+        {
+          "side": "South",
+          "action": "Burn",
+          "file": "flipbook-south.png",
+          "grid": [
+            3,
+            2
+          ],
+          "width": 180,
+          "height": 120,
+          "durationMs": 500,
+          "sha256": "3c5e44c587c192291ccabb5ff5aee9db042ff840a9e568288edb19dfe7a29d3c",
+          "uniqueFrameCount": 6
+        },
+        {
+          "side": "Southeast",
+          "action": "Burn",
+          "file": "flipbook-southeast.png",
+          "grid": [
+            3,
+            2
+          ],
+          "width": 180,
+          "height": 120,
+          "durationMs": 500,
+          "sha256": "62bb4b0d33d76ae73948221686123f13362731aadd70bde99bf114f4b1a22849",
+          "uniqueFrameCount": 6
+        },
+        {
+          "side": "East",
+          "action": "Burn",
+          "file": "flipbook-east.png",
+          "grid": [
+            3,
+            2
+          ],
+          "width": 180,
+          "height": 120,
+          "durationMs": 500,
+          "sha256": "6aa756e567f4b19304bf9bebc8dfcb3fc0db076e3f76e81cb1a0a6b55b94d347",
+          "uniqueFrameCount": 6
+        },
+        {
+          "side": "Northeast",
+          "action": "Burn",
+          "file": "flipbook-northeast.png",
+          "grid": [
+            3,
+            2
+          ],
+          "width": 180,
+          "height": 120,
+          "durationMs": 500,
+          "sha256": "91fe4ee8238bcb55f4932a6b61495259fe41a2df90c64d1cc211d69d0356f8f6",
+          "uniqueFrameCount": 6
+        },
+        {
+          "side": "North",
+          "action": "Burn",
+          "file": "flipbook-north.png",
+          "grid": [
+            3,
+            2
+          ],
+          "width": 180,
+          "height": 120,
+          "durationMs": 500,
+          "sha256": "05adc677590fe6c2b7f5ccae7f5dc92b91eab5318d0e1f2a6dc5edec30692b18",
+          "uniqueFrameCount": 6
+        },
+        {
+          "side": "Northwest",
+          "action": "Burn",
+          "file": "flipbook-northwest.png",
+          "grid": [
+            3,
+            2
+          ],
+          "width": 180,
+          "height": 120,
+          "durationMs": 500,
+          "sha256": "0ec627467b4639355c0c2a5819b5c1127f8be0e646147cc38a16e57c7bd3f16e",
+          "uniqueFrameCount": 6
+        },
+        {
+          "side": "West",
+          "action": "Burn",
+          "file": "flipbook-west.png",
+          "grid": [
+            3,
+            2
+          ],
+          "width": 180,
+          "height": 120,
+          "durationMs": 500,
+          "sha256": "7e8c7ed3bc41ff361d59d1b9b73158ffc5e4c5f8f8492cf98ba9059f00f81128",
+          "uniqueFrameCount": 6
+        },
+        {
+          "side": "Southwest",
+          "action": "Burn",
+          "file": "flipbook-southwest.png",
+          "grid": [
+            3,
+            2
+          ],
+          "width": 180,
+          "height": 120,
+          "durationMs": 500,
+          "sha256": "37632b082a012bbeafeffabe57f70d53b5ab336888cd8bf13d468920467cb2f4",
+          "uniqueFrameCount": 6
+        }
+      ],
+      "flipbookColumns": 3,
+      "flipbookRows": 2,
+      "bytes": 29477,
+      "sha256": "b5e4ca66841aa82738305c3035a5d02cfb393e546d57a91659b49034aeeda6f3",
+      "download": "/assets/files/pixor-flipbooks-cc0/pixor-flipbook-meteoro-cauda.zip",
+      "preview": "/assets/files/pixor-flipbooks-cc0/pixor-flipbook-meteoro-cauda.webp",
+      "previewSha256": "f35a866c6e2839317b81713473a4eee68b589d623bbbbb1288bef73fb02d80b2",
+      "atlasSHA256": "f0de7bbc93eb48e11c6df0a9b16a4b4f1076eff3eabf924f2fbd130741352c1d",
+      "licenseNoticeSHA256": "e76c744ee442707c96591efc67bbaceba0b072b9ff69d586d1360b653c409cee",
+      "historicalMatches": [
+        {
+          "slug": "spritepilot-vfx-nuvem",
+          "alphaIoU": 0.8
+        },
+        {
+          "slug": "codemanu-vfx-pulso-em-cone",
+          "alphaIoU": 0.78723
+        },
+        {
+          "slug": "pixel-frog-mov-ave-aterrissagem",
+          "alphaIoU": 0.77904
+        },
+        {
+          "slug": "oga-vfx-historico-tocha-espectral",
+          "alphaIoU": 0.7643
+        },
+        {
+          "slug": "pixel-frog-mov-tartaruga-espinhos",
+          "alphaIoU": 0.7437
+        }
+      ]
+    },
+    {
+      "slug": "pixor-flipbook-moinho-helices",
+      "ptBrTitle": "Moinho com hélices em rotação",
+      "author": "Frakassets / Pixor",
+      "license": "CC0-1.0",
+      "primaryCategory": "animations",
+      "source": {
+        "key": "windmill",
+        "source": "https://pixor.art/library/village/windmill/",
+        "sheet": "https://pixor.art/library/files/windmill/windmill-selout-128.png",
+        "sheetSha256": "9764d651105dd60f45623281ddd078cb316cb7bc7b0e2609aa22db35fc145276",
+        "pageSha256": "63a6fd342af004787702167ba15e685271297f394836af521ea9db5613649d40",
+        "cycleMs": "667ms"
+      },
+      "suggestedUse": "Movimento cíclico de hélices para cenário agrícola 2D",
+      "sourceRGBAWidth": 1024,
+      "sourceRGBAHeight": 1024,
+      "sourceCell": 128,
+      "frameCountPerView": 8,
+      "viewCount": 8,
+      "allDirectionalFrames": 64,
+      "durationMs": 667,
+      "frameTimingsMs": [
+        83,
+        84,
+        83,
+        83,
+        84,
+        83,
+        83,
+        84
+      ],
+      "thinAtlasSummaries": [
+        {
+          "side": "South",
+          "action": "Turn",
+          "file": "flipbook-south.png",
+          "grid": [
+            4,
+            2
+          ],
+          "width": 528,
+          "height": 264,
+          "durationMs": 667,
+          "sha256": "e545f19c33e6e22a231b3f6b6e3f01e60b36b99007f6784bf0fbca65cf4fefd4",
+          "uniqueFrameCount": 8
+        },
+        {
+          "side": "Southeast",
+          "action": "Turn",
+          "file": "flipbook-southeast.png",
+          "grid": [
+            4,
+            2
+          ],
+          "width": 528,
+          "height": 264,
+          "durationMs": 667,
+          "sha256": "33627e18ac84fc248f94e4faadb5209b69fcc84578cc3c038b64edd5b7b7ac04",
+          "uniqueFrameCount": 8
+        },
+        {
+          "side": "East",
+          "action": "Turn",
+          "file": "flipbook-east.png",
+          "grid": [
+            4,
+            2
+          ],
+          "width": 528,
+          "height": 264,
+          "durationMs": 667,
+          "sha256": "dc966903f86994c5302b945a493229c8238de70f3a2025248081eb4ccf4202e0",
+          "uniqueFrameCount": 8
+        },
+        {
+          "side": "Northeast",
+          "action": "Turn",
+          "file": "flipbook-northeast.png",
+          "grid": [
+            4,
+            2
+          ],
+          "width": 528,
+          "height": 264,
+          "durationMs": 667,
+          "sha256": "e8d09556e323d69dcf0753bb58f2622c55c6b7374ef74b98aeb417167b8e374e",
+          "uniqueFrameCount": 8
+        },
+        {
+          "side": "North",
+          "action": "Turn",
+          "file": "flipbook-north.png",
+          "grid": [
+            4,
+            2
+          ],
+          "width": 528,
+          "height": 264,
+          "durationMs": 667,
+          "sha256": "dd787f9c41eda1d8e73828f86d10ef161214dcb55b3b73649c1686b6963b110c",
+          "uniqueFrameCount": 8
+        },
+        {
+          "side": "Northwest",
+          "action": "Turn",
+          "file": "flipbook-northwest.png",
+          "grid": [
+            4,
+            2
+          ],
+          "width": 528,
+          "height": 264,
+          "durationMs": 667,
+          "sha256": "12298bb8b248d18ca0af789641c0af3444ae5132afa106c377e26ed63e537278",
+          "uniqueFrameCount": 8
+        },
+        {
+          "side": "West",
+          "action": "Turn",
+          "file": "flipbook-west.png",
+          "grid": [
+            4,
+            2
+          ],
+          "width": 528,
+          "height": 264,
+          "durationMs": 667,
+          "sha256": "3a399b17b0642be9cd26142bab81c4832fb7e194311c430b6555f0099e15da7a",
+          "uniqueFrameCount": 8
+        },
+        {
+          "side": "Southwest",
+          "action": "Turn",
+          "file": "flipbook-southwest.png",
+          "grid": [
+            4,
+            2
+          ],
+          "width": 528,
+          "height": 264,
+          "durationMs": 667,
+          "sha256": "cfc2043290aaed19c693f53e921be20beeb9ede4dec71fa23fca9f88fa203b0a",
+          "uniqueFrameCount": 8
+        }
+      ],
+      "flipbookColumns": 4,
+      "flipbookRows": 2,
+      "bytes": 175839,
+      "sha256": "a85e9fecded943ddcde437e9c30cb51785af70fc26795bda5c8bfee852229310",
+      "download": "/assets/files/pixor-flipbooks-cc0/pixor-flipbook-moinho-helices.zip",
+      "preview": "/assets/files/pixor-flipbooks-cc0/pixor-flipbook-moinho-helices.webp",
+      "previewSha256": "39aaf21fe4f54b363b01fff8f499cc2824256aa8130073c51bffdb8746a27f44",
+      "atlasSHA256": "a927597d82970ed5b46d63e338f5c8ee8b9fdf8e69c94eee7cbccf05ea029f56",
+      "licenseNoticeSHA256": "031091fe8b52105bde7f6ec2a6e03bef2ff08439ee73c0b6047f25e5b3e98e6b",
+      "historicalMatches": [
+        {
+          "slug": "niekack-vfx-singularidade",
+          "alphaIoU": 0.67474
+        },
+        {
+          "slug": "niekack-vfx-portal-oval",
+          "alphaIoU": 0.67474
+        },
+        {
+          "slug": "niekack-vfx-cura-pouso",
+          "alphaIoU": 0.67474
+        },
+        {
+          "slug": "oga-vfx-historico-discos-expansao",
+          "alphaIoU": 0.65367
+        },
+        {
+          "slug": "oga-vfx-historico-centelha-cristal",
+          "alphaIoU": 0.65309
+        }
+      ]
+    },
+    {
+      "slug": "pixor-flipbook-poco-manivela",
+      "ptBrTitle": "Poço com balde e manivela",
+      "author": "Frakassets / Pixor",
+      "license": "CC0-1.0",
+      "primaryCategory": "animations",
+      "source": {
+        "key": "well",
+        "source": "https://pixor.art/library/village/well/",
+        "sheet": "https://pixor.art/library/files/well/well-selout-64.png",
+        "sheetSha256": "4725d06085f1ee6982aa5aa33344d4a16abbca86c532ecb7904dbf2750a28b28",
+        "pageSha256": "09b0a73b5791bfcb0a17b6dc905bb33c1f875534e7ea1627ca3b14c81b15a020",
+        "cycleMs": "1333ms"
+      },
+      "suggestedUse": "Virar manivela e recolher balde na interação de obter água",
+      "sourceRGBAWidth": 1024,
+      "sourceRGBAHeight": 512,
+      "sourceCell": 64,
+      "frameCountPerView": 16,
+      "viewCount": 8,
+      "allDirectionalFrames": 128,
+      "durationMs": 1333,
+      "frameTimingsMs": [
+        83,
+        84,
+        83,
+        83,
+        84,
+        83,
+        83,
+        84,
+        83,
+        83,
+        84,
+        83,
+        83,
+        84,
+        83,
+        83
+      ],
+      "thinAtlasSummaries": [
+        {
+          "side": "South",
+          "action": "Crank",
+          "file": "flipbook-south.png",
+          "grid": [
+            4,
+            4
+          ],
+          "width": 272,
+          "height": 272,
+          "durationMs": 1333,
+          "sha256": "f520f578385f45bbbc17b6ec3981e4a04d5948291e53403cb25abcc2fb41b545",
+          "uniqueFrameCount": 9
+        },
+        {
+          "side": "Southeast",
+          "action": "Crank",
+          "file": "flipbook-southeast.png",
+          "grid": [
+            4,
+            4
+          ],
+          "width": 272,
+          "height": 272,
+          "durationMs": 1333,
+          "sha256": "35c767172a7331870678af999a8b84af87fa777b6d00f21df82f5dc4c5eb5424",
+          "uniqueFrameCount": 14
+        },
+        {
+          "side": "East",
+          "action": "Crank",
+          "file": "flipbook-east.png",
+          "grid": [
+            4,
+            4
+          ],
+          "width": 272,
+          "height": 272,
+          "durationMs": 1333,
+          "sha256": "76416308f6d3bfda8d791191a4555c7ef03bbfa99ae2df6e6297252dcb9f1eb5",
+          "uniqueFrameCount": 10
+        },
+        {
+          "side": "Northeast",
+          "action": "Crank",
+          "file": "flipbook-northeast.png",
+          "grid": [
+            4,
+            4
+          ],
+          "width": 272,
+          "height": 272,
+          "durationMs": 1333,
+          "sha256": "4dd06275e8c591e35358687609941fcfa16dc0c802879ebd31b62eed240bbee7",
+          "uniqueFrameCount": 14
+        },
+        {
+          "side": "North",
+          "action": "Crank",
+          "file": "flipbook-north.png",
+          "grid": [
+            4,
+            4
+          ],
+          "width": 272,
+          "height": 272,
+          "durationMs": 1333,
+          "sha256": "e895280d324de91623d58a4fd7c5e782dbea86ff8499383472aa4016cd86cabc",
+          "uniqueFrameCount": 9
+        },
+        {
+          "side": "Northwest",
+          "action": "Crank",
+          "file": "flipbook-northwest.png",
+          "grid": [
+            4,
+            4
+          ],
+          "width": 272,
+          "height": 272,
+          "durationMs": 1333,
+          "sha256": "ff5068e7ed87ee499eb9d167edc03a2f63a8d4bd3c77be5b9119a9c39971e60e",
+          "uniqueFrameCount": 16
+        },
+        {
+          "side": "West",
+          "action": "Crank",
+          "file": "flipbook-west.png",
+          "grid": [
+            4,
+            4
+          ],
+          "width": 272,
+          "height": 272,
+          "durationMs": 1333,
+          "sha256": "64549d7ea588320698f034d0f926855c81d9ab08f4e84f3004bcbd87fd401486",
+          "uniqueFrameCount": 9
+        },
+        {
+          "side": "Southwest",
+          "action": "Crank",
+          "file": "flipbook-southwest.png",
+          "grid": [
+            4,
+            4
+          ],
+          "width": 272,
+          "height": 272,
+          "durationMs": 1333,
+          "sha256": "05a531c053f27742842d59f4c2e98e4a73a41289e2dd89ae59f9cd14abd973af",
+          "uniqueFrameCount": 11
+        }
+      ],
+      "flipbookColumns": 4,
+      "flipbookRows": 4,
+      "bytes": 72632,
+      "sha256": "e2a6117baa2e0a37c7e8184014e5e48e766b4c35e188c295a433e2d06d5d8660",
+      "download": "/assets/files/pixor-flipbooks-cc0/pixor-flipbook-poco-manivela.zip",
+      "preview": "/assets/files/pixor-flipbooks-cc0/pixor-flipbook-poco-manivela.webp",
+      "previewSha256": "198dceff5bddfe2ec1d7e42ace04fdc2ef168c546ca4194df93edff75fc51ad7",
+      "atlasSHA256": "66b27bb0be41a2e03b2da0deb3cfe7ff2e975c67cf07565dbb9d06f2ee39f1fb",
+      "licenseNoticeSHA256": "07ba400a6ce30faef45f756d37ade09f1c7914b0d4d98fa37d324fdf5272f338",
+      "historicalMatches": [
+        {
+          "slug": "superpowers-fumaca-plataforma",
+          "alphaIoU": 0.82009
+        },
+        {
+          "slug": "pixel-frog-mov-porco-irritado",
+          "alphaIoU": 0.8143
+        },
+        {
+          "slug": "pixel-frog-mov-rosto-compressor",
+          "alphaIoU": 0.81373
+        },
+        {
+          "slug": "pixel-frog-mov-bloco-fragmentado",
+          "alphaIoU": 0.81299
+        },
+        {
+          "slug": "kenney-particula-particula-coracao",
+          "alphaIoU": 0.81271
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "catalogProfiles": [
+    {
+      "slug": "creatordocs-ambiencia-distance-rota-e-marcos",
+      "kind": "skill",
+      "title": "Separar neblina distante e leitura da rota no Roblox",
+      "description": "Use uma comparação controlada de Atmosphere para preservar o primeiro plano e testar o marco distante sem trocar luz, céu ou partículas.",
+      "tags": [
+        "roblox-studio",
+        "ambientação",
+        "narrativa ambiental",
+        "leitura de espaço"
+      ],
+      "category": "Produção Roblox Studio",
+      "license": "CC-BY-4.0",
+      "author": "Roforge / Roblox Creator Documentation Contributors",
+      "authorUrl": "https://github.com/Roblox/creator-docs",
+      "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/environment/atmosphere.md#L18-L71",
+      "curatedMarkdown": true,
+      "sourceRevision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+      "rightsUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/LICENSE",
+      "startLine": 18,
+      "endLine": 71,
+      "sourceGitBlob": "1132dd5020dda48529c953fb7466a48fcb9218c0",
+      "sourceSha256": "901acc347c51dfb35ade3b430dadf0a5d5976db5387a01cdf4ceca022bdb5456",
+      "sourceSectionSha256": "d773e42cfbb6708462088324a7edc1f8c748229b838198dbf5e36ac59a64be01",
+      "licenseSha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "files": {
+        "SKILL.md": "0c80257853467ac50aa5488eb92abca26fda1615b72cca5b83a1d53ea72c2477",
+        "SOURCE.md": "339fbba9aa181113467d783bdcf30d1cfe7485ff403c91a6e5b289a381b0d00f",
+        "LICENSE.txt": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+      },
+      "markers": [
+        "Separar início e densidade",
+        "35, 140 e 340 studs",
+        "O marco ainda orienta?"
+      ],
+      "executedInStudio": false,
+      "dedup": {
+        "compared": 327,
+        "nearest": [
+          [
+            0.0,
+            "yamazaki-revisor-aparencia-interativa"
+          ],
+          [
+            0.0,
+            "ui-reverse-engineering"
+          ],
+          [
+            0.0,
+            "ui-motion-engine"
+          ]
+        ]
+      }
+    },
+    {
+      "slug": "bettersound-revisor-ambientacao-portas-e-passagens",
+      "kind": "agent",
+      "title": "Revisor de continuidade sonora entre ambientes Roblox",
+      "description": "Distingue base de sala, pequenos eventos e atenuação pela geometria para revisar se um limiar de cenário soa coerente.",
+      "tags": [
+        "roblox-studio",
+        "ambientação",
+        "narrativa ambiental",
+        "leitura de espaço"
+      ],
+      "category": "Produção Roblox Studio",
+      "license": "MIT",
+      "author": "Roforge / byte.core",
+      "authorUrl": "https://github.com/therealbytecore/BetterSound",
+      "sourceUrl": "https://github.com/therealbytecore/BetterSound/blob/51430283e4e8976a853dd0d64ca9d5356daf274b/README.md#L139-L172",
+      "curatedMarkdown": true,
+      "sourceRevision": "51430283e4e8976a853dd0d64ca9d5356daf274b",
+      "rightsUrl": "https://github.com/therealbytecore/BetterSound/blob/51430283e4e8976a853dd0d64ca9d5356daf274b/LICENSE",
+      "startLine": 139,
+      "endLine": 172,
+      "sourceGitBlob": "274ec107899c4d1aa4d5ba6dbf162ca0534c3f18",
+      "sourceSha256": "fe49941b82aeed320098ff220ea1f4cc22fc3816065b89939c03fe36204181d8",
+      "sourceSectionSha256": "bd2f20f21510be5ebcec3024a30e72a733505576c6a3174a18fbad2a8dd63879",
+      "licenseSha256": "5fe9353190590416297d294407fc974c8d8ba4b7cffb58eb953f82ba8ccba8d5",
+      "files": {
+        "AGENT.md": "60e18a3dd59aea002dd404c8f6d34548c15edc6fb543942e225c22c6e4ea6f5b",
+        "SOURCE.md": "0b1db537b3590407e13477a143edbce9d7b2dea10e0025c4c8e0e532c7bb786c",
+        "LICENSE.txt": "5fe9353190590416297d294407fc974c8d8ba4b7cffb58eb953f82ba8ccba8d5"
+      },
+      "markers": [
+        "Travessia de ida e volta",
+        "Base, evento e obstrução",
+        "Som audível não prova zona correta"
+      ],
+      "executedInStudio": false,
+      "dedup": {
+        "compared": 327,
+        "nearest": [
+          [
+            0.0016339869281045752,
+            "creatordocs-soundgroup-restauracao-revisao"
+          ],
+          [
+            0.0,
+            "yamazaki-revisor-aparencia-interativa"
+          ],
+          [
+            0.0,
+            "ui-reverse-engineering"
+          ]
+        ]
+      }
+    }
+  ]
+}

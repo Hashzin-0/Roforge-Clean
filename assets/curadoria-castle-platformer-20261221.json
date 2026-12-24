@@ -1,0 +1,274 @@
+[
+  {
+    "slug": "castle-platformer-circuito",
+    "category": "maps",
+    "author": "Marcus Rowe (undisbeliever)",
+    "license": "MIT",
+    "sourceUrl": "https://github.com/undisbeliever/castle_platformer/blob/79e2eb4e74702693b4248e15e00c7e6beebd271f/resources/metatilemaps/level_01.tmx",
+    "sourceCommit": "79e2eb4e74702693b4248e15e00c7e6beebd271f",
+    "sourceLicenseUrl": "https://github.com/undisbeliever/castle_platformer/blob/79e2eb4e74702693b4248e15e00c7e6beebd271f/LICENSE",
+    "sourceMapSha256": "7704d5590c4f5533ae6edca7cd277a89b345fdeebb6271c256f8b75e4ed8ca3a",
+    "layoutSha256": "dafe076afc39751107907e12115424d87b24227b0c0ec5eaf31f8901cce6d78d",
+    "tilesWide": 112,
+    "tilesHigh": 56,
+    "tilePixels": 16,
+    "uniqueTiles": 155,
+    "objectMarkers": 23,
+    "tileColorKey": "87ceeb",
+    "atlasLicense": "CC0-1.0",
+    "atlasSourceFiles": {
+      "castle_platformer.pcx": {
+        "url": "https://github.com/undisbeliever/castle_platformer/blob/79e2eb4e74702693b4248e15e00c7e6beebd271f/resources/metatilesets/castle_platformer.pcx",
+        "sha256": "171649f47a06eea71af97284bc5de31422713eadb4ae32eb4e311f1cda672798"
+      },
+      "castle_platformer.overlay.png": {
+        "url": "https://github.com/undisbeliever/castle_platformer/blob/79e2eb4e74702693b4248e15e00c7e6beebd271f/resources/metatilesets/castle_platformer.overlay.png",
+        "sha256": "ba54f0b8ceeb1a5519cf96f46cfbdc70172e178b10f7d595020daeb6ff9d50e9"
+      },
+      "castle_platformer.source": {
+        "url": "https://github.com/undisbeliever/castle_platformer/blob/79e2eb4e74702693b4248e15e00c7e6beebd271f/resources/metatilesets/castle_platformer.source",
+        "sha256": "251466f5c9b341704be255d08ea8991d701081697285f744c675b9c28e5ec6ec"
+      },
+      "castle_platformer-ice.source": {
+        "url": "https://github.com/undisbeliever/castle_platformer/blob/79e2eb4e74702693b4248e15e00c7e6beebd271f/resources/metatilesets/castle_platformer-ice.source",
+        "sha256": "a201b3a2c34f91407ef4bcd47b5b2cd7f8c001888b5352dd029335199813b824"
+      }
+    },
+    "mapFilename": "metatilemaps/level_01.tmx",
+    "preview": "/assets/files/castle-platformer-tmx/castle-platformer-circuito.png",
+    "previewSha256": "7047888e5b0968811b2ec5ed63ffdf7cfed970ea7acc3973fb49d1764443c3b6",
+    "file": "/assets/files/castle-platformer-tmx/castle-platformer-circuito.zip",
+    "bytes": 28460,
+    "sha256": "df9780cd6d226120b1ca8c32d965c476855ddd855ed1af6c86c0d902df31245d",
+    "parts": [
+      {
+        "path": "metatilemaps/level_01.tmx",
+        "sha256": "7704d5590c4f5533ae6edca7cd277a89b345fdeebb6271c256f8b75e4ed8ca3a"
+      },
+      {
+        "path": "metatilesets/castle_platformer.png",
+        "sha256": "b941efd1067dbcc619b51e6fbfe0e4e941b9d9c7ff7f5717964911fbb40b058a"
+      },
+      {
+        "path": "LICENSE.txt",
+        "sha256": "b30f671b26adb2f5dd3b272296a39465c72eab7d5a42b72a4592adc5d118daeb"
+      },
+      {
+        "path": "CREDITOS-Jetrel.txt",
+        "sha256": "251466f5c9b341704be255d08ea8991d701081697285f744c675b9c28e5ec6ec"
+      },
+      {
+        "path": "CREDITOS-qubodup.txt",
+        "sha256": "a201b3a2c34f91407ef4bcd47b5b2cd7f8c001888b5352dd029335199813b824"
+      },
+      {
+        "path": "ORIGEM.md",
+        "sha256": "431bc22959f820778a909b6cbe6b27e9fe07bfc255f47c892a603c96b39d7d6c"
+      }
+    ]
+  },
+  {
+    "slug": "castle-platformer-colunatas",
+    "category": "maps",
+    "author": "Marcus Rowe (undisbeliever)",
+    "license": "MIT",
+    "sourceUrl": "https://github.com/undisbeliever/castle_platformer/blob/79e2eb4e74702693b4248e15e00c7e6beebd271f/resources/metatilemaps/level_03.tmx",
+    "sourceCommit": "79e2eb4e74702693b4248e15e00c7e6beebd271f",
+    "sourceLicenseUrl": "https://github.com/undisbeliever/castle_platformer/blob/79e2eb4e74702693b4248e15e00c7e6beebd271f/LICENSE",
+    "sourceMapSha256": "8d6150c2fa2e1fea950881c6c5af9f15f1d037db622c3042f87809048f3d33a7",
+    "layoutSha256": "886719ed8db5cc4f940b66656f71b7eb40a33c069ac12b9b9b12131ac9f71eaa",
+    "tilesWide": 130,
+    "tilesHigh": 49,
+    "tilePixels": 16,
+    "uniqueTiles": 56,
+    "objectMarkers": 44,
+    "tileColorKey": null,
+    "atlasLicense": "CC0-1.0",
+    "atlasSourceFiles": {
+      "castle_platformer.pcx": {
+        "url": "https://github.com/undisbeliever/castle_platformer/blob/79e2eb4e74702693b4248e15e00c7e6beebd271f/resources/metatilesets/castle_platformer.pcx",
+        "sha256": "171649f47a06eea71af97284bc5de31422713eadb4ae32eb4e311f1cda672798"
+      },
+      "castle_platformer.overlay.png": {
+        "url": "https://github.com/undisbeliever/castle_platformer/blob/79e2eb4e74702693b4248e15e00c7e6beebd271f/resources/metatilesets/castle_platformer.overlay.png",
+        "sha256": "ba54f0b8ceeb1a5519cf96f46cfbdc70172e178b10f7d595020daeb6ff9d50e9"
+      },
+      "castle_platformer.source": {
+        "url": "https://github.com/undisbeliever/castle_platformer/blob/79e2eb4e74702693b4248e15e00c7e6beebd271f/resources/metatilesets/castle_platformer.source",
+        "sha256": "251466f5c9b341704be255d08ea8991d701081697285f744c675b9c28e5ec6ec"
+      },
+      "castle_platformer-ice.source": {
+        "url": "https://github.com/undisbeliever/castle_platformer/blob/79e2eb4e74702693b4248e15e00c7e6beebd271f/resources/metatilesets/castle_platformer-ice.source",
+        "sha256": "a201b3a2c34f91407ef4bcd47b5b2cd7f8c001888b5352dd029335199813b824"
+      }
+    },
+    "mapFilename": "metatilemaps/level_03.tmx",
+    "preview": "/assets/files/castle-platformer-tmx/castle-platformer-colunatas.png",
+    "previewSha256": "6ad792e007a846d2fc2310dc0b609c0b385d377a314b6aefc692f72b653e3a2c",
+    "file": "/assets/files/castle-platformer-tmx/castle-platformer-colunatas.zip",
+    "bytes": 28201,
+    "sha256": "d153b68abfd71e5758d66af5a4ac21312e771c8ba5f5f3cd0ec6341b42ee75cf",
+    "parts": [
+      {
+        "path": "metatilemaps/level_03.tmx",
+        "sha256": "8d6150c2fa2e1fea950881c6c5af9f15f1d037db622c3042f87809048f3d33a7"
+      },
+      {
+        "path": "metatilesets/castle_platformer.png",
+        "sha256": "b941efd1067dbcc619b51e6fbfe0e4e941b9d9c7ff7f5717964911fbb40b058a"
+      },
+      {
+        "path": "LICENSE.txt",
+        "sha256": "b30f671b26adb2f5dd3b272296a39465c72eab7d5a42b72a4592adc5d118daeb"
+      },
+      {
+        "path": "CREDITOS-Jetrel.txt",
+        "sha256": "251466f5c9b341704be255d08ea8991d701081697285f744c675b9c28e5ec6ec"
+      },
+      {
+        "path": "CREDITOS-qubodup.txt",
+        "sha256": "a201b3a2c34f91407ef4bcd47b5b2cd7f8c001888b5352dd029335199813b824"
+      },
+      {
+        "path": "ORIGEM.md",
+        "sha256": "9f4e8e6aab3c93c321d4944461c90dfbafd49fa309ba4666a5c4235fca38f5e2"
+      }
+    ]
+  },
+  {
+    "slug": "castle-platformer-torre",
+    "category": "maps",
+    "author": "Marcus Rowe (undisbeliever)",
+    "license": "MIT",
+    "sourceUrl": "https://github.com/undisbeliever/castle_platformer/blob/79e2eb4e74702693b4248e15e00c7e6beebd271f/resources/metatilemaps/level_04.tmx",
+    "sourceCommit": "79e2eb4e74702693b4248e15e00c7e6beebd271f",
+    "sourceLicenseUrl": "https://github.com/undisbeliever/castle_platformer/blob/79e2eb4e74702693b4248e15e00c7e6beebd271f/LICENSE",
+    "sourceMapSha256": "16b35ad46c3e93d7583fb5ed770d01517a7f82938b603eae10d5b889759bd4cd",
+    "layoutSha256": "aae1461da2cc11c29321722aaf1e83f91062efebc38f3c0c0af38a591c02f27d",
+    "tilesWide": 31,
+    "tilesHigh": 100,
+    "tilePixels": 16,
+    "uniqueTiles": 44,
+    "objectMarkers": 28,
+    "tileColorKey": null,
+    "atlasLicense": "CC0-1.0",
+    "atlasSourceFiles": {
+      "castle_platformer.pcx": {
+        "url": "https://github.com/undisbeliever/castle_platformer/blob/79e2eb4e74702693b4248e15e00c7e6beebd271f/resources/metatilesets/castle_platformer.pcx",
+        "sha256": "171649f47a06eea71af97284bc5de31422713eadb4ae32eb4e311f1cda672798"
+      },
+      "castle_platformer.overlay.png": {
+        "url": "https://github.com/undisbeliever/castle_platformer/blob/79e2eb4e74702693b4248e15e00c7e6beebd271f/resources/metatilesets/castle_platformer.overlay.png",
+        "sha256": "ba54f0b8ceeb1a5519cf96f46cfbdc70172e178b10f7d595020daeb6ff9d50e9"
+      },
+      "castle_platformer.source": {
+        "url": "https://github.com/undisbeliever/castle_platformer/blob/79e2eb4e74702693b4248e15e00c7e6beebd271f/resources/metatilesets/castle_platformer.source",
+        "sha256": "251466f5c9b341704be255d08ea8991d701081697285f744c675b9c28e5ec6ec"
+      },
+      "castle_platformer-ice.source": {
+        "url": "https://github.com/undisbeliever/castle_platformer/blob/79e2eb4e74702693b4248e15e00c7e6beebd271f/resources/metatilesets/castle_platformer-ice.source",
+        "sha256": "a201b3a2c34f91407ef4bcd47b5b2cd7f8c001888b5352dd029335199813b824"
+      }
+    },
+    "mapFilename": "metatilemaps/level_04.tmx",
+    "preview": "/assets/files/castle-platformer-tmx/castle-platformer-torre.png",
+    "previewSha256": "76723b14cd63857c39a7ab9e55898cdf19545b3b183d690bad5b4025563d35e2",
+    "file": "/assets/files/castle-platformer-tmx/castle-platformer-torre.zip",
+    "bytes": 27536,
+    "sha256": "19866606f54df0f541c3889d9fbbddf08212e13b412a662f813fd6fd86ef7657",
+    "parts": [
+      {
+        "path": "metatilemaps/level_04.tmx",
+        "sha256": "16b35ad46c3e93d7583fb5ed770d01517a7f82938b603eae10d5b889759bd4cd"
+      },
+      {
+        "path": "metatilesets/castle_platformer.png",
+        "sha256": "b941efd1067dbcc619b51e6fbfe0e4e941b9d9c7ff7f5717964911fbb40b058a"
+      },
+      {
+        "path": "LICENSE.txt",
+        "sha256": "b30f671b26adb2f5dd3b272296a39465c72eab7d5a42b72a4592adc5d118daeb"
+      },
+      {
+        "path": "CREDITOS-Jetrel.txt",
+        "sha256": "251466f5c9b341704be255d08ea8991d701081697285f744c675b9c28e5ec6ec"
+      },
+      {
+        "path": "CREDITOS-qubodup.txt",
+        "sha256": "a201b3a2c34f91407ef4bcd47b5b2cd7f8c001888b5352dd029335199813b824"
+      },
+      {
+        "path": "ORIGEM.md",
+        "sha256": "323285739e15b9e3b8e19483936fbf20c18af6c4352fb680b8c27b70015953c8"
+      }
+    ]
+  },
+  {
+    "slug": "castle-platformer-passarela",
+    "category": "maps",
+    "author": "Marcus Rowe (undisbeliever)",
+    "license": "MIT",
+    "sourceUrl": "https://github.com/undisbeliever/castle_platformer/blob/79e2eb4e74702693b4248e15e00c7e6beebd271f/resources/metatilemaps/level_05.tmx",
+    "sourceCommit": "79e2eb4e74702693b4248e15e00c7e6beebd271f",
+    "sourceLicenseUrl": "https://github.com/undisbeliever/castle_platformer/blob/79e2eb4e74702693b4248e15e00c7e6beebd271f/LICENSE",
+    "sourceMapSha256": "008f217b2bc5382aba7f7a873b9bcf51ced4bcb69041deb0ebde7ef4db4ba341",
+    "layoutSha256": "3097043ff1f1e0aa4194f0d64240ba0ead330def93715addc052fe28eac5e396",
+    "tilesWide": 120,
+    "tilesHigh": 33,
+    "tilePixels": 16,
+    "uniqueTiles": 93,
+    "objectMarkers": 27,
+    "tileColorKey": null,
+    "atlasLicense": "CC0-1.0",
+    "atlasSourceFiles": {
+      "castle_platformer.pcx": {
+        "url": "https://github.com/undisbeliever/castle_platformer/blob/79e2eb4e74702693b4248e15e00c7e6beebd271f/resources/metatilesets/castle_platformer.pcx",
+        "sha256": "171649f47a06eea71af97284bc5de31422713eadb4ae32eb4e311f1cda672798"
+      },
+      "castle_platformer.overlay.png": {
+        "url": "https://github.com/undisbeliever/castle_platformer/blob/79e2eb4e74702693b4248e15e00c7e6beebd271f/resources/metatilesets/castle_platformer.overlay.png",
+        "sha256": "ba54f0b8ceeb1a5519cf96f46cfbdc70172e178b10f7d595020daeb6ff9d50e9"
+      },
+      "castle_platformer.source": {
+        "url": "https://github.com/undisbeliever/castle_platformer/blob/79e2eb4e74702693b4248e15e00c7e6beebd271f/resources/metatilesets/castle_platformer.source",
+        "sha256": "251466f5c9b341704be255d08ea8991d701081697285f744c675b9c28e5ec6ec"
+      },
+      "castle_platformer-ice.source": {
+        "url": "https://github.com/undisbeliever/castle_platformer/blob/79e2eb4e74702693b4248e15e00c7e6beebd271f/resources/metatilesets/castle_platformer-ice.source",
+        "sha256": "a201b3a2c34f91407ef4bcd47b5b2cd7f8c001888b5352dd029335199813b824"
+      }
+    },
+    "mapFilename": "metatilemaps/level_05.tmx",
+    "preview": "/assets/files/castle-platformer-tmx/castle-platformer-passarela.png",
+    "previewSha256": "c2f4d47c23880b3f036ea929722c5659f94b3bbc21d607d589326d03467de645",
+    "file": "/assets/files/castle-platformer-tmx/castle-platformer-passarela.zip",
+    "bytes": 27542,
+    "sha256": "448fbfc05864993355b6d417c921b120f3e642c36fc49238599345931c852cf2",
+    "parts": [
+      {
+        "path": "metatilemaps/level_05.tmx",
+        "sha256": "008f217b2bc5382aba7f7a873b9bcf51ced4bcb69041deb0ebde7ef4db4ba341"
+      },
+      {
+        "path": "metatilesets/castle_platformer.png",
+        "sha256": "b941efd1067dbcc619b51e6fbfe0e4e941b9d9c7ff7f5717964911fbb40b058a"
+      },
+      {
+        "path": "LICENSE.txt",
+        "sha256": "b30f671b26adb2f5dd3b272296a39465c72eab7d5a42b72a4592adc5d118daeb"
+      },
+      {
+        "path": "CREDITOS-Jetrel.txt",
+        "sha256": "251466f5c9b341704be255d08ea8991d701081697285f744c675b9c28e5ec6ec"
+      },
+      {
+        "path": "CREDITOS-qubodup.txt",
+        "sha256": "a201b3a2c34f91407ef4bcd47b5b2cd7f8c001888b5352dd029335199813b824"
+      },
+      {
+        "path": "ORIGEM.md",
+        "sha256": "7416f96d77196a221c901cfd9018ecf62290674fc0c323986c384ea61bd20fe0"
+      }
+    ]
+  }
+]

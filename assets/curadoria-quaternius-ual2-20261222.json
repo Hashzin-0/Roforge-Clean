@@ -1,0 +1,403 @@
+{
+  "schemaVersion": 1,
+  "source": {
+    "url": "https://quaternius.com/packs/universalanimationlibrary2.html",
+    "author": "Quaternius",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "distribution": "Standard/free",
+    "mirror": "https://github.com/WaviestSun/atelier-packs/releases/download/packs-2/Universal-Animation-Library-2-Standard.zip",
+    "archiveBytes": 18735003,
+    "archiveSha256": "4008ea208a604773a2b2177d965f0f5d3195498b5bf838c3f5785d68e95f2a68",
+    "glbPath": "Universal Animation Library 2[Standard]/Unreal-Godot/UAL2_Standard.glb",
+    "glbSha256": "8cee20ab1bc55130092447e810e26df22dd2803eccc54f52137a7d54d7ab88a8",
+    "licenseSha256": "6d01f55c6e4c49a2c9963e147e561945ae2c83958c8ca667d90a6bffdbfac061"
+  },
+  "packs": [
+    {
+      "path": "public/assets/files/quaternius-ual2-cc0/rotina.zip",
+      "bytes": 3233499,
+      "sha256": "0e37407c0030821aa74982070fa43f2ffaee91f73f46da3a8a2a50c777a04747",
+      "itemCount": 11
+    },
+    {
+      "path": "public/assets/files/quaternius-ual2-cc0/travessia.zip",
+      "bytes": 906245,
+      "sha256": "51d1aaad27602a7acebc109c34e3e55daac30bcde68eac23a437ec6da6bacbd5",
+      "itemCount": 3
+    }
+  ],
+  "items": [
+    {
+      "slug": "quaternius-ual2-abrir-bau",
+      "category": "animations",
+      "group": "rotina",
+      "bones": 65,
+      "clips": [
+        {
+          "name": "Chest_Open",
+          "seconds": 1.366667,
+          "motionSha256": "dd840b93586ce07406923b97252f40a0c5449db5dbd82dd93d8fd1323d18e9ce",
+          "animatedChannels": 188,
+          "channels": 195
+        }
+      ],
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/quaternius-ual2-cc0/rotina.zip",
+        "offset": 657,
+        "compressed": 248488,
+        "method": 8,
+        "bytes": 768928,
+        "sha256": "16be8e34c98949ef601e3528282871fbcef878c269ef9f10dddcc2be5625ea81"
+      }
+    },
+    {
+      "slug": "quaternius-ual2-consumir",
+      "category": "animations",
+      "group": "rotina",
+      "bones": 65,
+      "clips": [
+        {
+          "name": "Consume",
+          "seconds": 1.333333,
+          "motionSha256": "a2d9501828edf8616f71929322da549b7c1f05549c77dfd98eb58648228fde52",
+          "animatedChannels": 188,
+          "channels": 195
+        }
+      ],
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/quaternius-ual2-cc0/rotina.zip",
+        "offset": 249203,
+        "compressed": 243843,
+        "method": 8,
+        "bytes": 766344,
+        "sha256": "85906c5a2f8dc5a2c83a9c2ae0834d614586d0d426ff1917c7b10d0f3c7c53c4"
+      }
+    },
+    {
+      "slug": "quaternius-ual2-colher",
+      "category": "animations",
+      "group": "rotina",
+      "bones": 65,
+      "clips": [
+        {
+          "name": "Farm_Harvest",
+          "seconds": 2.5,
+          "motionSha256": "a6e541cb6f130529d480c0789b41a16733d985a9207168278a45dbf20b6777d7",
+          "animatedChannels": 188,
+          "channels": 195
+        }
+      ],
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/quaternius-ual2-cc0/rotina.zip",
+        "offset": 493102,
+        "compressed": 284642,
+        "method": 8,
+        "bytes": 856700,
+        "sha256": "83ac6c62f0e078086839364457a2bfcb2c59020b96f5e987081dadeec3b10c64"
+      }
+    },
+    {
+      "slug": "quaternius-ual2-plantar",
+      "category": "animations",
+      "group": "rotina",
+      "bones": 65,
+      "clips": [
+        {
+          "name": "Farm_PlantSeed",
+          "seconds": 2.766667,
+          "motionSha256": "27e8b616e7adfccab5b1a7e5227749988ac7ac34645eb43f562d64927e7224b8",
+          "animatedChannels": 192,
+          "channels": 195
+        }
+      ],
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/quaternius-ual2-cc0/rotina.zip",
+        "offset": 777801,
+        "compressed": 299966,
+        "method": 8,
+        "bytes": 879736,
+        "sha256": "7d9ed39f282cad16ae3a543e7441b84c8a190d39fafd9d9ec7c33d0d76cb67ec"
+      }
+    },
+    {
+      "slug": "quaternius-ual2-regar",
+      "category": "animations",
+      "group": "rotina",
+      "bones": 65,
+      "clips": [
+        {
+          "name": "Farm_Watering",
+          "seconds": 3.8,
+          "motionSha256": "b112c3275fe8623864b8c4ecd8ee4d387d867c3434d12cb73a0730feb65591ba",
+          "animatedChannels": 188,
+          "channels": 195
+        }
+      ],
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/quaternius-ual2-cc0/rotina.zip",
+        "offset": 1077822,
+        "compressed": 331127,
+        "method": 8,
+        "bytes": 957644,
+        "sha256": "e684c1ebb6669d73f5a8785d8a072ffa65da696d7d1a069f360fc43a7cd36392"
+      }
+    },
+    {
+      "slug": "quaternius-ual2-telefone",
+      "category": "animations",
+      "group": "rotina",
+      "bones": 65,
+      "clips": [
+        {
+          "name": "Idle_TalkingPhone_Loop",
+          "seconds": 2.933333,
+          "motionSha256": "647c63356885ba3a7419705ee4b687371580d83f441c0e873a1dff210ea184f2",
+          "animatedChannels": 188,
+          "channels": 195
+        }
+      ],
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/quaternius-ual2-cc0/rotina.zip",
+        "offset": 1409007,
+        "compressed": 303550,
+        "method": 8,
+        "bytes": 890392,
+        "sha256": "79e991cf5095a10c517e53ee92beac020ad9230a37f004b19538fe2613d0f01d"
+      }
+    },
+    {
+      "slug": "quaternius-ual2-levantar-do-chao",
+      "category": "animations",
+      "group": "rotina",
+      "bones": 65,
+      "clips": [
+        {
+          "name": "LayToIdle",
+          "seconds": 1.533333,
+          "motionSha256": "fc20ccde5c932318c130239d9cfcf3490683e8a344207023601efc613c6cc04f",
+          "animatedChannels": 192,
+          "channels": 195
+        }
+      ],
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/quaternius-ual2-cc0/rotina.zip",
+        "offset": 1712623,
+        "compressed": 264967,
+        "method": 8,
+        "bytes": 783188,
+        "sha256": "55c4561a254be45ce69c4a030e855ba7d544c7dbe5697489e903a7b4f02ce1e2"
+      }
+    },
+    {
+      "slug": "quaternius-ual2-carregar-caixa",
+      "category": "animations",
+      "group": "rotina",
+      "bones": 65,
+      "clips": [
+        {
+          "name": "Walk_Carry_Loop",
+          "seconds": 2.0,
+          "motionSha256": "a0fc66dd566c66d2f8d4e5f29a12426a25d045bbdddd5f8eb40e2c4e6b50a507",
+          "animatedChannels": 192,
+          "channels": 195
+        }
+      ],
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/quaternius-ual2-cc0/rotina.zip",
+        "offset": 1977654,
+        "compressed": 269847,
+        "method": 8,
+        "bytes": 819632,
+        "sha256": "daeaa8f6a3e67396e1375115e1e61b3635379a739c60c48050fb16a879e1c8e9"
+      }
+    },
+    {
+      "slug": "quaternius-ual2-cortar-arvore",
+      "category": "animations",
+      "group": "rotina",
+      "bones": 65,
+      "clips": [
+        {
+          "name": "TreeChopping_Loop",
+          "seconds": 0.966667,
+          "motionSha256": "14e9d7893b2528f9f0ba98d070d9a133b567332f8be98f5ba1a4b28fb4189c89",
+          "animatedChannels": 188,
+          "channels": 195
+        }
+      ],
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/quaternius-ual2-cc0/rotina.zip",
+        "offset": 2247564,
+        "compressed": 233900,
+        "method": 8,
+        "bytes": 737976,
+        "sha256": "a8cc8db204398d639d3d6036d8339edb03fca19d8c6828d643d564aa65c4e6df"
+      }
+    },
+    {
+      "slug": "quaternius-ual2-responder",
+      "category": "animations",
+      "group": "rotina",
+      "bones": 65,
+      "clips": [
+        {
+          "name": "Yes",
+          "seconds": 2.5,
+          "motionSha256": "52d1d931b02387102b2680badb64728bf95c9d4828509df61fd473611bce27df",
+          "animatedChannels": 188,
+          "channels": 195
+        },
+        {
+          "name": "Idle_No_Loop",
+          "seconds": 2.5,
+          "motionSha256": "800be365731c5d3a53d2dd954ef8ce5c4ce3eac14689e03e46c72a446ac33dd2",
+          "animatedChannels": 188,
+          "channels": 195
+        }
+      ],
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/quaternius-ual2-cc0/rotina.zip",
+        "offset": 2481523,
+        "compressed": 381489,
+        "method": 8,
+        "bytes": 1089248,
+        "sha256": "9c8e3012d87d1ed21a639c647812414716b301942544d5cebc703a3671ac77a0"
+      }
+    },
+    {
+      "slug": "quaternius-ual2-pedir-passagem",
+      "category": "animations",
+      "group": "rotina",
+      "bones": 65,
+      "clips": [
+        {
+          "name": "Idle_Rail_Call",
+          "seconds": 2.5,
+          "motionSha256": "5bade3651a33d860d567ada234a349bf6fa9103509e63a7e52791fd0e47a54c3",
+          "animatedChannels": 190,
+          "channels": 195
+        },
+        {
+          "name": "Idle_Rail_Loop",
+          "seconds": 2.5,
+          "motionSha256": "f670623de5dc2201e1c9d16128705a9f9c60257d57c61a14bb2433bf469fe315",
+          "animatedChannels": 190,
+          "channels": 195
+        }
+      ],
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/quaternius-ual2-cc0/rotina.zip",
+        "offset": 2863076,
+        "compressed": 369448,
+        "method": 8,
+        "bytes": 1043076,
+        "sha256": "d3048a996a2072e87bf127f275e27dd9f9bbd93f4d0feaf2f71dd818bbd1acc9"
+      }
+    },
+    {
+      "slug": "quaternius-ual2-subir-mureta",
+      "category": "animations",
+      "group": "travessia",
+      "bones": 65,
+      "clips": [
+        {
+          "name": "ClimbUp_1m",
+          "seconds": 0.666667,
+          "motionSha256": "4852cfb40d2455387719704105758cf2b26694bc9fa2a52115e2c8962db3521d",
+          "animatedChannels": 192,
+          "channels": 195
+        }
+      ],
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/quaternius-ual2-cc0/travessia.zip",
+        "offset": 660,
+        "compressed": 225909,
+        "method": 8,
+        "bytes": 715484,
+        "sha256": "757bffc38fa4951d096149952f5b9e16224a207ca50e6f45dca3698e2027bc72"
+      }
+    },
+    {
+      "slug": "quaternius-ual2-salto-agil",
+      "category": "animations",
+      "group": "travessia",
+      "bones": 65,
+      "clips": [
+        {
+          "name": "NinjaJump_Start",
+          "seconds": 0.966667,
+          "motionSha256": "54e84dd4d26be03870865562ca2282e46d6084355102d9a267fdf4e89de424d4",
+          "animatedChannels": 192,
+          "channels": 195
+        },
+        {
+          "name": "NinjaJump_Idle_Loop",
+          "seconds": 2.0,
+          "motionSha256": "9ddd8e1c9558cfd1a869c1e219f5f81ae5bbdbd4224b3f3bbede6ea30ea7661b",
+          "animatedChannels": 192,
+          "channels": 195
+        },
+        {
+          "name": "NinjaJump_Land",
+          "seconds": 1.266667,
+          "motionSha256": "2c2627feef9b3d799e4c915b1461524b9806da179bcfa1ae75484a784733ee3c",
+          "animatedChannels": 192,
+          "channels": 195
+        }
+      ],
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/quaternius-ual2-cc0/travessia.zip",
+        "offset": 226629,
+        "compressed": 369750,
+        "method": 8,
+        "bytes": 1086024,
+        "sha256": "1a7d51e4f15e4e9a91e371c15bfc8283418e14e5ec6f43d31b1b0aaed30b03fe"
+      }
+    },
+    {
+      "slug": "quaternius-ual2-monstro-cambaleante",
+      "category": "animations",
+      "group": "travessia",
+      "bones": 65,
+      "clips": [
+        {
+          "name": "Zombie_Idle_Loop",
+          "seconds": 1.333333,
+          "motionSha256": "2b4a624f1d947531ff637354b820080149148f6e390f638e6fefcd6ea43493a6",
+          "animatedChannels": 192,
+          "channels": 195
+        },
+        {
+          "name": "Zombie_Walk_Fwd_Loop",
+          "seconds": 1.333333,
+          "motionSha256": "42d4438f0d0eb60210447974971d5b0b0c71db8b8569671472c2d0b2a172e21a",
+          "animatedChannels": 192,
+          "channels": 195
+        }
+      ],
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/quaternius-ual2-cc0/travessia.zip",
+        "offset": 596448,
+        "compressed": 309418,
+        "method": 8,
+        "bytes": 915196,
+        "sha256": "34c75b386ad320400bd08bc9884e8d305f8dd44012f1529bd2502c6c451e6f96"
+      }
+    }
+  ]
+}

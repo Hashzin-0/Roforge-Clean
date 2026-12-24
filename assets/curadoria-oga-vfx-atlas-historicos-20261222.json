@@ -1,0 +1,1871 @@
+{
+  "schemaVersion": 1,
+  "baseline": "d99307a9b6649f160862510205874b5598e1f19f",
+  "sources": {
+    "5x-special-effects-2d": {
+      "key": "5x-special-effects-2d",
+      "author": "rubberduck",
+      "day": "2014-07-18",
+      "url": "https://opengameart.org/content/5x-special-effects-2d",
+      "fileUrl": "https://opengameart.org/sites/default/files/2d-special-effects.zip",
+      "fileOriginal": "2d-special-effects.zip",
+      "fileLen": 656934,
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalSha256": "4d3e4992ffa0e35cc7d92828da15a143662386e6f8a162902cd77c0dd2345472"
+    },
+    "25-special-effects-rendered-with-blender": {
+      "key": "25-special-effects-rendered-with-blender",
+      "author": "rubberduck",
+      "day": "2014-07-20",
+      "url": "https://opengameart.org/content/25-special-effects-rendered-with-blender",
+      "fileUrl": "https://opengameart.org/sites/default/files/blender-volumetric-particles-effects.zip",
+      "fileOriginal": "blender-volumetric-particles-effects.zip",
+      "fileLen": 24574812,
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalSha256": "52fc2d3dca5621d1e2968365226021ded3de2ace43c7f09339405197066b0594"
+    },
+    "animated-explosions": {
+      "key": "animated-explosions",
+      "author": "ansimuz",
+      "day": "2015-03-18",
+      "url": "https://opengameart.org/content/animated-explosions",
+      "fileUrl": "https://opengameart.org/sites/default/files/explosions-pack.zip",
+      "fileOriginal": "explosions-pack.zip",
+      "fileLen": 35061,
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalSha256": "2dcea890eff80e38fce579c22f8106e20ecc5a054d76a9e2bf20d80c08882225"
+    },
+    "animated-particle-effects-1": {
+      "key": "animated-particle-effects-1",
+      "author": "para",
+      "day": "2014-03-29",
+      "url": "https://opengameart.org/content/animated-particle-effects-1",
+      "fileUrl": "https://opengameart.org/sites/default/files/para_CC0_particlefx-1.zip",
+      "fileOriginal": "para_CC0_particlefx-1.zip",
+      "fileLen": 15548010,
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalSha256": "5c0be385e907d3c0db99b82be0fae43174b3cfe3a8b45d7734585c685dd1187f"
+    },
+    "animated-particle-effects-2": {
+      "key": "animated-particle-effects-2",
+      "author": "para",
+      "day": "2014-04-06",
+      "url": "https://opengameart.org/content/animated-particle-effects-2",
+      "fileUrl": "https://opengameart.org/sites/default/files/para_CC0_particlefx-2.zip",
+      "fileOriginal": "para_CC0_particlefx-2.zip",
+      "fileLen": 5927098,
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalSha256": "469676f3fc08509e4ec824147d179a51a9a71c380a3d0fd142cf8e30355f50f8"
+    },
+    "fx-charge": {
+      "key": "fx-charge",
+      "author": "VSG",
+      "day": "2015-03-19",
+      "url": "https://opengameart.org/content/fx-charge",
+      "fileUrl": "https://opengameart.org/sites/default/files/fx_1.png",
+      "fileOriginal": "fx.png",
+      "fileLen": 47667,
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalSha256": "afccec11b05b91e659bc31abb595276d44d8bc400fd73427eba2537bc1dc10f6"
+    },
+    "fire-trap-rune-animation-sprite-sheet": {
+      "key": "fire-trap-rune-animation-sprite-sheet",
+      "author": "gfroad",
+      "day": "2016-08-11",
+      "url": "https://opengameart.org/content/fire-trap-rune-animation-sprite-sheet",
+      "fileUrl": "https://opengameart.org/sites/default/files/fireTrapRune001.png",
+      "fileOriginal": "fireTrapRune001.png",
+      "fileLen": 5771437,
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalSha256": "6863ae1c5dc28de269fa47cada4a7b7e53d115523a41d0bc0729df292875b153"
+    },
+    "radial-lightning-effect": {
+      "key": "radial-lightning-effect",
+      "author": "13rice",
+      "day": "2017-04-04",
+      "url": "https://opengameart.org/content/radial-lightning-effect",
+      "fileUrl": "https://opengameart.org/sites/default/files/spark_radial_spritesheet_13rice_0.png",
+      "fileOriginal": "spark_radial_spritesheet_13rice.png",
+      "fileLen": 59923,
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalSha256": "070d7244c6450eb92f3bfce773d5d5bf871a275de73f7dbbfb718ef856fa3d99"
+    },
+    "magic-mirrorportal-pixel-sprite": {
+      "key": "magic-mirrorportal-pixel-sprite",
+      "author": "That One Annoying Pub Player",
+      "day": "2017-05-14",
+      "url": "https://opengameart.org/content/magic-mirrorportal-pixel-sprite",
+      "fileUrl": "https://opengameart.org/sites/default/files/MagicMirror.png",
+      "fileOriginal": "MagicMirror.png",
+      "fileLen": 6430,
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalSha256": "51d44f9d26f7f5d17793cbbfe056c0be88310ea8e222af7c6de8821098e960ca"
+    },
+    "laser-gate": {
+      "key": "laser-gate",
+      "author": "Fleurman",
+      "day": "2017-10-09",
+      "url": "https://opengameart.org/content/laser-gate",
+      "fileUrl": "https://opengameart.org/sites/default/files/LaserGate1.PNG",
+      "fileOriginal": "LaserGate1.PNG",
+      "fileLen": 19149,
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalSha256": "ed7f3b3109a79471330f9173eb3632a801ac1bed53a4bd4bffc57a1f8534484f"
+    },
+    "teleporter-effect": {
+      "key": "teleporter-effect",
+      "author": "rubberduck",
+      "day": "2015-09-16",
+      "url": "https://opengameart.org/content/teleporter-effect",
+      "fileUrl": "https://opengameart.org/sites/default/files/teleporter-effect-edited_1.png",
+      "fileOriginal": "teleporter-effect-edited.png",
+      "fileLen": 8441615,
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalSha256": "3a3e7c0059fd6264e8bab2c0553b0d926af178ce15675630652a8cd09deab606"
+    },
+    "sophisticated-explosion": {
+      "key": "sophisticated-explosion",
+      "author": "elnineo",
+      "day": "2016-06-06",
+      "url": "https://opengameart.org/content/sophisticated-explosion",
+      "fileUrl": "https://opengameart.org/sites/default/files/Tile.png",
+      "fileOriginal": "Tile.png",
+      "fileLen": 1401795,
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalSha256": "c58a728c8bf45ef58470731a65f0be67a11a19629b7e1ef8e56ac1f02bfebfc5"
+    },
+    "water-melon-explode-animation": {
+      "key": "water-melon-explode-animation",
+      "author": "overcrafted",
+      "day": "2015-10-18",
+      "url": "https://opengameart.org/content/water-melon-explode-animation",
+      "fileUrl": "https://opengameart.org/sites/default/files/Water_Melon_Explode.zip",
+      "fileOriginal": "Water_Melon_Explode.zip",
+      "fileLen": 262315,
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalSha256": "8f1386631bb05de481b075fba74e9383c3117a8e35a22cf774e5baa43ecd9dc0"
+    },
+    "sparkling-fireball-effect": {
+      "key": "sparkling-fireball-effect",
+      "author": "rubberduck",
+      "day": "2015-09-14",
+      "url": "https://opengameart.org/content/sparkling-fireball-effect",
+      "fileUrl": "https://opengameart.org/sites/default/files/sparkling_fireball_pack.zip",
+      "fileOriginal": "sparkling_fireball_pack.zip",
+      "fileLen": 35623245,
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalSha256": "31bd99f9e4b0a3adc0d3c8c04635848cd314681940d0b0429673f2aebe7eddf7"
+    }
+  },
+  "packs": [
+    {
+      "path": "public/assets/files/oga-vfx-atlas-historicos-cc0/folhas-1.zip",
+      "bytes": 725743,
+      "sha256": "20f534f63af6a1a48da0f302b321e74bf8843dd6b2ed7f371615bcd236925183"
+    },
+    {
+      "path": "public/assets/files/oga-vfx-atlas-historicos-cc0/folhas-2.zip",
+      "bytes": 797821,
+      "sha256": "7fe79256081e37290816dc7e567f930d238463520cf73801f45845835e3d68f7"
+    },
+    {
+      "path": "public/assets/files/oga-vfx-atlas-historicos-cc0/folhas-3.zip",
+      "bytes": 725388,
+      "sha256": "d717a884fc0108702a6b64b4deb4771a9106a1c82b3df9a303e6a718aa128892"
+    },
+    {
+      "path": "public/assets/files/oga-vfx-atlas-historicos-cc0/folhas-4.zip",
+      "bytes": 225343,
+      "sha256": "50b6f78b1a2e5dad570b12b0a2860122b9e4fc6266d78ec327051bb1a961d564"
+    }
+  ],
+  "items": [
+    {
+      "slug": "oga-vfx-historico-centelha-cristal",
+      "title": "Centelha cristalina de expansão",
+      "category": "vfx",
+      "sourceKey": "5x-special-effects-2d",
+      "sourceFiles": [
+        {
+          "path": "magic_effect.png",
+          "bytes": 18521,
+          "sha256": "7a96d6da235fe07b2923e2a7ad28f67231a3a05af2cfa9e2044fc21fcf07ce16"
+        }
+      ],
+      "sourceStartIndex": 0,
+      "sourceStride": 1,
+      "sourceCellWidth": 32,
+      "sourceCellHeight": 32,
+      "role": "Ponto estrelado abre uma flor branca irregular e some; feedback breve de interação arcana.",
+      "frames": 10,
+      "suggestedFps": 12,
+      "frameRateKind": "suggested",
+      "motion": "one-shot",
+      "columns": 4,
+      "rows": 4,
+      "cellPixels": 32,
+      "atlasWidth": 128,
+      "atlasHeight": 128,
+      "previewUrl": "/assets/files/oga-vfx-atlas-historicos-cc0/oga-vfx-historico-centelha-cristal.webp",
+      "previewSha256": "bd0204fb995a9565f41eaffff309a37b9ae7688aa04f317cb861d1c76888a8de",
+      "sha256": "acf78fdc0c2ffacdf818e7a54b0a652b858cea0e47ada851ce37a43679536583",
+      "bytes": 18558,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-vfx-atlas-historicos-cc0/folhas-1.zip",
+        "offset": 68,
+        "compressed": 18558,
+        "method": 0,
+        "bytes": 18558,
+        "sha256": "acf78fdc0c2ffacdf818e7a54b0a652b858cea0e47ada851ce37a43679536583"
+      }
+    },
+    {
+      "slug": "oga-vfx-historico-limalha-centelhante",
+      "title": "Limalhas centelhantes",
+      "category": "vfx",
+      "sourceKey": "5x-special-effects-2d",
+      "sourceFiles": [
+        {
+          "path": "sparks_effect/sparks_effect_01.png",
+          "bytes": 697,
+          "sha256": "30ed9093cd0b77ede8e7321fe4ae59ed4bcd00a076f4ddd5f6e74cdbc2bc57f5"
+        },
+        {
+          "path": "sparks_effect/sparks_effect_02.png",
+          "bytes": 1142,
+          "sha256": "24b4209b6b568e859e1294275811991a864b8c2d405ee2e18c6cee4734a95073"
+        },
+        {
+          "path": "sparks_effect/sparks_effect_03.png",
+          "bytes": 1307,
+          "sha256": "fdd9a9462a9dcd5bf91df1fb6d9383f9f97bea9c9e72c022afed3067c690a965"
+        },
+        {
+          "path": "sparks_effect/sparks_effect_04.png",
+          "bytes": 1510,
+          "sha256": "8b98a4191ed4e5518fc5ece3c4b8c55eb22c5e267402106a33416711b6d8259b"
+        },
+        {
+          "path": "sparks_effect/sparks_effect_05.png",
+          "bytes": 1515,
+          "sha256": "fbff0a4e378522f66ee3167e7d5c20da62ea01dac2bd05e874214a933bbec650"
+        },
+        {
+          "path": "sparks_effect/sparks_effect_06.png",
+          "bytes": 1922,
+          "sha256": "168fac5572ce25c00b6be356248c4108e0ff24c874ff3937cb36db1b55b9af57"
+        },
+        {
+          "path": "sparks_effect/sparks_effect_07.png",
+          "bytes": 2181,
+          "sha256": "c5c874dd9806d3cd241b2a78b6c71ab738008a1b449cce75781060f6e714d978"
+        },
+        {
+          "path": "sparks_effect/sparks_effect_08.png",
+          "bytes": 2164,
+          "sha256": "0e16023b1db1193398ec10d01bdcff5b4235ab16f486c02fd441c3fc652676c7"
+        },
+        {
+          "path": "sparks_effect/sparks_effect_09.png",
+          "bytes": 1653,
+          "sha256": "7f8aee51f00c92ecc9d28e78cedcc7424c689921f635cce256fd6ad0670c23c0"
+        },
+        {
+          "path": "sparks_effect/sparks_effect_10.png",
+          "bytes": 1448,
+          "sha256": "338c1c66d550a52921345c645f54d4fb7c6d9b44bcd5f90a47135961a010e61a"
+        }
+      ],
+      "sourceStartIndex": 0,
+      "sourceStride": 1,
+      "sourceCellWidth": null,
+      "sourceCellHeight": null,
+      "role": "Pequenas faíscas amarelas se dispersam na vertical; retorno de atrito ou ferramenta de oficina.",
+      "frames": 10,
+      "suggestedFps": 14,
+      "frameRateKind": "suggested",
+      "motion": "one-shot",
+      "columns": 4,
+      "rows": 4,
+      "cellPixels": 64,
+      "atlasWidth": 256,
+      "atlasHeight": 256,
+      "previewUrl": "/assets/files/oga-vfx-atlas-historicos-cc0/oga-vfx-historico-limalha-centelhante.webp",
+      "previewSha256": "bf8dde89f662264c6884a4b1ecd28b81d306d6172c02b0552c1507569dec49d8",
+      "sha256": "4cd716babcb2de3c5b25ec26a73400ecf423b64eabe67c631e2a6df4f4e5992e",
+      "bytes": 13549,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-vfx-atlas-historicos-cc0/folhas-1.zip",
+        "offset": 18697,
+        "compressed": 13549,
+        "method": 0,
+        "bytes": 13549,
+        "sha256": "4cd716babcb2de3c5b25ec26a73400ecf423b64eabe67c631e2a6df4f4e5992e"
+      }
+    },
+    {
+      "slug": "oga-vfx-historico-tocha-espectral",
+      "title": "Tocha espectral de fumaça",
+      "category": "vfx",
+      "sourceKey": "25-special-effects-rendered-with-blender",
+      "sourceFiles": [
+        {
+          "path": "effect-images/flame/magic/0001.png",
+          "bytes": 804,
+          "sha256": "568c02eae1b210128459ead9ead75dcb2b94c0db5b42ec59fc67fc0800cecc43"
+        },
+        {
+          "path": "effect-images/flame/magic/0002.png",
+          "bytes": 2702,
+          "sha256": "bcf25fbdcdd18be7da8fb1690e4f0fc2e2ba5e7c97069b098c8cc588599ab05d"
+        },
+        {
+          "path": "effect-images/flame/magic/0003.png",
+          "bytes": 3607,
+          "sha256": "38c8e94b9be03319623538cedd8cc15e33a84256592172ad5a70a181450098c5"
+        },
+        {
+          "path": "effect-images/flame/magic/0004.png",
+          "bytes": 4676,
+          "sha256": "3af42082ac43d1390ac7b6bea8aae1538b73252e6a0047f38ffd9aee1aae77e4"
+        },
+        {
+          "path": "effect-images/flame/magic/0005.png",
+          "bytes": 5490,
+          "sha256": "c14a9c7f8dabc159d5caaf8dabf0670e1281f44f75645cbdbb6567567ac22645"
+        },
+        {
+          "path": "effect-images/flame/magic/0006.png",
+          "bytes": 6037,
+          "sha256": "ab2f3209f9fc557947761b38c90338066dd3649a463b002473813620db911541"
+        },
+        {
+          "path": "effect-images/flame/magic/0007.png",
+          "bytes": 6664,
+          "sha256": "28d07951641d592b51cea47ee68d13edf91aba660661daa463420c91562793fd"
+        },
+        {
+          "path": "effect-images/flame/magic/0008.png",
+          "bytes": 7254,
+          "sha256": "c883f97a17377f3f979884300617e8b8929b8b503e778cb10c97c5667ed3dc0c"
+        },
+        {
+          "path": "effect-images/flame/magic/0009.png",
+          "bytes": 7462,
+          "sha256": "78b7da01ceeaa9a0c20196c68b19a6c9e34a0d0695b3d03708eca8530b351104"
+        },
+        {
+          "path": "effect-images/flame/magic/0010.png",
+          "bytes": 7596,
+          "sha256": "c27eb6662677c136c449e21d9b5fe5130c120305ce287aed4aef9a5828505241"
+        },
+        {
+          "path": "effect-images/flame/magic/0011.png",
+          "bytes": 7449,
+          "sha256": "ae7f9a2217b99b23daf5f63f36c79c1827d28517a0a9eac19ec6fc8eed9024d5"
+        },
+        {
+          "path": "effect-images/flame/magic/0012.png",
+          "bytes": 7592,
+          "sha256": "6f15e71deac3b11d2452de2f742f3891769720fa94f92925feac734613b5a74f"
+        },
+        {
+          "path": "effect-images/flame/magic/0013.png",
+          "bytes": 7179,
+          "sha256": "8aee447400ec5344c6a39edf5dcf38efe8b2e43b96966bcb40f833f441e24fa2"
+        },
+        {
+          "path": "effect-images/flame/magic/0014.png",
+          "bytes": 6725,
+          "sha256": "377d983d78ea394b63d3e57dcd33b4a20ee03c5172598cb283cf67e32989d6b9"
+        },
+        {
+          "path": "effect-images/flame/magic/0015.png",
+          "bytes": 6742,
+          "sha256": "9be2597c994bade4bf94ee37ff57f48061c8bd634da06e5f44b456eb4178681f"
+        },
+        {
+          "path": "effect-images/flame/magic/0016.png",
+          "bytes": 7094,
+          "sha256": "fb4a1c6cc3ffaa651b49284f38ec3955eb83b3dc9fe549e95506126b7c5ef1e3"
+        },
+        {
+          "path": "effect-images/flame/magic/0017.png",
+          "bytes": 7717,
+          "sha256": "f9dc92ebfbaeab7fa161c549679b6d6e82801875d3a726217899cc84461ea019"
+        },
+        {
+          "path": "effect-images/flame/magic/0018.png",
+          "bytes": 7695,
+          "sha256": "8a5c25484b1a4ac4e67a563e816d561e6366674fe4d892bc1cc56b35c7a61a39"
+        },
+        {
+          "path": "effect-images/flame/magic/0019.png",
+          "bytes": 7866,
+          "sha256": "ad27f98904e598708de4d330208b43c58e310e2230c26a5aa42c9205c46fb483"
+        },
+        {
+          "path": "effect-images/flame/magic/0020.png",
+          "bytes": 7768,
+          "sha256": "6a566a16b878841e457117c8c2f3bac5db683b259b9aae9528ef415cc57c448a"
+        },
+        {
+          "path": "effect-images/flame/magic/0021.png",
+          "bytes": 7782,
+          "sha256": "250234fded22a31153994f0aa3289cad82a4a491e66807d9ebf6103ddc0c0e79"
+        },
+        {
+          "path": "effect-images/flame/magic/0022.png",
+          "bytes": 7689,
+          "sha256": "24c9b41d44ec0baeef1ce6ef63731c8f2aa474ffcc46ed8aa976168efa394244"
+        },
+        {
+          "path": "effect-images/flame/magic/0023.png",
+          "bytes": 6889,
+          "sha256": "0995916782e04d91028c41bc6d13a5c9a50d157f74e1c13ee087a3441dc5f1c5"
+        },
+        {
+          "path": "effect-images/flame/magic/0024.png",
+          "bytes": 6522,
+          "sha256": "69bbedb52996b2d85790522c3b3d04419cbdb4472b7dda6b44a9fddbadba878c"
+        },
+        {
+          "path": "effect-images/flame/magic/0025.png",
+          "bytes": 5834,
+          "sha256": "9a7583af2790972fd7bd149bcd84e5341c401963f92968ed41b8fe1a0266da1e"
+        },
+        {
+          "path": "effect-images/flame/magic/0026.png",
+          "bytes": 5282,
+          "sha256": "803f837387d0f27ea174206cbe0eb50f0f89c48e8583ca7ca8f435b51bbdf8d9"
+        },
+        {
+          "path": "effect-images/flame/magic/0027.png",
+          "bytes": 4775,
+          "sha256": "61fee2b0ad7ccadafb36d56ecb575ffd7faca1ea69d6732056a8b18d52d00d78"
+        },
+        {
+          "path": "effect-images/flame/magic/0028.png",
+          "bytes": 4207,
+          "sha256": "7b39a77df3ad5fca01de8b2ed3c9a04010230f1169f28d59753e635e60a343a6"
+        },
+        {
+          "path": "effect-images/flame/magic/0029.png",
+          "bytes": 4104,
+          "sha256": "94af374a0d07c27e58826ae9b6389d60a527e71e0f685d38b7aeedd9e7ecbeb1"
+        },
+        {
+          "path": "effect-images/flame/magic/0030.png",
+          "bytes": 3607,
+          "sha256": "7cbd348b6f00034af6d48212cbbf8ac95f7cf584ac919c1606bbeeeba6feac71"
+        }
+      ],
+      "sourceStartIndex": 0,
+      "sourceStride": 1,
+      "sourceCellWidth": null,
+      "sourceCellHeight": null,
+      "role": "Coluna alongada com transparência volumétrica turva para tocha fantasma, sem o núcleo sólido dos sprites pixelados.",
+      "frames": 30,
+      "suggestedFps": 24,
+      "frameRateKind": "suggested",
+      "motion": "one-shot",
+      "columns": 8,
+      "rows": 8,
+      "cellPixels": 64,
+      "atlasWidth": 512,
+      "atlasHeight": 512,
+      "previewUrl": "/assets/files/oga-vfx-atlas-historicos-cc0/oga-vfx-historico-tocha-espectral.webp",
+      "previewSha256": "1299b9aaf35055979d22a8af8d36b37153926ea344ef32632f7c5c57e610f5b5",
+      "sha256": "ec1c0dc40f1532bba95dd7517f5bc3b2808c1394cc9a7d904f2601444f5f892a",
+      "bytes": 43375,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-vfx-atlas-historicos-cc0/folhas-1.zip",
+        "offset": 32313,
+        "compressed": 43375,
+        "method": 0,
+        "bytes": 43375,
+        "sha256": "ec1c0dc40f1532bba95dd7517f5bc3b2808c1394cc9a7d904f2601444f5f892a"
+      }
+    },
+    {
+      "slug": "oga-vfx-historico-lamina-calor",
+      "title": "Lâmina baixa de calor",
+      "category": "vfx",
+      "sourceKey": "25-special-effects-rendered-with-blender",
+      "sourceFiles": [
+        {
+          "path": "effect-images/flat_effect/fire/0001.png",
+          "bytes": 642,
+          "sha256": "2a2e36cfda2f6a9fc33ce4760605fa2b1024e69be2f14c68748500834b06ed80"
+        },
+        {
+          "path": "effect-images/flat_effect/fire/0002.png",
+          "bytes": 4575,
+          "sha256": "f6e74599d04068ba507aa2a79a722399214e031b6deb1f2d596b962f67f6a5c5"
+        },
+        {
+          "path": "effect-images/flat_effect/fire/0003.png",
+          "bytes": 5297,
+          "sha256": "f1cc57522a935e4cbc5de0b50ae4f9bdadde268953cc1c2bb4a9bf668c1bd857"
+        },
+        {
+          "path": "effect-images/flat_effect/fire/0004.png",
+          "bytes": 6635,
+          "sha256": "613d5513f5a4927ba03c5f60dc6b522a2579fa562efc8c301e34c2c66bfde8d4"
+        },
+        {
+          "path": "effect-images/flat_effect/fire/0005.png",
+          "bytes": 7241,
+          "sha256": "f5f0997f703081db86612f1dbd0b3cd7d99feab8e0d68eda6569305371d24228"
+        },
+        {
+          "path": "effect-images/flat_effect/fire/0006.png",
+          "bytes": 8001,
+          "sha256": "6768c6ab9b961f6fa661f6c4acd9ad753c8c796c5f3f3920a6ef25d1b6817665"
+        },
+        {
+          "path": "effect-images/flat_effect/fire/0007.png",
+          "bytes": 8280,
+          "sha256": "4ef05297ca4f66eae830c0a94f41a2fcec2fdc8533376cfaad196d613a7b932b"
+        },
+        {
+          "path": "effect-images/flat_effect/fire/0008.png",
+          "bytes": 9469,
+          "sha256": "e58740d2fcc2b5667db98e27643c35cc990370bbed90d084adb3398305223737"
+        },
+        {
+          "path": "effect-images/flat_effect/fire/0009.png",
+          "bytes": 10288,
+          "sha256": "be5c5184b83723bcec8580aa90b741e4651ea683e6d9c61c34777059a5f20857"
+        },
+        {
+          "path": "effect-images/flat_effect/fire/0010.png",
+          "bytes": 9041,
+          "sha256": "d6f97cf2fbdec03469640f14742b4e51877e0fe8337359b5d4bcb897e7b2c21c"
+        },
+        {
+          "path": "effect-images/flat_effect/fire/0011.png",
+          "bytes": 8583,
+          "sha256": "d16d677a2dab2656fa8a4a0735b9df7c1d9c267aaf2ff84c35cc3f4d7e034895"
+        },
+        {
+          "path": "effect-images/flat_effect/fire/0012.png",
+          "bytes": 8461,
+          "sha256": "32dbfd854ce1a46caa1a79286bbd7c95f8b3fef0ca79edd99ae57260dafa2842"
+        },
+        {
+          "path": "effect-images/flat_effect/fire/0013.png",
+          "bytes": 9016,
+          "sha256": "fdd2d18cf6e69c28b25a9c4acccb8bfbbc347e4fba71b2d54dd5a0f0b1fc4a0e"
+        },
+        {
+          "path": "effect-images/flat_effect/fire/0014.png",
+          "bytes": 8665,
+          "sha256": "24ad6d2dcdf87ca067441adc6458a0590b2533334e614006a870205e1a1a9c47"
+        },
+        {
+          "path": "effect-images/flat_effect/fire/0015.png",
+          "bytes": 8512,
+          "sha256": "b3348a680bcf86fc382c468f81c184c0ff79b0b3ef36501093344e41de54de48"
+        },
+        {
+          "path": "effect-images/flat_effect/fire/0016.png",
+          "bytes": 9133,
+          "sha256": "f71e9e41dc50b18e853f07047276bee416009f1a89dafade477fca915e1b2427"
+        },
+        {
+          "path": "effect-images/flat_effect/fire/0017.png",
+          "bytes": 9486,
+          "sha256": "7bdc9912e4215d09da5b1455faa8f5fb1971068b3a18ff88df64a57e56cbbdeb"
+        },
+        {
+          "path": "effect-images/flat_effect/fire/0018.png",
+          "bytes": 9109,
+          "sha256": "bd5f958b68e472dcfe5352d326e3b3f19c0085c14000d0ac48f56fb9a9cbe3cb"
+        },
+        {
+          "path": "effect-images/flat_effect/fire/0019.png",
+          "bytes": 9497,
+          "sha256": "0512423060826dad1156b5a6a3c1aebc5aea91c44340f8ea1421327db01f4c0d"
+        },
+        {
+          "path": "effect-images/flat_effect/fire/0020.png",
+          "bytes": 8664,
+          "sha256": "fbf1fbb14afc38c1685cf7483b09bb1cf83f7bc9d0d206ffec72cf39b38afc59"
+        },
+        {
+          "path": "effect-images/flat_effect/fire/0021.png",
+          "bytes": 8944,
+          "sha256": "a821f790efa1c0e01f1a0f08d44b340dc0b0f742542ad52715376c336487aa01"
+        },
+        {
+          "path": "effect-images/flat_effect/fire/0022.png",
+          "bytes": 8136,
+          "sha256": "251d49e64b3ad7ec250b6c24132bd4b90cdae2c3aad47309ec79af6a5d3cd485"
+        },
+        {
+          "path": "effect-images/flat_effect/fire/0023.png",
+          "bytes": 7321,
+          "sha256": "7a48035fc55d242dff97f7ed04c95280065f16bc058c07eb61366fd26a651f91"
+        },
+        {
+          "path": "effect-images/flat_effect/fire/0024.png",
+          "bytes": 6378,
+          "sha256": "c65ac2b8dd83a5efd5748a29110d362c261226f9e3cdd5577cce057940e1e1a0"
+        },
+        {
+          "path": "effect-images/flat_effect/fire/0025.png",
+          "bytes": 4783,
+          "sha256": "f1867523e6163d4b473c0db61526ec461b33486540835475ccfde9de379ec8ff"
+        },
+        {
+          "path": "effect-images/flat_effect/fire/0026.png",
+          "bytes": 3000,
+          "sha256": "2837b32c1cb4c876c612a7438010c925d1dfc6ebc2965a390e7dc382eb2341f4"
+        },
+        {
+          "path": "effect-images/flat_effect/fire/0027.png",
+          "bytes": 1822,
+          "sha256": "d3150c288d20309dba77371037bd11ac1105f6adb91b3531156e1b3443f04851"
+        },
+        {
+          "path": "effect-images/flat_effect/fire/0028.png",
+          "bytes": 1767,
+          "sha256": "758ddd13bb7fdb0bbe2eb163e7fdb172426d27d624ab853bbf494f9d57c55231"
+        },
+        {
+          "path": "effect-images/flat_effect/fire/0029.png",
+          "bytes": 642,
+          "sha256": "5bf6b0e6e9b37c8287d86c0d54a341f56c4003e7ba9157216f5f7cfb7e9a5ced"
+        },
+        {
+          "path": "effect-images/flat_effect/fire/0030.png",
+          "bytes": 642,
+          "sha256": "19e1a6554eb240034f6edf2bf270b2a2229af5f3442af9f669c5e1ec176f9045"
+        }
+      ],
+      "sourceStartIndex": 0,
+      "sourceStride": 1,
+      "sourceCellWidth": null,
+      "sourceCellHeight": null,
+      "role": "Frente de calor achatada espalhada junto ao piso, distinta de uma coluna ou esfera.",
+      "frames": 30,
+      "suggestedFps": 24,
+      "frameRateKind": "suggested",
+      "motion": "one-shot",
+      "columns": 8,
+      "rows": 8,
+      "cellPixels": 64,
+      "atlasWidth": 512,
+      "atlasHeight": 512,
+      "previewUrl": "/assets/files/oga-vfx-atlas-historicos-cc0/oga-vfx-historico-lamina-calor.webp",
+      "previewSha256": "47f3383ac6f85a1f878aa74bc6f84f2b98baf8b94caaf5c051c3572d1e28fa93",
+      "sha256": "15e93fa8682d676d02f9e46fd57b70e8e928af910d4fd6f55031be943cf7abbe",
+      "bytes": 47695,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-vfx-atlas-historicos-cc0/folhas-1.zip",
+        "offset": 75752,
+        "compressed": 47695,
+        "method": 0,
+        "bytes": 47695,
+        "sha256": "15e93fa8682d676d02f9e46fd57b70e8e928af910d4fd6f55031be943cf7abbe"
+      }
+    },
+    {
+      "slug": "oga-vfx-historico-ruptura-volumetrica",
+      "title": "Ruptura volumétrica de fogo e fumaça",
+      "category": "vfx",
+      "sourceKey": "25-special-effects-rendered-with-blender",
+      "sourceFiles": [
+        {
+          "path": "effect-images/explosion/fire+smoke/0001.png",
+          "bytes": 648,
+          "sha256": "eea6cc5d766633167066ab9768a7301dce26f7a33a71779502321448b2299d8d"
+        },
+        {
+          "path": "effect-images/explosion/fire+smoke/0002.png",
+          "bytes": 1546,
+          "sha256": "0f1ea14270dbeb6a2008526cd130e4d01518b8b21352a15f01bae3095149ab4c"
+        },
+        {
+          "path": "effect-images/explosion/fire+smoke/0003.png",
+          "bytes": 2483,
+          "sha256": "f364a1515db4f755fce1089ca1a2af537eca3120afe0b2e5456d36ae2eab74a9"
+        },
+        {
+          "path": "effect-images/explosion/fire+smoke/0004.png",
+          "bytes": 3260,
+          "sha256": "68c636cdd17d12958143e7876d2d2a5cc47d9e06bd61b841f59f4d288d0acf96"
+        },
+        {
+          "path": "effect-images/explosion/fire+smoke/0005.png",
+          "bytes": 4057,
+          "sha256": "09345f7a572c88e442a5b80d3cc9317c41f1cf6fa6587d317746510d9a923f4c"
+        },
+        {
+          "path": "effect-images/explosion/fire+smoke/0006.png",
+          "bytes": 4831,
+          "sha256": "c4f074d932ce87089e517b9b188715ff1b5210eec28f6ddaafd0a25d56ca217b"
+        },
+        {
+          "path": "effect-images/explosion/fire+smoke/0007.png",
+          "bytes": 5459,
+          "sha256": "1fd9eb052bdff53910232796819a6944951afa3d6c1e5ca989f11aabf7468cbb"
+        },
+        {
+          "path": "effect-images/explosion/fire+smoke/0008.png",
+          "bytes": 5971,
+          "sha256": "5ee5522be258a3a3d912b00d8aaec1ce675961b650b0962c3714cb7ced784b5d"
+        },
+        {
+          "path": "effect-images/explosion/fire+smoke/0009.png",
+          "bytes": 6897,
+          "sha256": "7bd49bb044856ba26a97ce3454286608b44b4eb719302c8e147addbbd5173ca9"
+        },
+        {
+          "path": "effect-images/explosion/fire+smoke/0010.png",
+          "bytes": 7524,
+          "sha256": "5fd5cd39349a47c16ad69151a12defc53a630c5d8fe8be26e905df44e3adca59"
+        },
+        {
+          "path": "effect-images/explosion/fire+smoke/0011.png",
+          "bytes": 7754,
+          "sha256": "c430f05ab615cb9ef7d45207ce71235d99da3b679db1c66b6c9a4b1983edd44f"
+        },
+        {
+          "path": "effect-images/explosion/fire+smoke/0012.png",
+          "bytes": 8365,
+          "sha256": "4571c216fec82509fe0a6a8a7d52f555c4e860b12c171320432dea60621f1ca5"
+        },
+        {
+          "path": "effect-images/explosion/fire+smoke/0013.png",
+          "bytes": 9045,
+          "sha256": "4077a7448f9a1ad2e41f2ac06eb56c15e19b018a5776dd5eac99ee39beddc2a8"
+        },
+        {
+          "path": "effect-images/explosion/fire+smoke/0014.png",
+          "bytes": 9131,
+          "sha256": "7fce05dfd7d0615fa245e8022c4ce93e6c4a130ec389b39234d5a0b35d515b70"
+        },
+        {
+          "path": "effect-images/explosion/fire+smoke/0015.png",
+          "bytes": 9523,
+          "sha256": "d84fada9dc428d3b7b552eed0395c6cf26c28e130ef5d1640fbea41cc5134162"
+        },
+        {
+          "path": "effect-images/explosion/fire+smoke/0016.png",
+          "bytes": 9633,
+          "sha256": "c02fb9947c86049cbc2495cd019bf4887cf104a8047199dea059285db53a8a98"
+        },
+        {
+          "path": "effect-images/explosion/fire+smoke/0017.png",
+          "bytes": 10128,
+          "sha256": "0c514564a1f024e464c83f10ff8db99249259d7b9a2e3be1530e9a980eb4a598"
+        },
+        {
+          "path": "effect-images/explosion/fire+smoke/0018.png",
+          "bytes": 10524,
+          "sha256": "22e653827349b2220249649be3a723b7be93bccfcc26fe045555c8ffcd8cfbe1"
+        },
+        {
+          "path": "effect-images/explosion/fire+smoke/0019.png",
+          "bytes": 11075,
+          "sha256": "1d074469f333f71978eb19ddd4bfd2feda9166da1d3f7611934809f807333440"
+        },
+        {
+          "path": "effect-images/explosion/fire+smoke/0020.png",
+          "bytes": 11760,
+          "sha256": "9abb0665353eb0c1d94f18e8e1076247defbd670a3f9669daa202a09f9688f16"
+        },
+        {
+          "path": "effect-images/explosion/fire+smoke/0021.png",
+          "bytes": 12112,
+          "sha256": "c2d77bab1f501059e11650f46daa27d353df916a4c3810d3f07d58fb6f6862b8"
+        },
+        {
+          "path": "effect-images/explosion/fire+smoke/0022.png",
+          "bytes": 12463,
+          "sha256": "7fcb2c44604696c1144e2d0361418d0e210488a7b1f60e152a109746c71858a8"
+        },
+        {
+          "path": "effect-images/explosion/fire+smoke/0023.png",
+          "bytes": 12696,
+          "sha256": "1e15dac54c8e20e6f17cee20ac312ffe556c8f474bb4e130a1578390d984290e"
+        },
+        {
+          "path": "effect-images/explosion/fire+smoke/0024.png",
+          "bytes": 12179,
+          "sha256": "9ccbcf00a1dda4f9054cb9aa6b56df916b262905e722bb4e6e6e9b7ea6fa3717"
+        },
+        {
+          "path": "effect-images/explosion/fire+smoke/0025.png",
+          "bytes": 10988,
+          "sha256": "612cc5c8042e13c93681477c9c335abe1581b38a97a7b49abb3e9f219004ce95"
+        },
+        {
+          "path": "effect-images/explosion/fire+smoke/0026.png",
+          "bytes": 8359,
+          "sha256": "183e1d58e99f614f7f6f18fdd6322c8f8e6cb403534f03c23df4b99126133d5d"
+        },
+        {
+          "path": "effect-images/explosion/fire+smoke/0027.png",
+          "bytes": 4988,
+          "sha256": "5a6e7264a3c4b58d347ce474fd6cb70b1541f6b44eb6ba6f755e209fee8e9b0c"
+        },
+        {
+          "path": "effect-images/explosion/fire+smoke/0028.png",
+          "bytes": 2427,
+          "sha256": "6e1edfdfb2a4b53599dfd99fe0f1f2276931e9ef6152e257bb944fbadcf7f403"
+        },
+        {
+          "path": "effect-images/explosion/fire+smoke/0029.png",
+          "bytes": 1651,
+          "sha256": "1da8581d9df73f0f1d3f391e549ff0f713f09715b60fd09118e99adf071d5c88"
+        },
+        {
+          "path": "effect-images/explosion/fire+smoke/0030.png",
+          "bytes": 665,
+          "sha256": "6f9aca8eaa3f11ca8cbb070e93d46b0aed64af41a2edf845c911d59a2a919f43"
+        }
+      ],
+      "sourceStartIndex": 0,
+      "sourceStride": 1,
+      "sourceCellWidth": null,
+      "sourceCellHeight": null,
+      "role": "Uma nuvem de volume denso se dilata e se desfaz no local; para cenário, sem física ou dano.",
+      "frames": 30,
+      "suggestedFps": 24,
+      "frameRateKind": "suggested",
+      "motion": "one-shot",
+      "columns": 8,
+      "rows": 8,
+      "cellPixels": 64,
+      "atlasWidth": 512,
+      "atlasHeight": 512,
+      "previewUrl": "/assets/files/oga-vfx-atlas-historicos-cc0/oga-vfx-historico-ruptura-volumetrica.webp",
+      "previewSha256": "892dbbc55139158aa3a08f65922aa9ca0440891bff3662e407a670c1f49be8a5",
+      "sha256": "bf95293d7817de72ca6e386e04ea5881a2a6c03c8953bad290b408af197b41d8",
+      "bytes": 51568,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-vfx-atlas-historicos-cc0/folhas-1.zip",
+        "offset": 123518,
+        "compressed": 51568,
+        "method": 0,
+        "bytes": 51568,
+        "sha256": "bf95293d7817de72ca6e386e04ea5881a2a6c03c8953bad290b408af197b41d8"
+      }
+    },
+    {
+      "slug": "oga-vfx-historico-onda-fria-fumaca",
+      "title": "Onda fria de fumaça",
+      "category": "vfx",
+      "sourceKey": "25-special-effects-rendered-with-blender",
+      "sourceFiles": [
+        {
+          "path": "effect-images/shockwave/blueish_smoke/0001.png",
+          "bytes": 650,
+          "sha256": "8996e90fdf92ed66eb8c1904762c4475fd7240efad7dcb8c4036bcd0f0864982"
+        },
+        {
+          "path": "effect-images/shockwave/blueish_smoke/0002.png",
+          "bytes": 2041,
+          "sha256": "d751327c3b1800547502ece86b8e78aa7adcc90bc789e4d9403340809db71d99"
+        },
+        {
+          "path": "effect-images/shockwave/blueish_smoke/0003.png",
+          "bytes": 2438,
+          "sha256": "923a3d3f4c935a180e332780234d37937295b2b2340602894edb659cad5a9250"
+        },
+        {
+          "path": "effect-images/shockwave/blueish_smoke/0004.png",
+          "bytes": 3168,
+          "sha256": "91448729a444059e79eaffc2bc97d43d777761e9ef18fe7c96c4536f82ab32c0"
+        },
+        {
+          "path": "effect-images/shockwave/blueish_smoke/0005.png",
+          "bytes": 4180,
+          "sha256": "46b0608a93714cbe813872dced48ac19f05716047479909062a058c98289e4fd"
+        },
+        {
+          "path": "effect-images/shockwave/blueish_smoke/0006.png",
+          "bytes": 4779,
+          "sha256": "a56c7f2c30353d9a6a08d9ecdccb840cab296c434e267a407e33196b1599595a"
+        },
+        {
+          "path": "effect-images/shockwave/blueish_smoke/0007.png",
+          "bytes": 5206,
+          "sha256": "c912668f6271c3ef6c1f93868c3c9b74c70cbed0f4869284656bcf0440072849"
+        },
+        {
+          "path": "effect-images/shockwave/blueish_smoke/0008.png",
+          "bytes": 5784,
+          "sha256": "4508afea79cd9ea28de0ae18f1cea3217d213f8a5d94e613616081830e755d42"
+        },
+        {
+          "path": "effect-images/shockwave/blueish_smoke/0009.png",
+          "bytes": 6582,
+          "sha256": "2921b1eed996a56ce647e561bea292be51a089dee179adda16659d8c0c0c32e3"
+        },
+        {
+          "path": "effect-images/shockwave/blueish_smoke/0010.png",
+          "bytes": 7032,
+          "sha256": "4c598fdfbf6bf0971b2949e7ad689aba7117ae15122af3b20c9e42d77e448eb7"
+        },
+        {
+          "path": "effect-images/shockwave/blueish_smoke/0011.png",
+          "bytes": 7209,
+          "sha256": "3a9110e1668ac7d4432cbfae2bf2039e45110dc2daf0a9ebfbc003535ed57961"
+        },
+        {
+          "path": "effect-images/shockwave/blueish_smoke/0012.png",
+          "bytes": 7220,
+          "sha256": "ce1d5b93de9c9ac98766b5ff5a11db2b02c36aebe62bb2c9ad0d6d781a562c3d"
+        },
+        {
+          "path": "effect-images/shockwave/blueish_smoke/0013.png",
+          "bytes": 7314,
+          "sha256": "e0da7a70b955b997643aa41c1bedde0f6f31ceed92e64bf036f2e8750f1eab59"
+        },
+        {
+          "path": "effect-images/shockwave/blueish_smoke/0014.png",
+          "bytes": 6852,
+          "sha256": "ca5099aa5947b3ee7488b1cfff3676ed21397ebc514069786f0d52161143beab"
+        },
+        {
+          "path": "effect-images/shockwave/blueish_smoke/0015.png",
+          "bytes": 5515,
+          "sha256": "730f6e2f7d53508b652d39bb7494cc44bd5c26e16deaf4d3bd2d6781db3cfd5b"
+        },
+        {
+          "path": "effect-images/shockwave/blueish_smoke/0016.png",
+          "bytes": 4776,
+          "sha256": "0fcadf3b761b9b253df088d8760772e2625f977eabe2582497537082738dc2d3"
+        },
+        {
+          "path": "effect-images/shockwave/blueish_smoke/0017.png",
+          "bytes": 4459,
+          "sha256": "09e2d44f8fae0146ca6be24ec3366a34872c0bceee6c077fd6de7c6de137d383"
+        },
+        {
+          "path": "effect-images/shockwave/blueish_smoke/0018.png",
+          "bytes": 4045,
+          "sha256": "558ec21f77727fbb733dd4e71486ee1500d17cac51261fcbb88c22c31904b95b"
+        },
+        {
+          "path": "effect-images/shockwave/blueish_smoke/0019.png",
+          "bytes": 3100,
+          "sha256": "dcace7df7d840260b9cd0f1347ca2ca37ff38b1bf9f41014b2198c9c261057a3"
+        },
+        {
+          "path": "effect-images/shockwave/blueish_smoke/0020.png",
+          "bytes": 2145,
+          "sha256": "080346c405b4bfff8d166fe1289ae58c1214b5fdc69a656d7919001de91cbec4"
+        }
+      ],
+      "sourceStartIndex": 0,
+      "sourceStride": 1,
+      "sourceCellWidth": null,
+      "sourceCellHeight": null,
+      "role": "Pulso de volume claro e sem núcleo luminoso para ativação de máquina fria.",
+      "frames": 20,
+      "suggestedFps": 24,
+      "frameRateKind": "suggested",
+      "motion": "one-shot",
+      "columns": 8,
+      "rows": 8,
+      "cellPixels": 64,
+      "atlasWidth": 512,
+      "atlasHeight": 512,
+      "previewUrl": "/assets/files/oga-vfx-atlas-historicos-cc0/oga-vfx-historico-onda-fria-fumaca.webp",
+      "previewSha256": "4321cf904142cce647d1ae1fdf616b4667c4f8d7f5107bde90ad830b6a1c254a",
+      "sha256": "03e2d0e2693809f742487764de7fecec4d12476db38dcb1cbe01f6b6b9105778",
+      "bytes": 17268,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-vfx-atlas-historicos-cc0/folhas-1.zip",
+        "offset": 175154,
+        "compressed": 17268,
+        "method": 0,
+        "bytes": 17268,
+        "sha256": "03e2d0e2693809f742487764de7fecec4d12476db38dcb1cbe01f6b6b9105778"
+      }
+    },
+    {
+      "slug": "oga-vfx-historico-cupula-de-impacto",
+      "title": "Cúpula pixelada de impacto",
+      "category": "vfx",
+      "sourceKey": "animated-explosions",
+      "sourceFiles": [
+        {
+          "path": "explosions-pack/spritesheets/explosion-3.png",
+          "bytes": 7578,
+          "sha256": "d49049266c4a2067b2a8a05d88920308927da1fac78a49e187dd8f73806704f2"
+        }
+      ],
+      "sourceStartIndex": 0,
+      "sourceStride": 1,
+      "sourceCellWidth": 80,
+      "sourceCellHeight": 80,
+      "role": "Desenha fogo apoiado na base, depois fica só uma cúpula de fumaça.",
+      "frames": 16,
+      "suggestedFps": 16,
+      "frameRateKind": "suggested",
+      "motion": "one-shot",
+      "columns": 4,
+      "rows": 4,
+      "cellPixels": 80,
+      "atlasWidth": 320,
+      "atlasHeight": 320,
+      "previewUrl": "/assets/files/oga-vfx-atlas-historicos-cc0/oga-vfx-historico-cupula-de-impacto.webp",
+      "previewSha256": "dda15b1b167c0125f364dc0272494bac0ccc7a6a0a2cdd7d036f01d9a9cc1fcb",
+      "sha256": "3fc2b35a1472c604ea8793e89355a8ac5c2fda722329058721ba9997f3177b32",
+      "bytes": 7561,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-vfx-atlas-historicos-cc0/folhas-1.zip",
+        "offset": 192491,
+        "compressed": 7561,
+        "method": 0,
+        "bytes": 7561,
+        "sha256": "3fc2b35a1472c604ea8793e89355a8ac5c2fda722329058721ba9997f3177b32"
+      }
+    },
+    {
+      "slug": "oga-vfx-historico-discos-expansao",
+      "title": "Discos quentes em expansão",
+      "category": "vfx",
+      "sourceKey": "animated-explosions",
+      "sourceFiles": [
+        {
+          "path": "explosions-pack/spritesheets/explosion-4.png",
+          "bytes": 9418,
+          "sha256": "1040af276e8ac3864766ad04142b666ba2adaa43c6995eb91b631ed4c61a26e0"
+        }
+      ],
+      "sourceStartIndex": 0,
+      "sourceStride": 1,
+      "sourceCellWidth": 128,
+      "sourceCellHeight": 128,
+      "role": "Explosão de arcade em discos horizontais sobrepostos que se expandem e apagam.",
+      "frames": 12,
+      "suggestedFps": 16,
+      "frameRateKind": "suggested",
+      "motion": "one-shot",
+      "columns": 4,
+      "rows": 4,
+      "cellPixels": 128,
+      "atlasWidth": 512,
+      "atlasHeight": 512,
+      "previewUrl": "/assets/files/oga-vfx-atlas-historicos-cc0/oga-vfx-historico-discos-expansao.webp",
+      "previewSha256": "263050a1e132138ef3a3c8d68d202bf12845c3a7d0519a366d6cce3905fbb8b5",
+      "sha256": "d90ee649f7f26149dae24686f881eed17beb656b31c3451850e7e44f5cce06b2",
+      "bytes": 9438,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-vfx-atlas-historicos-cc0/folhas-1.zip",
+        "offset": 200119,
+        "compressed": 9438,
+        "method": 0,
+        "bytes": 9438,
+        "sha256": "d90ee649f7f26149dae24686f881eed17beb656b31c3451850e7e44f5cce06b2"
+      }
+    },
+    {
+      "slug": "oga-vfx-historico-coroa-poeira",
+      "title": "Coroa rasteira de poeira",
+      "category": "vfx",
+      "sourceKey": "animated-particle-effects-1",
+      "sourceFiles": [
+        {
+          "path": "particlefx_03.png",
+          "bytes": 1007041,
+          "sha256": "368f7f30504337feb8377756e46eb43629498989983f56915dd1c94e141ed030"
+        }
+      ],
+      "sourceStartIndex": 0,
+      "sourceStride": 1,
+      "sourceCellWidth": 128,
+      "sourceCellHeight": 128,
+      "role": "Poeira cor de pedra abre ao redor do contato e permanece próxima ao piso.",
+      "frames": 64,
+      "suggestedFps": 30,
+      "frameRateKind": "source",
+      "motion": "one-shot",
+      "columns": 8,
+      "rows": 8,
+      "cellPixels": 64,
+      "atlasWidth": 512,
+      "atlasHeight": 512,
+      "previewUrl": "/assets/files/oga-vfx-atlas-historicos-cc0/oga-vfx-historico-coroa-poeira.webp",
+      "previewSha256": "d8de1c5bb9094aacd0975d40580075aacf73802fd61215945e79e79c28dd4f20",
+      "sha256": "b383341fddb0b5b678ed736572982bc9a5ff511f89c0a4571b17626731ed1073",
+      "bytes": 322996,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-vfx-atlas-historicos-cc0/folhas-1.zip",
+        "offset": 209621,
+        "compressed": 322996,
+        "method": 0,
+        "bytes": 322996,
+        "sha256": "b383341fddb0b5b678ed736572982bc9a5ff511f89c0a4571b17626731ed1073"
+      }
+    },
+    {
+      "slug": "oga-vfx-historico-microbolhas-fracas",
+      "title": "Microbolhas translúcidas em leque",
+      "category": "vfx",
+      "sourceKey": "animated-particle-effects-2",
+      "sourceFiles": [
+        {
+          "path": "air_bubbles_01.png",
+          "bytes": 408779,
+          "sha256": "607ab3c6c0031247989367db717ce8774eb3c2f5d2d3fbd2033508b942b5509a"
+        }
+      ],
+      "sourceStartIndex": 0,
+      "sourceStride": 1,
+      "sourceCellWidth": 128,
+      "sourceCellHeight": 128,
+      "role": "Pequeno fluxo de bolhas quase transparentes para saída de ar sob água, distinto de esfera opaca.",
+      "frames": 64,
+      "suggestedFps": 30,
+      "frameRateKind": "source",
+      "motion": "loop",
+      "columns": 8,
+      "rows": 8,
+      "cellPixels": 64,
+      "atlasWidth": 512,
+      "atlasHeight": 512,
+      "previewUrl": "/assets/files/oga-vfx-atlas-historicos-cc0/oga-vfx-historico-microbolhas-fracas.webp",
+      "previewSha256": "150f43dcbeeb8f16dc8297f36bd2bd1f25e40e28ac1df50aee9f10a746a2ea9e",
+      "sha256": "1175cab706b8de9fb386a568089a5f417c5b3adae1bdd33d42d2a1970d1c7e37",
+      "bytes": 192195,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-vfx-atlas-historicos-cc0/folhas-1.zip",
+        "offset": 532687,
+        "compressed": 192195,
+        "method": 0,
+        "bytes": 192195,
+        "sha256": "1175cab706b8de9fb386a568089a5f417c5b3adae1bdd33d42d2a1970d1c7e37"
+      }
+    },
+    {
+      "slug": "oga-vfx-historico-cortina-holografica",
+      "title": "Cortina holográfica descendente",
+      "category": "vfx",
+      "sourceKey": "animated-particle-effects-2",
+      "sourceFiles": [
+        {
+          "path": "teleporter_hit.png",
+          "bytes": 416053,
+          "sha256": "841f43f5201a6b0436946e47af82e5569ee622bc2625dd68daaada634e17cead"
+        }
+      ],
+      "sourceStartIndex": 0,
+      "sourceStride": 1,
+      "sourceCellWidth": 128,
+      "sourceCellHeight": 128,
+      "role": "Contorno azul de chegada se desfaz em pontos distribuídos por altura.",
+      "frames": 64,
+      "suggestedFps": 30,
+      "frameRateKind": "source",
+      "motion": "one-shot",
+      "columns": 8,
+      "rows": 8,
+      "cellPixels": 64,
+      "atlasWidth": 512,
+      "atlasHeight": 512,
+      "previewUrl": "/assets/files/oga-vfx-atlas-historicos-cc0/oga-vfx-historico-cortina-holografica.webp",
+      "previewSha256": "1c7fc67c8b6de8d3865548c84fc290fc68e380d1d7acbd4ed3f618b177be8a2b",
+      "sha256": "0dace690e76286e8fd6d42556bcacd99d49cebf7944f47c8af133e9bde0874a2",
+      "bytes": 184483,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-vfx-atlas-historicos-cc0/folhas-2.zip",
+        "offset": 71,
+        "compressed": 184483,
+        "method": 0,
+        "bytes": 184483,
+        "sha256": "0dace690e76286e8fd6d42556bcacd99d49cebf7944f47c8af133e9bde0874a2"
+      }
+    },
+    {
+      "slug": "oga-vfx-historico-carga-nucleo",
+      "title": "Carga de núcleo em pulso",
+      "category": "vfx",
+      "sourceKey": "fx-charge",
+      "sourceFiles": [
+        {
+          "path": "/fx.png",
+          "bytes": 47667,
+          "sha256": "afccec11b05b91e659bc31abb595276d44d8bc400fd73427eba2537bc1dc10f6"
+        }
+      ],
+      "sourceStartIndex": 0,
+      "sourceStride": 1,
+      "sourceCellWidth": 256,
+      "sourceCellHeight": 256,
+      "role": "Círculos convergem até um núcleo branco, expandindo em anel fino no fim.",
+      "frames": 8,
+      "suggestedFps": 14,
+      "frameRateKind": "suggested",
+      "motion": "one-shot",
+      "columns": 4,
+      "rows": 4,
+      "cellPixels": 96,
+      "atlasWidth": 384,
+      "atlasHeight": 384,
+      "previewUrl": "/assets/files/oga-vfx-atlas-historicos-cc0/oga-vfx-historico-carga-nucleo.webp",
+      "previewSha256": "7bab7c337796b5a50b41b74b77dc6ab518ed9f635a5496bc68f20a9a317d86fd",
+      "sha256": "02270cfe121187f6723a3d3f699091dd1191ae52e56dd03dc67045370f76ac6d",
+      "bytes": 17771,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-vfx-atlas-historicos-cc0/folhas-2.zip",
+        "offset": 184618,
+        "compressed": 17771,
+        "method": 0,
+        "bytes": 17771,
+        "sha256": "02270cfe121187f6723a3d3f699091dd1191ae52e56dd03dc67045370f76ac6d"
+      }
+    },
+    {
+      "slug": "oga-vfx-historico-runa-de-armadilha",
+      "title": "Runa de armadilha pulsante",
+      "category": "vfx",
+      "sourceKey": "fire-trap-rune-animation-sprite-sheet",
+      "sourceFiles": [
+        {
+          "path": "/fireTrapRune001.png",
+          "bytes": 5771437,
+          "sha256": "6863ae1c5dc28de269fa47cada4a7b7e53d115523a41d0bc0729df292875b153"
+        }
+      ],
+      "sourceStartIndex": 0,
+      "sourceStride": 1,
+      "sourceCellWidth": 512,
+      "sourceCellHeight": 512,
+      "role": "Runa circular com estrela e escrita para telegrafar uma área de ativação.",
+      "frames": 16,
+      "suggestedFps": 16,
+      "frameRateKind": "suggested",
+      "motion": "one-shot",
+      "columns": 4,
+      "rows": 4,
+      "cellPixels": 128,
+      "atlasWidth": 512,
+      "atlasHeight": 512,
+      "previewUrl": "/assets/files/oga-vfx-atlas-historicos-cc0/oga-vfx-historico-runa-de-armadilha.webp",
+      "previewSha256": "c7dc161c0338ecf706c55e9b7c5ab1e7d2ddc5b8e1956e39d777f2ae9be273d1",
+      "sha256": "59883298890fd4d314dbc5e449ef30fcf6b62e56e6f2a76debb5eb183e5db5f1",
+      "bytes": 555765,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-vfx-atlas-historicos-cc0/folhas-2.zip",
+        "offset": 202458,
+        "compressed": 555765,
+        "method": 0,
+        "bytes": 555765,
+        "sha256": "59883298890fd4d314dbc5e449ef30fcf6b62e56e6f2a76debb5eb183e5db5f1"
+      }
+    },
+    {
+      "slug": "oga-vfx-historico-descarga-farpas",
+      "title": "Descarga de farpas radiais",
+      "category": "vfx",
+      "sourceKey": "radial-lightning-effect",
+      "sourceFiles": [
+        {
+          "path": "/spark_radial_spritesheet_13rice.png",
+          "bytes": 59923,
+          "sha256": "070d7244c6450eb92f3bfce773d5d5bf871a275de73f7dbbfb718ef856fa3d99"
+        }
+      ],
+      "sourceStartIndex": 0,
+      "sourceStride": 1,
+      "sourceCellWidth": 256,
+      "sourceCellHeight": 256,
+      "role": "Estilhaços brancos pontiagudos crescem em rotação e se partem.",
+      "frames": 8,
+      "suggestedFps": 16,
+      "frameRateKind": "suggested",
+      "motion": "one-shot",
+      "columns": 4,
+      "rows": 4,
+      "cellPixels": 128,
+      "atlasWidth": 512,
+      "atlasHeight": 512,
+      "previewUrl": "/assets/files/oga-vfx-atlas-historicos-cc0/oga-vfx-historico-descarga-farpas.webp",
+      "previewSha256": "5482e9d5360ce387e6f8024add0abf71495570c94b5ff5251049de277d65137b",
+      "sha256": "a2497dae4359be62ea750ea379d03d203bfa04f3ced1469e316a05201de9a196",
+      "bytes": 25986,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-vfx-atlas-historicos-cc0/folhas-2.zip",
+        "offset": 758290,
+        "compressed": 25986,
+        "method": 0,
+        "bytes": 25986,
+        "sha256": "a2497dae4359be62ea750ea379d03d203bfa04f3ced1469e316a05201de9a196"
+      }
+    },
+    {
+      "slug": "oga-vfx-historico-espelho-porta",
+      "title": "Espelho que vira portal e trinca",
+      "category": "vfx",
+      "sourceKey": "magic-mirrorportal-pixel-sprite",
+      "sourceFiles": [
+        {
+          "path": "/MagicMirror.png",
+          "bytes": 6430,
+          "sha256": "51d44f9d26f7f5d17793cbbfe056c0be88310ea8e222af7c6de8821098e960ca"
+        }
+      ],
+      "sourceStartIndex": 0,
+      "sourceStride": 1,
+      "sourceCellWidth": 32,
+      "sourceCellHeight": 32,
+      "role": "Abertura oval ciano faz transição para superfície rachada e evapora.",
+      "frames": 56,
+      "suggestedFps": 16,
+      "frameRateKind": "suggested",
+      "motion": "one-shot",
+      "columns": 8,
+      "rows": 8,
+      "cellPixels": 32,
+      "atlasWidth": 256,
+      "atlasHeight": 256,
+      "previewUrl": "/assets/files/oga-vfx-atlas-historicos-cc0/oga-vfx-historico-espelho-porta.webp",
+      "previewSha256": "3f584e0725762797806eeef5aa2bd8567af054945208d26323fd2c419fee0b1b",
+      "sha256": "756af08f661af7497a9152ab56e70216157197d4409b9d4f88c4d1a3fc667c4f",
+      "bytes": 3434,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-vfx-atlas-historicos-cc0/folhas-2.zip",
+        "offset": 784341,
+        "compressed": 3434,
+        "method": 0,
+        "bytes": 3434,
+        "sha256": "756af08f661af7497a9152ab56e70216157197d4409b9d4f88c4d1a3fc667c4f"
+      }
+    },
+    {
+      "slug": "oga-vfx-historico-cortina-laser",
+      "title": "Cortina de laser azul",
+      "category": "vfx",
+      "sourceKey": "laser-gate",
+      "sourceFiles": [
+        {
+          "path": "/LaserGate1.PNG",
+          "bytes": 19149,
+          "sha256": "ed7f3b3109a79471330f9173eb3632a801ac1bed53a4bd4bffc57a1f8534484f"
+        }
+      ],
+      "sourceStartIndex": 2,
+      "sourceStride": 3,
+      "sourceCellWidth": 96,
+      "sourceCellHeight": 64,
+      "role": "Portais laterais enquadram feixes horizontais semitransparentes. Mantém uma cor, sem contar recolorações.",
+      "frames": 4,
+      "suggestedFps": 12,
+      "frameRateKind": "suggested",
+      "motion": "one-shot",
+      "columns": 4,
+      "rows": 4,
+      "cellPixels": 96,
+      "atlasWidth": 384,
+      "atlasHeight": 384,
+      "previewUrl": "/assets/files/oga-vfx-atlas-historicos-cc0/oga-vfx-historico-cortina-laser.webp",
+      "previewSha256": "e2946caf4b3877776f8156e944a4ed4a017da6faba4b6aa2c0128f6e03598ac6",
+      "sha256": "1652e666be2ee4617b17d9fab404612e3bde562f5a68d978eb0fbae6989f4094",
+      "bytes": 9462,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-vfx-atlas-historicos-cc0/folhas-2.zip",
+        "offset": 787840,
+        "compressed": 9462,
+        "method": 0,
+        "bytes": 9462,
+        "sha256": "1652e666be2ee4617b17d9fab404612e3bde562f5a68d978eb0fbae6989f4094"
+      }
+    },
+    {
+      "slug": "oga-vfx-historico-cilindro-teleporte",
+      "title": "Cilindro volumétrico de teleporte em loop",
+      "category": "vfx",
+      "sourceKey": "teleporter-effect",
+      "sourceFiles": [
+        {
+          "path": "/teleporter-effect-edited.png",
+          "bytes": 8441615,
+          "sha256": "3a3e7c0059fd6264e8bab2c0553b0d926af178ce15675630652a8cd09deab606"
+        }
+      ],
+      "sourceStartIndex": 30,
+      "sourceStride": 1,
+      "sourceCellWidth": 240,
+      "sourceCellHeight": 320,
+      "role": "Coluna plana de energia com partículas; recorte da janela de loop indicada pelo autor.",
+      "frames": 40,
+      "suggestedFps": 24,
+      "frameRateKind": "suggested",
+      "motion": "loop",
+      "columns": 8,
+      "rows": 8,
+      "cellPixels": 80,
+      "atlasWidth": 640,
+      "atlasHeight": 640,
+      "previewUrl": "/assets/files/oga-vfx-atlas-historicos-cc0/oga-vfx-historico-cilindro-teleporte.webp",
+      "previewSha256": "2889079a3f6456de79630aacd8abddc65ad96f41c5a502abab4fbe8bc95bfb65",
+      "sha256": "634c7955ebf10d77e686a7e0a09b81faab003bc6c009eb45519e099da7d3e218",
+      "bytes": 261947,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-vfx-atlas-historicos-cc0/folhas-3.zip",
+        "offset": 70,
+        "compressed": 261947,
+        "method": 0,
+        "bytes": 261947,
+        "sha256": "634c7955ebf10d77e686a7e0a09b81faab003bc6c009eb45519e099da7d3e218"
+      }
+    },
+    {
+      "slug": "oga-vfx-historico-deflagracao-nuvens",
+      "title": "Deflagração com nuvens densas",
+      "category": "vfx",
+      "sourceKey": "sophisticated-explosion",
+      "sourceFiles": [
+        {
+          "path": "/Tile.png",
+          "bytes": 1401795,
+          "sha256": "c58a728c8bf45ef58470731a65f0be67a11a19629b7e1ef8e56ac1f02bfebfc5"
+        }
+      ],
+      "sourceStartIndex": 0,
+      "sourceStride": 1,
+      "sourceCellWidth": 256,
+      "sourceCellHeight": 256,
+      "role": "Bolas quentes se ramificam, escurecem e deixam fumaça por várias células.",
+      "frames": 64,
+      "suggestedFps": 24,
+      "frameRateKind": "suggested",
+      "motion": "one-shot",
+      "columns": 8,
+      "rows": 8,
+      "cellPixels": 64,
+      "atlasWidth": 512,
+      "atlasHeight": 512,
+      "previewUrl": "/assets/files/oga-vfx-atlas-historicos-cc0/oga-vfx-historico-deflagracao-nuvens.webp",
+      "previewSha256": "e40bcbb576ad6103e9a628f30aed76269e176fba3e02ad5593cd89e15802fc0b",
+      "sha256": "e0eaa28e839688f9d16b75d913b556ec6d69d0c63e9386f59a6eee396c775ac3",
+      "bytes": 435780,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-vfx-atlas-historicos-cc0/folhas-3.zip",
+        "offset": 262087,
+        "compressed": 435780,
+        "method": 0,
+        "bytes": 435780,
+        "sha256": "e0eaa28e839688f9d16b75d913b556ec6d69d0c63e9386f59a6eee396c775ac3"
+      }
+    },
+    {
+      "slug": "oga-vfx-historico-melancia-estouro",
+      "title": "Melancia se fragmentando",
+      "category": "vfx",
+      "sourceKey": "water-melon-explode-animation",
+      "sourceFiles": [
+        {
+          "path": "Water_Melon_Explode/watermelon_1.png",
+          "bytes": 6809,
+          "sha256": "43d7afb735d4f7e100a760c4a9918b49a4b6db61058d99100fa120881ce79403"
+        },
+        {
+          "path": "Water_Melon_Explode/watermelon_2.png",
+          "bytes": 9280,
+          "sha256": "5e97f1165feb56ee8bfd484ff8f6896355c62071db9b189300a7132e4437a8c4"
+        },
+        {
+          "path": "Water_Melon_Explode/watermelon_3.png",
+          "bytes": 9402,
+          "sha256": "2b17c722a6c0b9c716e46fb18f57d89e94fdcd155a635330e96d392502e564e0"
+        },
+        {
+          "path": "Water_Melon_Explode/watermelon_4.png",
+          "bytes": 9607,
+          "sha256": "b6f2bd37e6b9918bb0550adc81630542d4526c56b5ac87611d5e12179068a697"
+        },
+        {
+          "path": "Water_Melon_Explode/watermelon_5.png",
+          "bytes": 10464,
+          "sha256": "50b0f0d17fb66d92f66a6d088f1a628b0645a5106295d5ee68eaea611ec9cd6c"
+        },
+        {
+          "path": "Water_Melon_Explode/watermelon_6.png",
+          "bytes": 10029,
+          "sha256": "93d8916f3548751917ec0493745e1d6f4f821f256ac1d778d20721f00abb87d1"
+        },
+        {
+          "path": "Water_Melon_Explode/watermelon_7.png",
+          "bytes": 8536,
+          "sha256": "180f9a8bb9c39dbbd6484d44a89e93f9318d65b0e688b90ead8b1b53dd7d9a05"
+        },
+        {
+          "path": "Water_Melon_Explode/watermelon_8.png",
+          "bytes": 6026,
+          "sha256": "9f884e4bfacc3b2c4c3b785abc649e73890793f291e515982fd5d7a5b722f411"
+        },
+        {
+          "path": "Water_Melon_Explode/watermelon_9.png",
+          "bytes": 5379,
+          "sha256": "a2c03ffdb408038f5150e1c5066ee0731c9f2e202745c5895f61111588258cd0"
+        },
+        {
+          "path": "Water_Melon_Explode/watermelon_10.png",
+          "bytes": 3297,
+          "sha256": "8acce486a348f87b056333094b8d1b271e855a527ff2cf1aaaaa35d3a084c7bd"
+        }
+      ],
+      "sourceStartIndex": 1,
+      "sourceStride": 1,
+      "sourceCellWidth": null,
+      "sourceCellHeight": null,
+      "role": "Fruta vetorial se desfaz em fragmentos pequenos, uma quebra cômica de objeto de cenário.",
+      "frames": 10,
+      "suggestedFps": 16,
+      "frameRateKind": "suggested",
+      "motion": "one-shot",
+      "columns": 4,
+      "rows": 4,
+      "cellPixels": 96,
+      "atlasWidth": 384,
+      "atlasHeight": 384,
+      "previewUrl": "/assets/files/oga-vfx-atlas-historicos-cc0/oga-vfx-historico-melancia-estouro.webp",
+      "previewSha256": "5a832e7af48f6bd94b863f6fb9096e21c00d877c5345cad3865153e0ec72be06",
+      "sha256": "88abd6877ef3a564ab9d8ae45e0aad05ae2e883500fe41658ed29a70af201c42",
+      "bytes": 27175,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-vfx-atlas-historicos-cc0/folhas-3.zip",
+        "offset": 697935,
+        "compressed": 27175,
+        "method": 0,
+        "bytes": 27175,
+        "sha256": "88abd6877ef3a564ab9d8ae45e0aad05ae2e883500fe41658ed29a70af201c42"
+      }
+    },
+    {
+      "slug": "oga-vfx-historico-meteoro-centelhas",
+      "title": "Meteoro caudal de centelhas",
+      "category": "vfx",
+      "sourceKey": "sparkling-fireball-effect",
+      "sourceFiles": [
+        {
+          "path": "particles_fireball/0001.png",
+          "bytes": 1539,
+          "sha256": "5f7e10fd8438e085e1a44421b3a35019aa88dd467f07fc3c3b96e385f0e920bc"
+        },
+        {
+          "path": "particles_fireball/0002.png",
+          "bytes": 15356,
+          "sha256": "ae2b72f4e9522167d2f230286356edb93131f7a81a9fa984a081f4d63ebcfdf3"
+        },
+        {
+          "path": "particles_fireball/0003.png",
+          "bytes": 31620,
+          "sha256": "9c0e8076b74375d00a394cf49f1c95f56049509798f95e129712ff846c544d23"
+        },
+        {
+          "path": "particles_fireball/0004.png",
+          "bytes": 46139,
+          "sha256": "f1eefaf4d26a51d4f3cfa003871363e480e987e479769cb20350dab5c4a31b69"
+        },
+        {
+          "path": "particles_fireball/0005.png",
+          "bytes": 59801,
+          "sha256": "4346330b1a294b70121556931f2aa1d455c21b2a60b74a018e788d7714bbb4fc"
+        },
+        {
+          "path": "particles_fireball/0006.png",
+          "bytes": 67613,
+          "sha256": "6449acc03325a87c11f2d2ea4199d31ffd29b477565d53602bbe7cad45870e14"
+        },
+        {
+          "path": "particles_fireball/0007.png",
+          "bytes": 75135,
+          "sha256": "dcacd8d8cb7c9880074b0de739bceca9f2e48603c2c45b8857bef8096e8115bc"
+        },
+        {
+          "path": "particles_fireball/0008.png",
+          "bytes": 80936,
+          "sha256": "410ee6fd40bf46a551d20a4441f77815f4b1012b458074afd25317371894081f"
+        },
+        {
+          "path": "particles_fireball/0009.png",
+          "bytes": 87255,
+          "sha256": "30addf63cdd66d26a40a5e48078a621267474ccbf6222339333b70bfe53f2a9f"
+        },
+        {
+          "path": "particles_fireball/0010.png",
+          "bytes": 91048,
+          "sha256": "96c2b3b4fd0af37adc8b6cf965f503ecf23315bbca400b8dfa75e836426e4b65"
+        },
+        {
+          "path": "particles_fireball/0011.png",
+          "bytes": 93539,
+          "sha256": "07ac6ffea867e3524bd5ea53b3608350db2dedeb9c145db8d05852f687b5d3af"
+        },
+        {
+          "path": "particles_fireball/0012.png",
+          "bytes": 97220,
+          "sha256": "06e08212f047d6130d40475e23fdb602f19365bc5b1ce9133e6ab5ae1cbc8018"
+        },
+        {
+          "path": "particles_fireball/0013.png",
+          "bytes": 99666,
+          "sha256": "176928440114f4e7f11a716f100fb13a36de34e2a9d06300d5ae26113a3a3bde"
+        },
+        {
+          "path": "particles_fireball/0014.png",
+          "bytes": 101287,
+          "sha256": "4ce7501a9d04912570e4946fa592feaff83ecedc5fe4d632a6d4016928de8688"
+        },
+        {
+          "path": "particles_fireball/0015.png",
+          "bytes": 103538,
+          "sha256": "3d6dc829b419fe4f9b9fd83979a38aea20ac023ca97c41a502b18c08ce06c971"
+        },
+        {
+          "path": "particles_fireball/0016.png",
+          "bytes": 105357,
+          "sha256": "a5fe9b1d0c6ef7c82db2e7d642e29564477fbc0d56bb4a1c70bdb7abd21326de"
+        },
+        {
+          "path": "particles_fireball/0017.png",
+          "bytes": 105336,
+          "sha256": "0a428eb408ee2c7c8c5d6454a555a986ddc1ddc5a153ee2720a6099468e8fa9b"
+        },
+        {
+          "path": "particles_fireball/0018.png",
+          "bytes": 107542,
+          "sha256": "733d4d059c53108cae36260c02b9c8b35087a7e7cb95248ebe2a2d29bb742d61"
+        },
+        {
+          "path": "particles_fireball/0019.png",
+          "bytes": 110261,
+          "sha256": "d66579601de0c9eacabf16506a6f91b684d1f41beae0054776d0aa60b29d9e5a"
+        },
+        {
+          "path": "particles_fireball/0020.png",
+          "bytes": 113397,
+          "sha256": "1b18f61072f7f0ce84d9380c2a63ea49e4c0fa13620d3b9bc6c1fd72e11adf85"
+        },
+        {
+          "path": "particles_fireball/0021.png",
+          "bytes": 114390,
+          "sha256": "522bd8e20ea23e18492b74346eb249908b3746748c26df156ecfea15f96c391a"
+        },
+        {
+          "path": "particles_fireball/0022.png",
+          "bytes": 115892,
+          "sha256": "34a63702ddda1e3418f7cd7cab720405f6c6ccf5c91519179abfe1e9ad7bcafe"
+        },
+        {
+          "path": "particles_fireball/0023.png",
+          "bytes": 116895,
+          "sha256": "cb1daffe119b6deee8696dc8fffb092f24470989f42193eb7aade3678c5a755b"
+        },
+        {
+          "path": "particles_fireball/0024.png",
+          "bytes": 117208,
+          "sha256": "53320c15f3749889cd93173c753717e9f21890badd43e08b37682e97dc353c39"
+        },
+        {
+          "path": "particles_fireball/0025.png",
+          "bytes": 117033,
+          "sha256": "3c5a00c45b129e47ba991960107c1f9ba557ffd6ded6b8017f1ff525d87f4ec6"
+        },
+        {
+          "path": "particles_fireball/0026.png",
+          "bytes": 117714,
+          "sha256": "e2239441e33231509a34b40cb3265707bea05a6a68a29de0baf94d56f2a06add"
+        },
+        {
+          "path": "particles_fireball/0027.png",
+          "bytes": 122211,
+          "sha256": "60faa5c95d43d9bdc42d38dddad5ad6f225cd504ab6d9677d9e4787d87e3d06b"
+        },
+        {
+          "path": "particles_fireball/0028.png",
+          "bytes": 116546,
+          "sha256": "9ae0b49e1fa42153255df1eb56a615475f15721c5bee157fa965d3433f7ef1a1"
+        },
+        {
+          "path": "particles_fireball/0029.png",
+          "bytes": 114298,
+          "sha256": "7b0bed96ff5fa0f7a0cab474ce50be687e95aeaa1da61984dece25c51e29d268"
+        },
+        {
+          "path": "particles_fireball/0030.png",
+          "bytes": 113500,
+          "sha256": "e9def943136a99afd41a5a319a4b1905ddf9c586bd339c48216c22baea5a3416"
+        },
+        {
+          "path": "particles_fireball/0031.png",
+          "bytes": 110597,
+          "sha256": "aafa422ae05ffeb92aa015c983ba6a7dab01f4d9604a4576bf1b4d2c46ef2d98"
+        },
+        {
+          "path": "particles_fireball/0032.png",
+          "bytes": 107405,
+          "sha256": "1bab0959144573b3ee10a480fdc1db796aacd146caf7a1c2cfd1dbb8c4ca13f9"
+        },
+        {
+          "path": "particles_fireball/0033.png",
+          "bytes": 114774,
+          "sha256": "5cb910bba8b6adb0b22d849bb5b0e07e9ba4115fd3e7d934d094c3fd99a5592e"
+        },
+        {
+          "path": "particles_fireball/0034.png",
+          "bytes": 118085,
+          "sha256": "67e073e992b9e450a39a695784b3c70e54ded34d7c25890645fcb2bbe14d4451"
+        },
+        {
+          "path": "particles_fireball/0035.png",
+          "bytes": 116212,
+          "sha256": "75bedee9564c89baaa532d4b025b3591f5740a1efe23c0b6e07f53e8805a8a17"
+        },
+        {
+          "path": "particles_fireball/0036.png",
+          "bytes": 114529,
+          "sha256": "bdd9e2165881d18103961b331ef0a7af67be385785458db30ea1a8143141df0d"
+        },
+        {
+          "path": "particles_fireball/0037.png",
+          "bytes": 115446,
+          "sha256": "32b3caf60794fa42d1eca0d9fc93902d34f2820d12ddd7a61e78f6d980dec784"
+        },
+        {
+          "path": "particles_fireball/0038.png",
+          "bytes": 114964,
+          "sha256": "35d1be8a7d2933316b22ec1f7b9c63f7dd83998432d966e076b69dfe3aab7f33"
+        },
+        {
+          "path": "particles_fireball/0039.png",
+          "bytes": 116894,
+          "sha256": "15a27f118c2e1bce099d3b9c22c3fdeaabc78586493d91293d26d2dd18b831d7"
+        },
+        {
+          "path": "particles_fireball/0040.png",
+          "bytes": 114434,
+          "sha256": "950b82ee78b1ba0f52b4dc37c85d08540ed9a6b06fcd9aac381502d3ffe6e882"
+        },
+        {
+          "path": "particles_fireball/0041.png",
+          "bytes": 116153,
+          "sha256": "a0b9e1062a40bec2faffa8887d2ad7600e3800fb1fefc2388c316ab9e513f21c"
+        },
+        {
+          "path": "particles_fireball/0042.png",
+          "bytes": 118719,
+          "sha256": "b6c7ddc26855c8164040cfa8ee33ee340ac97ed2e9dcb0e3fd3d09da4c4ec0e1"
+        },
+        {
+          "path": "particles_fireball/0043.png",
+          "bytes": 121289,
+          "sha256": "bfe3894b96f049bd5b4b5ab22bb529e290b085d8729d3bf33b5b106681b7215b"
+        },
+        {
+          "path": "particles_fireball/0044.png",
+          "bytes": 116954,
+          "sha256": "7a9f0495042c967c624b36b0e5f4270ea691d4f9657cf4f20fba17f8a6c99c96"
+        },
+        {
+          "path": "particles_fireball/0045.png",
+          "bytes": 116860,
+          "sha256": "393c84a4570f8f7b602e496322b70a9eaf0721cac07204968efb7d430122ba2c"
+        },
+        {
+          "path": "particles_fireball/0046.png",
+          "bytes": 113781,
+          "sha256": "add2688740edd3cb7714812aa2abbef37fd0fc675eea93f87ef7cd2392c30ec7"
+        },
+        {
+          "path": "particles_fireball/0047.png",
+          "bytes": 115978,
+          "sha256": "6666a0cd775b7c0ad52c16d1a8a9cec5f62d6d89eab0b9beb4dcf4682a2811d9"
+        },
+        {
+          "path": "particles_fireball/0048.png",
+          "bytes": 102026,
+          "sha256": "a8c34cdc0d0c6df6c7bc622e6f60ed1a05d1bf84f3a3edfad32cad6526720a2f"
+        },
+        {
+          "path": "particles_fireball/0049.png",
+          "bytes": 68752,
+          "sha256": "43705fb4faa0fda82f7158396f57485dad6e98036829be69561738aa4dae916d"
+        },
+        {
+          "path": "particles_fireball/0050.png",
+          "bytes": 59376,
+          "sha256": "1f2335e01080100911b1aa1118431cc1b6ce161747d224274047571a8dab7992"
+        }
+      ],
+      "sourceStartIndex": 0,
+      "sourceStride": 1,
+      "sourceCellWidth": null,
+      "sourceCellHeight": null,
+      "role": "Luz móvel desprende rastros de partículas para passagem de objeto mágico; uma versão, não tamanhos ou vento.",
+      "frames": 50,
+      "suggestedFps": 24,
+      "frameRateKind": "suggested",
+      "motion": "one-shot",
+      "columns": 8,
+      "rows": 8,
+      "cellPixels": 64,
+      "atlasWidth": 512,
+      "atlasHeight": 512,
+      "previewUrl": "/assets/files/oga-vfx-atlas-historicos-cc0/oga-vfx-historico-meteoro-centelhas.webp",
+      "previewSha256": "d2e0214a82ccf4957971e3fad872be324f22536fcf928b6bd04528e8e0bc82df",
+      "sha256": "c41e1a1865acd19b315fcd532a39d52b3f8e7c9b866d1155273cbe8057eb68a1",
+      "bytes": 225167,
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/oga-vfx-atlas-historicos-cc0/folhas-4.zip",
+        "offset": 69,
+        "compressed": 225167,
+        "method": 0,
+        "bytes": 225167,
+        "sha256": "c41e1a1865acd19b315fcd532a39d52b3f8e7c9b866d1155273cbe8057eb68a1"
+      }
+    }
+  ],
+  "stats": {
+    "families": 20,
+    "frames": 606,
+    "authors": 10,
+    "sources": 14,
+    "packedBytes": 2474295
+  },
+  "method": "crop and repack in row-major grid with transparent padding; linear-lanczos resizing when necessary; no engine script or upstream project executed; alternative camera, size and recolors do not count"
+}

@@ -1,0 +1,14 @@
+---
+name: creatordocs-raio-vfx-linguagem-nucleo-penumbra
+description: "Use hierarquia de largura, cor e transparência para dar unidade ao raio cenográfico sem alterar sua geometria ou depender de brilho."
+---
+
+# Estilizar raio ficcional: núcleo, penumbra e emendas do Beam
+
+Dê ao raio de um vitral fictício a sensação de fio de vidro iluminado. Use um grafo fixo autorizado ou desenhe um tronco em duas arestas com um ramo curto. Trabalhe só o acabamento: não mude semente, anexos, eixos nem a curva entre comparações. Não publique, carregue scripts ou imponha disparos, pulsos bruscos, mecânica ou efeitos sobre pessoas.
+
+1. Construa o **núcleo sem penumbra**. No tronco defina Width0 e Width1 e planeje um estreitamento cuja hierarquia apareça em silhueta. Exemplo de partida em studs, não prescrição universal: aresta A→B 0,26→0,18; B→C 0,18→0,12; ramo B→D 0,11→0,04. O lado B do tronco usa a mesma largura nas duas peças; ramos podem entrar mais finos, desde que pareçam sair da mesma junção. Compare fundo claro e escuro, de perto e na distância pretendida.
+2. Faça a **emenda na bifurcação** ser intencional. Defina cor e opacidade do nó B como referência para o fim de A→B e o começo de B→C. No ramo, comece com matiz compatível e faça o desbotamento mais cedo. Color e Transparency descrevem um **gradiente ao longo** de cada Beam, não largura transversal. Para cinco chaves de cor e três de transparência na mesma aresta, o mínimo documentado é quatro segmentos; aumente se a curva exigir, sem usar isso como garantia de acabamento. Assinale costura aparente quando houver sobreposição de opacidade mesmo com as cores finais iguais.
+3. Faça a penumbra em uma segunda fita rala, um pouco maior, só em partes escolhidas do tronco. Reuse eixos e pontos quando a proposta for coincidência; rasuras nas pontas pedem rever largura, opacidade ou suprimir penumbra local, não multiplicar fitas. Não presuma que Transparency dá borda suave entre os lados da fita: para suavização transversal use, quando houver licença, uma textura com alfa apropriado, em vez de mascará-la com brilho excessivo. Nenhum arquivo de textura vem com esta skill.
+4. Compare a mesma versão **com e sem Bloom**, sem sincronizar pulsos ou acrescentar flashes. Mistura por LightEmission pode alterar a leitura contra as duas paredes, mas por si não gera **nenhuma luz real** no mundo. Aprove primeiro núcleo e hierarquia com Bloom fora; o aditivo ou a penumbra não podem apagar o fio no fundo claro ou transformar a bifurcação em nó branco no escuro. Os valores de exemplo servem à bancada, não a aparelhos específicos.
+5. Entregue folha de estilo: larguras por aresta | cor/alpha nos nós principais | penumbra ligada/desligada | condição de fundo | emenda e motivo de aceitar. Se o tronco/ramo só se distingue por cor, reforce espessura ou contraste. Se não houver captura, marque como proposta de estilo, não execução visual.

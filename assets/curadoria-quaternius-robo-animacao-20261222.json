@@ -1,0 +1,440 @@
+{
+  "schemaVersion": 1,
+  "baseline": "0e93765db1b3cfe475c8ca86a704208772d66262",
+  "source": {
+    "author": "Quaternius",
+    "authorUrl": "https://quaternius.com/",
+    "sourceUrl": "https://opengameart.org/content/animated-lowpoly-robot",
+    "archiveUrl": "https://opengameart.org/sites/default/files/Animated%20Robot%20-%20Oct%202018.zip",
+    "archive": {
+      "bytes": 7015900,
+      "sha256": "5128d2cf906835895b931f6c1e764296ba2e01d3a30d809035fc6c1ee8a1c1ee"
+    },
+    "originalFile": "Animated Robot - Oct 2018/FBX/Robot.fbx",
+    "originalFbx": {
+      "bytes": 3297804,
+      "sha256": "38afb56db7fb17a74d30f0afc8adb5f00441a94e65d6b8ac1958732480f79eb8"
+    },
+    "originalLicenseFile": "Animated Robot - Oct 2018/License.txt",
+    "originalLicense": {
+      "bytes": 364,
+      "sha256": "83d8959f9fc56353ed571fbe2dc52e4bcd64508e2399501cd45ac2ce3df0bf8c"
+    },
+    "publicationYear": 2018,
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "studioTested": false,
+  "otherEngineDependency": false,
+  "category": "animations",
+  "robloxReferences": {
+    "modelRequirements": "https://create.roblox.com/docs/art/modeling/specifications",
+    "exportRequirements": "https://create.roblox.com/docs/art/modeling/export-requirements",
+    "importer": "https://create.roblox.com/docs/studio/importer"
+  },
+  "inventory": {
+    "reviewed": 2969,
+    "exactSourcePrior": false,
+    "nonRedundantRationale": "O robô é um rig rígido antigo de Quaternius com mãos articuladas e cabeça giratória; não usa UAL/UAL2 nem compartilha rig com os avatares Vuena, NPCs ou dança R6 de palco. Os demais takes (13), incluindo locomoção, poses genéricas e combate, não foram incluídos nem contados."
+  },
+  "items": [
+    {
+      "slug": "quaternius-robo-danca-giro",
+      "title": "Dança mecânica com giro de cabeça · Quaternius",
+      "sourceClip": "Robot_Dance",
+      "description": "Dança de espetáculo com braços articulados, passos sincopados e giro da cabeça de um robô de 2018. Um FBX de 3,33 s com malha, rig próprio, pesos e um clipe. Validado offline no Blender; não é R6/R15 nem foi testado no Roblox Studio.",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "download": {
+        "url": "/assets/files/quaternius-robo-animacao-cc0/robo-danca-giro-fbx.zip",
+        "bytes": 356996,
+        "sha256": "d7dc95a1e21491220dbcff4a634a6311bc113aee51f03cbdaa263d986f0c0dca"
+      },
+      "preview": {
+        "url": "/assets/files/quaternius-robo-animacao-cc0/robo-danca-giro.png",
+        "bytes": 23598,
+        "sha256": "4ae4a658405e26b42700a3e066f0e157cfd5346f6b5833b8d568fc4b641603e1"
+      },
+      "fbx": {
+        "file": "robo-danca-giro.fbx",
+        "bytes": 1587180,
+        "sha256": "74e6c693ea31be8cd62400f14173d508e4fb51de033d774a7cd7116821ff21d6"
+      },
+      "validation": {
+        "software": "4.3.2",
+        "fps": 24,
+        "root": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "boneCount": 59,
+        "action": "RobotArmature|Robot_Dance",
+        "sourceAction": "Robot_Dance",
+        "frames": 81,
+        "duration": 3.3333333333333335,
+        "posesCompared": 21,
+        "maxNormalizedBoundsDeltaSourceToAdapt": 1.180127503615241e-07,
+        "maxNormalizedBoundsDeltaAdaptToReimport": 4.720510014460964e-07,
+        "maxNormalizedBoundsDeltaSourceToReimport": 4.720510014460964e-07,
+        "meshRepairs": {
+          "Arm.L": {
+            "binding": "UpperArm.L",
+            "weldedVertices": 0,
+            "sourceTopologicalBoundaries": 0,
+            "filledHoles": 0
+          },
+          "Arm.R": {
+            "binding": "UpperArm.R",
+            "weldedVertices": 0,
+            "sourceTopologicalBoundaries": 4,
+            "filledHoles": 1
+          },
+          "Foot.L": {
+            "binding": "Foot.L",
+            "weldedVertices": 1,
+            "sourceTopologicalBoundaries": 0,
+            "filledHoles": 0
+          },
+          "Foot.R": {
+            "binding": "Foot.R",
+            "weldedVertices": 1,
+            "sourceTopologicalBoundaries": 0,
+            "filledHoles": 0
+          },
+          "Hand.L": {
+            "clampedVertices": 7,
+            "maxDiscardedWeight": 0.05559360235929489
+          },
+          "Hand.R": {
+            "clampedVertices": 6,
+            "maxDiscardedWeight": 0.05602129176259041
+          },
+          "Head": {
+            "binding": "Head",
+            "weldedVertices": 0,
+            "sourceTopologicalBoundaries": 144,
+            "filledHoles": 24
+          },
+          "Leg.L": {
+            "binding": "UpperLeg.L",
+            "weldedVertices": 0,
+            "sourceTopologicalBoundaries": 0,
+            "filledHoles": 0
+          },
+          "Leg.R": {
+            "binding": "UpperLeg.R",
+            "weldedVertices": 0,
+            "sourceTopologicalBoundaries": 0,
+            "filledHoles": 0
+          },
+          "LowerLeg.L": {
+            "binding": "LowerLeg.L",
+            "weldedVertices": 0,
+            "sourceTopologicalBoundaries": 0,
+            "filledHoles": 0
+          },
+          "LowerLeg.R": {
+            "binding": "LowerLeg.R",
+            "weldedVertices": 0,
+            "sourceTopologicalBoundaries": 0,
+            "filledHoles": 0
+          },
+          "Shoulder.L": {
+            "binding": "Shoulder.L",
+            "weldedVertices": 0,
+            "sourceTopologicalBoundaries": 4,
+            "filledHoles": 1
+          },
+          "Shoulder.R": {
+            "binding": "Shoulder.R",
+            "weldedVertices": 0,
+            "sourceTopologicalBoundaries": 4,
+            "filledHoles": 1
+          },
+          "Torso": {
+            "binding": "Body",
+            "weldedVertices": 0,
+            "sourceTopologicalBoundaries": 76,
+            "filledHoles": 12
+          }
+        },
+        "meshes": [
+          {
+            "name": "Arm.L",
+            "triangles": 108,
+            "vertexCount": 58,
+            "nonManifold": 0,
+            "sameDirection": 0,
+            "duplicateFaces": 0,
+            "degenerateFaces": 0,
+            "shellVolumes": [
+              0.0033581547024100545,
+              0.009124271035111072
+            ],
+            "maxWeights": 1,
+            "unweighted": 0,
+            "rootWeighted": 0,
+            "weightMaxError": 0.0
+          },
+          {
+            "name": "Arm.R",
+            "triangles": 108,
+            "vertexCount": 58,
+            "nonManifold": 0,
+            "sameDirection": 0,
+            "duplicateFaces": 0,
+            "degenerateFaces": 0,
+            "shellVolumes": [
+              0.2620103606348752,
+              0.7796268739906717
+            ],
+            "maxWeights": 1,
+            "unweighted": 0,
+            "rootWeighted": 0,
+            "weightMaxError": 0.0
+          },
+          {
+            "name": "Foot.L",
+            "triangles": 32,
+            "vertexCount": 18,
+            "nonManifold": 0,
+            "sameDirection": 0,
+            "duplicateFaces": 0,
+            "degenerateFaces": 0,
+            "shellVolumes": [
+              0.07721634460530524
+            ],
+            "maxWeights": 1,
+            "unweighted": 0,
+            "rootWeighted": 0,
+            "weightMaxError": 0.0
+          },
+          {
+            "name": "Foot.R",
+            "triangles": 32,
+            "vertexCount": 18,
+            "nonManifold": 0,
+            "sameDirection": 0,
+            "duplicateFaces": 0,
+            "degenerateFaces": 0,
+            "shellVolumes": [
+              0.07721634460530523
+            ],
+            "maxWeights": 1,
+            "unweighted": 0,
+            "rootWeighted": 0,
+            "weightMaxError": 0.0
+          },
+          {
+            "name": "Hand.L",
+            "triangles": 272,
+            "vertexCount": 138,
+            "nonManifold": 0,
+            "sameDirection": 0,
+            "duplicateFaces": 0,
+            "degenerateFaces": 0,
+            "shellVolumes": [
+              0.33022705779430034
+            ],
+            "maxWeights": 4,
+            "unweighted": 0,
+            "rootWeighted": 0,
+            "weightMaxError": 4.0978193283081055e-08
+          },
+          {
+            "name": "Hand.R",
+            "triangles": 272,
+            "vertexCount": 138,
+            "nonManifold": 0,
+            "sameDirection": 0,
+            "duplicateFaces": 0,
+            "degenerateFaces": 0,
+            "shellVolumes": [
+              0.33022705779430034
+            ],
+            "maxWeights": 4,
+            "unweighted": 0,
+            "rootWeighted": 0,
+            "weightMaxError": 2.9802322387695312e-08
+          },
+          {
+            "name": "Head",
+            "triangles": 906,
+            "vertexCount": 511,
+            "nonManifold": 0,
+            "sameDirection": 0,
+            "duplicateFaces": 0,
+            "degenerateFaces": 0,
+            "shellVolumes": [
+              6.0107180170492915,
+              0.0002750461236986871,
+              0.00027505136202461044,
+              0.00027504523219523967,
+              0.00027505074314987344,
+              0.00027504711189188947,
+              0.00027505035303031856,
+              0.0002750461236986938,
+              0.00027505006972568594,
+              0.0002750509781002941,
+              0.0002750503530303176,
+              0.00027504931874186854,
+              0.00027504487975406767,
+              0.00025344337715938863,
+              0.00025344164300375146,
+              0.0002534383056349999,
+              0.0002534393308120699,
+              0.0002534390417887686,
+              0.0002534410649518804,
+              0.00025344337715938755,
+              0.0002534416430037607,
+              0.0002534435698327935,
+              0.0002534429917914701,
+              0.0002534431844754281,
+              0.0002534386393883208,
+              0.23285261512269753,
+              0.23285261512269753,
+              0.030284282578062566,
+              0.03028429281797802
+            ],
+            "maxWeights": 1,
+            "unweighted": 0,
+            "rootWeighted": 0,
+            "weightMaxError": 0.0
+          },
+          {
+            "name": "Leg.L",
+            "triangles": 98,
+            "vertexCount": 51,
+            "nonManifold": 0,
+            "sameDirection": 0,
+            "duplicateFaces": 0,
+            "degenerateFaces": 0,
+            "shellVolumes": [
+              0.008165744037930899
+            ],
+            "maxWeights": 1,
+            "unweighted": 0,
+            "rootWeighted": 0,
+            "weightMaxError": 0.0
+          },
+          {
+            "name": "Leg.R",
+            "triangles": 98,
+            "vertexCount": 51,
+            "nonManifold": 0,
+            "sameDirection": 0,
+            "duplicateFaces": 0,
+            "degenerateFaces": 0,
+            "shellVolumes": [
+              0.008165744037930897
+            ],
+            "maxWeights": 1,
+            "unweighted": 0,
+            "rootWeighted": 0,
+            "weightMaxError": 0.0
+          },
+          {
+            "name": "LowerLeg.L",
+            "triangles": 146,
+            "vertexCount": 77,
+            "nonManifold": 0,
+            "sameDirection": 0,
+            "duplicateFaces": 0,
+            "degenerateFaces": 0,
+            "shellVolumes": [
+              0.07109875349887591,
+              0.011156098256745172
+            ],
+            "maxWeights": 1,
+            "unweighted": 0,
+            "rootWeighted": 0,
+            "weightMaxError": 0.0
+          },
+          {
+            "name": "LowerLeg.R",
+            "triangles": 146,
+            "vertexCount": 77,
+            "nonManifold": 0,
+            "sameDirection": 0,
+            "duplicateFaces": 0,
+            "degenerateFaces": 0,
+            "shellVolumes": [
+              0.07109875349887589,
+              0.011156098256745172
+            ],
+            "maxWeights": 1,
+            "unweighted": 0,
+            "rootWeighted": 0,
+            "weightMaxError": 0.0
+          },
+          {
+            "name": "Shoulder.L",
+            "triangles": 124,
+            "vertexCount": 64,
+            "nonManifold": 0,
+            "sameDirection": 0,
+            "duplicateFaces": 0,
+            "degenerateFaces": 0,
+            "shellVolumes": [
+              0.008180340034190764
+            ],
+            "maxWeights": 1,
+            "unweighted": 0,
+            "rootWeighted": 0,
+            "weightMaxError": 0.0
+          },
+          {
+            "name": "Shoulder.R",
+            "triangles": 124,
+            "vertexCount": 64,
+            "nonManifold": 0,
+            "sameDirection": 0,
+            "duplicateFaces": 0,
+            "degenerateFaces": 0,
+            "shellVolumes": [
+              0.00818034003419076
+            ],
+            "maxWeights": 1,
+            "unweighted": 0,
+            "rootWeighted": 0,
+            "weightMaxError": 0.0
+          },
+          {
+            "name": "Torso",
+            "triangles": 922,
+            "vertexCount": 497,
+            "nonManifold": 0,
+            "sameDirection": 0,
+            "duplicateFaces": 0,
+            "degenerateFaces": 0,
+            "shellVolumes": [
+              1.3301441251639328,
+              5.347914213811726e-05,
+              5.3478077551741937e-05,
+              5.347847184296946e-05,
+              5.34780775517072e-05,
+              5.347914213811171e-05,
+              5.3478176124537946e-05,
+              5.3478432413858625e-05,
+              5.347772268959901e-05,
+              5.347914213811072e-05,
+              5.347807755170478e-05,
+              0.02216106155209915,
+              0.03455753358669597,
+              0.020142137162411873,
+              0.02014216299898722,
+              0.034557536707406224,
+              0.00521106020999331,
+              0.005211065419770816
+            ],
+            "maxWeights": 1,
+            "unweighted": 0,
+            "rootWeighted": 0,
+            "weightMaxError": 0.0
+          }
+        ]
+      }
+    }
+  ]
+}

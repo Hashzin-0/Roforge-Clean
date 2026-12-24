@@ -1,0 +1,87 @@
+{
+  "slug": "rorender-chunk-minimapas-roblox",
+  "title": "rorender-chunk: minimapas calibrados para Roblox Studio",
+  "author": "Spikers e colaboradores de rorender-chunk",
+  "license": "MIT",
+  "licenseEvidence": "https://github.com/sqikerz/rorender-chunk/blob/e45d21f85d50bc73ef13d9ef7069cf635b195f80/LICENSE",
+  "sourceCommit": "e45d21f85d50bc73ef13d9ef7069cf635b195f80",
+  "sourceTree": "https://github.com/sqikerz/rorender-chunk/tree/e45d21f85d50bc73ef13d9ef7069cf635b195f80",
+  "notice": "3 capítulos editoriais em português com autoria, licença e revisão da fonte em cada nota. Conteúdo somente textual; não é um vault publicado pelo autor original, não instala ferramentas e não teve playtest no Studio.",
+  "licenseSha256": "9e3d9d2950fcc5588270cd736c95b213963344c1792ffc594ce168420adf5db2",
+  "sourceLicenseEvidence": [
+    "https://github.com/sqikerz/rorender-chunk/blob/e45d21f85d50bc73ef13d9ef7069cf635b195f80/LICENSE",
+    "https://github.com/sqikerz/rorender-chunk/blob/e45d21f85d50bc73ef13d9ef7069cf635b195f80/README.md"
+  ],
+  "sourceNoteCount": 3,
+  "documentFileCount": 5,
+  "accessoryFiles": 3,
+  "fileCount": 6,
+  "totalBytes": 8901,
+  "isTextOnly": true,
+  "draftVerificationZipSha256": "9f37395e10cde6caf9c39ce496c6af36407b3ef7f1f0b7f26b72fa6d9dbd919c",
+  "draftVerificationZipBytes": 6234,
+  "notes": [
+    {
+      "path": "01 Coordenadas e orientação/dois-cantos-e-um-marco.md",
+      "section": "01 Coordenadas e orientação",
+      "title": "O minimapa parece certo, mas desloca a estação?",
+      "author": "Spikers e colaboradores de rorender-chunk",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/sqikerz/rorender-chunk/blob/e45d21f85d50bc73ef13d9ef7069cf635b195f80/LICENSE",
+      "sourceUrl": "https://github.com/sqikerz/rorender-chunk/blob/e45d21f85d50bc73ef13d9ef7069cf635b195f80/src/calibrate.rs",
+      "sourceCommit": "e45d21f85d50bc73ef13d9ef7069cf635b195f80",
+      "sourceBlobGitSha": "2fdf1aba7b13cba94431da99fec00cc35641e8e4",
+      "sourceSha256": "5c0588c2cf6a8e21c967e2fe0f3b63e9151e9902145e804c14be05f9bde38f88",
+      "sha256": "11ae7f4d57b9250d5de5e820656f55cb4c5618434fccc83a4551d74291cf8e47",
+      "bytes": 1882,
+      "contentKind": "editorial-adaptation-of-author-documentation",
+      "language": "pt-BR",
+      "selectedSections": [
+        "Calibração da região e atualização do manifesto",
+        "Localização de pontos para conferência"
+      ]
+    },
+    {
+      "path": "01 Coordenadas e orientação/pixels-fracoes-e-altura.md",
+      "section": "01 Coordenadas e orientação",
+      "title": "A posição normalizada cabe no painel ou só na imagem original?",
+      "author": "Spikers e colaboradores de rorender-chunk",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/sqikerz/rorender-chunk/blob/e45d21f85d50bc73ef13d9ef7069cf635b195f80/LICENSE",
+      "sourceUrl": "https://github.com/sqikerz/rorender-chunk/blob/e45d21f85d50bc73ef13d9ef7069cf635b195f80/src/minimap.luau",
+      "sourceCommit": "e45d21f85d50bc73ef13d9ef7069cf635b195f80",
+      "sourceBlobGitSha": "94eb37356bd1cb0fd5420679fdaa636317ea6321",
+      "sourceSha256": "a7f2d5d9216bfef26298140521eabc8adb245ee0a535b3953cf137c5057d4471",
+      "sha256": "330de636fc39ee2ba56e82506fdb345b4f7ef99f74c59ec02f97f6a9c0bf0aa4",
+      "bytes": 1909,
+      "contentKind": "editorial-adaptation-of-author-documentation",
+      "language": "pt-BR",
+      "selectedSections": [
+        "worldToPixel",
+        "worldToScale",
+        "worldToOffset",
+        "pixelToWorld"
+      ]
+    },
+    {
+      "path": "02 Níveis de zoom/troca-de-resolucao-sem-salto.md",
+      "section": "02 Níveis de zoom",
+      "title": "O mapa pulou ao trocar a resolução, mas o jogador não se moveu?",
+      "author": "Spikers e colaboradores de rorender-chunk",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/sqikerz/rorender-chunk/blob/e45d21f85d50bc73ef13d9ef7069cf635b195f80/LICENSE",
+      "sourceUrl": "https://github.com/sqikerz/rorender-chunk/blob/e45d21f85d50bc73ef13d9ef7069cf635b195f80/README.md",
+      "sourceCommit": "e45d21f85d50bc73ef13d9ef7069cf635b195f80",
+      "sourceBlobGitSha": "865d781de2bc056aad1448a9e22d6f857cf54a21",
+      "sourceSha256": "bb49ea80e6ad6e45a4553cdb96359c176d122cb03f7510aab6e36df81cd750ab",
+      "sha256": "ca490158e1cb14403386289033c981f82ebb23ebd34df4fa5255bbe5759cbfda",
+      "bytes": 1898,
+      "contentKind": "editorial-adaptation-of-author-documentation",
+      "language": "pt-BR",
+      "selectedSections": [
+        "Zoomed-out levels",
+        "Alinhamento dos níveis e dimensões das bordas"
+      ]
+    }
+  ]
+}

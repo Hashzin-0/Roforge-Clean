@@ -1,0 +1,576 @@
+[
+  {
+    "slug": "skywolf-civil-escultura-zeus",
+    "title": "Escultura facetada de Zeus",
+    "category": "3d",
+    "author": "Skywolf Game Studios",
+    "sourceUrl": "https://github.com/SkywolfGameStudios/CC0Tree/blob/34f7e42800e3962df0f10c1e00ea4e6f1f4eaf4f/All%20Models/Misc/SM_AbstractZeusSculpture.fbx",
+    "license": "CC0-1.0 (geometria) + MIT (porte e paleta)",
+    "file": "/assets/files/skywolf-props-civis-roblox/skywolf-civil-escultura-zeus.zip",
+    "bytes": 8720,
+    "sha256": "fe233583554e97584d57755bebc6d7c3710ba2d5290db5e005dac275f310f645",
+    "preview": "/assets/files/skywolf-props-civis-roblox/skywolf-civil-escultura-zeus.webp",
+    "previewSha256": "1b9b516caeab6eb281dcc28cf089fdcb2fc276aef53c15109249da653e036eec",
+    "source": {
+      "url": "https://github.com/SkywolfGameStudios/CC0Tree/blob/34f7e42800e3962df0f10c1e00ea4e6f1f4eaf4f/All%20Models/Misc/SM_AbstractZeusSculpture.fbx",
+      "sourcePath": "All Models/Misc/SM_AbstractZeusSculpture.fbx",
+      "sourceCommit": "34f7e42800e3962df0f10c1e00ea4e6f1f4eaf4f",
+      "gitBlob": "f90e24955d14d41f76aff4a47188022a391d193c",
+      "sha256": "2cdceac7af992cb9a4440ac80c13b027d17806733810d9a30eac0fee766ae08e",
+      "sourceBytes": 21548,
+      "deliverSha256": "644a1471d1edfcde415772b53ad67733c03f48b501e3a0e51b2374cb514aca15",
+      "deliverSize": 12484,
+      "licenseNoticeSha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "licenseUrl": "https://github.com/SkywolfGameStudios/CC0Tree/blob/34f7e42800e3962df0f10c1e00ea4e6f1f4eaf4f/LICENSE",
+      "statementUrl": "https://github.com/SkywolfGameStudios/CC0Tree/blob/34f7e42800e3962df0f10c1e00ea4e6f1f4eaf4f/README.md",
+      "adaptation": "FBX → GLB; textura ausente substituída por paleta editorial MIT",
+      "missingImage": "PG_c06b3f57.png",
+      "paletteSRGB": [
+        "303d4b",
+        "bc8246",
+        "efc16c",
+        "426e77"
+      ],
+      "paletteSha256": "12214371ef16a6d7b03c106c9f699bbd2e9dd896d798eced1e30e04526b80058",
+      "glb": {
+        "triangles": 156,
+        "primitiveTriangleCounts": [
+          156
+        ],
+        "textureCount": 1
+      }
+    },
+    "blender": {
+      "slug": "SM_AbstractZeusSculpture",
+      "meshObjects": 1,
+      "triangles": 156,
+      "bounds": [
+        [
+          -0.169032484292984,
+          -0.11940155923366547,
+          0.0
+        ],
+        [
+          0.169032484292984,
+          0.11940155923366547,
+          0.6000000238418579
+        ]
+      ],
+      "dimensions": [
+        0.338064968585968,
+        0.23880311846733093,
+        0.6000000238418579
+      ],
+      "worldUnits": "Blender import world units; verify Studio scale, not a scale certification",
+      "degenerateTriangles": 0,
+      "topology": [
+        {
+          "object": "SM_AbstractZuesSculpture",
+          "boundaryOrNonManifoldEdges": 0,
+          "zeroAreaFacesAfterWeld": 0
+        }
+      ],
+      "blenderVersion": "4.3.2"
+    },
+    "membersSha256": {
+      "modelo.glb": "644a1471d1edfcde415772b53ad67733c03f48b501e3a0e51b2374cb514aca15",
+      "manifesto.json": "8671b3d39ab8180792adfafce7546614e15256cf82f6d5d9e218ad569babf2a2",
+      "CREDITOS.txt": "53683d09dd83cdf69c9755b6bb1772e0d17367f8184a6322658dbe2e264629e7",
+      "LEIA-ME.txt": "5761623889dea27f30a483ba380dfae6d15540d709a079f4d64e126bc8c00923",
+      "LICENSE.txt": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "LICENSE-ROFORGE-MIT.txt": "0663f2b10598bea4e2f676e06e47ca318f8952ba30788b4ae59ae027cf5b18df"
+    }
+  },
+  {
+    "slug": "skywolf-civil-pino-boliche",
+    "title": "Pino de boliche esportivo",
+    "category": "3d",
+    "author": "Skywolf Game Studios",
+    "sourceUrl": "https://github.com/SkywolfGameStudios/CC0Tree/blob/34f7e42800e3962df0f10c1e00ea4e6f1f4eaf4f/All%20Models/Sports/SM_Bowling_Pin.fbx",
+    "license": "CC0-1.0 (geometria) + MIT (porte e paleta)",
+    "file": "/assets/files/skywolf-props-civis-roblox/skywolf-civil-pino-boliche.zip",
+    "bytes": 11490,
+    "sha256": "7848d67b7a5c983e6ca4f36fe31ebea41dc6d3bdef5c7e5823061ff5bd757fc1",
+    "preview": "/assets/files/skywolf-props-civis-roblox/skywolf-civil-pino-boliche.webp",
+    "previewSha256": "53244fd5424dd3f4b638f70c1b65dead22be4eebda73c693815a36c35e44a0e6",
+    "source": {
+      "url": "https://github.com/SkywolfGameStudios/CC0Tree/blob/34f7e42800e3962df0f10c1e00ea4e6f1f4eaf4f/All%20Models/Sports/SM_Bowling_Pin.fbx",
+      "sourcePath": "All Models/Sports/SM_Bowling_Pin.fbx",
+      "sourceCommit": "34f7e42800e3962df0f10c1e00ea4e6f1f4eaf4f",
+      "gitBlob": "5621a1bcd21f32392f499c8d50882fd584044076",
+      "sha256": "651cbbce0b842c884e67fa021e455e386f2d5e1a6f8ea5785f020686344b8d49",
+      "sourceBytes": 26124,
+      "deliverSha256": "9ae167aa49d4fe0d9cee78314fbe5d7de3eda2eec6a4211de49570efd484b1f1",
+      "deliverSize": 19756,
+      "licenseNoticeSha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "licenseUrl": "https://github.com/SkywolfGameStudios/CC0Tree/blob/34f7e42800e3962df0f10c1e00ea4e6f1f4eaf4f/LICENSE",
+      "statementUrl": "https://github.com/SkywolfGameStudios/CC0Tree/blob/34f7e42800e3962df0f10c1e00ea4e6f1f4eaf4f/README.md",
+      "adaptation": "FBX → GLB; textura ausente substituída por paleta editorial MIT",
+      "missingImage": "PG_84211bc6.png",
+      "paletteSRGB": [
+        "eee7c7",
+        "cc3d49",
+        "6d1f37",
+        "e9d7ad"
+      ],
+      "paletteSha256": "071e96e3b714c458863b8ece160bfa1a7b9ec9f4ed88dee36f1502d3d8460e6a",
+      "glb": {
+        "triangles": 288,
+        "primitiveTriangleCounts": [
+          288
+        ],
+        "textureCount": 1
+      }
+    },
+    "blender": {
+      "slug": "SM_Bowling_Pin",
+      "meshObjects": 1,
+      "triangles": 288,
+      "bounds": [
+        [
+          -0.05926062539219856,
+          -0.05926061049103737,
+          0.0
+        ],
+        [
+          0.059260621666908264,
+          0.05926061421632767,
+          0.3799999952316284
+        ]
+      ],
+      "dimensions": [
+        0.11852124705910683,
+        0.11852122470736504,
+        0.3799999952316284
+      ],
+      "worldUnits": "Blender import world units; verify Studio scale, not a scale certification",
+      "degenerateTriangles": 0,
+      "topology": [
+        {
+          "object": "SM_Bowling_Pin",
+          "boundaryOrNonManifoldEdges": 0,
+          "zeroAreaFacesAfterWeld": 0
+        }
+      ],
+      "blenderVersion": "4.3.2"
+    },
+    "membersSha256": {
+      "modelo.glb": "9ae167aa49d4fe0d9cee78314fbe5d7de3eda2eec6a4211de49570efd484b1f1",
+      "manifesto.json": "6fc34da419c034f7160f93e0ce4b932c3b10902b0079b20c4c4096da4c1a7641",
+      "CREDITOS.txt": "92056c4ec1537647b86e6543f069c8e58b01b3aabb5ec89d6f6a477841a08bd8",
+      "LEIA-ME.txt": "3ebdb596c0129ed07242caf8ad22157398cf8a2a59ca8420e2327d84d0a0989f",
+      "LICENSE.txt": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "LICENSE-ROFORGE-MIT.txt": "0663f2b10598bea4e2f676e06e47ca318f8952ba30788b4ae59ae027cf5b18df"
+    }
+  },
+  {
+    "slug": "skywolf-civil-lanterna-portatil",
+    "title": "Lanterna portátil de exploração",
+    "category": "3d",
+    "author": "Skywolf Game Studios",
+    "sourceUrl": "https://github.com/SkywolfGameStudios/CC0Tree/blob/34f7e42800e3962df0f10c1e00ea4e6f1f4eaf4f/All%20Models/Electronics/SM_Flashlight.fbx",
+    "license": "CC0-1.0 (geometria) + MIT (porte e paleta)",
+    "file": "/assets/files/skywolf-props-civis-roblox/skywolf-civil-lanterna-portatil.zip",
+    "bytes": 12969,
+    "sha256": "7bfbd2b2a181d2fa6355748a100757fec32952e6efe3521e431422de36de6611",
+    "preview": "/assets/files/skywolf-props-civis-roblox/skywolf-civil-lanterna-portatil.webp",
+    "previewSha256": "552b1da4c9c1c585a854df983894044a2d2dcf37284008aacddc2aaf1695b062",
+    "source": {
+      "url": "https://github.com/SkywolfGameStudios/CC0Tree/blob/34f7e42800e3962df0f10c1e00ea4e6f1f4eaf4f/All%20Models/Electronics/SM_Flashlight.fbx",
+      "sourcePath": "All Models/Electronics/SM_Flashlight.fbx",
+      "sourceCommit": "34f7e42800e3962df0f10c1e00ea4e6f1f4eaf4f",
+      "gitBlob": "22d5dde0a9ce2ebdf7da4379978b5ab2fdf49e23",
+      "sha256": "8ab188fa74ca0f92b14df20c77f9844c369b65c145d6b2ce5777a87ce29cb958",
+      "sourceBytes": 29820,
+      "deliverSha256": "eac9abbd396cf84d9ee63943e29b67cc352fd8fa5955da49e6589d5fc37bf131",
+      "deliverSize": 40524,
+      "licenseNoticeSha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "licenseUrl": "https://github.com/SkywolfGameStudios/CC0Tree/blob/34f7e42800e3962df0f10c1e00ea4e6f1f4eaf4f/LICENSE",
+      "statementUrl": "https://github.com/SkywolfGameStudios/CC0Tree/blob/34f7e42800e3962df0f10c1e00ea4e6f1f4eaf4f/README.md",
+      "adaptation": "FBX → GLB; textura ausente substituída por paleta editorial MIT",
+      "missingImage": "PG_0013f09a",
+      "paletteSRGB": [
+        "183638",
+        "27474d",
+        "fac369",
+        "83a39b"
+      ],
+      "paletteSha256": "5f21f6a208d5c3eb8433943fabd999cdc572361cd7a5e58a3dea478248b6be54",
+      "glb": {
+        "triangles": 600,
+        "primitiveTriangleCounts": [
+          600
+        ],
+        "textureCount": 1
+      }
+    },
+    "blender": {
+      "slug": "SM_Flashlight",
+      "meshObjects": 1,
+      "triangles": 600,
+      "bounds": [
+        [
+          -0.04551094397902489,
+          -0.04785303398966789,
+          0.0
+        ],
+        [
+          0.04551094397902489,
+          0.04785303398966789,
+          0.25
+        ]
+      ],
+      "dimensions": [
+        0.09102188795804977,
+        0.09570606797933578,
+        0.25
+      ],
+      "worldUnits": "Blender import world units; verify Studio scale, not a scale certification",
+      "degenerateTriangles": 0,
+      "topology": [
+        {
+          "object": "Flashlight",
+          "boundaryOrNonManifoldEdges": 0,
+          "zeroAreaFacesAfterWeld": 0
+        }
+      ],
+      "blenderVersion": "4.3.2"
+    },
+    "membersSha256": {
+      "modelo.glb": "eac9abbd396cf84d9ee63943e29b67cc352fd8fa5955da49e6589d5fc37bf131",
+      "manifesto.json": "5e050950851475865f07f55b9ad9f5ea95ea34551d6b66e621c0e3a92a403dab",
+      "CREDITOS.txt": "373a1e2924e0607f3e3dce26d6bfcc0ea7b33e8f015bfa424b1fe3172a3e12de",
+      "LEIA-ME.txt": "5bbace6ebf4f1986c9671936f474ece50b62dedb5adea1e9006a396a05fe5839",
+      "LICENSE.txt": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "LICENSE-ROFORGE-MIT.txt": "0663f2b10598bea4e2f676e06e47ca318f8952ba30788b4ae59ae027cf5b18df"
+    }
+  },
+  {
+    "slug": "skywolf-civil-caneta-prancheta",
+    "title": "Caneta de prancheta com clipe",
+    "category": "3d",
+    "author": "Skywolf Game Studios",
+    "sourceUrl": "https://github.com/SkywolfGameStudios/CC0Tree/blob/34f7e42800e3962df0f10c1e00ea4e6f1f4eaf4f/All%20Models/Misc/SM_Red_Pen.fbx",
+    "license": "CC0-1.0 (geometria) + MIT (porte e paleta)",
+    "file": "/assets/files/skywolf-props-civis-roblox/skywolf-civil-caneta-prancheta.zip",
+    "bytes": 14940,
+    "sha256": "8fe83623f73d3ddc34be1dfebb652aba7c454bfd02d941a25087eaf98b04d455",
+    "preview": "/assets/files/skywolf-props-civis-roblox/skywolf-civil-caneta-prancheta.webp",
+    "previewSha256": "ee9a0b646e15452c2c7069f4712e34be9971650100ed37c6c44fa5d9d7ae36b4",
+    "source": {
+      "url": "https://github.com/SkywolfGameStudios/CC0Tree/blob/34f7e42800e3962df0f10c1e00ea4e6f1f4eaf4f/All%20Models/Misc/SM_Red_Pen.fbx",
+      "sourcePath": "All Models/Misc/SM_Red_Pen.fbx",
+      "sourceCommit": "34f7e42800e3962df0f10c1e00ea4e6f1f4eaf4f",
+      "gitBlob": "a3dd24f5bf49e7ea68c19a6cb55e9f8287e8f4bd",
+      "sha256": "d3a53a6fcc5bca494174bb5345a83077d6651faed8aa2a420c70303ee4fa0afa",
+      "sourceBytes": 33244,
+      "deliverSha256": "22d189e6adf6992385a34002a22687bab6d12b16a6490afa0b77dc87c7573556",
+      "deliverSize": 38712,
+      "licenseNoticeSha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "licenseUrl": "https://github.com/SkywolfGameStudios/CC0Tree/blob/34f7e42800e3962df0f10c1e00ea4e6f1f4eaf4f/LICENSE",
+      "statementUrl": "https://github.com/SkywolfGameStudios/CC0Tree/blob/34f7e42800e3962df0f10c1e00ea4e6f1f4eaf4f/README.md",
+      "adaptation": "FBX → GLB; textura ausente substituída por paleta editorial MIT",
+      "missingImage": "PG_c092f346",
+      "paletteSRGB": [
+        "913947",
+        "c55058",
+        "d5c4ad",
+        "3f5060"
+      ],
+      "paletteSha256": "37f1eece9336efcee8c3513ae0ebd9da62b8488134c57d6d3307fcaea337db74",
+      "glb": {
+        "triangles": 672,
+        "primitiveTriangleCounts": [
+          672
+        ],
+        "textureCount": 1
+      }
+    },
+    "blender": {
+      "slug": "SM_Red_Pen",
+      "meshObjects": 1,
+      "triangles": 672,
+      "bounds": [
+        [
+          -0.009413635358214378,
+          -0.011670246720314026,
+          0.0
+        ],
+        [
+          0.009413635358214378,
+          0.011670244857668877,
+          0.15000000596046448
+        ]
+      ],
+      "dimensions": [
+        0.018827270716428757,
+        0.023340491577982903,
+        0.15000000596046448
+      ],
+      "worldUnits": "Blender import world units; verify Studio scale, not a scale certification",
+      "degenerateTriangles": 0,
+      "topology": [
+        {
+          "object": "Pen",
+          "boundaryOrNonManifoldEdges": 0,
+          "zeroAreaFacesAfterWeld": 0
+        }
+      ],
+      "blenderVersion": "4.3.2"
+    },
+    "membersSha256": {
+      "modelo.glb": "22d189e6adf6992385a34002a22687bab6d12b16a6490afa0b77dc87c7573556",
+      "manifesto.json": "fa4cfcd41ecd7a0f11dc6e289397fe601dddd59bde67e00aa8c4bcf4f69498c7",
+      "CREDITOS.txt": "da5de0caa1679abf9417299c247507e44a33c835edfa22322b4ef34a78b3dba5",
+      "LEIA-ME.txt": "32a9ef73289829ca9e5aef68b0cca03c92856822fbffc6c01d95a0f813d7e252",
+      "LICENSE.txt": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "LICENSE-ROFORGE-MIT.txt": "0663f2b10598bea4e2f676e06e47ca318f8952ba30788b4ae59ae027cf5b18df"
+    }
+  },
+  {
+    "slug": "skywolf-civil-chave-fenda",
+    "title": "Chave de fenda de bancada",
+    "category": "3d",
+    "author": "Skywolf Game Studios",
+    "sourceUrl": "https://github.com/SkywolfGameStudios/CC0Tree/blob/34f7e42800e3962df0f10c1e00ea4e6f1f4eaf4f/All%20Models/Tools/SM_Screwdriver.fbx",
+    "license": "CC0-1.0 (geometria) + MIT (porte e paleta)",
+    "file": "/assets/files/skywolf-props-civis-roblox/skywolf-civil-chave-fenda.zip",
+    "bytes": 10413,
+    "sha256": "cda41b0ae3df4229c1ad3c32898fec60b0b043e25914f605768a97ad03eafb09",
+    "preview": "/assets/files/skywolf-props-civis-roblox/skywolf-civil-chave-fenda.webp",
+    "previewSha256": "ba433ed09238f684a59473d6a397669a1061b2fc863f0816d9c8340a0b52780e",
+    "source": {
+      "url": "https://github.com/SkywolfGameStudios/CC0Tree/blob/34f7e42800e3962df0f10c1e00ea4e6f1f4eaf4f/All%20Models/Tools/SM_Screwdriver.fbx",
+      "sourcePath": "All Models/Tools/SM_Screwdriver.fbx",
+      "sourceCommit": "34f7e42800e3962df0f10c1e00ea4e6f1f4eaf4f",
+      "gitBlob": "f836876f736dda3d4e2f06f02746c69d69d08a54",
+      "sha256": "37d76b275c9915c25a3dae4a93ea8bb8c895e13cdd08a6da085e1c71ab75681a",
+      "sourceBytes": 24140,
+      "deliverSha256": "4b93ed2493eff4117b5493d0e7dfe18182de05e0a5e67e1dc9e0ec8bdb6f7c80",
+      "deliverSize": 21852,
+      "licenseNoticeSha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "licenseUrl": "https://github.com/SkywolfGameStudios/CC0Tree/blob/34f7e42800e3962df0f10c1e00ea4e6f1f4eaf4f/LICENSE",
+      "statementUrl": "https://github.com/SkywolfGameStudios/CC0Tree/blob/34f7e42800e3962df0f10c1e00ea4e6f1f4eaf4f/README.md",
+      "adaptation": "FBX → GLB; textura ausente substituída por paleta editorial MIT",
+      "missingImage": "PG_61b6816c.png",
+      "paletteSRGB": [
+        "31554b",
+        "52866a",
+        "c3c9be",
+        "747f86"
+      ],
+      "paletteSha256": "2c35459c95b4fbb08f79fe30bc5dc1a6450ace9cafb74fd8a24ecea4f8bdb454",
+      "glb": {
+        "triangles": 300,
+        "primitiveTriangleCounts": [
+          300
+        ],
+        "textureCount": 1
+      }
+    },
+    "blender": {
+      "slug": "SM_Screwdriver",
+      "meshObjects": 1,
+      "triangles": 300,
+      "bounds": [
+        [
+          -0.017464708536863327,
+          -0.017464708536863327,
+          0.0
+        ],
+        [
+          0.017464708536863327,
+          0.017464708536863327,
+          0.25
+        ]
+      ],
+      "dimensions": [
+        0.034929417073726654,
+        0.034929417073726654,
+        0.25
+      ],
+      "worldUnits": "Blender import world units; verify Studio scale, not a scale certification",
+      "degenerateTriangles": 0,
+      "topology": [
+        {
+          "object": "Screwdriver",
+          "boundaryOrNonManifoldEdges": 0,
+          "zeroAreaFacesAfterWeld": 0
+        }
+      ],
+      "blenderVersion": "4.3.2"
+    },
+    "membersSha256": {
+      "modelo.glb": "4b93ed2493eff4117b5493d0e7dfe18182de05e0a5e67e1dc9e0ec8bdb6f7c80",
+      "manifesto.json": "f08b9aff6acad4d4853e76872d91ff34a6e710ed6bed66578ac9f4e25f2da2e1",
+      "CREDITOS.txt": "81c7515a63d7af482ea5ab45f9bd891e36a37c5aab9af6cae6659ac3b4f7c1ba",
+      "LEIA-ME.txt": "26140c32e14d2845c02f58af86229b157e5a5cf6d3e43944371ce8bce7b129ed",
+      "LICENSE.txt": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "LICENSE-ROFORGE-MIT.txt": "0663f2b10598bea4e2f676e06e47ca318f8952ba30788b4ae59ae027cf5b18df"
+    }
+  },
+  {
+    "slug": "skywolf-civil-vaso-abstrato",
+    "title": "Vaso abstrato de cerâmica facetada",
+    "category": "3d",
+    "author": "Skywolf Game Studios",
+    "sourceUrl": "https://github.com/SkywolfGameStudios/CC0Tree/blob/34f7e42800e3962df0f10c1e00ea4e6f1f4eaf4f/All%20Models/Pottery/SM_Vase_Abstract.fbx",
+    "license": "CC0-1.0 (geometria) + MIT (porte e paleta)",
+    "file": "/assets/files/skywolf-props-civis-roblox/skywolf-civil-vaso-abstrato.zip",
+    "bytes": 7626,
+    "sha256": "9deb3564e64c4ed08e84f36abc3458d520ab75f9094fa39f77e8a99dcea77dec",
+    "preview": "/assets/files/skywolf-props-civis-roblox/skywolf-civil-vaso-abstrato.webp",
+    "previewSha256": "8e1ba1515c46ecbbc1c217d8f896f0edab2cc8ed1a338d3fdb868e39ef075e30",
+    "source": {
+      "url": "https://github.com/SkywolfGameStudios/CC0Tree/blob/34f7e42800e3962df0f10c1e00ea4e6f1f4eaf4f/All%20Models/Pottery/SM_Vase_Abstract.fbx",
+      "sourcePath": "All Models/Pottery/SM_Vase_Abstract.fbx",
+      "sourceCommit": "34f7e42800e3962df0f10c1e00ea4e6f1f4eaf4f",
+      "gitBlob": "d422ecb04dd242b2e6355fb42419a1e4e3dc260f",
+      "sha256": "407e88783d3a842f237c4a58e2f7792e6a2977818d76c1aa531995f1b86d8df2",
+      "sourceBytes": 19596,
+      "deliverSha256": "3293975ae55cae5adc0d1092de9aca549a4fcea0720a94243af2da9bbeb7ef98",
+      "deliverSize": 5940,
+      "licenseNoticeSha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "licenseUrl": "https://github.com/SkywolfGameStudios/CC0Tree/blob/34f7e42800e3962df0f10c1e00ea4e6f1f4eaf4f/LICENSE",
+      "statementUrl": "https://github.com/SkywolfGameStudios/CC0Tree/blob/34f7e42800e3962df0f10c1e00ea4e6f1f4eaf4f/README.md",
+      "adaptation": "FBX → GLB; textura ausente substituída por paleta editorial MIT",
+      "missingImage": "PG_c6ed2fc6",
+      "paletteSRGB": [
+        "b14a37",
+        "d49961",
+        "85544a",
+        "526d70"
+      ],
+      "paletteSha256": "37958f9b9c41d87b7d8d677e94fabaf53b59c9d8f0b9dd737c8df7107b415950",
+      "glb": {
+        "triangles": 60,
+        "primitiveTriangleCounts": [
+          60
+        ],
+        "textureCount": 1
+      }
+    },
+    "blender": {
+      "slug": "SM_Vase_Abstract",
+      "meshObjects": 1,
+      "triangles": 60,
+      "bounds": [
+        [
+          -0.0797547698020935,
+          -0.0797547698020935,
+          0.0
+        ],
+        [
+          0.0797547698020935,
+          0.0797547698020935,
+          0.2999906539916992
+        ]
+      ],
+      "dimensions": [
+        0.159509539604187,
+        0.159509539604187,
+        0.2999906539916992
+      ],
+      "worldUnits": "Blender import world units; verify Studio scale, not a scale certification",
+      "degenerateTriangles": 0,
+      "topology": [
+        {
+          "object": "Abstract Vase",
+          "boundaryOrNonManifoldEdges": 0,
+          "zeroAreaFacesAfterWeld": 0
+        }
+      ],
+      "blenderVersion": "4.3.2"
+    },
+    "membersSha256": {
+      "modelo.glb": "3293975ae55cae5adc0d1092de9aca549a4fcea0720a94243af2da9bbeb7ef98",
+      "manifesto.json": "657da7a76d26823cf26c5f070640f349d4705ba238fe51e3c20f23cc7da28698",
+      "CREDITOS.txt": "1b62276e88831b83374c764a23a1bcba672d36c56d6e572ae946ef965201df07",
+      "LEIA-ME.txt": "ae90ff75c126c83e6679f414d9a9069c4cbd6963fec95368e91d683f3bf15946",
+      "LICENSE.txt": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "LICENSE-ROFORGE-MIT.txt": "0663f2b10598bea4e2f676e06e47ca318f8952ba30788b4ae59ae027cf5b18df"
+    }
+  },
+  {
+    "slug": "skywolf-civil-chave-boca",
+    "title": "Chave de boca de oficina",
+    "category": "3d",
+    "author": "Skywolf Game Studios",
+    "sourceUrl": "https://github.com/SkywolfGameStudios/CC0Tree/blob/34f7e42800e3962df0f10c1e00ea4e6f1f4eaf4f/All%20Models/Tools/SM_Wrench.fbx",
+    "license": "CC0-1.0 (geometria) + MIT (porte e paleta)",
+    "file": "/assets/files/skywolf-props-civis-roblox/skywolf-civil-chave-boca.zip",
+    "bytes": 9404,
+    "sha256": "a0608200fcc26b34b94f523f41bf7784b70dab922b87b64e28ee2ac476ea9fef",
+    "preview": "/assets/files/skywolf-props-civis-roblox/skywolf-civil-chave-boca.webp",
+    "previewSha256": "44204be09699b286dea23761075b420301254743f81e3f689ceecab2e0a3d999",
+    "source": {
+      "url": "https://github.com/SkywolfGameStudios/CC0Tree/blob/34f7e42800e3962df0f10c1e00ea4e6f1f4eaf4f/All%20Models/Tools/SM_Wrench.fbx",
+      "sourcePath": "All Models/Tools/SM_Wrench.fbx",
+      "sourceCommit": "34f7e42800e3962df0f10c1e00ea4e6f1f4eaf4f",
+      "gitBlob": "25dd3df5011e00c6faef3f64047381486c250692",
+      "sha256": "eaf38cc203bad5a06dfc054e2008afb40930a5b10f0bb8d35f3c9dbab38c0b8c",
+      "sourceBytes": 23212,
+      "deliverSha256": "45a100e78f661910c5ff5feaa9f66eff3b884e11a28847d0705fbffb0beca292",
+      "deliverSize": 16196,
+      "licenseNoticeSha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "licenseUrl": "https://github.com/SkywolfGameStudios/CC0Tree/blob/34f7e42800e3962df0f10c1e00ea4e6f1f4eaf4f/LICENSE",
+      "statementUrl": "https://github.com/SkywolfGameStudios/CC0Tree/blob/34f7e42800e3962df0f10c1e00ea4e6f1f4eaf4f/README.md",
+      "adaptation": "FBX → GLB; textura ausente substituída por paleta editorial MIT",
+      "missingImage": "PG_05050577.png",
+      "paletteSRGB": [
+        "80929b",
+        "acbdc7",
+        "52616b",
+        "a87843"
+      ],
+      "paletteSha256": "c992a0a47b9bc533b156da1d816ca738f6af45ee0e0d2a87b702cdfb61d711fb",
+      "glb": {
+        "triangles": 220,
+        "primitiveTriangleCounts": [
+          220
+        ],
+        "textureCount": 1
+      }
+    },
+    "blender": {
+      "slug": "SM_Wrench",
+      "meshObjects": 1,
+      "triangles": 220,
+      "bounds": [
+        [
+          -0.029491130262613297,
+          -0.006729836110025644,
+          0.0
+        ],
+        [
+          0.029491130262613297,
+          0.006729836110025644,
+          0.2500000298023224
+        ]
+      ],
+      "dimensions": [
+        0.05898226052522659,
+        0.013459672220051289,
+        0.2500000298023224
+      ],
+      "worldUnits": "Blender import world units; verify Studio scale, not a scale certification",
+      "degenerateTriangles": 0,
+      "topology": [
+        {
+          "object": "Wrench",
+          "boundaryOrNonManifoldEdges": 0,
+          "zeroAreaFacesAfterWeld": 0
+        }
+      ],
+      "blenderVersion": "4.3.2"
+    },
+    "membersSha256": {
+      "modelo.glb": "45a100e78f661910c5ff5feaa9f66eff3b884e11a28847d0705fbffb0beca292",
+      "manifesto.json": "3626e086bdc6965112539251b3762f894db822e6bd5bdef91d5c9e7205aa9739",
+      "CREDITOS.txt": "6fc2237c25a9795301866744a5d7b0ad72148c2e1d1d06094966756ddcb64ed8",
+      "LEIA-ME.txt": "88e3eea5109ff52cfe9e7292526b5e0dffa53798a18925e7c2956a26e0ec686e",
+      "LICENSE.txt": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "LICENSE-ROFORGE-MIT.txt": "0663f2b10598bea4e2f676e06e47ca318f8952ba30788b4ae59ae027cf5b18df"
+    }
+  }
+]

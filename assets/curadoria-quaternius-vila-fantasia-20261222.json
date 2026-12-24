@@ -1,0 +1,2027 @@
+{
+  "schemaVersion": 1,
+  "comparisonHead": "d01109a45a37d03fd307094b42d097cbfe1ffc91",
+  "sources": [
+    {
+      "url": "https://quaternius.com/packs/fantasypropsmegakit.html",
+      "assetPage": "https://quaternius.itch.io/fantasy-props-megakit",
+      "uploadId": 13887750,
+      "archive": "Fantasy Props MegaKit[Standard].zip",
+      "archiveBytes": 150213360,
+      "archiveSha256": "8b6f7e806d222e585478f0e1bdc6b271bbc7bc6f84dd6af8ca703a7c64f0cb1e",
+      "embeddedLicenseSha256": "edad12240087a33e08fc031e4e66c2b2b4b2a6d4f086339bde04f741b385fbda"
+    },
+    {
+      "url": "https://quaternius.com/packs/medievalvillage.html",
+      "assetPage": "https://poly.pizza/bundle/Medieval-Village-Pack-NsHhjhlrfY",
+      "distribution": "Modelos GLB publicados pelo perfil Quaternius no Poly Pizza; CC0 conferido em cada página."
+    }
+  ],
+  "exclusions": [
+    "Somente Standard; sem Pro/Source, projetos, código, colisões extras ou variantes desgastadas.",
+    "Foram excluídos barris, baús, bancos, cadeiras, recipientes de poção, bigornas, caixotes e alternativas equivalentes já cobertas por Kenney, KayKit, Khronos e OpenKit3D.",
+    "Poly Pizza: uma única casa de fantasia; grupos de janelas, portas, caixas, barracas redundantes e formas de suporte não adicionados. Não se afirma deduplicação geométrica do acervo histórico inteiro."
+  ],
+  "packs": [
+    {
+      "path": "public/assets/files/quaternius-vila-fantasia-cc0/objetos-01.zip",
+      "bytes": 3644523,
+      "sha256": "6a9e067bd385bf4a8e5bafb81abc1b276ff3751d7e2590300345eb2a6637790f",
+      "models": 2
+    },
+    {
+      "path": "public/assets/files/quaternius-vila-fantasia-cc0/objetos-02.zip",
+      "bytes": 3416342,
+      "sha256": "f2a1e535f5b3ada2f74a9566ed576945a8d70301c81bc81257f58201e9843878",
+      "models": 2
+    },
+    {
+      "path": "public/assets/files/quaternius-vila-fantasia-cc0/objetos-03.zip",
+      "bytes": 3351706,
+      "sha256": "c0d6eef07236f1436ab96147556f21caa3925e24dd774aac588233581a70a93d",
+      "models": 2
+    },
+    {
+      "path": "public/assets/files/quaternius-vila-fantasia-cc0/objetos-04.zip",
+      "bytes": 3525342,
+      "sha256": "980907fd4c802550a7beeefaa9e2c2e0ade783a4c2c50610ce729300ed19bd1c",
+      "models": 2
+    },
+    {
+      "path": "public/assets/files/quaternius-vila-fantasia-cc0/objetos-05.zip",
+      "bytes": 3587360,
+      "sha256": "b7d518a9fe9d914f9e6dbb6f51c5b91aa462cc93a9355d673558b27679eb7f86",
+      "models": 4
+    },
+    {
+      "path": "public/assets/files/quaternius-vila-fantasia-cc0/objetos-06.zip",
+      "bytes": 3288683,
+      "sha256": "4f88f4e85b01b9de3fb17769724c19fb04cb9d82d058888bfa5ab319bc4311a5",
+      "models": 5
+    },
+    {
+      "path": "public/assets/files/quaternius-vila-fantasia-cc0/vila.zip",
+      "bytes": 696501,
+      "sha256": "eb5886c0056413b3a8f605de70c86120245c32105358cf20ae6b1dc6516f38f9",
+      "models": 10
+    }
+  ],
+  "items": [
+    {
+      "slug": "quaternius-fantasia-gaiola-gradeada",
+      "title": "Gaiola decorativa de metal",
+      "category": "3d",
+      "role": "masmorra",
+      "author": "Quaternius",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "group": "Fantasy Props MegaKit Standard",
+      "sourceUrl": "https://quaternius.itch.io/fantasy-props-megakit",
+      "sourceAsset": "Exports/glTF/Cage_Small.gltf",
+      "sourceSha256": "17c14a9f1f6d1d332f8c3b71f0a31e829a879fab04476e75c8abfb6b74d41506",
+      "sourceGeometryBytesSha256": "bdee89659cd0bf76c480c822ad2d5c05bb7d6f943fd0059f4f59cd8d68009523",
+      "geometrySha256": "00bb215ef6eb8f946e8380cf37f1cb531a96682c5a740cfd49ba448481fffed2",
+      "normalizedShapeSha256": "b769efd2fe8c9ad2092fa0dfb2d44c241b75450b8e5ff4a4668a0bf0e5be161b",
+      "triangleCount": 4588,
+      "textureMaps": [
+        {
+          "name": "T_Trim_Metal_Normal.png",
+          "sourceSha256": "ab7315c864c9a9e6d716c940a599928506e1569d3b0c9085f8f1a64ec520d790",
+          "deliveredSha256": "9ee873595c25034c737c5217e8f1ca0fe0cafd16ae5cfad026de53c14818e506",
+          "sourceSize": [
+            2048,
+            2048
+          ],
+          "deliveredSize": [
+            512,
+            512
+          ]
+        },
+        {
+          "name": "T_Trim_Metal_BaseColor.png",
+          "sourceSha256": "50422bbda9661effc259caf8b386224cac4b5ca811d2c5b3b8b25ae8efc714db",
+          "deliveredSha256": "5d814cebbb3650439a9b070e02cddb40314d311cdf4c649fc8ee76aeedb1c3c9",
+          "sourceSize": [
+            2048,
+            2048
+          ],
+          "deliveredSize": [
+            512,
+            512
+          ]
+        },
+        {
+          "name": "T_Trim_Metal_ORM.png",
+          "sourceSha256": "7407bccfc39ca74ecd68a61217395959bf56ac2063e6c93b384b11f07f5687c5",
+          "deliveredSha256": "87a8ecc90a44a9e59a4000684396da94cf089275aa372e3facad93767ac7134a",
+          "sourceSize": [
+            2048,
+            2048
+          ],
+          "deliveredSize": [
+            512,
+            512
+          ]
+        }
+      ],
+      "change": "glTF → GLB; mapas internos em até 512 px, normais renormalizadas; geometria, UV e materiais preservados.",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/quaternius-vila-fantasia-cc0/objetos-06.zip",
+        "offset": 696884,
+        "compressed": 673953,
+        "method": 8,
+        "bytes": 794076,
+        "sha256": "e06205678e7d35a0b0a95e244ec43591579eb3411ebec052bf33f7a9c5f9fe5f"
+      }
+    },
+    {
+      "slug": "quaternius-fantasia-corrente-enrolada",
+      "title": "Elo metálico enrolado para oficina",
+      "category": "3d",
+      "role": "oficina",
+      "author": "Quaternius",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "group": "Fantasy Props MegaKit Standard",
+      "sourceUrl": "https://quaternius.itch.io/fantasy-props-megakit",
+      "sourceAsset": "Exports/glTF/Chain_Coil.gltf",
+      "sourceSha256": "a1ddf045b66e6433459a68b871ea9a31162c55fa1d5fc5f6ea1685bac3225c97",
+      "sourceGeometryBytesSha256": "ee403f5a0068cbadcf002231985668993c8231007ef59e06087e4c2cb902ace9",
+      "geometrySha256": "1ce3e00003d4d5fddf66a6d882e18f3fe279a62c6a2c47e856186ce5a13c90de",
+      "normalizedShapeSha256": "cb305c5d9dc11d5367c2df85dbe3306a5668c004d2897f6b8f53173dfd3b469d",
+      "triangleCount": 3744,
+      "textureMaps": [
+        {
+          "name": "T_Trim_Metal_Normal.png",
+          "sourceSha256": "ab7315c864c9a9e6d716c940a599928506e1569d3b0c9085f8f1a64ec520d790",
+          "deliveredSha256": "9ee873595c25034c737c5217e8f1ca0fe0cafd16ae5cfad026de53c14818e506",
+          "sourceSize": [
+            2048,
+            2048
+          ],
+          "deliveredSize": [
+            512,
+            512
+          ]
+        },
+        {
+          "name": "T_Trim_Metal_BaseColor.png",
+          "sourceSha256": "50422bbda9661effc259caf8b386224cac4b5ca811d2c5b3b8b25ae8efc714db",
+          "deliveredSha256": "5d814cebbb3650439a9b070e02cddb40314d311cdf4c649fc8ee76aeedb1c3c9",
+          "sourceSize": [
+            2048,
+            2048
+          ],
+          "deliveredSize": [
+            512,
+            512
+          ]
+        },
+        {
+          "name": "T_Trim_Metal_ORM.png",
+          "sourceSha256": "7407bccfc39ca74ecd68a61217395959bf56ac2063e6c93b384b11f07f5687c5",
+          "deliveredSha256": "87a8ecc90a44a9e59a4000684396da94cf089275aa372e3facad93767ac7134a",
+          "sourceSize": [
+            2048,
+            2048
+          ],
+          "deliveredSize": [
+            512,
+            512
+          ]
+        }
+      ],
+      "change": "glTF → GLB; mapas internos em até 512 px, normais renormalizadas; geometria, UV e materiais preservados.",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/quaternius-vila-fantasia-cc0/objetos-06.zip",
+        "offset": 71,
+        "compressed": 696744,
+        "method": 8,
+        "bytes": 816052,
+        "sha256": "7cc43ccbf054828d568c165c079086f5bb93c0dcb800d6323a9499a69ca25134"
+      }
+    },
+    {
+      "slug": "quaternius-fantasia-lustre-suspenso",
+      "title": "Lustre suspenso de salão",
+      "category": "3d",
+      "role": "iluminação",
+      "author": "Quaternius",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "group": "Fantasy Props MegaKit Standard",
+      "sourceUrl": "https://quaternius.itch.io/fantasy-props-megakit",
+      "sourceAsset": "Exports/glTF/Chandelier.gltf",
+      "sourceSha256": "2fa74c8bb413a86430aa0be69ef2d82cc6cdc6d9505567410dc0abf34b37e272",
+      "sourceGeometryBytesSha256": "6ee3fc5a8dcd4b5ff5e7fa9a5d057f1744c8f0721d9b878e245fa9136f8c4bbd",
+      "geometrySha256": "e023846dc4764957fd203c206ab69afc2d2a8509cb4b1fe460e9268167f04e43",
+      "normalizedShapeSha256": "36e70e27ba39dc54651b90f54e0adf696c33cb9210f56432ed0007207a9613a5",
+      "triangleCount": 5680,
+      "textureMaps": [
+        {
+          "name": "T_Trim_Metal_Normal.png",
+          "sourceSha256": "ab7315c864c9a9e6d716c940a599928506e1569d3b0c9085f8f1a64ec520d790",
+          "deliveredSha256": "9ee873595c25034c737c5217e8f1ca0fe0cafd16ae5cfad026de53c14818e506",
+          "sourceSize": [
+            2048,
+            2048
+          ],
+          "deliveredSize": [
+            512,
+            512
+          ]
+        },
+        {
+          "name": "T_Trim_Metal_BaseColor.png",
+          "sourceSha256": "50422bbda9661effc259caf8b386224cac4b5ca811d2c5b3b8b25ae8efc714db",
+          "deliveredSha256": "5d814cebbb3650439a9b070e02cddb40314d311cdf4c649fc8ee76aeedb1c3c9",
+          "sourceSize": [
+            2048,
+            2048
+          ],
+          "deliveredSize": [
+            512,
+            512
+          ]
+        },
+        {
+          "name": "T_Trim_Metal_ORM.png",
+          "sourceSha256": "7407bccfc39ca74ecd68a61217395959bf56ac2063e6c93b384b11f07f5687c5",
+          "deliveredSha256": "87a8ecc90a44a9e59a4000684396da94cf089275aa372e3facad93767ac7134a",
+          "sourceSize": [
+            2048,
+            2048
+          ],
+          "deliveredSize": [
+            512,
+            512
+          ]
+        },
+        {
+          "name": "T_Trim_Furniture_Normal.png",
+          "sourceSha256": "3340c4cc47ff06d5e94a2dbe2a2a12d914d0ef055fcf66f63d876666bd160e42",
+          "deliveredSha256": "2a734a0431072a851dec86ebeb39647139ca1b379c64478869f92351b8831263",
+          "sourceSize": [
+            2048,
+            2048
+          ],
+          "deliveredSize": [
+            512,
+            512
+          ]
+        },
+        {
+          "name": "T_Trim_Furniture_BaseColor.png",
+          "sourceSha256": "075fbc9ec2fabc15732bd4025b6f63a0b25762df38440d06bf30437565d39bab",
+          "deliveredSha256": "892289069326f29657a76381b86502b7e8b2a19f22d1e696f5eb980cfd574bdd",
+          "sourceSize": [
+            2048,
+            2048
+          ],
+          "deliveredSize": [
+            512,
+            512
+          ]
+        },
+        {
+          "name": "T_Trim_Furniture_ORM.png",
+          "sourceSha256": "7bf417e82baf313793c5791bf48cdc8e573f1f7136197785bf0eb235cb0f8153",
+          "deliveredSha256": "0fed0f505761471c9e68aa3a3fb2f49cc0b9fcf9036c91917e89360459739c52",
+          "sourceSize": [
+            2048,
+            2048
+          ],
+          "deliveredSize": [
+            512,
+            512
+          ]
+        },
+        {
+          "name": "T_Trim_Props_Normal.png",
+          "sourceSha256": "c4b28a8ba8efe3108cd11356ecab67e8bf75a10cebf29c78ee7724552c305a3e",
+          "deliveredSha256": "845485f579f140f399b2494a22bf3d8d28833c21e4cda11deb3b79aa0bcadd4a",
+          "sourceSize": [
+            2048,
+            2048
+          ],
+          "deliveredSize": [
+            512,
+            512
+          ]
+        },
+        {
+          "name": "T_Trim_Props_BaseColor.png",
+          "sourceSha256": "75225a4ccfd8cc358c871de7a7a3cab7118ef197419a88464e807b81716215c8",
+          "deliveredSha256": "60c3c31b39461a2d01f9863f1835a599da4674d24071eeb5d3d30dfda46a89a5",
+          "sourceSize": [
+            2048,
+            2048
+          ],
+          "deliveredSize": [
+            512,
+            512
+          ]
+        },
+        {
+          "name": "T_Trim_Props_ORM.png",
+          "sourceSha256": "2d83d8df79aca2c8f630d389b43f09113afee98e746dfd42ddc3ce3302a136a2",
+          "deliveredSha256": "215633e5a2956301ec5ba3e5586cd76f86a31eb111259b1a1994b06173e05034",
+          "sourceSize": [
+            2048,
+            2048
+          ],
+          "deliveredSize": [
+            512,
+            512
+          ]
+        }
+      ],
+      "change": "glTF → GLB; mapas internos em até 512 px, normais renormalizadas; geometria, UV e materiais preservados.",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/quaternius-vila-fantasia-cc0/objetos-01.zip",
+        "offset": 69,
+        "compressed": 2165502,
+        "method": 8,
+        "bytes": 2356772,
+        "sha256": "eecc223c559d4982fa4c713a7d0c04723e5fb42aab4e87cc70731e54ea99be3a"
+      }
+    },
+    {
+      "slug": "quaternius-fantasia-calice-ornamentado",
+      "title": "Cálice ornamentado para banquete",
+      "category": "3d",
+      "role": "interior",
+      "author": "Quaternius",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "group": "Fantasy Props MegaKit Standard",
+      "sourceUrl": "https://quaternius.itch.io/fantasy-props-megakit",
+      "sourceAsset": "Exports/glTF/Chalice.gltf",
+      "sourceSha256": "435d3f90c2be5f1d76cfd8a5d2f478ee9d384370f0a583e7c2d1e14fa870d271",
+      "sourceGeometryBytesSha256": "5e71580a7eb8e26254edcdcb95ca5d5f4412354e7fb2124a0d1e9331bcf7e7f9",
+      "geometrySha256": "cb4d20ec9fb25fd5abca8772cc46fca038705cd5c28c6f88d045b1a15f7895d4",
+      "normalizedShapeSha256": "a663a4dc0dcd35fd6c2330cbad1f02a43675b2cbc81f7ef26aeaccd3d3f6edf2",
+      "triangleCount": 458,
+      "textureMaps": [
+        {
+          "name": "T_Trim_Metal_Normal.png",
+          "sourceSha256": "ab7315c864c9a9e6d716c940a599928506e1569d3b0c9085f8f1a64ec520d790",
+          "deliveredSha256": "9ee873595c25034c737c5217e8f1ca0fe0cafd16ae5cfad026de53c14818e506",
+          "sourceSize": [
+            2048,
+            2048
+          ],
+          "deliveredSize": [
+            512,
+            512
+          ]
+        },
+        {
+          "name": "T_Trim_Metal_BaseColor.png",
+          "sourceSha256": "50422bbda9661effc259caf8b386224cac4b5ca811d2c5b3b8b25ae8efc714db",
+          "deliveredSha256": "5d814cebbb3650439a9b070e02cddb40314d311cdf4c649fc8ee76aeedb1c3c9",
+          "sourceSize": [
+            2048,
+            2048
+          ],
+          "deliveredSize": [
+            512,
+            512
+          ]
+        },
+        {
+          "name": "T_Trim_Metal_ORM.png",
+          "sourceSha256": "7407bccfc39ca74ecd68a61217395959bf56ac2063e6c93b384b11f07f5687c5",
+          "deliveredSha256": "87a8ecc90a44a9e59a4000684396da94cf089275aa372e3facad93767ac7134a",
+          "sourceSize": [
+            2048,
+            2048
+          ],
+          "deliveredSize": [
+            512,
+            512
+          ]
+        }
+      ],
+      "change": "glTF → GLB; mapas internos em até 512 px, normais renormalizadas; geometria, UV e materiais preservados.",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/quaternius-vila-fantasia-cc0/objetos-06.zip",
+        "offset": 2660252,
+        "compressed": 627979,
+        "method": 8,
+        "bytes": 637864,
+        "sha256": "ca6ff86b45068f0019e5fe29ec0d1156b4388b7e69d77098fb0e7c76f9943d13"
+      }
+    },
+    {
+      "slug": "quaternius-fantasia-boneco-treino",
+      "title": "Boneco de treinos para pátio de fantasia",
+      "category": "3d",
+      "role": "cenário",
+      "author": "Quaternius",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "group": "Fantasy Props MegaKit Standard",
+      "sourceUrl": "https://quaternius.itch.io/fantasy-props-megakit",
+      "sourceAsset": "Exports/glTF/Dummy.gltf",
+      "sourceSha256": "e7acf49819a78d0ff8ebf8982ee6e9fa1f56e61adb98355743ead4d180d4ba30",
+      "sourceGeometryBytesSha256": "a8c0897c085b0cee9ef3f7f2f88bc37fd29d9cde1cc281f45d936f620adb98c1",
+      "geometrySha256": "d9ddfc9357ee941bff13bae1ccc065d8c176fe5ce9419bfb6977d63702ac5835",
+      "normalizedShapeSha256": "818c2e5bb94c280935a277a056cba82aa6ac4f1dd4674acfa158d492bb56415d",
+      "triangleCount": 2858,
+      "textureMaps": [
+        {
+          "name": "T_Trim_Furniture_Normal.png",
+          "sourceSha256": "3340c4cc47ff06d5e94a2dbe2a2a12d914d0ef055fcf66f63d876666bd160e42",
+          "deliveredSha256": "2a734a0431072a851dec86ebeb39647139ca1b379c64478869f92351b8831263",
+          "sourceSize": [
+            2048,
+            2048
+          ],
+          "deliveredSize": [
+            512,
+            512
+          ]
+        },
+        {
+          "name": "T_Trim_Furniture_BaseColor.png",
+          "sourceSha256": "075fbc9ec2fabc15732bd4025b6f63a0b25762df38440d06bf30437565d39bab",
+          "deliveredSha256": "892289069326f29657a76381b86502b7e8b2a19f22d1e696f5eb980cfd574bdd",
+          "sourceSize": [
+            2048,
+            2048
+          ],
+          "deliveredSize": [
+            512,
+            512
+          ]
+        },
+        {
+          "name": "T_Trim_Furniture_ORM.png",
+          "sourceSha256": "7bf417e82baf313793c5791bf48cdc8e573f1f7136197785bf0eb235cb0f8153",
+          "deliveredSha256": "0fed0f505761471c9e68aa3a3fb2f49cc0b9fcf9036c91917e89360459739c52",
+          "sourceSize": [
+            2048,
+            2048
+          ],
+          "deliveredSize": [
+            512,
+            512
+          ]
+        },
+        {
+          "name": "T_Trim_Metal_Normal.png",
+          "sourceSha256": "ab7315c864c9a9e6d716c940a599928506e1569d3b0c9085f8f1a64ec520d790",
+          "deliveredSha256": "9ee873595c25034c737c5217e8f1ca0fe0cafd16ae5cfad026de53c14818e506",
+          "sourceSize": [
+            2048,
+            2048
+          ],
+          "deliveredSize": [
+            512,
+            512
+          ]
+        },
+        {
+          "name": "T_Trim_Metal_BaseColor.png",
+          "sourceSha256": "50422bbda9661effc259caf8b386224cac4b5ca811d2c5b3b8b25ae8efc714db",
+          "deliveredSha256": "5d814cebbb3650439a9b070e02cddb40314d311cdf4c649fc8ee76aeedb1c3c9",
+          "sourceSize": [
+            2048,
+            2048
+          ],
+          "deliveredSize": [
+            512,
+            512
+          ]
+        },
+        {
+          "name": "T_Trim_Metal_ORM.png",
+          "sourceSha256": "7407bccfc39ca74ecd68a61217395959bf56ac2063e6c93b384b11f07f5687c5",
+          "deliveredSha256": "87a8ecc90a44a9e59a4000684396da94cf089275aa372e3facad93767ac7134a",
+          "sourceSize": [
+            2048,
+            2048
+          ],
+          "deliveredSize": [
+            512,
+            512
+          ]
+        },
+        {
+          "name": "T_Trim_Cloth_Normal.png",
+          "sourceSha256": "e91a490f94bc00707fb5be08045e316b4a18962f07a3b6e3d9d7c2058cfc51c0",
+          "deliveredSha256": "fe6221baf5d5e5ffe7a1b353d91fe5558e6b3545dd340c75a5ba0938dd5b4021",
+          "sourceSize": [
+            2048,
+            2048
+          ],
+          "deliveredSize": [
+            512,
+            512
+          ]
+        },
+        {
+          "name": "T_Trim_Cloth_BaseColor.png",
+          "sourceSha256": "c4d0e14506e05cc56e7ca62ebeeb2d45de055296a55e5a8e9c1330ff8ff1833a",
+          "deliveredSha256": "442babd00649434a124208ff78ed7e2c5f926d0b54d0205f245b3ff026b11c62",
+          "sourceSize": [
+            2048,
+            2048
+          ],
+          "deliveredSize": [
+            512,
+            512
+          ]
+        },
+        {
+          "name": "T_Trim_Cloth_ORM.png",
+          "sourceSha256": "9bdaa0d1be8c393b07d6185165d73c7cddc058d5c123ad49449945f45a7e0c0d",
+          "deliveredSha256": "9d551f8afe3ee5960aca4c8eb5fecd2818f94417adcb5edbcf51ed29370b6bee",
+          "sourceSize": [
+            2048,
+            2048
+          ],
+          "deliveredSize": [
+            512,
+            512
+          ]
+        }
+      ],
+      "change": "glTF → GLB; mapas internos em até 512 px, normais renormalizadas; geometria, UV e materiais preservados.",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/quaternius-vila-fantasia-cc0/objetos-04.zip",
+        "offset": 67,
+        "compressed": 1776396,
+        "method": 8,
+        "bytes": 1809640,
+        "sha256": "8ea78baa4c46a552047b87301f4be0072ea839a72350e7e0ac1bdc39f09c5bc9"
+      }
+    },
+    {
+      "slug": "quaternius-fantasia-chave-ornamental",
+      "title": "Chave dourada ornamental",
+      "category": "3d",
+      "role": "inventário",
+      "author": "Quaternius",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "group": "Fantasy Props MegaKit Standard",
+      "sourceUrl": "https://quaternius.itch.io/fantasy-props-megakit",
+      "sourceAsset": "Exports/glTF/Key_Gold.gltf",
+      "sourceSha256": "12decc702c2933e5d7519ac82e397a076867278f61bd44a4196a7abdca60755c",
+      "sourceGeometryBytesSha256": "d610e8bafb8a2e4a7836f649deec0b4f044bc29391b9d8606b2c4c20681885e4",
+      "geometrySha256": "6e3defd7ebb5e0fdf29f313975ce6edabe15c17b5750f92279dda133a4a83adc",
+      "normalizedShapeSha256": "69550d9f1f01829241bb4392861f05c264b16b141b65bdf4b96d34aba14e61c2",
+      "triangleCount": 1366,
+      "textureMaps": [
+        {
+          "name": "T_Trim_Metal_Normal.png",
+          "sourceSha256": "ab7315c864c9a9e6d716c940a599928506e1569d3b0c9085f8f1a64ec520d790",
+          "deliveredSha256": "9ee873595c25034c737c5217e8f1ca0fe0cafd16ae5cfad026de53c14818e506",
+          "sourceSize": [
+            2048,
+            2048
+          ],
+          "deliveredSize": [
+            512,
+            512
+          ]
+        },
+        {
+          "name": "T_Trim_Metal_BaseColor.png",
+          "sourceSha256": "50422bbda9661effc259caf8b386224cac4b5ca811d2c5b3b8b25ae8efc714db",
+          "deliveredSha256": "5d814cebbb3650439a9b070e02cddb40314d311cdf4c649fc8ee76aeedb1c3c9",
+          "sourceSize": [
+            2048,
+            2048
+          ],
+          "deliveredSize": [
+            512,
+            512
+          ]
+        },
+        {
+          "name": "T_Trim_Metal_ORM.png",
+          "sourceSha256": "7407bccfc39ca74ecd68a61217395959bf56ac2063e6c93b384b11f07f5687c5",
+          "deliveredSha256": "87a8ecc90a44a9e59a4000684396da94cf089275aa372e3facad93767ac7134a",
+          "sourceSize": [
+            2048,
+            2048
+          ],
+          "deliveredSize": [
+            512,
+            512
+          ]
+        }
+      ],
+      "change": "glTF → GLB; mapas internos em até 512 px, normais renormalizadas; geometria, UV e materiais preservados.",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/quaternius-vila-fantasia-cc0/objetos-06.zip",
+        "offset": 2017787,
+        "compressed": 642393,
+        "method": 8,
+        "bytes": 681028,
+        "sha256": "6721ff5530566e3212abdd65ade35129325b5e3deb964615a50567091270200e"
+      }
+    },
+    {
+      "slug": "quaternius-fantasia-picareta-bronze",
+      "title": "Picareta estilizada de bronze",
+      "category": "3d",
+      "role": "mineração",
+      "author": "Quaternius",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "group": "Fantasy Props MegaKit Standard",
+      "sourceUrl": "https://quaternius.itch.io/fantasy-props-megakit",
+      "sourceAsset": "Exports/glTF/Pickaxe_Bronze.gltf",
+      "sourceSha256": "2a934389f82610fc7702e45dcac859b75181633befad409de238932f5f8f2c7f",
+      "sourceGeometryBytesSha256": "df51d6075a9d1a8c44ed1b1596796c1b301546c8c2607ddbc88c82d691121bef",
+      "geometrySha256": "6d4cca7791952da701d58abdbefa0ba47bd4f99fff6cf1e33b362d2c5ce2172f",
+      "normalizedShapeSha256": "3247582f3a5696c9325893ff88ffa4a28958e9a75ea672f07969fecc8e8f9efc",
+      "triangleCount": 776,
+      "textureMaps": [
+        {
+          "name": "T_Trim_Props_Normal.png",
+          "sourceSha256": "c4b28a8ba8efe3108cd11356ecab67e8bf75a10cebf29c78ee7724552c305a3e",
+          "deliveredSha256": "845485f579f140f399b2494a22bf3d8d28833c21e4cda11deb3b79aa0bcadd4a",
+          "sourceSize": [
+            2048,
+            2048
+          ],
+          "deliveredSize": [
+            512,
+            512
+          ]
+        },
+        {
+          "name": "T_Trim_Props_BaseColor.png",
+          "sourceSha256": "75225a4ccfd8cc358c871de7a7a3cab7118ef197419a88464e807b81716215c8",
+          "deliveredSha256": "60c3c31b39461a2d01f9863f1835a599da4674d24071eeb5d3d30dfda46a89a5",
+          "sourceSize": [
+            2048,
+            2048
+          ],
+          "deliveredSize": [
+            512,
+            512
+          ]
+        },
+        {
+          "name": "T_Trim_Props_ORM.png",
+          "sourceSha256": "2d83d8df79aca2c8f630d389b43f09113afee98e746dfd42ddc3ce3302a136a2",
+          "deliveredSha256": "215633e5a2956301ec5ba3e5586cd76f86a31eb111259b1a1994b06173e05034",
+          "sourceSize": [
+            2048,
+            2048
+          ],
+          "deliveredSize": [
+            512,
+            512
+          ]
+        }
+      ],
+      "change": "glTF → GLB; mapas internos em até 512 px, normais renormalizadas; geometria, UV e materiais preservados.",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/quaternius-vila-fantasia-cc0/objetos-05.zip",
+        "offset": 1877050,
+        "compressed": 859343,
+        "method": 8,
+        "bytes": 877324,
+        "sha256": "21f8de6dd7bb2abb104130cc7dd9d114545a06ad5d843d30dec9f355bee0d5ee"
+      }
+    },
+    {
+      "slug": "quaternius-fantasia-corda-enrolada",
+      "title": "Corda enrolada de fibra",
+      "category": "3d",
+      "role": "campismo",
+      "author": "Quaternius",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "group": "Fantasy Props MegaKit Standard",
+      "sourceUrl": "https://quaternius.itch.io/fantasy-props-megakit",
+      "sourceAsset": "Exports/glTF/Rope_1.gltf",
+      "sourceSha256": "b4722ec5baf1313b654d2500ba36e2a2b512bbd9b037f304b94b6665d2286313",
+      "sourceGeometryBytesSha256": "950d7977e2dcd8fa40c6103f7cd6d4bc9eb93dbc2da37bd3a3b092868efd61c4",
+      "geometrySha256": "09aae85ffb3947beebbc1717be8d09a3b987789501cf40e74b6b33d409d21ad9",
+      "normalizedShapeSha256": "fc6e0a971e10c7445d5c378c2afd8c87a522909448e50b8ce4cac52664a069eb",
+      "triangleCount": 1748,
+      "textureMaps": [
+        {
+          "name": "T_Trim_Furniture_Normal.png",
+          "sourceSha256": "3340c4cc47ff06d5e94a2dbe2a2a12d914d0ef055fcf66f63d876666bd160e42",
+          "deliveredSha256": "2a734a0431072a851dec86ebeb39647139ca1b379c64478869f92351b8831263",
+          "sourceSize": [
+            2048,
+            2048
+          ],
+          "deliveredSize": [
+            512,
+            512
+          ]
+        },
+        {
+          "name": "T_Trim_Furniture_BaseColor.png",
+          "sourceSha256": "075fbc9ec2fabc15732bd4025b6f63a0b25762df38440d06bf30437565d39bab",
+          "deliveredSha256": "892289069326f29657a76381b86502b7e8b2a19f22d1e696f5eb980cfd574bdd",
+          "sourceSize": [
+            2048,
+            2048
+          ],
+          "deliveredSize": [
+            512,
+            512
+          ]
+        },
+        {
+          "name": "T_Trim_Furniture_ORM.png",
+          "sourceSha256": "7bf417e82baf313793c5791bf48cdc8e573f1f7136197785bf0eb235cb0f8153",
+          "deliveredSha256": "0fed0f505761471c9e68aa3a3fb2f49cc0b9fcf9036c91917e89360459739c52",
+          "sourceSize": [
+            2048,
+            2048
+          ],
+          "deliveredSize": [
+            512,
+            512
+          ]
+        }
+      ],
+      "change": "glTF → GLB; mapas internos em até 512 px, normais renormalizadas; geometria, UV e materiais preservados.",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/quaternius-vila-fantasia-cc0/objetos-06.zip",
+        "offset": 1370905,
+        "compressed": 646812,
+        "method": 8,
+        "bytes": 663936,
+        "sha256": "8ee742bc773baaeaff59cacd1ae6aabfabef8337c706f0cae8cb96d7034f0eee"
+      }
+    },
+    {
+      "slug": "quaternius-fantasia-pergaminho",
+      "title": "Pergaminho para biblioteca ou missão",
+      "category": "3d",
+      "role": "biblioteca",
+      "author": "Quaternius",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "group": "Fantasy Props MegaKit Standard",
+      "sourceUrl": "https://quaternius.itch.io/fantasy-props-megakit",
+      "sourceAsset": "Exports/glTF/Scroll_1.gltf",
+      "sourceSha256": "f8b03860718121bfe6975b31996a0bb36e978e208a7df5a52fe4b0f3efbb14aa",
+      "sourceGeometryBytesSha256": "884fe80cb3075c274acbac22d44e1cb6dba63ac3e62d7df167ccbf52f8f35308",
+      "geometrySha256": "875529556501cc27e1c9fcb177f32c2cf0b553f2e49d46ecf74c55f013cef2b1",
+      "normalizedShapeSha256": "0986fd9cef7707f58eb5ac2f62e78103355f87f40a874fb2d4d1482b93e238df",
+      "triangleCount": 512,
+      "textureMaps": [
+        {
+          "name": "T_Page_Noise.png",
+          "sourceSha256": "4d4069a8d588dab3dcd36f9ea309fc617815b766ce225b78bcd487751585e312",
+          "deliveredSha256": "9223ea2d7f20791f67d1faf6eea52095a4a3fbbe6fa319defb0ca006ab49e1a7",
+          "sourceSize": [
+            4096,
+            4096
+          ],
+          "deliveredSize": [
+            512,
+            512
+          ]
+        },
+        {
+          "name": "T_Trim_Props_Normal.png",
+          "sourceSha256": "c4b28a8ba8efe3108cd11356ecab67e8bf75a10cebf29c78ee7724552c305a3e",
+          "deliveredSha256": "845485f579f140f399b2494a22bf3d8d28833c21e4cda11deb3b79aa0bcadd4a",
+          "sourceSize": [
+            2048,
+            2048
+          ],
+          "deliveredSize": [
+            512,
+            512
+          ]
+        },
+        {
+          "name": "T_Trim_Props_BaseColor.png",
+          "sourceSha256": "75225a4ccfd8cc358c871de7a7a3cab7118ef197419a88464e807b81716215c8",
+          "deliveredSha256": "60c3c31b39461a2d01f9863f1835a599da4674d24071eeb5d3d30dfda46a89a5",
+          "sourceSize": [
+            2048,
+            2048
+          ],
+          "deliveredSize": [
+            512,
+            512
+          ]
+        },
+        {
+          "name": "T_Trim_Props_ORM.png",
+          "sourceSha256": "2d83d8df79aca2c8f630d389b43f09113afee98e746dfd42ddc3ce3302a136a2",
+          "deliveredSha256": "215633e5a2956301ec5ba3e5586cd76f86a31eb111259b1a1994b06173e05034",
+          "sourceSize": [
+            2048,
+            2048
+          ],
+          "deliveredSize": [
+            512,
+            512
+          ]
+        }
+      ],
+      "change": "glTF → GLB; mapas internos em até 512 px, normais renormalizadas; geometria, UV e materiais preservados.",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/quaternius-vila-fantasia-cc0/objetos-05.zip",
+        "offset": 64,
+        "compressed": 997517,
+        "method": 8,
+        "bytes": 1009880,
+        "sha256": "6719bdc82f0a07651377eb1cf765a885e1ba02a48ba482f15abd788e527f55b7"
+      }
+    },
+    {
+      "slug": "quaternius-fantasia-porta-frascos",
+      "title": "Suporte de frascos de laboratório",
+      "category": "3d",
+      "role": "laboratório",
+      "author": "Quaternius",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "group": "Fantasy Props MegaKit Standard",
+      "sourceUrl": "https://quaternius.itch.io/fantasy-props-megakit",
+      "sourceAsset": "Exports/glTF/Shelf_Small_Bottles.gltf",
+      "sourceSha256": "acc121bf8385e8cf4a928a7ce0ac73dc2639ef89fc5f71e3b52a83c6eec51f93",
+      "sourceGeometryBytesSha256": "af17c1712a12f1ca7b1fa15462605848a379cec403ebf76eedc42fdf43d63221",
+      "geometrySha256": "2360b5764f3385963ff2fb1f4ff9f8cb601825901f2743e2b4acdd1a64139088",
+      "normalizedShapeSha256": "1bf336ad2b76dffca5a4ec19a0ecc169ebe14e070ddd778a29d80bf9c66bb51e",
+      "triangleCount": 5234,
+      "textureMaps": [
+        {
+          "name": "T_Trim_Props_Normal.png",
+          "sourceSha256": "c4b28a8ba8efe3108cd11356ecab67e8bf75a10cebf29c78ee7724552c305a3e",
+          "deliveredSha256": "845485f579f140f399b2494a22bf3d8d28833c21e4cda11deb3b79aa0bcadd4a",
+          "sourceSize": [
+            2048,
+            2048
+          ],
+          "deliveredSize": [
+            512,
+            512
+          ]
+        },
+        {
+          "name": "T_Trim_Props_BaseColor.png",
+          "sourceSha256": "75225a4ccfd8cc358c871de7a7a3cab7118ef197419a88464e807b81716215c8",
+          "deliveredSha256": "60c3c31b39461a2d01f9863f1835a599da4674d24071eeb5d3d30dfda46a89a5",
+          "sourceSize": [
+            2048,
+            2048
+          ],
+          "deliveredSize": [
+            512,
+            512
+          ]
+        },
+        {
+          "name": "T_Trim_Props_ORM.png",
+          "sourceSha256": "2d83d8df79aca2c8f630d389b43f09113afee98e746dfd42ddc3ce3302a136a2",
+          "deliveredSha256": "215633e5a2956301ec5ba3e5586cd76f86a31eb111259b1a1994b06173e05034",
+          "sourceSize": [
+            2048,
+            2048
+          ],
+          "deliveredSize": [
+            512,
+            512
+          ]
+        },
+        {
+          "name": "T_Trim_Metal_Normal.png",
+          "sourceSha256": "ab7315c864c9a9e6d716c940a599928506e1569d3b0c9085f8f1a64ec520d790",
+          "deliveredSha256": "9ee873595c25034c737c5217e8f1ca0fe0cafd16ae5cfad026de53c14818e506",
+          "sourceSize": [
+            2048,
+            2048
+          ],
+          "deliveredSize": [
+            512,
+            512
+          ]
+        },
+        {
+          "name": "T_Trim_Metal_BaseColor.png",
+          "sourceSha256": "50422bbda9661effc259caf8b386224cac4b5ca811d2c5b3b8b25ae8efc714db",
+          "deliveredSha256": "5d814cebbb3650439a9b070e02cddb40314d311cdf4c649fc8ee76aeedb1c3c9",
+          "sourceSize": [
+            2048,
+            2048
+          ],
+          "deliveredSize": [
+            512,
+            512
+          ]
+        },
+        {
+          "name": "T_Trim_Metal_ORM.png",
+          "sourceSha256": "7407bccfc39ca74ecd68a61217395959bf56ac2063e6c93b384b11f07f5687c5",
+          "deliveredSha256": "87a8ecc90a44a9e59a4000684396da94cf089275aa372e3facad93767ac7134a",
+          "sourceSize": [
+            2048,
+            2048
+          ],
+          "deliveredSize": [
+            512,
+            512
+          ]
+        },
+        {
+          "name": "T_Trim_Furniture_Normal.png",
+          "sourceSha256": "3340c4cc47ff06d5e94a2dbe2a2a12d914d0ef055fcf66f63d876666bd160e42",
+          "deliveredSha256": "2a734a0431072a851dec86ebeb39647139ca1b379c64478869f92351b8831263",
+          "sourceSize": [
+            2048,
+            2048
+          ],
+          "deliveredSize": [
+            512,
+            512
+          ]
+        },
+        {
+          "name": "T_Trim_Furniture_BaseColor.png",
+          "sourceSha256": "075fbc9ec2fabc15732bd4025b6f63a0b25762df38440d06bf30437565d39bab",
+          "deliveredSha256": "892289069326f29657a76381b86502b7e8b2a19f22d1e696f5eb980cfd574bdd",
+          "sourceSize": [
+            2048,
+            2048
+          ],
+          "deliveredSize": [
+            512,
+            512
+          ]
+        },
+        {
+          "name": "T_Trim_Furniture_ORM.png",
+          "sourceSha256": "7bf417e82baf313793c5791bf48cdc8e573f1f7136197785bf0eb235cb0f8153",
+          "deliveredSha256": "0fed0f505761471c9e68aa3a3fb2f49cc0b9fcf9036c91917e89360459739c52",
+          "sourceSize": [
+            2048,
+            2048
+          ],
+          "deliveredSize": [
+            512,
+            512
+          ]
+        }
+      ],
+      "change": "glTF → GLB; mapas internos em até 512 px, normais renormalizadas; geometria, UV e materiais preservados.",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/quaternius-vila-fantasia-cc0/objetos-02.zip",
+        "offset": 67,
+        "compressed": 2147971,
+        "method": 8,
+        "bytes": 2319576,
+        "sha256": "0c600a21f6fad552e2f65100dcfbf4e6135d3149d3db0a8a4b35a4cb7ffee529"
+      }
+    },
+    {
+      "slug": "quaternius-fantasia-banca-feira",
+      "title": "Banca de feira coberta sem produtos",
+      "category": "3d",
+      "role": "comércio",
+      "author": "Quaternius",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "group": "Fantasy Props MegaKit Standard",
+      "sourceUrl": "https://quaternius.itch.io/fantasy-props-megakit",
+      "sourceAsset": "Exports/glTF/Stall_Empty.gltf",
+      "sourceSha256": "b0e6b4f6cb6b9dc0b35d92eceb89ebc27addac167fe56fe38cfc77e3afd62af9",
+      "sourceGeometryBytesSha256": "9ddececa6f5e0922ee32b064c400abea4dd068be2bfc78891017fca334158826",
+      "geometrySha256": "e5e7af900a142bbee4cc0727bf38683a73b439fe9b7defc99e81dd03330b9923",
+      "normalizedShapeSha256": "530584ed8b3bc149456a95001129ace074a68c08e23506daa9da1fd9790dc167",
+      "triangleCount": 1496,
+      "textureMaps": [
+        {
+          "name": "T_Trim_Metal_Normal.png",
+          "sourceSha256": "ab7315c864c9a9e6d716c940a599928506e1569d3b0c9085f8f1a64ec520d790",
+          "deliveredSha256": "9ee873595c25034c737c5217e8f1ca0fe0cafd16ae5cfad026de53c14818e506",
+          "sourceSize": [
+            2048,
+            2048
+          ],
+          "deliveredSize": [
+            512,
+            512
+          ]
+        },
+        {
+          "name": "T_Trim_Metal_BaseColor.png",
+          "sourceSha256": "50422bbda9661effc259caf8b386224cac4b5ca811d2c5b3b8b25ae8efc714db",
+          "deliveredSha256": "5d814cebbb3650439a9b070e02cddb40314d311cdf4c649fc8ee76aeedb1c3c9",
+          "sourceSize": [
+            2048,
+            2048
+          ],
+          "deliveredSize": [
+            512,
+            512
+          ]
+        },
+        {
+          "name": "T_Trim_Metal_ORM.png",
+          "sourceSha256": "7407bccfc39ca74ecd68a61217395959bf56ac2063e6c93b384b11f07f5687c5",
+          "deliveredSha256": "87a8ecc90a44a9e59a4000684396da94cf089275aa372e3facad93767ac7134a",
+          "sourceSize": [
+            2048,
+            2048
+          ],
+          "deliveredSize": [
+            512,
+            512
+          ]
+        },
+        {
+          "name": "T_Trim_Furniture_Normal.png",
+          "sourceSha256": "3340c4cc47ff06d5e94a2dbe2a2a12d914d0ef055fcf66f63d876666bd160e42",
+          "deliveredSha256": "2a734a0431072a851dec86ebeb39647139ca1b379c64478869f92351b8831263",
+          "sourceSize": [
+            2048,
+            2048
+          ],
+          "deliveredSize": [
+            512,
+            512
+          ]
+        },
+        {
+          "name": "T_Trim_Furniture_BaseColor.png",
+          "sourceSha256": "075fbc9ec2fabc15732bd4025b6f63a0b25762df38440d06bf30437565d39bab",
+          "deliveredSha256": "892289069326f29657a76381b86502b7e8b2a19f22d1e696f5eb980cfd574bdd",
+          "sourceSize": [
+            2048,
+            2048
+          ],
+          "deliveredSize": [
+            512,
+            512
+          ]
+        },
+        {
+          "name": "T_Trim_Furniture_ORM.png",
+          "sourceSha256": "7bf417e82baf313793c5791bf48cdc8e573f1f7136197785bf0eb235cb0f8153",
+          "deliveredSha256": "0fed0f505761471c9e68aa3a3fb2f49cc0b9fcf9036c91917e89360459739c52",
+          "sourceSize": [
+            2048,
+            2048
+          ],
+          "deliveredSize": [
+            512,
+            512
+          ]
+        },
+        {
+          "name": "T_Trim_Cloth_Normal.png",
+          "sourceSha256": "e91a490f94bc00707fb5be08045e316b4a18962f07a3b6e3d9d7c2058cfc51c0",
+          "deliveredSha256": "fe6221baf5d5e5ffe7a1b353d91fe5558e6b3545dd340c75a5ba0938dd5b4021",
+          "sourceSize": [
+            2048,
+            2048
+          ],
+          "deliveredSize": [
+            512,
+            512
+          ]
+        },
+        {
+          "name": "T_Trim_Cloth_BaseColor.png",
+          "sourceSha256": "c4d0e14506e05cc56e7ca62ebeeb2d45de055296a55e5a8e9c1330ff8ff1833a",
+          "deliveredSha256": "442babd00649434a124208ff78ed7e2c5f926d0b54d0205f245b3ff026b11c62",
+          "sourceSize": [
+            2048,
+            2048
+          ],
+          "deliveredSize": [
+            512,
+            512
+          ]
+        },
+        {
+          "name": "T_Trim_Cloth_ORM.png",
+          "sourceSha256": "9bdaa0d1be8c393b07d6185165d73c7cddc058d5c123ad49449945f45a7e0c0d",
+          "deliveredSha256": "9d551f8afe3ee5960aca4c8eb5fecd2818f94417adcb5edbcf51ed29370b6bee",
+          "sourceSize": [
+            2048,
+            2048
+          ],
+          "deliveredSize": [
+            512,
+            512
+          ]
+        }
+      ],
+      "change": "glTF → GLB; mapas internos em até 512 px, normais renormalizadas; geometria, UV e materiais preservados.",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/quaternius-vila-fantasia-cc0/objetos-04.zip",
+        "offset": 1776528,
+        "compressed": 1748628,
+        "method": 8,
+        "bytes": 1817736,
+        "sha256": "73ed02b0a0bebb801dfa42f956ee4504636a40343ae5a3df487774a2214e49f9"
+      }
+    },
+    {
+      "slug": "quaternius-fantasia-vaso-fragmentos",
+      "title": "Fragmentos de vaso para cenário",
+      "category": "3d",
+      "role": "ruínas",
+      "author": "Quaternius",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "group": "Fantasy Props MegaKit Standard",
+      "sourceUrl": "https://quaternius.itch.io/fantasy-props-megakit",
+      "sourceAsset": "Exports/glTF/Vase_Rubble_Medium.gltf",
+      "sourceSha256": "e6177cb94c8eca55e3eead68d485fc66081b17fe4107fd027357ca4e1945f60e",
+      "sourceGeometryBytesSha256": "0667be3cbda69ec6659d680344994ea16bc7d912843627a8f888df9f31389313",
+      "geometrySha256": "6c6767f7f7a3d7b8db37ae0d5c9c949133d3423a852d48b7e5a64d055d6cd347",
+      "normalizedShapeSha256": "5ab2fe9b63c7ca2ad335006ab7897f79fd963a66668f684d930255d0e0f4bd11",
+      "triangleCount": 1113,
+      "textureMaps": [
+        {
+          "name": "T_Trim_Props_Normal.png",
+          "sourceSha256": "c4b28a8ba8efe3108cd11356ecab67e8bf75a10cebf29c78ee7724552c305a3e",
+          "deliveredSha256": "845485f579f140f399b2494a22bf3d8d28833c21e4cda11deb3b79aa0bcadd4a",
+          "sourceSize": [
+            2048,
+            2048
+          ],
+          "deliveredSize": [
+            512,
+            512
+          ]
+        },
+        {
+          "name": "T_Trim_Props_BaseColor.png",
+          "sourceSha256": "75225a4ccfd8cc358c871de7a7a3cab7118ef197419a88464e807b81716215c8",
+          "deliveredSha256": "60c3c31b39461a2d01f9863f1835a599da4674d24071eeb5d3d30dfda46a89a5",
+          "sourceSize": [
+            2048,
+            2048
+          ],
+          "deliveredSize": [
+            512,
+            512
+          ]
+        },
+        {
+          "name": "T_Trim_Props_ORM.png",
+          "sourceSha256": "2d83d8df79aca2c8f630d389b43f09113afee98e746dfd42ddc3ce3302a136a2",
+          "deliveredSha256": "215633e5a2956301ec5ba3e5586cd76f86a31eb111259b1a1994b06173e05034",
+          "sourceSize": [
+            2048,
+            2048
+          ],
+          "deliveredSize": [
+            512,
+            512
+          ]
+        }
+      ],
+      "change": "glTF → GLB; mapas internos em até 512 px, normais renormalizadas; geometria, UV e materiais preservados.",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/quaternius-vila-fantasia-cc0/objetos-05.zip",
+        "offset": 997650,
+        "compressed": 879331,
+        "method": 8,
+        "bytes": 932572,
+        "sha256": "1688d253b7f3e1af083625b23745c4e09b794f2929310c15d5f61c5099e3fcd4"
+      }
+    },
+    {
+      "slug": "quaternius-fantasia-cavalete-equipamento",
+      "title": "Cavalete de exposição de equipamento",
+      "category": "3d",
+      "role": "exposição",
+      "author": "Quaternius",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "group": "Fantasy Props MegaKit Standard",
+      "sourceUrl": "https://quaternius.itch.io/fantasy-props-megakit",
+      "sourceAsset": "Exports/glTF/WeaponStand.gltf",
+      "sourceSha256": "039675f0ea79a8615a27e544eb9ec7799a2a1a94e070858dc400cb50be9a76f9",
+      "sourceGeometryBytesSha256": "ac76bb8f6a511179842ecf0610ceabd96486e9cc5ca8dfa7639118f9796e4441",
+      "geometrySha256": "9ba7ba3d3d943ddfaee33482cabcfc73f615f395eaf86b7d9067e97723a691d2",
+      "normalizedShapeSha256": "a2a5c5794206373cb50274469d8f27940473694e5f3a00663772b2f67f751485",
+      "triangleCount": 2084,
+      "textureMaps": [
+        {
+          "name": "T_Trim_Furniture_Normal.png",
+          "sourceSha256": "3340c4cc47ff06d5e94a2dbe2a2a12d914d0ef055fcf66f63d876666bd160e42",
+          "deliveredSha256": "2a734a0431072a851dec86ebeb39647139ca1b379c64478869f92351b8831263",
+          "sourceSize": [
+            2048,
+            2048
+          ],
+          "deliveredSize": [
+            512,
+            512
+          ]
+        },
+        {
+          "name": "T_Trim_Furniture_BaseColor.png",
+          "sourceSha256": "075fbc9ec2fabc15732bd4025b6f63a0b25762df38440d06bf30437565d39bab",
+          "deliveredSha256": "892289069326f29657a76381b86502b7e8b2a19f22d1e696f5eb980cfd574bdd",
+          "sourceSize": [
+            2048,
+            2048
+          ],
+          "deliveredSize": [
+            512,
+            512
+          ]
+        },
+        {
+          "name": "T_Trim_Furniture_ORM.png",
+          "sourceSha256": "7bf417e82baf313793c5791bf48cdc8e573f1f7136197785bf0eb235cb0f8153",
+          "deliveredSha256": "0fed0f505761471c9e68aa3a3fb2f49cc0b9fcf9036c91917e89360459739c52",
+          "sourceSize": [
+            2048,
+            2048
+          ],
+          "deliveredSize": [
+            512,
+            512
+          ]
+        },
+        {
+          "name": "T_Trim_Metal_Normal.png",
+          "sourceSha256": "ab7315c864c9a9e6d716c940a599928506e1569d3b0c9085f8f1a64ec520d790",
+          "deliveredSha256": "9ee873595c25034c737c5217e8f1ca0fe0cafd16ae5cfad026de53c14818e506",
+          "sourceSize": [
+            2048,
+            2048
+          ],
+          "deliveredSize": [
+            512,
+            512
+          ]
+        },
+        {
+          "name": "T_Trim_Metal_BaseColor.png",
+          "sourceSha256": "50422bbda9661effc259caf8b386224cac4b5ca811d2c5b3b8b25ae8efc714db",
+          "deliveredSha256": "5d814cebbb3650439a9b070e02cddb40314d311cdf4c649fc8ee76aeedb1c3c9",
+          "sourceSize": [
+            2048,
+            2048
+          ],
+          "deliveredSize": [
+            512,
+            512
+          ]
+        },
+        {
+          "name": "T_Trim_Metal_ORM.png",
+          "sourceSha256": "7407bccfc39ca74ecd68a61217395959bf56ac2063e6c93b384b11f07f5687c5",
+          "deliveredSha256": "87a8ecc90a44a9e59a4000684396da94cf089275aa372e3facad93767ac7134a",
+          "sourceSize": [
+            2048,
+            2048
+          ],
+          "deliveredSize": [
+            512,
+            512
+          ]
+        }
+      ],
+      "change": "glTF → GLB; mapas internos em até 512 px, normais renormalizadas; geometria, UV e materiais preservados.",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/quaternius-vila-fantasia-cc0/objetos-02.zip",
+        "offset": 2148112,
+        "compressed": 1268035,
+        "method": 8,
+        "bytes": 1320152,
+        "sha256": "91088e6aeeb144869097148a50a9456ecd43c52ef92e9cb8bb9f7ffc875a87ee"
+      }
+    },
+    {
+      "slug": "quaternius-fantasia-pedra-afiar",
+      "title": "Pedra de afiar de bancada",
+      "category": "3d",
+      "role": "artesanato",
+      "author": "Quaternius",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "group": "Fantasy Props MegaKit Standard",
+      "sourceUrl": "https://quaternius.itch.io/fantasy-props-megakit",
+      "sourceAsset": "Exports/glTF/Whetstone.gltf",
+      "sourceSha256": "ec0f5173ac53dba3bf112b384b7c88efb6e8814f22b4092cafd1c38345f3001c",
+      "sourceGeometryBytesSha256": "c3aae752f1a92cc58d8ca0ca033c8d5d9f90b00238c0e369f835198c0f9cbb6a",
+      "geometrySha256": "2b5135e856a0a6444288a7b1d2f45337677d8746fbef87ffcac24625cf032038",
+      "normalizedShapeSha256": "e2657caaa0cc7c28615221fab1014185edde0b1aec76bc8ff19c88325131d72b",
+      "triangleCount": 1100,
+      "textureMaps": [
+        {
+          "name": "T_Trim_Furniture_Normal.png",
+          "sourceSha256": "3340c4cc47ff06d5e94a2dbe2a2a12d914d0ef055fcf66f63d876666bd160e42",
+          "deliveredSha256": "2a734a0431072a851dec86ebeb39647139ca1b379c64478869f92351b8831263",
+          "sourceSize": [
+            2048,
+            2048
+          ],
+          "deliveredSize": [
+            512,
+            512
+          ]
+        },
+        {
+          "name": "T_Trim_Furniture_BaseColor.png",
+          "sourceSha256": "075fbc9ec2fabc15732bd4025b6f63a0b25762df38440d06bf30437565d39bab",
+          "deliveredSha256": "892289069326f29657a76381b86502b7e8b2a19f22d1e696f5eb980cfd574bdd",
+          "sourceSize": [
+            2048,
+            2048
+          ],
+          "deliveredSize": [
+            512,
+            512
+          ]
+        },
+        {
+          "name": "T_Trim_Furniture_ORM.png",
+          "sourceSha256": "7bf417e82baf313793c5791bf48cdc8e573f1f7136197785bf0eb235cb0f8153",
+          "deliveredSha256": "0fed0f505761471c9e68aa3a3fb2f49cc0b9fcf9036c91917e89360459739c52",
+          "sourceSize": [
+            2048,
+            2048
+          ],
+          "deliveredSize": [
+            512,
+            512
+          ]
+        },
+        {
+          "name": "T_Trim_Metal_Normal.png",
+          "sourceSha256": "ab7315c864c9a9e6d716c940a599928506e1569d3b0c9085f8f1a64ec520d790",
+          "deliveredSha256": "9ee873595c25034c737c5217e8f1ca0fe0cafd16ae5cfad026de53c14818e506",
+          "sourceSize": [
+            2048,
+            2048
+          ],
+          "deliveredSize": [
+            512,
+            512
+          ]
+        },
+        {
+          "name": "T_Trim_Metal_BaseColor.png",
+          "sourceSha256": "50422bbda9661effc259caf8b386224cac4b5ca811d2c5b3b8b25ae8efc714db",
+          "deliveredSha256": "5d814cebbb3650439a9b070e02cddb40314d311cdf4c649fc8ee76aeedb1c3c9",
+          "sourceSize": [
+            2048,
+            2048
+          ],
+          "deliveredSize": [
+            512,
+            512
+          ]
+        },
+        {
+          "name": "T_Trim_Metal_ORM.png",
+          "sourceSha256": "7407bccfc39ca74ecd68a61217395959bf56ac2063e6c93b384b11f07f5687c5",
+          "deliveredSha256": "87a8ecc90a44a9e59a4000684396da94cf089275aa372e3facad93767ac7134a",
+          "sourceSize": [
+            2048,
+            2048
+          ],
+          "deliveredSize": [
+            512,
+            512
+          ]
+        },
+        {
+          "name": "T_Trim_Props_Normal.png",
+          "sourceSha256": "c4b28a8ba8efe3108cd11356ecab67e8bf75a10cebf29c78ee7724552c305a3e",
+          "deliveredSha256": "845485f579f140f399b2494a22bf3d8d28833c21e4cda11deb3b79aa0bcadd4a",
+          "sourceSize": [
+            2048,
+            2048
+          ],
+          "deliveredSize": [
+            512,
+            512
+          ]
+        },
+        {
+          "name": "T_Trim_Props_BaseColor.png",
+          "sourceSha256": "75225a4ccfd8cc358c871de7a7a3cab7118ef197419a88464e807b81716215c8",
+          "deliveredSha256": "60c3c31b39461a2d01f9863f1835a599da4674d24071eeb5d3d30dfda46a89a5",
+          "sourceSize": [
+            2048,
+            2048
+          ],
+          "deliveredSize": [
+            512,
+            512
+          ]
+        },
+        {
+          "name": "T_Trim_Props_ORM.png",
+          "sourceSha256": "2d83d8df79aca2c8f630d389b43f09113afee98e746dfd42ddc3ce3302a136a2",
+          "deliveredSha256": "215633e5a2956301ec5ba3e5586cd76f86a31eb111259b1a1994b06173e05034",
+          "sourceSize": [
+            2048,
+            2048
+          ],
+          "deliveredSize": [
+            512,
+            512
+          ]
+        }
+      ],
+      "change": "glTF → GLB; mapas internos em até 512 px, normais renormalizadas; geometria, UV e materiais preservados.",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/quaternius-vila-fantasia-cc0/objetos-03.zip",
+        "offset": 65,
+        "compressed": 2104205,
+        "method": 8,
+        "bytes": 2149324,
+        "sha256": "dc8aafa8b8aeb7aff3eca64c911a56eb947e1c8a43087ad3a43e31c2718cc76f"
+      }
+    },
+    {
+      "slug": "quaternius-fantasia-bancada-gavetas",
+      "title": "Bancada artesanal com gavetas",
+      "category": "3d",
+      "role": "mobiliário",
+      "author": "Quaternius",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "group": "Fantasy Props MegaKit Standard",
+      "sourceUrl": "https://quaternius.itch.io/fantasy-props-megakit",
+      "sourceAsset": "Exports/glTF/Workbench_Drawers.gltf",
+      "sourceSha256": "f7f5a88b34e29dbc58402dce54b80d0404f4b6eb1042f4002479b712e36fa10f",
+      "sourceGeometryBytesSha256": "1c59f665e4c12ee9de34ba9d22f48c3c6ba7086c3ee483883ff5881fab3dd87f",
+      "geometrySha256": "2422d112e4d3a65e5dc881a5070d0916341595273e36c23d58890eca7e3e10ef",
+      "normalizedShapeSha256": "2fbd76147e9d06c2852d819cdfb73b763420ce7ad3e2105a916dabec20de87b8",
+      "triangleCount": 364,
+      "textureMaps": [
+        {
+          "name": "T_Trim_Furniture_Normal.png",
+          "sourceSha256": "3340c4cc47ff06d5e94a2dbe2a2a12d914d0ef055fcf66f63d876666bd160e42",
+          "deliveredSha256": "2a734a0431072a851dec86ebeb39647139ca1b379c64478869f92351b8831263",
+          "sourceSize": [
+            2048,
+            2048
+          ],
+          "deliveredSize": [
+            512,
+            512
+          ]
+        },
+        {
+          "name": "T_Trim_Furniture_BaseColor.png",
+          "sourceSha256": "075fbc9ec2fabc15732bd4025b6f63a0b25762df38440d06bf30437565d39bab",
+          "deliveredSha256": "892289069326f29657a76381b86502b7e8b2a19f22d1e696f5eb980cfd574bdd",
+          "sourceSize": [
+            2048,
+            2048
+          ],
+          "deliveredSize": [
+            512,
+            512
+          ]
+        },
+        {
+          "name": "T_Trim_Furniture_ORM.png",
+          "sourceSha256": "7bf417e82baf313793c5791bf48cdc8e573f1f7136197785bf0eb235cb0f8153",
+          "deliveredSha256": "0fed0f505761471c9e68aa3a3fb2f49cc0b9fcf9036c91917e89360459739c52",
+          "sourceSize": [
+            2048,
+            2048
+          ],
+          "deliveredSize": [
+            512,
+            512
+          ]
+        },
+        {
+          "name": "T_Trim_Metal_Normal.png",
+          "sourceSha256": "ab7315c864c9a9e6d716c940a599928506e1569d3b0c9085f8f1a64ec520d790",
+          "deliveredSha256": "9ee873595c25034c737c5217e8f1ca0fe0cafd16ae5cfad026de53c14818e506",
+          "sourceSize": [
+            2048,
+            2048
+          ],
+          "deliveredSize": [
+            512,
+            512
+          ]
+        },
+        {
+          "name": "T_Trim_Metal_BaseColor.png",
+          "sourceSha256": "50422bbda9661effc259caf8b386224cac4b5ca811d2c5b3b8b25ae8efc714db",
+          "deliveredSha256": "5d814cebbb3650439a9b070e02cddb40314d311cdf4c649fc8ee76aeedb1c3c9",
+          "sourceSize": [
+            2048,
+            2048
+          ],
+          "deliveredSize": [
+            512,
+            512
+          ]
+        },
+        {
+          "name": "T_Trim_Metal_ORM.png",
+          "sourceSha256": "7407bccfc39ca74ecd68a61217395959bf56ac2063e6c93b384b11f07f5687c5",
+          "deliveredSha256": "87a8ecc90a44a9e59a4000684396da94cf089275aa372e3facad93767ac7134a",
+          "sourceSize": [
+            2048,
+            2048
+          ],
+          "deliveredSize": [
+            512,
+            512
+          ]
+        }
+      ],
+      "change": "glTF → GLB; mapas internos em até 512 px, normais renormalizadas; geometria, UV e materiais preservados.",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/quaternius-vila-fantasia-cc0/objetos-03.zip",
+        "offset": 2104339,
+        "compressed": 1247179,
+        "method": 8,
+        "bytes": 1260960,
+        "sha256": "de3b481c5d2158fd90e2ecfb9f02fe22bd4977ac042db13fd19eebbb8806824a"
+      }
+    },
+    {
+      "slug": "quaternius-fantasia-vela-cera",
+      "title": "Vela moldada em cera",
+      "category": "3d",
+      "role": "decoração",
+      "author": "Quaternius",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "group": "Fantasy Props MegaKit Standard",
+      "sourceUrl": "https://quaternius.itch.io/fantasy-props-megakit",
+      "sourceAsset": "Exports/glTF/Candle_2.gltf",
+      "sourceSha256": "4856167e1e1c6c039d9f6d162e7cf6e98586640a04d57ccb759c631d91deab39",
+      "sourceGeometryBytesSha256": "0d7edbc4ddb7bff3939fb6285b3a2311e4839c823196b44a83786d023a755fe5",
+      "geometrySha256": "4c0fd2bcc98e7ca8d95878e49037e037c3ba87e0334802eb68d01eb8b9ebd70c",
+      "normalizedShapeSha256": "f51aaffb3211d122cb024b279e5b17cbb3723435c911a3a2eab6a6bfd2f74135",
+      "triangleCount": 210,
+      "textureMaps": [
+        {
+          "name": "T_Trim_Props_Normal.png",
+          "sourceSha256": "c4b28a8ba8efe3108cd11356ecab67e8bf75a10cebf29c78ee7724552c305a3e",
+          "deliveredSha256": "845485f579f140f399b2494a22bf3d8d28833c21e4cda11deb3b79aa0bcadd4a",
+          "sourceSize": [
+            2048,
+            2048
+          ],
+          "deliveredSize": [
+            512,
+            512
+          ]
+        },
+        {
+          "name": "T_Trim_Props_BaseColor.png",
+          "sourceSha256": "75225a4ccfd8cc358c871de7a7a3cab7118ef197419a88464e807b81716215c8",
+          "deliveredSha256": "60c3c31b39461a2d01f9863f1835a599da4674d24071eeb5d3d30dfda46a89a5",
+          "sourceSize": [
+            2048,
+            2048
+          ],
+          "deliveredSize": [
+            512,
+            512
+          ]
+        },
+        {
+          "name": "T_Trim_Props_ORM.png",
+          "sourceSha256": "2d83d8df79aca2c8f630d389b43f09113afee98e746dfd42ddc3ce3302a136a2",
+          "deliveredSha256": "215633e5a2956301ec5ba3e5586cd76f86a31eb111259b1a1994b06173e05034",
+          "sourceSize": [
+            2048,
+            2048
+          ],
+          "deliveredSize": [
+            512,
+            512
+          ]
+        }
+      ],
+      "change": "glTF → GLB; mapas internos em até 512 px, normais renormalizadas; geometria, UV e materiais preservados.",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/quaternius-vila-fantasia-cc0/objetos-05.zip",
+        "offset": 2736456,
+        "compressed": 850553,
+        "method": 8,
+        "bytes": 852540,
+        "sha256": "1f4f1f33927d59e9f0757407c483a5eb268bafaee31b020ff226fc819915931a"
+      }
+    },
+    {
+      "slug": "quaternius-fantasia-bolsa-inventario",
+      "title": "Bolsinha fechada de inventário",
+      "category": "3d",
+      "role": "inventário",
+      "author": "Quaternius",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "group": "Fantasy Props MegaKit Standard",
+      "sourceUrl": "https://quaternius.itch.io/fantasy-props-megakit",
+      "sourceAsset": "Exports/glTF/Pouch_Large.gltf",
+      "sourceSha256": "9af4639dfbf39f07142e3491e62e80161164ec0729dc92e9cb0d00abc50d3358",
+      "sourceGeometryBytesSha256": "e83904bdef5ea9b4038f0005a76d5e47367900b4af2bdd44e9869af6e042967b",
+      "geometrySha256": "25b9c7421c60c0f363e37e64fa172f3446ccbfb4f49acf97de2b6de380517695",
+      "normalizedShapeSha256": "87820c72515c13a42bc1f172ed8a67e31dea9046129343f7a0d13f1ecf87a4f5",
+      "triangleCount": 730,
+      "textureMaps": [
+        {
+          "name": "T_Trim_Props_Normal.png",
+          "sourceSha256": "c4b28a8ba8efe3108cd11356ecab67e8bf75a10cebf29c78ee7724552c305a3e",
+          "deliveredSha256": "845485f579f140f399b2494a22bf3d8d28833c21e4cda11deb3b79aa0bcadd4a",
+          "sourceSize": [
+            2048,
+            2048
+          ],
+          "deliveredSize": [
+            512,
+            512
+          ]
+        },
+        {
+          "name": "T_Trim_Props_BaseColor.png",
+          "sourceSha256": "75225a4ccfd8cc358c871de7a7a3cab7118ef197419a88464e807b81716215c8",
+          "deliveredSha256": "60c3c31b39461a2d01f9863f1835a599da4674d24071eeb5d3d30dfda46a89a5",
+          "sourceSize": [
+            2048,
+            2048
+          ],
+          "deliveredSize": [
+            512,
+            512
+          ]
+        },
+        {
+          "name": "T_Trim_Props_ORM.png",
+          "sourceSha256": "2d83d8df79aca2c8f630d389b43f09113afee98e746dfd42ddc3ce3302a136a2",
+          "deliveredSha256": "215633e5a2956301ec5ba3e5586cd76f86a31eb111259b1a1994b06173e05034",
+          "sourceSize": [
+            2048,
+            2048
+          ],
+          "deliveredSize": [
+            512,
+            512
+          ]
+        },
+        {
+          "name": "T_Trim_Metal_Normal.png",
+          "sourceSha256": "ab7315c864c9a9e6d716c940a599928506e1569d3b0c9085f8f1a64ec520d790",
+          "deliveredSha256": "9ee873595c25034c737c5217e8f1ca0fe0cafd16ae5cfad026de53c14818e506",
+          "sourceSize": [
+            2048,
+            2048
+          ],
+          "deliveredSize": [
+            512,
+            512
+          ]
+        },
+        {
+          "name": "T_Trim_Metal_BaseColor.png",
+          "sourceSha256": "50422bbda9661effc259caf8b386224cac4b5ca811d2c5b3b8b25ae8efc714db",
+          "deliveredSha256": "5d814cebbb3650439a9b070e02cddb40314d311cdf4c649fc8ee76aeedb1c3c9",
+          "sourceSize": [
+            2048,
+            2048
+          ],
+          "deliveredSize": [
+            512,
+            512
+          ]
+        },
+        {
+          "name": "T_Trim_Metal_ORM.png",
+          "sourceSha256": "7407bccfc39ca74ecd68a61217395959bf56ac2063e6c93b384b11f07f5687c5",
+          "deliveredSha256": "87a8ecc90a44a9e59a4000684396da94cf089275aa372e3facad93767ac7134a",
+          "sourceSize": [
+            2048,
+            2048
+          ],
+          "deliveredSize": [
+            512,
+            512
+          ]
+        }
+      ],
+      "change": "glTF → GLB; mapas internos em até 512 px, normais renormalizadas; geometria, UV e materiais preservados.",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/quaternius-vila-fantasia-cc0/objetos-01.zip",
+        "offset": 2165641,
+        "compressed": 1478689,
+        "method": 8,
+        "bytes": 1499856,
+        "sha256": "c34eec296a465203d79fffa8aee1f0325d64fd094636f5eaf4b6ea3ed34e4149"
+      }
+    },
+    {
+      "slug": "quaternius-fantasia-casa-telhado-fantasia",
+      "title": "Casa de vila com telhado de fantasia",
+      "category": "3d",
+      "role": "moradia",
+      "author": "Quaternius",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "group": "Medieval Village Pack",
+      "sourceUrl": "https://poly.pizza/m/he3p42mUTH",
+      "sourceAsset": "https://static.poly.pizza/c08c3ac7-e65c-41f5-b200-b00c12103e57.glb",
+      "sourceSha256": "e3f48621763c1314e1f4f2a98ed6c61b76dfa436cdde263d1014a0404c1ba935",
+      "sourceGeometryBytesSha256": "67ebc8b3938ee52a3c68f396b2dca5e5f3731428a7bb592cfa4d68af985e09ee",
+      "geometrySha256": "82cc2377732f4192ac2c6ed59b9f59840e72e361bec5970f5a77a08be2462d4a",
+      "normalizedShapeSha256": "6082531e8f81a8c6125672e41274fd98e39d05f21e6d8e98e4daa2198717972b",
+      "triangleCount": 3024,
+      "textureMaps": [],
+      "change": "Metadados de atribuição acrescentados; malha e materiais preservados.",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/quaternius-vila-fantasia-cc0/vila.zip",
+        "offset": 75,
+        "compressed": 43703,
+        "method": 8,
+        "bytes": 204436,
+        "sha256": "78cdf1be9b70c7b57da144714897a97dbbbecc39c7e68f3a8ee4e80431f68f7d"
+      }
+    },
+    {
+      "slug": "quaternius-fantasia-quartel-vila",
+      "title": "Quartel de vila de fantasia",
+      "category": "3d",
+      "role": "arquitetura",
+      "author": "Quaternius",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "group": "Medieval Village Pack",
+      "sourceUrl": "https://poly.pizza/m/wTDbVozPAj",
+      "sourceAsset": "https://static.poly.pizza/e4626d45-1c88-4a3f-9bc8-c7a077f108f0.glb",
+      "sourceSha256": "cfa287a38da4c661457c2bb16cb2af3d65158361d7d9490f7c743eaf86e24d58",
+      "sourceGeometryBytesSha256": "b768f6b8c15c4abd465be211f507f54198554833a2636ba0c62fa46f312ccf0d",
+      "geometrySha256": "c19b14cf3107a4356808326925be934e0e277319248dbc0fe31867e4f4404b9a",
+      "normalizedShapeSha256": "fbc34d8333de6d1327b8f12cad40df683c2294a8b6a6febd24fa175e0d38e42a",
+      "triangleCount": 4668,
+      "textureMaps": [],
+      "change": "Metadados de atribuição acrescentados; malha e materiais preservados.",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/quaternius-vila-fantasia-cc0/vila.zip",
+        "offset": 43844,
+        "compressed": 77521,
+        "method": 8,
+        "bytes": 257984,
+        "sha256": "837819f32eca06a0f5e66b600c38dfc8d5cc922f9b9b11ecd01b1b7ec6539fbd"
+      }
+    },
+    {
+      "slug": "quaternius-fantasia-estabulo-vila",
+      "title": "Estábulo medieval estilizado",
+      "category": "3d",
+      "role": "pecuária",
+      "author": "Quaternius",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "group": "Medieval Village Pack",
+      "sourceUrl": "https://poly.pizza/m/qhNQSOGGbi",
+      "sourceAsset": "https://static.poly.pizza/210b9cdc-9b11-4ef5-a61b-5c31d0689090.glb",
+      "sourceSha256": "c5ed9626d931c52b5a2b48d805bccd4232239da5ba677ca169730c036eb5b8c8",
+      "sourceGeometryBytesSha256": "a739aefc845a22345c2db6d4cab54fedde627d8cba96f9c897e6cb5c169ac8d4",
+      "geometrySha256": "b92b1f4dcc9e9da51a87059fe45179110e3d54cb9544d0142b509d01c683a07b",
+      "normalizedShapeSha256": "88c9b7ad5c0886aaebd94529dec721f28e4a270170a1aa9e350b36f85b0394d5",
+      "triangleCount": 6246,
+      "textureMaps": [],
+      "change": "Metadados de atribuição acrescentados; malha e materiais preservados.",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/quaternius-vila-fantasia-cc0/vila.zip",
+        "offset": 121432,
+        "compressed": 109138,
+        "method": 8,
+        "bytes": 443560,
+        "sha256": "98fcccc7c01796dd915cfe8b8ded420823c022fc8832efbdaa4e4eba5998e99b"
+      }
+    },
+    {
+      "slug": "quaternius-fantasia-forjaria-vila",
+      "title": "Edifício de ferreiro medieval",
+      "category": "3d",
+      "role": "oficina",
+      "author": "Quaternius",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "group": "Medieval Village Pack",
+      "sourceUrl": "https://poly.pizza/m/bV52eTG1Aj",
+      "sourceAsset": "https://static.poly.pizza/c664d338-cf21-4cda-b0f8-efe0f0826a10.glb",
+      "sourceSha256": "264fc6abe5be8c091a1c6f293dce9e8ae79b96b50ccec45f0a7fb12201db1d7c",
+      "sourceGeometryBytesSha256": "02e660e862b398f185ed617b528659cf02645ee6c129a8584eb315a38268fb69",
+      "geometrySha256": "614c4f5bb6b344261d2864bd913efd93d327b107ed73669068a54f3bdb1121a2",
+      "normalizedShapeSha256": "f8ba567aa9bbb888246c42d0b6617529e7dcb36cb6d880f454caa0d3a619831d",
+      "triangleCount": 7659,
+      "textureMaps": [],
+      "change": "Metadados de atribuição acrescentados; malha e materiais preservados.",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/quaternius-vila-fantasia-cc0/vila.zip",
+        "offset": 230637,
+        "compressed": 130166,
+        "method": 8,
+        "bytes": 669608,
+        "sha256": "7605bfab6c9496ff1118747fd46e4ef634265f395102e80c9940664c3dfd22d0"
+      }
+    },
+    {
+      "slug": "quaternius-fantasia-estalagem-vila",
+      "title": "Estalagem de vila de fantasia",
+      "category": "3d",
+      "role": "comércio",
+      "author": "Quaternius",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "group": "Medieval Village Pack",
+      "sourceUrl": "https://poly.pizza/m/x3ZcGn3jr4",
+      "sourceAsset": "https://static.poly.pizza/270a08b6-87e1-47eb-ad1c-5fd7be321bcd.glb",
+      "sourceSha256": "106ac5aef624710d5a8e14ce076d73b4fd85312688cc80cebb6bd45cf61daefe",
+      "sourceGeometryBytesSha256": "9940acad4d4d7a5ba7a446dea383dca7ac89e75d6d05f0d9f14573b2ecdef54a",
+      "geometrySha256": "ade8a88591218ddb2a084b1c77adada0136059cf9833f952a664e2ca2dc8cb16",
+      "normalizedShapeSha256": "b97aa118c7a43f9aae34cf1bbc59ee4fc5dc091f1b6ce2f0ba3ca6b781ad25fb",
+      "triangleCount": 7756,
+      "textureMaps": [],
+      "change": "Metadados de atribuição acrescentados; malha e materiais preservados.",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/quaternius-vila-fantasia-cc0/vila.zip",
+        "offset": 360871,
+        "compressed": 123562,
+        "method": 8,
+        "bytes": 467712,
+        "sha256": "553986c5bf75eded0d1d6cd0f67d939ed543b931b714357d77436fd6de06ff22"
+      }
+    },
+    {
+      "slug": "quaternius-fantasia-torre-sineira",
+      "title": "Torre sineira de vila",
+      "category": "3d",
+      "role": "marco",
+      "author": "Quaternius",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "group": "Medieval Village Pack",
+      "sourceUrl": "https://poly.pizza/m/ux44tbeQvj",
+      "sourceAsset": "https://static.poly.pizza/fe8e639d-f07d-4512-a38d-3519b44a5fdc.glb",
+      "sourceSha256": "44a78a23ea0a70d3fdcc216fe6d95189214fe7077a106c7571daa324c2cbf6b0",
+      "sourceGeometryBytesSha256": "5fb846ff7f20098e25a04f51a682f4fdb4ac6771fb659cd46aa6e52d462ef8eb",
+      "geometrySha256": "0ef9ac4cb31d064355943967954d0810327b355f9fb4f3a27d2a16904e12b52f",
+      "normalizedShapeSha256": "658ff4496526f16c04ec701bd6f7b165121ec9d2b3da1076f939fb317d15bd34",
+      "triangleCount": 11799,
+      "textureMaps": [],
+      "change": "Metadados de atribuição acrescentados; malha e materiais preservados.",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/quaternius-vila-fantasia-cc0/vila.zip",
+        "offset": 484500,
+        "compressed": 166590,
+        "method": 8,
+        "bytes": 727112,
+        "sha256": "3318a8e7ccc00ecf1525f802f6397ca66acbfae6af9ceeb9d9c6ce4e65942fd0"
+      }
+    },
+    {
+      "slug": "quaternius-fantasia-quiosque-vila",
+      "title": "Quiosque coberto para praça de vila",
+      "category": "3d",
+      "role": "praça",
+      "author": "Quaternius",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "group": "Medieval Village Pack",
+      "sourceUrl": "https://poly.pizza/m/xYZB1TmGMv",
+      "sourceAsset": "https://static.poly.pizza/a0c33317-3662-478e-b826-78590c348d83.glb",
+      "sourceSha256": "2b60d9b6c9483ccb2d8db0f608aff1e4782ad2a37995c11e1ba59a7e316493c0",
+      "sourceGeometryBytesSha256": "35564065cd932a1ee72b7d995647724093c2e97e4df807e0ffdd8c869195ad91",
+      "geometrySha256": "391ab3c96cbf6ec25fc0cd3232bc5ed8dd0594362a475e4e8d64acd54700e5fa",
+      "normalizedShapeSha256": "eedbb0d709ad1b87a978e7e97f1e20d30fdf228681447735321e01d353a5eed7",
+      "triangleCount": 698,
+      "textureMaps": [],
+      "change": "Metadados de atribuição acrescentados; malha e materiais preservados.",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/quaternius-vila-fantasia-cc0/vila.zip",
+        "offset": 651157,
+        "compressed": 12976,
+        "method": 8,
+        "bytes": 51804,
+        "sha256": "c7b6308e4cd4172441c4a8f93ddad1bf78a90c96a549e522d3b6a605896daa06"
+      }
+    },
+    {
+      "slug": "quaternius-fantasia-fardo-feno",
+      "title": "Fardo de feno compacto",
+      "category": "3d",
+      "role": "agricultura",
+      "author": "Quaternius",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "group": "Medieval Village Pack",
+      "sourceUrl": "https://poly.pizza/m/Yu8TOERkpw",
+      "sourceAsset": "https://static.poly.pizza/8ab0043c-9a54-47b1-9b46-31b98d2f6ed8.glb",
+      "sourceSha256": "a7b39cae2cbd0839647c23c597a4ff64cb3a1086529e78c0169614f4a42655ed",
+      "sourceGeometryBytesSha256": "4bfa0189c53ad9ab51ac60f46052f92190da067c49820955e9924316c5491f12",
+      "geometrySha256": "6c265e59ab0a6b067091c0b74174bce1b136421992450a927ec7d4136bd07ad8",
+      "normalizedShapeSha256": "9931412ed3fd6cf2acdb8952eb0cbd683a5e4952ac34a19d279570e9a7e16eb8",
+      "triangleCount": 488,
+      "textureMaps": [],
+      "change": "Metadados de atribuição acrescentados; malha e materiais preservados.",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/quaternius-vila-fantasia-cc0/vila.zip",
+        "offset": 664197,
+        "compressed": 9637,
+        "method": 8,
+        "bytes": 27484,
+        "sha256": "0a87024278cd56d15d9c1bf71c896fbd881c1ad0cf39888ae9fc032a486fcbe3"
+      }
+    },
+    {
+      "slug": "quaternius-fantasia-serra-oficina-scenic",
+      "title": "Serra estática de serraria cenográfica",
+      "category": "3d",
+      "role": "serraria",
+      "author": "Quaternius",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "group": "Medieval Village Pack",
+      "sourceUrl": "https://poly.pizza/m/suqpa3jKWg",
+      "sourceAsset": "https://static.poly.pizza/38f1a1fe-0fe5-4f1f-b16f-e93f04e014da.glb",
+      "sourceSha256": "d4b2770719d54964497fedcb7de1a2ae806339debe5c8e12036a762ce2be16ea",
+      "sourceGeometryBytesSha256": "aa1dbad0025118b1dc574f32ab52199928eca0599bae98aade8a3e7cec27a125",
+      "geometrySha256": "d7ba8b6f3711a7677358a942500a34179f24f7430d5f55eec093b9d8bf7f954d",
+      "normalizedShapeSha256": "500cc8ffadfec0694e83fe3b20e8a3e948b4f04dbea883725f67f81d43749508",
+      "triangleCount": 300,
+      "textureMaps": [],
+      "change": "Metadados de atribuição acrescentados; malha e materiais preservados.",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/quaternius-vila-fantasia-cc0/vila.zip",
+        "offset": 673908,
+        "compressed": 7005,
+        "method": 8,
+        "bytes": 21428,
+        "sha256": "2e0cffe6faef7e6005e59d2675c2cea6197432023729c9a477360270b383391b"
+      }
+    },
+    {
+      "slug": "quaternius-fantasia-fogueira-cenografica",
+      "title": "Fogueira 3D cenográfica",
+      "category": "3d",
+      "role": "acampamento",
+      "author": "Quaternius",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "group": "Medieval Village Pack",
+      "sourceUrl": "https://poly.pizza/m/Azj9hJwwwG",
+      "sourceAsset": "https://static.poly.pizza/e96d5573-fa3a-47ad-bae0-0ef9640026fa.glb",
+      "sourceSha256": "b574b0e83c6b49bd54330ab5cd648a6cc826d90c886ce4b6a791b6af3c2e951b",
+      "sourceGeometryBytesSha256": "21778ad6f5902a892e52da0e3d37569385ce4a8b9dc79104c4e8e2df1158e69d",
+      "geometrySha256": "790cadcb4d1f0302ceb31b2fc15e8f9ff0bd35da2e25f845773e47a9bdcaffc2",
+      "normalizedShapeSha256": "9b4a6b2f719ac8a6124c21ec118b5a0b7ef600faf1c670e894baf5414b7c95e6",
+      "triangleCount": 602,
+      "textureMaps": [],
+      "change": "Metadados de atribuição acrescentados; malha e materiais preservados.",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/quaternius-vila-fantasia-cc0/vila.zip",
+        "offset": 680987,
+        "compressed": 14643,
+        "method": 8,
+        "bytes": 30240,
+        "sha256": "04f38b96a5a9eb56fecb5c8cf6c3ebf2f4769cef8fad53dd81dce3508f4227d3"
+      }
+    }
+  ]
+}

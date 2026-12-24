@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "sourceRepository": "https://github.com/matter-ecs/matter",
+  "sourceCommit": "2604284eca9a67c55c69d180ece4247731f825dd",
+  "sourceRef": "v0.8.4",
+  "sourceLanguage": "en",
+  "adaptationLanguage": "pt-BR",
+  "license": "MIT",
+  "sourceFiles": {
+    "LICENSE.md": {
+      "gitBlob": "45d25e7bb9fef6e6f352dc80708d30ad7b7636a2",
+      "sha256": "682ef657ff565336de83439733c8594ff2bf6d9764489746aa6c19a547ab5642",
+      "bytes": 1066
+    },
+    "README.md": {
+      "gitBlob": "a4332b2b933100904058bd221eef30c5a29768d0",
+      "sha256": "6f39792cdb0e04002d1b05d088d18f2c950d2e817f4a9035432d4bcd5b167af8",
+      "bytes": 1999
+    },
+    "docs/BestPractices/Reconciliation.md": {
+      "gitBlob": "7bd513b828aeddc325996bd0a4850ff4cf7e863c",
+      "sha256": "170be8c3520d7c38ee12ae7e41e92e33e94ca175712ceb89fcc343b936ac154f",
+      "bytes": 11837
+    },
+    "docs/Guides/CommonMistakes.md": {
+      "gitBlob": "e478e7a6889d2d9f419993340791ccaabdd994b8",
+      "sha256": "4dbc9cfa2af50199be6396dff52013398796050971f31d954acff23be9d7518c",
+      "bytes": 6533
+    },
+    "lib/Loop.luau": {
+      "gitBlob": "91e3606b4eeae4ffa7b01a1f0d3cfe748d8c1601",
+      "sha256": "f0bd5df9681e486ecb09f8a09b9943bdfbcdcfeaecfc231acc76eb4ce10c37c6",
+      "bytes": 14880
+    },
+    "lib/World.luau": {
+      "gitBlob": "d9e634792ae272b25076a1ce5b26f34caa952e2c",
+      "sha256": "cbeda8b311b80a592246ebe62e1cbac57b39479ef298930f21e05549846e50b3",
+      "bytes": 29680
+    },
+    "lib/component.luau": {
+      "gitBlob": "5aaecd3a0b606ee6b16d6e937bab6cfd2fa79896",
+      "sha256": "de6462e4768b34670e0c43a879e31e3057fe569eea85032d88c183620ef00493",
+      "bytes": 5023
+    },
+    "lib/immutable.luau": {
+      "gitBlob": "06b93fda6e3d0d895f5fb07eac03b097849edcec",
+      "sha256": "c8e5d1095c297680c86e4fa72ca409efad0ed5067e526d24506dcc79c98c34a6",
+      "bytes": 731
+    },
+    "wally.toml": {
+      "gitBlob": "ae1504834d7aa40af153ec175ce28def5010b5d3",
+      "sha256": "ff66de1a97d8c67e0dd0ed867d0c95fdb61154cfadf13143844c83bab0a71de3",
+      "bytes": 603
+    }
+  },
+  "items": [
+    {
+      "slug": "matter084-minimapa-deltas-reconciliar",
+      "sourcePaths": [
+        "docs/BestPractices/Reconciliation.md",
+        "docs/Guides/CommonMistakes.md",
+        "lib/World.luau"
+      ],
+      "filesSha256": {
+        "LICENSE.txt": "682ef657ff565336de83439733c8594ff2bf6d9764489746aa6c19a547ab5642",
+        "SKILL.md": "4f9149ea9d8a0bc70c6760652d29a057f78cb875bf7db4e93680803302a9fbd7",
+        "SOURCE.md": "e6b78ca483562f2e2fd5b6874cb6cb610a55ed8b4840d3c826ebc4bc084e239f"
+      }
+    },
+    {
+      "slug": "matter084-ordem-de-portais",
+      "sourcePaths": [
+        "lib/Loop.luau",
+        "docs/Guides/CommonMistakes.md"
+      ],
+      "filesSha256": {
+        "LICENSE.txt": "682ef657ff565336de83439733c8594ff2bf6d9764489746aa6c19a547ab5642",
+        "SKILL.md": "5476cf4cbafa27d3b254b19a8fdfe13e55effda96643fdbf2ce55c4a57bedfb1",
+        "SOURCE.md": "cdb1da460a0113496d6e3994e7f00d8c9f34d59a31ea5e22bef17200975d14cd"
+      }
+    },
+    {
+      "slug": "matter084-expiracao-consulta-duas-fases",
+      "sourcePaths": [
+        "lib/World.luau"
+      ],
+      "filesSha256": {
+        "LICENSE.txt": "682ef657ff565336de83439733c8594ff2bf6d9764489746aa6c19a547ab5642",
+        "SKILL.md": "7d8b1b55c1a7ba986d090d4e138de803fafb0865ff3698167dd48403959c1a07",
+        "SOURCE.md": "2fa574c7b8f86ae247685206d4caa100dfee27a88db4b2074a4303b974a354a4"
+      }
+    },
+    {
+      "slug": "matter084-patch-limpar-campo-opcional",
+      "sourcePaths": [
+        "lib/component.luau",
+        "lib/immutable.luau",
+        "docs/Guides/CommonMistakes.md"
+      ],
+      "filesSha256": {
+        "LICENSE.txt": "682ef657ff565336de83439733c8594ff2bf6d9764489746aa6c19a547ab5642",
+        "SKILL.md": "14c1b01b27fb418ed82715e021f624dc7a6387edb21506f2f5ef9d73abecdd7a",
+        "SOURCE.md": "0ced02c519e6f29a9631a7fb7eb737ef63331241f91406b96027ef960b148228"
+      }
+    }
+  ]
+}

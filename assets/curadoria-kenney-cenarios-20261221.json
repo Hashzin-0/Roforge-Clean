@@ -1,0 +1,961 @@
+{
+  "schemaVersion": 1,
+  "author": "Kenney",
+  "license": "CC0-1.0",
+  "sources": [
+    {
+      "pack": "pirate-kit",
+      "sourceUrl": "https://opengameart.org/content/pirate-kit",
+      "archiveUrl": "https://opengameart.org/sites/default/files/kenney_pirate-kit_2.1.zip",
+      "archiveBytes": 3154665,
+      "archiveSha256": "667ed2caf92954ddb98f7b7cede831fe99ab75063c26b25e23d32715bee9c943",
+      "licenseSha256": "5e99246a5a65fa3420a1a1c7a8616f096202c78866f73d7aacfe73c0aab0ca36",
+      "path": "public/assets/files/kenney-cenarios-cc0/pirate-kit.zip",
+      "bytes": 70179,
+      "sha256": "8ebc574cd4f24363591cc4d97214322ab4806cb819a3cd14bfc518487e0b63db",
+      "items": 6
+    },
+    {
+      "pack": "graveyard-kit",
+      "sourceUrl": "https://opengameart.org/content/graveyard-kit",
+      "archiveUrl": "https://opengameart.org/sites/default/files/kenney_graveyard-kit_5.0.zip",
+      "archiveBytes": 3623408,
+      "archiveSha256": "1a93613f2e5675f3310acf49ec9ef13ae7adeb756ac3b205bfb6cc9311a81062",
+      "licenseSha256": "a48e274258386c6bcb5302f17eaab40304cd805cc68be2754e2452179418c70e",
+      "path": "public/assets/files/kenney-cenarios-cc0/graveyard-kit.zip",
+      "bytes": 32701,
+      "sha256": "9a9c20691ba22a99817f75dd405c43a8fb20f7fcda7b7232a12ce0573fedb085",
+      "items": 5
+    },
+    {
+      "pack": "holiday-kit",
+      "sourceUrl": "https://opengameart.org/content/holiday-kit",
+      "archiveUrl": "https://opengameart.org/sites/default/files/kenney_holiday-kit.zip",
+      "archiveBytes": 4482244,
+      "archiveSha256": "fde4d514d7297388d98058e8933ff614e071886f7ce57f9aea4b00d7698dd769",
+      "licenseSha256": "6010f677d95f3ab7935faf873d8f4eb96ad1e5f02fd0e4659c9d92852b768d6a",
+      "path": "public/assets/files/kenney-cenarios-cc0/holiday-kit.zip",
+      "bytes": 109531,
+      "sha256": "023fd00d71540b840e23840a5316ced4c196433ee1c439b36d0dce42a54668fb",
+      "items": 10
+    },
+    {
+      "pack": "retro-medieval-kit",
+      "sourceUrl": "https://opengameart.org/content/retro-medieval-kit",
+      "archiveUrl": "https://opengameart.org/sites/default/files/kenney_retro-medieval-kit.zip",
+      "archiveBytes": 2024338,
+      "archiveSha256": "3575369035274195de8e0174046886b50930279e0944a313990a4c2524745960",
+      "licenseSha256": "b47b7eff0566f59ed0690575c08b1c4e5ca6040c518210dccc81768c5cb97d3d",
+      "path": "public/assets/files/kenney-cenarios-cc0/retro-medieval-kit.zip",
+      "bytes": 41093,
+      "sha256": "fac4a0ba9fc4823ead5261df97b3a75c532be403d8009277572602c08e6a5a42",
+      "items": 4
+    }
+  ],
+  "items": [
+    {
+      "slug": "kenney-cenarios-boat-row-small",
+      "category": "3d",
+      "pack": "pirate-kit",
+      "sourceUrl": "https://opengameart.org/content/pirate-kit",
+      "sourcePath": "Models/GLB format/boat-row-small.glb",
+      "triangles": 168,
+      "dimensions": [
+        2.7485,
+        2.3721,
+        0.8477
+      ],
+      "geometrySha256": "5a484837a03768dfeee4f343dfd71095df465587ed3fba567e66d37a0e80c5c4",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-cenarios-cc0/pirate-kit.zip",
+        "offset": 7992,
+        "compressed": 4039,
+        "method": 8,
+        "bytes": 17616,
+        "sha256": "846d9b17a73f80e03f7201d3bf0ad1b1bbb49e114b99697740d3426e4f42482d",
+        "textures": [
+          {
+            "name": "Textures/colormap.png",
+            "path": "public/assets/files/kenney-cenarios-cc0/pirate-kit.zip",
+            "offset": 477,
+            "compressed": 7467,
+            "method": 8,
+            "bytes": 10061,
+            "sha256": "451e1d7a53b8e76f4b2ee58742e241509fee5f82cf2cee6e3f7aca86ba718abe"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "kenney-cenarios-mast-ropes",
+      "category": "3d",
+      "pack": "pirate-kit",
+      "sourceUrl": "https://opengameart.org/content/pirate-kit",
+      "sourcePath": "Models/GLB format/mast-ropes.glb",
+      "triangles": 350,
+      "dimensions": [
+        4.3857,
+        2.3488,
+        7.888
+      ],
+      "geometrySha256": "8db55cbda7599195f4952aa50715b8b8adad9b753e5c628cecf582903ccbd671",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-cenarios-cc0/pirate-kit.zip",
+        "offset": 31401,
+        "compressed": 7014,
+        "method": 8,
+        "bytes": 36156,
+        "sha256": "ad2bd14acacd3f4901177d8b13bcc6158f558e8c1959b6e19576e17ea8b10570",
+        "textures": [
+          {
+            "name": "Textures/colormap.png",
+            "path": "public/assets/files/kenney-cenarios-cc0/pirate-kit.zip",
+            "offset": 477,
+            "compressed": 7467,
+            "method": 8,
+            "bytes": 10061,
+            "sha256": "451e1d7a53b8e76f4b2ee58742e241509fee5f82cf2cee6e3f7aca86ba718abe"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "kenney-cenarios-structure-platform-dock",
+      "category": "3d",
+      "pack": "pirate-kit",
+      "sourceUrl": "https://opengameart.org/content/pirate-kit",
+      "sourcePath": "Models/GLB format/structure-platform-dock.glb",
+      "triangles": 324,
+      "dimensions": [
+        2.5,
+        2.5127,
+        1.3123
+      ],
+      "geometrySha256": "26a90d50c77724810fcc0a5c1714abb6bc7dbeb278dbc0af1666d36229df3ac3",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-cenarios-cc0/pirate-kit.zip",
+        "offset": 60499,
+        "compressed": 5113,
+        "method": 8,
+        "bytes": 33336,
+        "sha256": "bf64343d37b5570cb78cf0918e3eeb98f96f9b2c69b3f16d103c61ebc8f063f7",
+        "textures": [
+          {
+            "name": "Textures/colormap.png",
+            "path": "public/assets/files/kenney-cenarios-cc0/pirate-kit.zip",
+            "offset": 477,
+            "compressed": 7467,
+            "method": 8,
+            "bytes": 10061,
+            "sha256": "451e1d7a53b8e76f4b2ee58742e241509fee5f82cf2cee6e3f7aca86ba718abe"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "kenney-cenarios-tower-watch",
+      "category": "3d",
+      "pack": "pirate-kit",
+      "sourceUrl": "https://opengameart.org/content/pirate-kit",
+      "sourcePath": "Models/GLB format/tower-watch.glb",
+      "triangles": 248,
+      "dimensions": [
+        3.0488,
+        3.0488,
+        2.785
+      ],
+      "geometrySha256": "a8d8b4d074575bfa6ba27604a125b03dda3daefd7e64ff1993c4ef0e76ba7806",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-cenarios-cc0/pirate-kit.zip",
+        "offset": 65657,
+        "compressed": 3995,
+        "method": 8,
+        "bytes": 21672,
+        "sha256": "0cdba767016b9ee8831084f94357f6b6dd00e2f10c6db41d81f15352dff5c4b4",
+        "textures": [
+          {
+            "name": "Textures/colormap.png",
+            "path": "public/assets/files/kenney-cenarios-cc0/pirate-kit.zip",
+            "offset": 477,
+            "compressed": 7467,
+            "method": 8,
+            "bytes": 10061,
+            "sha256": "451e1d7a53b8e76f4b2ee58742e241509fee5f82cf2cee6e3f7aca86ba718abe"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "kenney-cenarios-crate-bottles",
+      "category": "3d",
+      "pack": "pirate-kit",
+      "sourceUrl": "https://opengameart.org/content/pirate-kit",
+      "sourcePath": "Models/GLB format/crate-bottles.glb",
+      "triangles": 572,
+      "dimensions": [
+        1.078,
+        1.309,
+        1.0569
+      ],
+      "geometrySha256": "c70a684482ccff382c9f8f4db880f61a3c86c203ec14a998a01abb9be53f5eba",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-cenarios-cc0/pirate-kit.zip",
+        "offset": 12078,
+        "compressed": 19279,
+        "method": 8,
+        "bytes": 58588,
+        "sha256": "8412a3d3dc00a81ac61f0975682ef9f08288bee5c5eb783b09dbc1144e655302",
+        "textures": [
+          {
+            "name": "Textures/colormap.png",
+            "path": "public/assets/files/kenney-cenarios-cc0/pirate-kit.zip",
+            "offset": 477,
+            "compressed": 7467,
+            "method": 8,
+            "bytes": 10061,
+            "sha256": "451e1d7a53b8e76f4b2ee58742e241509fee5f82cf2cee6e3f7aca86ba718abe"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "kenney-cenarios-ship-large",
+      "category": "3d",
+      "pack": "pirate-kit",
+      "sourceUrl": "https://opengameart.org/content/pirate-kit",
+      "sourcePath": "Models/GLB format/ship-large.glb",
+      "triangles": 1849,
+      "dimensions": [
+        4.8,
+        13.1,
+        9.9635
+      ],
+      "geometrySha256": "38b78e2cdc89c823ccfd00507b8d1acc6fbddfcf2983291528d18e6dbbdc0ca5",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-cenarios-cc0/pirate-kit.zip",
+        "offset": 38459,
+        "compressed": 21983,
+        "method": 8,
+        "bytes": 155792,
+        "sha256": "270fff44a9c97f0f5038b0776f9a9b661961ff2098109a9ce614b645cc5e0d20",
+        "textures": [
+          {
+            "name": "Textures/colormap.png",
+            "path": "public/assets/files/kenney-cenarios-cc0/pirate-kit.zip",
+            "offset": 477,
+            "compressed": 7467,
+            "method": 8,
+            "bytes": 10061,
+            "sha256": "451e1d7a53b8e76f4b2ee58742e241509fee5f82cf2cee6e3f7aca86ba718abe"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "kenney-cenarios-crypt-large",
+      "category": "3d",
+      "pack": "graveyard-kit",
+      "sourceUrl": "https://opengameart.org/content/graveyard-kit",
+      "sourcePath": "Models/GLB format/crypt-large.glb",
+      "triangles": 626,
+      "dimensions": [
+        1.85,
+        2.4002,
+        1.0
+      ],
+      "geometrySha256": "205e0d39990d3b387dac641072df5eb90544a15072a3e45ac6b5f2bc04449ed6",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-cenarios-cc0/graveyard-kit.zip",
+        "offset": 17417,
+        "compressed": 8861,
+        "method": 8,
+        "bytes": 54852,
+        "sha256": "2995f0d1356d9b92344c607ecc9ff727347dd7347527edfe1cf20ad582aef199",
+        "textures": [
+          {
+            "name": "Textures/colormap.png",
+            "path": "public/assets/files/kenney-cenarios-cc0/graveyard-kit.zip",
+            "offset": 481,
+            "compressed": 8767,
+            "method": 8,
+            "bytes": 10965,
+            "sha256": "a94b4dc4f77a4b8aec96bde94f63912a1ce12aa98eec2c1e9a37c89e20a5f091"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "kenney-cenarios-pillar-obelisk",
+      "category": "3d",
+      "pack": "graveyard-kit",
+      "sourceUrl": "https://opengameart.org/content/graveyard-kit",
+      "sourcePath": "Models/GLB format/pillar-obelisk.glb",
+      "triangles": 76,
+      "dimensions": [
+        0.35,
+        0.35,
+        1.012
+      ],
+      "geometrySha256": "cc727ebb9934999dac888a7ab240084edffe19c15083e83d9303e9944a0f4041",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-cenarios-cc0/graveyard-kit.zip",
+        "offset": 30514,
+        "compressed": 1739,
+        "method": 8,
+        "bytes": 8552,
+        "sha256": "f7a9d985522d8bb1eef765ce2b841588b43c8607b32c87056945696a172b3bf1",
+        "textures": [
+          {
+            "name": "Textures/colormap.png",
+            "path": "public/assets/files/kenney-cenarios-cc0/graveyard-kit.zip",
+            "offset": 481,
+            "compressed": 8767,
+            "method": 8,
+            "bytes": 10965,
+            "sha256": "a94b4dc4f77a4b8aec96bde94f63912a1ce12aa98eec2c1e9a37c89e20a5f091"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "kenney-cenarios-coffin",
+      "category": "3d",
+      "pack": "graveyard-kit",
+      "sourceUrl": "https://opengameart.org/content/graveyard-kit",
+      "sourcePath": "Models/GLB format/coffin.glb",
+      "triangles": 256,
+      "dimensions": [
+        0.5738,
+        0.8378,
+        0.325
+      ],
+      "geometrySha256": "ffd93137ab596ec29fce69822f5100513e6618d5e7b1fdb509e5ef1e79287b8a",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-cenarios-cc0/graveyard-kit.zip",
+        "offset": 12357,
+        "compressed": 5015,
+        "method": 8,
+        "bytes": 24696,
+        "sha256": "e372964ef6d9d623f6ea5dacd9b4d68eda417706b4246a9b62a38106adf2defd",
+        "textures": [
+          {
+            "name": "Textures/colormap.png",
+            "path": "public/assets/files/kenney-cenarios-cc0/graveyard-kit.zip",
+            "offset": 481,
+            "compressed": 8767,
+            "method": 8,
+            "bytes": 10965,
+            "sha256": "a94b4dc4f77a4b8aec96bde94f63912a1ce12aa98eec2c1e9a37c89e20a5f091"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "kenney-cenarios-fence-gate",
+      "category": "3d",
+      "pack": "graveyard-kit",
+      "sourceUrl": "https://opengameart.org/content/graveyard-kit",
+      "sourcePath": "Models/GLB format/fence-gate.glb",
+      "triangles": 296,
+      "dimensions": [
+        1.0,
+        0.204,
+        0.6201
+      ],
+      "geometrySha256": "fd78f2e91fb9a9d9f9126b7aa9358a8d0325fef1f6c9b5f12443a6d0f1a437c5",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-cenarios-cc0/graveyard-kit.zip",
+        "offset": 26322,
+        "compressed": 4144,
+        "method": 8,
+        "bytes": 28848,
+        "sha256": "40b7e62b67578169681f40222b27f09ccc48b5b7afa602ab57b2c4b116695be5",
+        "textures": [
+          {
+            "name": "Textures/colormap.png",
+            "path": "public/assets/files/kenney-cenarios-cc0/graveyard-kit.zip",
+            "offset": 481,
+            "compressed": 8767,
+            "method": 8,
+            "bytes": 10965,
+            "sha256": "a94b4dc4f77a4b8aec96bde94f63912a1ce12aa98eec2c1e9a37c89e20a5f091"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "kenney-cenarios-altar-stone",
+      "category": "3d",
+      "pack": "graveyard-kit",
+      "sourceUrl": "https://opengameart.org/content/graveyard-kit",
+      "sourcePath": "Models/GLB format/altar-stone.glb",
+      "triangles": 166,
+      "dimensions": [
+        1.0396,
+        0.6532,
+        0.4876
+      ],
+      "geometrySha256": "41095f230671fbafa0e3579baa66439dfc58094f8bab836f27fecf91977781c5",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-cenarios-cc0/graveyard-kit.zip",
+        "offset": 9293,
+        "compressed": 3024,
+        "method": 8,
+        "bytes": 17164,
+        "sha256": "6cdcdc19c2d979fc0fafa073bc31db9a45ddc76390bfef366f23e92768d7dde9",
+        "textures": [
+          {
+            "name": "Textures/colormap.png",
+            "path": "public/assets/files/kenney-cenarios-cc0/graveyard-kit.zip",
+            "offset": 481,
+            "compressed": 8767,
+            "method": 8,
+            "bytes": 10965,
+            "sha256": "a94b4dc4f77a4b8aec96bde94f63912a1ce12aa98eec2c1e9a37c89e20a5f091"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "kenney-cenarios-hanukkah-menorah-candles",
+      "category": "3d",
+      "pack": "holiday-kit",
+      "sourceUrl": "https://opengameart.org/content/holiday-kit",
+      "sourcePath": "Models/GLB format/hanukkah-menorah-candles.glb",
+      "triangles": 1150,
+      "dimensions": [
+        0.566,
+        0.189,
+        0.8684
+      ],
+      "geometrySha256": "03901b548bce5cf5aaf893efdb50cab68eb42603aad3cc1586ce1b90885393cf",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-cenarios-cc0/holiday-kit.zip",
+        "offset": 14305,
+        "compressed": 14946,
+        "method": 8,
+        "bytes": 87384,
+        "sha256": "5e497c7aad238ec96fcc6501ca2e9d5bb94d65134e845c4262ac7309b4723587",
+        "textures": [
+          {
+            "name": "Textures/colormap.png",
+            "path": "public/assets/files/kenney-cenarios-cc0/holiday-kit.zip",
+            "offset": 485,
+            "compressed": 12267,
+            "method": 8,
+            "bytes": 12777,
+            "sha256": "015fcc1664be7576f468a98bc4f5f329ef8b3c9caef0d85b2a4dc0ca69516863"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "kenney-cenarios-hanukkah-dreidel",
+      "category": "3d",
+      "pack": "holiday-kit",
+      "sourceUrl": "https://opengameart.org/content/holiday-kit",
+      "sourcePath": "Models/GLB format/hanukkah-dreidel.glb",
+      "triangles": 44,
+      "dimensions": [
+        0.1606,
+        0.1606,
+        0.3604
+      ],
+      "geometrySha256": "55eb1b535213aa24238932da862b623f492eabfa2f052eb736e8a3333ad3834d",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-cenarios-cc0/holiday-kit.zip",
+        "offset": 12802,
+        "compressed": 1445,
+        "method": 8,
+        "bytes": 5760,
+        "sha256": "95f8f70252aa2e3da35586453aa3e422b74c365d6ac643de846ea177d6de6f65",
+        "textures": [
+          {
+            "name": "Textures/colormap.png",
+            "path": "public/assets/files/kenney-cenarios-cc0/holiday-kit.zip",
+            "offset": 485,
+            "compressed": 12267,
+            "method": 8,
+            "bytes": 12777,
+            "sha256": "015fcc1664be7576f468a98bc4f5f329ef8b3c9caef0d85b2a4dc0ca69516863"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "kenney-cenarios-kwanzaa-kikombe",
+      "category": "3d",
+      "pack": "holiday-kit",
+      "sourceUrl": "https://opengameart.org/content/holiday-kit",
+      "sourcePath": "Models/GLB format/kwanzaa-kikombe.glb",
+      "triangles": 176,
+      "dimensions": [
+        0.2475,
+        0.2475,
+        0.3
+      ],
+      "geometrySha256": "9d5d48b8fac9d77ae8f8466d4ec7a3e40efe655a9fadac17945cf83e7db284e5",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-cenarios-cc0/holiday-kit.zip",
+        "offset": 29300,
+        "compressed": 3945,
+        "method": 8,
+        "bytes": 17456,
+        "sha256": "d6419802357df26ac1c8a314367ec9275fef22d9096ab1c5e92ae724a4cfb0d5",
+        "textures": [
+          {
+            "name": "Textures/colormap.png",
+            "path": "public/assets/files/kenney-cenarios-cc0/holiday-kit.zip",
+            "offset": 485,
+            "compressed": 12267,
+            "method": 8,
+            "bytes": 12777,
+            "sha256": "015fcc1664be7576f468a98bc4f5f329ef8b3c9caef0d85b2a4dc0ca69516863"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "kenney-cenarios-kwanzaa-kinara",
+      "category": "3d",
+      "pack": "holiday-kit",
+      "sourceUrl": "https://opengameart.org/content/holiday-kit",
+      "sourcePath": "Models/GLB format/kwanzaa-kinara.glb",
+      "triangles": 838,
+      "dimensions": [
+        0.85,
+        0.15,
+        0.4735
+      ],
+      "geometrySha256": "d3b1c323cc8fcb5df4a8e9c10de036ea0ecc4ffb3e6a8ee26244f47ba24d77cc",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-cenarios-cc0/holiday-kit.zip",
+        "offset": 33293,
+        "compressed": 11174,
+        "method": 8,
+        "bytes": 83272,
+        "sha256": "0b09d40148a812439be7d0a2abe5698756ba45ae6694729e3af58150790140f2",
+        "textures": [
+          {
+            "name": "Textures/colormap.png",
+            "path": "public/assets/files/kenney-cenarios-cc0/holiday-kit.zip",
+            "offset": 485,
+            "compressed": 12267,
+            "method": 8,
+            "bytes": 12777,
+            "sha256": "015fcc1664be7576f468a98bc4f5f329ef8b3c9caef0d85b2a4dc0ca69516863"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "kenney-cenarios-nutcracker",
+      "category": "3d",
+      "pack": "holiday-kit",
+      "sourceUrl": "https://opengameart.org/content/holiday-kit",
+      "sourcePath": "Models/GLB format/nutcracker.glb",
+      "triangles": 812,
+      "dimensions": [
+        0.5484,
+        0.3475,
+        1.0781
+      ],
+      "geometrySha256": "2d9d3cb5fd7ab44b484bb7159b723838e78942a875790fc72106029d48d968c1",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-cenarios-cc0/holiday-kit.zip",
+        "offset": 44511,
+        "compressed": 14728,
+        "method": 8,
+        "bytes": 74528,
+        "sha256": "a69d1e71903ef07d70d9b44ef7a17d855af784a9125069890a157e8abbd0a1e5",
+        "textures": [
+          {
+            "name": "Textures/colormap.png",
+            "path": "public/assets/files/kenney-cenarios-cc0/holiday-kit.zip",
+            "offset": 485,
+            "compressed": 12267,
+            "method": 8,
+            "bytes": 12777,
+            "sha256": "015fcc1664be7576f468a98bc4f5f329ef8b3c9caef0d85b2a4dc0ca69516863"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "kenney-cenarios-train-locomotive",
+      "category": "3d",
+      "pack": "holiday-kit",
+      "sourceUrl": "https://opengameart.org/content/holiday-kit",
+      "sourcePath": "Models/GLB format/train-locomotive.glb",
+      "triangles": 740,
+      "dimensions": [
+        0.6695,
+        0.2652,
+        0.4283
+      ],
+      "geometrySha256": "d862d1f765f9c1272bc0fd7be72bbd5052e6a86c2c2df35b199c4b1949782435",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-cenarios-cc0/holiday-kit.zip",
+        "offset": 70705,
+        "compressed": 12637,
+        "method": 8,
+        "bytes": 71020,
+        "sha256": "9d3457ce856a07f9793194d00042260fb215f9352889131aa9687fa1905e45c9",
+        "textures": [
+          {
+            "name": "Textures/colormap.png",
+            "path": "public/assets/files/kenney-cenarios-cc0/holiday-kit.zip",
+            "offset": 485,
+            "compressed": 12267,
+            "method": 8,
+            "bytes": 12777,
+            "sha256": "015fcc1664be7576f468a98bc4f5f329ef8b3c9caef0d85b2a4dc0ca69516863"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "kenney-cenarios-train-wagon-logs",
+      "category": "3d",
+      "pack": "holiday-kit",
+      "sourceUrl": "https://opengameart.org/content/holiday-kit",
+      "sourcePath": "Models/GLB format/train-wagon-logs.glb",
+      "triangles": 762,
+      "dimensions": [
+        0.6914,
+        0.1949,
+        0.2168
+      ],
+      "geometrySha256": "2e879b5990fd722200bbcd00f75a6d7716ee608a13bae989b042ead6ac12c938",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-cenarios-cc0/holiday-kit.zip",
+        "offset": 83392,
+        "compressed": 10000,
+        "method": 8,
+        "bytes": 66172,
+        "sha256": "aa823f961de34e37466044e915380aa5eb1d024a3eadba6149f448d8feb1c80f",
+        "textures": [
+          {
+            "name": "Textures/colormap.png",
+            "path": "public/assets/files/kenney-cenarios-cc0/holiday-kit.zip",
+            "offset": 485,
+            "compressed": 12267,
+            "method": 8,
+            "bytes": 12777,
+            "sha256": "015fcc1664be7576f468a98bc4f5f329ef8b3c9caef0d85b2a4dc0ca69516863"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "kenney-cenarios-sled",
+      "category": "3d",
+      "pack": "holiday-kit",
+      "sourceUrl": "https://opengameart.org/content/holiday-kit",
+      "sourcePath": "Models/GLB format/sled.glb",
+      "triangles": 236,
+      "dimensions": [
+        0.625,
+        1.0,
+        0.3753
+      ],
+      "geometrySha256": "30463b8f2292e5a4a8c547a3120a3e15bb24c0ec56bd9cdf51865ad46fa5c8bd",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-cenarios-cc0/holiday-kit.zip",
+        "offset": 59277,
+        "compressed": 3980,
+        "method": 8,
+        "bytes": 23088,
+        "sha256": "4e33b581b495375c289b36fe60e4d53a3f8e2e7bd957a1b05185f17f101930d4",
+        "textures": [
+          {
+            "name": "Textures/colormap.png",
+            "path": "public/assets/files/kenney-cenarios-cc0/holiday-kit.zip",
+            "offset": 485,
+            "compressed": 12267,
+            "method": 8,
+            "bytes": 12777,
+            "sha256": "015fcc1664be7576f468a98bc4f5f329ef8b3c9caef0d85b2a4dc0ca69516863"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "kenney-cenarios-snow-bunker",
+      "category": "3d",
+      "pack": "holiday-kit",
+      "sourceUrl": "https://opengameart.org/content/holiday-kit",
+      "sourcePath": "Models/GLB format/snow-bunker.glb",
+      "triangles": 264,
+      "dimensions": [
+        1.9398,
+        1.3468,
+        0.4136
+      ],
+      "geometrySha256": "361e8db3909a25455115bb8ac1c8fcd14daf453b7e6df58a61434ddef36598b9",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-cenarios-cc0/holiday-kit.zip",
+        "offset": 63302,
+        "compressed": 7353,
+        "method": 8,
+        "bytes": 26504,
+        "sha256": "29ba05b4e0b593f31056118b8ce76d9cdaf0f8cb13ae505d6c58920cc2041bf2",
+        "textures": [
+          {
+            "name": "Textures/colormap.png",
+            "path": "public/assets/files/kenney-cenarios-cc0/holiday-kit.zip",
+            "offset": 485,
+            "compressed": 12267,
+            "method": 8,
+            "bytes": 12777,
+            "sha256": "015fcc1664be7576f468a98bc4f5f329ef8b3c9caef0d85b2a4dc0ca69516863"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "kenney-cenarios-wreath-decorated",
+      "category": "3d",
+      "pack": "holiday-kit",
+      "sourceUrl": "https://opengameart.org/content/holiday-kit",
+      "sourcePath": "Models/GLB format/wreath-decorated.glb",
+      "triangles": 828,
+      "dimensions": [
+        0.6714,
+        0.2593,
+        0.7624
+      ],
+      "geometrySha256": "a24c98a3b2fb62cba1df47efd2e1a4051229571c3783057f659becfd8098ec99",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-cenarios-cc0/holiday-kit.zip",
+        "offset": 93442,
+        "compressed": 15301,
+        "method": 8,
+        "bytes": 93416,
+        "sha256": "643709c4bc32d4a14e1aaddbf82b09e3136a8988be4c171be129531b3b167ab3",
+        "textures": [
+          {
+            "name": "Textures/colormap.png",
+            "path": "public/assets/files/kenney-cenarios-cc0/holiday-kit.zip",
+            "offset": 485,
+            "compressed": 12267,
+            "method": 8,
+            "bytes": 12777,
+            "sha256": "015fcc1664be7576f468a98bc4f5f329ef8b3c9caef0d85b2a4dc0ca69516863"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "kenney-cenarios-pulley-crate",
+      "category": "3d",
+      "pack": "retro-medieval-kit",
+      "sourceUrl": "https://opengameart.org/content/retro-medieval-kit",
+      "sourcePath": "Models/GLB format/pulley-crate.glb",
+      "triangles": 172,
+      "dimensions": [
+        0.3674,
+        0.7337,
+        1.0
+      ],
+      "geometrySha256": "71f8d50ac0c048161bd89a4a2a57d030e2600db5af120b3d6f1f5995b80f74f6",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-cenarios-cc0/retro-medieval-kit.zip",
+        "offset": 32320,
+        "compressed": 3875,
+        "method": 8,
+        "bytes": 19128,
+        "sha256": "63a6f00bf6ebd39a70b1e79bdfebdb4a1849d87826a4f0f516b9a55063b92870",
+        "textures": [
+          {
+            "name": "Textures/barrel.png",
+            "path": "public/assets/files/kenney-cenarios-cc0/retro-medieval-kit.zip",
+            "offset": 489,
+            "compressed": 4542,
+            "method": 8,
+            "bytes": 4537,
+            "sha256": "b5d19e6e9f911f654c932a9f34e255962a73d8391615445358a1294047e0f248"
+          },
+          {
+            "name": "Textures/details.png",
+            "path": "public/assets/files/kenney-cenarios-cc0/retro-medieval-kit.zip",
+            "offset": 15165,
+            "compressed": 3174,
+            "method": 8,
+            "bytes": 3169,
+            "sha256": "fe56f757fbf3474bf95a93005d1f496d77544cce57ef9453be9c681d5f0a11e0"
+          },
+          {
+            "name": "Textures/planks.png",
+            "path": "public/assets/files/kenney-cenarios-cc0/retro-medieval-kit.zip",
+            "offset": 18388,
+            "compressed": 5048,
+            "method": 8,
+            "bytes": 5050,
+            "sha256": "1da26c7f5094b1164b22b7b8c63baf1a824ef9845ab0f6bef0ee6d59f31a6a0f"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "kenney-cenarios-overhang-round-railing",
+      "category": "3d",
+      "pack": "retro-medieval-kit",
+      "sourceUrl": "https://opengameart.org/content/retro-medieval-kit",
+      "sourcePath": "Models/GLB format/overhang-round-railing.glb",
+      "triangles": 184,
+      "dimensions": [
+        1.5,
+        1.5,
+        0.4
+      ],
+      "geometrySha256": "918ea2b07a003314a3010835ca1bebc3a6a86af561bce14400fb8e8ef76018f8",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-cenarios-cc0/retro-medieval-kit.zip",
+        "offset": 28438,
+        "compressed": 3836,
+        "method": 8,
+        "bytes": 14792,
+        "sha256": "5d934c36a36962ad1240b05d230b0a10f7cbd5940b80afb8bdc48769dfdfaa20",
+        "textures": [
+          {
+            "name": "Textures/planks.png",
+            "path": "public/assets/files/kenney-cenarios-cc0/retro-medieval-kit.zip",
+            "offset": 18388,
+            "compressed": 5048,
+            "method": 8,
+            "bytes": 5050,
+            "sha256": "1da26c7f5094b1164b22b7b8c63baf1a824ef9845ab0f6bef0ee6d59f31a6a0f"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "kenney-cenarios-wall-fortified-gate",
+      "category": "3d",
+      "pack": "retro-medieval-kit",
+      "sourceUrl": "https://opengameart.org/content/retro-medieval-kit",
+      "sourcePath": "Models/GLB format/wall-fortified-gate.glb",
+      "triangles": 176,
+      "dimensions": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "geometrySha256": "399d90e4abda47e460babda71f38c967c8f0b212c453c6ca14fa852f966d11a2",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-cenarios-cc0/retro-medieval-kit.zip",
+        "offset": 37498,
+        "compressed": 2826,
+        "method": 8,
+        "bytes": 17224,
+        "sha256": "571a5b5bdaad3f6fd6271a166a25e94ee33fd94e8e49cf18e560829f547799ee",
+        "textures": [
+          {
+            "name": "Textures/cobblestone.png",
+            "path": "public/assets/files/kenney-cenarios-cc0/retro-medieval-kit.zip",
+            "offset": 5085,
+            "compressed": 4990,
+            "method": 8,
+            "bytes": 5013,
+            "sha256": "bffea8f7dfe0329788dae519c8aaa0846164e0e8cb4132a3c481bf30957d13b6"
+          },
+          {
+            "name": "Textures/cobblestoneAlternative.png",
+            "path": "public/assets/files/kenney-cenarios-cc0/retro-medieval-kit.zip",
+            "offset": 10140,
+            "compressed": 4975,
+            "method": 8,
+            "bytes": 5013,
+            "sha256": "57b2f91522f414bc082a0b88ecf1bae1369e9dcd351f963b89860cec8f5f8cd1"
+          },
+          {
+            "name": "Textures/planks.png",
+            "path": "public/assets/files/kenney-cenarios-cc0/retro-medieval-kit.zip",
+            "offset": 18388,
+            "compressed": 5048,
+            "method": 8,
+            "bytes": 5050,
+            "sha256": "1da26c7f5094b1164b22b7b8c63baf1a824ef9845ab0f6bef0ee6d59f31a6a0f"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "kenney-cenarios-roof-high-side-corner-inner",
+      "category": "3d",
+      "pack": "retro-medieval-kit",
+      "sourceUrl": "https://opengameart.org/content/retro-medieval-kit",
+      "sourcePath": "Models/GLB format/roof-high-side-corner-inner.glb",
+      "triangles": 20,
+      "dimensions": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "geometrySha256": "11e0db2dc6d09a2ee375cdacf08ff87b905b05bffa92ce3a46f9689e0728f81c",
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/kenney-cenarios-cc0/retro-medieval-kit.zip",
+        "offset": 36256,
+        "compressed": 1189,
+        "method": 8,
+        "bytes": 5156,
+        "sha256": "2ff0647eb116f24822c54598c3beb06202aeb6392b9793d23f5a9502c1810b05",
+        "textures": [
+          {
+            "name": "Textures/cobblestone.png",
+            "path": "public/assets/files/kenney-cenarios-cc0/retro-medieval-kit.zip",
+            "offset": 5085,
+            "compressed": 4990,
+            "method": 8,
+            "bytes": 5013,
+            "sha256": "bffea8f7dfe0329788dae519c8aaa0846164e0e8cb4132a3c481bf30957d13b6"
+          },
+          {
+            "name": "Textures/cobblestoneAlternative.png",
+            "path": "public/assets/files/kenney-cenarios-cc0/retro-medieval-kit.zip",
+            "offset": 10140,
+            "compressed": 4975,
+            "method": 8,
+            "bytes": 5013,
+            "sha256": "57b2f91522f414bc082a0b88ecf1bae1369e9dcd351f963b89860cec8f5f8cd1"
+          },
+          {
+            "name": "Textures/roof.png",
+            "path": "public/assets/files/kenney-cenarios-cc0/retro-medieval-kit.zip",
+            "offset": 23483,
+            "compressed": 4899,
+            "method": 8,
+            "bytes": 4894,
+            "sha256": "11998cb91833281d7c8e99f01a4c17f12efc4d614e974a61e4247cb4806c665b"
+          }
+        ]
+      }
+    }
+  ]
+}

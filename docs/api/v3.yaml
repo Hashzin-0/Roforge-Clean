@@ -1,0 +1,3845 @@
+openapi: 3.1.0
+info:
+  title: Roforge Catalog
+  version: 1.0.0
+  description: Contrato público de v3. Limites e validação aplicam-se às rotas.
+servers:
+  - url: /api/v3
+paths:
+  /catalog:
+    get:
+      summary: Lista unificada de Skills, Agents, MCPs e APIs
+      responses:
+        "200": { description: Resposta bem-sucedida }
+        "400":
+          description: Parâmetros inválidos
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "404":
+          description: Recurso inexistente
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "429":
+          description: Limite de uso
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+  /catalog/{kind}:
+    get:
+      summary: Lista catálogo por kind
+      responses:
+        "200": { description: Resposta bem-sucedida }
+        "400":
+          description: Parâmetros inválidos
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "404":
+          description: Recurso inexistente
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "429":
+          description: Limite de uso
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+  /catalog/{kind}/{slug}:
+    get:
+      summary: Detalhe de entrada
+      responses:
+        "200": { description: Resposta bem-sucedida }
+        "400":
+          description: Parâmetros inválidos
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "404":
+          description: Recurso inexistente
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "429":
+          description: Limite de uso
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+  /jailbreaks:
+    get:
+      summary: Pesquisa registros documentados de jailbreak de LLMs
+      parameters:
+        - in: query
+          name: q
+          schema: { type: string, maxLength: 80 }
+        - in: query
+          name: category
+          schema: { type: string, enum: [instruction-override, adversarial-optimization, in-context-examples, indirect-injection, encoding-obfuscation, multi-turn] }
+        - in: query
+          name: origin
+          schema: { type: string, enum: [own, external, partner] }
+        - in: query
+          name: page
+          schema: { type: integer, minimum: 1, maximum: 1000 }
+        - in: query
+          name: limit
+          schema: { type: integer, minimum: 1, maximum: 100 }
+      responses:
+        "200": { description: Dados com proveniência, estado não testado e paginação }
+        "400":
+          description: Filtros inválidos
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "429":
+          description: Limite de consultas
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+  /jailbreaks/{slug}:
+    get:
+      summary: Consulta registro textual de jailbreak e suas mitigações, sem execução
+      parameters:
+        - in: path
+          name: slug
+          required: true
+          schema: { type: string, pattern: "^[a-z0-9]+(-[a-z0-9]+)*$" }
+      responses:
+        "200": { description: Registro com fonte, exemplo opcional e mitigações }
+        "400":
+          description: Slug inválido
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "404":
+          description: Registro inexistente
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "429":
+          description: Limite de consultas
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+  /directives:
+    get:
+      summary: Lista diretrizes
+      responses:
+        "200": { description: Resposta bem-sucedida }
+        "400":
+          description: Parâmetros inválidos
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "404":
+          description: Recurso inexistente
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "429":
+          description: Limite de uso
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+  /directives/{slug}:
+    get:
+      summary: Detalhe diretriz
+      responses:
+        "200": { description: Resposta bem-sucedida }
+        "400":
+          description: Parâmetros inválidos
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "404":
+          description: Recurso inexistente
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "429":
+          description: Limite de uso
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+  /vaults:
+    get:
+      summary: Lista Vaults
+      responses:
+        "200": { description: Resposta bem-sucedida }
+        "400":
+          description: Parâmetros inválidos
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "404":
+          description: Recurso inexistente
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "429":
+          description: Limite de uso
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+  /vaults/{slug}:
+    get:
+      summary: Detalhe Vault
+      responses:
+        "200": { description: Resposta bem-sucedida }
+        "400":
+          description: Parâmetros inválidos
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "404":
+          description: Recurso inexistente
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "429":
+          description: Limite de uso
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+  /vaults/{slug}/files:
+    get:
+      summary: Índice paginado de arquivos autorizados
+      responses:
+        "200": { description: Resposta bem-sucedida }
+        "400":
+          description: Parâmetros inválidos
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "404":
+          description: Recurso inexistente
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "429":
+          description: Limite de uso
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+  /vaults/{slug}/file:
+    get:
+      summary: Download seguro de arquivo autorizado
+      responses:
+        "200": { description: Resposta bem-sucedida }
+        "400":
+          description: Parâmetros inválidos
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "404":
+          description: Recurso inexistente
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "429":
+          description: Limite de uso
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+  /vaults/{slug}/archive:
+    get:
+      summary: ZIP parcelado permitido
+      responses:
+        "200": { description: Resposta bem-sucedida }
+        "400":
+          description: Parâmetros inválidos
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "404":
+          description: Recurso inexistente
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "429":
+          description: Limite de uso
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+  /catalog/{kind}/{slug}/archive:
+    get:
+      summary: Pacote ZIP Skill/Agent
+      responses:
+        "200": { description: Resposta bem-sucedida }
+        "400":
+          description: Parâmetros inválidos
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "404":
+          description: Recurso inexistente
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "429":
+          description: Limite de uso
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+  /catalog/agent/{slug}/file:
+    get:
+      summary: Baixar Markdown local de um agente curado
+      description: Retorna somente o AGENT.md de uma ficha local disponível. Não executa o conteúdo.
+      parameters:
+        - in: path
+          name: slug
+          required: true
+          schema: { type: string }
+      responses:
+        "200":
+          description: Definição Markdown local
+          content:
+            text/markdown:
+              schema: { type: string }
+        "404": { description: Ficha local indisponível }
+        "429": { description: Limite de downloads excedido }
+  /catalog/skill/{slug}/file:
+    get:
+      summary: Arquivo individual Skill
+      responses:
+        "200": { description: Resposta bem-sucedida }
+        "400":
+          description: Parâmetros inválidos
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "404":
+          description: Recurso inexistente
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "429":
+          description: Limite de uso
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+  /catalog/skill/{slug}/references:
+    get:
+      summary: Referências Skill
+      responses:
+        "200": { description: Resposta bem-sucedida }
+        "400":
+          description: Parâmetros inválidos
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "404":
+          description: Recurso inexistente
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "429":
+          description: Limite de uso
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+  /catalog/skill/{slug}/showcase:
+    get:
+      summary: Showcase Skill
+      responses:
+        "200": { description: Resposta bem-sucedida }
+        "400":
+          description: Parâmetros inválidos
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "404":
+          description: Recurso inexistente
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "429":
+          description: Limite de uso
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+  /catalog/diretriz/{slug}/file:
+    get:
+      summary: Download diretriz
+      responses:
+        "200": { description: Resposta bem-sucedida }
+        "400":
+          description: Parâmetros inválidos
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "404":
+          description: Recurso inexistente
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "429":
+          description: Limite de uso
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+  /community/submissions:
+    get:
+      summary: Listar contribuições aprovadas e enviar pacote auditado
+      parameters:
+        - in: query
+          name: q
+          required: false
+          schema: {"type":"string","maxLength":80}
+        - in: query
+          name: sort
+          required: false
+          schema: {"type":"string","enum":["hype","recent","efficacy"]}
+        - in: query
+          name: limit
+          required: false
+          schema: {"type":"integer","minimum":1,"maximum":100}
+      responses:
+        "200":
+          description: Resposta processada
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"results":{"type":"array","items":{"type":"object","properties":{"id":{"type":"string","format":"uuid"},"kind":{"type":"string"},"slug":{"type":"string"},"title":{"type":"string"},"description":{"type":"string"},"status":{"type":"string"},"audit_status":{"type":"string"},"author":{"type":"object","properties":{"username":{"type":"string"},"display_name":{"type":"string"}}},"metrics":{"type":"object","properties":{"stars":{"type":"integer"},"hypes":{"type":"integer"},"review_count":{"type":"integer"},"efficacy":{"type":"integer"}}}}}},"total":{"type":"integer"},"limit":{"type":"integer"},"ranked_sample_limit":{"type":"integer"}},"required":["results","total","limit","ranked_sample_limit"]}
+        "201": { description: Recurso criado }
+        "400":
+          description: Entrada inválida
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "401":
+          description: Autenticação Supabase exigida em escritas
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "403":
+          description: Permissão negada
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "422": { description: Arquivo não auditável ou evidência inconclusiva }
+        "503":
+          description: Dependência de segurança não configurada
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+    post:
+      security:
+        - SupabaseBearerAuth: []
+      summary: Listar contribuições aprovadas e enviar pacote auditado
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: {"type":"object","properties":{"kind":{"type":"string","enum":["skill","agent","mcp","api","diretriz","vault","asset","template","script"]},"title":{"type":"string","minLength":3,"maxLength":120},"description":{"type":"string","minLength":10,"maxLength":4000},"category":{"type":"string","default":"Geral","maxLength":80},"version":{"type":"string","default":"1.0.0","maxLength":40},"license":{"type":"string","default":"unspecified","maxLength":100},"source_url":{"type":"string","format":"uri","nullable":true,"maxLength":2048},"tags":{"type":"array","items":{"type":"string","maxLength":40},"maxItems":12,"default":[]},"support_status":{"type":"string","enum":["active","limited","paused","discontinued","one_off","unspecified"],"default":"unspecified"},"availability":{"type":"string","default":"available"},"files":{"type":"array","items":{"type":"object","properties":{"path":{"type":"string","minLength":1,"maxLength":300},"content":{"type":"string","maxLength":2000000},"encoding":{"type":"string","enum":["base64"]},"mediaType":{"type":"string","maxLength":100}},"required":["path","content"],"additionalProperties":false},"minItems":1,"maxItems":40}},"required":["kind","title","description","license","files"],"additionalProperties":false}
+      responses:
+        "200": { description: Resposta processada }
+        "201":
+          description: Recurso criado
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"id":{"type":"string","format":"uuid"},"slug":{"type":"string"},"status":{"type":"string"},"audit_status":{"type":"string"},"antivirus":{"type":"object","properties":{"status":{"type":"string"}}},"findings":{"type":"array","items":{"type":"object","properties":{}}},"public":{"type":"boolean"}},"required":["id","slug","status","audit_status","antivirus","findings","public"]}
+        "400":
+          description: Entrada inválida
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "401":
+          description: Autenticação Supabase exigida em escritas
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "403":
+          description: Permissão negada
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "422": { description: Arquivo não auditável ou evidência inconclusiva }
+        "503":
+          description: Dependência de segurança não configurada
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+  /community/submissions/{id}:
+    get:
+      summary: Detalhe, atualização ou exclusão de submissão
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema: {"type":"string","format":"uuid"}
+      responses:
+        "200":
+          description: Resposta processada
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"entry":{"type":"object","properties":{"id":{"type":"string","format":"uuid"},"kind":{"type":"string"},"slug":{"type":"string"},"title":{"type":"string"},"description":{"type":"string"},"status":{"type":"string"},"audit_status":{"type":"string"},"author":{"type":"object","properties":{"username":{"type":"string"},"display_name":{"type":"string"}}},"metrics":{"type":"object","properties":{}},"audit_summary":{"type":"object","properties":{}}}}},"required":["entry"]}
+        "201": { description: Recurso criado }
+        "400":
+          description: Entrada inválida
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "401":
+          description: Autenticação Supabase exigida em escritas
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "403":
+          description: Permissão negada
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "422": { description: Arquivo não auditável ou evidência inconclusiva }
+        "503":
+          description: Dependência de segurança não configurada
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+    patch:
+      security:
+        - SupabaseBearerAuth: []
+      summary: Detalhe, atualização ou exclusão de submissão
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema: {"type":"string","format":"uuid"}
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: {"type":"object","properties":{"title":{"type":"string","minLength":3,"maxLength":120},"description":{"type":"string","minLength":10,"maxLength":4000},"category":{"type":"string","maxLength":80},"source_url":{"type":"string","format":"uri","nullable":true,"maxLength":2048},"tags":{"type":"array","items":{"type":"string","maxLength":40},"maxItems":12},"availability":{"type":"string"}},"additionalProperties":false}
+      responses:
+        "200":
+          description: Resposta processada
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"updated":{"type":"boolean"},"status":{"type":"string"}},"required":["updated","status"]}
+        "201": { description: Recurso criado }
+        "400":
+          description: Entrada inválida
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "401":
+          description: Autenticação Supabase exigida em escritas
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "403":
+          description: Permissão negada
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "422": { description: Arquivo não auditável ou evidência inconclusiva }
+        "503":
+          description: Dependência de segurança não configurada
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+    delete:
+      security:
+        - SupabaseBearerAuth: []
+      summary: Detalhe, atualização ou exclusão de submissão
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema: {"type":"string","format":"uuid"}
+      responses:
+        "200":
+          description: Resposta processada
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"deleted":{"type":"boolean"}},"required":["deleted"]}
+        "201": { description: Recurso criado }
+        "400":
+          description: Entrada inválida
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "401":
+          description: Autenticação Supabase exigida em escritas
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "403":
+          description: Permissão negada
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "422": { description: Arquivo não auditável ou evidência inconclusiva }
+        "503":
+          description: Dependência de segurança não configurada
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+  /community/submissions/{id}/audit:
+    get:
+      summary: Consultar a auditoria da submissão (autor ou moderador)
+      responses:
+        "200": { description: Resposta processada }
+        "201": { description: Recurso criado }
+        "400":
+          description: Entrada inválida
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "401":
+          description: Autenticação Supabase exigida em escritas
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "403":
+          description: Permissão negada
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "422": { description: Arquivo não auditável ou evidência inconclusiva }
+        "503":
+          description: Dependência de segurança não configurada
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+  /community/submissions/{id}/files:
+    get:
+      summary: Obter URL temporária para arquivo autorizado
+      parameters:
+        - in: query
+          name: path
+          required: true
+          schema: {"type":"string","minLength":1}
+      responses:
+        "200":
+          description: Resposta processada
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"url":{"type":"string","format":"uri"},"expires_in":{"type":"integer"}},"required":["url","expires_in"]}
+        "201": { description: Recurso criado }
+        "400":
+          description: Entrada inválida
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "401":
+          description: Autenticação Supabase exigida em escritas
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "403":
+          description: Permissão negada
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "422": { description: Arquivo não auditável ou evidência inconclusiva }
+        "503":
+          description: Dependência de segurança não configurada
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+  /community/mine:
+    get:
+      security:
+        - SupabaseBearerAuth: []
+      summary: Consultar submissões próprias, incluindo pendentes
+      responses:
+        "200": { description: Resposta processada }
+        "201": { description: Recurso criado }
+        "400":
+          description: Entrada inválida
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "401":
+          description: Autenticação Supabase exigida em escritas
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "403":
+          description: Permissão negada
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "422": { description: Arquivo não auditável ou evidência inconclusiva }
+        "503":
+          description: Dependência de segurança não configurada
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+  /community/rankings:
+    get:
+      summary: Top da comunidade por Hype
+      responses:
+        "200": { description: Resposta processada }
+        "201": { description: Recurso criado }
+        "400":
+          description: Entrada inválida
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "401":
+          description: Autenticação Supabase exigida em escritas
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "403":
+          description: Permissão negada
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "422": { description: Arquivo não auditável ou evidência inconclusiva }
+        "503":
+          description: Dependência de segurança não configurada
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+  /community/reactions:
+    put:
+      security:
+        - SupabaseBearerAuth: []
+      summary: Dar/remover estrela e Hype
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: {"type":"object","properties":{"submission_id":{"type":"string","format":"uuid"},"kind":{"type":"string","enum":["star","hype"]}},"required":["submission_id","kind"],"additionalProperties":false}
+      responses:
+        "200":
+          description: Resposta processada
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"active":{"type":"boolean"}},"required":["active"]}
+        "201": { description: Recurso criado }
+        "400":
+          description: Entrada inválida
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "401":
+          description: Autenticação Supabase exigida em escritas
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "403":
+          description: Permissão negada
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "422": { description: Arquivo não auditável ou evidência inconclusiva }
+        "503":
+          description: Dependência de segurança não configurada
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+    delete:
+      security:
+        - SupabaseBearerAuth: []
+      summary: Dar/remover estrela e Hype
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: {"type":"object","properties":{"submission_id":{"type":"string","format":"uuid"},"kind":{"type":"string","enum":["star","hype"]}},"required":["submission_id","kind"],"additionalProperties":false}
+      responses:
+        "200":
+          description: Resposta processada
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"active":{"type":"boolean"}},"required":["active"]}
+        "201": { description: Recurso criado }
+        "400":
+          description: Entrada inválida
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "401":
+          description: Autenticação Supabase exigida em escritas
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "403":
+          description: Permissão negada
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "422": { description: Arquivo não auditável ou evidência inconclusiva }
+        "503":
+          description: Dependência de segurança não configurada
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+  /community/comments:
+    post:
+      security:
+        - SupabaseBearerAuth: []
+      summary: Criar comentário
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: {"type":"object","properties":{"submission_id":{"type":"string","format":"uuid"},"body":{"type":"string","minLength":2,"maxLength":3000},"sentiment":{"type":"string","enum":["positive","negative","neutral"],"default":"neutral"}},"required":["submission_id","body"],"additionalProperties":false}
+      responses:
+        "200": { description: Resposta processada }
+        "201":
+          description: Recurso criado
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"id":{"type":"string","format":"uuid"}},"required":["id"]}
+        "400":
+          description: Entrada inválida
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "401":
+          description: Autenticação Supabase exigida em escritas
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "403":
+          description: Permissão negada
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "422": { description: Arquivo não auditável ou evidência inconclusiva }
+        "503":
+          description: Dependência de segurança não configurada
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+  /community/comments/{id}:
+    get:
+      summary: Consultar comentários e remover comentário próprio
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema: {"type":"string","format":"uuid"}
+      responses:
+        "200":
+          description: Resposta processada
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"results":{"type":"array","items":{"type":"object","properties":{"id":{"type":"string","format":"uuid"},"user_id":{"type":"string","format":"uuid"},"body":{"type":"string"},"sentiment":{"type":"string"},"created_at":{"type":"string","format":"date-time"},"author":{"type":"object","properties":{"username":{"type":"string"},"display_name":{"type":"string"}}}}}}},"required":["results"]}
+        "201": { description: Recurso criado }
+        "400":
+          description: Entrada inválida
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "401":
+          description: Autenticação Supabase exigida em escritas
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "403":
+          description: Permissão negada
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "422": { description: Arquivo não auditável ou evidência inconclusiva }
+        "503":
+          description: Dependência de segurança não configurada
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+    delete:
+      security:
+        - SupabaseBearerAuth: []
+      summary: Consultar comentários e remover comentário próprio
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema: {"type":"string","format":"uuid"}
+      responses:
+        "200":
+          description: Resposta processada
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"deleted":{"type":"boolean"}},"required":["deleted"]}
+        "201": { description: Recurso criado }
+        "400":
+          description: Entrada inválida
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "401":
+          description: Autenticação Supabase exigida em escritas
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "403":
+          description: Permissão negada
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "422": { description: Arquivo não auditável ou evidência inconclusiva }
+        "503":
+          description: Dependência de segurança não configurada
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+  /community/reviews:
+    post:
+      security:
+        - SupabaseBearerAuth: []
+      summary: Enviar avaliação com evidências
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: {"type":"object","properties":{"submission_id":{"type":"string","format":"uuid"},"rating":{"type":"string","enum":["excellent","good","regular","bad","terrible"]},"task_description":{"type":"string","minLength":10,"maxLength":2000},"commentary":{"type":"string","minLength":10,"maxLength":4000},"before":{"type":"object","properties":{"name":{"type":"string","maxLength":80},"mediaType":{"type":"string","enum":["image/png","image/jpeg","video/mp4"]},"content":{"type":"string","minLength":20,"maxLength":2000000}},"required":["name","mediaType","content"],"additionalProperties":false},"after":{"type":"object","properties":{"name":{"type":"string","maxLength":80},"mediaType":{"type":"string","enum":["image/png","image/jpeg","video/mp4"]},"content":{"type":"string","minLength":20,"maxLength":2000000}},"required":["name","mediaType","content"],"additionalProperties":false}},"required":["submission_id","rating","task_description","commentary","before","after"],"additionalProperties":false}
+      responses:
+        "200": { description: Resposta processada }
+        "201":
+          description: Recurso criado
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"id":{"type":"string","format":"uuid"},"status":{"type":"string","const":"pending"},"evidence_precheck":{"type":"object","properties":{}},"gemini_triage":{"type":"object","properties":{}},"message":{"type":"string"}},"required":["id","status","evidence_precheck","gemini_triage","message"]}
+        "400":
+          description: Entrada inválida
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "401":
+          description: Autenticação Supabase exigida em escritas
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "403":
+          description: Permissão negada
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "422": { description: Arquivo não auditável ou evidência inconclusiva }
+        "503":
+          description: Dependência de segurança não configurada
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+  /community/reviews/{id}:
+    get:
+      summary: Listar avaliações comprovadas e verificadas
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema: {"type":"string","format":"uuid"}
+      responses:
+        "200":
+          description: Resposta processada
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"results":{"type":"array","items":{"type":"object","properties":{"id":{"type":"string","format":"uuid"},"user_id":{"type":"string","format":"uuid"},"rating":{"type":"string"},"score":{"type":"integer"},"task_description":{"type":"string"},"commentary":{"type":"string"},"status":{"type":"string"},"version":{"type":"string"},"author":{"type":"object","properties":{"username":{"type":"string"},"display_name":{"type":"string"}}}}}}},"required":["results"]}
+        "201": { description: Recurso criado }
+        "400":
+          description: Entrada inválida
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "401":
+          description: Autenticação Supabase exigida em escritas
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "403":
+          description: Permissão negada
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "422": { description: Arquivo não auditável ou evidência inconclusiva }
+        "503":
+          description: Dependência de segurança não configurada
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+  /community/review-evidence/{id}:
+    get:
+      summary: Obter URL assinada de evidência verificada
+      parameters:
+        - in: query
+          name: stage
+          required: true
+          schema: {"type":"string","enum":["before","after"]}
+      responses:
+        "200": { description: Resposta processada }
+        "201": { description: Recurso criado }
+        "400":
+          description: Entrada inválida
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "401":
+          description: Autenticação Supabase exigida em escritas
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "403":
+          description: Permissão negada
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "422": { description: Arquivo não auditável ou evidência inconclusiva }
+        "503":
+          description: Dependência de segurança não configurada
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+  /community/reports:
+    post:
+      security:
+        - SupabaseBearerAuth: []
+      summary: Denunciar conteúdo
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: {"type":"object","properties":{"submission_id":{"type":"string","format":"uuid"},"reason":{"type":"string","minLength":10,"maxLength":2000}},"required":["submission_id","reason"],"additionalProperties":false}
+      responses:
+        "200":
+          description: Resposta processada
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"reported":{"type":"boolean"},"notice":{"type":"string"}},"required":["reported","notice"]}
+        "201": { description: Recurso criado }
+        "400":
+          description: Entrada inválida
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "401":
+          description: Autenticação Supabase exigida em escritas
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "403":
+          description: Permissão negada
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "422": { description: Arquivo não auditável ou evidência inconclusiva }
+        "503":
+          description: Dependência de segurança não configurada
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+  /community/moderation:
+    post:
+      security:
+        - SupabaseBearerAuth: []
+      summary: Aprovar ou reprovar conteúdo (administrador)
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: {"type":"object","properties":{"entity":{"type":"string","enum":["submission","review","version"]},"id":{"type":"string","format":"uuid"},"decision":{"type":"string","enum":["approve","reject"]}},"required":["entity","id","decision"],"additionalProperties":false}
+      responses:
+        "200":
+          description: Resposta processada
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"id":{"type":"string","format":"uuid"},"decision":{"type":"string"}},"required":["id","decision"]}
+        "201": { description: Recurso criado }
+        "400":
+          description: Entrada inválida
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "401":
+          description: Autenticação Supabase exigida em escritas
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "403":
+          description: Permissão negada
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "422": { description: Arquivo não auditável ou evidência inconclusiva }
+        "503":
+          description: Dependência de segurança não configurada
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+  /community/threads/{submission_id}:
+    get:
+      summary: Listar discussões ou pedidos agrupados por status
+      parameters:
+        - in: path
+          name: submission_id
+          required: true
+          schema: {"type":"string","format":"uuid"}
+        - in: query
+          name: kind
+          required: true
+          schema: {"type":"string","enum":["request","discussion"]}
+        - in: query
+          name: group
+          required: false
+          schema: {"type":"string","enum":["pendentes","andamento","finalizados"]}
+        - in: query
+          name: status
+          required: false
+          schema: {"type":"string","enum":["open","closed"]}
+      responses:
+        "200":
+          description: Operação concluída
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"results":{"type":"array","items":{"type":"object","properties":{"id":{"type":"string","format":"uuid"},"author_id":{"type":"string","format":"uuid"},"kind":{"type":"string"},"title":{"type":"string"},"body":{"type":"string"},"status":{"type":"string"},"author":{"type":"object","properties":{}},"votes":{"type":"integer"}}}},"group":{"type":["string","null"]}},"required":["results","group"]}
+        "201": { description: Recurso criado }
+        "400":
+          description: Entrada inválida
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "401":
+          description: JWT Supabase obrigatório em operações privadas
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "403":
+          description: Operação sem autorização
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "404":
+          description: Não encontrado
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "503":
+          description: Dependência indisponível
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+  /community/threads:
+    post:
+      security:
+        - SupabaseBearerAuth: []
+      summary: Criar discussão ou pedido
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: {"type":"object","properties":{"submission_id":{"type":"string","format":"uuid"},"kind":{"type":"string","enum":["discussion","request"]},"title":{"type":"string","minLength":5,"maxLength":160},"body":{"type":"string","minLength":10,"maxLength":5000}},"required":["submission_id","kind","title","body"],"additionalProperties":false}
+      responses:
+        "200": { description: Operação concluída }
+        "201":
+          description: Recurso criado
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"id":{"type":"string","format":"uuid"},"status":{"type":"string"}},"required":["id","status"]}
+        "400":
+          description: Entrada inválida
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "401":
+          description: JWT Supabase obrigatório em operações privadas
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "403":
+          description: Operação sem autorização
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "404":
+          description: Não encontrado
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "503":
+          description: Dependência indisponível
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+  /community/thread/{id}:
+    get:
+      summary: Ler tópico e alterar status autorizado
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema: {"type":"string","format":"uuid"}
+      responses:
+        "200":
+          description: Operação concluída
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"thread":{"type":"object","properties":{"id":{"type":"string","format":"uuid"},"submission_id":{"type":"string","format":"uuid"},"author_id":{"type":"string","format":"uuid"},"kind":{"type":"string"},"title":{"type":"string"},"body":{"type":"string"},"status":{"type":"string"},"author":{"type":"object","properties":{}},"votes":{"type":"integer"}}},"replies":{"type":"array","items":{"type":"object","properties":{"id":{"type":"string","format":"uuid"},"author_id":{"type":"string","format":"uuid"},"body":{"type":"string"},"author":{"type":"object","properties":{}}}}}},"required":["thread","replies"]}
+        "201": { description: Recurso criado }
+        "400":
+          description: Entrada inválida
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "401":
+          description: JWT Supabase obrigatório em operações privadas
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "403":
+          description: Operação sem autorização
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "404":
+          description: Não encontrado
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "503":
+          description: Dependência indisponível
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+    patch:
+      security:
+        - SupabaseBearerAuth: []
+      summary: Ler tópico e alterar status autorizado
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema: {"type":"string","format":"uuid"}
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: {"type":"object","properties":{"status":{"type":"string","enum":["open","closed","unseen","seen","analyzing","in_progress","completed","rejected","duplicate"]}},"required":["status"],"additionalProperties":false}
+      responses:
+        "200":
+          description: Operação concluída
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"id":{"type":"string","format":"uuid"},"status":{"type":"string"}},"required":["id","status"]}
+        "201": { description: Recurso criado }
+        "400":
+          description: Entrada inválida
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "401":
+          description: JWT Supabase obrigatório em operações privadas
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "403":
+          description: Operação sem autorização
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "404":
+          description: Não encontrado
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "503":
+          description: Dependência indisponível
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+  /community/thread-replies:
+    post:
+      security:
+        - SupabaseBearerAuth: []
+      summary: Responder ao tópico
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: {"type":"object","properties":{"thread_id":{"type":"string","format":"uuid"},"body":{"type":"string","minLength":2,"maxLength":3000}},"required":["thread_id","body"],"additionalProperties":false}
+      responses:
+        "200": { description: Operação concluída }
+        "201":
+          description: Recurso criado
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"id":{"type":"string","format":"uuid"}},"required":["id"]}
+        "400":
+          description: Entrada inválida
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "401":
+          description: JWT Supabase obrigatório em operações privadas
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "403":
+          description: Operação sem autorização
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "404":
+          description: Não encontrado
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "503":
+          description: Dependência indisponível
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+  /community/request-votes:
+    put:
+      security:
+        - SupabaseBearerAuth: []
+      summary: Adicionar ou remover apoio a pedido
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: {"type":"object","properties":{"thread_id":{"type":"string","format":"uuid"}},"required":["thread_id"],"additionalProperties":false}
+      responses:
+        "200":
+          description: Operação concluída
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"active":{"type":"boolean"}},"required":["active"]}
+        "201": { description: Recurso criado }
+        "400":
+          description: Entrada inválida
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "401":
+          description: JWT Supabase obrigatório em operações privadas
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "403":
+          description: Operação sem autorização
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "404":
+          description: Não encontrado
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "503":
+          description: Dependência indisponível
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+    delete:
+      security:
+        - SupabaseBearerAuth: []
+      summary: Adicionar ou remover apoio a pedido
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: {"type":"object","properties":{"thread_id":{"type":"string","format":"uuid"}},"required":["thread_id"],"additionalProperties":false}
+      responses:
+        "200":
+          description: Operação concluída
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"active":{"type":"boolean"}},"required":["active"]}
+        "201": { description: Recurso criado }
+        "400":
+          description: Entrada inválida
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "401":
+          description: JWT Supabase obrigatório em operações privadas
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "403":
+          description: Operação sem autorização
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "404":
+          description: Não encontrado
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "503":
+          description: Dependência indisponível
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+  /community/watches:
+    get:
+      security:
+        - SupabaseBearerAuth: []
+      summary: Listar e gerenciar acompanhamento individual
+      responses:
+        "200": { description: Operação concluída }
+        "201": { description: Recurso criado }
+        "400":
+          description: Entrada inválida
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "401":
+          description: JWT Supabase obrigatório em operações privadas
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "403":
+          description: Operação sem autorização
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "404":
+          description: Não encontrado
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "503":
+          description: Dependência indisponível
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+    put:
+      security:
+        - SupabaseBearerAuth: []
+      summary: Listar e gerenciar acompanhamento individual
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              additionalProperties: false
+              required: [submission_id]
+              properties:
+                submission_id: { type: string, format: uuid }
+                on_release: { type: boolean, default: true }
+                on_security: { type: boolean, default: true }
+                on_support: { type: boolean, default: true }
+                on_discussion: { type: boolean, default: false }
+                on_request: { type: boolean, default: false }
+      responses:
+        "200": { description: Operação concluída }
+        "201": { description: Recurso criado }
+        "400":
+          description: Entrada inválida
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "401":
+          description: JWT Supabase obrigatório em operações privadas
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "403":
+          description: Operação sem autorização
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "404":
+          description: Não encontrado
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "503":
+          description: Dependência indisponível
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+    delete:
+      security:
+        - SupabaseBearerAuth: []
+      summary: Listar e gerenciar acompanhamento individual
+      responses:
+        "200": { description: Operação concluída }
+        "201": { description: Recurso criado }
+        "400":
+          description: Entrada inválida
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "401":
+          description: JWT Supabase obrigatório em operações privadas
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "403":
+          description: Operação sem autorização
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "404":
+          description: Não encontrado
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "503":
+          description: Dependência indisponível
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+  /community/watches/{id}:
+    get:
+      summary: Consultar acompanhamento da publicação
+      responses:
+        "200": { description: Operação concluída }
+        "201": { description: Recurso criado }
+        "400":
+          description: Entrada inválida
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "401":
+          description: JWT Supabase obrigatório em operações privadas
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "403":
+          description: Operação sem autorização
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "404":
+          description: Não encontrado
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "503":
+          description: Dependência indisponível
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+  /community/versions:
+    post:
+      security:
+        - SupabaseBearerAuth: []
+      summary: Enviar versão nova auditada com changelog
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              additionalProperties: false
+              required: [submission_id, version, changelog, files]
+              properties:
+                submission_id: { type: string, format: uuid }
+                version: { type: string, minLength: 1, maxLength: 40 }
+                changelog: { type: string, minLength: 10, maxLength: 4000 }
+                files:
+                  type: array
+                  minItems: 1
+                  maxItems: 40
+                  items:
+                    type: object
+                    additionalProperties: false
+                    required: [path, content]
+                    properties:
+                      path: { type: string, minLength: 1, maxLength: 300, pattern: "^[a-zA-Z0-9_./ ()-]+$" }
+                      content: { type: string, maxLength: 2000000 }
+                      encoding: { const: base64 }
+                      mediaType: { type: string, maxLength: 100 }
+      responses:
+        "200": { description: Operação concluída }
+        "201": { description: Recurso criado }
+        "400":
+          description: Entrada inválida
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "401":
+          description: JWT Supabase obrigatório em operações privadas
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "403":
+          description: Operação sem autorização
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "404":
+          description: Não encontrado
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "503":
+          description: Dependência indisponível
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+  /community/versions/{submission_id}:
+    get:
+      summary: Listar versões e lançamentos pendentes próprios
+      responses:
+        "200": { description: Operação concluída }
+        "201": { description: Recurso criado }
+        "400":
+          description: Entrada inválida
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "401":
+          description: JWT Supabase obrigatório em operações privadas
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "403":
+          description: Operação sem autorização
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "404":
+          description: Não encontrado
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "503":
+          description: Dependência indisponível
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+  /community/versions/{submission_id}/download:
+    get:
+      summary: Obter download temporário da versão aprovada
+      parameters:
+        - in: query
+          name: version
+          required: true
+          schema: {"type":"string"}
+        - in: query
+          name: path
+          required: true
+          schema: {"type":"string"}
+      responses:
+        "200": { description: Operação concluída }
+        "201": { description: Recurso criado }
+        "400":
+          description: Entrada inválida
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "401":
+          description: JWT Supabase obrigatório em operações privadas
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "403":
+          description: Operação sem autorização
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "404":
+          description: Não encontrado
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "503":
+          description: Dependência indisponível
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+  /community/support/{id}:
+    patch:
+      security:
+        - SupabaseBearerAuth: []
+      summary: Atualizar status de suporte do pacote
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              additionalProperties: false
+              required: [status]
+              properties:
+                status: { type: string, enum: [active, limited, paused, discontinued, one_off, unspecified] }
+      responses:
+        "200": { description: Operação concluída }
+        "201": { description: Recurso criado }
+        "400":
+          description: Entrada inválida
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "401":
+          description: JWT Supabase obrigatório em operações privadas
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "403":
+          description: Operação sem autorização
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "404":
+          description: Não encontrado
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "503":
+          description: Dependência indisponível
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+  /community/thread/{id}/seen:
+    post:
+      security:
+        - SupabaseBearerAuth: []
+      summary: Marcar pedido como visto quando o autor da publicação abrir o tópico
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema: {"type":"string","format":"uuid"}
+      responses:
+        "200":
+          description: Indicador atualizado
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"status":{"type":"string"}},"required":["status"]}
+        "401":
+          description: JWT Supabase obrigatório
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "403":
+          description: Apenas o autor da publicação ou moderador
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "404":
+          description: Tópico não encontrado
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+
+  /community/evidence-precheck:
+    post:
+      security:
+        - SupabaseBearerAuth: []
+      summary: Triagem determinística de evidências antes/depois (não comprova execução)
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              additionalProperties: false
+              required: [before, after]
+              properties:
+                before: { type: object, additionalProperties: false, required: [mediaType, content], properties: { mediaType: { type: string, enum: [image/png, image/jpeg, video/mp4] }, content: { type: string, minLength: 1, maxLength: 2000000 } } }
+                after: { type: object, additionalProperties: false, required: [mediaType, content], properties: { mediaType: { type: string, enum: [image/png, image/jpeg, video/mp4] }, content: { type: string, minLength: 1, maxLength: 2000000 } } }
+        responses:
+          "200": { description: Evidências distintas; pendente de revisão humana }
+          "401":
+            description: Autenticação exigida
+            content:
+              application/json:
+                schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+          "415":
+            description: Assinatura de mídia inválida
+            content:
+              application/json:
+                schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+          "422": { description: Evidências idênticas }
+  
+  /community/resources:
+    get:
+      summary: Buscar todos os tipos de recursos catalogados
+      description: Recursos privados exigem token autenticado e verificação de ownership. Entradas são validadas com Zod e limites de frequência.
+      parameters:
+        - in: query
+          name: q
+          required: false
+          schema: {"type":"string","maxLength":80}
+        - in: query
+          name: limit
+          required: false
+          schema: {"type":"integer","minimum":1,"maximum":50,"default":20}
+      responses:
+        "200":
+          description: Consulta ou operação concluída
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"results":{"type":"array","items":{"type":"object","properties":{}}}}}
+        "201": { description: Recurso criado }
+        "400":
+          description: Entrada inválida
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "401":
+          description: Autenticação exigida em operações privadas
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "403":
+          description: Permissão insuficiente
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "404":
+          description: Recurso não encontrado ou privado
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "409":
+          description: Conflito ou cota excedida
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "422": { description: Vinculação incompatível ou mídia não aprovada }
+        "429":
+          description: Limite de tráfego
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "503":
+          description: Dependência indisponível
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+
+  /community/relations:
+    post:
+      security:
+        - SupabaseBearerAuth: []
+      summary: Propor ou registrar vínculo de dependência e combinação
+      description: Recursos privados exigem token autenticado e verificação de ownership. Entradas são validadas com Zod e limites de frequência.
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: {"type":"object","properties":{"source_key":{"type":"string","minLength":12,"maxLength":180,"description":"ResourceKey canônica catalog:{kind}:{slug} ou community:{uuid}"},"target_key":{"type":"string","minLength":12,"maxLength":180,"description":"ResourceKey ou external:{slug}"},"relation":{"type":"string","enum":["requires","optional","development","incompatible","works_with","similar"]},"version_constraint":{"type":"string","maxLength":80,"default":""},"notes":{"type":"string","maxLength":800,"default":""},"target_label":{"type":"string","maxLength":140,"default":""},"target_url":{"type":"string","format":"uri","nullable":true}},"required":["source_key","target_key","relation"],"additionalProperties":false}
+      responses:
+        "200": { description: Consulta ou operação concluída }
+        "201":
+          description: Recurso criado
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"id":{"type":"string","format":"uuid"},"status":{"type":"string"},"message":{"type":"string"}}}
+        "400":
+          description: Entrada inválida
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "401":
+          description: Autenticação exigida em operações privadas
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "403":
+          description: Permissão insuficiente
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "404":
+          description: Recurso não encontrado ou privado
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "409":
+          description: Conflito ou cota excedida
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "422": { description: Vinculação incompatível ou mídia não aprovada }
+        "429":
+          description: Limite de tráfego
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "503":
+          description: Dependência indisponível
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+
+  /community/relations/{resource_key}:
+    get:
+      summary: Consultar requisitos, incompatibilidades e combinações
+      description: Recursos privados exigem token autenticado e verificação de ownership. Entradas são validadas com Zod e limites de frequência.
+      parameters:
+        - in: path
+          name: resource_key
+          required: true
+          schema: {"type":"string","minLength":12,"maxLength":180,"description":"ResourceKey canônica catalog:{kind}:{slug} ou community:{uuid}"}
+      responses:
+        "200":
+          description: Consulta ou operação concluída
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"resource":{"type":"object","properties":{}},"dependencies":{"type":"array","items":{"type":"object","properties":{}}},"combinations":{"type":"array","items":{"type":"object","properties":{}}}}}
+        "201": { description: Recurso criado }
+        "400":
+          description: Entrada inválida
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "401":
+          description: Autenticação exigida em operações privadas
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "403":
+          description: Permissão insuficiente
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "404":
+          description: Recurso não encontrado ou privado
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "409":
+          description: Conflito ou cota excedida
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "422": { description: Vinculação incompatível ou mídia não aprovada }
+        "429":
+          description: Limite de tráfego
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "503":
+          description: Dependência indisponível
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+
+  /community/relations/{id}:
+    patch:
+      security:
+        - SupabaseBearerAuth: []
+      summary: Aprovar, recusar ou remover relação
+      description: Recursos privados exigem token autenticado e verificação de ownership. Entradas são validadas com Zod e limites de frequência.
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema: {"type":"string","format":"uuid"}
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: {"type":"object","properties":{"status":{"type":"string","enum":["approved","rejected"]}},"required":["status"],"additionalProperties":false}
+      responses:
+        "200":
+          description: Consulta ou operação concluída
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"id":{"type":"string","format":"uuid"},"status":{"type":"string"}}}
+        "201": { description: Recurso criado }
+        "400":
+          description: Entrada inválida
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "401":
+          description: Autenticação exigida em operações privadas
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "403":
+          description: Permissão insuficiente
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "404":
+          description: Recurso não encontrado ou privado
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "409":
+          description: Conflito ou cota excedida
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "422": { description: Vinculação incompatível ou mídia não aprovada }
+        "429":
+          description: Limite de tráfego
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "503":
+          description: Dependência indisponível
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+    delete:
+      security:
+        - SupabaseBearerAuth: []
+      summary: Aprovar, recusar ou remover relação
+      description: Recursos privados exigem token autenticado e verificação de ownership. Entradas são validadas com Zod e limites de frequência.
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema: {"type":"string","format":"uuid"}
+      responses:
+        "200":
+          description: Consulta ou operação concluída
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"deleted":{"type":"boolean"}}}
+        "201": { description: Recurso criado }
+        "400":
+          description: Entrada inválida
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "401":
+          description: Autenticação exigida em operações privadas
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "403":
+          description: Permissão insuficiente
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "404":
+          description: Recurso não encontrado ou privado
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "409":
+          description: Conflito ou cota excedida
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "422": { description: Vinculação incompatível ou mídia não aprovada }
+        "429":
+          description: Limite de tráfego
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "503":
+          description: Dependência indisponível
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+
+  /community/dependency-tree/{resource_key}:
+    get:
+      summary: Analisar árvore transitiva e ciclos de dependências
+      description: Recursos privados exigem token autenticado e verificação de ownership. Entradas são validadas com Zod e limites de frequência.
+      parameters:
+        - in: path
+          name: resource_key
+          required: true
+          schema: {"type":"string","minLength":12,"maxLength":180,"description":"ResourceKey canônica catalog:{kind}:{slug} ou community:{uuid}"}
+      responses:
+        "200":
+          description: Consulta ou operação concluída
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"resource":{"type":"object","properties":{}},"install_order":{"type":["array","null"],"items":{"type":"string","maxLength":180}},"edges":{"type":"array","items":{"type":"object","properties":{}}},"cycles":{"type":"array","items":{"type":"object","properties":{}}},"warnings":{"type":"array","items":{"type":"string"}},"note":{"type":"string"}}}
+        "201": { description: Recurso criado }
+        "400":
+          description: Entrada inválida
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "401":
+          description: Autenticação exigida em operações privadas
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "403":
+          description: Permissão insuficiente
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "404":
+          description: Recurso não encontrado ou privado
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "409":
+          description: Conflito ou cota excedida
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "422": { description: Vinculação incompatível ou mídia não aprovada }
+        "429":
+          description: Limite de tráfego
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "503":
+          description: Dependência indisponível
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+
+  /community/suggestions/{resource_key}:
+    get:
+      summary: Sugerir recursos semelhantes por tags e metadados
+      description: Recursos privados exigem token autenticado e verificação de ownership. Entradas são validadas com Zod e limites de frequência.
+      parameters:
+        - in: path
+          name: resource_key
+          required: true
+          schema: {"type":"string","minLength":12,"maxLength":180,"description":"ResourceKey canônica catalog:{kind}:{slug} ou community:{uuid}"}
+      responses:
+        "200":
+          description: Consulta ou operação concluída
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"resource":{"type":"object","properties":{}},"results":{"type":"array","items":{"type":"object","properties":{}}},"verified_compatibility":{"type":"boolean","const":false},"method":{"type":"string"}}}
+        "201": { description: Recurso criado }
+        "400":
+          description: Entrada inválida
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "401":
+          description: Autenticação exigida em operações privadas
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "403":
+          description: Permissão insuficiente
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "404":
+          description: Recurso não encontrado ou privado
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "409":
+          description: Conflito ou cota excedida
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "422": { description: Vinculação incompatível ou mídia não aprovada }
+        "429":
+          description: Limite de tráfego
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "503":
+          description: Dependência indisponível
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+
+  /community/collections:
+    get:
+      summary: Listar ou criar coleções públicas
+      description: Recursos privados exigem token autenticado e verificação de ownership. Entradas são validadas com Zod e limites de frequência.
+      responses:
+        "200":
+          description: Consulta ou operação concluída
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"results":{"type":"array","items":{"type":"object","properties":{"id":{"type":"string","format":"uuid"},"owner_id":{"type":"string","format":"uuid"},"slug":{"type":"string"},"title":{"type":"string"},"description":{"type":"string"},"visibility":{"type":"string"},"cover_url":{"type":"string","format":"uri","nullable":true},"created_at":{"type":"string","format":"date-time"},"updated_at":{"type":"string","format":"date-time"}}}}}}
+        "201": { description: Recurso criado }
+        "400":
+          description: Entrada inválida
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "401":
+          description: Autenticação exigida em operações privadas
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "403":
+          description: Permissão insuficiente
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "404":
+          description: Recurso não encontrado ou privado
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "409":
+          description: Conflito ou cota excedida
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "422": { description: Vinculação incompatível ou mídia não aprovada }
+        "429":
+          description: Limite de tráfego
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "503":
+          description: Dependência indisponível
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+    post:
+      security:
+        - SupabaseBearerAuth: []
+      summary: Listar ou criar coleções públicas
+      description: Recursos privados exigem token autenticado e verificação de ownership. Entradas são validadas com Zod e limites de frequência.
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: {"type":"object","properties":{"slug":{"type":"string","pattern":"^[a-z0-9]+(?:-[a-z0-9]+)*$","maxLength":100},"title":{"type":"string","minLength":3,"maxLength":120},"description":{"type":"string","maxLength":2000,"default":""},"visibility":{"type":"string","enum":["public","unlisted","private"],"default":"private"},"cover_url":{"type":"string","format":"uri","nullable":true}},"required":["slug","title"],"additionalProperties":false}
+      responses:
+        "200": { description: Consulta ou operação concluída }
+        "201":
+          description: Recurso criado
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"collection":{"type":"object","properties":{"id":{"type":"string","format":"uuid"},"owner_id":{"type":"string","format":"uuid"},"slug":{"type":"string"},"title":{"type":"string"},"description":{"type":"string"},"visibility":{"type":"string"},"cover_url":{"type":"string","format":"uri","nullable":true},"created_at":{"type":"string","format":"date-time"},"updated_at":{"type":"string","format":"date-time"}}}}}
+        "400":
+          description: Entrada inválida
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "401":
+          description: Autenticação exigida em operações privadas
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "403":
+          description: Permissão insuficiente
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "404":
+          description: Recurso não encontrado ou privado
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "409":
+          description: Conflito ou cota excedida
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "422": { description: Vinculação incompatível ou mídia não aprovada }
+        "429":
+          description: Limite de tráfego
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "503":
+          description: Dependência indisponível
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+
+  /community/collections/mine:
+    get:
+      security:
+        - SupabaseBearerAuth: []
+      summary: Listar coleções próprias com todas visibilidades
+      description: Recursos privados exigem token autenticado e verificação de ownership. Entradas são validadas com Zod e limites de frequência.
+      responses:
+        "200":
+          description: Consulta ou operação concluída
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"results":{"type":"array","items":{"type":"object","properties":{"id":{"type":"string","format":"uuid"},"owner_id":{"type":"string","format":"uuid"},"slug":{"type":"string"},"title":{"type":"string"},"description":{"type":"string"},"visibility":{"type":"string"},"cover_url":{"type":"string","format":"uri","nullable":true},"created_at":{"type":"string","format":"date-time"},"updated_at":{"type":"string","format":"date-time"}}}}}}
+        "201": { description: Recurso criado }
+        "400":
+          description: Entrada inválida
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "401":
+          description: Autenticação exigida em operações privadas
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "403":
+          description: Permissão insuficiente
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "404":
+          description: Recurso não encontrado ou privado
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "409":
+          description: Conflito ou cota excedida
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "422": { description: Vinculação incompatível ou mídia não aprovada }
+        "429":
+          description: Limite de tráfego
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "503":
+          description: Dependência indisponível
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+
+  /community/collections/following:
+    get:
+      security:
+        - SupabaseBearerAuth: []
+      summary: Listar coleções seguidas
+      description: Recursos privados exigem token autenticado e verificação de ownership. Entradas são validadas com Zod e limites de frequência.
+      responses:
+        "200":
+          description: Consulta ou operação concluída
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"results":{"type":"array","items":{"type":"object","properties":{"id":{"type":"string","format":"uuid"},"owner_id":{"type":"string","format":"uuid"},"slug":{"type":"string"},"title":{"type":"string"},"description":{"type":"string"},"visibility":{"type":"string"},"cover_url":{"type":"string","format":"uri","nullable":true},"created_at":{"type":"string","format":"date-time"},"updated_at":{"type":"string","format":"date-time"}}}}}}
+        "201": { description: Recurso criado }
+        "400":
+          description: Entrada inválida
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "401":
+          description: Autenticação exigida em operações privadas
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "403":
+          description: Permissão insuficiente
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "404":
+          description: Recurso não encontrado ou privado
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "409":
+          description: Conflito ou cota excedida
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "422": { description: Vinculação incompatível ou mídia não aprovada }
+        "429":
+          description: Limite de tráfego
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "503":
+          description: Dependência indisponível
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+
+  /community/collections/for/{resource_key}:
+    get:
+      summary: Identificar coleções que incluem uma Skill, agent, MCP, Vault ou asset
+      description: Recursos privados exigem token autenticado e verificação de ownership. Entradas são validadas com Zod e limites de frequência.
+      parameters:
+        - in: path
+          name: resource_key
+          required: true
+          schema: {"type":"string","minLength":12,"maxLength":180,"description":"ResourceKey canônica catalog:{kind}:{slug} ou community:{uuid}"}
+      responses:
+        "200":
+          description: Consulta ou operação concluída
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"resource":{"type":"object","properties":{}},"results":{"type":"array","items":{"type":"object","properties":{"id":{"type":"string","format":"uuid"},"owner_id":{"type":"string","format":"uuid"},"slug":{"type":"string"},"title":{"type":"string"},"description":{"type":"string"},"visibility":{"type":"string"},"cover_url":{"type":"string","format":"uri","nullable":true},"created_at":{"type":"string","format":"date-time"},"updated_at":{"type":"string","format":"date-time"}}}}}}
+        "201": { description: Recurso criado }
+        "400":
+          description: Entrada inválida
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "401":
+          description: Autenticação exigida em operações privadas
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "403":
+          description: Permissão insuficiente
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "404":
+          description: Recurso não encontrado ou privado
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "409":
+          description: Conflito ou cota excedida
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "422": { description: Vinculação incompatível ou mídia não aprovada }
+        "429":
+          description: Limite de tráfego
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "503":
+          description: Dependência indisponível
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+
+  /community/collections/{id}:
+    get:
+      summary: Detalhar, modificar ou excluir coleção
+      description: Recursos privados exigem token autenticado e verificação de ownership. Entradas são validadas com Zod e limites de frequência.
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema: {"type":"string","format":"uuid"}
+      responses:
+        "200":
+          description: Consulta ou operação concluída
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"collection":{"type":"object","properties":{"id":{"type":"string","format":"uuid"},"owner_id":{"type":"string","format":"uuid"},"slug":{"type":"string"},"title":{"type":"string"},"description":{"type":"string"},"visibility":{"type":"string"},"cover_url":{"type":"string","format":"uri","nullable":true},"created_at":{"type":"string","format":"date-time"},"updated_at":{"type":"string","format":"date-time"}}},"items":{"type":"array","items":{"type":"object","properties":{}}}}}
+        "201": { description: Recurso criado }
+        "400":
+          description: Entrada inválida
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "401":
+          description: Autenticação exigida em operações privadas
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "403":
+          description: Permissão insuficiente
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "404":
+          description: Recurso não encontrado ou privado
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "409":
+          description: Conflito ou cota excedida
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "422": { description: Vinculação incompatível ou mídia não aprovada }
+        "429":
+          description: Limite de tráfego
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "503":
+          description: Dependência indisponível
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+    patch:
+      security:
+        - SupabaseBearerAuth: []
+      summary: Detalhar, modificar ou excluir coleção
+      description: Recursos privados exigem token autenticado e verificação de ownership. Entradas são validadas com Zod e limites de frequência.
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema: {"type":"string","format":"uuid"}
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: {"type":"object","properties":{"slug":{"type":"string","pattern":"^[a-z0-9]+(?:-[a-z0-9]+)*$","maxLength":100},"title":{"type":"string","minLength":3,"maxLength":120},"description":{"type":"string","maxLength":2000,"default":""},"visibility":{"type":"string","enum":["public","unlisted","private"],"default":"private"},"cover_url":{"type":"string","format":"uri","nullable":true}},"additionalProperties":false}
+      responses:
+        "200":
+          description: Consulta ou operação concluída
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"updated":{"type":"boolean"}}}
+        "201": { description: Recurso criado }
+        "400":
+          description: Entrada inválida
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "401":
+          description: Autenticação exigida em operações privadas
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "403":
+          description: Permissão insuficiente
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "404":
+          description: Recurso não encontrado ou privado
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "409":
+          description: Conflito ou cota excedida
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "422": { description: Vinculação incompatível ou mídia não aprovada }
+        "429":
+          description: Limite de tráfego
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "503":
+          description: Dependência indisponível
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+    delete:
+      security:
+        - SupabaseBearerAuth: []
+      summary: Detalhar, modificar ou excluir coleção
+      description: Recursos privados exigem token autenticado e verificação de ownership. Entradas são validadas com Zod e limites de frequência.
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema: {"type":"string","format":"uuid"}
+      responses:
+        "200":
+          description: Consulta ou operação concluída
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"deleted":{"type":"boolean"}}}
+        "201": { description: Recurso criado }
+        "400":
+          description: Entrada inválida
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "401":
+          description: Autenticação exigida em operações privadas
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "403":
+          description: Permissão insuficiente
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "404":
+          description: Recurso não encontrado ou privado
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "409":
+          description: Conflito ou cota excedida
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "422": { description: Vinculação incompatível ou mídia não aprovada }
+        "429":
+          description: Limite de tráfego
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "503":
+          description: Dependência indisponível
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+
+  /community/collection-items:
+    post:
+      security:
+        - SupabaseBearerAuth: []
+      summary: Adicionar recurso à coleção
+      description: Recursos privados exigem token autenticado e verificação de ownership. Entradas são validadas com Zod e limites de frequência.
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: {"type":"object","properties":{"resource_key":{"type":"string","minLength":12,"maxLength":180,"description":"ResourceKey canônica catalog:{kind}:{slug} ou community:{uuid}"},"position":{"type":"integer","minimum":0,"maximum":10000,"default":0},"notes":{"type":"string","maxLength":500,"default":""},"collection_id":{"type":"string","format":"uuid"}},"required":["resource_key","collection_id"],"additionalProperties":false}
+      responses:
+        "200": { description: Consulta ou operação concluída }
+        "201":
+          description: Recurso criado
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"id":{"type":"string","format":"uuid"}}}
+        "400":
+          description: Entrada inválida
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "401":
+          description: Autenticação exigida em operações privadas
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "403":
+          description: Permissão insuficiente
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "404":
+          description: Recurso não encontrado ou privado
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "409":
+          description: Conflito ou cota excedida
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "422": { description: Vinculação incompatível ou mídia não aprovada }
+        "429":
+          description: Limite de tráfego
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "503":
+          description: Dependência indisponível
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+
+  /community/collection-items/{id}:
+    patch:
+      security:
+        - SupabaseBearerAuth: []
+      summary: Reordenar ou remover item da coleção
+      description: Recursos privados exigem token autenticado e verificação de ownership. Entradas são validadas com Zod e limites de frequência.
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema: {"type":"string","format":"uuid"}
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: {"type":"object","properties":{"position":{"type":"integer","minimum":0,"maximum":10000},"notes":{"type":"string","maxLength":500}},"additionalProperties":false}
+      responses:
+        "200":
+          description: Consulta ou operação concluída
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"updated":{"type":"boolean"}}}
+        "201": { description: Recurso criado }
+        "400":
+          description: Entrada inválida
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "401":
+          description: Autenticação exigida em operações privadas
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "403":
+          description: Permissão insuficiente
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "404":
+          description: Recurso não encontrado ou privado
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "409":
+          description: Conflito ou cota excedida
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "422": { description: Vinculação incompatível ou mídia não aprovada }
+        "429":
+          description: Limite de tráfego
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "503":
+          description: Dependência indisponível
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+    delete:
+      security:
+        - SupabaseBearerAuth: []
+      summary: Reordenar ou remover item da coleção
+      description: Recursos privados exigem token autenticado e verificação de ownership. Entradas são validadas com Zod e limites de frequência.
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema: {"type":"string","format":"uuid"}
+      responses:
+        "200":
+          description: Consulta ou operação concluída
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"deleted":{"type":"boolean"}}}
+        "201": { description: Recurso criado }
+        "400":
+          description: Entrada inválida
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "401":
+          description: Autenticação exigida em operações privadas
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "403":
+          description: Permissão insuficiente
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "404":
+          description: Recurso não encontrado ou privado
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "409":
+          description: Conflito ou cota excedida
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "422": { description: Vinculação incompatível ou mídia não aprovada }
+        "429":
+          description: Limite de tráfego
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "503":
+          description: Dependência indisponível
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+
+  /community/collection-follows/{id}:
+    put:
+      security:
+        - SupabaseBearerAuth: []
+      summary: Seguir ou deixar de seguir coleção
+      description: Recursos privados exigem token autenticado e verificação de ownership. Entradas são validadas com Zod e limites de frequência.
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema: {"type":"string","format":"uuid"}
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              additionalProperties: false
+              properties:
+                categories:
+                  type: array
+                  maxItems: 9
+                  items: { type: string, enum: [skill, agent, mcp, api, diretriz, vault, asset, template, script] }
+      responses:
+        "200":
+          description: Consulta ou operação concluída
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"following":{"type":"boolean"}}}
+        "201": { description: Recurso criado }
+        "400":
+          description: Entrada inválida
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "401":
+          description: Autenticação exigida em operações privadas
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "403":
+          description: Permissão insuficiente
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "404":
+          description: Recurso não encontrado ou privado
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "409":
+          description: Conflito ou cota excedida
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "422": { description: Vinculação incompatível ou mídia não aprovada }
+        "429":
+          description: Limite de tráfego
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "503":
+          description: Dependência indisponível
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+    delete:
+      security:
+        - SupabaseBearerAuth: []
+      summary: Seguir ou deixar de seguir coleção
+      description: Recursos privados exigem token autenticado e verificação de ownership. Entradas são validadas com Zod e limites de frequência.
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema: {"type":"string","format":"uuid"}
+      responses:
+        "200":
+          description: Consulta ou operação concluída
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"following":{"type":"boolean"}}}
+        "201": { description: Recurso criado }
+        "400":
+          description: Entrada inválida
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "401":
+          description: Autenticação exigida em operações privadas
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "403":
+          description: Permissão insuficiente
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "404":
+          description: Recurso não encontrado ou privado
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "409":
+          description: Conflito ou cota excedida
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "422": { description: Vinculação incompatível ou mídia não aprovada }
+        "429":
+          description: Limite de tráfego
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "503":
+          description: Dependência indisponível
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+
+  /community/roadmap/{resource_key}:
+    get:
+      summary: Consultar roadmap com estados e versões previstas
+      description: Recursos privados exigem token autenticado e verificação de ownership. Entradas são validadas com Zod e limites de frequência.
+      parameters:
+        - in: path
+          name: resource_key
+          required: true
+          schema: {"type":"string","minLength":12,"maxLength":180,"description":"ResourceKey canônica catalog:{kind}:{slug} ou community:{uuid}"}
+      responses:
+        "200":
+          description: Consulta ou operação concluída
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"resource":{"type":"object","properties":{}},"results":{"type":"array","items":{"type":"object","properties":{"id":{"type":"string","format":"uuid"},"resource_key":{"type":"string","maxLength":180},"author_id":{"type":"string","format":"uuid"},"title":{"type":"string"},"description":{"type":"string"},"status":{"type":"string"},"target_version":{"type":"string"},"progress":{"type":"integer"},"position":{"type":"integer"},"request_thread_id":{"type":"string","format":"uuid","nullable":true},"created_at":{"type":"string","format":"date-time"},"updated_at":{"type":"string","format":"date-time"}}}},"groups":{"type":"object","properties":{"planned":{"type":"array","items":{"type":"object","properties":{"id":{"type":"string","format":"uuid"},"resource_key":{"type":"string","maxLength":180},"author_id":{"type":"string","format":"uuid"},"title":{"type":"string"},"description":{"type":"string"},"status":{"type":"string"},"target_version":{"type":"string"},"progress":{"type":"integer"},"position":{"type":"integer"},"request_thread_id":{"type":"string","format":"uuid","nullable":true},"created_at":{"type":"string","format":"date-time"},"updated_at":{"type":"string","format":"date-time"}}}},"in_progress":{"type":"array","items":{"type":"object","properties":{"id":{"type":"string","format":"uuid"},"resource_key":{"type":"string","maxLength":180},"author_id":{"type":"string","format":"uuid"},"title":{"type":"string"},"description":{"type":"string"},"status":{"type":"string"},"target_version":{"type":"string"},"progress":{"type":"integer"},"position":{"type":"integer"},"request_thread_id":{"type":"string","format":"uuid","nullable":true},"created_at":{"type":"string","format":"date-time"},"updated_at":{"type":"string","format":"date-time"}}}},"completed":{"type":"array","items":{"type":"object","properties":{"id":{"type":"string","format":"uuid"},"resource_key":{"type":"string","maxLength":180},"author_id":{"type":"string","format":"uuid"},"title":{"type":"string"},"description":{"type":"string"},"status":{"type":"string"},"target_version":{"type":"string"},"progress":{"type":"integer"},"position":{"type":"integer"},"request_thread_id":{"type":"string","format":"uuid","nullable":true},"created_at":{"type":"string","format":"date-time"},"updated_at":{"type":"string","format":"date-time"}}}},"canceled":{"type":"array","items":{"type":"object","properties":{"id":{"type":"string","format":"uuid"},"resource_key":{"type":"string","maxLength":180},"author_id":{"type":"string","format":"uuid"},"title":{"type":"string"},"description":{"type":"string"},"status":{"type":"string"},"target_version":{"type":"string"},"progress":{"type":"integer"},"position":{"type":"integer"},"request_thread_id":{"type":"string","format":"uuid","nullable":true},"created_at":{"type":"string","format":"date-time"},"updated_at":{"type":"string","format":"date-time"}}}}}}}}
+        "201": { description: Recurso criado }
+        "400":
+          description: Entrada inválida
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "401":
+          description: Autenticação exigida em operações privadas
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "403":
+          description: Permissão insuficiente
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "404":
+          description: Recurso não encontrado ou privado
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "409":
+          description: Conflito ou cota excedida
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "422": { description: Vinculação incompatível ou mídia não aprovada }
+        "429":
+          description: Limite de tráfego
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "503":
+          description: Dependência indisponível
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+
+  /community/roadmap:
+    post:
+      security:
+        - SupabaseBearerAuth: []
+      summary: Criar etapa do roadmap da publicação
+      description: Recursos privados exigem token autenticado e verificação de ownership. Entradas são validadas com Zod e limites de frequência.
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: {"type":"object","properties":{"title":{"type":"string","minLength":3,"maxLength":160},"description":{"type":"string","maxLength":3000,"default":""},"status":{"type":"string","enum":["planned","in_progress","completed","canceled"],"default":"planned"},"target_version":{"type":"string","maxLength":60,"default":""},"progress":{"type":"integer","minimum":0,"maximum":100,"default":0},"position":{"type":"integer","minimum":0,"maximum":10000,"default":0},"request_thread_id":{"type":"string","format":"uuid","nullable":true}},"required":["resource_key","title"],"additionalProperties":false}
+      responses:
+        "200": { description: Consulta ou operação concluída }
+        "201":
+          description: Recurso criado
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"item":{"type":"object","properties":{"id":{"type":"string","format":"uuid"},"resource_key":{"type":"string","maxLength":180},"author_id":{"type":"string","format":"uuid"},"title":{"type":"string"},"description":{"type":"string"},"status":{"type":"string"},"target_version":{"type":"string"},"progress":{"type":"integer"},"position":{"type":"integer"},"request_thread_id":{"type":"string","format":"uuid","nullable":true},"created_at":{"type":"string","format":"date-time"},"updated_at":{"type":"string","format":"date-time"}}}}}
+        "400":
+          description: Entrada inválida
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "401":
+          description: Autenticação exigida em operações privadas
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "403":
+          description: Permissão insuficiente
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "404":
+          description: Recurso não encontrado ou privado
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "409":
+          description: Conflito ou cota excedida
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "422": { description: Vinculação incompatível ou mídia não aprovada }
+        "429":
+          description: Limite de tráfego
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "503":
+          description: Dependência indisponível
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+
+  /community/roadmap/{id}:
+    patch:
+      security:
+        - SupabaseBearerAuth: []
+      summary: Editar ou excluir etapa do roadmap
+      description: Recursos privados exigem token autenticado e verificação de ownership. Entradas são validadas com Zod e limites de frequência.
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema: {"type":"string","format":"uuid"}
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: {"type":"object","properties":{"title":{"type":"string","minLength":3,"maxLength":160},"description":{"type":"string","maxLength":3000,"default":""},"status":{"type":"string","enum":["planned","in_progress","completed","canceled"],"default":"planned"},"target_version":{"type":"string","maxLength":60,"default":""},"progress":{"type":"integer","minimum":0,"maximum":100,"default":0},"position":{"type":"integer","minimum":0,"maximum":10000,"default":0},"request_thread_id":{"type":"string","format":"uuid","nullable":true}},"additionalProperties":false}
+      responses:
+        "200":
+          description: Consulta ou operação concluída
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"updated":{"type":"boolean"}}}
+        "201": { description: Recurso criado }
+        "400":
+          description: Entrada inválida
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "401":
+          description: Autenticação exigida em operações privadas
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "403":
+          description: Permissão insuficiente
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "404":
+          description: Recurso não encontrado ou privado
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "409":
+          description: Conflito ou cota excedida
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "422": { description: Vinculação incompatível ou mídia não aprovada }
+        "429":
+          description: Limite de tráfego
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "503":
+          description: Dependência indisponível
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+    delete:
+      security:
+        - SupabaseBearerAuth: []
+      summary: Editar ou excluir etapa do roadmap
+      description: Recursos privados exigem token autenticado e verificação de ownership. Entradas são validadas com Zod e limites de frequência.
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema: {"type":"string","format":"uuid"}
+      responses:
+        "200":
+          description: Consulta ou operação concluída
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"deleted":{"type":"boolean"}}}
+        "201": { description: Recurso criado }
+        "400":
+          description: Entrada inválida
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "401":
+          description: Autenticação exigida em operações privadas
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "403":
+          description: Permissão insuficiente
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "404":
+          description: Recurso não encontrado ou privado
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "409":
+          description: Conflito ou cota excedida
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "422": { description: Vinculação incompatível ou mídia não aprovada }
+        "429":
+          description: Limite de tráfego
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "503":
+          description: Dependência indisponível
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+
+  /community/roadmap/from-request:
+    post:
+      security:
+        - SupabaseBearerAuth: []
+      summary: Transformar pedido existente em etapa de roadmap
+      description: Recursos privados exigem token autenticado e verificação de ownership. Entradas são validadas com Zod e limites de frequência.
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: {"type":"object","properties":{"thread_id":{"type":"string","format":"uuid"},"resource_key":{"type":"string","minLength":12,"maxLength":180,"description":"ResourceKey canônica catalog:{kind}:{slug} ou community:{uuid}"},"target_version":{"type":"string","maxLength":60,"default":""}},"required":["thread_id","resource_key"],"additionalProperties":false}
+      responses:
+        "200": { description: Consulta ou operação concluída }
+        "201":
+          description: Recurso criado
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"item":{"type":"object","properties":{"id":{"type":"string","format":"uuid"},"resource_key":{"type":"string","maxLength":180},"author_id":{"type":"string","format":"uuid"},"title":{"type":"string"},"description":{"type":"string"},"status":{"type":"string"},"target_version":{"type":"string"},"progress":{"type":"integer"},"position":{"type":"integer"},"request_thread_id":{"type":"string","format":"uuid","nullable":true},"created_at":{"type":"string","format":"date-time"},"updated_at":{"type":"string","format":"date-time"}}}}}
+        "400":
+          description: Entrada inválida
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "401":
+          description: Autenticação exigida em operações privadas
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "403":
+          description: Permissão insuficiente
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "404":
+          description: Recurso não encontrado ou privado
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "409":
+          description: Conflito ou cota excedida
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "422": { description: Vinculação incompatível ou mídia não aprovada }
+        "429":
+          description: Limite de tráfego
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "503":
+          description: Dependência indisponível
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+
+  /community/faq/{resource_key}:
+    get:
+      summary: Ler perguntas e respostas oficiais por publicação
+      description: Recursos privados exigem token autenticado e verificação de ownership. Entradas são validadas com Zod e limites de frequência.
+      parameters:
+        - in: path
+          name: resource_key
+          required: true
+          schema: {"type":"string","minLength":12,"maxLength":180,"description":"ResourceKey canônica catalog:{kind}:{slug} ou community:{uuid}"}
+      responses:
+        "200":
+          description: Consulta ou operação concluída
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"resource":{"type":"object","properties":{}},"results":{"type":"array","items":{"type":"object","properties":{"id":{"type":"string","format":"uuid"},"resource_key":{"type":"string","maxLength":180},"author_id":{"type":"string","format":"uuid"},"question":{"type":"string"},"answer":{"type":"string"},"position":{"type":"integer"},"created_at":{"type":"string","format":"date-time"},"updated_at":{"type":"string","format":"date-time"}}}}}}
+        "201": { description: Recurso criado }
+        "400":
+          description: Entrada inválida
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "401":
+          description: Autenticação exigida em operações privadas
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "403":
+          description: Permissão insuficiente
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "404":
+          description: Recurso não encontrado ou privado
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "409":
+          description: Conflito ou cota excedida
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "422": { description: Vinculação incompatível ou mídia não aprovada }
+        "429":
+          description: Limite de tráfego
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "503":
+          description: Dependência indisponível
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+
+  /community/faq:
+    post:
+      security:
+        - SupabaseBearerAuth: []
+      summary: Criar pergunta frequente
+      description: Recursos privados exigem token autenticado e verificação de ownership. Entradas são validadas com Zod e limites de frequência.
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: {"type":"object","properties":{"question":{"type":"string","minLength":5,"maxLength":250},"answer":{"type":"string","minLength":5,"maxLength":5000},"position":{"type":"integer","minimum":0,"maximum":10000,"default":0}},"required":["resource_key","question","answer"],"additionalProperties":false}
+      responses:
+        "200": { description: Consulta ou operação concluída }
+        "201":
+          description: Recurso criado
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"item":{"type":"object","properties":{"id":{"type":"string","format":"uuid"},"resource_key":{"type":"string","maxLength":180},"author_id":{"type":"string","format":"uuid"},"question":{"type":"string"},"answer":{"type":"string"},"position":{"type":"integer"},"created_at":{"type":"string","format":"date-time"},"updated_at":{"type":"string","format":"date-time"}}}}}
+        "400":
+          description: Entrada inválida
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "401":
+          description: Autenticação exigida em operações privadas
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "403":
+          description: Permissão insuficiente
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "404":
+          description: Recurso não encontrado ou privado
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "409":
+          description: Conflito ou cota excedida
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "422": { description: Vinculação incompatível ou mídia não aprovada }
+        "429":
+          description: Limite de tráfego
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "503":
+          description: Dependência indisponível
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+
+  /community/faq/{id}:
+    patch:
+      security:
+        - SupabaseBearerAuth: []
+      summary: Editar ou remover pergunta frequente
+      description: Recursos privados exigem token autenticado e verificação de ownership. Entradas são validadas com Zod e limites de frequência.
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema: {"type":"string","format":"uuid"}
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: {"type":"object","properties":{"question":{"type":"string","minLength":5,"maxLength":250},"answer":{"type":"string","minLength":5,"maxLength":5000},"position":{"type":"integer","minimum":0,"maximum":10000,"default":0}},"additionalProperties":false}
+      responses:
+        "200":
+          description: Consulta ou operação concluída
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"updated":{"type":"boolean"}}}
+        "201": { description: Recurso criado }
+        "400":
+          description: Entrada inválida
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "401":
+          description: Autenticação exigida em operações privadas
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "403":
+          description: Permissão insuficiente
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "404":
+          description: Recurso não encontrado ou privado
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "409":
+          description: Conflito ou cota excedida
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "422": { description: Vinculação incompatível ou mídia não aprovada }
+        "429":
+          description: Limite de tráfego
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "503":
+          description: Dependência indisponível
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+    delete:
+      security:
+        - SupabaseBearerAuth: []
+      summary: Editar ou remover pergunta frequente
+      description: Recursos privados exigem token autenticado e verificação de ownership. Entradas são validadas com Zod e limites de frequência.
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema: {"type":"string","format":"uuid"}
+      responses:
+        "200":
+          description: Consulta ou operação concluída
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"deleted":{"type":"boolean"}}}
+        "201": { description: Recurso criado }
+        "400":
+          description: Entrada inválida
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "401":
+          description: Autenticação exigida em operações privadas
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "403":
+          description: Permissão insuficiente
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "404":
+          description: Recurso não encontrado ou privado
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "409":
+          description: Conflito ou cota excedida
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "422": { description: Vinculação incompatível ou mídia não aprovada }
+        "429":
+          description: Limite de tráfego
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "503":
+          description: Dependência indisponível
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+
+  /community/faq/from-discussion:
+    post:
+      security:
+        - SupabaseBearerAuth: []
+      summary: Converter resposta de discussão em FAQ
+      description: Recursos privados exigem token autenticado e verificação de ownership. Entradas são validadas com Zod e limites de frequência.
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: {"type":"object","properties":{"resource_key":{"type":"string","minLength":12,"maxLength":180,"description":"ResourceKey canônica catalog:{kind}:{slug} ou community:{uuid}"},"thread_id":{"type":"string","format":"uuid"},"reply_id":{"type":"string","format":"uuid"}},"required":["resource_key","thread_id","reply_id"],"additionalProperties":false}
+      responses:
+        "200": { description: Consulta ou operação concluída }
+        "201":
+          description: Recurso criado
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"item":{"type":"object","properties":{"id":{"type":"string","format":"uuid"},"resource_key":{"type":"string","maxLength":180},"author_id":{"type":"string","format":"uuid"},"question":{"type":"string"},"answer":{"type":"string"},"position":{"type":"integer"},"created_at":{"type":"string","format":"date-time"},"updated_at":{"type":"string","format":"date-time"}}}}}
+        "400":
+          description: Entrada inválida
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "401":
+          description: Autenticação exigida em operações privadas
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "403":
+          description: Permissão insuficiente
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "404":
+          description: Recurso não encontrado ou privado
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "409":
+          description: Conflito ou cota excedida
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "422": { description: Vinculação incompatível ou mídia não aprovada }
+        "429":
+          description: Limite de tráfego
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "503":
+          description: Dependência indisponível
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+
+  /community/showcases:
+    get:
+      summary: Explorar Showcases e enviar demonstração com mídia auditada
+      description: Recursos privados exigem token autenticado e verificação de ownership. Entradas são validadas com Zod e limites de frequência.
+      parameters:
+        - in: query
+          name: resource_key
+          required: false
+          schema: {"type":"string","maxLength":180}
+        - in: query
+          name: moderation
+          required: false
+          schema: {"type":"string","enum":["pending"]}
+      responses:
+        "200":
+          description: Consulta ou operação concluída
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"results":{"type":"array","items":{"type":"object","properties":{}}},"note":{"type":"string"}}}
+        "201": { description: Recurso criado }
+        "400":
+          description: Entrada inválida
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "401":
+          description: Autenticação exigida em operações privadas
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "403":
+          description: Permissão insuficiente
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "404":
+          description: Recurso não encontrado ou privado
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "409":
+          description: Conflito ou cota excedida
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "422": { description: Vinculação incompatível ou mídia não aprovada }
+        "429":
+          description: Limite de tráfego
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "503":
+          description: Dependência indisponível
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+    post:
+      security:
+        - SupabaseBearerAuth: []
+      summary: Explorar Showcases e enviar demonstração com mídia auditada
+      description: Recursos privados exigem token autenticado e verificação de ownership. Entradas são validadas com Zod e limites de frequência.
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: {"type":"object","properties":{"primary_resource_key":{"type":"string","minLength":12,"maxLength":180,"description":"ResourceKey canônica catalog:{kind}:{slug} ou community:{uuid}"},"title":{"type":"string","minLength":4,"maxLength":140},"description":{"type":"string","minLength":15,"maxLength":4000},"demo_url":{"type":"string","format":"uri","nullable":true},"resource_keys":{"type":"array","items":{"type":"string","minLength":12,"maxLength":180,"description":"ResourceKey canônica catalog:{kind}:{slug} ou community:{uuid}"}},"media":{"type":"array","items":{"type":"object","properties":{"name":{"type":"string","minLength":1,"maxLength":100},"mediaType":{"type":"string","enum":["image/png","image/jpeg","video/mp4"]},"content":{"type":"string","minLength":20,"maxLength":2000000,"contentEncoding":"base64"}},"required":["name","mediaType","content"],"additionalProperties":false}}},"required":["primary_resource_key","title","description","resource_keys","media"],"additionalProperties":false}
+      responses:
+        "200": { description: Consulta ou operação concluída }
+        "201":
+          description: Recurso criado
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"id":{"type":"string","format":"uuid"},"status":{"type":"string","const":"pending"},"message":{"type":"string"}}}
+        "400":
+          description: Entrada inválida
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "401":
+          description: Autenticação exigida em operações privadas
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "403":
+          description: Permissão insuficiente
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "404":
+          description: Recurso não encontrado ou privado
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "409":
+          description: Conflito ou cota excedida
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "422": { description: Vinculação incompatível ou mídia não aprovada }
+        "429":
+          description: Limite de tráfego
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "503":
+          description: Dependência indisponível
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+
+  /community/showcases/mine:
+    get:
+      security:
+        - SupabaseBearerAuth: []
+      summary: Consultar demonstrações próprias, inclusive pendentes
+      description: Recursos privados exigem token autenticado e verificação de ownership. Entradas são validadas com Zod e limites de frequência.
+      responses:
+        "200":
+          description: Consulta ou operação concluída
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"results":{"type":"array","items":{"type":"object","properties":{}}},"note":{"type":"string"}}}
+        "201": { description: Recurso criado }
+        "400":
+          description: Entrada inválida
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "401":
+          description: Autenticação exigida em operações privadas
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "403":
+          description: Permissão insuficiente
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "404":
+          description: Recurso não encontrado ou privado
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "409":
+          description: Conflito ou cota excedida
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "422": { description: Vinculação incompatível ou mídia não aprovada }
+        "429":
+          description: Limite de tráfego
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "503":
+          description: Dependência indisponível
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+
+  /community/showcases/{id}:
+    get:
+      summary: Detalhar, editar, moderar ou remover Showcase
+      description: Recursos privados exigem token autenticado e verificação de ownership. Entradas são validadas com Zod e limites de frequência.
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema: {"type":"string","format":"uuid"}
+      responses:
+        "200":
+          description: Consulta ou operação concluída
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"showcase":{"type":"object","properties":{}},"resources":{"type":"array","items":{"type":"object","properties":{}}}}}
+        "201": { description: Recurso criado }
+        "400":
+          description: Entrada inválida
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "401":
+          description: Autenticação exigida em operações privadas
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "403":
+          description: Permissão insuficiente
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "404":
+          description: Recurso não encontrado ou privado
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "409":
+          description: Conflito ou cota excedida
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "422": { description: Vinculação incompatível ou mídia não aprovada }
+        "429":
+          description: Limite de tráfego
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "503":
+          description: Dependência indisponível
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+    patch:
+      security:
+        - SupabaseBearerAuth: []
+      summary: Detalhar, editar, moderar ou remover Showcase
+      description: Recursos privados exigem token autenticado e verificação de ownership. Entradas são validadas com Zod e limites de frequência.
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema: {"type":"string","format":"uuid"}
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: {"type":"object","properties":{"title":{"type":"string","minLength":4,"maxLength":140},"description":{"type":"string","minLength":15,"maxLength":4000},"demo_url":{"type":"string","format":"uri","nullable":true},"resource_keys":{"type":"array","items":{"type":"string","minLength":12,"maxLength":180,"description":"ResourceKey canônica catalog:{kind}:{slug} ou community:{uuid}"}},"media":{"type":"array","items":{"type":"object","properties":{"name":{"type":"string","minLength":1,"maxLength":100},"mediaType":{"type":"string","enum":["image/png","image/jpeg","video/mp4"]},"content":{"type":"string","minLength":20,"maxLength":2000000,"contentEncoding":"base64"}},"required":["name","mediaType","content"],"additionalProperties":false}}},"additionalProperties":false}
+      responses:
+        "200":
+          description: Consulta ou operação concluída
+          content:
+            application/json:
+              schema: {"oneOf":[{"type":"object","properties":{"id":{"type":"string","format":"uuid"},"status":{"type":"string"}}},{"type":"object","properties":{"updated":{"type":"boolean"},"status":{"type":"string","const":"pending"}}}]}
+        "201": { description: Recurso criado }
+        "400":
+          description: Entrada inválida
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "401":
+          description: Autenticação exigida em operações privadas
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "403":
+          description: Permissão insuficiente
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "404":
+          description: Recurso não encontrado ou privado
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "409":
+          description: Conflito ou cota excedida
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "422": { description: Vinculação incompatível ou mídia não aprovada }
+        "429":
+          description: Limite de tráfego
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "503":
+          description: Dependência indisponível
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+    delete:
+      security:
+        - SupabaseBearerAuth: []
+      summary: Detalhar, editar, moderar ou remover Showcase
+      description: Recursos privados exigem token autenticado e verificação de ownership. Entradas são validadas com Zod e limites de frequência.
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema: {"type":"string","format":"uuid"}
+      responses:
+        "200":
+          description: Consulta ou operação concluída
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"deleted":{"type":"boolean"}}}
+        "201": { description: Recurso criado }
+        "400":
+          description: Entrada inválida
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "401":
+          description: Autenticação exigida em operações privadas
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "403":
+          description: Permissão insuficiente
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "404":
+          description: Recurso não encontrado ou privado
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "409":
+          description: Conflito ou cota excedida
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "422": { description: Vinculação incompatível ou mídia não aprovada }
+        "429":
+          description: Limite de tráfego
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "503":
+          description: Dependência indisponível
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+
+  /community/usage/{resource_key}:
+    get:
+      summary: Métricas de utilização autenticada
+      description: Endpoints sujeitos a autenticação, autorização, limites de taxa e revisão quando aplicável.
+      responses:
+        "200": { description: Operação bem-sucedida }
+        "201": { description: Criação registrada }
+        "400":
+          description: Entrada inválida
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "401":
+          description: Autenticação necessária
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "403":
+          description: Acesso negado
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "423":
+          description: Conta congelada ou suspensa
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "428":
+          description: Termos atuais ainda não aceitos
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "503":
+          description: Serviço indisponível
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+
+  /community/usage/heartbeat:
+    post:
+      security:
+        - SupabaseBearerAuth: []
+      summary: Métricas de utilização autenticada
+      description: Endpoints sujeitos a autenticação, autorização, limites de taxa e revisão quando aplicável.
+      responses:
+        "200": { description: Operação bem-sucedida }
+        "201": { description: Criação registrada }
+        "400":
+          description: Entrada inválida
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "401":
+          description: Autenticação necessária
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "403":
+          description: Acesso negado
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "423":
+          description: Conta congelada ou suspensa
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "428":
+          description: Termos atuais ainda não aceitos
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "503":
+          description: Serviço indisponível
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+  /catalog/interactions:
+    parameters:
+      - { in: query, name: key, required: true, schema: { type: string }, example: "catalog:vault:doom" }
+    get:
+      summary: Lista até 100 contribuições aprovadas. Moderadores autenticados também veem pendências.
+      responses:
+        "200": { description: Lista e permissão para moderação, content: { application/json: { example: { items: [], moderate: false } } } }
+    post:
+      summary: Cria contribuição pendente com Bearer JWT de conta ativa.
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [kind, body]
+              properties:
+                kind: { type: string, enum: [comment, request, discussion, feedback] }
+                body: { type: string, minLength: 2, maxLength: 3000 }
+      responses:
+        "201": { description: Aguardando moderação, content: { application/json: { example: { status: pending } } } }
+        "401":
+          description: Autenticação obrigatória
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+    patch:
+      summary: Registra decisão da equipe ou do administrador verificado do autor.
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [id, status]
+              properties:
+                id: { type: string, format: uuid }
+                status: { type: string, enum: [approved, rejected] }
+      responses:
+        "200": { description: Identificador da contribuição moderada, content: { application/json: { schema: { type: object, properties: { id: { type: string, format: uuid } } } } } }
+        "403":
+          description: Sem permissão para o recurso
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+        "409":
+          description: Contribuição inexistente ou já moderada
+          content:
+            application/json:
+              schema: {"type":"object","properties":{"error":{"type":"string"}},"required":["error"]}
+components:
+  securitySchemes:
+    SupabaseBearerAuth:
+      type: http
+      scheme: bearer
+      bearerFormat: JWT

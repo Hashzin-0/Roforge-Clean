@@ -1,0 +1,57 @@
+[
+  {
+    "slug": "arduoussteel-fit-ui",
+    "artifactUrl": "https://github.com/arduoussteel/fit-ui/blob/d7d002f468a0f6f0de41727511a62c15ea1a738a/dist/FitUI.rbxmx",
+    "revision": "d7d002f468a0f6f0de41727511a62c15ea1a738a",
+    "originalXmlSha256": "e88aa0991fc7c4a32734462de7412b44f6a1b2474aece7d52b2915aa2bebe1d8",
+    "rights": [
+      {
+        "component": "arduoussteel/fit-ui",
+        "revision": "d7d002f468a0f6f0de41727511a62c15ea1a738a",
+        "source": "https://github.com/arduoussteel/fit-ui/blob/d7d002f468a0f6f0de41727511a62c15ea1a738a/LICENSE",
+        "license": "MIT",
+        "notice": "LICENSE.txt",
+        "noticeSha256": "d79f868716068033573bc09ad8828579fc1dc419a4a6096be96d80f93342660b",
+        "files": [
+          "FitUI.rbxmx"
+        ]
+      }
+    ],
+    "sourceHashes": [
+      {
+        "path": "src/init.server.luau",
+        "sourceUrl": "https://github.com/arduoussteel/fit-ui/blob/d7d002f468a0f6f0de41727511a62c15ea1a738a/src/init.server.luau",
+        "companionRawSha256": "ccac6319a735181e4917111cfe4f1c493ef03f95079be2f09c0c2434e001b968",
+        "sha256": "df503f28bec6a4c827db88d2dec8a36a080571b050c9dd6ca9f0a170022ff8fb",
+        "normalization": "três imports locais @self reescritos para instâncias script"
+      },
+      {
+        "path": "src/Studio.luau",
+        "sourceUrl": "https://github.com/arduoussteel/fit-ui/blob/d7d002f468a0f6f0de41727511a62c15ea1a738a/src/Studio.luau",
+        "companionRawSha256": "39493474b63fb78d6df6bb0cf77e539cccaddb28d26a5896707c2b322c38c604",
+        "sha256": "9f7228860ed594e1f95ea8f5f9893c9893b16680e63b10d4d3b1960224858ef7",
+        "normalization": "igual; normalização de fim de linha"
+      },
+      {
+        "path": "src/Ui.luau",
+        "sourceUrl": "https://github.com/arduoussteel/fit-ui/blob/d7d002f468a0f6f0de41727511a62c15ea1a738a/src/Ui.luau",
+        "companionRawSha256": "3c0dbea059b97d6a26415ff28cd6362a116195847555bbb3213392fe67815f89",
+        "sha256": "7d0d97e326bf29fef0eec26879a379f8a45d070d2341b64bcbff8659829504cb",
+        "normalization": "igual; normalização de fim de linha"
+      },
+      {
+        "path": "src/Core/Fit.luau",
+        "sourceUrl": "https://github.com/arduoussteel/fit-ui/blob/d7d002f468a0f6f0de41727511a62c15ea1a738a/src/Core/Fit.luau",
+        "companionRawSha256": "5e397f6469a85eb8c569e4c691261c998f748780c53882e6ed71d1144db1146b",
+        "sha256": "d598b73dcff220d1683cfb8eca2251a55e8545db5966d27dcaa450bea9fdf2df",
+        "normalization": "igual; normalização de fim de linha"
+      }
+    ],
+    "includedZipContents": [
+      "FitUI.rbxmx",
+      "LICENSE.txt",
+      "ORIGEM.txt"
+    ],
+    "inspectedLines": 883
+  }
+]

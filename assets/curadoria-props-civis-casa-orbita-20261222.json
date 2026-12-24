@@ -1,0 +1,638 @@
+[
+  {
+    "slug": "prop-civil-panela-arroz",
+    "title": "Panela elétrica de arroz",
+    "category": "3d",
+    "family": "mast",
+    "author": "samusaa (mastjie)",
+    "sourceUrl": "https://mastjie.itch.io/low-poly-household-goods",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "file": "/assets/files/props-civis-casa-orbita/prop-civil-panela-arroz.zip",
+    "bytes": 15319,
+    "sha256": "d34481738933dcea43f564e18b5585edea14895bcba93b8a17d584df6d6c3175",
+    "preview": "/assets/files/props-civis-casa-orbita/prop-civil-panela-arroz.webp",
+    "previewSha256": "e4f7a1250d3f24b248022d1d7139eb21ab04268e869700dd3e90c573602ac9da",
+    "source": {
+      "family": "mast",
+      "author": "samusaa (mastjie)",
+      "url": "https://mastjie.itch.io/low-poly-household-goods",
+      "archive": "household_goods.zip",
+      "archiveSha256": "a14d1d686c7609bdbef2e07676c179cc89f4dc664a7d3af60e88874f467d36ef",
+      "archiveBytes": 524755,
+      "sourcePath": "gltf/rice_cooker_01.glb",
+      "sha256": "b1140e75003442544d0d8b160528b4cf5d55d91e3b4f80130a92547063182baa",
+      "size": 57760,
+      "slug": "panela-arroz",
+      "title": "Panela elétrica de arroz",
+      "description": "Eletrodoméstico estático para cozinha de simulação ou restaurante.",
+      "licenseNoticeSha256": "11dc56fe4958395fd0d582e01de5338085a64a9f2de96f74b337efada44c27de",
+      "licenseNoticePath": "license.txt",
+      "glb": {
+        "primitiveTriangleCounts": [
+          574
+        ],
+        "triangles": 574,
+        "textureCount": 1,
+        "materialCount": 1,
+        "extensionsUsed": [],
+        "binaryBytes": 37188,
+        "accessors": 4
+      },
+      "originalGlb": {
+        "primitiveTriangleCounts": [
+          566
+        ],
+        "triangles": 566,
+        "textureCount": 1,
+        "materialCount": 1,
+        "extensionsUsed": [],
+        "binaryBytes": 56404,
+        "accessors": 4
+      },
+      "deliverSha256": "bc176b21d711623d36da67e2c53c290a494b5b94fa8e08f28bb1914794a9da30",
+      "deliverSize": 38604,
+      "adaptation": {
+        "conversion": "small local geometry repair via Blender; no geometry or external material added except tiny local caps",
+        "patches": [
+          {
+            "mesh": "Cylinder",
+            "boundaryOrNonManifoldEdgesBefore": 12,
+            "zeroAreaFacesBefore": 0,
+            "facesBefore": 566,
+            "facesAfter": 568
+          }
+        ],
+        "capAreaRatio": 0.0053370397910544
+      }
+    },
+    "blender": {
+      "slug": "panela-arroz",
+      "meshObjects": 1,
+      "triangles": 574,
+      "bounds": [
+        [
+          -0.20783719420433044,
+          -0.18500873446464539,
+          0.0033662766218185425
+        ],
+        [
+          0.20922496914863586,
+          0.2188367396593094,
+          0.4392983913421631
+        ]
+      ],
+      "dimensions": [
+        0.4170621633529663,
+        0.4038454741239548,
+        0.43593211472034454
+      ],
+      "worldUnits": "Blender import world units; verify Studio scale, not a scale certification",
+      "degenerateTriangles": 0,
+      "topology": [
+        {
+          "object": "Cylinder",
+          "boundaryOrNonManifoldEdges": 0,
+          "zeroAreaFacesAfterWeld": 0
+        }
+      ],
+      "blenderVersion": "4.3.2"
+    },
+    "membersSha256": {
+      "modelo.glb": "bc176b21d711623d36da67e2c53c290a494b5b94fa8e08f28bb1914794a9da30",
+      "LICENSE.txt": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "AVISO-ORIGINAL.txt": "11dc56fe4958395fd0d582e01de5338085a64a9f2de96f74b337efada44c27de",
+      "manifesto.json": "5c1090f4b49d0c684e1132795dd918767c8ac00427c5263f9a36cb5be6e2155c",
+      "CREDITOS.txt": "567e5bdcd97e7aae0477ab59cbe7d3f2207b3c42816269613546765460a5bdbd",
+      "LEIA-ME.txt": "5bdbcecb9d4e6138130f9b97fa9606c69dbfc01a61e457d64147e5ace173f2b4"
+    }
+  },
+  {
+    "slug": "prop-civil-ventilador-teto",
+    "title": "Ventilador de teto",
+    "category": "3d",
+    "family": "mast",
+    "author": "samusaa (mastjie)",
+    "sourceUrl": "https://mastjie.itch.io/low-poly-household-goods",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "file": "/assets/files/props-civis-casa-orbita/prop-civil-ventilador-teto.zip",
+    "bytes": 11597,
+    "sha256": "40d2165d6fa3c04aaa15ca8837fd1554094fc3244acc3720adb6f7372087c0de",
+    "preview": "/assets/files/props-civis-casa-orbita/prop-civil-ventilador-teto.webp",
+    "previewSha256": "457d40d4283ed79b2c67fdd2fc8ebde1d24e2b537ed4271839814abbb38c5b06",
+    "source": {
+      "family": "mast",
+      "author": "samusaa (mastjie)",
+      "url": "https://mastjie.itch.io/low-poly-household-goods",
+      "archive": "household_goods.zip",
+      "archiveSha256": "a14d1d686c7609bdbef2e07676c179cc89f4dc664a7d3af60e88874f467d36ef",
+      "archiveBytes": 524755,
+      "sourcePath": "gltf/ceiling_fan_01.glb",
+      "sha256": "3ecd59e3c1e82878ea86806b9180a7238e222fb4b31b31730703b6a4a65010c4",
+      "size": 24560,
+      "slug": "ventilador-teto",
+      "title": "Ventilador de teto",
+      "description": "Decoração suspensa de interior; hélices não têm animação.",
+      "licenseNoticeSha256": "11dc56fe4958395fd0d582e01de5338085a64a9f2de96f74b337efada44c27de",
+      "licenseNoticePath": "license.txt",
+      "glb": {
+        "primitiveTriangleCounts": [
+          224
+        ],
+        "triangles": 224,
+        "textureCount": 1,
+        "materialCount": 1,
+        "extensionsUsed": [],
+        "binaryBytes": 23184,
+        "accessors": 4
+      },
+      "deliverSha256": "3ecd59e3c1e82878ea86806b9180a7238e222fb4b31b31730703b6a4a65010c4",
+      "deliverSize": 24560,
+      "adaptation": null
+    },
+    "blender": {
+      "slug": "ventilador-teto",
+      "meshObjects": 1,
+      "triangles": 224,
+      "bounds": [
+        [
+          -0.711826503276825,
+          -0.4346853494644165,
+          0.002699926495552063
+        ],
+        [
+          0.7095173001289368,
+          0.7984777092933655,
+          0.38823777437210083
+        ]
+      ],
+      "dimensions": [
+        1.4213438034057617,
+        1.233163058757782,
+        0.38553784787654877
+      ],
+      "worldUnits": "Blender import world units; verify Studio scale, not a scale certification",
+      "degenerateTriangles": 0,
+      "topology": [
+        {
+          "object": "Cylinder.001",
+          "boundaryOrNonManifoldEdges": 0,
+          "zeroAreaFacesAfterWeld": 0
+        }
+      ],
+      "blenderVersion": "4.3.2"
+    },
+    "membersSha256": {
+      "modelo.glb": "3ecd59e3c1e82878ea86806b9180a7238e222fb4b31b31730703b6a4a65010c4",
+      "LICENSE.txt": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "AVISO-ORIGINAL.txt": "11dc56fe4958395fd0d582e01de5338085a64a9f2de96f74b337efada44c27de",
+      "manifesto.json": "ce5b3ded7b95c4093c752e2b541aa79a15d569918ba99b0fcb589db0acb12df6",
+      "CREDITOS.txt": "10ad0036ea046bc7e5f403acf6069740f4a333ed3f9c9504bafca84fdb9c26bc",
+      "LEIA-ME.txt": "3b80802d3cb4a818f3eea4629ef5fb7488f5cb36e6292fb2a795b23259473fa0"
+    }
+  },
+  {
+    "slug": "prop-civil-computador-estacao",
+    "title": "Computador de estação doméstica",
+    "category": "3d",
+    "family": "mast",
+    "author": "samusaa (mastjie)",
+    "sourceUrl": "https://mastjie.itch.io/low-poly-household-goods",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "file": "/assets/files/props-civis-casa-orbita/prop-civil-computador-estacao.zip",
+    "bytes": 9638,
+    "sha256": "96ce969dd115203de0abc19d49696d2739df168b97bf83f4b5417b4422105a5b",
+    "preview": "/assets/files/props-civis-casa-orbita/prop-civil-computador-estacao.webp",
+    "previewSha256": "d2f8f993476f1f6c23b67a283340c695cd850b8dfdf02085de7fe045e3e7d942",
+    "source": {
+      "family": "mast",
+      "author": "samusaa (mastjie)",
+      "url": "https://mastjie.itch.io/low-poly-household-goods",
+      "archive": "household_goods.zip",
+      "archiveSha256": "a14d1d686c7609bdbef2e07676c179cc89f4dc664a7d3af60e88874f467d36ef",
+      "archiveBytes": 524755,
+      "sourcePath": "gltf/computer_01.glb",
+      "sha256": "fadeb62415890bb6947396733629cd5cf34cb28301b12c7d97c175329ad3b6b4",
+      "size": 17964,
+      "slug": "computador-estacao",
+      "title": "Computador de estação doméstica",
+      "description": "Equipamento visual para mesa de estudos ou escritório, sem marcas.",
+      "licenseNoticeSha256": "11dc56fe4958395fd0d582e01de5338085a64a9f2de96f74b337efada44c27de",
+      "licenseNoticePath": "license.txt",
+      "glb": {
+        "primitiveTriangleCounts": [
+          192
+        ],
+        "triangles": 192,
+        "textureCount": 1,
+        "materialCount": 1,
+        "extensionsUsed": [],
+        "binaryBytes": 16624,
+        "accessors": 4
+      },
+      "deliverSha256": "fadeb62415890bb6947396733629cd5cf34cb28301b12c7d97c175329ad3b6b4",
+      "deliverSize": 17964,
+      "adaptation": null
+    },
+    "blender": {
+      "slug": "computador-estacao",
+      "meshObjects": 1,
+      "triangles": 192,
+      "bounds": [
+        [
+          -0.45247018337249756,
+          -0.2654196321964264,
+          0.010590478777885437
+        ],
+        [
+          0.4993537366390228,
+          0.26689380407333374,
+          0.5070791840553284
+        ]
+      ],
+      "dimensions": [
+        0.9518239200115204,
+        0.5323134362697601,
+        0.49648870527744293
+      ],
+      "worldUnits": "Blender import world units; verify Studio scale, not a scale certification",
+      "degenerateTriangles": 0,
+      "topology": [
+        {
+          "object": "Cube",
+          "boundaryOrNonManifoldEdges": 0,
+          "zeroAreaFacesAfterWeld": 0
+        }
+      ],
+      "blenderVersion": "4.3.2"
+    },
+    "membersSha256": {
+      "modelo.glb": "fadeb62415890bb6947396733629cd5cf34cb28301b12c7d97c175329ad3b6b4",
+      "LICENSE.txt": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "AVISO-ORIGINAL.txt": "11dc56fe4958395fd0d582e01de5338085a64a9f2de96f74b337efada44c27de",
+      "manifesto.json": "d3e1531fa3dd4c746aa4ad174aec2b50b9f67d1615e4c5e893356d3409f83f9d",
+      "CREDITOS.txt": "6582684c8a2dda9f1d3c06792a90750a3e5693bd94f066ff024d460d8bd5937b",
+      "LEIA-ME.txt": "87f8105ff4316cf78407300e0fb0d0f026f60a1e9678facc73a2f28fcbd8eb93"
+    }
+  },
+  {
+    "slug": "prop-civil-terminal-de-estacao",
+    "title": "Terminal da estação orbital",
+    "category": "3d",
+    "family": "orbital",
+    "author": "polyhangar",
+    "sourceUrl": "https://polyhangar.itch.io/orbital-utility-low-poly-sci-fi-props-cc0",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "file": "/assets/files/props-civis-casa-orbita/prop-civil-terminal-de-estacao.zip",
+    "bytes": 12851,
+    "sha256": "d953a7e714ed178729d9ed98e662bedff45e129b53553744d23b106cd93c8b18",
+    "preview": "/assets/files/props-civis-casa-orbita/prop-civil-terminal-de-estacao.webp",
+    "previewSha256": "21a06c697d4611920a412db4bc8e15382fd8d4dcb6aa78d952a6bcb92f07d0d1",
+    "source": {
+      "family": "orbital",
+      "author": "polyhangar",
+      "url": "https://polyhangar.itch.io/orbital-utility-low-poly-sci-fi-props-cc0",
+      "archive": "Polyhangar_01_SciFi_Props_CC0.zip",
+      "archiveSha256": "62b550267733cc67d0ac1592a0e4bcf1dfc3dbeb612cbb6f618d24e64996eec0",
+      "archiveBytes": 2642158,
+      "sourcePath": "Polyhangar_01_SciFi_Props/glb/control_terminal.glb",
+      "sha256": "faf3475cc55f294dd70276b1e2f57122bbf8965ebb1e7b43ccf03e1470f86ace",
+      "size": 29324,
+      "slug": "terminal-de-estacao",
+      "title": "Terminal da estação orbital",
+      "description": "Prop de console fixo para cenários espaciais neutros.",
+      "licenseNoticeSha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "licenseNoticePath": "Polyhangar_01_SciFi_Props/LICENSE.txt",
+      "glb": {
+        "primitiveTriangleCounts": [
+          100,
+          44,
+          44,
+          44,
+          12,
+          84
+        ],
+        "triangles": 328,
+        "textureCount": 0,
+        "materialCount": 6,
+        "extensionsUsed": [],
+        "binaryBytes": 23712,
+        "accessors": 22
+      },
+      "deliverSha256": "faf3475cc55f294dd70276b1e2f57122bbf8965ebb1e7b43ccf03e1470f86ace",
+      "deliverSize": 29324,
+      "adaptation": null
+    },
+    "blender": {
+      "slug": "terminal-de-estacao",
+      "meshObjects": 1,
+      "triangles": 328,
+      "bounds": [
+        [
+          -0.3799999952316284,
+          -0.4000000059604645,
+          0.0
+        ],
+        [
+          0.3799999952316284,
+          0.30000001192092896,
+          1.4299999475479126
+        ]
+      ],
+      "dimensions": [
+        0.7599999904632568,
+        0.7000000178813934,
+        1.4299999475479126
+      ],
+      "worldUnits": "Blender import world units; verify Studio scale, not a scale certification",
+      "degenerateTriangles": 0,
+      "topology": [
+        {
+          "object": "control_terminal",
+          "boundaryOrNonManifoldEdges": 0,
+          "zeroAreaFacesAfterWeld": 0
+        }
+      ],
+      "blenderVersion": "4.3.2"
+    },
+    "membersSha256": {
+      "modelo.glb": "faf3475cc55f294dd70276b1e2f57122bbf8965ebb1e7b43ccf03e1470f86ace",
+      "LICENSE.txt": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "AVISO-ORIGINAL.txt": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "manifesto.json": "2da559928e85398d1cdff1bc92fd6e5e6a9598b5422cf93a81b1f1f358c484af",
+      "CREDITOS.txt": "9852e011b416924d74b16455e85c931864724a2306c62d2035ce5d2efe95b710",
+      "LEIA-ME.txt": "d521003a055a520b8483f859829b1aca2a4b162db21a4643b4d2740680903a20"
+    }
+  },
+  {
+    "slug": "prop-civil-repetidor-espacial",
+    "title": "Antena repetidora espacial",
+    "category": "3d",
+    "family": "orbital",
+    "author": "polyhangar",
+    "sourceUrl": "https://polyhangar.itch.io/orbital-utility-low-poly-sci-fi-props-cc0",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "file": "/assets/files/props-civis-casa-orbita/prop-civil-repetidor-espacial.zip",
+    "bytes": 13642,
+    "sha256": "1b8e616e5408687bff57736c3f5cee58f71341d3323288575675d38c97af4a01",
+    "preview": "/assets/files/props-civis-casa-orbita/prop-civil-repetidor-espacial.webp",
+    "previewSha256": "4e4dfbc263454918a6c4aa66b69c30a2b78526370c7f41700eb489a89dd0089b",
+    "source": {
+      "family": "orbital",
+      "author": "polyhangar",
+      "url": "https://polyhangar.itch.io/orbital-utility-low-poly-sci-fi-props-cc0",
+      "archive": "Polyhangar_01_SciFi_Props_CC0.zip",
+      "archiveSha256": "62b550267733cc67d0ac1592a0e4bcf1dfc3dbeb612cbb6f618d24e64996eec0",
+      "archiveBytes": 2642158,
+      "sourcePath": "Polyhangar_01_SciFi_Props/glb/relay_antenna.glb",
+      "sha256": "04a6a10a00005b918599a2e1bb7c5038b53a91e631387fd3f061969e9f127628",
+      "size": 35924,
+      "slug": "repetidor-espacial",
+      "title": "Antena repetidora espacial",
+      "description": "Prop de comunicação de colônia fictícia com montante e faces planas.",
+      "licenseNoticeSha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "licenseNoticePath": "Polyhangar_01_SciFi_Props/LICENSE.txt",
+      "glb": {
+        "primitiveTriangleCounts": [
+          44,
+          56,
+          28,
+          36,
+          264
+        ],
+        "triangles": 428,
+        "textureCount": 0,
+        "materialCount": 5,
+        "extensionsUsed": [],
+        "binaryBytes": 30984,
+        "accessors": 20
+      },
+      "deliverSha256": "04a6a10a00005b918599a2e1bb7c5038b53a91e631387fd3f061969e9f127628",
+      "deliverSize": 35924,
+      "adaptation": null
+    },
+    "blender": {
+      "slug": "repetidor-espacial",
+      "meshObjects": 1,
+      "triangles": 428,
+      "bounds": [
+        [
+          -0.45250001549720764,
+          -0.3499999940395355,
+          0.0
+        ],
+        [
+          0.45250001549720764,
+          0.3499999940395355,
+          1.9499999284744263
+        ]
+      ],
+      "dimensions": [
+        0.9050000309944153,
+        0.699999988079071,
+        1.9499999284744263
+      ],
+      "worldUnits": "Blender import world units; verify Studio scale, not a scale certification",
+      "degenerateTriangles": 0,
+      "topology": [
+        {
+          "object": "relay_antenna",
+          "boundaryOrNonManifoldEdges": 0,
+          "zeroAreaFacesAfterWeld": 0
+        }
+      ],
+      "blenderVersion": "4.3.2"
+    },
+    "membersSha256": {
+      "modelo.glb": "04a6a10a00005b918599a2e1bb7c5038b53a91e631387fd3f061969e9f127628",
+      "LICENSE.txt": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "AVISO-ORIGINAL.txt": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "manifesto.json": "874a6c8582eed34a5dd7247a0077ea1ae40840c7c324716811ca221ac67711db",
+      "CREDITOS.txt": "3fcc8cfbe35f30facd90c62b3f74c7b3e942b7f2e32482d2715323eb1415e6e6",
+      "LEIA-ME.txt": "635a144581175002272e9a1be60c4b9655cc1018b6db30b5bf7e96575553777b"
+    }
+  },
+  {
+    "slug": "prop-civil-ventilacao-orbital",
+    "title": "Unidade de ventilação orbital",
+    "category": "3d",
+    "family": "orbital",
+    "author": "polyhangar",
+    "sourceUrl": "https://polyhangar.itch.io/orbital-utility-low-poly-sci-fi-props-cc0",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "file": "/assets/files/props-civis-casa-orbita/prop-civil-ventilacao-orbital.zip",
+    "bytes": 12173,
+    "sha256": "267008c61853f60be7e18b2505cef7a71b300841fb80097086e01e782f86e424",
+    "preview": "/assets/files/props-civis-casa-orbita/prop-civil-ventilacao-orbital.webp",
+    "previewSha256": "053168f9bf297f43bfdc7bc74bb286a661bbfa3cc903034a68c7599cb55cae27",
+    "source": {
+      "family": "orbital",
+      "author": "polyhangar",
+      "url": "https://polyhangar.itch.io/orbital-utility-low-poly-sci-fi-props-cc0",
+      "archive": "Polyhangar_01_SciFi_Props_CC0.zip",
+      "archiveSha256": "62b550267733cc67d0ac1592a0e4bcf1dfc3dbeb612cbb6f618d24e64996eec0",
+      "archiveBytes": 2642158,
+      "sourcePath": "Polyhangar_01_SciFi_Props/glb/ventilation_unit.glb",
+      "sha256": "97c01a877570348d108ab2c6fde22a8b6fb84dbb5d65209d83d72d7ac75096f3",
+      "size": 25924,
+      "slug": "ventilacao-orbital",
+      "title": "Unidade de ventilação orbital",
+      "description": "Instalação de ambientação para passagens técnicas de colônias fictícias.",
+      "licenseNoticeSha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "licenseNoticePath": "Polyhangar_01_SciFi_Props/LICENSE.txt",
+      "glb": {
+        "primitiveTriangleCounts": [
+          44,
+          44,
+          48,
+          88,
+          44,
+          12
+        ],
+        "triangles": 280,
+        "textureCount": 0,
+        "materialCount": 6,
+        "extensionsUsed": [],
+        "binaryBytes": 20352,
+        "accessors": 22
+      },
+      "deliverSha256": "97c01a877570348d108ab2c6fde22a8b6fb84dbb5d65209d83d72d7ac75096f3",
+      "deliverSize": 25924,
+      "adaptation": null
+    },
+    "blender": {
+      "slug": "ventilacao-orbital",
+      "meshObjects": 1,
+      "triangles": 280,
+      "bounds": [
+        [
+          -0.5,
+          -0.4150000214576721,
+          0.0
+        ],
+        [
+          0.5,
+          0.3199999928474426,
+          0.8199999928474426
+        ]
+      ],
+      "dimensions": [
+        1.0,
+        0.7350000143051147,
+        0.8199999928474426
+      ],
+      "worldUnits": "Blender import world units; verify Studio scale, not a scale certification",
+      "degenerateTriangles": 0,
+      "topology": [
+        {
+          "object": "ventilation_unit",
+          "boundaryOrNonManifoldEdges": 0,
+          "zeroAreaFacesAfterWeld": 0
+        }
+      ],
+      "blenderVersion": "4.3.2"
+    },
+    "membersSha256": {
+      "modelo.glb": "97c01a877570348d108ab2c6fde22a8b6fb84dbb5d65209d83d72d7ac75096f3",
+      "LICENSE.txt": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "AVISO-ORIGINAL.txt": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "manifesto.json": "ccf9d8be503e6df03b707cfa4afb06c07561d8286de1aa671b3dc79b5d738829",
+      "CREDITOS.txt": "f50d9c6ed798d5642c507d499c72cd987aa51c090cc329a3d4cab7362fe0f8c7",
+      "LEIA-ME.txt": "73b738596f6be4e8676f59a6d1c2e1d6b39321e168c57b7301ceeedce31a20a7"
+    }
+  },
+  {
+    "slug": "prop-civil-bateria-estacao",
+    "title": "Bateria de estação orbital",
+    "category": "3d",
+    "family": "orbital",
+    "author": "polyhangar",
+    "sourceUrl": "https://polyhangar.itch.io/orbital-utility-low-poly-sci-fi-props-cc0",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "file": "/assets/files/props-civis-casa-orbita/prop-civil-bateria-estacao.zip",
+    "bytes": 12654,
+    "sha256": "0013bc7f0334b73021aa23082ff2892c3b3e8d203aa90c08cf83bfb716d387c0",
+    "preview": "/assets/files/props-civis-casa-orbita/prop-civil-bateria-estacao.webp",
+    "previewSha256": "a4cb379ea5017ba8d56898900aed03f09e5676d2bca4e7cbf6ae4f28d4062f37",
+    "source": {
+      "family": "orbital",
+      "author": "polyhangar",
+      "url": "https://polyhangar.itch.io/orbital-utility-low-poly-sci-fi-props-cc0",
+      "archive": "Polyhangar_01_SciFi_Props_CC0.zip",
+      "archiveSha256": "62b550267733cc67d0ac1592a0e4bcf1dfc3dbeb612cbb6f618d24e64996eec0",
+      "archiveBytes": 2642158,
+      "sourcePath": "Polyhangar_01_SciFi_Props/glb/power_battery.glb",
+      "sha256": "21d30ca97e1a04d6e7e091f95b40225eb08bf2cf761d1839bd3c20f4ca8994b3",
+      "size": 27724,
+      "slug": "bateria-estacao",
+      "title": "Bateria de estação orbital",
+      "description": "Prop estático de alimentação cenográfica para uma colônia espacial civil.",
+      "licenseNoticeSha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "licenseNoticePath": "Polyhangar_01_SciFi_Props/LICENSE.txt",
+      "glb": {
+        "primitiveTriangleCounts": [
+          44,
+          88,
+          88,
+          48,
+          56
+        ],
+        "triangles": 324,
+        "textureCount": 0,
+        "materialCount": 5,
+        "extensionsUsed": [],
+        "binaryBytes": 22920,
+        "accessors": 19
+      },
+      "deliverSha256": "21d30ca97e1a04d6e7e091f95b40225eb08bf2cf761d1839bd3c20f4ca8994b3",
+      "deliverSize": 27724,
+      "adaptation": null
+    },
+    "blender": {
+      "slug": "bateria-estacao",
+      "meshObjects": 1,
+      "triangles": 324,
+      "bounds": [
+        [
+          -0.30000001192092896,
+          -0.28300002217292786,
+          0.0
+        ],
+        [
+          0.30000001192092896,
+          0.24500000476837158,
+          0.8700000047683716
+        ]
+      ],
+      "dimensions": [
+        0.6000000238418579,
+        0.5280000269412994,
+        0.8700000047683716
+      ],
+      "worldUnits": "Blender import world units; verify Studio scale, not a scale certification",
+      "degenerateTriangles": 0,
+      "topology": [
+        {
+          "object": "power_battery",
+          "boundaryOrNonManifoldEdges": 0,
+          "zeroAreaFacesAfterWeld": 0
+        }
+      ],
+      "blenderVersion": "4.3.2"
+    },
+    "membersSha256": {
+      "modelo.glb": "21d30ca97e1a04d6e7e091f95b40225eb08bf2cf761d1839bd3c20f4ca8994b3",
+      "LICENSE.txt": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "AVISO-ORIGINAL.txt": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "manifesto.json": "a75b088fc2d585f9394bc959dc6e0e6812795c412226e3c1818047074504e04c",
+      "CREDITOS.txt": "24ce96fbc614d7fc9195be18734d038bb544c44345750bd2442f27b49d5ccf14",
+      "LEIA-ME.txt": "8f3be6672aa5945a5b809b722ac7271d6f13cd9853fd790c65ac5f533fcef858"
+    }
+  }
+]

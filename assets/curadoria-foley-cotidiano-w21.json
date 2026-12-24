@@ -1,0 +1,294 @@
+{
+  "schemaVersion": 1,
+  "verification": {
+    "baseline": "bccdf79217b1eea6fc08f8084c27d9c8cbd0428b",
+    "sfxCatalogRows": 241,
+    "historyDecoded": 167,
+    "method": "SHA-256 dos originais, PCM mono 16 kHz, duração, envelope temporal RMS e bandas espectrais; somente as amostras locais decodificadas entram na comparação acústica. Não é identificação universal.",
+    "rawMedia": "Originais OGG completos obtidos nos sites dos autores. Nenhuma edição ou conversão. O grampeador reúne dois acionamentos, mas conta uma vez.",
+    "studio": "Estrutura, canais, taxa de amostragem, duração, tamanho e decodificação verificados. Sem AssetId, upload ou teste no Studio.",
+    "legalEvidenceSHA256": "7c552b4bca13239f092bb4ab51ed314fadc1848d3a03b8e094f4c275e98dbafe"
+  },
+  "items": [
+    {
+      "slug": "foley-cotidiano-galo",
+      "title": "Canto isolado de galo",
+      "tag": "fazenda",
+      "usage": "Marcar o amanhecer no galinheiro, sem manter a gravação em loop.",
+      "originalTitle": "Cock Song #1",
+      "author": "Joseph Sardin",
+      "authorUrl": "https://bigsoundbank.com/",
+      "source": "https://bigsoundbank.com/cock-song-1-s0440.html",
+      "sourceMedia": "https://bigsoundbank.com/UPLOAD/ogg/0440.ogg",
+      "license": "CC0-1.0",
+      "licenseEvidence": "https://bigsoundbank.com/licenses.html",
+      "pageSha256": "f2be08813530b4be7bd27093127246ebedce42c36229cc97814fae1eb894ec70",
+      "sha256": "a34aac52d670b238d058cbaeedb1c265e94289b16be4049449fce2b07eeed82d",
+      "bytes": 60449,
+      "path": "/assets/files/foley-cotidiano-w21/foley-cotidiano-galo.ogg",
+      "duration": 2.2726875,
+      "pcm16kSha256": "c112662fbc0dd39d4ae3c28c2920542bd99203079e2c41eca144381a47904859",
+      "nearest": [
+        [
+          0.7748,
+          "oculus-sfx-cavalo"
+        ],
+        [
+          0.7745,
+          "garsipal-escape-vapor"
+        ],
+        [
+          0.6296,
+          "wyzowl-sfx-riser-2s-soft"
+        ]
+      ],
+      "rate": 44100,
+      "channels": 1
+    },
+    {
+      "slug": "foley-cotidiano-jumento",
+      "title": "Zurro de jumento imitado com a voz",
+      "tag": "fazenda",
+      "usage": "Dar voz a um jumento de transporte com uma imitação humana estilizada, não uma gravação do animal.",
+      "originalTitle": "Donkey bray",
+      "author": "StarNinjas",
+      "authorUrl": "https://opengameart.org/users/starninjas",
+      "source": "https://opengameart.org/content/donkey-bray",
+      "sourceMedia": "https://opengameart.org/sites/default/files/donkey_bray_-_starninjas_0.ogg",
+      "license": "CC0-1.0",
+      "licenseEvidence": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "pageSha256": "42460e5c19bb1a48c1134ff8d86712eda6653c79511cafb3405b01fdf075ee68",
+      "sha256": "c8f7a17364cf7bdc340edd4dffbb6d977dee7f3d03f3456e4c70c41b92bc952e",
+      "bytes": 27487,
+      "path": "/assets/files/foley-cotidiano-w21/foley-cotidiano-jumento.ogg",
+      "duration": 1.8100625,
+      "pcm16kSha256": "8630685fee0216632b06d09e31ad446e91724bab71c709f859c681f5d986c425",
+      "nearest": [
+        [
+          0.7648,
+          "oga-objetos-civis-raios-bicicleta"
+        ],
+        [
+          0.7254,
+          "oga-objetos-civis-gongo"
+        ],
+        [
+          0.7138,
+          "wyzowl-sfx-appear-materialise"
+        ]
+      ],
+      "rate": 44100,
+      "channels": 2
+    },
+    {
+      "slug": "foley-cotidiano-golfe",
+      "title": "Tacada de golfe com taco de madeira",
+      "tag": "esporte",
+      "usage": "Sincronizar a passagem do taco com a animação de um minigame de golfe.",
+      "originalTitle": "Golf swing, with a wooden club",
+      "author": "Joseph Sardin",
+      "authorUrl": "https://bigsoundbank.com/",
+      "source": "https://bigsoundbank.com/golf-swing-with-a-wooden-club-s0455.html",
+      "sourceMedia": "https://bigsoundbank.com/UPLOAD/ogg/0455.ogg",
+      "license": "CC0-1.0",
+      "licenseEvidence": "https://bigsoundbank.com/licenses.html",
+      "pageSha256": "3c68d1397ec9663d3e7e1d7ffae845f84f44365bc44ea8161870aaacc6194ce9",
+      "sha256": "96c0a4b7e79632f0d9c35887796e923cbf85cd49d364a74fc4515574a0e4d003",
+      "bytes": 23871,
+      "path": "/assets/files/foley-cotidiano-w21/foley-cotidiano-golfe.ogg",
+      "duration": 10.464,
+      "pcm16kSha256": "c215ebffcb105c4c1727fe253a74c6e839dd8c974b03267c077c7cbe84dab2c7",
+      "nearest": [
+        [
+          0.4946,
+          "foleykit-nature-blizzard"
+        ],
+        [
+          0.4142,
+          "foleykit-nature-bonfire"
+        ],
+        [
+          0.4112,
+          "bigsoundbank-sfx-serrote-madeira"
+        ]
+      ],
+      "rate": 48000,
+      "channels": 1
+    },
+    {
+      "slug": "foley-cotidiano-impressora",
+      "title": "Impressora a jato de tinta",
+      "tag": "escritório",
+      "usage": "Sonorizar uma impressora em funcionamento em um simulador de escritório.",
+      "originalTitle": "Inkjet printer",
+      "author": "Joseph Sardin",
+      "authorUrl": "https://bigsoundbank.com/",
+      "source": "https://bigsoundbank.com/inkjet-printer-s0169.html",
+      "sourceMedia": "https://bigsoundbank.com/UPLOAD/ogg/0169.ogg",
+      "license": "CC0-1.0",
+      "licenseEvidence": "https://bigsoundbank.com/licenses.html",
+      "pageSha256": "85a63a2d890feae264eb0d66e5120476ee18680050ed08a247264e0e435d272e",
+      "sha256": "21d2d84ef0ed7475010f57f52598b115894d703668e9ae78419ecb8d5985f8a1",
+      "bytes": 533891,
+      "path": "/assets/files/foley-cotidiano-w21/foley-cotidiano-impressora.ogg",
+      "duration": 18.9388125,
+      "pcm16kSha256": "47661966e6e3360d2ef48463e58c9dd82ff03a423a37a00813d695ac983ade26",
+      "nearest": [
+        [
+          0.6509,
+          "foleykit-nature-beach-night"
+        ],
+        [
+          0.5934,
+          "fantasia-interface-sfx-rio-corrente"
+        ],
+        [
+          0.5349,
+          "oga-audio-chuva-janela"
+        ]
+      ],
+      "rate": 44100,
+      "channels": 1
+    },
+    {
+      "slug": "foley-cotidiano-scanner",
+      "title": "Digitalização rápida de documento",
+      "tag": "escritório",
+      "usage": "Associar a varredura do carro de leitura à animação de um scanner de mesa.",
+      "originalTitle": "Scanner, fast",
+      "author": "Joseph Sardin",
+      "authorUrl": "https://bigsoundbank.com/",
+      "source": "https://bigsoundbank.com/scanner-fast-s1414.html",
+      "sourceMedia": "https://bigsoundbank.com/UPLOAD/ogg/1414.ogg",
+      "license": "CC0-1.0",
+      "licenseEvidence": "https://bigsoundbank.com/licenses.html",
+      "pageSha256": "32c074610132e8f6c628e9adeb8d95ec685543d04122465d8876286975043d72",
+      "sha256": "b296c507b91c28911be13d2ff5cb99cdbf4f7d081b1c8651d539bddad18754ad",
+      "bytes": 227488,
+      "path": "/assets/files/foley-cotidiano-w21/foley-cotidiano-scanner.ogg",
+      "duration": 7.4473125,
+      "pcm16kSha256": "188a98c39c8834ec210155db9ca094b720df02ddca839d4d5b6d02751773763b",
+      "nearest": [
+        [
+          0.7044,
+          "oga-objetos-civis-relogio-tique-taque"
+        ],
+        [
+          0.6643,
+          "kenney-racing-sfx"
+        ],
+        [
+          0.6465,
+          "garsipal-energia-eletrica"
+        ]
+      ],
+      "rate": 48000,
+      "channels": 1
+    },
+    {
+      "slug": "foley-cotidiano-grampeador",
+      "title": "Grampeador de escritório: dois acionamentos",
+      "tag": "escritório",
+      "usage": "Recortar o acionamento lento ou rápido conforme o gesto do personagem; os dois contam como um item.",
+      "originalTitle": "Office stapler",
+      "author": "Joseph Sardin",
+      "authorUrl": "https://bigsoundbank.com/",
+      "source": "https://bigsoundbank.com/stapler-s0009.html",
+      "sourceMedia": "https://bigsoundbank.com/UPLOAD/ogg/0009.ogg",
+      "license": "CC0-1.0",
+      "licenseEvidence": "https://bigsoundbank.com/licenses.html",
+      "pageSha256": "269e2ae1f52003c5660b8c3a7b87cc2a715135786a27c694ecb7539ffbaf654a",
+      "sha256": "d5e81b77b519371d7d8f7ac786cb53397cfa2650d60d48102bd478519723e8db",
+      "bytes": 91317,
+      "path": "/assets/files/foley-cotidiano-w21/foley-cotidiano-grampeador.ogg",
+      "duration": 4.258,
+      "pcm16kSha256": "77238e603bb0dd5cdd91b2e3662dc12fe11b71841c91b871495d4e4ddd7d6c24",
+      "nearest": [
+        [
+          0.5216,
+          "oculus-sfx-galinha"
+        ],
+        [
+          0.3905,
+          "oculus-sfx-lenha-rangendo"
+        ],
+        [
+          0.3695,
+          "foleykit-nature-big-splash"
+        ]
+      ],
+      "rate": 44100,
+      "channels": 1
+    },
+    {
+      "slug": "foley-cotidiano-filme-35mm",
+      "title": "Rebobinadeira de filme 35 mm",
+      "tag": "cinema",
+      "usage": "Ambientar a cabine de projeção durante a aceleração da bobina no retorno do filme.",
+      "originalTitle": "Rewind 35mm film #2",
+      "author": "Joseph Sardin",
+      "authorUrl": "https://bigsoundbank.com/",
+      "source": "https://bigsoundbank.com/rewind-35mm-film-2-s0075.html",
+      "sourceMedia": "https://bigsoundbank.com/UPLOAD/ogg/0075.ogg",
+      "license": "CC0-1.0",
+      "licenseEvidence": "https://bigsoundbank.com/licenses.html",
+      "pageSha256": "aac0c9c02bf18e0c477bccf37437bd2a3d0521ce272e2dbd674614b743986330",
+      "sha256": "1801a8fffee92efa264be40dab0880240ad73d9edc115e8e1b14cdbfc1e098d4",
+      "bytes": 470619,
+      "path": "/assets/files/foley-cotidiano-w21/foley-cotidiano-filme-35mm.ogg",
+      "duration": 51.0135625,
+      "pcm16kSha256": "830ca16c9a8899ed9add06b61a1c744fa640cbfc82fc2c4c20305ed0fdeeaebe",
+      "nearest": [
+        [
+          0.6884,
+          "garsipal-ambiente-inquietante"
+        ],
+        [
+          0.6382,
+          "bigsoundbank-sfx-irrigacao-rotativa"
+        ],
+        [
+          0.6158,
+          "bigsoundbank-sfx-locomotiva-vapor"
+        ]
+      ],
+      "rate": 48000,
+      "channels": 1
+    },
+    {
+      "slug": "foley-cotidiano-torneira",
+      "title": "Torneira com água corrente",
+      "tag": "cozinha",
+      "usage": "Disparar o efeito durante a interação com uma pia.",
+      "originalTitle": "Faucet",
+      "author": "Joseph Sardin",
+      "authorUrl": "https://bigsoundbank.com/",
+      "source": "https://bigsoundbank.com/faucet-s0042.html",
+      "sourceMedia": "https://bigsoundbank.com/UPLOAD/ogg/0042.ogg",
+      "license": "CC0-1.0",
+      "licenseEvidence": "https://bigsoundbank.com/licenses.html",
+      "pageSha256": "b62eddf45319bacfdb12a959ede855058e223c2f4d2b04e1d2134e293dad6569",
+      "sha256": "723ddd3b58dd630cefdb6b579a21ee13cb0ffe11497252c099c69fd67aff3880",
+      "bytes": 210449,
+      "path": "/assets/files/foley-cotidiano-w21/foley-cotidiano-torneira.ogg",
+      "duration": 7.3143125,
+      "pcm16kSha256": "d1faf40bbc1cf2f903711c761686113b6c0cd6c6c698f6c96ecb62269ed30975",
+      "nearest": [
+        [
+          0.8731,
+          "bigsoundbank-sfx-frigideira-oleo"
+        ],
+        [
+          0.7805,
+          "garsipal-energia-eletrica"
+        ],
+        [
+          0.6924,
+          "oga-objetos-civis-descarga-banheiro"
+        ]
+      ],
+      "rate": 44100,
+      "channels": 1
+    }
+  ]
+}

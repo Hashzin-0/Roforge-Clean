@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "items": [
+    {
+      "slug": "oga-trilha-cozy-puzzle-title",
+      "title": "Cozy Puzzle Title",
+      "author": "MintoDog",
+      "authorUrl": "https://opengameart.org/users/mintodog",
+      "style": "quebra-cabeça",
+      "usage": "Receba o jogador numa sala de seleção de quebra-cabeças, antes de iniciar a rodada.",
+      "source": "https://opengameart.org/content/cozy-puzzle-title",
+      "sourceMedia": "https://opengameart.org/sites/default/files/cozy_puzzle_title_bpm95_0.ogg",
+      "license": "CC0-1.0",
+      "licenseEvidence": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sha256": "7876ee29cc5ddbe2442683e989e10e8f6d1526ddd45f5a58d02b8670df3949ec",
+      "pageSha256": "febfbe0b5dd9bb125fc1d90a36aa340448da46a23582e4a9c6b5a1010c06c282",
+      "channels": 2,
+      "rate": 44100,
+      "format": "OGG",
+      "codec": "vorbis",
+      "duration": 60.631587,
+      "bytes": 2087338,
+      "fingerprintFrames": 468,
+      "fingerprintSha256": "54389998d65c6fc23d22156a84bebc58f748306fe5a09dc123cfcea869b9f006",
+      "nearest": [
+        {
+          "slug": "ambient-chip-menu-retro",
+          "similarity": 0.60893,
+          "frameOffset": -58,
+          "frames": 70
+        },
+        {
+          "slug": "abstraction-trilha-4e6836606331",
+          "similarity": 0.58509,
+          "frameOffset": 560,
+          "frames": 148
+        },
+        {
+          "slug": "ambient-chip-fase-escalada",
+          "similarity": 0.57919,
+          "frameOffset": 375,
+          "frames": 191
+        },
+        {
+          "slug": "ambient-chip-fase-acao",
+          "similarity": 0.57216,
+          "frameOffset": -261,
+          "frames": 207
+        }
+      ],
+      "path": "/assets/files/oga-trilhas-game-quebra-cabeca-cozinha/oga-trilha-cozy-puzzle-title.ogg"
+    },
+    {
+      "slug": "oga-trilha-catchy-swing",
+      "title": "Catchy Swing",
+      "author": "Doge",
+      "authorUrl": "https://opengameart.org/users/doge",
+      "style": "swing",
+      "usage": "Use o balanço do sax, baixo e bateria em minijogos cooperativos de cozinha.",
+      "source": "https://opengameart.org/content/catchy-swing",
+      "sourceMedia": "https://opengameart.org/sites/default/files/catchyswing.ogg",
+      "license": "CC0-1.0",
+      "licenseEvidence": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sha256": "ff9d565c27bf1075bd447e33c1943814b8b6d3c99166c48e851e20d3d7f83c0e",
+      "pageSha256": "ff840caea9e0a195e0872aaed2b3c5dfc53367eb3fe27c9dda2305587429d5db",
+      "channels": 2,
+      "rate": 44100,
+      "format": "OGG",
+      "codec": "vorbis",
+      "duration": 60.0,
+      "bytes": 1096963,
+      "fingerprintFrames": 463,
+      "fingerprintSha256": "5ed08c48833c943f447fcdbd0bae81672359a431f80e1e40b9e5d2f8404c4206",
+      "nearest": [
+        {
+          "slug": "comigo-sweettalk",
+          "similarity": 0.59339,
+          "frameOffset": -375,
+          "frames": 88
+        },
+        {
+          "slug": "fma-temas-john-bartmann-gameshow-brazz",
+          "similarity": 0.5788,
+          "frameOffset": -254,
+          "frames": 209
+        },
+        {
+          "slug": "beatscribe-flauta",
+          "similarity": 0.57734,
+          "frameOffset": -196,
+          "frames": 40
+        },
+        {
+          "slug": "comigo-spacerangers",
+          "similarity": 0.57607,
+          "frameOffset": -173,
+          "frames": 76
+        }
+      ],
+      "path": "/assets/files/oga-trilhas-game-quebra-cabeca-cozinha/oga-trilha-catchy-swing.ogg"
+    }
+  ],
+  "dedup": {
+    "catalogHead": "bfafa071356c88d66d20391b4f38cd09d2627a68",
+    "catalogMusicRows": 96,
+    "fingerprintedRows": 88,
+    "referenceFingerprints": 88,
+    "checkedNewTracks": 7,
+    "sameSource": false,
+    "method": "Fonte, título, compositor e composição conferidos. SHA-256 integral e Chromaprint/FFmpeg, alinhamento com busca de deslocamento e janelas de coincidência de pelo menos 32 frames; compara gravações disponíveis, não todo arranjo, remix ou reinterpretação.",
+    "threshold": 0.82
+  },
+  "roblox": {
+    "documentation": "https://create.roblox.com/docs/pt-br/audio/assets",
+    "upload": false,
+    "studioPlaytest": false,
+    "media": "Originais OGG/MP3, sem modificação; validação de faixas inteiras e downloads."
+  }
+}

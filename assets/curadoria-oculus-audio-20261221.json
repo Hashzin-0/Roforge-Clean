@@ -1,0 +1,1022 @@
+[
+  {
+    "slug": "oculus-sfx-floresta-noturna",
+    "category": "sfx",
+    "group": "amb",
+    "author": "Oculus VR, LLC",
+    "sourceUrl": "https://github.com/facebookincubator/Meta-open-sound/blob/514c926efecdb3c7812bf00eedf8e5c8d61dd681/corpora/oculus-audio-pack/ogg/AMBForst_Night_LOOP_01.ogg",
+    "originalCollectionUrl": "https://developers.meta.com/vr/downloads/package/oculus-audio-pack-1/",
+    "sourceCommit": "514c926efecdb3c7812bf00eedf8e5c8d61dd681",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "licenseSha256": "9e5f1b3c610b9c2da5c313bf81d577a7d1acec686bdb0384edefa6df0f90cd94",
+    "attributionSha256": "e57c6442cee8d9f249f2ec85c5ad26f7152d853045d2c5b6977b328b6a0b529d",
+    "file": "/assets/files/oculus-audio-curado/oculus-sfx-floresta-noturna.zip",
+    "bytes": 909347,
+    "sha256": "b3d2f2d7681f8383e3cecc8068cb53c1e0435b60a20cddce18922dc12dfc1cd4",
+    "parts": [
+      {
+        "sourcePath": "ogg/AMBForst_Night_LOOP_01.ogg",
+        "indexPath": "index/AMB.json",
+        "originalName": "ambient_night",
+        "bytes": 903958,
+        "sha256": "ff62723c83eececdd4fc3c4707a7e35d4216d1fda84a07718464fa8f5d56d461",
+        "pcmSha256": "4f9c44526ca5831d86055d8fc369a8368ff86fd14dd2815b74091508913c5b2c",
+        "sampleRate": 48000,
+        "channels": 2,
+        "seconds": 45.052,
+        "loop": true
+      }
+    ]
+  },
+  {
+    "slug": "oculus-sfx-submerso",
+    "category": "sfx",
+    "group": "amb",
+    "author": "Oculus VR, LLC",
+    "sourceUrl": "https://github.com/facebookincubator/Meta-open-sound/blob/514c926efecdb3c7812bf00eedf8e5c8d61dd681/corpora/oculus-audio-pack/ogg/AMBUndwtr_Underwater_LOOP_01.ogg",
+    "originalCollectionUrl": "https://developers.meta.com/vr/downloads/package/oculus-audio-pack-1/",
+    "sourceCommit": "514c926efecdb3c7812bf00eedf8e5c8d61dd681",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "licenseSha256": "9e5f1b3c610b9c2da5c313bf81d577a7d1acec686bdb0384edefa6df0f90cd94",
+    "attributionSha256": "e57c6442cee8d9f249f2ec85c5ad26f7152d853045d2c5b6977b328b6a0b529d",
+    "file": "/assets/files/oculus-audio-curado/oculus-sfx-submerso.zip",
+    "bytes": 585930,
+    "sha256": "81a231b95fb71931664ca90a5710139a6908cb83f81cffd38915fccab0a0832e",
+    "parts": [
+      {
+        "sourcePath": "ogg/AMBUndwtr_Underwater_LOOP_01.ogg",
+        "indexPath": "index/AMB.json",
+        "originalName": "ambient_water_underwater",
+        "bytes": 588117,
+        "sha256": "63cd805c8069915a5d02dae636912d06d0e4d8acb23fea2df1ba3d89e5ce9833",
+        "pcmSha256": "796a8845c5569acf002aa684c04b24b28de42812c7b734cdf65f5e3441b786d7",
+        "sampleRate": 48000,
+        "channels": 2,
+        "seconds": 45.0,
+        "loop": true
+      }
+    ]
+  },
+  {
+    "slug": "oculus-sfx-ventilador",
+    "category": "sfx",
+    "group": "amb",
+    "author": "Oculus VR, LLC",
+    "sourceUrl": "https://github.com/facebookincubator/Meta-open-sound/blob/514c926efecdb3c7812bf00eedf8e5c8d61dd681/corpora/oculus-audio-pack/ogg/MACHFan_Fan_LOOP_01.ogg",
+    "originalCollectionUrl": "https://developers.meta.com/vr/downloads/package/oculus-audio-pack-1/",
+    "sourceCommit": "514c926efecdb3c7812bf00eedf8e5c8d61dd681",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "licenseSha256": "9e5f1b3c610b9c2da5c313bf81d577a7d1acec686bdb0384edefa6df0f90cd94",
+    "attributionSha256": "e57c6442cee8d9f249f2ec85c5ad26f7152d853045d2c5b6977b328b6a0b529d",
+    "file": "/assets/files/oculus-audio-curado/oculus-sfx-ventilador.zip",
+    "bytes": 150076,
+    "sha256": "cf970182dc106f63928e842f669dfc2b3c5fd45e80e2ab51247f725810cda3c9",
+    "parts": [
+      {
+        "sourcePath": "ogg/MACHFan_Fan_LOOP_01.ogg",
+        "indexPath": "index/MACH.json",
+        "originalName": "indoor_fan",
+        "bytes": 144317,
+        "sha256": "8b9526836674e856966ded3a9973be6dca6cb99ecf6ef6b7f1c3f3800fe36dbd",
+        "pcmSha256": "d161ca1c92bff8c6c787873c8ba03fc226cf35a256f57bd4daa5b5b44268b9a8",
+        "sampleRate": 48000,
+        "channels": 1,
+        "seconds": 15.0,
+        "loop": true
+      }
+    ]
+  },
+  {
+    "slug": "oculus-sfx-cao",
+    "category": "sfx",
+    "group": "animal",
+    "author": "Oculus VR, LLC",
+    "sourceUrl": "https://github.com/facebookincubator/Meta-open-sound/blob/514c926efecdb3c7812bf00eedf8e5c8d61dd681/corpora/oculus-audio-pack/ogg/ANMLDog_DogBark_OS_01.ogg",
+    "originalCollectionUrl": "https://developers.meta.com/vr/downloads/package/oculus-audio-pack-1/",
+    "sourceCommit": "514c926efecdb3c7812bf00eedf8e5c8d61dd681",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "licenseSha256": "9e5f1b3c610b9c2da5c313bf81d577a7d1acec686bdb0384edefa6df0f90cd94",
+    "attributionSha256": "e57c6442cee8d9f249f2ec85c5ad26f7152d853045d2c5b6977b328b6a0b529d",
+    "file": "/assets/files/oculus-audio-curado/oculus-sfx-cao.zip",
+    "bytes": 14494,
+    "sha256": "a1f44bf2a05b1e765a01d9b975b93c4cfb60ec67d4f0b43e636c05036eaaf589",
+    "parts": [
+      {
+        "sourcePath": "ogg/ANMLDog_DogBark_OS_01.ogg",
+        "indexPath": "index/ANML.json",
+        "originalName": "voice_animal_dog_bark",
+        "bytes": 8245,
+        "sha256": "789f9fd6e3978669a89c36ac5504f1b99aba4a97f26548dead35a7cb86a5f67e",
+        "pcmSha256": "fa53749c9958d6afcb83424cab56f37492aba44353ce4f940bd64e7aa9961bac",
+        "sampleRate": 48000,
+        "channels": 1,
+        "seconds": 0.437,
+        "loop": false
+      }
+    ]
+  },
+  {
+    "slug": "oculus-sfx-cavalo",
+    "category": "sfx",
+    "group": "animal",
+    "author": "Oculus VR, LLC",
+    "sourceUrl": "https://github.com/facebookincubator/Meta-open-sound/blob/514c926efecdb3c7812bf00eedf8e5c8d61dd681/corpora/oculus-audio-pack/ogg/ANMLHors_HorseNeigh_OS_01.ogg",
+    "originalCollectionUrl": "https://developers.meta.com/vr/downloads/package/oculus-audio-pack-1/",
+    "sourceCommit": "514c926efecdb3c7812bf00eedf8e5c8d61dd681",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "licenseSha256": "9e5f1b3c610b9c2da5c313bf81d577a7d1acec686bdb0384edefa6df0f90cd94",
+    "attributionSha256": "e57c6442cee8d9f249f2ec85c5ad26f7152d853045d2c5b6977b328b6a0b529d",
+    "file": "/assets/files/oculus-audio-curado/oculus-sfx-cavalo.zip",
+    "bytes": 26508,
+    "sha256": "f20d55649e2ae3c9464715dcf9ffbb1525cf45cae18268d92303a6aaeefd5e4a",
+    "parts": [
+      {
+        "sourcePath": "ogg/ANMLHors_HorseNeigh_OS_01.ogg",
+        "indexPath": "index/ANML.json",
+        "originalName": "voice_horse_neigh",
+        "bytes": 20231,
+        "sha256": "6d1c58a9d0dcfb742d5981a4bb006caec1eb52d22c8ee16469244df54d89bf8d",
+        "pcmSha256": "07119e9c1bd834344ad3e7d88a0b4d5992524e34b712a4ec41973fa0fcdd08f8",
+        "sampleRate": 48000,
+        "channels": 1,
+        "seconds": 1.609,
+        "loop": false
+      }
+    ]
+  },
+  {
+    "slug": "oculus-sfx-ovelha",
+    "category": "sfx",
+    "group": "animal",
+    "author": "Oculus VR, LLC",
+    "sourceUrl": "https://github.com/facebookincubator/Meta-open-sound/blob/514c926efecdb3c7812bf00eedf8e5c8d61dd681/corpora/oculus-audio-pack/ogg/ANMLFarm_Sheep_OS_01.ogg",
+    "originalCollectionUrl": "https://developers.meta.com/vr/downloads/package/oculus-audio-pack-1/",
+    "sourceCommit": "514c926efecdb3c7812bf00eedf8e5c8d61dd681",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "licenseSha256": "9e5f1b3c610b9c2da5c313bf81d577a7d1acec686bdb0384edefa6df0f90cd94",
+    "attributionSha256": "e57c6442cee8d9f249f2ec85c5ad26f7152d853045d2c5b6977b328b6a0b529d",
+    "file": "/assets/files/oculus-audio-curado/oculus-sfx-ovelha.zip",
+    "bytes": 19688,
+    "sha256": "5c7750a7dc48be309c837f461043a1bdc20914efade7470cdf3f599537ff18bb",
+    "parts": [
+      {
+        "sourcePath": "ogg/ANMLFarm_Sheep_OS_01.ogg",
+        "indexPath": "index/ANML.json",
+        "originalName": "voice_animal_sheep",
+        "bytes": 13428,
+        "sha256": "cd0845099c86bb4719ba3fe584f4caa458c11ffd10b920ebdf3bc12ed0aa7ba3",
+        "pcmSha256": "4e094184a7b6c5ea4f3352f8c6fc2783645f6f74a22e11adf9a811322b300b85",
+        "sampleRate": 48000,
+        "channels": 1,
+        "seconds": 0.96,
+        "loop": false
+      }
+    ]
+  },
+  {
+    "slug": "oculus-sfx-pato",
+    "category": "sfx",
+    "group": "animal",
+    "author": "Oculus VR, LLC",
+    "sourceUrl": "https://github.com/facebookincubator/Meta-open-sound/blob/514c926efecdb3c7812bf00eedf8e5c8d61dd681/corpora/oculus-audio-pack/ogg/BIRDFowl_Duck_OS_01.ogg",
+    "originalCollectionUrl": "https://developers.meta.com/vr/downloads/package/oculus-audio-pack-1/",
+    "sourceCommit": "514c926efecdb3c7812bf00eedf8e5c8d61dd681",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "licenseSha256": "9e5f1b3c610b9c2da5c313bf81d577a7d1acec686bdb0384edefa6df0f90cd94",
+    "attributionSha256": "e57c6442cee8d9f249f2ec85c5ad26f7152d853045d2c5b6977b328b6a0b529d",
+    "file": "/assets/files/oculus-audio-curado/oculus-sfx-pato.zip",
+    "bytes": 37476,
+    "sha256": "bd24d05fa2f2e75e673dc59cf86224687e34252eab6b7bec100e5a18d0737a6c",
+    "parts": [
+      {
+        "sourcePath": "ogg/BIRDFowl_Duck_OS_01.ogg",
+        "indexPath": "index/BIRD.json",
+        "originalName": "voice_animal_duck",
+        "bytes": 31201,
+        "sha256": "57554b74e24d86d0f5c982b12f15d21112db65ac47cfb0b8b7cc4b901c91972c",
+        "pcmSha256": "238b6e177b4fdb2b72dd57ca4423cfd8fa83946d5030b54d632e13b9206574e4",
+        "sampleRate": 48000,
+        "channels": 1,
+        "seconds": 2.448,
+        "loop": false
+      }
+    ]
+  },
+  {
+    "slug": "oculus-sfx-galinha",
+    "category": "sfx",
+    "group": "animal",
+    "author": "Oculus VR, LLC",
+    "sourceUrl": "https://github.com/facebookincubator/Meta-open-sound/blob/514c926efecdb3c7812bf00eedf8e5c8d61dd681/corpora/oculus-audio-pack/ogg/BIRDFowl_Chicken_OS_01.ogg",
+    "originalCollectionUrl": "https://developers.meta.com/vr/downloads/package/oculus-audio-pack-1/",
+    "sourceCommit": "514c926efecdb3c7812bf00eedf8e5c8d61dd681",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "licenseSha256": "9e5f1b3c610b9c2da5c313bf81d577a7d1acec686bdb0384edefa6df0f90cd94",
+    "attributionSha256": "e57c6442cee8d9f249f2ec85c5ad26f7152d853045d2c5b6977b328b6a0b529d",
+    "file": "/assets/files/oculus-audio-curado/oculus-sfx-galinha.zip",
+    "bytes": 43992,
+    "sha256": "f790bf8832a8fdaa9421a1047af27322cf6b86a2eb8887cbd07cf4ca850053c2",
+    "parts": [
+      {
+        "sourcePath": "ogg/BIRDFowl_Chicken_OS_01.ogg",
+        "indexPath": "index/BIRD.json",
+        "originalName": "voice_animal_chicken",
+        "bytes": 37708,
+        "sha256": "a34441f0792e6eef21e8a8660fb39f0d96c5d780d8863509e67bbe0745be07c5",
+        "pcmSha256": "ba176cb8864ec10f3e70aed0339da0b1e6a63f328fd3597d9da29b989ddb7f4f",
+        "sampleRate": 48000,
+        "channels": 1,
+        "seconds": 3.331,
+        "loop": false
+      }
+    ]
+  },
+  {
+    "slug": "oculus-sfx-remo",
+    "category": "sfx",
+    "group": "interacao",
+    "author": "Oculus VR, LLC",
+    "sourceUrl": "https://github.com/facebookincubator/Meta-open-sound/blob/514c926efecdb3c7812bf00eedf8e5c8d61dd681/corpora/oculus-audio-pack/ogg/BOATRow_RowboatOarRowing_OS_01.ogg",
+    "originalCollectionUrl": "https://developers.meta.com/vr/downloads/package/oculus-audio-pack-1/",
+    "sourceCommit": "514c926efecdb3c7812bf00eedf8e5c8d61dd681",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "licenseSha256": "9e5f1b3c610b9c2da5c313bf81d577a7d1acec686bdb0384edefa6df0f90cd94",
+    "attributionSha256": "e57c6442cee8d9f249f2ec85c5ad26f7152d853045d2c5b6977b328b6a0b529d",
+    "file": "/assets/files/oculus-audio-curado/oculus-sfx-remo.zip",
+    "bytes": 48941,
+    "sha256": "74637b1c52b219489f4129ed0bdcc25a056220fbff08af33c9e1594431e7a999",
+    "parts": [
+      {
+        "sourcePath": "ogg/BOATRow_RowboatOarRowing_OS_01.ogg",
+        "indexPath": "index/BOAT.json",
+        "originalName": "ambient_rowboat_oar_rowing",
+        "bytes": 42631,
+        "sha256": "ce32c3214aa89215c91cadf63bd521700793e86a953330fb582c30db8801e970",
+        "pcmSha256": "e0be2732dee425f10fdf3e5892f1e21bc1be8d6b54ec6ff1879840295d7159c0",
+        "sampleRate": 48000,
+        "channels": 1,
+        "seconds": 3.111,
+        "loop": false
+      }
+    ]
+  },
+  {
+    "slug": "oculus-sfx-botao-mecanico",
+    "category": "sfx",
+    "group": "interacao",
+    "author": "Oculus VR, LLC",
+    "sourceUrl": "https://github.com/facebookincubator/Meta-open-sound/blob/514c926efecdb3c7812bf00eedf8e5c8d61dd681/corpora/oculus-audio-pack/index/MECH.json",
+    "originalCollectionUrl": "https://developers.meta.com/vr/downloads/package/oculus-audio-pack-1/",
+    "sourceCommit": "514c926efecdb3c7812bf00eedf8e5c8d61dd681",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "licenseSha256": "9e5f1b3c610b9c2da5c313bf81d577a7d1acec686bdb0384edefa6df0f90cd94",
+    "attributionSha256": "e57c6442cee8d9f249f2ec85c5ad26f7152d853045d2c5b6977b328b6a0b529d",
+    "file": "/assets/files/oculus-audio-curado/oculus-sfx-botao-mecanico.zip",
+    "bytes": 25643,
+    "sha256": "94cc1c07628e680e0ad32967a50fe69a60b6a6219e0fc898f5f8dd4f21d16814",
+    "parts": [
+      {
+        "sourcePath": "ogg/MECHSwtch_SwitchSmallOn_OS_01.ogg",
+        "indexPath": "index/MECH.json",
+        "originalName": "indoor_switch_small_on",
+        "bytes": 8229,
+        "sha256": "dd733dbee4c19f2d460d84d34732fe9f5b50d93b373e0401043710cb00f18c1e",
+        "pcmSha256": "2db121ebbc55c79b187347646b6d4357054e0b1e5208444c8cbf7c9c623524c2",
+        "sampleRate": 48000,
+        "channels": 1,
+        "seconds": 0.448,
+        "loop": false
+      },
+      {
+        "sourcePath": "ogg/MECHSwtch_SwitchSmallOff_OS_01.ogg",
+        "indexPath": "index/MECH.json",
+        "originalName": "indoor_switch_small_off",
+        "bytes": 11815,
+        "sha256": "3d9121d313aea24665b9ddcd7c8e5eaddc246e8fba2d1af98eb69f19f6c08605",
+        "pcmSha256": "d0fe6b16bf2c1d9a845bc974b504b79400dcd09b50dbe2a3af849f0fbc5bcced",
+        "sampleRate": 48000,
+        "channels": 1,
+        "seconds": 0.875,
+        "loop": false
+      }
+    ]
+  },
+  {
+    "slug": "oculus-sfx-alavanca",
+    "category": "sfx",
+    "group": "interacao",
+    "author": "Oculus VR, LLC",
+    "sourceUrl": "https://github.com/facebookincubator/Meta-open-sound/blob/514c926efecdb3c7812bf00eedf8e5c8d61dd681/corpora/oculus-audio-pack/ogg/MECHLvr_LeverPull_OS_01.ogg",
+    "originalCollectionUrl": "https://developers.meta.com/vr/downloads/package/oculus-audio-pack-1/",
+    "sourceCommit": "514c926efecdb3c7812bf00eedf8e5c8d61dd681",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "licenseSha256": "9e5f1b3c610b9c2da5c313bf81d577a7d1acec686bdb0384edefa6df0f90cd94",
+    "attributionSha256": "e57c6442cee8d9f249f2ec85c5ad26f7152d853045d2c5b6977b328b6a0b529d",
+    "file": "/assets/files/oculus-audio-curado/oculus-sfx-alavanca.zip",
+    "bytes": 25920,
+    "sha256": "a1da4a585077261ebc284169005f36b3ece7100f2d750418fa6101bb089a6f6e",
+    "parts": [
+      {
+        "sourcePath": "ogg/MECHLvr_LeverPull_OS_01.ogg",
+        "indexPath": "index/MECH.json",
+        "originalName": "indoor_lever_pull",
+        "bytes": 19634,
+        "sha256": "ee6637846944b76053be4d8fb2da35407721220604615c34026270d48d2b2fdb",
+        "pcmSha256": "bf9176417890218af9f775f17fbba48c8b30f24b847e24e78ef45abd6c7cca52",
+        "sampleRate": 48000,
+        "channels": 1,
+        "seconds": 1.531,
+        "loop": false
+      }
+    ]
+  },
+  {
+    "slug": "oculus-sfx-fechadura",
+    "category": "sfx",
+    "group": "interacao",
+    "author": "Oculus VR, LLC",
+    "sourceUrl": "https://github.com/facebookincubator/Meta-open-sound/blob/514c926efecdb3c7812bf00eedf8e5c8d61dd681/corpora/oculus-audio-pack/index/MECH.json",
+    "originalCollectionUrl": "https://developers.meta.com/vr/downloads/package/oculus-audio-pack-1/",
+    "sourceCommit": "514c926efecdb3c7812bf00eedf8e5c8d61dd681",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "licenseSha256": "9e5f1b3c610b9c2da5c313bf81d577a7d1acec686bdb0384edefa6df0f90cd94",
+    "attributionSha256": "e57c6442cee8d9f249f2ec85c5ad26f7152d853045d2c5b6977b328b6a0b529d",
+    "file": "/assets/files/oculus-audio-curado/oculus-sfx-fechadura.zip",
+    "bytes": 52363,
+    "sha256": "967ab06759c5d43455377cd7ecce58632e80a3b190d33c9647c78aae970a1c28",
+    "parts": [
+      {
+        "sourcePath": "ogg/MECHLock_DoorLockKey_OS_01.ogg",
+        "indexPath": "index/MECH.json",
+        "originalName": "door_lock_key",
+        "bytes": 22155,
+        "sha256": "c6b8997cfb32f6aeff5f3ab2197866cca2f7f6ccb98a2e3d4ee096cadcfd3cfa",
+        "pcmSha256": "f8e06c2aba40ea4b7517449a7955d97a70935c3cda8c54f630a8e7a1043bbdd5",
+        "sampleRate": 48000,
+        "channels": 1,
+        "seconds": 1.408,
+        "loop": false
+      },
+      {
+        "sourcePath": "ogg/MECHLock_DoorUnlockKey_OS_01.ogg",
+        "indexPath": "index/MECH.json",
+        "originalName": "door_unlock_key",
+        "bytes": 24537,
+        "sha256": "636c3009c1fcb380628357c2e8724089521c9eaf7510684602cb7c326b92acfb",
+        "pcmSha256": "2e8f5ea161133c56b6cd4d9d4c013806d0beb8a9b4055bb7638ee340f1a0739e",
+        "sampleRate": 48000,
+        "channels": 1,
+        "seconds": 1.416,
+        "loop": false
+      }
+    ]
+  },
+  {
+    "slug": "oculus-sfx-gaveta",
+    "category": "sfx",
+    "group": "interacao",
+    "author": "Oculus VR, LLC",
+    "sourceUrl": "https://github.com/facebookincubator/Meta-open-sound/blob/514c926efecdb3c7812bf00eedf8e5c8d61dd681/corpora/oculus-audio-pack/index/DRWR.json",
+    "originalCollectionUrl": "https://developers.meta.com/vr/downloads/package/oculus-audio-pack-1/",
+    "sourceCommit": "514c926efecdb3c7812bf00eedf8e5c8d61dd681",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "licenseSha256": "9e5f1b3c610b9c2da5c313bf81d577a7d1acec686bdb0384edefa6df0f90cd94",
+    "attributionSha256": "e57c6442cee8d9f249f2ec85c5ad26f7152d853045d2c5b6977b328b6a0b529d",
+    "file": "/assets/files/oculus-audio-curado/oculus-sfx-gaveta.zip",
+    "bytes": 49453,
+    "sha256": "775ad62fe5801eea3935f206138bc98255f20d977c8e64af7e79193544240ac1",
+    "parts": [
+      {
+        "sourcePath": "ogg/DRWRWood_DrawerOpen_OS_01.ogg",
+        "indexPath": "index/DRWR.json",
+        "originalName": "indoor_drawer_open",
+        "bytes": 22427,
+        "sha256": "0003eef5cdd3579b3867fe6cdfd49728af5fd20d72122c5ad732d5eaea21e7ff",
+        "pcmSha256": "332b17ead275d1537cf83a49780cb116a18dd964e628333f9af135983467613a",
+        "sampleRate": 48000,
+        "channels": 1,
+        "seconds": 1.858,
+        "loop": false
+      },
+      {
+        "sourcePath": "ogg/DRWRWood_DrawerClose_OS_01.ogg",
+        "indexPath": "index/DRWR.json",
+        "originalName": "indoor_drawer_close",
+        "bytes": 21330,
+        "sha256": "d63305250bafe25379a3e9a0b3c1c5cd5cb7c71569b0ca25f6269a7d7fbfe974",
+        "pcmSha256": "1aa865fc37a6002bb3cef7343dae934fa0071a60ef52f301538db9c9e4882930",
+        "sampleRate": 48000,
+        "channels": 1,
+        "seconds": 1.708,
+        "loop": false
+      }
+    ]
+  },
+  {
+    "slug": "oculus-sfx-porta-garagem",
+    "category": "sfx",
+    "group": "interacao",
+    "author": "Oculus VR, LLC",
+    "sourceUrl": "https://github.com/facebookincubator/Meta-open-sound/blob/514c926efecdb3c7812bf00eedf8e5c8d61dd681/corpora/oculus-audio-pack/index/DOOR.json",
+    "originalCollectionUrl": "https://developers.meta.com/vr/downloads/package/oculus-audio-pack-1/",
+    "sourceCommit": "514c926efecdb3c7812bf00eedf8e5c8d61dd681",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "licenseSha256": "9e5f1b3c610b9c2da5c313bf81d577a7d1acec686bdb0384edefa6df0f90cd94",
+    "attributionSha256": "e57c6442cee8d9f249f2ec85c5ad26f7152d853045d2c5b6977b328b6a0b529d",
+    "file": "/assets/files/oculus-audio-curado/oculus-sfx-porta-garagem.zip",
+    "bytes": 235796,
+    "sha256": "21ea17e657fcf7f8bfe743852193942d2782403dd3e1bea02ad95d112b378318",
+    "parts": [
+      {
+        "sourcePath": "ogg/DOORMetl_GarageDoorOpen_OS_01.ogg",
+        "indexPath": "index/DOOR.json",
+        "originalName": "garage_door_open",
+        "bytes": 122107,
+        "sha256": "1ffb0b6a69a1b719a24c2e7d1bff52ae443a79293036bf9f45cd3f60a4ac9f99",
+        "pcmSha256": "100ff344c07d7d61c22ce31d7713e294feee9ea7f19c22baeefb592a30edd3ce",
+        "sampleRate": 48000,
+        "channels": 1,
+        "seconds": 10.927,
+        "loop": false
+      },
+      {
+        "sourcePath": "ogg/DOORMetl_GarageDoorClose_OS_01.ogg",
+        "indexPath": "index/DOOR.json",
+        "originalName": "garage_door_close",
+        "bytes": 107947,
+        "sha256": "ee6991718012747c804d89db537ce5b4bb2f41be82e912193c9647cfb3fe5528",
+        "pcmSha256": "9de067cf4f8b396a9ab7371185690f3d7a30ef970e1b3166008dcda1b05e547e",
+        "sampleRate": 48000,
+        "channels": 1,
+        "seconds": 10.036,
+        "loop": false
+      }
+    ]
+  },
+  {
+    "slug": "oculus-sfx-batida-porta",
+    "category": "sfx",
+    "group": "interacao",
+    "author": "Oculus VR, LLC",
+    "sourceUrl": "https://github.com/facebookincubator/Meta-open-sound/blob/514c926efecdb3c7812bf00eedf8e5c8d61dd681/corpora/oculus-audio-pack/ogg/DOORKnck_OfficeDoorKnock_OS_01.ogg",
+    "originalCollectionUrl": "https://developers.meta.com/vr/downloads/package/oculus-audio-pack-1/",
+    "sourceCommit": "514c926efecdb3c7812bf00eedf8e5c8d61dd681",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "licenseSha256": "9e5f1b3c610b9c2da5c313bf81d577a7d1acec686bdb0384edefa6df0f90cd94",
+    "attributionSha256": "e57c6442cee8d9f249f2ec85c5ad26f7152d853045d2c5b6977b328b6a0b529d",
+    "file": "/assets/files/oculus-audio-curado/oculus-sfx-batida-porta.zip",
+    "bytes": 21741,
+    "sha256": "6733ad317333f27cd7a890adbad12351551f3bafdbdd63108745aa853126e0b7",
+    "parts": [
+      {
+        "sourcePath": "ogg/DOORKnck_OfficeDoorKnock_OS_01.ogg",
+        "indexPath": "index/DOOR.json",
+        "originalName": "doors_office_knock",
+        "bytes": 15433,
+        "sha256": "f68404b7a37796f345a5906cf9c4f478598bbd1bce83520a1e5e2fd8fb32440c",
+        "pcmSha256": "b53269fbefe19cccf3e19026dad1e21ba72a4b8e2ffc94ef2bbe0964c83986b1",
+        "sampleRate": 48000,
+        "channels": 1,
+        "seconds": 1.208,
+        "loop": false
+      }
+    ]
+  },
+  {
+    "slug": "oculus-sfx-valvula",
+    "category": "sfx",
+    "group": "interacao",
+    "author": "Oculus VR, LLC",
+    "sourceUrl": "https://github.com/facebookincubator/Meta-open-sound/blob/514c926efecdb3c7812bf00eedf8e5c8d61dd681/corpora/oculus-audio-pack/ogg/WATRPlmb_ValveTurn_OS_01.ogg",
+    "originalCollectionUrl": "https://developers.meta.com/vr/downloads/package/oculus-audio-pack-1/",
+    "sourceCommit": "514c926efecdb3c7812bf00eedf8e5c8d61dd681",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "licenseSha256": "9e5f1b3c610b9c2da5c313bf81d577a7d1acec686bdb0384edefa6df0f90cd94",
+    "attributionSha256": "e57c6442cee8d9f249f2ec85c5ad26f7152d853045d2c5b6977b328b6a0b529d",
+    "file": "/assets/files/oculus-audio-curado/oculus-sfx-valvula.zip",
+    "bytes": 19619,
+    "sha256": "206400911f27c98cfe552b32868942b7a7648f3bed5e2648a9ac7b8350a9f046",
+    "parts": [
+      {
+        "sourcePath": "ogg/WATRPlmb_ValveTurn_OS_01.ogg",
+        "indexPath": "index/WATR.json",
+        "originalName": "interaction_valve_01_turn",
+        "bytes": 13357,
+        "sha256": "48385583796416338508a9389d805f377f676b37d45f29de090cd91d6c362d47",
+        "pcmSha256": "701d8c4e49a419c903be015909bd22fb57bd22e2b7586839bcdddd6907d64baf",
+        "sampleRate": 48000,
+        "channels": 1,
+        "seconds": 0.91,
+        "loop": false
+      }
+    ]
+  },
+  {
+    "slug": "oculus-sfx-hidraulica",
+    "category": "sfx",
+    "group": "interacao",
+    "author": "Oculus VR, LLC",
+    "sourceUrl": "https://github.com/facebookincubator/Meta-open-sound/blob/514c926efecdb3c7812bf00eedf8e5c8d61dd681/corpora/oculus-audio-pack/ogg/MACHInd_Hydraulic_OS_01.ogg",
+    "originalCollectionUrl": "https://developers.meta.com/vr/downloads/package/oculus-audio-pack-1/",
+    "sourceCommit": "514c926efecdb3c7812bf00eedf8e5c8d61dd681",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "licenseSha256": "9e5f1b3c610b9c2da5c313bf81d577a7d1acec686bdb0384edefa6df0f90cd94",
+    "attributionSha256": "e57c6442cee8d9f249f2ec85c5ad26f7152d853045d2c5b6977b328b6a0b529d",
+    "file": "/assets/files/oculus-audio-curado/oculus-sfx-hidraulica.zip",
+    "bytes": 53558,
+    "sha256": "a55e9610a5376dc9a8de6dfc00e33e7b9d254d9d2ac54623c426a3b3904a1730",
+    "parts": [
+      {
+        "sourcePath": "ogg/MACHInd_Hydraulic_OS_01.ogg",
+        "indexPath": "index/MACH.json",
+        "originalName": "indoor_hydraulic",
+        "bytes": 47265,
+        "sha256": "d3681dba4f6a82f0d78da38136804f92def00847ca7b846f6eb0dac669802117",
+        "pcmSha256": "4ea274c576b262e1866274c7be1821a1a428e26a229a89008ed9d74ef23f2399",
+        "sampleRate": 48000,
+        "channels": 1,
+        "seconds": 4.603,
+        "loop": false
+      }
+    ]
+  },
+  {
+    "slug": "oculus-sfx-servo",
+    "category": "sfx",
+    "group": "interacao",
+    "author": "Oculus VR, LLC",
+    "sourceUrl": "https://github.com/facebookincubator/Meta-open-sound/blob/514c926efecdb3c7812bf00eedf8e5c8d61dd681/corpora/oculus-audio-pack/ogg/MOTRSrvo_Servo_OS_01.ogg",
+    "originalCollectionUrl": "https://developers.meta.com/vr/downloads/package/oculus-audio-pack-1/",
+    "sourceCommit": "514c926efecdb3c7812bf00eedf8e5c8d61dd681",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "licenseSha256": "9e5f1b3c610b9c2da5c313bf81d577a7d1acec686bdb0384edefa6df0f90cd94",
+    "attributionSha256": "e57c6442cee8d9f249f2ec85c5ad26f7152d853045d2c5b6977b328b6a0b529d",
+    "file": "/assets/files/oculus-audio-curado/oculus-sfx-servo.zip",
+    "bytes": 52248,
+    "sha256": "ae95993e199611b66a60e00f39b17a3d0583cd3d1d5767703ca5eb8ae94aa348",
+    "parts": [
+      {
+        "sourcePath": "ogg/MOTRSrvo_Servo_OS_01.ogg",
+        "indexPath": "index/MOTR.json",
+        "originalName": "indoor_servo",
+        "bytes": 45967,
+        "sha256": "85422a532c9df2d9ff9d8b5a64c76dfef76b73b7a5bdd83baf164071c591e51e",
+        "pcmSha256": "e885b1fec0a7d9e355c82622ad1d9d9e9073c03ac7dfb30eee2c763b09ca1eac",
+        "sampleRate": 48000,
+        "channels": 1,
+        "seconds": 4.075,
+        "loop": false
+      }
+    ]
+  },
+  {
+    "slug": "oculus-sfx-portas-trem",
+    "category": "sfx",
+    "group": "interacao",
+    "author": "Oculus VR, LLC",
+    "sourceUrl": "https://github.com/facebookincubator/Meta-open-sound/blob/514c926efecdb3c7812bf00eedf8e5c8d61dd681/corpora/oculus-audio-pack/index/TRN.json",
+    "originalCollectionUrl": "https://developers.meta.com/vr/downloads/package/oculus-audio-pack-1/",
+    "sourceCommit": "514c926efecdb3c7812bf00eedf8e5c8d61dd681",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "licenseSha256": "9e5f1b3c610b9c2da5c313bf81d577a7d1acec686bdb0384edefa6df0f90cd94",
+    "attributionSha256": "e57c6442cee8d9f249f2ec85c5ad26f7152d853045d2c5b6977b328b6a0b529d",
+    "file": "/assets/files/oculus-audio-curado/oculus-sfx-portas-trem.zip",
+    "bytes": 62977,
+    "sha256": "ee36030151841686bdb169095a742f1833e73249de8f56947cb9b540c860d512",
+    "parts": [
+      {
+        "sourcePath": "ogg/TRNDoor_TrainDoorsOpen_OS_01.ogg",
+        "indexPath": "index/TRN.json",
+        "originalName": "ambient_train_doors_open",
+        "bytes": 32002,
+        "sha256": "1f3595ea8c04cda57967ba87e281619534eb3d403ea0d9f309e915b302f2e237",
+        "pcmSha256": "be663bd906ac803f6bf4d258ce363d27ba54d38c73dc1adebaf8e3889a687c72",
+        "sampleRate": 48000,
+        "channels": 1,
+        "seconds": 2.724,
+        "loop": false
+      },
+      {
+        "sourcePath": "ogg/TRNDoor_TrainDoorsClose_OS_01.ogg",
+        "indexPath": "index/TRN.json",
+        "originalName": "ambient_train_doors_close",
+        "bytes": 25291,
+        "sha256": "60ad18f85de769373e9fea50f11806e159a9e97c57eb0e5102c730126497d542",
+        "pcmSha256": "5d278bd2c957a27c6514580d7f2f0d2fb7c50fdddbf4511f26c6f32219c6fe76",
+        "sampleRate": 48000,
+        "channels": 1,
+        "seconds": 2.127,
+        "loop": false
+      }
+    ]
+  },
+  {
+    "slug": "oculus-sfx-ceramica",
+    "category": "sfx",
+    "group": "foley",
+    "author": "Oculus VR, LLC",
+    "sourceUrl": "https://github.com/facebookincubator/Meta-open-sound/blob/514c926efecdb3c7812bf00eedf8e5c8d61dd681/corpora/oculus-audio-pack/ogg/CERMImpt_CeramicSmallImpact_OS_01.ogg",
+    "originalCollectionUrl": "https://developers.meta.com/vr/downloads/package/oculus-audio-pack-1/",
+    "sourceCommit": "514c926efecdb3c7812bf00eedf8e5c8d61dd681",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "licenseSha256": "9e5f1b3c610b9c2da5c313bf81d577a7d1acec686bdb0384edefa6df0f90cd94",
+    "attributionSha256": "e57c6442cee8d9f249f2ec85c5ad26f7152d853045d2c5b6977b328b6a0b529d",
+    "file": "/assets/files/oculus-audio-curado/oculus-sfx-ceramica.zip",
+    "bytes": 22796,
+    "sha256": "20aff05a7cec805f3654a1b2e9d54243129ac88dffbe1eaa1689645a2703980d",
+    "parts": [
+      {
+        "sourcePath": "ogg/CERMImpt_CeramicSmallImpact_OS_01.ogg",
+        "indexPath": "index/CERM.json",
+        "originalName": "impact_small_ceramic",
+        "bytes": 16544,
+        "sha256": "4b4d289c15d60caebc4e81db35abe5693c4d75e69c1930865b483854c6c7f690",
+        "pcmSha256": "a67d2a5bf41e5a446052d2af002f19383d95bcf9cdc188f7fdaf266a8f0a6bf2",
+        "sampleRate": 48000,
+        "channels": 1,
+        "seconds": 1.273,
+        "loop": false
+      }
+    ]
+  },
+  {
+    "slug": "oculus-sfx-garrafa-quebrando",
+    "category": "sfx",
+    "group": "foley",
+    "author": "Oculus VR, LLC",
+    "sourceUrl": "https://github.com/facebookincubator/Meta-open-sound/blob/514c926efecdb3c7812bf00eedf8e5c8d61dd681/corpora/oculus-audio-pack/ogg/GLASBrk_GlassBottleBreak_OS_01.ogg",
+    "originalCollectionUrl": "https://developers.meta.com/vr/downloads/package/oculus-audio-pack-1/",
+    "sourceCommit": "514c926efecdb3c7812bf00eedf8e5c8d61dd681",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "licenseSha256": "9e5f1b3c610b9c2da5c313bf81d577a7d1acec686bdb0384edefa6df0f90cd94",
+    "attributionSha256": "e57c6442cee8d9f249f2ec85c5ad26f7152d853045d2c5b6977b328b6a0b529d",
+    "file": "/assets/files/oculus-audio-curado/oculus-sfx-garrafa-quebrando.zip",
+    "bytes": 22522,
+    "sha256": "dd6cdb84709d23226d676055df96880c5590d2594e1965e36e57509342fff55c",
+    "parts": [
+      {
+        "sourcePath": "ogg/GLASBrk_GlassBottleBreak_OS_01.ogg",
+        "indexPath": "index/GLAS.json",
+        "originalName": "impact_glass_bottle_break",
+        "bytes": 16299,
+        "sha256": "f1ce5b8b0f4bb6d5a9de27c9119daa68847f07977ae9db6059fd05d7bcbb8af3",
+        "pcmSha256": "397c515d137b9b9076c558df4ba53cc9f260e3e99472e7aa8351b9027f971fab",
+        "sampleRate": 48000,
+        "channels": 1,
+        "seconds": 1.103,
+        "loop": false
+      }
+    ]
+  },
+  {
+    "slug": "oculus-sfx-madeira-caindo",
+    "category": "sfx",
+    "group": "foley",
+    "author": "Oculus VR, LLC",
+    "sourceUrl": "https://github.com/facebookincubator/Meta-open-sound/blob/514c926efecdb3c7812bf00eedf8e5c8d61dd681/corpora/oculus-audio-pack/ogg/WOODImpt_LargeWoodDrop_OS_01.ogg",
+    "originalCollectionUrl": "https://developers.meta.com/vr/downloads/package/oculus-audio-pack-1/",
+    "sourceCommit": "514c926efecdb3c7812bf00eedf8e5c8d61dd681",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "licenseSha256": "9e5f1b3c610b9c2da5c313bf81d577a7d1acec686bdb0384edefa6df0f90cd94",
+    "attributionSha256": "e57c6442cee8d9f249f2ec85c5ad26f7152d853045d2c5b6977b328b6a0b529d",
+    "file": "/assets/files/oculus-audio-curado/oculus-sfx-madeira-caindo.zip",
+    "bytes": 18220,
+    "sha256": "d29c07ecc7cd5e80cc9fdc482d0824045c01e0ac72ee1837eda701e610d75306",
+    "parts": [
+      {
+        "sourcePath": "ogg/WOODImpt_LargeWoodDrop_OS_01.ogg",
+        "indexPath": "index/WOOD.json",
+        "originalName": "action_large_wood_drop",
+        "bytes": 12005,
+        "sha256": "2047aecd791504d99607b6dc055273091103b559f96b6327ba9128c618121feb",
+        "pcmSha256": "96c883fc7169bec6e8e078e04be182e3aba9c7d55ee27a052a01d0d3a46c7a2e",
+        "sampleRate": 48000,
+        "channels": 1,
+        "seconds": 1.418,
+        "loop": false
+      }
+    ]
+  },
+  {
+    "slug": "oculus-sfx-lenha-rangendo",
+    "category": "sfx",
+    "group": "foley",
+    "author": "Oculus VR, LLC",
+    "sourceUrl": "https://github.com/facebookincubator/Meta-open-sound/blob/514c926efecdb3c7812bf00eedf8e5c8d61dd681/corpora/oculus-audio-pack/ogg/WOODFric_CreaksCreepy_OS_01.ogg",
+    "originalCollectionUrl": "https://developers.meta.com/vr/downloads/package/oculus-audio-pack-1/",
+    "sourceCommit": "514c926efecdb3c7812bf00eedf8e5c8d61dd681",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "licenseSha256": "9e5f1b3c610b9c2da5c313bf81d577a7d1acec686bdb0384edefa6df0f90cd94",
+    "attributionSha256": "e57c6442cee8d9f249f2ec85c5ad26f7152d853045d2c5b6977b328b6a0b529d",
+    "file": "/assets/files/oculus-audio-curado/oculus-sfx-lenha-rangendo.zip",
+    "bytes": 47351,
+    "sha256": "5f5acf30f5462d495e681c2afe9a5266789ac9487e0efed6dcac7d08ca7aa7f4",
+    "parts": [
+      {
+        "sourcePath": "ogg/WOODFric_CreaksCreepy_OS_01.ogg",
+        "indexPath": "index/WOOD.json",
+        "originalName": "creepy_creaks",
+        "bytes": 42588,
+        "sha256": "e02ca654ca67ece1429927317ec90aa355d8d0fdcfd089500240c33bcb36f3bf",
+        "pcmSha256": "5c77939994337e57e61f94c32bf1d726e43a406c413eeb422efcb85e65beb554",
+        "sampleRate": 48000,
+        "channels": 1,
+        "seconds": 3.539,
+        "loop": false
+      }
+    ]
+  },
+  {
+    "slug": "oculus-sfx-chave-caindo",
+    "category": "sfx",
+    "group": "foley",
+    "author": "Oculus VR, LLC",
+    "sourceUrl": "https://github.com/facebookincubator/Meta-open-sound/blob/514c926efecdb3c7812bf00eedf8e5c8d61dd681/corpora/oculus-audio-pack/ogg/OBJKey_KeyDrop_OS_01.ogg",
+    "originalCollectionUrl": "https://developers.meta.com/vr/downloads/package/oculus-audio-pack-1/",
+    "sourceCommit": "514c926efecdb3c7812bf00eedf8e5c8d61dd681",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "licenseSha256": "9e5f1b3c610b9c2da5c313bf81d577a7d1acec686bdb0384edefa6df0f90cd94",
+    "attributionSha256": "e57c6442cee8d9f249f2ec85c5ad26f7152d853045d2c5b6977b328b6a0b529d",
+    "file": "/assets/files/oculus-audio-curado/oculus-sfx-chave-caindo.zip",
+    "bytes": 19157,
+    "sha256": "5beaf6074c1d43b820e097ad260e2e48cc515927832fe955a945adc6e93074f3",
+    "parts": [
+      {
+        "sourcePath": "ogg/OBJKey_KeyDrop_OS_01.ogg",
+        "indexPath": "index/OBJ.json",
+        "originalName": "action_drop_key",
+        "bytes": 12925,
+        "sha256": "713ff9ce92a747f071ca9d54742001ce93d193ee67b88a9a83843a0a2abd1fc1",
+        "pcmSha256": "923077db86dd163026c52ca94909c886b4b62112bac4134bc2a0e85bb64d35d1",
+        "sampleRate": 48000,
+        "channels": 1,
+        "seconds": 0.924,
+        "loop": false
+      }
+    ]
+  },
+  {
+    "slug": "oculus-sfx-virar-pagina",
+    "category": "sfx",
+    "group": "foley",
+    "author": "Oculus VR, LLC",
+    "sourceUrl": "https://github.com/facebookincubator/Meta-open-sound/blob/514c926efecdb3c7812bf00eedf8e5c8d61dd681/corpora/oculus-audio-pack/ogg/PAPRHndl_BookPageTurns_OS_01.ogg",
+    "originalCollectionUrl": "https://developers.meta.com/vr/downloads/package/oculus-audio-pack-1/",
+    "sourceCommit": "514c926efecdb3c7812bf00eedf8e5c8d61dd681",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "licenseSha256": "9e5f1b3c610b9c2da5c313bf81d577a7d1acec686bdb0384edefa6df0f90cd94",
+    "attributionSha256": "e57c6442cee8d9f249f2ec85c5ad26f7152d853045d2c5b6977b328b6a0b529d",
+    "file": "/assets/files/oculus-audio-curado/oculus-sfx-virar-pagina.zip",
+    "bytes": 56072,
+    "sha256": "0ad3800b5a864c9dd217c6223dd2dd23c58cb6457cdda195a6369288851be7a2",
+    "parts": [
+      {
+        "sourcePath": "ogg/PAPRHndl_BookPageTurns_OS_01.ogg",
+        "indexPath": "index/PAPR.json",
+        "originalName": "interaction_book_page_turns",
+        "bytes": 49762,
+        "sha256": "5fb5bdd48b9544728fa7599e1c3f9ead148fee2bc1a8f4e541c2baf06c842cd1",
+        "pcmSha256": "26338d0f142baa0822fd115b2e5661ca2b2fe4360fef3a5421765ae41fb2e1e9",
+        "sampleRate": 48000,
+        "channels": 1,
+        "seconds": 3.968,
+        "loop": false
+      }
+    ]
+  },
+  {
+    "slug": "oculus-sfx-rasgar-papel",
+    "category": "sfx",
+    "group": "foley",
+    "author": "Oculus VR, LLC",
+    "sourceUrl": "https://github.com/facebookincubator/Meta-open-sound/blob/514c926efecdb3c7812bf00eedf8e5c8d61dd681/corpora/oculus-audio-pack/ogg/PAPRRip_PaperTear_OS_01.ogg",
+    "originalCollectionUrl": "https://developers.meta.com/vr/downloads/package/oculus-audio-pack-1/",
+    "sourceCommit": "514c926efecdb3c7812bf00eedf8e5c8d61dd681",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "licenseSha256": "9e5f1b3c610b9c2da5c313bf81d577a7d1acec686bdb0384edefa6df0f90cd94",
+    "attributionSha256": "e57c6442cee8d9f249f2ec85c5ad26f7152d853045d2c5b6977b328b6a0b529d",
+    "file": "/assets/files/oculus-audio-curado/oculus-sfx-rasgar-papel.zip",
+    "bytes": 17714,
+    "sha256": "908d4e279230f797dcbd8a777b59081d594944d8817c56c868b2ae00220ef2a8",
+    "parts": [
+      {
+        "sourcePath": "ogg/PAPRRip_PaperTear_OS_01.ogg",
+        "indexPath": "index/PAPR.json",
+        "originalName": "action_tear_paper",
+        "bytes": 11451,
+        "sha256": "d1c2d210d8bb07db8124b6080f38816e2a323d136fbc72f9296c976d3eb91a34",
+        "pcmSha256": "2cd6080a581a35a27ec7e5f8f4575819448e35a23b1ca7e7376ca73e92b7a7dc",
+        "sampleRate": 48000,
+        "channels": 1,
+        "seconds": 0.747,
+        "loop": false
+      }
+    ]
+  },
+  {
+    "slug": "oculus-sfx-tecido-equipamento",
+    "category": "sfx",
+    "group": "foley",
+    "author": "Oculus VR, LLC",
+    "sourceUrl": "https://github.com/facebookincubator/Meta-open-sound/blob/514c926efecdb3c7812bf00eedf8e5c8d61dd681/corpora/oculus-audio-pack/ogg/CLOTHMvmt_MovementWithGear_OS_01.ogg",
+    "originalCollectionUrl": "https://developers.meta.com/vr/downloads/package/oculus-audio-pack-1/",
+    "sourceCommit": "514c926efecdb3c7812bf00eedf8e5c8d61dd681",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "licenseSha256": "9e5f1b3c610b9c2da5c313bf81d577a7d1acec686bdb0384edefa6df0f90cd94",
+    "attributionSha256": "e57c6442cee8d9f249f2ec85c5ad26f7152d853045d2c5b6977b328b6a0b529d",
+    "file": "/assets/files/oculus-audio-curado/oculus-sfx-tecido-equipamento.zip",
+    "bytes": 20311,
+    "sha256": "1b639bf0bfd0df04956fbe5153ed7e8cd9001ba974ba6721272623b8cf696b53",
+    "parts": [
+      {
+        "sourcePath": "ogg/CLOTHMvmt_MovementWithGear_OS_01.ogg",
+        "indexPath": "index/CLOTH.json",
+        "originalName": "body_movement_withgear",
+        "bytes": 14003,
+        "sha256": "49eefd6fe7e0f17e294a5c96e83195ce89e96d5837b7269f247733c4ec4c76ae",
+        "pcmSha256": "3b0112c15e20d2f26af6e7f36421e0792258de1f585e56743f1716233da50965",
+        "sampleRate": 48000,
+        "channels": 1,
+        "seconds": 0.894,
+        "loop": false
+      }
+    ]
+  },
+  {
+    "slug": "oculus-sfx-ogro-risada",
+    "category": "sfx",
+    "group": "personagem",
+    "author": "Oculus VR, LLC",
+    "sourceUrl": "https://github.com/facebookincubator/Meta-open-sound/blob/514c926efecdb3c7812bf00eedf8e5c8d61dd681/corpora/oculus-audio-pack/ogg/CREAHmn_OgreLaugh_OS_01.ogg",
+    "originalCollectionUrl": "https://developers.meta.com/vr/downloads/package/oculus-audio-pack-1/",
+    "sourceCommit": "514c926efecdb3c7812bf00eedf8e5c8d61dd681",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "licenseSha256": "9e5f1b3c610b9c2da5c313bf81d577a7d1acec686bdb0384edefa6df0f90cd94",
+    "attributionSha256": "e57c6442cee8d9f249f2ec85c5ad26f7152d853045d2c5b6977b328b6a0b529d",
+    "file": "/assets/files/oculus-audio-curado/oculus-sfx-ogro-risada.zip",
+    "bytes": 28051,
+    "sha256": "b1cacc7d2e349eed7f94c3413c1eff16a967687d605cb8d64798a00b7b305fbd",
+    "parts": [
+      {
+        "sourcePath": "ogg/CREAHmn_OgreLaugh_OS_01.ogg",
+        "indexPath": "index/CREA.json",
+        "originalName": "voice_ogre_laugh",
+        "bytes": 21785,
+        "sha256": "ac543b38f05c53f6b09ba48e557733443b745b69316100500a9112031d5b8fcf",
+        "pcmSha256": "431247263dff39f941157d232715e1af798b0f723c0c5228b131e05ccb509769",
+        "sampleRate": 48000,
+        "channels": 1,
+        "seconds": 1.653,
+        "loop": false
+      }
+    ]
+  },
+  {
+    "slug": "oculus-sfx-sussurro",
+    "category": "sfx",
+    "group": "personagem",
+    "author": "Oculus VR, LLC",
+    "sourceUrl": "https://github.com/facebookincubator/Meta-open-sound/blob/514c926efecdb3c7812bf00eedf8e5c8d61dd681/corpora/oculus-audio-pack/ogg/VOXWhsp_WhispersCreepy_OS_01.ogg",
+    "originalCollectionUrl": "https://developers.meta.com/vr/downloads/package/oculus-audio-pack-1/",
+    "sourceCommit": "514c926efecdb3c7812bf00eedf8e5c8d61dd681",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "licenseSha256": "9e5f1b3c610b9c2da5c313bf81d577a7d1acec686bdb0384edefa6df0f90cd94",
+    "attributionSha256": "e57c6442cee8d9f249f2ec85c5ad26f7152d853045d2c5b6977b328b6a0b529d",
+    "file": "/assets/files/oculus-audio-curado/oculus-sfx-sussurro.zip",
+    "bytes": 63688,
+    "sha256": "d85186d44f3150470d1226cb366e1f7440578a40fc8fdb5c2e143895dacb6dda",
+    "parts": [
+      {
+        "sourcePath": "ogg/VOXWhsp_WhispersCreepy_OS_01.ogg",
+        "indexPath": "index/VOX.json",
+        "originalName": "creepy_whispers",
+        "bytes": 57371,
+        "sha256": "347f1eb966f9767a2bc4f7d23bb07b6dd09403ea0b00c072527bb6a1a068f112",
+        "pcmSha256": "076f03bf761ec8e607374b210cc8c943187b3dad1f90ce155d0a18abfbf32c04",
+        "sampleRate": 48000,
+        "channels": 1,
+        "seconds": 5.376,
+        "loop": false
+      }
+    ]
+  },
+  {
+    "slug": "oculus-sfx-boing",
+    "category": "sfx",
+    "group": "estilizado",
+    "author": "Oculus VR, LLC",
+    "sourceUrl": "https://github.com/facebookincubator/Meta-open-sound/blob/514c926efecdb3c7812bf00eedf8e5c8d61dd681/corpora/oculus-audio-pack/ogg/TOONBoing_BounceCartoony_OS_01.ogg",
+    "originalCollectionUrl": "https://developers.meta.com/vr/downloads/package/oculus-audio-pack-1/",
+    "sourceCommit": "514c926efecdb3c7812bf00eedf8e5c8d61dd681",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "licenseSha256": "9e5f1b3c610b9c2da5c313bf81d577a7d1acec686bdb0384edefa6df0f90cd94",
+    "attributionSha256": "e57c6442cee8d9f249f2ec85c5ad26f7152d853045d2c5b6977b328b6a0b529d",
+    "file": "/assets/files/oculus-audio-curado/oculus-sfx-boing.zip",
+    "bytes": 16734,
+    "sha256": "0100474716419d2489d1884f1f00c691020288db8602e0139fa052622c923287",
+    "parts": [
+      {
+        "sourcePath": "ogg/TOONBoing_BounceCartoony_OS_01.ogg",
+        "indexPath": "index/TOON.json",
+        "originalName": "bounce_cartoony",
+        "bytes": 10454,
+        "sha256": "0d0c5e5eb1c38a117c346d228dbe40eb7bc7f29d582008bbd1eeb54846229d3b",
+        "pcmSha256": "a87d4bf686226d03c97fa7c6ca70027e9d24ab47e69e1ab43ceb3ed5868a2633",
+        "sampleRate": 48000,
+        "channels": 1,
+        "seconds": 0.712,
+        "loop": false
+      }
+    ]
+  },
+  {
+    "slug": "oculus-sfx-magia",
+    "category": "sfx",
+    "group": "estilizado",
+    "author": "Oculus VR, LLC",
+    "sourceUrl": "https://github.com/facebookincubator/Meta-open-sound/blob/514c926efecdb3c7812bf00eedf8e5c8d61dd681/corpora/oculus-audio-pack/ogg/MAGSpel_MagicSpell_OS_01.ogg",
+    "originalCollectionUrl": "https://developers.meta.com/vr/downloads/package/oculus-audio-pack-1/",
+    "sourceCommit": "514c926efecdb3c7812bf00eedf8e5c8d61dd681",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "licenseSha256": "9e5f1b3c610b9c2da5c313bf81d577a7d1acec686bdb0384edefa6df0f90cd94",
+    "attributionSha256": "e57c6442cee8d9f249f2ec85c5ad26f7152d853045d2c5b6977b328b6a0b529d",
+    "file": "/assets/files/oculus-audio-curado/oculus-sfx-magia.zip",
+    "bytes": 33131,
+    "sha256": "df068b76ccd0f39deb71f7c58580e02b8e7be0780f950774a87380d9fe1e9003",
+    "parts": [
+      {
+        "sourcePath": "ogg/MAGSpel_MagicSpell_OS_01.ogg",
+        "indexPath": "index/MAG.json",
+        "originalName": "interaction_magic_spell",
+        "bytes": 26848,
+        "sha256": "106ea90c550a0be42daf18982cc232d7547c8d15ca24a92db078d68735121fd7",
+        "pcmSha256": "faddbf92b6ca73e9e728319e60be3273e5843ef89628f202cd436db118bc7b74",
+        "sampleRate": 48000,
+        "channels": 1,
+        "seconds": 2.369,
+        "loop": false
+      }
+    ]
+  },
+  {
+    "slug": "oculus-sfx-passos-neve",
+    "category": "sfx",
+    "group": "foley",
+    "author": "Oculus VR, LLC",
+    "sourceUrl": "https://github.com/facebookincubator/Meta-open-sound/blob/514c926efecdb3c7812bf00eedf8e5c8d61dd681/corpora/oculus-audio-pack/ogg/FEETHmn_ShoeSnowWalk_OS_01.ogg",
+    "originalCollectionUrl": "https://developers.meta.com/vr/downloads/package/oculus-audio-pack-1/",
+    "sourceCommit": "514c926efecdb3c7812bf00eedf8e5c8d61dd681",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "licenseSha256": "9e5f1b3c610b9c2da5c313bf81d577a7d1acec686bdb0384edefa6df0f90cd94",
+    "attributionSha256": "e57c6442cee8d9f249f2ec85c5ad26f7152d853045d2c5b6977b328b6a0b529d",
+    "file": "/assets/files/oculus-audio-curado/oculus-sfx-passos-neve.zip",
+    "bytes": 19761,
+    "sha256": "088b61da0db96d9d406dfe99d0e1eb4f14367bc896469fd7649d67b2b43e5f1b",
+    "parts": [
+      {
+        "sourcePath": "ogg/FEETHmn_ShoeSnowWalk_OS_01.ogg",
+        "indexPath": "index/FEET.json",
+        "originalName": "footsteps_shoe_snow_walk",
+        "bytes": 13468,
+        "sha256": "8b935ca8032d95a665764d700dc3e1907221a2199b009a5dd5e15532e2e4f54d",
+        "pcmSha256": "cc0a0ee2dc3c8457cb090f23b023d2bc2a59dd5d2dc4610ab5293637f11e4d34",
+        "sampleRate": 48000,
+        "channels": 1,
+        "seconds": 0.913,
+        "loop": false
+      }
+    ]
+  }
+]

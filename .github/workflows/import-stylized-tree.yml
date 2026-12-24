@@ -1,0 +1,30 @@
+name: Reconstruct verified Stylized Tree ZIP parts
+
+on:
+  push:
+    branches:
+      - feat/catalog-user-assets-dec-2026
+    paths:
+      - .github/workflows/import-stylized-tree.yml
+      - scripts/import-stylized-tree.py
+      - assets/stylized-tree-transfer.json
+
+permissions:
+  contents: write
+
+concurrency:
+  group: import-stylized-tree-dec-2026
+  cancel-in-progress: false
+
+jobs:
+  reconstruct:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Checkout PR branch with transfer chunks
+        uses: actions/checkout@v4
+        with:
+          ref: feat/catalog-user-assets-dec-2026
+          persist-credentials: true
+      - name: Verify and reconstruct both independent ZIP archives
+        run: python3 -u scripts/import-stylized-tree.py

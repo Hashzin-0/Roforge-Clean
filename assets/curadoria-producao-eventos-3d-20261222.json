@@ -1,0 +1,1421 @@
+{
+  "schemaVersion": 1,
+  "comparisonHead": "63e6a4eecf9db2dcef88b9beb109154bde597d14",
+  "comparisonMethod": "Cinco projeções binárias com IoU médio no lote; excluídas variantes por cor, acessórios repetidos e peças em sobreposição. O catálogo histórico foi pesquisado por nomes/famílias; não se afirma deduplicação geométrica integral.",
+  "sources": [
+    {
+      "author": "Kayque Rotondo",
+      "source": "https://github.com/kayquer/race-track-street-props-low-poly-3d",
+      "sourceRev": "f7ecebff63dea046547ef568ff5362390603ff3c",
+      "distribution": "https://kkyqr.itch.io/race-track-street-props-low-poly-3d",
+      "uploadId": 21378822,
+      "archiveBytes": 3688913,
+      "archiveSha256": "582924783dfe160bca15ce6dfbaaad17550450541e6cd2d38e54e2c22fa95364",
+      "licenseSha256": "437ca31a127c9f1b191ff9a42bb563e5f7e414ae819006dca4635d9fb34aeb94",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "author": "vinish.dev",
+      "source": "https://vinish.dev/free-3d-models/musical-instruments",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourcePageSha256": "9ac86e54ed61f5e27dc82b8b0a8a58b1ea5edbe606bdcc1b627c980a34f3a8e1"
+    }
+  ],
+  "packs": [
+    {
+      "path": "public/assets/files/producao-eventos-3d/pista-oficina.zip",
+      "bytes": 177149,
+      "sha256": "62b2b2c1a2a0cd09248d05a221ff9f0308505a4f3492119cd379dba48b39e7df",
+      "models": 20
+    },
+    {
+      "path": "public/assets/files/producao-eventos-3d/palco-instrumentos.zip",
+      "bytes": 2096437,
+      "sha256": "70e7d81b37f9e09c24729dd5b7bd438db01161ecd3286cc56193fefa9a339939",
+      "models": 4
+    },
+    {
+      "path": "public/assets/files/producao-eventos-3d/palco-equipamento.zip",
+      "bytes": 584290,
+      "sha256": "ae593340ed331387bd3f609885a6cc9de4b67e5dd5a1f9aa35ca93981298c33a",
+      "models": 4
+    }
+  ],
+  "items": [
+    {
+      "slug": "rot-cena-air-compressor",
+      "title": "Compressor de ar de box",
+      "category": "3d",
+      "group": "race",
+      "author": "Kayque Rotondo",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "credits": "Compressor de ar de box: Kayque Rotondo, https://github.com/kayquer/race-track-street-props-low-poly-3d/blob/f7ecebff63dea046547ef568ff5362390603ff3c/models/air_compressor.glb, CC0 1.0. Arquivo original, sem alterações.",
+      "sourceUrl": "https://github.com/kayquer/race-track-street-props-low-poly-3d/blob/f7ecebff63dea046547ef568ff5362390603ff3c/models/air_compressor.glb",
+      "sourceAsset": "models/air_compressor.glb",
+      "sourceSha256": "14e83c09c08566788d2101d7f851230aef9e2882a601d84b6483fc972cda156a",
+      "sourceGitBlob": "251bbc482720a9f1544c567d9cb2c6c46fb720c6",
+      "sourceCatalogTriangles": 376,
+      "triangleCount": 376,
+      "maxTrianglesPerPrimitive": 376,
+      "embeddedImages": [
+        {
+          "name": "prop_metal",
+          "sha256": "70173778c002c4fdb898d019166a8137069258ecfedd991bd8230a6c29cf9cca",
+          "bytes": 2583
+        }
+      ],
+      "animations": 0,
+      "geometrySha256": "62827e0ff092d61a2e48280b4b8eed69fdaa79155fd29214e7bc1c5a9a59381b",
+      "normalizedShapeSha256": "05c42e4b43267b3a890c3ebc1a0d932d04d02c5dd3e5fed752eeec08f9b1d7fa",
+      "nearestSilhouette": {
+        "similarity": 0.7618,
+        "nearest": "music/guitar-amp"
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/producao-eventos-3d/pista-oficina.zip",
+        "offset": 57,
+        "compressed": 7989,
+        "method": 8,
+        "bytes": 23676,
+        "sha256": "14e83c09c08566788d2101d7f851230aef9e2882a601d84b6483fc972cda156a"
+      },
+      "verifiedBlenderTriangles": 376,
+      "sourceNearZeroAreaTriangles": 0,
+      "verifiedBlenderImages": 1
+    },
+    {
+      "slug": "rot-cena-arrow-board-trailer",
+      "title": "Reboque rodoviário com painel de setas",
+      "category": "3d",
+      "group": "race",
+      "author": "Kayque Rotondo",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "credits": "Reboque rodoviário com painel de setas: Kayque Rotondo, https://github.com/kayquer/race-track-street-props-low-poly-3d/blob/f7ecebff63dea046547ef568ff5362390603ff3c/models/arrow_board_trailer.glb, CC0 1.0. Arquivo original, sem alterações.",
+      "sourceUrl": "https://github.com/kayquer/race-track-street-props-low-poly-3d/blob/f7ecebff63dea046547ef568ff5362390603ff3c/models/arrow_board_trailer.glb",
+      "sourceAsset": "models/arrow_board_trailer.glb",
+      "sourceSha256": "ac2a7f47f61cc24212d54b35192da7c117cb54d7060125b56cc7811851d1268d",
+      "sourceGitBlob": "72556b4330125d3ea822549f6dc386e7aa4009af",
+      "sourceCatalogTriangles": 350,
+      "triangleCount": 700,
+      "maxTrianglesPerPrimitive": 350,
+      "embeddedImages": [
+        {
+          "name": "prop_metal",
+          "sha256": "70173778c002c4fdb898d019166a8137069258ecfedd991bd8230a6c29cf9cca",
+          "bytes": 2583
+        }
+      ],
+      "animations": 0,
+      "geometrySha256": "6556d9b534720c989727e58e627bc7b67b772c0b049e6635fbed4b5b156175b0",
+      "normalizedShapeSha256": "fbf9aa990e8a87500b55e10ac385f481f191a1d60e15d45de88076ff9b7da1cb",
+      "nearestSilhouette": {
+        "similarity": 0.321,
+        "nearest": "race/tool_cart"
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/producao-eventos-3d/pista-oficina.zip",
+        "offset": 8108,
+        "compressed": 12372,
+        "method": 8,
+        "bytes": 52128,
+        "sha256": "ac2a7f47f61cc24212d54b35192da7c117cb54d7060125b56cc7811851d1268d"
+      },
+      "verifiedBlenderTriangles": 700,
+      "sourceNearZeroAreaTriangles": 0,
+      "verifiedBlenderImages": 1
+    },
+    {
+      "slug": "rot-cena-car-turntable",
+      "title": "Plataforma giratória para exposição de veículos",
+      "category": "3d",
+      "group": "race",
+      "author": "Kayque Rotondo",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "credits": "Plataforma giratória para exposição de veículos: Kayque Rotondo, https://github.com/kayquer/race-track-street-props-low-poly-3d/blob/f7ecebff63dea046547ef568ff5362390603ff3c/models/car_turntable.glb, CC0 1.0. Arquivo original, sem alterações.",
+      "sourceUrl": "https://github.com/kayquer/race-track-street-props-low-poly-3d/blob/f7ecebff63dea046547ef568ff5362390603ff3c/models/car_turntable.glb",
+      "sourceAsset": "models/car_turntable.glb",
+      "sourceSha256": "02032d6f8158ec90c701c5744be21357eb2b1befa8f177ce9a4028ed71e29842",
+      "sourceGitBlob": "015f1fd8457727b33800dfceee75db46caa4764d",
+      "sourceCatalogTriangles": 336,
+      "triangleCount": 336,
+      "maxTrianglesPerPrimitive": 336,
+      "embeddedImages": [
+        {
+          "name": "prop_metal",
+          "sha256": "70173778c002c4fdb898d019166a8137069258ecfedd991bd8230a6c29cf9cca",
+          "bytes": 2583
+        }
+      ],
+      "animations": 0,
+      "geometrySha256": "ed73c0e1618f921540bf7ee2ddff7e7b58002ca619b7ad28fa52793014d734f3",
+      "normalizedShapeSha256": "3e1807438d677f0b5850291b5ea0f5735f9e95b4a578afee32b3a9674180304b",
+      "nearestSilhouette": {
+        "similarity": 0.4003,
+        "nearest": "race/jump_ramp"
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/producao-eventos-3d/pista-oficina.zip",
+        "offset": 20536,
+        "compressed": 7152,
+        "method": 8,
+        "bytes": 20072,
+        "sha256": "02032d6f8158ec90c701c5744be21357eb2b1befa8f177ce9a4028ed71e29842"
+      },
+      "verifiedBlenderTriangles": 336,
+      "sourceNearZeroAreaTriangles": 0,
+      "verifiedBlenderImages": 1
+    },
+    {
+      "slug": "rot-cena-fire-extinguisher",
+      "title": "Extintor portátil cenográfico",
+      "category": "3d",
+      "group": "race",
+      "author": "Kayque Rotondo",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "credits": "Extintor portátil cenográfico: Kayque Rotondo, https://github.com/kayquer/race-track-street-props-low-poly-3d/blob/f7ecebff63dea046547ef568ff5362390603ff3c/models/fire_extinguisher.glb, CC0 1.0. Arquivo original, sem alterações.",
+      "sourceUrl": "https://github.com/kayquer/race-track-street-props-low-poly-3d/blob/f7ecebff63dea046547ef568ff5362390603ff3c/models/fire_extinguisher.glb",
+      "sourceAsset": "models/fire_extinguisher.glb",
+      "sourceSha256": "7c4d8dcbbcaddc6cdbf772ea5435367cba2b2ed13f426bea5411263d4cf67713",
+      "sourceGitBlob": "93771cb570ccc74f7a0647138ab9508dd8422f29",
+      "sourceCatalogTriangles": 108,
+      "triangleCount": 108,
+      "maxTrianglesPerPrimitive": 108,
+      "embeddedImages": [
+        {
+          "name": "prop_metal",
+          "sha256": "70173778c002c4fdb898d019166a8137069258ecfedd991bd8230a6c29cf9cca",
+          "bytes": 2583
+        }
+      ],
+      "animations": 0,
+      "geometrySha256": "2218032ae8a66cae3d0cdfb60178ee1924f30ae0e0a42234204c6688372f3144",
+      "normalizedShapeSha256": "352552d8a2b6f43244237ceb01636a75b21244cd4f404273ab30760c509ae522",
+      "nearestSilhouette": {
+        "similarity": 0.4992,
+        "nearest": "music/acoustic-guitar"
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/producao-eventos-3d/pista-oficina.zip",
+        "offset": 27748,
+        "compressed": 4829,
+        "method": 8,
+        "bytes": 9828,
+        "sha256": "7c4d8dcbbcaddc6cdbf772ea5435367cba2b2ed13f426bea5411263d4cf67713"
+      },
+      "verifiedBlenderTriangles": 108,
+      "sourceNearZeroAreaTriangles": 0,
+      "verifiedBlenderImages": 1
+    },
+    {
+      "slug": "rot-cena-folding-canopy-tent",
+      "title": "Tenda desmontável de apoio",
+      "category": "3d",
+      "group": "race",
+      "author": "Kayque Rotondo",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "credits": "Tenda desmontável de apoio: Kayque Rotondo, https://github.com/kayquer/race-track-street-props-low-poly-3d/blob/f7ecebff63dea046547ef568ff5362390603ff3c/models/folding_canopy_tent.glb, CC0 1.0. Arquivo original, sem alterações.",
+      "sourceUrl": "https://github.com/kayquer/race-track-street-props-low-poly-3d/blob/f7ecebff63dea046547ef568ff5362390603ff3c/models/folding_canopy_tent.glb",
+      "sourceAsset": "models/folding_canopy_tent.glb",
+      "sourceSha256": "f1e838fdf12ea0447683755e2eaebdd3458666cd5c92f2dec8fb5f3f5a627658",
+      "sourceGitBlob": "8717812e8cada9cec2100dd7e79119f8894d864c",
+      "sourceCatalogTriangles": 72,
+      "triangleCount": 144,
+      "maxTrianglesPerPrimitive": 72,
+      "embeddedImages": [
+        {
+          "name": "prop_fabric",
+          "sha256": "8cae58eab3f2dbc99cf5f4820fc9a7096381dce54d577acfec2ca6ba70f24bca",
+          "bytes": 2957
+        }
+      ],
+      "animations": 0,
+      "geometrySha256": "9a75be6e1b2bc2f48939a54451b6e068cc6e83a80347d03096e373318f018a6d",
+      "normalizedShapeSha256": "6dd7640c138b8f7f5ce19008659c32db3c6a2c0bdccaeaf3b47295e50ae0d69f",
+      "nearestSilhouette": {
+        "similarity": 0.372,
+        "nearest": "music/xylophone"
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/producao-eventos-3d/pista-oficina.zip",
+        "offset": 32639,
+        "compressed": 5576,
+        "method": 8,
+        "bytes": 20156,
+        "sha256": "f1e838fdf12ea0447683755e2eaebdd3458666cd5c92f2dec8fb5f3f5a627658"
+      },
+      "verifiedBlenderTriangles": 144,
+      "sourceNearZeroAreaTriangles": 0,
+      "verifiedBlenderImages": 1
+    },
+    {
+      "slug": "rot-cena-glass-panel-stand",
+      "title": "Painel de vidro em suporte expositivo",
+      "category": "3d",
+      "group": "race",
+      "author": "Kayque Rotondo",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "credits": "Painel de vidro em suporte expositivo: Kayque Rotondo, https://github.com/kayquer/race-track-street-props-low-poly-3d/blob/f7ecebff63dea046547ef568ff5362390603ff3c/models/glass_panel_stand.glb, CC0 1.0. Arquivo original, sem alterações.",
+      "sourceUrl": "https://github.com/kayquer/race-track-street-props-low-poly-3d/blob/f7ecebff63dea046547ef568ff5362390603ff3c/models/glass_panel_stand.glb",
+      "sourceAsset": "models/glass_panel_stand.glb",
+      "sourceSha256": "4517fed5f3a5853accbf5fa8216b664d9fdc45ad5ee31d03bf363746665986bf",
+      "sourceGitBlob": "c29dda3a4180137e0371c77d47f8065c22cc6596",
+      "sourceCatalogTriangles": 88,
+      "triangleCount": 272,
+      "maxTrianglesPerPrimitive": 88,
+      "embeddedImages": [
+        {
+          "name": "prop_glass",
+          "sha256": "54de65ff2e49529c6065353c258d18b1b2ee649beb47f3c24f4c833e306cdc04",
+          "bytes": 673
+        }
+      ],
+      "animations": 0,
+      "geometrySha256": "1a5acf2af7cc22923ce04e21e79b3e58b3f646c350e378ab02ca84bb0d588142",
+      "normalizedShapeSha256": "2be429b4308b4d9443aee319ea158019fe2f31d8cb5f6e4566f37de07c307834",
+      "nearestSilhouette": {
+        "similarity": 0.5333,
+        "nearest": "race/tool_cart"
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/producao-eventos-3d/pista-oficina.zip",
+        "offset": 38275,
+        "compressed": 6860,
+        "method": 8,
+        "bytes": 27948,
+        "sha256": "4517fed5f3a5853accbf5fa8216b664d9fdc45ad5ee31d03bf363746665986bf"
+      },
+      "verifiedBlenderTriangles": 272,
+      "sourceNearZeroAreaTriangles": 0,
+      "verifiedBlenderImages": 1
+    },
+    {
+      "slug": "rot-cena-hydraulic-floor-jack",
+      "title": "Macaco hidráulico de piso",
+      "category": "3d",
+      "group": "race",
+      "author": "Kayque Rotondo",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "credits": "Macaco hidráulico de piso: Kayque Rotondo, https://github.com/kayquer/race-track-street-props-low-poly-3d/blob/f7ecebff63dea046547ef568ff5362390603ff3c/models/hydraulic_floor_jack.glb, CC0 1.0. Arquivo original, sem alterações.",
+      "sourceUrl": "https://github.com/kayquer/race-track-street-props-low-poly-3d/blob/f7ecebff63dea046547ef568ff5362390603ff3c/models/hydraulic_floor_jack.glb",
+      "sourceAsset": "models/hydraulic_floor_jack.glb",
+      "sourceSha256": "71b3c58b155813ac8c3a1181d9fe66856300942e54fbc3475d2a1525e9723f02",
+      "sourceGitBlob": "c63e726d98ef4e145859cc8a5d9c4193bda28653",
+      "sourceCatalogTriangles": 256,
+      "triangleCount": 256,
+      "maxTrianglesPerPrimitive": 256,
+      "embeddedImages": [
+        {
+          "name": "prop_metal",
+          "sha256": "70173778c002c4fdb898d019166a8137069258ecfedd991bd8230a6c29cf9cca",
+          "bytes": 2583
+        }
+      ],
+      "animations": 0,
+      "geometrySha256": "af027e3a46a013a76d2f37e187aaf71cd22c5b0f2a1e8ab520fb7f8af6b37012",
+      "normalizedShapeSha256": "dfb7b5532c093e86b17a6e4d233ca59f846bb826cdd9e3b27a757677e6dfeedf",
+      "nearestSilhouette": {
+        "similarity": 0.1466,
+        "nearest": "music/cello"
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/producao-eventos-3d/pista-oficina.zip",
+        "offset": 45198,
+        "compressed": 7023,
+        "method": 8,
+        "bytes": 19628,
+        "sha256": "71b3c58b155813ac8c3a1181d9fe66856300942e54fbc3475d2a1525e9723f02"
+      },
+      "verifiedBlenderTriangles": 256,
+      "sourceNearZeroAreaTriangles": 0,
+      "verifiedBlenderImages": 1
+    },
+    {
+      "slug": "rot-cena-inflatable-start-arch",
+      "title": "Arco inflável de largada",
+      "category": "3d",
+      "group": "race",
+      "author": "Kayque Rotondo",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "credits": "Arco inflável de largada: Kayque Rotondo, https://github.com/kayquer/race-track-street-props-low-poly-3d/blob/f7ecebff63dea046547ef568ff5362390603ff3c/models/inflatable_start_arch.glb, CC0 1.0. Arquivo original, sem alterações.",
+      "sourceUrl": "https://github.com/kayquer/race-track-street-props-low-poly-3d/blob/f7ecebff63dea046547ef568ff5362390603ff3c/models/inflatable_start_arch.glb",
+      "sourceAsset": "models/inflatable_start_arch.glb",
+      "sourceSha256": "060de875cfb22dbe3b2be3d9183d61832adbc25df63d882ab59169bb87e24809",
+      "sourceGitBlob": "5b6e11654807e9babe94b3490e7c54eb008448af",
+      "sourceCatalogTriangles": 472,
+      "triangleCount": 472,
+      "maxTrianglesPerPrimitive": 472,
+      "embeddedImages": [
+        {
+          "name": "prop_fabric",
+          "sha256": "8cae58eab3f2dbc99cf5f4820fc9a7096381dce54d577acfec2ca6ba70f24bca",
+          "bytes": 2957
+        }
+      ],
+      "animations": 0,
+      "geometrySha256": "85ad1c1afdd6c5950e69ef6407870b601e730383c8f1ce4212d2c5e6f9d9d9c4",
+      "normalizedShapeSha256": "c7872c7c479c87ed70c298818b1a1b487b1b1d08e50eb44f158e5fadaf9ed71d",
+      "nearestSilhouette": {
+        "similarity": 0.5306,
+        "nearest": "race/tire_barrier"
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/producao-eventos-3d/pista-oficina.zip",
+        "offset": 52285,
+        "compressed": 10767,
+        "method": 8,
+        "bytes": 32260,
+        "sha256": "060de875cfb22dbe3b2be3d9183d61832adbc25df63d882ab59169bb87e24809"
+      },
+      "verifiedBlenderTriangles": 472,
+      "sourceNearZeroAreaTriangles": 0,
+      "verifiedBlenderImages": 1
+    },
+    {
+      "slug": "rot-cena-jump-ramp",
+      "title": "Rampa cenográfica de salto de rali",
+      "category": "3d",
+      "group": "race",
+      "author": "Kayque Rotondo",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "credits": "Rampa cenográfica de salto de rali: Kayque Rotondo, https://github.com/kayquer/race-track-street-props-low-poly-3d/blob/f7ecebff63dea046547ef568ff5362390603ff3c/models/jump_ramp.glb, CC0 1.0. Arquivo original, sem alterações.",
+      "sourceUrl": "https://github.com/kayquer/race-track-street-props-low-poly-3d/blob/f7ecebff63dea046547ef568ff5362390603ff3c/models/jump_ramp.glb",
+      "sourceAsset": "models/jump_ramp.glb",
+      "sourceSha256": "010f0bf1ff5ba72cd70e5d24cae35f6f63fd342b521d80bdbd719557d9327589",
+      "sourceGitBlob": "02425ef94b127789994cfb1c0a3e0283814cc5d0",
+      "sourceCatalogTriangles": 372,
+      "triangleCount": 744,
+      "maxTrianglesPerPrimitive": 372,
+      "embeddedImages": [
+        {
+          "name": "prop_wood",
+          "sha256": "804a85fac982a54a640c9fd70f49ed21683316f02eaa147d62a2c312bb8146fd",
+          "bytes": 2688
+        }
+      ],
+      "animations": 0,
+      "geometrySha256": "0b1c8f83692c24d99f4b7db2cb51025c19e331271d9440f6a04e6353a8677648",
+      "normalizedShapeSha256": "c69629d0694fd4f9c8d94096ef429824032b313b16aa884d2244c059348331ab",
+      "nearestSilhouette": {
+        "similarity": 0.4003,
+        "nearest": "race/car_turntable"
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/producao-eventos-3d/pista-oficina.zip",
+        "offset": 63104,
+        "compressed": 11509,
+        "method": 8,
+        "bytes": 55896,
+        "sha256": "010f0bf1ff5ba72cd70e5d24cae35f6f63fd342b521d80bdbd719557d9327589"
+      },
+      "verifiedBlenderTriangles": 744,
+      "sourceNearZeroAreaTriangles": 0,
+      "verifiedBlenderImages": 1
+    },
+    {
+      "slug": "rot-cena-light-tower",
+      "title": "Torre móvel de iluminação de evento",
+      "category": "3d",
+      "group": "race",
+      "author": "Kayque Rotondo",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "credits": "Torre móvel de iluminação de evento: Kayque Rotondo, https://github.com/kayquer/race-track-street-props-low-poly-3d/blob/f7ecebff63dea046547ef568ff5362390603ff3c/models/light_tower.glb, CC0 1.0. Arquivo original, sem alterações.",
+      "sourceUrl": "https://github.com/kayquer/race-track-street-props-low-poly-3d/blob/f7ecebff63dea046547ef568ff5362390603ff3c/models/light_tower.glb",
+      "sourceAsset": "models/light_tower.glb",
+      "sourceSha256": "c3986693c24a8a3072a0cfd3e4045bcaa74c61fc0518336128920bad68500236",
+      "sourceGitBlob": "197bdf07321516405cca011f7d51ccb937e1912e",
+      "sourceCatalogTriangles": 728,
+      "triangleCount": 728,
+      "maxTrianglesPerPrimitive": 728,
+      "embeddedImages": [
+        {
+          "name": "prop_metal",
+          "sha256": "70173778c002c4fdb898d019166a8137069258ecfedd991bd8230a6c29cf9cca",
+          "bytes": 2583
+        }
+      ],
+      "animations": 0,
+      "geometrySha256": "fb20a0d191ea90db4fab5b10982d38b4147a951838fbf695161f22e700cf940c",
+      "normalizedShapeSha256": "585017b559ee1519d77b05c48c6f6cfca21ef93b5f9bcae6b4c959dab43405e5",
+      "nearestSilhouette": {
+        "similarity": 0.4576,
+        "nearest": "music/acoustic-guitar"
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/producao-eventos-3d/pista-oficina.zip",
+        "offset": 74667,
+        "compressed": 11043,
+        "method": 8,
+        "bytes": 41476,
+        "sha256": "c3986693c24a8a3072a0cfd3e4045bcaa74c61fc0518336128920bad68500236"
+      },
+      "verifiedBlenderTriangles": 728,
+      "sourceNearZeroAreaTriangles": 0,
+      "verifiedBlenderImages": 1
+    },
+    {
+      "slug": "rot-cena-mailbox",
+      "title": "Caixa de correio de rua",
+      "category": "3d",
+      "group": "race",
+      "author": "Kayque Rotondo",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "credits": "Caixa de correio de rua: Kayque Rotondo, https://github.com/kayquer/race-track-street-props-low-poly-3d/blob/f7ecebff63dea046547ef568ff5362390603ff3c/models/mailbox.glb, CC0 1.0. Arquivo original, sem alterações.",
+      "sourceUrl": "https://github.com/kayquer/race-track-street-props-low-poly-3d/blob/f7ecebff63dea046547ef568ff5362390603ff3c/models/mailbox.glb",
+      "sourceAsset": "models/mailbox.glb",
+      "sourceSha256": "09f7a85216ecddc1c038c15580764f1271d63a9a3c92ff52b6405df946df8356",
+      "sourceGitBlob": "b61696b03a0072f5cbea2766dd34338673f7307c",
+      "sourceCatalogTriangles": 120,
+      "triangleCount": 240,
+      "maxTrianglesPerPrimitive": 120,
+      "embeddedImages": [
+        {
+          "name": "prop_metal",
+          "sha256": "70173778c002c4fdb898d019166a8137069258ecfedd991bd8230a6c29cf9cca",
+          "bytes": 2583
+        }
+      ],
+      "animations": 0,
+      "geometrySha256": "11bbf457c662bfd6394bafeed10d1094907589e29bee4b137f0389c45ac71602",
+      "normalizedShapeSha256": "e7659dc46952a3e6f6593d4ce0344b23d8d932e060edd4fdf71dbae480cde476",
+      "nearestSilhouette": {
+        "similarity": 0.5544,
+        "nearest": "race/parking_meter"
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/producao-eventos-3d/pista-oficina.zip",
+        "offset": 85760,
+        "compressed": 6614,
+        "method": 8,
+        "bytes": 20472,
+        "sha256": "09f7a85216ecddc1c038c15580764f1271d63a9a3c92ff52b6405df946df8356"
+      },
+      "verifiedBlenderTriangles": 240,
+      "sourceNearZeroAreaTriangles": 0,
+      "verifiedBlenderImages": 1
+    },
+    {
+      "slug": "rot-cena-pa-speaker-tripod",
+      "title": "Caixa de som de evento em tripé",
+      "category": "3d",
+      "group": "race",
+      "author": "Kayque Rotondo",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "credits": "Caixa de som de evento em tripé: Kayque Rotondo, https://github.com/kayquer/race-track-street-props-low-poly-3d/blob/f7ecebff63dea046547ef568ff5362390603ff3c/models/pa_speaker_tripod.glb, CC0 1.0. Arquivo original, sem alterações.",
+      "sourceUrl": "https://github.com/kayquer/race-track-street-props-low-poly-3d/blob/f7ecebff63dea046547ef568ff5362390603ff3c/models/pa_speaker_tripod.glb",
+      "sourceAsset": "models/pa_speaker_tripod.glb",
+      "sourceSha256": "df9174ae91dc62f37996168b7c69b73d3ec90d0e0ddcee8d30186d148de96fb3",
+      "sourceGitBlob": "8259f110e7529ac4bfeba2291c0161bfc2753244",
+      "sourceCatalogTriangles": 296,
+      "triangleCount": 296,
+      "maxTrianglesPerPrimitive": 296,
+      "embeddedImages": [
+        {
+          "name": "prop_plastic",
+          "sha256": "e14d38ab33b328f98eeaeacc075c7cf381589d4cb6d91328af0c6d4cab66ad11",
+          "bytes": 1649
+        }
+      ],
+      "animations": 0,
+      "geometrySha256": "01dac4180d27c4820f3be676813e84647358e7f55709112ae1348c053a439e46",
+      "normalizedShapeSha256": "1660176f431ee820e7595737d4bd353615463ecda426baf95cf09a71c5c064e0",
+      "nearestSilhouette": {
+        "similarity": 0.424,
+        "nearest": "race/mailbox"
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/producao-eventos-3d/pista-oficina.zip",
+        "offset": 92434,
+        "compressed": 7099,
+        "method": 8,
+        "bytes": 22852,
+        "sha256": "df9174ae91dc62f37996168b7c69b73d3ec90d0e0ddcee8d30186d148de96fb3"
+      },
+      "verifiedBlenderTriangles": 296,
+      "sourceNearZeroAreaTriangles": 0,
+      "verifiedBlenderImages": 1
+    },
+    {
+      "slug": "rot-cena-parking-meter",
+      "title": "Parquímetro de calçada",
+      "category": "3d",
+      "group": "race",
+      "author": "Kayque Rotondo",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "credits": "Parquímetro de calçada: Kayque Rotondo, https://github.com/kayquer/race-track-street-props-low-poly-3d/blob/f7ecebff63dea046547ef568ff5362390603ff3c/models/parking_meter.glb, CC0 1.0. Arquivo original, sem alterações.",
+      "sourceUrl": "https://github.com/kayquer/race-track-street-props-low-poly-3d/blob/f7ecebff63dea046547ef568ff5362390603ff3c/models/parking_meter.glb",
+      "sourceAsset": "models/parking_meter.glb",
+      "sourceSha256": "9a39c0226a79909ff52a654973cf07346d70ed071a93e512d2c66ccd504054ac",
+      "sourceGitBlob": "7983c4003a69b66ded99588f166e11d4c513b946",
+      "sourceCatalogTriangles": 92,
+      "triangleCount": 92,
+      "maxTrianglesPerPrimitive": 92,
+      "embeddedImages": [
+        {
+          "name": "prop_metal",
+          "sha256": "70173778c002c4fdb898d019166a8137069258ecfedd991bd8230a6c29cf9cca",
+          "bytes": 2583
+        }
+      ],
+      "animations": 0,
+      "geometrySha256": "fa41c9f1cede0e78bf573eda4b5a3dc1c41d695ae7b71547d1a3848eee0e8d86",
+      "normalizedShapeSha256": "7725c1a78f13a7b429d3afb5e5bc20b416781965bdf749679a97eb22477235be",
+      "nearestSilhouette": {
+        "similarity": 0.5544,
+        "nearest": "race/mailbox"
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/producao-eventos-3d/pista-oficina.zip",
+        "offset": 99589,
+        "compressed": 4684,
+        "method": 8,
+        "bytes": 10124,
+        "sha256": "9a39c0226a79909ff52a654973cf07346d70ed071a93e512d2c66ccd504054ac"
+      },
+      "verifiedBlenderTriangles": 92,
+      "sourceNearZeroAreaTriangles": 0,
+      "verifiedBlenderImages": 1
+    },
+    {
+      "slug": "rot-cena-podium-three-step",
+      "title": "Pódio de três posições",
+      "category": "3d",
+      "group": "race",
+      "author": "Kayque Rotondo",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "credits": "Pódio de três posições: Kayque Rotondo, https://github.com/kayquer/race-track-street-props-low-poly-3d/blob/f7ecebff63dea046547ef568ff5362390603ff3c/models/podium_three_step.glb, CC0 1.0. Arquivo original, sem alterações.",
+      "sourceUrl": "https://github.com/kayquer/race-track-street-props-low-poly-3d/blob/f7ecebff63dea046547ef568ff5362390603ff3c/models/podium_three_step.glb",
+      "sourceAsset": "models/podium_three_step.glb",
+      "sourceSha256": "9edb7437072e065d19c3840210e164dea21692e38856e292e037924d765be9a4",
+      "sourceGitBlob": "f62e8b7154485663d0552e5c19c7fbf24c17b403",
+      "sourceCatalogTriangles": 440,
+      "triangleCount": 440,
+      "maxTrianglesPerPrimitive": 440,
+      "embeddedImages": [
+        {
+          "name": "prop_wood",
+          "sha256": "804a85fac982a54a640c9fd70f49ed21683316f02eaa147d62a2c312bb8146fd",
+          "bytes": 2688
+        }
+      ],
+      "animations": 0,
+      "geometrySha256": "abeadc82f3a73cb48676f1f9ad009cb3b942cac226650c20ef117339e76d2047",
+      "normalizedShapeSha256": "d0c46aded8ef1f2436fe4b97e7e30f602270b85242abc550cce985c7d5f364bf",
+      "nearestSilhouette": {
+        "similarity": 0.4661,
+        "nearest": "music/guitar-amp"
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/producao-eventos-3d/pista-oficina.zip",
+        "offset": 104333,
+        "compressed": 8594,
+        "method": 8,
+        "bytes": 30968,
+        "sha256": "9edb7437072e065d19c3840210e164dea21692e38856e292e037924d765be9a4"
+      },
+      "verifiedBlenderTriangles": 440,
+      "sourceNearZeroAreaTriangles": 0,
+      "verifiedBlenderImages": 1
+    },
+    {
+      "slug": "rot-cena-portable-generator",
+      "title": "Gerador elétrico de apoio cenográfico",
+      "category": "3d",
+      "group": "race",
+      "author": "Kayque Rotondo",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "credits": "Gerador elétrico de apoio cenográfico: Kayque Rotondo, https://github.com/kayquer/race-track-street-props-low-poly-3d/blob/f7ecebff63dea046547ef568ff5362390603ff3c/models/portable_generator.glb, CC0 1.0. Arquivo original, sem alterações.",
+      "sourceUrl": "https://github.com/kayquer/race-track-street-props-low-poly-3d/blob/f7ecebff63dea046547ef568ff5362390603ff3c/models/portable_generator.glb",
+      "sourceAsset": "models/portable_generator.glb",
+      "sourceSha256": "5bf7d9e99c790ee99114ee6f5e5403fbf9e55073e799155c10c06c4f71cc842c",
+      "sourceGitBlob": "852ad0556008899587f6406193274573387432ce",
+      "sourceCatalogTriangles": 252,
+      "triangleCount": 252,
+      "maxTrianglesPerPrimitive": 252,
+      "embeddedImages": [
+        {
+          "name": "prop_metal",
+          "sha256": "70173778c002c4fdb898d019166a8137069258ecfedd991bd8230a6c29cf9cca",
+          "bytes": 2583
+        }
+      ],
+      "animations": 0,
+      "geometrySha256": "a1e6b7c74b131e098463c8179277d5bd62bbfc54a43b01b854783ea8bd58a2ce",
+      "normalizedShapeSha256": "ec93703a5a71d3b76b33dae2d9f81be695edee15841c7623b70ca76ba57b419d",
+      "nearestSilhouette": {
+        "similarity": 0.6111,
+        "nearest": "music/guitar-amp"
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/producao-eventos-3d/pista-oficina.zip",
+        "offset": 112988,
+        "compressed": 6532,
+        "method": 8,
+        "bytes": 21420,
+        "sha256": "5bf7d9e99c790ee99114ee6f5e5403fbf9e55073e799155c10c06c4f71cc842c"
+      },
+      "verifiedBlenderTriangles": 252,
+      "sourceNearZeroAreaTriangles": 0,
+      "verifiedBlenderImages": 1
+    },
+    {
+      "slug": "rot-cena-rope-stanchion",
+      "title": "Postes com corda de fila",
+      "category": "3d",
+      "group": "race",
+      "author": "Kayque Rotondo",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "credits": "Postes com corda de fila: Kayque Rotondo, https://github.com/kayquer/race-track-street-props-low-poly-3d/blob/f7ecebff63dea046547ef568ff5362390603ff3c/models/rope_stanchion.glb, CC0 1.0. Arquivo original, sem alterações.",
+      "sourceUrl": "https://github.com/kayquer/race-track-street-props-low-poly-3d/blob/f7ecebff63dea046547ef568ff5362390603ff3c/models/rope_stanchion.glb",
+      "sourceAsset": "models/rope_stanchion.glb",
+      "sourceSha256": "75713a7b6113aa0306d5d47a6f3f6be135288d85df0009d1ac18e3a0f892d39d",
+      "sourceGitBlob": "ab6a9ab2d4c0ed4d5f6820deb911f3761da40e65",
+      "sourceCatalogTriangles": 328,
+      "triangleCount": 656,
+      "maxTrianglesPerPrimitive": 328,
+      "embeddedImages": [
+        {
+          "name": "prop_metal",
+          "sha256": "70173778c002c4fdb898d019166a8137069258ecfedd991bd8230a6c29cf9cca",
+          "bytes": 2583
+        }
+      ],
+      "animations": 0,
+      "geometrySha256": "2bf9d865bd30648c9cb222a71ff6055eda0353cd5e8986f90203bd6c46bb482c",
+      "normalizedShapeSha256": "8f0704828e435a5807924099604a6871eefa61a437fff7fa5afaae94e4e922af",
+      "nearestSilhouette": {
+        "similarity": 0.3028,
+        "nearest": "race/inflatable_start_arch"
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/producao-eventos-3d/pista-oficina.zip",
+        "offset": 119577,
+        "compressed": 11503,
+        "method": 8,
+        "bytes": 49972,
+        "sha256": "75713a7b6113aa0306d5d47a6f3f6be135288d85df0009d1ac18e3a0f892d39d"
+      },
+      "verifiedBlenderTriangles": 656,
+      "sourceNearZeroAreaTriangles": 0,
+      "verifiedBlenderImages": 1
+    },
+    {
+      "slug": "rot-cena-timing-totem",
+      "title": "Totem de cronometragem de rali",
+      "category": "3d",
+      "group": "race",
+      "author": "Kayque Rotondo",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "credits": "Totem de cronometragem de rali: Kayque Rotondo, https://github.com/kayquer/race-track-street-props-low-poly-3d/blob/f7ecebff63dea046547ef568ff5362390603ff3c/models/timing_totem.glb, CC0 1.0. Arquivo original, sem alterações.",
+      "sourceUrl": "https://github.com/kayquer/race-track-street-props-low-poly-3d/blob/f7ecebff63dea046547ef568ff5362390603ff3c/models/timing_totem.glb",
+      "sourceAsset": "models/timing_totem.glb",
+      "sourceSha256": "c574ee8c66b17fe64726e48885a9b4234cd1f077d7eb7fd879e964587bfc4ccc",
+      "sourceGitBlob": "a1d797ac5118622381b1cb181fbec178f60c4adb",
+      "sourceCatalogTriangles": 160,
+      "triangleCount": 320,
+      "maxTrianglesPerPrimitive": 160,
+      "embeddedImages": [
+        {
+          "name": "prop_metal",
+          "sha256": "70173778c002c4fdb898d019166a8137069258ecfedd991bd8230a6c29cf9cca",
+          "bytes": 2583
+        }
+      ],
+      "animations": 0,
+      "geometrySha256": "5dcf7a2135584d35be1a3e022b624e92cc937a1453edbb86309aafe150e8c892",
+      "normalizedShapeSha256": "bc4457828da7902dd2eb76ebe73e44b022c931584168b50e5c84ed6be09271ff",
+      "nearestSilhouette": {
+        "similarity": 0.5514,
+        "nearest": "race/parking_meter"
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/producao-eventos-3d/pista-oficina.zip",
+        "offset": 131135,
+        "compressed": 7365,
+        "method": 8,
+        "bytes": 27988,
+        "sha256": "c574ee8c66b17fe64726e48885a9b4234cd1f077d7eb7fd879e964587bfc4ccc"
+      },
+      "verifiedBlenderTriangles": 320,
+      "sourceNearZeroAreaTriangles": 0,
+      "verifiedBlenderImages": 1
+    },
+    {
+      "slug": "rot-cena-tire-barrier",
+      "title": "Barreira de proteção feita de pneus",
+      "category": "3d",
+      "group": "race",
+      "author": "Kayque Rotondo",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "credits": "Barreira de proteção feita de pneus: Kayque Rotondo, https://github.com/kayquer/race-track-street-props-low-poly-3d/blob/f7ecebff63dea046547ef568ff5362390603ff3c/models/tire_barrier.glb, CC0 1.0. Arquivo original, sem alterações.",
+      "sourceUrl": "https://github.com/kayquer/race-track-street-props-low-poly-3d/blob/f7ecebff63dea046547ef568ff5362390603ff3c/models/tire_barrier.glb",
+      "sourceAsset": "models/tire_barrier.glb",
+      "sourceSha256": "6f4bbd3da2d58f6d599184e8f32e28ad0a0e550c24b07e0d1748a60a7c8d965e",
+      "sourceGitBlob": "f2565c4b3e05779fc4d4d5a30b4d02a2867c861c",
+      "sourceCatalogTriangles": 876,
+      "triangleCount": 1752,
+      "maxTrianglesPerPrimitive": 876,
+      "embeddedImages": [
+        {
+          "name": "prop_rubber",
+          "sha256": "b296e385b5b2bf6ce1dd5d3974fc71867f0494a377155ce06432ab3e2b81b24e",
+          "bytes": 2581
+        }
+      ],
+      "animations": 0,
+      "geometrySha256": "f8e22200fe235c23ac818ca5cc74d672a148d21bbf603eb37518a234a3aa78f6",
+      "normalizedShapeSha256": "44376b0b25ac1955c97e271d2921fbd00147a68ce95eb7354030295f857917f4",
+      "nearestSilhouette": {
+        "similarity": 0.5306,
+        "nearest": "race/inflatable_start_arch"
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/producao-eventos-3d/pista-oficina.zip",
+        "offset": 138555,
+        "compressed": 15517,
+        "method": 8,
+        "bytes": 88004,
+        "sha256": "6f4bbd3da2d58f6d599184e8f32e28ad0a0e550c24b07e0d1748a60a7c8d965e"
+      },
+      "verifiedBlenderTriangles": 1752,
+      "sourceNearZeroAreaTriangles": 0,
+      "verifiedBlenderImages": 1
+    },
+    {
+      "slug": "rot-cena-tire-rack",
+      "title": "Estante para guardar rodas",
+      "category": "3d",
+      "group": "race",
+      "author": "Kayque Rotondo",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "credits": "Estante para guardar rodas: Kayque Rotondo, https://github.com/kayquer/race-track-street-props-low-poly-3d/blob/f7ecebff63dea046547ef568ff5362390603ff3c/models/tire_rack.glb, CC0 1.0. Arquivo original, sem alterações.",
+      "sourceUrl": "https://github.com/kayquer/race-track-street-props-low-poly-3d/blob/f7ecebff63dea046547ef568ff5362390603ff3c/models/tire_rack.glb",
+      "sourceAsset": "models/tire_rack.glb",
+      "sourceSha256": "416028614b38723ce3a91aaa1b29ef701798324393a0f2b2731168077eac5963",
+      "sourceGitBlob": "6d4a1eb33ac75af188a59ed124c4299e62ef877e",
+      "sourceCatalogTriangles": 624,
+      "triangleCount": 624,
+      "maxTrianglesPerPrimitive": 624,
+      "embeddedImages": [
+        {
+          "name": "prop_metal",
+          "sha256": "70173778c002c4fdb898d019166a8137069258ecfedd991bd8230a6c29cf9cca",
+          "bytes": 2583
+        }
+      ],
+      "animations": 0,
+      "geometrySha256": "ab9d645c409a377b0c981bdf560afdfc95dd6072b4840afc43c13a6e707fe9a6",
+      "normalizedShapeSha256": "b1d17030d9751b60a7d24d256799c045702b3c8a5aa49685d0acc070f71178ae",
+      "nearestSilhouette": {
+        "similarity": 0.5031,
+        "nearest": "race/air_compressor"
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/producao-eventos-3d/pista-oficina.zip",
+        "offset": 154124,
+        "compressed": 9731,
+        "method": 8,
+        "bytes": 34832,
+        "sha256": "416028614b38723ce3a91aaa1b29ef701798324393a0f2b2731168077eac5963"
+      },
+      "verifiedBlenderTriangles": 624,
+      "sourceNearZeroAreaTriangles": 0,
+      "verifiedBlenderImages": 1
+    },
+    {
+      "slug": "rot-cena-tool-cart",
+      "title": "Carrinho de ferramentas de oficina",
+      "category": "3d",
+      "group": "race",
+      "author": "Kayque Rotondo",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "credits": "Carrinho de ferramentas de oficina: Kayque Rotondo, https://github.com/kayquer/race-track-street-props-low-poly-3d/blob/f7ecebff63dea046547ef568ff5362390603ff3c/models/tool_cart.glb, CC0 1.0. Arquivo original, sem alterações.",
+      "sourceUrl": "https://github.com/kayquer/race-track-street-props-low-poly-3d/blob/f7ecebff63dea046547ef568ff5362390603ff3c/models/tool_cart.glb",
+      "sourceAsset": "models/tool_cart.glb",
+      "sourceSha256": "a76ff19b634e7fc17ce3085d6f7cc7babbb78e0e81438490b43dc089105c9376",
+      "sourceGitBlob": "9ce291447f15c91a767f8c01676018bfe09506b9",
+      "sourceCatalogTriangles": 372,
+      "triangleCount": 372,
+      "maxTrianglesPerPrimitive": 372,
+      "embeddedImages": [
+        {
+          "name": "prop_metal",
+          "sha256": "70173778c002c4fdb898d019166a8137069258ecfedd991bd8230a6c29cf9cca",
+          "bytes": 2583
+        }
+      ],
+      "animations": 0,
+      "geometrySha256": "f1fe5ad3388836d8fc5fd0e4441236b63edc5c615ddf527e695c50f34703a0c3",
+      "normalizedShapeSha256": "c1efc3a6271cf9375f535e94348db12cc907108b6b122d83ec73953fa26c8f98",
+      "nearestSilhouette": {
+        "similarity": 0.6666,
+        "nearest": "music/guitar-amp"
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/producao-eventos-3d/pista-oficina.zip",
+        "offset": 163907,
+        "compressed": 7936,
+        "method": 8,
+        "bytes": 30784,
+        "sha256": "a76ff19b634e7fc17ce3085d6f7cc7babbb78e0e81438490b43dc089105c9376"
+      },
+      "verifiedBlenderTriangles": 372,
+      "sourceNearZeroAreaTriangles": 0,
+      "verifiedBlenderImages": 1
+    },
+    {
+      "slug": "vinish-palco-acoustic-guitar",
+      "title": "Violão acústico",
+      "category": "3d",
+      "group": "music",
+      "author": "vinish.dev",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credits": "\"Acoustic Guitar\" by vinish.dev (https://vinish.dev/free-3d-models/), CC BY 4.0. https://models.vinish.dev/instruments/acoustic-guitar.glb. Distribuído sem modificações.",
+      "sourceUrl": "https://vinish.dev/free-3d-models/musical-instruments",
+      "sourceAsset": "https://models.vinish.dev/instruments/acoustic-guitar.glb",
+      "sourceSha256": "ff2580ebdcc8c6cfe66cfaf731f975bdc4aeeefcba13dfec744257854849ff3d",
+      "sourceGitBlob": null,
+      "sourceCatalogTriangles": null,
+      "triangleCount": 26876,
+      "maxTrianglesPerPrimitive": 7936,
+      "embeddedImages": [
+        {
+          "name": "spruce",
+          "sha256": "07088ae24077916aa960587694fa68674a253135cf2b93fc65f812fad1fe6c1e",
+          "bytes": 22131
+        },
+        {
+          "name": "spruce_normal",
+          "sha256": "d4c07b682d1d5e2a198afc57e45282d4509274d6a4e4c81c3bec0ad27d9c69dd",
+          "bytes": 27492
+        },
+        {
+          "name": "mahogany",
+          "sha256": "6414230cb345baf58fe33783c0fb2b637a84734edd507c17c392383f805f513f",
+          "bytes": 16242
+        },
+        {
+          "name": "mahogany_normal",
+          "sha256": "ffd2b013ea34e0bce563c372c6a1ae425aad8d0b2757f95d0db71072a0b6325e",
+          "bytes": 37756
+        },
+        {
+          "name": "rosewood",
+          "sha256": "27cbf68b0776bcb30d21793e7cd8093f19c658181f4a33eeec7f95bf82e2b6c4",
+          "bytes": 11945
+        },
+        {
+          "name": "rosewood_normal",
+          "sha256": "ace503d34fd176e499624e067e81edf375d60e62e2096974279bc57d13f98942",
+          "bytes": 37303
+        },
+        {
+          "name": "tortoise",
+          "sha256": "632b095e50720f7c72cb0ad2d7096e73a0322ac4be5f08810798a12481063e98",
+          "bytes": 7206
+        }
+      ],
+      "animations": 0,
+      "geometrySha256": "adc8e479336dd10f57c8ca796d41eba355d8eec30861b87979affae6121ef0f1",
+      "normalizedShapeSha256": "2ae5244bda9338f4c2f1aef1f69f1af01a4fe5fc9943ef5ace5b9442e7c48484",
+      "nearestSilhouette": {
+        "similarity": 0.4992,
+        "nearest": "race/fire_extinguisher"
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/producao-eventos-3d/palco-instrumentos.zip",
+        "offset": 62,
+        "compressed": 535628,
+        "method": 8,
+        "bytes": 975204,
+        "sha256": "ff2580ebdcc8c6cfe66cfaf731f975bdc4aeeefcba13dfec744257854849ff3d"
+      },
+      "verifiedBlenderTriangles": 24905,
+      "sourceNearZeroAreaTriangles": 1973,
+      "verifiedBlenderImages": 7
+    },
+    {
+      "slug": "vinish-palco-cello",
+      "title": "Violoncelo",
+      "category": "3d",
+      "group": "music",
+      "author": "vinish.dev",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credits": "\"Cello\" by vinish.dev (https://vinish.dev/free-3d-models/), CC BY 4.0. https://models.vinish.dev/instruments/cello.glb. Distribuído sem modificações.",
+      "sourceUrl": "https://vinish.dev/free-3d-models/musical-instruments",
+      "sourceAsset": "https://models.vinish.dev/instruments/cello.glb",
+      "sourceSha256": "cc5591a93a9352654f4918e7f7fddb345572ba8d3c285703def8ac7a6906a6ed",
+      "sourceGitBlob": null,
+      "sourceCatalogTriangles": null,
+      "triangleCount": 23762,
+      "maxTrianglesPerPrimitive": 12013,
+      "embeddedImages": [
+        {
+          "name": "violinTop",
+          "sha256": "1cd2299052cf6b19fd1cd67e77c79622e59a2fc0014717f9c23cdcafd02d6c02",
+          "bytes": 16692
+        },
+        {
+          "name": "violinTop_normal",
+          "sha256": "3a2e762c433a444c35b7b278ca1f84b25aa21fc94c0ab4666613311afccca532",
+          "bytes": 26319
+        },
+        {
+          "name": "violinBack",
+          "sha256": "df4b7167fc01464f0714e6bb275a6ac94a0057387034743724f7800c61d061b3",
+          "bytes": 25147
+        },
+        {
+          "name": "violinBack_normal",
+          "sha256": "c7874422ef00992769edfbc7545a74600c775654a5b409ffc91ee647f2d053ce",
+          "bytes": 35001
+        },
+        {
+          "name": "ebony",
+          "sha256": "3a9753a5e9581da2f995f873233370b9f616f6bd8b7f0a040dd4a98a7786608a",
+          "bytes": 634
+        },
+        {
+          "name": "ebony_normal",
+          "sha256": "6ea0d4ebeb9703e6aba49c4c6c53f40c22bde2af984690bdf8a6c3ce88ad6d3e",
+          "bytes": 3110
+        },
+        {
+          "name": "maple",
+          "sha256": "b5328c743ad50c77d6ec4f1c77d42cdff1b4f74fedb2e6bdc10b8a5b3a413319",
+          "bytes": 22048
+        },
+        {
+          "name": "maple_normal",
+          "sha256": "ec29a9fc3adb4ee0e07281216d2703f4d8af76ef36a1f82fda62f15186763be9",
+          "bytes": 28925
+        }
+      ],
+      "animations": 0,
+      "geometrySha256": "3e2b40cf55ffb2225226fc32b1ebc65d23092b9db746985d1861fc27f27fdd07",
+      "normalizedShapeSha256": "845aa084d21654097fbd0eec1a849bc13b108c0cd40b96e7e8d532b4e3ceb4fd",
+      "nearestSilhouette": {
+        "similarity": 0.4279,
+        "nearest": "race/fire_extinguisher"
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/producao-eventos-3d/palco-instrumentos.zip",
+        "offset": 535742,
+        "compressed": 673723,
+        "method": 8,
+        "bytes": 1037240,
+        "sha256": "cc5591a93a9352654f4918e7f7fddb345572ba8d3c285703def8ac7a6906a6ed"
+      },
+      "verifiedBlenderTriangles": 23759,
+      "sourceNearZeroAreaTriangles": 3,
+      "verifiedBlenderImages": 8
+    },
+    {
+      "slug": "vinish-palco-drum-kit",
+      "title": "Bateria acústica de palco",
+      "category": "3d",
+      "group": "music",
+      "author": "vinish.dev",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credits": "\"Drum Kit\" by vinish.dev (https://vinish.dev/free-3d-models/), CC BY 4.0. https://models.vinish.dev/instruments/drum-kit.glb. Distribuído sem modificações.",
+      "sourceUrl": "https://vinish.dev/free-3d-models/musical-instruments",
+      "sourceAsset": "https://models.vinish.dev/instruments/drum-kit.glb",
+      "sourceSha256": "4e3b0c37999cb12ce9f34e23cd93f72d0ab002e2cc4ec9b8134ba749aa4920c1",
+      "sourceGitBlob": null,
+      "sourceCatalogTriangles": null,
+      "triangleCount": 22970,
+      "maxTrianglesPerPrimitive": 14010,
+      "embeddedImages": [
+        {
+          "name": "maple",
+          "sha256": "b5328c743ad50c77d6ec4f1c77d42cdff1b4f74fedb2e6bdc10b8a5b3a413319",
+          "bytes": 22048
+        },
+        {
+          "name": "maple_normal",
+          "sha256": "ec29a9fc3adb4ee0e07281216d2703f4d8af76ef36a1f82fda62f15186763be9",
+          "bytes": 28925
+        },
+        {
+          "name": "leather",
+          "sha256": "cca605db806f741f918cd629caa026733d09856cad9440af424087c307a88845",
+          "bytes": 1268
+        },
+        {
+          "name": "leather_normal",
+          "sha256": "5868b1156c368b6f129a805a2fadf0b09448ea4db1b08012f82c08c4136eb7a9",
+          "bytes": 19594
+        },
+        {
+          "name": "coated",
+          "sha256": "58a43ec4232f6acf1f865af4a77dde3b32e01a4d0f29b04b9a6cacf11678f9a3",
+          "bytes": 7128
+        },
+        {
+          "name": "coated_normal",
+          "sha256": "e551afc30e67007a7551f40f02067e2ab3508bc91dde7d36cbbaf0871274a5de",
+          "bytes": 14001
+        },
+        {
+          "name": "grooves",
+          "sha256": "93d8ad165ffe352ea7b279c870587e5b283db7203d32c916ad806a737a794d2a",
+          "bytes": 3663
+        },
+        {
+          "name": "grooves_normal",
+          "sha256": "a5bfbd616877d63445877d5bcc7678e12dde48f5c7b7d4a7ebdcc4a5dc819e7a",
+          "bytes": 6415
+        }
+      ],
+      "animations": 0,
+      "geometrySha256": "4e6b3c7e8816d3817f0d5b6c6550e046018b6ec088442cc7fd031e254b369241",
+      "normalizedShapeSha256": "80ca60247d1211a1a1e9fe9a8ee1c30532ff9d824c55b322a8c755de15991f73",
+      "nearestSilhouette": {
+        "similarity": 0.4804,
+        "nearest": "race/air_compressor"
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/producao-eventos-3d/palco-instrumentos.zip",
+        "offset": 1209520,
+        "compressed": 491803,
+        "method": 8,
+        "bytes": 915160,
+        "sha256": "4e3b0c37999cb12ce9f34e23cd93f72d0ab002e2cc4ec9b8134ba749aa4920c1"
+      },
+      "verifiedBlenderTriangles": 22969,
+      "sourceNearZeroAreaTriangles": 1,
+      "verifiedBlenderImages": 8
+    },
+    {
+      "slug": "vinish-palco-grand-piano",
+      "title": "Piano de cauda com tampa articulada",
+      "category": "3d",
+      "group": "music",
+      "author": "vinish.dev",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credits": "\"Grand Piano\" by vinish.dev (https://vinish.dev/free-3d-models/), CC BY 4.0. https://models.vinish.dev/instruments/grand-piano.glb. Distribuído sem modificações.",
+      "sourceUrl": "https://vinish.dev/free-3d-models/musical-instruments",
+      "sourceAsset": "https://models.vinish.dev/instruments/grand-piano.glb",
+      "sourceSha256": "d50df22bf6c8cca3788e20a99e0bd3f76855bd821bf1a4abffa0a9973ff816a1",
+      "sourceGitBlob": null,
+      "sourceCatalogTriangles": null,
+      "triangleCount": 29048,
+      "maxTrianglesPerPrimitive": 10364,
+      "embeddedImages": [
+        {
+          "name": "spruce",
+          "sha256": "07088ae24077916aa960587694fa68674a253135cf2b93fc65f812fad1fe6c1e",
+          "bytes": 22131
+        },
+        {
+          "name": "spruce_normal",
+          "sha256": "d4c07b682d1d5e2a198afc57e45282d4509274d6a4e4c81c3bec0ad27d9c69dd",
+          "bytes": 27492
+        },
+        {
+          "name": "leather",
+          "sha256": "cca605db806f741f918cd629caa026733d09856cad9440af424087c307a88845",
+          "bytes": 1268
+        },
+        {
+          "name": "leather_normal",
+          "sha256": "5868b1156c368b6f129a805a2fadf0b09448ea4db1b08012f82c08c4136eb7a9",
+          "bytes": 19594
+        }
+      ],
+      "animations": 1,
+      "geometrySha256": "dd5cdfb105eabcb651985879b98c8186c672b629117ebbd3c777dbac4d5bed7e",
+      "normalizedShapeSha256": "07f26a46b54bccc0d5da117aaccce85cf1d1bf1f8511eab6ce11bd1a8732f5c2",
+      "nearestSilhouette": {
+        "similarity": 0.4064,
+        "nearest": "race/tool_cart"
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/producao-eventos-3d/palco-instrumentos.zip",
+        "offset": 1701381,
+        "compressed": 394458,
+        "method": 8,
+        "bytes": 858560,
+        "sha256": "d50df22bf6c8cca3788e20a99e0bd3f76855bd821bf1a4abffa0a9973ff816a1"
+      },
+      "verifiedBlenderTriangles": 28811,
+      "sourceNearZeroAreaTriangles": 237,
+      "verifiedBlenderImages": 4
+    },
+    {
+      "slug": "vinish-palco-guitar-amp",
+      "title": "Amplificador de guitarra",
+      "category": "3d",
+      "group": "music",
+      "author": "vinish.dev",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credits": "\"Guitar Amp\" by vinish.dev (https://vinish.dev/free-3d-models/), CC BY 4.0. https://models.vinish.dev/instruments/guitar-amp.glb. Distribuído sem modificações.",
+      "sourceUrl": "https://vinish.dev/free-3d-models/musical-instruments",
+      "sourceAsset": "https://models.vinish.dev/instruments/guitar-amp.glb",
+      "sourceSha256": "dacb53174b13733194149abc844aca44f861739abbaf6e18fdc6dfb0c776997f",
+      "sourceGitBlob": null,
+      "sourceCatalogTriangles": null,
+      "triangleCount": 8702,
+      "maxTrianglesPerPrimitive": 5192,
+      "embeddedImages": [
+        {
+          "name": "leather",
+          "sha256": "cca605db806f741f918cd629caa026733d09856cad9440af424087c307a88845",
+          "bytes": 1268
+        },
+        {
+          "name": "leather_normal",
+          "sha256": "5868b1156c368b6f129a805a2fadf0b09448ea4db1b08012f82c08c4136eb7a9",
+          "bytes": 19594
+        },
+        {
+          "name": "tolex",
+          "sha256": "e185402ff5ef1465b65d3c04da97d058ca8a1a6395ad373b820b3967681dcdde",
+          "bytes": 1945
+        },
+        {
+          "name": "tolex_normal",
+          "sha256": "5271c11cc5714fba8bc16d7acd7e73f5f025ab58defd34f63029fe338fffa9c1",
+          "bytes": 30886
+        },
+        {
+          "name": "cloth",
+          "sha256": "1c5a2cc13faad7cc43316c81896c41682b7169b286a573432fdd682673520333",
+          "bytes": 3483
+        },
+        {
+          "name": "cloth_normal",
+          "sha256": "989f33ad4971b50408b4d516faca41d457e1e96ce015d5dc99f50bdff061a8eb",
+          "bytes": 26448
+        },
+        {
+          "name": "brushed",
+          "sha256": "01ad9c6498ea7623007d07a5f24c273813697c6024b1fef8228eedf0caf75217",
+          "bytes": 4530
+        },
+        {
+          "name": "brushed_normal",
+          "sha256": "50865b34c4d65b6fc86a71bac1b2fdbddfde18135d40081236f4e568eacad04b",
+          "bytes": 8054
+        }
+      ],
+      "animations": 0,
+      "geometrySha256": "0bd449fe4a58f86ee70641bcf73aa66e0a4637a2b0ded924cdb8fb0db26393fb",
+      "normalizedShapeSha256": "c512f68d66dffe4c13a8685cc436aca0c81870a4d3ea103d752135f145c6ce56",
+      "nearestSilhouette": {
+        "similarity": 0.7618,
+        "nearest": "race/air_compressor"
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/producao-eventos-3d/palco-equipamento.zip",
+        "offset": 57,
+        "compressed": 163851,
+        "method": 8,
+        "bytes": 319820,
+        "sha256": "dacb53174b13733194149abc844aca44f861739abbaf6e18fdc6dfb0c776997f"
+      },
+      "verifiedBlenderTriangles": 8694,
+      "sourceNearZeroAreaTriangles": 8,
+      "verifiedBlenderImages": 8
+    },
+    {
+      "slug": "vinish-palco-keyboard",
+      "title": "Teclado eletrônico em suporte",
+      "category": "3d",
+      "group": "music",
+      "author": "vinish.dev",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credits": "\"Keyboard on Stand\" by vinish.dev (https://vinish.dev/free-3d-models/), CC BY 4.0. https://models.vinish.dev/instruments/keyboard.glb. Distribuído sem modificações.",
+      "sourceUrl": "https://vinish.dev/free-3d-models/musical-instruments",
+      "sourceAsset": "https://models.vinish.dev/instruments/keyboard.glb",
+      "sourceSha256": "6a99369e340f928163dbd0ec0436974af7d3360d5646636077fbd12f3307ef5f",
+      "sourceGitBlob": null,
+      "sourceCatalogTriangles": null,
+      "triangleCount": 9830,
+      "maxTrianglesPerPrimitive": 2700,
+      "embeddedImages": [
+        {
+          "name": "speaker",
+          "sha256": "d900046fb619f6a593a6963c69f2e1c5c83e29a08bd7bcdeae3fd34d899ae065",
+          "bytes": 8978
+        },
+        {
+          "name": "speaker_normal",
+          "sha256": "89ebd271082a0ade8b275b580fe8909237e50477d8a65056566e270acbfbb6ac",
+          "bytes": 23579
+        }
+      ],
+      "animations": 0,
+      "geometrySha256": "cc469591a6d035126790eddaf8ced740b18c1e967fe46f3b32f0fe2bf98af476",
+      "normalizedShapeSha256": "a9cbec6060d5846a0bdaaf877f3029528a23cfb784b8059442038a56692b7a08",
+      "nearestSilhouette": {
+        "similarity": 0.3675,
+        "nearest": "race/tool_cart"
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/producao-eventos-3d/palco-equipamento.zip",
+        "offset": 163963,
+        "compressed": 92277,
+        "method": 8,
+        "bytes": 301528,
+        "sha256": "6a99369e340f928163dbd0ec0436974af7d3360d5646636077fbd12f3307ef5f"
+      },
+      "verifiedBlenderTriangles": 9822,
+      "sourceNearZeroAreaTriangles": 8,
+      "verifiedBlenderImages": 2
+    },
+    {
+      "slug": "vinish-palco-microphone",
+      "title": "Microfone em pedestal com braço",
+      "category": "3d",
+      "group": "music",
+      "author": "vinish.dev",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credits": "\"Microphone on Stand\" by vinish.dev (https://vinish.dev/free-3d-models/), CC BY 4.0. https://models.vinish.dev/instruments/microphone.glb. Distribuído sem modificações.",
+      "sourceUrl": "https://vinish.dev/free-3d-models/musical-instruments",
+      "sourceAsset": "https://models.vinish.dev/instruments/microphone.glb",
+      "sourceSha256": "e645472a8c2133f39b4e5ffbf2c8e6cc31092984b44e121d8d9687a37dad31c4",
+      "sourceGitBlob": null,
+      "sourceCatalogTriangles": null,
+      "triangleCount": 5016,
+      "maxTrianglesPerPrimitive": 2576,
+      "embeddedImages": [
+        {
+          "name": "mesh",
+          "sha256": "603c6a8dd0cf720b8b8eceb67083f9df5b1cecaf4aae5d5c7acd833b9a92344f",
+          "bytes": 485
+        }
+      ],
+      "animations": 0,
+      "geometrySha256": "816372046b546de2d065f63eac8087e191471e0a9632401e0f168d13a8020720",
+      "normalizedShapeSha256": "3d4aae9c30a9747f5efa6b837e032c4c19fda4eaa345f59e0c1bd73f0b72f9e7",
+      "nearestSilhouette": {
+        "similarity": 0.1928,
+        "nearest": "race/light_tower"
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/producao-eventos-3d/palco-equipamento.zip",
+        "offset": 256297,
+        "compressed": 73406,
+        "method": 8,
+        "bytes": 122232,
+        "sha256": "e645472a8c2133f39b4e5ffbf2c8e6cc31092984b44e121d8d9687a37dad31c4"
+      },
+      "verifiedBlenderTriangles": 5016,
+      "sourceNearZeroAreaTriangles": 0,
+      "verifiedBlenderImages": 1
+    },
+    {
+      "slug": "vinish-palco-xylophone",
+      "title": "Xilofone com baquetas",
+      "category": "3d",
+      "group": "music",
+      "author": "vinish.dev",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "credits": "\"Xylophone\" by vinish.dev (https://vinish.dev/free-3d-models/), CC BY 4.0. https://models.vinish.dev/instruments/xylophone.glb. Distribuído sem modificações.",
+      "sourceUrl": "https://vinish.dev/free-3d-models/musical-instruments",
+      "sourceAsset": "https://models.vinish.dev/instruments/xylophone.glb",
+      "sourceSha256": "70760486cdc0656494a66d2daf05b53fcbc16d8ed41dd5154484003520d6c7bc",
+      "sourceGitBlob": null,
+      "sourceCatalogTriangles": null,
+      "triangleCount": 10450,
+      "maxTrianglesPerPrimitive": 4322,
+      "embeddedImages": [
+        {
+          "name": "barWood",
+          "sha256": "eac431d3c871ed15ded89ad9c5f4f9e7512f31a3b9b969642a574691dfc3d885",
+          "bytes": 16852
+        },
+        {
+          "name": "barWood_normal",
+          "sha256": "934708b0ad01afa6d0f0c3e6bd25619aeda5848054f7cacaf005282d92229dd4",
+          "bytes": 36645
+        },
+        {
+          "name": "yarn",
+          "sha256": "fdfaae7585c576c8d290e80472b3875baf50f5f00d746cd09f88c0635ea9204b",
+          "bytes": 15998
+        },
+        {
+          "name": "yarn_normal",
+          "sha256": "53d0630b283de3bd80b6224ed80448079c89028b012cf32c548a82b6ca18b44a",
+          "bytes": 25354
+        }
+      ],
+      "animations": 0,
+      "geometrySha256": "914f5f0df39f0c2547514c9ec975a9f6ba34e3471c6aadb4c0e7d7e0900f28c7",
+      "normalizedShapeSha256": "bb0732f14483af0f24c85b94da6232c3b064e756110958e64dd6a19486972e21",
+      "nearestSilhouette": {
+        "similarity": 0.4607,
+        "nearest": "music/guitar-amp"
+      },
+      "delivery": {
+        "provider": "member",
+        "path": "public/assets/files/producao-eventos-3d/palco-equipamento.zip",
+        "offset": 329759,
+        "compressed": 253938,
+        "method": 8,
+        "bytes": 518148,
+        "sha256": "70760486cdc0656494a66d2daf05b53fcbc16d8ed41dd5154484003520d6c7bc"
+      },
+      "verifiedBlenderTriangles": 10448,
+      "sourceNearZeroAreaTriangles": 2,
+      "verifiedBlenderImages": 4
+    }
+  ],
+  "verificationNote": "Blender 4.3.2 decodificou os 28 GLBs e 62 mapas. Em sete instrumentos, a contagem importada é menor; todas as diferenças são compatíveis com triângulos com área aproximadamente zero detectados no original. Os GLBs redistribuídos preservam os bytes, inclusive as malhas originais. Orçamento Roblox aferido por primitiva, não por agregado; não foi testado no Studio."
+}

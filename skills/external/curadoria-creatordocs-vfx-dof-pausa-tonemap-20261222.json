@@ -1,0 +1,372 @@
+{
+  "schemaVersion": 1,
+  "catalogProfiles": [
+    {
+      "slug": "creatordocs-vfx-dof-estante-faixa-nitidez",
+      "kind": "skill",
+      "title": "Medir a faixa de nitidez de uma estante 3D no Roblox",
+      "description": "Calibre perto, foco e fundo em studs numa vista de catálogo de cenário, sem depender do desfoque para interpretar os itens.",
+      "tags": [
+        "roblox-studio",
+        "vfx",
+        "depth-of-field",
+        "cenografia"
+      ],
+      "category": "Produção Roblox Studio",
+      "license": "CC-BY-4.0",
+      "author": "Roforge / Roblox Creator Documentation Contributors",
+      "authorUrl": "https://github.com/Roblox/creator-docs",
+      "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/DepthOfFieldEffect.yaml#L10-L19",
+      "curatedMarkdown": true,
+      "sourceRevision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+      "references": [
+        {
+          "path": "content/en-us/reference/engine/classes/DepthOfFieldEffect.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "ab78225054a7459c10dc7838fbe09037829c3d44",
+          "sha256": "2b008107bdb123e7ef2b009ea784b9498b912a245c9099627194d41e22ab24e0",
+          "lineStart": 10,
+          "lineEnd": 19,
+          "sectionSha256": "7a6cf4aa117e67eeedc05257fa36a4128fd20d165400722c65a6bcb1e6132d19",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/DepthOfFieldEffect.yaml#L10-L19",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/DepthOfFieldEffect"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/DepthOfFieldEffect.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "ab78225054a7459c10dc7838fbe09037829c3d44",
+          "sha256": "2b008107bdb123e7ef2b009ea784b9498b912a245c9099627194d41e22ab24e0",
+          "lineStart": 32,
+          "lineEnd": 38,
+          "sectionSha256": "d97f5cc34425250677899411738b9df90818c1a3de594a14fc371c21eaee85f7",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/DepthOfFieldEffect.yaml#L32-L38",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/DepthOfFieldEffect"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/DepthOfFieldEffect.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "ab78225054a7459c10dc7838fbe09037829c3d44",
+          "sha256": "2b008107bdb123e7ef2b009ea784b9498b912a245c9099627194d41e22ab24e0",
+          "lineStart": 55,
+          "lineEnd": 60,
+          "sectionSha256": "6b90aac2945b5f161f10e31bb791a55cb92a3a289578ddd4afb8af9c12f4e3ef",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/DepthOfFieldEffect.yaml#L55-L60",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/DepthOfFieldEffect"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/DepthOfFieldEffect.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "ab78225054a7459c10dc7838fbe09037829c3d44",
+          "sha256": "2b008107bdb123e7ef2b009ea784b9498b912a245c9099627194d41e22ab24e0",
+          "lineStart": 77,
+          "lineEnd": 85,
+          "sectionSha256": "9d635e6edf9da3785bbb4e4f33542196230c07f7c8b258edc07a16e771cf59fa",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/DepthOfFieldEffect.yaml#L77-L85",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/DepthOfFieldEffect"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/DepthOfFieldEffect.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "ab78225054a7459c10dc7838fbe09037829c3d44",
+          "sha256": "2b008107bdb123e7ef2b009ea784b9498b912a245c9099627194d41e22ab24e0",
+          "lineStart": 102,
+          "lineEnd": 108,
+          "sectionSha256": "03e2398360476292b90c7c43cf91dc9211ebd41c3476986d3ad5449fcf21df05",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/DepthOfFieldEffect.yaml#L102-L108",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/DepthOfFieldEffect"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/PostEffect.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "2a3463bc8cd5407b4c0d12f240f8f6fcb9d1ffb1",
+          "sha256": "7f3d5ee32e582857a45ea23969360a845d94de12ad2ddb793688f8e33cddce62",
+          "lineStart": 10,
+          "lineEnd": 24,
+          "sectionSha256": "cb330068d1d124f1e48a862713a130b1decac66f45a9527611a8638403738d53",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/PostEffect.yaml#L10-L24",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/PostEffect"
+        }
+      ],
+      "rightsNoticeUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/README.md#licenses",
+      "licenseUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/LICENSE",
+      "licenseSha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "differentFrom": {
+        "creatordocs-camera-posprocessamento-local": "Trata posse e ciclo de pós-processamento ao abrir UI e trocar jogador; este roteiro calibra faixa física numa vista de cenário estável.",
+        "creatordocs-vfx-bloom-limiar-raio-farol": "Trata emissão visual das cores claras; aqui a variável é profundidade a partir da câmera.",
+        "creatordocs-videoframe-previa-cancelavel": "Trata estado de vídeo em preview; esta bancada não contém mídia de fundo ou reprodução."
+      },
+      "markers": [
+        "15 a 21 studs",
+        "NearIntensity",
+        "não é contorno de seleção"
+      ],
+      "dedup": {
+        "method": "Jaccard de sequências de 4 palavras contra dossiês disponíveis; revisada a finalidade dos três vizinhos temáticos. Registro histórico roblox-tools inclui metadados quando não há corpo no diretório de produção.",
+        "skill": 163,
+        "agent": 127,
+        "ownCompared": 20,
+        "legacyProfiles": 28,
+        "nearest": [
+          {
+            "slug": "creatordocs-trail-teleporte-limpo",
+            "score": 0.001425
+          },
+          {
+            "slug": "yamazaki-revisor-aparencia-interativa",
+            "score": 0.0
+          },
+          {
+            "slug": "ui-reverse-engineering",
+            "score": 0.0
+          }
+        ]
+      },
+      "files": {
+        "LICENSE.txt": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+        "SKILL.md": "f5de20c551581e42b0054e16d25acd5c16aef8ddb763478bfdc28fe6fe2097bb",
+        "SOURCE.md": "d33f8caad68bf32e23b18131381266c229802e28fd0818ace9db409a74738e2e"
+      },
+      "executedInStudio": false
+    },
+    {
+      "slug": "creatordocs-vfx-timescale-pausa-dreno-estufa",
+      "kind": "skill",
+      "title": "Pausar ou drenar partículas ao mudar o estado de uma estufa",
+      "description": "Separe congelamento visual, interrupção de novos nascimentos e limpeza ao trocar o modo de uma demonstração cenográfica.",
+      "tags": [
+        "roblox-studio",
+        "vfx",
+        "timescale",
+        "transicao"
+      ],
+      "category": "Produção Roblox Studio",
+      "license": "CC-BY-4.0",
+      "author": "Roforge / Roblox Creator Documentation Contributors",
+      "authorUrl": "https://github.com/Roblox/creator-docs",
+      "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/ParticleEmitter.yaml#L965-L971",
+      "curatedMarkdown": true,
+      "sourceRevision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+      "references": [
+        {
+          "path": "content/en-us/reference/engine/classes/ParticleEmitter.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "518780d4c671e2b6847a887ed6b8925a3583600f",
+          "sha256": "264728c6bf21c548bb0bf01b9b462def46352b1570555b4b97200f557f2d608c",
+          "lineStart": 965,
+          "lineEnd": 971,
+          "sectionSha256": "f0b5842beeeccd56a689d6800c82c42885e4c85b4a3e2999ae8f342e78243a40",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/ParticleEmitter.yaml#L965-L971",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/ParticleEmitter"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/ParticleEmitter.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "518780d4c671e2b6847a887ed6b8925a3583600f",
+          "sha256": "264728c6bf21c548bb0bf01b9b462def46352b1570555b4b97200f557f2d608c",
+          "lineStart": 190,
+          "lineEnd": 203,
+          "sectionSha256": "fe97c678f7d1306fae0469d983b3c325312c4e99a8799d93eac83c115b83c9e7",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/ParticleEmitter.yaml#L190-L203",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/ParticleEmitter"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/ParticleEmitter.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "518780d4c671e2b6847a887ed6b8925a3583600f",
+          "sha256": "264728c6bf21c548bb0bf01b9b462def46352b1570555b4b97200f557f2d608c",
+          "lineStart": 424,
+          "lineEnd": 432,
+          "sectionSha256": "d9be9b0676cd2dd772d765c192478ea303b101a665837ed3847034a58d020587",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/ParticleEmitter.yaml#L424-L432",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/ParticleEmitter"
+        }
+      ],
+      "rightsNoticeUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/README.md#licenses",
+      "licenseUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/LICENSE",
+      "licenseSha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "differentFrom": {
+        "creatordocs-vfx-particula-fade-orcamento-vivo": "Dimensiona população estável e envelope de transparência; o caso atual é uma transição com coortes antigas e relógio alterado.",
+        "creatordocs-flipbook-duracao-pulso-oneshot": "Controla quadros do atlas; a demonstração atual usa textura estática e testa a pausa de todo o efeito.",
+        "creatordocs-revisor-particulas-origem-volume-direcao": "Investiga onde nasce e para onde parte; direção e posição são controles fixos neste piloto."
+      },
+      "markers": [
+        "TimeScale = 0",
+        "Enabled = false",
+        "recuperar o relógio"
+      ],
+      "dedup": {
+        "method": "Jaccard de sequências de 4 palavras contra dossiês disponíveis; revisada a finalidade dos três vizinhos temáticos. Registro histórico roblox-tools inclui metadados quando não há corpo no diretório de produção.",
+        "skill": 163,
+        "agent": 127,
+        "ownCompared": 20,
+        "legacyProfiles": 28,
+        "nearest": [
+          {
+            "slug": "creatordocs-r6-canais-poses-e-raiz",
+            "score": 0.003145
+          },
+          {
+            "slug": "alterlab-posmortem-marcos-jogos",
+            "score": 0.001761
+          },
+          {
+            "slug": "creatordocs-vfx-bloom-limiar-raio-farol",
+            "score": 0.001399
+          }
+        ]
+      },
+      "files": {
+        "LICENSE.txt": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+        "SKILL.md": "e753159f52e611156c502355e98828725c9529ae154da863fe11a17fa87320af",
+        "SOURCE.md": "bfa7cc74ba853e34b3e6b0842a48560433289f867210a8c0e4d9ffd3e3e571ff"
+      },
+      "executedInStudio": false
+    },
+    {
+      "slug": "creatordocs-vfx-tonemapping-comparacao-offline-cenario",
+      "kind": "skill",
+      "title": "Comparar a leitura de um cenário com tons Default e Retro",
+      "description": "Capture uma régua de cor em duas versões de tonemapping e julgue legibilidade sem confundir exposição, LUT, material ou ordem de instâncias.",
+      "tags": [
+        "roblox-studio",
+        "vfx",
+        "color-grading",
+        "qa-visual"
+      ],
+      "category": "Produção Roblox Studio",
+      "license": "CC-BY-4.0",
+      "author": "Roforge / Roblox Creator Documentation Contributors",
+      "authorUrl": "https://github.com/Roblox/creator-docs",
+      "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/ColorGradingEffect.yaml#L11-L18",
+      "curatedMarkdown": true,
+      "sourceRevision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+      "references": [
+        {
+          "path": "content/en-us/reference/engine/classes/ColorGradingEffect.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "81b8773eb5c721d2f5209904121d892f3043d7c7",
+          "sha256": "1bf55f6398ce0f9ee227fe2b0a0479084781888a49d746dc78af2bccd92cae34",
+          "lineStart": 11,
+          "lineEnd": 18,
+          "sectionSha256": "2b7629707e9976003e09ad18d64b38d3e9585b6ff756529b2564292d33c1aa99",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/ColorGradingEffect.yaml#L11-L18",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/ColorGradingEffect"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/ColorGradingEffect.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "81b8773eb5c721d2f5209904121d892f3043d7c7",
+          "sha256": "1bf55f6398ce0f9ee227fe2b0a0479084781888a49d746dc78af2bccd92cae34",
+          "lineStart": 29,
+          "lineEnd": 35,
+          "sectionSha256": "ba10a534d7394791d524bf6beb617b9e36cedb2e675bec476b34ea61534af68a",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/ColorGradingEffect.yaml#L29-L35",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/ColorGradingEffect"
+        },
+        {
+          "path": "content/en-us/reference/engine/enums/TonemapperPreset.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "1eab23ef77c1a1546c2edd3770da7a9a843a81f5",
+          "sha256": "9ff271c1bdcacddf4e7669359553c5a2ecb1d79d626cb2848f75d331fdfdee5c",
+          "lineStart": 10,
+          "lineEnd": 14,
+          "sectionSha256": "e189824b088edad9e7dd5dce646dc35b33909da38968e770b6a7be1ca39ef9e2",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/enums/TonemapperPreset.yaml#L10-L14",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/enums/TonemapperPreset"
+        },
+        {
+          "path": "content/en-us/reference/engine/enums/TonemapperPreset.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "1eab23ef77c1a1546c2edd3770da7a9a843a81f5",
+          "sha256": "9ff271c1bdcacddf4e7669359553c5a2ecb1d79d626cb2848f75d331fdfdee5c",
+          "lineStart": 19,
+          "lineEnd": 29,
+          "sectionSha256": "f4d5b49829ac075368a215a369d40e231d4561aeb7e1e5f86ea064678d2c203d",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/enums/TonemapperPreset.yaml#L19-L29",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/enums/TonemapperPreset"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/PostEffect.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "2a3463bc8cd5407b4c0d12f240f8f6fcb9d1ffb1",
+          "sha256": "7f3d5ee32e582857a45ea23969360a845d94de12ad2ddb793688f8e33cddce62",
+          "lineStart": 10,
+          "lineEnd": 24,
+          "sectionSha256": "cb330068d1d124f1e48a862713a130b1decac66f45a9527611a8638403738d53",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/PostEffect.yaml#L10-L24",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/PostEffect"
+        }
+      ],
+      "rightsNoticeUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/README.md#licenses",
+      "licenseUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/LICENSE",
+      "licenseSha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "differentFrom": {
+        "creatordocs-vfx-bloom-limiar-raio-farol": "Calibra o halo, raio e mistura de pixels brilhantes; este teste troca a conversão tonal mantendo outros efeitos fixos.",
+        "gatekeeper-revisor-paleta-entre-ambientes": "Revisa consistência de paleta entre espaços; este roteiro usa a mesma cena com um único preset alterado e evidência offline.",
+        "creatordocs-revisor-atmosfera-silhuetas": "Compara silhuetas sob véu de névoa; aqui a iluminação atmosférica permanece invariável."
+      },
+      "markers": [
+        "Default e Retro",
+        "mesmo aparelho",
+        "não são empilhados"
+      ],
+      "dedup": {
+        "method": "Jaccard de sequências de 4 palavras contra dossiês disponíveis; revisada a finalidade dos três vizinhos temáticos. Registro histórico roblox-tools inclui metadados quando não há corpo no diretório de produção.",
+        "skill": 163,
+        "agent": 127,
+        "ownCompared": 20,
+        "legacyProfiles": 28,
+        "nearest": [
+          {
+            "slug": "creatordocs-revisor-ponteiro-mundo-3d",
+            "score": 0.001495
+          },
+          {
+            "slug": "creatordocs-ux-opacidade-preferencia-leitura",
+            "score": 0.001468
+          },
+          {
+            "slug": "creatordocs-revisor-audioequalizer-isolamento-banda",
+            "score": 0.001372
+          }
+        ]
+      },
+      "files": {
+        "LICENSE.txt": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+        "SKILL.md": "064f76aff444a566a756e8e182d2b0f88d2eb4966295ecb5fd879ea8dcac49ac",
+        "SOURCE.md": "2ce85e6129c5bba8a0a49a65fd711f84f0b0c93d92d2380e8146ae41c3fa7550"
+      },
+      "executedInStudio": false
+    }
+  ],
+  "newConceptualSkills": 3,
+  "researchScope": [
+    {
+      "kind": "skills",
+      "accepted": 3,
+      "finding": "DOF de cenário, estado temporal do emissor, comparação tonal offline."
+    },
+    {
+      "kind": "agents",
+      "accepted": 0,
+      "finding": "Agentes publicados de contraste e testes VFX estão fora desta frente; não recontados."
+    },
+    {
+      "kind": "assets",
+      "accepted": 0,
+      "finding": "VFX cenográficos, portais, Trails e auras já pertencem a frentes próprias."
+    },
+    {
+      "kind": "vaults",
+      "accepted": 0,
+      "finding": "Apenas nota temática Doom, não vault novo."
+    },
+    {
+      "kind": "plugins",
+      "accepted": 0,
+      "finding": "Particle Scaler identificado como auxiliar de escala de emissores; não analisado para redistribuição nesta frente.",
+      "candidate": "https://github.com/Shuzaiku/Particle-Scaler"
+    }
+  ],
+  "note": "Skills de VFX Roblox cenográfico. Fonte Creator Docs CC BY 4.0 por seção; não houve execução no Studio nem cópia de código/mídia."
+}

@@ -1,0 +1,5942 @@
+[
+  {
+    "slug": "rotas-vfx-selo-porta-runas",
+    "family": "portal",
+    "category": "vfx",
+    "author": "Pixor Library",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": {
+      "sourceUrl": "https://pixor.art/library/crystals/magic-door/",
+      "originalPngSha256": "6fbf039e9e646a2dadaf316fd87e9817a0bee5ac1085b59003984c92552a7841",
+      "originalMode": "indexed",
+      "width": 576,
+      "height": 576,
+      "title": "magic-door",
+      "sourceLanguage": "en",
+      "originalUrl": "https://pixor.art/library/files/magic-door/magic-door-selout-72.png",
+      "archiveUrl": "https://pixor.art/library/files/magic-door/pixor-library-magic-door.zip",
+      "archiveSha256": "53a37692de95eb01e4599747429811d4e88f942e704c69a2dafabd0f11396d4f",
+      "member": "pixor-library-magic-door/sprites/selout/magic-door-72px-8-sides.png",
+      "timingMember": "pixor-library-magic-door/aseprite/magic-door-selout-72.json",
+      "timingSha256": "ed2732a7e629036f64c1c75200d65248f6a0f7368a4102908dd12ed936c129bb",
+      "creationEvidence": "Modelagem/keys em Blender e render determinístico Pixor, documentados pelo criador."
+    },
+    "media": {
+      "mode": "ImageLabel",
+      "width": 576,
+      "height": 576,
+      "cell": 72,
+      "frames": [
+        {
+          "rect": [
+            0,
+            0,
+            72,
+            72
+          ],
+          "pixelSha256": "af124f4c509db24e753f3b0ba5dba255b1a3ebfec98e1884804bdb7cddd95afa",
+          "painted": 2304,
+          "soft": 0,
+          "transparent": 2880
+        },
+        {
+          "rect": [
+            72,
+            0,
+            72,
+            72
+          ],
+          "pixelSha256": "d3ba9c764ed38facd1494ac0e92d82e1cb57d050b8e1a41c4a04c04618f41526",
+          "painted": 2304,
+          "soft": 0,
+          "transparent": 2880
+        },
+        {
+          "rect": [
+            144,
+            0,
+            72,
+            72
+          ],
+          "pixelSha256": "000b7fde8e608e3e5a95408ede542c1d4ceccb72c3e33852d6ca96da2b6642b2",
+          "painted": 2304,
+          "soft": 0,
+          "transparent": 2880
+        },
+        {
+          "rect": [
+            216,
+            0,
+            72,
+            72
+          ],
+          "pixelSha256": "8b337503da663ad222014449dd83a9ce6ae1e513f3e53cad7cb827e60659a955",
+          "painted": 2304,
+          "soft": 0,
+          "transparent": 2880
+        },
+        {
+          "rect": [
+            288,
+            0,
+            72,
+            72
+          ],
+          "pixelSha256": "afacdee4194206e7243dc5ad8fc283f603e1914f7bcf018fb40992682d7ec9f6",
+          "painted": 2305,
+          "soft": 0,
+          "transparent": 2879
+        },
+        {
+          "rect": [
+            360,
+            0,
+            72,
+            72
+          ],
+          "pixelSha256": "ed08d71e211c62dff79a48ce6570475945bed250673859cd02cfc35a59d85821",
+          "painted": 2304,
+          "soft": 0,
+          "transparent": 2880
+        },
+        {
+          "rect": [
+            432,
+            0,
+            72,
+            72
+          ],
+          "pixelSha256": "aea527d505a9d678f1a3e7d781a1e4832bb6fefee674eb49ccd0b3eb9892c914",
+          "painted": 2304,
+          "soft": 0,
+          "transparent": 2880
+        },
+        {
+          "rect": [
+            504,
+            0,
+            72,
+            72
+          ],
+          "pixelSha256": "dd0618eb9af19da5ffd4a0bac9824cb053118eb31e1596cb83e709d90055aad1",
+          "painted": 2304,
+          "soft": 0,
+          "transparent": 2880
+        },
+        {
+          "rect": [
+            0,
+            72,
+            72,
+            72
+          ],
+          "pixelSha256": "8b0c343a87479e395be14a6f7f2b43f2c85c1f53412a7355ed13d802bb22a098",
+          "painted": 1960,
+          "soft": 0,
+          "transparent": 3224
+        },
+        {
+          "rect": [
+            72,
+            72,
+            72,
+            72
+          ],
+          "pixelSha256": "8b899aa8360fbbc7c026afccbb9a44dd4a2bc72a683c5b0339b54514502ee2ce",
+          "painted": 1960,
+          "soft": 0,
+          "transparent": 3224
+        },
+        {
+          "rect": [
+            144,
+            72,
+            72,
+            72
+          ],
+          "pixelSha256": "6869a68a9e55703393e2b9fa8b11160ca0a67f456aa95dcc813ff72bde8403a7",
+          "painted": 1960,
+          "soft": 0,
+          "transparent": 3224
+        },
+        {
+          "rect": [
+            216,
+            72,
+            72,
+            72
+          ],
+          "pixelSha256": "3dcea53e130821070a05a531a1d5e4e24a8e1b81828950e0fcbcb2c47f9eb074",
+          "painted": 1960,
+          "soft": 0,
+          "transparent": 3224
+        },
+        {
+          "rect": [
+            288,
+            72,
+            72,
+            72
+          ],
+          "pixelSha256": "3f80152b45618ab6aab1b85ba455fd789953d68728f37e602b4cea625c810637",
+          "painted": 1960,
+          "soft": 0,
+          "transparent": 3224
+        },
+        {
+          "rect": [
+            360,
+            72,
+            72,
+            72
+          ],
+          "pixelSha256": "86c4867cdfdddf4e783662e9050ef23f2b95990a5c84341df88b45214c358ece",
+          "painted": 1960,
+          "soft": 0,
+          "transparent": 3224
+        },
+        {
+          "rect": [
+            432,
+            72,
+            72,
+            72
+          ],
+          "pixelSha256": "93c03b5e395a5631865c8ea466e0dcaadd76e92577740ed0b07372dd0cd90604",
+          "painted": 1960,
+          "soft": 0,
+          "transparent": 3224
+        },
+        {
+          "rect": [
+            504,
+            72,
+            72,
+            72
+          ],
+          "pixelSha256": "fa58a6ee3d04e1fc1959699bdf20027ecc0f41b74e493bbc554920daa5f7bf7e",
+          "painted": 1960,
+          "soft": 0,
+          "transparent": 3224
+        },
+        {
+          "rect": [
+            0,
+            144,
+            72,
+            72
+          ],
+          "pixelSha256": "c4c2c0595c089c5cd8f243b5b9baa8478bf5e726c0d104b00d819de2995864a6",
+          "painted": 973,
+          "soft": 0,
+          "transparent": 4211
+        },
+        {
+          "rect": [
+            72,
+            144,
+            72,
+            72
+          ],
+          "pixelSha256": "c4c2c0595c089c5cd8f243b5b9baa8478bf5e726c0d104b00d819de2995864a6",
+          "painted": 973,
+          "soft": 0,
+          "transparent": 4211
+        },
+        {
+          "rect": [
+            144,
+            144,
+            72,
+            72
+          ],
+          "pixelSha256": "c4c2c0595c089c5cd8f243b5b9baa8478bf5e726c0d104b00d819de2995864a6",
+          "painted": 973,
+          "soft": 0,
+          "transparent": 4211
+        },
+        {
+          "rect": [
+            216,
+            144,
+            72,
+            72
+          ],
+          "pixelSha256": "c4c2c0595c089c5cd8f243b5b9baa8478bf5e726c0d104b00d819de2995864a6",
+          "painted": 973,
+          "soft": 0,
+          "transparent": 4211
+        },
+        {
+          "rect": [
+            288,
+            144,
+            72,
+            72
+          ],
+          "pixelSha256": "c4c2c0595c089c5cd8f243b5b9baa8478bf5e726c0d104b00d819de2995864a6",
+          "painted": 973,
+          "soft": 0,
+          "transparent": 4211
+        },
+        {
+          "rect": [
+            360,
+            144,
+            72,
+            72
+          ],
+          "pixelSha256": "c4c2c0595c089c5cd8f243b5b9baa8478bf5e726c0d104b00d819de2995864a6",
+          "painted": 973,
+          "soft": 0,
+          "transparent": 4211
+        },
+        {
+          "rect": [
+            432,
+            144,
+            72,
+            72
+          ],
+          "pixelSha256": "c4c2c0595c089c5cd8f243b5b9baa8478bf5e726c0d104b00d819de2995864a6",
+          "painted": 973,
+          "soft": 0,
+          "transparent": 4211
+        },
+        {
+          "rect": [
+            504,
+            144,
+            72,
+            72
+          ],
+          "pixelSha256": "c4c2c0595c089c5cd8f243b5b9baa8478bf5e726c0d104b00d819de2995864a6",
+          "painted": 973,
+          "soft": 0,
+          "transparent": 4211
+        },
+        {
+          "rect": [
+            0,
+            216,
+            72,
+            72
+          ],
+          "pixelSha256": "14c3ed731b902a5d5e587d5a6743afd2803905619a762b60594ebc643853f754",
+          "painted": 1974,
+          "soft": 0,
+          "transparent": 3210
+        },
+        {
+          "rect": [
+            72,
+            216,
+            72,
+            72
+          ],
+          "pixelSha256": "14c3ed731b902a5d5e587d5a6743afd2803905619a762b60594ebc643853f754",
+          "painted": 1974,
+          "soft": 0,
+          "transparent": 3210
+        },
+        {
+          "rect": [
+            144,
+            216,
+            72,
+            72
+          ],
+          "pixelSha256": "14c3ed731b902a5d5e587d5a6743afd2803905619a762b60594ebc643853f754",
+          "painted": 1974,
+          "soft": 0,
+          "transparent": 3210
+        },
+        {
+          "rect": [
+            216,
+            216,
+            72,
+            72
+          ],
+          "pixelSha256": "14c3ed731b902a5d5e587d5a6743afd2803905619a762b60594ebc643853f754",
+          "painted": 1974,
+          "soft": 0,
+          "transparent": 3210
+        },
+        {
+          "rect": [
+            288,
+            216,
+            72,
+            72
+          ],
+          "pixelSha256": "14c3ed731b902a5d5e587d5a6743afd2803905619a762b60594ebc643853f754",
+          "painted": 1974,
+          "soft": 0,
+          "transparent": 3210
+        },
+        {
+          "rect": [
+            360,
+            216,
+            72,
+            72
+          ],
+          "pixelSha256": "14c3ed731b902a5d5e587d5a6743afd2803905619a762b60594ebc643853f754",
+          "painted": 1974,
+          "soft": 0,
+          "transparent": 3210
+        },
+        {
+          "rect": [
+            432,
+            216,
+            72,
+            72
+          ],
+          "pixelSha256": "14c3ed731b902a5d5e587d5a6743afd2803905619a762b60594ebc643853f754",
+          "painted": 1974,
+          "soft": 0,
+          "transparent": 3210
+        },
+        {
+          "rect": [
+            504,
+            216,
+            72,
+            72
+          ],
+          "pixelSha256": "14c3ed731b902a5d5e587d5a6743afd2803905619a762b60594ebc643853f754",
+          "painted": 1974,
+          "soft": 0,
+          "transparent": 3210
+        },
+        {
+          "rect": [
+            0,
+            288,
+            72,
+            72
+          ],
+          "pixelSha256": "117b7fa315bb094dcd4b0ace92ce4b6629a3ef19a0dc81d9695fd6f3cca7423f",
+          "painted": 2344,
+          "soft": 0,
+          "transparent": 2840
+        },
+        {
+          "rect": [
+            72,
+            288,
+            72,
+            72
+          ],
+          "pixelSha256": "117b7fa315bb094dcd4b0ace92ce4b6629a3ef19a0dc81d9695fd6f3cca7423f",
+          "painted": 2344,
+          "soft": 0,
+          "transparent": 2840
+        },
+        {
+          "rect": [
+            144,
+            288,
+            72,
+            72
+          ],
+          "pixelSha256": "117b7fa315bb094dcd4b0ace92ce4b6629a3ef19a0dc81d9695fd6f3cca7423f",
+          "painted": 2344,
+          "soft": 0,
+          "transparent": 2840
+        },
+        {
+          "rect": [
+            216,
+            288,
+            72,
+            72
+          ],
+          "pixelSha256": "117b7fa315bb094dcd4b0ace92ce4b6629a3ef19a0dc81d9695fd6f3cca7423f",
+          "painted": 2344,
+          "soft": 0,
+          "transparent": 2840
+        },
+        {
+          "rect": [
+            288,
+            288,
+            72,
+            72
+          ],
+          "pixelSha256": "117b7fa315bb094dcd4b0ace92ce4b6629a3ef19a0dc81d9695fd6f3cca7423f",
+          "painted": 2344,
+          "soft": 0,
+          "transparent": 2840
+        },
+        {
+          "rect": [
+            360,
+            288,
+            72,
+            72
+          ],
+          "pixelSha256": "117b7fa315bb094dcd4b0ace92ce4b6629a3ef19a0dc81d9695fd6f3cca7423f",
+          "painted": 2344,
+          "soft": 0,
+          "transparent": 2840
+        },
+        {
+          "rect": [
+            432,
+            288,
+            72,
+            72
+          ],
+          "pixelSha256": "117b7fa315bb094dcd4b0ace92ce4b6629a3ef19a0dc81d9695fd6f3cca7423f",
+          "painted": 2344,
+          "soft": 0,
+          "transparent": 2840
+        },
+        {
+          "rect": [
+            504,
+            288,
+            72,
+            72
+          ],
+          "pixelSha256": "117b7fa315bb094dcd4b0ace92ce4b6629a3ef19a0dc81d9695fd6f3cca7423f",
+          "painted": 2344,
+          "soft": 0,
+          "transparent": 2840
+        },
+        {
+          "rect": [
+            0,
+            360,
+            72,
+            72
+          ],
+          "pixelSha256": "adecea096b0a9b81b76bea013cf34918b249aa6f1a5f5545f1868fb63df56533",
+          "painted": 1983,
+          "soft": 0,
+          "transparent": 3201
+        },
+        {
+          "rect": [
+            72,
+            360,
+            72,
+            72
+          ],
+          "pixelSha256": "adecea096b0a9b81b76bea013cf34918b249aa6f1a5f5545f1868fb63df56533",
+          "painted": 1983,
+          "soft": 0,
+          "transparent": 3201
+        },
+        {
+          "rect": [
+            144,
+            360,
+            72,
+            72
+          ],
+          "pixelSha256": "adecea096b0a9b81b76bea013cf34918b249aa6f1a5f5545f1868fb63df56533",
+          "painted": 1983,
+          "soft": 0,
+          "transparent": 3201
+        },
+        {
+          "rect": [
+            216,
+            360,
+            72,
+            72
+          ],
+          "pixelSha256": "adecea096b0a9b81b76bea013cf34918b249aa6f1a5f5545f1868fb63df56533",
+          "painted": 1983,
+          "soft": 0,
+          "transparent": 3201
+        },
+        {
+          "rect": [
+            288,
+            360,
+            72,
+            72
+          ],
+          "pixelSha256": "adecea096b0a9b81b76bea013cf34918b249aa6f1a5f5545f1868fb63df56533",
+          "painted": 1983,
+          "soft": 0,
+          "transparent": 3201
+        },
+        {
+          "rect": [
+            360,
+            360,
+            72,
+            72
+          ],
+          "pixelSha256": "adecea096b0a9b81b76bea013cf34918b249aa6f1a5f5545f1868fb63df56533",
+          "painted": 1983,
+          "soft": 0,
+          "transparent": 3201
+        },
+        {
+          "rect": [
+            432,
+            360,
+            72,
+            72
+          ],
+          "pixelSha256": "adecea096b0a9b81b76bea013cf34918b249aa6f1a5f5545f1868fb63df56533",
+          "painted": 1983,
+          "soft": 0,
+          "transparent": 3201
+        },
+        {
+          "rect": [
+            504,
+            360,
+            72,
+            72
+          ],
+          "pixelSha256": "adecea096b0a9b81b76bea013cf34918b249aa6f1a5f5545f1868fb63df56533",
+          "painted": 1983,
+          "soft": 0,
+          "transparent": 3201
+        },
+        {
+          "rect": [
+            0,
+            432,
+            72,
+            72
+          ],
+          "pixelSha256": "4368e34c3b6252e40aa753e5a2c74d54a16f06d0e8fb6721ff7d140345f0c758",
+          "painted": 979,
+          "soft": 0,
+          "transparent": 4205
+        },
+        {
+          "rect": [
+            72,
+            432,
+            72,
+            72
+          ],
+          "pixelSha256": "4368e34c3b6252e40aa753e5a2c74d54a16f06d0e8fb6721ff7d140345f0c758",
+          "painted": 979,
+          "soft": 0,
+          "transparent": 4205
+        },
+        {
+          "rect": [
+            144,
+            432,
+            72,
+            72
+          ],
+          "pixelSha256": "4368e34c3b6252e40aa753e5a2c74d54a16f06d0e8fb6721ff7d140345f0c758",
+          "painted": 979,
+          "soft": 0,
+          "transparent": 4205
+        },
+        {
+          "rect": [
+            216,
+            432,
+            72,
+            72
+          ],
+          "pixelSha256": "4368e34c3b6252e40aa753e5a2c74d54a16f06d0e8fb6721ff7d140345f0c758",
+          "painted": 979,
+          "soft": 0,
+          "transparent": 4205
+        },
+        {
+          "rect": [
+            288,
+            432,
+            72,
+            72
+          ],
+          "pixelSha256": "4368e34c3b6252e40aa753e5a2c74d54a16f06d0e8fb6721ff7d140345f0c758",
+          "painted": 979,
+          "soft": 0,
+          "transparent": 4205
+        },
+        {
+          "rect": [
+            360,
+            432,
+            72,
+            72
+          ],
+          "pixelSha256": "4368e34c3b6252e40aa753e5a2c74d54a16f06d0e8fb6721ff7d140345f0c758",
+          "painted": 979,
+          "soft": 0,
+          "transparent": 4205
+        },
+        {
+          "rect": [
+            432,
+            432,
+            72,
+            72
+          ],
+          "pixelSha256": "4368e34c3b6252e40aa753e5a2c74d54a16f06d0e8fb6721ff7d140345f0c758",
+          "painted": 979,
+          "soft": 0,
+          "transparent": 4205
+        },
+        {
+          "rect": [
+            504,
+            432,
+            72,
+            72
+          ],
+          "pixelSha256": "4368e34c3b6252e40aa753e5a2c74d54a16f06d0e8fb6721ff7d140345f0c758",
+          "painted": 979,
+          "soft": 0,
+          "transparent": 4205
+        },
+        {
+          "rect": [
+            0,
+            504,
+            72,
+            72
+          ],
+          "pixelSha256": "0ee280c673437c51e7f283c99c5e3414060a183514b3c9b568b51a23642cb262",
+          "painted": 1954,
+          "soft": 0,
+          "transparent": 3230
+        },
+        {
+          "rect": [
+            72,
+            504,
+            72,
+            72
+          ],
+          "pixelSha256": "f222c24a18974015b3473a76ee5b6a9e6c780c069a887b0499788d31d4208968",
+          "painted": 1954,
+          "soft": 0,
+          "transparent": 3230
+        },
+        {
+          "rect": [
+            144,
+            504,
+            72,
+            72
+          ],
+          "pixelSha256": "7550ff3c05bdb3b514c70fe16c5321604fe1b3fcfdb477410be88cc9b3d9675b",
+          "painted": 1954,
+          "soft": 0,
+          "transparent": 3230
+        },
+        {
+          "rect": [
+            216,
+            504,
+            72,
+            72
+          ],
+          "pixelSha256": "a3f79e3ca81bf65251c355b033d94fa040b041ee9b28c8fa57bfa0a7664d8927",
+          "painted": 1954,
+          "soft": 0,
+          "transparent": 3230
+        },
+        {
+          "rect": [
+            288,
+            504,
+            72,
+            72
+          ],
+          "pixelSha256": "3722372058899881d222ff7c0f90c0c0d0ae58795d1d629a688e1a561d0af39f",
+          "painted": 1954,
+          "soft": 0,
+          "transparent": 3230
+        },
+        {
+          "rect": [
+            360,
+            504,
+            72,
+            72
+          ],
+          "pixelSha256": "9fd4c98b7e3604c3c0b7893bb4392e05f77f0aa867005dbab63807ed2d0ff9a2",
+          "painted": 1954,
+          "soft": 0,
+          "transparent": 3230
+        },
+        {
+          "rect": [
+            432,
+            504,
+            72,
+            72
+          ],
+          "pixelSha256": "88dfbd7412c7cde085ba505b3bd1481eac0f55cf3e6669dfd2b009b782b02c71",
+          "painted": 1954,
+          "soft": 0,
+          "transparent": 3230
+        },
+        {
+          "rect": [
+            504,
+            504,
+            72,
+            72
+          ],
+          "pixelSha256": "537ef6bccfd9c5d1a6c21a4aa6887d8bd2f0aba5aba806a45e0b47acecfa5988",
+          "painted": 1954,
+          "soft": 0,
+          "transparent": 3230
+        }
+      ],
+      "clips": [
+        {
+          "tag": "Glow_South",
+          "start": 0,
+          "length": 8,
+          "loop": true,
+          "durationsMs": [
+            83,
+            84,
+            83,
+            83,
+            84,
+            83,
+            83,
+            84
+          ]
+        },
+        {
+          "tag": "Glow_Southeast",
+          "start": 8,
+          "length": 8,
+          "loop": true,
+          "durationsMs": [
+            83,
+            84,
+            83,
+            83,
+            84,
+            83,
+            83,
+            84
+          ]
+        },
+        {
+          "tag": "Glow_East",
+          "start": 16,
+          "length": 8,
+          "loop": true,
+          "durationsMs": [
+            83,
+            84,
+            83,
+            83,
+            84,
+            83,
+            83,
+            84
+          ]
+        },
+        {
+          "tag": "Glow_Northeast",
+          "start": 24,
+          "length": 8,
+          "loop": true,
+          "durationsMs": [
+            83,
+            84,
+            83,
+            83,
+            84,
+            83,
+            83,
+            84
+          ]
+        },
+        {
+          "tag": "Glow_North",
+          "start": 32,
+          "length": 8,
+          "loop": true,
+          "durationsMs": [
+            83,
+            84,
+            83,
+            83,
+            84,
+            83,
+            83,
+            84
+          ]
+        },
+        {
+          "tag": "Glow_Northwest",
+          "start": 40,
+          "length": 8,
+          "loop": true,
+          "durationsMs": [
+            83,
+            84,
+            83,
+            83,
+            84,
+            83,
+            83,
+            84
+          ]
+        },
+        {
+          "tag": "Glow_West",
+          "start": 48,
+          "length": 8,
+          "loop": true,
+          "durationsMs": [
+            83,
+            84,
+            83,
+            83,
+            84,
+            83,
+            83,
+            84
+          ]
+        },
+        {
+          "tag": "Glow_Southwest",
+          "start": 56,
+          "length": 8,
+          "loop": true,
+          "durationsMs": [
+            83,
+            84,
+            83,
+            83,
+            84,
+            83,
+            83,
+            84
+          ]
+        }
+      ],
+      "pivot": [
+        36,
+        52
+      ],
+      "mediaFile": "atlas.png",
+      "representativeIndexes": [
+        0,
+        2,
+        4,
+        6
+      ],
+      "characteristics": {}
+    },
+    "studioTested": false,
+    "changes": "Normalização para PNG RGBA8 sem repintar; PNG indexado original também incluído.",
+    "file": "/assets/files/rotas-ambientacao-vfx/rotas-vfx-selo-porta-runas.zip",
+    "preview": "/assets/files/rotas-ambientacao-vfx/rotas-vfx-selo-porta-runas.webp",
+    "bytes": 23815,
+    "sha256": "0602af4853d5fd3bb330bdddbf20e8cac3cdd695daed63d8f7c62d2d54467e83",
+    "previewSha256": "ecf5cb5ba08a9a723afbccd399afc9cd3858fdb2601b1fa18a1894e6ba2f62cd",
+    "membersSha256": {
+      "original.png": "6fbf039e9e646a2dadaf316fd87e9817a0bee5ac1085b59003984c92552a7841",
+      "atlas.png": "7702a18da227f7c668c6453a038d8022ae901e7c90cbf9dba1189bf4580c4f02",
+      "manifesto.json": "5c007e0d4e68784f24bc35cd4714b2dff74a4236d2c6475640ce7bba6948d854",
+      "CREDITOS.txt": "4187c56d348927bf0b127f66eb6ac16e6f65d906be07e0e0d2d744ba970f8296",
+      "LICENSE.txt": "0dc4d84e35785ee8d869484f81dbfa2eaa5bceec4f400c5657a160a19ac135a6",
+      "LEIA-ME.txt": "2668013755c960bb8ffd37d4dee941d7c2ea017fdef88a645dbb3b5eb531d2f0"
+    },
+    "requiredCredit": "Porta arcana com selo. Original: Pixor Library. Fonte: https://pixor.art/library/crystals/magic-door/. Licença: https://creativecommons.org/publicdomain/zero/1.0/. Alterações: Normalização para PNG RGBA8 sem repintar; PNG indexado original também incluído.",
+    "dedup": {
+      "historicalHashCount": 17001,
+      "historicalExactMatch": false,
+      "pairs": {
+        "pixor-portal-de-cristais:rotas-vfx-selo-porta-runas": {
+          "maxAlphaIoU": 0.86472,
+          "minPremultipliedMAE": 0.16755,
+          "meetsNearDuplicateRule": false,
+          "representativeFramePairs": 12
+        },
+        "pixor-fenda-suspensa:rotas-vfx-selo-porta-runas": {
+          "maxAlphaIoU": 0.8157,
+          "minPremultipliedMAE": 0.18131,
+          "meetsNearDuplicateRule": false,
+          "representativeFramePairs": 12
+        },
+        "kenney-rastro-luminoso:rotas-vfx-selo-porta-runas": {
+          "maxAlphaIoU": 0.72555,
+          "minPremultipliedMAE": 0.16813,
+          "meetsNearDuplicateRule": false,
+          "representativeFramePairs": 4
+        },
+        "kenney-fumaca-sinuosa:rotas-vfx-selo-porta-runas": {
+          "maxAlphaIoU": 0.53442,
+          "minPremultipliedMAE": 0.16638,
+          "meetsNearDuplicateRule": false,
+          "representativeFramePairs": 4
+        },
+        "kenney-vortice-curvo:rotas-vfx-selo-porta-runas": {
+          "maxAlphaIoU": 0.41873,
+          "minPremultipliedMAE": 0.19145,
+          "meetsNearDuplicateRule": false,
+          "representativeFramePairs": 4
+        },
+        "rotas-vfx-selo-porta-runas:rotas-vfx-tunel-aneis-profundidade": {
+          "maxAlphaIoU": 0.70989,
+          "minPremultipliedMAE": 0.15273,
+          "meetsNearDuplicateRule": false,
+          "representativeFramePairs": 20
+        },
+        "rotas-vfx-selo-porta-runas:rotas-vfx-espirito-guia-flutuante": {
+          "maxAlphaIoU": 0.75716,
+          "minPremultipliedMAE": 0.28704,
+          "meetsNearDuplicateRule": false,
+          "representativeFramePairs": 16
+        },
+        "rotas-vfx-selo-porta-runas:rotas-vfx-sementes-dente-de-leao": {
+          "maxAlphaIoU": 0.1015,
+          "minPremultipliedMAE": 0.20123,
+          "meetsNearDuplicateRule": false,
+          "representativeFramePairs": 20
+        },
+        "rotas-vfx-selo-porta-runas:rotas-vfx-reflexos-de-agua-rasante": {
+          "maxAlphaIoU": 0.26861,
+          "minPremultipliedMAE": 0.18648,
+          "meetsNearDuplicateRule": false,
+          "representativeFramePairs": 20
+        },
+        "rotas-vfx-selo-porta-runas:rotas-vfx-rastro-fita-gradiente": {
+          "maxAlphaIoU": 0.87208,
+          "minPremultipliedMAE": 0.22545,
+          "meetsNearDuplicateRule": false,
+          "representativeFramePairs": 4
+        },
+        "rotas-vfx-selo-porta-runas:rotas-vfx-rastro-fumaca-fiapo": {
+          "maxAlphaIoU": 0.58846,
+          "minPremultipliedMAE": 0.23981,
+          "meetsNearDuplicateRule": false,
+          "representativeFramePairs": 4
+        }
+      }
+    }
+  },
+  {
+    "slug": "rotas-vfx-tunel-aneis-profundidade",
+    "family": "portal",
+    "category": "vfx",
+    "author": "Vinish",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": {
+      "sourceUrl": "https://vinish.dev/free-vfx/portals-and-vortex",
+      "originalPngSha256": "83d219ca9b1736209ff9ea1c04098e2995606257f13f80ecfc77bb8a2db98d5e",
+      "originalMode": "RGBA8",
+      "width": 1024,
+      "height": 1024,
+      "title": "Wormhole Loop",
+      "sourceLanguage": "en",
+      "originalUrl": "https://vinish-vfx.pages.dev/portals-and-vortex/wormhole_loop_sheet_1024.png",
+      "metadataUrl": "https://vinish-vfx.pages.dev/portals-and-vortex/wormhole_loop.json",
+      "timingSha256": "cfd099fb1e0a9583e6098444bfe8f7dd9fdd7239de5f641931af0d607a8e0fac",
+      "creationEvidence": "O autor declara que os efeitos são originais e renderizados pelo próprio código em https://vinish.dev/free-vfx."
+    },
+    "media": {
+      "mode": "Grid8x8",
+      "width": 1024,
+      "height": 1024,
+      "cell": 128,
+      "frames": [
+        {
+          "rect": [
+            0,
+            0,
+            128,
+            128
+          ],
+          "pixelSha256": "30e6f0dbaac176ab68482c7933e4934898745c621320e41dd97f05d6576b9943",
+          "painted": 8304,
+          "soft": 8244,
+          "transparent": 8080
+        },
+        {
+          "rect": [
+            128,
+            0,
+            128,
+            128
+          ],
+          "pixelSha256": "2bead42d9cc83bbd1268f05675616b874914377468a1805c29ff269b1801e532",
+          "painted": 8228,
+          "soft": 8167,
+          "transparent": 8156
+        },
+        {
+          "rect": [
+            256,
+            0,
+            128,
+            128
+          ],
+          "pixelSha256": "40e22424e737752447482beca89791b69363e5d33c33860d3c8db2e32eab545c",
+          "painted": 8179,
+          "soft": 8121,
+          "transparent": 8205
+        },
+        {
+          "rect": [
+            384,
+            0,
+            128,
+            128
+          ],
+          "pixelSha256": "b6eddf866daef33e0159d994ceff939c3da64d1ccea9ed64c23b7c77bac2cdbc",
+          "painted": 8118,
+          "soft": 8065,
+          "transparent": 8266
+        },
+        {
+          "rect": [
+            512,
+            0,
+            128,
+            128
+          ],
+          "pixelSha256": "de6d199947a543338f3054e7e26e6bf0b4d81bd9819cd5965372fef5cf439ee1",
+          "painted": 8104,
+          "soft": 8052,
+          "transparent": 8280
+        },
+        {
+          "rect": [
+            640,
+            0,
+            128,
+            128
+          ],
+          "pixelSha256": "4daf7005ff2e91f041038dfe5b927a04449c87d553f2451f18728c501a78ef2c",
+          "painted": 8127,
+          "soft": 8074,
+          "transparent": 8257
+        },
+        {
+          "rect": [
+            768,
+            0,
+            128,
+            128
+          ],
+          "pixelSha256": "f39bad9a6507f8165e219e78ec8f7c256945aed18868fdcf9faf99b56cf5de50",
+          "painted": 8150,
+          "soft": 8098,
+          "transparent": 8234
+        },
+        {
+          "rect": [
+            896,
+            0,
+            128,
+            128
+          ],
+          "pixelSha256": "561f14c3207eb190bf618b24a32ddbc9a19ad93ea4bc46ca96cebb4a8a9193a4",
+          "painted": 8187,
+          "soft": 8133,
+          "transparent": 8197
+        },
+        {
+          "rect": [
+            0,
+            128,
+            128,
+            128
+          ],
+          "pixelSha256": "f1717bca51df83c04fc9c98940686ccf75b9a28b14ad62a7051f93c163cdea87",
+          "painted": 8200,
+          "soft": 8141,
+          "transparent": 8184
+        },
+        {
+          "rect": [
+            128,
+            128,
+            128,
+            128
+          ],
+          "pixelSha256": "8d06240d183191b1b44a700df05fe16c1cf1cdc864c0a8d9de60cba78102562a",
+          "painted": 8189,
+          "soft": 8128,
+          "transparent": 8195
+        },
+        {
+          "rect": [
+            256,
+            128,
+            128,
+            128
+          ],
+          "pixelSha256": "76d543c97655cba8dfe41dc64f0268a0ee2e98450baa10d1c69eefc67d96dd5a",
+          "painted": 8140,
+          "soft": 8087,
+          "transparent": 8244
+        },
+        {
+          "rect": [
+            384,
+            128,
+            128,
+            128
+          ],
+          "pixelSha256": "98d2c5f9d06d7952a9573a9539fa338e131b9b43ae20256a480d67c4820c3502",
+          "painted": 8114,
+          "soft": 8062,
+          "transparent": 8270
+        },
+        {
+          "rect": [
+            512,
+            128,
+            128,
+            128
+          ],
+          "pixelSha256": "a094703e2c33cadc9583fd7f31908b4fb8b8dbc80b0a8ae94ae26e48d7433bd1",
+          "painted": 8041,
+          "soft": 7988,
+          "transparent": 8343
+        },
+        {
+          "rect": [
+            640,
+            128,
+            128,
+            128
+          ],
+          "pixelSha256": "e1b940830613f48a6be52222b01c8d10c4146326d98c3ad1df02ce6cefa11216",
+          "painted": 7974,
+          "soft": 7921,
+          "transparent": 8410
+        },
+        {
+          "rect": [
+            768,
+            128,
+            128,
+            128
+          ],
+          "pixelSha256": "ab1a0bbb5a1d5210b45ca8a1bfd1c11b3d2164408023e641ccd0fe00d63c5eda",
+          "painted": 7888,
+          "soft": 7835,
+          "transparent": 8496
+        },
+        {
+          "rect": [
+            896,
+            128,
+            128,
+            128
+          ],
+          "pixelSha256": "22e9fe779b25a19970f6e5f5b937e98dc53349d7801d59330e5477d7408004d1",
+          "painted": 7756,
+          "soft": 7704,
+          "transparent": 8628
+        },
+        {
+          "rect": [
+            0,
+            256,
+            128,
+            128
+          ],
+          "pixelSha256": "4208f6b15b7ada0269c6e6b2f6620a1605bb81f6567b07f909189624b58745ac",
+          "painted": 7617,
+          "soft": 7564,
+          "transparent": 8767
+        },
+        {
+          "rect": [
+            128,
+            256,
+            128,
+            128
+          ],
+          "pixelSha256": "c942ff298826c61c50bd9e3e50f5c899ed1419328c1901a86af690d4d75e09dd",
+          "painted": 7467,
+          "soft": 7414,
+          "transparent": 8917
+        },
+        {
+          "rect": [
+            256,
+            256,
+            128,
+            128
+          ],
+          "pixelSha256": "0aa6da8d51a58b6824428de6a264ddd3539b3dddb330b1405bbb80381cf8c92b",
+          "painted": 7268,
+          "soft": 7212,
+          "transparent": 9116
+        },
+        {
+          "rect": [
+            384,
+            256,
+            128,
+            128
+          ],
+          "pixelSha256": "14afcfe8366f908219bd4f632bcac0f96939e3c2263874b0d3cac12000fa05fb",
+          "painted": 7044,
+          "soft": 6986,
+          "transparent": 9340
+        },
+        {
+          "rect": [
+            512,
+            256,
+            128,
+            128
+          ],
+          "pixelSha256": "50d7b70105b79db7c85d8b04eb25a8378dcdc19d19e6e7aae9ca2de61f046f30",
+          "painted": 6899,
+          "soft": 6833,
+          "transparent": 9485
+        },
+        {
+          "rect": [
+            640,
+            256,
+            128,
+            128
+          ],
+          "pixelSha256": "67a3317fe586f010d0bd59d0e5ed7dd9f8e9597c89f3a0ccad3853ce8e6267d3",
+          "painted": 6914,
+          "soft": 6846,
+          "transparent": 9470
+        },
+        {
+          "rect": [
+            768,
+            256,
+            128,
+            128
+          ],
+          "pixelSha256": "f045e85464a0fb90466bc4449e0b24349d47424388381c14a3649a5f97dd2917",
+          "painted": 7015,
+          "soft": 6947,
+          "transparent": 9369
+        },
+        {
+          "rect": [
+            896,
+            256,
+            128,
+            128
+          ],
+          "pixelSha256": "f3568090e641b6a4472e38628462111badbb004d4422918b0af3622efffbfdb7",
+          "painted": 7126,
+          "soft": 7056,
+          "transparent": 9258
+        },
+        {
+          "rect": [
+            0,
+            384,
+            128,
+            128
+          ],
+          "pixelSha256": "0f67d8595d1cf6ce825be07523f8f38d920cb1e869084d5c28feccb453c9cf36",
+          "painted": 7309,
+          "soft": 7236,
+          "transparent": 9075
+        },
+        {
+          "rect": [
+            128,
+            384,
+            128,
+            128
+          ],
+          "pixelSha256": "701f46fcb911ce0db320e0b18cc503b113e78795cdad797283469145e8d281d5",
+          "painted": 7545,
+          "soft": 7471,
+          "transparent": 8839
+        },
+        {
+          "rect": [
+            256,
+            384,
+            128,
+            128
+          ],
+          "pixelSha256": "67cef598ebc85c7161a72a535efb26be640b5e19527c1688a94a3c0a577f1f24",
+          "painted": 7844,
+          "soft": 7768,
+          "transparent": 8540
+        },
+        {
+          "rect": [
+            384,
+            384,
+            128,
+            128
+          ],
+          "pixelSha256": "1f7b35dd87743e08b63e03e6ddb6d51ec5607822888b22decb1c00370c558b89",
+          "painted": 8295,
+          "soft": 8215,
+          "transparent": 8089
+        },
+        {
+          "rect": [
+            512,
+            384,
+            128,
+            128
+          ],
+          "pixelSha256": "487cdd892185e7c0c2437f3aab4de94e91855a241a590c6df1394ac447271e1c",
+          "painted": 8505,
+          "soft": 8422,
+          "transparent": 7879
+        },
+        {
+          "rect": [
+            640,
+            384,
+            128,
+            128
+          ],
+          "pixelSha256": "4bd78c9ba72936d9b9f47ffface3345d2627e3374b7cea623488413655ff2a86",
+          "painted": 8503,
+          "soft": 8417,
+          "transparent": 7881
+        },
+        {
+          "rect": [
+            768,
+            384,
+            128,
+            128
+          ],
+          "pixelSha256": "d84eb1b0d7143967e941f8ee135ce3369b7f98b918c411b6f613d347a1e8ba4a",
+          "painted": 8466,
+          "soft": 8387,
+          "transparent": 7918
+        },
+        {
+          "rect": [
+            896,
+            384,
+            128,
+            128
+          ],
+          "pixelSha256": "a048727a2281ce2dbc72235e8c70927a8e040fcdd4e6b8610e45e4a62509ad04",
+          "painted": 8387,
+          "soft": 8331,
+          "transparent": 7997
+        },
+        {
+          "rect": [
+            0,
+            512,
+            128,
+            128
+          ],
+          "pixelSha256": "8248f4862872c2410b409e45917392f7f9f3ee787cab197a95abbf67258f6314",
+          "painted": 8299,
+          "soft": 8242,
+          "transparent": 8085
+        },
+        {
+          "rect": [
+            128,
+            512,
+            128,
+            128
+          ],
+          "pixelSha256": "b7e6e19e06b110cd3bf8a06871ef606864e88b23aee69d25be1ed4f5dc8b5a07",
+          "painted": 8226,
+          "soft": 8165,
+          "transparent": 8158
+        },
+        {
+          "rect": [
+            256,
+            512,
+            128,
+            128
+          ],
+          "pixelSha256": "46feb2a805c6b6c339062cad4b52d5ec73c4601b8395b61714f7742f31090168",
+          "painted": 8179,
+          "soft": 8118,
+          "transparent": 8205
+        },
+        {
+          "rect": [
+            384,
+            512,
+            128,
+            128
+          ],
+          "pixelSha256": "399598b6dcae1dc3ce87dd3e58e187d26f25fe7c6501995fab01766173910e0d",
+          "painted": 8107,
+          "soft": 8053,
+          "transparent": 8277
+        },
+        {
+          "rect": [
+            512,
+            512,
+            128,
+            128
+          ],
+          "pixelSha256": "b6de4a29281ecc265bcf39b7ea523b73165b8310d7899c68f37c812e0685c707",
+          "painted": 8108,
+          "soft": 8054,
+          "transparent": 8276
+        },
+        {
+          "rect": [
+            640,
+            512,
+            128,
+            128
+          ],
+          "pixelSha256": "2d2314030237b709f372b08037a4e01a8e4cc3b623ab60df2dbfb8c813da3fa2",
+          "painted": 8109,
+          "soft": 8054,
+          "transparent": 8275
+        },
+        {
+          "rect": [
+            768,
+            512,
+            128,
+            128
+          ],
+          "pixelSha256": "7f656e1ad8158b0f14124e4ba3d2ebdc3762ee7cfb2d762f763a2543604992e8",
+          "painted": 8140,
+          "soft": 8088,
+          "transparent": 8244
+        },
+        {
+          "rect": [
+            896,
+            512,
+            128,
+            128
+          ],
+          "pixelSha256": "ce1425583d5b1c47770697f8cc53477bf500e4c2d2b58e3a0bcb8c2d10df2e49",
+          "painted": 8193,
+          "soft": 8139,
+          "transparent": 8191
+        },
+        {
+          "rect": [
+            0,
+            640,
+            128,
+            128
+          ],
+          "pixelSha256": "79b7025e40aca7d1f5fba200ef97a0a0073c0c8567f156474c81ee882230403a",
+          "painted": 8210,
+          "soft": 8152,
+          "transparent": 8174
+        },
+        {
+          "rect": [
+            128,
+            640,
+            128,
+            128
+          ],
+          "pixelSha256": "f6a3599780c13a7fd9adfde28ee406c16f9f2b05f7a42fc12bc96519ff2b91a4",
+          "painted": 8187,
+          "soft": 8131,
+          "transparent": 8197
+        },
+        {
+          "rect": [
+            256,
+            640,
+            128,
+            128
+          ],
+          "pixelSha256": "88326fde538d7471e25ae5fad4e22abafcf351ccea829de7cb41d9ca40230151",
+          "painted": 8136,
+          "soft": 8082,
+          "transparent": 8248
+        },
+        {
+          "rect": [
+            384,
+            640,
+            128,
+            128
+          ],
+          "pixelSha256": "06ab73e6435a4dd41d7e30bf4d2d1a58949b82929a943c18b0284e5e71aa694d",
+          "painted": 8098,
+          "soft": 8044,
+          "transparent": 8286
+        },
+        {
+          "rect": [
+            512,
+            640,
+            128,
+            128
+          ],
+          "pixelSha256": "697eae09edf018271293247325fb975d58a1516af0bdd1e4232f32e8399e9293",
+          "painted": 8037,
+          "soft": 7984,
+          "transparent": 8347
+        },
+        {
+          "rect": [
+            640,
+            640,
+            128,
+            128
+          ],
+          "pixelSha256": "943de9942c2d779497ac72f469ec10e6d25d4eb6860835ea577611870bc58259",
+          "painted": 7962,
+          "soft": 7910,
+          "transparent": 8422
+        },
+        {
+          "rect": [
+            768,
+            640,
+            128,
+            128
+          ],
+          "pixelSha256": "372d9497fdef9ab3ac4ed115fbf728813007558e8b6a109d4f1c447b68a1d4db",
+          "painted": 7875,
+          "soft": 7821,
+          "transparent": 8509
+        },
+        {
+          "rect": [
+            896,
+            640,
+            128,
+            128
+          ],
+          "pixelSha256": "600ea0c21a9703dccbffe3f5193a67b8a07c339c87a1fbe148a05ccced7dfe62",
+          "painted": 7744,
+          "soft": 7686,
+          "transparent": 8640
+        },
+        {
+          "rect": [
+            0,
+            768,
+            128,
+            128
+          ],
+          "pixelSha256": "fc649470cce18b991969629bca47ba6afd41c34df0fe417c25c616703a515001",
+          "painted": 7621,
+          "soft": 7564,
+          "transparent": 8763
+        },
+        {
+          "rect": [
+            128,
+            768,
+            128,
+            128
+          ],
+          "pixelSha256": "82542bd7252821d7acdab36ae7531bc4986895e8cc03f30d2d76efa71d0aa20a",
+          "painted": 7470,
+          "soft": 7415,
+          "transparent": 8914
+        },
+        {
+          "rect": [
+            256,
+            768,
+            128,
+            128
+          ],
+          "pixelSha256": "a1dc9a7e81fff69863860c745e63d489a3f505ac550ea9f6327d2bf67a510395",
+          "painted": 7276,
+          "soft": 7218,
+          "transparent": 9108
+        },
+        {
+          "rect": [
+            384,
+            768,
+            128,
+            128
+          ],
+          "pixelSha256": "f81469fabafd4f84f8dc5732ac003bf241188045a55deaa187bbc5fb2a5986c6",
+          "painted": 7042,
+          "soft": 6982,
+          "transparent": 9342
+        },
+        {
+          "rect": [
+            512,
+            768,
+            128,
+            128
+          ],
+          "pixelSha256": "acf6dc22cfb7171ce64a6437fbb6ca147223be1001dbbd472db8a8df3815149c",
+          "painted": 6900,
+          "soft": 6836,
+          "transparent": 9484
+        },
+        {
+          "rect": [
+            640,
+            768,
+            128,
+            128
+          ],
+          "pixelSha256": "9cea745e906d0050729a3a6fb870dc9e9d15c61e2c232c69defaa1c91544cb12",
+          "painted": 6927,
+          "soft": 6861,
+          "transparent": 9457
+        },
+        {
+          "rect": [
+            768,
+            768,
+            128,
+            128
+          ],
+          "pixelSha256": "5b77f597352864b2dbe853074e34070545b09f56579ef6957df78bd92e8fbfd6",
+          "painted": 7015,
+          "soft": 6947,
+          "transparent": 9369
+        },
+        {
+          "rect": [
+            896,
+            768,
+            128,
+            128
+          ],
+          "pixelSha256": "95e09525144e76da4ee4032ca5749c0601b54191b9d3403fb7d808f5e5938733",
+          "painted": 7121,
+          "soft": 7050,
+          "transparent": 9263
+        },
+        {
+          "rect": [
+            0,
+            896,
+            128,
+            128
+          ],
+          "pixelSha256": "f4582c2b28d3eb83e0ffb6085b783552cf8379c9899dcfd4eefd9df3246af097",
+          "painted": 7294,
+          "soft": 7220,
+          "transparent": 9090
+        },
+        {
+          "rect": [
+            128,
+            896,
+            128,
+            128
+          ],
+          "pixelSha256": "f3d5a6062a341b68d91761e0d7f688a9366701bb351a801a67c965a2a709b469",
+          "painted": 7535,
+          "soft": 7459,
+          "transparent": 8849
+        },
+        {
+          "rect": [
+            256,
+            896,
+            128,
+            128
+          ],
+          "pixelSha256": "c629dc553c6c5584ef52524034e62a20e9e9bbb1119023b687ae1f98e7b54bd7",
+          "painted": 7826,
+          "soft": 7750,
+          "transparent": 8558
+        },
+        {
+          "rect": [
+            384,
+            896,
+            128,
+            128
+          ],
+          "pixelSha256": "6675b4cecd6e078f5af158a7c26f51d5f7a0a16e9ceaaac3072afdd00a5625c2",
+          "painted": 8242,
+          "soft": 8164,
+          "transparent": 8142
+        },
+        {
+          "rect": [
+            512,
+            896,
+            128,
+            128
+          ],
+          "pixelSha256": "cdbf49d12b74dbc8361c4074dda2d594eb460b91c9c7fcd9fe6b8bee85ac7341",
+          "painted": 8503,
+          "soft": 8422,
+          "transparent": 7881
+        },
+        {
+          "rect": [
+            640,
+            896,
+            128,
+            128
+          ],
+          "pixelSha256": "7666abec39ee79fcf2b671ffd5614fb5e13a33af1dd9c348e43241c6af917cba",
+          "painted": 8503,
+          "soft": 8417,
+          "transparent": 7881
+        },
+        {
+          "rect": [
+            768,
+            896,
+            128,
+            128
+          ],
+          "pixelSha256": "5efb160c92ad3e4e4c437e2e2ceba07fef14f7d13a49cb54623b9a6f9483a3a2",
+          "painted": 8474,
+          "soft": 8393,
+          "transparent": 7910
+        },
+        {
+          "rect": [
+            896,
+            896,
+            128,
+            128
+          ],
+          "pixelSha256": "b02cf32687bf7c7e91843d1b6c2c6e5f982f13979b64eed8d03da68610cef52d",
+          "painted": 8391,
+          "soft": 8335,
+          "transparent": 7993
+        }
+      ],
+      "clips": [
+        {
+          "tag": "wormhole_loop",
+          "start": 0,
+          "length": 64,
+          "loop": true,
+          "fps": 30
+        }
+      ],
+      "pivot": null,
+      "mediaFile": "atlas.png",
+      "representativeIndexes": [
+        0,
+        12,
+        25,
+        37,
+        51
+      ],
+      "characteristics": {}
+    },
+    "studioTested": false,
+    "changes": "PNG entregue byte a byte, com miniatura estática derivada de um quadro.",
+    "file": "/assets/files/rotas-ambientacao-vfx/rotas-vfx-tunel-aneis-profundidade.zip",
+    "preview": "/assets/files/rotas-ambientacao-vfx/rotas-vfx-tunel-aneis-profundidade.webp",
+    "bytes": 836145,
+    "sha256": "b3e8c3642c9ac9fb1d4a05758a892d89f19cb30ed1b438a2a0e7f3a546820624",
+    "previewSha256": "ab3b24f66e746e04f8f376ec0840a3802fd98d7cb600874d42a7ad745e84892e",
+    "membersSha256": {
+      "origem-metadados.json": "cfd099fb1e0a9583e6098444bfe8f7dd9fdd7239de5f641931af0d607a8e0fac",
+      "atlas.png": "83d219ca9b1736209ff9ea1c04098e2995606257f13f80ecfc77bb8a2db98d5e",
+      "manifesto.json": "c93f7ef35afd4d89f617b779b5420f01d860c512cc56e2f241dc847233425f28",
+      "CREDITOS.txt": "200b012c68cfc61ab38728e1c70a17f93b7cb423c67ec8ae5e974a08a12ea8bd",
+      "LICENSE.txt": "4d99c06a4c591de7a4e35521d695f44fad0d3442053a3a18ec9e5a6779cc8a9e",
+      "LEIA-ME.txt": "8e2cf43eb400223e15228c98bd9ccfe400353ab347c5e9a53cc21fa1141dbe12"
+    },
+    "requiredCredit": "Túnel de travessia em profundidade. Original: Vinish. Fonte: https://vinish.dev/free-vfx/portals-and-vortex. Licença: https://creativecommons.org/licenses/by/4.0/. Alterações: PNG entregue byte a byte, com miniatura estática derivada de um quadro.",
+    "dedup": {
+      "historicalHashCount": 17001,
+      "historicalExactMatch": false,
+      "pairs": {
+        "pixor-portal-de-cristais:rotas-vfx-tunel-aneis-profundidade": {
+          "maxAlphaIoU": 0.68361,
+          "minPremultipliedMAE": 0.21984,
+          "meetsNearDuplicateRule": false,
+          "representativeFramePairs": 15
+        },
+        "pixor-fenda-suspensa:rotas-vfx-tunel-aneis-profundidade": {
+          "maxAlphaIoU": 0.67315,
+          "minPremultipliedMAE": 0.19195,
+          "meetsNearDuplicateRule": false,
+          "representativeFramePairs": 15
+        },
+        "kenney-rastro-luminoso:rotas-vfx-tunel-aneis-profundidade": {
+          "maxAlphaIoU": 0.61999,
+          "minPremultipliedMAE": 0.13202,
+          "meetsNearDuplicateRule": false,
+          "representativeFramePairs": 5
+        },
+        "kenney-fumaca-sinuosa:rotas-vfx-tunel-aneis-profundidade": {
+          "maxAlphaIoU": 0.48508,
+          "minPremultipliedMAE": 0.1075,
+          "meetsNearDuplicateRule": false,
+          "representativeFramePairs": 5
+        },
+        "kenney-vortice-curvo:rotas-vfx-tunel-aneis-profundidade": {
+          "maxAlphaIoU": 0.37041,
+          "minPremultipliedMAE": 0.12801,
+          "meetsNearDuplicateRule": false,
+          "representativeFramePairs": 5
+        },
+        "rotas-vfx-selo-porta-runas:rotas-vfx-tunel-aneis-profundidade": {
+          "maxAlphaIoU": 0.70989,
+          "minPremultipliedMAE": 0.15273,
+          "meetsNearDuplicateRule": false,
+          "representativeFramePairs": 20
+        },
+        "rotas-vfx-tunel-aneis-profundidade:rotas-vfx-espirito-guia-flutuante": {
+          "maxAlphaIoU": 0.56485,
+          "minPremultipliedMAE": 0.3137,
+          "meetsNearDuplicateRule": false,
+          "representativeFramePairs": 20
+        },
+        "rotas-vfx-tunel-aneis-profundidade:rotas-vfx-sementes-dente-de-leao": {
+          "maxAlphaIoU": 0.1262,
+          "minPremultipliedMAE": 0.09534,
+          "meetsNearDuplicateRule": false,
+          "representativeFramePairs": 25
+        },
+        "rotas-vfx-tunel-aneis-profundidade:rotas-vfx-reflexos-de-agua-rasante": {
+          "maxAlphaIoU": 0.25511,
+          "minPremultipliedMAE": 0.10372,
+          "meetsNearDuplicateRule": false,
+          "representativeFramePairs": 25
+        },
+        "rotas-vfx-tunel-aneis-profundidade:rotas-vfx-rastro-fita-gradiente": {
+          "maxAlphaIoU": 0.68469,
+          "minPremultipliedMAE": 0.26721,
+          "meetsNearDuplicateRule": false,
+          "representativeFramePairs": 5
+        },
+        "rotas-vfx-tunel-aneis-profundidade:rotas-vfx-rastro-fumaca-fiapo": {
+          "maxAlphaIoU": 0.44137,
+          "minPremultipliedMAE": 0.24972,
+          "meetsNearDuplicateRule": false,
+          "representativeFramePairs": 5
+        }
+      }
+    }
+  },
+  {
+    "slug": "rotas-vfx-espirito-guia-flutuante",
+    "family": "ambientação",
+    "category": "vfx",
+    "author": "Pixor Library",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": {
+      "sourceUrl": "https://pixor.art/library/crystals/wisp/",
+      "originalPngSha256": "0e5cc301151711e8d96979f8670359a6b6697c85bf4c62a36d749e6da3154c55",
+      "originalMode": "indexed",
+      "width": 256,
+      "height": 512,
+      "title": "wisp",
+      "sourceLanguage": "en",
+      "originalUrl": "https://pixor.art/library/files/wisp/wisp-selout-32.png",
+      "archiveUrl": "https://pixor.art/library/files/wisp/pixor-library-wisp.zip",
+      "archiveSha256": "bbb186fef21aab3b92134045d583b94bff7d14a0527afb0babc800b6e94c433b",
+      "member": "pixor-library-wisp/sprites/selout/wisp-32px-8-sides.png",
+      "timingMember": "pixor-library-wisp/aseprite/wisp-selout-32.json",
+      "timingSha256": "6ac8d89b7b95971effcd22913bdada193a9aa4115c42e1ddf1f0b6a7a410d09b",
+      "creationEvidence": "Modelagem/keys em Blender e render determinístico Pixor, documentados pelo criador."
+    },
+    "media": {
+      "mode": "ImageLabel",
+      "width": 256,
+      "height": 512,
+      "cell": 32,
+      "frames": [
+        {
+          "rect": [
+            0,
+            0,
+            32,
+            32
+          ],
+          "pixelSha256": "14820c3ca634c577a1a5bdcd3f38f4cfa62433f765a764e1e5f56b6f63439247",
+          "painted": 116,
+          "soft": 0,
+          "transparent": 908
+        },
+        {
+          "rect": [
+            32,
+            0,
+            32,
+            32
+          ],
+          "pixelSha256": "31966949a0c7f5c87c033551675638c045c33212173babd632ff47981930f7aa",
+          "painted": 109,
+          "soft": 0,
+          "transparent": 915
+        },
+        {
+          "rect": [
+            64,
+            0,
+            32,
+            32
+          ],
+          "pixelSha256": "94c558871905f64a2ed70c5a4ebb540b7a32cf748d53e01f272058ad897dd089",
+          "painted": 106,
+          "soft": 0,
+          "transparent": 918
+        },
+        {
+          "rect": [
+            96,
+            0,
+            32,
+            32
+          ],
+          "pixelSha256": "1b27ac3e1d7a61fd7e7d7198cb04afe4dbe8429d87575ffffc3a6890f225bade",
+          "painted": 109,
+          "soft": 0,
+          "transparent": 915
+        },
+        {
+          "rect": [
+            128,
+            0,
+            32,
+            32
+          ],
+          "pixelSha256": "1a8da37d907ad857250980794dd65d6dab1ea94a14c29c0abaabc1ea10fe67d4",
+          "painted": 117,
+          "soft": 0,
+          "transparent": 907
+        },
+        {
+          "rect": [
+            160,
+            0,
+            32,
+            32
+          ],
+          "pixelSha256": "f2f4c9d66348ec8c56142d9a088ec8cbd3fa5142d0fb598fc2fcecacf10333a5",
+          "painted": 112,
+          "soft": 0,
+          "transparent": 912
+        },
+        {
+          "rect": [
+            192,
+            0,
+            32,
+            32
+          ],
+          "pixelSha256": "bea6f4b2e3ad28908925b43bb3a878d3af441bd4dde792b6de37d791470fd7cb",
+          "painted": 107,
+          "soft": 0,
+          "transparent": 917
+        },
+        {
+          "rect": [
+            224,
+            0,
+            32,
+            32
+          ],
+          "pixelSha256": "1bb36600a5a1e9633ac2d6ee72318bce66d8585245d333cd6b6ca32aad33cbd2",
+          "painted": 108,
+          "soft": 0,
+          "transparent": 916
+        },
+        {
+          "rect": [
+            0,
+            32,
+            32,
+            32
+          ],
+          "pixelSha256": "7223289c43a2fd505bb8f50f49ac316dfe8ce8afc131d27dbbd2551b22c8d76f",
+          "painted": 120,
+          "soft": 0,
+          "transparent": 904
+        },
+        {
+          "rect": [
+            32,
+            32,
+            32,
+            32
+          ],
+          "pixelSha256": "d1d2582582a66409d81f7b02da55694a8ca41d09acc947039081371ec3481d05",
+          "painted": 127,
+          "soft": 0,
+          "transparent": 897
+        },
+        {
+          "rect": [
+            64,
+            32,
+            32,
+            32
+          ],
+          "pixelSha256": "64f4e9b050b63b3556b7ce18f48dbf0a6dd82bf13854fbd5c160e93e3836600d",
+          "painted": 115,
+          "soft": 0,
+          "transparent": 909
+        },
+        {
+          "rect": [
+            96,
+            32,
+            32,
+            32
+          ],
+          "pixelSha256": "891c3660164092968fc7f33ab335bf2beb59337cb613eaf06c6bb332967b36d4",
+          "painted": 114,
+          "soft": 0,
+          "transparent": 910
+        },
+        {
+          "rect": [
+            128,
+            32,
+            32,
+            32
+          ],
+          "pixelSha256": "958e2086d60d1bb64cb218e42ba9f2359f645f9bdb745ca018f56dcdd706d7b9",
+          "painted": 117,
+          "soft": 0,
+          "transparent": 907
+        },
+        {
+          "rect": [
+            160,
+            32,
+            32,
+            32
+          ],
+          "pixelSha256": "fa79394c883adb78cf2b507868af01bb0d3e2e0986cb2aaf12efebc6ab949723",
+          "painted": 111,
+          "soft": 0,
+          "transparent": 913
+        },
+        {
+          "rect": [
+            192,
+            32,
+            32,
+            32
+          ],
+          "pixelSha256": "a9ef4b3cecceeb9b82b55c499d5b999ea3e12b66ce4a70a7ea1f254bcc4005fa",
+          "painted": 106,
+          "soft": 0,
+          "transparent": 918
+        },
+        {
+          "rect": [
+            224,
+            32,
+            32,
+            32
+          ],
+          "pixelSha256": "b392141dc90297bc318762d6a785b39580c3ab7c8b7fb7d55df4312dfba5e070",
+          "painted": 113,
+          "soft": 0,
+          "transparent": 911
+        },
+        {
+          "rect": [
+            0,
+            64,
+            32,
+            32
+          ],
+          "pixelSha256": "b85f9a684c37c87f8e00700171dd2ccd55759afaa0ac85b0938826b4afdd7356",
+          "painted": 111,
+          "soft": 0,
+          "transparent": 913
+        },
+        {
+          "rect": [
+            32,
+            64,
+            32,
+            32
+          ],
+          "pixelSha256": "a80a05926d06cb3ae59e72a4b980677e8147d1940a480f2fbbbd6eae9b760e7b",
+          "painted": 128,
+          "soft": 0,
+          "transparent": 896
+        },
+        {
+          "rect": [
+            64,
+            64,
+            32,
+            32
+          ],
+          "pixelSha256": "6cbb88cf25df659601244ee46679502ce3936ac4567138ae7397e8b4878b40fe",
+          "painted": 123,
+          "soft": 0,
+          "transparent": 901
+        },
+        {
+          "rect": [
+            96,
+            64,
+            32,
+            32
+          ],
+          "pixelSha256": "a186a2a1b6ad9cbb26306898fa52eb01f5d3f47805bfaf21a72a69e34746e32e",
+          "painted": 111,
+          "soft": 0,
+          "transparent": 913
+        },
+        {
+          "rect": [
+            128,
+            64,
+            32,
+            32
+          ],
+          "pixelSha256": "cbc550a88d1e20c8034f5cada32a26820a1ee4df77e16e5d0fe558e1dc459519",
+          "painted": 111,
+          "soft": 0,
+          "transparent": 913
+        },
+        {
+          "rect": [
+            160,
+            64,
+            32,
+            32
+          ],
+          "pixelSha256": "bb470e9e3b3ef1ca602f69564b707e8c8b0192df11bef027af7f34fc27a4d16b",
+          "painted": 116,
+          "soft": 0,
+          "transparent": 908
+        },
+        {
+          "rect": [
+            192,
+            64,
+            32,
+            32
+          ],
+          "pixelSha256": "e6765f1ff3dad166d3d7b2fa39d376e150fdc5dd9304193d27538a0dab290aee",
+          "painted": 97,
+          "soft": 0,
+          "transparent": 927
+        },
+        {
+          "rect": [
+            224,
+            64,
+            32,
+            32
+          ],
+          "pixelSha256": "e41ee8b6811406cbfaf48fef76715405fdda4e58b3927841f6b3d5be57d0a262",
+          "painted": 103,
+          "soft": 0,
+          "transparent": 921
+        },
+        {
+          "rect": [
+            0,
+            96,
+            32,
+            32
+          ],
+          "pixelSha256": "cc68514ac4470d67f9230da4668eccc492428578be07f8848796cebd6ea6231a",
+          "painted": 114,
+          "soft": 0,
+          "transparent": 910
+        },
+        {
+          "rect": [
+            32,
+            96,
+            32,
+            32
+          ],
+          "pixelSha256": "fb78ed7b319e5817d62254e022d6ce3e1587ab473886ab3a051eca09e70a96c4",
+          "painted": 125,
+          "soft": 0,
+          "transparent": 899
+        },
+        {
+          "rect": [
+            64,
+            96,
+            32,
+            32
+          ],
+          "pixelSha256": "9ca612489409738ce86934ab1c4cff579e4fb2ffe64dee937c424884501ad37b",
+          "painted": 117,
+          "soft": 0,
+          "transparent": 907
+        },
+        {
+          "rect": [
+            96,
+            96,
+            32,
+            32
+          ],
+          "pixelSha256": "9c552224ce86ed584abb44d5f6bcf052d109eb4d79a67deaa43911e7ca8d9d0f",
+          "painted": 110,
+          "soft": 0,
+          "transparent": 914
+        },
+        {
+          "rect": [
+            128,
+            96,
+            32,
+            32
+          ],
+          "pixelSha256": "56d13ff0a0fd8ccdcce2f8284a47ee7eeda232183a9b8094cebbdcbadc8413e8",
+          "painted": 108,
+          "soft": 0,
+          "transparent": 916
+        },
+        {
+          "rect": [
+            160,
+            96,
+            32,
+            32
+          ],
+          "pixelSha256": "6adb2ffa2f488c2a34e1bdbef0ff4cad7def02edfc6b0ed42c45934654a1f25c",
+          "painted": 114,
+          "soft": 0,
+          "transparent": 910
+        },
+        {
+          "rect": [
+            192,
+            96,
+            32,
+            32
+          ],
+          "pixelSha256": "cec16c6700e9c6644a8df5ba90657f2aa7eb0c9b96966842c00eaca6a66688a9",
+          "painted": 105,
+          "soft": 0,
+          "transparent": 919
+        },
+        {
+          "rect": [
+            224,
+            96,
+            32,
+            32
+          ],
+          "pixelSha256": "194dbc7e14d1e787309a78df138a2c8e908abe456038ab48fded7cd11e541efd",
+          "painted": 98,
+          "soft": 0,
+          "transparent": 926
+        },
+        {
+          "rect": [
+            0,
+            128,
+            32,
+            32
+          ],
+          "pixelSha256": "c7155fccd502011b6818e4745f288a8202ea214b4cc1f7926ac1d876df6f159d",
+          "painted": 102,
+          "soft": 0,
+          "transparent": 922
+        },
+        {
+          "rect": [
+            32,
+            128,
+            32,
+            32
+          ],
+          "pixelSha256": "5ade4679f24e3141b56d1c13effcd715b1f60c567fef41884f2fee734c750ffe",
+          "painted": 115,
+          "soft": 0,
+          "transparent": 909
+        },
+        {
+          "rect": [
+            64,
+            128,
+            32,
+            32
+          ],
+          "pixelSha256": "fd94568a53b565fa02ba2ba757eadb4f9b091750d5bb9ff3f9242254df63ae79",
+          "painted": 115,
+          "soft": 0,
+          "transparent": 909
+        },
+        {
+          "rect": [
+            96,
+            128,
+            32,
+            32
+          ],
+          "pixelSha256": "db73c8546ed9f0749d22f0d94e01a2ba83289c6a7ca63953dee27f57aa80a9a0",
+          "painted": 94,
+          "soft": 0,
+          "transparent": 930
+        },
+        {
+          "rect": [
+            128,
+            128,
+            32,
+            32
+          ],
+          "pixelSha256": "5229363384c5cb60c56b4137ac3697c995b189d6d0a8e718b4322c8ca6e41cd6",
+          "painted": 102,
+          "soft": 0,
+          "transparent": 922
+        },
+        {
+          "rect": [
+            160,
+            128,
+            32,
+            32
+          ],
+          "pixelSha256": "0f9d38ea29ed34904aea66658826da742cb3ab2c948e84ce3c115d24cb159a00",
+          "painted": 116,
+          "soft": 0,
+          "transparent": 908
+        },
+        {
+          "rect": [
+            192,
+            128,
+            32,
+            32
+          ],
+          "pixelSha256": "1cccfb4a7ef4fea74be229d7b466db21b41b1e0755049b214ee88c8936e68a7d",
+          "painted": 110,
+          "soft": 0,
+          "transparent": 914
+        },
+        {
+          "rect": [
+            224,
+            128,
+            32,
+            32
+          ],
+          "pixelSha256": "abd937649ec2bd8588de538032605e94d44acda8454e9ba62ce5c6c0aea37d32",
+          "painted": 96,
+          "soft": 0,
+          "transparent": 928
+        },
+        {
+          "rect": [
+            0,
+            160,
+            32,
+            32
+          ],
+          "pixelSha256": "bf81115c6727a95478b1dc0d9b51d080e666e1b9ca70e3aa843b80108c39a74b",
+          "painted": 107,
+          "soft": 0,
+          "transparent": 917
+        },
+        {
+          "rect": [
+            32,
+            160,
+            32,
+            32
+          ],
+          "pixelSha256": "7d0f32d76b683c3b24d2adf4e40a961fa5357faf22ecb1db3c22acc483713b56",
+          "painted": 113,
+          "soft": 0,
+          "transparent": 911
+        },
+        {
+          "rect": [
+            64,
+            160,
+            32,
+            32
+          ],
+          "pixelSha256": "fd52e938426dfcccff9e698c20be6369c95a3ecb5926cc7081a9eaec6461e673",
+          "painted": 105,
+          "soft": 0,
+          "transparent": 919
+        },
+        {
+          "rect": [
+            96,
+            160,
+            32,
+            32
+          ],
+          "pixelSha256": "56a09a17a5a85bff5709f69c8359ada5abfbe3c50bf3c50b6d671a10eabc52d4",
+          "painted": 99,
+          "soft": 0,
+          "transparent": 925
+        },
+        {
+          "rect": [
+            128,
+            160,
+            32,
+            32
+          ],
+          "pixelSha256": "ad804a07fc4f7042e1211baceaeff70ae074d82aed3c9168a9d7d08dd05aa963",
+          "painted": 113,
+          "soft": 0,
+          "transparent": 911
+        },
+        {
+          "rect": [
+            160,
+            160,
+            32,
+            32
+          ],
+          "pixelSha256": "ee9c26cc4384648fc463bc13a1b0687679a0e04143dff106381ed683fcec967a",
+          "painted": 129,
+          "soft": 0,
+          "transparent": 895
+        },
+        {
+          "rect": [
+            192,
+            160,
+            32,
+            32
+          ],
+          "pixelSha256": "b38f0fb3bd7631de56ebc824241ceb18f57097e452512c4d508bce6250b2dae6",
+          "painted": 122,
+          "soft": 0,
+          "transparent": 902
+        },
+        {
+          "rect": [
+            224,
+            160,
+            32,
+            32
+          ],
+          "pixelSha256": "13dfd9e444c7cfd698a7819cd07c2ec53a12518458bb3618da6cd791af0bdbaa",
+          "painted": 109,
+          "soft": 0,
+          "transparent": 915
+        },
+        {
+          "rect": [
+            0,
+            192,
+            32,
+            32
+          ],
+          "pixelSha256": "fd9299869f1f08d74378eea7f718a183528bba02952fd1d4a238f7e715f3cfe6",
+          "painted": 112,
+          "soft": 0,
+          "transparent": 912
+        },
+        {
+          "rect": [
+            32,
+            192,
+            32,
+            32
+          ],
+          "pixelSha256": "f22d3982dc2b06e67920b34da8b96675cc094b8060fadf2007f586db64d33cde",
+          "painted": 111,
+          "soft": 0,
+          "transparent": 913
+        },
+        {
+          "rect": [
+            64,
+            192,
+            32,
+            32
+          ],
+          "pixelSha256": "20e266708751264f1e28cb32c6c17a382f2d3910941ae0314ca297a39610a7f6",
+          "painted": 95,
+          "soft": 0,
+          "transparent": 929
+        },
+        {
+          "rect": [
+            96,
+            192,
+            32,
+            32
+          ],
+          "pixelSha256": "8c05b690fe514c5745a0d43740cc74ce774574faa1450ffed81997e4c83f621e",
+          "painted": 102,
+          "soft": 0,
+          "transparent": 922
+        },
+        {
+          "rect": [
+            128,
+            192,
+            32,
+            32
+          ],
+          "pixelSha256": "fb228d3fb25f8b14e574c1a4c9b966baf208be6b69b38aec9c7c02c5584c0d60",
+          "painted": 111,
+          "soft": 0,
+          "transparent": 913
+        },
+        {
+          "rect": [
+            160,
+            192,
+            32,
+            32
+          ],
+          "pixelSha256": "ed8c902dc379d01358a20d0927172d7a19d29d9a83a9c8eae26135bdbfa4f6f1",
+          "painted": 132,
+          "soft": 0,
+          "transparent": 892
+        },
+        {
+          "rect": [
+            192,
+            192,
+            32,
+            32
+          ],
+          "pixelSha256": "63d15fb5a6eaa43adf74fe6f2f4ae541cadf80618c77e72c33826b7af28ca739",
+          "painted": 124,
+          "soft": 0,
+          "transparent": 900
+        },
+        {
+          "rect": [
+            224,
+            192,
+            32,
+            32
+          ],
+          "pixelSha256": "480582eaafc719946a4d8bb9d2a0be36fa01010d24eb82b856e41d50d5c85ca6",
+          "painted": 110,
+          "soft": 0,
+          "transparent": 914
+        },
+        {
+          "rect": [
+            0,
+            224,
+            32,
+            32
+          ],
+          "pixelSha256": "89467e08ea6c0d5bba1ce2b9e7bc24776993c88ff5a82b1bf5c228aedbf5cca8",
+          "painted": 114,
+          "soft": 0,
+          "transparent": 910
+        },
+        {
+          "rect": [
+            32,
+            224,
+            32,
+            32
+          ],
+          "pixelSha256": "163693aee96ad861e750fb71b6ea1903406771b00442615eb53e2405989da148",
+          "painted": 109,
+          "soft": 0,
+          "transparent": 915
+        },
+        {
+          "rect": [
+            64,
+            224,
+            32,
+            32
+          ],
+          "pixelSha256": "904f292128bbc026f02fff63e847648c9ce105d26b2e0fe68c311ac75922e128",
+          "painted": 105,
+          "soft": 0,
+          "transparent": 919
+        },
+        {
+          "rect": [
+            96,
+            224,
+            32,
+            32
+          ],
+          "pixelSha256": "def83b90483f6c827f1d9790cd8f4ee54b0161b9676de62eb3b23544444eb080",
+          "painted": 113,
+          "soft": 0,
+          "transparent": 911
+        },
+        {
+          "rect": [
+            128,
+            224,
+            32,
+            32
+          ],
+          "pixelSha256": "673d6c6cd84d64a27ae9d88e11b35b88fe9cafda032a96d29d0d22884eeb20ce",
+          "painted": 119,
+          "soft": 0,
+          "transparent": 905
+        },
+        {
+          "rect": [
+            160,
+            224,
+            32,
+            32
+          ],
+          "pixelSha256": "0d0c07f20c47bcfd22e143803231347f89dc355483dce5eec82b1cecab283a8b",
+          "painted": 128,
+          "soft": 0,
+          "transparent": 896
+        },
+        {
+          "rect": [
+            192,
+            224,
+            32,
+            32
+          ],
+          "pixelSha256": "0477e24bec920f6a8a589e7322eed762f3b2c8e31e93026ba5e002930f061983",
+          "painted": 118,
+          "soft": 0,
+          "transparent": 906
+        },
+        {
+          "rect": [
+            224,
+            224,
+            32,
+            32
+          ],
+          "pixelSha256": "d24a167952e52d2a952e741565c0e229a300b94e06e07cd30c7cfa296193bf90",
+          "painted": 114,
+          "soft": 0,
+          "transparent": 910
+        },
+        {
+          "rect": [
+            0,
+            256,
+            32,
+            32
+          ],
+          "pixelSha256": "14820c3ca634c577a1a5bdcd3f38f4cfa62433f765a764e1e5f56b6f63439247",
+          "painted": 116,
+          "soft": 0,
+          "transparent": 908
+        },
+        {
+          "rect": [
+            32,
+            256,
+            32,
+            32
+          ],
+          "pixelSha256": "31966949a0c7f5c87c033551675638c045c33212173babd632ff47981930f7aa",
+          "painted": 109,
+          "soft": 0,
+          "transparent": 915
+        },
+        {
+          "rect": [
+            64,
+            256,
+            32,
+            32
+          ],
+          "pixelSha256": "94c558871905f64a2ed70c5a4ebb540b7a32cf748d53e01f272058ad897dd089",
+          "painted": 106,
+          "soft": 0,
+          "transparent": 918
+        },
+        {
+          "rect": [
+            96,
+            256,
+            32,
+            32
+          ],
+          "pixelSha256": "a2b0fb1d97f995dac79593c01c5931efa878980a4db6a94b8139c59211ae3057",
+          "painted": 109,
+          "soft": 0,
+          "transparent": 915
+        },
+        {
+          "rect": [
+            128,
+            256,
+            32,
+            32
+          ],
+          "pixelSha256": "1a8da37d907ad857250980794dd65d6dab1ea94a14c29c0abaabc1ea10fe67d4",
+          "painted": 117,
+          "soft": 0,
+          "transparent": 907
+        },
+        {
+          "rect": [
+            160,
+            256,
+            32,
+            32
+          ],
+          "pixelSha256": "f2f4c9d66348ec8c56142d9a088ec8cbd3fa5142d0fb598fc2fcecacf10333a5",
+          "painted": 112,
+          "soft": 0,
+          "transparent": 912
+        },
+        {
+          "rect": [
+            192,
+            256,
+            32,
+            32
+          ],
+          "pixelSha256": "bea6f4b2e3ad28908925b43bb3a878d3af441bd4dde792b6de37d791470fd7cb",
+          "painted": 107,
+          "soft": 0,
+          "transparent": 917
+        },
+        {
+          "rect": [
+            224,
+            256,
+            32,
+            32
+          ],
+          "pixelSha256": "1bb36600a5a1e9633ac2d6ee72318bce66d8585245d333cd6b6ca32aad33cbd2",
+          "painted": 108,
+          "soft": 0,
+          "transparent": 916
+        },
+        {
+          "rect": [
+            0,
+            288,
+            32,
+            32
+          ],
+          "pixelSha256": "7223289c43a2fd505bb8f50f49ac316dfe8ce8afc131d27dbbd2551b22c8d76f",
+          "painted": 120,
+          "soft": 0,
+          "transparent": 904
+        },
+        {
+          "rect": [
+            32,
+            288,
+            32,
+            32
+          ],
+          "pixelSha256": "d1d2582582a66409d81f7b02da55694a8ca41d09acc947039081371ec3481d05",
+          "painted": 127,
+          "soft": 0,
+          "transparent": 897
+        },
+        {
+          "rect": [
+            64,
+            288,
+            32,
+            32
+          ],
+          "pixelSha256": "64f4e9b050b63b3556b7ce18f48dbf0a6dd82bf13854fbd5c160e93e3836600d",
+          "painted": 115,
+          "soft": 0,
+          "transparent": 909
+        },
+        {
+          "rect": [
+            96,
+            288,
+            32,
+            32
+          ],
+          "pixelSha256": "bcde88db162c8721f52b615180049cf0688aa5f5cc5397287a7e1da6fbe277a3",
+          "painted": 114,
+          "soft": 0,
+          "transparent": 910
+        },
+        {
+          "rect": [
+            128,
+            288,
+            32,
+            32
+          ],
+          "pixelSha256": "958e2086d60d1bb64cb218e42ba9f2359f645f9bdb745ca018f56dcdd706d7b9",
+          "painted": 117,
+          "soft": 0,
+          "transparent": 907
+        },
+        {
+          "rect": [
+            160,
+            288,
+            32,
+            32
+          ],
+          "pixelSha256": "fa79394c883adb78cf2b507868af01bb0d3e2e0986cb2aaf12efebc6ab949723",
+          "painted": 111,
+          "soft": 0,
+          "transparent": 913
+        },
+        {
+          "rect": [
+            192,
+            288,
+            32,
+            32
+          ],
+          "pixelSha256": "a9ef4b3cecceeb9b82b55c499d5b999ea3e12b66ce4a70a7ea1f254bcc4005fa",
+          "painted": 106,
+          "soft": 0,
+          "transparent": 918
+        },
+        {
+          "rect": [
+            224,
+            288,
+            32,
+            32
+          ],
+          "pixelSha256": "b392141dc90297bc318762d6a785b39580c3ab7c8b7fb7d55df4312dfba5e070",
+          "painted": 113,
+          "soft": 0,
+          "transparent": 911
+        },
+        {
+          "rect": [
+            0,
+            320,
+            32,
+            32
+          ],
+          "pixelSha256": "b85f9a684c37c87f8e00700171dd2ccd55759afaa0ac85b0938826b4afdd7356",
+          "painted": 111,
+          "soft": 0,
+          "transparent": 913
+        },
+        {
+          "rect": [
+            32,
+            320,
+            32,
+            32
+          ],
+          "pixelSha256": "a80a05926d06cb3ae59e72a4b980677e8147d1940a480f2fbbbd6eae9b760e7b",
+          "painted": 128,
+          "soft": 0,
+          "transparent": 896
+        },
+        {
+          "rect": [
+            64,
+            320,
+            32,
+            32
+          ],
+          "pixelSha256": "6cbb88cf25df659601244ee46679502ce3936ac4567138ae7397e8b4878b40fe",
+          "painted": 123,
+          "soft": 0,
+          "transparent": 901
+        },
+        {
+          "rect": [
+            96,
+            320,
+            32,
+            32
+          ],
+          "pixelSha256": "a186a2a1b6ad9cbb26306898fa52eb01f5d3f47805bfaf21a72a69e34746e32e",
+          "painted": 111,
+          "soft": 0,
+          "transparent": 913
+        },
+        {
+          "rect": [
+            128,
+            320,
+            32,
+            32
+          ],
+          "pixelSha256": "cbc550a88d1e20c8034f5cada32a26820a1ee4df77e16e5d0fe558e1dc459519",
+          "painted": 111,
+          "soft": 0,
+          "transparent": 913
+        },
+        {
+          "rect": [
+            160,
+            320,
+            32,
+            32
+          ],
+          "pixelSha256": "bb470e9e3b3ef1ca602f69564b707e8c8b0192df11bef027af7f34fc27a4d16b",
+          "painted": 116,
+          "soft": 0,
+          "transparent": 908
+        },
+        {
+          "rect": [
+            192,
+            320,
+            32,
+            32
+          ],
+          "pixelSha256": "e6765f1ff3dad166d3d7b2fa39d376e150fdc5dd9304193d27538a0dab290aee",
+          "painted": 97,
+          "soft": 0,
+          "transparent": 927
+        },
+        {
+          "rect": [
+            224,
+            320,
+            32,
+            32
+          ],
+          "pixelSha256": "e41ee8b6811406cbfaf48fef76715405fdda4e58b3927841f6b3d5be57d0a262",
+          "painted": 103,
+          "soft": 0,
+          "transparent": 921
+        },
+        {
+          "rect": [
+            0,
+            352,
+            32,
+            32
+          ],
+          "pixelSha256": "cc68514ac4470d67f9230da4668eccc492428578be07f8848796cebd6ea6231a",
+          "painted": 114,
+          "soft": 0,
+          "transparent": 910
+        },
+        {
+          "rect": [
+            32,
+            352,
+            32,
+            32
+          ],
+          "pixelSha256": "fb78ed7b319e5817d62254e022d6ce3e1587ab473886ab3a051eca09e70a96c4",
+          "painted": 125,
+          "soft": 0,
+          "transparent": 899
+        },
+        {
+          "rect": [
+            64,
+            352,
+            32,
+            32
+          ],
+          "pixelSha256": "9ca612489409738ce86934ab1c4cff579e4fb2ffe64dee937c424884501ad37b",
+          "painted": 117,
+          "soft": 0,
+          "transparent": 907
+        },
+        {
+          "rect": [
+            96,
+            352,
+            32,
+            32
+          ],
+          "pixelSha256": "9c552224ce86ed584abb44d5f6bcf052d109eb4d79a67deaa43911e7ca8d9d0f",
+          "painted": 110,
+          "soft": 0,
+          "transparent": 914
+        },
+        {
+          "rect": [
+            128,
+            352,
+            32,
+            32
+          ],
+          "pixelSha256": "56d13ff0a0fd8ccdcce2f8284a47ee7eeda232183a9b8094cebbdcbadc8413e8",
+          "painted": 108,
+          "soft": 0,
+          "transparent": 916
+        },
+        {
+          "rect": [
+            160,
+            352,
+            32,
+            32
+          ],
+          "pixelSha256": "6adb2ffa2f488c2a34e1bdbef0ff4cad7def02edfc6b0ed42c45934654a1f25c",
+          "painted": 114,
+          "soft": 0,
+          "transparent": 910
+        },
+        {
+          "rect": [
+            192,
+            352,
+            32,
+            32
+          ],
+          "pixelSha256": "cec16c6700e9c6644a8df5ba90657f2aa7eb0c9b96966842c00eaca6a66688a9",
+          "painted": 105,
+          "soft": 0,
+          "transparent": 919
+        },
+        {
+          "rect": [
+            224,
+            352,
+            32,
+            32
+          ],
+          "pixelSha256": "194dbc7e14d1e787309a78df138a2c8e908abe456038ab48fded7cd11e541efd",
+          "painted": 98,
+          "soft": 0,
+          "transparent": 926
+        },
+        {
+          "rect": [
+            0,
+            384,
+            32,
+            32
+          ],
+          "pixelSha256": "c7155fccd502011b6818e4745f288a8202ea214b4cc1f7926ac1d876df6f159d",
+          "painted": 102,
+          "soft": 0,
+          "transparent": 922
+        },
+        {
+          "rect": [
+            32,
+            384,
+            32,
+            32
+          ],
+          "pixelSha256": "5ade4679f24e3141b56d1c13effcd715b1f60c567fef41884f2fee734c750ffe",
+          "painted": 115,
+          "soft": 0,
+          "transparent": 909
+        },
+        {
+          "rect": [
+            64,
+            384,
+            32,
+            32
+          ],
+          "pixelSha256": "fd94568a53b565fa02ba2ba757eadb4f9b091750d5bb9ff3f9242254df63ae79",
+          "painted": 115,
+          "soft": 0,
+          "transparent": 909
+        },
+        {
+          "rect": [
+            96,
+            384,
+            32,
+            32
+          ],
+          "pixelSha256": "db73c8546ed9f0749d22f0d94e01a2ba83289c6a7ca63953dee27f57aa80a9a0",
+          "painted": 94,
+          "soft": 0,
+          "transparent": 930
+        },
+        {
+          "rect": [
+            128,
+            384,
+            32,
+            32
+          ],
+          "pixelSha256": "5229363384c5cb60c56b4137ac3697c995b189d6d0a8e718b4322c8ca6e41cd6",
+          "painted": 102,
+          "soft": 0,
+          "transparent": 922
+        },
+        {
+          "rect": [
+            160,
+            384,
+            32,
+            32
+          ],
+          "pixelSha256": "0f9d38ea29ed34904aea66658826da742cb3ab2c948e84ce3c115d24cb159a00",
+          "painted": 116,
+          "soft": 0,
+          "transparent": 908
+        },
+        {
+          "rect": [
+            192,
+            384,
+            32,
+            32
+          ],
+          "pixelSha256": "1cccfb4a7ef4fea74be229d7b466db21b41b1e0755049b214ee88c8936e68a7d",
+          "painted": 110,
+          "soft": 0,
+          "transparent": 914
+        },
+        {
+          "rect": [
+            224,
+            384,
+            32,
+            32
+          ],
+          "pixelSha256": "abd937649ec2bd8588de538032605e94d44acda8454e9ba62ce5c6c0aea37d32",
+          "painted": 96,
+          "soft": 0,
+          "transparent": 928
+        },
+        {
+          "rect": [
+            0,
+            416,
+            32,
+            32
+          ],
+          "pixelSha256": "bf81115c6727a95478b1dc0d9b51d080e666e1b9ca70e3aa843b80108c39a74b",
+          "painted": 107,
+          "soft": 0,
+          "transparent": 917
+        },
+        {
+          "rect": [
+            32,
+            416,
+            32,
+            32
+          ],
+          "pixelSha256": "7d0f32d76b683c3b24d2adf4e40a961fa5357faf22ecb1db3c22acc483713b56",
+          "painted": 113,
+          "soft": 0,
+          "transparent": 911
+        },
+        {
+          "rect": [
+            64,
+            416,
+            32,
+            32
+          ],
+          "pixelSha256": "fd52e938426dfcccff9e698c20be6369c95a3ecb5926cc7081a9eaec6461e673",
+          "painted": 105,
+          "soft": 0,
+          "transparent": 919
+        },
+        {
+          "rect": [
+            96,
+            416,
+            32,
+            32
+          ],
+          "pixelSha256": "56a09a17a5a85bff5709f69c8359ada5abfbe3c50bf3c50b6d671a10eabc52d4",
+          "painted": 99,
+          "soft": 0,
+          "transparent": 925
+        },
+        {
+          "rect": [
+            128,
+            416,
+            32,
+            32
+          ],
+          "pixelSha256": "ad804a07fc4f7042e1211baceaeff70ae074d82aed3c9168a9d7d08dd05aa963",
+          "painted": 113,
+          "soft": 0,
+          "transparent": 911
+        },
+        {
+          "rect": [
+            160,
+            416,
+            32,
+            32
+          ],
+          "pixelSha256": "ee9c26cc4384648fc463bc13a1b0687679a0e04143dff106381ed683fcec967a",
+          "painted": 129,
+          "soft": 0,
+          "transparent": 895
+        },
+        {
+          "rect": [
+            192,
+            416,
+            32,
+            32
+          ],
+          "pixelSha256": "b38f0fb3bd7631de56ebc824241ceb18f57097e452512c4d508bce6250b2dae6",
+          "painted": 122,
+          "soft": 0,
+          "transparent": 902
+        },
+        {
+          "rect": [
+            224,
+            416,
+            32,
+            32
+          ],
+          "pixelSha256": "13dfd9e444c7cfd698a7819cd07c2ec53a12518458bb3618da6cd791af0bdbaa",
+          "painted": 109,
+          "soft": 0,
+          "transparent": 915
+        },
+        {
+          "rect": [
+            0,
+            448,
+            32,
+            32
+          ],
+          "pixelSha256": "fd9299869f1f08d74378eea7f718a183528bba02952fd1d4a238f7e715f3cfe6",
+          "painted": 112,
+          "soft": 0,
+          "transparent": 912
+        },
+        {
+          "rect": [
+            32,
+            448,
+            32,
+            32
+          ],
+          "pixelSha256": "f22d3982dc2b06e67920b34da8b96675cc094b8060fadf2007f586db64d33cde",
+          "painted": 111,
+          "soft": 0,
+          "transparent": 913
+        },
+        {
+          "rect": [
+            64,
+            448,
+            32,
+            32
+          ],
+          "pixelSha256": "20e266708751264f1e28cb32c6c17a382f2d3910941ae0314ca297a39610a7f6",
+          "painted": 95,
+          "soft": 0,
+          "transparent": 929
+        },
+        {
+          "rect": [
+            96,
+            448,
+            32,
+            32
+          ],
+          "pixelSha256": "8c05b690fe514c5745a0d43740cc74ce774574faa1450ffed81997e4c83f621e",
+          "painted": 102,
+          "soft": 0,
+          "transparent": 922
+        },
+        {
+          "rect": [
+            128,
+            448,
+            32,
+            32
+          ],
+          "pixelSha256": "fb228d3fb25f8b14e574c1a4c9b966baf208be6b69b38aec9c7c02c5584c0d60",
+          "painted": 111,
+          "soft": 0,
+          "transparent": 913
+        },
+        {
+          "rect": [
+            160,
+            448,
+            32,
+            32
+          ],
+          "pixelSha256": "ed8c902dc379d01358a20d0927172d7a19d29d9a83a9c8eae26135bdbfa4f6f1",
+          "painted": 132,
+          "soft": 0,
+          "transparent": 892
+        },
+        {
+          "rect": [
+            192,
+            448,
+            32,
+            32
+          ],
+          "pixelSha256": "63d15fb5a6eaa43adf74fe6f2f4ae541cadf80618c77e72c33826b7af28ca739",
+          "painted": 124,
+          "soft": 0,
+          "transparent": 900
+        },
+        {
+          "rect": [
+            224,
+            448,
+            32,
+            32
+          ],
+          "pixelSha256": "480582eaafc719946a4d8bb9d2a0be36fa01010d24eb82b856e41d50d5c85ca6",
+          "painted": 110,
+          "soft": 0,
+          "transparent": 914
+        },
+        {
+          "rect": [
+            0,
+            480,
+            32,
+            32
+          ],
+          "pixelSha256": "89467e08ea6c0d5bba1ce2b9e7bc24776993c88ff5a82b1bf5c228aedbf5cca8",
+          "painted": 114,
+          "soft": 0,
+          "transparent": 910
+        },
+        {
+          "rect": [
+            32,
+            480,
+            32,
+            32
+          ],
+          "pixelSha256": "163693aee96ad861e750fb71b6ea1903406771b00442615eb53e2405989da148",
+          "painted": 109,
+          "soft": 0,
+          "transparent": 915
+        },
+        {
+          "rect": [
+            64,
+            480,
+            32,
+            32
+          ],
+          "pixelSha256": "904f292128bbc026f02fff63e847648c9ce105d26b2e0fe68c311ac75922e128",
+          "painted": 105,
+          "soft": 0,
+          "transparent": 919
+        },
+        {
+          "rect": [
+            96,
+            480,
+            32,
+            32
+          ],
+          "pixelSha256": "b258052fb8463da72968acdc90807fa7460210cf05cc0916620a74afd5304b7d",
+          "painted": 113,
+          "soft": 0,
+          "transparent": 911
+        },
+        {
+          "rect": [
+            128,
+            480,
+            32,
+            32
+          ],
+          "pixelSha256": "673d6c6cd84d64a27ae9d88e11b35b88fe9cafda032a96d29d0d22884eeb20ce",
+          "painted": 119,
+          "soft": 0,
+          "transparent": 905
+        },
+        {
+          "rect": [
+            160,
+            480,
+            32,
+            32
+          ],
+          "pixelSha256": "0d0c07f20c47bcfd22e143803231347f89dc355483dce5eec82b1cecab283a8b",
+          "painted": 128,
+          "soft": 0,
+          "transparent": 896
+        },
+        {
+          "rect": [
+            192,
+            480,
+            32,
+            32
+          ],
+          "pixelSha256": "0477e24bec920f6a8a589e7322eed762f3b2c8e31e93026ba5e002930f061983",
+          "painted": 118,
+          "soft": 0,
+          "transparent": 906
+        },
+        {
+          "rect": [
+            224,
+            480,
+            32,
+            32
+          ],
+          "pixelSha256": "d24a167952e52d2a952e741565c0e229a300b94e06e07cd30c7cfa296193bf90",
+          "painted": 114,
+          "soft": 0,
+          "transparent": 910
+        }
+      ],
+      "clips": [
+        {
+          "tag": "Float_South",
+          "start": 0,
+          "length": 8,
+          "loop": true,
+          "durationsMs": [
+            83,
+            84,
+            83,
+            83,
+            84,
+            83,
+            83,
+            84
+          ]
+        },
+        {
+          "tag": "Float_Southeast",
+          "start": 8,
+          "length": 8,
+          "loop": true,
+          "durationsMs": [
+            83,
+            84,
+            83,
+            83,
+            84,
+            83,
+            83,
+            84
+          ]
+        },
+        {
+          "tag": "Float_East",
+          "start": 16,
+          "length": 8,
+          "loop": true,
+          "durationsMs": [
+            83,
+            84,
+            83,
+            83,
+            84,
+            83,
+            83,
+            84
+          ]
+        },
+        {
+          "tag": "Float_Northeast",
+          "start": 24,
+          "length": 8,
+          "loop": true,
+          "durationsMs": [
+            83,
+            84,
+            83,
+            83,
+            84,
+            83,
+            83,
+            84
+          ]
+        },
+        {
+          "tag": "Float_North",
+          "start": 32,
+          "length": 8,
+          "loop": true,
+          "durationsMs": [
+            83,
+            84,
+            83,
+            83,
+            84,
+            83,
+            83,
+            84
+          ]
+        },
+        {
+          "tag": "Float_Northwest",
+          "start": 40,
+          "length": 8,
+          "loop": true,
+          "durationsMs": [
+            83,
+            84,
+            83,
+            83,
+            84,
+            83,
+            83,
+            84
+          ]
+        },
+        {
+          "tag": "Float_West",
+          "start": 48,
+          "length": 8,
+          "loop": true,
+          "durationsMs": [
+            83,
+            84,
+            83,
+            83,
+            84,
+            83,
+            83,
+            84
+          ]
+        },
+        {
+          "tag": "Float_Southwest",
+          "start": 56,
+          "length": 8,
+          "loop": true,
+          "durationsMs": [
+            83,
+            84,
+            83,
+            83,
+            84,
+            83,
+            83,
+            84
+          ]
+        },
+        {
+          "tag": "Float blink_South",
+          "start": 64,
+          "length": 8,
+          "loop": true,
+          "durationsMs": [
+            83,
+            84,
+            83,
+            83,
+            84,
+            83,
+            83,
+            84
+          ]
+        },
+        {
+          "tag": "Float blink_Southeast",
+          "start": 72,
+          "length": 8,
+          "loop": true,
+          "durationsMs": [
+            83,
+            84,
+            83,
+            83,
+            84,
+            83,
+            83,
+            84
+          ]
+        },
+        {
+          "tag": "Float blink_East",
+          "start": 80,
+          "length": 8,
+          "loop": true,
+          "durationsMs": [
+            83,
+            84,
+            83,
+            83,
+            84,
+            83,
+            83,
+            84
+          ]
+        },
+        {
+          "tag": "Float blink_Northeast",
+          "start": 88,
+          "length": 8,
+          "loop": true,
+          "durationsMs": [
+            83,
+            84,
+            83,
+            83,
+            84,
+            83,
+            83,
+            84
+          ]
+        },
+        {
+          "tag": "Float blink_North",
+          "start": 96,
+          "length": 8,
+          "loop": true,
+          "durationsMs": [
+            83,
+            84,
+            83,
+            83,
+            84,
+            83,
+            83,
+            84
+          ]
+        },
+        {
+          "tag": "Float blink_Northwest",
+          "start": 104,
+          "length": 8,
+          "loop": true,
+          "durationsMs": [
+            83,
+            84,
+            83,
+            83,
+            84,
+            83,
+            83,
+            84
+          ]
+        },
+        {
+          "tag": "Float blink_West",
+          "start": 112,
+          "length": 8,
+          "loop": true,
+          "durationsMs": [
+            83,
+            84,
+            83,
+            83,
+            84,
+            83,
+            83,
+            84
+          ]
+        },
+        {
+          "tag": "Float blink_Southwest",
+          "start": 120,
+          "length": 8,
+          "loop": true,
+          "durationsMs": [
+            83,
+            84,
+            83,
+            83,
+            84,
+            83,
+            83,
+            84
+          ]
+        }
+      ],
+      "pivot": [
+        16,
+        22
+      ],
+      "mediaFile": "atlas.png",
+      "representativeIndexes": [
+        0,
+        2,
+        4,
+        6
+      ],
+      "characteristics": {}
+    },
+    "studioTested": false,
+    "changes": "Normalização para PNG RGBA8 sem repintar; PNG indexado original também incluído.",
+    "file": "/assets/files/rotas-ambientacao-vfx/rotas-vfx-espirito-guia-flutuante.zip",
+    "preview": "/assets/files/rotas-ambientacao-vfx/rotas-vfx-espirito-guia-flutuante.webp",
+    "bytes": 26668,
+    "sha256": "66e10aae060e014681aa5318e2918a12b0550c0d07ed497cfa4850d7aeceba17",
+    "previewSha256": "502ba0a3ac02b155ad139800e151676af0b9330f27958bccdcdd7429eb596432",
+    "membersSha256": {
+      "original.png": "0e5cc301151711e8d96979f8670359a6b6697c85bf4c62a36d749e6da3154c55",
+      "atlas.png": "8f9955e0a324e2714ae461b7e8517cd3a8383ea4a4ad5924493215898b5609f5",
+      "manifesto.json": "131f39e868f01042c17c2eb772bbb29340f23fff2a66d2d57cf92a0d3dbe399a",
+      "CREDITOS.txt": "4a28aa3e36642fa90f3213cf58361a19cb9554a33aa1328f0cf2b50bc0daaad2",
+      "LICENSE.txt": "0dc4d84e35785ee8d869484f81dbfa2eaa5bceec4f400c5657a160a19ac135a6",
+      "LEIA-ME.txt": "39b483ea58af7c02493b361bd75d9410595fc28d5613f2a75034db3c5b489914"
+    },
+    "requiredCredit": "Espírito-guia flutuante. Original: Pixor Library. Fonte: https://pixor.art/library/crystals/wisp/. Licença: https://creativecommons.org/publicdomain/zero/1.0/. Alterações: Normalização para PNG RGBA8 sem repintar; PNG indexado original também incluído.",
+    "dedup": {
+      "historicalHashCount": 17001,
+      "historicalExactMatch": false,
+      "pairs": {
+        "pixor-portal-de-cristais:rotas-vfx-espirito-guia-flutuante": {
+          "maxAlphaIoU": 0.85291,
+          "minPremultipliedMAE": 0.25852,
+          "meetsNearDuplicateRule": false,
+          "representativeFramePairs": 12
+        },
+        "pixor-fenda-suspensa:rotas-vfx-espirito-guia-flutuante": {
+          "maxAlphaIoU": 0.76048,
+          "minPremultipliedMAE": 0.32375,
+          "meetsNearDuplicateRule": false,
+          "representativeFramePairs": 12
+        },
+        "kenney-rastro-luminoso:rotas-vfx-espirito-guia-flutuante": {
+          "maxAlphaIoU": 0.60169,
+          "minPremultipliedMAE": 0.32909,
+          "meetsNearDuplicateRule": false,
+          "representativeFramePairs": 4
+        },
+        "kenney-fumaca-sinuosa:rotas-vfx-espirito-guia-flutuante": {
+          "maxAlphaIoU": 0.58942,
+          "minPremultipliedMAE": 0.33025,
+          "meetsNearDuplicateRule": false,
+          "representativeFramePairs": 4
+        },
+        "kenney-vortice-curvo:rotas-vfx-espirito-guia-flutuante": {
+          "maxAlphaIoU": 0.42076,
+          "minPremultipliedMAE": 0.34694,
+          "meetsNearDuplicateRule": false,
+          "representativeFramePairs": 4
+        },
+        "rotas-vfx-selo-porta-runas:rotas-vfx-espirito-guia-flutuante": {
+          "maxAlphaIoU": 0.75716,
+          "minPremultipliedMAE": 0.28704,
+          "meetsNearDuplicateRule": false,
+          "representativeFramePairs": 16
+        },
+        "rotas-vfx-tunel-aneis-profundidade:rotas-vfx-espirito-guia-flutuante": {
+          "maxAlphaIoU": 0.56485,
+          "minPremultipliedMAE": 0.3137,
+          "meetsNearDuplicateRule": false,
+          "representativeFramePairs": 20
+        },
+        "rotas-vfx-espirito-guia-flutuante:rotas-vfx-sementes-dente-de-leao": {
+          "maxAlphaIoU": 0.12791,
+          "minPremultipliedMAE": 0.3558,
+          "meetsNearDuplicateRule": false,
+          "representativeFramePairs": 20
+        },
+        "rotas-vfx-espirito-guia-flutuante:rotas-vfx-reflexos-de-agua-rasante": {
+          "maxAlphaIoU": 0.26162,
+          "minPremultipliedMAE": 0.33177,
+          "meetsNearDuplicateRule": false,
+          "representativeFramePairs": 20
+        },
+        "rotas-vfx-espirito-guia-flutuante:rotas-vfx-rastro-fita-gradiente": {
+          "maxAlphaIoU": 0.7033,
+          "minPremultipliedMAE": 0.33034,
+          "meetsNearDuplicateRule": false,
+          "representativeFramePairs": 4
+        },
+        "rotas-vfx-espirito-guia-flutuante:rotas-vfx-rastro-fumaca-fiapo": {
+          "maxAlphaIoU": 0.62838,
+          "minPremultipliedMAE": 0.31032,
+          "meetsNearDuplicateRule": false,
+          "representativeFramePairs": 4
+        }
+      }
+    }
+  },
+  {
+    "slug": "rotas-vfx-sementes-dente-de-leao",
+    "family": "ambientação",
+    "category": "vfx",
+    "author": "Vinish",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": {
+      "sourceUrl": "https://vinish.dev/free-vfx/nature-and-ambient",
+      "originalPngSha256": "bcbe59e34145ff338d893bc9b7e7d3f61c2c163fac83e7af7fe217b0fa52d435",
+      "originalMode": "RGBA8",
+      "width": 1024,
+      "height": 1024,
+      "title": "Dandelion Seeds Loop",
+      "sourceLanguage": "en",
+      "originalUrl": "https://vinish-vfx.pages.dev/nature-and-ambient/dandelion_seeds_loop_sheet_1024.png",
+      "metadataUrl": "https://vinish-vfx.pages.dev/nature-and-ambient/dandelion_seeds_loop.json",
+      "timingSha256": "fc7b799b947e89da0ecbc1d762afb313450f5dfbbbe1fd967ea2060dc8858115",
+      "creationEvidence": "O autor declara que os efeitos são originais e renderizados pelo próprio código em https://vinish.dev/free-vfx."
+    },
+    "media": {
+      "mode": "Grid8x8",
+      "width": 1024,
+      "height": 1024,
+      "cell": 128,
+      "frames": [
+        {
+          "rect": [
+            0,
+            0,
+            128,
+            128
+          ],
+          "pixelSha256": "b4cce342673193df3e9e11dbbee6b1d65d7ad50681b4a43faae0c1de778c3c99",
+          "painted": 658,
+          "soft": 658,
+          "transparent": 15726
+        },
+        {
+          "rect": [
+            128,
+            0,
+            128,
+            128
+          ],
+          "pixelSha256": "568965b1bd056592e079421ddeeb2036b553dc0774517415e853f6a226894ae1",
+          "painted": 648,
+          "soft": 648,
+          "transparent": 15736
+        },
+        {
+          "rect": [
+            256,
+            0,
+            128,
+            128
+          ],
+          "pixelSha256": "6839734a354ea4cf7c2dcf1b7da9c08b128229bb4305cdaff217cf75a643d420",
+          "painted": 599,
+          "soft": 599,
+          "transparent": 15785
+        },
+        {
+          "rect": [
+            384,
+            0,
+            128,
+            128
+          ],
+          "pixelSha256": "c1140a98835b6c0dfed47dc9bc0e8780ba2adc4242bd2a30d4aed10da1837b8b",
+          "painted": 628,
+          "soft": 628,
+          "transparent": 15756
+        },
+        {
+          "rect": [
+            512,
+            0,
+            128,
+            128
+          ],
+          "pixelSha256": "b6925c048f3bb896848572037ad12bfce8d859f597e1a3851a741694bdf9ffc9",
+          "painted": 641,
+          "soft": 641,
+          "transparent": 15743
+        },
+        {
+          "rect": [
+            640,
+            0,
+            128,
+            128
+          ],
+          "pixelSha256": "18231128d0e2776f1b95b2dc1fccd33fa0d21584ced79aa2849de3158edb1664",
+          "painted": 636,
+          "soft": 636,
+          "transparent": 15748
+        },
+        {
+          "rect": [
+            768,
+            0,
+            128,
+            128
+          ],
+          "pixelSha256": "3585f3cc7356096ee46146547588bacc2f42d9526083349fb5f4dfbedd5cb6ab",
+          "painted": 639,
+          "soft": 639,
+          "transparent": 15745
+        },
+        {
+          "rect": [
+            896,
+            0,
+            128,
+            128
+          ],
+          "pixelSha256": "87c8b6dfd5b56caaf9db2e5935bed037adb5503479f41a06c4880fb204190a22",
+          "painted": 582,
+          "soft": 582,
+          "transparent": 15802
+        },
+        {
+          "rect": [
+            0,
+            128,
+            128,
+            128
+          ],
+          "pixelSha256": "1cccc6bdae2c4b32a9b5ae43831d83b339e5f520838d1d1be74f0f0aa63bff6b",
+          "painted": 597,
+          "soft": 597,
+          "transparent": 15787
+        },
+        {
+          "rect": [
+            128,
+            128,
+            128,
+            128
+          ],
+          "pixelSha256": "109daccc19a044ab9007890b7a745bbef1266a1e4bcb5f2043c2675108e3831e",
+          "painted": 593,
+          "soft": 593,
+          "transparent": 15791
+        },
+        {
+          "rect": [
+            256,
+            128,
+            128,
+            128
+          ],
+          "pixelSha256": "b2138704e13272734787ac90e8331bba60c8f215a8200c93abf75f750649f0e3",
+          "painted": 591,
+          "soft": 591,
+          "transparent": 15793
+        },
+        {
+          "rect": [
+            384,
+            128,
+            128,
+            128
+          ],
+          "pixelSha256": "6296a3ad42ecf87ca51c000d697e4c8643daef221e1009aad9e5f35bc5c4b81c",
+          "painted": 598,
+          "soft": 598,
+          "transparent": 15786
+        },
+        {
+          "rect": [
+            512,
+            128,
+            128,
+            128
+          ],
+          "pixelSha256": "2b95fbffd26bd830d63d26c89959ba838530c5816b24527daa8cf77b26038a8e",
+          "painted": 562,
+          "soft": 562,
+          "transparent": 15822
+        },
+        {
+          "rect": [
+            640,
+            128,
+            128,
+            128
+          ],
+          "pixelSha256": "dab4e00a567af7c1e8e9b9d8ef1c2d278bfcb68d52d546af4045b40db7664bd9",
+          "painted": 506,
+          "soft": 506,
+          "transparent": 15878
+        },
+        {
+          "rect": [
+            768,
+            128,
+            128,
+            128
+          ],
+          "pixelSha256": "d6617962cb1d5f756f423d8ec07bbf9492c3c0dfc4e72aa80a9c4eaca1855678",
+          "painted": 492,
+          "soft": 492,
+          "transparent": 15892
+        },
+        {
+          "rect": [
+            896,
+            128,
+            128,
+            128
+          ],
+          "pixelSha256": "28f283a0db5f47641f6a13c45c5f60be8cba5dd9de8fafe24299084d55e09618",
+          "painted": 495,
+          "soft": 495,
+          "transparent": 15889
+        },
+        {
+          "rect": [
+            0,
+            256,
+            128,
+            128
+          ],
+          "pixelSha256": "1098f1805431ba208ccec4c492d5380fac8c19f27bd30f787ea6a92115c829f5",
+          "painted": 542,
+          "soft": 542,
+          "transparent": 15842
+        },
+        {
+          "rect": [
+            128,
+            256,
+            128,
+            128
+          ],
+          "pixelSha256": "353904d43bf6825e2fc9a55df1f0bef6e3c9705ba6369365f4ecd80a207707e3",
+          "painted": 440,
+          "soft": 440,
+          "transparent": 15944
+        },
+        {
+          "rect": [
+            256,
+            256,
+            128,
+            128
+          ],
+          "pixelSha256": "517de432c0179c0282f27fd895543824d20c49342b0be6b0f135f138d31d3a15",
+          "painted": 355,
+          "soft": 355,
+          "transparent": 16029
+        },
+        {
+          "rect": [
+            384,
+            256,
+            128,
+            128
+          ],
+          "pixelSha256": "0994b00db515629a2fa5f88e0fec60e4e6b77185a16906b2c85e22ccb5a79437",
+          "painted": 377,
+          "soft": 377,
+          "transparent": 16007
+        },
+        {
+          "rect": [
+            512,
+            256,
+            128,
+            128
+          ],
+          "pixelSha256": "ca3c883ad772e3a169d6d137595f83af4f07cbd1f87fea739c94de886f8404df",
+          "painted": 420,
+          "soft": 420,
+          "transparent": 15964
+        },
+        {
+          "rect": [
+            640,
+            256,
+            128,
+            128
+          ],
+          "pixelSha256": "af308573c3a6e160a2ef0cebc7c5d8b171f131e7d26551cdd3b5976ea00fba3c",
+          "painted": 434,
+          "soft": 434,
+          "transparent": 15950
+        },
+        {
+          "rect": [
+            768,
+            256,
+            128,
+            128
+          ],
+          "pixelSha256": "e2f3c6cdd5f84c6191f9d54bff8672c1c78007744489b57c789edc10bdb86fbd",
+          "painted": 442,
+          "soft": 442,
+          "transparent": 15942
+        },
+        {
+          "rect": [
+            896,
+            256,
+            128,
+            128
+          ],
+          "pixelSha256": "f280d799f8f26dbc1ac4d434ef01cc7d13de7615c9ffb17349e4ab0ff138c676",
+          "painted": 438,
+          "soft": 438,
+          "transparent": 15946
+        },
+        {
+          "rect": [
+            0,
+            384,
+            128,
+            128
+          ],
+          "pixelSha256": "8d8f0e57c19020432bb5b2dd5f617361e337083b3f3f44e3fa9f8be2cb34084e",
+          "painted": 440,
+          "soft": 440,
+          "transparent": 15944
+        },
+        {
+          "rect": [
+            128,
+            384,
+            128,
+            128
+          ],
+          "pixelSha256": "050beeb530b39eeebf5a10b375d0601b4ab954dbbeae4f23a41259dae172bb7a",
+          "painted": 429,
+          "soft": 429,
+          "transparent": 15955
+        },
+        {
+          "rect": [
+            256,
+            384,
+            128,
+            128
+          ],
+          "pixelSha256": "66810d4119466462bcc795fd5baebb979bbd4310b6b4d7a22e776cb48f6881b2",
+          "painted": 485,
+          "soft": 485,
+          "transparent": 15899
+        },
+        {
+          "rect": [
+            384,
+            384,
+            128,
+            128
+          ],
+          "pixelSha256": "1aef459d7f3235345514aa4d79078440ecb39f64dbf3bf136024295b08d4f391",
+          "painted": 494,
+          "soft": 494,
+          "transparent": 15890
+        },
+        {
+          "rect": [
+            512,
+            384,
+            128,
+            128
+          ],
+          "pixelSha256": "d56d55689112626c44a22b4a9aa9e63466f8bd80acce6bccac98e6d0ca99bb3a",
+          "painted": 501,
+          "soft": 501,
+          "transparent": 15883
+        },
+        {
+          "rect": [
+            640,
+            384,
+            128,
+            128
+          ],
+          "pixelSha256": "e8796d15d875041e30def49132b92909dc90e085dbfd0acb20d6a70de1ba4181",
+          "painted": 510,
+          "soft": 510,
+          "transparent": 15874
+        },
+        {
+          "rect": [
+            768,
+            384,
+            128,
+            128
+          ],
+          "pixelSha256": "fd565f064fcfd7d8bf177b8da12c13d96c898b442832dc70994b0c32e8f7d8ed",
+          "painted": 610,
+          "soft": 610,
+          "transparent": 15774
+        },
+        {
+          "rect": [
+            896,
+            384,
+            128,
+            128
+          ],
+          "pixelSha256": "ed299f769eaf590745f545ec79c7b905044b74f86c5e16cb48047dfb802cc305",
+          "painted": 708,
+          "soft": 708,
+          "transparent": 15676
+        },
+        {
+          "rect": [
+            0,
+            512,
+            128,
+            128
+          ],
+          "pixelSha256": "5aebcc418655ba4ae3871cc4d6c5ee5f2cc9d71701a1d519f28e48bbab7d9273",
+          "painted": 754,
+          "soft": 754,
+          "transparent": 15630
+        },
+        {
+          "rect": [
+            128,
+            512,
+            128,
+            128
+          ],
+          "pixelSha256": "7ee2b9e93003ae3b73a5bd20c73cb598024ca3c2c96423e6f63e00bd9c33b9c0",
+          "painted": 765,
+          "soft": 765,
+          "transparent": 15619
+        },
+        {
+          "rect": [
+            256,
+            512,
+            128,
+            128
+          ],
+          "pixelSha256": "89d0795050feaf44ae73fb49f24bd1627380ed7ae7d5bc160b8aab479455d5a3",
+          "painted": 771,
+          "soft": 771,
+          "transparent": 15613
+        },
+        {
+          "rect": [
+            384,
+            512,
+            128,
+            128
+          ],
+          "pixelSha256": "a36631f152199140b696b4acd14bba33eec39a24d53042bb739f2c4e0b3b98c5",
+          "painted": 759,
+          "soft": 759,
+          "transparent": 15625
+        },
+        {
+          "rect": [
+            512,
+            512,
+            128,
+            128
+          ],
+          "pixelSha256": "191e6099b41938c9a27177ee6dfdc4c875f2d25504766ca8677297f6cef38ef0",
+          "painted": 688,
+          "soft": 688,
+          "transparent": 15696
+        },
+        {
+          "rect": [
+            640,
+            512,
+            128,
+            128
+          ],
+          "pixelSha256": "6afd4bcac95294bc70dfc0e1b1433dd46ad55afd775aadb2e984c8ae830c441e",
+          "painted": 641,
+          "soft": 641,
+          "transparent": 15743
+        },
+        {
+          "rect": [
+            768,
+            512,
+            128,
+            128
+          ],
+          "pixelSha256": "9c1cd816eca425e8f03100c9c73f03122191011e353fe6d7351e1070c1052910",
+          "painted": 621,
+          "soft": 621,
+          "transparent": 15763
+        },
+        {
+          "rect": [
+            896,
+            512,
+            128,
+            128
+          ],
+          "pixelSha256": "d99dda34f5ca7b4f83697a48ac0174886363e4d7b66d4dd6f19433156968f62c",
+          "painted": 625,
+          "soft": 625,
+          "transparent": 15759
+        },
+        {
+          "rect": [
+            0,
+            640,
+            128,
+            128
+          ],
+          "pixelSha256": "2b3d229440068886b082a44e12beb06c9875dd4404b475e092134ee435dcf052",
+          "painted": 642,
+          "soft": 642,
+          "transparent": 15742
+        },
+        {
+          "rect": [
+            128,
+            640,
+            128,
+            128
+          ],
+          "pixelSha256": "4ce3353fcfd5a761153179e64575367517ef2558173a72b961bfdd341a893a16",
+          "painted": 646,
+          "soft": 646,
+          "transparent": 15738
+        },
+        {
+          "rect": [
+            256,
+            640,
+            128,
+            128
+          ],
+          "pixelSha256": "ea4745710aef521ab7a5f890d5ff62a6ac4e1ea23e6d4a7ba350a3b6ed25e7a7",
+          "painted": 641,
+          "soft": 641,
+          "transparent": 15743
+        },
+        {
+          "rect": [
+            384,
+            640,
+            128,
+            128
+          ],
+          "pixelSha256": "f1765094c5e22d38a8a9b98fa61b0cb1703b2e49b81fabca50cb16f55887e497",
+          "painted": 660,
+          "soft": 660,
+          "transparent": 15724
+        },
+        {
+          "rect": [
+            512,
+            640,
+            128,
+            128
+          ],
+          "pixelSha256": "480b76c7bab31b07becfa88db356eccc77741199d980b721c4a1a4f81424c02e",
+          "painted": 654,
+          "soft": 654,
+          "transparent": 15730
+        },
+        {
+          "rect": [
+            640,
+            640,
+            128,
+            128
+          ],
+          "pixelSha256": "c6452a4b33a2fdd93717c18f47111946a87bf110cd771babc3103782c2dd3353",
+          "painted": 649,
+          "soft": 649,
+          "transparent": 15735
+        },
+        {
+          "rect": [
+            768,
+            640,
+            128,
+            128
+          ],
+          "pixelSha256": "217b30e325c01795dce9e5308223ff01dc16e32b94abaa81b1facf4f005a2382",
+          "painted": 648,
+          "soft": 648,
+          "transparent": 15736
+        },
+        {
+          "rect": [
+            896,
+            640,
+            128,
+            128
+          ],
+          "pixelSha256": "b7603a4331eda23cdbc31d2efcbca3d00239925572d2f5f9a20e41c285286cb8",
+          "painted": 662,
+          "soft": 662,
+          "transparent": 15722
+        },
+        {
+          "rect": [
+            0,
+            768,
+            128,
+            128
+          ],
+          "pixelSha256": "fb1e68dc4e882e437f1f656caf6ac63e5b7ce2e444a9bc068166e7bd58bd7856",
+          "painted": 665,
+          "soft": 665,
+          "transparent": 15719
+        },
+        {
+          "rect": [
+            128,
+            768,
+            128,
+            128
+          ],
+          "pixelSha256": "79b8218d59097a1fc68c52ca9389e34e5ef0b35716275d6defe33b9361f9b6b9",
+          "painted": 665,
+          "soft": 665,
+          "transparent": 15719
+        },
+        {
+          "rect": [
+            256,
+            768,
+            128,
+            128
+          ],
+          "pixelSha256": "bd82ed6241b6af12f744c487d9e846a6145bfb76ff3c3a7feec0c91f9e32325b",
+          "painted": 737,
+          "soft": 737,
+          "transparent": 15647
+        },
+        {
+          "rect": [
+            384,
+            768,
+            128,
+            128
+          ],
+          "pixelSha256": "635497916a7930987695a3e7c1dca3d4ff544f0e87723f81d7b55ddd76f01501",
+          "painted": 779,
+          "soft": 779,
+          "transparent": 15605
+        },
+        {
+          "rect": [
+            512,
+            768,
+            128,
+            128
+          ],
+          "pixelSha256": "9e95d69943cce64793bd4ce8b64eba76c54ed5687301c2f37e9a5a721b734c22",
+          "painted": 781,
+          "soft": 781,
+          "transparent": 15603
+        },
+        {
+          "rect": [
+            640,
+            768,
+            128,
+            128
+          ],
+          "pixelSha256": "8cf0f3f6525eaf4159402081d9af89ac413d241193b580f3d09d87589518725e",
+          "painted": 686,
+          "soft": 686,
+          "transparent": 15698
+        },
+        {
+          "rect": [
+            768,
+            768,
+            128,
+            128
+          ],
+          "pixelSha256": "f1cb6ab3d3838cd978f41af6df26bcc144fc63b218603fe0bcff17f66d4d62c9",
+          "painted": 689,
+          "soft": 689,
+          "transparent": 15695
+        },
+        {
+          "rect": [
+            896,
+            768,
+            128,
+            128
+          ],
+          "pixelSha256": "7fcd6eff75b70a965c16d9cb5d876485909b992f41261ba7c5eab2e16f94a916",
+          "painted": 676,
+          "soft": 676,
+          "transparent": 15708
+        },
+        {
+          "rect": [
+            0,
+            896,
+            128,
+            128
+          ],
+          "pixelSha256": "90497898071a6e01e09ced15bc40b973589ae1f6d9fa1fa0890837be765662b9",
+          "painted": 682,
+          "soft": 682,
+          "transparent": 15702
+        },
+        {
+          "rect": [
+            128,
+            896,
+            128,
+            128
+          ],
+          "pixelSha256": "b09f0ef6b2b38ca793c6f2e0e039c1bcd37c1e0f6f279a11f175d7afe52f0d93",
+          "painted": 667,
+          "soft": 667,
+          "transparent": 15717
+        },
+        {
+          "rect": [
+            256,
+            896,
+            128,
+            128
+          ],
+          "pixelSha256": "d93a7dfba5166e68a199194ac0216e0bf821242a49788f8dda6cd94bacc3f579",
+          "painted": 661,
+          "soft": 661,
+          "transparent": 15723
+        },
+        {
+          "rect": [
+            384,
+            896,
+            128,
+            128
+          ],
+          "pixelSha256": "c731ed4c154bc23f003d895069688502d0258f4edef4047b5d10b2a883c0eaf0",
+          "painted": 654,
+          "soft": 654,
+          "transparent": 15730
+        },
+        {
+          "rect": [
+            512,
+            896,
+            128,
+            128
+          ],
+          "pixelSha256": "7701532eb885305e88674d49e5ac796a8f9f56b15b55351d64f428eacea781ce",
+          "painted": 645,
+          "soft": 645,
+          "transparent": 15739
+        },
+        {
+          "rect": [
+            640,
+            896,
+            128,
+            128
+          ],
+          "pixelSha256": "f96745dcbad66b1a94a71fd9693083fcb2d4e74e4d643d8a8db5cd95f536379f",
+          "painted": 648,
+          "soft": 648,
+          "transparent": 15736
+        },
+        {
+          "rect": [
+            768,
+            896,
+            128,
+            128
+          ],
+          "pixelSha256": "581093b64cd6df076d9a212611f3e812f3690b07fead0603e96c9f3212fa3ed2",
+          "painted": 655,
+          "soft": 655,
+          "transparent": 15729
+        },
+        {
+          "rect": [
+            896,
+            896,
+            128,
+            128
+          ],
+          "pixelSha256": "d816740d1975dc60de840276fad48e85fa8b56e491a08007a68806bec24de21e",
+          "painted": 653,
+          "soft": 653,
+          "transparent": 15731
+        }
+      ],
+      "clips": [
+        {
+          "tag": "dandelion_seeds_loop",
+          "start": 0,
+          "length": 64,
+          "loop": true,
+          "fps": 30
+        }
+      ],
+      "pivot": null,
+      "mediaFile": "atlas.png",
+      "representativeIndexes": [
+        0,
+        12,
+        25,
+        37,
+        51
+      ],
+      "characteristics": {}
+    },
+    "studioTested": false,
+    "changes": "PNG entregue byte a byte, com miniatura estática derivada de um quadro.",
+    "file": "/assets/files/rotas-ambientacao-vfx/rotas-vfx-sementes-dente-de-leao.zip",
+    "preview": "/assets/files/rotas-ambientacao-vfx/rotas-vfx-sementes-dente-de-leao.webp",
+    "bytes": 95470,
+    "sha256": "6d5653354fee0db5abddfb4675289ed601dd50d895cffdfdb187a3ede4a2e7bb",
+    "previewSha256": "1a701d89bd1ebfba5a26de183534469dc5aa5b06c71ec5a67e570257ae20e11b",
+    "membersSha256": {
+      "origem-metadados.json": "fc7b799b947e89da0ecbc1d762afb313450f5dfbbbe1fd967ea2060dc8858115",
+      "atlas.png": "bcbe59e34145ff338d893bc9b7e7d3f61c2c163fac83e7af7fe217b0fa52d435",
+      "manifesto.json": "8804768503b8313f457ef180ee1de5378cd864f30c464d549f430c05aec2dca0",
+      "CREDITOS.txt": "c41e14b6981c5c15a396260b910c3ab0fbaac6ecdaf432cf9aa3e13fa819ca4f",
+      "LICENSE.txt": "4d99c06a4c591de7a4e35521d695f44fad0d3442053a3a18ec9e5a6779cc8a9e",
+      "LEIA-ME.txt": "02f8cdaf6fabb2fdd2a6c949407c241af86ecba59cbf9c38e1ad4819593241b1"
+    },
+    "requiredCredit": "Sementes flutuantes. Original: Vinish. Fonte: https://vinish.dev/free-vfx/nature-and-ambient. Licença: https://creativecommons.org/licenses/by/4.0/. Alterações: PNG entregue byte a byte, com miniatura estática derivada de um quadro.",
+    "dedup": {
+      "historicalHashCount": 17001,
+      "historicalExactMatch": false,
+      "pairs": {
+        "pixor-portal-de-cristais:rotas-vfx-sementes-dente-de-leao": {
+          "maxAlphaIoU": 0.10474,
+          "minPremultipliedMAE": 0.28949,
+          "meetsNearDuplicateRule": false,
+          "representativeFramePairs": 15
+        },
+        "pixor-fenda-suspensa:rotas-vfx-sementes-dente-de-leao": {
+          "maxAlphaIoU": 0.10857,
+          "minPremultipliedMAE": 0.21785,
+          "meetsNearDuplicateRule": false,
+          "representativeFramePairs": 15
+        },
+        "kenney-rastro-luminoso:rotas-vfx-sementes-dente-de-leao": {
+          "maxAlphaIoU": 0.11728,
+          "minPremultipliedMAE": 0.13586,
+          "meetsNearDuplicateRule": false,
+          "representativeFramePairs": 5
+        },
+        "kenney-fumaca-sinuosa:rotas-vfx-sementes-dente-de-leao": {
+          "maxAlphaIoU": 0.1043,
+          "minPremultipliedMAE": 0.07658,
+          "meetsNearDuplicateRule": false,
+          "representativeFramePairs": 5
+        },
+        "kenney-vortice-curvo:rotas-vfx-sementes-dente-de-leao": {
+          "maxAlphaIoU": 0.12169,
+          "minPremultipliedMAE": 0.08493,
+          "meetsNearDuplicateRule": false,
+          "representativeFramePairs": 5
+        },
+        "rotas-vfx-selo-porta-runas:rotas-vfx-sementes-dente-de-leao": {
+          "maxAlphaIoU": 0.1015,
+          "minPremultipliedMAE": 0.20123,
+          "meetsNearDuplicateRule": false,
+          "representativeFramePairs": 20
+        },
+        "rotas-vfx-tunel-aneis-profundidade:rotas-vfx-sementes-dente-de-leao": {
+          "maxAlphaIoU": 0.1262,
+          "minPremultipliedMAE": 0.09534,
+          "meetsNearDuplicateRule": false,
+          "representativeFramePairs": 25
+        },
+        "rotas-vfx-espirito-guia-flutuante:rotas-vfx-sementes-dente-de-leao": {
+          "maxAlphaIoU": 0.12791,
+          "minPremultipliedMAE": 0.3558,
+          "meetsNearDuplicateRule": false,
+          "representativeFramePairs": 20
+        },
+        "rotas-vfx-sementes-dente-de-leao:rotas-vfx-reflexos-de-agua-rasante": {
+          "maxAlphaIoU": 0.14147,
+          "minPremultipliedMAE": 0.06723,
+          "meetsNearDuplicateRule": false,
+          "representativeFramePairs": 25
+        },
+        "rotas-vfx-sementes-dente-de-leao:rotas-vfx-rastro-fita-gradiente": {
+          "maxAlphaIoU": 0.10505,
+          "minPremultipliedMAE": 0.35433,
+          "meetsNearDuplicateRule": false,
+          "representativeFramePairs": 5
+        },
+        "rotas-vfx-sementes-dente-de-leao:rotas-vfx-rastro-fumaca-fiapo": {
+          "maxAlphaIoU": 0.13548,
+          "minPremultipliedMAE": 0.27272,
+          "meetsNearDuplicateRule": false,
+          "representativeFramePairs": 5
+        }
+      }
+    }
+  },
+  {
+    "slug": "rotas-vfx-reflexos-de-agua-rasante",
+    "family": "ambientação",
+    "category": "vfx",
+    "author": "Vinish",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": {
+      "sourceUrl": "https://vinish.dev/free-vfx/nature-and-ambient",
+      "originalPngSha256": "db0e92d23cfec8c6be260e6a5b37325c1dad6161b46c8492ea63ff4ca0f90bc4",
+      "originalMode": "RGBA8",
+      "width": 1024,
+      "height": 1024,
+      "title": "Water Glints Loop",
+      "sourceLanguage": "en",
+      "originalUrl": "https://vinish-vfx.pages.dev/nature-and-ambient/water_glints_loop_sheet_1024.png",
+      "metadataUrl": "https://vinish-vfx.pages.dev/nature-and-ambient/water_glints_loop.json",
+      "timingSha256": "2bc31c1b82fdeaeba53cb855cdaf61ba355c0fae31f09d1d0d8374c101896791",
+      "creationEvidence": "O autor declara que os efeitos são originais e renderizados pelo próprio código em https://vinish.dev/free-vfx."
+    },
+    "media": {
+      "mode": "Grid8x8",
+      "width": 1024,
+      "height": 1024,
+      "cell": 128,
+      "frames": [
+        {
+          "rect": [
+            0,
+            0,
+            128,
+            128
+          ],
+          "pixelSha256": "da3ef679ba79faa1dcdc08d0e074058d27d4addb696c9e9b721eb12b75455e2b",
+          "painted": 4643,
+          "soft": 4640,
+          "transparent": 11741
+        },
+        {
+          "rect": [
+            128,
+            0,
+            128,
+            128
+          ],
+          "pixelSha256": "b8a549072f2b6c46ef9d96cf016e64934e60489f310cf69eea0f5d4b801b43bb",
+          "painted": 4715,
+          "soft": 4711,
+          "transparent": 11669
+        },
+        {
+          "rect": [
+            256,
+            0,
+            128,
+            128
+          ],
+          "pixelSha256": "513e096ba1fc29fdead9086852563c2978aff6cdbb09c5ca38bbf4cfa8603f1c",
+          "painted": 4741,
+          "soft": 4736,
+          "transparent": 11643
+        },
+        {
+          "rect": [
+            384,
+            0,
+            128,
+            128
+          ],
+          "pixelSha256": "023d4d47cda37e2db46167fc611c1d1efb6fb1d32af78c39472aadad3effa50a",
+          "painted": 4804,
+          "soft": 4796,
+          "transparent": 11580
+        },
+        {
+          "rect": [
+            512,
+            0,
+            128,
+            128
+          ],
+          "pixelSha256": "68eab4d41acd137b71080c250821109992d53d30c9c98ff87b14ab86e8384019",
+          "painted": 4893,
+          "soft": 4880,
+          "transparent": 11491
+        },
+        {
+          "rect": [
+            640,
+            0,
+            128,
+            128
+          ],
+          "pixelSha256": "f88315772a978bae58f9c19e85b028270cb79e1f7ac4ad05386e4646df2c5ee7",
+          "painted": 4882,
+          "soft": 4868,
+          "transparent": 11502
+        },
+        {
+          "rect": [
+            768,
+            0,
+            128,
+            128
+          ],
+          "pixelSha256": "f74f2506a2fc0fb9a3c1743808bb94b2fe67d8110115cb50cfd8f98d34be525b",
+          "painted": 4777,
+          "soft": 4758,
+          "transparent": 11607
+        },
+        {
+          "rect": [
+            896,
+            0,
+            128,
+            128
+          ],
+          "pixelSha256": "79eb87b38ec958e0544ea845ec309a3310babfcaffa150922fc1587f144832d0",
+          "painted": 4685,
+          "soft": 4665,
+          "transparent": 11699
+        },
+        {
+          "rect": [
+            0,
+            128,
+            128,
+            128
+          ],
+          "pixelSha256": "bfbdf9a6e7ca81b8c935a0aaaed577170abcb6ec78071a5af5c2679c99d7b95c",
+          "painted": 4625,
+          "soft": 4617,
+          "transparent": 11759
+        },
+        {
+          "rect": [
+            128,
+            128,
+            128,
+            128
+          ],
+          "pixelSha256": "a8fb1da878d197f7503931eda43d32b4e1682bd2ab62e11a64f8ec08b67ea257",
+          "painted": 4606,
+          "soft": 4602,
+          "transparent": 11778
+        },
+        {
+          "rect": [
+            256,
+            128,
+            128,
+            128
+          ],
+          "pixelSha256": "93d11ab1b06935e3f7efa669f96abbcbfae738dc6150955f5c10d617e8fab5cc",
+          "painted": 4580,
+          "soft": 4570,
+          "transparent": 11804
+        },
+        {
+          "rect": [
+            384,
+            128,
+            128,
+            128
+          ],
+          "pixelSha256": "92f9854e7c5cf649fbac0cb81948219ba148474f51e5d088ab284a58f0ceef4c",
+          "painted": 4570,
+          "soft": 4560,
+          "transparent": 11814
+        },
+        {
+          "rect": [
+            512,
+            128,
+            128,
+            128
+          ],
+          "pixelSha256": "eb56c0d2157d8c515d7bd3b66dc9e32c95e3ca5fad99f9b6cd82f1839694cf3d",
+          "painted": 4596,
+          "soft": 4581,
+          "transparent": 11788
+        },
+        {
+          "rect": [
+            640,
+            128,
+            128,
+            128
+          ],
+          "pixelSha256": "bff9cf53d6facfc6844fbdfc378ada5155ca90098c15e7791e8b470f5cb816d0",
+          "painted": 4603,
+          "soft": 4572,
+          "transparent": 11781
+        },
+        {
+          "rect": [
+            768,
+            128,
+            128,
+            128
+          ],
+          "pixelSha256": "2e4b3c4b66936a26c211f785f951409f53fd5ed1deafa597ea0b97e1fbc85139",
+          "painted": 4613,
+          "soft": 4570,
+          "transparent": 11771
+        },
+        {
+          "rect": [
+            896,
+            128,
+            128,
+            128
+          ],
+          "pixelSha256": "ae51a25d3d7092e7fcb929da54638c246ff3f2e88d0c63011c2123e75dbba3ca",
+          "painted": 4655,
+          "soft": 4617,
+          "transparent": 11729
+        },
+        {
+          "rect": [
+            0,
+            256,
+            128,
+            128
+          ],
+          "pixelSha256": "a3c09d4a7d0ec6020aeba530523a452daaa0e0c50f37fa7d84dc48e00f3e3f57",
+          "painted": 4678,
+          "soft": 4652,
+          "transparent": 11706
+        },
+        {
+          "rect": [
+            128,
+            256,
+            128,
+            128
+          ],
+          "pixelSha256": "2998a0bb0916acec3825c92de62df32734d864b2e5895b9aa353ed259909633f",
+          "painted": 4652,
+          "soft": 4634,
+          "transparent": 11732
+        },
+        {
+          "rect": [
+            256,
+            256,
+            128,
+            128
+          ],
+          "pixelSha256": "4fe3b796c3bb8700111e54c2c7c09d92d12fe402900c007bc9617f0e8941b8a0",
+          "painted": 4602,
+          "soft": 4582,
+          "transparent": 11782
+        },
+        {
+          "rect": [
+            384,
+            256,
+            128,
+            128
+          ],
+          "pixelSha256": "f678309143d94dd146edc5498c487204a2fec59b5908832c0fac115e19dc569a",
+          "painted": 4529,
+          "soft": 4512,
+          "transparent": 11855
+        },
+        {
+          "rect": [
+            512,
+            256,
+            128,
+            128
+          ],
+          "pixelSha256": "0c195aa7dff2d67c4e9c33b2265a47946551e27d82da73e9f3c78685e7cf272a",
+          "painted": 4432,
+          "soft": 4413,
+          "transparent": 11952
+        },
+        {
+          "rect": [
+            640,
+            256,
+            128,
+            128
+          ],
+          "pixelSha256": "8193be566a0a6e54087d5d0af2e28c56786d0b6c312b9da992b285719c0b3c30",
+          "painted": 4398,
+          "soft": 4384,
+          "transparent": 11986
+        },
+        {
+          "rect": [
+            768,
+            256,
+            128,
+            128
+          ],
+          "pixelSha256": "d50d6f4469af33cb5b6dbe9a27000a0a2c309cd1663774763011a80f0ebcbefa",
+          "painted": 4435,
+          "soft": 4427,
+          "transparent": 11949
+        },
+        {
+          "rect": [
+            896,
+            256,
+            128,
+            128
+          ],
+          "pixelSha256": "1f64affdaa010ccde5165e7278f1081d441cf2de6cf43ab7c3a2927286a04648",
+          "painted": 4490,
+          "soft": 4486,
+          "transparent": 11894
+        },
+        {
+          "rect": [
+            0,
+            384,
+            128,
+            128
+          ],
+          "pixelSha256": "1e0236e9edc8d10066041b289d3affbd0ab4009bc6d823d16340178dca336bd0",
+          "painted": 4534,
+          "soft": 4531,
+          "transparent": 11850
+        },
+        {
+          "rect": [
+            128,
+            384,
+            128,
+            128
+          ],
+          "pixelSha256": "155616cdbb2bccefac8bd1c27ef6ac74a9f8acd67d43d1b0e3af30e072c848f4",
+          "painted": 4641,
+          "soft": 4631,
+          "transparent": 11743
+        },
+        {
+          "rect": [
+            256,
+            384,
+            128,
+            128
+          ],
+          "pixelSha256": "22ca67872988151f62c9eb1741ddbd38360fdc938791d70ecdc189b9b6c3789c",
+          "painted": 4674,
+          "soft": 4658,
+          "transparent": 11710
+        },
+        {
+          "rect": [
+            384,
+            384,
+            128,
+            128
+          ],
+          "pixelSha256": "6ab3b1189d7a52a7d86d63cf2e3d345388643f1254a0b24bdb940d785488bbfe",
+          "painted": 4691,
+          "soft": 4674,
+          "transparent": 11693
+        },
+        {
+          "rect": [
+            512,
+            384,
+            128,
+            128
+          ],
+          "pixelSha256": "09980c18d58a5143de539e75a375d8a13ca15ce2a597676f71bc50fc76de6916",
+          "painted": 4639,
+          "soft": 4624,
+          "transparent": 11745
+        },
+        {
+          "rect": [
+            640,
+            384,
+            128,
+            128
+          ],
+          "pixelSha256": "bd123d8cb02f4f27880a97b9eff15fab382ce9b195fd4f6c62650a1edc0284f0",
+          "painted": 4518,
+          "soft": 4514,
+          "transparent": 11866
+        },
+        {
+          "rect": [
+            768,
+            384,
+            128,
+            128
+          ],
+          "pixelSha256": "43588a3edac79b409ad308d6e4664a09b27881b6a0850ddb193cdf926dea77ae",
+          "painted": 4465,
+          "soft": 4465,
+          "transparent": 11919
+        },
+        {
+          "rect": [
+            896,
+            384,
+            128,
+            128
+          ],
+          "pixelSha256": "d0d28ee1c28448436909364a3c022e0218d4f0813fcdee114df1fdf31f5cf258",
+          "painted": 4443,
+          "soft": 4440,
+          "transparent": 11941
+        },
+        {
+          "rect": [
+            0,
+            512,
+            128,
+            128
+          ],
+          "pixelSha256": "9e08c753b0c083e0e0fa36471a78fa5665983100fbaa20fea397090f6df215c5",
+          "painted": 4413,
+          "soft": 4410,
+          "transparent": 11971
+        },
+        {
+          "rect": [
+            128,
+            512,
+            128,
+            128
+          ],
+          "pixelSha256": "0c5ab2a19b43af5e3906fb25670fc181e66780ea810de4d69585e759174bf4be",
+          "painted": 4507,
+          "soft": 4502,
+          "transparent": 11877
+        },
+        {
+          "rect": [
+            256,
+            512,
+            128,
+            128
+          ],
+          "pixelSha256": "3c5a9eafd7838fed0d26b8817f1ac326e226f11bacf81211033287b943c47800",
+          "painted": 4595,
+          "soft": 4586,
+          "transparent": 11789
+        },
+        {
+          "rect": [
+            384,
+            512,
+            128,
+            128
+          ],
+          "pixelSha256": "c26985de3aa095da155aed602f35d37b899b9a40b39f24fdff0617dfdd8397e0",
+          "painted": 4628,
+          "soft": 4619,
+          "transparent": 11756
+        },
+        {
+          "rect": [
+            512,
+            512,
+            128,
+            128
+          ],
+          "pixelSha256": "51e4918d71f3c85a2b005cb789d0cdf4520058dceae4158a943d5aca96a00577",
+          "painted": 4656,
+          "soft": 4639,
+          "transparent": 11728
+        },
+        {
+          "rect": [
+            640,
+            512,
+            128,
+            128
+          ],
+          "pixelSha256": "a39154cf4b5d89cd4643d3ba6c85bb71d523b3b88fa4044cbdc87996143ff1c0",
+          "painted": 4730,
+          "soft": 4710,
+          "transparent": 11654
+        },
+        {
+          "rect": [
+            768,
+            512,
+            128,
+            128
+          ],
+          "pixelSha256": "5439e5d428893ad54866769f82693079b5f388f417f278528accf3be130a6e42",
+          "painted": 4766,
+          "soft": 4751,
+          "transparent": 11618
+        },
+        {
+          "rect": [
+            896,
+            512,
+            128,
+            128
+          ],
+          "pixelSha256": "610073a30fee05f854d88d7746168e43be5e7bf069eb804dc988642f1dfe85cd",
+          "painted": 4794,
+          "soft": 4786,
+          "transparent": 11590
+        },
+        {
+          "rect": [
+            0,
+            640,
+            128,
+            128
+          ],
+          "pixelSha256": "d3863a2c10ecf4345fe8fbfc238c5baf6589a248510c1bc3db121c4939b9a622",
+          "painted": 4752,
+          "soft": 4750,
+          "transparent": 11632
+        },
+        {
+          "rect": [
+            128,
+            640,
+            128,
+            128
+          ],
+          "pixelSha256": "1bd712a54b889be4463e71737d6bb2f63b3246226848cc6e70b06a2663529982",
+          "painted": 4689,
+          "soft": 4687,
+          "transparent": 11695
+        },
+        {
+          "rect": [
+            256,
+            640,
+            128,
+            128
+          ],
+          "pixelSha256": "bbd44483049066c31c728958bd96b0aae5f2043340b0d8c44946f1ba69490293",
+          "painted": 4738,
+          "soft": 4736,
+          "transparent": 11646
+        },
+        {
+          "rect": [
+            384,
+            640,
+            128,
+            128
+          ],
+          "pixelSha256": "bfba0aa2973a7797ff5bbdbd69d88bed8e4eef99cdf2423d4da595cc12721a7b",
+          "painted": 4836,
+          "soft": 4833,
+          "transparent": 11548
+        },
+        {
+          "rect": [
+            512,
+            640,
+            128,
+            128
+          ],
+          "pixelSha256": "b396beff9c6e93633bc88a3db27571f1caf33b4b2a566dde7ec4cbffc4e1bb90",
+          "painted": 4969,
+          "soft": 4965,
+          "transparent": 11415
+        },
+        {
+          "rect": [
+            640,
+            640,
+            128,
+            128
+          ],
+          "pixelSha256": "dba8134acff4cdf916f6e92ccf7c5364bf0219fdd512a89becd4f25addc54e56",
+          "painted": 5033,
+          "soft": 5014,
+          "transparent": 11351
+        },
+        {
+          "rect": [
+            768,
+            640,
+            128,
+            128
+          ],
+          "pixelSha256": "0c26d6308ae9c3b5f68d1636602736cf3999ca7f2101a73c9487a2de8db02e81",
+          "painted": 5114,
+          "soft": 5085,
+          "transparent": 11270
+        },
+        {
+          "rect": [
+            896,
+            640,
+            128,
+            128
+          ],
+          "pixelSha256": "d026afdab319ca095e154cf64400625a7189dfbd65fc4ae7e9054ce42591689b",
+          "painted": 5187,
+          "soft": 5150,
+          "transparent": 11197
+        },
+        {
+          "rect": [
+            0,
+            768,
+            128,
+            128
+          ],
+          "pixelSha256": "c38f6631f6dc7283844253d68fe069b015ea563f8cc82ca090044117b77fd85a",
+          "painted": 5230,
+          "soft": 5207,
+          "transparent": 11154
+        },
+        {
+          "rect": [
+            128,
+            768,
+            128,
+            128
+          ],
+          "pixelSha256": "14844d42ccdf194fdea679cb09c0b314b3e1438756f5f73ff072220de9b273d9",
+          "painted": 5196,
+          "soft": 5157,
+          "transparent": 11188
+        },
+        {
+          "rect": [
+            256,
+            768,
+            128,
+            128
+          ],
+          "pixelSha256": "a312844f625dc7bbfe5001b918f36a1cb9b578ea76192f15598c4e4ff6045119",
+          "painted": 5110,
+          "soft": 5076,
+          "transparent": 11274
+        },
+        {
+          "rect": [
+            384,
+            768,
+            128,
+            128
+          ],
+          "pixelSha256": "b509aa41dd1649aca99735af1c9d3112b78f06ab2242bc5f8108ace2fb1578b9",
+          "painted": 5018,
+          "soft": 4996,
+          "transparent": 11366
+        },
+        {
+          "rect": [
+            512,
+            768,
+            128,
+            128
+          ],
+          "pixelSha256": "eb01493a5511b2f8428ad3f9f02a752d89a2b32ddd22d815d38b52a5f4ee3d6d",
+          "painted": 4980,
+          "soft": 4944,
+          "transparent": 11404
+        },
+        {
+          "rect": [
+            640,
+            768,
+            128,
+            128
+          ],
+          "pixelSha256": "d661c7cb3ade168b76670792feaac73c4f2cc3b2ab448687c740c594a3f64aec",
+          "painted": 4942,
+          "soft": 4911,
+          "transparent": 11442
+        },
+        {
+          "rect": [
+            768,
+            768,
+            128,
+            128
+          ],
+          "pixelSha256": "9178811b5e9497bf21221966f0877ea598cb0b5f50b116dcfd3dce4012c9889c",
+          "painted": 4929,
+          "soft": 4921,
+          "transparent": 11455
+        },
+        {
+          "rect": [
+            896,
+            768,
+            128,
+            128
+          ],
+          "pixelSha256": "6b6952f5aa17c7820ba7c2011be3c7722c9834ad8d33357a3c6ec93a5cc7ac62",
+          "painted": 4963,
+          "soft": 4954,
+          "transparent": 11421
+        },
+        {
+          "rect": [
+            0,
+            896,
+            128,
+            128
+          ],
+          "pixelSha256": "15dffa1bb7a3366b74e6e12e64125d7e9ced59244e8e8ad942ad5bcb434617ce",
+          "painted": 5001,
+          "soft": 4993,
+          "transparent": 11383
+        },
+        {
+          "rect": [
+            128,
+            896,
+            128,
+            128
+          ],
+          "pixelSha256": "97dd0b754b01fa0d3ef5e32a02b26b359559520262b1b13bca5837b84bc167e1",
+          "painted": 4989,
+          "soft": 4985,
+          "transparent": 11395
+        },
+        {
+          "rect": [
+            256,
+            896,
+            128,
+            128
+          ],
+          "pixelSha256": "791f498334c7a1eb2a523fbc8e8da04a04d0873f12b26c1fcde898f22e1e9895",
+          "painted": 4999,
+          "soft": 4989,
+          "transparent": 11385
+        },
+        {
+          "rect": [
+            384,
+            896,
+            128,
+            128
+          ],
+          "pixelSha256": "3f914bbf3f0788de598dd36312055a92533666c5aafd125874dfd504e3abb133",
+          "painted": 5034,
+          "soft": 5020,
+          "transparent": 11350
+        },
+        {
+          "rect": [
+            512,
+            896,
+            128,
+            128
+          ],
+          "pixelSha256": "58dee274ff82aea3f70f40e288040fbd4acee0e2c36833cc37f6917895d07bf9",
+          "painted": 5038,
+          "soft": 5024,
+          "transparent": 11346
+        },
+        {
+          "rect": [
+            640,
+            896,
+            128,
+            128
+          ],
+          "pixelSha256": "abd4ac18bd8c391295db58577ac027cd8a95e7c851293c5060afa14a4cad64a8",
+          "painted": 4979,
+          "soft": 4973,
+          "transparent": 11405
+        },
+        {
+          "rect": [
+            768,
+            896,
+            128,
+            128
+          ],
+          "pixelSha256": "8ce92aa9b703fe319b055440d163256c6290e258fbc6553e572827c13a4122c2",
+          "painted": 4833,
+          "soft": 4829,
+          "transparent": 11551
+        },
+        {
+          "rect": [
+            896,
+            896,
+            128,
+            128
+          ],
+          "pixelSha256": "535401722daa4695753c1526511b7b82233b888dedef125a15ecd61d53477914",
+          "painted": 4691,
+          "soft": 4687,
+          "transparent": 11693
+        }
+      ],
+      "clips": [
+        {
+          "tag": "water_glints_loop",
+          "start": 0,
+          "length": 64,
+          "loop": true,
+          "fps": 30
+        }
+      ],
+      "pivot": null,
+      "mediaFile": "atlas.png",
+      "representativeIndexes": [
+        0,
+        12,
+        25,
+        37,
+        51
+      ],
+      "characteristics": {}
+    },
+    "studioTested": false,
+    "changes": "PNG entregue byte a byte, com miniatura estática derivada de um quadro.",
+    "file": "/assets/files/rotas-ambientacao-vfx/rotas-vfx-reflexos-de-agua-rasante.zip",
+    "preview": "/assets/files/rotas-ambientacao-vfx/rotas-vfx-reflexos-de-agua-rasante.webp",
+    "bytes": 261339,
+    "sha256": "a77c0b21cf35a66c9bc822d720caa629a6b5cd845c41e8b7e145b60cf4f15d51",
+    "previewSha256": "c9f3f49ec8825f04d95811809d23a83f37e5fc8113ef06b9da687fb3f83a3d1c",
+    "membersSha256": {
+      "origem-metadados.json": "2bc31c1b82fdeaeba53cb855cdaf61ba355c0fae31f09d1d0d8374c101896791",
+      "atlas.png": "db0e92d23cfec8c6be260e6a5b37325c1dad6161b46c8492ea63ff4ca0f90bc4",
+      "manifesto.json": "12a0a28a99940ee0a81433e129d449fbb9a9959162c960f1ca2b0abe41384061",
+      "CREDITOS.txt": "e6c000d9becd7055d2754c976ee47b010aa0557f608ac7d7b4db468f631f0490",
+      "LICENSE.txt": "4d99c06a4c591de7a4e35521d695f44fad0d3442053a3a18ec9e5a6779cc8a9e",
+      "LEIA-ME.txt": "0592e828f8eba15cfd5ce9b9a025985ff3de828dc7298e899de4cbd52540501a"
+    },
+    "requiredCredit": "Reflexos rasantes na água. Original: Vinish. Fonte: https://vinish.dev/free-vfx/nature-and-ambient. Licença: https://creativecommons.org/licenses/by/4.0/. Alterações: PNG entregue byte a byte, com miniatura estática derivada de um quadro.",
+    "dedup": {
+      "historicalHashCount": 17001,
+      "historicalExactMatch": false,
+      "pairs": {
+        "pixor-portal-de-cristais:rotas-vfx-reflexos-de-agua-rasante": {
+          "maxAlphaIoU": 0.26406,
+          "minPremultipliedMAE": 0.26454,
+          "meetsNearDuplicateRule": false,
+          "representativeFramePairs": 15
+        },
+        "pixor-fenda-suspensa:rotas-vfx-reflexos-de-agua-rasante": {
+          "maxAlphaIoU": 0.24011,
+          "minPremultipliedMAE": 0.21255,
+          "meetsNearDuplicateRule": false,
+          "representativeFramePairs": 15
+        },
+        "kenney-rastro-luminoso:rotas-vfx-reflexos-de-agua-rasante": {
+          "maxAlphaIoU": 0.27811,
+          "minPremultipliedMAE": 0.13827,
+          "meetsNearDuplicateRule": false,
+          "representativeFramePairs": 5
+        },
+        "kenney-fumaca-sinuosa:rotas-vfx-reflexos-de-agua-rasante": {
+          "maxAlphaIoU": 0.20976,
+          "minPremultipliedMAE": 0.07595,
+          "meetsNearDuplicateRule": false,
+          "representativeFramePairs": 5
+        },
+        "kenney-vortice-curvo:rotas-vfx-reflexos-de-agua-rasante": {
+          "maxAlphaIoU": 0.17539,
+          "minPremultipliedMAE": 0.10072,
+          "meetsNearDuplicateRule": false,
+          "representativeFramePairs": 5
+        },
+        "rotas-vfx-selo-porta-runas:rotas-vfx-reflexos-de-agua-rasante": {
+          "maxAlphaIoU": 0.26861,
+          "minPremultipliedMAE": 0.18648,
+          "meetsNearDuplicateRule": false,
+          "representativeFramePairs": 20
+        },
+        "rotas-vfx-tunel-aneis-profundidade:rotas-vfx-reflexos-de-agua-rasante": {
+          "maxAlphaIoU": 0.25511,
+          "minPremultipliedMAE": 0.10372,
+          "meetsNearDuplicateRule": false,
+          "representativeFramePairs": 25
+        },
+        "rotas-vfx-espirito-guia-flutuante:rotas-vfx-reflexos-de-agua-rasante": {
+          "maxAlphaIoU": 0.26162,
+          "minPremultipliedMAE": 0.33177,
+          "meetsNearDuplicateRule": false,
+          "representativeFramePairs": 20
+        },
+        "rotas-vfx-sementes-dente-de-leao:rotas-vfx-reflexos-de-agua-rasante": {
+          "maxAlphaIoU": 0.14147,
+          "minPremultipliedMAE": 0.06723,
+          "meetsNearDuplicateRule": false,
+          "representativeFramePairs": 25
+        },
+        "rotas-vfx-reflexos-de-agua-rasante:rotas-vfx-rastro-fita-gradiente": {
+          "maxAlphaIoU": 0.2685,
+          "minPremultipliedMAE": 0.31674,
+          "meetsNearDuplicateRule": false,
+          "representativeFramePairs": 5
+        },
+        "rotas-vfx-reflexos-de-agua-rasante:rotas-vfx-rastro-fumaca-fiapo": {
+          "maxAlphaIoU": 0.26539,
+          "minPremultipliedMAE": 0.2369,
+          "meetsNearDuplicateRule": false,
+          "representativeFramePairs": 5
+        }
+      }
+    }
+  },
+  {
+    "slug": "rotas-vfx-rastro-fita-gradiente",
+    "family": "rastro",
+    "category": "vfx",
+    "author": "Vinish",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": {
+      "sourceUrl": "https://vinish.dev/free-vfx/particle-textures",
+      "originalPngSha256": "dd5d88101766c423fc91cf6f65a1b0d8ac2d3789cbc478d1ab339c96c774e594",
+      "originalMode": "RGBA8",
+      "width": 256,
+      "height": 256,
+      "title": "particle_trail_gradient",
+      "sourceLanguage": "en",
+      "originalUrl": "https://vinish-vfx.pages.dev/particle-textures/particle_trail_gradient.png",
+      "creationEvidence": "O autor declara que os efeitos são originais e renderizados pelo próprio código em https://vinish.dev/free-vfx."
+    },
+    "media": {
+      "mode": "Trail",
+      "width": 256,
+      "height": 256,
+      "cell": 256,
+      "frames": [
+        {
+          "rect": [
+            0,
+            0,
+            256,
+            256
+          ],
+          "pixelSha256": "0d893a2bfd170e3f0150c9fabaa59e64bfdfb610f8012df7beb86c10e1710ea2",
+          "painted": 31838,
+          "soft": 31838,
+          "transparent": 33698
+        }
+      ],
+      "clips": [],
+      "pivot": null,
+      "mediaFile": "texture.png",
+      "representativeIndexes": [
+        0
+      ],
+      "characteristics": {
+        "leftAlphaMass": 355662,
+        "rightAlphaMass": 1632150
+      }
+    },
+    "studioTested": false,
+    "changes": "PNG autoral sem alterações; miniatura colorida apenas para visualização.",
+    "file": "/assets/files/rotas-ambientacao-vfx/rotas-vfx-rastro-fita-gradiente.zip",
+    "preview": "/assets/files/rotas-ambientacao-vfx/rotas-vfx-rastro-fita-gradiente.webp",
+    "bytes": 6555,
+    "sha256": "a704ca29f79d17075c6cbd736601ca211b67be75eca81d689124f67e7765c79e",
+    "previewSha256": "60069e333e40b1535bdb0cde2528d6f1b303b35e61c7dc21615b04ec498c441c",
+    "membersSha256": {
+      "texture.png": "dd5d88101766c423fc91cf6f65a1b0d8ac2d3789cbc478d1ab339c96c774e594",
+      "manifesto.json": "c0c348857af02ea2fd03a5436679b9c58c4fa243fbaaf61df9b98cd0ed347b52",
+      "CREDITOS.txt": "57eda65cf62aa80e5212c55e3767b8564eade39caac0b9d5ae15df434be76fc7",
+      "LICENSE.txt": "4d99c06a4c591de7a4e35521d695f44fad0d3442053a3a18ec9e5a6779cc8a9e",
+      "LEIA-ME.txt": "c2705f66eae7c6c1664a0c97e411e712535d50d8a190cfb5b66109cdec8050c8"
+    },
+    "requiredCredit": "Textura de rastro em fita. Original: Vinish. Fonte: https://vinish.dev/free-vfx/particle-textures. Licença: https://creativecommons.org/licenses/by/4.0/. Alterações: PNG autoral sem alterações; miniatura colorida apenas para visualização.",
+    "dedup": {
+      "historicalHashCount": 17001,
+      "historicalExactMatch": false,
+      "pairs": {
+        "pixor-portal-de-cristais:rotas-vfx-rastro-fita-gradiente": {
+          "maxAlphaIoU": 0.79897,
+          "minPremultipliedMAE": 0.23877,
+          "meetsNearDuplicateRule": false,
+          "representativeFramePairs": 3
+        },
+        "pixor-fenda-suspensa:rotas-vfx-rastro-fita-gradiente": {
+          "maxAlphaIoU": 0.77069,
+          "minPremultipliedMAE": 0.2891,
+          "meetsNearDuplicateRule": false,
+          "representativeFramePairs": 3
+        },
+        "kenney-rastro-luminoso:rotas-vfx-rastro-fita-gradiente": {
+          "maxAlphaIoU": 0.72459,
+          "minPremultipliedMAE": 0.279,
+          "meetsNearDuplicateRule": false,
+          "representativeFramePairs": 1
+        },
+        "kenney-fumaca-sinuosa:rotas-vfx-rastro-fita-gradiente": {
+          "maxAlphaIoU": 0.52527,
+          "minPremultipliedMAE": 0.30997,
+          "meetsNearDuplicateRule": false,
+          "representativeFramePairs": 1
+        },
+        "kenney-vortice-curvo:rotas-vfx-rastro-fita-gradiente": {
+          "maxAlphaIoU": 0.40889,
+          "minPremultipliedMAE": 0.30617,
+          "meetsNearDuplicateRule": false,
+          "representativeFramePairs": 1
+        },
+        "rotas-vfx-selo-porta-runas:rotas-vfx-rastro-fita-gradiente": {
+          "maxAlphaIoU": 0.87208,
+          "minPremultipliedMAE": 0.22545,
+          "meetsNearDuplicateRule": false,
+          "representativeFramePairs": 4
+        },
+        "rotas-vfx-tunel-aneis-profundidade:rotas-vfx-rastro-fita-gradiente": {
+          "maxAlphaIoU": 0.68469,
+          "minPremultipliedMAE": 0.26721,
+          "meetsNearDuplicateRule": false,
+          "representativeFramePairs": 5
+        },
+        "rotas-vfx-espirito-guia-flutuante:rotas-vfx-rastro-fita-gradiente": {
+          "maxAlphaIoU": 0.7033,
+          "minPremultipliedMAE": 0.33034,
+          "meetsNearDuplicateRule": false,
+          "representativeFramePairs": 4
+        },
+        "rotas-vfx-sementes-dente-de-leao:rotas-vfx-rastro-fita-gradiente": {
+          "maxAlphaIoU": 0.10505,
+          "minPremultipliedMAE": 0.35433,
+          "meetsNearDuplicateRule": false,
+          "representativeFramePairs": 5
+        },
+        "rotas-vfx-reflexos-de-agua-rasante:rotas-vfx-rastro-fita-gradiente": {
+          "maxAlphaIoU": 0.2685,
+          "minPremultipliedMAE": 0.31674,
+          "meetsNearDuplicateRule": false,
+          "representativeFramePairs": 5
+        },
+        "rotas-vfx-rastro-fita-gradiente:rotas-vfx-rastro-fumaca-fiapo": {
+          "maxAlphaIoU": 0.60068,
+          "minPremultipliedMAE": 0.25973,
+          "meetsNearDuplicateRule": false,
+          "representativeFramePairs": 1
+        }
+      }
+    }
+  },
+  {
+    "slug": "rotas-vfx-rastro-fumaca-fiapo",
+    "family": "rastro",
+    "category": "vfx",
+    "author": "Vinish",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": {
+      "sourceUrl": "https://vinish.dev/free-vfx/particle-textures",
+      "originalPngSha256": "d57dbb0b0924f45e99af53c428a2941ca3609a0550e255558adfff39725c8754",
+      "originalMode": "RGBA8",
+      "width": 256,
+      "height": 256,
+      "title": "particle_smoke_wisp",
+      "sourceLanguage": "en",
+      "originalUrl": "https://vinish-vfx.pages.dev/particle-textures/particle_smoke_wisp.png",
+      "creationEvidence": "O autor declara que os efeitos são originais e renderizados pelo próprio código em https://vinish.dev/free-vfx."
+    },
+    "media": {
+      "mode": "Trail",
+      "width": 256,
+      "height": 256,
+      "cell": 256,
+      "frames": [
+        {
+          "rect": [
+            0,
+            0,
+            256,
+            256
+          ],
+          "pixelSha256": "8e747973b5407b1d6c31de5529026292bc3fbd9cd35d24a0d14661875a760990",
+          "painted": 16912,
+          "soft": 16912,
+          "transparent": 48624
+        }
+      ],
+      "clips": [],
+      "pivot": null,
+      "mediaFile": "texture.png",
+      "representativeIndexes": [
+        0
+      ],
+      "characteristics": {
+        "leftAlphaMass": 896071,
+        "rightAlphaMass": 906077
+      }
+    },
+    "studioTested": false,
+    "changes": "PNG autoral sem alterações; miniatura colorida apenas para visualização.",
+    "file": "/assets/files/rotas-ambientacao-vfx/rotas-vfx-rastro-fumaca-fiapo.zip",
+    "preview": "/assets/files/rotas-ambientacao-vfx/rotas-vfx-rastro-fumaca-fiapo.webp",
+    "bytes": 24200,
+    "sha256": "011e99176c63f58d23b066cbc59f977400267399d202384f5f7360663616447d",
+    "previewSha256": "ee711bafcac421d5c59b727f6ea2781aac05d259e3861a859a17856b1673e1f0",
+    "membersSha256": {
+      "texture.png": "d57dbb0b0924f45e99af53c428a2941ca3609a0550e255558adfff39725c8754",
+      "manifesto.json": "17aadca805469e307a9be556dd4543994ea2808706c2971d6fb66afb9dfcb284",
+      "CREDITOS.txt": "ffe2fbac21f1c1abb8b06c184e9c1338e4fc55cc1351391ace5971f982424d0e",
+      "LICENSE.txt": "4d99c06a4c591de7a4e35521d695f44fad0d3442053a3a18ec9e5a6779cc8a9e",
+      "LEIA-ME.txt": "48e4ae82b081a5c69b3713cb6f4db32709eb5d73a0ffcdcbba23dd557ed3474a"
+    },
+    "requiredCredit": "Textura de rastro de fumaça. Original: Vinish. Fonte: https://vinish.dev/free-vfx/particle-textures. Licença: https://creativecommons.org/licenses/by/4.0/. Alterações: PNG autoral sem alterações; miniatura colorida apenas para visualização.",
+    "dedup": {
+      "historicalHashCount": 17001,
+      "historicalExactMatch": false,
+      "pairs": {
+        "pixor-portal-de-cristais:rotas-vfx-rastro-fumaca-fiapo": {
+          "maxAlphaIoU": 0.55734,
+          "minPremultipliedMAE": 0.24059,
+          "meetsNearDuplicateRule": false,
+          "representativeFramePairs": 3
+        },
+        "pixor-fenda-suspensa:rotas-vfx-rastro-fumaca-fiapo": {
+          "maxAlphaIoU": 0.52562,
+          "minPremultipliedMAE": 0.28793,
+          "meetsNearDuplicateRule": false,
+          "representativeFramePairs": 3
+        },
+        "kenney-rastro-luminoso:rotas-vfx-rastro-fumaca-fiapo": {
+          "maxAlphaIoU": 0.52465,
+          "minPremultipliedMAE": 0.24818,
+          "meetsNearDuplicateRule": false,
+          "representativeFramePairs": 1
+        },
+        "kenney-fumaca-sinuosa:rotas-vfx-rastro-fumaca-fiapo": {
+          "maxAlphaIoU": 0.37678,
+          "minPremultipliedMAE": 0.25886,
+          "meetsNearDuplicateRule": false,
+          "representativeFramePairs": 1
+        },
+        "kenney-vortice-curvo:rotas-vfx-rastro-fumaca-fiapo": {
+          "maxAlphaIoU": 0.44388,
+          "minPremultipliedMAE": 0.27222,
+          "meetsNearDuplicateRule": false,
+          "representativeFramePairs": 1
+        },
+        "rotas-vfx-selo-porta-runas:rotas-vfx-rastro-fumaca-fiapo": {
+          "maxAlphaIoU": 0.58846,
+          "minPremultipliedMAE": 0.23981,
+          "meetsNearDuplicateRule": false,
+          "representativeFramePairs": 4
+        },
+        "rotas-vfx-tunel-aneis-profundidade:rotas-vfx-rastro-fumaca-fiapo": {
+          "maxAlphaIoU": 0.44137,
+          "minPremultipliedMAE": 0.24972,
+          "meetsNearDuplicateRule": false,
+          "representativeFramePairs": 5
+        },
+        "rotas-vfx-espirito-guia-flutuante:rotas-vfx-rastro-fumaca-fiapo": {
+          "maxAlphaIoU": 0.62838,
+          "minPremultipliedMAE": 0.31032,
+          "meetsNearDuplicateRule": false,
+          "representativeFramePairs": 4
+        },
+        "rotas-vfx-sementes-dente-de-leao:rotas-vfx-rastro-fumaca-fiapo": {
+          "maxAlphaIoU": 0.13548,
+          "minPremultipliedMAE": 0.27272,
+          "meetsNearDuplicateRule": false,
+          "representativeFramePairs": 5
+        },
+        "rotas-vfx-reflexos-de-agua-rasante:rotas-vfx-rastro-fumaca-fiapo": {
+          "maxAlphaIoU": 0.26539,
+          "minPremultipliedMAE": 0.2369,
+          "meetsNearDuplicateRule": false,
+          "representativeFramePairs": 5
+        },
+        "rotas-vfx-rastro-fita-gradiente:rotas-vfx-rastro-fumaca-fiapo": {
+          "maxAlphaIoU": 0.60068,
+          "minPremultipliedMAE": 0.25973,
+          "meetsNearDuplicateRule": false,
+          "representativeFramePairs": 1
+        }
+      }
+    }
+  }
+]

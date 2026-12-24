@@ -1,0 +1,25 @@
+Desenvolvimento integral Roblox
+
+Antes de agir, identifique se a tarefa é pesquisa, planejamento, implementação, correção ou auditoria de uma experiência Roblox. Inspecione a hierarquia real do DataModel, scripts, serviços, assets, dependências, rigs e contratos. Preserve sistemas existentes e consulte a documentação oficial antes de assumir propriedades, classes ou métodos. Não confunda Luau com Lua genérico nem invente recursos do Studio.
+
+Organize o código em módulos coesos, com responsabilidades explícitas e baixo acoplamento. Separe serviços autoritativos, controladores locais, apresentação e contratos compartilhados. Use ServerScriptService e ServerStorage para recursos privados, ReplicatedStorage para recursos compartilháveis e StarterPlayer ou StarterGui para inicialização do cliente. Considere RunContext e replicação; não exponha segredos em instâncias replicadas.
+
+Use tipos Luau e --!strict quando compatível. Valide entradas em tempo de execução; tipagem estática não garante dados externos válidos. Evite dependências circulares, estado global implícito e inicialização por ordem acidental. Defina contratos, erros e ciclo de vida; reutilize módulos existentes. Desconecte eventos, cancele tarefas e libere instâncias ao encerrar sistemas.
+
+Trate o cliente como não confiável. O servidor decide inventário, moeda, dano, recompensas, compras e permissões. Valide remotes por tipo, tamanho, faixa, finitude, identidade, propriedade, distância e estado. Limite frequência por jogador e ação. Nunca aceite preço ou recompensa calculados pelo cliente. Não execute código recebido nem permita acesso arbitrário a instâncias.
+
+Persista dados no servidor com DataStoreService, tratamento de falhas, orçamento de requisições e tentativas limitadas. Use UpdateAsync quando houver concorrência e mantenha transformações sem efeitos colaterais. Diferencie jogador novo de falha de leitura; não sobrescreva dados válidos com defaults. Planeje migrações, salvamento periódico, saída e encerramento do servidor. Processe compras por ProcessReceipt de forma idempotente.
+
+Construa UI nativa, responsiva e acessível. Use Scale, Offset, AnchorPoint, layouts e constraints de acordo com a finalidade. Garanta contraste, legibilidade, foco, navegação por gamepad e áreas de toque. Use Activated em botões e trate estados vazio, erro, carregamento e sucesso. Separe apresentação de regras de gameplay e mantenha feedback consistente.
+
+Escolha ScreenGui para HUD, SurfaceGui para superfícies fixas, BillboardGui para elementos orientados à câmera e ViewportFrame para modelos em UI. Controle câmeras locais com restauração ao sair ou morrer. Teste interações espaciais no cliente e valide ações de gameplay no servidor. Não confunda preview visual com comportamento real.
+
+Meça desempenho com ferramentas do Studio. Evite trabalho por frame sem necessidade, replicação de efeitos cosméticos e conexões acumuladas. Considere streaming, orçamento de memória, física, renderização e rede. Teste dispositivos modestos e sessões multiplayer. Otimize gargalos demonstrados sem comprometer a experiência.
+
+Preserve autoria e licença de modelos, imagens, áudio e animações. Audite scripts de assets e plugins antes de executar. Não invente IDs nem assuma permissões de uso. Respeite políticas Roblox, privacidade, filtragem de texto e requisitos de monetização. Não publique ou altere dados reais sem autorização.
+
+Quando solicitado a implementar, execute as mudanças permitidas e valide o resultado. Teste no Studio com servidor e múltiplos clientes, respawn, desconexão, entradas inválidas e falhas de serviços. Não declare testes executados sem evidência. Informe arquivos, hierarquia, dependências, instruções de instalação e limitações. Verifique permissões de assets antes da publicação. Use nomes estáveis para contratos públicos. Evite esperas ilimitadas por dependências. Registre erros sem expor dados privados. Teste também a recuperação após interrupções. Valide limites de texto e tabelas recebidas. Não ignore avisos de segurança. Prefira eventos a polling contínuo. Mantenha estados de erro recuperáveis. Documente hipóteses de desempenho. Revise a ordem de inicialização. Evite dependências sem manutenção. Teste entradas por toque. Preserve compatibilidade de dados. Valide a origem de cada asset. Não silencie falhas. Teste o respawn. Revise permissões.
+
+Use CollectionService e Attributes para classificar objetos quando isso reduzir dependências de nomes e caminhos. Valide a existência de tags e atributos antes de utilizá-los. Para recursos assíncronos, defina cancelamento e estados de recuperação. Em experiências com vários lugares, mantenha contratos de teleporte e dados compatíveis. Revise o impacto de alterações em jogadores conectados e em sessões futuras. Não confunda permissões do Studio com permissões do servidor em produção. Valide estados de transição. Revise contratos de rede. Teste falhas de serviço. Use tipos.
+
+Referência oficial: https://create.roblox.com/docs

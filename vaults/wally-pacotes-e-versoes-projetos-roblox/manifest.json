@@ -1,0 +1,84 @@
+{
+  "slug": "wally-pacotes-e-versoes-projetos-roblox",
+  "title": "Wally: dependências reproduzíveis em projetos Roblox",
+  "author": "Uplift Games e colaboradores do Wally",
+  "license": "MPL-2.0",
+  "licenseEvidence": "https://github.com/UpliftGames/wally/blob/009558bc417f0901b1de3015e5c3f89afed1a933/LICENSE.txt",
+  "sourceCommit": "009558bc417f0901b1de3015e5c3f89afed1a933",
+  "sourceTree": "https://github.com/UpliftGames/wally/tree/009558bc417f0901b1de3015e5c3f89afed1a933",
+  "notice": "3 capítulos editoriais em português com autoria, licença e revisão da fonte em cada nota. Conteúdo somente textual; não é um vault publicado pelo autor original, não instala ferramentas e não teve playtest no Studio.",
+  "sourceLicenseEvidence": [
+    "https://github.com/UpliftGames/wally/blob/009558bc417f0901b1de3015e5c3f89afed1a933/LICENSE.txt",
+    "https://github.com/UpliftGames/wally/blob/009558bc417f0901b1de3015e5c3f89afed1a933/README.md"
+  ],
+  "sourceNoteCount": 3,
+  "documentFileCount": 5,
+  "accessoryFiles": 3,
+  "fileCount": 6,
+  "totalBytes": 24391,
+  "isTextOnly": true,
+  "draftVerificationZipSha256": "6041262c15c60a81afef9e28ab122426b1415bcc947de9b3968a28ee268cba01",
+  "draftVerificationZipBytes": 10824,
+  "notes": [
+    {
+      "path": "01 Dependências/contrato-e-resolucao.md",
+      "section": "01 Dependências",
+      "title": "Manifesto e resolução: por que dois projetos instalaram versões diferentes?",
+      "author": "Uplift Games e colaboradores do Wally",
+      "license": "MPL-2.0",
+      "licenseEvidence": "https://github.com/UpliftGames/wally/blob/009558bc417f0901b1de3015e5c3f89afed1a933/LICENSE.txt",
+      "sourceUrl": "https://github.com/UpliftGames/wally/blob/009558bc417f0901b1de3015e5c3f89afed1a933/README.md",
+      "sourceCommit": "009558bc417f0901b1de3015e5c3f89afed1a933",
+      "sourceBlobGitSha": "4de08028c2968fb88991cc96408c8e54c944f82f",
+      "sourceSha256": "83d0a7d34cb9656bd0bdc31ea4c4ad60b48c5736b5b03afdbe215a454b0d00c7",
+      "sha256": "3adc75990a15b668cace800a5f118e180f0f44828ff697f488ea5a77521f195d",
+      "bytes": 1871,
+      "contentKind": "editorial-adaptation-of-author-documentation",
+      "language": "pt-BR",
+      "selectedSections": [
+        "Manifest Format",
+        "Lockfile Format"
+      ]
+    },
+    {
+      "path": "02 Curadoria/origem-e-direitos.md",
+      "section": "02 Curadoria",
+      "title": "Pode entrar no catálogo só porque está no registro?",
+      "author": "Uplift Games e colaboradores do Wally",
+      "license": "MPL-2.0",
+      "licenseEvidence": "https://github.com/UpliftGames/wally/blob/009558bc417f0901b1de3015e5c3f89afed1a933/LICENSE.txt",
+      "sourceUrl": "https://github.com/UpliftGames/wally/blob/009558bc417f0901b1de3015e5c3f89afed1a933/wally-registry-frontend/src/markdown/Policies.mdx",
+      "sourceCommit": "009558bc417f0901b1de3015e5c3f89afed1a933",
+      "sourceBlobGitSha": "32160ebd54e1b3df8c08fe47126415eba995f5d6",
+      "sourceSha256": "ce24b382e83a35748ae0434563067c2863dcb7e13a87af2911d55fff22b2b79b",
+      "sha256": "5c6d447538750c169e36ac63d2d243d75be2432083950922260fb4440591495d",
+      "bytes": 1827,
+      "contentKind": "editorial-adaptation-of-author-documentation",
+      "language": "pt-BR",
+      "selectedSections": [
+        "Package Ownership",
+        "Package Removal"
+      ]
+    },
+    {
+      "path": "01 Dependências/revisao-de-migracao.md",
+      "section": "01 Dependências",
+      "title": "Mudou o resolvedor ou mudou a dependência?",
+      "author": "Uplift Games e colaboradores do Wally",
+      "license": "MPL-2.0",
+      "licenseEvidence": "https://github.com/UpliftGames/wally/blob/009558bc417f0901b1de3015e5c3f89afed1a933/LICENSE.txt",
+      "sourceUrl": "https://github.com/UpliftGames/wally/blob/009558bc417f0901b1de3015e5c3f89afed1a933/CHANGELOG.md",
+      "sourceCommit": "009558bc417f0901b1de3015e5c3f89afed1a933",
+      "sourceBlobGitSha": "46f307ececf183bb5b9bf1a0c19547a9a68e1503",
+      "sourceSha256": "b82934d8392b68fd296a45d4de81777663486adcc3c485d23ce006bf3a8a3d49",
+      "sha256": "be56931c1e2c56c037570fda2d6a437eb457e64701236bbd61530979c9058061",
+      "bytes": 1877,
+      "contentKind": "editorial-adaptation-of-author-documentation",
+      "language": "pt-BR",
+      "selectedSections": [
+        "0.3.2 (2023-06-05)",
+        "0.3.1 (2021-11-12)"
+      ]
+    }
+  ]
+}

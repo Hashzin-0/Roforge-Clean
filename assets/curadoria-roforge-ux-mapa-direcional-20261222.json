@@ -1,0 +1,104 @@
+{
+  "slug": "roforge-ux-worksheet-mapa-direcional",
+  "prototype": {
+    "license": "CC-BY-4.0",
+    "licenseSha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+    "sourceRevision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+    "references": [
+      "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/GuiObject.yaml#L531-L545",
+      "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/GuiBase2d.yaml#L343-L371",
+      "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/input/gamepad.md#L24-L42"
+    ],
+    "rows": 64,
+    "layouts": [
+      "grade-2x2",
+      "coluna-1x4"
+    ],
+    "inputs": [
+      "gamepad",
+      "teclado"
+    ],
+    "targets": [
+      "Mapa",
+      "Itens",
+      "Ajuda",
+      "Fechar"
+    ],
+    "directions": [
+      "Cima",
+      "Baixo",
+      "Esquerda",
+      "Direita"
+    ],
+    "expected": {
+      "grade-2x2": {
+        "Mapa": [
+          "Sem destino explícito",
+          "Ajuda",
+          "Sem destino explícito",
+          "Itens"
+        ],
+        "Itens": [
+          "Sem destino explícito",
+          "Fechar",
+          "Mapa",
+          "Sem destino explícito"
+        ],
+        "Ajuda": [
+          "Mapa",
+          "Sem destino explícito",
+          "Sem destino explícito",
+          "Fechar"
+        ],
+        "Fechar": [
+          "Itens",
+          "Sem destino explícito",
+          "Ajuda",
+          "Sem destino explícito"
+        ]
+      },
+      "coluna-1x4": {
+        "Mapa": [
+          "Sem destino explícito",
+          "Itens",
+          "Sem destino explícito",
+          "Sem destino explícito"
+        ],
+        "Itens": [
+          "Mapa",
+          "Ajuda",
+          "Sem destino explícito",
+          "Sem destino explícito"
+        ],
+        "Ajuda": [
+          "Itens",
+          "Fechar",
+          "Sem destino explícito",
+          "Sem destino explícito"
+        ],
+        "Fechar": [
+          "Ajuda",
+          "Sem destino explícito",
+          "Sem destino explícito",
+          "Sem destino explícito"
+        ]
+      }
+    },
+    "containsScripts": false,
+    "studioTested": false
+  },
+  "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/input/gamepad.md#L24-L42",
+  "bytes": 9607,
+  "sha256": "bc71b7fcd63344c07c6e3bf52311b4a87e12253e9da70b5c60ed651c68d8d553",
+  "file": "/assets/files/ux-matriz-foco/worksheet-mapa-direcional.zip",
+  "preview": "/assets/files/ux-matriz-foco/esquema.png",
+  "previewSha256": "59d918176c8d65af48ae52db22160d982abedb48698bd8c315b6be741f375496",
+  "membersSha256": {
+    "matriz.html": "5b7adeb9ba16e20d93dc6571a3a076cfd291db0f2d1c04544378469768ff0ffd",
+    "verificacao.csv": "7598e10462a18c5f67b96313229553fa62e8aec9e75098eb77d3318a5eeb3548",
+    "LEIA-ME.md": "4982f4e2ca3b5e7919cbf780ff395cdfa9e1b4a601cc0db2f2ad3053bf75e9aa",
+    "SOURCE.txt": "62e06293b388803f26b7ae30145a49a3797970638f0e2295e7c17018866915c1",
+    "LICENSE.txt": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+    "manifesto.json": "5505ff52718a5744d1dec90cdc361df21f5f25e5507bcddd4707d863c80929cb"
+  }
+}

@@ -1,0 +1,312 @@
+{
+  "schemaVersion": 1,
+  "catalogProfiles": [
+    {
+      "slug": "creatordocs-revisor-spawn-equipes",
+      "kind": "agent",
+      "title": "Revisor de pontos de renascimento por equipe",
+      "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/SpawnLocation.yaml#L169-L201",
+      "author": "Roforge / Roblox Creator Documentation Contributors",
+      "license": "CC-BY-4.0",
+      "sourceRevision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+      "licenseUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/LICENSE",
+      "licenseSha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "reference": {
+        "path": "content/en-us/reference/engine/classes/SpawnLocation.yaml",
+        "range": [
+          169,
+          201
+        ],
+        "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/SpawnLocation.yaml#L169-L201",
+        "primaryUrl": "https://create.roblox.com/docs/reference/engine/classes/SpawnLocation/Neutral",
+        "sha256": "615e7c2d7b714235679e113c0216bb71fbfd24c03a0595e4b4a17d5a31c9748d",
+        "blobSha1": "557e50d74da851fe75bb3d5d1e760eb9f920e1dd",
+        "fragmentSha256": "e9a4b1b66995a227538c3307edbe02b7a60a574497b7835af5713138225c67ba"
+      },
+      "references": [
+        {
+          "path": "content/en-us/reference/engine/classes/SpawnLocation.yaml",
+          "range": [
+            169,
+            201
+          ],
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/SpawnLocation.yaml#L169-L201",
+          "primaryUrl": "https://create.roblox.com/docs/reference/engine/classes/SpawnLocation/Neutral",
+          "sha256": "615e7c2d7b714235679e113c0216bb71fbfd24c03a0595e4b4a17d5a31c9748d",
+          "blobSha1": "557e50d74da851fe75bb3d5d1e760eb9f920e1dd",
+          "fragmentSha256": "e9a4b1b66995a227538c3307edbe02b7a60a574497b7835af5713138225c67ba"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/SpawnLocation.yaml",
+          "range": [
+            136,
+            168
+          ],
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/SpawnLocation.yaml#L136-L168",
+          "primaryUrl": "https://create.roblox.com/docs/reference/engine/classes/SpawnLocation/Enabled",
+          "sha256": "615e7c2d7b714235679e113c0216bb71fbfd24c03a0595e4b4a17d5a31c9748d",
+          "blobSha1": "557e50d74da851fe75bb3d5d1e760eb9f920e1dd",
+          "fragmentSha256": "b59f21080d8c507c5c94a89b8788c71c959f92c95949c80912bbddc527f6b24c"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/SpawnLocation.yaml",
+          "range": [
+            202,
+            232
+          ],
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/SpawnLocation.yaml#L202-L232",
+          "primaryUrl": "https://create.roblox.com/docs/reference/engine/classes/SpawnLocation/TeamColor",
+          "sha256": "615e7c2d7b714235679e113c0216bb71fbfd24c03a0595e4b4a17d5a31c9748d",
+          "blobSha1": "557e50d74da851fe75bb3d5d1e760eb9f920e1dd",
+          "fragmentSha256": "39bdfc030fae66e5fb5b38748d91e847b203a19670d71ac9664e2bb18a6f36b3"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/SpawnLocation.yaml",
+          "range": [
+            13,
+            52
+          ],
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/SpawnLocation.yaml#L13-L52",
+          "primaryUrl": "https://create.roblox.com/docs/reference/engine/classes/SpawnLocation",
+          "sha256": "615e7c2d7b714235679e113c0216bb71fbfd24c03a0595e4b4a17d5a31c9748d",
+          "blobSha1": "557e50d74da851fe75bb3d5d1e760eb9f920e1dd",
+          "fragmentSha256": "540edc0e7e00c45c404ffb95670d209009fb7e2aa4599ef958e2b3c05b9f22b5"
+        }
+      ],
+      "markers": [
+        "TeamColor",
+        "Enabled",
+        "{A, C}",
+        "Neutral"
+      ],
+      "differentFrom": {
+        "creatordocs-revisor-teleporte-grupo-parcial": "Mover um grupo entre lugares envolve outra etapa; aqui a pergunta é onde um jogador já presente pode renascer.",
+        "fog-roblox-level-designer": "O desenho espacial não revela se o ponto é elegível nas regras de equipe.",
+        "arcade-revisor-retomada-progresso": "Persistência de progresso não determina o conjunto de pontos permitidos num renascimento."
+      },
+      "lexicalDedup": {
+        "metric": "jaccard-word-4grams-ptbr",
+        "inventoryAgentsChecked": 99,
+        "nearest": [
+          {
+            "slug": "arcade-revisor-contorno-alpha",
+            "score": 0.001792
+          },
+          {
+            "slug": "roagent-revisor-contextos-edicao-sessao",
+            "score": 0.001715
+          },
+          {
+            "slug": "yamazaki-revisor-aparencia-interativa",
+            "score": 0.0
+          }
+        ]
+      },
+      "files": {
+        "AGENT.md": "7381bfa1b8eb4dc89c22cc75c80a25ab1dd75d7ca25a2257803f208688071ddc",
+        "SOURCE.md": "4f82511a97fa9361287e9b50a879688fe33bce9fe27ae1c5d29c2e07ab199dbb",
+        "LICENSE.txt": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+      },
+      "runtimeInStudio": false,
+      "embeddedTools": false
+    },
+    {
+      "slug": "creatordocs-revisor-segmentos-fita",
+      "kind": "agent",
+      "title": "Revisor de segmentos de fita em movimento",
+      "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/Trail.yaml#L337-L366",
+      "author": "Roforge / Roblox Creator Documentation Contributors",
+      "license": "CC-BY-4.0",
+      "sourceRevision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+      "licenseUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/LICENSE",
+      "licenseSha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "reference": {
+        "path": "content/en-us/reference/engine/classes/Trail.yaml",
+        "range": [
+          337,
+          366
+        ],
+        "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/Trail.yaml#L337-L366",
+        "primaryUrl": "https://create.roblox.com/docs/reference/engine/classes/Trail/MinLength",
+        "sha256": "ab793ac5eec5ddb20b1a08e4cdbd599e1a7d30146794c3064d2a37542ef161d9",
+        "blobSha1": "213ed53916415280b846eb5e589356a4ee2a60a6",
+        "fragmentSha256": "5a3d17f0369256536da18754b5c5c30dcd074ef76890f4e73b35c9c44f0204bd"
+      },
+      "references": [
+        {
+          "path": "content/en-us/reference/engine/classes/Trail.yaml",
+          "range": [
+            337,
+            366
+          ],
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/Trail.yaml#L337-L366",
+          "primaryUrl": "https://create.roblox.com/docs/reference/engine/classes/Trail/MinLength",
+          "sha256": "ab793ac5eec5ddb20b1a08e4cdbd599e1a7d30146794c3064d2a37542ef161d9",
+          "blobSha1": "213ed53916415280b846eb5e589356a4ee2a60a6",
+          "fragmentSha256": "5a3d17f0369256536da18754b5c5c30dcd074ef76890f4e73b35c9c44f0204bd"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/Trail.yaml",
+          "range": [
+            186,
+            217
+          ],
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/Trail.yaml#L186-L217",
+          "primaryUrl": "https://create.roblox.com/docs/reference/engine/classes/Trail/Lifetime",
+          "sha256": "ab793ac5eec5ddb20b1a08e4cdbd599e1a7d30146794c3064d2a37542ef161d9",
+          "blobSha1": "213ed53916415280b846eb5e589356a4ee2a60a6",
+          "fragmentSha256": "d58eb3878f9635b637f64b12cc081999f778f0fcd58c5792ac9de02e4b268b4e"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/Trail.yaml",
+          "range": [
+            312,
+            336
+          ],
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/Trail.yaml#L312-L336",
+          "primaryUrl": "https://create.roblox.com/docs/reference/engine/classes/Trail/MaxLength",
+          "sha256": "ab793ac5eec5ddb20b1a08e4cdbd599e1a7d30146794c3064d2a37542ef161d9",
+          "blobSha1": "213ed53916415280b846eb5e589356a4ee2a60a6",
+          "fragmentSha256": "0c0b2a11021b7548919fb42e9b609cca85eea7ad3542b437b6cafe2bcc1be26c"
+        }
+      ],
+      "markers": [
+        "MinLength",
+        "Lifetime",
+        "MaxLength",
+        "0,12 e 0,18"
+      ],
+      "differentFrom": {
+        "creatordocs-revisor-particulas-plataforma": "O perfil de partículas não verifica a movimentação dos dois extremos de uma fita contínua.",
+        "claudeblox-vfx-ambientais-revisao": "O parecer ambiental não separa limiar geométrico de expiração individual de segmentos.",
+        "gatekeeper-revisor-contato-transicoes": "Aqui o critério é a amostragem do rastro visual, não o contato do personagem durante uma transição."
+      },
+      "lexicalDedup": {
+        "metric": "jaccard-word-4grams-ptbr",
+        "inventoryAgentsChecked": 99,
+        "nearest": [
+          {
+            "slug": "roagent-revisor-contextos-edicao-sessao",
+            "score": 0.003454
+          },
+          {
+            "slug": "fog-revisor-versoes-places",
+            "score": 0.002963
+          },
+          {
+            "slug": "yamazaki-revisor-aparencia-interativa",
+            "score": 0.0
+          }
+        ]
+      },
+      "files": {
+        "AGENT.md": "7182ef32a05357e1116cdd5aeb80efde426288ba44630f3ad64ec3eedb7f9438",
+        "SOURCE.md": "d1c8449f5bc9a96c253cf9ec4db434d6a976473ab1f45f89c3d84843dc433282",
+        "LICENSE.txt": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+      },
+      "runtimeInStudio": false,
+      "embeddedTools": false
+    },
+    {
+      "slug": "creatordocs-revisor-deslocamento-soldado",
+      "kind": "agent",
+      "title": "Revisor de reposicionamento de adereços soldados",
+      "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/WeldConstraint.yaml#L11-L47",
+      "author": "Roforge / Roblox Creator Documentation Contributors",
+      "license": "CC-BY-4.0",
+      "sourceRevision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+      "licenseUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/LICENSE",
+      "licenseSha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "reference": {
+        "path": "content/en-us/reference/engine/classes/WeldConstraint.yaml",
+        "range": [
+          11,
+          47
+        ],
+        "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/WeldConstraint.yaml#L11-L47",
+        "primaryUrl": "https://create.roblox.com/docs/reference/engine/classes/WeldConstraint",
+        "sha256": "344f634a90c8e7d414d6b5bf448e4c86b2d3d2124285d4fad99a5c4cddcd2b8c",
+        "blobSha1": "341c11de7e479bffa5b6e1d6c901c1143c3e1186",
+        "fragmentSha256": "e745384a67319e3e7dd9a360ff46b9fb72bec6a7d81b4036e48b2285d1ff0fe9"
+      },
+      "references": [
+        {
+          "path": "content/en-us/reference/engine/classes/WeldConstraint.yaml",
+          "range": [
+            11,
+            47
+          ],
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/WeldConstraint.yaml#L11-L47",
+          "primaryUrl": "https://create.roblox.com/docs/reference/engine/classes/WeldConstraint",
+          "sha256": "344f634a90c8e7d414d6b5bf448e4c86b2d3d2124285d4fad99a5c4cddcd2b8c",
+          "blobSha1": "341c11de7e479bffa5b6e1d6c901c1143c3e1186",
+          "fragmentSha256": "e745384a67319e3e7dd9a360ff46b9fb72bec6a7d81b4036e48b2285d1ff0fe9"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/WeldConstraint.yaml",
+          "range": [
+            55,
+            91
+          ],
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/WeldConstraint.yaml#L55-L91",
+          "primaryUrl": "https://create.roblox.com/docs/reference/engine/classes/WeldConstraint/Active",
+          "sha256": "344f634a90c8e7d414d6b5bf448e4c86b2d3d2124285d4fad99a5c4cddcd2b8c",
+          "blobSha1": "341c11de7e479bffa5b6e1d6c901c1143c3e1186",
+          "fragmentSha256": "d40aefbb4b8256d71f71ea92e38db642442b31266268cbafec1346c3153b79b7"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/WeldConstraint.yaml",
+          "range": [
+            92,
+            116
+          ],
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/WeldConstraint.yaml#L92-L116",
+          "primaryUrl": "https://create.roblox.com/docs/reference/engine/classes/WeldConstraint/Enabled",
+          "sha256": "344f634a90c8e7d414d6b5bf448e4c86b2d3d2124285d4fad99a5c4cddcd2b8c",
+          "blobSha1": "341c11de7e479bffa5b6e1d6c901c1143c3e1186",
+          "fragmentSha256": "ce39a8f16fe21fee747fdee8991606afae461a3882f7be7b6f72e03ac8c28a9c"
+        }
+      ],
+      "markers": [
+        "Position",
+        "CFrame",
+        "14 e 12",
+        "14 e 16"
+      ],
+      "differentFrom": {
+        "creatordocs-revisor-pivo-modelo": "O pivô muda a referência de um modelo; este parecer verifica como duas peças ligadas responderam à mutação de uma propriedade.",
+        "creatordocs-revisor-dobradica-referencial": "Uma dobradiça permite rotação relativa; aqui o controle é o deslocamento sob vínculo rígido.",
+        "creatordocs-revisor-osso-pose-mundial": "Poses locais de um esqueleto não informam que operação reposicionou um par de peças rígidas."
+      },
+      "lexicalDedup": {
+        "metric": "jaccard-word-4grams-ptbr",
+        "inventoryAgentsChecked": 99,
+        "nearest": [
+          {
+            "slug": "rgblox-revisor-entrega-cues-sonoros",
+            "score": 0.002994
+          },
+          {
+            "slug": "yamazaki-revisor-aparencia-interativa",
+            "score": 0.0
+          },
+          {
+            "slug": "toilanguyen-game-technical-director",
+            "score": 0.0
+          }
+        ]
+      },
+      "files": {
+        "AGENT.md": "7dafc2f02252f91378cc241456a1a44ce7a472c2d01a7ebf5a96905f16496981",
+        "SOURCE.md": "9888a170090fae2183f3a93807f5b54ab2d2cd03084e59e9b6f92bc4c2d12b0c",
+        "LICENSE.txt": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+      },
+      "runtimeInStudio": false,
+      "embeddedTools": false
+    }
+  ],
+  "exclusions": [
+    "Grade de inventário UIGridLayout excluída: a medição da quebra já tem skill no catálogo.",
+    "Medições e exemplos numéricos são comparações editoriais controladas, não representam ensaio no Studio."
+  ]
+}

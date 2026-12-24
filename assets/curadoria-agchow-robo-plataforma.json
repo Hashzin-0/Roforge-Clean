@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "source": {
+    "author": "AGChow",
+    "repo": "https://github.com/AGChow/3D-Godot-Robot-Platformer-Character",
+    "revision": "fecf5b23e825cabedb9a6c9872d03ee57b5fdd61",
+    "modelUrl": "https://github.com/AGChow/3D-Godot-Robot-Platformer-Character/blob/fecf5b23e825cabedb9a6c9872d03ee57b5fdd61/3DGodotRobot.glb",
+    "sourceGlb": {
+      "bytes": 1385260,
+      "sha256": "8b98cd5d21899f361a7738bb4aabba9f2801c19fa66573eea960734c955f40f4"
+    },
+    "license": "CC0-1.0",
+    "licenseEvidence": "https://github.com/AGChow/3D-Godot-Robot-Platformer-Character/blob/fecf5b23e825cabedb9a6c9872d03ee57b5fdd61/LICENSE",
+    "upstreamReadme": "https://github.com/AGChow/3D-Godot-Robot-Platformer-Character/blob/fecf5b23e825cabedb9a6c9872d03ee57b5fdd61/README.md",
+    "sourceLicense": {
+      "bytes": 7048,
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+    }
+  },
+  "item": {
+    "slug": "agchow-robo-acrobata-de-plataforma",
+    "category": "animations",
+    "description": "Uma família de movimento, não quatro itens. FBX de rig genérico, não clipes de R6/R15.",
+    "validation": {
+      "WallJump": {
+        "bones": 25,
+        "roots": [
+          "spine"
+        ],
+        "triangles": 2640,
+        "maxWeights": 1,
+        "badVertices": 0,
+        "vertices": 1364,
+        "meshParts": 1,
+        "textured": false,
+        "frames": 7,
+        "fps": 24,
+        "durationSeconds": 0.25,
+        "transitionChecks": 7,
+        "normalizedMotionExcursion": 0.5744095,
+        "maxNormalizedSurfaceError": 1.37e-06
+      },
+      "LongJump": {
+        "bones": 25,
+        "roots": [
+          "spine"
+        ],
+        "triangles": 2640,
+        "maxWeights": 1,
+        "badVertices": 0,
+        "vertices": 1364,
+        "meshParts": 1,
+        "textured": false,
+        "frames": 51,
+        "fps": 24,
+        "durationSeconds": 2.0833333333333335,
+        "transitionChecks": 7,
+        "normalizedMotionExcursion": 0.78919,
+        "maxNormalizedSurfaceError": 5.7e-07
+      },
+      "Emote1": {
+        "bones": 25,
+        "roots": [
+          "spine"
+        ],
+        "triangles": 2640,
+        "maxWeights": 1,
+        "badVertices": 0,
+        "vertices": 1364,
+        "meshParts": 1,
+        "textured": false,
+        "frames": 45,
+        "fps": 24,
+        "durationSeconds": 1.8333333333333333,
+        "transitionChecks": 7,
+        "normalizedMotionExcursion": 0.5661268,
+        "maxNormalizedSurfaceError": 1.89e-06
+      },
+      "Emote2": {
+        "bones": 25,
+        "roots": [
+          "spine"
+        ],
+        "triangles": 2640,
+        "maxWeights": 1,
+        "badVertices": 0,
+        "vertices": 1364,
+        "meshParts": 1,
+        "textured": false,
+        "frames": 59,
+        "fps": 24,
+        "durationSeconds": 2.4166666666666665,
+        "transitionChecks": 7,
+        "normalizedMotionExcursion": 0.2336142,
+        "maxNormalizedSurfaceError": 1.89e-06
+      }
+    },
+    "validationMethod": "Comparação bidirecional de superfícies deformadas em sete quadros por ação, relativa à diagonal do personagem; verificação de ossos, pesos, triângulos, alcance temporal e ausência de texturas.",
+    "studioTested": false,
+    "fileLicense": "CC0-1.0 — esqueleto e curvas de AGChow, do GLB documentado. Malha neutra interna, criada para esta adaptação e distribuída sob a mesma CC0. Sem malhas, texturas ou logotipos originais.",
+    "assets": {
+      "LEIA-ME.txt": {
+        "bytes": 1851,
+        "sha256": "3053076335ab874e208861c53518c5da85cd0712b5b83aa01dce3c2c9453c5c8"
+      },
+      "LICENSE.txt": {
+        "bytes": 7048,
+        "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+      },
+      "WallJump.fbx": {
+        "bytes": 275148,
+        "sha256": "61291e307fbfb3ae1e899fda94b51134c7841d9af264a5754205042153cafd21"
+      },
+      "LongJump.fbx": {
+        "bytes": 354076,
+        "sha256": "74774b4859d43d19f63139bdb05edf4614bbdf61a760dd49a9629695ef4a5494"
+      },
+      "Emote1.fbx": {
+        "bytes": 345548,
+        "sha256": "198c8aacc561809595a89717c0a89eea8db415b1373737891ff992cfb6e3b4d0"
+      },
+      "Emote2.fbx": {
+        "bytes": 362380,
+        "sha256": "393abfc00637325804810d9ecc52d9a8981a806ec264b8c4d604b48c5b6badd8"
+      }
+    },
+    "download": {
+      "url": "/assets/files/agchow-robo-plataforma-cc0/agchow-quatro-takes.zip",
+      "bytes": 463601,
+      "sha256": "203fce1c91a1498039e1142a39c2fdaae305d7cf2fdb62fa00ff80858c58a85e"
+    },
+    "preview": {
+      "url": "/assets/files/agchow-robo-plataforma-cc0/quatro-takes.png",
+      "bytes": 103090,
+      "sha256": "e9408304bcd4001aeee19b23cab2a42aa2aa92dc7ef4f3f94c39a7e4e4bdde25"
+    }
+  }
+}

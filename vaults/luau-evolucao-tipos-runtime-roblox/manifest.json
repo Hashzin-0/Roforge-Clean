@@ -1,0 +1,199 @@
+{
+  "slug": "luau-evolucao-tipos-runtime-roblox",
+  "title": "Luau: evolução da linguagem e do runtime (2022–2026)",
+  "author": "Equipe Luau (Roblox Corporation; créditos por nota)",
+  "license": "MIT",
+  "licenseEvidence": "https://github.com/luau-lang/site/blob/a7e2295add83030279627dfbc8ed7c1c2bbd1bd6/LICENSE.md",
+  "sourceCommit": "a7e2295add83030279627dfbc8ed7c1c2bbd1bd6",
+  "sourceTree": "https://github.com/luau-lang/site/tree/a7e2295add83030279627dfbc8ed7c1c2bbd1bd6/src/content/news",
+  "notice": "Coleção de artigos técnicos da equipe Luau sobre tipagem, sintaxe e mudanças do runtime entre 2022 e 2026. Complementa os manuais fixos, não é uma nova cópia do manual básico. Os recursos descritos podem chegar ao Studio em momentos diferentes.",
+  "evidenceOfScope": "https://github.com/luau-lang/site/blob/a7e2295add83030279627dfbc8ed7c1c2bbd1bd6/LICENSE.md",
+  "sourceNoteCount": 7,
+  "documentFileCount": 9,
+  "accessoryFiles": 3,
+  "fileCount": 10,
+  "totalBytes": 79337,
+  "isTextOnly": true,
+  "draftVerificationZipSha256": "6aa1ae0c2d8c875889ab716208c04008acc8d86b697ee7cbeeafbbcad7c927b5",
+  "draftVerificationZipBytes": 35184,
+  "notes": [
+    {
+      "path": "01 Fundamentos de tipagem e expressões/2022-10-31-luau-semantic-subtyping.md",
+      "section": "01 Fundamentos de tipagem e expressões",
+      "title": "Semantic Subtyping in Luau",
+      "author": "Equipe Luau (Roblox Corporation; créditos por nota)",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/luau-lang/site/blob/a7e2295add83030279627dfbc8ed7c1c2bbd1bd6/LICENSE.md",
+      "sourceUrl": "https://github.com/luau-lang/site/blob/a7e2295add83030279627dfbc8ed7c1c2bbd1bd6/src/content/news/2022-10-31-luau-semantic-subtyping.md",
+      "sourceCommit": "a7e2295add83030279627dfbc8ed7c1c2bbd1bd6",
+      "sourceBlobGitSha": "dfb83e3f8f671d2fb3b2edb8cb5227afc3152bd1",
+      "sourceSha256": "8943932cdb17ff801b6f5ca62dbd8f009146de9a1ef9d5ef249cef7ba67b9c77",
+      "sha256": "66c4e66cb604be01aceb30c59f4c8d9c725a35bbf0985020290a787d2ca428ae",
+      "bytes": 18647,
+      "contentKind": "official-language-engineering-notes",
+      "language": "en",
+      "navigationalEdits": {
+        "exemplos preservados como texto": 10
+      },
+      "originalMetadata": {
+        "date": "2022-10-31"
+      },
+      "referencesDeclared": [],
+      "creditedAuthor": "Alan Jeffrey",
+      "originalOrigin": "official-language-engineering-notes"
+    },
+    {
+      "path": "01 Fundamentos de tipagem e expressões/2023-02-02-luau-string-interpolation.md",
+      "section": "01 Fundamentos de tipagem e expressões",
+      "title": "String Interpolation",
+      "author": "Equipe Luau (Roblox Corporation; créditos por nota)",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/luau-lang/site/blob/a7e2295add83030279627dfbc8ed7c1c2bbd1bd6/LICENSE.md",
+      "sourceUrl": "https://github.com/luau-lang/site/blob/a7e2295add83030279627dfbc8ed7c1c2bbd1bd6/src/content/news/2023-02-02-luau-string-interpolation.md",
+      "sourceCommit": "a7e2295add83030279627dfbc8ed7c1c2bbd1bd6",
+      "sourceBlobGitSha": "a53f97a949b3aa6b3b6cb20afd78e3ef2922bd4b",
+      "sourceSha256": "576ca79dbe7dd57d0fd913244b77ca771d82a7741f56b43bfac44cdd65c6f334",
+      "sha256": "3072bb15a9db47ada8216113afe3b7b1e44758d24d6c2449f11b276301fbda97",
+      "bytes": 1845,
+      "contentKind": "official-language-engineering-notes",
+      "language": "en",
+      "navigationalEdits": {
+        "exemplos preservados como texto": 2,
+        "links fora do recorte convertidos em texto": 1
+      },
+      "originalMetadata": {
+        "date": "2023-02-02"
+      },
+      "referencesDeclared": [],
+      "creditedAuthor": null,
+      "originalOrigin": "official-language-engineering-notes"
+    },
+    {
+      "path": "02 Evolução da linguagem/2023-11-01-luau-recap-october-2023.md",
+      "section": "02 Evolução da linguagem",
+      "title": "Recap: October 2023",
+      "author": "Equipe Luau (Roblox Corporation; créditos por nota)",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/luau-lang/site/blob/a7e2295add83030279627dfbc8ed7c1c2bbd1bd6/LICENSE.md",
+      "sourceUrl": "https://github.com/luau-lang/site/blob/a7e2295add83030279627dfbc8ed7c1c2bbd1bd6/src/content/news/2023-11-01-luau-recap-october-2023.md",
+      "sourceCommit": "a7e2295add83030279627dfbc8ed7c1c2bbd1bd6",
+      "sourceBlobGitSha": "1304114597614830e4861a1e7f6d9f04c1f2ca06",
+      "sourceSha256": "dec2b92a3bc5a85280b7eac99dfed86649797f06f23d2fb7c474aacba881c51c",
+      "sha256": "ba702a62c861e7ecbfa6e927d90b46929ece5e10d427255bd7a1ad26b82b4669",
+      "bytes": 9424,
+      "contentKind": "official-language-engineering-notes",
+      "language": "en",
+      "navigationalEdits": {
+        "exemplos preservados como texto": 7
+      },
+      "originalMetadata": {
+        "date": "2023-11-01"
+      },
+      "referencesDeclared": [],
+      "creditedAuthor": null,
+      "originalOrigin": "official-language-engineering-notes"
+    },
+    {
+      "path": "02 Evolução da linguagem/2024-07-23-luau-recap-july-2024.md",
+      "section": "02 Evolução da linguagem",
+      "title": "Recap: July 2024",
+      "author": "Equipe Luau (Roblox Corporation; créditos por nota)",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/luau-lang/site/blob/a7e2295add83030279627dfbc8ed7c1c2bbd1bd6/LICENSE.md",
+      "sourceUrl": "https://github.com/luau-lang/site/blob/a7e2295add83030279627dfbc8ed7c1c2bbd1bd6/src/content/news/2024-07-23-luau-recap-july-2024.md",
+      "sourceCommit": "a7e2295add83030279627dfbc8ed7c1c2bbd1bd6",
+      "sourceBlobGitSha": "f42aaedb525e2728ef2d96b3161283f3a488016f",
+      "sourceSha256": "dc8c843a27bbb8eedc175ad288880785b9a2c92d22e219c598c66edde96a8a05",
+      "sha256": "572d73e8220a25261e0ee104fa7fe81d015f29265aa244d5bf0a373f7d362f37",
+      "bytes": 10586,
+      "contentKind": "official-language-engineering-notes",
+      "language": "en",
+      "navigationalEdits": {
+        "exemplos preservados como texto": 7,
+        "embeds omitidos": 1
+      },
+      "originalMetadata": {
+        "date": "2024-07-23"
+      },
+      "referencesDeclared": [],
+      "creditedAuthor": null,
+      "originalOrigin": "official-language-engineering-notes"
+    },
+    {
+      "path": "02 Evolução da linguagem/2026-12-18-luau-recap-language-2026.md",
+      "section": "02 Evolução da linguagem",
+      "title": "Luau Recap for 2026: Language",
+      "author": "Equipe Luau (Roblox Corporation; créditos por nota)",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/luau-lang/site/blob/a7e2295add83030279627dfbc8ed7c1c2bbd1bd6/LICENSE.md",
+      "sourceUrl": "https://github.com/luau-lang/site/blob/a7e2295add83030279627dfbc8ed7c1c2bbd1bd6/src/content/news/2026-12-18-luau-recap-language-2026.md",
+      "sourceCommit": "a7e2295add83030279627dfbc8ed7c1c2bbd1bd6",
+      "sourceBlobGitSha": "44a6fe96d2d92f9a87e0d06086845d74c2917738",
+      "sourceSha256": "e126a7dc3988120674befde446db8e050c5970d8a7d0a4272fa05780274648d5",
+      "sha256": "0cb53e502f1f77e075ac853ed8c29474269479e1a7a959d10251e818c8a72dab",
+      "bytes": 7794,
+      "contentKind": "official-language-engineering-notes",
+      "language": "en",
+      "navigationalEdits": {
+        "exemplos preservados como texto": 4,
+        "links internos resolvidos": 1
+      },
+      "originalMetadata": {
+        "date": "2026-12-18"
+      },
+      "referencesDeclared": [],
+      "creditedAuthor": null,
+      "originalOrigin": "official-language-engineering-notes"
+    },
+    {
+      "path": "03 Evolução do runtime/2025-12-19-luau-recap-runtime-2025.md",
+      "section": "03 Evolução do runtime",
+      "title": "Luau Recap for 2025: Runtime",
+      "author": "Equipe Luau (Roblox Corporation; créditos por nota)",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/luau-lang/site/blob/a7e2295add83030279627dfbc8ed7c1c2bbd1bd6/LICENSE.md",
+      "sourceUrl": "https://github.com/luau-lang/site/blob/a7e2295add83030279627dfbc8ed7c1c2bbd1bd6/src/content/news/2025-12-19-luau-recap-runtime-2025.md",
+      "sourceCommit": "a7e2295add83030279627dfbc8ed7c1c2bbd1bd6",
+      "sourceBlobGitSha": "001e7ce61f76d23dfdca57a5baf66d088bce699b",
+      "sourceSha256": "5bb8eeeea3ce0bc66fbded7ab232454bc4780af54acde7cab98ee5abc1e7da60",
+      "sha256": "3ce41cb13bdafce5e1ea1399e0578c576dedc6830a9eed02ecef3e640d1d5331",
+      "bytes": 13719,
+      "contentKind": "official-language-engineering-notes",
+      "language": "en",
+      "navigationalEdits": {
+        "exemplos preservados como texto": 6
+      },
+      "originalMetadata": {
+        "date": "2025-12-19"
+      },
+      "referencesDeclared": [],
+      "creditedAuthor": null,
+      "originalOrigin": "official-language-engineering-notes"
+    },
+    {
+      "path": "03 Evolução do runtime/2026-12-18-luau-recap-runtime-2026.md",
+      "section": "03 Evolução do runtime",
+      "title": "Luau Recap for 2026: Runtime",
+      "author": "Equipe Luau (Roblox Corporation; créditos por nota)",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/luau-lang/site/blob/a7e2295add83030279627dfbc8ed7c1c2bbd1bd6/LICENSE.md",
+      "sourceUrl": "https://github.com/luau-lang/site/blob/a7e2295add83030279627dfbc8ed7c1c2bbd1bd6/src/content/news/2026-12-18-luau-recap-runtime-2026.md",
+      "sourceCommit": "a7e2295add83030279627dfbc8ed7c1c2bbd1bd6",
+      "sourceBlobGitSha": "2672fb0efe7c4d0d8109a3885e146f3ff6012773",
+      "sourceSha256": "badd421a1bdae539976b766c8365f316736a0670b4771dd4a8c07ea0371375e5",
+      "sha256": "9e846324f711e83cf3db8bdb4224f306b7896a987111cf6d9b84e6add7fa2c1e",
+      "bytes": 9978,
+      "contentKind": "official-language-engineering-notes",
+      "language": "en",
+      "navigationalEdits": {
+        "links internos resolvidos": 2
+      },
+      "originalMetadata": {
+        "date": "2026-12-18"
+      },
+      "referencesDeclared": [],
+      "creditedAuthor": null,
+      "originalOrigin": "official-language-engineering-notes"
+    }
+  ]
+}

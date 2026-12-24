@@ -1,0 +1,24 @@
+{
+  "schemaVersion": "1.0",
+  "name": "roblox-beam-curva-painel-giratorio",
+  "displayName": "Corrigir o arco de luz de um painel giratório Roblox",
+  "version": "1.0.0",
+  "description": "Diagnostique a curvatura de Beam em estações 3D Roblox, meça os eixos dos Attachments no mundo e comprove o arco depois de girar o painel.",
+  "entrypoint": "SKILL.md",
+  "license": "MIT",
+  "compatibility": [
+    "Roblox Studio"
+  ],
+  "tags": [
+    "roblox",
+    "beam",
+    "attachment",
+    "ui-3d",
+    "cenografia",
+    "qa"
+  ],
+  "references": [
+    "SOURCE.md",
+    "references/curated-references.json"
+  ]
+}

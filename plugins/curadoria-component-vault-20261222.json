@@ -1,0 +1,66 @@
+[
+  {
+    "slug": "platinumstar-component-vault",
+    "revision": "de1880d8efdbdc64ae0c8645e70ee6952a14ecc5",
+    "xmlSha256": "65fd71e7486caba86ae0e2561b32286c8c6ded060f49b92468b440556edbe640",
+    "rojoXmlSha256": "83930280220ed90609052bed7be85a3f60a1cf2cdd91a85b93de259fd494ce8e",
+    "artifactSource": "https://github.com/platinumstar523-ops/roblox-component-vault/releases/tag/v0.1.1",
+    "pinnedSourceUrl": "https://github.com/platinumstar523-ops/roblox-component-vault/blob/de1880d8efdbdc64ae0c8645e70ee6952a14ecc5/src/init.server.luau",
+    "rights": [
+      {
+        "component": "platinumstar523-ops/roblox-component-vault",
+        "revision": "de1880d8efdbdc64ae0c8645e70ee6952a14ecc5",
+        "source": "https://github.com/platinumstar523-ops/roblox-component-vault/blob/de1880d8efdbdc64ae0c8645e70ee6952a14ecc5/LICENSE",
+        "license": "MIT",
+        "notice": "LICENSE.txt",
+        "noticeSha256": "089ad117ab8b1bf704aace4cbab78025732789dcf0846d27857c6e4b014b4b43",
+        "files": [
+          "ComponentVault.rbxmx"
+        ]
+      }
+    ],
+    "sourceHashes": [
+      {
+        "path": "src/init.server.luau",
+        "sha256": "2f3e20e23a36ed531f43fc05dd095bb8c98ed26407cfd48995b5333868413039",
+        "companionRawSha256": "02486b1e877174231c5e37105fce26d78343447a6fca3e5a45101c1e86d6fcf0"
+      },
+      {
+        "path": "src/components/Rebuilder.luau",
+        "sha256": "5210e0a5da9666e0c77d637fd816fc91d0953a429f174629078fa756622dd1f3",
+        "companionRawSha256": "6462d7ba3a9b77b31ff2da340b4ea476e0b181dbb77ba4fecc6077c0f87d1c75"
+      },
+      {
+        "path": "src/components/Serializer.luau",
+        "sha256": "3e8632d4e23014118805131cf1e990c5d4832bd805238798231d752067f7d107",
+        "companionRawSha256": "2c193c2574688408214bb2d31b05f8861a1da8a71f637a2c9d0192426f9541b7"
+      },
+      {
+        "path": "src/storage/LibraryStore.luau",
+        "sha256": "e1222216566039f41af28d04412b418834bf08f118b94ad3451a323782424a28",
+        "companionRawSha256": "66e577ec56a36badc4d0f6b5f7a1f4241d8415c100ef89d1cdccde49bd996cbe"
+      },
+      {
+        "path": "src/ui/MainWidget.luau",
+        "sha256": "c0cf787ead537670896525ae35a71ab971ccb2ddf23ec54948c329715149d74a",
+        "companionRawSha256": "b968a3b8fdd3b0328f0661ac8c4e66f52f2f7818b6d01fb326c464374aa6c619"
+      },
+      {
+        "path": "src/ui/PreviewRenderer.luau",
+        "sha256": "98ed2813c40b1e22805154cea47cabd2259a102528d1d9a58b23567e96f5af52",
+        "companionRawSha256": "4f9d7f5a27ee7a98b97018f74784877b0d6d4835b310412aa2e5c8c453cde332"
+      },
+      {
+        "path": "src/updates/UpdateChecker.luau",
+        "sha256": "4ef7265d2238bfb2518d645f528241dede0e6d7bcce4e62fb1277cca2a9991d0",
+        "companionRawSha256": "e5b92fe8e7953358545bebcf9bfc81c68714311795bb75c99205d85353c7a3df"
+      }
+    ],
+    "includedZipContents": [
+      "ComponentVault.rbxmx",
+      "LICENSE.txt",
+      "ORIGEM.txt"
+    ],
+    "inspectedLines": 2474
+  }
+]

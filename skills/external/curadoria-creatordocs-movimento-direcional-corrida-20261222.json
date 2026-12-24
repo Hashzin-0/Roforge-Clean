@@ -1,0 +1,292 @@
+{
+  "schemaVersion": 1,
+  "catalogProfiles": [
+    {
+      "slug": "creatordocs-movimento-base-horizontal-camera-analogico",
+      "kind": "skill",
+      "title": "Andar na direção da câmera sem salto de eixo ou aceleração diagonal no Roblox",
+      "description": "Escolha uma base horizontal estável para câmera quase vertical, preservando o meio curso analógico e limitando a diagonal.",
+      "tags": [
+        "roblox-studio",
+        "locomocao",
+        "camera",
+        "entrada-analogica",
+        "movimento-direcional"
+      ],
+      "category": "Produção Roblox Studio",
+      "license": "CC-BY-4.0",
+      "author": "Roforge / Roblox Creator Documentation Contributors",
+      "authorUrl": "https://github.com/Roblox/creator-docs",
+      "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/datatypes/CFrame.yaml#L667-L676",
+      "curatedMarkdown": true,
+      "sourceRevision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+      "references": [
+        {
+          "path": "content/en-us/reference/engine/datatypes/CFrame.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "4072e169026bf8ac505f765257c82e42c93a128d",
+          "sha256": "100ec30751497736245f2935bb9c453e751e6b70221e1c01fcbecae2d2280065",
+          "lineStart": 667,
+          "lineEnd": 676,
+          "sectionSha256": "5b8d60ffdbe53cc0c8de0690187a3ebe0dfecb4f38a3b7f12cd903df6cc7efa9",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/datatypes/CFrame.yaml#L667-L676",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/datatypes/CFrame"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/Humanoid.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "38977b3e53076d16ff5ec7e5263c1cd88a475f3d",
+          "sha256": "096836895d5f9017ef1ca97354b17ec2e513e1d6fd2afed236f44b3774a302e2",
+          "lineStart": 2263,
+          "lineEnd": 2275,
+          "sectionSha256": "2f323e506d3726678dcd48d0d13f569369bc0900b19040f8fdcbf86635ede9a8",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/Humanoid.yaml#L2263-L2275",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/Humanoid"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/Humanoid.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "38977b3e53076d16ff5ec7e5263c1cd88a475f3d",
+          "sha256": "096836895d5f9017ef1ca97354b17ec2e513e1d6fd2afed236f44b3774a302e2",
+          "lineStart": 2281,
+          "lineEnd": 2286,
+          "sectionSha256": "bcd9d8d2abe94b156092b8d7111f138f585aac078fa318671f24283d1d6bd9de",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/Humanoid.yaml#L2281-L2286",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/Humanoid"
+        },
+        {
+          "path": "content/en-us/input/input-action-system.md",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "4e78467773c9b275e31d1296fce40451f0895d56",
+          "sha256": "8b6399e4a8ec501a3bcd0ac747881a04ec21e752c685054911ec2702f5786060",
+          "lineStart": 217,
+          "lineEnd": 224,
+          "sectionSha256": "9523f27a1f2f4f12886a6cd2cb392499d0c78aa009dbb8e0fe6de70bee307be1",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/input/input-action-system.md#L217-L224",
+          "officialUrl": "https://create.roblox.com/docs/input/input-action-system"
+        },
+        {
+          "path": "content/en-us/input/input-action-system.md",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "4e78467773c9b275e31d1296fce40451f0895d56",
+          "sha256": "8b6399e4a8ec501a3bcd0ac747881a04ec21e752c685054911ec2702f5786060",
+          "lineStart": 273,
+          "lineEnd": 274,
+          "sectionSha256": "555b3eb20dd95c08f796b8cbf5020f374c782df2be83915b62389be759c0d830",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/input/input-action-system.md#L273-L274",
+          "officialUrl": "https://create.roblox.com/docs/input/input-action-system"
+        },
+        {
+          "path": "content/en-us/input/input-action-system.md",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "4e78467773c9b275e31d1296fce40451f0895d56",
+          "sha256": "8b6399e4a8ec501a3bcd0ac747881a04ec21e752c685054911ec2702f5786060",
+          "lineStart": 385,
+          "lineEnd": 385,
+          "sectionSha256": "1bb06feca660f75e21a34f2b1d9782bbe2b48fde390d8afaa45df4ecadca4d9a",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/input/input-action-system.md#L385-L385",
+          "officialUrl": "https://create.roblox.com/docs/input/input-action-system"
+        },
+        {
+          "path": "content/en-us/input/input-action-system.md",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "4e78467773c9b275e31d1296fce40451f0895d56",
+          "sha256": "8b6399e4a8ec501a3bcd0ac747881a04ec21e752c685054911ec2702f5786060",
+          "lineStart": 677,
+          "lineEnd": 679,
+          "sectionSha256": "52dc577e914c1460d4073960e5659b8370e6e4a6823ada2bd1b0783711b51865",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/input/input-action-system.md#L677-L679",
+          "officialUrl": "https://create.roblox.com/docs/input/input-action-system"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/Humanoid.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "38977b3e53076d16ff5ec7e5263c1cd88a475f3d",
+          "sha256": "096836895d5f9017ef1ca97354b17ec2e513e1d6fd2afed236f44b3774a302e2",
+          "lineStart": 778,
+          "lineEnd": 787,
+          "sectionSha256": "b074a9b680d1e199bfe92a4e10077508bfdea0556f5af2e3a7114c10a0a92b72",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/Humanoid.yaml#L778-L787",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/Humanoid"
+        }
+      ],
+      "rightsNoticeUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/README.md#licenses",
+      "licenseUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/LICENSE",
+      "licenseSha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "differentFrom": {
+        "creatordocs-ux-foco-direcional-reflow-grade-coluna": "Move a seleção em UI; esta bancada transforma um vetor contínuo em direção de avatar no mundo.",
+        "roblox-blender-passada-costura-velocidade": "Inspeciona escorregamento do pé e costura da animação. Aqui o que se testa é a entrada antes de tocar qualquer clipe.",
+        "creatordocs-animator-prioridade-peso-por-junta": "Mantém locomoção enquanto disputa juntas de animação; esta skill trata direção e velocidade pretendida da entrada."
+      },
+      "markers": [
+        "base horizontal",
+        "quase vertical",
+        "não normalize",
+        "uma única conversão",
+        "0,3; 0,4"
+      ],
+      "executedInStudio": false,
+      "dedup": {
+        "method": "Inventário por título e descrição e corpos locais disponíveis; comparação textual Jaccard de sequências contíguas de 4 palavras, seguida de revisão de escopo.",
+        "skill": 176,
+        "agent": 134,
+        "ownCompared": 20,
+        "legacyProfiles": 28,
+        "nearest": [
+          {
+            "slug": "creatordocs-revisor-deslocamento-soldado",
+            "score": 0.001225
+          },
+          {
+            "slug": "matter084-ordem-de-portais",
+            "score": 0.001205
+          },
+          {
+            "slug": "creatordocs-revisor-chuva-fundos-luz-local-baixo",
+            "score": 0.000981
+          }
+        ]
+      },
+      "files": {
+        "LICENSE.txt": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+        "SKILL.md": "09df0483a77d07e8f38589474e9b9f261f04fd8b9bcfa1c99c470c98480fbf03",
+        "SOURCE.md": "de4f504c8ddc754024d3999d54aa8d5696d19ee4b4048c963ed45eefbf359f6c"
+      }
+    },
+    {
+      "slug": "creatordocs-revisor-corrida-comando-deslocamento",
+      "kind": "agent",
+      "title": "Revisor de corrida: comando aceito não é deslocamento no Roblox",
+      "description": "Confronte botão de sprint, direção e velocidade pretendida com a distância medida, incluindo meia entrada, parede e soltura.",
+      "tags": [
+        "roblox-studio",
+        "locomocao",
+        "corrida",
+        "controle",
+        "telemetria-local"
+      ],
+      "category": "Produção Roblox Studio",
+      "license": "CC-BY-4.0",
+      "author": "Roforge / Roblox Creator Documentation Contributors",
+      "authorUrl": "https://github.com/Roblox/creator-docs",
+      "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/input/input-action-system.md#L217-L224",
+      "curatedMarkdown": true,
+      "sourceRevision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+      "references": [
+        {
+          "path": "content/en-us/input/input-action-system.md",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "4e78467773c9b275e31d1296fce40451f0895d56",
+          "sha256": "8b6399e4a8ec501a3bcd0ac747881a04ec21e752c685054911ec2702f5786060",
+          "lineStart": 217,
+          "lineEnd": 224,
+          "sectionSha256": "9523f27a1f2f4f12886a6cd2cb392499d0c78aa009dbb8e0fe6de70bee307be1",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/input/input-action-system.md#L217-L224",
+          "officialUrl": "https://create.roblox.com/docs/input/input-action-system"
+        },
+        {
+          "path": "content/en-us/input/input-action-system.md",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "4e78467773c9b275e31d1296fce40451f0895d56",
+          "sha256": "8b6399e4a8ec501a3bcd0ac747881a04ec21e752c685054911ec2702f5786060",
+          "lineStart": 379,
+          "lineEnd": 379,
+          "sectionSha256": "aca542fd88cedf5b6d89b44d2b663ed954572888500e8d9d24bda5b2b6ad1f12",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/input/input-action-system.md#L379-L379",
+          "officialUrl": "https://create.roblox.com/docs/input/input-action-system"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/Humanoid.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "38977b3e53076d16ff5ec7e5263c1cd88a475f3d",
+          "sha256": "096836895d5f9017ef1ca97354b17ec2e513e1d6fd2afed236f44b3774a302e2",
+          "lineStart": 778,
+          "lineEnd": 787,
+          "sectionSha256": "b074a9b680d1e199bfe92a4e10077508bfdea0556f5af2e3a7114c10a0a92b72",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/Humanoid.yaml#L778-L787",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/Humanoid"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/Humanoid.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "38977b3e53076d16ff5ec7e5263c1cd88a475f3d",
+          "sha256": "096836895d5f9017ef1ca97354b17ec2e513e1d6fd2afed236f44b3774a302e2",
+          "lineStart": 1199,
+          "lineEnd": 1212,
+          "sectionSha256": "8294579408de4c688b7b668d07c7f0918cca9de75320a93a6813b6a566ca6fb7",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/Humanoid.yaml#L1199-L1212",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/Humanoid"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/Humanoid.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "38977b3e53076d16ff5ec7e5263c1cd88a475f3d",
+          "sha256": "096836895d5f9017ef1ca97354b17ec2e513e1d6fd2afed236f44b3774a302e2",
+          "lineStart": 1997,
+          "lineEnd": 2004,
+          "sectionSha256": "b23dac6c59f0af4c0973b93ab92b937731cec54ca2ef25fa5a8f1c5f161cc149",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/Humanoid.yaml#L1997-L2004",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/Humanoid"
+        },
+        {
+          "path": "content/en-us/reference/engine/classes/BasePart.yaml",
+          "revision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+          "blob": "bb506c1de4df5cedc6fd641070cefbf236f3c548",
+          "sha256": "db65bde126508eb6291759400824f72836c2070b7609cc44145556d5d1bcc15d",
+          "lineStart": 170,
+          "lineEnd": 181,
+          "sectionSha256": "d0b090457b86e4db15908f4d4ab3bf2f4bfb531a12da2f0c7b0a85baa9b669f4",
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/BasePart.yaml#L170-L181",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/BasePart"
+        }
+      ],
+      "rightsNoticeUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/README.md#licenses",
+      "licenseUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/LICENSE",
+      "licenseSha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "differentFrom": {
+        "gatekeeper-revisor-contato-transicoes": "Compara contato em rampas ou degraus. Nesta revisão mantém-se o trecho plano para isolar sprint e bloqueio de progresso.",
+        "open-game-moving-platform": "Trata transferência de velocidade entre plataformas. A bancada usa piso parado e exclui plataformas para não misturar referenciais.",
+        "open-game-ghost-line": "Reproduz um fantasma de corrida; aqui se distinguem intenção, aceitação e avanço medido do avatar atual.",
+        "creatordocs-r6-r15-bancada-poses-limite": "Compara intenção de poses em R6/R15; este agente independe do desenho da passada e usa deslocamento observado."
+      },
+      "markers": [
+        "pedido, aceitação e avanço",
+        "GetMoveVelocity",
+        "AssemblyLinearVelocity",
+        "mesmo ponto de referência",
+        "não comprova avanço"
+      ],
+      "executedInStudio": false,
+      "dedup": {
+        "method": "Inventário por título e descrição e corpos locais disponíveis; comparação textual Jaccard de sequências contíguas de 4 palavras, seguida de revisão de escopo.",
+        "skill": 176,
+        "agent": 134,
+        "ownCompared": 20,
+        "legacyProfiles": 28,
+        "nearest": [
+          {
+            "slug": "arcade-revisor-hipotese-diversao",
+            "score": 0.001477
+          },
+          {
+            "slug": "roblox-grade-pecas-modulares-encaixes",
+            "score": 0.001253
+          },
+          {
+            "slug": "creatordocs-revisor-vfx-overdraw-por-enquadramento",
+            "score": 0.00122
+          }
+        ]
+      },
+      "files": {
+        "AGENT.md": "883435909c6ccb2fd39ba285b494dafcd9405610229880508040aa924ce0d016",
+        "LICENSE.txt": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+        "SOURCE.md": "b42d2490501bde15c9a4c9ce9efa1c3cfdc493dbe846a6a9ff244bf97cb732b5"
+      }
+    }
+  ],
+  "newConceptualSkills": 1,
+  "newConceptualAgents": 1,
+  "assetsCreated": 0,
+  "note": "Uma skill e um agente textuais para locomoção Roblox, sem clipe, asset ou execução no Studio."
+}

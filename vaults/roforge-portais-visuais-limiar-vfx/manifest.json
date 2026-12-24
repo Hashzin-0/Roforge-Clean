@@ -1,0 +1,104 @@
+{
+  "slug": "roforge-portais-visuais-limiar-vfx",
+  "title": "Portais de cenário: limiar, atlas e confirmação",
+  "author": "Roforge",
+  "license": "CC-BY-4.0",
+  "licenseEvidence": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/LICENSE",
+  "licenseSha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+  "sourceCommit": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+  "sourceTree": "https://github.com/Roblox/creator-docs/tree/09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+  "notes": [
+    {
+      "path": "01 Arte e montagem/Proporcao do miolo e moldura.md",
+      "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/enums/SurfaceGuiSizingMode.yaml#L16-L28",
+      "sourceCommit": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+      "author": "Roforge",
+      "license": "CC-BY-4.0",
+      "references": [
+        {
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/enums/SurfaceGuiSizingMode.yaml#L16-L28",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/enums/SurfaceGuiSizingMode",
+          "path": "content/en-us/reference/engine/enums/SurfaceGuiSizingMode.yaml",
+          "fromLine": 16,
+          "toLine": 28,
+          "sha256": "9b1cb569e1e22fdec41d058191054e196da28c50461e6cffc6f0be0b863f192a",
+          "sectionSha256": "9c06234afd949de4f70261416ebb5ff6f77d3750ddef36922e8b4d1e8195cb1e"
+        },
+        {
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/UIAspectRatioConstraint.yaml#L36-L46",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/UIAspectRatioConstraint",
+          "path": "content/en-us/reference/engine/classes/UIAspectRatioConstraint.yaml",
+          "fromLine": 36,
+          "toLine": 46,
+          "sha256": "f9da05c95d1c36e3a83afa238c0d8926e0941e3e0745a7982e14706c0231521a",
+          "sectionSha256": "ca15ee01dbe1bada0308be82f8a1e8e16b1c0e8b8db7eb73a65ab5d2a6b32140"
+        }
+      ],
+      "sha256": "eda7baf4f2b924e89a39d3bceb31803f2f8a0c3265b2ec8d3219648a71e4739a"
+    },
+    {
+      "path": "01 Arte e montagem/Conferir atlas sem deformar os quadros.md",
+      "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/UIAspectRatioConstraint.yaml#L57-L93",
+      "sourceCommit": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+      "author": "Roforge",
+      "license": "CC-BY-4.0",
+      "references": [
+        {
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/UIAspectRatioConstraint.yaml#L57-L93",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/UIAspectRatioConstraint",
+          "path": "content/en-us/reference/engine/classes/UIAspectRatioConstraint.yaml",
+          "fromLine": 57,
+          "toLine": 93,
+          "sha256": "f9da05c95d1c36e3a83afa238c0d8926e0941e3e0745a7982e14706c0231521a",
+          "sectionSha256": "221d77ab86ffb4d95a9f18ce9420d0fb38252696e97beff4165dbfb41a8d589c"
+        },
+        {
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/SurfaceGuiBase.yaml#L62-L89",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/SurfaceGuiBase",
+          "path": "content/en-us/reference/engine/classes/SurfaceGuiBase.yaml",
+          "fromLine": 62,
+          "toLine": 89,
+          "sha256": "7c76b8ca6e4daf85d67a976643f27f56d887fd5e841fe99ed3eb947397438b90",
+          "sectionSha256": "0ccfea6a69346741ef7d62df58dff91e2f5d69801b74a55acce775237afcb4ab"
+        }
+      ],
+      "sha256": "eb9f9b559d382550f8e947f7a42d20b6a0fb3ff8fa13e8d8840112a04fdca853"
+    },
+    {
+      "path": "02 Entrega/Ensaio de retorno visual no limiar.md",
+      "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/ProximityPrompt.yaml#L582-L610",
+      "sourceCommit": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+      "author": "Roforge",
+      "license": "CC-BY-4.0",
+      "references": [
+        {
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/ProximityPrompt.yaml#L582-L610",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/ProximityPrompt",
+          "path": "content/en-us/reference/engine/classes/ProximityPrompt.yaml",
+          "fromLine": 582,
+          "toLine": 610,
+          "sha256": "09c62ad4ba5cb22a8e8bbf23d6bc4e632a0a4221652e52d1a025788c46208fe0",
+          "sectionSha256": "47ea8f3f5974ce7779a0b7f82cc80d752df3f21d50f26ab79ecb151cce96a5d4"
+        },
+        {
+          "sourceUrl": "https://github.com/Roblox/creator-docs/blob/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/BasePart.yaml#L3377-L3395",
+          "officialUrl": "https://create.roblox.com/docs/reference/engine/classes/BasePart",
+          "path": "content/en-us/reference/engine/classes/BasePart.yaml",
+          "fromLine": 3377,
+          "toLine": 3395,
+          "sha256": "db65bde126508eb6291759400824f72836c2070b7609cc44145556d5d1bcc15d",
+          "sectionSha256": "38d172476b338edcb7c397cc4a2ababd612a12582cfc54c8a0cf2db6d5e80639"
+        }
+      ],
+      "sha256": "b6e968df73b25a62e892745a35ee37b61eaa9b8da903cff4e0b57a1f08eb6420"
+    }
+  ],
+  "sourceNoteCount": 3,
+  "documentFileCount": 5,
+  "accessoryFiles": 3,
+  "fileCount": 6,
+  "totalBytes": 25976,
+  "isTextOnly": true,
+  "draftVerificationZipSha256": "fa19703fc8fcf40065d74f1465142468ef9bf47074832d01096fa14b677378be",
+  "executedInStudio": false
+}

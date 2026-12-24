@@ -1,0 +1,208 @@
+{
+  "category": "ux",
+  "slug": "rof-feedback-av-meta-e-leitura-pausada",
+  "states": [
+    {
+      "kind": "marco",
+      "status": "MARCO ATINGIDO",
+      "caption": "2 de 4 marcos",
+      "body": "Dois segmentos completos. Faltam 2.",
+      "event": "progress-threshold-verified",
+      "fact": "Avançar do último valor verificado para um novo marco previsto pela meta. Atualização de contador dentro do mesmo segmento, hidratação inicial ou render repetido não toca.",
+      "identity": "goalId + revision + crossedMilestone; se vários marcos chegam juntos, emita só o maior uma vez",
+      "free": "Contador explícito e segmentos preenchidos em número visível; sem escala pulsando por cálculo inválido.",
+      "mutePriority": "curta celebração apenas ao cruzar marco; não use como tick de XP ocorrendo em cada atualização."
+    },
+    {
+      "kind": "leitura-pausada",
+      "status": "LEITURA PAUSADA",
+      "caption": "Último valor: 2 de 4",
+      "body": "Os dados não estão atualizando.",
+      "event": "progress-source-paused",
+      "fact": "Mudança confirmada de fonte operante para atualização pausada; não trate como progresso zerado ou como resultado de uma ação do jogador.",
+      "identity": "goalId + outageEpisode; repetição da mesma consulta não deve disparar o aviso novamente",
+      "free": "Ícone de pausa + texto + último valor verificado preservado. Ao restabelecer, retire a pausa sem tocar novamente o marco já conhecido.",
+      "mutePriority": "o aviso orienta melhor do que uma celebração atrasada; se o estado é pausado, não enfileirar celebração sem evidência nova."
+    }
+  ],
+  "integration": {
+    "eventOwnsVisual": true,
+    "matchSameEventForAudio": true,
+    "modelInteractive": false,
+    "autoPlay": false,
+    "displayFirst": "Texto e geometria no mesmo momento lógico em que o fato é aceito; sem esperar duração do áudio ou animação.",
+    "mixNotes": "Valores por pista são pontos de partida; o toque de foco é mais baixo, o marco tem 170 ms de ataque na medição do arquivo. Use margem, teste em fone e celular e não atrase o rótulo para compensar. Nenhum ganho foi aplicado ao original.",
+    "sourceUnavailable": "Se o acessório sonoro ainda não pode tocar, descarte o som desse evento. Não atrase visual nem toque cue antigo depois.",
+    "muted": "Com volume de feedback desativado, rótulo, geometria e números têm o mesmo significado.",
+    "reduceMotion": "Contorno, ícone e texto fixos. O modelo já é estático; não há tremor, pulso ou tween embutido.",
+    "transport": "Ouça só no seu ensaio futuro; use AudioPlayer e saída não espacial, ou a configuração de UI da sua experiência. Não confunda reprodução local com mudança de estado de servidor."
+  },
+  "visual": {
+    "author": "Roforge",
+    "assistedDrawing": true,
+    "license": "CC0-1.0",
+    "pngs": [
+      {
+        "path": "sinal-marco.png",
+        "sha256": "6fbc3e6b17c9f86da5a9e867aa33866843fdc9ca22190734e85c2b81552ba46e"
+      },
+      {
+        "path": "sinal-leitura-pausada.png",
+        "sha256": "c227d1d3cd0dab69f3e49859d1d4f6565b64453e439ecca1571f9f6bcaa2e2d1"
+      }
+    ],
+    "modelSha256": "00111eec63efeb9b48ebeb573eed7703ca4fe0d2d29ec2a3b27458c1bbdbc713",
+    "instances": 53
+  },
+  "audio": [
+    {
+      "originalTitle": "Chime_LevelUp.mp3",
+      "sha256": "1b4db5e1be23d25cc5ce427bfcd2660e450dd60a2d5a7c811e269cac033faf4b",
+      "source": "https://opengameart.org/content/chimey-ui-sounds",
+      "author": "MouseBYTE",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "officialMedia": "https://opengameart.org/sites/default/files/mousebyte_chimeyui.7z",
+      "pageSHA256": "aae0861bbbd51dc11d3c62edde9196ab4dd9cfc0486aa93de7d1ddf80fcdcb50",
+      "archiveSHA256": "6272bac49c8f3e9aa251a8c9e974a2e7f5756119657d0414197baeb129b0c549",
+      "mediaVariant": "Arquivo MP3 integral original, extraído do pacote 7z do autor sem recodificar.",
+      "listedDurationSeconds": null,
+      "durationMs": 1828.571,
+      "channels": 2,
+      "sampleRate": 44100,
+      "bytes": 74465,
+      "duration": 1.8035,
+      "pcm16kSha256": "0792447e5284988466e2eb27d7a03e217c08ac845c0742385c321a5eb4904d08",
+      "nearest": [
+        {
+          "similarity": 0.79123,
+          "slug": "oculus-sfx-cavalo"
+        },
+        {
+          "similarity": 0.73432,
+          "slug": "oculus-sfx-ogro-risada"
+        },
+        {
+          "similarity": 0.6209,
+          "slug": "oga-objetos-civis-gongo"
+        },
+        {
+          "similarity": 0.61941,
+          "slug": "fantasia-interface-sfx-estado-temporario"
+        }
+      ],
+      "nearestWaveNormalizedChecked": {
+        "new-mha-confirm": 0.03941,
+        "new-finix-focus": 0.5846,
+        "new-plaster-alert": 0.02017
+      },
+      "suggestedInitialVolume": 0.28,
+      "audioFile": "som-marco.mp3",
+      "event": "progress-threshold-verified",
+      "role": "marco",
+      "timingOffline": {
+        "decodedDurationMs": 1780.0,
+        "firstRmsWindowMs": 170,
+        "prominentRmsWindowMs": 170,
+        "peakSampleDbfs": -4.49,
+        "pcm48kSHA256": "48320c89fa310bae797227a5d85d888c81fa040fc629e992fef3a661513d17d9"
+      }
+    },
+    {
+      "originalTitle": "Bell Chime Alert",
+      "sha256": "572a2b2de2082c0c5d495f5dc0a8378b7f78341c94b8af9b806659a7b1517e5f",
+      "source": "https://freesound.org/people/plasterbrain/sounds/419493/",
+      "author": "plasterbrain",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "officialMedia": "https://cdn.freesound.org/previews/419/419493_4284968-hq.mp3",
+      "pageSHA256": "1f928c30be43538f768924242e62cea04fb648093c6a54ec328ebc392eb1be27",
+      "archiveSHA256": null,
+      "mediaVariant": "MP3 HQ público da página do autor, duração integral validada com tolerância para padding do codec; não é o master restrito à conta.",
+      "listedDurationSeconds": 0.666644,
+      "durationMs": 705.306,
+      "channels": 2,
+      "sampleRate": 44100,
+      "bytes": 17850,
+      "duration": 0.68025,
+      "pcm16kSha256": "093618c23073188b1e05988573e20d1de3285cd66704f947312e8331323b3c00",
+      "nearest": [
+        {
+          "similarity": 0.74846,
+          "slug": "foley-multifonte-risada-curta"
+        },
+        {
+          "similarity": 0.6798,
+          "slug": "wyzowl-sfx-digital-signal-drop"
+        },
+        {
+          "similarity": 0.60866,
+          "slug": "wyzowl-sfx-writing-eraser"
+        },
+        {
+          "similarity": 0.58526,
+          "slug": "oga-objetos-civis-sinais-bicicleta"
+        }
+      ],
+      "nearestWaveNormalizedChecked": {
+        "new-mha-confirm": 0.0731,
+        "new-finix-focus": 0.04829,
+        "new-mouse-progress": 0.02017
+      },
+      "suggestedInitialVolume": 0.65,
+      "audioFile": "som-leitura-pausada.mp3",
+      "event": "progress-source-paused",
+      "role": "leitura-pausada",
+      "timingOffline": {
+        "decodedDurationMs": 666.646,
+        "firstRmsWindowMs": 0,
+        "prominentRmsWindowMs": 5,
+        "peakSampleDbfs": -15.76,
+        "pcm48kSHA256": "793dd096bff04292b7188e005e23e9d8b5fdf2b1bc4ec9c675c4cfbb5954f397"
+      }
+    }
+  ],
+  "referenceDocs": [
+    "https://create.roblox.com/docs/production/publishing/accessibility",
+    "https://create.roblox.com/docs/reference/engine/classes/GuiService",
+    "https://create.roblox.com/docs/reference/engine/classes/GuiObject",
+    "https://create.roblox.com/docs/audio/assets",
+    "https://create.roblox.com/docs/audio/objects"
+  ],
+  "robloxUpload": false,
+  "studioPlaytest": false,
+  "eventTests": "No ensaio, carregue o painel com 2/4, suba para 3/4, pause a fonte e reabra; nunca zerar por falha nem repetir os sons ao redesenhar. Se a pausa chegou com o dado anterior somente, permaneça no último valor. Não confunda a fonte voltar com o jogador avançar.",
+  "source": "https://opengameart.org/content/chimey-ui-sounds",
+  "license": "CC0-1.0",
+  "zip": "/assets/files/feedback-av-meta-pausa/rof-feedback-av-meta-e-leitura-pausada.zip",
+  "preview": "/assets/files/feedback-av-meta-pausa/rof-feedback-av-meta-e-leitura-pausada.webp",
+  "archiveBytes": 97118,
+  "archiveSha256": "53f0b246bea303490f682279632f0424bf825b7f0777f6b5e1daeeeb6fdc86b1",
+  "previewSha256": "3e843283ad283fcc1338c42807f8247f47236a9df28460de0128ae9c161f4c88",
+  "members": {
+    "Painel-Feedback.rbxmx": "00111eec63efeb9b48ebeb573eed7703ca4fe0d2d29ec2a3b27458c1bbdbc713",
+    "som-marco.mp3": "1b4db5e1be23d25cc5ce427bfcd2660e450dd60a2d5a7c811e269cac033faf4b",
+    "sinal-marco.png": "6fbc3e6b17c9f86da5a9e867aa33866843fdc9ca22190734e85c2b81552ba46e",
+    "som-leitura-pausada.mp3": "572a2b2de2082c0c5d495f5dc0a8378b7f78341c94b8af9b806659a7b1517e5f",
+    "sinal-leitura-pausada.png": "c227d1d3cd0dab69f3e49859d1d4f6565b64453e439ecca1571f9f6bcaa2e2d1",
+    "CREDITOS.txt": "79576c231218217a48bc94020585668dc05c384219ea0fecb7758d6ca182bdd6",
+    "LICENCA-CC0.txt": "5537d4d10b76b81b6e8dfd8b644480a4b1efa332fbb0cdb61126c5be781ef7b4",
+    "Plano-de-eventos.json": "c019a5c9c90c9e4eec591c519615a3bdb319094e1f2cd0445968f5fe370af217",
+    "LEIA-ME.txt": "506f91e85e9e83b86f06e6a6ff49053509e8d0b5753f5a6f7e5e553d26f66f70"
+  },
+  "otherFeedback": {
+    "comparedUIUXVFXRows": 378,
+    "priorInventory": "Interface antiga: HTML silencioso, resposta de inventário; novos kits: ScreenGui editável, navegação e quadro de metas, novos quatro sons.",
+    "exclusions": "Não conta dois PNGs, duas pistas, formas, o ScreenGui ou as variações como famílias separadas; um kit por problema."
+  },
+  "dedup": {
+    "baseline": "f11ddf404bba429e6b7e14b951d8bb4665baf964",
+    "sfxCatalogRows": 277,
+    "historyTitlesDecoded": 204,
+    "otherUXAudioDecoded": 1,
+    "historyFilesDecoded": 260,
+    "method": "Fonte, evento e tomada conferidos no catálogo; confronto de SHA-256 dos originais, PCM mono a 16 kHz, envelope RMS em 45 janelas e bandas de energia espectral. Só compara os arquivos recuperados; nenhum arquivo foi executado.",
+    "studio": "MP3 mono ou estéreo <=48 kHz, decodificação integral, API e integridade verificadas. Sem AssetId, upload ou playtest.",
+    "waveform": "Correlação normalizada em +/- deslocamento nas 5 janelas de maior energia (0,2 a 0,525 segundos de áudio) só para vizinhos com mídia local e amostras novas. Para curadoria de tomadas, não prova ausência de remix."
+  }
+}

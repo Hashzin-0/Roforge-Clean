@@ -1,0 +1,348 @@
+{
+  "verification": {
+    "baseline": "79349284e778dd00b2d8f6a2040a17f71055f331",
+    "sfxCatalogRows": 277,
+    "historyTitlesDecoded": 204,
+    "otherUXAudioDecoded": 1,
+    "historyFilesDecoded": 260,
+    "method": "Fonte, evento e tomada conferidos no catálogo; confronto de SHA-256 dos originais, PCM mono a 16 kHz, envelope RMS em 45 janelas e bandas de energia espectral. Só compara os arquivos recuperados; nenhum arquivo foi executado.",
+    "studio": "MP3 mono ou estéreo <=48 kHz, decodificação integral, API e integridade verificadas. Sem AssetId, upload ou playtest.",
+    "waveform": "Correlação normalizada em +/- deslocamento nas 5 janelas de maior energia (0,2 a 0,525 segundos de áudio) só para vizinhos com mídia local e amostras novas. Para curadoria de tomadas, não prova ausência de remix."
+  },
+  "items": [
+    {
+      "slug": "ambiente-sombrio-agua-sumidouro",
+      "title": "Água descendo a um sumidouro",
+      "author": "hinchinbrook",
+      "authorUrl": "https://freesound.org/people/hinchinbrook/",
+      "source": "https://freesound.org/people/hinchinbrook/sounds/552485/",
+      "sourceMedia": "https://cdn.freesound.org/previews/552/552485_9847211-hq.mp3",
+      "sourceFileType": "WAV",
+      "sourceOriginalTitle": "Water Flowing into Underground Sinkhole",
+      "pageSha256": "9e105749f5ace8a98a74f072d4b1a5b19bcfff95f2fc5db60e5e7936321a9aa9",
+      "sha256": "95aab8a6ea2f85bcf77bf81ba0ff5ed65bc313ad99226afb41e09cfd908f52f9",
+      "usage": "Fluxo forte que muda de timbre onde o riacho some nas rochas. Use na entrada de uma galeria inundada, não como pingos esparsos no teto.",
+      "notes": "Localize a tomada na boca do sumidouro; para um corredor distante, teste atenuação em vez de empilhar reverb no grave já registrado.",
+      "tag": "caverna de calcário",
+      "path": "/assets/files/ambiente-sombrio-gravacoes/ambiente-sombrio-agua-sumidouro.mp3",
+      "format": "MP3",
+      "kind": "sfx",
+      "mediaVariant": "MP3 HQ disponibilizado na página, duração integral aferida, sem edição local; não é o master de download autenticado.",
+      "authorDeclaredNoAI": null,
+      "recording": "captação de campo pelo autor segundo a ficha",
+      "durationListed": 22.8333,
+      "encodedDuration": 22.872,
+      "bytes": 450144,
+      "frequency": 48000,
+      "channels": 2,
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "diagnostics": {
+        "first250msDbfs": -43.717,
+        "last250msDbfs": -44.309,
+        "absolutePeakDbfs": -29.6,
+        "decodedSeconds": 22.83333,
+        "method": "Medição objetiva num PCM estéreo 24kHz. Primeiro e último 250 ms apenas indicam se o nível nas bordas muda; não certifica a emenda.",
+        "loopCertified": false
+      },
+      "duration": 22.849,
+      "pcm16kSha256": "4f5fb28ab7b12754768d5005fe109be6e69fef15c464047617e9c0735c856bc5",
+      "nearest": [
+        {
+          "similarity": 0.92669,
+          "slug": "ambiente-sombrio-brasas-chiado"
+        },
+        {
+          "similarity": 0.72293,
+          "slug": "foley-registros-lago-lava"
+        },
+        {
+          "similarity": 0.72205,
+          "slug": "oga-audio-chuva-janela"
+        },
+        {
+          "similarity": 0.7147,
+          "slug": "oga-audio-lareira-lenha"
+        }
+      ],
+      "nearestWaveNormalizedChecked": {
+        "foley-registros-lago-lava": 0.21561,
+        "new-ambiente-sombrio-fresta-assobiando": 0.20795,
+        "new-ambiente-sombrio-brasas-chiado": 0.28219,
+        "new-ambiente-sombrio-mata-brasileira": 0.02965,
+        "new-ambiente-sombrio-roda-madeira": 0.18613
+      }
+    },
+    {
+      "slug": "ambiente-sombrio-fresta-assobiando",
+      "title": "Vento agudo pela fresta de uma porta",
+      "author": "RavenWolfProds",
+      "authorUrl": "https://freesound.org/people/RavenWolfProds/",
+      "source": "https://freesound.org/people/RavenWolfProds/sounds/503677/",
+      "sourceMedia": "https://cdn.freesound.org/previews/503/503677_9619518-hq.mp3",
+      "sourceFileType": "WAV",
+      "sourceOriginalTitle": "Drafty door cracks - whistling wind",
+      "pageSha256": "0b3cfea7e82b7dc3273791beaed6ccd4c44ffe5bcd5d8624122a3d5686eac6a4",
+      "sha256": "095c19dba0d444d5bd973bfb2afb927d431b9c29c5dbdaea47c136517521993d",
+      "usage": "Assobio de vento passando pela borda de uma porta. Útil num abrigo fechado ou num corredor abandonado; diferente do leito genérico de vento externo.",
+      "notes": "Monte o emissor no batente. O assobio fica presente só perto da fresta, não compete com a floresta inteira.",
+      "tag": "porta de abrigo",
+      "path": "/assets/files/ambiente-sombrio-gravacoes/ambiente-sombrio-fresta-assobiando.mp3",
+      "format": "MP3",
+      "kind": "sfx",
+      "mediaVariant": "MP3 HQ disponibilizado na página, duração integral aferida, sem edição local; não é o master de download autenticado.",
+      "authorDeclaredNoAI": null,
+      "recording": "captação de campo pelo autor segundo a ficha",
+      "durationListed": 26.0034,
+      "encodedDuration": 26.044082,
+      "bytes": 599049,
+      "frequency": 44100,
+      "channels": 2,
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "diagnostics": {
+        "first250msDbfs": -60.972,
+        "last250msDbfs": -55.944,
+        "absolutePeakDbfs": -16.788,
+        "decodedSeconds": 26.00346,
+        "method": "Medição objetiva num PCM estéreo 24kHz. Primeiro e último 250 ms apenas indicam se o nível nas bordas muda; não certifica a emenda.",
+        "loopCertified": false
+      },
+      "duration": 26.0190625,
+      "pcm16kSha256": "9b8545e10040d080a50c23d4ef072f219cbdcfc4aeef9edf820317276ab62ef9",
+      "nearest": [
+        {
+          "similarity": 0.79635,
+          "slug": "oga-audio-chuva-janela"
+        },
+        {
+          "similarity": 0.76606,
+          "slug": "ambiente-sombrio-brasas-chiado"
+        },
+        {
+          "similarity": 0.74213,
+          "slug": "foley-registros-lago-lava"
+        },
+        {
+          "similarity": 0.73998,
+          "slug": "ambiente-sombrio-roda-madeira"
+        }
+      ],
+      "nearestWaveNormalizedChecked": {
+        "foley-registros-lago-lava": 0.39119,
+        "new-ambiente-sombrio-agua-sumidouro": 0.20795,
+        "new-ambiente-sombrio-brasas-chiado": 0.11532,
+        "new-ambiente-sombrio-mata-brasileira": 0.08646,
+        "new-ambiente-sombrio-roda-madeira": 0.1149
+      }
+    },
+    {
+      "slug": "ambiente-sombrio-brasas-chiado",
+      "title": "Chiado de brasas de pinho e azevinho",
+      "author": "surrey_film",
+      "authorUrl": "https://freesound.org/people/surrey_film/",
+      "source": "https://freesound.org/people/surrey_film/sounds/86342/",
+      "sourceMedia": "https://cdn.freesound.org/previews/86/86342_1328296-hq.mp3",
+      "sourceFileType": "AIFF",
+      "sourceOriginalTitle": "Bonfire CU with hiss.aif",
+      "pageSha256": "d191cbbabe35609911c49a4c6bbe8c52f0e9f4fae53ead4852ed5ac0ed17bec1",
+      "sha256": "783a003c2ed17cb090f241ecca559ef7d8e43765d52cc72cb58923d7a7db3c7d",
+      "usage": "Registro próximo da fogueira: o chiado das brasas tem presença junto dos estalos. Combina com um acampamento sombrio, não com um impacto.",
+      "notes": "Localize junto às brasas; reduza o ganho em comparação com o leito do bosque, escutando a soma no alto-falante do celular.",
+      "tag": "fogueira de bosque",
+      "path": "/assets/files/ambiente-sombrio-gravacoes/ambiente-sombrio-brasas-chiado.mp3",
+      "format": "MP3",
+      "kind": "sfx",
+      "mediaVariant": "MP3 HQ disponibilizado na página, duração integral aferida, sem edição local; não é o master de download autenticado.",
+      "authorDeclaredNoAI": null,
+      "recording": "captação de campo pelo autor segundo a ficha",
+      "durationListed": 23.2017,
+      "encodedDuration": 23.232,
+      "bytes": 579648,
+      "frequency": 48000,
+      "channels": 2,
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "diagnostics": {
+        "first250msDbfs": -58.646,
+        "last250msDbfs": -59.109,
+        "absolutePeakDbfs": -22.416,
+        "decodedSeconds": 23.20167,
+        "method": "Medição objetiva num PCM estéreo 24kHz. Primeiro e último 250 ms apenas indicam se o nível nas bordas muda; não certifica a emenda.",
+        "loopCertified": false
+      },
+      "duration": 23.209,
+      "pcm16kSha256": "fad513f64f5ad1b7c1eefbfee0544ae26142808b19b9432f1c1a429ed728c66e",
+      "nearest": [
+        {
+          "similarity": 0.92669,
+          "slug": "ambiente-sombrio-agua-sumidouro"
+        },
+        {
+          "similarity": 0.78785,
+          "slug": "oga-audio-chuva-janela"
+        },
+        {
+          "similarity": 0.76606,
+          "slug": "ambiente-sombrio-fresta-assobiando"
+        },
+        {
+          "similarity": 0.73935,
+          "slug": "foley-registros-lago-lava"
+        }
+      ],
+      "nearestWaveNormalizedChecked": {
+        "foley-registros-lago-lava": 0.16327,
+        "new-ambiente-sombrio-agua-sumidouro": 0.28219,
+        "new-ambiente-sombrio-fresta-assobiando": 0.11532,
+        "new-ambiente-sombrio-mata-brasileira": 0.07131,
+        "new-ambiente-sombrio-roda-madeira": 0.16149
+      }
+    },
+    {
+      "slug": "ambiente-sombrio-mata-brasileira",
+      "title": "Fauna noturna na vegetação fechada do Brasil",
+      "author": "Mrthenoronha",
+      "authorUrl": "https://freesound.org/people/Mrthenoronha/",
+      "source": "https://freesound.org/people/Mrthenoronha/sounds/370864/",
+      "sourceMedia": "https://cdn.freesound.org/previews/370/370864_2402876-hq.mp3",
+      "sourceFileType": "WAV",
+      "sourceOriginalTitle": "Field-recording at night at Brazil Thick vegetation.wav",
+      "pageSha256": "3f4dd0bc70f0fae7b3a1fdd57b1565125520c98d17b3ec8d9ecbc9536bddbd4f",
+      "sha256": "2af52848520cd5a4f33895aeb8c48e433cbe1ec76384aedbdbb8963e20dd8f51",
+      "usage": "Coro de sapos, grilos e outros animais da vegetação, em vez de um grilo solto. Fundo para uma trilha úmida ou várzea sob a névoa.",
+      "notes": "Use como leito mais amplo da zona. Não replique o mesmo estéreo em vários pontos ao mesmo tempo.",
+      "tag": "mata à noite",
+      "path": "/assets/files/ambiente-sombrio-gravacoes/ambiente-sombrio-mata-brasileira.mp3",
+      "format": "MP3",
+      "kind": "sfx",
+      "mediaVariant": "MP3 HQ disponibilizado na página, duração integral aferida, sem edição local; não é o master de download autenticado.",
+      "authorDeclaredNoAI": null,
+      "recording": "captação de campo pelo autor segundo a ficha",
+      "durationListed": 20.736,
+      "encodedDuration": 20.767347,
+      "bytes": 473453,
+      "frequency": 44100,
+      "channels": 2,
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "diagnostics": {
+        "first250msDbfs": -50.435,
+        "last250msDbfs": -34.308,
+        "absolutePeakDbfs": -16.012,
+        "decodedSeconds": 20.736,
+        "method": "Medição objetiva num PCM estéreo 24kHz. Primeiro e último 250 ms apenas indicam se o nível nas bordas muda; não certifica a emenda.",
+        "loopCertified": false
+      },
+      "duration": 20.7423125,
+      "pcm16kSha256": "b1474c590f7fcee2418c024d339b73c43a997d53888b9795f73962ccdfc12655",
+      "nearest": [
+        {
+          "similarity": 0.7773,
+          "slug": "garsipal-insetos-alienigenas"
+        },
+        {
+          "similarity": 0.76602,
+          "slug": "foley-oficios-transporte-cancela-ferroviaria"
+        },
+        {
+          "similarity": 0.68238,
+          "slug": "bigsoundbank-sfx-talha-corrente"
+        },
+        {
+          "similarity": 0.63683,
+          "slug": "foley-cotidiano-impressora"
+        }
+      ],
+      "nearestWaveNormalizedChecked": {
+        "foley-oficios-transporte-cancela-ferroviaria": 0.11649,
+        "foley-cotidiano-impressora": 0.11727,
+        "new-ambiente-sombrio-agua-sumidouro": 0.02965,
+        "new-ambiente-sombrio-fresta-assobiando": 0.08646,
+        "new-ambiente-sombrio-brasas-chiado": 0.07131,
+        "new-ambiente-sombrio-roda-madeira": 0.06738
+      }
+    },
+    {
+      "slug": "ambiente-sombrio-roda-madeira",
+      "title": "Roda de moinho de madeira em um córrego",
+      "author": "hoshisato",
+      "authorUrl": "https://freesound.org/people/hoshisato/",
+      "source": "https://freesound.org/people/hoshisato/sounds/885975/",
+      "sourceMedia": "https://cdn.freesound.org/previews/885/885975_17756109-hq.mp3",
+      "sourceFileType": "WAV",
+      "sourceOriginalTitle": "Rhythmic Wooden Waterwheel Turning in Stream",
+      "pageSha256": "47f6cf748e744f7bb0bb0d5b9cee35e331adc7edb7530e87a47b90efed78f2fb",
+      "sha256": "c995486b2b178ca4d599018acbd87942112e4d0116c6885103867915f2cabfa3",
+      "usage": "Pás batendo e derramando água com pulsação mecânica. Ambiente de moinho velho, não peça musical nem fluxo isolado de rio.",
+      "notes": "Localize o mecanismo pela roda visível; use ganho separado do eventual fundo de rio. Só repita a sequência ao verificar a emenda.",
+      "tag": "moinho antigo",
+      "path": "/assets/files/ambiente-sombrio-gravacoes/ambiente-sombrio-roda-madeira.mp3",
+      "format": "MP3",
+      "kind": "sfx",
+      "mediaVariant": "MP3 HQ disponibilizado na página, duração integral aferida, sem edição local; não é o master de download autenticado.",
+      "authorDeclaredNoAI": null,
+      "recording": "captação de campo pelo autor segundo a ficha",
+      "durationListed": 30.705,
+      "encodedDuration": 30.744,
+      "bytes": 586704,
+      "frequency": 48000,
+      "channels": 2,
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "diagnostics": {
+        "first250msDbfs": -37.826,
+        "last250msDbfs": -37.38,
+        "absolutePeakDbfs": -21.316,
+        "decodedSeconds": 30.705,
+        "method": "Medição objetiva num PCM estéreo 24kHz. Primeiro e último 250 ms apenas indicam se o nível nas bordas muda; não certifica a emenda.",
+        "loopCertified": false
+      },
+      "duration": 30.721,
+      "pcm16kSha256": "c88758bb5021b3a141195fb3fc3372839fddedf782779ad07b4ce8b8e6d163eb",
+      "nearest": [
+        {
+          "similarity": 0.89229,
+          "slug": "foley-lazer-moedor-cafe"
+        },
+        {
+          "similarity": 0.87183,
+          "slug": "foley-oficios-transporte-prensa-calcados"
+        },
+        {
+          "similarity": 0.86748,
+          "slug": "garsipal-cidade-futurista"
+        },
+        {
+          "similarity": 0.82727,
+          "slug": "bsb-ambiente-interior-casa-contido"
+        }
+      ],
+      "nearestWaveNormalizedChecked": {
+        "foley-lazer-moedor-cafe": 0.12172,
+        "foley-oficios-transporte-prensa-calcados": 0.14361,
+        "bsb-ambiente-interior-casa-contido": 0.14843,
+        "new-ambiente-sombrio-agua-sumidouro": 0.18613,
+        "new-ambiente-sombrio-fresta-assobiando": 0.1149,
+        "new-ambiente-sombrio-brasas-chiado": 0.16149,
+        "new-ambiente-sombrio-mata-brasileira": 0.06738
+      }
+    }
+  ],
+  "schemaVersion": 1,
+  "scope": "Ambientes de fantasia sombria a partir de gravações físicas, inéditos por tomada e papel no cenário.",
+  "historicalSemanticChecks": {
+    "oga-audio-caverna-gotas-vento": "goteira intermitente e vento, não água drenando por rochas",
+    "oga-audio-lareira-lenha": "interior e lenha; aqui captação externa foca no chiado das brasas",
+    "fantasia-interface-sfx-vento-areal": "areal externo; aqui é assobio agudo nas bordas de porta",
+    "nps-sfx-lago-gelo-ressonante": "ressonância do gelo e não som de água escoando"
+  },
+  "roblox": {
+    "uploaded": false,
+    "studioPlaytest": false,
+    "noSoundtrack": true,
+    "noAttackEffects": true,
+    "importDoc": "https://create.roblox.com/docs/audio/assets",
+    "audioModelDoc": "https://create.roblox.com/docs/audio/objects"
+  }
+}

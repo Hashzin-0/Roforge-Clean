@@ -1,0 +1,8 @@
+# Origem e licença
+
+Juan Linietsky, Ariel Manzur e a comunidade Godot (incluindo os tradutores oficiais): atribuição para o manual e para as traduções. O Roforge adaptou o conteúdo em pt-BR com um diagnóstico e uma bancada novos. Não é tradução literal, conselho oficial do motor, pacote de instalação, código ou projeto Godot. Nenhum recurso visual ou exemplo executável do upstream foi incluído.
+
+- [Página na tradução ja](https://docs.godotengine.org/ja/4.5/tutorials/scripting/resources.html) · [original fixado](https://github.com/godotengine/godot-docs/blob/2dde781dae037bfcdc6e540cbc726c3521030255/tutorials/scripting/resources.rst) · blob Git `809c0a79f98563c7b4b67b76b0b3e034663e9652` · 50 entradas localizadas relevantes verificadas nesse arquivo (contagem não representa cobertura da página).
+
+- [Catálogo de tradução ja no mesmo par de versões](https://github.com/godotengine/godot-docs-l10n/blob/2ba6d25aa9e2aea28dd3bc147f02d27828a31462/weblate/ja.po) · blob Git `aa14b7dfa18247bddd0b02514c51072c69998247` · SHA-256 `96bfbacf22d9238a69e33ca6e27d9d215dc22e2e31eb4fada615cbbb36c97c5a`. A revisão da tradução fixa o original por submódulo.
+- [Declaração do manual](https://github.com/godotengine/godot-docs/blob/2dde781dae037bfcdc6e540cbc726c3521030255/README.md#license) e [declaração da tradução](https://github.com/godotengine/godot-docs-l10n/blob/2ba6d25aa9e2aea28dd3bc147f02d27828a31462/README.md#license): [CC BY 3.0 Unported](https://creativecommons.org/licenses/by/3.0/). A licença integral em LICENSE.txt é idêntica nas duas fontes. Não usamos arquivos de referência na pasta classes/.

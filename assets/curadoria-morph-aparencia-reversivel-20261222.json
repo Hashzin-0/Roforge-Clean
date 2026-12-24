@@ -1,0 +1,66 @@
+{
+  "items": [
+    {
+      "slug": "roforge-morph-aparencia-reversivel",
+      "author": "Roforge",
+      "sourceUrl": "https://github.com/Hashzin-0/Roforge",
+      "file": "/assets/files/morph-aparencia-reversivel/roforge-morph-aparencia-reversivel.zip",
+      "preview": "/assets/files/morph-aparencia-reversivel/roforge-morph-aparencia-reversivel.webp",
+      "previewSha256": "3147d256efe9a3be65a02ce0546ea769be401e358d21f9e9ef7b892038226d6a",
+      "bytes": 5447,
+      "sha256": "511f11eb8fa59cd57c48f406a2fa3f7e90cd2a5a061cab084461bd1f9af71486",
+      "members": {
+        "morph-local.rbxmx": "71cd08ee06d3f232f15dd66ae46814525662757eea5fc4d1a06e72e7b3969d7c",
+        "LEIA-ME.md": "0c892058147f6d77181728b2d65e091f640e01d05d1c1b5c3c3e4f5e18dac70c",
+        "CREDITOS.txt": "0d3964a0165dd46f29969f3a8abedef612f6d726d6427207914d1ede44273e2b",
+        "LICENSE.txt": "0663f2b10598bea4e2f676e06e47ca318f8952ba30788b4ae59ae027cf5b18df",
+        "manifesto.json": "e44752c8738711641d44c88f419ec15b66cc8b0dfe58a800f23914fcc42cb611"
+      },
+      "source": {
+        "classes": {
+          "Folder": 2,
+          "HumanoidDescription": 2,
+          "ModuleScript": 1
+        },
+        "compiled": true,
+        "mockCases": [
+          "unknown profile",
+          "R6 colors only",
+          "restore",
+          "R15 opt-in",
+          "preserve independent edit and clothes",
+          "recovery from API error",
+          "missing character"
+        ],
+        "studioTested": false,
+        "title": "Morph reversível de aparência",
+        "author": "Roforge",
+        "sourceUrl": "https://github.com/Hashzin-0/Roforge",
+        "license": "MIT",
+        "licenseSha256": "0663f2b10598bea4e2f676e06e47ca318f8952ba30788b4ae59ae027cf5b18df",
+        "modelSha256": "71cd08ee06d3f232f15dd66ae46814525662757eea5fc4d1a06e72e7b3969d7c",
+        "modelBytes": 8227,
+        "moduleSourceSha256": "00982d6c27679e3525b8fc73c78af2e47f25df10c8da14a01fb352aaec2c3a01",
+        "profileNames": [
+          "Aurora",
+          "Caldeira"
+        ],
+        "externalAssetIds": false,
+        "autoRun": false,
+        "scriptsIncluded": true,
+        "moduleOnly": true,
+        "firstPartyDocs": [
+          "https://create.roblox.com/docs/characters/appearance",
+          "https://create.roblox.com/docs/reference/engine/classes/Humanoid#ApplyDescriptionAsync",
+          "https://create.roblox.com/docs/reference/engine/classes/HumanoidDescription"
+        ]
+      }
+    }
+  ],
+  "duplicateScreening": [
+    "Place1: deslize R6/R15 já publicado, não importado",
+    "Morpher brh55: dois MeshParts de origem/licença individual não demonstrada e Script ativo, não incorporados",
+    "MorphService: ausência de licença primária, não incorporado",
+    "Open Source Roblox Movement Base: sem arquivo nem release, não incorporado"
+  ]
+}

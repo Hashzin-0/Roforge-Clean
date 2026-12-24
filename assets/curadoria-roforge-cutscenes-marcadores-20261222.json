@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 1,
+  "conceptualAssets": 2,
+  "license": "MIT",
+  "licenseSha256": "0663f2b10598bea4e2f676e06e47ca318f8952ba30788b4ae59ae027cf5b18df",
+  "items": [
+    {
+      "slug": "roforge-cutscene-planos-vitrine",
+      "family": "planta de planos",
+      "classes": {
+        "Attachment": 4,
+        "Folder": 4,
+        "Model": 1,
+        "Part": 16
+      },
+      "markers": [
+        {
+          "order": 1,
+          "label": "Entrada",
+          "x": -9,
+          "z": 6,
+          "yawDegrees": 0,
+          "attachmentLocalHeightStuds": 4
+        },
+        {
+          "order": 2,
+          "label": "Mostruário",
+          "x": -3,
+          "z": -5,
+          "yawDegrees": -30,
+          "attachmentLocalHeightStuds": 3.2
+        },
+        {
+          "order": 3,
+          "label": "Gesto",
+          "x": 6,
+          "z": -1,
+          "yawDegrees": 90,
+          "attachmentLocalHeightStuds": 2.4
+        },
+        {
+          "order": 4,
+          "label": "Retorno",
+          "x": 12,
+          "z": 7,
+          "yawDegrees": 45,
+          "attachmentLocalHeightStuds": 4
+        }
+      ],
+      "modelSha256": "c806efeb6772a2834bbf8267a7c3953af46d170c56b83d91097f570838ae9df6",
+      "parameterUnits": "studs e graus de rotação local",
+      "sourceOfArt": "Roforge: modelagem inerte original, sem base de terceiros",
+      "reference": "https://create.roblox.com/docs/reference/engine/classes/Attachment",
+      "verifiedInStudio": false,
+      "download": "/assets/files/roforge-cutscenes-marcadores/roforge-cutscene-planos-vitrine.zip",
+      "preview": "/assets/files/roforge-cutscenes-marcadores/roforge-cutscene-planos-vitrine.webp",
+      "zipBytes": 3105,
+      "zipSha256": "016886cad2d0a222206f0ab92d2b8daf22dc6775cddeeae4b2250fa34cce5722",
+      "previewSha256": "49bdc44f0ecb03fc29d2531cbae60a16a2a2144465c2b7761521e93de131742a",
+      "memberHashes": {
+        "MARCADORES.rbxmx": "c806efeb6772a2834bbf8267a7c3953af46d170c56b83d91097f570838ae9df6",
+        "MARCAS.json": "27e3b9ec7dd09ebfac6905a138b5b08126add14930014e3e8ca767cf4d08d4d4",
+        "LEIA-ME.md": "a2fb87b0a5882773331f28f49c5db3ae9b243f4cdc87efec862302f949861bd9",
+        "LICENSE.txt": "0663f2b10598bea4e2f676e06e47ca318f8952ba30788b4ae59ae027cf5b18df"
+      }
+    },
+    {
+      "slug": "roforge-cutscene-blocking-duas-figuras",
+      "family": "marcas de atores e ação",
+      "classes": {
+        "Attachment": 4,
+        "Folder": 4,
+        "Model": 1,
+        "Part": 12
+      },
+      "markers": [
+        {
+          "order": 1,
+          "label": "Figura A",
+          "x": -10,
+          "z": 0,
+          "yawDegrees": -80,
+          "attachmentLocalHeightStuds": 0
+        },
+        {
+          "order": 2,
+          "label": "Figura B",
+          "x": 9,
+          "z": 0,
+          "yawDegrees": 80,
+          "attachmentLocalHeightStuds": 0
+        },
+        {
+          "order": 3,
+          "label": "Entrega",
+          "x": 0,
+          "z": 0,
+          "yawDegrees": 0,
+          "attachmentLocalHeightStuds": 2.1
+        },
+        {
+          "order": 4,
+          "label": "Saída",
+          "x": 8,
+          "z": -8,
+          "yawDegrees": 25,
+          "attachmentLocalHeightStuds": 0
+        }
+      ],
+      "modelSha256": "1c355b51bd89040aa0ea5717d0d99c36ed1e3f3e0c00692482e4e592df5a0025",
+      "parameterUnits": "studs e graus de rotação local",
+      "sourceOfArt": "Roforge: modelagem inerte original, sem base de terceiros",
+      "reference": "https://create.roblox.com/docs/reference/engine/classes/Attachment",
+      "verifiedInStudio": false,
+      "download": "/assets/files/roforge-cutscenes-marcadores/roforge-cutscene-blocking-duas-figuras.zip",
+      "preview": "/assets/files/roforge-cutscenes-marcadores/roforge-cutscene-blocking-duas-figuras.webp",
+      "zipBytes": 2870,
+      "zipSha256": "6c8facf2ee090788bd937e584915d5f4582c576cc11163d8b4ea5dbe741745ec",
+      "previewSha256": "617d2e9ae345ba79e16d6aaa3822432b0e17c3f96e45c8771f49fd462591faec",
+      "memberHashes": {
+        "MARCADORES.rbxmx": "1c355b51bd89040aa0ea5717d0d99c36ed1e3f3e0c00692482e4e592df5a0025",
+        "MARCAS.json": "3fc676514758bb1cdb205c74f56e2b227a285867e2dd74693d01a3bdaafe436b",
+        "LEIA-ME.md": "870e7f03bbf3a4dd9ee3511b32ec8ddc11a51634b2b055af62e11b7c84e81690",
+        "LICENSE.txt": "0663f2b10598bea4e2f676e06e47ca318f8952ba30788b4ae59ae027cf5b18df"
+      }
+    }
+  ],
+  "verification": "XML, propriedades de marcador e integridade dos ZIPs; sem execução no Studio."
+}

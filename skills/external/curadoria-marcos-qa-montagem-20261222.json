@@ -1,0 +1,128 @@
+{
+  "schemaVersion": 1,
+  "catalogHead": "141c2c18041bca4ce6b973b2273395e6dbad95c8",
+  "language": "pt-BR",
+  "adaptations": true,
+  "catalogProfiles": [
+    {
+      "slug": "hayukataishi-revisor-decisoes-marco",
+      "kind": "agent",
+      "title": "Revisor de decisões humanas em marcos de design",
+      "license": "MIT",
+      "copyright": "Copyright (c) 2026 hayukataishi",
+      "licenseUrl": "https://github.com/hayukataishi/unity-codex-harness/blob/2b3dddd1b7881f88761e30f04c36528bb44d7505/LICENSE",
+      "licenseGitBlobSha1": "d43315ab5afa3865bb0fafd7c8893f92ee91c1fe",
+      "upstreamRepo": "hayukataishi/unity-codex-harness",
+      "upstreamCommit": "2b3dddd1b7881f88761e30f04c36528bb44d7505",
+      "sourceLanguage": "en",
+      "projectLanguage": "ja-JP",
+      "sourcePath": ".codex/agents/game-design-auditor.toml",
+      "projectReadmeUrl": "https://github.com/hayukataishi/unity-codex-harness/blob/2b3dddd1b7881f88761e30f04c36528bb44d7505/README.md",
+      "sourceUrl": "https://github.com/hayukataishi/unity-codex-harness/blob/2b3dddd1b7881f88761e30f04c36528bb44d7505/.codex/agents/game-design-auditor.toml",
+      "sourceGitBlobSha1": "7f64035e12508155bef0cab80abe99318e4b9fac",
+      "sourceSha256": "94376907f6315f58117cd69550327c1a41d02f2ddce32e834d1accbcc90ebb96",
+      "qualityMarker": "quadro de decisão e confirmação",
+      "closestCatalogEntries": [
+        "toilanguyen-game-creative-director",
+        "donchitos-producer",
+        "fog-revisor-rastreabilidade-vault"
+      ],
+      "distinctiveness": "Examina perguntas, alternativas, evidência humana e estado de aceite; não define visão, controla cronogramas ou rastreia a origem de notas gerais.",
+      "files": {
+        "SOURCE.md": "d51766395d98f8cdf516732cf2120dcfbc17e709dc11d8984d7602783925d478",
+        "LICENSE.txt": "92eb1dcf3aa301280fdf1c6ec06b38c0f0ea73eba6f81512a860361101c6eb32",
+        "AGENT.md": "900b5262f8aa51c2769557c43a01d19732585604c2379e65728fd06cb91762f2"
+      }
+    },
+    {
+      "slug": "stahura-revisor-calibracao-visual-cega",
+      "kind": "agent",
+      "title": "Revisor de calibração visual sem nota anterior",
+      "license": "MIT",
+      "copyright": "Copyright (c) 2026 Riley Stahura",
+      "licenseUrl": "https://github.com/stahura/claude-gamedev-kit/blob/b4320611e3f2d0f9ce1f2343b2eb5fa72f703738/LICENSE",
+      "licenseGitBlobSha1": "31df836f884edb987de6fc2f0038e5f8f73ad254",
+      "upstreamRepo": "stahura/claude-gamedev-kit",
+      "upstreamCommit": "b4320611e3f2d0f9ce1f2343b2eb5fa72f703738",
+      "sourceLanguage": "en",
+      "projectLanguage": "en",
+      "sourcePath": ".claude/agents/visual-reviewer.md",
+      "projectReadmeUrl": "https://github.com/stahura/claude-gamedev-kit/blob/b4320611e3f2d0f9ce1f2343b2eb5fa72f703738/README.md",
+      "sourceUrl": "https://github.com/stahura/claude-gamedev-kit/blob/b4320611e3f2d0f9ce1f2343b2eb5fa72f703738/.claude/agents/visual-reviewer.md",
+      "sourceGitBlobSha1": "25ffd2dcaa37e51825fa78e5806ac88b53dcb887",
+      "sourceSha256": "28d149470ce77ce8d3079bdb7fc5a25c7db4b261991e859cf90d44f1050828a0",
+      "qualityMarker": "avaliação em duas passagens",
+      "closestCatalogEntries": [
+        "claudeblox-showcase-enquadramento-revisao",
+        "rgblox-revisor-leitura-material-pbr",
+        "creatordocs-revisor-atmosfera-silhuetas"
+      ],
+      "distinctiveness": "Não cria capturas, avalia um material isolado ou usa a nota anterior como referência; separa a avaliação absoluta da diferença entre rodadas.",
+      "files": {
+        "SOURCE.md": "162f654fa0f6207337c26f434653d0cc1e009ef95aa327994a4826acf5557d53",
+        "LICENSE.txt": "bcc19fa9e2e38c1b0a28e9aabd89bd57b44b799a1b1e14f18dde56936912acb9",
+        "AGENT.md": "c52d2bf0a07e4de27c018ec4b58cf0ab419286f7695516abbf891b5a85a373f2"
+      }
+    },
+    {
+      "slug": "stahura-revisor-jornadas-alcancaveis",
+      "kind": "agent",
+      "title": "Revisor de jornadas alcançáveis no papel",
+      "license": "MIT",
+      "copyright": "Copyright (c) 2026 Riley Stahura",
+      "licenseUrl": "https://github.com/stahura/claude-gamedev-kit/blob/b4320611e3f2d0f9ce1f2343b2eb5fa72f703738/LICENSE",
+      "licenseGitBlobSha1": "31df836f884edb987de6fc2f0038e5f8f73ad254",
+      "upstreamRepo": "stahura/claude-gamedev-kit",
+      "upstreamCommit": "b4320611e3f2d0f9ce1f2343b2eb5fa72f703738",
+      "sourceLanguage": "en",
+      "projectLanguage": "en",
+      "sourcePath": ".claude/agents/plan-critic.md",
+      "projectReadmeUrl": "https://github.com/stahura/claude-gamedev-kit/blob/b4320611e3f2d0f9ce1f2343b2eb5fa72f703738/README.md",
+      "sourceUrl": "https://github.com/stahura/claude-gamedev-kit/blob/b4320611e3f2d0f9ce1f2343b2eb5fa72f703738/.claude/agents/plan-critic.md",
+      "sourceGitBlobSha1": "a3d9230f46866010279f8d21261ea7360dd896df",
+      "sourceSha256": "e87a38d1ac54cc55a6dd3a4f7f8691a48166d43994be72ea8830290d64cdf074",
+      "qualityMarker": "mapa de caminhos de recuperação",
+      "closestCatalogEntries": [
+        "open-game-puzzle-design",
+        "donchitos-qa-lead",
+        "mrcalderon-playtest-analyst"
+      ],
+      "distinctiveness": "Contraexemplo de progressão no documento, não um conceito de puzzle, execução de teste nem relato de problema reproduzido.",
+      "files": {
+        "SOURCE.md": "d51495b2a28b9a70e555c82356afcca157674460fca7238fba724822f58b76ea",
+        "LICENSE.txt": "bcc19fa9e2e38c1b0a28e9aabd89bd57b44b799a1b1e14f18dde56936912acb9",
+        "AGENT.md": "1320cf2b9e8b6d01ceeaaa95d6d90a362f42be2ab90ef8b385cca7fac9609904"
+      }
+    },
+    {
+      "slug": "andrian-revisor-montagem-interface",
+      "kind": "agent",
+      "title": "Revisor de montagem de interfaces Roblox",
+      "license": "MIT",
+      "copyright": "Copyright (c) 2026 Muhammad Andriansyah",
+      "licenseUrl": "https://github.com/andrian-syh/roblox-optimum/blob/2b9a8ff26173a7e87a8680391001f1ea0d9a8a53/LICENSE",
+      "licenseGitBlobSha1": "98cffbe6424ebe9368650bafe3997f1bd8d4e1a9",
+      "upstreamRepo": "andrian-syh/roblox-optimum",
+      "upstreamCommit": "2b9a8ff26173a7e87a8680391001f1ea0d9a8a53",
+      "sourceLanguage": "en",
+      "projectLanguage": "en",
+      "sourcePath": "packs/core/agents/scout.md",
+      "projectReadmeUrl": "https://github.com/andrian-syh/roblox-optimum/blob/2b9a8ff26173a7e87a8680391001f1ea0d9a8a53/README.md",
+      "sourceUrl": "https://github.com/andrian-syh/roblox-optimum/blob/2b9a8ff26173a7e87a8680391001f1ea0d9a8a53/packs/core/agents/scout.md",
+      "sourceGitBlobSha1": "f6677541016f93a72f63e4025af6225fe6a4ac0b",
+      "sourceSha256": "e6b54468b0a4eeeab9a3258909744afe202de5157c9709a4bf5cfe112d44e7d0",
+      "qualityMarker": "mapa origem, destino e instância",
+      "closestCatalogEntries": [
+        "gdev-roblox-studio-workflow",
+        "mrcalderon-cenario-transferencia-review",
+        "fog-revisor-rastreabilidade-vault"
+      ],
+      "distinctiveness": "Reconcilia montagem, árvore e fase de UI (StarterGui/PlayerGui); não abre Studio, rastreia documentação de vault ou transfere cenários.",
+      "files": {
+        "SOURCE.md": "fd4cb7f5f31ee6edf66521f075ba6670b0f4652c203bc142552fd5e117fce963",
+        "LICENSE.txt": "eeb66decd474849ea243a96bdad63d0f1b527e71d04a23378e66db21126c46a2",
+        "AGENT.md": "ab5f2d530c58e00e917d7d0c25ae9f836a1ccd1fb7bd80ce2994202a69dbcef2"
+      }
+    }
+  ]
+}

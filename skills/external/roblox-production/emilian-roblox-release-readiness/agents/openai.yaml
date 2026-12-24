@@ -1,0 +1,13 @@
+interface:
+  display_name: "Roblox Release Readiness"
+  short_description: "Audit Roblox launch and release readiness"
+  default_prompt: "Use $roblox-release-readiness to audit this Roblox experience and produce an evidence-backed go or no-go assessment."
+
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "Roblox_Studio"
+      description: "Roblox Studio MCP server for candidate inspection, Play-mode verification, console evidence, and place context"
+
+policy:
+  allow_implicit_invocation: true

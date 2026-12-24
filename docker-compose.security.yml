@@ -1,0 +1,19 @@
+# Serviço de antivírus opcional. A API deve estar no mesmo host ou em rede privada.
+# Nunca publique a porta clamd em 0.0.0.0.
+services:
+  clamav:
+    image: clamav/clamav:stable
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:3310:3310"
+    volumes:
+      - clamav-signatures:/var/lib/clamav
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    pids_limit: 128
+    mem_limit: 2g
+
+volumes:
+  clamav-signatures:

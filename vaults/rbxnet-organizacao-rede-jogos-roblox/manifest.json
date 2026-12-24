@@ -1,0 +1,81 @@
+{
+  "slug": "rbxnet-organizacao-rede-jogos-roblox",
+  "title": "RbxNet: organizar a comunicação de bibliotecas Roblox",
+  "author": "Jonathan Holmes e colaboradores de RbxNet",
+  "license": "MIT",
+  "licenseEvidence": "https://github.com/roblox-aurora/rbx-net/blob/2bf452561f7050fed486d1aa83766a4a7507788b/LICENSE",
+  "sourceCommit": "2bf452561f7050fed486d1aa83766a4a7507788b",
+  "sourceTree": "https://github.com/roblox-aurora/rbx-net/tree/2bf452561f7050fed486d1aa83766a4a7507788b",
+  "notice": "3 páginas da documentação em inglês com notas de aplicação em português. O pacote contém somente Markdown e a licença e não instala o software. Sem playtest no Roblox Studio.",
+  "sourceLicenseEvidence": [
+    "https://github.com/roblox-aurora/rbx-net/blob/2bf452561f7050fed486d1aa83766a4a7507788b/LICENSE",
+    "https://github.com/roblox-aurora/rbx-net/blob/2bf452561f7050fed486d1aa83766a4a7507788b/README.md"
+  ],
+  "sourceNoteCount": 3,
+  "documentFileCount": 5,
+  "accessoryFiles": 3,
+  "fileCount": 6,
+  "totalBytes": 11058,
+  "isTextOnly": true,
+  "draftVerificationZipSha256": "5ba90ca3907a32dd3db955b7adba5a1105a8b336dfbc4a45245faf6343c6f76c",
+  "draftVerificationZipBytes": 6784,
+  "notes": [
+    {
+      "path": "01 Contrato da biblioteca/definicoes-e-direcoes.md",
+      "section": "01 Contrato da biblioteca",
+      "title": "Escolher o tipo da mensagem",
+      "author": "Jonathan Holmes e colaboradores de RbxNet",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/roblox-aurora/rbx-net/blob/2bf452561f7050fed486d1aa83766a4a7507788b/LICENSE",
+      "sourceUrl": "https://github.com/roblox-aurora/rbx-net/blob/2bf452561f7050fed486d1aa83766a4a7507788b/docs/docs/api/net-definitions.md",
+      "sourceCommit": "2bf452561f7050fed486d1aa83766a4a7507788b",
+      "sourceBlobGitSha": "cda7fea9d6b9dc736d7e98fe4e3ca9b1259029ce",
+      "sourceSha256": "3a38ee0fad1725cec19191ed9c2d4668865f0b06338dc97887da73d8c67c6c84",
+      "sha256": "e247c37357dcbf5a067593ec9e1c19f70ff31e0eac54c62f1d6f5885eeb4026f",
+      "bytes": 3862,
+      "contentKind": "official-library-documentation",
+      "language": "en with pt-BR editorial notes",
+      "selectedSections": [
+        "chapter, minus fenced examples and website formatting"
+      ]
+    },
+    {
+      "path": "01 Contrato da biblioteca/espacos-de-nomes.md",
+      "section": "01 Contrato da biblioteca",
+      "title": "Separar equipamento de inventário",
+      "author": "Jonathan Holmes e colaboradores de RbxNet",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/roblox-aurora/rbx-net/blob/2bf452561f7050fed486d1aa83766a4a7507788b/LICENSE",
+      "sourceUrl": "https://github.com/roblox-aurora/rbx-net/blob/2bf452561f7050fed486d1aa83766a4a7507788b/docs/docs/definitions/03-namespacing.md",
+      "sourceCommit": "2bf452561f7050fed486d1aa83766a4a7507788b",
+      "sourceBlobGitSha": "3d4377ff3d39661c16b464e4d1828ae7907058b5",
+      "sourceSha256": "3a6616101323e8f49b9acaed37f8cc89e94d0e4f8464082ae0b50bd94fc116a4",
+      "sha256": "c5452c880992a0699a70df425fa1311685443364f119edb2193a390edf61e6a5",
+      "bytes": 1804,
+      "contentKind": "official-library-documentation",
+      "language": "en with pt-BR editorial notes",
+      "selectedSections": [
+        "chapter, minus fenced examples and website formatting"
+      ]
+    },
+    {
+      "path": "02 Ligação ao domínio do jogo/jogador-e-entidade.md",
+      "section": "02 Ligação ao domínio do jogo",
+      "title": "Do Player do motor para a entidade do jogo",
+      "author": "Jonathan Holmes e colaboradores de RbxNet",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/roblox-aurora/rbx-net/blob/2bf452561f7050fed486d1aa83766a4a7507788b/LICENSE",
+      "sourceUrl": "https://github.com/roblox-aurora/rbx-net/blob/2bf452561f7050fed486d1aa83766a4a7507788b/docs/docs/guides/connect-wrapper.md",
+      "sourceCommit": "2bf452561f7050fed486d1aa83766a4a7507788b",
+      "sourceBlobGitSha": "5576a605b54b607e8f52412ce4e14fc8b5c76ebe",
+      "sourceSha256": "18fdd75ede705da6e9760bed1cae4cd071ef233d79b1a6ad2d0fb200d610532b",
+      "sha256": "a8bbf8688103a27dae86009304868ac0a9aa40200a40327f9ea29041dc052544",
+      "bytes": 2303,
+      "contentKind": "official-library-documentation",
+      "language": "en with pt-BR editorial notes",
+      "selectedSections": [
+        "chapter, minus fenced examples and website formatting"
+      ]
+    }
+  ]
+}

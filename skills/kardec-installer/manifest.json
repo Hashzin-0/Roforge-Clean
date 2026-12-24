@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "1.0",
+  "name": "kardec-installer",
+  "displayName": "Kardec — Skill & Agent Installer",
+  "version": "1.2.0",
+  "description": "Uses an explicitly supplied IDE identifier, audits untrusted capability packages, converts supported Skills and agents to native formats, and returns prepared packages without executing untrusted code or writing to the local filesystem.",
+  "entrypoint": "SKILL.md",
+  "license": "MIT",
+  "compatibility": [
+    "OpenAI Codex",
+    "Claude Code",
+    "VS Code / GitHub Copilot",
+    "Gemini CLI",
+    "OpenCode",
+    "Roforge Capability API"
+  ],
+  "tags": [
+    "kardec",
+    "installer",
+    "skill-installer",
+    "agent-installer",
+    "skill-converter",
+    "yaml-frontmatter",
+    "security-audit",
+    "codex",
+    "claude-code",
+    "copilot",
+    "gemini-cli",
+    "opencode"
+  ],
+  "references": [
+    "references/platform-adapters.md",
+    "references/security-gates.md",
+    "references/conversion-contract.md",
+    "SOURCES.md",
+    "checklist.md",
+    "evals/README.md",
+    "references/curated-references.md",
+    "references/curated-references.json"
+  ],
+  "evaluation": {
+    "cases": "evals/cases.json",
+    "runner": "scripts/evaluate.mjs"
+  },
+  "validation": {
+    "runner": "scripts/validate.mjs"
+  }
+}

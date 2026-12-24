@@ -1,0 +1,551 @@
+{
+  "slug": "nexus-todo-list-studio",
+  "revision": "30fc72ac1d04804831f5143d69ac669e63cd68c3",
+  "releaseUrl": "https://github.com/TheNexusAvenger/Nexus-TODO-List-Plugin/releases/tag/V.1.1.1",
+  "releaseArtifactUrl": "https://github.com/TheNexusAvenger/Nexus-TODO-List-Plugin/releases/download/V.1.1.1/NexusTODOListPlugin.rbxmx",
+  "originalXmlSha256": "588f54a5d7b86583554c41b1aa15b66423a8cccdfe4002fb47ec508ceef78ef4",
+  "inspectedLines": 8335,
+  "scripts": 82,
+  "rights": [
+    {
+      "component": "TheNexusAvenger/Nexus-TODO-List-Plugin",
+      "revision": "30fc72ac1d04804831f5143d69ac669e63cd68c3",
+      "license": "MIT",
+      "notice": "LICENSE.txt",
+      "noticeSha256": "7bc7ff42b81536b6d84827f4a4c8547813588a97ee9b808c8d1ff4a66461dfc4",
+      "source": "https://github.com/TheNexusAvenger/Nexus-TODO-List-Plugin/blob/30fc72ac1d04804831f5143d69ac669e63cd68c3/LICENSE",
+      "scripts": 3
+    },
+    {
+      "component": "TheNexusAvenger/Nexus-Plugin-Components",
+      "revision": "3a296522b79b9ab1bbd16405540935d54b3569f4",
+      "license": "MIT",
+      "notice": "LICENSE-Components.txt",
+      "noticeSha256": "7bc7ff42b81536b6d84827f4a4c8547813588a97ee9b808c8d1ff4a66461dfc4",
+      "source": "https://github.com/TheNexusAvenger/Nexus-Plugin-Components/blob/3a296522b79b9ab1bbd16405540935d54b3569f4/LICENSE",
+      "scripts": 7
+    },
+    {
+      "component": "dphfox/Fusion",
+      "revision": "29fc29ada061415ed805bc60bd63a2dfba4fdae4",
+      "license": "MIT",
+      "notice": "LICENSE-Fusion.txt",
+      "noticeSha256": "3308e71d4639e47e8d129e2c9af3cd1f0ca3cb720ed27f886c1b577b3d5609ed",
+      "source": "https://github.com/dphfox/Fusion/blob/29fc29ada061415ed805bc60bd63a2dfba4fdae4/LICENSE",
+      "scripts": 68
+    },
+    {
+      "component": "TheNexusAvenger/Nexus-Virtual-List",
+      "revision": "3b2b693c3514b6eeb2656d27e21f082ecb7d52a5",
+      "license": "MIT",
+      "notice": "LICENSE-List.txt",
+      "noticeSha256": "78bd33665d495f136a33094e729b56a0f0da05c5923976ba3bbea29e3b89efaf",
+      "source": "https://github.com/TheNexusAvenger/Nexus-Virtual-List/blob/3b2b693c3514b6eeb2656d27e21f082ecb7d52a5/LICENSE",
+      "scripts": 4
+    }
+  ],
+  "sourceComparison": "Exact normalized UTF-8 for every code container: CRLF -> LF, trailing newlines ignored; no source edits to the XML.",
+  "knownLimit": "Static review only; no Studio playtest, antivirus or runtime behavior guarantee.",
+  "includedZipContents": [
+    "NexusTODOListPlugin.rbxmx",
+    "LICENSE.txt",
+    "LICENSE-Components.txt",
+    "LICENSE-Fusion.txt",
+    "LICENSE-List.txt",
+    "ORIGEM.txt"
+  ],
+  "sourceHashes": [
+    {
+      "instance": "NexusTODOListPlugin",
+      "component": "Todo",
+      "sourcePath": "src/init.server.luau",
+      "normalizedSourceSha256": "337212262a221afb91b3f494893b3321539d335c5d8c0d396a16738b582828a1"
+    },
+    {
+      "instance": "NexusTODOListPlugin/CreateTodoListWindow",
+      "component": "Todo",
+      "sourcePath": "src/CreateTodoListWindow.luau",
+      "normalizedSourceSha256": "8f44ad5afe4b819ecde61cbff4043f8574ac48382fdd917ceb03c01eaf2a7df5"
+    },
+    {
+      "instance": "NexusTODOListPlugin/ScriptMonitor",
+      "component": "Todo",
+      "sourcePath": "src/ScriptMonitor.luau",
+      "normalizedSourceSha256": "26c7ca01b5a70ae8253c60a7e1c21ba0d4229f6b7955c49622a373882b584d99"
+    },
+    {
+      "instance": "NexusTODOListPlugin/NexusPluginComponents/CreateFusionScope",
+      "component": "comp110",
+      "sourcePath": "src/CreateFusionScope.luau",
+      "normalizedSourceSha256": "4f81725e3d642b198285121c440d5e0f7b99ecde9ff7f6c78b75eba46f495006"
+    },
+    {
+      "instance": "NexusTODOListPlugin/NexusPluginComponents/Input/CreateCheckbox",
+      "component": "comp110",
+      "sourcePath": "src/Input/CreateCheckbox.luau",
+      "normalizedSourceSha256": "86352891e0be79838945a6d0c1159dd6c1f8dd5f1fa70b3a07a6fead3129ad8f"
+    },
+    {
+      "instance": "NexusTODOListPlugin/NexusPluginComponents/Input/CreateSlider",
+      "component": "comp110",
+      "sourcePath": "src/Input/CreateSlider.luau",
+      "normalizedSourceSha256": "b22f164b13677b08a16df405d7193090b2ccef93fde2a7f56e0726323ce3b45d"
+    },
+    {
+      "instance": "NexusTODOListPlugin/NexusPluginComponents/Input/Plugin/CreatePluginToggleButton",
+      "component": "comp110",
+      "sourcePath": "src/Input/Plugin/CreatePluginToggleButton.luau",
+      "normalizedSourceSha256": "8759189483a6e07187c4e3704e7ebf7c8c7e9362e83eff216b4076ffe334d412"
+    },
+    {
+      "instance": "NexusTODOListPlugin/NexusPluginComponents/List/CreateExpandableList",
+      "component": "comp110",
+      "sourcePath": "src/List/CreateExpandableList.luau",
+      "normalizedSourceSha256": "cc480505728eb6a56076dd20fd80ce025991952f822588458820404970ed0ecf"
+    },
+    {
+      "instance": "NexusTODOListPlugin/NexusPluginComponents/List/SelectionListEntry",
+      "component": "comp110",
+      "sourcePath": "src/List/SelectionListEntry.luau",
+      "normalizedSourceSha256": "1cb608e5d929879704e6f556b064a9a82be34498d35dba07505a5821e3cbe97a"
+    },
+    {
+      "instance": "NexusTODOListPlugin/NexusPluginComponents/List/SelectionListEntryFrame",
+      "component": "comp110",
+      "sourcePath": "src/List/SelectionListEntryFrame.luau",
+      "normalizedSourceSha256": "40d7fd55fb6e40c1072202a20bfafe629bd2d9a69a174aba7c15a977aa112559"
+    },
+    {
+      "instance": "NexusTODOListPlugin/NexusPluginComponents/Fusion",
+      "component": "fusiontodo",
+      "sourcePath": "src/init.luau",
+      "normalizedSourceSha256": "04df129e93116d126432440af573990cfcba4adeff51b8f31682bb5ce8823f54"
+    },
+    {
+      "instance": "NexusTODOListPlugin/NexusPluginComponents/Fusion/Animation/ExternalTime",
+      "component": "fusiontodo",
+      "sourcePath": "src/Animation/ExternalTime.luau",
+      "normalizedSourceSha256": "8466123c380050daa9c6d16232b87d3bd2dd562c0a72e40259db98b592e12f6e"
+    },
+    {
+      "instance": "NexusTODOListPlugin/NexusPluginComponents/Fusion/Animation/Spring",
+      "component": "fusiontodo",
+      "sourcePath": "src/Animation/Spring.luau",
+      "normalizedSourceSha256": "6d797cfc06c3d3db1d570eaaa294a5b887bd8d986cb45b4e3315409d9a1ae452"
+    },
+    {
+      "instance": "NexusTODOListPlugin/NexusPluginComponents/Fusion/Animation/Stopwatch",
+      "component": "fusiontodo",
+      "sourcePath": "src/Animation/Stopwatch.luau",
+      "normalizedSourceSha256": "32c317d86ef782b6ab0064db71f7857e81da9d76517cff9f0755c01eacc3957d"
+    },
+    {
+      "instance": "NexusTODOListPlugin/NexusPluginComponents/Fusion/Animation/Tween",
+      "component": "fusiontodo",
+      "sourcePath": "src/Animation/Tween.luau",
+      "normalizedSourceSha256": "6d176f579abfa595e0e8837155796607f0da21a6da15adff24f99ffcd178beb2"
+    },
+    {
+      "instance": "NexusTODOListPlugin/NexusPluginComponents/Fusion/Animation/getTweenDuration",
+      "component": "fusiontodo",
+      "sourcePath": "src/Animation/getTweenDuration.luau",
+      "normalizedSourceSha256": "e78a6c6a1a7a9c6a912177c4275c3d4e002a68a00cc746b7db6599969e011e96"
+    },
+    {
+      "instance": "NexusTODOListPlugin/NexusPluginComponents/Fusion/Animation/getTweenRatio",
+      "component": "fusiontodo",
+      "sourcePath": "src/Animation/getTweenRatio.luau",
+      "normalizedSourceSha256": "25ad94dbc1b8486bd5918a4fbd0afaef1144703293f7f4aa9e2812f41e86046f"
+    },
+    {
+      "instance": "NexusTODOListPlugin/NexusPluginComponents/Fusion/Animation/lerpType",
+      "component": "fusiontodo",
+      "sourcePath": "src/Animation/lerpType.luau",
+      "normalizedSourceSha256": "c5195fb78e35bb383bf9afdc31940f7ca41bc55d4d914f478370d3ee5af99e17"
+    },
+    {
+      "instance": "NexusTODOListPlugin/NexusPluginComponents/Fusion/Animation/packType",
+      "component": "fusiontodo",
+      "sourcePath": "src/Animation/packType.luau",
+      "normalizedSourceSha256": "cc8ed16c21144a3a930c59b741ef8ff064f4976ce85914f71a07b135953434a6"
+    },
+    {
+      "instance": "NexusTODOListPlugin/NexusPluginComponents/Fusion/Animation/springCoefficients",
+      "component": "fusiontodo",
+      "sourcePath": "src/Animation/springCoefficients.luau",
+      "normalizedSourceSha256": "6fba2784bd6e21bab6b322878b99ed86acd879d8519a50860ec3bc315c08dc46"
+    },
+    {
+      "instance": "NexusTODOListPlugin/NexusPluginComponents/Fusion/Animation/unpackType",
+      "component": "fusiontodo",
+      "sourcePath": "src/Animation/unpackType.luau",
+      "normalizedSourceSha256": "a7388166115069fcd1c7e86209b23ebf5f74c5ac10129df973cadd988a3f0f42"
+    },
+    {
+      "instance": "NexusTODOListPlugin/NexusPluginComponents/Fusion/Colour/Oklab",
+      "component": "fusiontodo",
+      "sourcePath": "src/Colour/Oklab.luau",
+      "normalizedSourceSha256": "8f0fcef2cf50044dad6e98a0d063339115da7c34a0aa6e6ccc96b6aafac6e870"
+    },
+    {
+      "instance": "NexusTODOListPlugin/NexusPluginComponents/Fusion/Colour/sRGB",
+      "component": "fusiontodo",
+      "sourcePath": "src/Colour/sRGB.luau",
+      "normalizedSourceSha256": "0e7a2c7db3fee2d01bd7f07f10e70de68962a5c7d4e8c9482cdf7f4a21994566"
+    },
+    {
+      "instance": "NexusTODOListPlugin/NexusPluginComponents/Fusion/External",
+      "component": "fusiontodo",
+      "sourcePath": "src/External.luau",
+      "normalizedSourceSha256": "ed6c3b8db8116a802312bc11f684ac34cd4cc0c77c2d767bb5d90c6f6240f83b"
+    },
+    {
+      "instance": "NexusTODOListPlugin/NexusPluginComponents/Fusion/ExternalDebug",
+      "component": "fusiontodo",
+      "sourcePath": "src/ExternalDebug.luau",
+      "normalizedSourceSha256": "70287ad5c527ea27ff3c454cb7f04cc7a0d1335625cc4d21bd210853c01321d3"
+    },
+    {
+      "instance": "NexusTODOListPlugin/NexusPluginComponents/Fusion/Graph/Observer",
+      "component": "fusiontodo",
+      "sourcePath": "src/Graph/Observer.luau",
+      "normalizedSourceSha256": "e961e48bae4a78adca3fd74416bc6a9906cccf0de51ef7a0af217c842fd908be"
+    },
+    {
+      "instance": "NexusTODOListPlugin/NexusPluginComponents/Fusion/Graph/castToGraph",
+      "component": "fusiontodo",
+      "sourcePath": "src/Graph/castToGraph.luau",
+      "normalizedSourceSha256": "b9d2934d69126dd40090f9b57c098592a61720813bb92c1b03f8a1ffe70a9b36"
+    },
+    {
+      "instance": "NexusTODOListPlugin/NexusPluginComponents/Fusion/Graph/change",
+      "component": "fusiontodo",
+      "sourcePath": "src/Graph/change.luau",
+      "normalizedSourceSha256": "07309ed4b0132c35da9ae8b69823eee1949a592047d0a2c755328502ca364569"
+    },
+    {
+      "instance": "NexusTODOListPlugin/NexusPluginComponents/Fusion/Graph/depend",
+      "component": "fusiontodo",
+      "sourcePath": "src/Graph/depend.luau",
+      "normalizedSourceSha256": "bb33f0ea0026995a57064760a6694b0f3cdd0ae47b32935167bbd4ac8e0629b5"
+    },
+    {
+      "instance": "NexusTODOListPlugin/NexusPluginComponents/Fusion/Graph/evaluate",
+      "component": "fusiontodo",
+      "sourcePath": "src/Graph/evaluate.luau",
+      "normalizedSourceSha256": "0ee0f1613b83ae824289be215c067cf31f7f463790f851cea200d0f6f4811cf5"
+    },
+    {
+      "instance": "NexusTODOListPlugin/NexusPluginComponents/Fusion/Instances/Attribute",
+      "component": "fusiontodo",
+      "sourcePath": "src/Instances/Attribute.luau",
+      "normalizedSourceSha256": "17cbdd3d053890dcc164352908eeda89b3e5093c536fa60a914724f830edc4c3"
+    },
+    {
+      "instance": "NexusTODOListPlugin/NexusPluginComponents/Fusion/Instances/AttributeChange",
+      "component": "fusiontodo",
+      "sourcePath": "src/Instances/AttributeChange.luau",
+      "normalizedSourceSha256": "1337a4176505aa866cbcfbd9b16839117a98f91598b188944a5f986722064c04"
+    },
+    {
+      "instance": "NexusTODOListPlugin/NexusPluginComponents/Fusion/Instances/AttributeOut",
+      "component": "fusiontodo",
+      "sourcePath": "src/Instances/AttributeOut.luau",
+      "normalizedSourceSha256": "2ff073d6f0879693c28871666425c9ee100ffd67ed333b279da38a4fa335297c"
+    },
+    {
+      "instance": "NexusTODOListPlugin/NexusPluginComponents/Fusion/Instances/Child",
+      "component": "fusiontodo",
+      "sourcePath": "src/Instances/Child.luau",
+      "normalizedSourceSha256": "4a1f730dc861eb75f77588c8d9abfafea26ae2484b96185c228bfbe0f4aebe8d"
+    },
+    {
+      "instance": "NexusTODOListPlugin/NexusPluginComponents/Fusion/Instances/Children",
+      "component": "fusiontodo",
+      "sourcePath": "src/Instances/Children.luau",
+      "normalizedSourceSha256": "7573a08e323c50693e5ba4b1bc9483dfd5f8769b9e79f487d1a3adb4e93790ed"
+    },
+    {
+      "instance": "NexusTODOListPlugin/NexusPluginComponents/Fusion/Instances/Hydrate",
+      "component": "fusiontodo",
+      "sourcePath": "src/Instances/Hydrate.luau",
+      "normalizedSourceSha256": "d31370b3ec203adc30a144c328857820ea42ef3302ff16211d2678062d5bef24"
+    },
+    {
+      "instance": "NexusTODOListPlugin/NexusPluginComponents/Fusion/Instances/New",
+      "component": "fusiontodo",
+      "sourcePath": "src/Instances/New.luau",
+      "normalizedSourceSha256": "95e81cb7542df65cb94cccb5fd58c11df3827e3908f7b4c1456bef3c129368f6"
+    },
+    {
+      "instance": "NexusTODOListPlugin/NexusPluginComponents/Fusion/Instances/OnChange",
+      "component": "fusiontodo",
+      "sourcePath": "src/Instances/OnChange.luau",
+      "normalizedSourceSha256": "d15ee839cb30b2caf6e4f513e1cde762a6f08e6aff978bd28c832c5644ef0bf1"
+    },
+    {
+      "instance": "NexusTODOListPlugin/NexusPluginComponents/Fusion/Instances/OnEvent",
+      "component": "fusiontodo",
+      "sourcePath": "src/Instances/OnEvent.luau",
+      "normalizedSourceSha256": "381f0351ec29692caeb709bd2e9a7f0ea1f82cc243295314bf2f42fcb243bbc3"
+    },
+    {
+      "instance": "NexusTODOListPlugin/NexusPluginComponents/Fusion/Instances/Out",
+      "component": "fusiontodo",
+      "sourcePath": "src/Instances/Out.luau",
+      "normalizedSourceSha256": "4d99de7d25299b5888836f68522e8da5b594789bccbb036078851bd6f981adca"
+    },
+    {
+      "instance": "NexusTODOListPlugin/NexusPluginComponents/Fusion/Instances/applyInstanceProps",
+      "component": "fusiontodo",
+      "sourcePath": "src/Instances/applyInstanceProps.luau",
+      "normalizedSourceSha256": "594b17a02e03a88ef8f4cae4df829a3ffe88569e30f1c9e2c2d297fcbe2e27d2"
+    },
+    {
+      "instance": "NexusTODOListPlugin/NexusPluginComponents/Fusion/Instances/defaultProps",
+      "component": "fusiontodo",
+      "sourcePath": "src/Instances/defaultProps.luau",
+      "normalizedSourceSha256": "d5d0ed392443f8c07e17383478d0721f69fd323fd9c7cf3e4f397623b7096a35"
+    },
+    {
+      "instance": "NexusTODOListPlugin/NexusPluginComponents/Fusion/Logging/formatError",
+      "component": "fusiontodo",
+      "sourcePath": "src/Logging/formatError.luau",
+      "normalizedSourceSha256": "65b4e6bc916e2e17852b5e6c0b8c7fe20ddf4f5e33bc2ab7802fe32b1ec7bfbf"
+    },
+    {
+      "instance": "NexusTODOListPlugin/NexusPluginComponents/Fusion/Logging/messages",
+      "component": "fusiontodo",
+      "sourcePath": "src/Logging/messages.luau",
+      "normalizedSourceSha256": "9ae12fa8a2dbbef5fe491508c65ece69cd9870b46cb0c0c109c099d558d075a9"
+    },
+    {
+      "instance": "NexusTODOListPlugin/NexusPluginComponents/Fusion/Logging/parseError",
+      "component": "fusiontodo",
+      "sourcePath": "src/Logging/parseError.luau",
+      "normalizedSourceSha256": "be2ff62c7680bde011985e1289792697c3c8004f70eca5893f7963ed7c289ffe"
+    },
+    {
+      "instance": "NexusTODOListPlugin/NexusPluginComponents/Fusion/Memory/checkLifetime",
+      "component": "fusiontodo",
+      "sourcePath": "src/Memory/checkLifetime.luau",
+      "normalizedSourceSha256": "97f970b078a30b025cbb5e0e02899e2c4670297c4549afc03d8ab425037a17a4"
+    },
+    {
+      "instance": "NexusTODOListPlugin/NexusPluginComponents/Fusion/Memory/deriveScope",
+      "component": "fusiontodo",
+      "sourcePath": "src/Memory/deriveScope.luau",
+      "normalizedSourceSha256": "df38c66b923d70fc623712165295f14aef7557085f0fbce5728fbc276f3385a7"
+    },
+    {
+      "instance": "NexusTODOListPlugin/NexusPluginComponents/Fusion/Memory/deriveScopeImpl",
+      "component": "fusiontodo",
+      "sourcePath": "src/Memory/deriveScopeImpl.luau",
+      "normalizedSourceSha256": "ee417992ef25580d4dd258cb0542f0ac513ce5ff368de679ee22fd33a2898399"
+    },
+    {
+      "instance": "NexusTODOListPlugin/NexusPluginComponents/Fusion/Memory/doCleanup",
+      "component": "fusiontodo",
+      "sourcePath": "src/Memory/doCleanup.luau",
+      "normalizedSourceSha256": "7ce2154533b9edc9a80023f3dcf4ee6de5e9f3312e222b5c2a9ef30b138ade2d"
+    },
+    {
+      "instance": "NexusTODOListPlugin/NexusPluginComponents/Fusion/Memory/innerScope",
+      "component": "fusiontodo",
+      "sourcePath": "src/Memory/innerScope.luau",
+      "normalizedSourceSha256": "19ceca984f4b873cf2dee676d08e49350f0b886091dfcb783201f84f93234d64"
+    },
+    {
+      "instance": "NexusTODOListPlugin/NexusPluginComponents/Fusion/Memory/insert",
+      "component": "fusiontodo",
+      "sourcePath": "src/Memory/insert.luau",
+      "normalizedSourceSha256": "21038e45cde945f3f8d49cd516432e5ef17519be3c8aa2223a090a9bb2aa56c1"
+    },
+    {
+      "instance": "NexusTODOListPlugin/NexusPluginComponents/Fusion/Memory/legacyCleanup",
+      "component": "fusiontodo",
+      "sourcePath": "src/Memory/legacyCleanup.luau",
+      "normalizedSourceSha256": "a397896303f0fc848aef5dd30acb26951d91a620069249ebec701c51ea9c0b48"
+    },
+    {
+      "instance": "NexusTODOListPlugin/NexusPluginComponents/Fusion/Memory/needsDestruction",
+      "component": "fusiontodo",
+      "sourcePath": "src/Memory/needsDestruction.luau",
+      "normalizedSourceSha256": "82c72ad17a3f60a44c1803f5cbf63b53529e667127510e2f43fc6ef1658be056"
+    },
+    {
+      "instance": "NexusTODOListPlugin/NexusPluginComponents/Fusion/Memory/poisonScope",
+      "component": "fusiontodo",
+      "sourcePath": "src/Memory/poisonScope.luau",
+      "normalizedSourceSha256": "26dda09b4ba5e83c2128910a5c859c398a7be076c3a5b333e0f702a2c6adee6f"
+    },
+    {
+      "instance": "NexusTODOListPlugin/NexusPluginComponents/Fusion/Memory/scopePool",
+      "component": "fusiontodo",
+      "sourcePath": "src/Memory/scopePool.luau",
+      "normalizedSourceSha256": "639e88f271a5b8240d68ef27aabb16facdd3c25b30fca4e0f46025a94e037629"
+    },
+    {
+      "instance": "NexusTODOListPlugin/NexusPluginComponents/Fusion/Memory/scoped",
+      "component": "fusiontodo",
+      "sourcePath": "src/Memory/scoped.luau",
+      "normalizedSourceSha256": "9874f7129304b45274c7276fc5058465a603b8a9a56c312091e46791a9c08ff3"
+    },
+    {
+      "instance": "NexusTODOListPlugin/NexusPluginComponents/Fusion/Memory/whichLivesLonger",
+      "component": "fusiontodo",
+      "sourcePath": "src/Memory/whichLivesLonger.luau",
+      "normalizedSourceSha256": "1be3668b36fb335d837572e4959e32e811bca15e60cb51114cc05d1dd2ca2d2d"
+    },
+    {
+      "instance": "NexusTODOListPlugin/NexusPluginComponents/Fusion/RobloxExternal",
+      "component": "fusiontodo",
+      "sourcePath": "src/RobloxExternal.luau",
+      "normalizedSourceSha256": "23997b7d8ced81ac486c5a3e265a02d4ca44b925953c0239d8073430f8ca6c27"
+    },
+    {
+      "instance": "NexusTODOListPlugin/NexusPluginComponents/Fusion/State/Computed",
+      "component": "fusiontodo",
+      "sourcePath": "src/State/Computed.luau",
+      "normalizedSourceSha256": "ac77569460b0fcf0902e482cfb09c9fb7755c3d87476f9beea1ae1ffc50a92c4"
+    },
+    {
+      "instance": "NexusTODOListPlugin/NexusPluginComponents/Fusion/State/For",
+      "component": "fusiontodo",
+      "sourcePath": "src/State/For/init.luau",
+      "normalizedSourceSha256": "723e437322e0eddb1dd162c0347997ba6ad59c4a69668225707dac43cf11695f"
+    },
+    {
+      "instance": "NexusTODOListPlugin/NexusPluginComponents/Fusion/State/For/Disassembly",
+      "component": "fusiontodo",
+      "sourcePath": "src/State/For/Disassembly.luau",
+      "normalizedSourceSha256": "6381a198daa09b681c3cbfcee77cf4c58f9d5ac30af7a1720c328ac6e864dd45"
+    },
+    {
+      "instance": "NexusTODOListPlugin/NexusPluginComponents/Fusion/State/For/ForTypes",
+      "component": "fusiontodo",
+      "sourcePath": "src/State/For/ForTypes.luau",
+      "normalizedSourceSha256": "2f3133cedf62444974ef9d3bc3cc3407f480ef745bb7bc95a008e46bfcbbacc4"
+    },
+    {
+      "instance": "NexusTODOListPlugin/NexusPluginComponents/Fusion/State/ForKeys",
+      "component": "fusiontodo",
+      "sourcePath": "src/State/ForKeys.luau",
+      "normalizedSourceSha256": "52b47cdffc79636e2de2a746a8741bfb1e13d9dd3a88df385a05839a0521d68f"
+    },
+    {
+      "instance": "NexusTODOListPlugin/NexusPluginComponents/Fusion/State/ForPairs",
+      "component": "fusiontodo",
+      "sourcePath": "src/State/ForPairs.luau",
+      "normalizedSourceSha256": "1dd333b3d550467644c144c47a9b1181976d15bd9ce7a5df8fd8acd7cccbabb7"
+    },
+    {
+      "instance": "NexusTODOListPlugin/NexusPluginComponents/Fusion/State/ForValues",
+      "component": "fusiontodo",
+      "sourcePath": "src/State/ForValues.luau",
+      "normalizedSourceSha256": "3c8f169a8dbf1cb63a2071e6fd54dc82f623c3f46a3c9cc3291daeb3d29359f7"
+    },
+    {
+      "instance": "NexusTODOListPlugin/NexusPluginComponents/Fusion/State/Value",
+      "component": "fusiontodo",
+      "sourcePath": "src/State/Value.luau",
+      "normalizedSourceSha256": "4e3f0584ba9f1e38c44742312293616c4dfc629076b2ea8e1ebcef030414c791"
+    },
+    {
+      "instance": "NexusTODOListPlugin/NexusPluginComponents/Fusion/State/castToState",
+      "component": "fusiontodo",
+      "sourcePath": "src/State/castToState.luau",
+      "normalizedSourceSha256": "e9cd85741ff5f3bb001a791c9f40ad68fd5a0ed9804b08ad5a840e5dd1a07817"
+    },
+    {
+      "instance": "NexusTODOListPlugin/NexusPluginComponents/Fusion/State/peek",
+      "component": "fusiontodo",
+      "sourcePath": "src/State/peek.luau",
+      "normalizedSourceSha256": "864a1b7273d2a5246211a657fa28d40ca2ffcb58aa6b9c5a06fc0109e5e4856e"
+    },
+    {
+      "instance": "NexusTODOListPlugin/NexusPluginComponents/Fusion/State/updateAll",
+      "component": "fusiontodo",
+      "sourcePath": "src/State/updateAll.luau",
+      "normalizedSourceSha256": "f9517c59debae52ccc37b7bc65113bb2611297984f90ed67744f46fc3180577e"
+    },
+    {
+      "instance": "NexusTODOListPlugin/NexusPluginComponents/Fusion/Types",
+      "component": "fusiontodo",
+      "sourcePath": "src/Types.luau",
+      "normalizedSourceSha256": "84bd2e2bd5c18595eb5521d326393ab54d4375e7d6769e73291b76f236b8a458"
+    },
+    {
+      "instance": "NexusTODOListPlugin/NexusPluginComponents/Fusion/Utility/Contextual",
+      "component": "fusiontodo",
+      "sourcePath": "src/Utility/Contextual.luau",
+      "normalizedSourceSha256": "955a60fa323bf468a19958b39d90a110b142389038d8e3a346c5e5405726d863"
+    },
+    {
+      "instance": "NexusTODOListPlugin/NexusPluginComponents/Fusion/Utility/Safe",
+      "component": "fusiontodo",
+      "sourcePath": "src/Utility/Safe.luau",
+      "normalizedSourceSha256": "028337540a930ad5a7fd8f50b22f45b3b03b1a67aefd24e6652d349de8e73f7c"
+    },
+    {
+      "instance": "NexusTODOListPlugin/NexusPluginComponents/Fusion/Utility/isSimilar",
+      "component": "fusiontodo",
+      "sourcePath": "src/Utility/isSimilar.luau",
+      "normalizedSourceSha256": "d0c0f7fad60ff6a8bf8b4d7a12208d7202bcea0bcea8f5c56474c45621c31490"
+    },
+    {
+      "instance": "NexusTODOListPlugin/NexusPluginComponents/Fusion/Utility/merge",
+      "component": "fusiontodo",
+      "sourcePath": "src/Utility/merge.luau",
+      "normalizedSourceSha256": "663eaa92fc3fd8da4c3ea7035c54d93ef5043ac03caf478a832288dc9e5a87ae"
+    },
+    {
+      "instance": "NexusTODOListPlugin/NexusPluginComponents/Fusion/Utility/nameOf",
+      "component": "fusiontodo",
+      "sourcePath": "src/Utility/nameOf.luau",
+      "normalizedSourceSha256": "3095a8c67e3befd5624d0b62a4f1e34a4a12af7a8e327e56e5d97aa29d143cc1"
+    },
+    {
+      "instance": "NexusTODOListPlugin/NexusPluginComponents/Fusion/Utility/never",
+      "component": "fusiontodo",
+      "sourcePath": "src/Utility/never.luau",
+      "normalizedSourceSha256": "5d0954b6e22317eab9cbc258156903c228bc8552da6b203d9e61f0499a982f47"
+    },
+    {
+      "instance": "NexusTODOListPlugin/NexusPluginComponents/Fusion/Utility/nicknames",
+      "component": "fusiontodo",
+      "sourcePath": "src/Utility/nicknames.luau",
+      "normalizedSourceSha256": "f4848201495bf57dde8b142c7e31a00ea471b6ae5f920808a16f137c8d239649"
+    },
+    {
+      "instance": "NexusTODOListPlugin/NexusPluginComponents/Fusion/Utility/xtypeof",
+      "component": "fusiontodo",
+      "sourcePath": "src/Utility/xtypeof.luau",
+      "normalizedSourceSha256": "757a7e47bc632ed66cf1c541ab198ca85051273f71e9b357ab4593ea0d559f41"
+    },
+    {
+      "instance": "NexusTODOListPlugin/NexusPluginComponents/NexusVirtualList",
+      "component": "vtodo",
+      "sourcePath": "src/init.luau",
+      "normalizedSourceSha256": "4659385fdd17325386cead5ecdb573e356d0dbbc1d36f6db08837e6788425273"
+    },
+    {
+      "instance": "NexusTODOListPlugin/NexusPluginComponents/NexusVirtualList/AutoScrollingVirtualScrollList",
+      "component": "vtodo",
+      "sourcePath": "src/AutoScrollingVirtualScrollList.luau",
+      "normalizedSourceSha256": "ebb5a88beb5b668dd78dd5b68f71f7f5afced6591ca95ec68c20eaa14123ee7d"
+    },
+    {
+      "instance": "NexusTODOListPlugin/NexusPluginComponents/NexusVirtualList/Types",
+      "component": "vtodo",
+      "sourcePath": "src/Types.luau",
+      "normalizedSourceSha256": "1cf60d126dfd87791d79a8a0ba8890647e60eaa71a87047549c3fddbee83395e"
+    },
+    {
+      "instance": "NexusTODOListPlugin/NexusPluginComponents/NexusVirtualList/VirtualScrollList",
+      "component": "vtodo",
+      "sourcePath": "src/VirtualScrollList.luau",
+      "normalizedSourceSha256": "c091b873daa0f1d798940275db5322e1e4d44b22cd21c96d738dfeac0f631960"
+    }
+  ]
+}

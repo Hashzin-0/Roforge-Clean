@@ -1,0 +1,3535 @@
+{
+  "schemaVersion": 1,
+  "baseline": "a8b4f2f6f251680343e5fc663a0b735bc32bf868",
+  "verifiedAt": "2026-12-22",
+  "sourceApi": "https://ambientcg.com/api/v2/full_json?type=Material&limit=200&include=downloadData&sort=Latest",
+  "sourceLicense": "https://docs.ambientcg.com/license/",
+  "scope": "36 ZIPs 1K-JPG oficiais baixados; seleção de materiais distintos por cor, forma e papel de jogo. Nenhum mapa adicional é contado.",
+  "comparison": {
+    "referenceCount": 140,
+    "historicalScope": "Amostras oficiais de cor de materiais ambientCG já indexados; IDs e hashes contra catálogo e manifestos da base.",
+    "method": "pHash DCT 63 bits em 32×32 com rotações/reflexões e correlação normalizada; revisão visual por função e aparência.",
+    "nearDuplicateGate": "Rejeitar Hamming ≤ 7 com correlação ≥ 0,83; exclusões semânticas adicionais."
+  },
+  "items": [
+    {
+      "slug": "ambientcg-ground031",
+      "assetId": "Ground031",
+      "title": "Argila desértica fendilhada",
+      "category": "materials",
+      "theme": "biomas",
+      "author": "ambientCG",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://docs.ambientcg.com/license/",
+      "sourceUrl": "https://ambientcg.com/a/Ground031",
+      "downloadUrl": "https://ambientcg.com/get?file=Ground031_1K-JPG.zip",
+      "bytes": 10324053,
+      "sha256": "588f6df00bfe51930af10ee88c89aea7255d5e545c66dc892562e09a2e123eda",
+      "maps": {
+        "AmbientOcclusion": {
+          "file": "Ground031_1K-JPG_AmbientOcclusion.jpg",
+          "bytes": 642451,
+          "sha256": "1effa646c326fbf1d8de35d6962226ec050ee8d0ecf1748078725519feb4fb56",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Color": {
+          "file": "Ground031_1K-JPG_Color.jpg",
+          "bytes": 1628844,
+          "sha256": "6a24413559677a12c6c420bc79b41a6b55d97a16b95cee1469ca3907b9297bd7",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Displacement": {
+          "file": "Ground031_1K-JPG_Displacement.jpg",
+          "bytes": 633838,
+          "sha256": "224e23f4e14cafb2325fbf988e4521156a9b8333693a960c3cc54c17f4a244ba",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "NormalDX": {
+          "file": "Ground031_1K-JPG_NormalDX.jpg",
+          "bytes": 2531228,
+          "sha256": "d20c13eb89a610491d50b032f4982e211d40ea3c9e9d0ebbc208071449d6d541",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "NormalGL": {
+          "file": "Ground031_1K-JPG_NormalGL.jpg",
+          "bytes": 2531172,
+          "sha256": "9ccc85b30cd0d721e50b183f55147435188f9ca2b5de863e1bd6f7bb3e7ce173",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Roughness": {
+          "file": "Ground031_1K-JPG_Roughness.jpg",
+          "bytes": 711328,
+          "sha256": "050a83dab524c59c015aee1f3731790bbd32a91cebe4e40ccc4fcceaa006962d",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        }
+      },
+      "supportingFilesNotExecuted": [
+        "Ground031_1K-JPG.usdc",
+        "Ground031_1K-JPG.blend",
+        "Ground031_1K-JPG.mtlx",
+        "Ground031_1K-JPG.tres",
+        "Ground031.png"
+      ],
+      "previewPath": "public/assets/files/ambientcg-biomas-oficina-cc0/ambientcg-ground031.webp",
+      "previewSha256": "6da3bf5ccd9e196ed35850c2e54e59d61e8883bed1dc71e08d0449daf0b41800",
+      "similarity": [
+        {
+          "assetId": "Grass004",
+          "hamming": 20,
+          "normalizedCorrelation": 0.0335,
+          "side": "prior"
+        },
+        {
+          "assetId": "Bricks105",
+          "hamming": 20,
+          "normalizedCorrelation": 0.0207,
+          "side": "prior"
+        },
+        {
+          "assetId": "DiamondPlate009",
+          "hamming": 22,
+          "normalizedCorrelation": 0.1238,
+          "side": "prior"
+        },
+        {
+          "assetId": "Bricks107A",
+          "hamming": 22,
+          "normalizedCorrelation": 0.123,
+          "side": "prior"
+        },
+        {
+          "assetId": "Rock030",
+          "hamming": 22,
+          "normalizedCorrelation": 0.1044,
+          "side": "prior"
+        }
+      ],
+      "releaseDate": "2019-09-17",
+      "tileDimensions": [
+        1024,
+        1024
+      ],
+      "use": "Solo seco com rede poligonal de rachaduras para leitos áridos e áreas de estiagem."
+    },
+    {
+      "slug": "ambientcg-ground098",
+      "assetId": "Ground098",
+      "title": "Areia com ondulações diagonais",
+      "category": "materials",
+      "theme": "biomas",
+      "author": "ambientCG",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://docs.ambientcg.com/license/",
+      "sourceUrl": "https://ambientcg.com/a/Ground098",
+      "downloadUrl": "https://ambientcg.com/get?file=Ground098_1K-JPG.zip",
+      "bytes": 6121038,
+      "sha256": "8e15a0cb8e344b882bf1d88dad6d03af9edbcd60203a3f42cdf05cdd5502c714",
+      "maps": {
+        "AmbientOcclusion": {
+          "file": "Ground098_1K-JPG_AmbientOcclusion.jpg",
+          "bytes": 238092,
+          "sha256": "d0317abdbbba34e406ffecdf1095952e3a6d50e7a4cfdc7ce736a717c053608b",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Color": {
+          "file": "Ground098_1K-JPG_Color.jpg",
+          "bytes": 830483,
+          "sha256": "94e7730596545633540c1d2c50c0d93fb8a4eb720b81da485bd5d986e1476b93",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Displacement": {
+          "file": "Ground098_1K-JPG_Displacement.jpg",
+          "bytes": 344493,
+          "sha256": "bea98f786b5a9e799c70b7f5baeeed37412c2decd719675775044cf2e51e6a8d",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "NormalDX": {
+          "file": "Ground098_1K-JPG_NormalDX.jpg",
+          "bytes": 1324026,
+          "sha256": "b5d5e5ea4ce619974930f363c5e36b9d38f75713976880d563e6292d7c1f06a5",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "NormalGL": {
+          "file": "Ground098_1K-JPG_NormalGL.jpg",
+          "bytes": 1319179,
+          "sha256": "06b42ab1b6f6631304d0a448d45eebbed12a6bb673c845ea93970b8e183d3a2e",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Roughness": {
+          "file": "Ground098_1K-JPG_Roughness.jpg",
+          "bytes": 641181,
+          "sha256": "ce5e2acedf4b613369a39e7e54eb2b35543647e463b06bec59594fc59361ad85",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        }
+      },
+      "supportingFilesNotExecuted": [
+        "Ground098_1K-JPG.usdc",
+        "Ground098_1K-JPG.blend",
+        "Ground098_1K-JPG.mtlx",
+        "Ground098_1K-JPG.tres",
+        "Ground098.png"
+      ],
+      "previewPath": "public/assets/files/ambientcg-biomas-oficina-cc0/ambientcg-ground098.webp",
+      "previewSha256": "64d6e6f6befae627d10f279cc688017b51ffc7e2f4b5a0b4a16462f70c7dbd1b",
+      "similarity": [
+        {
+          "assetId": "Granite005B",
+          "hamming": 20,
+          "normalizedCorrelation": 0.0849,
+          "side": "batch"
+        },
+        {
+          "assetId": "Chipboard004",
+          "hamming": 20,
+          "normalizedCorrelation": 0.0034,
+          "side": "prior"
+        },
+        {
+          "assetId": "Metal049A",
+          "hamming": 22,
+          "normalizedCorrelation": 0.1166,
+          "side": "prior"
+        },
+        {
+          "assetId": "Wood098",
+          "hamming": 22,
+          "normalizedCorrelation": 0.1067,
+          "side": "prior"
+        },
+        {
+          "assetId": "Bricks106A",
+          "hamming": 22,
+          "normalizedCorrelation": 0.07,
+          "side": "prior"
+        }
+      ],
+      "releaseDate": "2025-11-07",
+      "tileDimensions": [
+        1024,
+        1024
+      ],
+      "use": "Ondulações baixas esculpidas pelo vento para dunas em plano amplo."
+    },
+    {
+      "slug": "ambientcg-ground022",
+      "assetId": "Ground022",
+      "title": "Terra com seixos de rio",
+      "category": "materials",
+      "theme": "biomas",
+      "author": "ambientCG",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://docs.ambientcg.com/license/",
+      "sourceUrl": "https://ambientcg.com/a/Ground022",
+      "downloadUrl": "https://ambientcg.com/get?file=Ground022_1K-JPG.zip",
+      "bytes": 10445785,
+      "sha256": "dc7e816ea3f99e0f4349732b8ce1308909d482585af8ff66a86d4c6d1967ee3b",
+      "maps": {
+        "AmbientOcclusion": {
+          "file": "Ground022_1K-JPG_AmbientOcclusion.jpg",
+          "bytes": 700774,
+          "sha256": "2a828f5fed4bc35a039d04b139d9f3d230726e96ddfe9b896b1949c1a214596e",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Color": {
+          "file": "Ground022_1K-JPG_Color.jpg",
+          "bytes": 1746399,
+          "sha256": "9e6cd045b132187c1fb8434f67e884035ce61f842724cfcef333015b1576b55a",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Displacement": {
+          "file": "Ground022_1K-JPG_Displacement.jpg",
+          "bytes": 557776,
+          "sha256": "1c9c1499f2e4833cd9b0a54b2a99ea61dd1f80d7c67a64b93b72f8d580ffe509",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "NormalDX": {
+          "file": "Ground022_1K-JPG_NormalDX.jpg",
+          "bytes": 2546736,
+          "sha256": "315d4d8562a63b71c39291965a96c3880fb49a85e5028cd8372e39a0f4c0a70c",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "NormalGL": {
+          "file": "Ground022_1K-JPG_NormalGL.jpg",
+          "bytes": 2548001,
+          "sha256": "d02bc64a42e0014c224d5bd47ed09bacd4bf3251e7cc1f5f40fe0985b19e6497",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Roughness": {
+          "file": "Ground022_1K-JPG_Roughness.jpg",
+          "bytes": 735621,
+          "sha256": "5bf7c190b1ad19182f414d7313bf431a6c792211112afc2eb64c3d4c6f5f7c98",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        }
+      },
+      "supportingFilesNotExecuted": [
+        "Ground022_1K-JPG.usdc",
+        "Ground022_1K-JPG.blend",
+        "Ground022_1K-JPG.mtlx",
+        "Ground022_1K-JPG.tres",
+        "Ground022.png"
+      ],
+      "previewPath": "public/assets/files/ambientcg-biomas-oficina-cc0/ambientcg-ground022.webp",
+      "previewSha256": "3ffb686e427b884f9a9453e0c7c6f4d6c38300e402c3e7a1bf0323bc50ee5718",
+      "similarity": [
+        {
+          "assetId": "Metal048A",
+          "hamming": 16,
+          "normalizedCorrelation": 0.13,
+          "side": "prior"
+        },
+        {
+          "assetId": "Tiles144",
+          "hamming": 18,
+          "normalizedCorrelation": 0.1141,
+          "side": "batch"
+        },
+        {
+          "assetId": "Foam001",
+          "hamming": 20,
+          "normalizedCorrelation": 0.1358,
+          "side": "batch"
+        },
+        {
+          "assetId": "Plaster001",
+          "hamming": 20,
+          "normalizedCorrelation": 0.1005,
+          "side": "prior"
+        },
+        {
+          "assetId": "Ice001",
+          "hamming": 20,
+          "normalizedCorrelation": 0.0987,
+          "side": "batch"
+        }
+      ],
+      "releaseDate": "2018-11-29",
+      "tileDimensions": [
+        1024,
+        1024
+      ],
+      "use": "Seixos separados no leito para margens e trechos rasos."
+    },
+    {
+      "slug": "ambientcg-ground077",
+      "assetId": "Ground077",
+      "title": "Folhiço de coníferas",
+      "category": "materials",
+      "theme": "biomas",
+      "author": "ambientCG",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://docs.ambientcg.com/license/",
+      "sourceUrl": "https://ambientcg.com/a/Ground077",
+      "downloadUrl": "https://ambientcg.com/get?file=Ground077_1K-JPG.zip",
+      "bytes": 10361535,
+      "sha256": "1edd866848ad581446ba97f99026127bdbbf56bccf36f419766ea7ceef2508e4",
+      "maps": {
+        "AmbientOcclusion": {
+          "file": "Ground077_1K-JPG_AmbientOcclusion.jpg",
+          "bytes": 912734,
+          "sha256": "b1291d199074b2c54001a53af957d3703adb17ef7c1e687fea79a421c80c47be",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Color": {
+          "file": "Ground077_1K-JPG_Color.jpg",
+          "bytes": 1965063,
+          "sha256": "d51ff92f3b5a4f68f87ebd8fcbc527c9870b422330e73666bab3f434dd81c77c",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Displacement": {
+          "file": "Ground077_1K-JPG_Displacement.jpg",
+          "bytes": 662090,
+          "sha256": "6fc6e8dec6f77d9a3ca3553c246df7f5a0841c1fa1d97ee52ebae90359b6fa0e",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "NormalDX": {
+          "file": "Ground077_1K-JPG_NormalDX.jpg",
+          "bytes": 2178560,
+          "sha256": "9bdfcd4d2d817db4acf40a0c11f32552750252d2bf6a1b47ae8297652c4113ce",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "NormalGL": {
+          "file": "Ground077_1K-JPG_NormalGL.jpg",
+          "bytes": 2179086,
+          "sha256": "fc82a3e17591da1d61cc6be632ea323f5d6e1028314805abb1a519dab38bcd7e",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Roughness": {
+          "file": "Ground077_1K-JPG_Roughness.jpg",
+          "bytes": 818228,
+          "sha256": "1920e7eb7ad1ac8af04ae8e9749fcaa901cc28e96eec9d002bf02c06e0f5366c",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        }
+      },
+      "supportingFilesNotExecuted": [
+        "Ground077_1K-JPG.usdc",
+        "Ground077_1K-JPG.blend",
+        "Ground077_1K-JPG.mtlx",
+        "Ground077_1K-JPG.tres",
+        "Ground077.png"
+      ],
+      "previewPath": "public/assets/files/ambientcg-biomas-oficina-cc0/ambientcg-ground077.webp",
+      "previewSha256": "28180cb640aac894a98e89f6f7d857fcb5fd4b7feac8200ab63052028f7d2979",
+      "similarity": [
+        {
+          "assetId": "Plaster007",
+          "hamming": 20,
+          "normalizedCorrelation": 0.1625,
+          "side": "prior"
+        },
+        {
+          "assetId": "Chainmail004",
+          "hamming": 20,
+          "normalizedCorrelation": 0.0686,
+          "side": "prior"
+        },
+        {
+          "assetId": "Carpet015",
+          "hamming": 20,
+          "normalizedCorrelation": 0.0631,
+          "side": "batch"
+        },
+        {
+          "assetId": "Metal049A",
+          "hamming": 22,
+          "normalizedCorrelation": 0.1511,
+          "side": "prior"
+        },
+        {
+          "assetId": "Metal046B",
+          "hamming": 22,
+          "normalizedCorrelation": 0.0994,
+          "side": "prior"
+        }
+      ],
+      "releaseDate": "2024-06-23",
+      "tileDimensions": [
+        1024,
+        1024
+      ],
+      "use": "Cobertura de agulhas, folhas secas e resíduo vegetal para chão de mata."
+    },
+    {
+      "slug": "ambientcg-ground100",
+      "assetId": "Ground100",
+      "title": "Lama estriada de várzea",
+      "category": "materials",
+      "theme": "biomas",
+      "author": "ambientCG",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://docs.ambientcg.com/license/",
+      "sourceUrl": "https://ambientcg.com/a/Ground100",
+      "downloadUrl": "https://ambientcg.com/get?file=Ground100_1K-JPG.zip",
+      "bytes": 6139325,
+      "sha256": "52370d0b9c0219fa06a8295a9a7fd5744785389e7acdc6783d1a7431997acac3",
+      "maps": {
+        "AmbientOcclusion": {
+          "file": "Ground100_1K-JPG_AmbientOcclusion.jpg",
+          "bytes": 226754,
+          "sha256": "161d2429c85548564aafbde503b3e9ffdf4edef292876b5b673bfd07320e0eca",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Color": {
+          "file": "Ground100_1K-JPG_Color.jpg",
+          "bytes": 722982,
+          "sha256": "631d2c66cd91a921776c541d48b719d467cd1105bbc493c7fad0b5bb5a9baa56",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Displacement": {
+          "file": "Ground100_1K-JPG_Displacement.jpg",
+          "bytes": 339845,
+          "sha256": "c5d1f968d4320aef47fcd40a6509842d6f235a9ab1cbe3c726c3a481da02e41f",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "NormalDX": {
+          "file": "Ground100_1K-JPG_NormalDX.jpg",
+          "bytes": 1283309,
+          "sha256": "65372e3088540b263c9213a7c92c2270a419ac7aef46e6cce1bc45416f9e7592",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "NormalGL": {
+          "file": "Ground100_1K-JPG_NormalGL.jpg",
+          "bytes": 1276601,
+          "sha256": "df6635c303dacfeafef44ab4f17ac1980b8f6ef76431391fc29d68644504ff43",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Roughness": {
+          "file": "Ground100_1K-JPG_Roughness.jpg",
+          "bytes": 648276,
+          "sha256": "a247001dbe7bc21aa21b2277ae443a6fed2722c531a4e11f7611277de0c7d47c",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        }
+      },
+      "supportingFilesNotExecuted": [
+        "Ground100_1K-JPG.usdc",
+        "Ground100_1K-JPG.blend",
+        "Ground100_1K-JPG.mtlx",
+        "Ground100_1K-JPG.tres",
+        "Ground100.png"
+      ],
+      "previewPath": "public/assets/files/ambientcg-biomas-oficina-cc0/ambientcg-ground100.webp",
+      "previewSha256": "bcb7989f2bda993131108c726d3341ec9ae0d289ebbe6a14f499699f32ff49d5",
+      "similarity": [
+        {
+          "assetId": "Ground077",
+          "hamming": 20,
+          "normalizedCorrelation": 0.053,
+          "side": "batch"
+        },
+        {
+          "assetId": "Grass008",
+          "hamming": 20,
+          "normalizedCorrelation": 0.0316,
+          "side": "prior"
+        },
+        {
+          "assetId": "Wood096",
+          "hamming": 22,
+          "normalizedCorrelation": 0.0694,
+          "side": "prior"
+        },
+        {
+          "assetId": "Clay005",
+          "hamming": 22,
+          "normalizedCorrelation": 0.0673,
+          "side": "prior"
+        },
+        {
+          "assetId": "Plaster007",
+          "hamming": 22,
+          "normalizedCorrelation": 0.0517,
+          "side": "prior"
+        }
+      ],
+      "releaseDate": "2025-11-07",
+      "tileDimensions": [
+        1024,
+        1024
+      ],
+      "use": "Solo escuro com estrias rasas de drenagem para canais e várzeas."
+    },
+    {
+      "slug": "ambientcg-lava002",
+      "assetId": "Lava002",
+      "title": "Crosta de lava com veios incandescentes",
+      "category": "materials",
+      "theme": "biomas",
+      "author": "ambientCG",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://docs.ambientcg.com/license/",
+      "sourceUrl": "https://ambientcg.com/a/Lava002",
+      "downloadUrl": "https://ambientcg.com/get?file=Lava002_1K-JPG.zip",
+      "bytes": 9874316,
+      "sha256": "7a27f738eeaee49041caad8c1bd110f7c769e6a101d46403c7223ec0039910f4",
+      "maps": {
+        "Color": {
+          "file": "Lava002_1K-JPG_Color.jpg",
+          "bytes": 1669203,
+          "sha256": "cf5a201dc937929d389dbd48e1ec305a6d379a82e9041e1a99a62a8948d17105",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Displacement": {
+          "file": "Lava002_1K-JPG_Displacement.jpg",
+          "bytes": 400369,
+          "sha256": "a3be6f1c6c22cae778281f0d5d5b53fde08de7b2a2e495670ba4b3b2157e72d0",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Emission": {
+          "file": "Lava002_1K-JPG_Emission.jpg",
+          "bytes": 1442278,
+          "sha256": "7edb096947a870d74f56844b1148f46e1d56ea2565ee3b508e0bd182de7043c8",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "NormalDX": {
+          "file": "Lava002_1K-JPG_NormalDX.jpg",
+          "bytes": 2285989,
+          "sha256": "6dc6388d846a3f17d26564c011ff3b2c1a5187da00e72bf8e424b67148634a8e",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "NormalGL": {
+          "file": "Lava002_1K-JPG_NormalGL.jpg",
+          "bytes": 2283633,
+          "sha256": "14970cfb156f16449fd42b3f220001a43b55b8edb40fa80b2e585632c9c723ea",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Roughness": {
+          "file": "Lava002_1K-JPG_Roughness.jpg",
+          "bytes": 314679,
+          "sha256": "aa4b1f20f9dabbdacc9be3c6a8f6f62b1c7d9cbce9237a5e18623544a368f76f",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        }
+      },
+      "supportingFilesNotExecuted": [
+        "Lava002_1K-JPG.usdc",
+        "Lava002_1K-JPG.blend",
+        "Lava002_1K-JPG.mtlx",
+        "Lava002_1K-JPG.tres",
+        "Lava002.png"
+      ],
+      "previewPath": "public/assets/files/ambientcg-biomas-oficina-cc0/ambientcg-lava002.webp",
+      "previewSha256": "8a943f5ac5b30957345f6d619e05cc455d11e48d3f7b3c72d248805e86b79c8a",
+      "similarity": [
+        {
+          "assetId": "Gravel043",
+          "hamming": 20,
+          "normalizedCorrelation": 0.1497,
+          "side": "prior"
+        },
+        {
+          "assetId": "Plastic010",
+          "hamming": 20,
+          "normalizedCorrelation": 0.1185,
+          "side": "prior"
+        },
+        {
+          "assetId": "Shells001",
+          "hamming": 20,
+          "normalizedCorrelation": 0.0839,
+          "side": "batch"
+        },
+        {
+          "assetId": "MetalPlates006",
+          "hamming": 20,
+          "normalizedCorrelation": 0.0271,
+          "side": "prior"
+        },
+        {
+          "assetId": "Snow015",
+          "hamming": 22,
+          "normalizedCorrelation": 0.1049,
+          "side": "prior"
+        }
+      ],
+      "releaseDate": "2019-12-10",
+      "tileDimensions": [
+        1024,
+        1024
+      ],
+      "use": "Crosta azul-escura com estrias quentes e mapa emissivo separado para uma caverna vulcânica."
+    },
+    {
+      "slug": "ambientcg-ice001",
+      "assetId": "Ice001",
+      "title": "Gelo lacustre facetado",
+      "category": "materials",
+      "theme": "biomas",
+      "author": "ambientCG",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://docs.ambientcg.com/license/",
+      "sourceUrl": "https://ambientcg.com/a/Ice001",
+      "downloadUrl": "https://ambientcg.com/get?file=Ice001_1K-JPG.zip",
+      "bytes": 5770801,
+      "sha256": "721e7fc523524a7f09a90518be17205a2f4f8f99a48e481821e1b6c482ecdf25",
+      "maps": {
+        "Color": {
+          "file": "Ice001_1K-JPG_Color.jpg",
+          "bytes": 1058922,
+          "sha256": "f2b19e3895130f904bce60072ce2418c4e83a0d7376f10ec5c06e28bc2495c6e",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Displacement": {
+          "file": "Ice001_1K-JPG_Displacement.jpg",
+          "bytes": 546775,
+          "sha256": "8df9c3343fd76313865b5304e56155184a71a8ffcc0847112e21cbfb0c4d3dc1",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "NormalDX": {
+          "file": "Ice001_1K-JPG_NormalDX.jpg",
+          "bytes": 1167567,
+          "sha256": "bffa877c773953508ace28fbd6188c7a4e002e3dc815258a058ef4ecea11a192",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "NormalGL": {
+          "file": "Ice001_1K-JPG_NormalGL.jpg",
+          "bytes": 1167468,
+          "sha256": "42f478a473bd8db8b3114b753b42b65d9c2e55018dd1e6eeb2626faa78a4b230",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Roughness": {
+          "file": "Ice001_1K-JPG_Roughness.jpg",
+          "bytes": 467766,
+          "sha256": "73a6e59e225ef6c8d96443adafbe3515defaa0ac03f90102796b722610990c6a",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        }
+      },
+      "supportingFilesNotExecuted": [
+        "Ice001_1K-JPG.usdc",
+        "Ice001_1K-JPG.blend",
+        "Ice001_1K-JPG.mtlx",
+        "Ice001_1K-JPG.tres",
+        "Ice001.png"
+      ],
+      "previewPath": "public/assets/files/ambientcg-biomas-oficina-cc0/ambientcg-ice001.webp",
+      "previewSha256": "3cc279727402e9013e4da243432de83126084c4732c4a4a16897e87081ff2e01",
+      "similarity": [
+        {
+          "assetId": "Ground022",
+          "hamming": 20,
+          "normalizedCorrelation": 0.0987,
+          "side": "batch"
+        },
+        {
+          "assetId": "Grass003",
+          "hamming": 20,
+          "normalizedCorrelation": 0.0504,
+          "side": "prior"
+        },
+        {
+          "assetId": "WoodChips003",
+          "hamming": 20,
+          "normalizedCorrelation": 0.033,
+          "side": "prior"
+        },
+        {
+          "assetId": "Bricks112A",
+          "hamming": 22,
+          "normalizedCorrelation": 0.1962,
+          "side": "prior"
+        },
+        {
+          "assetId": "Plaster001",
+          "hamming": 22,
+          "normalizedCorrelation": 0.1795,
+          "side": "prior"
+        }
+      ],
+      "releaseDate": "2018-09-01",
+      "tileDimensions": [
+        1024,
+        1024
+      ],
+      "use": "Placas escuras com juntas claras para um lago congelado."
+    },
+    {
+      "slug": "ambientcg-shells001",
+      "assetId": "Shells001",
+      "title": "Banco de fragmentos de concha",
+      "category": "materials",
+      "theme": "biomas",
+      "author": "ambientCG",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://docs.ambientcg.com/license/",
+      "sourceUrl": "https://ambientcg.com/a/Shells001",
+      "downloadUrl": "https://ambientcg.com/get?file=Shells001_1K-JPG.zip",
+      "bytes": 10575870,
+      "sha256": "aeda6ddc9045804c4cd52584cdee25868e1cace7bb6700ab0fc48efe1d0db222",
+      "maps": {
+        "AmbientOcclusion": {
+          "file": "Shells001_1K-JPG_AmbientOcclusion.jpg",
+          "bytes": 814808,
+          "sha256": "02e1f9fe42c39b3d866a217efc77ff10e137373cbc4b88d9078904684a670089",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Color": {
+          "file": "Shells001_1K-JPG_Color.jpg",
+          "bytes": 1767257,
+          "sha256": "9e181b34bfd0a0a2715212405d237cac19929a171aa9682b217362949f0433a1",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Displacement": {
+          "file": "Shells001_1K-JPG_Displacement.jpg",
+          "bytes": 616326,
+          "sha256": "a01d3e2b51c7feae19944422cc3bc5f58a6c8a6f1d9cfcc00be8c710ea87c898",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "NormalDX": {
+          "file": "Shells001_1K-JPG_NormalDX.jpg",
+          "bytes": 2532071,
+          "sha256": "eee1c2b478bb4d472c7ed073a6efb76d00bca2db706fdaae6a20a9de32f69c50",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "NormalGL": {
+          "file": "Shells001_1K-JPG_NormalGL.jpg",
+          "bytes": 2529967,
+          "sha256": "d679ad85afdb07fb3c6183c9293d90892525d25e42068a88978e27be5e8ee4fb",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Roughness": {
+          "file": "Shells001_1K-JPG_Roughness.jpg",
+          "bytes": 694153,
+          "sha256": "e22ff9a0174f3270da643af297f95768560e047e8253814e2b7d7c3b5d597bb8",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        }
+      },
+      "supportingFilesNotExecuted": [
+        "Shells001_1K-JPG.usdc",
+        "Shells001_1K-JPG.blend",
+        "Shells001_1K-JPG.mtlx",
+        "Shells001_1K-JPG.tres",
+        "Shells001.png"
+      ],
+      "previewPath": "public/assets/files/ambientcg-biomas-oficina-cc0/ambientcg-shells001.webp",
+      "previewSha256": "d4618acc0fb10d507d05e9bf2ed509063ba2e968297294cf79c7cc35abd62834",
+      "similarity": [
+        {
+          "assetId": "PaintedMetal004",
+          "hamming": 20,
+          "normalizedCorrelation": 0.1231,
+          "side": "prior"
+        },
+        {
+          "assetId": "RoofingTiles013A",
+          "hamming": 20,
+          "normalizedCorrelation": 0.0953,
+          "side": "prior"
+        },
+        {
+          "assetId": "Lava002",
+          "hamming": 20,
+          "normalizedCorrelation": 0.0839,
+          "side": "batch"
+        },
+        {
+          "assetId": "Snow010A",
+          "hamming": 20,
+          "normalizedCorrelation": 0.0581,
+          "side": "prior"
+        },
+        {
+          "assetId": "Bark016",
+          "hamming": 20,
+          "normalizedCorrelation": 0.0447,
+          "side": "prior"
+        }
+      ],
+      "releaseDate": "2022-07-17",
+      "tileDimensions": [
+        1024,
+        1024
+      ],
+      "use": "Textura fina de fragmentos claros para o limite da maré."
+    },
+    {
+      "slug": "ambientcg-foam001",
+      "assetId": "Foam001",
+      "title": "Espuma marinha reticulada",
+      "category": "materials",
+      "theme": "biomas",
+      "author": "ambientCG",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://docs.ambientcg.com/license/",
+      "sourceUrl": "https://ambientcg.com/a/Foam001",
+      "downloadUrl": "https://ambientcg.com/get?file=Foam001_1K-JPG.zip",
+      "bytes": 8711902,
+      "sha256": "b95d3699ae2c4f3c534a6a0ddef252805837166039a6a2f0cd772022c47918f7",
+      "maps": {
+        "Color": {
+          "file": "Foam001_1K-JPG_Color.jpg",
+          "bytes": 1160745,
+          "sha256": "5489ccb16847f58f80b1ff37b0f06f75e8735f69180c808c2b013a819754a771",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Displacement": {
+          "file": "Foam001_1K-JPG_Displacement.jpg",
+          "bytes": 721731,
+          "sha256": "31ac9e79d17abc630996f04152b2eb9b6f6226553cb0dca8ff7daee7add666bd",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "NormalDX": {
+          "file": "Foam001_1K-JPG_NormalDX.jpg",
+          "bytes": 2052900,
+          "sha256": "194218a4f4cf3e57f55f3f82874b53fa364ab503e5a6a8c5bf6ab48b9775616e",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "NormalGL": {
+          "file": "Foam001_1K-JPG_NormalGL.jpg",
+          "bytes": 2054205,
+          "sha256": "7ce49d1ad00a42e3da5cef2dc1571df6f58d3ac0de1bd8fa78d2e59a051a9ee2",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Opacity": {
+          "file": "Foam001_1K-JPG_Opacity.jpg",
+          "bytes": 668291,
+          "sha256": "4e987fb0f8c75c646ab5d52bc2e0dcf5d999220596be2eeadc179552df6943a2",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Roughness": {
+          "file": "Foam001_1K-JPG_Roughness.jpg",
+          "bytes": 623033,
+          "sha256": "a130813e47bd0d3c1b515d49c26408a26a60f3e08d4b5986441158deadc0ce13",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        }
+      },
+      "supportingFilesNotExecuted": [
+        "Foam001_1K-JPG.usdc",
+        "Foam001_1K-JPG.blend",
+        "Foam001_1K-JPG.mtlx",
+        "Foam001_1K-JPG.tres",
+        "Foam001.png"
+      ],
+      "previewPath": "public/assets/files/ambientcg-biomas-oficina-cc0/ambientcg-foam001.webp",
+      "previewSha256": "ed41d939d1d2aaeb85c32813ff7ca18694f2fe6814249a55131f634a00043d8a",
+      "similarity": [
+        {
+          "assetId": "Road007",
+          "hamming": 18,
+          "normalizedCorrelation": 0.1471,
+          "side": "prior"
+        },
+        {
+          "assetId": "Facade025A",
+          "hamming": 18,
+          "normalizedCorrelation": 0.0369,
+          "side": "prior"
+        },
+        {
+          "assetId": "Metal032",
+          "hamming": 20,
+          "normalizedCorrelation": 0.1805,
+          "side": "prior"
+        },
+        {
+          "assetId": "Ground022",
+          "hamming": 20,
+          "normalizedCorrelation": 0.1358,
+          "side": "batch"
+        },
+        {
+          "assetId": "Metal048A",
+          "hamming": 20,
+          "normalizedCorrelation": 0.1112,
+          "side": "prior"
+        }
+      ],
+      "releaseDate": "2020-05-03",
+      "tileDimensions": [
+        1024,
+        1024
+      ],
+      "use": "Trama de espuma marítima com mapa de opacidade, para plano visual de arrebentação."
+    },
+    {
+      "slug": "ambientcg-treeend003",
+      "assetId": "TreeEnd003",
+      "title": "Corte de tronco com anéis",
+      "category": "materials",
+      "theme": "biomas",
+      "author": "ambientCG",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://docs.ambientcg.com/license/",
+      "sourceUrl": "https://ambientcg.com/a/TreeEnd003",
+      "downloadUrl": "https://ambientcg.com/get?file=TreeEnd003_1K-JPG.zip",
+      "bytes": 6395001,
+      "sha256": "f45e2cc09f33ed8663c640b4f57af2a6f4471dd9c69e935c56d80b978131784b",
+      "maps": {
+        "AmbientOcclusion": {
+          "file": "TreeEnd003_1K-JPG_AmbientOcclusion.jpg",
+          "bytes": 254250,
+          "sha256": "be0464d9fb464490f63f0db32aaca731c5ac9c792fb060a68eaa8e26c16c438f",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Color": {
+          "file": "TreeEnd003_1K-JPG_Color.jpg",
+          "bytes": 920906,
+          "sha256": "0bccbbfcc14a859da4e35b3fe9871e80698f425efc1ae64fea38a38cf78a7df0",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Displacement": {
+          "file": "TreeEnd003_1K-JPG_Displacement.jpg",
+          "bytes": 161570,
+          "sha256": "4185d7a07520c7a672fa6d4516ef5a30b6c734b3364d6bf80e64d4590d88834d",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "NormalDX": {
+          "file": "TreeEnd003_1K-JPG_NormalDX.jpg",
+          "bytes": 1654012,
+          "sha256": "a702c85fd11ac533f5c0aeb519e3ec2aa148fdde99e1a80d3a1f93b2bb725dea",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "NormalGL": {
+          "file": "TreeEnd003_1K-JPG_NormalGL.jpg",
+          "bytes": 1659935,
+          "sha256": "39282452a77255ad110c72e1999856fdcc077885fd16a7e570b1bf27cf37b2d0",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Opacity": {
+          "file": "TreeEnd003_1K-JPG_Opacity.jpg",
+          "bytes": 46115,
+          "sha256": "c138f67fc50fc9047cba5697791175fb345b451f228032599bc10d9f05efd22d",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Roughness": {
+          "file": "TreeEnd003_1K-JPG_Roughness.jpg",
+          "bytes": 364019,
+          "sha256": "a0593f7450204675d656b17d8ec3cbb445f22a673924f180f76cb242b97a6b07",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        }
+      },
+      "supportingFilesNotExecuted": [
+        "TreeEnd003_1K-JPG.usdc",
+        "TreeEnd003_1K-JPG.blend",
+        "TreeEnd003_1K-JPG.mtlx",
+        "TreeEnd003_1K-JPG.tres",
+        "TreeEnd003.png"
+      ],
+      "previewPath": "public/assets/files/ambientcg-biomas-oficina-cc0/ambientcg-treeend003.webp",
+      "previewSha256": "991d6d4f05a08261907cae66046277723a702a29576a7769cee91ed13be40684",
+      "similarity": [
+        {
+          "assetId": "Tiles140",
+          "hamming": 16,
+          "normalizedCorrelation": 0.1709,
+          "side": "prior"
+        },
+        {
+          "assetId": "Bricks109A",
+          "hamming": 18,
+          "normalizedCorrelation": 0.1103,
+          "side": "prior"
+        },
+        {
+          "assetId": "Grate002",
+          "hamming": 18,
+          "normalizedCorrelation": -0.1209,
+          "side": "batch"
+        },
+        {
+          "assetId": "Pizza004",
+          "hamming": 20,
+          "normalizedCorrelation": 0.353,
+          "side": "prior"
+        },
+        {
+          "assetId": "DiamondPlate009",
+          "hamming": 20,
+          "normalizedCorrelation": 0.0624,
+          "side": "prior"
+        }
+      ],
+      "releaseDate": "2018-11-12",
+      "tileDimensions": [
+        1024,
+        1024
+      ],
+      "use": "Extremidade circular com anéis e máscara de recorte, não é piso contínuo."
+    },
+    {
+      "slug": "ambientcg-logs001",
+      "assetId": "Logs001",
+      "title": "Pilha de lenha partida",
+      "category": "materials",
+      "theme": "biomas",
+      "author": "ambientCG",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://docs.ambientcg.com/license/",
+      "sourceUrl": "https://ambientcg.com/a/Logs001",
+      "downloadUrl": "https://ambientcg.com/get?file=Logs001_1K-JPG.zip",
+      "bytes": 8587541,
+      "sha256": "53de65860c17dc285e9aad2913ed5643d8b079d1b57b5c252a40da253e265cc0",
+      "maps": {
+        "AmbientOcclusion": {
+          "file": "Logs001_1K-JPG_AmbientOcclusion.jpg",
+          "bytes": 818256,
+          "sha256": "af8b4f16f081c1d375cdf4ca7dbde0edb7dd0a796ae4a3f70384296514ec0369",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Color": {
+          "file": "Logs001_1K-JPG_Color.jpg",
+          "bytes": 1480573,
+          "sha256": "ac1f6a032fbc6a46626088ec98991e422ccfffef08a3363c06c9c04d46e6e207",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Displacement": {
+          "file": "Logs001_1K-JPG_Displacement.jpg",
+          "bytes": 336715,
+          "sha256": "f2b2fd8d1718bbc7212188e2e3dfe2d5c4c9e5e5d560bb5e8b5fc3687ec5e600",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "NormalDX": {
+          "file": "Logs001_1K-JPG_NormalDX.jpg",
+          "bytes": 1898361,
+          "sha256": "5a82a2dd16b7232c9be4bf33d7ae1b6ccc0166020b83e72dc7831d7af3e297b0",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "NormalGL": {
+          "file": "Logs001_1K-JPG_NormalGL.jpg",
+          "bytes": 1903747,
+          "sha256": "e9c4eb4935d353f9d8b6b30e40ead96ef3ac1f648519272736db5a376927a836",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Roughness": {
+          "file": "Logs001_1K-JPG_Roughness.jpg",
+          "bytes": 540860,
+          "sha256": "8580a4415e8e74fb4bcb3b5dc088310f7414265317e271aff094af6a374526c6",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        }
+      },
+      "supportingFilesNotExecuted": [
+        "Logs001_1K-JPG.usdc",
+        "Logs001_1K-JPG.blend",
+        "Logs001_1K-JPG.mtlx",
+        "Logs001_1K-JPG.tres",
+        "Logs001.png"
+      ],
+      "previewPath": "public/assets/files/ambientcg-biomas-oficina-cc0/ambientcg-logs001.webp",
+      "previewSha256": "ae0fcd2cfea500026061e7c641c0aebc4cdb425964f6d5887dfefb4d565f7edb",
+      "similarity": [
+        {
+          "assetId": "Grass006",
+          "hamming": 20,
+          "normalizedCorrelation": 0.0637,
+          "side": "prior"
+        },
+        {
+          "assetId": "Planks040",
+          "hamming": 20,
+          "normalizedCorrelation": 0.0475,
+          "side": "prior"
+        },
+        {
+          "assetId": "OfficeCeiling001",
+          "hamming": 20,
+          "normalizedCorrelation": 0.0344,
+          "side": "prior"
+        },
+        {
+          "assetId": "Wood099",
+          "hamming": 20,
+          "normalizedCorrelation": 0.0184,
+          "side": "prior"
+        },
+        {
+          "assetId": "Ground110",
+          "hamming": 20,
+          "normalizedCorrelation": 0.0139,
+          "side": "prior"
+        }
+      ],
+      "releaseDate": "2023-10-06",
+      "tileDimensions": [
+        1024,
+        1024
+      ],
+      "use": "Faces irregulares de lenha em massa fechada, adequada a uma pilha de cenário."
+    },
+    {
+      "slug": "ambientcg-rope003",
+      "assetId": "Rope003",
+      "title": "Cabos de corda em diagonal",
+      "category": "materials",
+      "theme": "oficina",
+      "author": "ambientCG",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://docs.ambientcg.com/license/",
+      "sourceUrl": "https://ambientcg.com/a/Rope003",
+      "downloadUrl": "https://ambientcg.com/get?file=Rope003_1K-JPG.zip",
+      "bytes": 4417478,
+      "sha256": "71022cecf1b54ee7adbb1d5e1795d4accb306711570908f52fc7175a85352772",
+      "maps": {
+        "Color": {
+          "file": "Rope003_1K-JPG_Color.jpg",
+          "bytes": 662024,
+          "sha256": "320b425cde88770dbf250fd1926af6c631cbfcef0e7ddf00bf5cf38a58b823a1",
+          "dimensions": [
+            1024,
+            512
+          ]
+        },
+        "Displacement": {
+          "file": "Rope003_1K-JPG_Displacement.jpg",
+          "bytes": 197979,
+          "sha256": "c40209bd2bf003d1e34f68cd35eaf3cdbb290849d5fbe829dd95da9226b78982",
+          "dimensions": [
+            1024,
+            512
+          ]
+        },
+        "Metalness": {
+          "file": "Rope003_1K-JPG_Metalness.jpg",
+          "bytes": 2209,
+          "sha256": "2ecca5789f5263c440bacc93c04a8175ff3ec093d58c77e6593456b31e2dbcc7",
+          "dimensions": [
+            1024,
+            512
+          ]
+        },
+        "NormalDX": {
+          "file": "Rope003_1K-JPG_NormalDX.jpg",
+          "bytes": 898319,
+          "sha256": "2130882b0b0763e9795f506fa6315411ce45fe27c90a8c6474f881761d0fafcc",
+          "dimensions": [
+            1024,
+            512
+          ]
+        },
+        "NormalGL": {
+          "file": "Rope003_1K-JPG_NormalGL.jpg",
+          "bytes": 884112,
+          "sha256": "3e236f110e157c5346563ac230c6e2d04d92424f1403522b464bef67c4905ff6",
+          "dimensions": [
+            1024,
+            512
+          ]
+        },
+        "Roughness": {
+          "file": "Rope003_1K-JPG_Roughness.jpg",
+          "bytes": 249194,
+          "sha256": "1557f5f28418d8b598537bbfba251bc5fcb87fe737794742f51d809d51a68514",
+          "dimensions": [
+            1024,
+            512
+          ]
+        }
+      },
+      "supportingFilesNotExecuted": [
+        "Rope003_1K-JPG.usdc",
+        "Rope003_1K-JPG.blend",
+        "Rope003_1K-JPG.mtlx",
+        "Rope003_1K-JPG.tres",
+        "Rope003.png"
+      ],
+      "previewPath": "public/assets/files/ambientcg-biomas-oficina-cc0/ambientcg-rope003.webp",
+      "previewSha256": "0f2a00ff95fe25f74cf31c1dd02bb723c71997f7412909401e504d5832a7a792",
+      "similarity": [
+        {
+          "assetId": "Bricks112A",
+          "hamming": 18,
+          "normalizedCorrelation": 0.0449,
+          "side": "prior"
+        },
+        {
+          "assetId": "Bricks112B",
+          "hamming": 18,
+          "normalizedCorrelation": 0.035,
+          "side": "prior"
+        },
+        {
+          "assetId": "CorrugatedSteel005",
+          "hamming": 20,
+          "normalizedCorrelation": 0.0568,
+          "side": "prior"
+        },
+        {
+          "assetId": "WoodFloor064",
+          "hamming": 20,
+          "normalizedCorrelation": 0.0336,
+          "side": "prior"
+        },
+        {
+          "assetId": "Metal063",
+          "hamming": 20,
+          "normalizedCorrelation": 0.0249,
+          "side": "prior"
+        }
+      ],
+      "releaseDate": "2018-03-23",
+      "tileDimensions": [
+        1024,
+        512
+      ],
+      "use": "Faixa retangular de cabos paralelos, útil para carretel ou cabo decorativo."
+    },
+    {
+      "slug": "ambientcg-acousticfoam003",
+      "assetId": "AcousticFoam003",
+      "title": "Espuma acústica escura",
+      "category": "materials",
+      "theme": "oficina",
+      "author": "ambientCG",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://docs.ambientcg.com/license/",
+      "sourceUrl": "https://ambientcg.com/a/AcousticFoam003",
+      "downloadUrl": "https://ambientcg.com/get?file=AcousticFoam003_1K-JPG.zip",
+      "bytes": 5849406,
+      "sha256": "7dabe3759f7fb0401d9cb5d727bf66f377be2ca2d8e54472a55bc7d4841146d6",
+      "maps": {
+        "Color": {
+          "file": "AcousticFoam003_1K-JPG_Color.jpg",
+          "bytes": 279311,
+          "sha256": "8b1eb063909a7d4da03d238cfc5d966e42a07e689fb16a2fa3e5f4effcde560e",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Displacement": {
+          "file": "AcousticFoam003_1K-JPG_Displacement.jpg",
+          "bytes": 343368,
+          "sha256": "15a8f298ae7876bcc2f63539b29a745b0a1d0364f0ce88c4f0613dfb322aea90",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Metalness": {
+          "file": "AcousticFoam003_1K-JPG_Metalness.jpg",
+          "bytes": 349113,
+          "sha256": "ab2674097de78ff6dbe3e093e4b0281f519ff7bf7cab2a65af9b8d30cc8f3ee8",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "NormalDX": {
+          "file": "AcousticFoam003_1K-JPG_NormalDX.jpg",
+          "bytes": 1627869,
+          "sha256": "0837b7a6ff68ef6d5faeec2d95e26cdaa6d4d5fa6d8e17c3ff5dde3c6abcfd45",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "NormalGL": {
+          "file": "AcousticFoam003_1K-JPG_NormalGL.jpg",
+          "bytes": 1631655,
+          "sha256": "3976fa03c684fdf73e12fb5d9542259f9154ee7bf61e10890cf9176a1ac26c3a",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Roughness": {
+          "file": "AcousticFoam003_1K-JPG_Roughness.jpg",
+          "bytes": 327914,
+          "sha256": "f918a1ae8ea1f26a012280fbc1c1c20b97ab9edbc365d3dbe08820211910f37e",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        }
+      },
+      "supportingFilesNotExecuted": [
+        "AcousticFoam003_1K-JPG.usdc",
+        "AcousticFoam003_1K-JPG.blend",
+        "AcousticFoam003_1K-JPG.mtlx",
+        "AcousticFoam003_1K-JPG.tres",
+        "AcousticFoam003.png"
+      ],
+      "previewPath": "public/assets/files/ambientcg-biomas-oficina-cc0/ambientcg-acousticfoam003.webp",
+      "previewSha256": "6cdfaac3ea39de400f36d0ddd0f67023736c8e08f94c35902e3d43d0f3bc3717",
+      "similarity": [
+        {
+          "assetId": "Leather037",
+          "hamming": 0,
+          "normalizedCorrelation": 0.0,
+          "side": "prior"
+        },
+        {
+          "assetId": "Porcelain001",
+          "hamming": 0,
+          "normalizedCorrelation": 0.0,
+          "side": "prior"
+        },
+        {
+          "assetId": "Sign032A",
+          "hamming": 23,
+          "normalizedCorrelation": 0.0,
+          "side": "prior"
+        },
+        {
+          "assetId": "Asphalt019",
+          "hamming": 31,
+          "normalizedCorrelation": 0.0,
+          "side": "prior"
+        },
+        {
+          "assetId": "Asphalt032",
+          "hamming": 31,
+          "normalizedCorrelation": 0.0,
+          "side": "prior"
+        }
+      ],
+      "releaseDate": "2020-12-27",
+      "tileDimensions": [
+        1024,
+        1024
+      ],
+      "use": "Material de relevo para a parede de estúdio; use NormalGL porque a cor é quase uniforme."
+    },
+    {
+      "slug": "ambientcg-solarpanel003",
+      "assetId": "SolarPanel003",
+      "title": "Células fotovoltaicas em grade",
+      "category": "materials",
+      "theme": "oficina",
+      "author": "ambientCG",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://docs.ambientcg.com/license/",
+      "sourceUrl": "https://ambientcg.com/a/SolarPanel003",
+      "downloadUrl": "https://ambientcg.com/get?file=SolarPanel003_1K-JPG.zip",
+      "bytes": 4915508,
+      "sha256": "9691dbe84d7c44ef9a2c84a8a55bdeb87e6a59fa649ccc4f3d47121f00028b5c",
+      "maps": {
+        "Color": {
+          "file": "SolarPanel003_1K-JPG_Color.jpg",
+          "bytes": 1300978,
+          "sha256": "392e39f6083d4fa6a7ff849e86658009609038b8ed28122426356c89db02ccbd",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Displacement": {
+          "file": "SolarPanel003_1K-JPG_Displacement.jpg",
+          "bytes": 423304,
+          "sha256": "b39fb0f2e561cb3b8fb8046a62be3ad9926a53d7a2f0c039ecdec097670f2d95",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Metalness": {
+          "file": "SolarPanel003_1K-JPG_Metalness.jpg",
+          "bytes": 74810,
+          "sha256": "eeb3f129aaba055acc78b65802f9238f7363743949f23fb301b62e95f234db78",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "NormalDX": {
+          "file": "SolarPanel003_1K-JPG_NormalDX.jpg",
+          "bytes": 614811,
+          "sha256": "9f931043d5f821783d3a28a181672752893347d2a97ec93997eb75c9f60ca803",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "NormalGL": {
+          "file": "SolarPanel003_1K-JPG_NormalGL.jpg",
+          "bytes": 619089,
+          "sha256": "93decef4413e698694c44ee26944a85a4de383cd906569e8cb0035eb2fdf8ad1",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Roughness": {
+          "file": "SolarPanel003_1K-JPG_Roughness.jpg",
+          "bytes": 441501,
+          "sha256": "bdf8f53be974458e267564d6c919918ca5be0cf2eb8a1134804dab74e7565433",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        }
+      },
+      "supportingFilesNotExecuted": [
+        "SolarPanel003_1K-JPG.usdc",
+        "SolarPanel003_1K-JPG.blend",
+        "SolarPanel003_1K-JPG.mtlx",
+        "SolarPanel003_1K-JPG.tres",
+        "SolarPanel003.png"
+      ],
+      "previewPath": "public/assets/files/ambientcg-biomas-oficina-cc0/ambientcg-solarpanel003.webp",
+      "previewSha256": "c66c2a7f23957b24925656ef7635a85023646ebfaf48379616b129bfbbfb67db",
+      "similarity": [
+        {
+          "assetId": "Leather039",
+          "hamming": 20,
+          "normalizedCorrelation": 0.0225,
+          "side": "prior"
+        },
+        {
+          "assetId": "Bricks107A",
+          "hamming": 20,
+          "normalizedCorrelation": 0.0034,
+          "side": "prior"
+        },
+        {
+          "assetId": "Metal048A",
+          "hamming": 20,
+          "normalizedCorrelation": -0.0017,
+          "side": "prior"
+        },
+        {
+          "assetId": "Rock030",
+          "hamming": 20,
+          "normalizedCorrelation": -0.0935,
+          "side": "prior"
+        },
+        {
+          "assetId": "Fabric086",
+          "hamming": 22,
+          "normalizedCorrelation": 0.0439,
+          "side": "prior"
+        }
+      ],
+      "releaseDate": "2020-01-12",
+      "tileDimensions": [
+        1024,
+        1024
+      ],
+      "use": "Fileiras azul-escuras de células com cruzetas de ligação para painéis solares de cenário."
+    },
+    {
+      "slug": "ambientcg-net004b",
+      "assetId": "Net004B",
+      "title": "Rede de corda rasgada",
+      "category": "materials",
+      "theme": "oficina",
+      "author": "ambientCG",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://docs.ambientcg.com/license/",
+      "sourceUrl": "https://ambientcg.com/a/Net004B",
+      "downloadUrl": "https://ambientcg.com/get?file=Net004B_1K-JPG.zip",
+      "bytes": 5205355,
+      "sha256": "e8d0a880071a02076f66e4ca028e60ff4eebaa67bd63b7a0cf926fdbfc54164d",
+      "maps": {
+        "Color": {
+          "file": "Net004B_1K-JPG_Color.jpg",
+          "bytes": 788995,
+          "sha256": "bb399a66653d228eeae921eeae05e84c0866b45818e8958a04128c70d1312e25",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Displacement": {
+          "file": "Net004B_1K-JPG_Displacement.jpg",
+          "bytes": 315275,
+          "sha256": "135c807ab259dbaeccb643a703b8a34fe4b9312f8046ea706fdacba3e6e9f660",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "NormalDX": {
+          "file": "Net004B_1K-JPG_NormalDX.jpg",
+          "bytes": 858048,
+          "sha256": "e068961b4b25a25121265a9734035321eda48b6e601279563e811e333758ead9",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "NormalGL": {
+          "file": "Net004B_1K-JPG_NormalGL.jpg",
+          "bytes": 843330,
+          "sha256": "b84f3aa235364f9860c871350a9d5b1ec53eaac8ff271da27f209a75175369ed",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Opacity": {
+          "file": "Net004B_1K-JPG_Opacity.jpg",
+          "bytes": 375707,
+          "sha256": "4c3a7cb09a637870f511c9bf3a9c0fce82e2e43e98a2437c33977749ad7b1e0e",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Roughness": {
+          "file": "Net004B_1K-JPG_Roughness.jpg",
+          "bytes": 597146,
+          "sha256": "de88a298b86ee503d74dd22d8dd4aadc372da7fb01f4d47b2e440557333336e5",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        }
+      },
+      "supportingFilesNotExecuted": [
+        "Net004B_1K-JPG.usdc",
+        "Net004B_1K-JPG.blend",
+        "Net004B_1K-JPG.mtlx",
+        "Net004B_1K-JPG.tres",
+        "Net004B.png"
+      ],
+      "previewPath": "public/assets/files/ambientcg-biomas-oficina-cc0/ambientcg-net004b.webp",
+      "previewSha256": "edd5194c824ec46e13849f906c2903d7f33ee5a5a6ff81837264c9f87bfe4d9e",
+      "similarity": [
+        {
+          "assetId": "Grass007",
+          "hamming": 18,
+          "normalizedCorrelation": 0.0531,
+          "side": "prior"
+        },
+        {
+          "assetId": "Plastic013A",
+          "hamming": 20,
+          "normalizedCorrelation": 0.2013,
+          "side": "prior"
+        },
+        {
+          "assetId": "Snow010A",
+          "hamming": 20,
+          "normalizedCorrelation": 0.0808,
+          "side": "prior"
+        },
+        {
+          "assetId": "Metal061B",
+          "hamming": 20,
+          "normalizedCorrelation": 0.0684,
+          "side": "prior"
+        },
+        {
+          "assetId": "Wood099",
+          "hamming": 20,
+          "normalizedCorrelation": 0.0508,
+          "side": "prior"
+        }
+      ],
+      "releaseDate": "2024-01-20",
+      "tileDimensions": [
+        1024,
+        1024
+      ],
+      "use": "Malha de corda com furos e mapa de opacidade para suportes de oficina ou cais."
+    },
+    {
+      "slug": "ambientcg-chip006",
+      "assetId": "Chip006",
+      "title": "Placa eletrônica povoada",
+      "category": "materials",
+      "theme": "oficina",
+      "author": "ambientCG",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://docs.ambientcg.com/license/",
+      "sourceUrl": "https://ambientcg.com/a/Chip006",
+      "downloadUrl": "https://ambientcg.com/get?file=Chip006_1K-JPG.zip",
+      "bytes": 8352327,
+      "sha256": "a7888234d806a41dc03753bb1d41d1dc41e5138c116ac1736e6aae2d6708f4c4",
+      "maps": {
+        "Color": {
+          "file": "Chip006_1K-JPG_Color.jpg",
+          "bytes": 1417351,
+          "sha256": "efa242c31c9dfd9d71e4c55c25dfd08376abe631d07e71f5810b476f65f23ef8",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Displacement": {
+          "file": "Chip006_1K-JPG_Displacement.jpg",
+          "bytes": 600998,
+          "sha256": "35cf454dc40504e234b4b5fed6e8ec8969b14ca17b786f21eb65c3ad85e6c81f",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Metalness": {
+          "file": "Chip006_1K-JPG_Metalness.jpg",
+          "bytes": 238009,
+          "sha256": "484a8f57457ae2a4d220b5fb372b85a6699d9cbea2578c237a006ba0c9c72242",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "NormalDX": {
+          "file": "Chip006_1K-JPG_NormalDX.jpg",
+          "bytes": 1958451,
+          "sha256": "fff723d6dd9c0e9d20c7f543e3f5a64971822880912d44524fb19db3b992c0cd",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "NormalGL": {
+          "file": "Chip006_1K-JPG_NormalGL.jpg",
+          "bytes": 1956377,
+          "sha256": "aa8037e99497c7184db5fa1a91dba207a0395396f4b6438d418fa35c16c91542",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Roughness": {
+          "file": "Chip006_1K-JPG_Roughness.jpg",
+          "bytes": 648332,
+          "sha256": "6c56071a4bf20ee2d9494f1a34752441302355e091c2186afd3f809e722e7d13",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        }
+      },
+      "supportingFilesNotExecuted": [
+        "Chip006_1K-JPG.usdc",
+        "Chip006_1K-JPG.blend",
+        "Chip006_1K-JPG.mtlx",
+        "Chip006_1K-JPG.tres",
+        "Chip006.png"
+      ],
+      "previewPath": "public/assets/files/ambientcg-biomas-oficina-cc0/ambientcg-chip006.webp",
+      "previewSha256": "22920f6060307a44f7dcb7c60664c24c0b539e716d60cb827c49c8f40ad9dfd4",
+      "similarity": [
+        {
+          "assetId": "Ground111",
+          "hamming": 18,
+          "normalizedCorrelation": 0.1018,
+          "side": "prior"
+        },
+        {
+          "assetId": "Ground109",
+          "hamming": 18,
+          "normalizedCorrelation": 0.0425,
+          "side": "prior"
+        },
+        {
+          "assetId": "Ground037",
+          "hamming": 20,
+          "normalizedCorrelation": 0.1685,
+          "side": "prior"
+        },
+        {
+          "assetId": "Metal063",
+          "hamming": 20,
+          "normalizedCorrelation": 0.0786,
+          "side": "prior"
+        },
+        {
+          "assetId": "Grass004",
+          "hamming": 20,
+          "normalizedCorrelation": 0.0577,
+          "side": "prior"
+        }
+      ],
+      "releaseDate": "2019-06-16",
+      "tileDimensions": [
+        1024,
+        1024
+      ],
+      "use": "Placa verde com chips e trilhas para consoles e painéis sci-fi."
+    },
+    {
+      "slug": "ambientcg-grate002",
+      "assetId": "Grate002",
+      "title": "Grelha metálica de drenagem",
+      "category": "materials",
+      "theme": "oficina",
+      "author": "ambientCG",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://docs.ambientcg.com/license/",
+      "sourceUrl": "https://ambientcg.com/a/Grate002",
+      "downloadUrl": "https://ambientcg.com/get?file=Grate002_1K-JPG.zip",
+      "bytes": 5234045,
+      "sha256": "704721e1d834768eecb1c5b6ba942016244da5096c5bfc8fefa2b5627cfc528e",
+      "maps": {
+        "AmbientOcclusion": {
+          "file": "Grate002_1K-JPG_AmbientOcclusion.jpg",
+          "bytes": 378429,
+          "sha256": "90474597eae291ac97b5062f8548f2989afe1345e50f8f4a9bff0e9c0b33ad7e",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Color": {
+          "file": "Grate002_1K-JPG_Color.jpg",
+          "bytes": 854502,
+          "sha256": "5ffa958099098198bb97265b388682503bf5974f36e48957db8f0194944e89bb",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Displacement": {
+          "file": "Grate002_1K-JPG_Displacement.jpg",
+          "bytes": 199295,
+          "sha256": "9bfaa294b75e8a38f3c9b47a0c389480d5ff9702f4e4baaa04ebf7a4ad79e756",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Metalness": {
+          "file": "Grate002_1K-JPG_Metalness.jpg",
+          "bytes": 242330,
+          "sha256": "f2c129cad1571db8171f5db69eb7cb596b4a057d29cbc21d9f9b02ddc6c542dc",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "NormalDX": {
+          "file": "Grate002_1K-JPG_NormalDX.jpg",
+          "bytes": 896042,
+          "sha256": "0068b393376b8c52494102219da1f38bf679712c876813d1c6ee9fca4f587085",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "NormalGL": {
+          "file": "Grate002_1K-JPG_NormalGL.jpg",
+          "bytes": 894490,
+          "sha256": "885d0668a3643d1b2a60c43fba62211830dd5d4103f6f199218f2dc05ecbdb9b",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Opacity": {
+          "file": "Grate002_1K-JPG_Opacity.jpg",
+          "bytes": 52639,
+          "sha256": "057ce2d074b4c6171441c4896edd4b40988c8b907440809b529cec190f2db555",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Roughness": {
+          "file": "Grate002_1K-JPG_Roughness.jpg",
+          "bytes": 356793,
+          "sha256": "218125fe7a479c98df723ec3aa1c99f5bc21dd1328a31fc171b7935c31dffeca",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        }
+      },
+      "supportingFilesNotExecuted": [
+        "Grate002_1K-JPG.usdc",
+        "Grate002_1K-JPG.blend",
+        "Grate002_1K-JPG.mtlx",
+        "Grate002_1K-JPG.tres",
+        "Grate002.png"
+      ],
+      "previewPath": "public/assets/files/ambientcg-biomas-oficina-cc0/ambientcg-grate002.webp",
+      "previewSha256": "f373964518a5143bce350ef4377c721d2025aa37d4e646768a58c50d1367500b",
+      "similarity": [
+        {
+          "assetId": "Rock058",
+          "hamming": 18,
+          "normalizedCorrelation": -0.0123,
+          "side": "prior"
+        },
+        {
+          "assetId": "Cardboard002",
+          "hamming": 20,
+          "normalizedCorrelation": 0.1108,
+          "side": "prior"
+        },
+        {
+          "assetId": "PaintedMetal004",
+          "hamming": 20,
+          "normalizedCorrelation": 0.0769,
+          "side": "prior"
+        },
+        {
+          "assetId": "WoodFloor064",
+          "hamming": 20,
+          "normalizedCorrelation": 0.0079,
+          "side": "prior"
+        },
+        {
+          "assetId": "PaintedMetal011",
+          "hamming": 20,
+          "normalizedCorrelation": -0.0015,
+          "side": "batch"
+        }
+      ],
+      "releaseDate": "2021-11-14",
+      "tileDimensions": [
+        1024,
+        1024
+      ],
+      "use": "Recorte estático de ralo gradeado, com opacidade; não recubra superfícies largas com esta peça."
+    },
+    {
+      "slug": "ambientcg-rails001",
+      "assetId": "Rails001",
+      "title": "Trilhos embutidos no concreto",
+      "category": "materials",
+      "theme": "oficina",
+      "author": "ambientCG",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://docs.ambientcg.com/license/",
+      "sourceUrl": "https://ambientcg.com/a/Rails001",
+      "downloadUrl": "https://ambientcg.com/get?file=Rails001_1K-JPG.zip",
+      "bytes": 8707061,
+      "sha256": "b6a84303a6d0559be2f4cb5cd13d226f1745e02283783a1948ce137257e2f304",
+      "maps": {
+        "AmbientOcclusion": {
+          "file": "Rails001_1K-JPG_AmbientOcclusion.jpg",
+          "bytes": 585676,
+          "sha256": "9df0350fe5a14622a217afebed78c3a58af158589070b9a51fa394bd4c649114",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Color": {
+          "file": "Rails001_1K-JPG_Color.jpg",
+          "bytes": 1503237,
+          "sha256": "d81c56d05f5b46b1d305f50c727ba4d5e987993f75a8f0e207aef13929cd1cc3",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Displacement": {
+          "file": "Rails001_1K-JPG_Displacement.jpg",
+          "bytes": 344852,
+          "sha256": "860d9f5f56d025891fb85ef64bda4fde7865eb1a21e751b7dd0c4c0ee8b7ca6c",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Metalness": {
+          "file": "Rails001_1K-JPG_Metalness.jpg",
+          "bytes": 24254,
+          "sha256": "154029032980db894b35bf0058850bba6503b403d5a6fc21aeefa2e86987d403",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "NormalDX": {
+          "file": "Rails001_1K-JPG_NormalDX.jpg",
+          "bytes": 2045495,
+          "sha256": "df1c1bf1551b799657072b95d7602871620a2e8784a7c04faa9d1942db4cdf84",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "NormalGL": {
+          "file": "Rails001_1K-JPG_NormalGL.jpg",
+          "bytes": 2046824,
+          "sha256": "4c8fde3c5700a14b2b4704a9f9941ed1e4aca21538d663b4aa7c967e09407ccb",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Roughness": {
+          "file": "Rails001_1K-JPG_Roughness.jpg",
+          "bytes": 567847,
+          "sha256": "954a4920a30da1e7e54dd1f8d3c287397504852631620828bc7c8e7d77197a35",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        }
+      },
+      "supportingFilesNotExecuted": [
+        "Rails001_1K-JPG.usdc",
+        "Rails001_1K-JPG.blend",
+        "Rails001_1K-JPG.mtlx",
+        "Rails001_1K-JPG.tres",
+        "Rails001.png"
+      ],
+      "previewPath": "public/assets/files/ambientcg-biomas-oficina-cc0/ambientcg-rails001.webp",
+      "previewSha256": "61d6c6ecef9b6686c44760cda5e2122a8d991ab4bae997418a1438b378d9153b",
+      "similarity": [
+        {
+          "assetId": "OfficeCeiling001",
+          "hamming": 20,
+          "normalizedCorrelation": 0.1089,
+          "side": "prior"
+        },
+        {
+          "assetId": "Onyx013",
+          "hamming": 20,
+          "normalizedCorrelation": 0.0626,
+          "side": "prior"
+        },
+        {
+          "assetId": "Paint004",
+          "hamming": 22,
+          "normalizedCorrelation": 0.1439,
+          "side": "prior"
+        },
+        {
+          "assetId": "Sponge001",
+          "hamming": 22,
+          "normalizedCorrelation": 0.1111,
+          "side": "prior"
+        },
+        {
+          "assetId": "Ground106",
+          "hamming": 22,
+          "normalizedCorrelation": 0.0675,
+          "side": "prior"
+        }
+      ],
+      "releaseDate": "2022-10-07",
+      "tileDimensions": [
+        1024,
+        1024
+      ],
+      "use": "Par de trilhos paralelos no pavimento para oficina ferroviária ou bonde; não inclui geometria."
+    },
+    {
+      "slug": "ambientcg-rubber002",
+      "assetId": "Rubber002",
+      "title": "Borracha de academia com granulado azul",
+      "category": "materials",
+      "theme": "oficina",
+      "author": "ambientCG",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://docs.ambientcg.com/license/",
+      "sourceUrl": "https://ambientcg.com/a/Rubber002",
+      "downloadUrl": "https://ambientcg.com/get?file=Rubber002_1K-JPG.zip",
+      "bytes": 8949974,
+      "sha256": "d4dd369445979e7e06de0c1d2a2bd4c81f667f093a622fb472fc0a606ee935e5",
+      "maps": {
+        "Color": {
+          "file": "Rubber002_1K-JPG_Color.jpg",
+          "bytes": 1728285,
+          "sha256": "3a5ca3db72bf2c5a543e27091237ac63484180e170197caddb51bcfbeee8db37",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Displacement": {
+          "file": "Rubber002_1K-JPG_Displacement.jpg",
+          "bytes": 742315,
+          "sha256": "4d6fd737f8f14f0ea6c352513f3ca8aeb662d110b0a7dbd4ec7b8e0001111925",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "NormalDX": {
+          "file": "Rubber002_1K-JPG_NormalDX.jpg",
+          "bytes": 2096273,
+          "sha256": "2040654483cc8c43a796895909d36538a8397c79d9998e9ce1526ab887f3aae5",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "NormalGL": {
+          "file": "Rubber002_1K-JPG_NormalGL.jpg",
+          "bytes": 2094723,
+          "sha256": "02709d839b1a1f402834920b8b8816920bbe08a40463aa188905a87621d6fa65",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Roughness": {
+          "file": "Rubber002_1K-JPG_Roughness.jpg",
+          "bytes": 750022,
+          "sha256": "82417913bb17853c2ad8bd4c7049fe43a594be78f61b2791a0e9c9b8e3145529",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        }
+      },
+      "supportingFilesNotExecuted": [
+        "Rubber002_1K-JPG.usdc",
+        "Rubber002_1K-JPG.blend",
+        "Rubber002_1K-JPG.mtlx",
+        "Rubber002_1K-JPG.tres",
+        "Rubber002.png"
+      ],
+      "previewPath": "public/assets/files/ambientcg-biomas-oficina-cc0/ambientcg-rubber002.webp",
+      "previewSha256": "3d82c2098f3fef7e7ee2a089eddf7da6223d0878b713ca427e13566bac026813",
+      "similarity": [
+        {
+          "assetId": "Fabric083",
+          "hamming": 18,
+          "normalizedCorrelation": -0.0385,
+          "side": "prior"
+        },
+        {
+          "assetId": "Wood096",
+          "hamming": 20,
+          "normalizedCorrelation": 0.0475,
+          "side": "prior"
+        },
+        {
+          "assetId": "Metal048A",
+          "hamming": 22,
+          "normalizedCorrelation": 0.0893,
+          "side": "prior"
+        },
+        {
+          "assetId": "Fabric082A",
+          "hamming": 22,
+          "normalizedCorrelation": 0.0719,
+          "side": "prior"
+        },
+        {
+          "assetId": "Planks040",
+          "hamming": 22,
+          "normalizedCorrelation": 0.0536,
+          "side": "prior"
+        }
+      ],
+      "releaseDate": "2023-12-03",
+      "tileDimensions": [
+        1024,
+        1024
+      ],
+      "use": "Granulado escuro salpicado de azul para áreas de treino e piso amortecido."
+    },
+    {
+      "slug": "ambientcg-paintedmetal011",
+      "assetId": "PaintedMetal011",
+      "title": "Aço com tinta branca descascada",
+      "category": "materials",
+      "theme": "oficina",
+      "author": "ambientCG",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://docs.ambientcg.com/license/",
+      "sourceUrl": "https://ambientcg.com/a/PaintedMetal011",
+      "downloadUrl": "https://ambientcg.com/get?file=PaintedMetal011_1K-JPG.zip",
+      "bytes": 9569552,
+      "sha256": "5bda5eea4f36a4ce923532403401d84c8f8bc93284d575a31a740e4c0a477f6d",
+      "maps": {
+        "AmbientOcclusion": {
+          "file": "PaintedMetal011_1K-JPG_AmbientOcclusion.jpg",
+          "bytes": 821260,
+          "sha256": "5d733b37bd7b9262f05a580f6ed6e532008e82e809cacd49e680d6a36de9a2cb",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Color": {
+          "file": "PaintedMetal011_1K-JPG_Color.jpg",
+          "bytes": 1765266,
+          "sha256": "c09969b2d63a592e7b192f64d5aaf418076e3d1ae5756147123195d65549b78c",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Displacement": {
+          "file": "PaintedMetal011_1K-JPG_Displacement.jpg",
+          "bytes": 611958,
+          "sha256": "3d0d8ce0b5f40aa538e36303c3c32db1d6a677435fd16a254909bd78c7c21d01",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Metalness": {
+          "file": "PaintedMetal011_1K-JPG_Metalness.jpg",
+          "bytes": 4257,
+          "sha256": "16a19987d07d34266621a892d0803bed251268049609837694d056f0ee5efb73",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "NormalDX": {
+          "file": "PaintedMetal011_1K-JPG_NormalDX.jpg",
+          "bytes": 2056219,
+          "sha256": "f547cca2ebda60b7f4feeafc3c31aebb73cf6297fd2d27c5699f09668eb8d311",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "NormalGL": {
+          "file": "PaintedMetal011_1K-JPG_NormalGL.jpg",
+          "bytes": 2057214,
+          "sha256": "40da1f9cb257bbafc5d5de9442b448cc5916c6aa9027dd0be9e402b186a1ef2d",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Roughness": {
+          "file": "PaintedMetal011_1K-JPG_Roughness.jpg",
+          "bytes": 751049,
+          "sha256": "e577c6040fe2861b3246f0ab7700f720965e684c5c9361ae2e91641c4b297afe",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        }
+      },
+      "supportingFilesNotExecuted": [
+        "PaintedMetal011_1K-JPG.usdc",
+        "PaintedMetal011_1K-JPG.blend",
+        "PaintedMetal011_1K-JPG.mtlx",
+        "PaintedMetal011_1K-JPG.tres",
+        "PaintedMetal011.png"
+      ],
+      "previewPath": "public/assets/files/ambientcg-biomas-oficina-cc0/ambientcg-paintedmetal011.webp",
+      "previewSha256": "495a6a5eaf6faedc38827ca6bcd5007f47c9cf524ea08758419328b94caa8903",
+      "similarity": [
+        {
+          "assetId": "Fence008A",
+          "hamming": 18,
+          "normalizedCorrelation": 0.2387,
+          "side": "prior"
+        },
+        {
+          "assetId": "Marble012",
+          "hamming": 18,
+          "normalizedCorrelation": 0.1216,
+          "side": "prior"
+        },
+        {
+          "assetId": "Fingerprints009",
+          "hamming": 20,
+          "normalizedCorrelation": 0.1991,
+          "side": "prior"
+        },
+        {
+          "assetId": "Rock058",
+          "hamming": 20,
+          "normalizedCorrelation": 0.1959,
+          "side": "prior"
+        },
+        {
+          "assetId": "Travertine009",
+          "hamming": 20,
+          "normalizedCorrelation": 0.1035,
+          "side": "prior"
+        }
+      ],
+      "releaseDate": "2020-05-24",
+      "tileDimensions": [
+        1024,
+        1024
+      ],
+      "use": "Ilhas de tinta branca sobre chapa corroída, com contraste e mapa de metalness."
+    },
+    {
+      "slug": "ambientcg-tactilepaving007",
+      "assetId": "TactilePaving007",
+      "title": "Régua tátil com barras direcionais",
+      "category": "materials",
+      "theme": "arquitetura",
+      "author": "ambientCG",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://docs.ambientcg.com/license/",
+      "sourceUrl": "https://ambientcg.com/a/TactilePaving007",
+      "downloadUrl": "https://ambientcg.com/get?file=TactilePaving007_1K-JPG.zip",
+      "bytes": 3107209,
+      "sha256": "d754494b752e4d311655e0ab4422e16d18b7a72ff5803e34238c23c2780888b3",
+      "maps": {
+        "AmbientOcclusion": {
+          "file": "TactilePaving007_1K-JPG_AmbientOcclusion.jpg",
+          "bytes": 139088,
+          "sha256": "133647ecc09494475fcb29868be721e4428d49731e9e963bf876839e41f47d28",
+          "dimensions": [
+            1024,
+            256
+          ]
+        },
+        "Color": {
+          "file": "TactilePaving007_1K-JPG_Color.jpg",
+          "bytes": 436676,
+          "sha256": "db90b9a289f0952bb94bf385e25c2b3bf2064afe8460113a9968b6928b062992",
+          "dimensions": [
+            1024,
+            256
+          ]
+        },
+        "Displacement": {
+          "file": "TactilePaving007_1K-JPG_Displacement.jpg",
+          "bytes": 102806,
+          "sha256": "1d9967243df3c053fed4aa7d5a22ac99ae3d1e3cfc17369f5db39b79f8e89d09",
+          "dimensions": [
+            1024,
+            256
+          ]
+        },
+        "NormalDX": {
+          "file": "TactilePaving007_1K-JPG_NormalDX.jpg",
+          "bytes": 387415,
+          "sha256": "13a89904db61e9812fbe9e002e78935487d3d2ff9bcc6df0225deb8f3ec0ae48",
+          "dimensions": [
+            1024,
+            256
+          ]
+        },
+        "NormalGL": {
+          "file": "TactilePaving007_1K-JPG_NormalGL.jpg",
+          "bytes": 386553,
+          "sha256": "56ef40576aec5cfc83009643f1372614815abbab1f510af3afa4ae19a184e10e",
+          "dimensions": [
+            1024,
+            256
+          ]
+        },
+        "Roughness": {
+          "file": "TactilePaving007_1K-JPG_Roughness.jpg",
+          "bytes": 111530,
+          "sha256": "dad9c771667b31e3d8957550950ba61aa43928d96a6221dad6d8a33363a7b153",
+          "dimensions": [
+            1024,
+            256
+          ]
+        }
+      },
+      "supportingFilesNotExecuted": [
+        "TactilePaving007_1K-JPG.usdc",
+        "TactilePaving007_1K-JPG.blend",
+        "TactilePaving007_1K-JPG.mtlx",
+        "TactilePaving007_1K-JPG.tres",
+        "TactilePaving007.png"
+      ],
+      "previewPath": "public/assets/files/ambientcg-biomas-oficina-cc0/ambientcg-tactilepaving007.webp",
+      "previewSha256": "a3c1823681527713f960433dd25e905a58665cfb6ab95d894bc219f1f7047f50",
+      "similarity": [
+        {
+          "assetId": "Bark001",
+          "hamming": 20,
+          "normalizedCorrelation": 0.0021,
+          "side": "prior"
+        },
+        {
+          "assetId": "Ground107",
+          "hamming": 22,
+          "normalizedCorrelation": 0.0871,
+          "side": "prior"
+        },
+        {
+          "assetId": "Ground111",
+          "hamming": 22,
+          "normalizedCorrelation": 0.0864,
+          "side": "prior"
+        },
+        {
+          "assetId": "Ground077",
+          "hamming": 22,
+          "normalizedCorrelation": 0.0776,
+          "side": "batch"
+        },
+        {
+          "assetId": "Ground106",
+          "hamming": 22,
+          "normalizedCorrelation": 0.0743,
+          "side": "prior"
+        }
+      ],
+      "releaseDate": "2022-04-03",
+      "tileDimensions": [
+        1024,
+        256
+      ],
+      "use": "Faixa estreita com linhas longitudinais para calçada; é uma textura, não uma validação de acessibilidade."
+    },
+    {
+      "slug": "ambientcg-glazedterracotta003",
+      "assetId": "GlazedTerracotta003",
+      "title": "Esmalte branco de terracota",
+      "category": "materials",
+      "theme": "arquitetura",
+      "author": "ambientCG",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://docs.ambientcg.com/license/",
+      "sourceUrl": "https://ambientcg.com/a/GlazedTerracotta003",
+      "downloadUrl": "https://ambientcg.com/get?file=GlazedTerracotta003_1K-JPG.zip",
+      "bytes": 4163660,
+      "sha256": "3f0bcb5324b7259badd5c5c7c9f804c17c5b79275c41a78440222c78da0e0775",
+      "maps": {
+        "Color": {
+          "file": "GlazedTerracotta003_1K-JPG_Color.jpg",
+          "bytes": 569910,
+          "sha256": "e59d520770478dfdf4d65fcbc599c17be475ca9ffc651db0fc1f40386421dd26",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Displacement": {
+          "file": "GlazedTerracotta003_1K-JPG_Displacement.jpg",
+          "bytes": 204686,
+          "sha256": "cb52d306f83788bfd679bcaec9c567d5bc8f4728a9b4b3511509e0ac398c8613",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "NormalDX": {
+          "file": "GlazedTerracotta003_1K-JPG_NormalDX.jpg",
+          "bytes": 908899,
+          "sha256": "194b510080be6c5569f68b9e806a2a8594833e31c98461f49fa8518b3a6f8e71",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "NormalGL": {
+          "file": "GlazedTerracotta003_1K-JPG_NormalGL.jpg",
+          "bytes": 904789,
+          "sha256": "cedc65fbf3e6edfc6a8633db211dfa339c3371eeecef9c2ba959a9e30a979d1b",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Roughness": {
+          "file": "GlazedTerracotta003_1K-JPG_Roughness.jpg",
+          "bytes": 286780,
+          "sha256": "87519ef35e4841f8b028076313436090748ce6eb0a6846510a995764a9d5d778",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        }
+      },
+      "supportingFilesNotExecuted": [
+        "GlazedTerracotta003_1K-JPG.usdc",
+        "GlazedTerracotta003_1K-JPG.blend",
+        "GlazedTerracotta003_1K-JPG.mtlx",
+        "GlazedTerracotta003_1K-JPG.tres",
+        "GlazedTerracotta003.png"
+      ],
+      "previewPath": "public/assets/files/ambientcg-biomas-oficina-cc0/ambientcg-glazedterracotta003.webp",
+      "previewSha256": "bfd1b0d553208b3cd1fe409a374fe597149d9d4fe947ce103215a241662832d3",
+      "similarity": [
+        {
+          "assetId": "Ground111",
+          "hamming": 18,
+          "normalizedCorrelation": 0.1328,
+          "side": "prior"
+        },
+        {
+          "assetId": "Metal046B",
+          "hamming": 20,
+          "normalizedCorrelation": 0.1368,
+          "side": "prior"
+        },
+        {
+          "assetId": "Paper003",
+          "hamming": 20,
+          "normalizedCorrelation": 0.1231,
+          "side": "prior"
+        },
+        {
+          "assetId": "Bark016",
+          "hamming": 20,
+          "normalizedCorrelation": 0.1025,
+          "side": "prior"
+        },
+        {
+          "assetId": "Bricks109A",
+          "hamming": 22,
+          "normalizedCorrelation": 0.1451,
+          "side": "prior"
+        }
+      ],
+      "releaseDate": "2022-02-13",
+      "tileDimensions": [
+        1024,
+        1024
+      ],
+      "use": "Cobertura vitrificada clara com relevo fino para cerâmica, não uma malha de azulejos."
+    },
+    {
+      "slug": "ambientcg-paintedbricks002",
+      "assetId": "PaintedBricks002",
+      "title": "Tijolo amarelo pintado e gasto",
+      "category": "materials",
+      "theme": "arquitetura",
+      "author": "ambientCG",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://docs.ambientcg.com/license/",
+      "sourceUrl": "https://ambientcg.com/a/PaintedBricks002",
+      "downloadUrl": "https://ambientcg.com/get?file=PaintedBricks002_1K-JPG.zip",
+      "bytes": 8367542,
+      "sha256": "35bd644e45a42aed92f0dbfb5f8389840987fe1dd1de2cde6e7505dec0fdea74",
+      "maps": {
+        "AmbientOcclusion": {
+          "file": "PaintedBricks002_1K-JPG_AmbientOcclusion.jpg",
+          "bytes": 617211,
+          "sha256": "8d3867e5c10fb6f723853b8569c838468d4281430dcc6d52581b56d74cb1c9b4",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Color": {
+          "file": "PaintedBricks002_1K-JPG_Color.jpg",
+          "bytes": 1296180,
+          "sha256": "70f68c6b4f0368d09d7c547cf50d940e3de8cbc38558f0003ecbe5b26e1429d1",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Displacement": {
+          "file": "PaintedBricks002_1K-JPG_Displacement.jpg",
+          "bytes": 512909,
+          "sha256": "bfeb1a95c6a895319733241e3663a6ae80b377889f3efa72f975b12d6cd66220",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "NormalDX": {
+          "file": "PaintedBricks002_1K-JPG_NormalDX.jpg",
+          "bytes": 1876274,
+          "sha256": "50442d247bba109ff31b87aa6b20d88a8e6819bcccf45cecda2408684facb4c7",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "NormalGL": {
+          "file": "PaintedBricks002_1K-JPG_NormalGL.jpg",
+          "bytes": 1875603,
+          "sha256": "39812102fbcce9165b1835a78392364ff5c7420a76e16a3bbef7f5fd3e957bf1",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Roughness": {
+          "file": "PaintedBricks002_1K-JPG_Roughness.jpg",
+          "bytes": 670928,
+          "sha256": "998945022484a1d0d5c8d43169c1000f0bb1ec031e8a99dbc338abdbc810fcf6",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        }
+      },
+      "supportingFilesNotExecuted": [
+        "PaintedBricks002_1K-JPG.usdc",
+        "PaintedBricks002_1K-JPG.blend",
+        "PaintedBricks002_1K-JPG.mtlx",
+        "PaintedBricks002_1K-JPG.tres",
+        "PaintedBricks002.png"
+      ],
+      "previewPath": "public/assets/files/ambientcg-biomas-oficina-cc0/ambientcg-paintedbricks002.webp",
+      "previewSha256": "de68d833f132f1086a31cfe7ed49ffb59f40827eab05f244ede742e0f7c473fd",
+      "similarity": [
+        {
+          "assetId": "WoodChips003",
+          "hamming": 18,
+          "normalizedCorrelation": 0.0943,
+          "side": "prior"
+        },
+        {
+          "assetId": "Grass007",
+          "hamming": 20,
+          "normalizedCorrelation": 0.0515,
+          "side": "prior"
+        },
+        {
+          "assetId": "Bricks112A",
+          "hamming": 20,
+          "normalizedCorrelation": 0.0329,
+          "side": "prior"
+        },
+        {
+          "assetId": "Facade025A",
+          "hamming": 20,
+          "normalizedCorrelation": -0.1475,
+          "side": "prior"
+        },
+        {
+          "assetId": "Tiles141",
+          "hamming": 22,
+          "normalizedCorrelation": 0.1742,
+          "side": "prior"
+        }
+      ],
+      "releaseDate": "2021-05-30",
+      "tileDimensions": [
+        1024,
+        1024
+      ],
+      "use": "Alvenaria com tinta amarela desbotada em placas, útil para leitura de formas e bordas urbanas."
+    },
+    {
+      "slug": "ambientcg-granite005b",
+      "assetId": "Granite005B",
+      "title": "Granito cinza de bancada",
+      "category": "materials",
+      "theme": "arquitetura",
+      "author": "ambientCG",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://docs.ambientcg.com/license/",
+      "sourceUrl": "https://ambientcg.com/a/Granite005B",
+      "downloadUrl": "https://ambientcg.com/get?file=Granite005B_1K-JPG.zip",
+      "bytes": 8399765,
+      "sha256": "d623f6bddafb4caa2c17366bf35c2e0b7d3fec4ba5e519f1a4a1efcc24917b87",
+      "maps": {
+        "Color": {
+          "file": "Granite005B_1K-JPG_Color.jpg",
+          "bytes": 2190934,
+          "sha256": "3883c4a70770c9309b1646c4186c046a575826ea4c2335414ed2e9e10c293760",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Displacement": {
+          "file": "Granite005B_1K-JPG_Displacement.jpg",
+          "bytes": 751300,
+          "sha256": "766d83fe3723fbb2b5ed22845767a0a1be2ab1fe48e7a97ac6643855f689addb",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "NormalDX": {
+          "file": "Granite005B_1K-JPG_NormalDX.jpg",
+          "bytes": 1641946,
+          "sha256": "97230cf0a7ce879d7e0240de6824d06d54524993032e66e53fed7a86ae14cfc4",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "NormalGL": {
+          "file": "Granite005B_1K-JPG_NormalGL.jpg",
+          "bytes": 1641967,
+          "sha256": "094c47f6e02deb9597f61e83cfee9d950f6bcc2708db96973132f694ac63331d",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Roughness": {
+          "file": "Granite005B_1K-JPG_Roughness.jpg",
+          "bytes": 587586,
+          "sha256": "47e0a789ed9e6f1f9134c30c285f810569cdb311fb394b609eec42a9e182390a",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        }
+      },
+      "supportingFilesNotExecuted": [
+        "Granite005B_1K-JPG.usdc",
+        "Granite005B_1K-JPG.blend",
+        "Granite005B_1K-JPG.mtlx",
+        "Granite005B_1K-JPG.tres",
+        "Granite005B.png"
+      ],
+      "previewPath": "public/assets/files/ambientcg-biomas-oficina-cc0/ambientcg-granite005b.webp",
+      "previewSha256": "78bc3c0a0a77145321e36ee387eccdbdb1fd419c8b11b8712df45f3a35ef14ba",
+      "similarity": [
+        {
+          "assetId": "Carpet016",
+          "hamming": 16,
+          "normalizedCorrelation": 0.0611,
+          "side": "prior"
+        },
+        {
+          "assetId": "Fabric086",
+          "hamming": 18,
+          "normalizedCorrelation": 0.091,
+          "side": "prior"
+        },
+        {
+          "assetId": "Wood097",
+          "hamming": 18,
+          "normalizedCorrelation": 0.0814,
+          "side": "prior"
+        },
+        {
+          "assetId": "Lava002",
+          "hamming": 18,
+          "normalizedCorrelation": 0.0424,
+          "side": "batch"
+        },
+        {
+          "assetId": "CorrugatedSteel009",
+          "hamming": 20,
+          "normalizedCorrelation": 0.0489,
+          "side": "prior"
+        }
+      ],
+      "releaseDate": "2022-12-29",
+      "tileDimensions": [
+        1024,
+        1024
+      ],
+      "use": "Cristais pequenos sobre pedra de acabamento áspero para bancadas e soleiras."
+    },
+    {
+      "slug": "ambientcg-woodfloor060",
+      "assetId": "WoodFloor060",
+      "title": "Parquet em trama geométrica",
+      "category": "materials",
+      "theme": "arquitetura",
+      "author": "ambientCG",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://docs.ambientcg.com/license/",
+      "sourceUrl": "https://ambientcg.com/a/WoodFloor060",
+      "downloadUrl": "https://ambientcg.com/get?file=WoodFloor060_1K-JPG.zip",
+      "bytes": 6099501,
+      "sha256": "77dc19c23f8e0722b55e3434424fce5c374c850da1f368c126a1089e41fb956e",
+      "maps": {
+        "AmbientOcclusion": {
+          "file": "WoodFloor060_1K-JPG_AmbientOcclusion.jpg",
+          "bytes": 380458,
+          "sha256": "fed51e7952fc2873d65283dc43bb301d2e188c1c353a08ad9797318ca49db2ea",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Color": {
+          "file": "WoodFloor060_1K-JPG_Color.jpg",
+          "bytes": 1175655,
+          "sha256": "244845e6796d5afb6bb44b22c92e21a8ecbd48ea71802dd30ed44d7bd50e144c",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Displacement": {
+          "file": "WoodFloor060_1K-JPG_Displacement.jpg",
+          "bytes": 611147,
+          "sha256": "ecc788771f8d7f2e2a58a953a5395b53fb4505bc9e31a59dee534cbf93ac7dd4",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "NormalDX": {
+          "file": "WoodFloor060_1K-JPG_NormalDX.jpg",
+          "bytes": 960332,
+          "sha256": "8de401a7c9f4d74c87a1117edd49f8dea363caa1e47afffdc4eb606b8ead87df",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "NormalGL": {
+          "file": "WoodFloor060_1K-JPG_NormalGL.jpg",
+          "bytes": 962328,
+          "sha256": "333191740e1eb3802a575be30f98431bca2e43500422e0e1efb57b1147ff26f0",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Roughness": {
+          "file": "WoodFloor060_1K-JPG_Roughness.jpg",
+          "bytes": 522447,
+          "sha256": "06a9ca4ed2ecf80875c9f286a413bb63bca7634bb119e032f990d1cd4029c0d1",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        }
+      },
+      "supportingFilesNotExecuted": [
+        "WoodFloor060_1K-JPG.usdc",
+        "WoodFloor060_1K-JPG.blend",
+        "WoodFloor060_1K-JPG.mtlx",
+        "WoodFloor060_1K-JPG.tres",
+        "WoodFloor060.png"
+      ],
+      "previewPath": "public/assets/files/ambientcg-biomas-oficina-cc0/ambientcg-woodfloor060.webp",
+      "previewSha256": "8b7e141b5f2ec6db07d0af43e0bee8479c323d039f1de9b15cf6a1fed0f511cd",
+      "similarity": [
+        {
+          "assetId": "TreeEnd003",
+          "hamming": 20,
+          "normalizedCorrelation": 0.2898,
+          "side": "batch"
+        },
+        {
+          "assetId": "Grass001",
+          "hamming": 20,
+          "normalizedCorrelation": 0.1007,
+          "side": "prior"
+        },
+        {
+          "assetId": "Fabric082A",
+          "hamming": 20,
+          "normalizedCorrelation": 0.0477,
+          "side": "prior"
+        },
+        {
+          "assetId": "Facade025A",
+          "hamming": 20,
+          "normalizedCorrelation": -0.1709,
+          "side": "prior"
+        },
+        {
+          "assetId": "Plaster007",
+          "hamming": 22,
+          "normalizedCorrelation": 0.1168,
+          "side": "prior"
+        }
+      ],
+      "releaseDate": "2022-05-01",
+      "tileDimensions": [
+        1024,
+        1024
+      ],
+      "use": "Paginação de madeira com diagonais entrelaçadas para salões e cenários formais."
+    },
+    {
+      "slug": "ambientcg-pavingstones152",
+      "assetId": "PavingStones152",
+      "title": "Pavimento intertravado de tijoleira",
+      "category": "materials",
+      "theme": "arquitetura",
+      "author": "ambientCG",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://docs.ambientcg.com/license/",
+      "sourceUrl": "https://ambientcg.com/a/PavingStones152",
+      "downloadUrl": "https://ambientcg.com/get?file=PavingStones152_1K-JPG.zip",
+      "bytes": 8330306,
+      "sha256": "48b5d94dcac43659cdc70b223c0066aa7e0bcbb52d2dad19c0ac3b3be51bb3fd",
+      "maps": {
+        "AmbientOcclusion": {
+          "file": "PavingStones152_1K-JPG_AmbientOcclusion.jpg",
+          "bytes": 589605,
+          "sha256": "c62dc1709bd0700aeb0435e22f8ae160dcd98bf603ac49d517575586bab9b4ce",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Color": {
+          "file": "PavingStones152_1K-JPG_Color.jpg",
+          "bytes": 1469061,
+          "sha256": "8caf4d2ad00c1f076ce5a7d010e973f92eaaeca5583af282cfa579e87d109566",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Displacement": {
+          "file": "PavingStones152_1K-JPG_Displacement.jpg",
+          "bytes": 398699,
+          "sha256": "45db20f455ab680df53c9076fda3d38b95e2f8168ccc8f5ac60a0f4918700715",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "NormalDX": {
+          "file": "PavingStones152_1K-JPG_NormalDX.jpg",
+          "bytes": 1745778,
+          "sha256": "abcb5f7e77cab311604fbb71499f5a76dc91ee5690dedff94a2cd795962b2b3d",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "NormalGL": {
+          "file": "PavingStones152_1K-JPG_NormalGL.jpg",
+          "bytes": 1745342,
+          "sha256": "c44b111f1a47d273f826aa7fea2c5ecf7625d25b8ad294060185d073fa742bcf",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Roughness": {
+          "file": "PavingStones152_1K-JPG_Roughness.jpg",
+          "bytes": 615023,
+          "sha256": "429fa0773fae27c0df258483e4f0cb3995b7ea53b4c4b24bdad58c6533381129",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        }
+      },
+      "supportingFilesNotExecuted": [
+        "PavingStones152_1K-JPG.usdc",
+        "PavingStones152_1K-JPG.blend",
+        "PavingStones152_1K-JPG.mtlx",
+        "PavingStones152_1K-JPG.tres",
+        "PavingStones152.png"
+      ],
+      "previewPath": "public/assets/files/ambientcg-biomas-oficina-cc0/ambientcg-pavingstones152.webp",
+      "previewSha256": "7980236246cb97294f500e6d48e4cf7eab529e2ce49e413261e5efb89f9ab220",
+      "similarity": [
+        {
+          "assetId": "Metal064",
+          "hamming": 18,
+          "normalizedCorrelation": 0.1791,
+          "side": "prior"
+        },
+        {
+          "assetId": "Plastic013A",
+          "hamming": 20,
+          "normalizedCorrelation": 0.0376,
+          "side": "prior"
+        },
+        {
+          "assetId": "Clay008",
+          "hamming": 20,
+          "normalizedCorrelation": 0.0139,
+          "side": "prior"
+        },
+        {
+          "assetId": "Onyx015",
+          "hamming": 20,
+          "normalizedCorrelation": -0.0101,
+          "side": "prior"
+        },
+        {
+          "assetId": "Snow013",
+          "hamming": 22,
+          "normalizedCorrelation": 0.0458,
+          "side": "prior"
+        }
+      ],
+      "releaseDate": "2026-11-05",
+      "tileDimensions": [
+        1024,
+        1024
+      ],
+      "use": "Peças paralelas com tons avermelhados e ocres para passagens históricas ou pátios."
+    },
+    {
+      "slug": "ambientcg-tiles144",
+      "assetId": "Tiles144",
+      "title": "Placas douradas de arenito",
+      "category": "materials",
+      "theme": "arquitetura",
+      "author": "ambientCG",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://docs.ambientcg.com/license/",
+      "sourceUrl": "https://ambientcg.com/a/Tiles144",
+      "downloadUrl": "https://ambientcg.com/get?file=Tiles144_1K-JPG.zip",
+      "bytes": 5058505,
+      "sha256": "08d56e04f36bd70c1f018014378a93e9c82cb46b2bc7d8d067831e95a45865ba",
+      "maps": {
+        "Color": {
+          "file": "Tiles144_1K-JPG_Color.jpg",
+          "bytes": 1340204,
+          "sha256": "9538ca21ed51bb33c07de8be20f9f68e0ed0c26ee6ad55bafc497a524c518eb7",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Displacement": {
+          "file": "Tiles144_1K-JPG_Displacement.jpg",
+          "bytes": 337835,
+          "sha256": "b40354a124e20287d592c408303329dc26852e7dbf5cb599e020e8048c16e13f",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "NormalDX": {
+          "file": "Tiles144_1K-JPG_NormalDX.jpg",
+          "bytes": 567492,
+          "sha256": "43400f6f7eef39855de1a0fe0bb078277e0b65c737f305ee5584ae2bfc5ddd3e",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "NormalGL": {
+          "file": "Tiles144_1K-JPG_NormalGL.jpg",
+          "bytes": 577418,
+          "sha256": "6ac1aa5397340f927198537bdf3ed2685604f8739512ac54401e1dac2f63d524",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Roughness": {
+          "file": "Tiles144_1K-JPG_Roughness.jpg",
+          "bytes": 569168,
+          "sha256": "f80e2cee451af004e59dce292e663d5b323af4c8734dd5edab2cd661c7860803",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        }
+      },
+      "supportingFilesNotExecuted": [
+        "Tiles144_1K-JPG.usdc",
+        "Tiles144_1K-JPG.blend",
+        "Tiles144_1K-JPG.mtlx",
+        "Tiles144_1K-JPG.tres",
+        "Tiles144.png"
+      ],
+      "previewPath": "public/assets/files/ambientcg-biomas-oficina-cc0/ambientcg-tiles144.webp",
+      "previewSha256": "b729fa728266af0a825f8135d6148c68d7a8bad524fa3934e8edb05191582677",
+      "similarity": [
+        {
+          "assetId": "TreeEnd003",
+          "hamming": 20,
+          "normalizedCorrelation": 0.1368,
+          "side": "batch"
+        },
+        {
+          "assetId": "Rust006",
+          "hamming": 22,
+          "normalizedCorrelation": 0.1308,
+          "side": "prior"
+        },
+        {
+          "assetId": "Ground022",
+          "hamming": 22,
+          "normalizedCorrelation": 0.1141,
+          "side": "batch"
+        },
+        {
+          "assetId": "Concrete049",
+          "hamming": 22,
+          "normalizedCorrelation": 0.0965,
+          "side": "prior"
+        },
+        {
+          "assetId": "Bark014",
+          "hamming": 22,
+          "normalizedCorrelation": 0.0957,
+          "side": "prior"
+        }
+      ],
+      "releaseDate": "2026-06-24",
+      "tileDimensions": [
+        1024,
+        1024
+      ],
+      "use": "Placas de pedra alternadas com leves manchas para piso ou parede de ruínas."
+    },
+    {
+      "slug": "ambientcg-facade024a",
+      "assetId": "Facade024A",
+      "title": "Fachada cinza de janelas verticais",
+      "category": "materials",
+      "theme": "arquitetura",
+      "author": "ambientCG",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://docs.ambientcg.com/license/",
+      "sourceUrl": "https://ambientcg.com/a/Facade024A",
+      "downloadUrl": "https://ambientcg.com/get?file=Facade024A_1K-JPG.zip",
+      "bytes": 4562468,
+      "sha256": "4913cf98e1e002608182c4631069e3e0bfe4baa424788a52c5a790c88f43272a",
+      "maps": {
+        "AmbientOcclusion": {
+          "file": "Facade024A_1K-JPG_AmbientOcclusion.jpg",
+          "bytes": 321529,
+          "sha256": "76866eb6c270e65a0bc60c203cf70c7a66c6d8411baf8063f8ed26a5f217e111",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Color": {
+          "file": "Facade024A_1K-JPG_Color.jpg",
+          "bytes": 486454,
+          "sha256": "eb65bfcccb16145a8574cd8e7429ae6bda27ce4ecb3f2ed036ffb26c589b0360",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Displacement": {
+          "file": "Facade024A_1K-JPG_Displacement.jpg",
+          "bytes": 168558,
+          "sha256": "6b1c7d59c59e69658ab1c2ed6d66b39f980766d1770c7b1d024f3ee5842e623e",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Emission": {
+          "file": "Facade024A_1K-JPG_Emission.jpg",
+          "bytes": 5229,
+          "sha256": "c7269ed127d209f7211e00edfcc7fcefeb1dd1f905ff4848529c45a11a06a522",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Metalness": {
+          "file": "Facade024A_1K-JPG_Metalness.jpg",
+          "bytes": 186819,
+          "sha256": "7d5ad1124e4352d588bf715ca7427c349e0b054e486e94569d010dc8acdc2a07",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "NormalDX": {
+          "file": "Facade024A_1K-JPG_NormalDX.jpg",
+          "bytes": 683236,
+          "sha256": "9cf80d0408f2873d96c3be7e8b0eac3360293c7c7037b061369c878af81a3d1e",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "NormalGL": {
+          "file": "Facade024A_1K-JPG_NormalGL.jpg",
+          "bytes": 687363,
+          "sha256": "ab1d2fcd6435ed3449a540f899a4d9e93147f7f391541104f0f3bcfa55dbf663",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Roughness": {
+          "file": "Facade024A_1K-JPG_Roughness.jpg",
+          "bytes": 413317,
+          "sha256": "243e570cc2bab92441d2070e46514dda85582eb16b58f1aa7c9829ee3730b612",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        }
+      },
+      "supportingFilesNotExecuted": [
+        "Facade024A_1K-JPG.usdc",
+        "Facade024A_1K-JPG.blend",
+        "Facade024A_1K-JPG.mtlx",
+        "Facade024A_1K-JPG.tres",
+        "Facade024A.png"
+      ],
+      "previewPath": "public/assets/files/ambientcg-biomas-oficina-cc0/ambientcg-facade024a.webp",
+      "previewSha256": "c38c1ca121971441db8f04a345533ac4e2be70172d40b9661d9e118fb4b9a71a",
+      "similarity": [
+        {
+          "assetId": "Road007",
+          "hamming": 18,
+          "normalizedCorrelation": 0.0933,
+          "side": "prior"
+        },
+        {
+          "assetId": "Tiles107",
+          "hamming": 20,
+          "normalizedCorrelation": 0.3705,
+          "side": "prior"
+        },
+        {
+          "assetId": "Ground109",
+          "hamming": 20,
+          "normalizedCorrelation": 0.0731,
+          "side": "prior"
+        },
+        {
+          "assetId": "Terrazzo005",
+          "hamming": 20,
+          "normalizedCorrelation": 0.0212,
+          "side": "prior"
+        },
+        {
+          "assetId": "Rails001",
+          "hamming": 20,
+          "normalizedCorrelation": 0.0021,
+          "side": "batch"
+        }
+      ],
+      "releaseDate": "2026-12-07",
+      "tileDimensions": [
+        1024,
+        1024
+      ],
+      "use": "Grade de vãos verticais para edifício de fundo; inclui emissivo separado e não inclui geometria."
+    },
+    {
+      "slug": "ambientcg-carpet015",
+      "assetId": "Carpet015",
+      "title": "Carpete vermelho de trama baixa",
+      "category": "materials",
+      "theme": "arquitetura",
+      "author": "ambientCG",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://docs.ambientcg.com/license/",
+      "sourceUrl": "https://ambientcg.com/a/Carpet015",
+      "downloadUrl": "https://ambientcg.com/get?file=Carpet015_1K-JPG.zip",
+      "bytes": 9924897,
+      "sha256": "3952be434ffa1c1aeccf202da78cad64e8be4e6c340bef764b8fc5b884623b31",
+      "maps": {
+        "AmbientOcclusion": {
+          "file": "Carpet015_1K-JPG_AmbientOcclusion.jpg",
+          "bytes": 727861,
+          "sha256": "a950333d17e2b1d263ebfe9a3fc00f4d2675a0b49f3e44494b9828d2b4d8ae76",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Color": {
+          "file": "Carpet015_1K-JPG_Color.jpg",
+          "bytes": 1672012,
+          "sha256": "3d0af57bf282a8b4fe61641d3b482052df3f9ead626b8db85524dbf61d9b74da",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Displacement": {
+          "file": "Carpet015_1K-JPG_Displacement.jpg",
+          "bytes": 665044,
+          "sha256": "895ed511ca38b36aeec611c88c0d3eacdf33748c5ab694d0c9cb0bfba8e01ca0",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "NormalDX": {
+          "file": "Carpet015_1K-JPG_NormalDX.jpg",
+          "bytes": 2302525,
+          "sha256": "43ca0dd1b5e8a8e1390a1d17b2d55b4a27a40439cfc718052f5aec46fbd6fccf",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "NormalGL": {
+          "file": "Carpet015_1K-JPG_NormalGL.jpg",
+          "bytes": 2300882,
+          "sha256": "a8d6bd6b8abc1ec3ab7a4734f6d203d64ea9ef9bbfae02793007d37225a18c39",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Roughness": {
+          "file": "Carpet015_1K-JPG_Roughness.jpg",
+          "bytes": 647478,
+          "sha256": "42f46459671e2077d2b0f0791a76121207d95c8b5f1fe4395992e75314313250",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        }
+      },
+      "supportingFilesNotExecuted": [
+        "Carpet015_1K-JPG.usdc",
+        "Carpet015_1K-JPG.blend",
+        "Carpet015_1K-JPG.mtlx",
+        "Carpet015_1K-JPG.tres",
+        "Carpet015.png"
+      ],
+      "previewPath": "public/assets/files/ambientcg-biomas-oficina-cc0/ambientcg-carpet015.webp",
+      "previewSha256": "ef7e7d966076a1b947a3d046f70aa714ebc78ca2ad6fb90080ed1ada9701d27b",
+      "similarity": [
+        {
+          "assetId": "Paint004",
+          "hamming": 20,
+          "normalizedCorrelation": 0.1195,
+          "side": "prior"
+        },
+        {
+          "assetId": "Ground077",
+          "hamming": 20,
+          "normalizedCorrelation": 0.0631,
+          "side": "batch"
+        },
+        {
+          "assetId": "Terrazzo005",
+          "hamming": 20,
+          "normalizedCorrelation": 0.059,
+          "side": "prior"
+        },
+        {
+          "assetId": "Pizza004",
+          "hamming": 20,
+          "normalizedCorrelation": 0.0149,
+          "side": "prior"
+        },
+        {
+          "assetId": "Fabric085",
+          "hamming": 20,
+          "normalizedCorrelation": 0.0101,
+          "side": "prior"
+        }
+      ],
+      "releaseDate": "2022-10-02",
+      "tileDimensions": [
+        1024,
+        1024
+      ],
+      "use": "Trama curta de fibras avermelhadas para espaços de evento e hotelaria, sem repetir os carpetes claros."
+    },
+    {
+      "slug": "ambientcg-candy001",
+      "assetId": "Candy001",
+      "title": "Açúcar listrado de bengala",
+      "category": "materials",
+      "theme": "cenografia",
+      "author": "ambientCG",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://docs.ambientcg.com/license/",
+      "sourceUrl": "https://ambientcg.com/a/Candy001",
+      "downloadUrl": "https://ambientcg.com/get?file=Candy001_1K-JPG.zip",
+      "bytes": 5016743,
+      "sha256": "ff141bd66673e96548d10968d5d114ea9e9fd570624bce73c26745dd71686f3f",
+      "maps": {
+        "Color": {
+          "file": "Candy001_1K-JPG_Color.jpg",
+          "bytes": 515886,
+          "sha256": "2e8a4f8b8e146e38e3b4a215d8757e019739e99ba8dba6af8c3f29e5f95512de",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Displacement": {
+          "file": "Candy001_1K-JPG_Displacement.jpg",
+          "bytes": 579892,
+          "sha256": "685f397d2013ad7d550d0b200aa8011a84f63e3c06ca18f7b7ff3fbd6ccf1b2a",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "NormalDX": {
+          "file": "Candy001_1K-JPG_NormalDX.jpg",
+          "bytes": 1116535,
+          "sha256": "667c4223be5d4b4cde51a12107d407a24a40a57ac34db2ef4be775ebf8843f39",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "NormalGL": {
+          "file": "Candy001_1K-JPG_NormalGL.jpg",
+          "bytes": 1131903,
+          "sha256": "f73eb91b95958a726dca6712bddf13c6ef9cda5e846f82ba3dd52ddc6c11223f",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        "Roughness": {
+          "file": "Candy001_1K-JPG_Roughness.jpg",
+          "bytes": 360968,
+          "sha256": "6e9e321ddb8a6487d1c68a5ae748f8742f757f7026383fe14e17eeb3a4909ccc",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        }
+      },
+      "supportingFilesNotExecuted": [
+        "Candy001_1K-JPG.usdc",
+        "Candy001_1K-JPG.blend",
+        "Candy001_1K-JPG.mtlx",
+        "Candy001_1K-JPG.tres",
+        "Candy001.png"
+      ],
+      "previewPath": "public/assets/files/ambientcg-biomas-oficina-cc0/ambientcg-candy001.webp",
+      "previewSha256": "ef80ff48982b92fb683752c8e2306b3be4736c69701180e3d5b9d869bfa160cd",
+      "similarity": [
+        {
+          "assetId": "SolarPanel003",
+          "hamming": 18,
+          "normalizedCorrelation": 0.0275,
+          "side": "batch"
+        },
+        {
+          "assetId": "Wood096",
+          "hamming": 20,
+          "normalizedCorrelation": 0.0399,
+          "side": "prior"
+        },
+        {
+          "assetId": "Gravel023",
+          "hamming": 20,
+          "normalizedCorrelation": 0.0365,
+          "side": "prior"
+        },
+        {
+          "assetId": "Grass001",
+          "hamming": 22,
+          "normalizedCorrelation": 0.0745,
+          "side": "prior"
+        },
+        {
+          "assetId": "Tiles144",
+          "hamming": 22,
+          "normalizedCorrelation": 0.0707,
+          "side": "batch"
+        }
+      ],
+      "releaseDate": "2018-12-01",
+      "tileDimensions": [
+        1024,
+        1024
+      ],
+      "use": "Listras brancas e vermelhas diagonais com relevo de confeito para cenários sazonais."
+    }
+  ]
+}

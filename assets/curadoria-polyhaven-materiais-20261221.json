@@ -1,0 +1,835 @@
+[
+  {
+    "slug": "polyhaven-material-pista-atletismo",
+    "category": "materials",
+    "assetId": "rubberized_track",
+    "authorRoles": {
+      "Charlotte Baglioni": "All"
+    },
+    "sourceUrl": "https://polyhaven.com/a/rubberized_track",
+    "sourceFilesManifestUrl": "https://api.polyhaven.com/files/rubberized_track",
+    "sourceFilesManifestSha256": "8f0d4cd1e2686bb8214a27491d4e960e7611c3f9607afb6c49dee50a3235bc4f",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "maps": {
+      "Color": {
+        "sourceKey": "Diffuse",
+        "sourceUrl": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rubberized_track/rubberized_track_diff_1k.jpg",
+        "sourceMd5": "43c4cec5ce3578919440af1491d3c50e",
+        "sourceSha256": "63bbde84facf0ec99d6d4c7a72bcbd2a8fe2dcb910bd65572b600e53e4ac13ea",
+        "sourceBytes": 768955,
+        "sourceSize": [
+          1024,
+          1024
+        ],
+        "file": "Color.png",
+        "sha256": "d363dfe931bcd116b82342d8336e56e5c5e5214e06c84f7d480290487e448af1",
+        "size": [
+          256,
+          256
+        ],
+        "mode": "RGB"
+      },
+      "NormalGL": {
+        "sourceKey": "nor_gl",
+        "sourceUrl": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rubberized_track/rubberized_track_nor_gl_1k.jpg",
+        "sourceMd5": "4b60a99598fd2a0e24c2234468f5f31c",
+        "sourceSha256": "116c912290f536d693e47a9b6f071ed840215edd84436612d880ec42f113f133",
+        "sourceBytes": 1162333,
+        "sourceSize": [
+          1024,
+          1024
+        ],
+        "file": "NormalGL.png",
+        "sha256": "2f4c060127ecc5f900423bbae2f2bfd617d5c183fa2c2105c3d2697413a344f5",
+        "size": [
+          256,
+          256
+        ],
+        "mode": "RGB"
+      },
+      "Roughness": {
+        "sourceKey": "Rough",
+        "sourceUrl": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rubberized_track/rubberized_track_rough_1k.jpg",
+        "sourceMd5": "67107f2b5a3eb70ffa67fbbcf0123ecb",
+        "sourceSha256": "a564e0549a3b54bf0b703922eb382de60d0f530761f9f7df72dd294b6ccbc1cf",
+        "sourceBytes": 235053,
+        "sourceSize": [
+          1024,
+          1024
+        ],
+        "file": "Roughness.png",
+        "sha256": "2904e3d0335d428a39b0915c551bb5edf63bc613a0ccb810d71ede2c950954ba",
+        "size": [
+          256,
+          256
+        ],
+        "mode": "L"
+      }
+    },
+    "file": "/assets/files/polyhaven-materiais-cc0/polyhaven-material-pista-atletismo.zip",
+    "bytes": 185382,
+    "sha256": "0c3160bed5177f25a4e17e3be2a24889100a5028c22a630583325bad46c854dc",
+    "preview": "/assets/files/polyhaven-materiais-cc0/polyhaven-material-pista-atletismo.webp",
+    "previewSha256": "507917248e386eac4922d4c03a8eeb52f2faa400a0460218ba20a194c38ddb90"
+  },
+  {
+    "slug": "polyhaven-material-carpete-desgastado",
+    "category": "materials",
+    "assetId": "dirty_carpet",
+    "authorRoles": {
+      "Rohit Seervi": "All"
+    },
+    "sourceUrl": "https://polyhaven.com/a/dirty_carpet",
+    "sourceFilesManifestUrl": "https://api.polyhaven.com/files/dirty_carpet",
+    "sourceFilesManifestSha256": "69163571a8950baf5618ef54e380ceb52c81639acf71415ae0dc5908d80675fc",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "maps": {
+      "Color": {
+        "sourceKey": "Diffuse",
+        "sourceUrl": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/dirty_carpet/dirty_carpet_diff_1k.jpg",
+        "sourceMd5": "97c0a4b94e5660c117cc511b240aa3b3",
+        "sourceSha256": "b0ef2b248cb7dfa1d33f1b2215fb3b83e815527d4091a2c3a423bdcd63bef60a",
+        "sourceBytes": 978020,
+        "sourceSize": [
+          1024,
+          1024
+        ],
+        "file": "Color.png",
+        "sha256": "5fea825ba5a24be5777763f11d8b6b80fde783b9eb75d403ebd37de864316bc1",
+        "size": [
+          256,
+          256
+        ],
+        "mode": "RGB"
+      },
+      "NormalGL": {
+        "sourceKey": "nor_gl",
+        "sourceUrl": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/dirty_carpet/dirty_carpet_nor_gl_1k.jpg",
+        "sourceMd5": "f6835454628831b0d8feceba6202e7a1",
+        "sourceSha256": "ba96f6f098ac64456f4cc310469200ff702596a9070d2553f990da8f7b86d29f",
+        "sourceBytes": 1089297,
+        "sourceSize": [
+          1024,
+          1024
+        ],
+        "file": "NormalGL.png",
+        "sha256": "9ce7e45cc3b6a50bf665457ce0b0cb96a708dee65978b8f276fc654abc0f3b20",
+        "size": [
+          256,
+          256
+        ],
+        "mode": "RGB"
+      },
+      "Roughness": {
+        "sourceKey": "Rough",
+        "sourceUrl": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/dirty_carpet/dirty_carpet_rough_1k.jpg",
+        "sourceMd5": "c2862c2725bddaa3ad6bbf5eb0ccb9d8",
+        "sourceSha256": "a2e13692bd7e5af9875150130ce9904c11879e693e70753d417b93121cf65be4",
+        "sourceBytes": 434062,
+        "sourceSize": [
+          1024,
+          1024
+        ],
+        "file": "Roughness.png",
+        "sha256": "e3f95b88743dd9326819e3442fea57aedf89f4bb765c837dbafa7c10714021db",
+        "size": [
+          256,
+          256
+        ],
+        "mode": "L"
+      }
+    },
+    "file": "/assets/files/polyhaven-materiais-cc0/polyhaven-material-carpete-desgastado.zip",
+    "bytes": 246642,
+    "sha256": "a52f5201fda75713a4901100d822b90512a73afb300292f96ae1b59e2f45dedf",
+    "preview": "/assets/files/polyhaven-materiais-cc0/polyhaven-material-carpete-desgastado.webp",
+    "previewSha256": "c27816d286ba7df55d158c31c53d688fb67f83750b3491cd782d16d54d2e34e6"
+  },
+  {
+    "slug": "polyhaven-material-tecido-felpudo",
+    "category": "materials",
+    "assetId": "terry_cloth",
+    "authorRoles": {
+      "colormass": "Photography",
+      "Rico Cilliers": "Processing"
+    },
+    "sourceUrl": "https://polyhaven.com/a/terry_cloth",
+    "sourceFilesManifestUrl": "https://api.polyhaven.com/files/terry_cloth",
+    "sourceFilesManifestSha256": "543e58dd404e2c6057ffd7d08d1a1d8f646d385c40f81ed23702c7422cba7dee",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "maps": {
+      "Color": {
+        "sourceKey": "Diffuse",
+        "sourceUrl": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/terry_cloth/terry_cloth_diff_1k.jpg",
+        "sourceMd5": "79084e50ec009738e0bf9c64365a4dfd",
+        "sourceSha256": "8605d028a0109de5f2db5992795581f441b56266f27f7969dca32d30866eb9db",
+        "sourceBytes": 933725,
+        "sourceSize": [
+          1024,
+          1013
+        ],
+        "file": "Color.png",
+        "sha256": "4cd7a41b07abb3938882ae2609388ca738c8376c3f79bf4e27ee2218c6c36336",
+        "size": [
+          256,
+          253
+        ],
+        "mode": "RGB"
+      },
+      "NormalGL": {
+        "sourceKey": "nor_gl",
+        "sourceUrl": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/terry_cloth/terry_cloth_nor_gl_1k.jpg",
+        "sourceMd5": "ee48655761129f8a2f96ce83de922116",
+        "sourceSha256": "06ba21255a91259a95115b63cd894fd073327bde05948e51786f37cf46795955",
+        "sourceBytes": 1094798,
+        "sourceSize": [
+          1024,
+          1013
+        ],
+        "file": "NormalGL.png",
+        "sha256": "76658464017999a61c9f61468869b3f597ed8896fcaf30a244329c26a59bc9d1",
+        "size": [
+          256,
+          253
+        ],
+        "mode": "RGB"
+      },
+      "Roughness": {
+        "sourceKey": "Rough",
+        "sourceUrl": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/terry_cloth/terry_cloth_rough_1k.jpg",
+        "sourceMd5": "1bde1962167b398f060fe9474ed1db0a",
+        "sourceSha256": "5974e1cb44ae7782255f330b46740945ba1cf373ab588728b142169791681abe",
+        "sourceBytes": 907821,
+        "sourceSize": [
+          1024,
+          1013
+        ],
+        "file": "Roughness.png",
+        "sha256": "1c8fe3b34e6579b1d4c8276dbae5da7416b655383ca69c2b169a6c76d1dcfd13",
+        "size": [
+          256,
+          253
+        ],
+        "mode": "L"
+      },
+      "Metalness": {
+        "sourceKey": "Metal",
+        "sourceUrl": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/terry_cloth/terry_cloth_metal_1k.jpg",
+        "sourceMd5": "1459bd8861100165e852f997550ac757",
+        "sourceSha256": "05e4a87288accd1a9fe997016e36a4109fb4563f3e06cbec7f41d52228bd2fce",
+        "sourceBytes": 1152891,
+        "sourceSize": [
+          1024,
+          1013
+        ],
+        "file": "Metalness.png",
+        "sha256": "5bec1ead682e67eba0d9152a120b35b376d56ef4df7dd612f850e59d4609c938",
+        "size": [
+          256,
+          253
+        ],
+        "mode": "L"
+      }
+    },
+    "file": "/assets/files/polyhaven-materiais-cc0/polyhaven-material-tecido-felpudo.zip",
+    "bytes": 306427,
+    "sha256": "32b1d5d5028260e20e41f4573bff2cd974c2612a690c6c63d73a675f8b1830b8",
+    "preview": "/assets/files/polyhaven-materiais-cc0/polyhaven-material-tecido-felpudo.webp",
+    "previewSha256": "828bdd3abd89581dad9d2f496516e8487c4c22def687631663507e2539a0c3c4"
+  },
+  {
+    "slug": "polyhaven-material-parede-madeira-pedra",
+    "category": "materials",
+    "assetId": "wood_inlaid_stone_wall",
+    "authorRoles": {
+      "Amal Kumar": "All"
+    },
+    "sourceUrl": "https://polyhaven.com/a/wood_inlaid_stone_wall",
+    "sourceFilesManifestUrl": "https://api.polyhaven.com/files/wood_inlaid_stone_wall",
+    "sourceFilesManifestSha256": "3779cf410ea11dfe6ad767439cda6fabe890c3a6311b610ba41279b65c7afd12",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "maps": {
+      "Color": {
+        "sourceKey": "Diffuse",
+        "sourceUrl": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/wood_inlaid_stone_wall/wood_inlaid_stone_wall_diff_1k.jpg",
+        "sourceMd5": "16bdf517dde9f2c3efd0e5274123522f",
+        "sourceSha256": "33e451b9a180fbb514aa8cc2c9f0a8dc6feb9656dc63156f9401a067cef8cfc4",
+        "sourceBytes": 739005,
+        "sourceSize": [
+          1024,
+          1024
+        ],
+        "file": "Color.png",
+        "sha256": "44a301932df809d125d0fe54463b591ef31509a1a7b543b49b9a7be8a93f0cd7",
+        "size": [
+          256,
+          256
+        ],
+        "mode": "RGB"
+      },
+      "NormalGL": {
+        "sourceKey": "nor_gl",
+        "sourceUrl": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/wood_inlaid_stone_wall/wood_inlaid_stone_wall_nor_gl_1k.jpg",
+        "sourceMd5": "12db65329e59aabf7648f3fe215d3b5f",
+        "sourceSha256": "e8ffab9a89a8f74b22a87e459a32680f56c8d7562d2b3020c88cd0b8d6a818f0",
+        "sourceBytes": 1131351,
+        "sourceSize": [
+          1024,
+          1024
+        ],
+        "file": "NormalGL.png",
+        "sha256": "a6e488c860dc4a5fe2555c1569559f2c9b94b983f855dd73e2e5660ee1c75217",
+        "size": [
+          256,
+          256
+        ],
+        "mode": "RGB"
+      },
+      "Roughness": {
+        "sourceKey": "Rough",
+        "sourceUrl": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/wood_inlaid_stone_wall/wood_inlaid_stone_wall_rough_1k.jpg",
+        "sourceMd5": "7a6a5b2155998e5cdffe279dfbd927f6",
+        "sourceSha256": "4a7dcde6f83e60172a8943ae5505c0d3da7f8a078e9cab5023eda443945e4438",
+        "sourceBytes": 442771,
+        "sourceSize": [
+          1024,
+          1024
+        ],
+        "file": "Roughness.png",
+        "sha256": "87d7efb165c09769bc14684842995006537f5b9d63d139c8c334035bbc87d0fc",
+        "size": [
+          256,
+          256
+        ],
+        "mode": "L"
+      }
+    },
+    "file": "/assets/files/polyhaven-materiais-cc0/polyhaven-material-parede-madeira-pedra.zip",
+    "bytes": 272169,
+    "sha256": "7e4eca39c3e6c6d8a384c96a81daa9f9ab6d91d3c88b46e4f923237fb2e8248e",
+    "preview": "/assets/files/polyhaven-materiais-cc0/polyhaven-material-parede-madeira-pedra.webp",
+    "previewSha256": "f260561b1bdc9e6cbff807562404b50a4053545fed46bbbeb0231c7c4c647026"
+  },
+  {
+    "slug": "polyhaven-material-mosaico-marmore",
+    "category": "materials",
+    "assetId": "marble_mosaic_tiles",
+    "authorRoles": {
+      "Amal Kumar": "All"
+    },
+    "sourceUrl": "https://polyhaven.com/a/marble_mosaic_tiles",
+    "sourceFilesManifestUrl": "https://api.polyhaven.com/files/marble_mosaic_tiles",
+    "sourceFilesManifestSha256": "9d7b7ba731bc1d609fbc131f72af0c29d8e02e925d15ee98b4644278101838ef",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "maps": {
+      "Color": {
+        "sourceKey": "Diffuse",
+        "sourceUrl": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/marble_mosaic_tiles/marble_mosaic_tiles_diff_1k.jpg",
+        "sourceMd5": "87d75615bfc7457462370045bfc946a7",
+        "sourceSha256": "436d823e566b7744dd5c969efff183de6eeee9cd94e843a0517b2a5425c50f11",
+        "sourceBytes": 960485,
+        "sourceSize": [
+          1024,
+          1024
+        ],
+        "file": "Color.png",
+        "sha256": "d23363cd6bfb4ec9d57d1a2f46d7f43387c16a03e248016ecbeb3746a1ce3eec",
+        "size": [
+          256,
+          256
+        ],
+        "mode": "RGB"
+      },
+      "NormalGL": {
+        "sourceKey": "nor_gl",
+        "sourceUrl": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/marble_mosaic_tiles/marble_mosaic_tiles_nor_gl_1k.jpg",
+        "sourceMd5": "ee181f743b986c438726215c4c1e1bbd",
+        "sourceSha256": "d62fdc3729d74a4a63183ee38fb343c73d1e5de739f28a6f10c09690c66c6237",
+        "sourceBytes": 813539,
+        "sourceSize": [
+          1024,
+          1024
+        ],
+        "file": "NormalGL.png",
+        "sha256": "22a145f6f9a26b9617184f7e34c01275870cd6f9577fcddbc9bd69315de9443a",
+        "size": [
+          256,
+          256
+        ],
+        "mode": "RGB"
+      },
+      "Roughness": {
+        "sourceKey": "Rough",
+        "sourceUrl": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/marble_mosaic_tiles/marble_mosaic_tiles_rough_1k.jpg",
+        "sourceMd5": "c79c365d5589c322f805defb8f319a9d",
+        "sourceSha256": "fefa595bddf4e7e83a4b26b850965950d5dfc1f405e7761c451b3d971e36498c",
+        "sourceBytes": 858799,
+        "sourceSize": [
+          1024,
+          1024
+        ],
+        "file": "Roughness.png",
+        "sha256": "0521da75b9dc3f3ff98696d5a9b1860e1190939562740e42126908db73d2339d",
+        "size": [
+          256,
+          256
+        ],
+        "mode": "L"
+      }
+    },
+    "file": "/assets/files/polyhaven-materiais-cc0/polyhaven-material-mosaico-marmore.zip",
+    "bytes": 272830,
+    "sha256": "ab443726ed6cabbca078b1a671ae1ac4cb1b7bc5761e5cec2eb42b2102465204",
+    "preview": "/assets/files/polyhaven-materiais-cc0/polyhaven-material-mosaico-marmore.webp",
+    "previewSha256": "7cc7f9b3c00a378cf5fe4f7d4c623e8fde6b1a3286fdb77fe8057bff1fb4b19f"
+  },
+  {
+    "slug": "polyhaven-material-papel-parede-gasto",
+    "category": "materials",
+    "assetId": "decrepit_wallpaper",
+    "authorRoles": {
+      "Rob Tuytel": "All"
+    },
+    "sourceUrl": "https://polyhaven.com/a/decrepit_wallpaper",
+    "sourceFilesManifestUrl": "https://api.polyhaven.com/files/decrepit_wallpaper",
+    "sourceFilesManifestSha256": "8e909ce881104b61c2a25ba7b4057b60d51886b0c39e25a6056181e15251bfc5",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "maps": {
+      "Color": {
+        "sourceKey": "Diffuse",
+        "sourceUrl": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/decrepit_wallpaper/decrepit_wallpaper_diff_1k.jpg",
+        "sourceMd5": "25db62cc09d0350756e60c0127853bbb",
+        "sourceSha256": "895823967eba5296c0928694d1299964aa1884184215c510515fb246f5bbe4ec",
+        "sourceBytes": 814172,
+        "sourceSize": [
+          1024,
+          1024
+        ],
+        "file": "Color.png",
+        "sha256": "0f7e067f7398d56bdcb68a2f1387ba74fa7d4bf21b589b75ba1966af9a14d55f",
+        "size": [
+          256,
+          256
+        ],
+        "mode": "RGB"
+      },
+      "NormalGL": {
+        "sourceKey": "nor_gl",
+        "sourceUrl": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/decrepit_wallpaper/decrepit_wallpaper_nor_gl_1k.jpg",
+        "sourceMd5": "1f8002bef047744e4d27e2f998e6caa2",
+        "sourceSha256": "dcb75f00c055b23f82250ef5c7ced71a5e28e197a563ff69011d8deb2c45a83c",
+        "sourceBytes": 691701,
+        "sourceSize": [
+          1024,
+          1024
+        ],
+        "file": "NormalGL.png",
+        "sha256": "192ab38f19e753881b1bb73a8612605e16a732f0bfa2de55b72003948e7cf207",
+        "size": [
+          256,
+          256
+        ],
+        "mode": "RGB"
+      },
+      "Roughness": {
+        "sourceKey": "Rough",
+        "sourceUrl": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/decrepit_wallpaper/decrepit_wallpaper_rough_1k.jpg",
+        "sourceMd5": "9d0adc4ca540ee91f91925f8ec059722",
+        "sourceSha256": "25dd0dfc2021fe98fa40fbeaed8e634e420c2a34fa9227f36525d56b01cec22d",
+        "sourceBytes": 402582,
+        "sourceSize": [
+          1024,
+          1024
+        ],
+        "file": "Roughness.png",
+        "sha256": "faea3e16ce53599e3e804c6f29522d4c1c42b189a1b2c49f4cae3d212d7a5c32",
+        "size": [
+          256,
+          256
+        ],
+        "mode": "L"
+      }
+    },
+    "file": "/assets/files/polyhaven-materiais-cc0/polyhaven-material-papel-parede-gasto.zip",
+    "bytes": 201900,
+    "sha256": "b1a5048cad5eb8da7e4ef63a2a740efb694a418aabbc92619739d5a328f688ad",
+    "preview": "/assets/files/polyhaven-materiais-cc0/polyhaven-material-papel-parede-gasto.webp",
+    "previewSha256": "69fcf487b135789edcb75adb6dfc3cbdd20650ee8e08c5b262aada66e842f6d4"
+  },
+  {
+    "slug": "polyhaven-material-telha-ardosia",
+    "category": "materials",
+    "assetId": "red_slate_roof_tiles_01",
+    "authorRoles": {
+      "Rob Tuytel": "All"
+    },
+    "sourceUrl": "https://polyhaven.com/a/red_slate_roof_tiles_01",
+    "sourceFilesManifestUrl": "https://api.polyhaven.com/files/red_slate_roof_tiles_01",
+    "sourceFilesManifestSha256": "3ea0a215f88fd03d015a77ed0ae051623f31d76ba1cb24ae4f511484cd663c50",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "maps": {
+      "Color": {
+        "sourceKey": "Diffuse",
+        "sourceUrl": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/red_slate_roof_tiles_01/red_slate_roof_tiles_01_diff_1k.jpg",
+        "sourceMd5": "1ada0f4a963bd0ee50ead2089494707c",
+        "sourceSha256": "7e30309de4bebe242b4ce9f5d0505af632caa75dcf7f2e5a53180926130f149b",
+        "sourceBytes": 449249,
+        "sourceSize": [
+          1024,
+          1024
+        ],
+        "file": "Color.png",
+        "sha256": "40c639c7fdc0b229daffb86fa335d6743d27c2e186e3583b38a606ab2a657193",
+        "size": [
+          256,
+          256
+        ],
+        "mode": "RGB"
+      },
+      "NormalGL": {
+        "sourceKey": "nor_gl",
+        "sourceUrl": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/red_slate_roof_tiles_01/red_slate_roof_tiles_01_nor_gl_1k.jpg",
+        "sourceMd5": "668848d55220beb45448d48e37743f26",
+        "sourceSha256": "c7aa2b9e63106561dd9fea050973f79dbba31936188517b67f7186a984f6aee7",
+        "sourceBytes": 642878,
+        "sourceSize": [
+          1024,
+          1024
+        ],
+        "file": "NormalGL.png",
+        "sha256": "852bdb92c3bdc2fb3a49263bd89ae21bdca59d9416571a5b1be3827795c24bc6",
+        "size": [
+          256,
+          256
+        ],
+        "mode": "RGB"
+      },
+      "Roughness": {
+        "sourceKey": "Rough",
+        "sourceUrl": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/red_slate_roof_tiles_01/red_slate_roof_tiles_01_rough_1k.jpg",
+        "sourceMd5": "02194ed9224c308b792013cf6b7401fd",
+        "sourceSha256": "3ef40fe12da105ef3c7a316c698556273daa5178bb7583a3d0b7293af92ece0f",
+        "sourceBytes": 220374,
+        "sourceSize": [
+          1024,
+          1024
+        ],
+        "file": "Roughness.png",
+        "sha256": "5486ef9c03face9b1f51790e6ba9176c6e9f4c45803b1768b7bb8b1199843f18",
+        "size": [
+          256,
+          256
+        ],
+        "mode": "L"
+      }
+    },
+    "file": "/assets/files/polyhaven-materiais-cc0/polyhaven-material-telha-ardosia.zip",
+    "bytes": 250952,
+    "sha256": "59baadd5386188784ed379d3ac40cd7a06ef01e9d6410b24d2df694d809df1fb",
+    "preview": "/assets/files/polyhaven-materiais-cc0/polyhaven-material-telha-ardosia.webp",
+    "previewSha256": "bd7822b6dfb53ec4b7204a9f89446a6616e604e50f90c7afe9a0fa58140b25eb"
+  },
+  {
+    "slug": "polyhaven-material-cascalho-folhas",
+    "category": "materials",
+    "assetId": "leaf_scattered_gravel",
+    "authorRoles": {
+      "Dimitrios Savva": "All"
+    },
+    "sourceUrl": "https://polyhaven.com/a/leaf_scattered_gravel",
+    "sourceFilesManifestUrl": "https://api.polyhaven.com/files/leaf_scattered_gravel",
+    "sourceFilesManifestSha256": "5692b4402cec6aa824e7be0c1e73b820ccb36714ac035a7e3ffaeeb8962613a2",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "maps": {
+      "Color": {
+        "sourceKey": "Diffuse",
+        "sourceUrl": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/leaf_scattered_gravel/leaf_scattered_gravel_diff_1k.jpg",
+        "sourceMd5": "942caa0033af89f6d92509e8e94dd522",
+        "sourceSha256": "ef128c7caf2ee7b7da08caea5a5170157162e1773602a154b1a889cb9bf43492",
+        "sourceBytes": 985591,
+        "sourceSize": [
+          1024,
+          1024
+        ],
+        "file": "Color.png",
+        "sha256": "4fc3051443ea1b1d55532050ba6318f474b5a07157387f59d19079b8e9abbd30",
+        "size": [
+          256,
+          256
+        ],
+        "mode": "RGB"
+      },
+      "NormalGL": {
+        "sourceKey": "nor_gl",
+        "sourceUrl": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/leaf_scattered_gravel/leaf_scattered_gravel_nor_gl_1k.jpg",
+        "sourceMd5": "2cc3369ae16ef007d6da3d87dc302b0f",
+        "sourceSha256": "a6234429475e20b37542c3bc4744a53aafdb19b4fe102313035c4b8a34170db0",
+        "sourceBytes": 1410078,
+        "sourceSize": [
+          1024,
+          1024
+        ],
+        "file": "NormalGL.png",
+        "sha256": "b80534d8bf25cff06236a7c8bdf7ac93618b2b3fc916f5d647e2bd1950b3dab5",
+        "size": [
+          256,
+          256
+        ],
+        "mode": "RGB"
+      },
+      "Roughness": {
+        "sourceKey": "Rough",
+        "sourceUrl": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/leaf_scattered_gravel/leaf_scattered_gravel_rough_1k.jpg",
+        "sourceMd5": "785d5ce23eacf3b0a2084d79cbdbcb15",
+        "sourceSha256": "18e1bdb174d970077167da5fc75dc3201b3ea399951de1816b0c19932cbb7710",
+        "sourceBytes": 637927,
+        "sourceSize": [
+          1024,
+          1024
+        ],
+        "file": "Roughness.png",
+        "sha256": "4f91dac8a0f8959a988655c88608a29c566e7621d3caba066d435787af7fbd56",
+        "size": [
+          256,
+          256
+        ],
+        "mode": "L"
+      }
+    },
+    "file": "/assets/files/polyhaven-materiais-cc0/polyhaven-material-cascalho-folhas.zip",
+    "bytes": 334743,
+    "sha256": "94436719d7d1a9f501ae9a442f7920c3dfc22a90072b5a6ad51dbea7a27b9473",
+    "preview": "/assets/files/polyhaven-materiais-cc0/polyhaven-material-cascalho-folhas.webp",
+    "previewSha256": "678ba1afd9c072d2e8f47a7edde7b0ad2b55765ec551aa17cb6d5348e4570618"
+  },
+  {
+    "slug": "polyhaven-material-parede-coral",
+    "category": "materials",
+    "assetId": "coral_stone_wall",
+    "authorRoles": {
+      "Dimitrios Savva": "All"
+    },
+    "sourceUrl": "https://polyhaven.com/a/coral_stone_wall",
+    "sourceFilesManifestUrl": "https://api.polyhaven.com/files/coral_stone_wall",
+    "sourceFilesManifestSha256": "dcffdb179c0ba797f531ce60fadb98f1421415c7b8b1cb2d26284ae03e8fe800",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "maps": {
+      "Color": {
+        "sourceKey": "Diffuse",
+        "sourceUrl": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/coral_stone_wall/coral_stone_wall_diff_1k.jpg",
+        "sourceMd5": "a1119e1d4d898370da2b9df6a6efb557",
+        "sourceSha256": "45e4bcbb4ac9b03d34896f5d9f9be26dd0b5ec9f161484f6284b949dc25f9f31",
+        "sourceBytes": 794995,
+        "sourceSize": [
+          1024,
+          1024
+        ],
+        "file": "Color.png",
+        "sha256": "8d1b99df0691d119d689ff15121434a0f2ba125cb8952b794c257e3225fbe49a",
+        "size": [
+          256,
+          256
+        ],
+        "mode": "RGB"
+      },
+      "NormalGL": {
+        "sourceKey": "nor_gl",
+        "sourceUrl": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/coral_stone_wall/coral_stone_wall_nor_gl_1k.jpg",
+        "sourceMd5": "a1e4375f26face1e6f63d8bcc7e57c83",
+        "sourceSha256": "300d9860306a5acb521cc2034ede5dc70cf26886b05f6a7d5a41f0a2d412f05c",
+        "sourceBytes": 1199284,
+        "sourceSize": [
+          1024,
+          1024
+        ],
+        "file": "NormalGL.png",
+        "sha256": "5c1bcff9278036823e8a264e13c3f12d0ef86ca7df9527009162187d1a5d3ede",
+        "size": [
+          256,
+          256
+        ],
+        "mode": "RGB"
+      },
+      "Roughness": {
+        "sourceKey": "Rough",
+        "sourceUrl": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/coral_stone_wall/coral_stone_wall_rough_1k.jpg",
+        "sourceMd5": "0fb752fd62d50666ed2d3b533d309221",
+        "sourceSha256": "6968f1b7d50d1902ff1313188df24ecf6330aeea1630e920a3586c2d3d986906",
+        "sourceBytes": 406820,
+        "sourceSize": [
+          1024,
+          1024
+        ],
+        "file": "Roughness.png",
+        "sha256": "8f201064c3b376b256968686a8815bbc73e050dbed07db6de3e63129bc98d06e",
+        "size": [
+          256,
+          256
+        ],
+        "mode": "L"
+      }
+    },
+    "file": "/assets/files/polyhaven-materiais-cc0/polyhaven-material-parede-coral.zip",
+    "bytes": 295200,
+    "sha256": "bf76aaf3cc4fbf4d816ce0c8ed3d088e761b53164cd66beb3ff740278568d5e9",
+    "preview": "/assets/files/polyhaven-materiais-cc0/polyhaven-material-parede-coral.webp",
+    "previewSha256": "4b82bace1b85612e010ba4d1a9d331bb7c6c6fc9370cbd43aeb17690a31537c1"
+  },
+  {
+    "slug": "polyhaven-material-couro-costurado",
+    "category": "materials",
+    "assetId": "fabric_leather_01",
+    "authorRoles": {
+      "Rob Tuytel": "All"
+    },
+    "sourceUrl": "https://polyhaven.com/a/fabric_leather_01",
+    "sourceFilesManifestUrl": "https://api.polyhaven.com/files/fabric_leather_01",
+    "sourceFilesManifestSha256": "742c8faba2de8d5fc76c9dd1f635862c9a9a4abdfe77c7f1214b7b1afc688bbe",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "maps": {
+      "Color": {
+        "sourceKey": "Diffuse",
+        "sourceUrl": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/fabric_leather_01/fabric_leather_01_diff_1k.jpg",
+        "sourceMd5": "54ef2a19a00d35a9cd374e419fb75912",
+        "sourceSha256": "19d8935e5f9ece35b422290b1a0333cc438fabab88990d8217ee37408bc33c64",
+        "sourceBytes": 510537,
+        "sourceSize": [
+          1024,
+          1024
+        ],
+        "file": "Color.png",
+        "sha256": "c225881b516c14e3c51a079d38502a4499323560b24f74356723451cb159b949",
+        "size": [
+          256,
+          256
+        ],
+        "mode": "RGB"
+      },
+      "NormalGL": {
+        "sourceKey": "nor_gl",
+        "sourceUrl": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/fabric_leather_01/fabric_leather_01_nor_gl_1k.jpg",
+        "sourceMd5": "1846424108d23c79a3e46a3e5fd3c6bc",
+        "sourceSha256": "a6ce4658c551d6c1576b9e0253791322ac02fc1ccf5c836d7e7e8d168ea30e51",
+        "sourceBytes": 679548,
+        "sourceSize": [
+          1024,
+          1024
+        ],
+        "file": "NormalGL.png",
+        "sha256": "49147c2f4c324abc1047114a53b68d55363157720c0ab7c79996f14c08184dbe",
+        "size": [
+          256,
+          256
+        ],
+        "mode": "RGB"
+      },
+      "Roughness": {
+        "sourceKey": "Rough",
+        "sourceUrl": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/fabric_leather_01/fabric_leather_01_rough_1k.jpg",
+        "sourceMd5": "8984afb0139f961a4a05d58f3c9403df",
+        "sourceSha256": "e86b189a48f0de9ea7e6abb6a0a45220ee199b1228335952e1e130a16778d1e4",
+        "sourceBytes": 577850,
+        "sourceSize": [
+          1024,
+          1024
+        ],
+        "file": "Roughness.png",
+        "sha256": "b4a38d29182a36b267a810da81d4e7f74a6eb171d751d71e29796a1f57133794",
+        "size": [
+          256,
+          256
+        ],
+        "mode": "L"
+      }
+    },
+    "file": "/assets/files/polyhaven-materiais-cc0/polyhaven-material-couro-costurado.zip",
+    "bytes": 211937,
+    "sha256": "2f4a90a30723ff3dbd04b2f84f297bc82d918ea530674e8ad90c109af9fbf196",
+    "preview": "/assets/files/polyhaven-materiais-cc0/polyhaven-material-couro-costurado.webp",
+    "previewSha256": "3cb8d54e8e78be0466ad16525972073ced962b64d12071e185f4d200056f4243"
+  },
+  {
+    "slug": "polyhaven-material-piso-antiderrapante",
+    "category": "materials",
+    "assetId": "dashed_anti_skid_tiles",
+    "authorRoles": {
+      "Amal Kumar": "All"
+    },
+    "sourceUrl": "https://polyhaven.com/a/dashed_anti_skid_tiles",
+    "sourceFilesManifestUrl": "https://api.polyhaven.com/files/dashed_anti_skid_tiles",
+    "sourceFilesManifestSha256": "992995cda86b41e5a34b5666b2f40b519f89ee2d78b8c8968f94a50ea79b49e2",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "maps": {
+      "Color": {
+        "sourceKey": "Diffuse",
+        "sourceUrl": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/dashed_anti_skid_tiles/dashed_anti_skid_tiles_diff_1k.jpg",
+        "sourceMd5": "1a6a3fc3add59efef7d7719759ed4982",
+        "sourceSha256": "6d120e5d870a1ff4764c4996c1c9800e868a4e7a3c49006ae73375305b2a202d",
+        "sourceBytes": 755390,
+        "sourceSize": [
+          1024,
+          1024
+        ],
+        "file": "Color.png",
+        "sha256": "7a8adf5f5c63f6c03b57b2e7db38015fc93889d529f97ab83caa63671811dd62",
+        "size": [
+          256,
+          256
+        ],
+        "mode": "RGB"
+      },
+      "NormalGL": {
+        "sourceKey": "nor_gl",
+        "sourceUrl": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/dashed_anti_skid_tiles/dashed_anti_skid_tiles_nor_gl_1k.jpg",
+        "sourceMd5": "dfa4a4099cbbc7d006b6e998db73a345",
+        "sourceSha256": "967a6164d92e113a25c46a708ee8aeec2563e9d47a2843ed535eb6a0646a0781",
+        "sourceBytes": 753116,
+        "sourceSize": [
+          1024,
+          1024
+        ],
+        "file": "NormalGL.png",
+        "sha256": "9fc1daf4b09d98967fe5d040f0e20a9a4b2a050c8cfc24cc4985d76e4f6b902d",
+        "size": [
+          256,
+          256
+        ],
+        "mode": "RGB"
+      },
+      "Roughness": {
+        "sourceKey": "Rough",
+        "sourceUrl": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/dashed_anti_skid_tiles/dashed_anti_skid_tiles_rough_1k.jpg",
+        "sourceMd5": "b957e29544ee0096990c118c95812cb5",
+        "sourceSha256": "104d79136f16bc2435172c229f92db3e81732be81b6649ea72279f9d2d5eedbb",
+        "sourceBytes": 765546,
+        "sourceSize": [
+          1024,
+          1024
+        ],
+        "file": "Roughness.png",
+        "sha256": "7ab67542038647a3b7332476d4f701ab98281bac7e0957a385e912b5c85eac04",
+        "size": [
+          256,
+          256
+        ],
+        "mode": "L"
+      }
+    },
+    "file": "/assets/files/polyhaven-materiais-cc0/polyhaven-material-piso-antiderrapante.zip",
+    "bytes": 236865,
+    "sha256": "23d922f159689e47b725b6fce663db4a745689d3a771ba3d13f8cdc66d3d9a67",
+    "preview": "/assets/files/polyhaven-materiais-cc0/polyhaven-material-piso-antiderrapante.webp",
+    "previewSha256": "d9f4422111229c2556a06a9e3365d330de30426dd1c861474d2f6d8b50764a5b"
+  }
+]

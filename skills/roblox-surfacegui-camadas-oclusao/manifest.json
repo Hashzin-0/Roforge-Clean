@@ -1,0 +1,23 @@
+{
+  "schemaVersion": "1.0",
+  "name": "roblox-surfacegui-camadas-oclusao",
+  "displayName": "Organizar as camadas de um console 3D no Roblox",
+  "version": "1.0.0",
+  "description": "Separe a ordem de filhos, de SurfaceGuis na mesma face e da geometria do mundo antes de ajustar uma camada do painel.",
+  "license": "MIT",
+  "entrypoint": "SKILL.md",
+  "compatibility": [
+    "Roblox Studio"
+  ],
+  "tags": [
+    "roblox",
+    "ui-3d",
+    "surfacegui",
+    "oclusao",
+    "qa"
+  ],
+  "references": [
+    "SOURCE.md",
+    "references/curated-references.json"
+  ]
+}

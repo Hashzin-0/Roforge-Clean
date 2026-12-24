@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 1,
+  "sourceRepository": "https://github.com/Quenty/NevermoreEngine",
+  "sourceCommit": "0a4956cb18d9bc6146f850bdf396c35a90d11c55",
+  "sourceLanguage": "en",
+  "adaptationLanguage": "pt-BR",
+  "license": "MIT",
+  "sourceFiles": {
+    "LICENSE.md": {
+      "bytes": 1082,
+      "sha256": "b0a557c009ec06baac4210af92741dd3eecf73c196f889acb2be0e3de0aab95f",
+      "gitBlob": "706d2214c2f9e148d8fdc696994090db3c11bb51"
+    },
+    "src/camera/src/Client/CameraStackService.lua": {
+      "bytes": 8072,
+      "sha256": "8767384849f8b5b4c503d5e2eb2fb62602d7b0b3637823e39b95215f9b57a6a6",
+      "gitBlob": "cee58e4c4de1cd77e592edb846dd156b1431d47f"
+    },
+    "src/camera/src/Client/Utility/CameraStateTweener.lua": {
+      "bytes": 8543,
+      "sha256": "31000e5e590106b948ced39a8e3c19b15b3f4780d1984122866e0b4cc33387ea",
+      "gitBlob": "a0fbb5edd64c408c9c37b89c86cfeaad68dcb379"
+    },
+    "src/clienttranslator/docs/design.md": {
+      "bytes": 27156,
+      "sha256": "6609964f6c9f17979680ff96d3ca16079b425ae89c9cb7f802cc64a6451d055a",
+      "gitBlob": "e15fb50ce966d3a6862f772e065f3e5b55b2b874"
+    },
+    "src/clienttranslator/src/Shared/JSONTranslator.lua": {
+      "bytes": 25382,
+      "sha256": "8b184e59e2d27cc941f93bee338909b6861916b1c7f7280a2dd8b5c8af402383",
+      "gitBlob": "2576a4f15ab2a29a72c7a23255dbcb00f3064640"
+    },
+    "src/octree/src/Shared/Octree.lua": {
+      "bytes": 7624,
+      "sha256": "b1cc2d574c806092fe4da0081b3c6afb71e5042a6caf7f2fcdf8587172792f10",
+      "gitBlob": "2331ac9415b83437cc797977592b5abfe8a5d151"
+    },
+    "src/octree/src/Shared/OctreeNode.lua": {
+      "bytes": 4589,
+      "sha256": "3d45081b5f73f9a100fce7be05872761d10fd40104d37a22d3515c43aab4732a",
+      "gitBlob": "77339e98e655666a387bb74609499d490300d5b3"
+    },
+    "src/timesyncservice/src/Shared/Clocks/MasterClock.lua": {
+      "bytes": 2911,
+      "sha256": "d499b79e7ad02b6a083f5db7cb7a965bb521fb6f8a67e71e2dddf821af0b2908",
+      "gitBlob": "75973ee79195991098b949cc927eb72a64098d4c"
+    },
+    "src/timesyncservice/src/Shared/Clocks/SlaveClock.lua": {
+      "bytes": 4457,
+      "sha256": "d7db365162bfcc0de69a7280549ad7b6204b3519d2c523241c6bc45e3996d2dd",
+      "gitBlob": "04fc179c86541073ba80b60d5ad7075976bb5c17"
+    },
+    "src/timesyncservice/src/Shared/TimeSyncService.lua": {
+      "bytes": 5128,
+      "sha256": "d80277506ec424674615ed7baffdb3d0759dc5c5e00b3fb99f06bb52fa189b26",
+      "gitBlob": "4356bcf6f5e83f5937d6f46d380370db01e16c93"
+    }
+  },
+  "items": [
+    {
+      "slug": "nevermore-camera-cinematografica-retorno",
+      "sourcePaths": [
+        "src/camera/src/Client/Utility/CameraStateTweener.lua",
+        "src/camera/src/Client/CameraStackService.lua"
+      ],
+      "supplementalLanguages": [
+        "ja-JP",
+        "pt-BR"
+      ],
+      "filesSha256": {
+        "LICENSE.txt": "b0a557c009ec06baac4210af92741dd3eecf73c196f889acb2be0e3de0aab95f",
+        "SKILL.md": "e72987d110954fbf0f6c269b2ea749f492e98c2ee71cf7c49735d6123e3ef224",
+        "SOURCE.md": "d41aca4fb884d558875326518e93c86833beaa7c85c6d609c73bfb50a65b2580"
+      }
+    },
+    {
+      "slug": "nevermore-octree-pontos-de-coleta",
+      "sourcePaths": [
+        "src/octree/src/Shared/Octree.lua",
+        "src/octree/src/Shared/OctreeNode.lua"
+      ],
+      "supplementalLanguages": [],
+      "filesSha256": {
+        "LICENSE.txt": "b0a557c009ec06baac4210af92741dd3eecf73c196f889acb2be0e3de0aab95f",
+        "SKILL.md": "c36429d2d08db978060d95374f9fb3bd4adcb1c79cc1aa0fb197119ae32f89a2",
+        "SOURCE.md": "5de8408102f6743a41f969b4862e065306d616cae306fe7f86e89bd3468dc78c"
+      }
+    },
+    {
+      "slug": "nevermore-relogio-contagem-regressiva",
+      "sourcePaths": [
+        "src/timesyncservice/src/Shared/TimeSyncService.lua",
+        "src/timesyncservice/src/Shared/Clocks/MasterClock.lua",
+        "src/timesyncservice/src/Shared/Clocks/SlaveClock.lua"
+      ],
+      "supplementalLanguages": [],
+      "filesSha256": {
+        "LICENSE.txt": "b0a557c009ec06baac4210af92741dd3eecf73c196f889acb2be0e3de0aab95f",
+        "SKILL.md": "0add9485b6421d4d30cd798b56626fef1cee48c420df55411444f1a5eefa8aee",
+        "SOURCE.md": "1ff09e4701f295e69fdb9b6a48e77961387cd7a7377fc097743a9fb084cb3cc7"
+      }
+    },
+    {
+      "slug": "nevermore-traducao-chave-pronta-por-contexto",
+      "sourcePaths": [
+        "src/clienttranslator/docs/design.md",
+        "src/clienttranslator/src/Shared/JSONTranslator.lua"
+      ],
+      "supplementalLanguages": [
+        "zh-CN",
+        "pt-BR"
+      ],
+      "filesSha256": {
+        "LICENSE.txt": "b0a557c009ec06baac4210af92741dd3eecf73c196f889acb2be0e3de0aab95f",
+        "SKILL.md": "34a25840797412da366371a232d54e9b2804777fc1c955d554ed5d891c50e744",
+        "SOURCE.md": "067b55333f62436e5061321a2134bcade42f1e74c1f8ea0b5ad0afe57c753f01"
+      }
+    }
+  ]
+}

@@ -1,0 +1,1583 @@
+{
+  "schemaVersion": 1,
+  "items": [
+    {
+      "slug": "cc0-ensino-e-oficina-ready-arames-de-contas",
+      "title": "Labirinto de contas em arames",
+      "category": "3d",
+      "author": "KIMCHISTAN STUDIO",
+      "sourceUrl": "https://kimchistan.itch.io/daycare-everyday-interiors-240",
+      "license": "CC0-1.0",
+      "file": "/assets/files/cc0-ensino-e-oficina-ready/cc0-ensino-e-oficina-ready-arames-de-contas.zip",
+      "bytes": 46859,
+      "sha256": "c9a9062b75827092a85953513acb5c674b5fb9a42fb1f6bf234acb740821d170",
+      "preview": "/assets/files/cc0-ensino-e-oficina-ready/cc0-ensino-e-oficina-ready-arames-de-contas.webp",
+      "previewSha256": "3e48db39e85d14e05ff3f0968ced85e2e751167002f9e2d9492a9a07d4c6e944",
+      "source": {
+        "pack": "Daycare & Everyday Interiors 360 GLB v1.1",
+        "author": "KIMCHISTAN STUDIO",
+        "sourceUrl": "https://kimchistan.itch.io/daycare-everyday-interiors-240",
+        "sourceArchiveSha256": "2e99962eb1d26da84bbd2dfd96130c919a114c03d16d0591167aa70ba8cec00b",
+        "sourcePath": "models/books-learning/LRN013_bead-maze-tabletop-toy.glb",
+        "originalAssetSha256": "21eb3829fc8c46b16d4177041605298902b7e66feedce36bfabfb0368f364f76",
+        "originalAssetBytes": 198560,
+        "glbSha256": "ecfb17e22d520ea3946194774d6d15e149f4b97164c94908f4e7c2c952155462",
+        "glbBytes": 122080,
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "licenseSha256": "3ebd3644d40dc4ef386600c9f89fdd4e010ca8bcacf1bca4eaeb758707139126",
+        "textureHashes": [],
+        "validation": {
+          "triangles": 7112,
+          "sourceVisibleObjects": 16,
+          "removedCollisionHelpers": [
+            "COL_BirchBaseContained",
+            "COL_BlueBead01Shell1",
+            "COL_BlueBead01Shell2",
+            "COL_BlueBead01Shell3",
+            "COL_BlueBead01Shell4",
+            "COL_BlueBead02Shell1",
+            "COL_BlueBead02Shell2",
+            "COL_BlueBead02Shell3",
+            "COL_BlueBead02Shell4",
+            "COL_BlueBead03Shell1",
+            "COL_BlueBead03Shell2",
+            "COL_BlueBead03Shell3",
+            "COL_BlueBead03Shell4",
+            "COL_BlueBead04Shell1",
+            "COL_BlueBead04Shell2",
+            "COL_BlueBead04Shell3",
+            "COL_BlueBead04Shell4",
+            "COL_ClayBead01Shell1",
+            "COL_ClayBead01Shell2",
+            "COL_ClayBead01Shell3",
+            "COL_ClayBead01Shell4",
+            "COL_ClayBead02Shell1",
+            "COL_ClayBead02Shell2",
+            "COL_ClayBead02Shell3",
+            "COL_ClayBead02Shell4",
+            "COL_ClayBead03Shell1",
+            "COL_ClayBead03Shell2",
+            "COL_ClayBead03Shell3",
+            "COL_ClayBead03Shell4",
+            "COL_ClayBead04Shell1",
+            "COL_ClayBead04Shell2",
+            "COL_ClayBead04Shell3",
+            "COL_ClayBead04Shell4",
+            "COL_SageBead01Shell1",
+            "COL_SageBead01Shell2",
+            "COL_SageBead01Shell3",
+            "COL_SageBead01Shell4",
+            "COL_SageBead02Shell1",
+            "COL_SageBead02Shell2",
+            "COL_SageBead02Shell3",
+            "COL_SageBead02Shell4",
+            "COL_SageBead03Shell1",
+            "COL_SageBead03Shell2",
+            "COL_SageBead03Shell3",
+            "COL_SageBead03Shell4",
+            "COL_SageBead04Shell1",
+            "COL_SageBead04Shell2",
+            "COL_SageBead04Shell3",
+            "COL_SageBead04Shell4",
+            "Socket_Blue_Left",
+            "Socket_Blue_Right",
+            "Socket_Clay_Left",
+            "Socket_Clay_Right",
+            "Socket_Sage_Left",
+            "Socket_Sage_Right"
+          ],
+          "sourceSizeMeters": [
+            0.25,
+            0.2,
+            0.3
+          ],
+          "sizeMeters": [
+            0.25,
+            0.2,
+            0.3
+          ],
+          "pivotPolicy": "centro da base, GLB Y-up",
+          "roundtripMaterials": 5,
+          "textures": [],
+          "roundtripTextureDimensions": []
+        },
+        "triangleMetadata": {
+          "positionSha256": "6d7fc76e2f5ca0165976c73f60e9f6a0ed1e25941c327cd75ef08f7110027619",
+          "canonicalTriangleSha256": "64239e27473fb56ef1c1d659351f65c55f09edfbfebeb163647da0216b3829b3",
+          "triangles": 7112,
+          "meshes": 1,
+          "instances": 1,
+          "boundingBoxSize": [
+            0.25,
+            0.3,
+            0.2
+          ]
+        },
+        "disclosure": "O autor informa projeto e scripts de construção assistidos por IA; nenhum script ou colaborador externo acompanha este pacote.",
+        "metadataPath": "models/books-learning/LRN013_bead-maze-tabletop-toy.json",
+        "metadataSha256": "df8bc9d7088e7ff1f0a2f2eb01c3351d0d244b2173a5a5a1178aab88480beb64"
+      },
+      "membersSha256": {
+        "modelo.glb": "ecfb17e22d520ea3946194774d6d15e149f4b97164c94908f4e7c2c952155462",
+        "LICENSE.txt": "3ebd3644d40dc4ef386600c9f89fdd4e010ca8bcacf1bca4eaeb758707139126",
+        "CREDITOS.txt": "bebc55acf3938bfbc2c5c2e8ed31741985d9baeebf05cd3ffa7570af61820203",
+        "LEIA-ME.md": "8bc3ebe425c5c6a5c9c9f628b641878b6c7540eb2bde016a272847ae8e9598fc",
+        "manifesto.json": "d604db4be5f39641449a5fcc32f0295132ee75d4f90168c9e5f1ed5185bce0ce"
+      }
+    },
+    {
+      "slug": "cc0-ensino-e-oficina-ready-abaco-de-mesa",
+      "title": "Ábaco de estrutura de mesa",
+      "category": "3d",
+      "author": "KIMCHISTAN STUDIO",
+      "sourceUrl": "https://kimchistan.itch.io/daycare-everyday-interiors-240",
+      "license": "CC0-1.0",
+      "file": "/assets/files/cc0-ensino-e-oficina-ready/cc0-ensino-e-oficina-ready-abaco-de-mesa.zip",
+      "bytes": 27715,
+      "sha256": "ea8a4beab2197a4cfc10e37a1b77b75787ef6fc58f5911c1b829fc0b89db8062",
+      "preview": "/assets/files/cc0-ensino-e-oficina-ready/cc0-ensino-e-oficina-ready-abaco-de-mesa.webp",
+      "previewSha256": "d51d3869c54b7a60f6913cea0ddde8898aeb7889f715e3a0cc36ee2831321995",
+      "source": {
+        "pack": "Daycare & Everyday Interiors 360 GLB v1.1",
+        "author": "KIMCHISTAN STUDIO",
+        "sourceUrl": "https://kimchistan.itch.io/daycare-everyday-interiors-240",
+        "sourceArchiveSha256": "2e99962eb1d26da84bbd2dfd96130c919a114c03d16d0591167aa70ba8cec00b",
+        "sourcePath": "models/books-learning/LRN015_counting-abacus.glb",
+        "originalAssetSha256": "f63e9c2b0ca42c414b08da824784748c1dc46ddd92e5204b30068b88b1e3eae8",
+        "originalAssetBytes": 709132,
+        "glbSha256": "768381ea87221babcea9c48098e2cf5fb0b50c1da03e582c6f10c19c9eed9cb2",
+        "glbBytes": 128528,
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "licenseSha256": "3ebd3644d40dc4ef386600c9f89fdd4e010ca8bcacf1bca4eaeb758707139126",
+        "textureHashes": [],
+        "validation": {
+          "triangles": 7872,
+          "sourceVisibleObjects": 121,
+          "removedCollisionHelpers": [
+            "COL_LeftFrontStile1",
+            "COL_LeftFrontStile2",
+            "COL_LeftFrontStile3",
+            "COL_LeftRearBrace1",
+            "COL_LeftRearBrace2",
+            "COL_LeftRearBrace3",
+            "COL_LeftRearBrace4",
+            "COL_LeftRearFoot",
+            "COL_LowFrontStretcher",
+            "COL_RightFrontStile1",
+            "COL_RightFrontStile2",
+            "COL_RightFrontStile3",
+            "COL_RightRearBrace1",
+            "COL_RightRearBrace2",
+            "COL_RightRearBrace3",
+            "COL_RightRearBrace4",
+            "COL_RightRearFoot",
+            "COL_Row01SteelRod",
+            "COL_Row02SteelRod",
+            "COL_Row03SteelRod",
+            "COL_Row04SteelRod",
+            "COL_Row05SteelRod",
+            "COL_Row06SteelRod",
+            "COL_Row07SteelRod",
+            "COL_Row08SteelRod",
+            "COL_Row09SteelRod",
+            "COL_Row10SteelRod",
+            "COL_Row01Bead01Shell1",
+            "COL_Row01Bead01Shell2",
+            "COL_Row01Bead01Shell3",
+            "COL_Row01Bead02Shell1",
+            "COL_Row01Bead02Shell2",
+            "COL_Row01Bead02Shell3",
+            "COL_Row01Bead03Shell1",
+            "COL_Row01Bead03Shell2",
+            "COL_Row01Bead03Shell3",
+            "COL_Row01Bead04Shell1",
+            "COL_Row01Bead04Shell2",
+            "COL_Row01Bead04Shell3",
+            "COL_Row01Bead05Shell1",
+            "COL_Row01Bead05Shell2",
+            "COL_Row01Bead05Shell3",
+            "COL_Row01Bead06Shell1",
+            "COL_Row01Bead06Shell2",
+            "COL_Row01Bead06Shell3",
+            "COL_Row01Bead07Shell1",
+            "COL_Row01Bead07Shell2",
+            "COL_Row01Bead07Shell3",
+            "COL_Row01Bead08Shell1",
+            "COL_Row01Bead08Shell2",
+            "COL_Row01Bead08Shell3",
+            "COL_Row01Bead09Shell1",
+            "COL_Row01Bead09Shell2",
+            "COL_Row01Bead09Shell3",
+            "COL_Row01Bead10Shell1",
+            "COL_Row01Bead10Shell2",
+            "COL_Row01Bead10Shell3",
+            "COL_Row02Bead01Shell1",
+            "COL_Row02Bead01Shell2",
+            "COL_Row02Bead01Shell3",
+            "COL_Row02Bead02Shell1",
+            "COL_Row02Bead02Shell2",
+            "COL_Row02Bead02Shell3",
+            "COL_Row02Bead03Shell1",
+            "COL_Row02Bead03Shell2",
+            "COL_Row02Bead03Shell3",
+            "COL_Row02Bead04Shell1",
+            "COL_Row02Bead04Shell2",
+            "COL_Row02Bead04Shell3",
+            "COL_Row02Bead05Shell1",
+            "COL_Row02Bead05Shell2",
+            "COL_Row02Bead05Shell3",
+            "COL_Row02Bead06Shell1",
+            "COL_Row02Bead06Shell2",
+            "COL_Row02Bead06Shell3",
+            "COL_Row02Bead07Shell1",
+            "COL_Row02Bead07Shell2",
+            "COL_Row02Bead07Shell3",
+            "COL_Row02Bead08Shell1",
+            "COL_Row02Bead08Shell2",
+            "COL_Row02Bead08Shell3",
+            "COL_Row02Bead09Shell1",
+            "COL_Row02Bead09Shell2",
+            "COL_Row02Bead09Shell3",
+            "COL_Row02Bead10Shell1",
+            "COL_Row02Bead10Shell2",
+            "COL_Row02Bead10Shell3",
+            "COL_Row03Bead01Shell1",
+            "COL_Row03Bead01Shell2",
+            "COL_Row03Bead01Shell3",
+            "COL_Row03Bead02Shell1",
+            "COL_Row03Bead02Shell2",
+            "COL_Row03Bead02Shell3",
+            "COL_Row03Bead03Shell1",
+            "COL_Row03Bead03Shell2",
+            "COL_Row03Bead03Shell3",
+            "COL_Row03Bead04Shell1",
+            "COL_Row03Bead04Shell2",
+            "COL_Row03Bead04Shell3",
+            "COL_Row03Bead05Shell1",
+            "COL_Row03Bead05Shell2",
+            "COL_Row03Bead05Shell3",
+            "COL_Row03Bead06Shell1",
+            "COL_Row03Bead06Shell2",
+            "COL_Row03Bead06Shell3",
+            "COL_Row03Bead07Shell1",
+            "COL_Row03Bead07Shell2",
+            "COL_Row03Bead07Shell3",
+            "COL_Row03Bead08Shell1",
+            "COL_Row03Bead08Shell2",
+            "COL_Row03Bead08Shell3",
+            "COL_Row03Bead09Shell1",
+            "COL_Row03Bead09Shell2",
+            "COL_Row03Bead09Shell3",
+            "COL_Row03Bead10Shell1",
+            "COL_Row03Bead10Shell2",
+            "COL_Row03Bead10Shell3",
+            "COL_Row04Bead01Shell1",
+            "COL_Row04Bead01Shell2",
+            "COL_Row04Bead01Shell3",
+            "COL_Row04Bead02Shell1",
+            "COL_Row04Bead02Shell2",
+            "COL_Row04Bead02Shell3",
+            "COL_Row04Bead03Shell1",
+            "COL_Row04Bead03Shell2",
+            "COL_Row04Bead03Shell3",
+            "COL_Row04Bead04Shell1",
+            "COL_Row04Bead04Shell2",
+            "COL_Row04Bead04Shell3",
+            "COL_Row04Bead05Shell1",
+            "COL_Row04Bead05Shell2",
+            "COL_Row04Bead05Shell3",
+            "COL_Row04Bead06Shell1",
+            "COL_Row04Bead06Shell2",
+            "COL_Row04Bead06Shell3",
+            "COL_Row04Bead07Shell1",
+            "COL_Row04Bead07Shell2",
+            "COL_Row04Bead07Shell3",
+            "COL_Row04Bead08Shell1",
+            "COL_Row04Bead08Shell2",
+            "COL_Row04Bead08Shell3",
+            "COL_Row04Bead09Shell1",
+            "COL_Row04Bead09Shell2",
+            "COL_Row04Bead09Shell3",
+            "COL_Row04Bead10Shell1",
+            "COL_Row04Bead10Shell2",
+            "COL_Row04Bead10Shell3",
+            "COL_Row05Bead01Shell1",
+            "COL_Row05Bead01Shell2",
+            "COL_Row05Bead01Shell3",
+            "COL_Row05Bead02Shell1",
+            "COL_Row05Bead02Shell2",
+            "COL_Row05Bead02Shell3",
+            "COL_Row05Bead03Shell1",
+            "COL_Row05Bead03Shell2",
+            "COL_Row05Bead03Shell3",
+            "COL_Row05Bead04Shell1",
+            "COL_Row05Bead04Shell2",
+            "COL_Row05Bead04Shell3",
+            "COL_Row05Bead05Shell1",
+            "COL_Row05Bead05Shell2",
+            "COL_Row05Bead05Shell3",
+            "COL_Row05Bead06Shell1",
+            "COL_Row05Bead06Shell2",
+            "COL_Row05Bead06Shell3",
+            "COL_Row05Bead07Shell1",
+            "COL_Row05Bead07Shell2",
+            "COL_Row05Bead07Shell3",
+            "COL_Row05Bead08Shell1",
+            "COL_Row05Bead08Shell2",
+            "COL_Row05Bead08Shell3",
+            "COL_Row05Bead09Shell1",
+            "COL_Row05Bead09Shell2",
+            "COL_Row05Bead09Shell3",
+            "COL_Row05Bead10Shell1",
+            "COL_Row05Bead10Shell2",
+            "COL_Row05Bead10Shell3",
+            "COL_Row06Bead01Shell1",
+            "COL_Row06Bead01Shell2",
+            "COL_Row06Bead01Shell3",
+            "COL_Row06Bead02Shell1",
+            "COL_Row06Bead02Shell2",
+            "COL_Row06Bead02Shell3",
+            "COL_Row06Bead03Shell1",
+            "COL_Row06Bead03Shell2",
+            "COL_Row06Bead03Shell3",
+            "COL_Row06Bead04Shell1",
+            "COL_Row06Bead04Shell2",
+            "COL_Row06Bead04Shell3",
+            "COL_Row06Bead05Shell1",
+            "COL_Row06Bead05Shell2",
+            "COL_Row06Bead05Shell3",
+            "COL_Row06Bead06Shell1",
+            "COL_Row06Bead06Shell2",
+            "COL_Row06Bead06Shell3",
+            "COL_Row06Bead07Shell1",
+            "COL_Row06Bead07Shell2",
+            "COL_Row06Bead07Shell3",
+            "COL_Row06Bead08Shell1",
+            "COL_Row06Bead08Shell2",
+            "COL_Row06Bead08Shell3",
+            "COL_Row06Bead09Shell1",
+            "COL_Row06Bead09Shell2",
+            "COL_Row06Bead09Shell3",
+            "COL_Row06Bead10Shell1",
+            "COL_Row06Bead10Shell2",
+            "COL_Row06Bead10Shell3",
+            "COL_Row07Bead01Shell1",
+            "COL_Row07Bead01Shell2",
+            "COL_Row07Bead01Shell3",
+            "COL_Row07Bead02Shell1",
+            "COL_Row07Bead02Shell2",
+            "COL_Row07Bead02Shell3",
+            "COL_Row07Bead03Shell1",
+            "COL_Row07Bead03Shell2",
+            "COL_Row07Bead03Shell3",
+            "COL_Row07Bead04Shell1",
+            "COL_Row07Bead04Shell2",
+            "COL_Row07Bead04Shell3",
+            "COL_Row07Bead05Shell1",
+            "COL_Row07Bead05Shell2",
+            "COL_Row07Bead05Shell3",
+            "COL_Row07Bead06Shell1",
+            "COL_Row07Bead06Shell2",
+            "COL_Row07Bead06Shell3",
+            "COL_Row07Bead07Shell1",
+            "COL_Row07Bead07Shell2",
+            "COL_Row07Bead07Shell3",
+            "COL_Row07Bead08Shell1",
+            "COL_Row07Bead08Shell2",
+            "COL_Row07Bead08Shell3",
+            "COL_Row07Bead09Shell1",
+            "COL_Row07Bead09Shell2",
+            "COL_Row07Bead09Shell3",
+            "COL_Row07Bead10Shell1",
+            "COL_Row07Bead10Shell2",
+            "COL_Row07Bead10Shell3",
+            "COL_Row08Bead01Shell1",
+            "COL_Row08Bead01Shell2",
+            "COL_Row08Bead01Shell3",
+            "COL_Row08Bead02Shell1",
+            "COL_Row08Bead02Shell2",
+            "COL_Row08Bead02Shell3",
+            "COL_Row08Bead03Shell1",
+            "COL_Row08Bead03Shell2",
+            "COL_Row08Bead03Shell3",
+            "COL_Row08Bead04Shell1",
+            "COL_Row08Bead04Shell2",
+            "COL_Row08Bead04Shell3",
+            "COL_Row08Bead05Shell1",
+            "COL_Row08Bead05Shell2",
+            "COL_Row08Bead05Shell3",
+            "COL_Row08Bead06Shell1",
+            "COL_Row08Bead06Shell2",
+            "COL_Row08Bead06Shell3",
+            "COL_Row08Bead07Shell1",
+            "COL_Row08Bead07Shell2",
+            "COL_Row08Bead07Shell3",
+            "COL_Row08Bead08Shell1",
+            "COL_Row08Bead08Shell2",
+            "COL_Row08Bead08Shell3",
+            "COL_Row08Bead09Shell1",
+            "COL_Row08Bead09Shell2",
+            "COL_Row08Bead09Shell3",
+            "COL_Row08Bead10Shell1",
+            "COL_Row08Bead10Shell2",
+            "COL_Row08Bead10Shell3",
+            "COL_Row09Bead01Shell1",
+            "COL_Row09Bead01Shell2",
+            "COL_Row09Bead01Shell3",
+            "COL_Row09Bead02Shell1",
+            "COL_Row09Bead02Shell2",
+            "COL_Row09Bead02Shell3",
+            "COL_Row09Bead03Shell1",
+            "COL_Row09Bead03Shell2",
+            "COL_Row09Bead03Shell3",
+            "COL_Row09Bead04Shell1",
+            "COL_Row09Bead04Shell2",
+            "COL_Row09Bead04Shell3",
+            "COL_Row09Bead05Shell1",
+            "COL_Row09Bead05Shell2",
+            "COL_Row09Bead05Shell3",
+            "COL_Row09Bead06Shell1",
+            "COL_Row09Bead06Shell2",
+            "COL_Row09Bead06Shell3",
+            "COL_Row09Bead07Shell1",
+            "COL_Row09Bead07Shell2",
+            "COL_Row09Bead07Shell3",
+            "COL_Row09Bead08Shell1",
+            "COL_Row09Bead08Shell2",
+            "COL_Row09Bead08Shell3",
+            "COL_Row09Bead09Shell1",
+            "COL_Row09Bead09Shell2",
+            "COL_Row09Bead09Shell3",
+            "COL_Row09Bead10Shell1",
+            "COL_Row09Bead10Shell2",
+            "COL_Row09Bead10Shell3",
+            "COL_Row10Bead01Shell1",
+            "COL_Row10Bead01Shell2",
+            "COL_Row10Bead01Shell3",
+            "COL_Row10Bead02Shell1",
+            "COL_Row10Bead02Shell2",
+            "COL_Row10Bead02Shell3",
+            "COL_Row10Bead03Shell1",
+            "COL_Row10Bead03Shell2",
+            "COL_Row10Bead03Shell3",
+            "COL_Row10Bead04Shell1",
+            "COL_Row10Bead04Shell2",
+            "COL_Row10Bead04Shell3",
+            "COL_Row10Bead05Shell1",
+            "COL_Row10Bead05Shell2",
+            "COL_Row10Bead05Shell3",
+            "COL_Row10Bead06Shell1",
+            "COL_Row10Bead06Shell2",
+            "COL_Row10Bead06Shell3",
+            "COL_Row10Bead07Shell1",
+            "COL_Row10Bead07Shell2",
+            "COL_Row10Bead07Shell3",
+            "COL_Row10Bead08Shell1",
+            "COL_Row10Bead08Shell2",
+            "COL_Row10Bead08Shell3",
+            "COL_Row10Bead09Shell1",
+            "COL_Row10Bead09Shell2",
+            "COL_Row10Bead09Shell3",
+            "COL_Row10Bead10Shell1",
+            "COL_Row10Bead10Shell2",
+            "COL_Row10Bead10Shell3"
+          ],
+          "sourceSizeMeters": [
+            0.25,
+            0.1,
+            0.3
+          ],
+          "sizeMeters": [
+            0.25,
+            0.1,
+            0.3
+          ],
+          "pivotPolicy": "centro da base, GLB Y-up",
+          "roundtripMaterials": 16,
+          "textures": [],
+          "roundtripTextureDimensions": []
+        },
+        "triangleMetadata": {
+          "positionSha256": "673c3c10654a8b090f1583fae100f467f33848316d14cd11f0323ecdb53f44f2",
+          "canonicalTriangleSha256": "9f73dda9d489e4211369c83e54a8c8e9da2b759830aceae11a8d2cc81b078069",
+          "triangles": 7872,
+          "meshes": 1,
+          "instances": 1,
+          "boundingBoxSize": [
+            0.25,
+            0.3,
+            0.1
+          ]
+        },
+        "disclosure": "O autor informa projeto e scripts de construção assistidos por IA; nenhum script ou colaborador externo acompanha este pacote.",
+        "metadataPath": "models/books-learning/LRN015_counting-abacus.json",
+        "metadataSha256": "5672638c06e4c5fb3a40bda7ffb871e220006b4128a3076c1f63849efc6de9a1"
+      },
+      "membersSha256": {
+        "modelo.glb": "768381ea87221babcea9c48098e2cf5fb0b50c1da03e582c6f10c19c9eed9cb2",
+        "LICENSE.txt": "3ebd3644d40dc4ef386600c9f89fdd4e010ca8bcacf1bca4eaeb758707139126",
+        "CREDITOS.txt": "6a905034c4d77c98988fbe4e6a5bdd9a483aa6772ebe9a7fa9a2b8fa061d2ece",
+        "LEIA-ME.md": "b3cad6189c6b54ed20fa643de303435d818fadd0e984bb7ecde1af3651ef9cea",
+        "manifesto.json": "8f8b5d5e2a092ad37e129c7a48a9fa4f69940fef365a860634ba35d8d4c7fcbe"
+      }
+    },
+    {
+      "slug": "cc0-ensino-e-oficina-ready-painel-fechos-didaticos",
+      "title": "Painel didático de fechos",
+      "category": "3d",
+      "author": "KIMCHISTAN STUDIO",
+      "sourceUrl": "https://kimchistan.itch.io/daycare-everyday-interiors-240",
+      "license": "CC0-1.0",
+      "file": "/assets/files/cc0-ensino-e-oficina-ready/cc0-ensino-e-oficina-ready-painel-fechos-didaticos.zip",
+      "bytes": 103013,
+      "sha256": "66046f9f4f85d346ec0da09abb9a09ffbe325a779acf8be9c0d1462af008dcf2",
+      "preview": "/assets/files/cc0-ensino-e-oficina-ready/cc0-ensino-e-oficina-ready-painel-fechos-didaticos.webp",
+      "previewSha256": "be333a293be6f33d40d913b85f96ec37f06d16e2ad4f02115c3751c3c2e76cae",
+      "source": {
+        "pack": "Daycare & Everyday Interiors 360 GLB v1.1",
+        "author": "KIMCHISTAN STUDIO",
+        "sourceUrl": "https://kimchistan.itch.io/daycare-everyday-interiors-240",
+        "sourceArchiveSha256": "2e99962eb1d26da84bbd2dfd96130c919a114c03d16d0591167aa70ba8cec00b",
+        "sourcePath": "models/books-learning/LRN028_latch-activity-board.glb",
+        "originalAssetSha256": "6376a2885de0455617cc8957ef93a67bfe7f22713f9e37aea35ba298e89ad949",
+        "originalAssetBytes": 379872,
+        "glbSha256": "487c2413c75fb4b645b95a46be3b26a69c61eb2e6b2807c27814d702521c68df",
+        "glbBytes": 375096,
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "licenseSha256": "3ebd3644d40dc4ef386600c9f89fdd4e010ca8bcacf1bca4eaeb758707139126",
+        "textureHashes": [
+          "78c2bc2fa842817eee2eb810666b9efae1075ec39fbcf2ec5d5e7df3bb5bb6c6",
+          "6291d635782a958b2bb0bb113d1d127e23ba366efb5d68dd0eca8dcde0e30bf1",
+          "bb225a270fb95e79062ef6758bdae3ad5111daa178f01213369ef1fd38a45ce7",
+          "971aa141999fb5a8914980ae5d77373f185ae878a500b21b0d490c7cd30a0bac"
+        ],
+        "validation": {
+          "triangles": 7712,
+          "sourceVisibleObjects": 25,
+          "removedCollisionHelpers": [
+            "COL_LRN028_BridgeCore",
+            "COL_LRN028_LeftFloorCore",
+            "COL_LRN028_LeftKeeperCore",
+            "COL_LRN028_RightFloorCore",
+            "COL_LRN028_RightKeeperCore",
+            "COL_LRN028_LeftFlapCore",
+            "COL_LRN028_LeftBoltCore",
+            "COL_LRN028_RightFlapCore",
+            "COL_LRN028_RightBoltCore"
+          ],
+          "sourceSizeMeters": [
+            0.3,
+            0.2,
+            0.03
+          ],
+          "sizeMeters": [
+            0.3,
+            0.2,
+            0.03
+          ],
+          "pivotPolicy": "centro da base, GLB Y-up",
+          "roundtripMaterials": 5,
+          "textures": [
+            {
+              "original": [
+                512,
+                512
+              ],
+              "delivered": [
+                512,
+                512
+              ]
+            },
+            {
+              "original": [
+                512,
+                512
+              ],
+              "delivered": [
+                512,
+                512
+              ]
+            },
+            {
+              "original": [
+                512,
+                512
+              ],
+              "delivered": [
+                512,
+                512
+              ]
+            },
+            {
+              "original": [
+                512,
+                512
+              ],
+              "delivered": [
+                512,
+                512
+              ]
+            }
+          ],
+          "roundtripTextureDimensions": [
+            [
+              512,
+              512
+            ],
+            [
+              512,
+              512
+            ],
+            [
+              512,
+              512
+            ],
+            [
+              512,
+              512
+            ]
+          ]
+        },
+        "triangleMetadata": {
+          "positionSha256": "f76c87382ddad42246584d200c911e81b51b6d910a61e51fe613a9641e97d260",
+          "canonicalTriangleSha256": "3cee8b0d08be49b6052f926d7c371529ec448b46ab5c0c2aedaf53704650d721",
+          "triangles": 7712,
+          "meshes": 1,
+          "instances": 1,
+          "boundingBoxSize": [
+            0.3,
+            0.03,
+            0.2
+          ]
+        },
+        "disclosure": "O autor informa projeto e scripts de construção assistidos por IA; nenhum script ou colaborador externo acompanha este pacote.",
+        "metadataPath": "models/books-learning/LRN028_latch-activity-board.json",
+        "metadataSha256": "8e2fffc20bb55814b263db05c1ad8f36c0f7ceb1fdc088082dd134d9c719959c"
+      },
+      "membersSha256": {
+        "modelo.glb": "487c2413c75fb4b645b95a46be3b26a69c61eb2e6b2807c27814d702521c68df",
+        "LICENSE.txt": "3ebd3644d40dc4ef386600c9f89fdd4e010ca8bcacf1bca4eaeb758707139126",
+        "CREDITOS.txt": "157d0b3e50209c487c866398611c93a75530e97ef3c34a412c52043cecf74a3e",
+        "LEIA-ME.md": "9f46a8571695dcb159aa028a93ed2c3607e4ab38297afcd009fa6ecaf5f46dc2",
+        "manifesto.json": "d2e56f39faceb6db06fd4c787821745c5bcb2725655e7f074a4d3ee429f3ba89"
+      }
+    },
+    {
+      "slug": "cc0-ensino-e-oficina-ready-frasco-observacao",
+      "title": "Frasco ventilado de observação",
+      "category": "3d",
+      "author": "KIMCHISTAN STUDIO",
+      "sourceUrl": "https://kimchistan.itch.io/daycare-everyday-interiors-240",
+      "license": "CC0-1.0",
+      "file": "/assets/files/cc0-ensino-e-oficina-ready/cc0-ensino-e-oficina-ready-frasco-observacao.zip",
+      "bytes": 56100,
+      "sha256": "197856975a46bfe797f2fe9b15fefbb9bedc81dad46493f23e097cfe98baa5ab",
+      "preview": "/assets/files/cc0-ensino-e-oficina-ready/cc0-ensino-e-oficina-ready-frasco-observacao.webp",
+      "previewSha256": "8a37e45919b7fd5578b39fbf358becbd25b36b15e35382b96f368755b14b6779",
+      "source": {
+        "pack": "Daycare & Everyday Interiors 360 GLB v1.1",
+        "author": "KIMCHISTAN STUDIO",
+        "sourceUrl": "https://kimchistan.itch.io/daycare-everyday-interiors-240",
+        "sourceArchiveSha256": "2e99962eb1d26da84bbd2dfd96130c919a114c03d16d0591167aa70ba8cec00b",
+        "sourcePath": "models/books-learning/LRN036_bug-observation-jar.glb",
+        "originalAssetSha256": "a30f147616ab38e61430976de21d386a69849d4603597793314d0771cbb426fc",
+        "originalAssetBytes": 241916,
+        "glbSha256": "66ac0e113f7c2cbbd597476d017415e83016b2bf62b5a67643459bf98b3d6e73",
+        "glbBytes": 190268,
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "licenseSha256": "3ebd3644d40dc4ef386600c9f89fdd4e010ca8bcacf1bca4eaeb758707139126",
+        "textureHashes": [],
+        "validation": {
+          "triangles": 5596,
+          "sourceVisibleObjects": 15,
+          "removedCollisionHelpers": [
+            "COL_ClosedFloor",
+            "COL_CupWall_00",
+            "COL_CupWall_01",
+            "COL_CupWall_02",
+            "COL_CupWall_03",
+            "COL_CupWall_04",
+            "COL_CupWall_05",
+            "COL_CupWall_06",
+            "COL_CupWall_07",
+            "COL_CupWall_08",
+            "COL_CupWall_09",
+            "COL_CupWall_10",
+            "COL_CupWall_11",
+            "COL_CupWall_12",
+            "COL_CupWall_13",
+            "COL_CupWall_14",
+            "COL_CupWall_15",
+            "COL_CapOuterSkirt_00",
+            "COL_CapOuterSkirt_01",
+            "COL_CapOuterSkirt_02",
+            "COL_CapOuterSkirt_03",
+            "COL_CapOuterSkirt_04",
+            "COL_CapOuterSkirt_05",
+            "COL_CapOuterSkirt_06",
+            "COL_CapOuterSkirt_07",
+            "COL_CapSolidBridge_00",
+            "COL_CapSolidBridge_01",
+            "COL_CapSolidBridge_02",
+            "COL_CapSolidBridge_03",
+            "COL_CapSolidBridge_04",
+            "COL_CapSolidBridge_05",
+            "COL_CapSolidBridge_06",
+            "COL_CapSolidBridge_07",
+            "COL_LensCentre"
+          ],
+          "sourceSizeMeters": [
+            0.072,
+            0.072,
+            0.085
+          ],
+          "sizeMeters": [
+            0.072,
+            0.072,
+            0.085
+          ],
+          "pivotPolicy": "centro da base, GLB Y-up",
+          "roundtripMaterials": 5,
+          "textures": [],
+          "roundtripTextureDimensions": []
+        },
+        "triangleMetadata": {
+          "positionSha256": "b7f4cc0aec61ef3b63c5774f216ceb47a8d69ad49901c12a65dfb01f330eefa1",
+          "canonicalTriangleSha256": "474f12b4d6a3980363025854bd5cfcedaa35cef035b3b066b2fc474264f8886a",
+          "triangles": 5596,
+          "meshes": 1,
+          "instances": 1,
+          "boundingBoxSize": [
+            0.072,
+            0.085,
+            0.072
+          ]
+        },
+        "disclosure": "O autor informa projeto e scripts de construção assistidos por IA; nenhum script ou colaborador externo acompanha este pacote.",
+        "metadataPath": "models/books-learning/LRN036_bug-observation-jar.json",
+        "metadataSha256": "a6b5495d1a82ba1c50cc3ec32edc2f2ef8db16f0631fd8cc0dd4983e3483eda2"
+      },
+      "membersSha256": {
+        "modelo.glb": "66ac0e113f7c2cbbd597476d017415e83016b2bf62b5a67643459bf98b3d6e73",
+        "LICENSE.txt": "3ebd3644d40dc4ef386600c9f89fdd4e010ca8bcacf1bca4eaeb758707139126",
+        "CREDITOS.txt": "92d3d1c8cef822cd7ac0452c2b131dcc60d5b679bf2f686e027c49c41db25a36",
+        "LEIA-ME.md": "5032d33b862ef90244f61d3b30af9a192951a95ad941c4cd6332356f10a0896e",
+        "manifesto.json": "4321d5ced97202203bb9660cdfc5c5062972d29ef2c14c29e5d484e8895495da"
+      }
+    },
+    {
+      "slug": "cc0-ensino-e-oficina-ready-mesa-luz-artes",
+      "title": "Prancha luminosa de bancada",
+      "category": "3d",
+      "author": "KIMCHISTAN STUDIO",
+      "sourceUrl": "https://kimchistan.itch.io/daycare-everyday-interiors-240",
+      "license": "CC0-1.0",
+      "file": "/assets/files/cc0-ensino-e-oficina-ready/cc0-ensino-e-oficina-ready-mesa-luz-artes.zip",
+      "bytes": 18232,
+      "sha256": "2ed2bcee6e24a31f2b658714fa50290d9e6b1773478bdbdd3304b1c2cb5c67d7",
+      "preview": "/assets/files/cc0-ensino-e-oficina-ready/cc0-ensino-e-oficina-ready-mesa-luz-artes.webp",
+      "previewSha256": "712d88f241bfae8702271f525acecce3a192d33a3a33e646dad6acbc774ff2b6",
+      "source": {
+        "pack": "Daycare & Everyday Interiors 360 GLB v1.1",
+        "author": "KIMCHISTAN STUDIO",
+        "sourceUrl": "https://kimchistan.itch.io/daycare-everyday-interiors-240",
+        "sourceArchiveSha256": "2e99962eb1d26da84bbd2dfd96130c919a114c03d16d0591167aa70ba8cec00b",
+        "sourcePath": "models/books-learning/LRN040_a3-light-panel.glb",
+        "originalAssetSha256": "421e91dc3d8af1be4c3080c853296243e1c4ed8e8922dcbab90a2c9c1c5e2ae1",
+        "originalAssetBytes": 93840,
+        "glbSha256": "a72c60250b7e5f21aaca3499e592aef3172e44e9b20c14b9b7fb27b077ac8fd6",
+        "glbBytes": 94880,
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "licenseSha256": "3ebd3644d40dc4ef386600c9f89fdd4e010ca8bcacf1bca4eaeb758707139126",
+        "textureHashes": [],
+        "validation": {
+          "triangles": 1544,
+          "sourceVisibleObjects": 10,
+          "removedCollisionHelpers": [
+            "COL_Base",
+            "COL_FrontBorderOutsideButton",
+            "COL_LeftBorder",
+            "COL_RearBorder",
+            "COL_RightBorderOutsideButton",
+            "COL_WorkSurface",
+            "COL_ControlButton"
+          ],
+          "sourceSizeMeters": [
+            0.46,
+            0.34,
+            0.008
+          ],
+          "sizeMeters": [
+            0.46,
+            0.34,
+            0.008
+          ],
+          "pivotPolicy": "centro da base, GLB Y-up",
+          "roundtripMaterials": 8,
+          "textures": [],
+          "roundtripTextureDimensions": []
+        },
+        "triangleMetadata": {
+          "positionSha256": "b62b2ae880518c8dca7cf4d3ec3f251228c53e633c04dd00f39efe893b00279f",
+          "canonicalTriangleSha256": "3068378659e4159096adf2b6143304944885a4430f2fc67dbcb8488cf4408f60",
+          "triangles": 1544,
+          "meshes": 1,
+          "instances": 1,
+          "boundingBoxSize": [
+            0.46,
+            0.008,
+            0.34
+          ]
+        },
+        "disclosure": "O autor informa projeto e scripts de construção assistidos por IA; nenhum script ou colaborador externo acompanha este pacote.",
+        "metadataPath": "models/books-learning/LRN040_a3-light-panel.json",
+        "metadataSha256": "b492d3c9e00e67a401ece1ec855ff6b0e9620a3a1f7a05c35f41cdfc66f88dea"
+      },
+      "membersSha256": {
+        "modelo.glb": "a72c60250b7e5f21aaca3499e592aef3172e44e9b20c14b9b7fb27b077ac8fd6",
+        "LICENSE.txt": "3ebd3644d40dc4ef386600c9f89fdd4e010ca8bcacf1bca4eaeb758707139126",
+        "CREDITOS.txt": "d3d62869e77e52201318c59a113f9273b8c7a317c2e75db3e63bc7b8410b7efb",
+        "LEIA-ME.md": "071fccc03ca51a0af14946d2a62f864f814bd288ad65a50e60f25136905cdae7",
+        "manifesto.json": "77bc9c76ad28e9af9d18485e940c544f74c7c810c3aa83771e85c8bc5844b0c3"
+      }
+    },
+    {
+      "slug": "cc0-ensino-e-oficina-ready-periscopio-didatico",
+      "title": "Periscópio didático de mão",
+      "category": "3d",
+      "author": "KIMCHISTAN STUDIO",
+      "sourceUrl": "https://kimchistan.itch.io/daycare-everyday-interiors-240",
+      "license": "CC0-1.0",
+      "file": "/assets/files/cc0-ensino-e-oficina-ready/cc0-ensino-e-oficina-ready-periscopio-didatico.zip",
+      "bytes": 87066,
+      "sha256": "4743ce09a8700cd7f44792b8cceb304ce50cf95c45ac69c89833b6bc27caaa16",
+      "preview": "/assets/files/cc0-ensino-e-oficina-ready/cc0-ensino-e-oficina-ready-periscopio-didatico.webp",
+      "previewSha256": "f39fd1899080690f88b0878a2993988d371d7410c8a23736a0d5ba57b3985d40",
+      "source": {
+        "pack": "Daycare & Everyday Interiors 360 GLB v1.1",
+        "author": "KIMCHISTAN STUDIO",
+        "sourceUrl": "https://kimchistan.itch.io/daycare-everyday-interiors-240",
+        "sourceArchiveSha256": "2e99962eb1d26da84bbd2dfd96130c919a114c03d16d0591167aa70ba8cec00b",
+        "sourcePath": "models/books-learning/LRN047_toy-periscope.glb",
+        "originalAssetSha256": "da08ccdabee96bd1ba4beaeb0d267f81943abf0bc21b01fa406c68ef9f679c04",
+        "originalAssetBytes": 196748,
+        "glbSha256": "5cc5e99bdc45cc0de77e4f1b627fffa3ccf760d032d58e7c6de30f396e0401ff",
+        "glbBytes": 229612,
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "licenseSha256": "3ebd3644d40dc4ef386600c9f89fdd4e010ca8bcacf1bca4eaeb758707139126",
+        "textureHashes": [
+          "ba97086d91d6adb1bedc696d0a3610bfc15c826a3fc286e0025dd0d21e27c875"
+        ],
+        "validation": {
+          "triangles": 7496,
+          "sourceVisibleObjects": 13,
+          "removedCollisionHelpers": [
+            "COL_LoopContact",
+            "COL_LowerBackWall",
+            "COL_TubeWall",
+            "COL_UpperBackWall"
+          ],
+          "sourceSizeMeters": [
+            0.057,
+            0.057,
+            0.3
+          ],
+          "sizeMeters": [
+            0.057,
+            0.057,
+            0.3
+          ],
+          "pivotPolicy": "centro da base, GLB Y-up",
+          "roundtripMaterials": 6,
+          "textures": [
+            {
+              "original": [
+                256,
+                512
+              ],
+              "delivered": [
+                256,
+                512
+              ]
+            }
+          ],
+          "roundtripTextureDimensions": [
+            [
+              256,
+              512
+            ]
+          ]
+        },
+        "triangleMetadata": {
+          "positionSha256": "21ef15c63d27f993118e8893ed050cda605ffb23e80c5ab92c4fcbc0b4bd2e4f",
+          "canonicalTriangleSha256": "f3ee501aaf4cfe32a3eac4c60879a545b8db84bd62c63f4b2e95d24067db6abd",
+          "triangles": 7496,
+          "meshes": 1,
+          "instances": 1,
+          "boundingBoxSize": [
+            0.057,
+            0.3,
+            0.057
+          ]
+        },
+        "disclosure": "O autor informa projeto e scripts de construção assistidos por IA; nenhum script ou colaborador externo acompanha este pacote.",
+        "metadataPath": "models/books-learning/LRN047_toy-periscope.json",
+        "metadataSha256": "dc5653131d46a1c3cd878f50dff20148ce730019d67f7480c3248e9a97e791ed"
+      },
+      "membersSha256": {
+        "modelo.glb": "5cc5e99bdc45cc0de77e4f1b627fffa3ccf760d032d58e7c6de30f396e0401ff",
+        "LICENSE.txt": "3ebd3644d40dc4ef386600c9f89fdd4e010ca8bcacf1bca4eaeb758707139126",
+        "CREDITOS.txt": "3b5549c5c1f2436ef90fc2dec57cd8218290ff45b43bfdc893b76a52a7e43228",
+        "LEIA-ME.md": "13a60abe660e1e0c1ae66933ff6e287080ab7423abfa28d7baee66ffe388f41b",
+        "manifesto.json": "33e3a49327ed7668d3b85ee1828d0f5f555387652f56bf4d5ef5bebf0c704477"
+      }
+    },
+    {
+      "slug": "cc0-ensino-e-oficina-ready-microscopio-de-campo",
+      "title": "Microscópio de campo portátil",
+      "category": "3d",
+      "author": "KIMCHISTAN STUDIO",
+      "sourceUrl": "https://kimchistan.itch.io/daycare-everyday-interiors-240",
+      "license": "CC0-1.0",
+      "file": "/assets/files/cc0-ensino-e-oficina-ready/cc0-ensino-e-oficina-ready-microscopio-de-campo.zip",
+      "bytes": 114016,
+      "sha256": "07c412d1a7f403e1111cdd018908b1d6e6d2824f3734056a4af512d10895745b",
+      "preview": "/assets/files/cc0-ensino-e-oficina-ready/cc0-ensino-e-oficina-ready-microscopio-de-campo.webp",
+      "previewSha256": "be4d0795f94fb902e392bacfac611e4687e5739932a3b0a02a218e2966f1c303",
+      "source": {
+        "pack": "Daycare & Everyday Interiors 360 GLB v1.1",
+        "author": "KIMCHISTAN STUDIO",
+        "sourceUrl": "https://kimchistan.itch.io/daycare-everyday-interiors-240",
+        "sourceArchiveSha256": "2e99962eb1d26da84bbd2dfd96130c919a114c03d16d0591167aa70ba8cec00b",
+        "sourcePath": "models/books-learning/LRN048_handheld-field-microscope.glb",
+        "originalAssetSha256": "b59150a058cca8b63a51f4d5115da4f99825a13c138c662c60e757359b07ac6b",
+        "originalAssetBytes": 230264,
+        "glbSha256": "7b35c7f6af1ff3361233e1510cb82977f4a5472347b59ca616f08c56f449c788",
+        "glbBytes": 215480,
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "licenseSha256": "3ebd3644d40dc4ef386600c9f89fdd4e010ca8bcacf1bca4eaeb758707139126",
+        "textureHashes": [
+          "e56ac6585b44e1fc3501f5daee1eb89ab797ef273437f554b92f42e906c2c106",
+          "6de65135503a9b1a17a9c1767305a94b65c5d8cbb9f431f9cfe70970bafb947f",
+          "9f115c72dda4bd5a21ff6ae52c0aebaaaef92e620fa5c44b5b6ab74fcb623d26"
+        ],
+        "validation": {
+          "triangles": 6818,
+          "sourceVisibleObjects": 5,
+          "removedCollisionHelpers": [
+            "COL_LRN048_FootCore",
+            "COL_LRN048_HousingCore",
+            "COL_LRN048_SupportCore",
+            "COL_LRN048_CollarCore",
+            "COL_LRN048_WindowCore"
+          ],
+          "sourceSizeMeters": [
+            0.08,
+            0.04,
+            0.14
+          ],
+          "sizeMeters": [
+            0.08,
+            0.04,
+            0.14
+          ],
+          "pivotPolicy": "centro da base, GLB Y-up",
+          "roundtripMaterials": 5,
+          "textures": [
+            {
+              "original": [
+                512,
+                512
+              ],
+              "delivered": [
+                512,
+                512
+              ]
+            },
+            {
+              "original": [
+                512,
+                512
+              ],
+              "delivered": [
+                512,
+                512
+              ]
+            },
+            {
+              "original": [
+                512,
+                512
+              ],
+              "delivered": [
+                512,
+                512
+              ]
+            }
+          ],
+          "roundtripTextureDimensions": [
+            [
+              512,
+              512
+            ],
+            [
+              512,
+              512
+            ],
+            [
+              512,
+              512
+            ]
+          ]
+        },
+        "triangleMetadata": {
+          "positionSha256": "93a6c1e8e3bf8d1a7e5a47e927ea7e48cfebc649894bbd9738764d767b78e512",
+          "canonicalTriangleSha256": "17d7b4b3bd7969989ef1a957ad7b630e06c4a479788a1b9d88d14aa707a9e293",
+          "triangles": 6818,
+          "meshes": 1,
+          "instances": 1,
+          "boundingBoxSize": [
+            0.08,
+            0.14,
+            0.04
+          ]
+        },
+        "disclosure": "O autor informa projeto e scripts de construção assistidos por IA; nenhum script ou colaborador externo acompanha este pacote.",
+        "metadataPath": "models/books-learning/LRN048_handheld-field-microscope.json",
+        "metadataSha256": "e67ffce65ef4e65271224939718003081441f1bb8959a9439d0fb3c51b12b140"
+      },
+      "membersSha256": {
+        "modelo.glb": "7b35c7f6af1ff3361233e1510cb82977f4a5472347b59ca616f08c56f449c788",
+        "LICENSE.txt": "3ebd3644d40dc4ef386600c9f89fdd4e010ca8bcacf1bca4eaeb758707139126",
+        "CREDITOS.txt": "e11a63a0422a9147c3f02c1df5f76038cfcede030652c4001c23f911c8964ccd",
+        "LEIA-ME.md": "b69551d46ba080eb0d62d62f71ff650b3e03bed632cfc54d9c3fca4ed062c464",
+        "manifesto.json": "eaece3388df35d41659374a3c237bcb1b3e08771cbfbf628f53a35250f4005e2"
+      }
+    },
+    {
+      "slug": "cc0-ensino-e-oficina-ready-escorregador-rampa-baixa",
+      "title": "Escorregador recreativo de rampa baixa",
+      "category": "3d",
+      "author": "KIMCHISTAN STUDIO",
+      "sourceUrl": "https://kimchistan.itch.io/daycare-everyday-interiors-240",
+      "license": "CC0-1.0",
+      "file": "/assets/files/cc0-ensino-e-oficina-ready/cc0-ensino-e-oficina-ready-escorregador-rampa-baixa.zip",
+      "bytes": 51476,
+      "sha256": "2215ea81f9da7916e297956722d530232527090e6f33564f4008ec5f32215ed5",
+      "preview": "/assets/files/cc0-ensino-e-oficina-ready/cc0-ensino-e-oficina-ready-escorregador-rampa-baixa.webp",
+      "previewSha256": "b674887635d8e66e15bc919c5411c132e3daf2664071f38e8625e227bc32117c",
+      "source": {
+        "pack": "Daycare & Everyday Interiors 360 GLB v1.1",
+        "author": "KIMCHISTAN STUDIO",
+        "sourceUrl": "https://kimchistan.itch.io/daycare-everyday-interiors-240",
+        "sourceArchiveSha256": "2e99962eb1d26da84bbd2dfd96130c919a114c03d16d0591167aa70ba8cec00b",
+        "sourcePath": "models/motor-sensory/MOT004_small-toddler-slide.glb",
+        "originalAssetSha256": "0a0f8e45f0a2bb000f70326b2c0b7bde0da884ab2b89efe48c59a4df5f575076",
+        "originalAssetBytes": 168828,
+        "glbSha256": "6b0dd46f7ad2bf768f3e4b7d81b6ecde3eb0daaf5673d90ee49e81a7ff1aae87",
+        "glbBytes": 165188,
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "licenseSha256": "3ebd3644d40dc4ef386600c9f89fdd4e010ca8bcacf1bca4eaeb758707139126",
+        "textureHashes": [],
+        "validation": {
+          "triangles": 4502,
+          "sourceVisibleObjects": 14,
+          "removedCollisionHelpers": [
+            "COL_ChuteCore40",
+            "COL_ChuteCore65",
+            "COL_ChuteCore85",
+            "COL_Landing",
+            "COL_RearFootLeft",
+            "COL_RearFootRight",
+            "COL_Step01",
+            "COL_Step02"
+          ],
+          "sourceSizeMeters": [
+            0.55,
+            1.2,
+            0.7
+          ],
+          "sizeMeters": [
+            0.55,
+            1.2,
+            0.7
+          ],
+          "pivotPolicy": "centro da base, GLB Y-up",
+          "roundtripMaterials": 3,
+          "textures": [],
+          "roundtripTextureDimensions": []
+        },
+        "triangleMetadata": {
+          "positionSha256": "43c9a2e599e9e9def47493d0c036341f798af0289594ed07d9c8d9377663177a",
+          "canonicalTriangleSha256": "8de53124d5e28e33aa21e55da8f1d742053927b1248a9832f6ba17e90bc4822b",
+          "triangles": 4502,
+          "meshes": 1,
+          "instances": 1,
+          "boundingBoxSize": [
+            0.55,
+            0.7,
+            1.2
+          ]
+        },
+        "disclosure": "O autor informa projeto e scripts de construção assistidos por IA; nenhum script ou colaborador externo acompanha este pacote.",
+        "metadataPath": "models/motor-sensory/MOT004_small-toddler-slide.json",
+        "metadataSha256": "c42deaf23577ffd6996c8331723353f18150989d74894841cc737b1896fee0d9"
+      },
+      "membersSha256": {
+        "modelo.glb": "6b0dd46f7ad2bf768f3e4b7d81b6ecde3eb0daaf5673d90ee49e81a7ff1aae87",
+        "LICENSE.txt": "3ebd3644d40dc4ef386600c9f89fdd4e010ca8bcacf1bca4eaeb758707139126",
+        "CREDITOS.txt": "6edd9f990bde7f972c47d592798b512c4aa1cd7fc258c41e92616e78813ad7ad",
+        "LEIA-ME.md": "25016be89df35c2654cca457c41d6ca7fb0dd0cabf56ae927d0208b7880cb909",
+        "manifesto.json": "8811c13e56284b6a8f31092b48bfacc0d24bde8a005effe057ec62374c13f9a9"
+      }
+    },
+    {
+      "slug": "cc0-ensino-e-oficina-ready-prancha-curva-equilibrio",
+      "title": "Prancha curva de equilíbrio",
+      "category": "3d",
+      "author": "KIMCHISTAN STUDIO",
+      "sourceUrl": "https://kimchistan.itch.io/daycare-everyday-interiors-240",
+      "license": "CC0-1.0",
+      "file": "/assets/files/cc0-ensino-e-oficina-ready/cc0-ensino-e-oficina-ready-prancha-curva-equilibrio.zip",
+      "bytes": 83362,
+      "sha256": "e418c105c8bb544668087c4e3d02270ffa701aae44ad908a793d8be3a20a0687",
+      "preview": "/assets/files/cc0-ensino-e-oficina-ready/cc0-ensino-e-oficina-ready-prancha-curva-equilibrio.webp",
+      "previewSha256": "181592f197f9bd369f559f1c56a4bcd93c2a76e8906695d9341e27d73affb242",
+      "source": {
+        "pack": "Daycare & Everyday Interiors 360 GLB v1.1",
+        "author": "KIMCHISTAN STUDIO",
+        "sourceUrl": "https://kimchistan.itch.io/daycare-everyday-interiors-240",
+        "sourceArchiveSha256": "2e99962eb1d26da84bbd2dfd96130c919a114c03d16d0591167aa70ba8cec00b",
+        "sourcePath": "models/motor-sensory/MOT031_rocker-balance-board.glb",
+        "originalAssetSha256": "976f95571dc2207666e98cd8ec07d2a9f089d8f75f0a8ddc49cecdfbaf1ed284",
+        "originalAssetBytes": 190384,
+        "glbSha256": "cd4ee6317f465ff2b1edb4fc5976f22a37842d37fc45181924dc857118d9d644",
+        "glbBytes": 182628,
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "licenseSha256": "3ebd3644d40dc4ef386600c9f89fdd4e010ca8bcacf1bca4eaeb758707139126",
+        "textureHashes": [],
+        "validation": {
+          "triangles": 7728,
+          "sourceVisibleObjects": 1,
+          "removedCollisionHelpers": [
+            "COL_CentralMaterialCore",
+            "COL_NegativeEndMaterialCore",
+            "COL_PositiveEndMaterialCore"
+          ],
+          "sourceSizeMeters": [
+            0.7,
+            0.28,
+            0.18
+          ],
+          "sizeMeters": [
+            0.7,
+            0.28,
+            0.18
+          ],
+          "pivotPolicy": "centro da base, GLB Y-up",
+          "roundtripMaterials": 2,
+          "textures": [],
+          "roundtripTextureDimensions": []
+        },
+        "triangleMetadata": {
+          "positionSha256": "5bd441b20fe0a8d920d5f572a9ca46f30a647f647fe1275f4849ac9be1631d0e",
+          "canonicalTriangleSha256": "b23c3ea93feebcb2d40e33a453f76742f32b31a5f67f61714ab08c0242ed15c8",
+          "triangles": 7728,
+          "meshes": 1,
+          "instances": 1,
+          "boundingBoxSize": [
+            0.7,
+            0.18,
+            0.28
+          ]
+        },
+        "disclosure": "O autor informa projeto e scripts de construção assistidos por IA; nenhum script ou colaborador externo acompanha este pacote.",
+        "metadataPath": "models/motor-sensory/MOT031_rocker-balance-board.json",
+        "metadataSha256": "87ad171abbe7306935a169e7ad459d90bac059b8c1addc62ddb166387257df20"
+      },
+      "membersSha256": {
+        "modelo.glb": "cd4ee6317f465ff2b1edb4fc5976f22a37842d37fc45181924dc857118d9d644",
+        "LICENSE.txt": "3ebd3644d40dc4ef386600c9f89fdd4e010ca8bcacf1bca4eaeb758707139126",
+        "CREDITOS.txt": "0a2b5a8049cb5069d65bcd826af4d5a0666bf1d9fe58bd0901b358a5c75ab244",
+        "LEIA-ME.md": "3dc9764f009de1bd2d361597fd3db6c6ed8c9091b26f95784a723929a9d35577",
+        "manifesto.json": "ab62fc8302587ab021c34f67a414ccbb92f020b6a1164874e479af1b40fa3a7b"
+      }
+    },
+    {
+      "slug": "cc0-ensino-e-oficina-ready-laminadora-secretaria",
+      "title": "Laminadora de mesa",
+      "category": "3d",
+      "author": "KIMCHISTAN STUDIO",
+      "sourceUrl": "https://kimchistan.itch.io/daycare-everyday-interiors-240",
+      "license": "CC0-1.0",
+      "file": "/assets/files/cc0-ensino-e-oficina-ready/cc0-ensino-e-oficina-ready-laminadora-secretaria.zip",
+      "bytes": 141882,
+      "sha256": "5dc4f3a434917f89cf23786d9d935d64e068e4cca3b5ee432f58b62577c7fc99",
+      "preview": "/assets/files/cc0-ensino-e-oficina-ready/cc0-ensino-e-oficina-ready-laminadora-secretaria.webp",
+      "previewSha256": "bf36a81da46112ff3b961fec7735298a88c5a1bfc07039efead21017a0e251a5",
+      "source": {
+        "pack": "Daycare & Everyday Interiors 360 GLB v1.1",
+        "author": "KIMCHISTAN STUDIO",
+        "sourceUrl": "https://kimchistan.itch.io/daycare-everyday-interiors-240",
+        "sourceArchiveSha256": "2e99962eb1d26da84bbd2dfd96130c919a114c03d16d0591167aa70ba8cec00b",
+        "sourcePath": "models/staff-administration/ADM012_desktop-laminator.glb",
+        "originalAssetSha256": "4eaf81f3ac6947598554fe930fb8a8f5768924be299f59cb0243fe9d323ad304",
+        "originalAssetBytes": 487420,
+        "glbSha256": "a3f620ff480d3e570c4c093df8c308c1b198fcf295a198f46d52249bd68b0186",
+        "glbBytes": 660876,
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "licenseSha256": "3ebd3644d40dc4ef386600c9f89fdd4e010ca8bcacf1bca4eaeb758707139126",
+        "textureHashes": [],
+        "validation": {
+          "triangles": 7328,
+          "sourceVisibleObjects": 21,
+          "removedCollisionHelpers": [
+            "COL_EndCore1",
+            "COL_EndCore-1",
+            "COL_FloorCore",
+            "COL_FootCore1",
+            "COL_FootCore2",
+            "COL_FootCore3",
+            "COL_FootCore4",
+            "COL_RoofCore"
+          ],
+          "sourceSizeMeters": [
+            0.36,
+            0.14,
+            0.07
+          ],
+          "sizeMeters": [
+            0.36,
+            0.14,
+            0.07
+          ],
+          "pivotPolicy": "centro da base, GLB Y-up",
+          "roundtripMaterials": 11,
+          "textures": [],
+          "roundtripTextureDimensions": []
+        },
+        "triangleMetadata": {
+          "positionSha256": "ac5a45227f6dde3e17d88962c4bd8cd5da6a136087b342ab9349deae89b6dc93",
+          "canonicalTriangleSha256": "d2eebe5a1cc694ee99e31cc6c2e1d32f2cecb3484704f565bebc5c04a910822b",
+          "triangles": 7328,
+          "meshes": 1,
+          "instances": 1,
+          "boundingBoxSize": [
+            0.36,
+            0.07,
+            0.14
+          ]
+        },
+        "disclosure": "O autor informa projeto e scripts de construção assistidos por IA; nenhum script ou colaborador externo acompanha este pacote.",
+        "metadataPath": "models/staff-administration/ADM012_desktop-laminator.json",
+        "metadataSha256": "d72b520cf01a1eeb6b26ab6870bf417293476d85950987ea955947ac8467c09e"
+      },
+      "membersSha256": {
+        "modelo.glb": "a3f620ff480d3e570c4c093df8c308c1b198fcf295a198f46d52249bd68b0186",
+        "LICENSE.txt": "3ebd3644d40dc4ef386600c9f89fdd4e010ca8bcacf1bca4eaeb758707139126",
+        "CREDITOS.txt": "15750f62b7addaadfca1c0c649970f03e396d5cadffed2bd75bd040e4856fea3",
+        "LEIA-ME.md": "31c44229161bfcb8443c300f978ed7c30a0b4fee198625c6b71ed78fb5014b10",
+        "manifesto.json": "c0689a78480afe2f8fb658ba487efd3d2f94245b1a83545f4615ad635a2d2aa6"
+      }
+    },
+    {
+      "slug": "cc0-ensino-e-oficina-ready-caixa-fusiveis-retro",
+      "title": "Caixa de fusíveis retro",
+      "category": "3d",
+      "author": "Big Fat Caracal",
+      "sourceUrl": "https://bigfatcaracal.itch.io/psx-industrial-props-vol-1",
+      "license": "CC0-1.0",
+      "file": "/assets/files/cc0-ensino-e-oficina-ready/cc0-ensino-e-oficina-ready-caixa-fusiveis-retro.zip",
+      "bytes": 12319,
+      "sha256": "5a85267bdc6bbe643fe378420d99b2c91ac68df7f3b3918327777409c0857fb7",
+      "preview": "/assets/files/cc0-ensino-e-oficina-ready/cc0-ensino-e-oficina-ready-caixa-fusiveis-retro.webp",
+      "previewSha256": "fa9a3f0452c2f3d05ea0c83fd57535b8cb68dd4f048a5407f5a31336da53b0b4",
+      "source": {
+        "pack": "PSX Industrial Props Vol. 1",
+        "author": "Big Fat Caracal",
+        "sourceUrl": "https://bigfatcaracal.itch.io/psx-industrial-props-vol-1",
+        "sourceArchiveSha256": "7521f8c62924d2b2e8cb6f2ddfcb97258916dd0a941f395c65df09341dacbdcb",
+        "sourcePath": "glb/fuse_box.glb",
+        "originalAssetSha256": "f4dec50e328eb44388fe807f8c1f302c400ea4cdb345fb8de0e50aa06d6a47d7",
+        "originalAssetBytes": 12804,
+        "glbSha256": "5bda6194369d52d7c0d97ead03d01f5ccde1c8f8c5f127f8eeec319f27800466",
+        "glbBytes": 13204,
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "licenseSha256": "59ce8dc3c00a964eddd51d3b694740121b72749303d118f420d3218da1324677",
+        "textureHashes": [
+          "41bb1f83c8cf95878add895e5dc606e190a4d79f653dfcc1196d7cc8e4798a39"
+        ],
+        "validation": {
+          "triangles": 36,
+          "sourceVisibleObjects": 1,
+          "removedCollisionHelpers": [],
+          "sourceSizeMeters": [
+            0.48,
+            0.22,
+            0.64
+          ],
+          "sizeMeters": [
+            0.48,
+            0.22,
+            0.64
+          ],
+          "pivotPolicy": "centro da base, GLB Y-up",
+          "roundtripMaterials": 1,
+          "textures": [
+            {
+              "original": [
+                128,
+                128
+              ],
+              "delivered": [
+                128,
+                128
+              ]
+            }
+          ],
+          "roundtripTextureDimensions": [
+            [
+              128,
+              128
+            ]
+          ]
+        },
+        "triangleMetadata": {
+          "positionSha256": "0497dbd8b108c1560d3f34fbc9f355291d4f7ec4aa83f402d218b24b6d1d5f5a",
+          "canonicalTriangleSha256": "dbf97c1fb0a630cbbbe0aa1c9510633445b89b1a88d4a23bf62158095377ec51",
+          "triangles": 36,
+          "meshes": 1,
+          "instances": 1,
+          "boundingBoxSize": [
+            0.48,
+            0.64,
+            0.22
+          ]
+        },
+        "disclosure": "O autor sinaliza assistência de IA na arte ou código; somente a malha e suas imagens portáveis estão neste pacote."
+      },
+      "membersSha256": {
+        "modelo.glb": "5bda6194369d52d7c0d97ead03d01f5ccde1c8f8c5f127f8eeec319f27800466",
+        "LICENSE.txt": "59ce8dc3c00a964eddd51d3b694740121b72749303d118f420d3218da1324677",
+        "CREDITOS.txt": "3dd470ab8d3de580ccb8011df28a026ffb90248d5f0f5a4e3264340f86e634aa",
+        "LEIA-ME.md": "fea46a710060cf8f3ba4949ba38d5b737305fb82f400a6e35a25ce283c71aece",
+        "manifesto.json": "aa342a0fd7f955ce9b097b9ad5926f9022ef1875059b1c66179eb3647e166971"
+      }
+    },
+    {
+      "slug": "cc0-ensino-e-oficina-ready-armario-vestiario-psx",
+      "title": "Armário ventilado de vestiário",
+      "category": "3d",
+      "author": "Big Fat Caracal",
+      "sourceUrl": "https://bigfatcaracal.itch.io/psx-industrial-props-vol-1",
+      "license": "CC0-1.0",
+      "file": "/assets/files/cc0-ensino-e-oficina-ready/cc0-ensino-e-oficina-ready-armario-vestiario-psx.zip",
+      "bytes": 12326,
+      "sha256": "7f80116469e3743051c0f3c50fc2c3ed4416792b04cbf3106af38aa4f3758977",
+      "preview": "/assets/files/cc0-ensino-e-oficina-ready/cc0-ensino-e-oficina-ready-armario-vestiario-psx.webp",
+      "previewSha256": "df2a92b2260b0db5aa3ecb8a586c45f22a8de078de09770b1a097e11140218bc",
+      "source": {
+        "pack": "PSX Industrial Props Vol. 1",
+        "author": "Big Fat Caracal",
+        "sourceUrl": "https://bigfatcaracal.itch.io/psx-industrial-props-vol-1",
+        "sourceArchiveSha256": "7521f8c62924d2b2e8cb6f2ddfcb97258916dd0a941f395c65df09341dacbdcb",
+        "sourcePath": "glb/metal_locker.glb",
+        "originalAssetSha256": "061b8ff6a020cadb7420d7c45e27b48f41b700d06ab6032140c06cb391d2b12e",
+        "originalAssetBytes": 12808,
+        "glbSha256": "d399a1fa5020fadabc1b99211d8b2223dd0b809cb47ea90b56c51e6ee9d173be",
+        "glbBytes": 13208,
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "licenseSha256": "59ce8dc3c00a964eddd51d3b694740121b72749303d118f420d3218da1324677",
+        "textureHashes": [
+          "41bb1f83c8cf95878add895e5dc606e190a4d79f653dfcc1196d7cc8e4798a39"
+        ],
+        "validation": {
+          "triangles": 36,
+          "sourceVisibleObjects": 1,
+          "removedCollisionHelpers": [],
+          "sourceSizeMeters": [
+            0.6,
+            0.565,
+            1.9
+          ],
+          "sizeMeters": [
+            0.6,
+            0.565,
+            1.9
+          ],
+          "pivotPolicy": "centro da base, GLB Y-up",
+          "roundtripMaterials": 1,
+          "textures": [
+            {
+              "original": [
+                128,
+                128
+              ],
+              "delivered": [
+                128,
+                128
+              ]
+            }
+          ],
+          "roundtripTextureDimensions": [
+            [
+              128,
+              128
+            ]
+          ]
+        },
+        "triangleMetadata": {
+          "positionSha256": "8ac21c6d2bdaf9b3e5d03bf1e6b939760b9fb4701f0dae3d52b5936ee43e9235",
+          "canonicalTriangleSha256": "45c00ba3c1ea3a258cf78a8de0848d5b62116bb8e4cb39c863cc756938d7d7b1",
+          "triangles": 36,
+          "meshes": 1,
+          "instances": 1,
+          "boundingBoxSize": [
+            0.6,
+            1.9,
+            0.565
+          ]
+        },
+        "disclosure": "O autor sinaliza assistência de IA na arte ou código; somente a malha e suas imagens portáveis estão neste pacote."
+      },
+      "membersSha256": {
+        "modelo.glb": "d399a1fa5020fadabc1b99211d8b2223dd0b809cb47ea90b56c51e6ee9d173be",
+        "LICENSE.txt": "59ce8dc3c00a964eddd51d3b694740121b72749303d118f420d3218da1324677",
+        "CREDITOS.txt": "41cb2a0d18bf0c956ae1e0910b064890b119abb22417b6e91c0e840ac3cdbf0e",
+        "LEIA-ME.md": "234d5c9bee07993641215ffddbd958dd744fc402fac667eaf8571244091ac7a2",
+        "manifesto.json": "c4823d2bb78619622bfbf00743cee41b40023887a0091fd4d6804e5802de78b9"
+      }
+    },
+    {
+      "slug": "cc0-ensino-e-oficina-ready-bola-boliche-azul",
+      "title": "Bola de boliche com orifícios de pegada",
+      "category": "3d",
+      "author": "dLeom",
+      "sourceUrl": "https://dleom.itch.io/sports-balls3d",
+      "license": "CC0-1.0",
+      "file": "/assets/files/cc0-ensino-e-oficina-ready/cc0-ensino-e-oficina-ready-bola-boliche-azul.zip",
+      "bytes": 1041812,
+      "sha256": "37a02547a42d10ac941963025b92e8080dae3bacd3549b768a61e7dc065a49f5",
+      "preview": "/assets/files/cc0-ensino-e-oficina-ready/cc0-ensino-e-oficina-ready-bola-boliche-azul.webp",
+      "previewSha256": "993cae116fdf206844d7d9293e180324b6d4def38189c84b5c13b83634332467",
+      "source": {
+        "pack": "Sports Balls Asset Pack 3D",
+        "author": "dLeom",
+        "sourceUrl": "https://dleom.itch.io/sports-balls3d",
+        "sourceArchiveSha256": "c9a375f54a18043d65fd91b3f57541c45ebd7e00dc64126dc223a883702acde6",
+        "sourcePath": "sportsBalls/Bowling/glb/BlueBowlingBall.glb",
+        "originalAssetSha256": "aade0a3f04cec47ed99f27d7398a70bb7f4806e288631cca8a24469e28edcc81",
+        "originalAssetBytes": 3919140,
+        "glbSha256": "74f33d0081eedcde34014f0a87b509bb65827dd0fdafe2c2ccf38f7fb101e8ce",
+        "glbBytes": 1133324,
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "licenseSha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+        "textureHashes": [
+          "a395dede5bcbc60083fe6f44d0434c212824841c7a7bb5782e0e28a34e7b1b7c"
+        ],
+        "validation": {
+          "triangles": 16656,
+          "sourceVisibleObjects": 1,
+          "removedCollisionHelpers": [],
+          "sourceSizeMeters": [
+            1.995051,
+            1.993516,
+            1.994519
+          ],
+          "sizeMeters": [
+            0.217,
+            0.216833,
+            0.216942
+          ],
+          "pivotPolicy": "centro da base, GLB Y-up",
+          "curationScaleFactor": 0.108769167,
+          "roundtripMaterials": 2,
+          "textures": [
+            {
+              "original": [
+                2048,
+                2048
+              ],
+              "delivered": [
+                768,
+                768
+              ]
+            }
+          ],
+          "roundtripTextureDimensions": [
+            [
+              768,
+              768
+            ]
+          ]
+        },
+        "triangleMetadata": {
+          "positionSha256": "6f67d50889caba3b825a330163370b88108a3793736ceeaba9faafd84e18607e",
+          "canonicalTriangleSha256": "381894e2d5ef5393ade0637d18c32152cf755f933d7e5849b73dfe90d86eb0a1",
+          "triangles": 16656,
+          "meshes": 1,
+          "instances": 1,
+          "boundingBoxSize": [
+            0.217,
+            0.21694,
+            0.21683
+          ]
+        },
+        "disclosure": "O autor declara que não usou geração por IA. A escala foi ajustada para referência cenográfica de aproximadamente 21,7 cm com a forma original.",
+        "scaleReference": "https://images.bowl.com/bowl/media/assets/usbc/equipment%20specs/26_231-26-march-es-manual.pdf#page=6"
+      },
+      "membersSha256": {
+        "modelo.glb": "74f33d0081eedcde34014f0a87b509bb65827dd0fdafe2c2ccf38f7fb101e8ce",
+        "LICENSE.txt": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+        "CREDITOS.txt": "d096652d72875ef3a162a7971850928501603da131b8d295929db91f9f531871",
+        "LEIA-ME.md": "5cbcbf7b613be35a8b1abda5f1fa80fe5b10eb5dfa0ea5cad3391295eab29a2d",
+        "manifesto.json": "762a1c26780c29a60e692fae8c5af2ba70fd6b7ef3d0ff9a88a216563c3d73e4"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "pack": "Daycare & Everyday Interiors 360 GLB v1.1",
+      "author": "KIMCHISTAN STUDIO",
+      "sourceUrl": "https://kimchistan.itch.io/daycare-everyday-interiors-240",
+      "sourcePageSha256": "982a0265083cea2adbcfc7c7f2e528fdf73ae8c188230ada1e96f0615f710e9a",
+      "archiveSha256": "2e99962eb1d26da84bbd2dfd96130c919a114c03d16d0591167aa70ba8cec00b",
+      "archiveBytes": 107966692,
+      "license": "CC0-1.0",
+      "licenseWithinArchive": "LICENSE.txt",
+      "disclosure": "O autor informa projeto e scripts de construção assistidos por IA; nenhum script ou colaborador externo acompanha este pacote."
+    },
+    {
+      "pack": "PSX Industrial Props Vol. 1",
+      "author": "Big Fat Caracal",
+      "sourceUrl": "https://bigfatcaracal.itch.io/psx-industrial-props-vol-1",
+      "sourcePageSha256": "e60fd0681726d79286d73739a5a6aebac815ec0fb5308807cc22239770506041",
+      "archiveSha256": "7521f8c62924d2b2e8cb6f2ddfcb97258916dd0a941f395c65df09341dacbdcb",
+      "archiveBytes": 467672,
+      "license": "CC0-1.0",
+      "licenseWithinArchive": "LICENSE_CC0.txt",
+      "disclosure": "O autor sinaliza assistência de IA na arte ou código; somente a malha e suas imagens portáveis estão neste pacote."
+    },
+    {
+      "pack": "Sports Balls Asset Pack 3D",
+      "author": "dLeom",
+      "sourceUrl": "https://dleom.itch.io/sports-balls3d",
+      "sourcePageSha256": "e25590a0c9545ed7262f00d5f9723f569b208899490c25ea72d9b0fc3fa05b79",
+      "archiveSha256": "c9a375f54a18043d65fd91b3f57541c45ebd7e00dc64126dc223a883702acde6",
+      "archiveBytes": 16499853,
+      "license": "CC0-1.0",
+      "licenseWithinArchive": null,
+      "disclosure": "O autor declara que não usou geração por IA. A escala foi ajustada para referência cenográfica de aproximadamente 21,7 cm com a forma original."
+    }
+  ],
+  "comparison": {
+    "catalog3d": 826,
+    "historicalOpenModelRows": 10045,
+    "covered": [
+      "Xilofones e cavaletes já no catálogo",
+      "Peteca, raquete de mesa e bolas conhecidas já no histórico",
+      "Monitores CRT, câmeras, caçambas e racks já no histórico",
+      "Outras variantes do mesmo esporte não contadas"
+    ]
+  }
+}

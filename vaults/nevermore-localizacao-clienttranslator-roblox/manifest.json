@@ -1,0 +1,89 @@
+{
+  "slug": "nevermore-localizacao-clienttranslator-roblox",
+  "title": "Nevermore: localização de jogos Roblox com ClientTranslator",
+  "author": "James Onnen (Quenty) e colaboradores de Nevermore",
+  "license": "MIT",
+  "licenseEvidence": "https://github.com/Quenty/NevermoreEngine/blob/0a4956cb18d9bc6146f850bdf396c35a90d11c55/LICENSE.md",
+  "sourceCommit": "0a4956cb18d9bc6146f850bdf396c35a90d11c55",
+  "sourceTree": "https://github.com/Quenty/NevermoreEngine/tree/0a4956cb18d9bc6146f850bdf396c35a90d11c55",
+  "notice": "3 páginas da documentação em inglês com introduções de aplicação em português. O pacote contém somente Markdown e a licença de texto. Não inclui o software nem instala plugins. Os testes não executam Roblox Studio.",
+  "sourceLicenseEvidence": [
+    "https://github.com/Quenty/NevermoreEngine/blob/0a4956cb18d9bc6146f850bdf396c35a90d11c55/LICENSE.md",
+    "https://github.com/Quenty/NevermoreEngine/blob/0a4956cb18d9bc6146f850bdf396c35a90d11c55/README.md"
+  ],
+  "sourceNoteCount": 3,
+  "documentFileCount": 5,
+  "accessoryFiles": 3,
+  "fileCount": 6,
+  "totalBytes": 25345,
+  "isTextOnly": true,
+  "draftVerificationZipSha256": "ad1acd1a06c574dd473d8ad6da850094efae6a4f52fd92aaf568e8913ae1de45",
+  "draftVerificationZipBytes": 13513,
+  "notes": [
+    {
+      "path": "01 Tradução na experiência/idioma-do-jogador.md",
+      "section": "01 Tradução na experiência",
+      "title": "O que o jogador vê",
+      "author": "James Onnen (Quenty) e colaboradores de Nevermore",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/Quenty/NevermoreEngine/blob/0a4956cb18d9bc6146f850bdf396c35a90d11c55/LICENSE.md",
+      "sourceUrl": "https://github.com/Quenty/NevermoreEngine/blob/0a4956cb18d9bc6146f850bdf396c35a90d11c55/docs/gotchas/localization.md",
+      "sourceCommit": "0a4956cb18d9bc6146f850bdf396c35a90d11c55",
+      "sourceBlobGitSha": "bbddeb44621702e88d162b851b99bc818fa823dd",
+      "sourceSha256": "fe700f811b51e12344cab04efa92104801b8d8791f4692b2841d80ffcd0b6985",
+      "sha256": "fdba359b78fc058384a90aca0d4b96a0a65b24ac5998f58afab3bd2815a1a331",
+      "bytes": 5680,
+      "contentKind": "official-library-documentation",
+      "language": "en with pt-BR editorial notes",
+      "selectedSections": [
+        "chapter, minus fenced examples and website formatting"
+      ]
+    },
+    {
+      "path": "02 Arquitetura do tradutor/carga-e-prontidao.md",
+      "section": "02 Arquitetura do tradutor",
+      "title": "Como o tradutor escolhe sua fonte",
+      "author": "James Onnen (Quenty) e colaboradores de Nevermore",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/Quenty/NevermoreEngine/blob/0a4956cb18d9bc6146f850bdf396c35a90d11c55/LICENSE.md",
+      "sourceUrl": "https://github.com/Quenty/NevermoreEngine/blob/0a4956cb18d9bc6146f850bdf396c35a90d11c55/src/clienttranslator/docs/design.md",
+      "sourceCommit": "0a4956cb18d9bc6146f850bdf396c35a90d11c55",
+      "sourceBlobGitSha": "e15fb50ce966d3a6862f772e065f3e5b55b2b874",
+      "sourceSha256": "6609964f6c9f17979680ff96d3ca16079b425ae89c9cb7f802cc64a6451d055a",
+      "sha256": "650d9aae8ef80d80e46c33007a7d7a7af4739d356ace96bba0dc7b15b3bd2f6a",
+      "bytes": 9731,
+      "contentKind": "official-library-documentation",
+      "language": "en with pt-BR editorial notes",
+      "selectedSections": [
+        "The shape",
+        "Locale files are fetched, not replicated",
+        "Readiness is per key, not per batch",
+        "The fallback chain, and why order matters",
+        "Emission rules for `ObserveFormatByKey`"
+      ]
+    },
+    {
+      "path": "02 Arquitetura do tradutor/tabela-e-observacoes.md",
+      "section": "02 Arquitetura do tradutor",
+      "title": "O que a equipe observou na LocalizationTable",
+      "author": "James Onnen (Quenty) e colaboradores de Nevermore",
+      "license": "MIT",
+      "licenseEvidence": "https://github.com/Quenty/NevermoreEngine/blob/0a4956cb18d9bc6146f850bdf396c35a90d11c55/LICENSE.md",
+      "sourceUrl": "https://github.com/Quenty/NevermoreEngine/blob/0a4956cb18d9bc6146f850bdf396c35a90d11c55/src/clienttranslator/docs/engine-behavior.md",
+      "sourceCommit": "0a4956cb18d9bc6146f850bdf396c35a90d11c55",
+      "sourceBlobGitSha": "082c11a2a1d2ad1fc38a54f3889a41f0f23177c7",
+      "sourceSha256": "bfd848a2ed2caa9505bbd1fc7138c51e26d6395de26b60b91c85666028d9ad5a",
+      "sha256": "5816b393d1a0d21031b8f3baf33aaf5e8ee02ead92f450dddbc415fccbfcc3a0",
+      "bytes": 6804,
+      "contentKind": "official-library-documentation",
+      "language": "en with pt-BR editorial notes",
+      "selectedSections": [
+        "A LocalizationTable keys its entries by translation key alone",
+        "A targeted write leaves the rest of the entry alone",
+        "Write cost: assumed, not measured",
+        "A translator answers in the language it was built for — and succeeds",
+        "A regional translator resolves values stored under the bare language"
+      ]
+    }
+  ]
+}

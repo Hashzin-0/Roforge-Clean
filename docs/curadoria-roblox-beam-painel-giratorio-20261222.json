@@ -1,0 +1,191 @@
+{
+  "schemaVersion": 1,
+  "curated": "2026-12-22",
+  "platform": "Roblox Studio",
+  "ownSkillAdditions": 1,
+  "productionCatalogChange": 0,
+  "otherKindChanges": 0,
+  "creatorDocsRevision": "09adc49c00d9de4b6f04a8fd1a7a327f57435b70",
+  "license": "MIT",
+  "sources": {
+    "Beam.yaml": {
+      "url": "https://raw.githubusercontent.com/Roblox/creator-docs/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/Beam.yaml",
+      "sha256": "03ce2fcd3a4333a6cc0163551f9cfed3b4a4b51d66721d88c79e3416ce066296",
+      "bytes": 24011,
+      "delivery": "reference-only"
+    },
+    "Attachment.yaml": {
+      "url": "https://raw.githubusercontent.com/Roblox/creator-docs/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/reference/engine/classes/Attachment.yaml",
+      "sha256": "3b9c7bc4a32bf5344663373c75ac2393c0464c86f4e9acae1b1945ab246eb49b",
+      "bytes": 15832,
+      "delivery": "reference-only"
+    },
+    "beams.md": {
+      "url": "https://raw.githubusercontent.com/Roblox/creator-docs/09adc49c00d9de4b6f04a8fd1a7a327f57435b70/content/en-us/effects/beams.md",
+      "sha256": "882948c0109117b25df26cde12c6c0c4b1a1401c003b2339d3ad098eb7faff9d",
+      "bytes": 11571,
+      "delivery": "reference-only"
+    }
+  },
+  "controls": [
+    {
+      "case": "standard",
+      "start": [
+        0,
+        0,
+        0
+      ],
+      "end": [
+        8,
+        0,
+        0
+      ],
+      "startX": [
+        0,
+        1,
+        0
+      ],
+      "endX": [
+        0,
+        -1,
+        0
+      ],
+      "curve": [
+        4,
+        4
+      ],
+      "expectedP1": [
+        0,
+        4,
+        0
+      ],
+      "expectedP2": [
+        8,
+        4,
+        0
+      ],
+      "expectedMid": [
+        4,
+        3,
+        0
+      ]
+    },
+    {
+      "case": "wrong-end-axis",
+      "start": [
+        0,
+        0,
+        0
+      ],
+      "end": [
+        8,
+        0,
+        0
+      ],
+      "startX": [
+        0,
+        1,
+        0
+      ],
+      "endX": [
+        0,
+        1,
+        0
+      ],
+      "curve": [
+        4,
+        4
+      ],
+      "expectedP1": [
+        0,
+        4,
+        0
+      ],
+      "expectedP2": [
+        8,
+        -4,
+        0
+      ],
+      "expectedMid": [
+        4,
+        0,
+        0
+      ]
+    },
+    {
+      "case": "rotated-z",
+      "start": [
+        0,
+        0,
+        0
+      ],
+      "end": [
+        0,
+        8,
+        0
+      ],
+      "startX": [
+        -1,
+        0,
+        0
+      ],
+      "endX": [
+        1,
+        0,
+        0
+      ],
+      "curve": [
+        4,
+        4
+      ],
+      "expectedP1": [
+        -4,
+        0,
+        0
+      ],
+      "expectedP2": [
+        -4,
+        8,
+        0
+      ],
+      "expectedMid": [
+        -3,
+        4,
+        0
+      ]
+    }
+  ],
+  "items": [
+    {
+      "slug": "roblox-beam-curva-painel-giratorio",
+      "apis": [
+        "Beam",
+        "Workspace",
+        "Attachment0",
+        "Attachment1",
+        "WorldAxis",
+        "WorldPosition",
+        "CurveSize0",
+        "CurveSize1",
+        "FaceCamera",
+        "Segments"
+      ],
+      "origin": "own",
+      "goal": "separar eixo, sinal, curvatura, câmera e subdivisão no Beam ornamental de painel 3D móvel",
+      "excludedOverlap": [
+        "Trail de teleporte: continuidade temporal, não Beam entre ancoragens",
+        "Luks 41: VFX geral e parâmetros, sem bancada de referenciais",
+        "3d-interactive-ui: escolha de container, câmera e input, não curva visual Beam",
+        "revisor de dobradiça: referencial físico, nenhuma investigação de Beam"
+      ],
+      "validation": "analytical controls and catalog; no Studio runtime or visual review",
+      "filesSha256": {
+        "LICENSE.txt": "0663f2b10598bea4e2f676e06e47ca318f8952ba30788b4ae59ae027cf5b18df",
+        "SKILL.md": "5c3aa7d32fc2d1a1e82b8d76fe986f31dd46898ee7709ea97a1a946591401b3e",
+        "SOURCE.md": "de155399e70caba5c463f6299e4c0a03acb7282c87386b35f67050c86edb7f1a",
+        "manifest.json": "f2b9f17cf4eb1e799538f8d7bba80b3985895337843283d0a7ac883c04e1a9ef",
+        "references/curated-references.json": "34ddd7976336424c1d11603ddb62d8df39f2c2cab19e182f30e4adfc8d561b10"
+      }
+    }
+  ]
+}
