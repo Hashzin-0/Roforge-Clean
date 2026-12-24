@@ -11,7 +11,7 @@ const items=[
  ["versions","Versões",1],["cases","Casos de segurança",2],["appeals","Recursos",2],["reports","Denúncias",2],
  ["bans","Banimentos",2],["users","Usuários",3],["members","Equipe",3],
  ["applications","Candidaturas",3],["openings","Processos seletivos",3],["announcements","Anúncios",3],
- ["privacy","Privacidade",3],["logs","Auditoria",3]
+ ["training","Treinamento IA",3],["privacy","Privacidade",3],["logs","Auditoria",3]
 ] as const;
 const rank=(r:Role)=>r==="owner"?4:r==="admin"?3:r==="moderator"?2:1;
 function preview(row:Row){
