@@ -15,8 +15,9 @@ def main():
     parser.add_argument("--device", choices=["cpu", "cuda"], required=True)
     parser.add_argument("--condition", choices=["text", "image"], required=True)
     parser.add_argument("--limit", type=int, required=True)
+    parser.add_argument("--offset", type=int, default=0)
     args = parser.parse_args()
-    if args.limit < 1:
+    if args.limit < 1 or args.offset < 0:
         raise ValueError("Limite inválido")
     # These modules come from the trusted, locally installed engine.
     shape = Path(args.root) / "workers" / "shape"
@@ -45,7 +46,7 @@ def main():
     del saved
     transmitter = load_model("transmitter", device, cache_dir=args.cache).eval()
     diffusion = diffusion_from_config(load_config("diffusion", cache_dir=args.cache))
-    rows = [r for r in read_manifest(args.manifest) if r["split"] == "test"][:args.limit]
+    rows = [r for r in read_manifest(args.manifest) if r["split"] == "test"][args.offset:args.offset + args.limit]
     if not rows:
         raise ValueError("Split de teste vazio")
     with torch.no_grad(), open(args.output, "w", encoding="utf-8") as out:
@@ -80,3 +81,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+

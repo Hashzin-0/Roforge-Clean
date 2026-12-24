@@ -1,151 +1,112 @@
 # Treinamento pelo painel admin
 
-O painel `/admin/training` cria trabalhos na fila Supabase `training_runs`.
-O worker Python reivindica uma concessão renovável, detecta o dispositivo,
-salva checkpoints no Hugging Face e retoma após interrupções. O navegador
-controla a fila e não fornece a capacidade de processamento do worker.
+O painel /admin/training cria trabalhos em Supabase (training_runs). O worker
+reivindica uma concessão renovável, detecta o dispositivo e publica checkpoints
+em um repositório HF de saída separado. A fila persiste quando o navegador fecha.
 
-## Modos
+## Modos e métricas
 
-- **Motor nativo** executa scripts instalados localmente dos motores
-  [RoforgeAud](https://huggingface.co/TheSawX0/RoforgeAud) e
-  [Roforge3D-Engine](https://huggingface.co/TheSawX0/Roforge3D-Engine).
-  Áudio usa o refinamento espectral original, com 100.000 arquivos de treino,
-  lote 256 e 50.000 referências de teste (duas descrições por arquivo).
-  A métrica é a fração de formas de onda dentro da tolerância do script.
-  O 3D treina a difusão Shap-E com uma amostra por passo e avalia as malhas
-  geradas contra os OBJ correspondentes usando Chamfer e F-score médio.
-  O índice 3D exibido é o F-score multiplicado por 100.
-- **Adaptador vetorial** treina uma transformação residual em vetores
-  `prediction` e `reference`. Exige um dataset HF com splits disjuntos
-  `train`, `validation`, `test` e colunas `sample_id`, `prediction`,
-  `reference`. O motor deve aplicar o adaptador no mesmo espaço de
-  características. O índice é derivado do RMSE relativo.
+- **Áudio nativo** executa o refinador de textura espectral do RoforgeAud na
+  revisão fixa indicada em native_stage.py. O refinador usa 100 mil arquivos
+  de treino, 50 mil de validação e 50 mil de teste, com lote 256. A pontuação
+  é a fração de previsões dentro da tolerância do refinador. Isso não avalia
+  música completa, timbre perceptual ou todos os componentes do motor.
+- **3D nativo** executa o treinador Shap-E do Roforge3D-Engine e compara
+  malhas geradas com as malhas de referência por F-score. O treino usa um
+  exemplo por passo. Checkpoints incluem o estado do otimizador. O worker
+  publica o progresso a cada até 100 passos e avalia em grupos de até cinco
+  referências. O checkpoint inicial deve ser compatível com --initialize-from
+  do treinador original.
+- **Adaptador vetorial** requer um dataset HF com splits train, validation e
+  test disjuntos, sample_id, prediction e reference. O índice transforma o
+  RMSE relativo. O motor deve aplicar o adaptador no mesmo espaço de vetores.
 
-A interpretação do prompt é auxiliar. A métrica de cada domínio mede apenas
-as propriedades indicadas. O teste nativo é repetido durante a busca e serve
-como benchmark de desenvolvimento. Reserve uma avaliação externa inédita
-para comprovar generalização. Nenhuma meta garante equivalência perceptual.
+O prompt acompanha a avaliação. A referência de geometria é a malha original;
+no áudio, a referência é a representação espectral preparada. Uma pontuação
+alta não comprova fidelidade perceptiva nem generalização. Reserve um conjunto
+externo inédito para uma avaliação final.
 
-## Instalação do worker
+## Dados nativos no Hugging Face
 
-1. Confira a migration `20261224182622_training_queue.sql` no projeto
-   Supabase de destino. A fila anterior `roforge_engine_training_jobs` permanece
-   independente.
-2. Instale Python e `pip install -r workers/training/requirements.txt`.
-   Para o modo nativo instale também as dependências documentadas em cada
-   motor, incluindo Shap-E/PyTorch compatíveis com o dispositivo para 3D.
-3. Configure `SUPABASE_URL`, `SUPABASE_SERVICE_ROLE_KEY`, `HF_TOKEN` e
-   `HF_ALLOWED_OUTPUT_REPOS` (IDs separados por vírgula). Use um repositório
-   HF de saída próprio, já criado. Guarde os segredos somente no host.
-4. Para o modo nativo, configure `ROFORGE_NATIVE_REGISTRY` com o caminho
-   absoluto de um JSON local administrado pelo operador. Instale somente
-   código confiável dos motores em diretórios locais, usando revisões fixas.
-   O worker não executa scripts baixados automaticamente do Hub.
-5. Execute `python workers/training/worker.py` em um host próprio.
-   O worker precisa de espaço para os dados, checkpoints e cache do HF.
-
-Exemplo de estrutura do registro, com valores ilustrativos que precisam ser
-substituídos pelos caminhos e hashes do ambiente.
+Crie um **dataset** HF com roforge-training.json na raiz. O painel recebe
+o ID autor/dataset. Na primeira execução o worker fixa o SHA do dataset e usa
+essa revisão nas retomadas. Cada arquivo declarado precisa ter tamanho em
+bytes e SHA-256 reais. O formato abaixo é ilustrativo.
 
 ```json
 {
-  "equipe/dataset-audio": {
-    "engine": "audio",
-    "revision": "<sha de 40 caracteres do dataset HF>",
-    "root": "/opt/roforge-audio",
-    "workdir": "/data/audio-corpus",
-    "metadata": "/data/freesound_meta.csv",
-    "metadataSha256": "<sha256 do CSV>",
-    "initial": "/models/prompt-texture.json"
-  },
-  "equipe/dataset-3d": {
-    "engine": "3d",
-    "revision": "<sha de 40 caracteres do dataset HF>",
-    "root": "/opt/roforge-3d",
-    "prepared": "/data/shape-prepared",
-    "manifest": "/data/shape/manifest.jsonl",
-    "manifestSha256": "<sha256 do manifesto>",
-    "cache": "/models/shape-cache",
-    "initial": "/models/merged.pt",
-    "condition": "text"
+  "schema": 1,
+  "engine": "audio",
+  "files": {
+    "features": {"path": "features.tar", "bytes": 123, "sha256": "<sha256>"},
+    "metadata": {"path": "freesound_meta.csv", "bytes": 456, "sha256": "<sha256>"}
   }
 }
 ```
 
-O corpus de áudio deve estar preparado conforme `docs/large-audio-training.md`
-do motor. O refinador exige 200 mil gravações únicas e usa divisões fixas.
-O checkpoint inicial deve ter o formato do refinador de textura. Para 3D, prepare
-os dados e um checkpoint inicial compatível conforme `docs/generation3d.md`
-do motor. O treinamento usa o manifesto com licença, hashes e separação por
-família. O worker verifica a revisão do dataset no HF e o hash do manifesto
-ou CSV local. Cabe ao operador garantir que os dados locais correspondem à
-revisão registrada.
+O arquivo tar (também pode ser comprimido) deve conter os arquivos
+features-*.npz no nível superior, com ids, hashes, features, durations e
+licenses no formato do train-large-audio.py. Os metadados devem corresponder
+aos arquivos e conter licenças aceitas pelo refinador. Use dados autorizados.
+O checkpoint inicial de áudio vem da revisão fixa do motor.
 
-Os scripts nativos selecionam checkpoints pela validação. O 3D salva também
-o estado do otimizador para retomada. A saída de cada ciclo é gravada em
-`runs/<id>/<lease>/` no repositório HF autorizado. O áudio nativo roda em CPU
-com NumPy. O 3D usa CUDA quando disponível e CPU como alternativa. O modo
-vetorial seleciona CUDA, MPS ou CPU e limita o lote conforme memória.
+Para 3D, use engine "3d", condition "text" ou "image", e arquivos "data"
+(arquivo tar) e "initial" (checkpoint compatível com o treinador nativo).
+O tar deve conter manifest.jsonl, prepared/ com pares .json e .pt,
+e as malhas/imagens referenciadas pelo manifesto. O Shap-E baixa seus pesos oficiais para um cache separado. O manifesto deve seguir
+workers/shape/dataset.py do motor. O inicializador deve seguir a validação
+de student.py do mesmo motor. Use divisões por família de origem sem vazamento.
 
-O código de programação no espaço de pesos ainda não está integrado como
-editor automático de tensores. As atualizações nativas usam os otimizadores
-dos motores. Nenhum treinamento remoto pago é iniciado automaticamente.
+```json
+{
+  "schema": 1,
+  "engine": "3d",
+  "condition": "text",
+  "files": {
+    "data": {"path": "shape.tar", "bytes": 123, "sha256": "<sha256>"},
+    "initial": {"path": "merged.pt", "bytes": 456, "sha256": "<sha256>"}
+  }
+}
+```
 
+O worker rejeita links, caminhos fora do pacote e arquivos executáveis no tar.
+O código dos motores é obtido apenas dos repositórios e revisões fixados em
+native_stage.py. Dados grandes podem exceder espaço, memória ou tempo do runner.
+O refinador de áudio original é monolítico e só salva ao concluir um ciclo.
+Se um ciclo não couber no tempo disponível, use um worker próprio. O 3D retoma
+do último trecho confirmado. Alterações de origem exigem revisar os SHAs e os
+formatos. O código original dos motores permanece intacto.
 
+## GitHub Actions
 
-## GitHub Actions em CPU
+O workflow Treinamento CPU consulta a fila a cada cinco minutos e pode ser
+iniciado manualmente. O GitHub pode atrasar ou desativar agendas. Após um
+trecho interrompido com progresso, o workflow dispara a continuação na branch
+padrão. A execução termina ao atingir a meta, esgotar os ciclos definidos ou
+ser desligada no painel. Sem limite de ciclos, não há cota diária imposta pelo
+Roforge. O uso continua sujeito às políticas e aos limites do GitHub.
 
-O workflow **Treinamento CPU** dispara o próximo trecho após salvar o
-checkpoint quando há trabalho elegível. A consulta horária recupera falhas
-de disparo e novos trabalhos. Também aceita **Run workflow** manual. Sem trabalho elegível, encerra antes de instalar
-PyTorch. Com trabalho, executa até cerca de seis horas por trecho,
-salva checkpoints no HF e devolve o trabalho à fila. O próximo disparo
-continua do checkpoint, incluindo a posição na etapa de treino, validação
-ou teste. A execução termina ao atingir a meta no teste independente, ao
-esgotar o número de ciclos escolhido ou quando o administrador desliga.
-Com “Sem limite de ciclos”, não há teto de ciclos nem cota diária imposta
-pelo Roforge. Falhas temporárias voltam à fila com espera crescente de até
-uma hora. Erros de dados ou teste independente abaixo da meta encerram
-a execução para revisão.
+O runner hospedado usa CPU, com timeout de 360 minutos e margem para
+checkpoint. Se não houver progresso antes do prazo, a execução falha para
+evitar reinícios infinitos. O painel permite retomar após corrigir a causa.
+O job de continuação usa GITHUB_TOKEN com actions:write. O workflow só estará
+disponível na branch padrão após merge.
 
-A continuação usa `GITHUB_TOKEN` com `actions: write` apenas no job de
-disparo. O próximo workflow espera a execução atual terminar.
+Configure os secrets SUPABASE_SERVICE_ROLE_KEY e HF_TOKEN e as variáveis
+SUPABASE_URL e HF_ALLOWED_OUTPUT_REPOS no GitHub Actions. O token HF precisa
+ler os datasets usados e escrever nos repositórios de saída autorizados.
+Restrinja o token e os colaboradores com acesso de escrita. O repositório
+sugerido é TheSawX0/Roforge-Training-Checkpoints. Nunca inclua segredos no código.
 
-O job tem timeout de 360 minutos, limite de 6 horas do runner hospedado.
-O worker tenta salvar e devolver a fila cinco minutos antes do prazo,
-contando a preparação desde o preflight. O checkpoint é salvo
-a cada cinco minutos de progresso e ao final do trecho. Se o runner cair,
-a concessão expira e o próximo disparo retoma do último checkpoint confirmado.
-A agenda pode atrasar e o GitHub pode desativar agendas de repositórios públicos
-sem atividade por 60 dias. Confira a aba Actions se a agenda parar.
+## Worker próprio
 
-O Actions executa apenas o adaptador vetorial em CPU. Os motores nativos
-precisam de um worker com seus runtimes e dados preparados. O adaptador
-exige vetores pareados e sua aplicação no motor permanece necessária.
-O índice mede RMSE relativo transformado, não fidelidade perceptual.
-
-O projeto Supabase precisa da migration de retomada. Em Settings →
-Secrets and variables → Actions, configure os secrets
-`SUPABASE_SERVICE_ROLE_KEY` e `HF_TOKEN`, e as variables
-`SUPABASE_URL` e `HF_ALLOWED_OUTPUT_REPOS`. Use um token HF de escrita
-restrito ao repositório de saída, já criado. A service role tem acesso
-amplo ao banco. Restrinja colaboradores com escrita e revise os workflows.
-
-Os runners padrão públicos não têm franquia diária fixa, mas o GitHub
-restringe uso excessivo ou alheio ao projeto. O agendamento se destina
-aos testes e treinamento do próprio Roforge. O usuário pode desligar
-o trabalho no painel a qualquer momento.
-
-## Destino configurado
-
-O painel sugere `TheSawX0/Roforge-Training-Checkpoints`, repositório privado
-separado dos pesos originais dos motores. O token HF precisa de leitura do
-dataset e escrita nesse destino. O dataset deve conter os vetores pareados.
-
-O projeto Supabase Roforge usa a URL
-`https://zmcyyuarqaoyjcyodvxi.supabase.co`. Os secrets do Actions são
-`SUPABASE_SERVICE_ROLE_KEY` e `HF_TOKEN`. A chave service role tem acesso
-amplo ao banco. Restrinja colaboradores com escrita e revise workflows antes
- de executar. Nunca inclua os valores em commits ou logs. O workflow fica
- disponível na branch padrão depois do merge da PR.
+Execute pip install -r workers/training/requirements.txt e instale as
+dependências nativas do motor e uma versão compatível de PyTorch. Para modo
+nativo local, configure ROFORGE_NATIVE_REGISTRY com o caminho absoluto de um
+JSON administrado pelo operador. Cada entrada associa o ID de dataset ao motor,
+revision (SHA de 40 caracteres), root, initial e caminhos locais. Áudio exige
+workdir, metadata e metadataSha256. 3D exige prepared, manifest,
+manifestSha256, cache e condition. Os arquivos locais precisam corresponder à
+revisão declarada. Configure as mesmas variáveis de ambiente do Actions e execute
+python workers/training/worker.py. O dispositivo CUDA ou MPS é detectado quando
+compatível, com CPU como alternativa. O 3D nativo usa CUDA ou CPU.

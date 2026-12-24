@@ -35,11 +35,22 @@ def required_path(entry, key, directory=False):
     return path
 
 
+class NativeBudgetExceeded(Exception):
+    pass
+
+
+def budget_expired():
+    deadline = float(os.environ.get("TRAINING_DEADLINE_UNIX", "inf"))
+    return bool(deadline and time.time() >= deadline)
+
+
 def run(command, cwd, env, log_path, stopped):
     with open(log_path, "w", encoding="utf-8") as out:
         process = subprocess.Popen(command, cwd=cwd, env=env, stdout=out, stderr=subprocess.STDOUT)
         try:
             while process.poll() is None:
+                if budget_expired():
+                    raise NativeBudgetExceeded("Trecho nativo excedeu o tempo disponível")
                 if stopped():
                     raise InterruptedError("Execução interrompida")
                 time.sleep(2)
@@ -90,6 +101,9 @@ def execute_native(job, api, device, update, stopped):
     cfg_device = "cpu" if cfg["engine"] == "audio" else device.type
     if cfg["engine"] == "3d" and cfg_device not in ("cpu", "cuda"):
         cfg_device = "cpu"  # Native benchmark currently accepts CPU/CUDA.
+    if cfg["engine"] == "3d":
+        from native_shape import train_shape
+        return train_shape(job, entry, api, device, update, stopped)
     cycle = job["cycle"]
     while cfg["cycles"] is None or cycle < cfg["cycles"]:
         if stopped():
@@ -198,3 +212,4 @@ def execute_native(job, api, device, update, stopped):
                 return
     update({"status": "failed", "error": "Limite de ciclos atingido antes da meta",
             "lease_id": None, "lease_until": None})
+

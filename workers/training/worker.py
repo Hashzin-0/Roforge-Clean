@@ -104,8 +104,6 @@ def execute(db, job):
         if cfg["output"] not in allowed:
             raise ValueError("Repositório de saída não autorizado neste worker")
         api = HfApi(token=token)
-        if os.environ.get("TRAINING_EXECUTOR", "local") == "actions" and cfg.get("mode", "features") != "features":
-            raise ValueError("Actions aceita apenas adaptador vetorial")
         if cfg.get("mode", "features") == "native":
             from native_bridge import execute_native
 
@@ -113,7 +111,45 @@ def execute(db, job):
                 row = db.table("training_runs").select("status,lease_id").eq("id", ident).single().execute().data
                 return stop.is_set() or row["status"] != "running" or row["lease_id"] != lease
 
-            execute_native(job, api, device, update, native_stop)
+            if os.environ.get("TRAINING_EXECUTOR", "local") == "actions":
+                from native_stage import stage
+                from native_bridge import NativeBudgetExceeded
+                import json
+                from pathlib import Path
+                before = dict(job.get("metrics") or {})
+                revision = before.get("datasetRevision") or api.dataset_info(cfg["dataset"]).sha
+                if not revision or len(revision) != 40:
+                    raise ValueError("Revisão do dataset indisponível")
+                metrics = {**before, "mode": "native", "datasetRevision": revision}
+                if not update({"metrics": metrics}):
+                    return
+                job = {**job, "metrics": metrics}
+                with tempfile.TemporaryDirectory() as folder:
+                    entry = stage(cfg, revision, folder, token)
+                    registry = Path(folder) / "registry.json"
+                    registry.write_text(json.dumps({cfg["dataset"]: entry}), encoding="utf-8")
+                    previous = os.environ.get("ROFORGE_NATIVE_REGISTRY")
+                    os.environ["ROFORGE_NATIVE_REGISTRY"] = str(registry)
+                    try:
+                        execute_native(job, api, device, update, native_stop)
+                    except NativeBudgetExceeded:
+                        current = db.table("training_runs").select("metrics,cycle").eq("id", ident).single().execute().data
+                        after = dict(current.get("metrics") or {})
+                        progressed = (current["cycle"] > job["cycle"] or
+                            after.get("nativeSteps", 0) > before.get("nativeSteps", 0) or
+                            after.get("nativeEvalOffset", 0) > before.get("nativeEvalOffset", 0))
+                        if progressed:
+                            update({"status": "queued", "lease_id": None, "lease_until": None})
+                        else:
+                            update({"status": "failed", "error": "O trecho nativo excedeu o tempo do runner sem checkpoint. Reduza o trabalho ou use um worker próprio.",
+                                    "lease_id": None, "lease_until": None})
+                    finally:
+                        if previous is None:
+                            os.environ.pop("ROFORGE_NATIVE_REGISTRY", None)
+                        else:
+                            os.environ["ROFORGE_NATIVE_REGISTRY"] = previous
+            else:
+                execute_native(job, api, device, update, native_stop)
             return
         from feature_training import train_features
 
@@ -141,7 +177,9 @@ def execute(db, job):
                     "lease_id": None, "lease_until": None})
             return
         log.error("Falha na execução %s (%s)", ident, type(exc).__name__)
-        update({"status": "failed", "error": "Falha no treinamento: " + type(exc).__name__,
+        from native_bridge import NativeBudgetExceeded
+        detail = str(exc) if isinstance(exc, (ValueError, NativeBudgetExceeded)) else type(exc).__name__
+        update({"status": "failed", "error": "Falha no treinamento: " + detail,
                 "lease_id": None, "lease_until": None})
     finally:
         finished.set()
@@ -179,3 +217,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+
