@@ -91,3 +91,30 @@ vetorial seleciona CUDA, MPS ou CPU e limita o lote conforme memória.
 O código de programação no espaço de pesos ainda não está integrado como
 editor automático de tensores. As atualizações nativas usam os otimizadores
 dos motores. Nenhum treinamento remoto pago é iniciado automaticamente.
+
+
+
+## GitHub Actions em CPU
+
+O workflow **Treinamento CPU** executa manualmente um ciclo do adaptador
+vetorial por disparo. Não fornece GPU e não instala os motores nativos.
+O adaptador exige vetores pareados e sua aplicação no motor permanece necessária.
+Não há agendamento automático ou redisparo infinito. Para continuar, dispare
+novamente após a conclusão. Um ciclo interrompido antes do checkpoint é refeito.
+
+1. Aplique a migration de roteamento de executores no Supabase.
+2. Em Settings → Secrets and variables → Actions, configure os secrets
+   `SUPABASE_SERVICE_ROLE_KEY` e `HF_TOKEN`, e as variables
+   `SUPABASE_URL` e `HF_ALLOWED_OUTPUT_REPOS` (IDs separados por vírgula).
+   Use um token HF de escrita restrito ao repositório de saída.
+3. Após incorporar o workflow à branch padrão, selecione GitHub Actions no
+   painel, crie o trabalho e execute **Run workflow** no GitHub.
+4. Consulte o estado e métricas no painel. Um workflow verde indica que o
+   processo terminou, inclusive se não havia trabalho na fila ou se o trabalho
+   registrou falha. Verifique o estado da execução.
+
+Os minutos e armazenamento de repositórios privados consomem a franquia
+aplicável e podem gerar cobrança conforme a configuração da conta. Configure
+limites de gastos no GitHub antes de executar. O tempo máximo do job é
+330 minutos. Use lotes que terminem dentro desse limite. O modo nativo usa
+o worker próprio e requer os motores e dados locais.

@@ -102,6 +102,8 @@ def execute(db, job):
         if cfg["output"] not in allowed:
             raise ValueError("Repositório de saída não autorizado neste worker")
         api = HfApi(token=token)
+        if os.environ.get("TRAINING_EXECUTOR", "local") == "actions" and cfg.get("mode", "features") != "features":
+            raise ValueError("Actions aceita apenas adaptador vetorial")
         if cfg.get("mode", "features") == "native":
             from native_bridge import execute_native
 
@@ -166,6 +168,10 @@ def execute(db, job):
                     ref_sum += (y**2).sum().item()
             return error_sum, ref_sum
 
+        start_cycle = cycle
+        slice_cycles = int(os.environ.get("TRAINING_SLICE_CYCLES", "0"))
+        if slice_cycles < 0:
+            raise ValueError("Limite de ciclos inválido")
         while cfg["cycles"] is None or cycle < cfg["cycles"]:
             # Rotate through the available training samples deterministically.
             count = min(cfg["samples"], len(train))
@@ -211,6 +217,9 @@ def execute(db, job):
                 else:
                     update({"status": "completed", "metrics": metrics, "lease_id": None, "lease_until": None})
                 return
+            if slice_cycles and cycle - start_cycle >= slice_cycles and (cfg["cycles"] is None or cycle < cfg["cycles"]):
+                update({"status": "queued", "lease_id": None, "lease_until": None})
+                return
         update({"status": "failed", "error": "Limite de ciclos atingido antes da meta",
                 "lease_id": None, "lease_until": None})
     except InterruptedError:
@@ -228,15 +237,24 @@ def execute(db, job):
 
 def main():
     db = create_client(os.environ["SUPABASE_URL"], os.environ["SUPABASE_SERVICE_ROLE_KEY"])
+    executor = os.environ.get("TRAINING_EXECUTOR", "local")
+    if executor not in ("local", "actions"):
+        raise ValueError("Executor inválido")
+    once = "--once" in __import__("sys").argv
     while True:
         try:
-            jobs = db.rpc("claim_training_run").execute().data
+            jobs = db.rpc("claim_training_run_for_executor", {"p_executor": executor}).execute().data
             if jobs:
                 execute(db, jobs[0])
             else:
-                time.sleep(5)
+                if not once:
+                    time.sleep(5)
+            if once:
+                return
         except Exception:
             log.exception("Falha no worker")
+            if once:
+                raise
             time.sleep(15)
 
 

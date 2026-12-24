@@ -1,0 +1,36 @@
+name: Treinamento CPU
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: training-cpu
+  cancel-in-progress: false
+jobs:
+  train:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Instalar dependências CPU
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install torch --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install -r workers/training/requirements.txt
+      - name: Executar um ciclo da fila
+        env:
+          SUPABASE_URL: ${{ vars.SUPABASE_URL }}
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+          HF_ALLOWED_OUTPUT_REPOS: ${{ vars.HF_ALLOWED_OUTPUT_REPOS }}
+          TRAINING_EXECUTOR: actions
+          TRAINING_SLICE_CYCLES: '1'
+          CUDA_VISIBLE_DEVICES: ''
+        run: |
+          test -n "$SUPABASE_URL" && test -n "$SUPABASE_SERVICE_ROLE_KEY" && test -n "$HF_TOKEN" && test -n "$HF_ALLOWED_OUTPUT_REPOS" || { echo 'Configure as variáveis e secrets do treinamento.'; exit 1; }
+          python workers/training/worker.py --once
