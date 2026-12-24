@@ -102,6 +102,15 @@ def execute(db, job):
         if cfg["output"] not in allowed:
             raise ValueError("Repositório de saída não autorizado neste worker")
         api = HfApi(token=token)
+        if cfg.get("mode", "features") == "native":
+            from native_bridge import execute_native
+
+            def native_stop():
+                row = db.table("training_runs").select("status,lease_id").eq("id", ident).single().execute().data
+                return stop.is_set() or row["status"] != "running" or row["lease_id"] != lease
+
+            execute_native(job, api, device, update, native_stop)
+            return
         previous_metrics = job.get("metrics") or {}
         revision = previous_metrics.get("datasetRevision") or api.dataset_info(cfg["dataset"]).sha
         if not revision:

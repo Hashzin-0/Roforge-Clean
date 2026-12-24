@@ -9,3 +9,10 @@ describe("training configuration",()=>{
   expect(trainingConfig.safeParse({...config,target:101}).success).toBe(false);
  });
 });
+
+it("validates the native engine limits",()=>{
+ expect(trainingConfig.safeParse({...config,mode:"native",samples:100000,testSamples:50000,batch:256}).success).toBe(true);
+ expect(trainingConfig.safeParse({...config,mode:"native"}).success).toBe(false);
+ expect(trainingConfig.safeParse({...config,mode:"native",engine:"3d",batch:1}).success).toBe(true);
+ expect(trainingConfig.safeParse({...config,mode:"native",engine:"3d",batch:1,learningRate:0.1}).success).toBe(false);
+});

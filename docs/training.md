@@ -1,56 +1,93 @@
-# Treinamento por referências
+# Treinamento pelo painel admin
 
-A página /admin/training permite a administradores criar e interromper execuções.
-A migration cria a fila persistente no Supabase. O worker Python é executado em uma
-máquina de confiança com CPU, CUDA ou Apple MPS. O dispositivo e o lote são
-selecionados no worker, até o teto configurado. Um navegador ou função serverless
-não mantém uma GPU ou um processo de treinamento ativo.
+O painel `/admin/training` cria trabalhos na fila Supabase `training_runs`.
+O worker Python reivindica uma concessão renovável, detecta o dispositivo,
+salva checkpoints no Hugging Face e retoma após interrupções. O navegador
+controla a fila e não fornece a capacidade de processamento do worker.
 
-## Instalação
+## Modos
 
-1. Aplique a migration no projeto Supabase usado pelo site após revisar o SQL.
-2. Crie um ambiente Python, instale workers/training/requirements.txt e configure
-   SUPABASE_URL, SUPABASE_SERVICE_ROLE_KEY, HF_TOKEN e HF_ALLOWED_OUTPUT_REPOS (lista de repositórios separados por vírgula) como segredos do worker.
-   O token HF precisa ler o dataset e escrever no repositório de modelo de saída,
-   que deve existir previamente. Nunca exponha essas credenciais ao navegador.
-3. Execute `python workers/training/worker.py` em um host próprio ou serviço de
-   processos contínuos. Verifique os testes com
-   `python -m unittest discover -s workers/training`.
-4. No painel, informe os repositórios, limites e meta e inicie a execução.
-   O worker consulta a fila a cada cinco segundos quando ocioso.
+- **Motor nativo** executa scripts instalados localmente dos motores
+  [RoforgeAud](https://huggingface.co/TheSawX0/RoforgeAud) e
+  [Roforge3D-Engine](https://huggingface.co/TheSawX0/Roforge3D-Engine).
+  Áudio usa o refinamento espectral original, com 100.000 arquivos de treino,
+  lote 256 e 50.000 referências de teste (duas descrições por arquivo).
+  A métrica é a fração de formas de onda dentro da tolerância do script.
+  O 3D treina a difusão Shap-E com uma amostra por passo e avalia as malhas
+  geradas contra os OBJ correspondentes usando Chamfer e F-score médio.
+  O índice 3D exibido é o F-score multiplicado por 100.
+- **Adaptador vetorial** treina uma transformação residual em vetores
+  `prediction` e `reference`. Exige um dataset HF com splits disjuntos
+  `train`, `validation`, `test` e colunas `sample_id`, `prediction`,
+  `reference`. O motor deve aplicar o adaptador no mesmo espaço de
+  características. O índice é derivado do RMSE relativo.
 
-## Contrato do dataset
+A interpretação do prompt é auxiliar. A métrica de cada domínio mede apenas
+as propriedades indicadas. O teste nativo é repetido durante a busca e serve
+como benchmark de desenvolvimento. Reserve uma avaliação externa inédita
+para comprovar generalização. Nenhuma meta garante equivalência perceptual.
 
-O dataset Hugging Face deve conter splits train, validation e test e test com sample_id,
-prediction e reference. Os dois últimos são vetores numéricos finitos da mesma
-dimensão (até 2048), extraídos do mesmo espaço de características. Cada par deve
-corresponder à saída real do motor para um prompt e ao modelo de referência
-que originou aquele prompt. IDs devem ser únicos e disjuntos entre os três splits.
-Os vetores precisam ser preparados por um extrator específico de cada motor.
-A coluna de interpretação do prompt não participa da função de perda.
+## Instalação do worker
 
-O worker aprende um adaptador linear residual por descida de gradiente, salva
-pesos safetensors no HF e retoma do último ciclo confirmado após expiração da
-concessão. A similaridade exibida é 100/(1+RMSE relativo), uma métrica de
-distância no espaço de características. A meta não garante fidelidade perceptiva.
-A validação é reutilizada durante os ciclos. O split test é usado na aprovação final.
-Se ele falhar, revise o treinamento e reserve outro teste independente antes de retomar. Se a meta não for atingida no limite de ciclos,
-a execução termina como falha. No modo contínuo, ela segue até receber uma solicitação de parada, inclusive após atingir a meta.
+1. Confira a migration `20261224182622_training_queue.sql` no projeto
+   Supabase de destino. A fila anterior `roforge_engine_training_jobs` permanece
+   independente.
+2. Instale Python e `pip install -r workers/training/requirements.txt`.
+   Para o modo nativo instale também as dependências documentadas em cada
+   motor, incluindo Shap-E/PyTorch compatíveis com o dispositivo para 3D.
+3. Configure `SUPABASE_URL`, `SUPABASE_SERVICE_ROLE_KEY`, `HF_TOKEN` e
+   `HF_ALLOWED_OUTPUT_REPOS` (IDs separados por vírgula). Use um repositório
+   HF de saída próprio, já criado. Guarde os segredos somente no host.
+4. Para o modo nativo, configure `ROFORGE_NATIVE_REGISTRY` com o caminho
+   absoluto de um JSON local administrado pelo operador. Instale somente
+   código confiável dos motores em diretórios locais, usando revisões fixas.
+   O worker não executa scripts baixados automaticamente do Hub.
+5. Execute `python workers/training/worker.py` em um host próprio.
+   O worker precisa de espaço para os dados, checkpoints e cache do HF.
 
-## Limites de integração
+Exemplo de estrutura do registro, com valores ilustrativos que precisam ser
+substituídos pelos caminhos e hashes do ambiente.
 
-Este worker treina o adaptador, preservando os pesos do modelo-base. O motor
-precisa carregar o adaptador e usar o mesmo extrator para aproveitar os pesos.
-Não há conversão universal de pesos entre modelos de áudio e 3D. A geração dos
-pares, os extratores e a aplicação do adaptador na inferência dependem de cada
-motor. A fila usa Supabase e um worker próprio, sem exigir Inngest. O custo de
-computação, armazenamento e limites dos provedores dependem do ambiente.
+```json
+{
+  "equipe/dataset-audio": {
+    "engine": "audio",
+    "revision": "<sha de 40 caracteres do dataset HF>",
+    "root": "/opt/roforge-audio",
+    "workdir": "/data/audio-corpus",
+    "metadata": "/data/freesound_meta.csv",
+    "metadataSha256": "<sha256 do CSV>",
+    "initial": "/models/prompt-texture.json"
+  },
+  "equipe/dataset-3d": {
+    "engine": "3d",
+    "revision": "<sha de 40 caracteres do dataset HF>",
+    "root": "/opt/roforge-3d",
+    "prepared": "/data/shape-prepared",
+    "manifest": "/data/shape/manifest.jsonl",
+    "manifestSha256": "<sha256 do manifesto>",
+    "cache": "/models/shape-cache",
+    "initial": "/models/merged.pt",
+    "condition": "text"
+  }
+}
+```
 
-## Integração na inferência
+O corpus de áudio deve estar preparado conforme `docs/large-audio-training.md`
+do motor. O refinador exige 200 mil gravações únicas e usa divisões fixas.
+O checkpoint inicial deve ter o formato do refinador de textura. Para 3D, prepare
+os dados e um checkpoint inicial compatível conforme `docs/generation3d.md`
+do motor. O treinamento usa o manifesto com licença, hashes e separação por
+família. O worker verifica a revisão do dataset no HF e o hash do manifesto
+ou CSV local. Cabe ao operador garantir que os dados locais correspondem à
+revisão registrada.
 
-`workers/training/adapter.py` fornece `load_adapter` e `apply_adapter`
-para motores que produzam o mesmo espaço de características do dataset.
-O motor deve extrair e reconstruir essas características na inferência.
-A seleção Áudio/3D identifica o domínio da execução e ainda não conecta
-automaticamente um gerador específico. A revisão do dataset é fixada no início
-da execução para permitir retomada consistente.
+Os scripts nativos selecionam checkpoints pela validação. O 3D salva também
+o estado do otimizador para retomada. A saída de cada ciclo é gravada em
+`runs/<id>/<lease>/` no repositório HF autorizado. O áudio nativo roda em CPU
+com NumPy. O 3D usa CUDA quando disponível e CPU como alternativa. O modo
+vetorial seleciona CUDA, MPS ou CPU e limita o lote conforme memória.
+
+O código de programação no espaço de pesos ainda não está integrado como
+editor automático de tensores. As atualizações nativas usam os otimizadores
+dos motores. Nenhum treinamento remoto pago é iniciado automaticamente.
