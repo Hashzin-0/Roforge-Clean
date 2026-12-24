@@ -4,7 +4,7 @@ import {useCallback,useEffect,useState} from "react";
 import {supabaseBrowser} from "@/lib/supabase/client";
 type Run={id:string;status:string;cycle:number;config:{engine:string;dataset:string;mode?:string;executor?:string};metrics:Record<string,unknown>;hardware:Record<string,unknown>;error:string|null};
 export function TrainingPanel(){
- const [form,setForm]=useState({engine:"audio",executor:"actions",mode:"features",dataset:"",output:"TheSawX0/Roforge-Training-Checkpoints",samples:100000,testSamples:1000,batch:100,cycles:10,infinite:false,learningRate:0.001,target:99.99});
+ const [form,setForm]=useState({engine:"audio",executor:"actions",mode:"features",dataset:"",output:"TheSawX0/Roforge-Training-Checkpoints",samples:100000,testSamples:1000,batch:100,cycles:10,infinite:true,learningRate:0.001,target:99.99});
  const [runs,setRuns]=useState<Run[]>([]);
  const [error,setError]=useState("");
  const [busy,setBusy]=useState(false);
@@ -28,15 +28,15 @@ export function TrainingPanel(){
  <label>Treinamento<select value={form.mode} onChange={e=>setForm({...form,mode:e.target.value,testSamples:form.engine==="audio"?50000:1000,batch:e.target.value==="native"?(form.engine==="3d"?1:256):100,samples:e.target.value==="native"?100000:form.samples})}>{form.executor==="local"&&<option value="native">Motor nativo</option>}<option value="features">Adaptador vetorial</option></select></label>
  {(["dataset","output"] as const).map(k=><label key={k}>{k==="dataset"?"Dataset HF":"Repositório HF de saída"}<input required placeholder="autor/repositorio" value={form[k]} onChange={e=>setForm({...form,[k]:e.target.value.trim()})}/></label>)}
  {numberField("samples",form.mode==="native"&&form.engine==="3d"?"Passos de treino por ciclo":"Amostras por ciclo","1",1,1000000)}
- {form.mode==="native"&&numberField("testSamples","Referências de teste","1",1,1000000)}
+ {numberField("testSamples","Referências de teste","1",1,1000000)}
  {numberField("batch","Teto do lote","1",1,50000)}
  {numberField("cycles","Ciclos","1",1,1000000)}
  {numberField("learningRate","Taxa de aprendizado","0.000001",0.000001,0.1)}
  {numberField("target","Meta do índice vetorial (%)","0.01",0.01,100)}
- <label><input type="checkbox" checked={form.infinite} onChange={e=>setForm({...form,infinite:e.target.checked})}/> Continuar até desligar</label>
+ <label><input type="checkbox" checked={form.infinite} onChange={e=>setForm({...form,infinite:e.target.checked})}/> Sem limite de ciclos até atingir a meta</label>
  <button type="submit">Adicionar à fila</button></fieldset></form>
  {error&&<p role="alert">{error}</p>}
- <p>Para executar a fila no Actions, abra GitHub → Actions → Treinamento CPU → Run workflow. Cada execução processa até um ciclo.</p>
+ <p>Para executar a fila no Actions, abra GitHub → Actions → Treinamento CPU → Run workflow. A retomada é agendada automaticamente até atingir a meta ou desligar.</p>
  <section className="admin-list"><h2>Execuções</h2>{runs.length===0&&<p>Nenhuma execução.</p>}
  {runs.map(r=><article className="admin-record" key={r.id}><strong>{r.config.engine} · {r.status}</strong><p>{r.config.dataset} · Ciclo {r.cycle}</p>
  <p>Índice de avaliação {typeof r.metrics.similarity==="number"?r.metrics.similarity.toFixed(4)+"%":"—"} · Dispositivo {String(r.hardware.device??"aguardando worker")}</p>

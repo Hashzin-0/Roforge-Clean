@@ -193,7 +193,7 @@ def execute_native(job, api, device, update, stopped):
             cycle += 1
             if not update({"cycle": cycle, "metrics": old}):
                 return
-            if cfg["cycles"] is not None and improved and score >= cfg["target"]:
+            if improved and score >= cfg["target"]:
                 update({"status": "completed", "lease_id": None, "lease_until": None})
                 return
     update({"status": "failed", "error": "Limite de ciclos atingido antes da meta",

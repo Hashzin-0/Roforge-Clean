@@ -96,28 +96,46 @@ dos motores. Nenhum treinamento remoto pago é iniciado automaticamente.
 
 ## GitHub Actions em CPU
 
-O workflow **Treinamento CPU** executa manualmente um ciclo do adaptador
-vetorial por disparo. Não fornece GPU e não instala os motores nativos.
-O adaptador exige vetores pareados e sua aplicação no motor permanece necessária.
-Não há agendamento automático ou redisparo infinito. Para continuar, dispare
-novamente após a conclusão. Um ciclo interrompido antes do checkpoint é refeito.
+O workflow **Treinamento CPU** dispara o próximo trecho após salvar o
+checkpoint quando há trabalho elegível. A consulta horária recupera falhas
+de disparo e novos trabalhos. Também aceita **Run workflow** manual. Sem trabalho elegível, encerra antes de instalar
+PyTorch. Com trabalho, executa até cerca de seis horas por trecho,
+salva checkpoints no HF e devolve o trabalho à fila. O próximo disparo
+continua do checkpoint, incluindo a posição na etapa de treino, validação
+ou teste. A execução termina ao atingir a meta no teste independente, ao
+esgotar o número de ciclos escolhido ou quando o administrador desliga.
+Com “Sem limite de ciclos”, não há teto de ciclos nem cota diária imposta
+pelo Roforge. Falhas temporárias voltam à fila com espera crescente de até
+uma hora. Erros de dados ou teste independente abaixo da meta encerram
+a execução para revisão.
 
-1. Aplique a migration de roteamento de executores no Supabase.
-2. Em Settings → Secrets and variables → Actions, configure os secrets
-   `SUPABASE_SERVICE_ROLE_KEY` e `HF_TOKEN`, e as variables
-   `SUPABASE_URL` e `HF_ALLOWED_OUTPUT_REPOS` (IDs separados por vírgula).
-   Use um token HF de escrita restrito ao repositório de saída.
-3. Após incorporar o workflow à branch padrão, selecione GitHub Actions no
-   painel, crie o trabalho e execute **Run workflow** no GitHub.
-4. Consulte o estado e métricas no painel. Um workflow verde indica que o
-   processo terminou, inclusive se não havia trabalho na fila ou se o trabalho
-   registrou falha. Verifique o estado da execução.
+A continuação usa `GITHUB_TOKEN` com `actions: write` apenas no job de
+disparo. O próximo workflow espera a execução atual terminar.
 
-Os minutos e armazenamento de repositórios privados consomem a franquia
-aplicável e podem gerar cobrança conforme a configuração da conta. Configure
-limites de gastos no GitHub antes de executar. O tempo máximo do job é
-330 minutos. Use lotes que terminem dentro desse limite. O modo nativo usa
-o worker próprio e requer os motores e dados locais.
+O job tem timeout de 360 minutos, limite de 6 horas do runner hospedado.
+O worker tenta salvar e devolver a fila cinco minutos antes do prazo,
+contando a preparação desde o preflight. O checkpoint é salvo
+a cada cinco minutos de progresso e ao final do trecho. Se o runner cair,
+a concessão expira e o próximo disparo retoma do último checkpoint confirmado.
+A agenda pode atrasar e o GitHub pode desativar agendas de repositórios públicos
+sem atividade por 60 dias. Confira a aba Actions se a agenda parar.
+
+O Actions executa apenas o adaptador vetorial em CPU. Os motores nativos
+precisam de um worker com seus runtimes e dados preparados. O adaptador
+exige vetores pareados e sua aplicação no motor permanece necessária.
+O índice mede RMSE relativo transformado, não fidelidade perceptual.
+
+O projeto Supabase precisa da migration de retomada. Em Settings →
+Secrets and variables → Actions, configure os secrets
+`SUPABASE_SERVICE_ROLE_KEY` e `HF_TOKEN`, e as variables
+`SUPABASE_URL` e `HF_ALLOWED_OUTPUT_REPOS`. Use um token HF de escrita
+restrito ao repositório de saída, já criado. A service role tem acesso
+amplo ao banco. Restrinja colaboradores com escrita e revise os workflows.
+
+Os runners padrão públicos não têm franquia diária fixa, mas o GitHub
+restringe uso excessivo ou alheio ao projeto. O agendamento se destina
+aos testes e treinamento do próprio Roforge. O usuário pode desligar
+o trabalho no painel a qualquer momento.
 
 ## Destino configurado
 

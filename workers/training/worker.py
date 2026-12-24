@@ -92,6 +92,8 @@ def execute(db, job):
     thread = threading.Thread(target=heartbeat, daemon=True)
     thread.start()
     try:
+        if os.environ.get("TRAINING_EXECUTOR", "local") == "actions":
+            torch.set_num_threads(2)
         device, hardware = choose_device()
         if not update({"hardware": hardware}):
             return
@@ -113,120 +115,34 @@ def execute(db, job):
 
             execute_native(job, api, device, update, native_stop)
             return
-        previous_metrics = job.get("metrics") or {}
-        revision = previous_metrics.get("datasetRevision") or api.dataset_info(cfg["dataset"]).sha
-        if not revision:
-            raise ValueError("Não foi possível fixar a revisão do dataset")
-        if not update({"metrics": {**previous_metrics, "datasetRevision": revision}}):
-            return
-        dataset = load_dataset(cfg["dataset"], revision=revision, token=token, trust_remote_code=False)
-        if not {"train", "validation", "test"}.issubset(dataset):
-            raise ValueError("Dataset precisa dos splits train, validation e test")
-        train, valid, test = dataset["train"], dataset["validation"], dataset["test"]
-        if not all(len(split) for split in (train, valid, test)):
-            raise ValueError("Splits vazios")
-        if cfg["samples"] > len(train):
-            raise ValueError("Dataset tem menos exemplos de treino que o total solicitado")
-        for split in (train, valid, test):
-            if not {"sample_id", "prediction", "reference"}.issubset(split.column_names):
-                raise ValueError("Colunas necessárias ausentes")
-        seen_ids = set()
-        for split in (train, valid, test):
-            ids = list(map(str, split["sample_id"]))
-            if len(set(ids)) != len(ids) or seen_ids.intersection(ids):
-                raise ValueError("Há IDs duplicados ou compartilhados entre splits")
-            seen_ids.update(ids)
-        x0, _ = tensors([train[0]], device)
-        dim = x0.shape[1]
-        # Residual linear adapter, initialized to the identity mapping.
-        model = torch.nn.Linear(dim, dim, bias=True).to(device)
-        torch.nn.init.zeros_(model.weight)
-        torch.nn.init.zeros_(model.bias)
-        cycle = job["cycle"]
-        checkpoint = job.get("metrics", {}).get("checkpoint")
-        if checkpoint:
-            path = hf_hub_download(cfg["output"], checkpoint, token=token)
-            model.load_state_dict(load_file(path, device="cpu"))
-        optimizer = torch.optim.SGD(model.parameters(), lr=cfg["learningRate"])
-        batch = batch_limit(cfg["batch"], dim, device)
+        from feature_training import train_features
 
-        def check_stop():
+        def stopped():
             if stop.is_set():
                 return True
             row = db.table("training_runs").select("status,lease_id").eq("id", ident).single().execute().data
             return row["status"] != "running" or row["lease_id"] != lease
 
-        def measure(split):
-            error_sum = ref_sum = 0.0
-            with torch.no_grad():
-                for start in range(0, len(split), batch):
-                    if check_stop():
-                        raise InterruptedError("Execução interrompida")
-                    rows = [split[i] for i in range(start, min(start + batch, len(split)))]
-                    x, y = tensors(rows, device)
-                    error_sum += ((x + model(x) - y)**2).sum().item()
-                    ref_sum += (y**2).sum().item()
-            return error_sum, ref_sum
-
-        start_cycle = cycle
-        slice_cycles = int(os.environ.get("TRAINING_SLICE_CYCLES", "0"))
-        if slice_cycles < 0:
-            raise ValueError("Limite de ciclos inválido")
-        while cfg["cycles"] is None or cycle < cfg["cycles"]:
-            # Rotate through the available training samples deterministically.
-            count = min(cfg["samples"], len(train))
-            offset = (cycle * count) % len(train)
-            for start in range(0, count, batch):
-                if check_stop():
-                    return
-                indices = [(offset + i) % len(train) for i in range(start, min(start + batch, count))]
-                rows = [train[int(i)] for i in indices]
-                x, y = tensors(rows, device)
-                optimizer.zero_grad()
-                loss = torch.nn.functional.mse_loss(x + model(x), y)
-                if not torch.isfinite(loss):
-                    raise ValueError("Loss não finita")
-                loss.backward()
-                torch.nn.utils.clip_grad_norm_(model.parameters(), 1.0)
-                optimizer.step()
-            error_sum, ref_sum = measure(valid)
-            score = similarity(error_sum, ref_sum)
-            cycle += 1
-            # Unique lease path prevents an expired worker overwriting another worker.
-            path = f"runs/{ident}/{lease}/cycle-{cycle}.safetensors"
-            with tempfile.TemporaryDirectory() as tmp:
-                local = os.path.join(tmp, "adapter.safetensors")
-                save_file({k: v.detach().cpu().contiguous() for k, v in model.state_dict().items()}, local)
-                api.upload_file(path_or_fileobj=local, path_in_repo=path, repo_id=cfg["output"], repo_type="model")
-            metrics = {"similarity": score, "relativeRmse": (error_sum / max(ref_sum, 1e-12))**0.5,
-                       "checkpoint": path, "datasetRevision": revision, "batch": batch, "trainSamples": count, "validationSamples": len(valid)}
-            result = db.table("training_runs").update({"cycle": cycle, "metrics": metrics,
-                "lease_until": deadline(), "updated_at": datetime.now(timezone.utc).isoformat()
-            }).eq("id", ident).eq("lease_id", lease).eq("status", "running").execute()
-            if not result.data:
-                return
-            if cfg["cycles"] is not None and score >= cfg["target"]:
-                test_error, test_ref = measure(test)
-                test_score = similarity(test_error, test_ref)
-                metrics["testSimilarity"] = test_score
-                metrics["testSamples"] = len(test)
-                if test_score < cfg["target"]:
-                    update({"status": "failed", "metrics": metrics,
-                            "error": "Teste independente abaixo da meta. Prepare nova avaliação antes de retomar.",
-                            "lease_id": None, "lease_until": None})
-                else:
-                    update({"status": "completed", "metrics": metrics, "lease_id": None, "lease_until": None})
-                return
-            if slice_cycles and cycle - start_cycle >= slice_cycles and (cfg["cycles"] is None or cycle < cfg["cycles"]):
-                update({"status": "queued", "lease_id": None, "lease_until": None})
-                return
-        update({"status": "failed", "error": "Limite de ciclos atingido antes da meta",
-                "lease_id": None, "lease_until": None})
+        train_features(job, api, device, update, stopped, tensors, batch_limit, similarity)
     except InterruptedError:
         return
     except Exception as exc:
-        log.exception("Falha na execução %s", ident)
-        update({"status": "failed", "error": str(exc)[:500], "lease_id": None, "lease_until": None})
+        import httpx
+        status = getattr(getattr(exc, "response", None), "status_code", None)
+        transient = isinstance(exc, (httpx.TransportError, TimeoutError, ConnectionError)) or status in (429, 500, 502, 503, 504)
+        if transient and os.environ.get("TRAINING_EXECUTOR") == "actions":
+            row = db.table("training_runs").select("metrics").eq("id", ident).single().execute().data
+            metrics = dict(row.get("metrics") or {})
+            retries = int(metrics.get("retryCount", 0)) + 1
+            metrics["retryCount"] = retries
+            delay = min(3600, 60 * 2 ** min(retries - 1, 6))
+            update({"status": "queued", "metrics": metrics, "error": "Falha temporária; nova tentativa agendada",
+                    "retry_after": (datetime.now(timezone.utc) + timedelta(seconds=delay)).isoformat(),
+                    "lease_id": None, "lease_until": None})
+            return
+        log.error("Falha na execução %s (%s)", ident, type(exc).__name__)
+        update({"status": "failed", "error": "Falha no treinamento: " + type(exc).__name__,
+                "lease_id": None, "lease_until": None})
     finally:
         finished.set()
         thread.join(timeout=2)
@@ -243,7 +159,10 @@ def main():
     once = "--once" in __import__("sys").argv
     while True:
         try:
-            jobs = db.rpc("claim_training_run_for_executor", {"p_executor": executor}).execute().data
+            if executor == "actions":
+                jobs = db.rpc("claim_training_actions_slice").execute().data
+            else:
+                jobs = db.rpc("claim_training_run_for_executor", {"p_executor": "local"}).execute().data
             if jobs:
                 execute(db, jobs[0])
             else:
