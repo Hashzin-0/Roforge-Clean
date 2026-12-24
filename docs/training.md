@@ -118,3 +118,16 @@ aplicável e podem gerar cobrança conforme a configuração da conta. Configure
 limites de gastos no GitHub antes de executar. O tempo máximo do job é
 330 minutos. Use lotes que terminem dentro desse limite. O modo nativo usa
 o worker próprio e requer os motores e dados locais.
+
+## Destino configurado
+
+O painel sugere `TheSawX0/Roforge-Training-Checkpoints`, repositório privado
+separado dos pesos originais dos motores. O token HF precisa de leitura do
+dataset e escrita nesse destino. O dataset deve conter os vetores pareados.
+
+O projeto Supabase Roforge usa a URL
+`https://zmcyyuarqaoyjcyodvxi.supabase.co`. Os secrets do Actions são
+`SUPABASE_SERVICE_ROLE_KEY` e `HF_TOKEN`. A chave service role tem acesso
+amplo ao banco. Restrinja colaboradores com escrita e revise workflows antes
+ de executar. Nunca inclua os valores em commits ou logs. O workflow fica
+ disponível na branch padrão depois do merge da PR.

@@ -4,7 +4,7 @@ import {useCallback,useEffect,useState} from "react";
 import {supabaseBrowser} from "@/lib/supabase/client";
 type Run={id:string;status:string;cycle:number;config:{engine:string;dataset:string;mode?:string;executor?:string};metrics:Record<string,unknown>;hardware:Record<string,unknown>;error:string|null};
 export function TrainingPanel(){
- const [form,setForm]=useState({engine:"audio",executor:"actions",mode:"features",dataset:"",output:"",samples:100000,testSamples:1000,batch:100,cycles:10,infinite:false,learningRate:0.001,target:99.99});
+ const [form,setForm]=useState({engine:"audio",executor:"actions",mode:"features",dataset:"",output:"TheSawX0/Roforge-Training-Checkpoints",samples:100000,testSamples:1000,batch:100,cycles:10,infinite:false,learningRate:0.001,target:99.99});
  const [runs,setRuns]=useState<Run[]>([]);
  const [error,setError]=useState("");
  const [busy,setBusy]=useState(false);
