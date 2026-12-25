@@ -1,0 +1,120 @@
+"use client";
+
+import {useEffect,useLayoutEffect,useRef} from "react";
+
+type Field={role:string;value:string};
+export type CardFieldSnapshot={id:string;fields:Field[]};
+
+type FieldElement=Field&{node:HTMLElement};
+
+function within(a:DOMRect,b:{left:number;right:number;top:number;bottom:number}) {
+ return a.width>0&&a.height>0&&a.left<b.right&&a.right>b.left&&a.top<b.bottom&&a.bottom>b.top;
+}
+function fieldElements(card:HTMLElement):FieldElement[] {
+ return Array.from(card.querySelectorAll<HTMLElement>("[data-card-field],[data-card-seal]")).flatMap(node=>{
+  const role=node.dataset.cardField??"seal";
+  const value=node.dataset.cardSeal??node.dataset.cardValue??node.textContent?.trim()??"";
+  // An unresolved count is not data. Keep the registered role but wait for the number.
+  return value&&value!=="—"?[{node,role,value}]:[];
+ });
+}
+
+function visibleCards(root:HTMLElement) {
+ const track=root.querySelector<HTMLElement>("[data-tab-field-track]");
+ if(!track)return [];
+ const bounds=track.classList.contains("rf-carousel")?track.getBoundingClientRect():null;
+ const viewport={left:Math.max(0,bounds?.left??0),top:Math.max(0,bounds?.top??0),
+  right:Math.min(window.innerWidth,bounds?.right??Infinity),bottom:Math.min(window.innerHeight,bounds?.bottom??Infinity)};
+ return Array.from(track.querySelectorAll<HTMLElement>(".rf-showcase-card")).flatMap((node,slot)=>{
+  const rect=node.getBoundingClientRect();
+  return within(rect,viewport)?[{node,slot,id:node.dataset.cinemaHref??"",viewport}]:[];
+ });
+}
+
+/** Seals and tags match by meaning, not by position in their respective rows. */
+export function changedCardFields(previous:readonly Field[],next:readonly Field[]) {
+ const prior=new Map<string,number>();
+ for(const field of previous){const signature=JSON.stringify([field.role,field.value]);prior.set(signature,(prior.get(signature)??0)+1);}
+ return next.map(field=>{
+  const signature=JSON.stringify([field.role,field.value]),remaining=prior.get(signature)??0;
+  if(remaining)prior.set(signature,remaining-1);
+  return remaining===0;
+ });
+}
+
+function motionAllowed() {
+ return document.documentElement.dataset.motion!=="off"&&!matchMedia("(prefers-reduced-motion: reduce)").matches;
+}
+
+function reveal(node:HTMLElement,role:string,index:number):Animation {
+ const duration=role==="title"?530:role==="author"||role==="avatar"?460:370;
+ const init=role==="avatar"?"inset(14% 100% 14% 0 round 50%)":"inset(3% 100% 3% 0)";
+ const open=role==="avatar"?"inset(1% 0% 1% 0% round 50%)":"inset(0% 0% 0% 0%)";
+ return node.animate([
+  {clipPath:init,opacity:.12,filter:"blur(4px) brightness(1.65)"},
+  {clipPath:open,opacity:1,filter:"blur(0px) brightness(1.3)",offset:.69},
+  {clipPath:"none",opacity:1,filter:"none"},
+ ],{duration,delay:Math.min(index*22,176),easing:"cubic-bezier(.18,.72,.2,1)",fill:"backwards"});
+}
+
+/** Capture the outgoing visible slots on category intent, then reveal changed fields after commit. */
+export function useCatalogFieldTransition(category:string) {
+ const root=useRef<HTMLElement>(null);
+ const pending=useRef<{from:string;slots:Map<number,CardFieldSnapshot>;ids:Map<string,CardFieldSnapshot>}|null>(null);
+ const capture=(next:string)=>{
+  if(next===category||!root.current||!motionAllowed())return;
+  const slots=new Map<number,CardFieldSnapshot>(),ids=new Map<string,CardFieldSnapshot>();
+  for(const card of visibleCards(root.current)){
+   const snapshot={id:card.id,fields:fieldElements(card.node).map(({role,value})=>({role,value}))};
+   slots.set(card.slot,snapshot);ids.set(card.id,snapshot);
+  }
+  pending.current={from:category,slots,ids};
+ };
+ useLayoutEffect(()=>{
+  const prior=pending.current,container=root.current;
+  if(!prior||prior.from===category||!container)return;
+  pending.current=null;
+  if(!motionAllowed())return;
+  const active=new Set<Animation>();
+  const played=new Map<string,Set<string>>();
+  let frame=0;
+  let eligible:Set<number>|undefined;
+  const scan=()=>{
+   if(!motionAllowed())return;
+   const visible=visibleCards(container);
+   if(!eligible&&visible.length)eligible=new Set(visible.map(card=>card.slot));
+   for(const card of visible){
+    if(!eligible?.has(card.slot))continue;
+    const before=prior.ids.get(card.id)??prior.slots.get(card.slot);
+    const next=fieldElements(card.node);
+    const flags=changedCardFields(before?.fields??[],next);
+    const key=card.id||String(card.slot);
+    const seen=played.get(key)??new Set<string>();
+    played.set(key,seen);
+    const ordinal=new Map<string,number>();
+    next.forEach(({node,role,value},i)=>{
+     const signature=JSON.stringify([role,value]),order=ordinal.get(signature)??0;
+     ordinal.set(signature,order+1);
+     const token=signature+"#"+order;
+     const rect=node.getBoundingClientRect();
+     const rail=node.closest(".rf-showcase-tags");
+     if(!flags[i]||seen.has(token)||!within(rect,card.viewport)||(rail&&!within(rect,rail.getBoundingClientRect())))return;
+     seen.add(token);
+     const animation=reveal(node,role,i);
+     active.add(animation);
+     animation.onfinish=animation.oncancel=()=>active.delete(animation);
+    });
+   }
+  };
+  scan();
+  // Late stats can settle once during this transition; ordinary scrolling does not trigger it.
+  const observer=new MutationObserver(()=>{
+   cancelAnimationFrame(frame);frame=requestAnimationFrame(scan);
+  });
+  observer.observe(container,{childList:true,subtree:true,characterData:true});
+  const timeout=window.setTimeout(()=>observer.disconnect(),1800);
+  return()=>{observer.disconnect();window.clearTimeout(timeout);cancelAnimationFrame(frame);active.forEach(animation=>animation.cancel());};
+ },[category]);
+ useEffect(()=>()=>{pending.current=null;},[]);
+ return {root,capture};
+}

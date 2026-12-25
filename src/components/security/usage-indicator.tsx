@@ -52,7 +52,7 @@ export function UsageIndicator({resourceKey,activeOnly=false,compact=false}:{res
  const amount=isDownload?(current==="active"?stats?.downloads?.today:stats?.downloads?.total):current==="active"?stats?.active:stats?.total;
  const label=isDownload?(current==="active"?"Downloads hoje":"Downloads totais"):(current==="active"?"Utilizando agora":"Usaram historicamente");
  return <span className={"community-usage-indicator "+(current==="active"?"is-active":"is-total")} title={amount===undefined?label+" · contagem indisponível":label} aria-label={label+": "+(amount??"contagem indisponível")}>
-  <CatalogSignalIcon signal={isDownload?"downloads":"usage"}/><span key={current} className="usage-switch">{amount===undefined?"—":compact?compactCount(amount):amount.toLocaleString("pt-BR")}</span>
+  <CatalogSignalIcon signal={isDownload?"downloads":"usage"}/><span key={current} className="usage-switch" data-card-field={isDownload?"downloads":"usage"}>{amount===undefined?"—":compact?compactCount(amount):amount.toLocaleString("pt-BR")}</span>
  </span>;
 }
 export function UsageActivityControl({resourceKey}:{resourceKey:string}){

@@ -11,6 +11,7 @@ import {Download,ArrowUpRight,Share2,Search,ChevronLeft,ChevronRight,ScanLine,Ar
 import {catalogPresentationUrl} from "@/components/catalog/catalog-presentation";
 import {cardFlight} from "@/components/catalog/card-flight";
 import {previewStepMotion} from "@/components/catalog/preview-step-motion";
+import {useCatalogFieldTransition} from "@/components/catalog/catalog-field-transition";
 import {playCatalogFeedback} from "@/components/catalog/catalog-feedback";
 
 
@@ -29,6 +30,8 @@ async function copyText(text:string){
 }
 export function ReferenceCatalog({groups}:{groups:Group[]}){
  const [query,setQuery]=useState(""),[term,setTerm]=useState(""),[kind,setKind]=useState<"all"|Kind>("all"),[sort,setSort]=useState("top"),[view,setView]=useState<"grid"|"lst"|"carousel">("grid");
+ const transition=useCatalogFieldTransition(kind);
+ function changeCategory(next:"all"|Kind){if(next===kind)return;transition.capture(next);setKind(next);setExpanded({});}
  const [favorites,setFavorites]=useState<Record<string,Entry>>({}),[onlyFav,setOnlyFav]=useState(false),[uses,setUses]=useState<Record<string,number>>({});
  const [pages,setPages]=useState<Record<string,ShelfPage>>(()=>Object.fromEntries(groups.map(g=>[g.kind,g.page])));
  const [loading,setLoading]=useState(false),[error,setError]=useState(""),[message,setMessage]=useState("");
@@ -222,8 +225,8 @@ export function ReferenceCatalog({groups}:{groups:Group[]}){
    <label className="rf-catalog-search"><Search size={19} aria-hidden="true"/><input ref={search} type="search" value={query} onChange={e=>setQuery(e.target.value)} placeholder="Buscar nome, tema ou autor..." aria-label="Buscar no catálogo"/></label>
    <div className="rf-catalog-filter-bar">
    <div className="rf-catalog-categories" aria-label="Categorias">
-    <button aria-pressed={kind==="all"} onClick={()=>{setKind("all");setExpanded({});}}>Todos</button>
-    {[...allGroups].sort((a,b)=>Number(b.kind==="assets")-Number(a.kind==="assets")).map(g=><button key={g.kind} aria-pressed={kind===g.kind} onClick={()=>{setKind(g.kind);setExpanded({});}}>{g.title}</button>)}
+    <button aria-pressed={kind==="all"} onClick={()=>changeCategory("all")}>Todos</button>
+    {[...allGroups].sort((a,b)=>Number(b.kind==="assets")-Number(a.kind==="assets")).map(g=><button key={g.kind} aria-pressed={kind===g.kind} onClick={()=>changeCategory(g.kind)}>{g.title}</button>)}
    </div>
    <div className="tb rf-catalog-options">
     <button className={onlyFav?"on":""} aria-pressed={onlyFav} onClick={()=>setOnlyFav(v=>!v)}>♥ Favoritos</button>
@@ -232,12 +235,12 @@ export function ReferenceCatalog({groups}:{groups:Group[]}){
    </div>
    </div>
   </div>
-  <main className="cat">
+  <main className="cat" ref={transition.root}>
    {loading&&<p role="status">Buscando recursos…</p>}{error&&<p role="alert">{error}</p>}
    {!loading&&total===0?<div id="empty"><h2>Nada por aqui.</h2><button className="btn p" onClick={()=>{setQuery("");setKind("all");setOnlyFav(false);setSort("top");}}>Limpar filtros</button></div>:
     <section className="rf-reference-shelf" aria-label={title}>
      <div className="rf-catalog-section-heading">{shelfHead(title)}<span>{format(total)} recursos</span></div>
-     <div className={gridClass}>{shown.map(renderCard)}</div>
+     <div className={gridClass} data-tab-field-track="">{shown.map(renderCard)}</div>
      {!group&&canLoad&&<button className="rf-reference-more" disabled={loading} onClick={()=>void moreAll()}>Mais recursos</button>}
      {group&&<>
       {!onlyFav&&group.kind!=="plugins"&&pages[group.kind]?.nextOffset!=null&&

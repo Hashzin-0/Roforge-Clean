@@ -239,3 +239,14 @@ html[data-motion="off"] .roforge-profile-control .roforge-profile-menu[open] .ro
 html[data-motion="off"] .roforge-profile-control .roforge-profile-popover :is(a,button)::before{animation:none!important}
 
 .rf-cord-anchor-holder .rf-theme-cord{left:calc(var(--pullcord-left, 100vw) - 32px);right:auto!important;--pullcord-top:var(--rf-cord-anchor-top, 48px)}
+
+/* Voice preferences are disclosed by the same avatar as the account actions. */
+.roforge-profile-control .roforge-profile-popover{max-height:calc(100dvh - 94px);overflow:auto;overscroll-behavior:contain}
+.roforge-profile-voice-dev{display:grid;gap:6px;min-inline-size:0;margin:.25rem .15rem;padding:.55rem .65rem .65rem;color:inherit;border:1px solid color-mix(in srgb,var(--profile-copper) 42%,transparent);border-radius:10px 3px;background:color-mix(in srgb,var(--rf-theme-bg,#0c0a09) 89%,var(--profile-copper))}
+.roforge-profile-voice-dev legend{display:flex;align-items:center;gap:6px;color:var(--profile-copper);font-size:.72rem;font-weight:740;padding-inline:5px}
+.roforge-profile-voice-dev label{font-size:.76rem;font-weight:650}
+.roforge-profile-voice-dev select{min-height:40px;border:1px solid color-mix(in srgb,var(--profile-copper) 54%,transparent);border-radius:9px 3px;background:var(--rf-theme-bg,#0c0a09);color:inherit;padding:5px 8px;font:inherit;font-size:.81rem}
+.roforge-profile-voice-dev small{font-size:.72rem;line-height:1.4;opacity:.85}
+.roforge-profile-voice-ping{display:flex;align-items:center;gap:8px;min-height:34px;cursor:pointer}
+.roforge-profile-voice-ping input{accent-color:var(--profile-copper)}
+.roforge-profile-voice-dev :is(select,input):focus-visible{outline:2px solid var(--profile-copper);outline-offset:2px}

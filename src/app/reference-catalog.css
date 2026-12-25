@@ -294,6 +294,8 @@
 .rf-catalog-reference .rf-notched-card .rf-surface-outline path{fill:none}
 .rf-catalog-reference .rf-notched-card .rf-card-owner{position:absolute;left:38px;top:3px;right:58px;z-index:6}
 .rf-card-owner-link{display:flex;align-items:center;gap:7px;min-width:0;color:#f2d9b8;text-decoration:none}
+.rf-card-owner.rf-card-owner-link{pointer-events:none}
+.rf-card-owner.rf-card-owner-link>a{pointer-events:auto;color:inherit;text-decoration:none}
 .rf-card-owner-avatar{display:grid;place-items:center;width:42px;height:42px;flex:none;border-radius:50%;background:#493222;color:#ffe0b5;font-size:13px;font-weight:700;overflow:hidden}
 .rf-card-owner-avatar img{width:100%;height:100%;object-fit:cover}
 .rf-card-owner-name{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:650;font-size:13px;text-shadow:0 1px 5px #1a120b}

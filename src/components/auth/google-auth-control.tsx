@@ -5,6 +5,7 @@ import {LogIn,LogOut,UserRound,Heart,ShieldCheck,LockKeyhole,Settings,ChevronDow
 import {supabaseBrowser} from "@/lib/supabase/client";
 import {useAuthUser} from "@/lib/supabase/use-auth";
 import {useThemeCord} from "@/components/ui/theme-cord-context";
+import {ProfileVoiceDev} from "./profile-voice-dev";
 import {AdminHeaderLink} from "@/components/admin/admin-header-link";
 
 // Original 200/60 px avatar composition, reduced proportionally for the header.
@@ -58,6 +59,7 @@ export function GoogleAuthControl({inline=false}:{inline?:boolean}){
      <Link href="/perfil?tab=desejos"><Heart size={17}/>Lista de desejos</Link>
      <Link href="/perfil?tab=seguranca"><ShieldCheck size={17}/>Segurança</Link>
      <Link href="/perfil?tab=privacidade"><LockKeyhole size={17}/>Privacidade e dados</Link>
+     <ProfileVoiceDev/>
      <AdminHeaderLink/>
      <button type="button" disabled={busy} onClick={()=>void signOut()}><LogOut size={17}/>Sair</button>
     </div>

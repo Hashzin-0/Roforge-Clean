@@ -266,3 +266,21 @@ a.rf-showcase-owner:hover .rf-showcase-author-name{text-decoration:underline}
 .rf-showcase-owner>a{pointer-events:auto;display:inline-flex;min-width:0;color:inherit;text-decoration:none}
 .rf-showcase-owner>a:first-child{flex:none}
 .rf-showcase-owner>a:is(:hover,:focus-visible) .rf-showcase-author-name{text-decoration:underline;text-decoration-color:#ffa266;text-underline-offset:3px}
+
+/* The category switch moves information, never the card or the grid. */
+[data-tab-field-track] .rf-showcase-card .rf-showcase-seals .rf-seal{animation:none}
+.rf-showcase-tags :is(.rf-showcase-tag,.rf-showcase-tag-overflow){
+ display:block;flex:0 1 auto;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;
+ padding:4px 6px;background:#38261a;border:1px solid #8b5d3b;color:#f8dabc;
+ font-size:11px;font-weight:650;border-radius:6px 3px;corner-shape:bevel squircle
+}
+.rf-showcase-tags .rf-showcase-tag{position:relative;isolation:isolate;cursor:pointer;outline-offset:-2px;transition:color .18s,border-color .18s,box-shadow .25s}
+.rf-showcase-tags .rf-showcase-tag>span{display:block;position:relative;z-index:2;pointer-events:none;padding:0;border:0;border-radius:0;background:none;color:inherit;font:inherit}
+.rf-showcase-tag::before,.rf-showcase-tag .rf-tag-strike{position:absolute;inset:0;content:"";pointer-events:none;clip-path:inset(0 100% 0 0)}
+.rf-showcase-tag::before{background:linear-gradient(114deg,#955126 0,#ffd298 58%,#f9a259 59%,#7c3517 100%);opacity:.93;transition:clip-path .38s cubic-bezier(.2,.7,.23,1)}
+.rf-showcase-tag .rf-tag-strike{z-index:1;background:linear-gradient(100deg,#934623,#fff2cf 54%,#ff862f 55%,#efac66 88%);box-shadow:inset 0 0 0 1px #fce5b3}
+.rf-showcase-tags .rf-showcase-tag:is(:hover,:focus-visible,[aria-pressed=true]){color:#1e130e;border-color:#f8b575;box-shadow:inset 0 -2px #ff9d52}
+.rf-showcase-tag:is(:hover,:focus-visible,[aria-pressed=true])::before{clip-path:inset(0)}
+.rf-showcase-tag:focus-visible{outline:1px solid #fff1d2}
+@media (prefers-reduced-motion:reduce){.rf-showcase-tag,.rf-showcase-tag::before{transition:none!important}}
+html[data-motion=off] :is(.rf-showcase-tag,.rf-showcase-tag::before){transition:none!important}

@@ -61,10 +61,11 @@ export function CatalogCardFrame({children,seals,rail,href,presentation,classNam
    el.animate([{scale:"1"},{scale:".985",offset:.25},{scale:"1"}],{duration:320,easing:"cubic-bezier(.2,.8,.2,1)"});
   }}}>
   {frame&&<><span className="rf-surface-depth" aria-hidden="true"/><svg className="rf-surface-outline" viewBox={`0 0 ${frame.width} ${frame.height}`} preserveAspectRatio="none" aria-hidden="true"><path d={frame.path}/></svg></>}
-  {rail&&author&&<div className="rf-card-owner">
-   {profile?<Link href={profile} className="rf-card-owner-link" onClick={e=>e.stopPropagation()} aria-label={"Perfil de "+author}>
-    <span className="rf-card-owner-avatar">{avatar?<img src={avatar} alt=""/>:initials||<UserRound size={18}/>}</span><span className="rf-card-owner-name">{author}</span>
-   </Link>:<span className="rf-card-owner-link"><span className="rf-card-owner-avatar">{avatar?<img src={avatar} alt=""/>:initials||<UserRound size={18}/>}</span><span className="rf-card-owner-name">{author}</span></span>}
+  {rail&&author&&<div className="rf-card-owner rf-card-owner-link">
+   {profile?<><Link href={profile} onClick={e=>e.stopPropagation()} aria-label={"Perfil de "+author}>
+    <span className="rf-card-owner-avatar">{avatar?<img src={avatar} alt=""/>:initials||<UserRound size={18}/>}</span>
+   </Link><Link href={profile} onClick={e=>e.stopPropagation()} className="rf-card-owner-name">{author}</Link></>:
+   <><span className="rf-card-owner-avatar">{avatar?<img src={avatar} alt=""/>:initials||<UserRound size={18}/>}</span><span className="rf-card-owner-name">{author}</span></>}
   </div>}
   {seals}
   {rail&&<aside className="rf-card-side">{rail}</aside>}

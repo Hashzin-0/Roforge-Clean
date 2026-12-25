@@ -6,7 +6,8 @@ import {impactSweep,letterSweepStep,lowerMetric,recoverMetric,sourceSweep,lightn
 const TRAVEL_MS=72;
 const HOLD_MS=250;
 const labels=["Skills","Agentes","MCP"];
-function CountUp({value,visible}:{value:number;visible:boolean}){
+type Pulse={version:number;from:LetterSweep;phase:"source"|"hit"};
+function CountUp({value,visible,event}:{value:number;visible:boolean;event?:Pulse}){
  const [shown,setShown]=useState(0);
  const started=useRef(false),frame=useRef(0);
  useEffect(()=>{
@@ -22,7 +23,13 @@ function CountUp({value,visible}:{value:number;visible:boolean}){
   frame.current=requestAnimationFrame(step);
   return()=>cancelAnimationFrame(frame.current);
  },[value,visible]);
- return <strong aria-hidden="true">{shown}</strong>;
+ const glyphs=Array.from(String(shown));
+ return <strong aria-hidden="true">
+  <span key={event?.version??"rest"} className="metric-figures" data-sweep={event?.from}>
+   {glyphs.map((glyph,j)=><span className="metric-digit" key={j} data-glyph={glyph}
+    style={event?{"--letter-step":letterSweepStep(glyphs.length,j,event.from)} as CSSProperties:undefined}>{glyph}</span>)}
+  </span>
+ </strong>;
 }
 export function ReferenceNumbers({counts}:{counts:number[]}){
  const id="strike-"+useId().replace(/[^a-zA-Z0-9_-]/g,"");
@@ -49,7 +56,6 @@ export function ReferenceNumbers({counts}:{counts:number[]}){
  }
 
  const [visible,setVisible]=useState(false);
- type Pulse={version:number;from:LetterSweep;phase:"source"|"hit"};
  type Bolt={id:number;target:number;from:LetterSweep;heldPulses:number;shape:ReturnType<typeof lightning>};
  const [pulses,setPulses]=useState<Partial<Record<number,Pulse>>>({});
  const [bolts,setBolts]=useState<Bolt[]>([]);
@@ -162,7 +168,7 @@ export function ReferenceNumbers({counts}:{counts:number[]}){
       onKeyDown={e=>{if(e.key===" "||e.key==="Enter"){e.preventDefault();if(!e.repeat)startHold(i);}}}
       onKeyUp={e=>{if(e.key===" "||e.key==="Enter"){e.preventDefault();stopHold(i);}}} onBlur={()=>stopHold(i)}
       onClick={e=>{if(e.detail===0&&!hold.current)strike(i,true);}}>
-      <CountUp value={values[i]} visible={visible}/>
+      <CountUp value={values[i]} visible={visible} event={event}/>
      </button>
      <span className="metric-name"><span className="sr-only">{label}</span>
       <span key={event?.version??"rest"} className="metric-label" data-sweep={event?.from} aria-hidden="true">
