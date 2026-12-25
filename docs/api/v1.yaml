@@ -138,7 +138,8 @@ paths:
     patch:
       security:
         - SupabaseBearerAuth: []
-      summary: Atualizar bio, username e projetos próprios
+      summary: Atualizar dados textuais do próprio perfil
+      description: A foto é enviada e salva pelo POST; este PATCH não aceita avatar_url nem campos de administração institucional.
       requestBody:
         required: true
         content:
@@ -151,6 +152,36 @@ paths:
             application/json:
               schema: {"type":"object","properties":{"updated":{"type":"boolean"}},"required":[],"additionalProperties":false}
         "401": { description: JWT Supabase exigido }
+    post:
+      security:
+        - SupabaseBearerAuth: []
+      summary: Enviar e aplicar imagem no próprio perfil
+      description: A imagem é persistida no perfil autenticado neste POST. Não é necessário enviar PATCH depois.
+      parameters:
+        - name: kind
+          in: query
+          required: true
+          schema: { type: string, enum: [avatar, banner] }
+      requestBody:
+        required: true
+        content:
+          image/png:
+            schema: { type: string, format: binary }
+          image/jpeg:
+            schema: { type: string, format: binary }
+          image/webp:
+            schema: { type: string, format: binary }
+      responses:
+        "200":
+          description: Imagem salva, com URL pública
+          content:
+            application/json:
+              schema: { type: object, required: [url], properties: { url: { type: string, format: uri } } }
+        "400": { description: Tipo de imagem ou conteúdo inválido }
+        "401": { description: JWT Supabase obrigatório }
+        "404": { description: Perfil não encontrado }
+        "413": { description: Imagem excede 3 MiB }
+        "503": { description: Não foi possível concluir o envio ou a gravação }
   /community/follows:
     get:
       security:

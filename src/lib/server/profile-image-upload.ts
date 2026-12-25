@@ -41,10 +41,19 @@ export async function uploadProfileImage(req:NextRequest,requested:string){
  if(error)return denied("IMAGE_UPLOAD_FAILED",503);
  const url=db.storage.from("roforge-profile-images").getPublicUrl(path).data.publicUrl;
  const field=kind==="avatar"?"avatar_url":"banner_url";
- const update=requested==="me"
-  ?await db.from("profiles").update({[field]:url}).eq("id",actor.id)
-  :await db.from("institutional_author_profiles").update({[field]:url,updated_by:actor.id,updated_at:new Date().toISOString()}).eq("slug",slugifyAuthor(requested));
- if(update.error)return denied("PROFILE_UPDATE_FAILED",503);
- invalidatePublicProfile(requested==="me"?"me":slugifyAuthor(requested));
+ if(requested==="me"){
+  const update=await db.from("profiles").update({[field]:url}).eq("id",actor.id).select("username").maybeSingle();
+  if(update.error)return denied("PROFILE_UPDATE_FAILED",503);
+  if(!update.data)return denied("PROFILE_NOT_FOUND",404);
+  invalidatePublicProfile(update.data.username);
+  invalidatePublicProfile("me");
+ }else{
+  const slug=slugifyAuthor(requested);
+  const update=await db.from("institutional_author_profiles")
+   .update({[field]:url,updated_by:actor.id,updated_at:new Date().toISOString()}).eq("slug",slug).select("slug").maybeSingle();
+  if(update.error)return denied("PROFILE_UPDATE_FAILED",503);
+  if(!update.data)return denied("PROFILE_NOT_FOUND",404);
+  invalidatePublicProfile(slug);
+ }
  return answer({url});
 }

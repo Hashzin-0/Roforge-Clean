@@ -2,7 +2,7 @@
 import {FloatingField,FloatingNote} from "@/components/ui/floating-field";
 import {ProfileFavicon} from "@/components/profile/profile-favicon";
 import {ProfileInteractions} from "@/components/profile/profile-interactions";
-import {useCallback,useEffect,useState,type FormEvent} from "react";
+import {useCallback,useEffect,useRef,useState,type FormEvent} from "react";
 import Link from "next/link";
 import Image from "next/image";
 import {supabaseBrowser} from "@/lib/supabase/client";
@@ -11,7 +11,11 @@ import {CommunityFollow} from "@/components/community/community-social-ui";
 import dynamic from "next/dynamic";
 import type {ProfilePublication} from "@/components/community/profile-publication-carousels";
 import {ProfileSkeleton} from "@/components/profile/profile-skeleton";
-import {profilePath,profileRequest as request,streamProfileArchive} from "@/components/profile/profile-request";
+import {announceOwnAvatar,invalidateOwnProfileIdentity,profilePath,profileRequest as request,streamProfileArchive} from "@/components/profile/profile-request";
+import {profileDraftUpdate,profileWritePath} from "@/components/profile/profile-draft";
+import {safePublicHttps} from "@/lib/catalog-author-links";
+import {ProfileImageField,type ImageTransfer} from "@/components/profile/profile-image-field";
+import {postProfileImage,profileImageTypes,type ProfileImageKind} from "@/components/profile/profile-image-request";
 import {playCatalogFeedback} from "@/components/catalog/catalog-feedback";
 import {UserRound,Layers3,Compass,Link2,BadgeCheck} from "lucide-react";
 const ReputationCard=dynamic(()=>import("@/components/security/security-center-ui").then(module=>module.ReputationCard));
@@ -28,6 +32,16 @@ export function AuthorProfile({username,manage=false,publicView=false}:{username
  const [managed,setManaged]=useState("");
  const [tab,setTab]=useState<"overview"|"publications">("overview");
  const [payload,setPayload]=useState<Identity|null>(null),[error,setError]=useState(""),[busy,setBusy]=useState(false),[transferEmail,setTransferEmail]=useState("");
+ const [transfers,setTransfers]=useState<Partial<Record<ProfileImageKind,ImageTransfer>>>({});
+ const uploadRequest=useRef<AbortController|null>(null);
+ const avatarPreview=transfers.avatar?.preview,bannerPreview=transfers.banner?.preview;
+ useEffect(()=>()=>{if(avatarPreview)URL.revokeObjectURL(avatarPreview);},[avatarPreview]);
+ useEffect(()=>()=>{if(bannerPreview)URL.revokeObjectURL(bannerPreview);},[bannerPreview]);
+ useEffect(()=>{
+  setTransfers({});setBusy(false);
+  return()=>{uploadRequest.current?.abort();uploadRequest.current=null;};
+ },[username,user?.id]);
+ const [notice,setNotice]=useState("");
  const [name,setName]=useState(""),[bio,setBio]=useState(""),[avatar,setAvatar]=useState(""),[banner,setBanner]=useState(""),[assignedAdmin,setAssignedAdmin]=useState(""),[adminCanTransfer,setAdminCanTransfer]=useState(false);
  const [links,setLinks]=useState<Array<{label:string;url:string}>>([]);
  const [acervo,setAcervo]=useState<Acervo|null>(null),[publicationError,setPublicationError]=useState("");
@@ -39,7 +53,7 @@ export function AuthorProfile({username,manage=false,publicView=false}:{username
   if(authLoading)return;
   let active=true;
   const archiveRequest=new AbortController();
-  setPayload(null);setAcervo(null);setError("");setPublicationError("");setTab("overview");
+  setPayload(null);setAcervo(null);setError("");setNotice("");setPublicationError("");setTab("overview");
   const path=profilePath(username);
   void request(path+"?section=identity").then(result=>{
    if(!active)return;
@@ -52,34 +66,53 @@ export function AuthorProfile({username,manage=false,publicView=false}:{username
   }).catch(e=>{if(active)setError(messageOf(e));});
   return()=>{active=false;archiveRequest.abort();};
  },[username,user?.id,authLoading,management,applyIdentity]);
- async function uploadImage(file:File,kind:"avatar"|"banner"){
-  if(!["image/png","image/jpeg","image/webp"].includes(file.type)||file.size>3*1024*1024){setError("Selecione PNG, JPEG ou WebP de até 3 MB.");return;}
-  setBusy(true);setError("");
+ async function uploadImage(file:File,kind:ProfileImageKind){
+  if(!payload||uploadRequest.current)return;
+  setNotice("");setError("");
+  if(!profileImageTypes.some(type=>type===file.type)||file.size>3*1024*1024||file.size===0){setError("Selecione PNG, JPEG ou WebP de até 3 MB.");return;}
+  const controller=new AbortController();
+  uploadRequest.current=controller;setBusy(true);
+  const preview=URL.createObjectURL(file);
+  setTransfers(old=>({...old,[kind]:{name:file.name,preview,progress:{phase:"sending",percent:0}}}));
   try{
    const {data:{session}}=await supabaseBrowser().auth.getSession();
    if(!session)throw new Error("Entre para enviar imagens.");
-   const response=await fetch("/api/v1/community/profiles/"+encodeURIComponent(username)+"?kind="+kind,{
-    method:"POST",headers:{Authorization:"Bearer "+session.access_token,"Content-Type":file.type},body:file
-   });
-   const result=await response.json();if(!response.ok)throw new Error(String(result.error??"Falha no envio"));
-   if(kind==="avatar")setAvatar(result.url);else setBanner(result.url);
-   setPayload(old=>old?{...old,profile:{...old.profile,[kind==="avatar"?"avatar_url":"banner_url"]:result.url}}:old);
-  }catch(e){setError(messageOf(e));}finally{setBusy(false);}
+   const url=await postProfileImage(profileWritePath(payload.profile),kind,file,session.access_token,progress=>{
+    if(!controller.signal.aborted)setTransfers(old=>({...old,[kind]:{name:file.name,preview,progress}}));
+   },controller.signal);
+   if(controller.signal.aborted)return;
+   if(kind==="avatar")setAvatar(url);else setBanner(url);
+   setPayload(old=>old?{...old,profile:{...old.profile,[kind==="avatar"?"avatar_url":"banner_url"]:url}}:old);
+   setTransfers(old=>({...old,[kind]:{name:file.name,progress:{phase:"saved"}}}));
+   if(!payload.profile.institutional){
+    if(kind==="avatar")announceOwnAvatar({id:session.user.id,url});
+    else invalidateOwnProfileIdentity();
+   }
+  }catch(e){
+   if(!controller.signal.aborted){
+    setError(messageOf(e));
+    setTransfers(old=>({...old,[kind]:{name:file.name,preview,progress:{phase:"failed"}}}));
+   }
+  }finally{
+   if(uploadRequest.current===controller){uploadRequest.current=null;if(!controller.signal.aborted)setBusy(false);}
+  }
+ }
+ function imageFields(){
+  return <>{(["avatar","banner"] as const).map(kind=><ProfileImageField key={kind} kind={kind}
+   url={safePublicHttps(kind==="avatar"?avatar:banner)} transfer={transfers[kind]} disabled={busy} onSelect={file=>void uploadImage(file,kind)}/>)}</>;
  }
  async function save(event:FormEvent){
-  event.preventDefault();if(!payload)return;setBusy(true);setError("");
+  event.preventDefault();if(!payload)return;setBusy(true);setError("");setNotice("");
   try{
-   const body:Record<string,unknown>={display_name:name,bio,banner_url:banner||null,links};
-   if(payload.profile.institutional)body.avatar_url=avatar||null;
-   if(payload.profile.can_assign_admin){body.assigned_admin_id=assignedAdmin||null;body.assigned_admin_can_transfer=adminCanTransfer&&!!assignedAdmin;}
-   if(transferEmail.trim())body.transfer_email=transferEmail.trim();
-   const path=payload.profile.institutional?"/api/v1/community/profiles/"+encodeURIComponent(payload.profile.username):"/api/v1/community/profiles/me";
+   const {path,body}=profileDraftUpdate(payload.profile,{name,bio,banner,avatar,links,assignedAdmin,adminCanTransfer,transferEmail});
    await request(path,"PATCH",body);setTransferEmail("");await refresh();
+   setNotice("Alterações do perfil salvas.");
   }catch(e){setError(messageOf(e));}finally{setBusy(false);}
  }
  if(management){
   return <section className="community-section profile-stage profile-management">
    {error&&<p role="alert" className="community-error">{error}</p>}
+   {notice&&<p role="status">{notice}</p>}
    {username==="me"&&payload&&!!payload.manageable_profiles?.length&&<label>Perfil administrado
     <select value={managed} onChange={e=>setManaged(e.target.value)}><option value="">Meu perfil pessoal</option>
      {payload.manageable_profiles.map(p=><option key={p.slug} value={p.slug}>{p.label}</option>)}
@@ -88,10 +121,9 @@ export function AuthorProfile({username,manage=false,publicView=false}:{username
     <header><span className="profile-kicker">Administração</span><h1>{payload.profile.display_name}</h1>
      <Link className="profile-public-link" href={"/perfil/"+encodeURIComponent(payload.profile.username)}>Ver perfil público</Link></header>
     <section className="profile-edit community-form"><h2>Editar perfil</h2><form onSubmit={e=>void save(e)}>
-    <FloatingField label="Nome público" required maxLength={120} value={name} onChange={e=>setName(e.target.value)}/>
+    <FloatingField label="Nome público" required maxLength={payload.profile.institutional?120:100} value={name} onChange={e=>setName(e.target.value)}/>
     <FloatingNote label="Apresentação" maxLength={1600} value={bio} onChange={e=>setBio(e.target.value)}/>
-    <label>Avatar<input type="file" accept="image/png,image/jpeg,image/webp" disabled={busy} onChange={e=>{const file=e.target.files?.[0];if(file)void uploadImage(file,"avatar");}}/></label>
-    <label>Banner<input type="file" accept="image/png,image/jpeg,image/webp" disabled={busy} onChange={e=>{const file=e.target.files?.[0];if(file)void uploadImage(file,"banner");}}/></label>
+    {imageFields()}
     <h3>Links públicos</h3><p>O primeiro link é aberto pelo ícone nos cards do catálogo.</p>{links.map((item,index)=><div className="community-two" key={index}><input aria-label="Nome do link" maxLength={40} placeholder="Portfólio" value={item.label} onChange={e=>setLinks(items=>items.map((x,i)=>i===index?{...x,label:e.target.value}:x))}/><input aria-label="URL do link" type="url" placeholder="https://" value={item.url} onChange={e=>setLinks(items=>items.map((x,i)=>i===index?{...x,url:e.target.value}:x))}/>{index===0?<small className="profile-primary-link">Link dos cards</small>:<button type="button" onClick={()=>setLinks(items=>[items[index],...items.filter((_,i)=>i!==index)])}>Usar nos cards</button>}<button type="button" onClick={()=>setLinks(items=>items.filter((_,i)=>i!==index))}>Remover link</button></div>)}
     
     <button type="button" onClick={()=>setLinks(items=>items.length<8?[...items,{label:"",url:""}]:items)}>Adicionar link</button>
@@ -109,6 +141,7 @@ export function AuthorProfile({username,manage=false,publicView=false}:{username
  const title=payload?.profile.display_name??username;
  function changeTab(next:"overview"|"publications"){setTab(next);playCatalogFeedback("next");}
  return <section className="community-section profile-stage"><ProfileInteractions/><ProfileFavicon avatar={payload?.profile.avatar_url}/>
+  {notice&&<p role="status">{notice}</p>}
   {!payload?(error?<div className="profile-state" role="alert"><strong>Perfil indisponível</strong><p>{error==="PROFILE_NOT_FOUND"?"Não encontramos um perfil com esse endereço.":"Não foi possível abrir o perfil agora."}</p></div>:<ProfileSkeleton part="public"/>):<>
    <header className="profile-hero profile-stream-reveal">
     <div className="profile-art" aria-hidden="true">{payload.profile.banner_url&&<Image unoptimized width={1200} height={360} alt="" src={payload.profile.banner_url}/>}</div>
@@ -138,10 +171,9 @@ export function AuthorProfile({username,manage=false,publicView=false}:{username
       {payload.profile.id&&!!acervo?.publications.length&&<div className="profile-social"><ReputationCard userId={payload.profile.id}/></div>}
      </div>
    {payload.profile.can_manage&&<details className="profile-edit community-form"><summary>Administrar perfil</summary><form onSubmit={e=>void save(e)}>
-    <FloatingField label="Nome público" required maxLength={120} value={name} onChange={e=>setName(e.target.value)}/>
+    <FloatingField label="Nome público" required maxLength={payload.profile.institutional?120:100} value={name} onChange={e=>setName(e.target.value)}/>
     <FloatingNote label="Apresentação" maxLength={1600} value={bio} onChange={e=>setBio(e.target.value)}/>
-    <label>Avatar<input type="file" accept="image/png,image/jpeg,image/webp" disabled={busy} onChange={e=>{const file=e.target.files?.[0];if(file)void uploadImage(file,"avatar");}}/></label>
-    <label>Banner<input type="file" accept="image/png,image/jpeg,image/webp" disabled={busy} onChange={e=>{const file=e.target.files?.[0];if(file)void uploadImage(file,"banner");}}/></label>
+    {imageFields()}
     <h3>Links públicos</h3><p>O primeiro link é aberto pelo ícone nos cards do catálogo.</p>{links.map((item,index)=><div className="community-two" key={index}><input aria-label="Nome do link" maxLength={40} placeholder="Portfólio" value={item.label} onChange={e=>setLinks(items=>items.map((x,i)=>i===index?{...x,label:e.target.value}:x))}/><input aria-label="URL do link" type="url" placeholder="https://" value={item.url} onChange={e=>setLinks(items=>items.map((x,i)=>i===index?{...x,url:e.target.value}:x))}/>{index===0?<small className="profile-primary-link">Link dos cards</small>:<button type="button" onClick={()=>setLinks(items=>[items[index],...items.filter((_,i)=>i!==index)])}>Usar nos cards</button>}</div>)}
     <button type="button" onClick={()=>setLinks(items=>items.length<8?[...items,{label:"",url:""}]:items)}>Adicionar link</button>
     {payload.profile.can_assign_admin&&!payload.profile.roforge_owner_only&&<><label>Admin responsável por este perfil<select value={assignedAdmin} onChange={e=>setAssignedAdmin(e.target.value)}><option value="">Somente owners</option>{payload.admin_options.map(item=><option key={item.id} value={item.id}>{item.label}</option>)}</select></label>{assignedAdmin&&<label className="admin-inline"><input type="checkbox" checked={adminCanTransfer} onChange={e=>setAdminCanTransfer(e.target.checked)}/> Permitir que este admin transfira a conta</label>}</>}

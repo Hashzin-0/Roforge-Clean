@@ -7,6 +7,15 @@ export const profilePath=(username:string)=>"/api/v1/community/profiles/"+encode
 // acervo. This is in-memory and keyed to the current session, not a shared cache.
 let warm:{token:string;expires:number;value:Promise<unknown>}|undefined;
 const warmFor=20_000;
+export const OWN_AVATAR_CHANGED="roforge:own-avatar-changed";
+export type OwnAvatarUpdate={id:string;url:string};
+
+export function invalidateOwnProfileIdentity(){warm=undefined;}
+
+export function announceOwnAvatar(update:OwnAvatarUpdate){
+ invalidateOwnProfileIdentity();
+ window.dispatchEvent(new CustomEvent<OwnAvatarUpdate>(OWN_AVATAR_CHANGED,{detail:update}));
+}
 
 export async function profileRequest(path:string,method="GET",body?:Record<string,unknown>,prefetch=false){
  const {data:{session}}=await supabaseBrowser().auth.getSession();

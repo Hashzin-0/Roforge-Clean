@@ -3,6 +3,7 @@ import Link from "next/link";
 import {useEffect,useId,useRef,useState} from "react";
 import {LogIn,LogOut,UserRound,Heart,ShieldCheck,LockKeyhole,Settings,ChevronDown,Grip} from "lucide-react";
 import {supabaseBrowser} from "@/lib/supabase/client";
+import {useOwnAvatar} from "@/components/profile/use-own-avatar";
 import {useAuthUser} from "@/lib/supabase/use-auth";
 import {useThemeCord} from "@/components/ui/theme-cord-context";
 import {ProfileVoiceDev} from "./profile-voice-dev";
@@ -38,7 +39,7 @@ export function GoogleAuthControl({inline=false}:{inline?:boolean}){
  }
  const metadata=user?.user_metadata as Record<string,unknown>|undefined;
  const fullName=metadata&&(typeof metadata.full_name==="string"?metadata.full_name:typeof metadata.name==="string"?metadata.name:undefined);
- const avatar=metadata&&typeof metadata.avatar_url==="string"&&/^https:\/\//.test(metadata.avatar_url)?metadata.avatar_url:null;
+ const avatar=useOwnAvatar(user?.id,metadata?.avatar_url);
  return <div className={"roforge-account"+(inline?" account-inline":"")}>
   {loading?<span className="roforge-account-loading" aria-live="polite">Conta…</span>:user?
    <div className="roforge-profile-control"><details ref={menuRef} className="roforge-profile-menu">
