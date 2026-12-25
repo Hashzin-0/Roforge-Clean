@@ -8,6 +8,7 @@ import {AuthorProfile} from "@/components/community/author-profile";
 import {WishList} from "@/components/catalog/wishlist-list";
 import {SecurityCenterPage} from "@/components/security/security-center-ui";
 import {VisualSettings} from "@/components/profile/visual-settings";
+import {DiscordConnection} from "@/components/profile/discord-connection";
 import {PrivacyDashboard} from "@/components/security/privacy-dashboard";
 type SectionId="perfil"|"desejos"|"seguranca"|"privacidade"|"interface";
 const sections=[
@@ -34,7 +35,7 @@ export function AccountHub(){
     </button>)}
    </nav>
    <div className="account-hub-content profile-workspace-content" key={selected}>
-    {selected==="perfil"?<AuthorProfile username="me"/>:selected==="desejos"?<section><h2>Lista de desejos</h2><WishList/></section>:selected==="seguranca"?<SecurityCenterPage/>:selected==="interface"?<VisualSettings/>:<PrivacyDashboard/>}
+    {selected==="perfil"?<AuthorProfile username="me"/>:selected==="desejos"?<section><h2>Lista de desejos</h2><WishList/></section>:selected==="seguranca"?<><SecurityCenterPage/><DiscordConnection/></>:selected==="interface"?<VisualSettings/>:<PrivacyDashboard/>}
    </div>
   </>}
  </section>;

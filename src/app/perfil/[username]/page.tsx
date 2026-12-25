@@ -8,7 +8,7 @@ export default async function Page({params}:Props) {
   const {username} = await params;
   return (
     <div className="profile-workspace">
-      <AuthorProfile username={username}/>
+      <AuthorProfile username={username} publicView/>
     </div>
   );
 }

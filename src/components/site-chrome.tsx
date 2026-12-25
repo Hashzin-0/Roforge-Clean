@@ -11,13 +11,14 @@ import {ThemePullCord} from "@/components/ui/theme-pull-cord";
 export function SiteChrome({children}:{children:ReactNode}) {
  const pathname=usePathname()??"/";
  const excluded=["/admin","/auth","/oauth"].some(base=>pathname===base||pathname.startsWith(base+"/"));
- const isolated=pathname==="/preview/editor"||pathname==="/engines"||pathname==="/"||pathname==="/catalogo"||excluded;
+ const profile=pathname==="/perfil"||pathname.startsWith("/perfil/");
+ const isolated=profile||pathname==="/preview/editor"||pathname==="/engines"||pathname==="/"||pathname==="/catalogo"||excluded;
  return <>
   <VisualPreferences/>
   {!isolated&&(pathname.startsWith("/catalogo/skill/")&&pathname.split("/")[3]
    ?<div className="rf-home-reference ready skill-home-nav"><ReferenceNav variant="home" detail/></div>
    :<div className="site-shell site-layout-header"><SiteHeader/></div>)}
-  {!excluded&&<RoforgeVoiceAgent/>}
+  {!excluded&&!profile&&<RoforgeVoiceAgent/>}
   {!excluded&&pathname!=="/preview/editor"&&pathname!=="/engines"&&<ThemePullCord/>}
   {children}
  </>;
