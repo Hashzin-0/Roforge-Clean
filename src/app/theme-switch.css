@@ -214,11 +214,21 @@ html[data-theme="light"] body .legal-site-footer a { color: #8f371c; }
 .roforge-profile-control .roforge-profile-identity small{color:inherit;opacity:.78}
 .roforge-profile-control .roforge-profile-menu[open] .roforge-profile-popover{transform-origin:top right;animation:account-panel-open .3s cubic-bezier(.16,1,.3,1) both}
 @keyframes account-panel-open{from{opacity:.1;transform:perspective(600px) rotateX(-12deg) translateY(-5px);clip-path:inset(0 0 35% 20%)}to{opacity:1;transform:none;clip-path:inset(-45px -15px -70px -45px)}}
-.roforge-profile-control .roforge-cord-notch{position:absolute;isolation:isolate;z-index:2;left:30px;top:31px;width:23px;height:23px;display:grid;place-items:center;padding:0;border:1px solid color-mix(in srgb,var(--profile-copper) 58%,transparent);border-radius:8px 4px 9px 3px;corner-shape:bevel round round square;background:var(--rf-theme-bg,#0c0a09);color:var(--profile-copper);cursor:pointer}
-.roforge-profile-control .roforge-cord-notch[aria-pressed=false]{background:color-mix(in srgb,var(--rf-theme-bg,#0c0a09) 84%,var(--profile-copper))}
+/* The art keeps the original ratios; the transparent hit target stays 24 px. */
+.roforge-profile-control .roforge-cord-notch{
+ position:absolute;isolation:isolate;z-index:2;left:var(--rf-notch-x,30px);top:var(--rf-notch-y,31px);
+ width:24px;height:24px;display:block;padding:0;border:0;background:transparent;color:#f8fafc;cursor:pointer;
+}
+.roforge-cord-notch-art{
+ position:absolute;left:0;top:0;width:var(--rf-notch-w,13.2px);height:var(--rf-notch-h,13.10px);
+ display:grid;place-items:center;pointer-events:none;filter:drop-shadow(0 2px 4px rgb(0 0 0 / 45%));
+}
+.roforge-cord-notch-art>svg:first-child{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.roforge-cord-notch-art .roforge-cord-notch-mark{position:relative;width:66%;height:66%}
+.roforge-cord-notch[aria-pressed=false] .roforge-cord-notch-art>svg:first-child>path{fill:#182536}
 .roforge-profile-control :is(.roforge-cord-notch,.roforge-profile-menu summary,.roforge-profile-popover a,.roforge-profile-popover button):focus-visible{outline:2px solid var(--profile-copper);outline-offset:2px}
 .rf-theme-cord svg{clip-path:inset(0 -80px -30px -80px)}
-@media(max-width:600px){.roforge-profile-control .roforge-cord-notch{left:25px;top:25px}}
+@media(max-width:600px){.roforge-profile-control .roforge-cord-notch{left:var(--rf-notch-x,27px);top:var(--rf-notch-y,27px)}}
 @media(prefers-reduced-motion:reduce){.roforge-profile-control .roforge-profile-menu[open] .roforge-profile-popover{animation:none}}
 html[data-motion="off"] .roforge-profile-control .roforge-profile-menu[open] .roforge-profile-popover{animation:none}
 

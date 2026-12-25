@@ -1,6 +1,6 @@
 "use client";
 import Link from "next/link";
-import {useEffect,useId,useRef,useState} from "react";
+import {useEffect,useId,useLayoutEffect,useRef,useState} from "react";
 import {LogIn,LogOut,UserRound,Heart,ShieldCheck,LockKeyhole,Settings,ChevronDown,Grip} from "lucide-react";
 import {supabaseBrowser} from "@/lib/supabase/client";
 import {useOwnAvatar} from "@/components/profile/use-own-avatar";
@@ -8,15 +8,32 @@ import {useAuthUser} from "@/lib/supabase/use-auth";
 import {useThemeCord} from "@/components/ui/theme-cord-context";
 import {ProfileVoiceDev} from "./profile-voice-dev";
 import {AdminHeaderLink} from "@/components/admin/admin-header-link";
+import {AVATAR_BORDER,AVATAR_INNER_PATH,AVATAR_PATH,AVATAR_SURFACE,CORD_TILE_BOX,CORD_TILE_OUTLINE} from "./header-avatar-geometry";
 
-// Original 200/60 px avatar composition, reduced proportionally for the header.
 const warmProfile=()=>{void import("@/components/profile/profile-request").then(module=>module.prefetchOwnProfile()).catch(()=>{});};
-const avatarCutout="M100 0A100 100 0 0 1 200 100V130H130V200H100A100 100 0 0 1 100 0Z";
 
 export function GoogleAuthControl({inline=false}:{inline?:boolean}){
  const {user,loading}=useAuthUser();
  const photoClipId=useId(),menuRef=useRef<HTMLDetailsElement>(null);
  const cord=useThemeCord();
+ const controlRef=useRef<HTMLDivElement>(null),headerAvatarRef=useRef<HTMLSpanElement>(null);
+ const hasCord=Boolean(cord);
+ useLayoutEffect(()=>{
+  const holder=controlRef.current,photo=headerAvatarRef.current;
+  if(!holder||!photo||!hasCord)return;
+  const measure=()=>{
+   const outer=holder.getBoundingClientRect(),inner=photo.getBoundingClientRect();
+   holder.style.setProperty("--rf-notch-x",`${inner.left-outer.left+inner.width*CORD_TILE_BOX.x/100}px`);
+   holder.style.setProperty("--rf-notch-y",`${inner.top-outer.top+inner.height*CORD_TILE_BOX.y/100}px`);
+   holder.style.setProperty("--rf-notch-w",`${inner.width*CORD_TILE_BOX.width/100}px`);
+   holder.style.setProperty("--rf-notch-h",`${inner.height*CORD_TILE_BOX.height/100}px`);
+  };
+  measure();
+  if(typeof ResizeObserver==="undefined"){window.addEventListener("resize",measure);return ()=>window.removeEventListener("resize",measure);}
+  const observer=new ResizeObserver(measure);observer.observe(photo);observer.observe(holder);
+  return ()=>observer.disconnect();
+ },[loading,user?.id,hasCord]);
+
  useEffect(()=>{
   const dismiss=(event:PointerEvent)=>{const menu=menuRef.current;if(menu?.open&&event.target instanceof Node&&!menu.contains(event.target))menu.open=false;};
   const escape=(event:KeyboardEvent)=>{const menu=menuRef.current;if(event.key==="Escape"&&menu?.open){menu.open=false;menu.querySelector("summary")?.focus();}};
@@ -42,16 +59,16 @@ export function GoogleAuthControl({inline=false}:{inline?:boolean}){
  const avatar=useOwnAvatar(user?.id,metadata?.avatar_url);
  return <div className={"roforge-account"+(inline?" account-inline":"")}>
   {loading?<span className="roforge-account-loading" aria-live="polite">Conta…</span>:user?
-   <div className="roforge-profile-control"><details ref={menuRef} className="roforge-profile-menu">
-    <summary aria-label="Abrir perfil e configurações" title={fullName||user.email||"Minha conta"}><span className="roforge-account-avatar roforge-header-avatar" aria-hidden="true">
-     <svg className="roforge-header-avatar-frame" viewBox="0 0 200 200" fill="none" focusable="false">
-      <defs><clipPath id={photoClipId}><path d={avatarCutout}/></clipPath></defs>
-      <path d={avatarCutout} fill="#2a313a"/>
-      {avatar?<image width="200" height="200" href={avatar} preserveAspectRatio="xMidYMid slice" clipPath={`url(#${photoClipId})`}/>:<UserRound x={47} y={47} size={92} color="#cbd5e1" strokeWidth={1.6}/>}
-      <path d={avatarCutout} stroke="#cbd5e1" strokeWidth=".7" vectorEffect="non-scaling-stroke"/>
-      <path d="M100 4A96 96 0 0 1 196 100V126H126V196H100A96 96 0 0 1 100 4Z" stroke="#cbd5e1" strokeWidth=".55" vectorEffect="non-scaling-stroke"/>
-      <path d="M100 9A91 91 0 0 1 191 100V121H121V191H100A91 91 0 0 1 100 9Z" stroke="#94a3b8" strokeWidth=".65" strokeDasharray="6 5" vectorEffect="non-scaling-stroke"/>
-      <path className="roforge-header-avatar-inset" d="M148 140H195Q200 140 200 145C200 175.4 175.4 200 145 200H140V148Z" fill="#2a313a" stroke="#cbd5e1" strokeWidth=".85" strokeDasharray="8 6" vectorEffect="non-scaling-stroke"/>
+   <div className="roforge-profile-control" ref={controlRef}><details ref={menuRef} className="roforge-profile-menu">
+    <summary aria-label="Abrir perfil e configurações" title={fullName||user.email||"Minha conta"}><span className="roforge-account-avatar roforge-header-avatar" ref={headerAvatarRef} aria-hidden="true">
+     <svg className="roforge-header-avatar-frame" viewBox="0 0 100 100" fill="none" focusable="false">
+      <defs><clipPath id={photoClipId}><path d={AVATAR_PATH}/></clipPath></defs>
+      <path d={AVATAR_PATH} fill={AVATAR_SURFACE}/>
+      <g clipPath={`url(#${photoClipId})`}>
+       {avatar?<image width="100" height="100" href={avatar} preserveAspectRatio="xMidYMid slice"/>:<UserRound x={26} y={25} size={46} color="#f8fafc" strokeWidth={1.6}/>}
+      </g>
+      <path d={AVATAR_PATH} stroke={AVATAR_BORDER} strokeWidth=".55" strokeLinejoin="round" vectorEffect="non-scaling-stroke"/>
+      <path d={AVATAR_INNER_PATH} stroke={AVATAR_BORDER} strokeWidth=".50" strokeLinejoin="round" vectorEffect="non-scaling-stroke"/>
      </svg>
     </span><span className="roforge-profile-name">{fullName||"Perfil"}</span><ChevronDown size={14} className="roforge-profile-chevron"/></summary>
     <div className="roforge-profile-popover" onClick={e=>{if((e.target as Element).closest("a")&&menuRef.current)menuRef.current.open=false;}}>
@@ -65,7 +82,14 @@ export function GoogleAuthControl({inline=false}:{inline?:boolean}){
      <button type="button" disabled={busy} onClick={()=>void signOut()}><LogOut size={17}/>Sair</button>
     </div>
    </details>
-   {cord&&<button type="button" className="roforge-cord-notch" ref={cord.setAnchor} aria-pressed={!cord.hidden} title={cord.hidden?"Revelar corda do tema":"Recolher corda do tema"} aria-label={cord.hidden?"Revelar corda do tema":"Recolher corda do tema"} onClick={cord.toggle}><Grip size={11} aria-hidden="true"/></button>}
+   {cord&&<button type="button" className="roforge-cord-notch" aria-pressed={!cord.hidden} title={cord.hidden?"Revelar corda do tema":"Recolher corda do tema"} aria-label={cord.hidden?"Revelar corda do tema":"Recolher corda do tema"} onClick={cord.toggle}>
+    <span className="roforge-cord-notch-art" ref={cord.setAnchor} aria-hidden="true">
+     <svg viewBox="0 0 100 100" preserveAspectRatio="none" focusable="false">
+      <path d={CORD_TILE_OUTLINE} fill={AVATAR_SURFACE} stroke={AVATAR_BORDER} strokeWidth=".67" strokeDasharray="2.5 1.5" vectorEffect="non-scaling-stroke"/>
+     </svg>
+     <Grip className="roforge-cord-notch-mark" size={10} aria-hidden="true"/>
+    </span>
+   </button>}
    </div>
    :<button type="button" disabled={busy} onClick={()=>void signIn()} aria-label="Login com Google">{inline?<UserRound size={15} aria-hidden="true"/>:<LogIn size={17}/>}<span className="roforge-login-text">{inline?"Login":"Entrar"}</span></button>}
   {error&&<span className="roforge-account-error" role="alert">{error}</span>}
