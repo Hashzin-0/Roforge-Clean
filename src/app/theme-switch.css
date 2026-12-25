@@ -37,10 +37,6 @@ html[data-theme="light"] :is(.rf-home-reference, .rf-catalog-reference) {
 html[data-theme="light"] :is(.site-header, .site-nav, .site-editor-modes-popover) {
   border-color: var(--rf-theme-border);
 }
-html[data-theme="light"] .site-layout-header > .site-header {
-  background: color-mix(in srgb, var(--rf-theme-bg) 96%, transparent);
-  border-color: var(--rf-theme-border);
-}
 html[data-theme="light"] main.site-shell:has([data-cinema-target]:not(.adaptive-drawer *)),
 html[data-theme="light"] .adaptive-detail-content {
   --skill-fg: var(--rf-theme-text);
@@ -61,11 +57,6 @@ html[data-theme="light"] :is(.site-header-cta, .site-brand-mark) {
   color: var(--rf-theme-text);
   background: var(--rf-theme-surface);
   border-color: var(--rf-theme-border);
-}
-html[data-theme="light"] :is(.rf-home-reference, .rf-catalog-reference) nav {
-  mix-blend-mode: normal;
-  background: color-mix(in srgb, var(--rf-theme-bg) 96%, transparent);
-  color: var(--rf-theme-text);
 }
 /* Preserve the reference hero art and contrast of its text on the dark canvas. */
 html[data-theme="light"] .rf-home-reference .hero {
@@ -166,6 +157,7 @@ html[data-theme="light"] .rf-theme-cord {
 }
 html[data-motion="off"] .rf-elastic-label [data-elastic-segment] {
   --et-wght: 700 !important;
+  transform:none!important;
 }
 
 .rf-cinema-action-feedback {
@@ -222,11 +214,21 @@ html[data-theme="light"] body .legal-site-footer a { color: #8f371c; }
 .roforge-profile-control .roforge-profile-identity small{color:inherit;opacity:.78}
 .roforge-profile-control .roforge-profile-menu[open] .roforge-profile-popover{transform-origin:top right;animation:account-panel-open .3s cubic-bezier(.16,1,.3,1) both}
 @keyframes account-panel-open{from{opacity:.1;transform:perspective(600px) rotateX(-12deg) translateY(-5px);clip-path:inset(0 0 35% 20%)}to{opacity:1;transform:none;clip-path:inset(-45px -15px -70px -45px)}}
-.roforge-profile-control .roforge-cord-notch{position:absolute;isolation:isolate;z-index:2;left:30px;top:31px;width:23px;height:23px;display:grid;place-items:center;padding:0;border:1px solid color-mix(in srgb,var(--profile-copper) 58%,transparent);border-radius:8px 4px 9px 3px;corner-shape:bevel round round square;background:var(--rf-theme-bg,#0c0a09);color:var(--profile-copper);cursor:pointer}
-.roforge-profile-control .roforge-cord-notch[aria-pressed=false]{background:color-mix(in srgb,var(--rf-theme-bg,#0c0a09) 84%,var(--profile-copper))}
+/* The art keeps the original ratios; the transparent hit target stays 24 px. */
+.roforge-profile-control .roforge-cord-notch{
+ position:absolute;isolation:isolate;z-index:2;left:var(--rf-notch-x,30px);top:var(--rf-notch-y,31px);
+ width:24px;height:24px;display:block;padding:0;border:0;background:transparent;color:#f8fafc;cursor:pointer;
+}
+.roforge-cord-notch-art{
+ position:absolute;left:0;top:0;width:var(--rf-notch-w,13.2px);height:var(--rf-notch-h,13.10px);
+ display:grid;place-items:center;pointer-events:none;filter:drop-shadow(0 2px 4px rgb(0 0 0 / 45%));
+}
+.roforge-cord-notch-art>svg:first-child{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.roforge-cord-notch-art .roforge-cord-notch-mark{position:relative;width:66%;height:66%}
+.roforge-cord-notch[aria-pressed=false] .roforge-cord-notch-art>svg:first-child>path{fill:#182536}
 .roforge-profile-control :is(.roforge-cord-notch,.roforge-profile-menu summary,.roforge-profile-popover a,.roforge-profile-popover button):focus-visible{outline:2px solid var(--profile-copper);outline-offset:2px}
 .rf-theme-cord svg{clip-path:inset(0 -80px -30px -80px)}
-@media(max-width:600px){.roforge-profile-control .roforge-cord-notch{left:25px;top:25px}}
+@media(max-width:600px){.roforge-profile-control .roforge-cord-notch{left:var(--rf-notch-x,27px);top:var(--rf-notch-y,27px)}}
 @media(prefers-reduced-motion:reduce){.roforge-profile-control .roforge-profile-menu[open] .roforge-profile-popover{animation:none}}
 html[data-motion="off"] .roforge-profile-control .roforge-profile-menu[open] .roforge-profile-popover{animation:none}
 
@@ -341,27 +343,9 @@ html[data-theme="light"] .rf-floating-field{
 .rf-floating-field > :is(input,textarea)::placeholder{color:transparent}
 .rf-floating-field > :is(input,textarea):focus::placeholder{color:var(--field-label);opacity:.68}
 
-/* The cord lights a fractured seam; only the area behind it changes palette. */
-html[data-theme-fracture]::view-transition{pointer-events:none}
-html[data-theme-fracture]::view-transition-group(root),
-html[data-theme-fracture]::view-transition-group(rf-theme-fault-edge){
- animation-duration:1020ms;animation-timing-function:linear;
-}
-html[data-theme-fracture]::view-transition-group(rf-theme-fault-edge){z-index:2}
-html[data-theme-fracture]::view-transition-old(root),
-html[data-theme-fracture]::view-transition-new(root),
-html[data-theme-fracture]::view-transition-new(rf-theme-fault-edge){
- animation:none;mix-blend-mode:normal;opacity:1;
-}
-html[data-theme-fracture]::view-transition-image-pair(root){isolation:isolate}
-.rf-theme-fault-light,.rf-theme-fault-fallback{position:fixed;inset:0;pointer-events:none;z-index:11000}
-.rf-theme-fault-light{
- view-transition-name:rf-theme-fault-edge;
- background:conic-gradient(from 25deg at 70% 14%,#f7641e97,#ffb360cf,#fff1c69a,#ff824dba,#f7641e97);
-}
-.rf-theme-fault-light[data-destination="dark"]{
- background:conic-gradient(from 26deg at 70% 14%,#2d1724b6,#a54b4cc9,#ffb06abc,#643644cb,#2d1724b6);
-}
-.rf-theme-fault-fallback{background:radial-gradient(ellipse at 77% 14%,#ffce89,#a83e1d 58%,#39211b)}
-.rf-theme-fault-fallback[data-destination="dark"]{background:radial-gradient(ellipse at 77% 14%,#a45c45,#392024 55%,#0c0a09)}
-@media(prefers-reduced-motion:reduce){.rf-theme-fault-light,.rf-theme-fault-fallback{display:none}}
+/* The canvas draws only the loose diamond tips and tapering trails.
+   The live DOM owns each actual paint transition. */
+.rf-theme-tendrils{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:11000}
+html[data-theme-fracture] [data-rf-theme-animating],
+html[data-theme-fracture][data-rf-theme-animating]{transition-property:none!important}
+@media(prefers-reduced-motion:reduce){.rf-theme-tendrils{display:none}}

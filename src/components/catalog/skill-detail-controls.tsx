@@ -9,8 +9,8 @@ import type {SkillPreview} from "@/lib/skill-detail";
 
 function saved(key:string){try{return localStorage.getItem(key)==="1";}catch{return false;}}
 async function copy(text:string){if(!navigator.clipboard)throw new Error("Clipboard indisponível");await navigator.clipboard.writeText(text);}
-export function SkillDetailActions({slug,title}:{slug:string;title:string}){
- const key="roforge:skill-favorite:"+slug;
+export function SkillDetailActions({slug,title,resourceKey}:{slug:string;title:string;resourceKey?:string}){
+ const key=resourceKey?"roforge:favorite:"+resourceKey:"roforge:skill-favorite:"+slug;
  const [favorite,setFavorite]=useState(false),[status,setStatus]=useState("");
 
  useEffect(()=>{setFavorite(saved(key));},[key]);

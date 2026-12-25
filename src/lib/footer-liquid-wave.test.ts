@@ -1,5 +1,5 @@
 import {describe,expect,it} from "vitest";
-import {footerLiquidHeight,pushFooterPulse,FOOTER_FILL_BOTTOM,FOOTER_PULSE_MS} from "./footer-liquid-wave";
+import {footerLiquidHeight,footerShockwave,pushFooterPulse,FOOTER_FILL_BOTTOM,FOOTER_PULSE_MS} from "./footer-liquid-wave";
 describe("footer liquid field",()=>{
  it("uses the pointer vertical position and softly affects adjacent letters",()=>{
   const contact={x:240,y:-31,strength:1};
@@ -45,5 +45,32 @@ describe("Homepage footer click wave",()=>{
   }
   expect(delta(width-18,725,[{x:18,at:0}])).toBeGreaterThan(
    footerLiquidHeight(width-18,725,[{x:18,at:0}])-footerLiquidHeight(width-18,725,[]));
+ });
+});
+
+describe("Original wordmark shock layered over the fillwave",()=>{
+ it("sends a damped horizontal impulse in both directions, delayed 65 ms per letter",()=>{
+  const pulse=[{hit:3,at:100}];
+  expect(footerShockwave(2,164,pulse)).toEqual({offset:0,glow:0});
+  expect(footerShockwave(3,650,pulse).offset).toBe(0);
+  for (let i=1;i<=3;i++){
+   const left=footerShockwave(3-i,100+i*65+675,pulse);
+   const right=footerShockwave(3+i,100+i*65+675,pulse);
+   expect(right.offset).toBeCloseTo(23*(1-.5*.55),8);
+   expect(left.offset).toBeCloseTo(-right.offset,8);
+   expect(left.glow).toBeGreaterThan(.9);
+  }
+  expect(footerShockwave(0,2700,pulse)).toEqual({offset:0,glow:0});
+ });
+ it("accumulates rapid shocks without restarting the fill or attenuating earlier hits",()=>{
+  const first={hit:1,at:100},second={hit:1,at:140};
+  const source=260,width=1134,now=810;
+  const one=footerShockwave(3,now,[first]);
+  const two=footerShockwave(3,now,[first,second]);
+  expect(two.offset).toBeGreaterThan(one.offset);
+  expect(two.glow).toBeGreaterThan(one.glow);
+  expect(footerLiquidHeight(570,now,[{x:source,at:100},{x:source,at:140}],undefined,width)).toBeGreaterThan(
+   footerLiquidHeight(570,now,[{x:source,at:100}],undefined,width)
+  );
  });
 });

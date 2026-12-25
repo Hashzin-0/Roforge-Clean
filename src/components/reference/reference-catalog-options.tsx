@@ -16,7 +16,7 @@ export function ReferenceCatalogOptions({view,sort,favorites,onView,onSort,onFav
 }){
  const layout=useId(),ordering=useId(),selected=views.find(option=>option.value===view)!;
  const sortLabel=catalogSortOptions.find(option=>option[0]===sort)?.[1];
- return <div className="rf-search-pills" aria-label="Opções do catálogo">
+ return <div className="rf-search-pills" role="group" aria-label="Opções do catálogo">
   <div className="rf-search-pill">
    <selected.Icon size={16} aria-hidden="true"/><span aria-hidden="true">{selected.label}</span><ChevronDown size={12} aria-hidden="true"/>
    <label htmlFor={layout} className="rf-showcase-sr">Layout do catálogo</label>
@@ -31,7 +31,7 @@ export function ReferenceCatalogOptions({view,sort,favorites,onView,onSort,onFav
     {catalogSortOptions.map(([value,label])=><option key={value} value={value}>{label}</option>)}
    </select>
   </div>
-  <button type="button" className="rf-search-pill rf-search-favorites" onClick={onFavorites} aria-pressed={favorites}>
+  <button type="button" className="rf-search-pill rf-search-favorites" onClick={onFavorites} aria-pressed={favorites} aria-label="Favoritos">
    <Heart size={16} aria-hidden="true"/><span>Favoritos</span>
   </button>
  </div>;

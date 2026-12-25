@@ -22,6 +22,7 @@ import "./catalog-detail-cinema.css";
 import "@fontsource-variable/inter";
 import "../components/ui/vendor/pullcord/pullcord.css";
 import "./theme-switch.css";
+import "./site-header-contour.css";
 import {THEME_BOOTSTRAP} from "@/components/ui/theme-preference";
 import {PageTransition} from "@/components/page-transition";
 import {CatalogMotion} from "@/components/catalog/catalog-motion";

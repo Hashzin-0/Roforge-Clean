@@ -11,6 +11,7 @@ import {
 } from "motion/react";
 import * as React from "react";
 import { clamp, getTextContent, lerp } from "../lib/text-utils";
+import { counterElasticField, elasticEnergy, elasticFrontInfluence, elasticTravel, nextElasticSweep } from "./elastic-wave";
 
 /**
  * How the weight emphasis is driven:
@@ -32,29 +33,33 @@ export type ElasticTextProps = React.HTMLAttributes<HTMLSpanElement> & {
   loop?: boolean;
   /** Start the `auto` sweep only once the text scrolls into view. */
   startOnView?: boolean;
+  /** Random idle pulses on visible homepage highlights only. */
+  ambient?: boolean;
   /** Optional position supplied by a companion effect instead of the auto clock. */
   autoSpotlight?: MotionValue<number>;
   /** Optional activation gate for compound controls, such as a card hover. */
   active?: boolean;
-  /** Widen the original moving font-weight spotlight, without moving glyphs. */
+  /** Push the moving font-weight spotlight and its horizontal elastic reach farther. */
   dramatic?: boolean;
   /** Pointer influence radius in px (`hover` mode). */
   radius?: number;
 };
 
 const SPRING = { stiffness: 150, damping: 18, mass: 1 } as const;
-const AUTO_SPREAD = 2.5;
+const AUTO_SPREAD = 3.1;
+const DRAMATIC_SPREAD = 4.45;
 const VIEW_THRESHOLD = 0.3;
 
 // Uses the theme sans font (Geist is a variable font with a `wght` axis); on a
 // non-variable font the weight steps to the nearest available cut.
 const CONTAINER_CLASS =
-  "inline-block font-sans leading-[1.1] text-inherit [font-optical-sizing:auto] [font-variation-settings:'wght'_400]";
+  "relative inline-block font-sans leading-[1.1] text-inherit [font-optical-sizing:auto] [font-variation-settings:'wght'_400]";
 const SEGMENT_CLASS =
   "inline-block whitespace-pre [font-variation-settings:'wght'_var(--et-wght,400)] [will-change:font-variation-settings] motion-reduce:[will-change:auto]";
 
 type SegmentProps = {
   segment: string;
+  count: number;
   index: number;
   minWeight: number;
   maxWeight: number;
@@ -63,6 +68,7 @@ type SegmentProps = {
   dramatic: boolean;
   mode: ElasticTextMode;
   spotlight: ReturnType<typeof useMotionValue<number>>;
+  counterSweep: MotionValue<boolean>;
   pointerX: ReturnType<typeof useMotionValue<number>>;
   pointerActive: ReturnType<typeof useMotionValue<number>>;
   getCenter: (index: number) => number;
@@ -71,6 +77,7 @@ type SegmentProps = {
 
 function Segment({
   segment,
+  count,
   index,
   minWeight,
   maxWeight,
@@ -79,16 +86,24 @@ function Segment({
   dramatic,
   mode,
   spotlight,
+  counterSweep,
   pointerX,
   pointerActive,
   getCenter,
   radius,
 }: SegmentProps) {
-  const autoWeight = useTransform(spotlight, (position) => {
-    const distance = Math.abs(index - position);
-    const influence = clamp(1 - distance / (dramatic ? 3.15 : AUTO_SPREAD), 0, 1);
-    return lerp(minWeight, maxWeight, influence);
+  const spread = dramatic ? DRAMATIC_SPREAD : AUTO_SPREAD;
+  const autoField = useTransform(() => {
+    const position = spotlight.get();
+    if (counterSweep.get()) return counterElasticField(index, position, count - 1, spread, dramatic);
+    return {
+      influence: elasticFrontInfluence(index - position, spread),
+      translate: elasticTravel(index - position, elasticEnergy(position, 0, count - 1, spread), spread * .65, dramatic),
+    };
   });
+  const autoWeight = useTransform(autoField, ({ influence }) =>
+    lerp(minWeight, maxWeight, Math.min(1, influence))
+  );
 
   const hoverWeight = useTransform([pointerX, pointerActive], (latest) => {
     const [x, active] = latest as [number, number];
@@ -103,6 +118,22 @@ function Segment({
   const rawWeight = mode === "hover" ? hoverWeight : autoWeight;
   const sprungWeight = useSpring(rawWeight, dramatic ? { stiffness: 166, damping: 16, mass: 1 } : SPRING);
   const weight = synchronized ? rawWeight : sprungWeight;
+  const scaleX = useTransform(() => {
+    const value = weight.get();
+    const field = autoField.get();
+    const range = Math.max(1, maxWeight - minWeight);
+    const baseline = clamp((value - minWeight) / range, 0, 1);
+    // The font weight saturates, but combined pressure at the meeting point
+    // still reads as wider glyphs even if opposing displacements cancel.
+    const overlap = Math.max(0, field.influence - 1);
+    return 1 + (baseline + overlap) * (dramatic ? .18 : .09);
+  });
+  const autoX = useTransform(autoField, ({ translate }) => translate + "em");
+  const hoverX = useTransform([pointerX, pointerActive], (values) => {
+    const [x, active] = values as [number, number];
+    return elasticTravel(getCenter(index) - x, active, radius * .6, dramatic) + "em";
+  });
+
 
   if (reducedMotion) {
     return (
@@ -116,11 +147,12 @@ function Segment({
     );
   }
 
+  const segmentStyle = { "--et-wght": weight, x: mode === "hover" ? hoverX : autoX, scaleX };
   return (
     <motion.span
       className={SEGMENT_CLASS}
       data-elastic-segment=""
-      style={{ "--et-wght": weight } as React.CSSProperties}
+      style={segmentStyle}
       aria-hidden={segment.trim() === "" ? true : undefined}
     >
       {segment}
@@ -138,6 +170,7 @@ const ElasticText = React.forwardRef<HTMLSpanElement, ElasticTextProps>(
       maxWeight = 900,
       duration = 2,
       loop = true,
+      ambient = false,
       startOnView = true,
       autoSpotlight,
       active = true,
@@ -170,7 +203,8 @@ const ElasticText = React.forwardRef<HTMLSpanElement, ElasticTextProps>(
     // Start off the left edge so the first paint is uniform normal weight — at
     // position 0 the leading character would render at max weight (a "big P"
     // flash) before the sweep effect runs.
-    const spotlight = useMotionValue(dramatic ? -3.15 : -AUTO_SPREAD);
+    const spotlight = useMotionValue(dramatic ? -DRAMATIC_SPREAD : -AUTO_SPREAD);
+    const counterSweep = useMotionValue(false);
     const pointerX = useMotionValue(0);
     const pointerActive = useMotionValue(0);
     const centersRef = React.useRef<number[]>([]);
@@ -182,14 +216,14 @@ const ElasticText = React.forwardRef<HTMLSpanElement, ElasticTextProps>(
     // Auto mode: sweep the spotlight across the characters. When `startOnView`
     // is set, hold off until the text scrolls into view via IntersectionObserver.
     React.useEffect(() => {
-      if (!active && !autoSpotlight) spotlight.set(dramatic ? -3.15 : -AUTO_SPREAD);
-      if (reducedMotion || !active || autoSpotlight || mode !== "auto" || !segments) {
+      if (!active && !autoSpotlight) spotlight.set(dramatic ? -DRAMATIC_SPREAD : -AUTO_SPREAD);
+      if (ambient || reducedMotion || !active || autoSpotlight || mode !== "auto" || !segments) {
         return;
       }
       const last = Math.max(segments.length - 1, 1);
       // Rest off the left edge so every character sits at normal weight until
       // the sweep actually starts (no leading-character flash while waiting).
-      const padding = dramatic ? 3.15 : AUTO_SPREAD;
+      const padding = dramatic ? DRAMATIC_SPREAD : AUTO_SPREAD;
       spotlight.set(-padding);
 
       const start = () =>
@@ -237,18 +271,68 @@ const ElasticText = React.forwardRef<HTMLSpanElement, ElasticTextProps>(
         observer.disconnect();
         controls?.stop();
       };
-    }, [active, autoSpotlight, dramatic, duration, loop, mode, reducedMotion, segments, spotlight, startOnView]);
+    }, [active, ambient, autoSpotlight, dramatic, duration, loop, mode, reducedMotion, segments, spotlight, startOnView]);
+
+    React.useEffect(() => {
+      const node = containerRef.current;
+      if (!ambient || !node || !segments || !active || reducedMotion || autoSpotlight || mode !== "auto") return;
+      const padding = dramatic ? DRAMATIC_SPREAD : AUTO_SPREAD;
+      const last = Math.max(segments.length - 1, 1);
+      let visible = false;
+      let timer = 0;
+      let controls: ReturnType<typeof animate> | undefined;
+      const canPlay = () => visible && !document.hidden && document.documentElement.dataset.motion !== "off";
+      const stop = () => {
+        window.clearTimeout(timer);
+        controls?.stop();
+        counterSweep.set(false);
+        spotlight.set(-padding);
+      };
+      const schedule = (elapsed = 0) => {
+        if (!canPlay()) return;
+        const sweep = nextElasticSweep(last, padding, duration);
+        timer = window.setTimeout(() => {
+          if (!canPlay()) return;
+          const start = performance.now();
+          spotlight.set(sweep.positions[0]);
+          counterSweep.set(sweep.crossing);
+          controls = animate(spotlight, sweep.positions, {
+            duration: sweep.duration,
+            times: sweep.times,
+            ease: sweep.pause ? ["easeInOut", "linear", "easeInOut"] : "easeInOut",
+            onComplete: () => {
+              spotlight.set(-padding);
+              counterSweep.set(false);
+              schedule(performance.now() - start);
+            },
+          });
+        }, Math.max(0, sweep.intervalMs - elapsed));
+      };
+      const sync = () => { stop(); schedule(); };
+      const observer = typeof IntersectionObserver === "function" ? new IntersectionObserver(([entry]) => {
+        visible = entry.isIntersecting && entry.intersectionRatio >= .3;
+        sync();
+      }, { threshold: [.3] }) : undefined;
+      if (observer) observer.observe(node);
+      else { visible = true; schedule(); }
+      document.addEventListener("visibilitychange", sync);
+      window.addEventListener("roforge-visual-preferences", sync);
+      return () => {
+        stop();
+        observer?.disconnect();
+        document.removeEventListener("visibilitychange", sync);
+        window.removeEventListener("roforge-visual-preferences", sync);
+      };
+    }, [active, ambient, autoSpotlight, counterSweep, dramatic, duration, mode, reducedMotion, segments, spotlight]);
 
     const updateCenters = React.useCallback(() => {
       const container = containerRef.current;
       if (!container) {
         return;
       }
-      const spans = container.querySelectorAll("[data-elastic-segment]");
-      centersRef.current = Array.from(spans).map((span) => {
-        const rect = span.getBoundingClientRect();
-        return rect.left + rect.width / 2;
-      });
+      const spans = container.querySelectorAll<HTMLElement>("[data-elastic-segment]");
+      const { left } = container.getBoundingClientRect();
+      centersRef.current = Array.from(spans, (span) => left + span.offsetLeft + span.offsetWidth / 2);
     }, []);
 
     React.useLayoutEffect(() => {
@@ -310,6 +394,7 @@ const ElasticText = React.forwardRef<HTMLSpanElement, ElasticTextProps>(
             // biome-ignore lint/suspicious/noArrayIndexKey: characters are positional
             key={index}
             segment={segment}
+            count={segments.length}
             index={index}
             minWeight={minWeight}
             maxWeight={maxWeight}
@@ -318,6 +403,7 @@ const ElasticText = React.forwardRef<HTMLSpanElement, ElasticTextProps>(
             dramatic={dramatic}
             mode={mode}
             spotlight={autoSpotlight ?? spotlight}
+            counterSweep={counterSweep}
             pointerX={pointerX}
             pointerActive={pointerActive}
             getCenter={getCenter}

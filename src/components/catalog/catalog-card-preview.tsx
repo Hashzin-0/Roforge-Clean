@@ -1,6 +1,6 @@
 "use client";
 import React,{useLayoutEffect,useRef} from "react";
-import Image from "next/image";
+import {CatalogLazyArt} from "./catalog-lazy-art";
 import {catalogPresentationTags,catalogPresentationUrl} from "./catalog-presentation";
 import Link from "next/link";
 import {catalogAuthorLinks} from "@/lib/catalog-author-links";
@@ -38,11 +38,12 @@ export function CatalogCardPreview({presentation,href,interactive=true,fullBleed
   return()=>observer.disconnect();
  },[tags.length,fullBleed]);
  const initials=author?.trim().split(/\s+/).slice(0,2).map(word=>word[0]?.toUpperCase()).join("");
- const face=<span className="rf-preview-avatar">{avatar?<Image src={avatar} width={40} height={40} unoptimized alt=""/>:initials||<UserRound size={18}/>}</span>;
+ const avatarFallback=initials||<UserRound size={18}/>;
+ const illustration=<span className="rf-preview-geometry"><i/><i/><i/><Glyph size={42} strokeWidth={1.2}/></span>;
+ const face=<span className="rf-preview-avatar">{avatar?<CatalogLazyArt src={avatar} kind="avatar" fallback={avatarFallback}/>:avatarFallback}</span>;
  return <div className={"rf-card-preview"+(tags.length?" has-tags":"")} ref={preview}>
   <div className="rf-preview-art" aria-hidden="true">
-   {image?<Image className="rf-preview-image" src={image} width={640} height={360} unoptimized alt=""/>:
-    <div className="rf-preview-geometry"><i/><i/><i/><Glyph size={42} strokeWidth={1.2}/></div>}
+   {image?<CatalogLazyArt src={image} fallback={illustration}/>:illustration}
   </div>
   {href&&interactive&&<Link className="rf-preview-link" href={href} data-cinema-motion="open" aria-label="Abrir recurso"/>}
   {caption&&<div className="rf-preview-caption"><span>{caption}</span></div>}

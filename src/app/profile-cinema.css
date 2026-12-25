@@ -103,3 +103,20 @@
 @keyframes profile-panel-enter{from{opacity:0;transform:perspective(1200px) translateY(14px) rotateX(5deg);filter:blur(3px)}to{opacity:1;transform:perspective(1200px) translateY(0) rotateX(0);filter:blur(0)}}
 @media(prefers-reduced-motion:reduce){.profile-stage *, .profile-workspace-nav *{animation-duration:.01ms!important;animation-iteration-count:1!important;transition:none!important}}
 [data-motion=off] .profile-stage *,[data-motion=off] .profile-workspace-nav *{animation:none!important;transition:none!important}
+
+/* Local preview and native upload progress share the profile's copper palette. */
+.profile-image-field{display:grid;grid-template-columns:68px minmax(0,1fr);align-items:center;gap:12px;min-width:0;margin:5px 0 13px}
+.profile-image-field--banner{grid-template-columns:minmax(0,1fr)}
+.profile-image-field-preview{display:grid;place-items:center;width:68px;aspect-ratio:1;overflow:hidden;border:1px solid var(--profile-line,#945c43);border-radius:12px;background:#2e211a}
+.profile-image-field--banner .profile-image-field-preview{width:100%;aspect-ratio:4/1;max-height:128px}
+.profile-image-field-preview img{display:block;width:100%;height:100%;object-fit:cover}
+.profile-image-field-preview span{color:#dcad93;font-size:11px}
+.profile-image-field-info{display:grid;gap:6px;min-width:0}
+.profile-image-field-info label{display:grid;gap:5px;min-width:0}
+.profile-image-field-info input{width:100%;min-width:0}
+.profile-image-field-info progress{width:100%;height:6px;accent-color:#ff9657}
+.profile-image-filename{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;opacity:.78;font-size:.76rem}
+.profile-image-field-info small[data-phase=saved]{color:#a4e7b9}
+.profile-image-field-info small[data-phase=failed]{color:#ffc0ac}
+html[data-theme=light] .profile-image-field-info small[data-phase=saved]{color:#225e3b}
+html[data-theme=light] .profile-image-field-info small[data-phase=failed]{color:#963b23}

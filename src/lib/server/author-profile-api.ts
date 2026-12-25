@@ -115,13 +115,13 @@ export async function handleAuthorProfile(req:NextRequest,requested:string){
   verified:isVerifiedProfile({slug,accountId:account?.id??null,institutional,hasInstitutionalOwner:!!institution?.owner_user_id}, process.env.ROFORGE_VERIFIED_PROFILE_IDS),
   can_manage:canManageInstitutionalProfile(slug,role,actor?.id??null,institution??(account?{owner_user_id:account.id}:null)),
   roforge_owner_only:slug==="roforge",
-  can_assign_admin:role==="owner"&&slug!=="roforge",
+  can_assign_admin:institutional&&role==="owner"&&slug!=="roforge",
   assigned_admin_id:role==="owner"?institution?.assigned_admin_id??null:null,
   assigned_admin_can_transfer:role==="owner"?institution?.assigned_admin_can_transfer??false:false,
-  can_transfer:canTransferInstitutionalProfile(slug,role,actor?.id??null,institution??(account?{owner_user_id:account.id}:null))
+  can_transfer:institutional&&canTransferInstitutionalProfile(slug,role,actor?.id??null,institution)
  };
  let adminOptions:Array<{id:string;label:string}>=[];
- if(!streamArchive&&role==="owner"&&slug!=="roforge"){
+ if(!streamArchive&&profile.can_assign_admin){
   const {data:members}=await db.from("team_members").select("user_id").eq("role","admin").limit(100);
   const ids=(members??[]).map(member=>member.user_id);
   if(ids.length){

@@ -1,4 +1,5 @@
 import {Suspense} from "react";
+import Link from "next/link";
 import {StudioShell} from "@/components/editor/studio-shell";
 import {StudioWorkspace} from "@/components/editor/studio-workspace";
 import {EngineModePreview} from "@/components/engine/mode-preview";
@@ -12,5 +13,5 @@ export default async function EnginePage({searchParams}:Props){
  const {tab}=await searchParams;
  const selected:EngineTab=tab==="editor"||tab==="geracao"?tab:"interfaces";
  if(selected==="interfaces")return <StudioShell><div className="editor-route"><StudioWorkspace initialMode={tab==="halftone"||tab==="texture"?tab:"interfaces"}/></div></StudioShell>;
- return <div className="engine-mode-route"><main className="site-shell engine-mode-page"><EngineModeTabs active={selected}/><Suspense fallback={<p>Carregando modo…</p>}><EngineModePreview slug={map[selected]}/></Suspense></main></div>;
+ return <div className="engine-mode-route"><main className="site-shell engine-mode-page"><div className="engine-mode-header"><EngineModeTabs active={selected}/><Link href="/catalogo" className="engine-mode-catalog-link">Catálogo</Link></div><Suspense fallback={<p>Carregando modo…</p>}><EngineModePreview slug={map[selected]}/></Suspense></main></div>;
 }

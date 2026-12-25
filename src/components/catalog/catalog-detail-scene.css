@@ -1,0 +1,17 @@
+/* Shared details keep the PR 77 hero, tab and carousel styles. */
+.catalog-detail-scene .skill-byline h1{font-size:clamp(32px,4.5vw,58px);font-weight:800;line-height:1.04;letter-spacing:-.045em;overflow-wrap:anywhere;text-wrap:balance}
+.catalog-detail-scene .skill-creator>a{color:inherit;text-decoration:none}
+.catalog-detail-scene .skill-creator>a:hover{text-decoration:underline}
+.catalog-detail-scene .skill-detail-download:empty{display:none}
+.catalog-detail-metadata{margin:0 0 20px;border:1px solid var(--skill-line);border-radius:12px;padding:10px 14px;color:var(--skill-muted)}
+.catalog-detail-metadata summary{cursor:pointer;color:var(--skill-fg)}
+.catalog-detail-metadata dl{display:flex;flex-wrap:wrap;gap:12px 28px;margin:12px 0}
+.catalog-detail-metadata dt{font-size:.8rem;color:var(--skill-muted)}
+.catalog-detail-metadata dd{margin:3px 0;color:var(--skill-fg)}
+.catalog-detail-scene .skill-creator svg{width:21px;height:21px}
+.catalog-detail-scene .skill-tabs--sidebar{margin-top:12px}
+@media(max-width:760px){.catalog-detail-scene .skill-byline h1{font-size:clamp(28px,7vw,40px)}}
+
+.catalog-detail-scene .skill-detail-download > .resource-actions{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.catalog-detail-scene .skill-detail-download > :is(.skill-install-inline,.skill-format){min-width:0}
+.catalog-detail-scene .skill-detail-download > [role=status]{grid-column:1/-1}

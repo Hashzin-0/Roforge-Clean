@@ -4,6 +4,7 @@ import {playCatalogFeedback} from "@/components/catalog/catalog-feedback";
 import {useSearchParams,useRouter} from "next/navigation";
 import {useAuthUser} from "@/lib/supabase/use-auth";
 import {ProfileInteractions} from "./profile-interactions";
+import {useOwnAvatar} from "./use-own-avatar";
 import {ProfileFavicon} from "./profile-favicon";
 import {UserRound,Heart,ShieldCheck,LockKeyhole,SlidersHorizontal} from "lucide-react";
 import dynamic from "next/dynamic";
@@ -28,8 +29,8 @@ export function AccountHub(){
  const router=useRouter(),params=useSearchParams(),{user,loading}=useAuthUser();
  const selected=sections.find(s=>s.id===params.get("tab"))?.id??"perfil";
  function select(id:SectionId){playCatalogFeedback("next");router.replace(id==="perfil"?"/perfil":"/perfil?tab="+id,{scroll:false});}
- const avatar=user?.user_metadata?.avatar_url;
- return <section className="account-hub profile-workspace"><ProfileInteractions/><ProfileFavicon avatar={typeof avatar==="string"?avatar:null}/>
+ const avatar=useOwnAvatar(user?.id,user?.user_metadata?.avatar_url);
+ return <section className="account-hub profile-workspace"><ProfileInteractions/><ProfileFavicon avatar={avatar}/>
   <header className="account-hub-heading profile-workspace-heading">
    <span className="profile-kicker">Roforge / Área pessoal</span>
    <h1>Meu espaço</h1><p>Gerencie sua identidade, seus recursos e suas preferências.</p>

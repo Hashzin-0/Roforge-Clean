@@ -194,7 +194,6 @@
 .studio-site-header .studio-view-switch {padding:2px}
 .studio-site-header .studio-view-switch button {padding:5px 8px}
 .studio-shell .roforge-topbar {left:510px}
-.studio-mobile-library {display:none!important}
 @media(max-width:1100px) {
   .studio-shell .roforge-topbar {top:62px;left:12px;right:12px;height:40px}
   .studio-panel-rail {top:110px}
@@ -202,10 +201,9 @@
 }
 @media(max-width:700px) {
   .studio-site-header {gap:7px}
-  .studio-site-header nav > a {display:none}
+  .studio-site-header nav > a.studio-catalog-link {display:inline-flex}
   .studio-engine-label {display:none}
   .studio-engine-menu summary {padding:3px}
-  .studio-mobile-library {display:block!important}
   .studio-shell .roforge-topbar {top:58px}
   .studio-panel-rail {top:106px}
   .studio-shell .roforge-left-panel,.studio-shell .roforge-right-panel {top:148px}

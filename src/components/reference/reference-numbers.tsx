@@ -1,13 +1,24 @@
 "use client";
-import {useEffect,useId,useRef,useState,type CSSProperties} from "react";
+import {useEffect,useLayoutEffect,useId,useRef,useState,type CSSProperties} from "react";
 import {createPortal} from "react-dom";
 import {referenceFeedback,referenceMotion} from "@/lib/reference-feedback";
-import {impactSweep,letterSweepStep,lowerMetric,recoverMetric,sourceSweep,lightning,type Point,type LetterSweep} from "@/lib/reference-number-motion";
+import {impactSweep,lowerMetric,recoverMetric,sourceSweep,lightning,type Point,type LetterSweep} from "@/lib/reference-number-motion";
+import {metricIonClock,metricSlotStep,METRIC_PULSE_TAIL_MS,startMetricNameSpring} from "./reference-number-spring";
 const TRAVEL_MS=72;
 const HOLD_MS=250;
 const labels=["Skills","Agentes","MCP"];
-type Pulse={version:number;from:LetterSweep;phase:"source"|"hit"};
-function CountUp({value,visible,event}:{value:number;visible:boolean;event?:Pulse}){
+type Pulse={version:number;from:LetterSweep;phase:"source"|"hit";at:number;digits:number};
+const NO_PULSES: readonly Pulse[]=[];
+function MetricIon({pulse,slot,glyph}:{pulse:Pulse;slot:number;glyph:string}){
+ const ion=useRef<HTMLSpanElement>(null);
+ useLayoutEffect(()=>{
+  // New leading digits inherit the clock of any wave already passing through.
+  ion.current?.style.setProperty("--metric-ion-elapsed",metricIonClock(pulse.at,performance.now())+"ms");
+ },[pulse.at]);
+ return <span ref={ion} className="metric-ion" data-sweep={pulse.from} data-ion-phase={pulse.phase}
+  data-ion-pulse={pulse.version} style={{"--letter-step":metricSlotStep(pulse.digits,slot,pulse.from)} as CSSProperties}>{glyph}</span>;
+}
+function CountUp({value,visible,pulses}:{value:number;visible:boolean;pulses:readonly Pulse[]}){
  const [shown,setShown]=useState(0);
  const started=useRef(false),frame=useRef(0);
  useEffect(()=>{
@@ -25,9 +36,13 @@ function CountUp({value,visible,event}:{value:number;visible:boolean;event?:Puls
  },[value,visible]);
  const glyphs=Array.from(String(shown));
  return <strong aria-hidden="true">
-  <span key={event?.version??"rest"} className="metric-figures" data-sweep={event?.from}>
-   {glyphs.map((glyph,j)=><span className="metric-digit" key={j} data-glyph={glyph}
-    style={event?{"--letter-step":letterSweepStep(glyphs.length,j,event.from)} as CSSProperties:undefined}>{glyph}</span>)}
+  <span className="metric-figures">
+   {glyphs.map((glyph,j)=>{
+    const slot=glyphs.length-1-j;
+    return <span className="metric-digit" key={slot}>
+     {glyph}{pulses.map(pulse=><MetricIon key={pulse.version} pulse={pulse} slot={slot} glyph={glyph}/>)}
+    </span>;
+   })}
   </span>
  </strong>;
 }
@@ -57,7 +72,9 @@ export function ReferenceNumbers({counts}:{counts:number[]}){
 
  const [visible,setVisible]=useState(false);
  type Bolt={id:number;target:number;from:LetterSweep;heldPulses:number;shape:ReturnType<typeof lightning>};
- const [pulses,setPulses]=useState<Partial<Record<number,Pulse>>>({});
+ const [pulses,setPulses]=useState<Partial<Record<number,readonly Pulse[]>>>({});
+ const pulseExpiry=useRef(new Map<number,number>());
+ const nameAnimations=useRef(new Set<Animation>());
  const [bolts,setBolts]=useState<Bolt[]>([]);
  const arrivals=useRef(new Map<number,number>());
  const lifetimes=useRef(new Map<number,number>());
@@ -97,7 +114,21 @@ export function ReferenceNumbers({counts}:{counts:number[]}){
  function pulse(index:number,from:LetterSweep,phase:Pulse["phase"]){
   addHeat(index,phase);
   const version=++sequence.current;
-  setPulses(old=>({...old,[index]:{version,from,phase}}));
+  const event={version,from,phase,at:performance.now(),digits:String(valuesRef.current[index]).length};
+  setPulses(old=>({...old,[index]:[...(old[index]??NO_PULSES),event]}));
+  const name=root.current?.querySelectorAll<HTMLElement>(".metric-label")[index];
+  if(name){
+   const letters=name.querySelectorAll<HTMLElement>(".metric-letter"),weight=Number(getComputedStyle(name).fontWeight)||400;
+   for(const animation of startMetricNameSpring(letters,from,weight)){
+    nameAnimations.current.add(animation);
+    const done=()=>{nameAnimations.current.delete(animation);};
+    void animation.finished.then(done,done);
+   }
+  }
+  pulseExpiry.current.set(version,window.setTimeout(()=>{
+   pulseExpiry.current.delete(version);
+   setPulses(old=>({...old,[index]:old[index]?.filter(item=>item.version!==version)}));
+  },METRIC_PULSE_TAIL_MS+60));
  }
  function hit(index:number,from:LetterSweep,withMotion:boolean,heldPulses:number){
   const next=[...valuesRef.current];
@@ -120,8 +151,18 @@ export function ReferenceNumbers({counts}:{counts:number[]}){
   const stop=()=>stopHold();
   window.addEventListener("blur",stop);document.addEventListener("visibilitychange",stop);
   const pending=arrivals.current,expires=lifetimes.current,recoveries=recovery.current,heat=thermal.current;
-  return()=>{observer.disconnect();stopHold();recoveries.forEach(clearTimeout);
+  const timer=pulseExpiry.current,animations=nameAnimations.current;
+  const clearPulses=()=>{
+   timer.forEach(clearTimeout);timer.clear();
+   animations.forEach(animation=>animation.cancel());animations.clear();
+  };
+  const syncMotion=()=>{if(!referenceMotion()){clearPulses();setPulses({});}};
+  const preference=matchMedia("(prefers-reduced-motion: reduce)");
+  preference.addEventListener("change",syncMotion);
+  window.addEventListener("roforge-visual-preferences",syncMotion);
+  return()=>{observer.disconnect();stopHold();recoveries.forEach(clearTimeout);clearPulses();
    pending.forEach(clearTimeout);pending.clear();expires.forEach(clearTimeout);expires.clear();
+   preference.removeEventListener("change",syncMotion);window.removeEventListener("roforge-visual-preferences",syncMotion);
    cancelAnimationFrame(heat.frame);heat.frame=0;heat.last=0;window.removeEventListener("blur",stop);document.removeEventListener("visibilitychange",stop);};
  },[]);
  function strike(index:number,first=false,heldPulses=0){
@@ -160,24 +201,23 @@ export function ReferenceNumbers({counts}:{counts:number[]}){
  return <div><p className="number-hint">Toque ou segure um número para ativar a energia.</p>
   <div className="nums interactive-nums" ref={root}>
    {labels.map((label,i)=>{
-    const event=pulses[i],letters=Array.from(label);
-    return <div className="number-metric" key={label} data-phase={event?.phase}>
+    const events=pulses[i]??NO_PULSES,letters=Array.from(label);
+    return <div className="number-metric" key={label}>
      <button type="button" aria-label={`${values[i]} ${label}, segure para ativar energia`}
       onPointerDown={e=>{if(e.button!==0)return;e.currentTarget.setPointerCapture(e.pointerId);startHold(i);}}
       onPointerUp={()=>stopHold(i)} onPointerCancel={()=>stopHold(i)} onLostPointerCapture={()=>stopHold(i)}
       onKeyDown={e=>{if(e.key===" "||e.key==="Enter"){e.preventDefault();if(!e.repeat)startHold(i);}}}
       onKeyUp={e=>{if(e.key===" "||e.key==="Enter"){e.preventDefault();stopHold(i);}}} onBlur={()=>stopHold(i)}
       onClick={e=>{if(e.detail===0&&!hold.current)strike(i,true);}}>
-      <CountUp value={values[i]} visible={visible} event={event}/>
+      <CountUp value={values[i]} visible={visible} pulses={events}/>
      </button>
      <span className="metric-name"><span className="sr-only">{label}</span>
-      <span key={event?.version??"rest"} className="metric-label" data-sweep={event?.from} aria-hidden="true">
-       {letters.map((letter,j)=><span className="metric-letter" key={j}
-        style={event?{"--letter-step":letterSweepStep(letters.length,j,event.from)} as CSSProperties:undefined}>{letter}</span>)}
+      <span className="metric-label" aria-hidden="true">
+       {letters.map((letter,j)=><span className="metric-letter" key={j}>{letter}</span>)}
       </span>
-      {event&&<span key={"smoke-"+event.version} className={"metric-smoke "+(event.phase==="source"?"source-smoke":"hit-smoke")} aria-hidden="true">
+      {events.map(event=><span key={event.version} className={"metric-smoke "+(event.phase==="source"?"source-smoke":"hit-smoke")} aria-hidden="true">
        {Array.from({length:5},(_,k)=><i key={k} style={{"--smoke-i":k} as CSSProperties}/>)}
-      </span>}
+      </span>)}
      </span>
     </div>;
    })}

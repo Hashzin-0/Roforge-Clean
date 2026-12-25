@@ -3,7 +3,7 @@
 import type { MotionValue } from "motion/react";
 import { ElasticText } from "./vendor/godui/elastic-text/elastic-text";
 
-export function ElasticLabel({ children, heading = false, active = true, row = false }: { children: string; heading?: boolean; active?: boolean; row?: boolean }) {
+export function ElasticLabel({ children, heading = false, active = true, row = false, ambient = false }: { children: string; heading?: boolean; active?: boolean; row?: boolean; ambient?: boolean }) {
   return <>
     <span className="sr-only">{children}</span>
     <ElasticText
@@ -15,6 +15,7 @@ export function ElasticLabel({ children, heading = false, active = true, row = f
       maxWeight={heading ? 900 : 850}
       dramatic={heading}
       active={active}
+      ambient={ambient}
       startOnView={!row}
       radius={72}
       duration={row ? 1.04 : heading ? 1.3 : 1.5}

@@ -40,3 +40,29 @@ export function footerLiquidHeight(x:number, now:number, pulses:readonly FooterP
  // Only the energy from clicks saturates; the pointer follows its own Y.
  return clamp(local+110*Math.tanh(added/110),0,FOOTER_FILL_BOTTOM-FOOTER_FILL_TOP);
 }
+
+export type FooterShock = { hit:number; at:number };
+export const FOOTER_SHOCK_MS=2600;
+
+const smoothShock=(value:number)=>{
+ const t=clamp(value,0,1);
+ return t*t*t*(t*(t*6-15)+10);
+};
+
+/** The original 66d6c88 lateral shock and heat envelope, independent of the liquid field. */
+export function footerShockwave(index:number,now:number,pulses:readonly FooterShock[]){
+ let offset=0,glow=0;
+ for(const pulse of pulses){
+  const separation=index-pulse.hit;
+  const t=(now-pulse.at-Math.abs(separation)*65)/1000;
+  if(t<=0||t>=2.12)continue;
+  if(t<1.35){
+   const q=t/1.35;
+   offset+=Math.sign(separation)*23*Math.sin(Math.PI*q)**2*(1-q*.55);
+  }
+  const heat=smoothShock(t/.32)*(1-smoothShock((t-.32)/1.8));
+  glow=1-(1-glow)*(1-heat);
+ }
+ // Keep the single pulse exact; limit rare spam accumulation to the SVG's margins.
+ return {offset:clamp(offset,-46,46),glow};
+}

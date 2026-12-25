@@ -985,7 +985,7 @@ export function RoforgeVoiceAgent() {
     const timer=window.setTimeout(()=>{if(!pingRef.current&&devModeRef.current!=="max")playVoiceImpact();},1350);
     return()=>window.clearTimeout(timer);
   },[controlsOpen]);
-  return <aside className={`roforge-voice-agent ${controlsOpen?"is-open":""} ${active?"is-active":""} ${status==="standby"?"is-standby":""}`} data-status={status} aria-label="Assistente por voz Roforge">
+  return <aside className={`roforge-voice-agent ${controlsOpen?"is-open":""} ${active?"is-active":""} ${status==="standby"?"is-standby":""} ${active&&volumeOpen&&status!=="error"?"is-dock-panel-open":""}`} data-status={status} aria-label="Assistente por voz Roforge">
     <span className="roforge-voice-dock-back" aria-hidden="true"/>
     <div className="roforge-voice-dock" ref={dockRef}>
       {active&&<button type="button" className="roforge-voice-icon" aria-label={muted?"Reativar microfone":"Silenciar microfone"} aria-pressed={muted} onClick={toggleMute}>{muted?<MicOff size={18}/>:<Mic size={18}/>}</button>}

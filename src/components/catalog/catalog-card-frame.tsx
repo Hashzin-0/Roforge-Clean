@@ -1,4 +1,5 @@
 "use client";
+import {CatalogLazyArt} from "./catalog-lazy-art";
 import React from "react";
 import {useEffect,useLayoutEffect,useState,type CSSProperties,type ReactNode,type MouseEvent,type KeyboardEvent} from "react";
 import {ArrowUpRight,UserRound} from "lucide-react";
@@ -63,9 +64,9 @@ export function CatalogCardFrame({children,seals,rail,href,presentation,classNam
   {frame&&<><span className="rf-surface-depth" aria-hidden="true"/><svg className="rf-surface-outline" viewBox={`0 0 ${frame.width} ${frame.height}`} preserveAspectRatio="none" aria-hidden="true"><path d={frame.path}/></svg></>}
   {rail&&author&&<div className="rf-card-owner rf-card-owner-link">
    {profile?<><Link href={profile} onClick={e=>e.stopPropagation()} aria-label={"Perfil de "+author}>
-    <span className="rf-card-owner-avatar">{avatar?<img src={avatar} alt=""/>:initials||<UserRound size={18}/>}</span>
+    <span className="rf-card-owner-avatar">{avatar?<CatalogLazyArt src={avatar} kind="avatar" fallback={initials||<UserRound size={18}/>}/>:initials||<UserRound size={18}/>}</span>
    </Link><Link href={profile} onClick={e=>e.stopPropagation()} className="rf-card-owner-name">{author}</Link></>:
-   <><span className="rf-card-owner-avatar">{avatar?<img src={avatar} alt=""/>:initials||<UserRound size={18}/>}</span><span className="rf-card-owner-name">{author}</span></>}
+   <><span className="rf-card-owner-avatar">{avatar?<CatalogLazyArt src={avatar} kind="avatar" fallback={initials||<UserRound size={18}/>}/>:initials||<UserRound size={18}/>}</span><span className="rf-card-owner-name">{author}</span></>}
   </div>}
   {seals}
   {rail&&<aside className="rf-card-side">{rail}</aside>}
