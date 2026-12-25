@@ -3,6 +3,7 @@ import {CatalogFeedbackBeam} from "./catalog-feedback-beam";
 import {useId,useLayoutEffect,useEffect,useRef,useState,useImperativeHandle,type Ref,type CSSProperties,type MouseEvent,type ReactNode} from "react";
 import Link from "next/link";
 import {ArrowUpRight,Layers3,UserRound,Box,Braces,Bot,BookOpen} from "lucide-react";
+import {CatalogChipQueue} from "./catalog-chip-queue";
 import {CatalogSignalIcon} from "./catalog-signal-icon";
 import {ResourceSeals,ResourceSignals} from "./resource-seals";
 import {catalogPresentationTags,catalogPresentationUrl} from "./catalog-presentation";
@@ -16,8 +17,6 @@ export function CatalogShowcaseCard({item,kind,favorite,onFavorite,onOpen}:{item
  const tilt=useCardTilt(5),root=tilt.ref;
  const [geometry,setGeometry]=useState<ShowcaseGeometry>();
  const [feedback,setFeedback]=useState<{message:string;previous:string;color:string;sequence:number}|null>(null);
- const [selectedTag,setSelectedTag]=useState<string>();
- const tagPress=useRef<Animation|null>(null);
  const [slots,setSlots]=useState(1);
  const filterId="goo"+useId().replace(/[^a-zA-Z0-9]/g,"");
  const timer=useRef<ReturnType<typeof setTimeout>|undefined>(undefined),pending=useRef<ReturnType<typeof setTimeout>|undefined>(undefined);
@@ -43,7 +42,7 @@ export function CatalogShowcaseCard({item,kind,favorite,onFavorite,onOpen}:{item
   measure();const observer=new ResizeObserver(measure);[el,seal,tag,rail].forEach(n=>{if(n)observer.observe(n);});
   return()=>observer.disconnect();
  },[root,destination,tags.length]);
- useEffect(()=>()=>{clearTimeout(timer.current);clearTimeout(pending.current);tagPress.current?.cancel();},[]);
+ useEffect(()=>()=>{clearTimeout(timer.current);clearTimeout(pending.current);},[]);
  function respond(message:string,color:string){
   clearTimeout(pending.current);
   pending.current=setTimeout(()=>{
@@ -72,7 +71,7 @@ export function CatalogShowcaseCard({item,kind,favorite,onFavorite,onOpen}:{item
    </div>
    {geometry&&<svg className="rf-surface-outline rf-showcase-outline" viewBox={`0 0 ${geometry.width} ${geometry.height}`} preserveAspectRatio="none" aria-hidden="true"><path d={geometry.outline}/></svg>}
    {profileNode}
-   <div className="rf-showcase-seals" onClick={stop}><ResourceSeals slots={slots} verified={item.auditStatus==="no-static-indicators"} origin={item.origin} availability={item.availability}/></div>
+   <div className="rf-showcase-seals"><ResourceSeals interactive slots={slots} verified={item.auditStatus==="no-static-indicators"} origin={item.origin} availability={item.availability}/></div>
    <aside className="rf-showcase-rail" onClick={stop}>
     {key&&<ResourceSignals href={item.href} resourceKey={key} submissionId={item.submissionId} metrics={item.metrics}
      available={!item.availability||item.availability==="available"} namespace={kind==="assets"?"v3.5":"v3"} compact onFeedback={respond}/>}
@@ -81,18 +80,7 @@ export function CatalogShowcaseCard({item,kind,favorite,onFavorite,onOpen}:{item
    </aside>
    <h3 className="rf-showcase-title" data-card-field="title">{item.title}</h3>
    {destination&&<a className="rf-showcase-source" href={destination} target="_blank" rel="noopener noreferrer" title="Abrir rede pública ou GitHub" aria-label="Abrir rede pública ou GitHub" onClick={stop}><ArrowUpRight size={16}/></a>}
-   <div className="rf-showcase-tags" aria-label="Tags">{tags.slice(0,3).map(t=><button className="rf-showcase-tag" type="button" data-card-field="tag" key={t} title={t} aria-pressed={selectedTag===t}
-    onClick={event=>{
-     event.stopPropagation();setSelectedTag(old=>old===t?undefined:t);
-     tagPress.current?.cancel();
-     if(document.documentElement.dataset.motion==="off"||matchMedia("(prefers-reduced-motion: reduce)").matches)return;
-     const rim=event.currentTarget.querySelector<HTMLElement>(".rf-tag-strike");
-     if(rim)tagPress.current=rim.animate([
-      {clipPath:"polygon(0 0, 0 0, 0 100%, 0 100%)",opacity:1},
-      {clipPath:"polygon(0 0, 100% 0, 100% 100%, 0 100%)",opacity:1,offset:.41},
-      {clipPath:"polygon(100% 0, 100% 0, 100% 100%, 100% 100%)",opacity:.38},
-     ],{duration:525,easing:"cubic-bezier(.16,.72,.21,1)"});
-    }}><span>{t}</span><i className="rf-tag-strike" aria-hidden="true"/></button>)}{tags.length>3&&<span className="rf-showcase-tag-overflow" data-card-field="tag-overflow" data-card-value={tags.slice(3).join(", ")} title={tags.slice(3).join(", ")}>+{tags.length-3}</span>}</div>
+   <CatalogChipQueue kind="tag" capacity={3} items={tags.map(tag=>({key:tag,label:tag}))}/>
    {feedback&&<div key={feedback.sequence} className="rf-showcase-wave" aria-hidden="true"><i/><i/><i/></div>}
   </article>
   <div className={"rf-showcase-feedback"+(feedback?" active":"")}><svg width="0" height="0" aria-hidden="true" style={{position:"absolute"}}><filter id={filterId}><feGaussianBlur stdDeviation="3" result="blur"/><feColorMatrix in="blur" type="matrix" values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 18 -7" result="goo"/><feBlend in="SourceGraphic" in2="goo"/></filter></svg>

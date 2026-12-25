@@ -276,11 +276,41 @@ a.rf-showcase-owner:hover .rf-showcase-author-name{text-decoration:underline}
 }
 .rf-showcase-tags .rf-showcase-tag{position:relative;isolation:isolate;cursor:pointer;outline-offset:-2px;transition:color .18s,border-color .18s,box-shadow .25s}
 .rf-showcase-tags .rf-showcase-tag>span{display:block;position:relative;z-index:2;pointer-events:none;padding:0;border:0;border-radius:0;background:none;color:inherit;font:inherit}
-.rf-showcase-tag::before,.rf-showcase-tag .rf-tag-strike{position:absolute;inset:0;content:"";pointer-events:none;clip-path:inset(0 100% 0 0)}
+.rf-showcase-tag::before{position:absolute;inset:0;content:"";pointer-events:none;clip-path:inset(0 100% 0 0)}
 .rf-showcase-tag::before{background:linear-gradient(114deg,#955126 0,#ffd298 58%,#f9a259 59%,#7c3517 100%);opacity:.93;transition:clip-path .38s cubic-bezier(.2,.7,.23,1)}
-.rf-showcase-tag .rf-tag-strike{z-index:1;background:linear-gradient(100deg,#934623,#fff2cf 54%,#ff862f 55%,#efac66 88%);box-shadow:inset 0 0 0 1px #fce5b3}
-.rf-showcase-tags .rf-showcase-tag:is(:hover,:focus-visible,[aria-pressed=true]){color:#1e130e;border-color:#f8b575;box-shadow:inset 0 -2px #ff9d52}
-.rf-showcase-tag:is(:hover,:focus-visible,[aria-pressed=true])::before{clip-path:inset(0)}
+.rf-showcase-tags .rf-showcase-tag:is(:hover,:focus-visible){color:#1e130e;border-color:#f8b575;box-shadow:inset 0 -2px #ff9d52}
+.rf-showcase-tag:is(:hover,:focus-visible)::before{clip-path:inset(0)}
 .rf-showcase-tag:focus-visible{outline:1px solid #fff1d2}
 @media (prefers-reduced-motion:reduce){.rf-showcase-tag,.rf-showcase-tag::before{transition:none!important}}
 html[data-motion=off] :is(.rf-showcase-tag,.rf-showcase-tag::before){transition:none!important}
+
+/* The departing chip is a decorative twin fixed to the viewport, outside the clip of its card. */
+.rf-chip-departure{box-sizing:border-box;position:fixed;z-index:250;pointer-events:none;isolation:isolate}
+.rf-chip-twin{display:grid;place-items:center;inline-size:100%;block-size:100%;box-sizing:border-box;overflow:hidden;color:#ffe2b4}
+.rf-chip-twin-tag{padding:3px 5px;border:1px solid #ffb261;border-radius:6px 2px;background:linear-gradient(119deg,#2b160d,#8c4b23 52%,#321d13);white-space:nowrap}
+.rf-chip-twin-seal{border:1px solid #ffcf8b;border-radius:7px 3px;background:conic-gradient(from 112deg,#2e1b11,#b87932,#321a10,#ffd591,#31190e)}
+.rf-chip-vapor{position:absolute;left:49%;top:49%;clip-path:polygon(0 47%,36% 0,100% 26%,80% 100%,22% 82%);background:#ffe4a9;box-shadow:0 0 5px #ff9142;transform-origin:40% 70%}
+.rf-chip-vapor:nth-of-type(3n){background:#ed7e37}.rf-chip-vapor:nth-of-type(4n){background:#fff9dd}
+.rf-showcase-tags [data-chip-leaving],.rf-showcase-seals [data-chip-leaving]{opacity:0;pointer-events:none}
+.rf-showcase-tags .rf-showcase-sr,.rf-showcase-seals .rf-showcase-sr{position:absolute;width:1px;height:1px;padding:0;border:0;background:none}
+.rf-showcase-tags .rf-chip-light,.rf-showcase-seals .rf-chip-light{position:absolute;inset:0;z-index:1;pointer-events:none;clip-path:inset(0 100% 0 0);background:linear-gradient(98deg,#74361a,#fff0c7 55%,#ff8339 56%,#c15c28 88%);box-shadow:inset 0 0 0 1px #ffe3ac;border-radius:inherit}
+.rf-showcase-tags .rf-showcase-tag:focus-visible{outline-offset:-1px}
+.rf-catalog-seal-queue .rf-queue-seal{padding:0;cursor:pointer;isolation:isolate;transition:color .22s,border-color .22s,box-shadow .24s}
+.rf-queue-seal>svg{z-index:2;pointer-events:none}
+.rf-queue-seal::before{content:"";position:absolute;inset:0;pointer-events:none;border-radius:inherit;z-index:0;clip-path:polygon(0 0,0 0,0 100%,0 100%);background:linear-gradient(124deg,#672710 0,#ffc483 42%,#fff0c5 48%,#a05d2c 52%,#29170e 85%);transition:clip-path .37s cubic-bezier(.12,.66,.21,1)}
+.rf-queue-seal:is(:focus-visible,[data-disclosed=true])::before{clip-path:polygon(0 0,100% 0,100% 100%,0 100%)}
+.rf-catalog-seal-queue .rf-queue-seal:is(:focus-visible,[data-disclosed=true]){color:#301505;border-color:#ffdfa7;box-shadow:0 0 15px #f7934e91}
+.rf-showcase-seals .rf-queue-seal .rf-seal-tip{display:none;z-index:9;pointer-events:none;text-align:left;line-height:1.4;white-space:normal;opacity:1;visibility:visible;transform:none}
+.rf-showcase-seals .rf-queue-seal:is(:focus-visible,[data-disclosed=true])>.rf-seal-tip{display:block}
+.rf-showcase-seals .rf-queue-seal[data-disclosed=true]{z-index:10}
+.rf-showcase-seals .rf-seal-count:focus-visible .rf-seal-tip{display:block}
+@media(hover:hover) and (pointer:fine){
+ .rf-queue-seal:hover::before{clip-path:polygon(0 0,100% 0,100% 100%,0 100%)}
+ .rf-catalog-seal-queue .rf-queue-seal:hover{color:#301505;border-color:#ffdfa7;box-shadow:0 0 15px #f7934e91}
+ .rf-showcase-seals .rf-queue-seal:hover>.rf-seal-tip{display:block}
+}
+@media(prefers-reduced-motion:reduce){.rf-catalog-seal-queue .rf-queue-seal,.rf-queue-seal::before{transition:none!important}}
+html[data-motion=off] :is(.rf-catalog-seal-queue .rf-queue-seal,.rf-queue-seal::before){transition:none!important}
+@media(hover:none),(pointer:coarse){
+ .rf-showcase-seals .rf-queue-seal:not([data-disclosed=true]):not(:focus-visible)>.rf-seal-tip{display:none}
+}
