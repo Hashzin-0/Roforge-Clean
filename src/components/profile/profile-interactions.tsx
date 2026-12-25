@@ -26,12 +26,12 @@ function impact(strong:boolean){
 export function ProfileInteractions(){
  useEffect(()=>{
   let last=0;
-  const target=(e:Event)=>e.target instanceof Element&&!e.target.closest(".rf-showcase-card")?e.target.closest<HTMLElement>(".profile-stage button,.profile-stage a,.profile-workspace-nav button,.profile-stage input,.profile-stage select,.profile-stage summary"):null;
+  const target=(e:Event)=>e.target instanceof Element&&!e.target.closest(".rf-showcase-card")?e.target.closest<HTMLElement>(".profile-page-shell button,.profile-page-shell a,.profile-page-shell input,.profile-page-shell select,.profile-page-shell summary"):null;
   const enabled=()=>document.documentElement.dataset.motion!=="off"&&!matchMedia("(prefers-reduced-motion: reduce)").matches;
   const hover=(e:PointerEvent)=>{const el=target(e);if(!el||e.pointerType!=="mouse"||el.contains(e.relatedTarget as Node|null)||!enabled())return;
    if(Date.now()-last>160){impact(false);last=Date.now();}};
   const move=(e:PointerEvent)=>{const el=target(e);if(!el||!enabled())return;
-   const r=el.getBoundingClientRect();el.style.setProperty("--profile-x",((e.clientX-r.left)/r.width*100)+"%");el.style.setProperty("--profile-y",((e.clientY-r.top)/r.height*100)+"%");};
+   const r=el.getBoundingClientRect();if(!r.width||!r.height)return;el.style.setProperty("--profile-x",((e.clientX-r.left)/r.width*100)+"%");el.style.setProperty("--profile-y",((e.clientY-r.top)/r.height*100)+"%");};
   const down=(e:PointerEvent)=>{const el=target(e);if(!el)return;impact(true);
    if(enabled()){el.classList.remove("profile-impact");void el.offsetWidth;el.classList.add("profile-impact");}};
   const click=(e:MouseEvent)=>{if(e.detail===0&&target(e))impact(true);};

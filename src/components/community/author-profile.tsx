@@ -1,4 +1,5 @@
 "use client";
+import {ProfileFavicon} from "@/components/profile/profile-favicon";
 import {ProfileInteractions} from "@/components/profile/profile-interactions";
 import {useCallback,useEffect,useState,type FormEvent} from "react";
 import Link from "next/link";
@@ -76,7 +77,7 @@ export function AuthorProfile({username,manage=false,publicView=false}:{username
   }catch(e){setError(messageOf(e));}finally{setBusy(false);}
  }
  if(management){
-  return <section className="community-section profile-stage profile-management"><ProfileInteractions/>
+  return <section className="community-section profile-stage profile-management">
    {error&&<p role="alert" className="community-error">{error}</p>}
    {username==="me"&&payload&&!!payload.manageable_profiles?.length&&<label>Perfil administrado
     <select value={managed} onChange={e=>setManaged(e.target.value)}><option value="">Meu perfil pessoal</option>
@@ -90,7 +91,7 @@ export function AuthorProfile({username,manage=false,publicView=false}:{username
     <label>Apresentação<textarea maxLength={1600} value={bio} onChange={e=>setBio(e.target.value)}/></label>
     <label>Avatar<input type="file" accept="image/png,image/jpeg,image/webp" disabled={busy} onChange={e=>{const file=e.target.files?.[0];if(file)void uploadImage(file,"avatar");}}/></label>
     <label>Banner<input type="file" accept="image/png,image/jpeg,image/webp" disabled={busy} onChange={e=>{const file=e.target.files?.[0];if(file)void uploadImage(file,"banner");}}/></label>
-    <h3>Links públicos</h3>{links.map((item,index)=><div className="community-two" key={index}><input aria-label="Nome do link" maxLength={40} placeholder="Portfólio" value={item.label} onChange={e=>setLinks(items=>items.map((x,i)=>i===index?{...x,label:e.target.value}:x))}/><input aria-label="URL do link" type="url" placeholder="https://" value={item.url} onChange={e=>setLinks(items=>items.map((x,i)=>i===index?{...x,url:e.target.value}:x))}/><button type="button" onClick={()=>setLinks(items=>items.filter((_,i)=>i!==index))}>Remover link</button></div>)}
+    <h3>Links públicos</h3><p>O primeiro link é aberto pelo ícone nos cards do catálogo.</p>{links.map((item,index)=><div className="community-two" key={index}><input aria-label="Nome do link" maxLength={40} placeholder="Portfólio" value={item.label} onChange={e=>setLinks(items=>items.map((x,i)=>i===index?{...x,label:e.target.value}:x))}/><input aria-label="URL do link" type="url" placeholder="https://" value={item.url} onChange={e=>setLinks(items=>items.map((x,i)=>i===index?{...x,url:e.target.value}:x))}/>{index===0?<small className="profile-primary-link">Link dos cards</small>:<button type="button" onClick={()=>setLinks(items=>[items[index],...items.filter((_,i)=>i!==index)])}>Usar nos cards</button>}<button type="button" onClick={()=>setLinks(items=>items.filter((_,i)=>i!==index))}>Remover link</button></div>)}
     
     <button type="button" onClick={()=>setLinks(items=>items.length<8?[...items,{label:"",url:""}]:items)}>Adicionar link</button>
     {payload.profile.can_assign_admin&&!payload.profile.roforge_owner_only&&<><label>Admin responsável por este perfil<select value={assignedAdmin} onChange={e=>setAssignedAdmin(e.target.value)}><option value="">Somente owners</option>{payload.admin_options.map(item=><option key={item.id} value={item.id}>{item.label}</option>)}</select></label>{assignedAdmin&&<label className="admin-inline"><input type="checkbox" checked={adminCanTransfer} onChange={e=>setAdminCanTransfer(e.target.checked)}/> Permitir que este admin transfira a conta</label>}</>}
@@ -106,8 +107,8 @@ export function AuthorProfile({username,manage=false,publicView=false}:{username
  }
  const title=payload?.profile.display_name??username;
  function changeTab(next:"overview"|"publications"){setTab(next);playCatalogFeedback("next");}
- return <section className="community-section profile-stage"><ProfileInteractions/>
-  {!payload?(error?<div className="profile-state" role="alert"><strong>Perfil indisponível</strong><p>{error}</p></div>:<ProfileSkeleton part="public"/>):<>
+ return <section className="community-section profile-stage"><ProfileInteractions/><ProfileFavicon avatar={payload?.profile.avatar_url}/>
+  {!payload?(error?<div className="profile-state" role="alert"><strong>Perfil indisponível</strong><p>{error==="PROFILE_NOT_FOUND"?"Não encontramos um perfil com esse endereço.":"Não foi possível abrir o perfil agora."}</p></div>:<ProfileSkeleton part="public"/>):<>
    <header className="profile-hero profile-stream-reveal">
     <div className="profile-art" aria-hidden="true">{payload.profile.banner_url&&<Image unoptimized width={1200} height={360} alt="" src={payload.profile.banner_url}/>}</div>
     {payload.profile.id&&!payload.profile.can_manage&&<div className="profile-follow-seal"><CommunityFollow authorId={payload.profile.id}/></div>}
@@ -140,7 +141,7 @@ export function AuthorProfile({username,manage=false,publicView=false}:{username
     <label>Apresentação<textarea maxLength={1600} value={bio} onChange={e=>setBio(e.target.value)}/></label>
     <label>Avatar<input type="file" accept="image/png,image/jpeg,image/webp" disabled={busy} onChange={e=>{const file=e.target.files?.[0];if(file)void uploadImage(file,"avatar");}}/></label>
     <label>Banner<input type="file" accept="image/png,image/jpeg,image/webp" disabled={busy} onChange={e=>{const file=e.target.files?.[0];if(file)void uploadImage(file,"banner");}}/></label>
-    <h3>Links públicos</h3>{links.map((item,index)=><div className="community-two" key={index}><input aria-label="Nome do link" maxLength={40} placeholder="Portfólio" value={item.label} onChange={e=>setLinks(items=>items.map((x,i)=>i===index?{...x,label:e.target.value}:x))}/><input aria-label="URL do link" type="url" placeholder="https://" value={item.url} onChange={e=>setLinks(items=>items.map((x,i)=>i===index?{...x,url:e.target.value}:x))}/></div>)}
+    <h3>Links públicos</h3><p>O primeiro link é aberto pelo ícone nos cards do catálogo.</p>{links.map((item,index)=><div className="community-two" key={index}><input aria-label="Nome do link" maxLength={40} placeholder="Portfólio" value={item.label} onChange={e=>setLinks(items=>items.map((x,i)=>i===index?{...x,label:e.target.value}:x))}/><input aria-label="URL do link" type="url" placeholder="https://" value={item.url} onChange={e=>setLinks(items=>items.map((x,i)=>i===index?{...x,url:e.target.value}:x))}/>{index===0?<small className="profile-primary-link">Link dos cards</small>:<button type="button" onClick={()=>setLinks(items=>[items[index],...items.filter((_,i)=>i!==index)])}>Usar nos cards</button>}</div>)}
     <button type="button" onClick={()=>setLinks(items=>items.length<8?[...items,{label:"",url:""}]:items)}>Adicionar link</button>
     {payload.profile.can_assign_admin&&!payload.profile.roforge_owner_only&&<><label>Admin responsável por este perfil<select value={assignedAdmin} onChange={e=>setAssignedAdmin(e.target.value)}><option value="">Somente owners</option>{payload.admin_options.map(item=><option key={item.id} value={item.id}>{item.label}</option>)}</select></label>{assignedAdmin&&<label className="admin-inline"><input type="checkbox" checked={adminCanTransfer} onChange={e=>setAdminCanTransfer(e.target.checked)}/> Permitir que este admin transfira a conta</label>}</>}
     {payload.profile.institutional&&!payload.profile.roforge_owner_only&&payload.profile.can_transfer&&<label>Transferir para o Gmail confirmado do autor<input type="email" autoComplete="email" placeholder="autor@gmail.com" value={transferEmail} onChange={e=>setTransferEmail(e.target.value)}/><small>A transferência só é concluída quando esse Gmail pertence a uma conta confirmada que já entrou no Roforge ao menos uma vez.</small></label>}

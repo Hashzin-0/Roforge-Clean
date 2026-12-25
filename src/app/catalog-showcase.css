@@ -260,3 +260,9 @@ a.rf-showcase-owner:hover .rf-showcase-author-name{text-decoration:underline}
 @media(prefers-reduced-motion:reduce){.rf-signal-glyph .rf-signal-energy,.rf-signal-glyph .rf-signal-original,.rf-signal-energy path{animation:none!important}.rf-signal-glyph .rf-signal-energy{display:none}}
 [data-motion="off"] :is(.rf-signal-original,.rf-signal-energy,.rf-signal-energy path){animation:none!important}
 [data-motion="off"] .rf-signal-energy{display:none}
+
+/* Only actual author targets consume clicks; gaps stay part of the resource card. */
+.rf-showcase-owner{pointer-events:none}
+.rf-showcase-owner>a{pointer-events:auto;display:inline-flex;min-width:0;color:inherit;text-decoration:none}
+.rf-showcase-owner>a:first-child{flex:none}
+.rf-showcase-owner>a:is(:hover,:focus-visible) .rf-showcase-author-name{text-decoration:underline;text-decoration-color:#ffa266;text-underline-offset:3px}

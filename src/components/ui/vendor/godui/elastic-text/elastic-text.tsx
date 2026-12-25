@@ -36,7 +36,7 @@ export type ElasticTextProps = React.HTMLAttributes<HTMLSpanElement> & {
   autoSpotlight?: MotionValue<number>;
   /** Optional activation gate for compound controls, such as a card hover. */
   active?: boolean;
-  /** Add visible stretch and rebound to the moving weight emphasis. */
+  /** Widen the original moving font-weight spotlight, without moving glyphs. */
   dramatic?: boolean;
   /** Pointer influence radius in px (`hover` mode). */
   radius?: number;
@@ -101,13 +101,8 @@ function Segment({
   });
 
   const rawWeight = mode === "hover" ? hoverWeight : autoWeight;
-  const sprungWeight = useSpring(rawWeight, dramatic ? { stiffness: 230, damping: 14, mass: .8 } : SPRING);
+  const sprungWeight = useSpring(rawWeight, dramatic ? { stiffness: 166, damping: 16, mass: 1 } : SPRING);
   const weight = synchronized ? rawWeight : sprungWeight;
-  const amount = useTransform(weight, value => clamp((value - minWeight) / Math.max(1, maxWeight - minWeight), -.12, 1.17));
-  const scaleY = useTransform(amount, n => 1 + .48*n);
-  const scaleX = useTransform(amount, n => 1 - .11*n);
-  const y = useTransform(amount, n => `${-16*n}%`);
-  const rotate = useTransform(amount, n => (index%2===0 ? -1 : 1) * 5*n);
 
   if (reducedMotion) {
     return (
@@ -125,7 +120,7 @@ function Segment({
     <motion.span
       className={SEGMENT_CLASS}
       data-elastic-segment=""
-      style={{ "--et-wght": weight, ...(dramatic && { "--et-y": y, "--et-x-scale": scaleX, "--et-y-scale": scaleY, "--et-rotate": rotate }) } as React.CSSProperties}
+      style={{ "--et-wght": weight } as React.CSSProperties}
       aria-hidden={segment.trim() === "" ? true : undefined}
     >
       {segment}
@@ -273,8 +268,8 @@ const ElasticText = React.forwardRef<HTMLSpanElement, ElasticTextProps>(
         if (mode !== "hover") {
           return;
         }
-        pointerX.set(event.clientX);
         updateCenters();
+        pointerX.set(event.clientX);
       },
       [mode, pointerX, updateCenters],
     );

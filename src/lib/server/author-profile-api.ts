@@ -1,5 +1,7 @@
 import {isVerifiedProfile} from "@/lib/profile-verification";
-import {NextRequest} from "next/server";
+import {NextRequest,NextResponse} from "next/server";
+import {catalogAuthorSlug,defaultGitHub,githubDestination,preferredCatalogSocial,slugifyAuthor} from "@/lib/catalog-author-links";
+export {slugifyAuthor} from "@/lib/catalog-author-links";
 import {invalidatePublicProfile} from "@/lib/server/catalog-cache-invalidation";
 import {z} from "zod";
 import {getCatalogIndex} from "@/lib/catalog";
@@ -13,7 +15,6 @@ import type {SupabaseClient} from "@supabase/supabase-js";
 
 type DB=SupabaseClient;
 type CatalogRecord={tags?:string[];authorUrl?:string;sourceUrl?:string;previewUrl?:string;category?:string;availability?:"available"|"development"|"soon";kind:string;slug:string;title:string;description:string;author:string;origin?:string;categories?:string[]};
-export const slugifyAuthor=(value:string)=>value.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLocaleLowerCase("en-US").trim().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");
 const linkSchema=z.object({label:z.string().trim().min(1).max(40),url:z.string().url().refine(v=>v.startsWith("https://"))}).strict();
 const managerInput=z.object({
  display_name:z.string().trim().min(1).max(120).optional(),
@@ -57,7 +58,24 @@ async function findStaticAuthor(slug:string){
  const entries=await staticEntries();
  return {entries,author:entries.find(item=>slugifyAuthor(item.author)===slug)?.author??null};
 }
+/** Only public links are read. Never accept an arbitrary fallback redirect. */
+async function handleCatalogAuthorLink(req:NextRequest,requested:string){
+ const slug=catalogAuthorSlug(requested);
+ const fallback=githubDestination(req.nextUrl.searchParams.get("fallback"))??defaultGitHub;
+ const redirect=(url:string)=>NextResponse.redirect(url,{status:302,headers:{"Cache-Control":"private, no-store","Referrer-Policy":"no-referrer"}});
+ const db=adminClient();
+ if(!db||!slug)return redirect(fallback);
+ try {
+  const [institution,account]=await Promise.all([
+   db.from("institutional_author_profiles").select("links").eq("slug",slug).abortSignal(AbortSignal.timeout(3500)).maybeSingle(),
+   db.from("profiles").select("links").eq("username",slug).abortSignal(AbortSignal.timeout(3500)).maybeSingle(),
+  ]);
+  return redirect(preferredCatalogSocial(institution.data?.links??account.data?.links)??fallback);
+ }catch{return redirect(fallback);}
+}
+
 export async function handleAuthorProfile(req:NextRequest,requested:string){
+ if(req.nextUrl.searchParams.get("section")==="catalog-link")return handleCatalogAuthorLink(req,requested);
  const db=adminClient();
  if(!db)return denied("SERVICE_UNAVAILABLE",503);
  const section=req.nextUrl.searchParams.get("section");

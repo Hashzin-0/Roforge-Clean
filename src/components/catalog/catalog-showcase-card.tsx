@@ -9,6 +9,7 @@ import {catalogPresentationTags,catalogPresentationUrl} from "./catalog-presenta
 import {showcaseContour,type ShowcaseGeometry} from "./showcase-contour";
 import {useCardTilt} from "./use-card-tilt";
 import {playCatalogFeedback} from "./catalog-feedback";
+import {catalogAuthorLinks} from "@/lib/catalog-author-links";
 import type {ShelfPreview} from "@/lib/catalog-shelf-pagination";
 
 export function CatalogShowcaseCard({item,kind,favorite,onFavorite,onOpen}:{item:ShelfPreview;kind:string;favorite:boolean;onFavorite:()=>void;onOpen:(e:MouseEvent<HTMLElement>)=>void}){
@@ -20,9 +21,8 @@ export function CatalogShowcaseCard({item,kind,favorite,onFavorite,onOpen}:{item
  const timer=useRef<ReturnType<typeof setTimeout>|undefined>(undefined),pending=useRef<ReturnType<typeof setTimeout>|undefined>(undefined);
  const sequence=useRef(0);
  const tags=catalogPresentationTags(item.displayTags??item.tags??[]);
- const artwork=catalogPresentationUrl(item.previewUrl),avatar=catalogPresentationUrl(item.avatarUrl),profile=catalogPresentationUrl(item.authorUrl);
- const source=catalogPresentationUrl(item.sourceUrl);
- const github=source&&/^https:\/\/github\.com\//i.test(source)?source:undefined;
+ const artwork=catalogPresentationUrl(item.previewUrl),avatar=catalogPresentationUrl(item.avatarUrl);
+ const {profile,destination}=catalogAuthorLinks(item.author,item.authorUrl,item.sourceUrl);
  const key=item.resourceKey??(item.submissionId?"community:"+item.submissionId:undefined);
  const author=item.author??"Autor não informado";
  const initials=author.split(/\s+/).slice(0,2).map(s=>s[0]?.toUpperCase()).join("");
@@ -40,7 +40,7 @@ export function CatalogShowcaseCard({item,kind,favorite,onFavorite,onOpen}:{item
   };
   measure();const observer=new ResizeObserver(measure);[el,seal,tag,rail].forEach(n=>{if(n)observer.observe(n);});
   return()=>observer.disconnect();
- },[root,github,tags.length]);
+ },[root,destination,tags.length]);
  useEffect(()=>()=>{clearTimeout(timer.current);clearTimeout(pending.current);},[]);
  function respond(message:string,color:string){
   clearTimeout(pending.current);
@@ -56,9 +56,9 @@ export function CatalogShowcaseCard({item,kind,favorite,onFavorite,onOpen}:{item
  }
  const style=geometry?{"--showcase-outline":`path("${geometry.outline}")`,"--card-contour":`path("${geometry.outline}")`,"--showcase-art":`path("${geometry.art}")`,"--tag-cut":geometry.tagCut+"px"} as CSSProperties:undefined;
  const avatarNode=<span className="rf-showcase-avatar">{avatar?<img src={avatar} alt=""/>:initials||<UserRound size={20}/>}</span>;
- const owner=<>{avatarNode}<span className="rf-showcase-author-name">{author}</span></>;
- const profileNode=profile?(profile.startsWith("/")?<Link href={profile} className="rf-showcase-owner">{owner}</Link>:<a href={profile} className="rf-showcase-owner" target="_blank" rel="noopener noreferrer">{owner}</a>):<span className="rf-showcase-owner">{owner}</span>;
  const stop=(e:MouseEvent)=>e.stopPropagation();
+ const nameNode=<span className="rf-showcase-author-name">{author}</span>;
+ const profileNode=<div className="rf-showcase-owner">{profile?<><Link href={profile} onClick={stop} aria-label={"Perfil de "+author}>{avatarNode}</Link><Link href={profile} onClick={stop}>{nameNode}</Link></>:<>{avatarNode}{nameNode}</>}</div>;
  return <div className="rf-showcase-wrap" style={{"--rf-feedback-color":feedback?.color??"#ff9a4d"} as CSSProperties}>
   <article ref={root} className="rf-showcase-card" style={style} tabIndex={0} data-cinema-card="" data-cinema-href={item.href}
    onClick={onOpen} onKeyDown={e=>{if(e.target===e.currentTarget&&(e.key==="Enter"||e.key===" ")){e.preventDefault();e.currentTarget.click();}}}
@@ -69,7 +69,7 @@ export function CatalogShowcaseCard({item,kind,favorite,onFavorite,onOpen}:{item
     <span className="rf-showcase-shade"/>
    </div>
    {geometry&&<svg className="rf-surface-outline rf-showcase-outline" viewBox={`0 0 ${geometry.width} ${geometry.height}`} preserveAspectRatio="none" aria-hidden="true"><path d={geometry.outline}/></svg>}
-   <div onClick={stop}>{profileNode}</div>
+   {profileNode}
    <div className="rf-showcase-seals" onClick={stop}><ResourceSeals slots={slots} verified={item.auditStatus==="no-static-indicators"} origin={item.origin} availability={item.availability}/></div>
    <aside className="rf-showcase-rail" onClick={stop}>
     {key&&<ResourceSignals href={item.href} resourceKey={key} submissionId={item.submissionId} metrics={item.metrics}
@@ -78,7 +78,7 @@ export function CatalogShowcaseCard({item,kind,favorite,onFavorite,onOpen}:{item
      onClick={()=>{onFavorite();playCatalogFeedback("hype");respond(favorite?"Favorito removido":"Favorito salvo neste dispositivo","#f5d47b");}}><CatalogSignalIcon signal="favorite" size={15} filled={favorite}/></button>
    </aside>
    <h3 className="rf-showcase-title">{item.title}</h3>
-   {github&&<a className="rf-showcase-source" href={github} target="_blank" rel="noopener noreferrer" title="Abrir caminho no GitHub" aria-label="Abrir caminho no GitHub" onClick={stop}><ArrowUpRight size={16}/></a>}
+   {destination&&<a className="rf-showcase-source" href={destination} target="_blank" rel="noopener noreferrer" title="Abrir rede pública ou GitHub" aria-label="Abrir rede pública ou GitHub" onClick={stop}><ArrowUpRight size={16}/></a>}
    <div className="rf-showcase-tags" aria-label="Tags">{tags.slice(0,3).map(t=><span key={t}>{t}</span>)}{tags.length>3&&<span title={tags.slice(3).join(", ")}>+{tags.length-3}</span>}</div>
    {feedback&&<div key={feedback.sequence} className="rf-showcase-wave" aria-hidden="true"><i/><i/><i/></div>}
   </article>
