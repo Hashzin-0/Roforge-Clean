@@ -34,6 +34,10 @@ export type ElasticTextProps = React.HTMLAttributes<HTMLSpanElement> & {
   startOnView?: boolean;
   /** Optional position supplied by a companion effect instead of the auto clock. */
   autoSpotlight?: MotionValue<number>;
+  /** Optional activation gate for compound controls, such as a card hover. */
+  active?: boolean;
+  /** Add visible stretch and rebound to the moving weight emphasis. */
+  dramatic?: boolean;
   /** Pointer influence radius in px (`hover` mode). */
   radius?: number;
 };
@@ -56,6 +60,7 @@ type SegmentProps = {
   maxWeight: number;
   reducedMotion: boolean;
   synchronized: boolean;
+  dramatic: boolean;
   mode: ElasticTextMode;
   spotlight: ReturnType<typeof useMotionValue<number>>;
   pointerX: ReturnType<typeof useMotionValue<number>>;
@@ -71,6 +76,7 @@ function Segment({
   maxWeight,
   reducedMotion,
   synchronized,
+  dramatic,
   mode,
   spotlight,
   pointerX,
@@ -80,7 +86,7 @@ function Segment({
 }: SegmentProps) {
   const autoWeight = useTransform(spotlight, (position) => {
     const distance = Math.abs(index - position);
-    const influence = clamp(1 - distance / AUTO_SPREAD, 0, 1);
+    const influence = clamp(1 - distance / (dramatic ? 3.15 : AUTO_SPREAD), 0, 1);
     return lerp(minWeight, maxWeight, influence);
   });
 
@@ -95,8 +101,13 @@ function Segment({
   });
 
   const rawWeight = mode === "hover" ? hoverWeight : autoWeight;
-  const sprungWeight = useSpring(rawWeight, SPRING);
+  const sprungWeight = useSpring(rawWeight, dramatic ? { stiffness: 230, damping: 14, mass: .8 } : SPRING);
   const weight = synchronized ? rawWeight : sprungWeight;
+  const amount = useTransform(weight, value => clamp((value - minWeight) / Math.max(1, maxWeight - minWeight), -.12, 1.17));
+  const scaleY = useTransform(amount, n => 1 + .48*n);
+  const scaleX = useTransform(amount, n => 1 - .11*n);
+  const y = useTransform(amount, n => `${-16*n}%`);
+  const rotate = useTransform(amount, n => (index%2===0 ? -1 : 1) * 5*n);
 
   if (reducedMotion) {
     return (
@@ -114,7 +125,7 @@ function Segment({
     <motion.span
       className={SEGMENT_CLASS}
       data-elastic-segment=""
-      style={{ "--et-wght": weight } as React.CSSProperties}
+      style={{ "--et-wght": weight, ...(dramatic && { "--et-y": y, "--et-x-scale": scaleX, "--et-y-scale": scaleY, "--et-rotate": rotate }) } as React.CSSProperties}
       aria-hidden={segment.trim() === "" ? true : undefined}
     >
       {segment}
@@ -134,6 +145,8 @@ const ElasticText = React.forwardRef<HTMLSpanElement, ElasticTextProps>(
       loop = true,
       startOnView = true,
       autoSpotlight,
+      active = true,
+      dramatic = false,
       radius = 120,
       ...props
     },
@@ -162,7 +175,7 @@ const ElasticText = React.forwardRef<HTMLSpanElement, ElasticTextProps>(
     // Start off the left edge so the first paint is uniform normal weight — at
     // position 0 the leading character would render at max weight (a "big P"
     // flash) before the sweep effect runs.
-    const spotlight = useMotionValue(-AUTO_SPREAD);
+    const spotlight = useMotionValue(dramatic ? -3.15 : -AUTO_SPREAD);
     const pointerX = useMotionValue(0);
     const pointerActive = useMotionValue(0);
     const centersRef = React.useRef<number[]>([]);
@@ -174,13 +187,15 @@ const ElasticText = React.forwardRef<HTMLSpanElement, ElasticTextProps>(
     // Auto mode: sweep the spotlight across the characters. When `startOnView`
     // is set, hold off until the text scrolls into view via IntersectionObserver.
     React.useEffect(() => {
-      if (reducedMotion || autoSpotlight || mode !== "auto" || !segments) {
+      if (!active && !autoSpotlight) spotlight.set(dramatic ? -3.15 : -AUTO_SPREAD);
+      if (reducedMotion || !active || autoSpotlight || mode !== "auto" || !segments) {
         return;
       }
       const last = Math.max(segments.length - 1, 1);
       // Rest off the left edge so every character sits at normal weight until
       // the sweep actually starts (no leading-character flash while waiting).
-      spotlight.set(-AUTO_SPREAD);
+      const padding = dramatic ? 3.15 : AUTO_SPREAD;
+      spotlight.set(-padding);
 
       const start = () =>
         loop
@@ -194,7 +209,7 @@ const ElasticText = React.forwardRef<HTMLSpanElement, ElasticTextProps>(
           : // Once: a single pass that starts and ends off the text (padded by
             // AUTO_SPREAD on both sides) so the weight settles back to normal
             // everywhere instead of leaving the leading characters emphasized.
-            animate(spotlight, [-AUTO_SPREAD, last + AUTO_SPREAD], {
+            animate(spotlight, [-padding, last + padding], {
               duration,
               ease: "easeInOut",
             });
@@ -227,7 +242,7 @@ const ElasticText = React.forwardRef<HTMLSpanElement, ElasticTextProps>(
         observer.disconnect();
         controls?.stop();
       };
-    }, [autoSpotlight, duration, loop, mode, reducedMotion, segments, spotlight, startOnView]);
+    }, [active, autoSpotlight, dramatic, duration, loop, mode, reducedMotion, segments, spotlight, startOnView]);
 
     const updateCenters = React.useCallback(() => {
       const container = containerRef.current;
@@ -305,6 +320,7 @@ const ElasticText = React.forwardRef<HTMLSpanElement, ElasticTextProps>(
             maxWeight={maxWeight}
             reducedMotion={reducedMotion}
             synchronized={mode === "auto" && !!autoSpotlight}
+            dramatic={dramatic}
             mode={mode}
             spotlight={autoSpotlight ?? spotlight}
             pointerX={pointerX}

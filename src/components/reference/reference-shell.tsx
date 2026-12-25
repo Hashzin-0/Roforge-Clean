@@ -59,9 +59,9 @@ export function ReferenceShell({variant,children}:{variant:"home"|"catalog";chil
  </div>;
 }
 
-export function ReferenceNav({variant,detail=false}:{variant:"home"|"catalog";detail?:boolean}){
+export function ReferenceNav({variant,detail=false,catalogActive=variant==="catalog"}:{variant:"home"|"catalog";detail?:boolean;catalogActive?:boolean}){
  return <nav aria-label="Navegação principal"><Link href="/" aria-label="Roforge"><b>ROFORGE</b></Link><div>
-   <Link href="/catalogo" className={variant==="catalog"?"on":undefined}>{variant==="catalog"||detail?"Catálogo":"Biblioteca"}</Link>
+   <Link href="/catalogo" className={catalogActive?"on":undefined} aria-current={catalogActive?"page":undefined}>{variant==="catalog"||detail?"Catálogo":"Biblioteca"}</Link>
    <GoogleAuthControl inline={detail}/>
    <Link href={variant==="home"?"/#estudio":"/engines?tab=interfaces"}>Editor ao vivo</Link>
   </div></nav>;

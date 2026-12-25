@@ -1,11 +1,13 @@
 "use client";
 import Link from "next/link";
-import {useEffect,useId,useRef,type CSSProperties,type ReactNode} from "react";
+import {useEffect,useId,useRef,useState,type CSSProperties,type ReactNode} from "react";
+import {ElasticLabel} from "@/components/ui/elastic-label";
 import {referenceFeedback,referenceMotion} from "@/lib/reference-feedback";
-export function ReferenceResourceRow({href,index,children}:{href:string;index:number;children:ReactNode}){
+export function ReferenceResourceRow({href,index,title,description,children}:{href:string;index:number;title:string;description:string;children:ReactNode}){
  const id="goo-"+useId().replace(/[^a-zA-Z0-9_-]/g,"");
  const row=useRef<HTMLAnchorElement>(null),wave=useRef<SVGPathElement>(null),ink=useRef<SVGPathElement>(null),bubbles=useRef<HTMLDivElement>(null);
  const state=useRef({level:0,target:0,focus:.5,phase:0,frame:0,last:0,spawn:0,timer:0,nav:false,touch:false,particles:new Set<Animation>()});
+ const [engaged,setEngaged]=useState(false);
  const color=["#ff6a1f","#ffc15a","#8fb8c9"][index%3];
  useEffect(()=>()=>{const s=state.current;cancelAnimationFrame(s.frame);clearTimeout(s.timer);s.particles.forEach(a=>a.cancel());},[]);
  function surface(u:number){
@@ -42,6 +44,7 @@ export function ReferenceResourceRow({href,index,children}:{href:string;index:nu
  function set(target:number,x?:number){
   const s=state.current;s.target=target;if(x!==undefined)s.focus=x;
   row.current?.classList.toggle("engaged",target>0);
+  setEngaged(target>0);
   if(!s.frame)s.frame=requestAnimationFrame(draw);
  }
  function position(x:number){const b=row.current!.getBoundingClientRect();return Math.max(0,Math.min(1,(x-b.left)/b.width));}
@@ -49,6 +52,14 @@ export function ReferenceResourceRow({href,index,children}:{href:string;index:nu
   const s=state.current;if(!s.touch)return;s.touch=false;clearTimeout(s.timer);
   s.timer=window.setTimeout(()=>{if(!s.nav)set(0);},1100);
  }
+ const content=<>
+  <small className="resource-index">0{index+1}</small>
+  <div className="resource-copy">
+   <h3 className="resource-title"><span className="resource-title-base">{title}</span><span className="resource-title-brush" aria-hidden="true">{title}</span></h3>
+   <p><ElasticLabel heading row active={engaged}>{description}</ElasticLabel></p>
+  </div>
+  {children}
+ </>;
  return <Link ref={row} href={href} className="row resource-row" style={{"--resource-color":color} as CSSProperties}
   onPointerEnter={e=>{if(e.pointerType==="mouse"&&matchMedia("(hover:hover)").matches)set(1,position(e.clientX));}}
   onPointerMove={e=>{if((e.pointerType==="mouse"&&matchMedia("(hover:hover)").matches)||state.current.touch)set(1,position(e.clientX));}}
@@ -56,7 +67,7 @@ export function ReferenceResourceRow({href,index,children}:{href:string;index:nu
   onPointerDown={e=>{const s=state.current;clearTimeout(s.timer);s.touch=e.pointerType!=="mouse";set(1,position(e.clientX));referenceFeedback("select");}}
   onPointerUp={release} onPointerCancel={release}
   onContextMenu={e=>{if(!matchMedia("(hover:hover)").matches)e.preventDefault();}}
-  onFocus={e=>{if(e.currentTarget.matches(":focus-visible")&&matchMedia("(hover:hover)").matches)set(1);}}
+  onFocus={e=>{if(e.currentTarget.matches(":focus-visible"))set(1);}}
   onBlur={()=>{if(!state.current.nav&&!state.current.touch)set(0);}}
   onClick={e=>{
    const el=e.currentTarget,s=state.current;
@@ -68,7 +79,7 @@ export function ReferenceResourceRow({href,index,children}:{href:string;index:nu
   <span className="resource-fill" aria-hidden="true"><svg viewBox="0 0 1000 100" preserveAspectRatio="none"><path ref={wave}/></svg></span>
   <svg width="0" height="0" className="goo-defs" aria-hidden="true"><defs><clipPath id={id+"-ink"} clipPathUnits="objectBoundingBox"><path ref={ink}/></clipPath><filter id={id} x="-30%" y="-100%" width="160%" height="300%"><feGaussianBlur stdDeviation="3"/><feColorMatrix values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 18 -7"/></filter></defs></svg>
   <div ref={bubbles} className="liquid-bubbles" style={{filter:`url(#${id})`}} aria-hidden="true"/>
-  {children}
-  <div className="resource-ink" aria-hidden="true" style={{clipPath:`url(#${id}-ink)`}}>{children}</div>
+  {content}
+  <div className="resource-ink" aria-hidden="true" style={{clipPath:`url(#${id}-ink)`}}>{content}</div>
  </Link>;
 }
