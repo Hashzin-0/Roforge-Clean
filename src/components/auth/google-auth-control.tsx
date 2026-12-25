@@ -1,13 +1,17 @@
 "use client";
 import Link from "next/link";
-import {useState} from "react";
+import {useId,useState} from "react";
 import {LogIn,LogOut,UserRound,Heart,ShieldCheck,LockKeyhole,Settings,ChevronDown} from "lucide-react";
 import {supabaseBrowser} from "@/lib/supabase/client";
 import {useAuthUser} from "@/lib/supabase/use-auth";
 import {AdminHeaderLink} from "@/components/admin/admin-header-link";
 
+// Original 200/60 px avatar composition, reduced proportionally for the header.
+const avatarCutout="M100 0A100 100 0 0 1 200 100V130H130V200H100A100 100 0 0 1 100 0Z";
+
 export function GoogleAuthControl({inline=false}:{inline?:boolean}){
  const {user,loading}=useAuthUser();
+ const photoClipId=useId();
  const [busy,setBusy]=useState(false),[error,setError]=useState<string|null>(null);
  async function signIn(){
   setBusy(true);setError(null);
@@ -28,12 +32,15 @@ export function GoogleAuthControl({inline=false}:{inline?:boolean}){
   {loading?<span className="roforge-account-loading" aria-live="polite">Conta…</span>:user?
    <details className="roforge-profile-menu">
     <summary aria-label="Abrir perfil e configurações" title={fullName||user.email||"Minha conta"}><span className="roforge-account-avatar roforge-header-avatar" aria-hidden="true">
-     <span className="roforge-header-avatar-main" style={avatar?{backgroundImage:"url("+JSON.stringify(avatar)+")"}:undefined}>{!avatar&&<UserRound size={18}/>}</span>
      <svg className="roforge-header-avatar-frame" viewBox="0 0 200 200" fill="none" focusable="false">
-      <path d="M3 3H197V127H127V197H3Z M10 10H190V120H120V190H10Z" stroke="#cbd5e1" strokeWidth=".65" vectorEffect="non-scaling-stroke"/>
-      <path d="M17 17H183V113H113V183H17Z" stroke="#94a3b8" strokeWidth=".55" strokeDasharray="7 7" vectorEffect="non-scaling-stroke"/>
+      <defs><clipPath id={photoClipId}><path d={avatarCutout}/></clipPath></defs>
+      <path d={avatarCutout} fill="#2a313a"/>
+      {avatar?<image width="200" height="200" href={avatar} preserveAspectRatio="xMidYMid slice" clipPath={`url(#${photoClipId})`}/>:<UserRound x={47} y={47} size={92} color="#cbd5e1" strokeWidth={1.6}/>}
+      <path d={avatarCutout} stroke="#cbd5e1" strokeWidth=".7" vectorEffect="non-scaling-stroke"/>
+      <path d="M100 4A96 96 0 0 1 196 100V126H126V196H100A96 96 0 0 1 100 4Z" stroke="#cbd5e1" strokeWidth=".55" vectorEffect="non-scaling-stroke"/>
+      <path d="M100 9A91 91 0 0 1 191 100V121H121V191H100A91 91 0 0 1 100 9Z" stroke="#94a3b8" strokeWidth=".65" strokeDasharray="6 5" vectorEffect="non-scaling-stroke"/>
+      <path className="roforge-header-avatar-inset" d="M148 140H195Q200 140 200 145C200 175.4 175.4 200 145 200H140V148Z" fill="#2a313a" stroke="#cbd5e1" strokeWidth=".85" strokeDasharray="8 6" vectorEffect="non-scaling-stroke"/>
      </svg>
-     <span className="roforge-header-avatar-inset"/>
     </span><span className="roforge-profile-name">{fullName||"Perfil"}</span><ChevronDown size={14} className="roforge-profile-chevron"/></summary>
     <div className="roforge-profile-popover">
      <div className="roforge-profile-identity"><strong>{fullName||"Minha conta"}</strong><small>{user.email}</small></div>

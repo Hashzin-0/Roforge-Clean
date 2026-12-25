@@ -12,3 +12,9 @@ A ficha mantém seu código de produção e os efeitos cinematográficos já pre
 As duas rotas de perfil passam a carregar a folha de cards do catálogo e usar a moldura, largura, margens e foco visual da prévia. O perfil público volta a ser envolvido em `profile-workspace`. A navegação/conta, autenticação e requisições da aplicação continuam reais: a entrada de demonstração, os dados de exemplo, os mocks e os bundles do Site não foram copiados para produção.
 
 O tema escuro continua default; o claro é uma variação explícita e persistente. A corda é o FeralUI PullCord original adaptado com menor comprimento; a instalação documentada é diferente do alias não confirmado `npx godui add feraui-pull-cord`. Elastic Text é do GodUI Lab e foi integrado sem sobrepor o tema global por meio do instalador.
+
+### Correção pela versão publicada (25/12)
+
+- **Ficha de Skill:** o trecho de CSS da rota foi extraído diretamente da folha publicada pelo Sites v10 (objetos a partir de `.skill-detail-page`), não refeito a partir das regras da PR. O painel adicional de sincronização fica depois das recomendações, fora do fluxo original de hero → abas → relacionados.
+- **Perfil:** transferidos o cabeçalho e o contêiner principal do `index.html` publicado pelo Sites v6. As folhas `globals.css`, `cinema.css`, `catalog-showcase.css`, `community.css` e `profile-cinema.css` já eram idênticas byte a byte às do Site. Navegação e dados vêm da aplicação real, não do bundle de demonstração. O seletor do cabeçalho alterna área pessoal e perfil; o widget Discord continua disponível em Segurança. Permanecem os links legais, a autenticação, o tema e a verificação.
+- **Avatar do cabeçalho:** o contorno de 200 unidades conserva os cantos exteriores curvos e o recorte de 70 × 70, com a segunda peça de 60 × 60 no encaixe. Radii aplicados ao contorno escalável; não se passou a lista inválida de cinco valores de `corner-shape` diretamente ao CSS. O selo do perfil continua independente.

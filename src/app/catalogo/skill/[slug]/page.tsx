@@ -88,9 +88,9 @@ export default async function SkillDetail({params}:Props){
    </div>
    <SkillDetailActions slug={slug} title={item.title}/>
   </section>
-  {available&&item.origin==="own"&&item.files?.some(file=>file.path==="SKILL.md"&&file.downloadable&&file.size<=512000)&&<ResourceSyncPanel kind="skill" slug={slug}/>}
   <SkillDetailTabs tabs={tabs} layout="sidebar"/>
   <SkillDetailRecommendations related={relatedSkills(item,index)} resourceKey={resourceKey}/>
+  {available&&item.origin==="own"&&item.files?.some(file=>file.path==="SKILL.md"&&file.downloadable&&file.size<=512000)&&<ResourceSyncPanel kind="skill" slug={slug}/>}
 
 
  </div></main>;

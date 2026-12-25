@@ -23,7 +23,7 @@ async function request(path:string,method="GET",body?:Record<string,unknown>){
  if(!response.ok)throw new Error(String(value.error??"Falha ao acessar perfil"));
  return value;
 }
-export function AuthorProfile({username,manage=false}:{username:string;manage?:boolean}){
+export function AuthorProfile({username,manage=false,publicView=false}:{username:string;manage?:boolean;publicView?:boolean}){
  const {user}=useAuthUser();
  const [managed,setManaged]=useState("");
  const [tab,setTab]=useState<"overview"|"publications">("overview");
@@ -60,7 +60,7 @@ export function AuthorProfile({username,manage=false}:{username:string;manage?:b
    await request(path,"PATCH",body);setTransferEmail("");await refresh();
   }catch(e){setError(messageOf(e));}finally{setBusy(false);}
  }
- if(username==="me"||manage){
+ if((username==="me"&&!publicView)||manage){
   return <section className="community-section profile-stage profile-management"><ProfileInteractions/>
    {error&&<p role="alert" className="community-error">{error}</p>}
    {username==="me"&&payload&&!!payload.manageable_profiles?.length&&<label>Perfil administrado
@@ -110,7 +110,7 @@ export function AuthorProfile({username,manage=false}:{username:string;manage?:b
      <button type="button" aria-pressed={tab==="overview"} onClick={()=>changeTab("overview")}><Compass size={17}/> Visão geral</button>
      <button type="button" aria-pressed={tab==="publications"} onClick={()=>changeTab("publications")}><Layers3 size={17}/> Publicações <span>{payload.publications.length}</span></button>
     </nav>
-    {username==="me"&&<Link className="profile-public-link" href={"/perfil/"+encodeURIComponent(payload.profile.username)}>Ver perfil público</Link>}
+    {username==="me"&&!publicView&&<Link className="profile-public-link" href={"/perfil/"+encodeURIComponent(payload.profile.username)}>Ver perfil público</Link>}
    </div>
    <div className="profile-panel" key={tab}>
     {tab==="overview"&&<>
