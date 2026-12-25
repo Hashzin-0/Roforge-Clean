@@ -13,7 +13,7 @@
 2. `POST /api/v1/voice/live-token` valida Origin, Bearer Supabase, disponibilidade da chave de servidor e emite um token temporário com `POST https://generativelanguage.googleapis.com/v1beta/auth_tokens`. `GEMINI_API_KEY` é obrigatória e **não** recebe prefixo público.
 3. O cliente abre WebSocket direto no endpoint BidiGenerateContentConstrained com token temporário. Não existe proxy de áudio serverless nem nova função física; é uma rota do dispatcher único.
 4. AudioWorklet converte PCM do microfone para mono PCM16/16 kHz; saída PCM16/24 kHz é agendada no Web Audio, com interrupção de reprodução quando necessário.
-5. A UI contém somente robô, animações de estado, botão de mute na sessão e informações de acessibilidade; não exibe digitação, painel ou transcrições.
+5. A UI usa o robô, controles de voz e informações de acessibilidade. Não exibe nem armazena transcrições; o balão Skybox mostra notificações operacionais.
 6. As ferramentas permitidas são navegação por lista fechada, pesquisa de catálogo e editor (inspect, addNode, setProperty, addMotionPreset, undo, save). As operações reutilizam o mecanismo do MCP e validação Zod. Remoções e substituições destrutivas não são permitidas por voz.
 7. O cliente recebe a atualização de handle de retomada e tenta reconectar até três vezes com o mesmo token, quando válido, ou solicita outro token. Não é prometida continuidade absoluta em quedas de rede. Ao sair do site, recursos de áudio e WebSocket são liberados.
 
@@ -52,3 +52,48 @@ O Gemini Live continua responsável pelo áudio. Transcrições de entrada são 
 O serviço Discord usa `/api/v1/discord/bridge` com um segredo exclusivo entre servidores. A política por servidor, o consentimento e as restrições temporárias ficam no Supabase. A conexão de contas usa um código de uso único gerado em Perfil. Rascunhos do Gui são salvos na conta vinculada e aparecem no perfil. Eles não alteram documentos de editor existentes.
 
 Configure `OPENROUTER_API_KEY`, `ROFORGE_BOT_SHARED_SECRET` (ao menos 32 caracteres), `GEMINI_API_KEY` e a chave administrativa Supabase no servidor. Aplique a migração de voz Discord antes de ativar o bot. Consulte o README do RoforgeDBot para permissões e aviso aos membros.
+
+## Modo /dev e Ping
+
+O seletor **Modo /dev** fica no dock do robô. A preferência também pode ser alterada
+em uma sessão de voz ativa com **Gui, /dev medium**, **Gui, /dev max** ou **Gui,
+ /dev off**. Acrescente **ping** para selecionar a variante com bips
+(`/dev medium ping` e `/dev max ping`). A opção é local ao navegador.
+
+- **Medium:** ação em primeiro lugar, no máximo um aviso curto se houver demora
+  e uma resposta breve no final. Trechos longos são descartados por inteiro.
+- **Max:** não reproduz o áudio gerado pelo modelo. Só diz **Pronto.** quando
+  há resultado verificado de uma tarefa longa ou de várias operações reais.
+  Tarefas curtas, esperas, confirmações e falhas não geram fala.
+- **Ping:** substitui a fala por um bip ascendente no sucesso, três pulsos
+  quando se pede o status de uma ação em andamento e um bip descendente na
+  falha. O motivo humanizado aparece no balão do robô apenas quando solicitado. Os sons respeitam
+  o volume e o mudo do assistente; o dock mostra os estados mesmo sem áudio.
+
+O modo muda a saída imediatamente. O nível de raciocínio
+(`MEDIUM` ou `HIGH`, máximo disponível no Gemini 4 Live) é definido ao abrir
+a conexão; mudar o modo no meio da chamada não derruba o trabalho em curso.
+Os modos de raciocínio usam ferramentas `NON_BLOCKING` e só encerram a tarefa
+quando a interação termina, não num `turnComplete` intermediário com
+`interactionStatus: IN_PROGRESS`. Veja a [documentação de ferramentas do
+Gemini Live](https://aistudio.google.com/docs/live-api/tools#async-function-calling)
+e a [referência do WebSocket](https://aistudio.google.com/api-reference/live).
+
+O seletor não altera as permissões de nenhuma ferramenta. Perguntas de status e
+de motivo de falha são respondidas localmente, sem disparar operações.
+
+## Notificação Skybox e logs da Vercel
+
+A ferramenta de voz `notify_skybox` (interface **/notify-skybox**) só pode
+apresentar uma falha observada, não aceita texto arbitrário e nunca lê o erro.
+O balão acompanha o robô, desenha o contorno e mostra dois pontos animados
+antes de revelar a mensagem. Em Ping, primeiro soa apenas o bip de falha;
+o balão é mostrado quando a pessoa pede o motivo. Fora de /dev, a conversa
+normal por voz continua, exceto a leitura de erros, que usa o balão.
+
+`POST /api/v1/voice/diagnostics` aceita apenas diagnóstico tipado e autenticado
+da origem do Roforge (máximo de 1 KiB, 30 eventos/minuto por conta na instância).
+O log de Runtime da Vercel recebe o evento `roforge_voice_tool_failure` com
+nome da ferramenta, categoria técnica, status HTTP e duração. Não recebe
+transcrição, argumentos, tokens, identificadores de conta nem o texto bruto
+do erro. O envio é complementar e não bloqueia a operação nem o balão.

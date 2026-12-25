@@ -41,6 +41,7 @@ export const staticRouteModules = {
   "v1/engines": () => import("@/lib/server/api-route-handlers/v1/engines/route"),
   "v1/releases": () => import("@/lib/server/api-route-handlers/v1/releases/route"),
   "v1/team": () => import("@/lib/server/api-route-handlers/v1/team/route"),
+  "v1/voice/diagnostics": () => import("@/lib/server/api-route-handlers/v1/voice/diagnostics/route"),
   "v1/voice/intent": () => import("@/lib/server/api-route-handlers/v1/voice/intent/route"),
   "v1/voice/live-token": () => import("@/lib/server/api-route-handlers/v1/voice/live-token/route"),
   "v1/wishlist": () => import("@/lib/server/api-route-handlers/v1/wishlist/route"),
