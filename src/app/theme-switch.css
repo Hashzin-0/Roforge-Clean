@@ -167,3 +167,10 @@ html[data-theme="light"] .rf-theme-cord {
 html[data-motion="off"] .rf-elastic-label [data-elastic-segment] {
   --et-wght: 700 !important;
 }
+
+.rf-cinema-action-feedback {
+  display: block;
+  margin-block-start: 6px;
+  font-size: .75rem;
+  line-height: 1.4;
+}

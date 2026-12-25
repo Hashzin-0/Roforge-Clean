@@ -17,3 +17,19 @@ export function ElasticLabel({ children, heading = false }: { children: string; 
     >{children}</ElasticText>
   </>;
 }
+
+export function ElasticFeedbackText({ children, decorative = false }: { children: string; decorative?: boolean }) {
+  return <>
+    {!decorative && <span className="sr-only">{children}</span>}
+    <ElasticText
+      aria-hidden
+      className="rf-elastic-label"
+      mode="auto"
+      loop={false}
+      minWeight={650}
+      maxWeight={870}
+      duration={1.15}
+      startOnView={false}
+    >{children}</ElasticText>
+  </>;
+}

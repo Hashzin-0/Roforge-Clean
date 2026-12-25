@@ -1,7 +1,8 @@
 "use client";
+import {ElasticFeedbackText} from "@/components/ui/elastic-label";
 import Link from "next/link";
 import React,{useEffect,useState} from "react";
-import {ArrowUpRight,Star,Share2,Activity,Check} from "lucide-react";
+import {ArrowUpRight,Star,Share2,Activity} from "lucide-react";
 import {CatalogCardFrame} from "./catalog-card-frame";
 import {ResourceSeals,ResourceSignals} from "./resource-seals";
 import type {ShelfPreview} from "@/lib/catalog-shelf-pagination";
@@ -42,7 +43,7 @@ export function CinematicResourceCard({item,index,title}:{item:ShelfPreview;inde
     <button type="button" onClick={toggle} aria-label={favorite?"Remover favorito":"Favoritar "+item.title} aria-pressed={favorite}><Star size={16} fill={favorite?"currentColor":"none"}/></button>
     <button type="button" onClick={()=>void share()} aria-label={"Compartilhar "+item.title}><Share2 size={15}/></button>
    </div>
-   <span className="sr-only" role="status">{message&&<><Check size={12}/>{message}</>}</span>
+   <span className={message?"rf-cinema-action-feedback":undefined} role="status">{message&&<ElasticFeedbackText>{message}</ElasticFeedbackText>}</span>
   </div>
  </div>
  </CatalogCardFrame>;

@@ -1,4 +1,5 @@
 "use client";
+import {ElasticFeedbackText} from "@/components/ui/elastic-label";
 import {useEffect,useRef,useState} from "react";
 import Link from "next/link";
 import {ArrowUpRight,BookOpen,Check,ChevronLeft,ChevronRight,Copy,Layers,Share2,Star} from "lucide-react";
@@ -31,14 +32,14 @@ export function SkillDetailActions({slug,title}:{slug:string;title:string}){
 
 
   </div>
-  {status&&<small className="skill-action-feedback" role="status">{status}</small>}
+  {status&&<small className="skill-action-feedback" role="status"><ElasticFeedbackText>{status}</ElasticFeedbackText></small>}
  </div>;
 }
 
 export function SkillCodePreview({code,language}:{code:string;language:string}){
  const [status,setStatus]=useState<"idle"|"copied"|"error">("idle");
  async function handle(){try{await copy(code);setStatus("copied");}catch{setStatus("error");}}
- return <div className="skill-code-preview"><div><strong>Exemplo{language?" · "+language:""}</strong><button type="button" onClick={()=>void handle()} aria-label={status==="copied"?"Código copiado":"Copiar código"}>{status==="copied"?<Check size={17}/>:<Copy size={17}/>}</button></div><pre><code>{code}</code></pre>{status!=="idle"&&<small role="status">{status==="copied"?"Código copiado":"Selecione o código para copiar."}</small>}</div>;
+ return <div className="skill-code-preview"><div><strong>Exemplo{language?" · "+language:""}</strong><button type="button" onClick={()=>void handle()} aria-label={status==="copied"?"Código copiado":"Copiar código"}>{status==="copied"?<Check size={17}/>:<Copy size={17}/>}</button></div><pre><code>{code}</code></pre>{status!=="idle"&&<small role="status"><ElasticFeedbackText>{status==="copied"?"Código copiado":"Selecione o código para copiar."}</ElasticFeedbackText></small>}</div>;
 }
 
 type Tile={href:string;title:string;subtitle:string};

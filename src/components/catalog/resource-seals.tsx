@@ -1,4 +1,5 @@
 "use client";
+import {ElasticFeedbackText} from "@/components/ui/elastic-label";
 import React from "react";
 import {useState,useEffect} from "react";
 import Link from "next/link";
@@ -59,6 +60,6 @@ export function ResourceSignals({href,resourceKey,metrics,submissionId,namespace
   <Link href={reviewUrl+"#avaliacoes-positivas"} className="rf-signal positive" title="Consultar avaliações positivas" aria-label={`Avaliações positivas: ${compact?compactCount(metrics?.positive_reviews??0):metrics?.positive_reviews??0}`}><Triangle size={13} fill="currentColor"/>{compact?compactCount(metrics?.positive_reviews??0):metrics?.positive_reviews??0}</Link>
   <Link href={reviewUrl+"#avaliacoes-negativas"} className="rf-signal negative" title="Consultar avaliações negativas" aria-label={`Avaliações negativas: ${compact?compactCount(metrics?.negative_reviews??0):metrics?.negative_reviews??0}`}><Triangle size={13} fill="currentColor" className="rf-down"/>{compact?compactCount(metrics?.negative_reviews??0):metrics?.negative_reviews??0}</Link>
   <button type="button" className="rf-signal hype" aria-pressed={hype} disabled={!available||busy} aria-label={`Hype: ${count??0}`} title={submissionId?"Hype da comunidade":"Hype pessoal neste dispositivo"} onClick={()=>void toggle()}><Flame size={14} fill={hype?"currentColor":"none"}/>{compact?compactCount(count??0):count??0}</button>
-  {!onFeedback&&message&&<span className="rf-signal-message" role="status">{message}</span>}
+  {!onFeedback&&message&&<span className="rf-signal-message" role="status"><ElasticFeedbackText>{message}</ElasticFeedbackText></span>}
  </div>;
 }
