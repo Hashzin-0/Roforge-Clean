@@ -11,7 +11,7 @@ import {playCatalogFeedback} from "@/components/catalog/catalog-feedback";
 import {UserRound,Layers3,Compass,Link2,BadgeCheck} from "lucide-react";
 import {ReputationCard} from "@/components/security/security-center-ui";
 
-type Profile={id:string|null;username:string;display_name:string;avatar_url:string|null;banner_url:string|null;bio:string;links:Array<{label:string;url:string}>;institutional:boolean;can_manage:boolean;roforge_owner_only:boolean;can_assign_admin:boolean;assigned_admin_id:string|null;assigned_admin_can_transfer:boolean;can_transfer:boolean};
+type Profile={id:string|null;username:string;display_name:string;avatar_url:string|null;banner_url:string|null;bio:string;links:Array<{label:string;url:string}>;institutional:boolean;verified?:boolean;can_manage:boolean;roforge_owner_only:boolean;can_assign_admin:boolean;assigned_admin_id:string|null;assigned_admin_can_transfer:boolean;can_transfer:boolean};
 type Payload={manageable_profiles?:Array<{slug:string;label:string}>;roadmap?:Array<{id:string;resource_key:string;title:string;status:string;progress:number;target_version:string}>;profile:Profile;publications:ProfilePublication[];admin_options:Array<{id:string;label:string}>};
 function messageOf(value:unknown){return value instanceof Error?value.message:"Não foi possível carregar o perfil.";}
 async function request(path:string,method="GET",body?:Record<string,unknown>){
@@ -97,7 +97,10 @@ export function AuthorProfile({username,manage=false}:{username:string;manage?:b
     <div className="profile-art" aria-hidden="true">{payload.profile.banner_url&&<Image unoptimized width={1200} height={360} alt="" src={payload.profile.banner_url}/>}</div>
     {payload.profile.id&&!payload.profile.can_manage&&<div className="profile-follow-seal"><CommunityFollow authorId={payload.profile.id}/></div>}
     <div className="profile-identity">
-     <div className="profile-avatar">{payload.profile.avatar_url?<Image unoptimized width={100} height={100} alt="" src={payload.profile.avatar_url}/>:<UserRound size={36} aria-hidden="true"/>}</div>
+     <div className="profile-avatar-wrap" data-verified={payload.profile.verified===true}>
+      <div className="profile-avatar">{payload.profile.avatar_url?<Image unoptimized width={112} height={112} alt="" src={payload.profile.avatar_url}/>:<UserRound size={36} aria-hidden="true"/>}</div>
+      {payload.profile.verified===true&&<span className="profile-avatar-verification" title="Perfil verificado"><BadgeCheck size={18} aria-hidden="true"/><span className="sr-only">Perfil verificado</span></span>}
+     </div>
      <div className="profile-name"><span className="profile-kicker">{payload.profile.institutional?<><BadgeCheck size={14}/> Perfil institucional</>:"Comunidade Roforge"}</span>
       <h1>{title}</h1><p>@{payload.profile.username}</p></div>
     </div>

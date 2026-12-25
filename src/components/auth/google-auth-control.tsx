@@ -27,7 +27,14 @@ export function GoogleAuthControl({inline=false}:{inline?:boolean}){
  return <div className={"roforge-account"+(inline?" account-inline":"")}>
   {loading?<span className="roforge-account-loading" aria-live="polite">Conta…</span>:user?
    <details className="roforge-profile-menu">
-    <summary aria-label="Abrir perfil e configurações" title={fullName||user.email||"Minha conta"}><span className="roforge-account-avatar" aria-hidden="true" style={avatar?{backgroundImage:"url("+JSON.stringify(avatar)+")"}:undefined}>{!avatar&&<UserRound size={18}/>}</span><span className="roforge-profile-name">{fullName||"Perfil"}</span><ChevronDown size={14} className="roforge-profile-chevron"/></summary>
+    <summary aria-label="Abrir perfil e configurações" title={fullName||user.email||"Minha conta"}><span className="roforge-account-avatar roforge-header-avatar" aria-hidden="true">
+     <span className="roforge-header-avatar-main" style={avatar?{backgroundImage:"url("+JSON.stringify(avatar)+")"}:undefined}>{!avatar&&<UserRound size={18}/>}</span>
+     <svg className="roforge-header-avatar-frame" viewBox="0 0 200 200" fill="none" focusable="false">
+      <path d="M3 3H197V127H127V197H3Z M10 10H190V120H120V190H10Z" stroke="#cbd5e1" strokeWidth=".65" vectorEffect="non-scaling-stroke"/>
+      <path d="M17 17H183V113H113V183H17Z" stroke="#94a3b8" strokeWidth=".55" strokeDasharray="7 7" vectorEffect="non-scaling-stroke"/>
+     </svg>
+     <span className="roforge-header-avatar-inset"/>
+    </span><span className="roforge-profile-name">{fullName||"Perfil"}</span><ChevronDown size={14} className="roforge-profile-chevron"/></summary>
     <div className="roforge-profile-popover">
      <div className="roforge-profile-identity"><strong>{fullName||"Minha conta"}</strong><small>{user.email}</small></div>
      <Link href="/perfil"><Settings size={17}/>Meu perfil e configurações</Link>

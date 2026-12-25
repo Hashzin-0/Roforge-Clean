@@ -1,5 +1,6 @@
 "use client";
-import {Fragment,useId,useLayoutEffect,useEffect,useRef,useState,useImperativeHandle,type Ref,type CSSProperties,type MouseEvent,type ReactNode} from "react";
+import {CatalogFeedbackBeam} from "./catalog-feedback-beam";
+import {useId,useLayoutEffect,useEffect,useRef,useState,useImperativeHandle,type Ref,type CSSProperties,type MouseEvent,type ReactNode} from "react";
 import Link from "next/link";
 import {ArrowUpRight,Star,Layers3,UserRound,Box,Braces,Bot,BookOpen} from "lucide-react";
 import {ResourceSeals,ResourceSignals} from "./resource-seals";
@@ -81,7 +82,7 @@ export function CatalogShowcaseCard({item,kind,favorite,onFavorite,onOpen}:{item
    {feedback&&<div key={feedback.sequence} className="rf-showcase-wave" aria-hidden="true"><i/><i/><i/></div>}
   </article>
   <div className={"rf-showcase-feedback"+(feedback?" active":"")}><svg width="0" height="0" aria-hidden="true" style={{position:"absolute"}}><filter id={filterId}><feGaussianBlur stdDeviation="3" result="blur"/><feColorMatrix in="blur" type="matrix" values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 18 -7" result="goo"/><feBlend in="SourceGraphic" in2="goo"/></filter></svg>
-   <div className="rf-beam-visual" aria-hidden="true">{feedback&&<Fragment key={feedback.sequence}><div className="rf-showcase-goo" style={{filter:"url(#"+filterId+")"}}><i/><i/><i/></div>{feedback.previous&&<span className="rf-beam-out">{feedback.previous}</span>}<span className="rf-beam-in">{feedback.message}</span></Fragment>}</div>
+   <div className="rf-beam-visual" aria-hidden="true">{feedback&&<CatalogFeedbackBeam key={feedback.sequence} filterId={filterId} message={feedback.message} previous={feedback.previous}/>}</div>
    <span className="rf-showcase-sr" role="status" aria-live="polite">{feedback?.message??""}</span>
   </div>
  </div>;
