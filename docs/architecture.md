@@ -334,3 +334,14 @@ As rotas de Studio, conversão de UI e interações de catálogo compartilham o 
 - `/perfil`: perfil do usuário autenticado; `?tab=desejos|seguranca|privacidade` seleciona as respectivas áreas.
 - `/perfil/[username]`: permanece reservado aos perfis públicos de autores.
 - As páginas antigas do editor/modos e perfil/conta não possuem redirects, aliases nem arquivos residuais.
+
+## Carregamento progressivo dos perfis
+
+O layout de perfil mantém o skeleton até a identidade chegar. A área pessoal
+busca apenas `GET /api/v1/community/profiles/me?section=identity` na aba inicial;
+as ferramentas das demais abas são carregadas sob demanda. O perfil público
+usa a mesma seção de identidade, seguida de `?section=archive`, resposta NDJSON
+privada e sem cache com um evento `publications` e outro `roadmap`, nessa ordem.
+O cliente revela cada parte após recebê-la e interrompe o stream ao sair.
+A rota sem o parâmetro mantém a resposta JSON compatível. Não há mudança
+nas permissões, nas tabelas ou no acesso ao conteúdo do autor.

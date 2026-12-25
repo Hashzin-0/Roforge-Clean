@@ -6,35 +6,50 @@ import Image from "next/image";
 import {supabaseBrowser} from "@/lib/supabase/client";
 import {useAuthUser} from "@/lib/supabase/use-auth";
 import {CommunityFollow} from "@/components/community/community-social-ui";
-import {ProfilePublicationCarousels,type ProfilePublication} from "@/components/community/profile-publication-carousels";
+import dynamic from "next/dynamic";
+import type {ProfilePublication} from "@/components/community/profile-publication-carousels";
+import {ProfileSkeleton} from "@/components/profile/profile-skeleton";
+import {profilePath,profileRequest as request,streamProfileArchive} from "@/components/profile/profile-request";
 import {playCatalogFeedback} from "@/components/catalog/catalog-feedback";
 import {UserRound,Layers3,Compass,Link2,BadgeCheck} from "lucide-react";
-import {ReputationCard} from "@/components/security/security-center-ui";
+const ReputationCard=dynamic(()=>import("@/components/security/security-center-ui").then(module=>module.ReputationCard));
+const ProfilePublicationCarousels=dynamic(()=>import("./profile-publication-carousels").then(module=>module.ProfilePublicationCarousels),{loading:()=> <ProfileSkeleton part="publications"/>});
 
 type Profile={id:string|null;username:string;display_name:string;avatar_url:string|null;banner_url:string|null;bio:string;links:Array<{label:string;url:string}>;institutional:boolean;verified?:boolean;can_manage:boolean;roforge_owner_only:boolean;can_assign_admin:boolean;assigned_admin_id:string|null;assigned_admin_can_transfer:boolean;can_transfer:boolean};
 type Payload={manageable_profiles?:Array<{slug:string;label:string}>;roadmap?:Array<{id:string;resource_key:string;title:string;status:string;progress:number;target_version:string}>;profile:Profile;publications:ProfilePublication[];admin_options:Array<{id:string;label:string}>};
 function messageOf(value:unknown){return value instanceof Error?value.message:"Não foi possível carregar o perfil.";}
-async function request(path:string,method="GET",body?:Record<string,unknown>){
- const {data:{session}}=await supabaseBrowser().auth.getSession();
- const headers:Record<string,string>={"Content-Type":"application/json"};
- if(session?.access_token)headers.Authorization="Bearer "+session.access_token;
- const response=await fetch(path,{method,headers,body:body?JSON.stringify(body):undefined,cache:"no-store"});
- const value=await response.json().catch(()=>({error:"Resposta inválida"}));
- if(!response.ok)throw new Error(String(value.error??"Falha ao acessar perfil"));
- return value;
-}
+type Identity=Omit<Payload,"publications"|"roadmap">;
+type Acervo=Pick<Payload,"publications"|"roadmap">;
 export function AuthorProfile({username,manage=false,publicView=false}:{username:string;manage?:boolean;publicView?:boolean}){
- const {user}=useAuthUser();
+ const {user,loading:authLoading}=useAuthUser();
+ const management=(username==="me"&&!publicView)||manage;
  const [managed,setManaged]=useState("");
  const [tab,setTab]=useState<"overview"|"publications">("overview");
- const [payload,setPayload]=useState<Payload|null>(null),[error,setError]=useState(""),[busy,setBusy]=useState(false),[transferEmail,setTransferEmail]=useState("");
+ const [payload,setPayload]=useState<Identity|null>(null),[error,setError]=useState(""),[busy,setBusy]=useState(false),[transferEmail,setTransferEmail]=useState("");
  const [name,setName]=useState(""),[bio,setBio]=useState(""),[avatar,setAvatar]=useState(""),[banner,setBanner]=useState(""),[assignedAdmin,setAssignedAdmin]=useState(""),[adminCanTransfer,setAdminCanTransfer]=useState(false);
  const [links,setLinks]=useState<Array<{label:string;url:string}>>([]);
- const refresh=useCallback(async()=>{
-  const result=await request("/api/v1/community/profiles/"+encodeURIComponent(username)) as Payload;
+ const [acervo,setAcervo]=useState<Acervo|null>(null),[publicationError,setPublicationError]=useState("");
+ const applyIdentity=useCallback((result:Identity)=>{
   setPayload(result);setName(result.profile.display_name);setBio(result.profile.bio??"");setAvatar(result.profile.avatar_url??"");setBanner(result.profile.banner_url??"");setLinks(result.profile.links??[]);setAssignedAdmin(result.profile.assigned_admin_id??"");setAdminCanTransfer(result.profile.assigned_admin_can_transfer??false);
- },[username]);
- useEffect(()=>{let active=true;setPayload(null);setError("");setTab("overview");void request("/api/v1/community/profiles/"+encodeURIComponent(username)).then((result:Payload)=>{if(!active)return;setPayload(result);setName(result.profile.display_name);setBio(result.profile.bio??"");setAvatar(result.profile.avatar_url??"");setBanner(result.profile.banner_url??"");setLinks(result.profile.links??[]);setAssignedAdmin(result.profile.assigned_admin_id??"");setAdminCanTransfer(result.profile.assigned_admin_can_transfer??false);}).catch(e=>{if(active)setError(messageOf(e));});return()=>{active=false;};},[username,user?.id]);
+ },[]);
+ const refresh=useCallback(async()=>applyIdentity(await request(profilePath(username)+"?section=identity") as Identity),[applyIdentity,username]);
+ useEffect(()=>{
+  if(authLoading)return;
+  let active=true;
+  const archiveRequest=new AbortController();
+  setPayload(null);setAcervo(null);setError("");setPublicationError("");setTab("overview");
+  const path=profilePath(username);
+  void request(path+"?section=identity").then(result=>{
+   if(!active)return;
+   applyIdentity(result as Identity);
+   if(!management)void streamProfileArchive(username,archiveRequest.signal,event=>{
+    if(!active)return;
+    if(event.type==="publications"&&Array.isArray(event.publications))setAcervo({publications:event.publications as ProfilePublication[]});
+    if(event.type==="roadmap"&&Array.isArray(event.roadmap))setAcervo(previous=>previous?{...previous,roadmap:event.roadmap as Acervo["roadmap"]}:previous);
+   }).catch(()=>{if(active)setPublicationError("Não foi possível carregar as publicações.");});
+  }).catch(e=>{if(active)setError(messageOf(e));});
+  return()=>{active=false;archiveRequest.abort();};
+ },[username,user?.id,authLoading,management,applyIdentity]);
  async function uploadImage(file:File,kind:"avatar"|"banner"){
   if(!["image/png","image/jpeg","image/webp"].includes(file.type)||file.size>3*1024*1024){setError("Selecione PNG, JPEG ou WebP de até 3 MB.");return;}
   setBusy(true);setError("");
@@ -60,14 +75,14 @@ export function AuthorProfile({username,manage=false,publicView=false}:{username
    await request(path,"PATCH",body);setTransferEmail("");await refresh();
   }catch(e){setError(messageOf(e));}finally{setBusy(false);}
  }
- if((username==="me"&&!publicView)||manage){
+ if(management){
   return <section className="community-section profile-stage profile-management"><ProfileInteractions/>
    {error&&<p role="alert" className="community-error">{error}</p>}
    {username==="me"&&payload&&!!payload.manageable_profiles?.length&&<label>Perfil administrado
     <select value={managed} onChange={e=>setManaged(e.target.value)}><option value="">Meu perfil pessoal</option>
      {payload.manageable_profiles.map(p=><option key={p.slug} value={p.slug}>{p.label}</option>)}
     </select></label>}
-   {managed&&username==="me"?<AuthorProfile key={managed} username={managed} manage/>:!payload?<p>Carregando ferramentas…</p>:payload.profile.can_manage?<>
+   {managed&&username==="me"?<AuthorProfile key={managed} username={managed} manage/>:!payload?(error?null:<ProfileSkeleton part="management"/>):payload.profile.can_manage?<div className="profile-stream-reveal">
     <header><span className="profile-kicker">Administração</span><h1>{payload.profile.display_name}</h1>
      <Link className="profile-public-link" href={"/perfil/"+encodeURIComponent(payload.profile.username)}>Ver perfil público</Link></header>
     <section className="profile-edit community-form"><h2>Editar perfil</h2><form onSubmit={e=>void save(e)}>
@@ -86,14 +101,14 @@ export function AuthorProfile({username,manage=false,publicView=false}:{username
     <section><h2>Publicações</h2><p>Gerencie os recursos na área de publicações da comunidade.</p>
      <Link className="profile-public-link" href="/catalogo/comunidade/enviar">Criar publicação</Link>
      <Link className="profile-public-link" href="/catalogo/comunidade">Abrir comunidade</Link></section>
-   </>:<p role="alert">Você não pode administrar este perfil.</p>}
+   </div>:<p role="alert">Você não pode administrar este perfil.</p>}
   </section>;
  }
  const title=payload?.profile.display_name??username;
  function changeTab(next:"overview"|"publications"){setTab(next);playCatalogFeedback("next");}
  return <section className="community-section profile-stage"><ProfileInteractions/>
-  {!payload?(error?<div className="profile-state" role="alert"><strong>Perfil indisponível</strong><p>{error}</p></div>:<div className="profile-state" role="status">Carregando perfil…</div>):<>
-   <header className="profile-hero">
+  {!payload?(error?<div className="profile-state" role="alert"><strong>Perfil indisponível</strong><p>{error}</p></div>:<ProfileSkeleton part="public"/>):<>
+   <header className="profile-hero profile-stream-reveal">
     <div className="profile-art" aria-hidden="true">{payload.profile.banner_url&&<Image unoptimized width={1200} height={360} alt="" src={payload.profile.banner_url}/>}</div>
     {payload.profile.id&&!payload.profile.can_manage&&<div className="profile-follow-seal"><CommunityFollow authorId={payload.profile.id}/></div>}
     <div className="profile-identity">
@@ -105,10 +120,10 @@ export function AuthorProfile({username,manage=false,publicView=false}:{username
       <h1>{title}</h1><p>@{payload.profile.username}</p></div>
     </div>
    </header>
-   <div className="profile-toolbar">
+   <div className="profile-toolbar profile-stream-reveal">
     <nav className="profile-tabs" aria-label="Navegação do perfil">
      <button type="button" aria-pressed={tab==="overview"} onClick={()=>changeTab("overview")}><Compass size={17}/> Visão geral</button>
-     <button type="button" aria-pressed={tab==="publications"} onClick={()=>changeTab("publications")}><Layers3 size={17}/> Publicações <span>{payload.publications.length}</span></button>
+     <button type="button" aria-pressed={tab==="publications"} onClick={()=>changeTab("publications")}><Layers3 size={17}/> Publicações {acervo&&<span>{acervo.publications.length}</span>}</button>
     </nav>
     {username==="me"&&!publicView&&<Link className="profile-public-link" href={"/perfil/"+encodeURIComponent(payload.profile.username)}>Ver perfil público</Link>}
    </div>
@@ -118,7 +133,7 @@ export function AuthorProfile({username,manage=false,publicView=false}:{username
       <div><span className="profile-kicker">Apresentação</span><h2>Sobre</h2><p>{payload.profile.bio||"Este perfil ainda não adicionou uma apresentação."}</p>
        <div className="profile-links">{payload.profile.links.filter(link=>link.url.startsWith("https://")).map(link=><a key={link.url} href={link.url} target="_blank" rel="noopener noreferrer"><Link2 size={15}/>{link.label}</a>)}</div>
       </div>
-      {payload.profile.id&&<div className="profile-social"><ReputationCard userId={payload.profile.id}/></div>}
+      {payload.profile.id&&!!acervo?.publications.length&&<div className="profile-social"><ReputationCard userId={payload.profile.id}/></div>}
      </div>
    {payload.profile.can_manage&&<details className="profile-edit community-form"><summary>Administrar perfil</summary><form onSubmit={e=>void save(e)}>
     <label>Nome público<input required maxLength={120} value={name} onChange={e=>setName(e.target.value)}/></label>
@@ -133,14 +148,14 @@ export function AuthorProfile({username,manage=false,publicView=false}:{username
    </form></details>}
 
     </>}
-    {tab==="overview"&&!!payload.roadmap?.length&&<section className="profile-roadmap">
+    {tab==="overview"&&!!acervo?.roadmap?.length&&<section className="profile-roadmap profile-stream-reveal">
      <span className="profile-kicker">Projetos do autor</span><h2>Roadmap compartilhado</h2>
-     {payload.roadmap.map(r=><article key={r.id}><strong>{r.title}</strong><span>{r.status==="completed"?"Concluído":r.status==="in_progress"?"Em andamento":"Planejado"} · {r.progress}%</span>
+     {acervo.roadmap.map(r=><article key={r.id}><strong>{r.title}</strong><span>{r.status==="completed"?"Concluído":r.status==="in_progress"?"Em andamento":"Planejado"} · {r.progress}%</span>
       <progress max={100} value={r.progress} aria-label={"Progresso de "+r.title}/></article>)}
     </section>}
     {(tab==="publications"||tab==="overview")&&<section className="profile-publications">
      <span className="profile-kicker">Acervo do autor</span><h2>Publicações e recursos</h2>
-     {payload.publications.length?<ProfilePublicationCarousels publications={payload.publications}/>:<div className="profile-state"><strong>Nenhuma publicação disponível</strong><p>Os recursos publicados aparecerão aqui.</p>
+     {!acervo?(publicationError?<p role="alert">{publicationError}</p>:<ProfileSkeleton part="publications"/>):acervo.publications.length?<div className="profile-stream-reveal"><ProfilePublicationCarousels publications={acervo.publications}/></div>:<div className="profile-state profile-stream-reveal"><strong>Nenhuma publicação disponível</strong><p>Os recursos publicados aparecerão aqui.</p>
       {payload.profile.can_manage&&<Link href="/catalogo/comunidade/enviar">Enviar publicação</Link>}</div>}
     </section>}
    </div>

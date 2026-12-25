@@ -46,3 +46,24 @@ body:has(.profile-page-shell) .legal-site-footer{padding:20px;text-align:center;
   overflow: visible;
 }
 .profile-page-shell .profile-catalog-header nav a {color:inherit}
+
+.profile-skeleton-bar,.profile-skeleton-avatar,.profile-skeleton-banner{
+ background:color-mix(in srgb,var(--profile-accent,#ffc15a) 12%,var(--rf-theme-bg,#0c0a09));
+ border:1px solid color-mix(in srgb,var(--profile-accent,#ffc15a) 18%,transparent);
+ animation:profile-skeleton-pulse 1.6s ease-in-out infinite alternate;
+}
+.profile-skeleton-bar{display:block;block-size:.85rem;margin-block:.55rem;border-radius:5px;max-inline-size:100%}
+.profile-skeleton-bar.short{inline-size:7rem}
+.profile-skeleton-bar.medium{inline-size:12rem}
+.profile-skeleton-bar.long{inline-size:20rem;block-size:1.5rem}
+.profile-skeleton-bar.control{inline-size:100%;block-size:2.5rem}
+.profile-skeleton-avatar{flex:none;inline-size:clamp(66px,12vw,112px);aspect-ratio:1;border-radius:32%}
+.profile-skeleton-tabs{display:flex;gap:.7rem;margin-block:1rem}
+.profile-skeleton-tabs .control{inline-size:clamp(4rem,25vw,10rem)}
+.profile-skeleton-public .profile-identity>div{flex:1;min-inline-size:0}
+.profile-skeleton-publications{min-block-size:6rem}
+.profile-stream-reveal{animation:profile-stream-enter .32s cubic-bezier(.2,.75,.3,1) both}
+@keyframes profile-skeleton-pulse{to{opacity:.53}}
+@keyframes profile-stream-enter{from{opacity:.25;translate:0 5px}to{opacity:1;translate:0 0}}
+@media(prefers-reduced-motion:reduce){.profile-skeleton-bar,.profile-skeleton-avatar,.profile-skeleton-banner,.profile-stream-reveal{animation:none}}
+[data-motion="off"] :is(.profile-skeleton-bar,.profile-skeleton-avatar,.profile-skeleton-banner,.profile-stream-reveal){animation:none}

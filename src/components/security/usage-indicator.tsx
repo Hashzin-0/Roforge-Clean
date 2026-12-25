@@ -9,6 +9,7 @@ import {usageEndpoint} from "@/lib/community/usage-key";
 type Stats={active:number;total:number;downloads?:{today:number;total:number}};
 type Entry={at:number;promise:Promise<Stats>};
 const cache=new Map<string,Entry>();
+const resolved=new Map<string,Stats>();
 // Share requests across cards and retain failures briefly during an outage.
 function getStats(key:string,refresh=false):Promise<Stats>{
  const path=usageEndpoint(key);
@@ -19,8 +20,9 @@ function getStats(key:string,refresh=false):Promise<Stats>{
   active:Number(data.active??0),total:Number(data.total??0),
   downloads:data.downloads as Stats["downloads"]
  }));
+ void promise.then(stats=>{if(cache.get(key)?.promise===promise)resolved.set(key,stats);},()=>{});
  cache.set(key,{at:Date.now(),promise});
- if(cache.size>1000){const oldest=cache.keys().next().value;if(oldest!==undefined&&oldest!==key)cache.delete(oldest);}
+ if(cache.size>1000){const oldest=cache.keys().next().value;if(oldest!==undefined&&oldest!==key){cache.delete(oldest);resolved.delete(oldest);}}
  return promise;
 }
 export function UsageIndicator({resourceKey,activeOnly=false,compact=false}:{resourceKey:string;activeOnly?:boolean;compact?:boolean}){
@@ -42,14 +44,15 @@ export function UsageIndicator({resourceKey,activeOnly=false,compact=false}:{res
   const swap=setInterval(()=>{if(document.visibilityState==="visible")setMode(m=>m==="active"?"total":"active");},7000);
   return()=>clearInterval(swap);
  },[activeOnly]);
- const stats=result?.key===resourceKey?result.stats:null;
- if(!stats)return null;
+ const path=usageEndpoint(resourceKey);
+ const stats=result?.key===resourceKey?result.stats:resolved.get(resourceKey);
+ if(!path)return null;
  const current=activeOnly?"active":mode;
- const downloads=resourceKey.startsWith("catalog:asset:")?stats.downloads:undefined;
- const amount=downloads?(current==="active"?downloads.today:downloads.total):current==="active"?stats.active:stats.total;
- const label=downloads?(current==="active"?"Downloads hoje":"Downloads totais"):(current==="active"?"Utilizando agora":"Usaram historicamente");
- return <span className={"community-usage-indicator "+(current==="active"?"is-active":"is-total")} title={label} aria-label={label+": "+amount}>
-  {downloads?<Download size={14} aria-hidden="true"/>:<Users size={14} aria-hidden="true"/>}<span key={current} className="usage-switch">{compact?compactCount(amount):amount.toLocaleString("pt-BR")}</span>
+ const isDownload=resourceKey.startsWith("catalog:asset:");
+ const amount=isDownload?(current==="active"?stats?.downloads?.today:stats?.downloads?.total):current==="active"?stats?.active:stats?.total;
+ const label=isDownload?(current==="active"?"Downloads hoje":"Downloads totais"):(current==="active"?"Utilizando agora":"Usaram historicamente");
+ return <span className={"community-usage-indicator "+(current==="active"?"is-active":"is-total")} title={amount===undefined?label+" · contagem indisponível":label} aria-label={label+": "+(amount??"contagem indisponível")}>
+  {isDownload?<Download size={14} aria-hidden="true"/>:<Users size={14} aria-hidden="true"/>}<span key={current} className="usage-switch">{amount===undefined?"—":compact?compactCount(amount):amount.toLocaleString("pt-BR")}</span>
  </span>;
 }
 export function UsageActivityControl({resourceKey}:{resourceKey:string}){

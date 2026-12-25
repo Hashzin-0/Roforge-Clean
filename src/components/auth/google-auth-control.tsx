@@ -7,6 +7,7 @@ import {useAuthUser} from "@/lib/supabase/use-auth";
 import {AdminHeaderLink} from "@/components/admin/admin-header-link";
 
 // Original 200/60 px avatar composition, reduced proportionally for the header.
+const warmProfile=()=>{void import("@/components/profile/profile-request").then(module=>module.prefetchOwnProfile()).catch(()=>{});};
 const avatarCutout="M100 0A100 100 0 0 1 200 100V130H130V200H100A100 100 0 0 1 100 0Z";
 
 export function GoogleAuthControl({inline=false}:{inline?:boolean}){
@@ -44,7 +45,7 @@ export function GoogleAuthControl({inline=false}:{inline?:boolean}){
     </span><span className="roforge-profile-name">{fullName||"Perfil"}</span><ChevronDown size={14} className="roforge-profile-chevron"/></summary>
     <div className="roforge-profile-popover">
      <div className="roforge-profile-identity"><strong>{fullName||"Minha conta"}</strong><small>{user.email}</small></div>
-     <Link href="/perfil"><Settings size={17}/>Meu perfil e configurações</Link>
+     <Link href="/perfil" onPointerEnter={warmProfile} onFocus={warmProfile} onPointerDown={warmProfile}><Settings size={17}/>Meu perfil e configurações</Link>
      <Link href="/perfil?tab=desejos"><Heart size={17}/>Lista de desejos</Link>
      <Link href="/perfil?tab=seguranca"><ShieldCheck size={17}/>Segurança</Link>
      <Link href="/perfil?tab=privacidade"><LockKeyhole size={17}/>Privacidade e dados</Link>
