@@ -16,7 +16,7 @@ export type CatalogInstallCommand = {label:string;command:string;environment:str
 export type CatalogItem = {slug:string;title:string;description:string;category:string;author:string;authorUrl?:string;origin:CatalogOrigin;kind:CatalogKind;tags:string[];sourceUrl?:string;sourceLabel:string;downloadUrl?:string;packageUrl?:string;files?:CatalogFile[];references?:CuratedSkillReference[];showcaseResults?:SkillShowcaseResult[];installCommands?:CatalogInstallCommand[];note?:string;availability?:Availability;method?:"GET"|"POST"|"PATCH"|"PUT"|"DELETE";endpoint?:string;content?:string};
 type CatalogRecord = CatalogItem & {contentPath?:string;packageRoot?:string;entrypointPath?:string};
 const ROOT=process.cwd(), SKILLS_ROOT=join(ROOT,"skills");
-const REPOSITORY="https://github.com/Hashzin-0/Roforge";
+const REPOSITORY="https://github.com/Hashzin-0/Roforge-Clean";
 const OPEN_CLOUD_DOCS="https://create.roblox.com/docs/pt-br/cloud";
 const RBXUI_INSTALL_SOURCE="https://github.com/MarkRuiz00/RbxUiStudio/blob/main/README.md#quick-start";
 const LIHFOLK_INSTALL_SOURCE="https://github.com/lihfolk-cy/v2-vault/blob/43ba05dbad93e9ff4e4b06633d10260ca59f0602/README.md#install";

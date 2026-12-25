@@ -1,0 +1,169 @@
+/* Explicit light theme, leaving the existing dark surfaces intact. */
+html[data-theme="light"] {
+  color-scheme: light;
+  --rf-theme-bg: #f6efe6;
+  --rf-theme-surface: #fffaf4;
+  --rf-theme-surface-muted: #eee2d7;
+  --rf-theme-text: #221813;
+  --rf-theme-muted: #61544a;
+  --rf-theme-border: #98836d;
+  --rf-theme-accent: #9a3809;
+  --rf-theme-highlight: #ad4b08;
+  --rf-theme-hot: #ffa25a;
+}
+html[data-theme="dark"] :is(.rf-home-reference, .rf-catalog-reference) {
+  --rfref-bg: #0c0a09;
+  --rfref-fg: #f1e9de;
+  --rfref-mute: #9a8f84;
+  --rfref-line: #ffffff22;
+  --rfref-ember: #ff6a1f;
+  --rfref-molten: #ffc15a;
+  color-scheme: dark;
+}
+html[data-theme="light"] body,
+html[data-theme="light"] :is(.site-shell, .profile-page-shell, .profile-page-content) {
+  background-color: var(--rf-theme-bg);
+  color: var(--rf-theme-text);
+}
+html[data-theme="light"] :is(.rf-home-reference, .rf-catalog-reference) {
+  --rfref-bg: var(--rf-theme-bg);
+  --rfref-fg: var(--rf-theme-text);
+  --rfref-mute: var(--rf-theme-muted);
+  --rfref-line: var(--rf-theme-border);
+  --rfref-ember: var(--rf-theme-accent);
+  --rfref-molten: var(--rf-theme-highlight);
+  color-scheme: light;
+}
+html[data-theme="light"] :is(.site-header, .site-nav, .site-editor-modes-popover) {
+  border-color: var(--rf-theme-border);
+}
+html[data-theme="light"] .site-layout-header > .site-header {
+  background: color-mix(in srgb, var(--rf-theme-bg) 96%, transparent);
+  border-color: var(--rf-theme-border);
+}
+html[data-theme="light"] main.site-shell:has([data-cinema-target]:not(.adaptive-drawer *)),
+html[data-theme="light"] .adaptive-detail-content {
+  --skill-fg: var(--rf-theme-text);
+  --skill-muted: var(--rf-theme-muted);
+  --skill-line: var(--rf-theme-border);
+  --skill-accent: var(--rf-theme-accent);
+  background: var(--rf-theme-bg);
+  color: var(--rf-theme-text);
+}
+html[data-theme="light"] :is(.site-brand, .site-nav a, .site-editor-modes > summary) {
+  color: var(--rf-theme-text);
+}
+html[data-theme="light"] :is(.site-nav a:hover, .site-nav a.active, .site-editor-modes > summary:hover, .site-editor-modes-popover) {
+  background: var(--rf-theme-surface-muted);
+  color: var(--rf-theme-text);
+}
+html[data-theme="light"] :is(.site-header-cta, .site-brand-mark) {
+  color: var(--rf-theme-text);
+  background: var(--rf-theme-surface);
+  border-color: var(--rf-theme-border);
+}
+html[data-theme="light"] :is(.rf-home-reference, .rf-catalog-reference) nav {
+  mix-blend-mode: normal;
+  background: color-mix(in srgb, var(--rf-theme-bg) 96%, transparent);
+  color: var(--rf-theme-text);
+}
+/* Preserve the reference hero art and contrast of its text on the dark canvas. */
+html[data-theme="light"] .rf-home-reference .hero {
+  --rfref-ember: #ff6a1f;
+  --rfref-molten: #ffc15a;
+  color: #f1e9de;
+}
+html[data-theme="light"] .rf-catalog-reference .cd:not(:is(.lst *)) {
+  background: var(--rf-theme-surface);
+  border-color: var(--rf-theme-border);
+}
+html[data-theme="light"] :is(.rf-home-reference, .rf-catalog-reference) :is(.btn.p, .cp.ok, .fv.on, .chips button.on, .bar .b1) {
+  background-color: var(--rf-theme-hot);
+  border-color: var(--rf-theme-highlight);
+  color: var(--rf-theme-text);
+}
+html[data-theme="light"] .rf-home-reference .hero .btn.p {
+  background-color: #ff6a1f;
+  border-color: #ff6a1f;
+  color: #0c0a09;
+}
+html[data-theme="light"] .rf-home-reference :is(.row:hover, .row:focus-visible)::before {
+  background: var(--rf-theme-hot);
+}
+html[data-theme="light"] .rf-home-reference .pnl {
+  --rfref-mute: #dbc9b9;
+  --rfref-ember: #ff6a1f;
+  --rfref-molten: #ffc15a;
+  color: #f1e9de;
+}
+html[data-theme="light"] .profile-page-shell :is(.profile-workspace, .profile-stage) {
+  --profile-accent: var(--rf-theme-accent);
+  --profile-line: var(--rf-theme-border);
+  --profile-muted: var(--rf-theme-muted);
+  background: var(--rf-theme-bg);
+  color: var(--rf-theme-text);
+}
+html[data-theme="light"] .profile-page-shell :is(.profile-workspace-heading h1, .profile-name h1, .profile-stage h2) {
+  color: var(--rf-theme-text);
+}
+html[data-theme="light"] .profile-page-shell :is(.community-form, .profile-stage input, .profile-stage textarea,
+  .profile-stage select, .profile-management button:not(.community-primary),
+  .profile-publication-carousels header button) {
+  background: var(--rf-theme-surface);
+  color: var(--rf-theme-text);
+  border-color: var(--rf-theme-border);
+}
+html[data-theme="light"] .profile-page-shell :is(.profile-hero, .profile-state, .profile-edit, .profile-roadmap article, .profile-management input, .profile-management textarea, .profile-management select) {
+  background: var(--rf-theme-surface);
+  color: var(--rf-theme-text);
+  border-color: var(--rf-theme-border);
+}
+html[data-theme="light"] .profile-page-shell .profile-art::after {
+  background: linear-gradient(0deg, var(--rf-theme-surface), transparent 55%);
+}
+html[data-theme="light"] .profile-page-shell :is(.profile-workspace-nav button, .profile-tabs button, .profile-public-link) {
+  color: var(--rf-theme-text);
+}
+html[data-theme="light"] .profile-page-shell :is(.profile-workspace-nav button[aria-current="page"], .profile-tabs button[aria-pressed="true"]) {
+  color: var(--rf-theme-text);
+  background: var(--rf-theme-surface-muted);
+  border-color: var(--rf-theme-border);
+}
+html[data-theme="light"] .profile-page-shell .rf-showcase-card {
+  color: #f1e9de;
+}
+
+.rf-theme-cord {
+  --pullcord-top: calc(env(safe-area-inset-top, 0px) + 38px);
+  --pullcord-right: max(10px, env(safe-area-inset-right, 0px));
+  --pullcord-z: 48;
+  --pullcord-ink: #f2a96b;
+}
+html[data-theme="light"] .rf-theme-cord {
+  --pullcord-ink: #844020;
+}
+.rf-theme-cord .pullcord-knob {
+  box-shadow: inset 0 0 0 1px transparent;
+}
+.rf-theme-cord .pullcord-knob:focus-visible {
+  outline: 2px solid var(--pullcord-ink);
+}
+@media (max-width: 640px) {
+  .rf-theme-cord {
+    --pullcord-right: max(0px, calc(env(safe-area-inset-right, 0px) - 6px));
+    --pullcord-top: calc(env(safe-area-inset-top, 0px) + 32px);
+  }
+}
+
+/* Use the locally served variable font only for these animated labels. */
+.rf-elastic-label[data-slot="elastic-text"] {
+  font-family: "Inter Variable", "Segoe UI Variable Text", system-ui, sans-serif;
+  font-optical-sizing: auto;
+  line-height: inherit;
+}
+.rf-elastic-label [data-elastic-segment] {
+  font-weight: var(--et-wght, 680);
+}
+html[data-motion="off"] .rf-elastic-label [data-elastic-segment] {
+  --et-wght: 700 !important;
+}

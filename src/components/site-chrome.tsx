@@ -5,6 +5,7 @@ import {ReferenceNav} from "./reference/reference-shell";
 import {SiteHeader} from "@/components/site-header";
 import {RoforgeVoiceAgent} from "@/components/voice/roforge-voice-agent";
 import {type ReactNode} from "react";
+import {ThemePullCord} from "@/components/ui/theme-pull-cord";
 
 /** Shared header and voice dock mounted at their visual seam. */
 export function SiteChrome({children}:{children:ReactNode}) {
@@ -17,6 +18,7 @@ export function SiteChrome({children}:{children:ReactNode}) {
    ?<div className="rf-home-reference ready skill-home-nav"><ReferenceNav variant="home" detail/></div>
    :<div className="site-shell site-layout-header"><SiteHeader/></div>)}
   {!excluded&&<RoforgeVoiceAgent/>}
+  {!excluded&&pathname!=="/preview/editor"&&pathname!=="/engines"&&<ThemePullCord/>}
   {children}
  </>;
 }

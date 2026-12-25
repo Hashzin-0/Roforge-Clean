@@ -1,0 +1,21 @@
+/* Live profile preview v6: scope the original frame to real profile routes. */
+.site-shell.profile-page-shell {
+  max-width: none;
+  padding: 0;
+  background: var(--rf-theme-bg, #0c0a09);
+  color: var(--rf-theme-text, #eaf2e2);
+  font-family: system-ui, sans-serif;
+}
+.profile-page-content {
+  max-width: 1280px;
+  margin-inline: auto;
+  padding-inline: clamp(12px, 3vw, 30px);
+  min-width: 0;
+}
+.profile-page-shell :is(button, a):focus-visible {
+  outline: 2px solid var(--rf-theme-accent, #ffc15a);
+  outline-offset: 3px;
+}
+.profile-page-shell .profile-publication-carousels {
+  overflow: auto;
+}
