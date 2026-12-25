@@ -1,5 +1,6 @@
 "use client";
 
+import type { MotionValue } from "motion/react";
 import { ElasticText } from "./vendor/godui/elastic-text/elastic-text";
 
 export function ElasticLabel({ children, heading = false }: { children: string; heading?: boolean }) {
@@ -18,7 +19,7 @@ export function ElasticLabel({ children, heading = false }: { children: string; 
   </>;
 }
 
-export function ElasticFeedbackText({ children, decorative = false }: { children: string; decorative?: boolean }) {
+export function ElasticFeedbackText({ children, decorative = false, spotlight }: { children: string; decorative?: boolean; spotlight?: MotionValue<number> }) {
   return <>
     {!decorative && <span className="sr-only">{children}</span>}
     <ElasticText
@@ -30,6 +31,7 @@ export function ElasticFeedbackText({ children, decorative = false }: { children
       maxWeight={870}
       duration={1.15}
       startOnView={false}
+      autoSpotlight={spotlight}
     >{children}</ElasticText>
   </>;
 }

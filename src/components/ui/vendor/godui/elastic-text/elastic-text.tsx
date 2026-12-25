@@ -2,6 +2,7 @@
 
 import {
   animate,
+  type MotionValue,
   motion,
   useMotionValue,
   useReducedMotion,
@@ -31,6 +32,8 @@ export type ElasticTextProps = React.HTMLAttributes<HTMLSpanElement> & {
   loop?: boolean;
   /** Start the `auto` sweep only once the text scrolls into view. */
   startOnView?: boolean;
+  /** Optional position supplied by a companion effect instead of the auto clock. */
+  autoSpotlight?: MotionValue<number>;
   /** Pointer influence radius in px (`hover` mode). */
   radius?: number;
 };
@@ -52,6 +55,7 @@ type SegmentProps = {
   minWeight: number;
   maxWeight: number;
   reducedMotion: boolean;
+  synchronized: boolean;
   mode: ElasticTextMode;
   spotlight: ReturnType<typeof useMotionValue<number>>;
   pointerX: ReturnType<typeof useMotionValue<number>>;
@@ -66,6 +70,7 @@ function Segment({
   minWeight,
   maxWeight,
   reducedMotion,
+  synchronized,
   mode,
   spotlight,
   pointerX,
@@ -90,7 +95,8 @@ function Segment({
   });
 
   const rawWeight = mode === "hover" ? hoverWeight : autoWeight;
-  const weight = useSpring(rawWeight, SPRING);
+  const sprungWeight = useSpring(rawWeight, SPRING);
+  const weight = synchronized ? rawWeight : sprungWeight;
 
   if (reducedMotion) {
     return (
@@ -127,6 +133,7 @@ const ElasticText = React.forwardRef<HTMLSpanElement, ElasticTextProps>(
       duration = 2,
       loop = true,
       startOnView = true,
+      autoSpotlight,
       radius = 120,
       ...props
     },
@@ -167,7 +174,7 @@ const ElasticText = React.forwardRef<HTMLSpanElement, ElasticTextProps>(
     // Auto mode: sweep the spotlight across the characters. When `startOnView`
     // is set, hold off until the text scrolls into view via IntersectionObserver.
     React.useEffect(() => {
-      if (reducedMotion || mode !== "auto" || !segments) {
+      if (reducedMotion || autoSpotlight || mode !== "auto" || !segments) {
         return;
       }
       const last = Math.max(segments.length - 1, 1);
@@ -220,7 +227,7 @@ const ElasticText = React.forwardRef<HTMLSpanElement, ElasticTextProps>(
         observer.disconnect();
         controls?.stop();
       };
-    }, [duration, loop, mode, reducedMotion, segments, spotlight, startOnView]);
+    }, [autoSpotlight, duration, loop, mode, reducedMotion, segments, spotlight, startOnView]);
 
     const updateCenters = React.useCallback(() => {
       const container = containerRef.current;
@@ -297,8 +304,9 @@ const ElasticText = React.forwardRef<HTMLSpanElement, ElasticTextProps>(
             minWeight={minWeight}
             maxWeight={maxWeight}
             reducedMotion={reducedMotion}
+            synchronized={mode === "auto" && !!autoSpotlight}
             mode={mode}
-            spotlight={spotlight}
+            spotlight={autoSpotlight ?? spotlight}
             pointerX={pointerX}
             pointerActive={pointerActive}
             getCenter={getCenter}
