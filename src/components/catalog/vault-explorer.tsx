@@ -1,4 +1,5 @@
 "use client";
+import {FloatingField} from "@/components/ui/floating-field";
 import {CatalogCardFrame} from "./catalog-card-frame";
 import {ResourceSeals,ResourceSignals} from "./resource-seals";
 
@@ -15,7 +16,7 @@ export function VaultExplorer({items}:{items:VaultItem[]}){
  const [query,setQuery]=useState(""),[origin,setOrigin]=useState<"all"|"own"|"external"|"partner"|"community">("all");
  const filtered=useMemo(()=>items.filter(item=>(origin==="all"||origin==="community"||item.origin===origin)&&[item.title,item.description,item.author,...item.tags].join(" ").toLocaleLowerCase("pt-BR").includes(query.trim().toLocaleLowerCase("pt-BR"))),[items,origin,query]);
  return <section className="catalog-browser" aria-label="Explorar Vaults">
-  <div className="catalog-controls"><label className="catalog-search"><Search size={17}/><input value={query} onChange={e=>setQuery(e.target.value)} placeholder="Buscar Vaults por nome, autor ou assunto..." aria-label="Buscar Vaults"/>{query&&<button type="button" aria-label="Limpar busca" onClick={()=>setQuery("")}>×</button>}</label></div>
+  <div className="catalog-controls"><FloatingField label="Buscar Vaults" shellClassName="catalog-search" leading={<Search size={17}/>} trailing={query&&<button type="button" aria-label="Limpar busca" onClick={()=>setQuery("")}>×</button>} value={query} onChange={e=>setQuery(e.target.value)} placeholder="Buscar Vaults por nome, autor ou assunto..." aria-label="Buscar Vaults"/></div>
   <div className="catalog-filter-bento"><FilterCarousel title="Origem" value={origin} onChange={v=>setOrigin(v as typeof origin)} options={[{id:"all",label:"Todas",count:items.length},...origins.map(([id,label])=>({id,label,count:items.filter(item=>item.origin===id).length})),{id:"community",label:"Comunidade"}]}/></div>
   {origin==="community"?<CommunityExplorer initialKind="vault"/>:<>
    <div className="catalog-results-heading"><div><span className="eyebrow">BIBLIOTECA DE VAULTS</span><h2>{filtered.length} {filtered.length===1?"Vault":"Vaults"}</h2></div><span>Origem, licença e proveniência identificadas</span></div>

@@ -1,4 +1,5 @@
 "use client";
+import {FloatingNote,FloatingField} from "@/components/ui/floating-field";
 import {useCallback,useEffect,useState,type FormEvent} from "react";
 import Link from "next/link";
 import {useAuthUser} from "@/lib/supabase/use-auth";
@@ -93,7 +94,7 @@ export function PrivacyDashboard(){
  <section className="security-panel"><h2>Exercer direitos da LGPD</h2>
  <form className="community-form" onSubmit={e=>void askRights(e)}><label>Assunto<select value={rightsKind} onChange={e=>setRightsKind(e.target.value)}>
  {Object.entries({access:"Acesso",correction:"Correção",portability:"Portabilidade",opposition:"Oposição",erasure:"Eliminação",review:"Revisão de decisão",other:"Outros"}).map(([k,v])=><option key={k} value={k}>{v}</option>)}
- </select></label><label>Descreva sua solicitação<textarea required minLength={10} maxLength={4000} value={rightsMessage} onChange={e=>setRightsMessage(e.target.value)}/></label>
+ </select></label><FloatingNote label="Descreva sua solicitação" required minLength={10} maxLength={4000} value={rightsMessage} onChange={e=>setRightsMessage(e.target.value)}/>
  <button type="submit" disabled={busy}>Enviar solicitação</button></form>
  {rights.length>0&&<ul className="phase4-linked">{rights.map(r=><li key={r.id}><strong>{r.kind}</strong> · {r.status}<p>{r.message}</p>{r.reply&&<p>Resposta: {r.reply}</p>}</li>)}</ul>}</section>
  <section className="security-panel security-danger"><h2>Excluir minha conta definitivamente</h2>
@@ -102,7 +103,7 @@ export function PrivacyDashboard(){
  <label><input type="checkbox" checked={removePublic} onChange={e=>setRemovePublic(e.target.checked)}/> Remover também minhas publicações e coleções públicas da plataforma</label>
  {!challenge?<button type="button" disabled={busy} onClick={()=>void prepareDeletion()}>Iniciar exclusão de conta</button>:<form className="community-form" onSubmit={e=>void deleteAccount(e)}>
  <p>Confirmação de segurança válida por dez minutos:</p><code className="security-challenge">{challenge}</code>
- <label>Digite EXCLUIR MINHA CONTA<input required value={confirmation} onChange={e=>setConfirmation(e.target.value)} autoComplete="off"/></label>
+ <FloatingField label="Digite EXCLUIR MINHA CONTA" required value={confirmation} onChange={e=>setConfirmation(e.target.value)} autoComplete="off"/>
  <button className="security-delete" type="submit" disabled={busy||confirmation!=="EXCLUIR MINHA CONTA"}>Excluir conta e dados</button></form>}
  </section>
  </>}

@@ -1,4 +1,5 @@
 "use client";
+import {FloatingField} from "@/components/ui/floating-field";
 import {CatalogCardFrame} from "./catalog-card-frame";
 import {ResourceSeals,ResourceSignals} from "./resource-seals";
 
@@ -41,7 +42,7 @@ export function AssetExplorer({items,total,selected}:Props){
  },[query,origin,page,selected,items,total,retry]);
  const changeOrigin=(value:string)=>{setOrigin(value);setPage(1);};
  return <section className="asset-browser">
- <div className="catalog-controls"><label className="catalog-search"><Search size={17}/><input value={query} maxLength={80} onChange={e=>{setQuery(e.target.value);setPage(1);}} placeholder="Pesquisar assets, formato, autor ou tag..." aria-label="Pesquisar assets"/></label></div>
+ <div className="catalog-controls"><FloatingField label="Pesquisar assets" shellClassName="catalog-search" leading={<Search size={17}/>} value={query} maxLength={80} onChange={e=>{setQuery(e.target.value);setPage(1);}} placeholder="Pesquisar assets, formato, autor ou tag..." aria-label="Pesquisar assets"/></div>
  <div className="catalog-filter-bento">
  <FilterCarousel title="Tipo de asset" value={selected??"all"} onChange={v=>router.push(v==="all"?"/catalogo/assets":"/catalogo/assets/"+v)} options={[{id:"all",label:"Todos"},...assetCategories.map(x=>({id:x.slug,label:x.title}))]}/>
  <FilterCarousel title="Origem" value={origin} onChange={changeOrigin} options={[{id:"all",label:"Todas"},...(["own","external","partner"] as const).map(id=>({id,label:id==="own"?"Próprias":id==="partner"?"Parceiros":"Externas"})),{id:"community",label:"Comunidade"}]}/>

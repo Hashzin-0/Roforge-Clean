@@ -1,4 +1,5 @@
 "use client";
+import {FloatingField,FloatingNote} from "@/components/ui/floating-field";
 import {ProfileFavicon} from "@/components/profile/profile-favicon";
 import {ProfileInteractions} from "@/components/profile/profile-interactions";
 import {useCallback,useEffect,useState,type FormEvent} from "react";
@@ -87,8 +88,8 @@ export function AuthorProfile({username,manage=false,publicView=false}:{username
     <header><span className="profile-kicker">Administração</span><h1>{payload.profile.display_name}</h1>
      <Link className="profile-public-link" href={"/perfil/"+encodeURIComponent(payload.profile.username)}>Ver perfil público</Link></header>
     <section className="profile-edit community-form"><h2>Editar perfil</h2><form onSubmit={e=>void save(e)}>
-    <label>Nome público<input required maxLength={120} value={name} onChange={e=>setName(e.target.value)}/></label>
-    <label>Apresentação<textarea maxLength={1600} value={bio} onChange={e=>setBio(e.target.value)}/></label>
+    <FloatingField label="Nome público" required maxLength={120} value={name} onChange={e=>setName(e.target.value)}/>
+    <FloatingNote label="Apresentação" maxLength={1600} value={bio} onChange={e=>setBio(e.target.value)}/>
     <label>Avatar<input type="file" accept="image/png,image/jpeg,image/webp" disabled={busy} onChange={e=>{const file=e.target.files?.[0];if(file)void uploadImage(file,"avatar");}}/></label>
     <label>Banner<input type="file" accept="image/png,image/jpeg,image/webp" disabled={busy} onChange={e=>{const file=e.target.files?.[0];if(file)void uploadImage(file,"banner");}}/></label>
     <h3>Links públicos</h3><p>O primeiro link é aberto pelo ícone nos cards do catálogo.</p>{links.map((item,index)=><div className="community-two" key={index}><input aria-label="Nome do link" maxLength={40} placeholder="Portfólio" value={item.label} onChange={e=>setLinks(items=>items.map((x,i)=>i===index?{...x,label:e.target.value}:x))}/><input aria-label="URL do link" type="url" placeholder="https://" value={item.url} onChange={e=>setLinks(items=>items.map((x,i)=>i===index?{...x,url:e.target.value}:x))}/>{index===0?<small className="profile-primary-link">Link dos cards</small>:<button type="button" onClick={()=>setLinks(items=>[items[index],...items.filter((_,i)=>i!==index)])}>Usar nos cards</button>}<button type="button" onClick={()=>setLinks(items=>items.filter((_,i)=>i!==index))}>Remover link</button></div>)}
@@ -137,8 +138,8 @@ export function AuthorProfile({username,manage=false,publicView=false}:{username
       {payload.profile.id&&!!acervo?.publications.length&&<div className="profile-social"><ReputationCard userId={payload.profile.id}/></div>}
      </div>
    {payload.profile.can_manage&&<details className="profile-edit community-form"><summary>Administrar perfil</summary><form onSubmit={e=>void save(e)}>
-    <label>Nome público<input required maxLength={120} value={name} onChange={e=>setName(e.target.value)}/></label>
-    <label>Apresentação<textarea maxLength={1600} value={bio} onChange={e=>setBio(e.target.value)}/></label>
+    <FloatingField label="Nome público" required maxLength={120} value={name} onChange={e=>setName(e.target.value)}/>
+    <FloatingNote label="Apresentação" maxLength={1600} value={bio} onChange={e=>setBio(e.target.value)}/>
     <label>Avatar<input type="file" accept="image/png,image/jpeg,image/webp" disabled={busy} onChange={e=>{const file=e.target.files?.[0];if(file)void uploadImage(file,"avatar");}}/></label>
     <label>Banner<input type="file" accept="image/png,image/jpeg,image/webp" disabled={busy} onChange={e=>{const file=e.target.files?.[0];if(file)void uploadImage(file,"banner");}}/></label>
     <h3>Links públicos</h3><p>O primeiro link é aberto pelo ícone nos cards do catálogo.</p>{links.map((item,index)=><div className="community-two" key={index}><input aria-label="Nome do link" maxLength={40} placeholder="Portfólio" value={item.label} onChange={e=>setLinks(items=>items.map((x,i)=>i===index?{...x,label:e.target.value}:x))}/><input aria-label="URL do link" type="url" placeholder="https://" value={item.url} onChange={e=>setLinks(items=>items.map((x,i)=>i===index?{...x,url:e.target.value}:x))}/>{index===0?<small className="profile-primary-link">Link dos cards</small>:<button type="button" onClick={()=>setLinks(items=>[items[index],...items.filter((_,i)=>i!==index)])}>Usar nos cards</button>}</div>)}

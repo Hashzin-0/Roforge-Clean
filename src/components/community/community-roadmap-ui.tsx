@@ -1,4 +1,5 @@
 "use client";
+import {FloatingField,FloatingNote} from "@/components/ui/floating-field";
 import {useCallback,useEffect,useState,type FormEvent} from "react";
 import {useAuthUser} from "@/lib/supabase/use-auth";
 import {communityRequest,enc,errorText,nsForKey,type Resource} from "./phase4-client";
@@ -41,17 +42,17 @@ export function CommunityRoadmap({resourceKey,namespace}:{resourceKey:string;nam
  {item.request_thread_id&&resourceKey.startsWith("community:")&&<p><a href={"/catalogo/comunidade/"+resourceKey.slice(10)+"/topicos/"+item.request_thread_id+"?namespace="+ns}>Pedido relacionado</a></p>}
  {own&&<div className="community-row"><button type="button" disabled={busy} onClick={()=>startEdit(item)}>Editar</button><button type="button" disabled={busy} onClick={()=>void run("/roadmap/"+item.id,"DELETE")}>Excluir</button></div>}</article>)}</section>)}</div>
  {own&&<><form className="community-form phase4-form" onSubmit={e=>void create(e)}><h3>Nova etapa</h3>
- <label>Título<input required minLength={3} maxLength={160} value={title} onChange={e=>setTitle(e.target.value)}/></label>
- <label>Descrição<textarea value={description} onChange={e=>setDescription(e.target.value)}/></label>
- <label>Versão prevista<input maxLength={60} value={version} onChange={e=>setVersion(e.target.value)}/></label>
+ <FloatingField label="Título" required minLength={3} maxLength={160} value={title} onChange={e=>setTitle(e.target.value)}/>
+ <FloatingNote label="Descrição" value={description} onChange={e=>setDescription(e.target.value)}/>
+ <FloatingField label="Versão prevista" maxLength={60} value={version} onChange={e=>setVersion(e.target.value)}/>
  <button disabled={busy} type="submit">Adicionar ao planejamento</button></form>
  {resourceKey.startsWith("community:")&&<form className="community-form phase4-form" onSubmit={e=>void fromRequest(e)}><h3>Converter pedido em etapa</h3>
- <label>ID do pedido<input required value={requestId} onChange={e=>setRequestId(e.target.value)} placeholder="UUID do pedido"/></label>
+ <FloatingField label="ID do pedido" required value={requestId} onChange={e=>setRequestId(e.target.value)} placeholder="UUID do pedido"/>
  <button disabled={busy} type="submit">Vincular pedido ao roadmap</button></form>}
  {edit&&<form className="community-form phase4-form" onSubmit={e=>void save(e)}><h3>Editar etapa</h3>
- <label>Título<input required value={editTitle} onChange={e=>setEditTitle(e.target.value)}/></label>
- <label>Descrição<textarea value={editDesc} onChange={e=>setEditDesc(e.target.value)}/></label>
- <label>Versão alvo<input value={editVersion} onChange={e=>setEditVersion(e.target.value)}/></label>
+ <FloatingField label="Título" required value={editTitle} onChange={e=>setEditTitle(e.target.value)}/>
+ <FloatingNote label="Descrição" value={editDesc} onChange={e=>setEditDesc(e.target.value)}/>
+ <FloatingField label="Versão alvo" value={editVersion} onChange={e=>setEditVersion(e.target.value)}/>
  <label>Estado<select value={editStatus} onChange={e=>setEditStatus(e.target.value)}>{states.map(x=><option key={x.status} value={x.status}>{x.label}</option>)}</select></label>
  <label>Progresso: {editProgress}%<input type="range" min={0} max={100} value={editProgress} disabled={editStatus==="completed"} onChange={e=>setEditProgress(Number(e.target.value))}/></label>
  <div className="community-row"><button disabled={busy}>Salvar</button><button type="button" onClick={()=>setEdit(null)}>Cancelar</button></div></form>}</>}

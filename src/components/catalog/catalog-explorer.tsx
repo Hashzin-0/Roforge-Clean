@@ -1,4 +1,5 @@
 "use client";
+import {FloatingField} from "@/components/ui/floating-field";
 import {ResourceSeals,ResourceSignals} from "./resource-seals";
 import {CatalogCardFrame} from "./catalog-card-frame";
 import {useMemo,useState} from "react";
@@ -22,7 +23,7 @@ export function CatalogExplorer({items,kind}:{items:CatalogItem[];kind:CatalogKi
  const originOptions=origins.map(item=>({id:item.id,label:item.label,count:item.id==="community"?undefined:item.id==="all"?items.length:items.filter(x=>x.origin===item.id).length}));
  const base="/catalogo/"+kind+"/";
  return <section className="catalog-browser" aria-label={"Explorar "+kind}>
-  <div className="catalog-controls"><label className="catalog-search"><Search size={17} aria-hidden="true"/><input value={query} onChange={e=>setQuery(e.target.value)} placeholder="Buscar nome, tema, autor ou tecnologia..." aria-label="Buscar no catálogo"/>{query&&<button type="button" onClick={()=>setQuery("")} aria-label="Limpar busca">×</button>}</label></div>
+  <div className="catalog-controls"><FloatingField label="Buscar no catálogo" shellClassName="catalog-search" leading={<Search size={17} aria-hidden="true"/>} trailing={query&&<button type="button" onClick={()=>setQuery("")} aria-label="Limpar busca">×</button>} value={query} onChange={e=>setQuery(e.target.value)} placeholder="Buscar nome, tema, autor ou tecnologia..." aria-label="Buscar no catálogo"/></div>
   <div className="catalog-filter-bento">
    <FilterCarousel title="Origem" value={origin} options={originOptions} onChange={value=>setOrigin(value as typeof origin)}/>
    {origin!=="community"&&<FilterCarousel title="Categorias" value={category} options={categoryOptions} onChange={setCategory}/>}

@@ -20,14 +20,15 @@ function fieldElements(card:HTMLElement):FieldElement[] {
 }
 
 function visibleCards(root:HTMLElement) {
- const track=root.querySelector<HTMLElement>("[data-tab-field-track]");
- if(!track)return [];
- const bounds=track.classList.contains("rf-carousel")?track.getBoundingClientRect():null;
- const viewport={left:Math.max(0,bounds?.left??0),top:Math.max(0,bounds?.top??0),
-  right:Math.min(window.innerWidth,bounds?.right??Infinity),bottom:Math.min(window.innerHeight,bounds?.bottom??Infinity)};
- return Array.from(track.querySelectorAll<HTMLElement>(".rf-showcase-card")).flatMap((node,slot)=>{
-  const rect=node.getBoundingClientRect();
-  return within(rect,viewport)?[{node,slot,id:node.dataset.cinemaHref??"",viewport}]:[];
+ let slot=0;
+ return Array.from(root.querySelectorAll<HTMLElement>("[data-tab-field-track]")).flatMap(track=>{
+  const bounds=track.classList.contains("rf-carousel")?track.getBoundingClientRect():null;
+  const viewport={left:Math.max(0,bounds?.left??0),top:Math.max(0,bounds?.top??0),
+   right:Math.min(window.innerWidth,bounds?.right??Infinity),bottom:Math.min(window.innerHeight,bounds?.bottom??Infinity)};
+  return Array.from(track.querySelectorAll<HTMLElement>(".rf-showcase-card")).flatMap(node=>{
+   const index=slot++;
+   return within(node.getBoundingClientRect(),viewport)?[{node,slot:index,id:node.dataset.cinemaHref??"",viewport}]:[];
+  });
  });
 }
 
@@ -88,7 +89,7 @@ export function useCatalogFieldTransition(category:string) {
     const before=prior.ids.get(card.id)??prior.slots.get(card.slot);
     const next=fieldElements(card.node);
     const flags=changedCardFields(before?.fields??[],next);
-    const key=card.id||String(card.slot);
+    const key=card.slot+":"+card.id;
     const seen=played.get(key)??new Set<string>();
     played.set(key,seen);
     const ordinal=new Map<string,number>();

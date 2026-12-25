@@ -1,4 +1,5 @@
 "use client";
+import {FloatingField} from "@/components/ui/floating-field";
 
 import { createPortal } from "react-dom";
 import { useEffect, useMemo, useRef, useState, type ChangeEvent, type CSSProperties, type PointerEvent, type ReactNode } from "react";
@@ -1967,7 +1968,7 @@ export default function VisualEditor({ initialDocument, initialSelectedId = "scr
           <Plus size={15}/>
         </button>
         {childPicker === node.id && <div className="studio-child-picker" role="group" aria-label={"Elementos Roblox para " + node.name}>
-          <label className="roforge-search"><Search size={14}/><input autoFocus placeholder="Buscar elemento Roblox" value={childQuery} onChange={event => setChildQuery(event.target.value)}/></label>
+          <FloatingField label="Buscar elemento Roblox" shellClassName="roforge-search" leading={<Search size={14}/>} autoFocus value={childQuery} onChange={event => setChildQuery(event.target.value)}/>
           <div className="studio-child-options">
             {components.filter(component => component.className !== "ScreenGui" && canContainNodeClass(node, component.className) &&
               component.className.toLowerCase().includes(childQuery.toLowerCase())).map(component =>
@@ -2452,7 +2453,7 @@ export default function VisualEditor({ initialDocument, initialSelectedId = "scr
               <ImageIcon size={14} /> Adicionar imagem como elemento
             </button>
             {imageImportError ? <p className="roforge-image-error" role="alert">{imageImportError}</p> : null}
-            <label className="roforge-search"><Search size={14} /><input value={query} onChange={(event) => setQuery(event.target.value)} placeholder="Buscar elemento..." /></label>
+            <FloatingField label="Buscar elemento..." shellClassName="roforge-search" leading={<Search size={14} />} value={query} onChange={(event) => setQuery(event.target.value)}/>
             <div className="roforge-assets-list">
               <div className="roforge-panel-heading">Formas (Shapes)</div>
               <p className="roforge-inspector-description">Crie e edite polígonos, curvas e paths com as ferramentas de forma acima do canvas.</p>
@@ -2552,7 +2553,7 @@ export default function VisualEditor({ initialDocument, initialSelectedId = "scr
                   <option value="Opacity">Opacity (elemento e filhos)</option>
                 </select>
               </label>
-              <label>Valor final <input type="number" step="0.05" value={motionValue} onChange={(event) => {
+              <FloatingField label="Valor final" type="number" step="0.05" value={motionValue} onChange={(event) => {
                   const value = Number(event.target.value);
                   setMotionValue(value);
                   setMotionDraft((previous) => previous ? {
@@ -2560,10 +2561,10 @@ export default function VisualEditor({ initialDocument, initialSelectedId = "scr
                     keyframes: previous.keyframes?.map((frame, index, all) =>
                       index === all.length - 1 ? { ...frame, value } : frame)
                   } : null);
-                }} /></label>
-              <label>Duração (s) <input type="number" min="0" max="30" step="0.05" value={motionDuration} onChange={(event) => { const duration = Number(event.target.value); setMotionDuration(duration); setMotionDraft((current) => current ? { ...current, duration } : null); }} /></label>
-              <label>Som Roblox (ID opcional) <input inputMode="numeric" value={motionSoundId} onChange={(event) => { setMotionSoundId(event.target.value); setMotionDraft((current) => current ? { ...current, soundId: event.target.value || undefined } : null); }} placeholder="Som de clique ou interação" /></label>
-              <label>Volume <input type="number" min="0" max="1" step="0.1" value={motionVolume} onChange={(event) => { const volume = Number(event.target.value); setMotionVolume(volume); setMotionDraft((current) => current ? { ...current, volume } : null); }} /></label>
+                }}/>
+              <FloatingField label="Duração (s)" type="number" min="0" max="30" step="0.05" value={motionDuration} onChange={(event) => { const duration = Number(event.target.value); setMotionDuration(duration); setMotionDraft((current) => current ? { ...current, duration } : null); }}/>
+              <FloatingField label="Som Roblox (ID opcional)" inputMode="numeric" value={motionSoundId} onChange={(event) => { setMotionSoundId(event.target.value); setMotionDraft((current) => current ? { ...current, soundId: event.target.value || undefined } : null); }} placeholder="Som de clique ou interação"/>
+              <FloatingField label="Volume" type="number" min="0" max="1" step="0.1" value={motionVolume} onChange={(event) => { const volume = Number(event.target.value); setMotionVolume(volume); setMotionDraft((current) => current ? { ...current, volume } : null); }}/>
               <MotionTimeline action={motionDraft ?? { nodeId: selected?.id ?? "", trigger: motionTrigger, property: motionProperty,
                 value: motionValue, duration: motionDuration, volume: motionVolume }}
                 sourceValue={selected ? motionSourceValue(selected, motionProperty) : 0}

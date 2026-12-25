@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useLayoutEffect, useRef, useState } from "react";
+import {changeThemeWithFracture} from "./theme-fracture";
 import {useThemeCord} from "./theme-cord-context";
 import { PullCord } from "./vendor/pullcord/PullCord";
 import { readStoredTheme, THEME_COLOR, THEME_EVENT, THEME_STORAGE_KEY, type SiteTheme } from "./theme-preference";
@@ -13,6 +14,7 @@ function setDocumentTheme(theme: SiteTheme) {
 export function ThemePullCord() {
   const cord=useThemeCord();
   const [theme, setTheme] = useState<SiteTheme>("dark");
+  const desired=useRef<SiteTheme>("dark");
 
   const holder=useRef<HTMLDivElement>(null);
   const anchor=cord?.anchor;
@@ -36,7 +38,7 @@ export function ThemePullCord() {
     const sync = () => {
       let current = readStoredTheme(document.documentElement.dataset.theme);
       try { current = readStoredTheme(window.localStorage.getItem(THEME_STORAGE_KEY)); } catch {}
-      setDocumentTheme(current);
+      desired.current=current;setDocumentTheme(current);
       setTheme(current);
     };
     sync();
@@ -53,11 +55,17 @@ export function ThemePullCord() {
   }, []);
 
   const toggle = () => {
-    const next = document.documentElement.dataset.theme === "light" ? "dark" : "light";
-    setDocumentTheme(next);
-    try { window.localStorage.setItem(THEME_STORAGE_KEY, next); } catch {}
-    setTheme(next);
-    window.dispatchEvent(new Event(THEME_EVENT));
+    const next=desired.current==="light"?"dark":"light";
+    desired.current=next;
+    const grip=holder.current?.querySelector(".pullcord-knob")?.getBoundingClientRect();
+    const point={x:grip?grip.left+grip.width/2:innerWidth-30,y:grip?grip.top+grip.height/2:70};
+    changeThemeWithFracture(next,point,()=>{
+      if(desired.current!==next)return;
+      setDocumentTheme(next);
+      try { window.localStorage.setItem(THEME_STORAGE_KEY, next); } catch {}
+      setTheme(next);
+      window.dispatchEvent(new Event(THEME_EVENT));
+    });
   };
 
   return <div ref={holder} className={anchor?"rf-cord-anchor-holder":undefined}><PullCord

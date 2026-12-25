@@ -1,4 +1,5 @@
 "use client";
+import {FloatingField} from "@/components/ui/floating-field";
 
 import { useState } from "react";
 import { GAME_UI_PRESETS, type GameUiPresetId } from "@/lib/ui/game-ui-presets";
@@ -84,9 +85,7 @@ export function GameUiStudio({ document, selected, onInsert, onCommit, previewEn
         {targets.map((node) => <option value={node.id} key={node.id}>{node.name} · {node.className}</option>)}
       </select>
     </label>
-    {kind === "setText" ? <label>Texto de prévia
-      <input aria-label="Texto da interação" maxLength={120} value={text} onChange={(event) => setText(event.target.value)} />
-    </label> : null}
+    {kind === "setText" ? <FloatingField label="Texto de prévia" aria-label="Texto da interação" maxLength={120} value={text} onChange={(event) => setText(event.target.value)}/> : null}
     <button type="button" className="roforge-image-import" disabled={!sources.some((node) => node.id === selected?.id) || !effectiveTarget} onClick={addAction}>
       Adicionar ação local
     </button>

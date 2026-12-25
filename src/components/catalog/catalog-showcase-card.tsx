@@ -66,7 +66,7 @@ export function CatalogShowcaseCard({item,kind,favorite,onFavorite,onOpen}:{item
    onPointerMove={tilt.move} onPointerLeave={tilt.leave}>
    <div className="rf-showcase-base"/>
    <div className="rf-showcase-art" aria-hidden="true">
-    {artwork?<img src={artwork} alt=""/>:<div className="rf-showcase-illustration"><i/><i/><i/><Glyph size={66} strokeWidth={1}/></div>}
+    {artwork?<img src={artwork} alt="" loading="lazy" decoding="async"/>:<div className="rf-showcase-illustration"><i/><i/><i/><Glyph size={66} strokeWidth={1}/></div>}
     <span className="rf-showcase-shade"/>
    </div>
    {geometry&&<svg className="rf-surface-outline rf-showcase-outline" viewBox={`0 0 ${geometry.width} ${geometry.height}`} preserveAspectRatio="none" aria-hidden="true"><path d={geometry.outline}/></svg>}

@@ -1,13 +1,20 @@
 "use client";
 import {useEffect,useLayoutEffect,useMemo,useRef,useState,type CSSProperties,type MouseEvent} from "react";
 import Link from "next/link";
-import {searchReferenceShelf} from "@/app/catalogo/reference-actions";
+import {searchReferenceCarousels,searchReferenceShelf} from "@/app/catalogo/reference-actions";
 import type {CatalogShelfKind,ShelfPage,ShelfPreview} from "@/lib/catalog-shelf-pagination";
+import type {CatalogCarousel} from "@/lib/catalog-carousel-groups";
+import {compareCatalogItems,type CatalogCounters,type CatalogSort} from "@/lib/catalog-order";
+import {observeResourceUsage} from "@/components/security/usage-indicator";
+import {FloatingField} from "@/components/ui/floating-field";
+import {ReferenceCatalogOptions,type CatalogView} from "./reference-catalog-options";
+import {ReferenceCatalogCarousel} from "./reference-catalog-carousel";
+import {getReferenceHype} from "./reference-catalog-hype";
 import {ReferenceFooter} from "./reference-footer";
 import {ReferenceShell} from "./reference-shell";
 import {ReferencePreview,previewShape,type PreviewShape} from "./reference-preview";
 import {CatalogShowcaseCard,ShowcaseTilt} from "@/components/catalog/catalog-showcase-card";
-import {Download,ArrowUpRight,Share2,Search,ChevronLeft,ChevronRight,ScanLine,ArrowRight} from "lucide-react";
+import {Download,ArrowUpRight,Share2,Search,ScanLine,ArrowRight} from "lucide-react";
 import {catalogPresentationUrl} from "@/components/catalog/catalog-presentation";
 import {cardFlight} from "@/components/catalog/card-flight";
 import {previewStepMotion} from "@/components/catalog/preview-step-motion";
@@ -18,6 +25,9 @@ import {playCatalogFeedback} from "@/components/catalog/catalog-feedback";
 type Group={kind:CatalogShelfKind;title:string;description:string;href:string;page:ShelfPage};
 type Kind=CatalogShelfKind|"plugins";
 type Entry={item:ShelfPreview;kind:Kind;index:number;shape:PreviewShape};
+const toEntries=(items:readonly ShelfPreview[],kind:Kind):Entry[]=>items.map((item,index)=>({
+ item,kind,index,shape:previewShape(kind==="plugins"?"mcps":kind,item.title,index)
+}));
 const color=(i:number)=>i%2?"#ffc15a":"#ff6a1f";
 const format=(n:number)=>n>=1000?(n/1000).toFixed(1).replace(".",",")+" mil":String(n);
 function stored<T,>(key:string,fallback:T):T{try{return JSON.parse(localStorage.getItem(key)??"null")??fallback;}catch{return fallback;}}
@@ -29,10 +39,32 @@ async function copyText(text:string){
  }
 }
 export function ReferenceCatalog({groups}:{groups:Group[]}){
- const [query,setQuery]=useState(""),[term,setTerm]=useState(""),[kind,setKind]=useState<"all"|Kind>("all"),[sort,setSort]=useState("top"),[view,setView]=useState<"grid"|"lst"|"carousel">("grid");
+ const [query,setQuery]=useState(""),[term,setTerm]=useState(""),[kind,setKind]=useState<"all"|Kind>("all"),[sort,setSort]=useState<CatalogSort>("top"),[view,setView]=useState<CatalogView>("carousel");
  const transition=useCatalogFieldTransition(kind);
  function changeCategory(next:"all"|Kind){if(next===kind)return;transition.capture(next);setKind(next);setExpanded({});}
+ const [shelves,setShelves]=useState<{key:string;rows:CatalogCarousel[];failed?:boolean}>();
+ const shelfRequest=useRef(0);
+ const [moreBusy,setMoreBusy]=useState<string>();
+ const [hype,setHype]=useState<{key:string;items:ShelfPreview[];failed?:boolean}>();
  const [favorites,setFavorites]=useState<Record<string,Entry>>({}),[onlyFav,setOnlyFav]=useState(false),[uses,setUses]=useState<Record<string,number>>({});
+ const grouped=view==="carousel"&&!onlyFav&&(kind==="assets"||kind==="skills")?kind:null;
+ const alphabetical=sort==="az"||sort==="za",descending=sort==="za";
+ const [counters,setCounters]=useState<Record<string,CatalogCounters>>({});
+ const counterSort=sort==="downloads"||sort==="usage";
+ useEffect(()=>{
+  if(!counterSort)return;
+  let frame=0,latest:Record<string,CatalogCounters>={};
+  const unsubscribe=observeResourceUsage((key,data)=>{
+   latest[key]={usage:data.total,downloads:data.downloads?.total};
+   if(!frame)frame=requestAnimationFrame(()=>{
+    frame=0;const batch=latest;latest={};setCounters(old=>({...old,...batch}));
+   });
+  });
+  return()=>{cancelAnimationFrame(frame);unsubscribe();};
+ },[counterSort]);
+ const shelfKey=JSON.stringify([grouped,term,alphabetical,descending]);
+ const currentShelves=shelves?.key===shelfKey?shelves:undefined;
+ const currentHype=hype?.key===shelfKey?hype:undefined;
  const [pages,setPages]=useState<Record<string,ShelfPage>>(()=>Object.fromEntries(groups.map(g=>[g.kind,g.page])));
  const [loading,setLoading]=useState(false),[error,setError]=useState(""),[message,setMessage]=useState("");
  const [active,setActive]=useState<Entry|null>(null),[origin,setOrigin]=useState({x:0,y:0}),[accent,setAccent]=useState(color(0));
@@ -54,6 +86,7 @@ export function ReferenceCatalog({groups}:{groups:Group[]}){
  ],[groups,plugins]);
  const [expanded,setExpanded]=useState<Record<string,boolean>>({});
  const search=useRef<HTMLInputElement>(null),close=useRef<HTMLButtonElement>(null),last=useRef<HTMLElement|null>(null),modal=useRef<HTMLDivElement>(null);
+ const activeShelf=useRef<HTMLElement|null>(null);
  const opening=useRef(false),face=useRef<HTMLDivElement>(null),flight=useRef<()=>void>(()=>{}),closing=useRef(false);
  const stageStep=useRef<{phase:"exit"|"enter";href:string;returnFocus:boolean;cancel:()=>void}|null>(null);
  const toastTimer=useRef<ReturnType<typeof setTimeout>|undefined>(undefined);
@@ -62,14 +95,42 @@ export function ReferenceCatalog({groups}:{groups:Group[]}){
  useEffect(()=>{const timer=setTimeout(()=>setTerm(query.trim()),160);return()=>clearTimeout(timer);},[query]);
  useEffect(()=>{
   let current=true;
-  if(!term&&sort==="top"){setPages(Object.fromEntries(groups.map(g=>[g.kind,g.page])));setLoading(false);setError("");return;}
+  if(!term&&!alphabetical){setPages(Object.fromEntries(groups.map(g=>[g.kind,g.page])));setLoading(false);setError("");return;}
   setLoading(true);setError("");
-  Promise.all(groups.filter(g=>kind==="all"||g.kind===kind).map(async g=>[g.kind,await searchReferenceShelf({kind:g.kind,query:term,offset:0,alphabetical:sort==="az"})] as const))
+  Promise.all(groups.filter(g=>kind==="all"||g.kind===kind).map(async g=>[g.kind,await searchReferenceShelf({kind:g.kind,query:term,offset:0,alphabetical,descending})] as const))
    .then(rows=>{if(current)setPages(Object.fromEntries(rows));})
    .catch(()=>{if(current)setError("Não foi possível consultar o catálogo.");})
    .finally(()=>{if(current)setLoading(false);});
   return()=>{current=false;};
- },[term,kind,sort,groups]);
+ },[term,kind,alphabetical,descending,groups]);
+ useEffect(()=>{
+  if(!grouped)return;
+  const request=++shelfRequest.current,controller=new AbortController();
+  setMoreBusy(undefined);
+  setShelves(undefined);
+  setHype(undefined);
+  void searchReferenceCarousels({kind:grouped,query:term,offset:0,alphabetical,descending})
+    .then(rows=>{if(shelfRequest.current===request)setShelves({key:shelfKey,rows});})
+    .catch(()=>{if(shelfRequest.current===request)setShelves({key:shelfKey,rows:[],failed:true});});
+  void getReferenceHype(grouped,controller.signal,term)
+    .then(items=>{if(!controller.signal.aborted)setHype({key:shelfKey,items});})
+    .catch(()=>{if(!controller.signal.aborted)setHype({key:shelfKey,items:[],failed:true});});
+  return()=>{if(shelfRequest.current===request)shelfRequest.current=request+1;controller.abort();};
+ },[grouped,shelfKey,term,alphabetical,descending]);
+
+ async function moreInCarousel(row:CatalogCarousel){
+  if(!grouped||row.page.nextOffset===null||moreBusy)return;
+  const request=shelfRequest.current;
+  setMoreBusy(row.id);
+  try{
+   const [next]=await searchReferenceCarousels({kind:grouped,query:term,offset:row.page.nextOffset,alphabetical,descending,id:row.id});
+   if(shelfRequest.current!==request||!next)return;
+   setShelves(old=>old?.key!==shelfKey?old:{...old,rows:old.rows.map(current=>current.id===row.id?{
+    ...next,page:{...next.page,items:[...current.page.items,...next.page.items]}
+   }:current)});
+  }catch{if(shelfRequest.current===request)notify("Não foi possível carregar mais itens deste carrossel.");}
+  finally{if(shelfRequest.current===request)setMoreBusy(undefined);}
+ }
  const dialogOpen=!!active;
  useEffect(()=>{
   if(!dialogOpen)return;
@@ -113,7 +174,7 @@ export function ReferenceCatalog({groups}:{groups:Group[]}){
  }
  function open(entry:Entry,e:MouseEvent<HTMLElement>){
   if((e.target as Element).closest("button,a"))return;
-  playCatalogFeedback("open");last.current=e.currentTarget;opening.current=true;setOrigin({x:e.clientX||innerWidth/2,y:e.clientY||innerHeight/2});setAccent(color(entry.index));setActive(entry);
+  playCatalogFeedback("open");last.current=e.currentTarget;activeShelf.current=e.currentTarget.closest("section");opening.current=true;setOrigin({x:e.clientX||innerWidth/2,y:e.clientY||innerHeight/2});setAccent(color(entry.index));setActive(entry);
  }
  function dismiss(){
   if(closing.current)return;
@@ -134,10 +195,11 @@ export function ReferenceCatalog({groups}:{groups:Group[]}){
  }
  function step(){
   const root=face.current;
+  const shown=previewEntries();
   if(!active||shown.length<2||closing.current||root?.dataset.flight||stageStep.current)return;
   const i=shown.findIndex(e=>e.item.href===active.item.href),next=shown[(i+1)%shown.length];
   const select=()=>{
-   last.current=[...document.querySelectorAll<HTMLElement>(".rf-reference-shelf [data-cinema-href]")].find(el=>el.dataset.cinemaHref===next.item.href)??last.current;
+   last.current=[...(activeShelf.current?.querySelectorAll<HTMLElement>("[data-cinema-href]")??[])].find(el=>el.dataset.cinemaHref===next.item.href)??last.current;
    setActive(next);setAccent(color(next.index));
   };
   if(!root||document.documentElement.dataset.motion==="off"||matchMedia("(prefers-reduced-motion: reduce)").matches){select();return;}
@@ -175,15 +237,16 @@ export function ReferenceCatalog({groups}:{groups:Group[]}){
   const page=pages[k];if(!page||page.nextOffset===null||loading)return;
   setLoading(true);
   try{
-   const next=await searchReferenceShelf({kind:k,query:term,offset:page.nextOffset,alphabetical:sort==="az"});
+   const next=await searchReferenceShelf({kind:k,query:term,offset:page.nextOffset,alphabetical,descending});
    setPages(old=>({...old,[k]:{...next,items:[...old[k].items,...next.items]}}));
   }catch{notify("Não foi possível carregar mais itens.");}finally{setLoading(false);}
  }
  const total=onlyFav?entries.length:allGroups.filter(g=>kind==="all"||g.kind===kind).reduce((n,g)=>n+(g.kind==="plugins"?plugins.filter(x=>[x.title,x.description].join(" ").toLowerCase().includes(term.toLowerCase())).length:pages[g.kind]?.total??0),0);
  // Keep the landing view in the same order as the visual preview, with
  // illustrated assets first. Search, filtering and pagination still use real records.
+ const order=(list:Entry[])=>list.sort((a,b)=>compareCatalogItems(a.item,b.item,sort,counters,uses));
  const displayed=(k:Kind)=>entries.filter(e=>e.kind===k).sort((a,b)=>{
-  if(sort==="use")return (uses[b.item.href]??0)-(uses[a.item.href]??0);
+  if(sort!=="top")return compareCatalogItems(a.item,b.item,sort,counters,uses);
   if(k==="assets"&&sort==="top")return Number(!!b.item.previewUrl)-Number(!!a.item.previewUrl);
   return 0;
  });
@@ -200,46 +263,72 @@ export function ReferenceCatalog({groups}:{groups:Group[]}){
   setLoading(true);
   try{
    const rows=await Promise.all(groups.filter(g=>pages[g.kind]?.nextOffset!=null).map(async g=>
-    [g.kind,await searchReferenceShelf({kind:g.kind,query:term,offset:pages[g.kind].nextOffset!,alphabetical:sort==="az"})] as const));
+    [g.kind,await searchReferenceShelf({kind:g.kind,query:term,offset:pages[g.kind].nextOffset!,alphabetical,descending})] as const));
    setPages(old=>{const next={...old};for(const [k,page] of rows)next[k]={...page,items:[...old[k].items,...page.items]};return next;});
   }catch{notify("Não foi possível carregar mais itens.");}finally{setLoading(false);}
- }
- function scrollCarousel(button:HTMLElement,direction:number){
-  const track=button.closest("section")?.querySelector<HTMLElement>(".rf-carousel");
-  const card=track?.querySelector<HTMLElement>(".rf-showcase-wrap");
-  if(track&&card)track.scrollBy({left:direction*(card.offsetWidth+parseFloat(getComputedStyle(track).columnGap||"20")),behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"instant":"smooth"});
- }
- function shelfHead(title:string){
-  return <div className="rf-reference-shelf-head"><h2>{title}</h2>
-   {view==="carousel"&&<div className="rf-catalog-arrows"><button onClick={e=>scrollCarousel(e.currentTarget,-1)} aria-label="Voltar no carrossel"><ChevronLeft size={18}/></button><button onClick={e=>scrollCarousel(e.currentTarget,1)} aria-label="Avançar no carrossel"><ChevronRight size={18}/></button></div>}
-  </div>;
  }
  const renderCard=(entry:Entry)=><CatalogShowcaseCard key={entry.kind+":"+entry.item.href} item={entry.item} kind={entry.kind} favorite={!!favorites[entry.item.href]} onFavorite={()=>toggle(entry)} onOpen={e=>open(entry,e)}/>;
  const group=allGroups.find(g=>g.kind===kind);
  const shown=group?displayed(group.kind):combined;
  const title=group?.title??"Recursos";
- const gridClass="grid "+(view==="lst"?"lst":view==="carousel"?"rf-carousel":"");
+ const gridClass="grid "+(view==="lst"?"lst":"rf-double-grid");
+ const trending=grouped?toEntries(currentHype?.items??[],grouped):[];
+ const rows=grouped?currentShelves?.rows.map(row=>({...row,entries:order(toEntries(row.page.items,grouped))}))??[]:[];
+ function previewEntries(){
+  const id=activeShelf.current?.dataset.carouselId;
+  if(id==="trending")return trending;
+  if(id==="all")return shown;
+  if(!group&&id)return displayed(id as Kind).slice(0,8);
+  return rows.find(row=>row.id===id)?.entries??shown;
+ }
+
  return <ReferenceShell variant="catalog"><span id="top"/>
   <div className="rf-catalog-intro">
    <div className="rf-catalog-heading"><span>BIBLIOTECA ROFORGE</span><h1>Catálogo</h1><p>Recursos do catálogo Roforge.</p></div>
-   <label className="rf-catalog-search"><Search size={19} aria-hidden="true"/><input ref={search} type="search" value={query} onChange={e=>setQuery(e.target.value)} placeholder="Buscar nome, tema ou autor..." aria-label="Buscar no catálogo"/></label>
+   <div className="rf-catalog-search-unit">
+    <FloatingField shellClassName="rf-catalog-search" ref={search} type="search" maxLength={80} value={query}
+     onChange={e=>setQuery(e.target.value)} label="Buscar no catálogo" leading={<Search size={19}/>}/>
+    <ReferenceCatalogOptions view={view} sort={sort} favorites={onlyFav} onView={setView}
+     onSort={value=>{setSort(value);setExpanded({});}} onFavorites={()=>setOnlyFav(value=>!value)}/>
+   </div>
    <div className="rf-catalog-filter-bar">
    <div className="rf-catalog-categories" aria-label="Categorias">
     <button aria-pressed={kind==="all"} onClick={()=>changeCategory("all")}>Todos</button>
     {[...allGroups].sort((a,b)=>Number(b.kind==="assets")-Number(a.kind==="assets")).map(g=><button key={g.kind} aria-pressed={kind===g.kind} onClick={()=>changeCategory(g.kind)}>{g.title}</button>)}
    </div>
-   <div className="tb rf-catalog-options">
-    <button className={onlyFav?"on":""} aria-pressed={onlyFav} onClick={()=>setOnlyFav(v=>!v)}>♥ Favoritos</button>
-    <select value={sort} onChange={e=>{setSort(e.target.value);setExpanded({});}} aria-label="Ordenar"><option value="top">Destaques</option><option value="use">Mais copiados</option><option value="az">A a Z</option></select>
-    {(["grid","lst","carousel"] as const).map((v,i)=><button key={v} className={"vw "+(view===v?"on":"")} aria-pressed={view===v} onClick={()=>setView(v)}>{["Grade","Lista","Carrossel"][i]}</button>)}
-   </div>
    </div>
   </div>
   <main className="cat" ref={transition.root}>
+   {sort!=="top"&&!alphabetical&&<p className="rf-catalog-sort-note">{sort==="copied"?"Copiados neste dispositivo.":"Ordenação pelos dados disponíveis nos cards carregados."}</p>}
    {loading&&<p role="status">Buscando recursos…</p>}{error&&<p role="alert">{error}</p>}
-   {!loading&&total===0?<div id="empty"><h2>Nada por aqui.</h2><button className="btn p" onClick={()=>{setQuery("");setKind("all");setOnlyFav(false);setSort("top");}}>Limpar filtros</button></div>:
+   {view==="carousel"&&grouped&&currentShelves&&!currentShelves.failed&&(rows.length>0||trending.length>0)?
+    <>
+     {trending.length>0?<ReferenceCatalogCarousel id="trending" title="Em alta" caption="Mais hypados pela comunidade" count={trending.length}>
+      {trending.map(renderCard)}
+     </ReferenceCatalogCarousel>:!term&&<section className="rf-reference-shelf rf-theme-shelf rf-trending-empty" aria-label="Em alta">
+      <h2>Em alta</h2><p>{!currentHype?"Consultando os hypes da comunidade…":currentHype.failed?"Ranking da comunidade indisponível.":"Ainda não há hypes públicos nesta categoria."}</p>
+     </section>}
+     {rows.map(row=><ReferenceCatalogCarousel key={kind+":"+row.id} id={row.id} title={row.title} count={row.page.total}
+      more={row.page.nextOffset!==null?()=>void moreInCarousel(row):undefined} pending={moreBusy===row.id}>
+      {row.entries.map(renderCard)}
+     </ReferenceCatalogCarousel>)}
+     {group&&<Link className="rf-reference-all" href={group.href}>Explorar {group.title} ↗</Link>}
+    </>:
+    view==="carousel"&&kind==="all"&&!onlyFav&&total>0?
+    orderedGroups.filter(g=>displayed(g.kind).length>0).map(g=>{
+     const list=displayed(g.kind),count=g.kind==="plugins"?list.length:pages[g.kind]?.total??list.length;
+     return <ReferenceCatalogCarousel key={g.kind} id={g.kind} title={g.title} caption={g.description} count={count}
+      more={count>list.length?()=>changeCategory(g.kind):undefined}>{list.slice(0,8).map(renderCard)}</ReferenceCatalogCarousel>;
+    }):
+    view==="carousel"&&shown.length>0?
+    <ReferenceCatalogCarousel id="all" title={title} count={total}
+     caption={grouped&&currentShelves?.failed?"Subcategorias indisponíveis; mostrando os recursos da categoria.":grouped&&!currentShelves?"Organizando por tema…":undefined}
+     more={!onlyFav&&group&&group.kind!=="plugins"&&pages[group.kind]?.nextOffset!=null?()=>void more(group.kind as CatalogShelfKind):undefined} pending={loading}>
+     {shown.map(renderCard)}
+    </ReferenceCatalogCarousel>:
+    !loading&&total===0?<div id="empty"><h2>Nada por aqui.</h2><button className="btn p" onClick={()=>{setQuery("");setTerm("");setKind("all");setOnlyFav(false);setSort("top");}}>Limpar filtros</button></div>:
     <section className="rf-reference-shelf" aria-label={title}>
-     <div className="rf-catalog-section-heading">{shelfHead(title)}<span>{format(total)} recursos</span></div>
+     <div className="rf-catalog-section-heading"><h2>{title}</h2><span>{format(total)} recursos</span></div>
      <div className={gridClass} data-tab-field-track="">{shown.map(renderCard)}</div>
      {!group&&canLoad&&<button className="rf-reference-more" disabled={loading} onClick={()=>void moreAll()}>Mais recursos</button>}
      {group&&<>
@@ -274,7 +363,7 @@ export function ReferenceCatalog({groups}:{groups:Group[]}){
      <Link className={"rf-preview-tile"+(active.item.downloadUrl&&active.item.availability==="available"?"":" primary")} href={active.item.href} data-cinema-motion="open" onClick={()=>{playCatalogFeedback("open");cancelStep();flight.current();setActive(null);}}><ScanLine size={18} aria-hidden="true"/><span>Ver detalhes</span></Link>
      {catalogPresentationUrl(active.item.sourceUrl)&&<a className="rf-preview-tile" href={active.item.sourceUrl} target="_blank" rel="noopener noreferrer" onClick={()=>playCatalogFeedback("open")}><ArrowUpRight size={18} aria-hidden="true"/><span>{active.item.sourceUrl?.includes("github.com/")?"GitHub":"Fonte"}</span></a>}
      <button type="button" className="rf-preview-tile" onClick={()=>{playCatalogFeedback("hype");void copyLink(active);}}><Share2 size={18} aria-hidden="true"/><span>Copiar link</span></button>
-     {shown.length>1&&<button type="button" className="rf-preview-tile" data-preview-next="" onClick={step}><ArrowRight size={18} aria-hidden="true"/><span>Próximo modelo</span></button>}
+     {previewEntries().length>1&&<button type="button" className="rf-preview-tile" data-preview-next="" onClick={step}><ArrowRight size={18} aria-hidden="true"/><span>Próximo modelo</span></button>}
     </div>
    </div>
    <div className="rf-preview-projector" data-preview-projector="" aria-hidden="true"><i/><i/></div>

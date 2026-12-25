@@ -1,4 +1,5 @@
 "use client";
+import {FloatingField} from "@/components/ui/floating-field";
 
 import { useMemo, useState } from "react";
 import { Download, Search } from "lucide-react";
@@ -26,7 +27,7 @@ export function IconStudio({ onImage }: { onImage: (file: File) => Promise<void>
   return <section className="studio-icon-engine">
     <div className="roforge-panel-heading">Icon <span>{simulatorIcons.length}</span></div>
     <p>Ícones para jogos simuladores Roblox.</p>
-    <label className="roforge-search"><Search size={14}/><input placeholder="Buscar ícone..." value={query} onChange={e => setQuery(e.target.value)}/></label>
+    <FloatingField label="Buscar ícone..." shellClassName="roforge-search" leading={<Search size={14}/>} value={query} onChange={e => setQuery(e.target.value)}/>
     <label>Categoria<select value={category} onChange={e => setCategory(e.target.value)}>{categories.map(c => <option key={c}>{c}</option>)}</select></label>
     <div className="studio-icon-gallery">{filtered.map(([id, name]) => <button type="button" key={id} aria-pressed={selected === id} onClick={() => { setSelected(id); setMessage(""); }}>
       {/* SVG is generated exclusively from the local, fixed illustration library. */}

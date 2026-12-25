@@ -1,4 +1,5 @@
 "use client";
+import {FloatingField,FloatingNote} from "@/components/ui/floating-field";
 import Link from "next/link";
 import {AuditReport} from "@/components/community/audit-report";
 import {useCallback,useState} from "react";
@@ -91,25 +92,25 @@ export function AdminDashboard({area,role,initial,target}:{area:DashboardTab;rol
    {message&&<p className="admin-notice" role="status">{message}</p>}
    {loading&&!hasData?<AdminSkeleton area={area}/>:hasData&&area==="overview"?<div className="admin-stat-grid">{Object.entries(summary).map(([key,n])=><div className="admin-stat" key={key}><small>{({publications:"Publicações",reviews:"Avaliações",reports:"Denúncias",cases:"Casos",applications:"Candidaturas",members:"Equipe"} as Record<string,string>)[key]??key}</small><strong>{n}</strong></div>)}</div>:null}
    {area==="bans"&&rank(role)>=2&&<section className="admin-form"><h2>Banir ou desbloquear uma conta</h2><p>Somente contas de cargos inferiores ao seu podem ser penalizadas.</p>
-    <label>UUID da conta<input value={userId} onChange={e=>setUserId(e.target.value)} placeholder="Identificador do usuário"/></label>
-    <label>Justificativa<input value={notes} onChange={e=>setNotes(e.target.value)} placeholder="Motivo documentado"/></label>
+    <FloatingField label="UUID da conta" value={userId} onChange={e=>setUserId(e.target.value)} placeholder="Identificador do usuário"/>
+    <FloatingField label="Justificativa" value={notes} onChange={e=>setNotes(e.target.value)} placeholder="Motivo documentado"/>
     <label>Duração<select value={hours} onChange={e=>setHours(e.target.value)}><option value="6">6 horas</option><option value="24">24 horas</option><option value="168">7 dias</option><option value="720">30 dias</option><option value="0">Permanente</option></select></label>
     <div className="admin-actions"><button disabled={busy||notes.trim().length<12||!userId} onClick={()=>void run({action:"ban",user_id:userId,reason:notes,hours:Number(hours)})}>Aplicar banimento</button>
     <button disabled={busy||notes.trim().length<12||!userId} onClick={()=>void run({action:"unban",user_id:userId,reason:notes})}>Revogar penalidades</button></div></section>}
    {(area==="users"||area==="members")&&rank(role)>=3&&<section className="admin-form"><h2>Atribuir ou remover cargo</h2><p>Os proprietários são protegidos e cargos iguais ou superiores não podem ser alterados.</p>
-    <label>UUID do usuário<input value={userId} onChange={e=>setUserId(e.target.value)} placeholder="UUID do Supabase Auth"/></label>
+    <FloatingField label="UUID do usuário" value={userId} onChange={e=>setUserId(e.target.value)} placeholder="UUID do Supabase Auth"/>
     <label>Novo cargo<select value={targetRole} onChange={e=>setTargetRole(e.target.value)}>
      <option value="reviewer">Revisor</option><option value="moderator">Moderador</option>{role==="owner"&&<option value="admin">Administrador</option>}<option value="none">Remover da equipe</option>
     </select></label><button disabled={busy||!userId} onClick={()=>void run({action:"member",user_id:userId,role:targetRole})}>Salvar permissões</button></section>}
    {area==="announcements"&&rank(role)>=3&&<section className="admin-form"><h2>{announcement.id?"Editar anúncio":"Novo anúncio"}</h2>
-    <label>Título<input value={announcement.title} onChange={e=>setAnnouncement({...announcement,title:e.target.value})}/></label>
-    <label>Descrição<textarea rows={3} value={announcement.body} onChange={e=>setAnnouncement({...announcement,body:e.target.value})}/></label>
-    <label>Link<input value={announcement.href} onChange={e=>setAnnouncement({...announcement,href:e.target.value})}/></label>
-    <label>Prioridade<input type="number" value={announcement.priority} onChange={e=>setAnnouncement({...announcement,priority:Number(e.target.value)})}/></label>
+    <FloatingField label="Título" value={announcement.title} onChange={e=>setAnnouncement({...announcement,title:e.target.value})}/>
+    <FloatingNote label="Descrição" rows={3} value={announcement.body} onChange={e=>setAnnouncement({...announcement,body:e.target.value})}/>
+    <FloatingField label="Link" value={announcement.href} onChange={e=>setAnnouncement({...announcement,href:e.target.value})}/>
+    <FloatingField label="Prioridade" type="number" value={announcement.priority} onChange={e=>setAnnouncement({...announcement,priority:Number(e.target.value)})}/>
     <label className="admin-inline"><input type="checkbox" checked={announcement.active} onChange={e=>setAnnouncement({...announcement,active:e.target.checked})}/> Ativo</label>
     <div className="admin-actions"><button disabled={busy} onClick={()=>void run({action:"announcement",...(announcement.id?{id:announcement.id}:{}),title:announcement.title,body:announcement.body,href:announcement.href,active:announcement.active,priority:announcement.priority})}>Salvar anúncio</button>
     <button onClick={()=>setAnnouncement({id:"",title:"",body:"",href:"/",active:true,priority:0})}>Novo</button></div></section>}
-   {["cases","appeals","privacy"].includes(area)&&<section className="admin-form"><label>{area==="privacy"?"Resposta ao titular":area==="appeals"?"Resposta ao recurso":"Fundamentação da decisão"}<textarea rows={3} value={notes} onChange={e=>setNotes(e.target.value)} placeholder="Documente o motivo antes de decidir"/></label></section>}
+   {["cases","appeals","privacy"].includes(area)&&<section className="admin-form"><FloatingNote label={area==="privacy"?"Resposta ao titular":area==="appeals"?"Resposta ao recurso":"Fundamentação da decisão"} rows={3} value={notes} onChange={e=>setNotes(e.target.value)} placeholder="Documente o motivo antes de decidir"/></section>}
    {area!=="overview"&&<section className="admin-list"><h2>Registros {records.length?("("+records.length+")"):""}</h2>
     {hasData&&records.length===0&&<p>Nenhum registro disponível nesta seção.</p>}
     {records.map((row,index)=>{

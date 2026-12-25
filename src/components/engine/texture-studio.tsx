@@ -1,4 +1,5 @@
 "use client";
+import {FloatingField} from "@/components/ui/floating-field";
 
 import { useEffect, useRef, useState } from "react";
 import { Download, ImagePlus, Layers3, RotateCcw, SlidersHorizontal, Settings2 } from "lucide-react";
@@ -135,7 +136,7 @@ export function TextureStudio({onImport,active}:{onImport:(dataUrl:string)=>void
         </section>
         {config.source==="procedural"&&<section><h2>Materiais</h2><div className="ht-shapes">{TEXTURE_KINDS.map(kind=>
           <button key={kind} aria-pressed={config.kind===kind} onClick={()=>patch(texturePreset(kind) as Partial<TextureConfig>)}>{TEXTURE_LABELS[kind]}</button>)}</div>
-          <label>Variação da semente<input type="number" min={0} max={2147483647} value={config.seed} onChange={e=>{const n=Number(e.target.value);if(Number.isInteger(n)&&n>=0&&n<=2147483647)patch({seed:n});}}/></label>
+          <FloatingField label="Variação da semente" type="number" min={0} max={2147483647} value={config.seed} onChange={e=>{const n=Number(e.target.value);if(Number.isInteger(n)&&n>=0&&n<=2147483647)patch({seed:n});}}/>
           <button className="ht-upload" onClick={()=>patch({seed:(config.seed+1)%2147483648})}>Variar padrão</button>
           {range("scale","Escala do padrão",2,24,1)}
           {range("variation","Variação de cor",0,1,.05)}

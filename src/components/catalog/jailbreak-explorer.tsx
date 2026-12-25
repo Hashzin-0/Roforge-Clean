@@ -1,4 +1,5 @@
 "use client";
+import {FloatingField} from "@/components/ui/floating-field";
 import {CatalogCardFrame} from "./catalog-card-frame";
 import {ResourceSeals,ResourceSignals} from "./resource-seals";
 
@@ -19,7 +20,7 @@ export function JailbreakExplorer({items}:{items:JailbreakItem[]}){
  const filtered=useMemo(()=>items.filter(item=>(category==="all"||category===item.category)&&
  (origin==="all"||origin===item.origin)&&(!q.trim()||[item.title,item.description,item.author,item.category,...item.tags].join(" ").toLocaleLowerCase("pt-BR").includes(q.trim().toLocaleLowerCase("pt-BR")))),[items,q,category,origin]);
  return <section className="catalog-browser" aria-label="Explorar pesquisas de jailbreaks">
-  <div className="catalog-controls"><label className="catalog-search"><Search size={17}/><input aria-label="Pesquisar jailbreaks" placeholder="Buscar técnica, autor ou palavra-chave..." value={q} onChange={e=>setQ(e.target.value)}/></label></div>
+  <div className="catalog-controls"><FloatingField label="Pesquisar jailbreaks" shellClassName="catalog-search" leading={<Search size={17}/>} aria-label="Pesquisar jailbreaks" placeholder="Buscar técnica, autor ou palavra-chave..." value={q} onChange={e=>setQ(e.target.value)}/></div>
  <div className="catalog-filter-bento">
   <FilterCarousel title="Origem" value={origin} onChange={setOrigin} options={[{id:"all",label:"Todas",count:items.length},...(["own","external","partner"] as const).map(id=>({id,label:id==="own"?"Próprias":id==="partner"?"Parceiros":"Externas",count:items.filter(x=>x.origin===id).length})),{id:"community",label:"Comunidade"}]}/>
   {origin!=="community"&&<FilterCarousel title="Técnicas" value={category} onChange={setCategory} options={[{id:"all",label:"Todas",count:items.length},...Object.entries(categories).map(([id,label])=>({id,label,count:items.filter(x=>x.category===id).length}))]}/>}

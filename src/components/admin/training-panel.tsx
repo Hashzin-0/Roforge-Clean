@@ -1,4 +1,5 @@
 "use client";
+import {FloatingField} from "@/components/ui/floating-field";
 import {useCallback,useEffect,useRef,useState} from "react";
 import {supabaseBrowser} from "@/lib/supabase/client";
 import {AdminSkeleton} from "@/components/admin/admin-skeleton";
@@ -70,7 +71,7 @@ export function TrainingPanel({initialRuns}:{initialRuns:TrainingRun[]|null}){
   return ()=>{abort.abort();window.clearInterval(timer);document.removeEventListener("visibilitychange",read);};
  },[form.engine,request]);
  async function submit(body:unknown){setBusy(true);try{await request(body);await refresh();}catch(e){setError(e instanceof Error?e.message:"Falha ao salvar");}finally{setBusy(false);}}
- const numberField=(key:"samples"|"validationSamples"|"testSamples"|"batch"|"cycles"|"learningRate"|"target",title:string,step:string,min:number,max:number)=><label>{title}<input type="number" required min={min} max={max} step={step} value={form[key]} disabled={(key==="cycles"&&form.infinite)||(form.mode==="native"&&(key==="batch"||((key==="samples"||key==="testSamples")&&form.engine==="audio")))} onChange={e=>setForm({...form,[key]:Number(e.target.value)})}/></label>;
+ const numberField=(key:"samples"|"validationSamples"|"testSamples"|"batch"|"cycles"|"learningRate"|"target",title:string,step:string,min:number,max:number)=><FloatingField label={title} type="number" required min={min} max={max} step={step} value={form[key]} disabled={(key==="cycles"&&form.infinite)||(form.mode==="native"&&(key==="batch"||((key==="samples"||key==="testSamples")&&form.engine==="audio")))} onChange={e=>setForm({...form,[key]:Number(e.target.value)})}/>;
  return <div className="admin-tab-content admin-training">
  <div className="admin-training-intro"><p>{form.mode==="native"?modeHelp["3d"]:form.engine==="audio"?modeHelp.audio:modeHelp.features}</p>
   <a href="https://github.com/Hashzin-0/Roforge-Clean/blob/main/docs/training.md" target="_blank" rel="noreferrer">Requisitos do dataset e do worker ↗</a>
@@ -92,8 +93,8 @@ export function TrainingPanel({initialRuns}:{initialRuns:TrainingRun[]|null}){
   const mode=e.target.value as Form["mode"];
   setForm({...form,mode,dataset:"",...defaults(mode)});
  }}><option value="features">Adaptador vetorial</option><option value="native" disabled={form.engine==="audio"}>Motor nativo</option></select></label>
- <label>Dataset no Hugging Face<input placeholder={form.mode==="features"?(setup?.smoke.repo??"Automático · conjunto de fumaça"):(setup?.automaticNative?.repo??"Automático · registro do operador")} value={form.dataset} onChange={e=>setForm({...form,dataset:e.target.value.trim()})}/></label>
- <label>Repositório de saída no Hugging Face<input required placeholder="autor/repositorio" value={form.output} onChange={e=>setForm({...form,output:e.target.value.trim()})}/></label>
+ <FloatingField label="Dataset no Hugging Face" placeholder={form.mode==="features"?(setup?.smoke.repo??"Automático · conjunto de fumaça"):(setup?.automaticNative?.repo??"Automático · registro do operador")} value={form.dataset} onChange={e=>setForm({...form,dataset:e.target.value.trim()})}/>
+ <FloatingField label="Repositório de saída no Hugging Face" required placeholder="autor/repositorio" value={form.output} onChange={e=>setForm({...form,output:e.target.value.trim()})}/>
  {numberField("samples",form.mode==="native"&&form.engine==="3d"?"Passos de treino por ciclo":"Amostras por ciclo","1",1,1000000)}
  {form.mode==="native"&&numberField("validationSamples","Referências de validação","1",1,1000000)}
  {numberField("testSamples","Referências do teste final","1",1,1000000)}
@@ -118,7 +119,7 @@ export function TrainingPanel({initialRuns}:{initialRuns:TrainingRun[]|null}){
  {r.status==="failed"&&r.error?.startsWith("Limite de ciclos")&&r.cycle<1000000&&<form className="admin-inline" onSubmit={e=>{
   e.preventDefault();
   void submit({action:"clone",id:r.id,cycles:Number(new FormData(e.currentTarget).get("cycles"))});
- }}><label>Novo limite<input name="cycles" type="number" min={r.cycle+1} max={1000000} step="1" defaultValue={r.cycle+1} required /></label><button type="submit" disabled={busy}>Continuar em nova execução</button></form>}
+ }}><FloatingField label="Novo limite" name="cycles" type="number" min={r.cycle+1} max={1000000} step="1" defaultValue={r.cycle+1} required/><button type="submit" disabled={busy}>Continuar em nova execução</button></form>}
  {["stopped","failed"].includes(r.status)&&!r.error?.startsWith("Limite de ciclos")&&!r.error?.startsWith("Teste independente")&&<button disabled={busy} onClick={()=>void submit({action:"resume",id:r.id})}>Retomar</button>}
  {["queued","running"].includes(r.status)&&<button disabled={busy} onClick={()=>void submit({action:"stop",id:r.id})}>Desligar</button>}</article>)}</section>
  </div>;

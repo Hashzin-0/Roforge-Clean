@@ -1,4 +1,5 @@
 "use client";
+import {FloatingField} from "@/components/ui/floating-field";
 
 import { useEffect, useRef, useState, type PointerEvent as ReactPointerEvent, type ReactNode } from "react";
 import type { UiSpatial3D, UiSpatialPart, UiGameplayCamera, UiNode } from "@/lib/ui/schema";
@@ -41,10 +42,7 @@ export function Editor3DStudio({
       <legend>{label}</legend>
       <div className="roforge-3d-vector">
         {(["x", "y", "z"] as const).map((axis) => (
-          <label key={axis}>{axis.toUpperCase()}
-            <input type="number" value={current[key][axis]} step={step} min={key === "size" ? 0.05 : key === "position" ? -512 : -360}
-              max={key === "size" ? 512 : key === "position" ? 512 : 360}
-              onChange={(event) => {
+          <FloatingField label={axis.toUpperCase()} key={axis} type="number" value={current[key][axis]} step={step} min={key === "size" ? 0.05 : key === "position" ? -512 : -360} max={key === "size" ? 512 : key === "position" ? 512 : 360} onChange={(event) => {
                 const value = Number(event.target.value);
                 if (!Number.isFinite(value)) return;
                 const faceAxes = current.face === "Left" || current.face === "Right" ? ["y","z"] :
@@ -53,8 +51,7 @@ export function Editor3DStudio({
                   key === "size" ? 512 : key === "position" ? 512 : 360;
                 const bounded = Math.min(maximum,Math.max(key === "size" ? 0.05 : key === "position" ? -512 : -360, value));
                 changeCurrent({ ...current, [key]: { ...current[key], [axis]: bounded } });
-              }} />
-          </label>
+              }}/>
         ))}
       </div>
     </fieldset>
@@ -68,10 +65,7 @@ export function Editor3DStudio({
         <button type="button" className={placement==="hud"?"roforge-3d-active-part":""} onClick={()=>onPlacementChange("hud")}>HUD 3D</button>
         <button type="button" className={placement==="world"?"roforge-3d-active-part":""} onClick={()=>onPlacementChange("world")}>Painel no mundo</button>
       </div>
-      {placement==="hud"?<label>Distância HUD (studs)
-        <input type="number" min={2} max={60} step={0.5} value={hudDistance}
-          onChange={event=>{const value=Number(event.target.value);if(Number.isFinite(value))onHudDistanceChange(Math.max(2,Math.min(60,value)));}}/>
-      </label>:null}
+      {placement==="hud"?<FloatingField label="Distância HUD (studs)" type="number" min={2} max={60} step={0.5} value={hudDistance} onChange={event=>{const value=Number(event.target.value);if(Number.isFinite(value))onHudDistanceChange(Math.max(2,Math.min(60,value)));}}/>:null}
       <p className="roforge-inspector-description">HUD: SurfaceGui no PlayerGui com Adornee na Part local. Mundo: Part fixa no Workspace. ViewportFrame é opcional para visualização de modelos 3D.</p>
     </fieldset>
     {!config ? <button type="button" className="roforge-image-import" onClick={() => onChange({ ...DEFAULT_SPATIAL3D,position:placement==="hud"?{x:0,y:0,z:0}:DEFAULT_SPATIAL3D.position })}>Criar PanelPart + SurfaceGui</button> : null}
@@ -89,9 +83,7 @@ export function Editor3DStudio({
         <button type="button" title={"Excluir " + part.name} aria-label={"Excluir " + part.name} onClick={() => { onPartsChange(parts.filter(p => p.id !== part.id)); onSelectPart("main"); }}>×</button>
       </div>)}
     </div>
-    <label>Nome da Part
-      <input value={current === spatial ? spatial.partName : selectedChild?.name ?? ""} maxLength={80} onChange={(event) => selectedChild ? changeCurrent({ ...selectedChild, name: event.target.value }) : onChange({ ...spatial, partName: event.target.value })} />
-    </label>
+    <FloatingField label="Nome da Part" value={current === spatial ? spatial.partName : selectedChild?.name ?? ""} maxLength={80} onChange={(event) => selectedChild ? changeCurrent({ ...selectedChild, name: event.target.value }) : onChange({ ...spatial, partName: event.target.value })}/>
     <label>Face da SurfaceGui
       <select value={current.face} onChange={(event) => changeCurrent({ ...current, face: event.target.value as UiSpatial3D["face"] })}>
         {SURFACE_FACES.map((face) => <option key={face} value={face}>{face}</option>)}
@@ -109,13 +101,10 @@ export function Editor3DStudio({
       </select>
     </label>
     {vector("size", "Size (studs)", 0.25)}
-    <label>PixelsPerStud
-      <input type="number" min={8} max={256} step={1} value={current.pixelsPerStud}
-        onChange={(event) => {
+    <FloatingField label="PixelsPerStud" type="number" min={8} max={256} step={1} value={current.pixelsPerStud} onChange={(event) => {
           const value = Number(event.target.value);
           if (Number.isFinite(value)) changeCurrent({ ...current, pixelsPerStud: Math.min(256, Math.max(8, Math.round(value))) });
-        }} />
-    </label>
+        }}/>
     <p className="roforge-inspector-description">Canvas: {dims.width} × {dims.height} pixels (face {spatial.face}).</p>
     <label>Transparência da Part
       <input type="range" min={0} max={1} step={0.05} value={current.transparency}
@@ -131,9 +120,9 @@ export function Editor3DStudio({
     <label className="roforge-3d-checkbox"><input type="checkbox" checked={current.alwaysOnTop} onChange={(event) => changeCurrent({ ...current, alwaysOnTop: event.target.checked })} /> AlwaysOnTop</label>
     {selectedChild ? <>
       <label>Cor da Part<input type="color" value={selectedChild.color} onChange={event => changeCurrent({ ...selectedChild, color: event.target.value })}/></label>
-      <label>Texto de superfície<input maxLength={120} value={selectedChild.label} onChange={event => changeCurrent({ ...selectedChild, label: event.target.value,
+      <FloatingField label="Texto de superfície" maxLength={120} value={selectedChild.label} onChange={event => changeCurrent({ ...selectedChild, label: event.target.value,
         nodes: selectedChild.nodes.map(node => node.name === "BannerText" ?
-          { ...node, properties: { ...node.properties, Text:event.target.value } } : node) })}/></label>
+          { ...node, properties: { ...node.properties, Text:event.target.value } } : node) })}/>
       <p className="roforge-inspector-description">Posição relativa à Part principal. Sua SurfaceGui possui uma hierarquia visual própria.</p>
       <div className="roforge-panel-heading">Elementos da {selectedChild.name}</div>
       <p className="roforge-inspector-description">O catálogo insere componentes na superfície principal. Selecione, arraste e redimensione diretamente na cena.</p>
@@ -144,12 +133,10 @@ export function Editor3DStudio({
       </div>)}
       {selectedPartNode ? <fieldset className="roforge-3d-fieldset">
         <legend>Inspector · {selectedPartNode.className}</legend>
-        <label>Nome<input value={selectedPartNode.name} maxLength={100}
-          onChange={event => onUpdatePartNode(selectedChild.id,{...selectedPartNode,name:event.target.value})}/></label>
+        <FloatingField label="Nome" value={selectedPartNode.name} maxLength={100} onChange={event => onUpdatePartNode(selectedChild.id,{...selectedPartNode,name:event.target.value})}/>
         {["Text","Image"].filter(property => property in selectedPartNode.properties).map(property =>
-          <label key={property}>{property}<input value={String(selectedPartNode.properties[property] ?? "")}
-            onChange={event=>onUpdatePartNode(selectedChild.id,{...selectedPartNode,
-              properties:{...selectedPartNode.properties,[property]:event.target.value}})}/></label>)}
+          <FloatingField label={property} key={property} value={String(selectedPartNode.properties[property] ?? "")} onChange={event=>onUpdatePartNode(selectedChild.id,{...selectedPartNode,
+              properties:{...selectedPartNode.properties,[property]:event.target.value}})}/>)}
         {(["Position","Size"] as const).map(property => {
           const value = selectedPartNode.properties[property];
           if (!value || typeof value !== "object" || value.type !== "UDim2") return null;
@@ -170,10 +157,8 @@ export function Editor3DStudio({
       <div className="roforge-panel-heading">Câmera do jogador</div>
       <label className="roforge-3d-checkbox"><input type="checkbox" checked={camera.enabled}
         onChange={event => onCameraChange({ ...camera, enabled: event.target.checked })}/> Ativar câmera Scriptable ao abrir o painel</label>
-      <label>FieldOfView<input type="number" min={20} max={100} value={camera.fieldOfView}
-        onChange={event => onCameraChange({ ...camera, fieldOfView: Math.max(20, Math.min(100, Number(event.target.value) || 70)) })}/></label>
-      <label>Tempo de transição (s)<input type="number" min={0} max={5} step={0.05} value={camera.transition}
-        onChange={event => onCameraChange({ ...camera, transition: Math.max(0, Math.min(5, Number(event.target.value) || 0)) })}/></label>
+      <FloatingField label="FieldOfView" type="number" min={20} max={100} value={camera.fieldOfView} onChange={event => onCameraChange({ ...camera, fieldOfView: Math.max(20, Math.min(100, Number(event.target.value) || 70)) })}/>
+      <FloatingField label="Tempo de transição (s)" type="number" min={0} max={5} step={0.05} value={camera.transition} onChange={event => onCameraChange({ ...camera, transition: Math.max(0, Math.min(5, Number(event.target.value) || 0)) })}/>
       {(["x","y","z"] as const).map(axis => <label key={axis}>Camera offset {axis.toUpperCase()}
         <input type="number" step={0.25} value={camera.offset[axis]} onChange={event => onCameraChange({
           ...camera, offset: { ...camera.offset, [axis]: Math.max(-512,Math.min(512,Number(event.target.value) || 0)) } })}/></label>)}
@@ -184,11 +169,9 @@ export function Editor3DStudio({
         <legend>{effect}</legend>
         <label className="roforge-3d-checkbox"><input type="checkbox" checked={camera[effect].enabled}
           onChange={event => onCameraChange({ ...camera, [effect]: { ...camera[effect], enabled: event.target.checked } })}/> Ativado</label>
-        {(["intensity","smoothing","speed"] as const).map(field => <label key={field}>{field}
-          <input type="number" min={field === "smoothing" ? 0.01 : 0} max={field === "smoothing" ? 2 : 10} step={0.05}
-            value={camera[effect][field]} onChange={event => onCameraChange({
+        {(["intensity","smoothing","speed"] as const).map(field => <FloatingField label={field} key={field} type="number" min={field === "smoothing" ? 0.01 : 0} max={field === "smoothing" ? 2 : 10} step={0.05} value={camera[effect][field]} onChange={event => onCameraChange({
               ...camera, [effect]: { ...camera[effect], [field]: Math.max(field === "smoothing" ? 0.01 : 0,
-                Math.min(field === "smoothing" ? 2 : 10, Number(event.target.value) || 0)) } })}/></label>)}
+                Math.min(field === "smoothing" ? 2 : 10, Number(event.target.value) || 0)) } })}/>)}
       </fieldset>)}
       <button type="button" className="roforge-image-import" onClick={() => onCameraChange({ ...DEFAULT_GAMEPLAY_CAMERA, enabled: camera.enabled })}>Restaurar efeitos</button>
     </div>
@@ -421,10 +404,8 @@ export function Editor3DViewport({
         }}>
         Arrastar · {Math.round(currentPart[transformMode][transformAxis]*100)/100}{transformMode === "rotation" ? "°" : " studs"}
       </button>
-      <label>{transformMode === "rotation" ? "Graus" : "Studs"} <input type="number" step={transformMode === "rotation" ? 1 : .25}
-        value={Math.round(currentPart[transformMode][transformAxis]*100)/100}
-        onChange={event => { if (event.target.value !== "" && Number.isFinite(Number(event.target.value)))
-          updateTransform(Number(event.target.value), currentPart, selectedPartId, transformAxis, transformMode); }}/></label>
+      <FloatingField label={transformMode === "rotation" ? "Graus" : "Studs"} type="number" step={transformMode === "rotation" ? 1 : .25} value={Math.round(currentPart[transformMode][transformAxis]*100)/100} onChange={event => { if (event.target.value !== "" && Number.isFinite(Number(event.target.value)))
+          updateTransform(Number(event.target.value), currentPart, selectedPartId, transformAxis, transformMode); }}/>
     </div>}
 
     <div className="roforge-3d-camera" style={{ transition: gameplay ? "transform " +
