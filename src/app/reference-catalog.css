@@ -403,3 +403,17 @@
 @keyframes reference-card-wave{0%{transform:translateY(0) scaleX(.65);opacity:0}15%{opacity:.85}75%{opacity:.45}100%{transform:translateY(-600%) scaleX(1.1);opacity:0}}
 @media(prefers-reduced-motion:reduce){.reference-card-waves{display:none}}
 .rf-catalog-reference nav .roforge-profile-popover a:last-child{display:flex}
+
+/* Fixed shell, separate optical planes for the model and its controls. */
+.reference-dialog-face [data-preview-art]{position:relative;min-width:0;max-width:100%;transform-origin:50% 48%}
+.reference-dialog-face [data-preview-kind],.reference-dialog-face [data-preview-word]{display:inline-block}
+.reference-dialog-face [data-preview-word]{max-width:100%;transform-origin:50% 85%;overflow-wrap:anywhere}
+.reference-dialog-face [data-preview-description]{transform-origin:0 100%}
+.reference-dialog-face .rf-preview-tile{transform-origin:50% 100%}
+.rf-preview-projector{
+ position:absolute;inset:8px;z-index:2;pointer-events:none;overflow:hidden;border-radius:inherit;opacity:0;
+ mask-image:linear-gradient(90deg,transparent,#000 27%,#000 77%,transparent);
+}
+.rf-preview-projector i{position:absolute;inset:0 14%;border-block:1px solid #ffc686;background:linear-gradient(180deg,transparent 45%,#ff9b3d3b 50%,transparent 55%);box-shadow:inset 0 5px 18px #ffa43518}
+.rf-preview-projector i:last-child{inset:12% 20%;border:0;border-inline:1px solid #ffbe6360;background:repeating-linear-gradient(0deg,transparent 0 6px,#ffc26534 7px,transparent 8px)}
+.reference-dialog-face[data-preview-step] .rf-preview-bento{pointer-events:none}
