@@ -3,18 +3,21 @@
 import type { MotionValue } from "motion/react";
 import { ElasticText } from "./vendor/godui/elastic-text/elastic-text";
 
-export function ElasticLabel({ children, heading = false }: { children: string; heading?: boolean }) {
+export function ElasticLabel({ children, heading = false, active = true, row = false }: { children: string; heading?: boolean; active?: boolean; row?: boolean }) {
   return <>
     <span className="sr-only">{children}</span>
     <ElasticText
       aria-hidden
-      className="rf-elastic-label"
+      className={heading ? "rf-elastic-label rf-elastic-dramatic" : "rf-elastic-label"}
       mode={heading ? "auto" : "hover"}
       loop={false}
-      minWeight={heading ? 730 : 680}
-      maxWeight={heading ? 860 : 850}
+      minWeight={heading ? (row ? 510 : 660) : 680}
+      maxWeight={heading ? 920 : 850}
+      dramatic={heading}
+      active={active}
+      startOnView={!row}
       radius={72}
-      duration={1.5}
+      duration={row ? 1.04 : heading ? 1.3 : 1.5}
     >{children}</ElasticText>
   </>;
 }
@@ -24,11 +27,12 @@ export function ElasticFeedbackText({ children, decorative = false, spotlight }:
     {!decorative && <span className="sr-only">{children}</span>}
     <ElasticText
       aria-hidden
-      className="rf-elastic-label"
+      className="rf-elastic-label rf-elastic-dramatic"
       mode="auto"
       loop={false}
-      minWeight={650}
-      maxWeight={870}
+      minWeight={575}
+      maxWeight={920}
+      dramatic
       duration={1.15}
       startOnView={false}
       autoSpotlight={spotlight}

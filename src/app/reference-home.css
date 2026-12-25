@@ -51,10 +51,10 @@
 .rf-home-reference #gl{position:absolute;inset:0;width:100%;height:100%;z-index:-2;touch-action:pan-y;background:radial-gradient(90% 60% at 70% 30%,#c93c0a,#0c0a09 70%)}
 .rf-home-reference .hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(to top,#0c0a09ee 0,#0c0a0900 55%);pointer-events:none}
 .rf-home-reference h1{margin:0;font-size:clamp(3.2rem,13vw,13rem);line-height:.84;letter-spacing:-.04em;text-transform:uppercase;font-weight:900;pointer-events:none;color:#f1e9de}
-.rf-home-reference h1 span{display:block;overflow:clip;padding-bottom:.06em}
+.rf-home-reference h1 > span{display:block;overflow:clip;padding-bottom:.06em}
 .rf-home-reference h1 i{display:block;font-style:normal;transform:translateY(105%);transition:transform 1.2s var(--rfref-ease)}
 .rf-home-reference.ready h1 i{transform:none}
-.rf-home-reference h1 span:nth-child(2) i{transition-delay:.12s;color:var(--rfref-molten)}
+.rf-home-reference h1 > span:nth-child(2) i{transition-delay:.12s;color:var(--rfref-molten)}
 .rf-home-reference .lead{display:flex;flex-wrap:wrap;gap:24px 48px;justify-content:space-between;align-items:end;margin-top:36px}
 .rf-home-reference .lead p{margin:0;max-width:44ch;color:#d8cdc0;font-size:1.1rem}
 .rf-home-reference .btns{display:flex;gap:12px;flex-wrap:wrap}
@@ -354,7 +354,7 @@
  .rf-home-reference .editor-heading .mode-controls{gap:3px}
  .rf-home-reference .editor-heading .mode-controls button{padding:5px clamp(3px,1.35vw,8px);font-size:clamp(10px,2.8vw,14px);line-height:1.4}
 }
-.anime-lightning{position:fixed;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none;z-index:2147483647;animation:anime-strike .45s ease-out both}
+.anime-lightning{position:fixed;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none;z-index:2147483647}
 @keyframes anime-strike{0%{opacity:0}8%{opacity:1}30%{opacity:1}42%{opacity:.55}54%{opacity:1}100%{opacity:0}}
 @media(prefers-reduced-motion:reduce){.anime-lightning{animation:none}}
 
@@ -394,8 +394,7 @@
 .source-smoke{--smoke-delay:300ms}
 .hit-smoke{--smoke-delay:760ms}
 @keyframes metric-smoke{0%{opacity:0;transform:translate(0,0) scale(.45)}22%{opacity:.85}65%{opacity:.35}100%{opacity:0;transform:translate(calc((var(--smoke-i) - 2)*11px),-48px) scale(2.2)}}
-.anime-lightning{animation:bolt-fade 1s ease-out both}
-.bolt-reveal{stroke-dasharray:1;stroke-dashoffset:1;animation:bolt-travel .36s cubic-bezier(.3,.6,.4,1) forwards}
+.bolt-reveal{stroke-dasharray:1;stroke-dashoffset:1}
 @keyframes bolt-travel{to{stroke-dashoffset:0}}
 @keyframes bolt-fade{0%,45%{opacity:1}55%{opacity:.65}68%{opacity:1}100%{opacity:0}}
 @media(prefers-reduced-motion:reduce){.metric-smoke,.anime-lightning{display:none}}
@@ -410,8 +409,6 @@
 }
 .source-smoke{--smoke-delay:75ms}
 .hit-smoke{--smoke-delay:145ms}
-.bolt-reveal{animation:bolt-travel .075s linear forwards}
-.anime-lightning{animation:bolt-fade .32s ease-out both}
 .metric-label{display:inline-block}
 @media(prefers-reduced-motion:reduce){.anime-lightning,.metric-smoke{display:none}}
 
@@ -419,8 +416,7 @@
 .elastic-track::before{left:var(--track-start,0px);right:auto;width:var(--track-width,100%)}
 .elastic-track::after{left:var(--fill-start,0px);width:var(--fill-width,40%)}
 .elastic-track i{left:var(--thumb-x,40%)}
-.bolt-reveal{animation:bolt-travel .025s linear forwards}
-.anime-lightning{animation:bolt-fade .18s linear both;filter:drop-shadow(0 0 5px #ff6a1f)}
+.anime-lightning{filter:drop-shadow(0 0 5px #ff6a1f)}
 .source-smoke{--smoke-delay:25ms}
 .hit-smoke{--smoke-delay:45ms}
 
@@ -471,3 +467,79 @@
 :is(.rf-home-reference,.rf-catalog-reference) nav .roforge-profile-popover a{display:flex}
 @media(max-width:650px){.rf-home-reference .hero-actions{display:flex;flex-wrap:nowrap;gap:6px;width:100%}.rf-home-reference .hero-actions .btn{flex:1 1 0;min-width:0;text-align:center;white-space:nowrap;padding:14px clamp(5px,2vw,14px);font-size:clamp(.72rem,3.3vw,1rem)}}
 .rf-home-reference nav .roforge-profile-popover a:last-child{display:flex}
+
+@font-face {
+  font-family: "Yuji Boku Roforge";
+  src: url("/fonts/yuji-boku/latin.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+.rf-home-reference .burnt-highlight { color: #e76b43; }
+html[data-theme="light"] .rf-home-reference .burnt-highlight { color: #a44626; }
+.rf-home-reference .resource-row .resource-index {
+  display:block;
+  font-weight:800;
+  font-variant-numeric:tabular-nums;
+  transform-origin:12% 55%;
+  transition:transform .58s cubic-bezier(.22,1.4,.48,1), color .3s;
+}
+.rf-home-reference .resource-row:is(.engaged,:hover,:focus-visible) .resource-index {
+  transform:scale(2.28) rotate(-8deg);
+}
+.rf-home-reference .resource-title { display:grid; align-items:center; }
+.rf-home-reference .resource-title-base,.rf-home-reference .resource-title-brush {
+  grid-area:1/1;
+  transition:transform .48s cubic-bezier(.23,1,.32,1), opacity .3s ease, filter .38s ease;
+  transform-origin:left center;
+}
+.rf-home-reference .resource-title-brush {
+  font-family:"Yuji Boku Roforge",serif;
+  font-weight:400;
+  opacity:0;
+  transform:translateY(.32em) rotate(4deg) scale(.88,1.16);
+  filter:blur(4px);
+}
+.rf-home-reference .resource-row:is(.engaged,:hover,:focus-visible) .resource-title-base {
+  opacity:0; transform:translateY(-.23em) scale(1.14,.64); filter:blur(3px);
+}
+.rf-home-reference .resource-row:is(.engaged,:hover,:focus-visible) .resource-title-brush {
+  opacity:1; transform:none; filter:none;
+}
+@media (prefers-reduced-motion: reduce) {
+  .rf-home-reference .resource-row .resource-index { transform:none !important; }
+  .rf-home-reference .resource-title-base,.rf-home-reference .resource-title-brush { transform:none !important; filter:none !important; }
+}
+html[data-motion="off"] .rf-home-reference .resource-row .resource-index,
+html[data-motion="off"] .rf-home-reference :is(.resource-title-base,.resource-title-brush) {
+  transform:none !important; filter:none !important; transition:none !important;
+}
+
+/* A finger can sculpt the liquid inside the wordmark; outside it, scroll normally. */
+.rf-home-reference .footer-word { touch-action:none; }
+@media (prefers-reduced-motion:reduce) { .rf-home-reference .footer-word {touch-action:pan-y;} }
+html[data-motion="off"] .rf-home-reference .footer-word {touch-action:pan-y;}
+
+/* Each bolt owns its travel; the receiving word moves on the SVG impact. */
+.anime-lightning .bolt-reveal{animation:bolt-travel var(--bolt-travel) linear forwards}
+.metric-bolt{animation:bolt-fade 205ms var(--bolt-travel) linear forwards}
+.rf-home-reference .number-metric .metric-letter{display:inline-block;color:inherit;white-space:pre;transform-origin:50% 78%}
+.rf-home-reference .metric-label[data-sweep] .metric-letter{
+ animation:metric-letter-spring .64s cubic-bezier(.2,.7,.3,1) calc(var(--letter-step,0)*43ms) both;
+}
+@keyframes metric-letter-spring{
+ 0%,100%{transform:none;filter:none;font-weight:inherit}
+ 19%{transform:translateY(-.23em) scale(.74,1.68) skewX(-12deg);filter:brightness(1.8) drop-shadow(0 0 7px #ff964f);font-weight:900}
+ 41%{transform:translateY(.1em) scale(1.2,.7) skewX(8deg);filter:brightness(1.2)}
+ 64%{transform:translateY(-.065em) scale(.93,1.17) skewX(-3deg)}
+ 82%{transform:scale(1.035,.94)}
+}
+.rf-home-reference .number-metric strong{font-variant-numeric:tabular-nums}
+@media(max-width:440px){
+ .rf-home-reference .number-metric strong{font-size:clamp(1.7rem,8.8vw,2.5rem)}
+}
+@media(prefers-reduced-motion:reduce){
+ .rf-home-reference .metric-label[data-sweep] .metric-letter,.anime-lightning .bolt-reveal,.metric-bolt{animation:none}
+}
+[data-motion="off"] .rf-home-reference .metric-label[data-sweep] .metric-letter{animation:none}
+[data-motion="off"] .anime-lightning{display:none}

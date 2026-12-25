@@ -1,7 +1,6 @@
 "use client";
 import {usePathname} from "next/navigation";
 import {VisualPreferences} from "@/components/visual-preferences";
-import {ReferenceNav} from "./reference/reference-shell";
 import {SiteHeader} from "@/components/site-header";
 import {RoforgeVoiceAgent} from "@/components/voice/roforge-voice-agent";
 import {type ReactNode} from "react";
@@ -15,9 +14,7 @@ export function SiteChrome({children}:{children:ReactNode}) {
  const isolated=profile||pathname==="/preview/editor"||pathname==="/engines"||pathname==="/"||pathname==="/catalogo"||excluded;
  return <>
   <VisualPreferences/>
-  {!isolated&&(pathname.startsWith("/catalogo/skill/")&&pathname.split("/")[3]
-   ?<div className="rf-home-reference ready skill-home-nav"><ReferenceNav variant="home" detail/></div>
-   :<div className="site-shell site-layout-header"><SiteHeader/></div>)}
+  {!isolated&&<div className="site-shell site-layout-header"><SiteHeader/></div>}
   {!excluded&&!profile&&<RoforgeVoiceAgent/>}
   {!excluded&&pathname!=="/preview/editor"&&pathname!=="/engines"&&<ThemePullCord/>}
   {children}

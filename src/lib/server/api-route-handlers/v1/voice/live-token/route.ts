@@ -4,23 +4,12 @@ import { z } from "zod";
 import { SUPABASE_URL, SUPABASE_PUBLISHABLE_KEY } from "@/lib/supabase/config";
 import { LIVE_MODEL, LIVE_VOICE, LIVE_WS_ENDPOINT } from "@/lib/voice/live-config";
 import { checkRateLimit } from "@/lib/server/rate-limit";
+import { isVoiceSameOrigin } from "@/lib/server/voice-origin";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
 
 const issued = z.object({ name: z.string().min(10).max(4096) });
-
-function sameOrigin(request: NextRequest): boolean {
-  const origin = request.headers.get("origin");
-  const host = request.headers.get("x-forwarded-host")?.split(",")[0]?.trim()
-    ?? request.headers.get("host");
-  if (!origin || !host) return false;
-  try {
-    const url = new URL(origin);
-    return url.host.toLowerCase() === host.toLowerCase()
-      && (url.protocol === "https:" || (url.protocol === "http:" && ["localhost","127.0.0.1"].includes(url.hostname)));
-  } catch { return false; }
-}
 
 const noStore = { "Cache-Control":"no-store, private, max-age=0", "X-Content-Type-Options":"nosniff" };
 function fail(error: string, status: number) {
@@ -28,7 +17,7 @@ function fail(error: string, status: number) {
 }
 
 export async function POST(request: NextRequest) {
-  if (!sameOrigin(request)) return fail("ORIGIN_NOT_ALLOWED", 403);
+  if (!isVoiceSameOrigin(request)) return fail("ORIGIN_NOT_ALLOWED", 403);
   const bearer = request.headers.get("authorization")?.match(/^Bearer ([A-Za-z0-9._-]{20,4096})$/i)?.[1];
   if (!bearer) return fail("UNAUTHORIZED", 401);
   const supabase = createClient(SUPABASE_URL, SUPABASE_PUBLISHABLE_KEY, {

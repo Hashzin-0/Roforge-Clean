@@ -28,6 +28,8 @@ export function groupProfilePublications(publications:ProfilePublication[]){
  });
 }
 
+const showcaseKinds: Record<string,string>={skill:"skills",agent:"agents",mcp:"mcps",api:"apis",diretriz:"directives",vault:"vaults",asset:"assets",plugin:"plugins"};
+
 function PublicationCard({item,kind}:{item:ProfilePublication;kind:string}){
 
  const [favorite,setFavorite]=useState(false);
@@ -37,7 +39,7 @@ function PublicationCard({item,kind}:{item:ProfilePublication;kind:string}){
  const resourceKey=item.id.startsWith("catalog:")?item.id:"community:"+item.id;
  return <CatalogShowcaseCard item={{href:item.href,title:item.title,description:item.description,category:item.category??kind,resourceKey,author:item.author,authorUrl:item.authorUrl,avatarUrl:item.avatarUrl??undefined,tags:item.tags,sourceUrl:item.sourceUrl??undefined,previewUrl:item.previewUrl,availability:item.availability??"available",
   submissionId:item.id.startsWith("catalog:")?undefined:item.id,origin:item.origin??(item.id.startsWith("catalog:")?"own":"community")}}
-  kind={kind} favorite={favorite} onFavorite={toggle} onOpen={()=>window.location.assign(item.href)}/>;
+  kind={showcaseKinds[kind]??kind} favorite={favorite} onFavorite={toggle} onOpen={()=>window.location.assign(item.href)}/>;
 }
 function PublicationGroup({group}:{group:ReturnType<typeof groupProfilePublications>[number]}){
  const track=React.useRef<HTMLDivElement>(null);

@@ -1,85 +1,127 @@
 "use client";
+
 import {useEffect,useId,useRef} from "react";
 import {outlines} from "./footer-outlines";
 import {referenceFeedback,referenceMotion} from "@/lib/reference-feedback";
+import {FOOTER_FILL_BOTTOM,FOOTER_PULSE_MS,footerLiquidHeight,pushFooterPulse,type FooterContact,type FooterPulse} from "@/lib/footer-liquid-wave";
 
 let cursor=4;
 const glyphMetrics=outlines.map(g=>{const x=cursor+g.width/2;cursor+=g.width+7;return {...g,x};});
-const width=cursor-3;
+const width=cursor-3, height=235, baseline=113;
+const quietPath=(w:number)=>`M${-w/2} 66H${w/2}V80H${-w/2}Z`;
+
 export function ReferenceFooter({home=false}:{home?:boolean}){
  const id="rf-footer-"+useId().replace(/[^a-zA-Z0-9_-]/g,"");
  const button=useRef<HTMLButtonElement>(null),svg=useRef<SVGSVGElement>(null);
- const motion=useRef({visible:false,frame:0,hover:false,x:0,y:0,hit:-1,at:0,last:0,p:Array(7).fill(0) as number[]});
  useEffect(()=>{
-  const el=button.current,graphic=svg.current,m=motion.current;if(!el||!graphic)return;
-  const glyphs=Array.from(graphic.querySelectorAll<SVGGElement>(".rf-glyph"));
-  const stops=Array.from(graphic.querySelectorAll<SVGStopElement>(".rf-heat-stop"));
+  const el=button.current,graphic=svg.current;
+  if(!el||!graphic)return;
+  const fills=[...graphic.querySelectorAll<SVGPathElement>(".rf-liquid-fill")];
   const embers=new Set<Animation>();
+  let visible=false,frame=0,last=0;
+  let pulses:FooterPulse[]=[];
+  let next:FooterContact|undefined;
+  const contact:FooterContact={x:width/2,y:0,strength:0};
   function ember(x:number,y:number,big:boolean){
-   if(!referenceMotion())return;
+   if(!referenceMotion()||embers.size>=75)return;
    const dot=document.createElement("i");dot.className="footer-ember";dot.style.left=x+"px";dot.style.top=y+"px";document.body.appendChild(dot);
-   const dx=(Math.random()-.5)*(big?240:60),dy=-(big?80+Math.random()*220:60+Math.random()*120);
-   const a=dot.animate([{transform:"translate(0,0) scale(1)",opacity:1},{transform:`translate(${dx}px,${dy}px) scale(0)`,opacity:0}],{duration:(big?.8+Math.random()*.8:1.2+Math.random())*1000,easing:"cubic-bezier(.33,1,.68,1)"});
+   const dx=(Math.random()-.5)*(big?185:50),dy=-(big?55+Math.random()*185:40+Math.random()*90);
+   const a=dot.animate([{transform:"translate(0,0) scale(1)",opacity:1},{transform:`translate(${dx}px,${dy}px) scale(0)`,opacity:0}],{duration:(big?.55+Math.random()*.72:.7+Math.random()*.65)*1000,easing:"cubic-bezier(.33,1,.68,1)"});
    embers.add(a);const clean=()=>{dot.remove();embers.delete(a);};a.onfinish=clean;a.oncancel=clean;
   }
-  const draw=(now:number)=>{
-   if(!m.visible){m.frame=0;m.last=0;return;}
-   const elapsed=now-(m.last||now-16);m.last=now;
-   glyphs.forEach((g,i)=>{
-    const r=g.getBoundingClientRect(),dx=m.x-r.left-r.width/2,dy=m.y-r.top-r.height/2;
-    const target=m.hover?Math.max(0,1-Math.hypot(dx,dy)/(r.width*1.4)):0;
-    m.p[i]+=(target-m.p[i])*(1-Math.exp(-Math.min(50,elapsed)/140));
-
-    const t=(now-m.at-Math.abs(i-m.hit)*65)/1000;
-    const smooth=(v:number)=>{const q=Math.max(0,Math.min(1,v));return q*q*q*(q*(q*6-15)+10);};
-    let shock=0,b=0;
-    if(m.hit>=0&&t>0){
-     const q=Math.min(1,t/1.35),direction=Math.sign(i-m.hit);
-     shock=direction*23*Math.pow(Math.sin(Math.PI*q),2)*(1-q*.55);
-     b=smooth(t/.32)*(1-smooth((t-.32)/1.8));
+  function draw(now:number){
+   if(!visible||!referenceMotion()){
+    frame=0;last=0;fills.forEach((path,i)=>path.setAttribute("d",quietPath(glyphMetrics[i].width)));return;
+   }
+   const dt=Math.min(45,now-(last||now-16));last=now;
+   const blend=1-Math.exp(-dt/62);
+   if(next){
+    contact.x+=(next.x-contact.x)*blend;
+    contact.y+=(next.y-contact.y)*blend;
+   }
+   contact.strength+=((next?1:0)-contact.strength)*blend;
+   pulses=pulses.filter(p=>now-p.at<FOOTER_PULSE_MS);
+   glyphMetrics.forEach((glyph,i)=>{
+    let d="";
+    for(let j=0;j<=16;j++){
+     const u=glyph.width*(j/16-.5);
+     const y=FOOTER_FILL_BOTTOM-footerLiquidHeight(glyph.x+u,now,pulses,contact);
+     d+=(j?"L":"M")+u.toFixed(1)+" "+y.toFixed(1);
     }
-    const p=m.p[i],heat=.18-.14*Math.cos(now/4500*Math.PI*2+i*.55/4.5*Math.PI*2);
-    const base=Number(g.dataset.x);
-    g.setAttribute("transform",`translate(${base+shock} 113) scale(${1+p*.1})`);
-    const amount=Math.min(1,Math.pow(Math.pow(heat,8)+Math.pow(p,8)+Math.pow(b,8),1/8));
-    const stop=stops[i*2],end=stops[i*2+1];
-    stop?.setAttribute("offset",Math.max(0,amount-.08).toString());
-    end?.setAttribute("offset",amount.toString());
-    g.style.filter=`drop-shadow(0 0 ${Math.max(p,b)*32}px #ff6a1fcc)`;
+    fills[i]?.setAttribute("d",d+`L${glyph.width/2} 80H${-glyph.width/2}Z`);
    });
-   m.frame=requestAnimationFrame(draw);
+   frame=requestAnimationFrame(draw);
+  }
+  const wake=()=>{if(visible&&!frame&&referenceMotion())frame=requestAnimationFrame(draw);};
+  const observer=new IntersectionObserver(entries=>{
+   visible=entries[0].isIntersecting;
+   if(visible)wake();
+   else{cancelAnimationFrame(frame);frame=0;last=0;}
+  });
+  observer.observe(el);
+  const coords=(clientX:number,clientY:number)=>{
+   const r=graphic.getBoundingClientRect();
+   return {x:Math.max(0,Math.min(width,(clientX-r.left)*width/Math.max(1,r.width))),y:(clientY-r.top)*height/Math.max(1,r.height)-baseline,strength:1};
   };
-  const observer=new IntersectionObserver(es=>{
-   m.visible=es[0].isIntersecting;
-   if(m.visible&&!m.frame&&referenceMotion())m.frame=requestAnimationFrame(draw);
-   if(!m.visible){cancelAnimationFrame(m.frame);m.frame=0;}
-  });observer.observe(el);
+  const move=(e:PointerEvent)=>{
+   const p=coords(e.clientX,e.clientY);
+   if(contact.strength<.02){contact.x=p.x;contact.y=p.y;}
+   next=p;wake();
+  };
+  let touch: { id:number; x:number; y:number }|undefined;
+  let suppressTouchClick=false;
+  const down=(e:PointerEvent)=>{
+   if(e.pointerType!=="mouse"&&referenceMotion()){
+    touch={id:e.pointerId,x:e.clientX,y:e.clientY};suppressTouchClick=false;
+    el.setPointerCapture(e.pointerId);
+   }
+   move(e);
+  };
+  const leave=()=>{next=undefined;};
+  const up=(e:PointerEvent)=>{
+   if(e.pointerType==="mouse")return;
+   if(touch?.id===e.pointerId){
+    suppressTouchClick=e.type==="pointercancel"||Math.hypot(e.clientX-touch.x,e.clientY-touch.y)>12;
+    touch=undefined;
+   }
+   leave();
+  };
+  const click=(e:MouseEvent)=>{
+   if(e.detail!==0&&suppressTouchClick){suppressTouchClick=false;return;}
+   referenceFeedback("footer");
+   if(!referenceMotion())return;
+   const r=graphic.getBoundingClientRect();
+   const x=e.detail===0?r.left+r.width/2:e.clientX;
+   const y=e.detail===0?r.top+r.height/2:e.clientY;
+   pulses=pushFooterPulse(pulses,{x:coords(x,y).x,at:performance.now()});
+   for(let i=0;i<12;i++)ember(x,y,true);
+   wake();
+  };
   const interval=window.setInterval(()=>{
-   if(!m.visible||!referenceMotion())return;
-   const g=glyphs[Math.floor(Math.random()*glyphs.length)];if(!g)return;
-   const r=g.getBoundingClientRect();ember(r.left+Math.random()*r.width,r.top+r.height*.7,false);
-  },380);
-  const move=(e:PointerEvent)=>{m.x=e.clientX;m.y=e.clientY;m.hover=true;};
-  const leave=()=>{m.hover=false;};
-  const press=(e:PointerEvent)=>{
-   referenceFeedback("footer");move(e);if(!referenceMotion())return;
-   let best=Infinity;m.hit=0;glyphs.forEach((g,i)=>{const r=g.getBoundingClientRect(),d=Math.abs(e.clientX-r.left-r.width/2);if(d<best){best=d;m.hit=i;}});
-   m.at=performance.now();for(let i=0;i<36;i++)ember(e.clientX,e.clientY,true);
+   if(!visible||!referenceMotion())return;
+   const r=graphic.getBoundingClientRect();ember(r.left+Math.random()*r.width,r.top+r.height*.73,false);
+  },560);
+  el.addEventListener("pointermove",move);el.addEventListener("pointerdown",down);
+  el.addEventListener("pointerleave",leave);el.addEventListener("pointercancel",up);el.addEventListener("pointerup",up);
+  el.addEventListener("click",click);window.addEventListener("roforge-visual-preferences",wake);
+  const media=matchMedia("(prefers-reduced-motion: reduce)");media.addEventListener("change",wake);
+  return()=>{
+   observer.disconnect();clearInterval(interval);cancelAnimationFrame(frame);embers.forEach(a=>a.cancel());
+   el.removeEventListener("pointermove",move);el.removeEventListener("pointerdown",down);
+   el.removeEventListener("pointerleave",leave);el.removeEventListener("pointercancel",up);el.removeEventListener("pointerup",up);
+   el.removeEventListener("click",click);window.removeEventListener("roforge-visual-preferences",wake);media.removeEventListener("change",wake);
   };
-  el.addEventListener("pointermove",move);el.addEventListener("pointerleave",leave);el.addEventListener("pointerdown",press);
-  const click=(e:MouseEvent)=>{if(e.detail===0){const r=el.getBoundingClientRect();press({clientX:r.left+r.width/2,clientY:r.top+r.height/2} as PointerEvent);}};
-  el.addEventListener("click",click);
-  return()=>{observer.disconnect();clearInterval(interval);cancelAnimationFrame(m.frame);m.frame=0;embers.forEach(a=>a.cancel());el.removeEventListener("pointermove",move);el.removeEventListener("pointerleave",leave);el.removeEventListener("pointerdown",press);el.removeEventListener("click",click);};
  },[]);
  return <footer className="word-footer">
-  <button ref={button} className="footer-word" type="button" aria-label="Roforge, ativar brilho">
-   <svg ref={svg} viewBox={`0 0 ${width} 235`} aria-hidden="true">
-    {glyphMetrics.map((g,i)=><g key={i} className="rf-glyph" data-x={g.x} transform={`translate(${g.x} 113)`}>
-     <defs><linearGradient id={id+"-heat-"+i} x1="0" y1="1" x2="0" y2="0">
-      <stop offset="0" stopColor="#ff6a1f"/><stop className="rf-heat-stop" offset=".04" stopColor="#ffc15a"/>
-      <stop className="rf-heat-stop" offset=".12" stopColor="#ffc15a" stopOpacity="0"/>
-     </linearGradient></defs>
-     <path d={g.path} fill={"url(#"+id+"-heat-"+i+")"} fillRule="nonzero" stroke="#ff6a1f" strokeWidth="1" vectorEffect="non-scaling-stroke"/>
+  <button ref={button} className="footer-word" type="button" aria-label="Roforge, ativar onda de brilho">
+   <svg ref={svg} viewBox={`0 0 ${width} ${height}`} aria-hidden="true">
+    <defs><linearGradient id={id+"-heat"} gradientUnits="userSpaceOnUse" x1="0" y1="77" x2="0" y2="-75">
+     <stop offset="0" stopColor="#ff6a1f"/><stop offset=".3" stopColor="#ffc15a"/><stop offset="1" stopColor="#ffe2aa"/>
+    </linearGradient></defs>
+    {glyphMetrics.map((g,i)=><g key={i} className="rf-glyph" data-x={g.x} transform={`translate(${g.x} ${baseline})`}>
+     <defs><clipPath id={id+"-glyph-"+i}><path d={g.path}/></clipPath></defs>
+     <path className="rf-liquid-fill" d={quietPath(g.width)} clipPath={`url(#${id}-glyph-${i})`} fill={`url(#${id}-heat)`}/>
+     <path d={g.path} fill="none" stroke="#ff6a1f" strokeWidth="1" vectorEffect="non-scaling-stroke"/>
     </g>)}
    </svg>
   </button>

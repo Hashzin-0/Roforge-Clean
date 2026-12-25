@@ -4,12 +4,16 @@ import {playCatalogFeedback} from "@/components/catalog/catalog-feedback";
 import {useSearchParams,useRouter} from "next/navigation";
 import {useAuthUser} from "@/lib/supabase/use-auth";
 import {UserRound,Heart,ShieldCheck,LockKeyhole,SlidersHorizontal} from "lucide-react";
-import {AuthorProfile} from "@/components/community/author-profile";
-import {WishList} from "@/components/catalog/wishlist-list";
-import {SecurityCenterPage} from "@/components/security/security-center-ui";
-import {VisualSettings} from "@/components/profile/visual-settings";
-import {DiscordConnection} from "@/components/profile/discord-connection";
-import {PrivacyDashboard} from "@/components/security/privacy-dashboard";
+import dynamic from "next/dynamic";
+import {ProfileSkeleton} from "./profile-skeleton";
+
+const fallback=()=> <ProfileSkeleton part="management"/>;
+const AuthorProfile=dynamic(()=>import("@/components/community/author-profile").then(module=>module.AuthorProfile),{loading:fallback});
+const WishList=dynamic(()=>import("@/components/catalog/wishlist-list").then(module=>module.WishList),{loading:fallback});
+const SecurityCenterPage=dynamic(()=>import("@/components/security/security-center-ui").then(module=>module.SecurityCenterPage),{loading:fallback});
+const VisualSettings=dynamic(()=>import("./visual-settings").then(module=>module.VisualSettings),{loading:fallback});
+const DiscordConnection=dynamic(()=>import("./discord-connection").then(module=>module.DiscordConnection),{loading:fallback});
+const PrivacyDashboard=dynamic(()=>import("@/components/security/privacy-dashboard").then(module=>module.PrivacyDashboard),{loading:fallback});
 type SectionId="perfil"|"desejos"|"seguranca"|"privacidade"|"interface";
 const sections=[
  {id:"perfil" as const,title:"Meu perfil",Icon:UserRound,summary:"Identidade, publicações e informações públicas"},
@@ -27,7 +31,7 @@ export function AccountHub(){
    <span className="profile-kicker">Roforge / Área pessoal</span>
    <h1>Meu espaço</h1><p>Gerencie sua identidade, seus recursos e suas preferências.</p>
   </header>
-  {loading?<p role="status">Verificando sessão…</p>:!user?<div className="profile-state"><strong>Entre para acessar seu perfil</strong><p>Utilize o botão de acesso no cabeçalho.</p><Link href="/catalogo">Explorar catálogo</Link></div>:<>
+  {loading?<ProfileSkeleton part="account"/>:!user?<div className="profile-state"><strong>Entre para acessar seu perfil</strong><p>Utilize o botão de acesso no cabeçalho.</p><Link href="/catalogo">Explorar catálogo</Link></div>:<>
    <p className="account-hub-identity">{user.email}</p>
    <nav className="profile-workspace-nav" aria-label="Seções da área pessoal">
     {sections.map(({id,title,Icon,summary})=><button type="button" key={id} onClick={()=>select(id)} aria-current={selected===id?"page":undefined} title={summary}>

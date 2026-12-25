@@ -29,7 +29,7 @@ async function reputation(db:DB,userId:string){
  const contributions=Math.min(100,40+approved*5+verified*3);
  const score=scored?Math.max(0,Math.min(100,Math.round(security*.3+quality*.25+maintenance*.15+integrity*.2+contributions*.1))):null;
  return {user_id:userId,score,classification:score===null?"nao_classificado":score>=85?"confiavel":score>=65?"regular":score>=40?"em_observacao":"restrito",
-  factors:{security,quality,maintenance,integrity,contributions},approved_publications:approved,verified_reviews:verified,confirmed_penalties:confirmed,
+  factors:score===null?{}:{security,quality,maintenance,integrity,contributions},approved_publications:approved,verified_reviews:verified,confirmed_penalties:confirmed,
   note:"Índice indicativo, não atesta ausência de vulnerabilidades, autoria verdadeira ou confiança absoluta."};
 }
 async function usage(req:NextRequest,db:DB,id?:string){

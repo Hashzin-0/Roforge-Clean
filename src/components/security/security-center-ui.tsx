@@ -96,8 +96,8 @@ export function SecurityCenterPage(){
 export function ReputationCard({userId}:{userId:string}){
  const [data,setData]=useState<{score:number|null;classification:string;factors:Record<string,number>;approved_publications:number;verified_reviews:number;confirmed_penalties:number}|null>(null);
  useEffect(()=>{let active=true;void communityRequest("/api/v1/community/security/reputation/"+encodeURIComponent(userId)).then(r=>{if(active)setData(r as typeof data);}).catch(()=>{});return()=>{active=false;};},[userId]);
- if(!data)return null;
- return <section className="security-reputation" aria-label="Reputação pública do autor"><h2>Reputação Roforge</h2><div className="community-row"><strong>{data.score===null?"Não classificado":data.score+"/100"}</strong><span>{data.classification.replaceAll("_"," ")}</span></div>
+ if(!data||data.score===null||data.approved_publications===0)return null;
+ return <section className="security-reputation profile-stream-reveal" aria-label="Reputação pública do autor"><h2>Reputação Roforge</h2><div className="community-row"><strong>{data.score+"/100"}</strong><span>{data.classification.replaceAll("_"," ")}</span></div>
  {Object.entries(data.factors).map(([key,value])=><div className="security-reputation-factor" key={key}><span>{key}</span><progress value={value} max={100} aria-label={key}/><strong>{value}%</strong></div>)}
  <small>Baseado em publicações e sinais verificáveis. Não constitui garantia de segurança.</small></section>;
 }

@@ -46,6 +46,6 @@ export function ThemePullCord() {
     pulled={theme === "light"}
     onPull={toggle}
     noEntrance
-    config={{ stretchMax: 23, stretchToggle: 16 }}
+    config={{ stretchMax: 16, stretchToggle: 11 }}
   />;
 }

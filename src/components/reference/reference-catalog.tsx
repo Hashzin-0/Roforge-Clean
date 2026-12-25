@@ -1,22 +1,23 @@
 "use client";
-import {useEffect,useMemo,useRef,useState,type CSSProperties,type MouseEvent} from "react";
+import {useEffect,useLayoutEffect,useMemo,useRef,useState,type CSSProperties,type MouseEvent} from "react";
 import Link from "next/link";
-import {searchReferenceShelf,loadReferenceCode} from "@/app/catalogo/reference-actions";
+import {searchReferenceShelf} from "@/app/catalogo/reference-actions";
 import type {CatalogShelfKind,ShelfPage,ShelfPreview} from "@/lib/catalog-shelf-pagination";
 import {ReferenceFooter} from "./reference-footer";
 import {ReferenceShell} from "./reference-shell";
 import {ReferencePreview,previewShape,type PreviewShape} from "./reference-preview";
 import {CatalogShowcaseCard,ShowcaseTilt} from "@/components/catalog/catalog-showcase-card";
-import {Download,ArrowUpRight,Share2,Search,ChevronLeft,ChevronRight} from "lucide-react";
+import {Download,ArrowUpRight,Share2,Search,ChevronLeft,ChevronRight,ScanLine,ArrowRight} from "lucide-react";
 import {catalogPresentationUrl} from "@/components/catalog/catalog-presentation";
 import {cardFlight} from "@/components/catalog/card-flight";
+import {previewStepMotion} from "@/components/catalog/preview-step-motion";
+import {playCatalogFeedback} from "@/components/catalog/catalog-feedback";
 
 
 type Group={kind:CatalogShelfKind;title:string;description:string;href:string;page:ShelfPage};
 type Kind=CatalogShelfKind|"plugins";
 type Entry={item:ShelfPreview;kind:Kind;index:number;shape:PreviewShape};
-const colors=["#ff6a1f","#ffc15a","#f1e9de","#8fb8c9","#b8a1eb"];
-const color=(i:number)=>colors[i%2];
+const color=(i:number)=>i%2?"#ffc15a":"#ff6a1f";
 const format=(n:number)=>n>=1000?(n/1000).toFixed(1).replace(".",",")+" mil":String(n);
 function stored<T,>(key:string,fallback:T):T{try{return JSON.parse(localStorage.getItem(key)??"null")??fallback;}catch{return fallback;}}
 function save(key:string,value:unknown){try{localStorage.setItem(key,JSON.stringify(value));}catch{/* Storage unavailable. */}}
@@ -26,13 +27,12 @@ async function copyText(text:string){
   const ok=document.execCommand("copy");el.remove();return ok;
  }
 }
-function codeKey(item:ShelfPreview){const m=item.href.match(/^\/catalogo\/(skill|agent|mcp|api)\/([^/?#]+)/);return m?{kind:m[1] as "skill"|"agent"|"mcp"|"api",slug:decodeURIComponent(m[2])}:null;}
 export function ReferenceCatalog({groups}:{groups:Group[]}){
  const [query,setQuery]=useState(""),[term,setTerm]=useState(""),[kind,setKind]=useState<"all"|Kind>("all"),[sort,setSort]=useState("top"),[view,setView]=useState<"grid"|"lst"|"carousel">("grid");
  const [favorites,setFavorites]=useState<Record<string,Entry>>({}),[onlyFav,setOnlyFav]=useState(false),[uses,setUses]=useState<Record<string,number>>({});
  const [pages,setPages]=useState<Record<string,ShelfPage>>(()=>Object.fromEntries(groups.map(g=>[g.kind,g.page])));
  const [loading,setLoading]=useState(false),[error,setError]=useState(""),[message,setMessage]=useState("");
- const [active,setActive]=useState<Entry|null>(null),[origin,setOrigin]=useState({x:0,y:0}),[accent,setAccent]=useState(colors[0]),[snippet,setSnippet]=useState<string|null>(null);
+ const [active,setActive]=useState<Entry|null>(null),[origin,setOrigin]=useState({x:0,y:0}),[accent,setAccent]=useState(color(0));
  const [plugins,setPlugins]=useState<ShelfPreview[]>([]);
  useEffect(()=>{
   const controller=new AbortController();
@@ -52,38 +52,48 @@ export function ReferenceCatalog({groups}:{groups:Group[]}){
  const [expanded,setExpanded]=useState<Record<string,boolean>>({});
  const search=useRef<HTMLInputElement>(null),close=useRef<HTMLButtonElement>(null),last=useRef<HTMLElement|null>(null),modal=useRef<HTMLDivElement>(null);
  const opening=useRef(false),face=useRef<HTMLDivElement>(null),flight=useRef<()=>void>(()=>{}),closing=useRef(false);
- const request=useRef(0),toastTimer=useRef<ReturnType<typeof setTimeout>|undefined>(undefined);
+ const stageStep=useRef<{phase:"exit"|"enter";href:string;returnFocus:boolean;cancel:()=>void}|null>(null);
+ const toastTimer=useRef<ReturnType<typeof setTimeout>|undefined>(undefined);
  const notify=(text:string)=>{setMessage(text);clearTimeout(toastTimer.current);toastTimer.current=setTimeout(()=>setMessage(""),2400);};
  useEffect(()=>{setFavorites(stored("rf-reference-favorites",{}));setUses(stored("rf-reference-uses",{}));return()=>clearTimeout(toastTimer.current);},[]);
  useEffect(()=>{const timer=setTimeout(()=>setTerm(query.trim()),160);return()=>clearTimeout(timer);},[query]);
  useEffect(()=>{
-  const token=++request.current;
+  let current=true;
   if(!term&&sort==="top"){setPages(Object.fromEntries(groups.map(g=>[g.kind,g.page])));setLoading(false);setError("");return;}
   setLoading(true);setError("");
   Promise.all(groups.filter(g=>kind==="all"||g.kind===kind).map(async g=>[g.kind,await searchReferenceShelf({kind:g.kind,query:term,offset:0,alphabetical:sort==="az"})] as const))
-   .then(rows=>{if(token===request.current)setPages(Object.fromEntries(rows));})
-   .catch(()=>{if(token===request.current)setError("Não foi possível consultar o catálogo.");})
-   .finally(()=>{if(token===request.current)setLoading(false);});
-  return()=>{request.current++;};
+   .then(rows=>{if(current)setPages(Object.fromEntries(rows));})
+   .catch(()=>{if(current)setError("Não foi possível consultar o catálogo.");})
+   .finally(()=>{if(current)setLoading(false);});
+  return()=>{current=false;};
  },[term,kind,sort,groups]);
+ const dialogOpen=!!active;
  useEffect(()=>{
-  if(!active)return;
-  const key=codeKey(active.item);let cancelled=false;setSnippet(null);
-  if(key)void loadReferenceCode(key).then(c=>{if(!cancelled)setSnippet(c);}).catch(()=>{});
+  if(!dialogOpen)return;
   const old=document.documentElement.style.overflow;document.documentElement.style.overflow="hidden";close.current?.focus();
-  return()=>{cancelled=true;document.documentElement.style.overflow=old;};
- },[active]);
- useEffect(()=>{
+  return()=>{document.documentElement.style.overflow=old;};
+ },[dialogOpen]);
+ useLayoutEffect(()=>{
   if(!active||!opening.current)return;
   opening.current=false;closing.current=false;
-  const id=requestAnimationFrame(()=>{
-   if(last.current&&face.current){
-    flight.current=cardFlight(last.current,face.current,false,()=>close.current?.focus({preventScroll:true}));
-   }
-  });
-  return()=>cancelAnimationFrame(id);
+  if(last.current&&face.current){
+   flight.current=cardFlight(last.current,face.current,false,()=>close.current?.focus({preventScroll:true}));
+  }
  },[active]);
- useEffect(()=>()=>flight.current(),[]);
+ useLayoutEffect(()=>{
+  const change=stageStep.current,root=face.current;
+  if(!change||change.phase!=="enter"||!root||change.href!==active?.item.href)return;
+  change.cancel();
+  const ready=previewStepMotion(root,"enter");
+  change.cancel=ready.cancel;
+  playCatalogFeedback("lock");
+  void ready.finished.then(()=>{
+   if(stageStep.current!==change)return;
+   ready.cancel();stageStep.current=null;delete root.dataset.previewStep;root.removeAttribute("aria-busy");
+   if(change.returnFocus)root.querySelector<HTMLButtonElement>("[data-preview-next]")?.focus({preventScroll:true});
+  });
+ },[active]);
+ useEffect(()=>()=>{flight.current();stageStep.current?.cancel();stageStep.current=null;},[]);
  const entries=useMemo(()=>{
   if(onlyFav)return Object.values(favorites).filter(e=>(kind==="all"||e.kind===kind)&&[e.item.title,e.item.description].join(" ").toLowerCase().includes(term.toLowerCase()));
   return allGroups.flatMap(g=>kind!=="all"&&kind!==g.kind?[]:(g.kind==="plugins"?plugins.filter(x=>[x.title,x.description].join(" ").toLowerCase().includes(term.toLowerCase())):pages[g.kind]?.items??[]).map((item,i)=>({item,kind:g.kind,index:i,shape:previewShape(g.kind==="plugins"?"mcps":g.kind,item.title,i)})));
@@ -92,39 +102,64 @@ export function ReferenceCatalog({groups}:{groups:Group[]}){
   const next={...favorites};if(next[entry.item.href])delete next[entry.item.href];else next[entry.item.href]=entry;
   setFavorites(next);save("rf-reference-favorites",next);
  }
- async function copy(entry:Entry,code?:string|null){
-  let value=code;
-  if(value===undefined){const key=codeKey(entry.item);if(key){try{value=await loadReferenceCode(key);}catch{value=null;}}}
-  const ok=await copyText(value||new URL(entry.item.href,location.origin).href);
+ async function copyLink(entry:Entry){
+  const ok=await copyText(new URL(entry.item.href,location.origin).href);
   if(!ok){notify("Não foi possível copiar.");return;}
-  const next={...uses,[entry.item.href]:(uses[entry.item.href]??0)+1};setUses(next);save("rf-reference-uses",next);
-  notify(value?"Código de "+entry.item.title+" copiado":"Link de "+entry.item.title+" copiado");
+  setUses(state=>{const next={...state,[entry.item.href]:(state[entry.item.href]??0)+1};save("rf-reference-uses",next);return next;});
+  notify("Link de "+entry.item.title+" copiado");
  }
  function open(entry:Entry,e:MouseEvent<HTMLElement>){
   if((e.target as Element).closest("button,a"))return;
-  last.current=e.currentTarget;opening.current=true;setOrigin({x:e.clientX||innerWidth/2,y:e.clientY||innerHeight/2});setAccent(color(entry.index));setActive(entry);
+  playCatalogFeedback("open");last.current=e.currentTarget;opening.current=true;setOrigin({x:e.clientX||innerWidth/2,y:e.clientY||innerHeight/2});setAccent(color(entry.index));setActive(entry);
  }
  function dismiss(){
   if(closing.current)return;
-  closing.current=true;flight.current();
+  closing.current=true;playCatalogFeedback("back");flight.current();
   const el=modal.current;
-  const finish=()=>{setActive(null);closing.current=false;last.current?.focus({preventScroll:true});};
+  cancelStep();
+  const finish=()=>{if(el)el.style.visibility="hidden";setActive(null);closing.current=false;last.current?.focus({preventScroll:true});};
   if(el&&last.current&&face.current&&!matchMedia("(prefers-reduced-motion: reduce)").matches&&document.documentElement.dataset.motion!=="off"){
    el.animate([{backgroundColor:"var(--rfref-bg)"},{backgroundColor:"transparent"}],{duration:800,easing:"cubic-bezier(.22,.68,.22,1)",fill:"forwards"});
    flight.current=cardFlight(last.current,face.current,true,finish);
   }else finish();
  }
+ function cancelStep(){
+  const change=stageStep.current;
+  stageStep.current=null;
+  change?.cancel();
+  if(face.current){delete face.current.dataset.previewStep;face.current.removeAttribute("aria-busy");}
+ }
  function step(){
-  if(!active||!entries.length)return;const i=entries.findIndex(e=>e.item.href===active.item.href),next=entries[(i+1)%entries.length];
-  const el=modal.current;if(!el||matchMedia("(prefers-reduced-motion: reduce)").matches){setActive(next);setAccent(color(next.index));return;}
-  const a=el.animate([{transform:"perspective(1400px) rotateY(0)"},{transform:"perspective(1400px) rotateY(90deg)",opacity:.8}],{duration:260,easing:"ease-in"});
-  a.onfinish=()=>{setActive(next);setAccent(color(next.index));el.animate([{transform:"perspective(1400px) rotateY(-90deg)",opacity:.8},{transform:"none",opacity:1}],{duration:320,easing:"ease-out"});};
+  const root=face.current;
+  if(!active||shown.length<2||closing.current||root?.dataset.flight||stageStep.current)return;
+  const i=shown.findIndex(e=>e.item.href===active.item.href),next=shown[(i+1)%shown.length];
+  const select=()=>{
+   last.current=[...document.querySelectorAll<HTMLElement>(".rf-reference-shelf [data-cinema-href]")].find(el=>el.dataset.cinemaHref===next.item.href)??last.current;
+   setActive(next);setAccent(color(next.index));
+  };
+  if(!root||document.documentElement.dataset.motion==="off"||matchMedia("(prefers-reduced-motion: reduce)").matches){select();return;}
+  playCatalogFeedback("travel");
+  const artwork=catalogPresentationUrl(next.item.previewUrl);
+  if(artwork){const image=new Image();image.src=artwork;}
+  const focused=root.contains(document.activeElement)&&document.activeElement?.matches("[data-preview-next]");
+  if(focused)close.current?.focus({preventScroll:true});
+  const depart=previewStepMotion(root,"exit");
+  const change={phase:"exit" as "exit"|"enter",href:next.item.href,returnFocus:!!focused,cancel:depart.cancel};
+  stageStep.current=change;root.dataset.previewStep="exit";root.setAttribute("aria-busy","true");
+  void depart.finished.then(()=>{
+   if(stageStep.current!==change||closing.current)return;
+   change.phase="enter";
+   root.dataset.previewStep="enter";
+   // The next committed layout owns its entering layers; never paint an
+   // intermediate frame of the old layout or rotate the whole panel.
+   select();
+  });
  }
  useEffect(()=>{
   const key=(e:KeyboardEvent)=>{
    if(e.key==="/"&&!active&&!(e.target instanceof HTMLInputElement)&&!(e.target instanceof HTMLSelectElement)){e.preventDefault();search.current?.focus();}
    if(e.key==="Escape"){if(active)dismiss();else if(query){setQuery("");setTerm("");}}
-   if(e.key==="ArrowRight"&&active)step();
+   if(e.key==="ArrowRight"&&active&&!e.repeat){e.preventDefault();step();}
    if(e.key==="Tab"&&active&&modal.current){
     const items=Array.from(modal.current.querySelectorAll<HTMLElement>("button:not([disabled]),a[href]"));
     if(e.shiftKey&&document.activeElement===items[0]){e.preventDefault();items.at(-1)?.focus();}
@@ -176,7 +211,10 @@ export function ReferenceCatalog({groups}:{groups:Group[]}){
    {view==="carousel"&&<div className="rf-catalog-arrows"><button onClick={e=>scrollCarousel(e.currentTarget,-1)} aria-label="Voltar no carrossel"><ChevronLeft size={18}/></button><button onClick={e=>scrollCarousel(e.currentTarget,1)} aria-label="Avançar no carrossel"><ChevronRight size={18}/></button></div>}
   </div>;
  }
- const renderCard=(entry:Entry)=><CatalogShowcaseCard key={entry.item.href} item={entry.item} kind={entry.kind} favorite={!!favorites[entry.item.href]} onFavorite={()=>toggle(entry)} onOpen={e=>open(entry,e)}/>;
+ const renderCard=(entry:Entry)=><CatalogShowcaseCard key={entry.kind+":"+entry.item.href} item={entry.item} kind={entry.kind} favorite={!!favorites[entry.item.href]} onFavorite={()=>toggle(entry)} onOpen={e=>open(entry,e)}/>;
+ const group=allGroups.find(g=>g.kind===kind);
+ const shown=group?displayed(group.kind):combined;
+ const title=group?.title??"Recursos";
  const gridClass="grid "+(view==="lst"?"lst":view==="carousel"?"rf-carousel":"");
  return <ReferenceShell variant="catalog"><span id="top"/>
   <div className="rf-catalog-intro">
@@ -197,41 +235,46 @@ export function ReferenceCatalog({groups}:{groups:Group[]}){
   <main className="cat">
    {loading&&<p role="status">Buscando recursos…</p>}{error&&<p role="alert">{error}</p>}
    {!loading&&total===0?<div id="empty"><h2>Nada por aqui.</h2><button className="btn p" onClick={()=>{setQuery("");setKind("all");setOnlyFav(false);setSort("top");}}>Limpar filtros</button></div>:
-    kind==="all"?<section className="rf-reference-shelf" aria-label="Recursos">
-     <div className="rf-catalog-section-heading">{shelfHead("Recursos")}<span>{format(total)} recursos</span></div>
-     <div className={gridClass}>{combined.map(renderCard)}</div>
-     {canLoad&&<button className="rf-reference-more" disabled={loading} onClick={()=>void moreAll()}>Mais recursos</button>}
-    </section>:
-    allGroups.filter(g=>kind===g.kind).map(g=>{
-     const list=displayed(g.kind);if(!list.length)return null;
-     return <section key={g.kind} className="rf-reference-shelf" aria-label={g.title}>
-      <div className="rf-catalog-section-heading">{shelfHead(g.title)}<span>{format(total)} recursos</span></div>
-      <div className={gridClass}>{list.map(renderCard)}</div>
-      {!onlyFav&&g.kind!=="plugins"&&pages[g.kind]?.nextOffset!=null&&
-       <button className="rf-reference-more" disabled={loading} onClick={()=>{if(g.kind!=="plugins")void more(g.kind);}}>Mais de {g.title}</button>}
-      <Link className="rf-reference-all" href={g.href}>Explorar {g.title} ↗</Link>
-     </section>;
-    })}
+    <section className="rf-reference-shelf" aria-label={title}>
+     <div className="rf-catalog-section-heading">{shelfHead(title)}<span>{format(total)} recursos</span></div>
+     <div className={gridClass}>{shown.map(renderCard)}</div>
+     {!group&&canLoad&&<button className="rf-reference-more" disabled={loading} onClick={()=>void moreAll()}>Mais recursos</button>}
+     {group&&<>
+      {!onlyFav&&group.kind!=="plugins"&&pages[group.kind]?.nextOffset!=null&&
+       <button className="rf-reference-more" disabled={loading} onClick={()=>{if(group.kind!=="plugins")void more(group.kind);}}>Mais de {group.title}</button>}
+      <Link className="rf-reference-all" href={group.href}>Explorar {group.title} ↗</Link>
+     </>}
+    </section>}
+
   </main>
   <section className="cta"><h2 className="rv">Não achou o seu? <em>A gente forja.</em></h2><Link className="btn p mag" href="/catalogo/comunidade/enviar">Pedir um modelo</Link></section>
   <ReferenceFooter/>
   {message&&<div id="ts" role="status"><div className="t">{message}</div></div>}
   {active&&<div id="mo" ref={modal} role="dialog" aria-modal="true" aria-label={"Prévia de "+active.item.title}
+   onClickCapture={event=>{if(stageStep.current&&!(event.target as Element).closest(".x")){event.preventDefault();event.stopPropagation();}}}
    style={{"--rfref-acc":accent,"--rfref-ox":origin.x+"px","--rfref-oy":origin.y+"px"} as CSSProperties}>
    <ShowcaseTilt elementRef={face}>
    <button ref={close} className="x" onClick={dismiss}>Fechar ✕</button>
-   <ReferencePreview shape={active.shape} accent={accent} image={active.item.previewUrl} big/>
-   <div className="mi"><span className="k">{active.item.category??active.kind}</span><h2>{active.item.title}</h2><p>{active.item.description}</p>
-    <div className="sw2"><span>Cor de destaque</span>{colors.map(c=><button key={c} className={c===accent?"on":""} style={{"--rfref-c":c} as CSSProperties} aria-label={"Cor "+c} aria-pressed={c===accent} onClick={()=>setAccent(c)}/>)}</div>
-    <pre><code>{snippet??active.item.href}</code></pre>
-    <div className="btns rf-preview-actions">
-     {active.item.downloadUrl&&active.item.availability==="available"&&<a className="btn p" href={active.item.downloadUrl} download={active.item.downloadUrl.startsWith("/")||undefined} target={active.item.downloadUrl.startsWith("https:")?"_blank":undefined} rel="noopener noreferrer"><Download size={16}/>Baixar {active.kind==="assets"?"asset":"arquivo"}</a>}
-     {catalogPresentationUrl(active.item.sourceUrl)&&<a className="btn" href={active.item.sourceUrl} target="_blank" rel="noopener noreferrer"><ArrowUpRight size={16}/>{active.item.sourceUrl?.includes("github.com/")?"GitHub":"Fonte"}</a>}
-     <Link className="btn" href={active.item.href} data-cinema-motion="open" onClick={()=>{setActive(null);}}>Ver detalhes</Link>
-     <button className="btn" onClick={()=>void copy(active,null)}><Share2 size={16}/>Copiar link</button>
-     <button className="btn mag" onClick={step}>Próximo modelo</button>
+   <div data-preview-art=""><ReferencePreview shape={active.shape} accent={accent} image={active.item.previewUrl} big/></div>
+   <div className="mi"><span data-preview-kind="" className="k">{active.item.category??active.kind}</span>
+    <h2 aria-label={active.item.title}>{active.item.title.split(/(\s+)/).map((word,i)=>word.trim()?<span key={i} data-preview-word="" aria-hidden="true">{word}</span>:word)}</h2>
+    <p data-preview-description="">{active.item.description}</p>
+    <div className="rf-preview-bento" aria-label="Ações da prévia" role="group" onPointerMove={event=>{
+     if(event.pointerType!=="mouse"||document.documentElement.dataset.motion==="off"||matchMedia("(prefers-reduced-motion: reduce)").matches)return;
+     const tile=(event.target as Element).closest<HTMLElement>(".rf-preview-tile");
+     if(!tile)return;
+     const bounds=tile.getBoundingClientRect();
+     tile.style.setProperty("--beam-x",event.clientX-bounds.left+"px");
+     tile.style.setProperty("--beam-y",event.clientY-bounds.top+"px");
+    }}>
+     {active.item.downloadUrl&&active.item.availability==="available"&&<a className="rf-preview-tile primary" href={active.item.downloadUrl} download={active.item.downloadUrl.startsWith("/")||undefined} target={active.item.downloadUrl.startsWith("https:")?"_blank":undefined} rel="noopener noreferrer" onClick={()=>playCatalogFeedback("open")}><Download size={18} aria-hidden="true"/><span>Baixar {active.kind==="assets"?"asset":"arquivo"}</span><ArrowUpRight size={15} className="rf-preview-tile-arrow" aria-hidden="true"/></a>}
+     <Link className={"rf-preview-tile"+(active.item.downloadUrl&&active.item.availability==="available"?"":" primary")} href={active.item.href} data-cinema-motion="open" onClick={()=>{playCatalogFeedback("open");cancelStep();flight.current();setActive(null);}}><ScanLine size={18} aria-hidden="true"/><span>Ver detalhes</span></Link>
+     {catalogPresentationUrl(active.item.sourceUrl)&&<a className="rf-preview-tile" href={active.item.sourceUrl} target="_blank" rel="noopener noreferrer" onClick={()=>playCatalogFeedback("open")}><ArrowUpRight size={18} aria-hidden="true"/><span>{active.item.sourceUrl?.includes("github.com/")?"GitHub":"Fonte"}</span></a>}
+     <button type="button" className="rf-preview-tile" onClick={()=>{playCatalogFeedback("hype");void copyLink(active);}}><Share2 size={18} aria-hidden="true"/><span>Copiar link</span></button>
+     {shown.length>1&&<button type="button" className="rf-preview-tile" data-preview-next="" onClick={step}><ArrowRight size={18} aria-hidden="true"/><span>Próximo modelo</span></button>}
     </div>
    </div>
+   <div className="rf-preview-projector" data-preview-projector="" aria-hidden="true"><i/><i/></div>
    </ShowcaseTilt>
   </div>}
  </ReferenceShell>;

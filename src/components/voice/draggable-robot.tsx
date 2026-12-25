@@ -1,5 +1,6 @@
 "use client";
 import {useEffect,useRef,useState,type PointerEvent} from "react";
+import {VoiceSkybox,type VoiceSkyboxMessage} from "./voice-skybox";
 import {RobotHead} from "./robot-head";
 import type {VoiceState} from "@/lib/voice/live-config";
 
@@ -10,7 +11,7 @@ function clampPosition(p:Position):Position{
  const SIZE=robotSize();
  return {x:Math.max(0,Math.min(p.x,window.innerWidth-SIZE)),y:Math.max(0,Math.min(p.y,window.innerHeight-SIZE))};
 }
-export function DraggableRobot({visible,status,onActivate,label}:{visible:boolean;status:VoiceState;onActivate:()=>void;label:string}){
+export function DraggableRobot({visible,status,onActivate,label,skyboxMessage,onDismissSkybox}:{visible:boolean;status:VoiceState;onActivate:()=>void;label:string;skyboxMessage?:VoiceSkyboxMessage|null;onDismissSkybox?:()=>void}){
  const [position,setPosition]=useState<Position|null>(null);
  const [size,setSize]=useState(DESKTOP_SIZE);
  const rotationYRef=useRef(0);
@@ -75,7 +76,15 @@ export function DraggableRobot({visible,status,onActivate,label}:{visible:boolea
   }
   gesture.current=null;setDragging(false);
  };
+ const balloon=visible&&position&&skyboxMessage&&onDismissSkybox?(()=>{
+  const width=Math.min(267,window.innerWidth-20);
+  const anchor=position.x+size/2;
+  const pageLeft=Math.max(10,Math.min(anchor-width/2,window.innerWidth-width-10));
+  return <VoiceSkybox key={skyboxMessage.id} message={skyboxMessage} dismiss={onDismissSkybox}
+   left={pageLeft-position.x} below={position.y<118} tail={Math.max(12,Math.min(width-12,anchor-pageLeft))}/>;
+ })():null;
  return <div className={"floating-robot"+(visible?" is-visible":" is-hidden")+(dragging?" is-dragging":"")} style={{width:size,height:size,...(position?{left:position.x,top:position.y,right:"auto",bottom:"auto"}:{})}} aria-hidden={!visible}>
+  {balloon}
   <div className="floating-robot-motion">
    <button type="button" className="floating-robot-trigger" tabIndex={visible?0:-1} aria-label={label+" · arraste para mover"} onKeyDown={e=>{
     const delta:Record<string,Position>={ArrowLeft:{x:-12,y:0},ArrowRight:{x:12,y:0},ArrowUp:{x:0,y:-12},ArrowDown:{x:0,y:12}};

@@ -134,7 +134,7 @@ html[data-theme="light"] .profile-page-shell .rf-showcase-card {
 }
 
 .rf-theme-cord {
-  --pullcord-top: calc(env(safe-area-inset-top, 0px) + 38px);
+  --pullcord-top: calc(env(safe-area-inset-top, 0px) + 56px);
   --pullcord-right: max(10px, env(safe-area-inset-right, 0px));
   --pullcord-z: 48;
   --pullcord-ink: #f2a96b;
@@ -151,7 +151,7 @@ html[data-theme="light"] .rf-theme-cord {
 @media (max-width: 640px) {
   .rf-theme-cord {
     --pullcord-right: max(0px, calc(env(safe-area-inset-right, 0px) - 6px));
-    --pullcord-top: calc(env(safe-area-inset-top, 0px) + 32px);
+    --pullcord-top: calc(env(safe-area-inset-top, 0px) + 48px);
   }
 }
 
@@ -196,3 +196,27 @@ html[data-motion="off"] .rf-elastic-label [data-elastic-segment] {
 @media (max-width: 600px) {
   .roforge-profile-menu .roforge-header-avatar { --rf-header-avatar-size: 38px; }
 }
+
+/* Join the wordmark and legal footer without the old 40px body-color strip. */
+body:has(.rf-home-reference .word-footer) .legal-site-footer { margin-top: 0; }
+body .legal-site-footer {
+  border-top-color: #593022;
+  background: #24150f;
+  color: #f2d8c9;
+}
+body .legal-site-footer a { color: #ffab80; }
+html[data-theme="light"] body .legal-site-footer {
+  background: #fbe7d9;
+  border-top-color: #dfb69f;
+  color: #532c1e;
+}
+html[data-theme="light"] body .legal-site-footer a { color: #8f371c; }
+
+.rf-elastic-dramatic [data-elastic-segment] {
+  transform: translateY(var(--et-y, 0%)) rotate(calc(var(--et-rotate, 0) * 1deg)) scale(var(--et-x-scale, 1), var(--et-y-scale, 1));
+  transform-origin: 50% 78%;
+}
+@media (prefers-reduced-motion: reduce) {
+  .rf-elastic-dramatic [data-elastic-segment] { transform: none !important; }
+}
+html[data-motion="off"] .rf-elastic-dramatic [data-elastic-segment] { transform: none !important; }

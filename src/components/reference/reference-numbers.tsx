@@ -1,7 +1,10 @@
 "use client";
-import {useEffect,useId,useRef,useState} from "react";
+import {useEffect,useId,useRef,useState,type CSSProperties} from "react";
 import {createPortal} from "react-dom";
 import {referenceFeedback,referenceMotion} from "@/lib/reference-feedback";
+import {impactSweep,letterSweepStep,lowerMetric,recoverMetric,sourceSweep,lightning,type Point,type LetterSweep} from "@/lib/reference-number-motion";
+const TRAVEL_MS=72;
+const HOLD_MS=250;
 const labels=["Skills","Agentes","MCP"];
 function CountUp({value,visible}:{value:number;visible:boolean}){
  const [shown,setShown]=useState(0);
@@ -19,47 +22,7 @@ function CountUp({value,visible}:{value:number;visible:boolean}){
   frame.current=requestAnimationFrame(step);
   return()=>cancelAnimationFrame(frame.current);
  },[value,visible]);
- return <strong aria-label={String(value)}>{shown}</strong>;
-}
-type Point=[number,number];
-function lightning(a:Point,b:Point){
- const dx=b[0]-a[0],dy=b[1]-a[1],length=Math.hypot(dx,dy)||1;
- const angle=Math.atan2(dy,dx)*180/Math.PI;
- type Knot={x:number;y:number};
- const count=Math.max(6,Math.min(18,Math.round(length/22)));
- const amplitude=Math.min(24,Math.max(9,length*.095));
- const points:Knot[]=[{x:0,y:0}];
- let side=Math.random()<.5?-1:1;
- for(let i=1;i<count;i++){
-  const t=(i+(Math.random()-.5)*.58)/count;
-  const envelope=Math.pow(Math.sin(Math.PI*t),.55);
-  const y=side*amplitude*(.38+Math.random()*.8)*envelope;
-  const previous=points[points.length-1],x=t*length;
-  // A smaller, independently varied kink interrupts some of the long strokes.
-  if(Math.random()<.48){
-   const u=.35+Math.random()*.3;
-   points.push({x:previous.x+(x-previous.x)*u,y:previous.y+(y-previous.y)*u+(Math.random()-.5)*amplitude*.46*envelope});
-  }
-  points.push({x,y});
-  if(Math.random()<.83)side*=-1;
- }
- points.push({x:length,y:0});
- const line=points.map((p,i)=>(i?"L":"M")+p.x.toFixed(2)+" "+p.y.toFixed(2)).join(" ");
- // One closed, irregular silhouette follows the same center path.
- const upper:Knot[]=[],lower:Knot[]=[];
- points.forEach((p,i)=>{
-  const taper=Math.pow(Math.sin(Math.PI*i/(points.length-1)),.45);
-  const thickness=taper*(1.4+Math.random()*2.8);
-  upper.push({x:p.x,y:p.y-thickness*(.6+Math.random()*.65)});
-  lower.push({x:p.x,y:p.y+thickness*(.6+Math.random()*.65)});
- });
- const edge=[...upper,...lower.reverse()];
- const ribbon=edge.map((p,i)=>(i?"L":"M")+p.x.toFixed(2)+" "+p.y.toFixed(2)).join(" ")+" Z";
- const extent=amplitude*2+12;
- const coreEdge=[...points.map((p,i)=>({x:p.x,y:p.y-Math.sin(Math.PI*i/(points.length-1))*.85})),
-  ...points.map((p,i)=>({x:p.x,y:p.y+Math.sin(Math.PI*i/(points.length-1))*.85})).reverse()];
- const core=coreEdge.map((p,i)=>(i?"L":"M")+p.x.toFixed(2)+" "+p.y.toFixed(2)).join(" ")+" Z";
- return {transform:`translate(${a[0]} ${a[1]}) rotate(${angle})`,length,extent,line,ribbon,core};
+ return <strong aria-hidden="true">{shown}</strong>;
 }
 export function ReferenceNumbers({counts}:{counts:number[]}){
  const id="strike-"+useId().replace(/[^a-zA-Z0-9_-]/g,"");
@@ -68,26 +31,30 @@ export function ReferenceNumbers({counts}:{counts:number[]}){
  const valuesRef=useRef(values),maxRef=useRef(counts);
  maxRef.current=counts;
  const recovery=useRef<number[]>([]),hold=useRef<{index:number;timer:number}|null>(null);
- const strikeVersion=useRef(0);
+ const sequence=useRef(0);
  function updateValues(next:number[]){valuesRef.current=next;setValues(next);}
- function stopHold(){
-  if(hold.current){clearInterval(hold.current.timer);hold.current=null;}
+ function stopHold(index?:number){
+  if(hold.current&&(index===undefined||hold.current.index===index)){clearInterval(hold.current.timer);hold.current=null;}
  }
  function scheduleRecovery(index:number){
   clearTimeout(recovery.current[index]);
   const restore=()=>{
    const next=[...valuesRef.current],max=maxRef.current[index]??0;
    if(next[index]>=max)return;
-   next[index]++;updateValues(next);
-   if(next[index]<max)recovery.current[index]=window.setTimeout(restore,130);
+   next[index]=recoverMetric(next[index],max);updateValues(next);
+   if(next[index]<max)recovery.current[index]=window.setTimeout(restore,90);
   };
   const heat=thermal.current.cells[index].received;
-  recovery.current[index]=window.setTimeout(restore,1000+Math.min(4,heat)*500);
+  recovery.current[index]=window.setTimeout(restore,750+Math.min(4,heat)*260);
  }
 
- const [visible,setVisible]=useState(false),[bolts,setBolts]=useState<ReturnType<typeof lightning>[]>([]);
- const [strikeState,setStrikeState]=useState<{source:number;targets:number[];version:number}|null>(null);
- const effect=useRef<{overlay:HTMLDivElement|null;animation:Animation|null;timers:number[]}>({overlay:null,animation:null,timers:[]});
+ const [visible,setVisible]=useState(false);
+ type Pulse={version:number;from:LetterSweep;phase:"source"|"hit"};
+ type Bolt={id:number;target:number;from:LetterSweep;heldPulses:number;shape:ReturnType<typeof lightning>};
+ const [pulses,setPulses]=useState<Partial<Record<number,Pulse>>>({});
+ const [bolts,setBolts]=useState<Bolt[]>([]);
+ const arrivals=useRef(new Map<number,number>());
+ const lifetimes=useRef(new Map<number,number>());
  const thermal=useRef({cells:labels.map(()=>({received:0,emitted:0})),last:0,frame:0});
  function coolAndPaint(now:number){
   const t=thermal.current,dt=t.last?Math.max(0,now-t.last):0;t.last=now;
@@ -112,19 +79,33 @@ export function ReferenceNumbers({counts}:{counts:number[]}){
   if(coolAndPaint(now))t.frame=requestAnimationFrame(tick);
   else {t.frame=0;t.last=0;}
  }
- function addHeat(source:number,targets:number[]){
+ function addHeat(index:number,phase:Pulse["phase"]){
   const t=thermal.current,now=performance.now();
   coolAndPaint(now);
-  t.cells.forEach((cell,i)=>{
-   if(i===source)cell.emitted=Math.min(1,cell.emitted+.38);
-   else if(targets.includes(i))cell.received=Math.min(4,cell.received+1);
-  });
+  const cell=t.cells[index];
+  if(phase==="source")cell.emitted=Math.min(1,cell.emitted+.38);
+  else cell.received=Math.min(4,cell.received+1);
   coolAndPaint(now);
   if(!t.frame)t.frame=requestAnimationFrame(tick);
  }
- function clear(){
-  const f=effect.current;f.timers.forEach(clearTimeout);f.timers=[];
-  f.animation?.cancel();f.overlay?.remove();
+ function pulse(index:number,from:LetterSweep,phase:Pulse["phase"]){
+  addHeat(index,phase);
+  const version=++sequence.current;
+  setPulses(old=>({...old,[index]:{version,from,phase}}));
+ }
+ function hit(index:number,from:LetterSweep,withMotion:boolean,heldPulses:number){
+  const next=[...valuesRef.current];
+  next[index]=lowerMetric(next[index],maxRef.current[index]??0,heldPulses);
+  updateValues(next);
+  if(withMotion)pulse(index,from,"hit");
+  scheduleRecovery(index);
+ }
+ function land(bolt:Bolt){
+  const pending=arrivals.current.get(bolt.id);
+  if(pending===undefined)return;
+  clearTimeout(pending);
+  arrivals.current.delete(bolt.id);
+  hit(bolt.target,bolt.from,referenceMotion(),bolt.heldPulses);
  }
  useEffect(()=>{
   const el=root.current;if(!el)return;
@@ -132,68 +113,80 @@ export function ReferenceNumbers({counts}:{counts:number[]}){
   observer.observe(el);
   const stop=()=>stopHold();
   window.addEventListener("blur",stop);document.addEventListener("visibilitychange",stop);
-  return()=>{observer.disconnect();clear();stopHold();recovery.current.forEach(clearTimeout);
-   cancelAnimationFrame(thermal.current.frame);window.removeEventListener("blur",stop);document.removeEventListener("visibilitychange",stop);};
+  const pending=arrivals.current,expires=lifetimes.current,recoveries=recovery.current,heat=thermal.current;
+  return()=>{observer.disconnect();stopHold();recoveries.forEach(clearTimeout);
+   pending.forEach(clearTimeout);pending.clear();expires.forEach(clearTimeout);expires.clear();
+   cancelAnimationFrame(heat.frame);heat.frame=0;heat.last=0;window.removeEventListener("blur",stop);document.removeEventListener("visibilitychange",stop);};
  },[]);
- function strike(index:number,first=false){
+ function strike(index:number,first=false,heldPulses=0){
   if(!root.current)return;
-  const targets=valuesRef.current.flatMap((n,i)=>i!==index&&n>0?[i]:[]);
-  if(!targets.length){setBolts([]);return;}
-  const next=[...valuesRef.current];
-  targets.forEach(i=>next[i]--);
-  updateValues(next);
-  if(first)referenceFeedback("paint");
-  addHeat(index,targets);
-  targets.forEach(scheduleRecovery);
-  if(!referenceMotion())return;
-  clear();
-  const version=++strikeVersion.current;
-  setStrikeState({source:index,targets,version});
-  const f=effect.current,buttons=Array.from(root.current.querySelectorAll("button"));
+  const buttons=Array.from(root.current.querySelectorAll("button"));
   const centers:Point[]=buttons.map(n=>{const r=(n.querySelector("strong")??n).getBoundingClientRect();return [r.left+r.width/2,r.top+r.height/2];});
-  setBolts(targets.map(i=>lightning(centers[index],centers[i])));
-  if(first){
-   const overlay=document.createElement("div");overlay.className="page-negative";overlay.setAttribute("aria-hidden","true");document.body.appendChild(overlay);f.overlay=overlay;
-   f.animation=overlay.animate([{backdropFilter:"invert(0) brightness(1)",offset:0},{backdropFilter:"invert(1) brightness(1.4)",offset:.09},{backdropFilter:"invert(1) brightness(.55)",offset:.28},{backdropFilter:"invert(0) brightness(.35)",offset:.52},{backdropFilter:"invert(0) brightness(1)",offset:1}],{duration:220,easing:"ease-out"});
-   f.animation.onfinish=()=>overlay.remove();
+  const origin=centers[index];
+  if(!origin)return;
+  const targets=centers.flatMap((center,i)=>i===index?[]:[{index:i,center,from:impactSweep(origin[0],center[0],index,i)}]);
+  if(first)referenceFeedback("paint");
+  if(!referenceMotion()){
+   targets.forEach(target=>hit(target.index,target.from,false,heldPulses));
+   return;
   }
-  f.timers.push(window.setTimeout(()=>setBolts([]),180));
-  f.timers.push(window.setTimeout(()=>setStrikeState(null),1500));
+  pulse(index,sourceSweep(index,labels.length),"source");
+  const incoming=targets.map(target=>({
+   id:++sequence.current,target:target.index,from:target.from,heldPulses,shape:lightning(origin,target.center)
+  }));
+  for(const bolt of incoming){
+   // Normally the SVG arrival owns the impact; this fallback handles an
+   // interrupted animation (e.g. switching motion preferences mid-flight).
+   arrivals.current.set(bolt.id,window.setTimeout(()=>land(bolt),TRAVEL_MS+180));
+   lifetimes.current.set(bolt.id,window.setTimeout(()=>{
+    lifetimes.current.delete(bolt.id);
+    setBolts(old=>old.filter(item=>item.id!==bolt.id));
+   },TRAVEL_MS+260));
+  }
+  setBolts(old=>[...old,...incoming]);
  }
  function startHold(index:number){
   stopHold();strike(index,true);
-  hold.current={index,timer:window.setInterval(()=>strike(index),250)};
+  let pulses=0;
+  hold.current={index,timer:window.setInterval(()=>strike(index,false,++pulses),HOLD_MS)};
  }
 
  return <div><p className="number-hint">Toque ou segure um número para ativar a energia.</p>
   <div className="nums interactive-nums" ref={root}>
-   {labels.map((label,i)=><div className="number-metric" key={label}>
-    <button type="button" aria-label={`${values[i]} ${label}, segure para ativar energia`}
-     onPointerDown={e=>{if(e.button!==0)return;e.currentTarget.setPointerCapture(e.pointerId);startHold(i);}}
-     onPointerUp={stopHold} onPointerCancel={stopHold} onLostPointerCapture={stopHold}
-     onKeyDown={e=>{if(e.key===" "||e.key==="Enter"){e.preventDefault();if(!e.repeat)startHold(i);}}}
-     onKeyUp={e=>{if(e.key===" "||e.key==="Enter"){e.preventDefault();stopHold();}}} onBlur={stopHold}
-     onClick={e=>{if(e.detail===0&&!hold.current)strike(i,true);}}>
-     <CountUp value={values[i]} visible={visible}/>
-    </button>
-    <span className="metric-name"><span className="metric-label">{label}</span>
-     {strikeState&&(strikeState.source===i||strikeState.targets.includes(i))&&<span key={strikeState.version} className={"metric-smoke "+(strikeState.source===i?"source-smoke":"hit-smoke")} aria-hidden="true">
-      {Array.from({length:5},(_,k)=><i key={k} style={{"--smoke-i":k} as React.CSSProperties}/>)}
-     </span>}
-    </span>
-   </div>)}
+   {labels.map((label,i)=>{
+    const event=pulses[i],letters=Array.from(label);
+    return <div className="number-metric" key={label} data-phase={event?.phase}>
+     <button type="button" aria-label={`${values[i]} ${label}, segure para ativar energia`}
+      onPointerDown={e=>{if(e.button!==0)return;e.currentTarget.setPointerCapture(e.pointerId);startHold(i);}}
+      onPointerUp={()=>stopHold(i)} onPointerCancel={()=>stopHold(i)} onLostPointerCapture={()=>stopHold(i)}
+      onKeyDown={e=>{if(e.key===" "||e.key==="Enter"){e.preventDefault();if(!e.repeat)startHold(i);}}}
+      onKeyUp={e=>{if(e.key===" "||e.key==="Enter"){e.preventDefault();stopHold(i);}}} onBlur={()=>stopHold(i)}
+      onClick={e=>{if(e.detail===0&&!hold.current)strike(i,true);}}>
+      <CountUp value={values[i]} visible={visible}/>
+     </button>
+     <span className="metric-name"><span className="sr-only">{label}</span>
+      <span key={event?.version??"rest"} className="metric-label" data-sweep={event?.from} aria-hidden="true">
+       {letters.map((letter,j)=><span className="metric-letter" key={j}
+        style={event?{"--letter-step":letterSweepStep(letters.length,j,event.from)} as CSSProperties:undefined}>{letter}</span>)}
+      </span>
+      {event&&<span key={"smoke-"+event.version} className={"metric-smoke "+(event.phase==="source"?"source-smoke":"hit-smoke")} aria-hidden="true">
+       {Array.from({length:5},(_,k)=><i key={k} style={{"--smoke-i":k} as CSSProperties}/>)}
+      </span>}
+     </span>
+    </div>;
+   })}
   </div>
-  {bolts.length>0&&createPortal(<svg key={strikeVersion.current} className="anime-lightning" aria-hidden="true">
+  {bolts.length>0&&createPortal(<svg className="anime-lightning" style={{"--bolt-travel":TRAVEL_MS+"ms"} as CSSProperties} aria-hidden="true">
    <defs>
     <linearGradient id={id+"-heat"} x1="0" y1="0" x2="0" y2="1">
      <stop offset="0" stopColor="#ff681d"/><stop offset=".48" stopColor="#ffae46"/><stop offset="1" stopColor="#ff7625"/>
     </linearGradient>
-    {bolts.map((b,i)=><mask key={i} id={id+"-mask-"+i} maskUnits="userSpaceOnUse" x="-50" y={-b.extent} width={b.length+100} height={b.extent*2}>
-     <path d={b.line} stroke="white" strokeWidth="18" fill="none" pathLength="1" className="bolt-reveal"/>
+    {bolts.map(bolt=><mask key={bolt.id} id={id+"-mask-"+bolt.id} maskUnits="userSpaceOnUse" x="-50" y={-bolt.shape.extent} width={bolt.shape.length+100} height={bolt.shape.extent*2}>
+     <path d={bolt.shape.line} stroke="white" strokeWidth="18" fill="none" pathLength="1" className="bolt-reveal" onAnimationEnd={()=>land(bolt)}/>
     </mask>)}
    </defs>
-   {bolts.map((b,i)=><g key={i} transform={b.transform}>
-    <g mask={`url(#${id}-mask-${i})`}>
+   {bolts.map(({shape:b,id:boltId})=><g className="metric-bolt" key={boltId} transform={b.transform}>
+    <g mask={`url(#${id}-mask-${boltId})`}>
      <path d={b.ribbon} fill={`url(#${id}-heat)`} fillRule="evenodd"/>
      <path d={b.core} fill="#fff2d8"/>
     </g>

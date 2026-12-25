@@ -26,7 +26,7 @@ function impact(strong:boolean){
 export function ProfileInteractions(){
  useEffect(()=>{
   let last=0;
-  const target=(e:Event)=>e.target instanceof Element?e.target.closest<HTMLElement>(".profile-stage button,.profile-stage a,.profile-workspace-nav button,.profile-stage input,.profile-stage select,.profile-stage summary,.profile-stage .rf-showcase-card"):null;
+  const target=(e:Event)=>e.target instanceof Element&&!e.target.closest(".rf-showcase-card")?e.target.closest<HTMLElement>(".profile-stage button,.profile-stage a,.profile-workspace-nav button,.profile-stage input,.profile-stage select,.profile-stage summary"):null;
   const enabled=()=>document.documentElement.dataset.motion!=="off"&&!matchMedia("(prefers-reduced-motion: reduce)").matches;
   const hover=(e:PointerEvent)=>{const el=target(e);if(!el||e.pointerType!=="mouse"||el.contains(e.relatedTarget as Node|null)||!enabled())return;
    if(Date.now()-last>160){impact(false);last=Date.now();}};

@@ -22,8 +22,8 @@ import { DEFAULT_CONFIG, type PullCordConfig } from './config'
 // ---- geometry (SVG units == px) ----
 const W = 64
 const ANCHOR_X = W / 2
-const REST_Y = 148
-const SVG_H = 340
+const REST_Y = 44
+const SVG_H = 114
 const SEGMENTS = 16
 const REST_SEG = REST_Y / SEGMENTS
 const KNOB_R = 6.5

@@ -10,15 +10,18 @@ export function cardFlight(source:HTMLElement,panel:HTMLElement,reverse:boolean,
   unlock(source);unlock(panel);done();return()=>{};
  }
  const host=document.createElement("div");host.className="preview-flight";
+ const accent=getComputedStyle(panel).getPropertyValue("--rfref-acc");
+ if(accent)host.style.setProperty("--rfref-acc",accent);
  Object.assign(host.style,{left:b.left+"px",top:b.top+"px",width:b.width+"px",height:b.height+"px"});
  host.inert=true;host.setAttribute("aria-hidden","true");
  const front=document.createElement("div");front.className="rf-catalog-reference preview-flight-front";
  const copy=source.cloneNode(true) as HTMLElement;delete copy.dataset.flight;
+ copy.style.removeProperty("visibility");
  Object.assign(copy.style,{position:"absolute",left:"0",top:"0",width:a.width+"px",height:a.height+"px",margin:"0",transformOrigin:"top left",transform:`scale(${b.width/a.width},${b.height/a.height})`});
  front.appendChild(copy);
  const back=document.createElement("div");back.className="rf-catalog-reference preview-flight-back";
  const face=panel.cloneNode(true) as HTMLElement;
- Object.assign(face.style,{width:b.width+"px",height:b.height+"px",boxSizing:"border-box",maxHeight:"none",margin:"0",visibility:"visible",transform:"none",opacity:"1"});
+ Object.assign(face.style,{width:b.width+"px",height:b.height+"px",boxSizing:"border-box",maxHeight:"none",margin:"0",transform:"none",opacity:"1"});
  back.appendChild(face);host.append(front,back);document.body.appendChild(host);
  const sourceVisibility=source.style.visibility,panelVisibility=panel.style.visibility;
  source.style.visibility="hidden";panel.style.visibility="hidden";
@@ -29,22 +32,27 @@ export function cardFlight(source:HTMLElement,panel:HTMLElement,reverse:boolean,
   {transform:transform(dx*.48,dy*.48-12,90,(1+a.width/b.width)/2,(1+a.height/b.height)/2),offset:.52},
   {transform:transform(0,0,180,1,1)}
  ],{duration:800,easing:"cubic-bezier(.22,.68,.22,1)",direction:reverse?"reverse":"normal",fill:"both"});
- let fade:Animation|undefined,cleaned=false;
+ // Nested 3D contexts can paint the wrong backface on mobile. Give each
+ // snapshot an explicit visibility window at the edge-on frame.
+ const visibility=(showFirst:boolean)=>(showFirst?[
+  {visibility:"visible",offset:0},{visibility:"visible",offset:.52},{visibility:"hidden",offset:.52},{visibility:"hidden",offset:1}
+ ]:[
+  {visibility:"hidden",offset:0},{visibility:"hidden",offset:.52},{visibility:"visible",offset:.52},{visibility:"visible",offset:1}
+ ]);
+ let cleaned=false;
+ const timing=motion.effect?.getTiming()??{};
+ const sides=[front.animate(visibility(true),timing),back.animate(visibility(false),timing)];
+ void motion.ready.then(()=>{if(!cleaned)for(const side of sides)side.startTime=motion.startTime;}).catch(()=>{});
  const cleanup=()=>{
-  if(cleaned)return;cleaned=true;motion.cancel();fade?.cancel();host.remove();
+  if(cleaned)return;cleaned=true;motion.cancel();sides.forEach(side=>side.cancel());host.remove();
   source.style.visibility=sourceVisibility;panel.style.visibility=panelVisibility;
   unlock(source);unlock(panel);
  };
  motion.onfinish=()=>{
-  // The destination stays at its own natural size throughout. Blend identical
-  // pixels over it before removing the moving layer.
-  if(reverse){source.style.visibility=sourceVisibility;playCardFusion(source);}
-  else panel.style.visibility=panelVisibility;
-  fade=host.animate([{opacity:1},{opacity:0}],{duration:110,easing:"ease-out",fill:"forwards"});
-  fade.onfinish=()=>{
-   cleanup();
-   done();
-  };
+  // Swap atomically: never paint an old snapshot over the live destination.
+  cleanup();
+  done();
+  if(reverse)playCardFusion(source);
  };
  return cleanup;
 }

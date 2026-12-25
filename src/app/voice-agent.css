@@ -183,3 +183,59 @@ html[data-motion=off] .floating-robot.is-hidden .floating-robot-motion{visibilit
  html:not([data-motion=off]) .roforge-voice-agent.is-open .voice-morph-outline {animation:voiceOutlineMorph 1.35s ease-in-out both}
  html:not([data-motion=off]) .roforge-voice-agent.is-open .voice-morph-body {animation:voiceBodyTurn 1.35s ease-in-out both}
 }
+
+/* The Dev control sits outside the dock's original three-button alignment. */
+.roforge-voice-agent .roforge-voice-icon.roforge-voice-dev-toggle{
+ position:absolute;left:calc(100% + 7px);top:0;background:#24170fee;border:1px solid #9d6035;animation:none;
+}
+.roforge-voice-dev-toggle[aria-pressed=true]{color:#ffdda1;box-shadow:inset 0 0 14px #f18a3a4a}
+.roforge-voice-dev-panel,.roforge-voice-dev-notice{
+ position:fixed;top:88px;left:50%;transform:translateX(-50%);
+ z-index:154;width:min(294px,calc(100% - 28px));box-sizing:border-box;pointer-events:auto;
+ background:#27180f;color:#ffebd2;border:1px solid #aa6940;border-radius:14px;
+ padding:11px 13px;box-shadow:0 12px 32px #0008;font-size:13px;
+}
+.roforge-voice-dev-panel{display:grid;gap:8px}
+.roforge-voice-dev-panel>label:first-child{color:#ffc17d;font-weight:700}
+.roforge-voice-dev-panel select{min-height:39px;border:1px solid #925834;border-radius:8px;background:#18100c;color:#fff0dd;padding:4px 8px}
+.roforge-voice-dev-panel small{color:#f4ccad;line-height:1.35}
+.roforge-voice-ping-option{display:flex;align-items:center;gap:8px;min-height:28px}
+.roforge-voice-ping-option input{accent-color:#ff9d54}
+.roforge-voice-dev-notice{pointer-events:none;margin:0;width:max-content;max-width:calc(100% - 24px)}
+.roforge-voice-dev-panel + .roforge-voice-dev-notice{top:278px}
+@media(max-width:700px){
+ .roforge-voice-dev-panel,.roforge-voice-dev-notice{top:81px}
+ .roforge-voice-dev-panel + .roforge-voice-dev-notice{top:270px}
+}
+.roforge-voice-reconnect{min-height:38px;border:1px solid #ad693a;border-radius:8px;background:#603619;color:#fff0d4;cursor:pointer}
+.roforge-voice-dev-panel + .roforge-voice-dev-notice{top:auto;bottom:calc(100px + env(safe-area-inset-bottom,0px))}
+
+.voice-skybox{
+ position:absolute;bottom:calc(100% + 13px);z-index:1;width:min(267px,calc(100vw - 20px));
+ padding:12px 38px 12px 13px;min-height:57px;box-sizing:border-box;isolation:isolate;
+ color:#fff2de;pointer-events:auto;
+}
+.voice-skybox[data-below="true"]{bottom:auto;top:calc(100% + 13px)}
+.voice-skybox::before,.voice-skybox::after{content:"";position:absolute;z-index:-1;pointer-events:none}
+.voice-skybox::before{inset:0;border-radius:14px;background:linear-gradient(145deg,#2c1c12,#190e09);box-shadow:0 9px 28px #0009;animation:voiceSkyboxInk .36s .13s ease-out both}
+.voice-skybox::after{
+ width:12px;height:12px;left:var(--skybox-tail);bottom:-5px;background:#21140d;transform:translateX(-50%) rotate(45deg);
+ border-right:1px solid #e79858;border-bottom:1px solid #e79858;animation:voiceSkyboxInk .22s .29s ease-out both
+}
+.voice-skybox[data-below="true"]::after{bottom:auto;top:-5px;border:0;border-top:1px solid #e79858;border-left:1px solid #e79858}
+.voice-skybox-outline{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.voice-skybox-outline path{fill:none;stroke:#e79858;stroke-width:1.3;vector-effect:non-scaling-stroke;stroke-dasharray:1;animation:voiceSkyboxDraw .46s cubic-bezier(.2,.73,.21,1) both}
+.voice-skybox-copy{font-size:13px;line-height:1.4;margin:0;overflow-wrap:anywhere}
+.voice-skybox-dots{display:inline-flex;gap:3px;font-weight:800;letter-spacing:.02em}
+.voice-skybox-dots i{font-style:normal;animation:voiceSkyboxTyping .48s .05s ease-out both}
+.voice-skybox-dots i+i{animation-delay:.21s}
+.voice-skybox-close{
+ position:absolute;right:5px;top:6px;border:0;background:transparent;color:#ffd3ad;border-radius:6px;
+ width:31px;height:31px;display:grid;place-items:center;cursor:pointer;touch-action:manipulation
+}
+.voice-skybox-close:is(:hover,:focus-visible){background:#653a21;color:#fff}
+@keyframes voiceSkyboxDraw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+@keyframes voiceSkyboxInk{from{opacity:0}to{opacity:1}}
+@keyframes voiceSkyboxTyping{0%{opacity:0;translate:0 2px}40%,100%{opacity:1;translate:0 0}}
+@media(prefers-reduced-motion:reduce){.voice-skybox::before,.voice-skybox::after,.voice-skybox-outline path,.voice-skybox-dots i{animation:none}}
+[data-motion="off"] :is(.voice-skybox-outline path,.voice-skybox-dots i),[data-motion="off"] .voice-skybox::before,[data-motion="off"] .voice-skybox::after{animation:none}

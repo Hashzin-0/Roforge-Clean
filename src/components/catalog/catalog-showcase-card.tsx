@@ -2,7 +2,8 @@
 import {CatalogFeedbackBeam} from "./catalog-feedback-beam";
 import {useId,useLayoutEffect,useEffect,useRef,useState,useImperativeHandle,type Ref,type CSSProperties,type MouseEvent,type ReactNode} from "react";
 import Link from "next/link";
-import {ArrowUpRight,Star,Layers3,UserRound,Box,Braces,Bot,BookOpen} from "lucide-react";
+import {ArrowUpRight,Layers3,UserRound,Box,Braces,Bot,BookOpen} from "lucide-react";
+import {CatalogSignalIcon} from "./catalog-signal-icon";
 import {ResourceSeals,ResourceSignals} from "./resource-seals";
 import {catalogPresentationTags,catalogPresentationUrl} from "./catalog-presentation";
 import {showcaseContour,type ShowcaseGeometry} from "./showcase-contour";
@@ -74,7 +75,7 @@ export function CatalogShowcaseCard({item,kind,favorite,onFavorite,onOpen}:{item
     {key&&<ResourceSignals href={item.href} resourceKey={key} submissionId={item.submissionId} metrics={item.metrics}
      available={!item.availability||item.availability==="available"} namespace={kind==="assets"?"v3.5":"v3"} compact onFeedback={respond}/>}
     <button type="button" className="rf-showcase-favorite" aria-label={favorite?"Remover dos favoritos":"Adicionar aos favoritos"} aria-pressed={favorite}
-     onClick={()=>{onFavorite();playCatalogFeedback("hype");respond(favorite?"Favorito removido":"Favorito salvo neste dispositivo","#f5d47b");}}><Star size={15} fill={favorite?"currentColor":"none"}/></button>
+     onClick={()=>{onFavorite();playCatalogFeedback("hype");respond(favorite?"Favorito removido":"Favorito salvo neste dispositivo","#f5d47b");}}><CatalogSignalIcon signal="favorite" size={15} filled={favorite}/></button>
    </aside>
    <h3 className="rf-showcase-title">{item.title}</h3>
    {github&&<a className="rf-showcase-source" href={github} target="_blank" rel="noopener noreferrer" title="Abrir caminho no GitHub" aria-label="Abrir caminho no GitHub" onClick={stop}><ArrowUpRight size={16}/></a>}

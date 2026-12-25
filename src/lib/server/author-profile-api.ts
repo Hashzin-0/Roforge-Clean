@@ -60,10 +60,13 @@ async function findStaticAuthor(slug:string){
 export async function handleAuthorProfile(req:NextRequest,requested:string){
  const db=adminClient();
  if(!db)return denied("SERVICE_UNAVAILABLE",503);
+ const section=req.nextUrl.searchParams.get("section");
+ const identityOnly=section==="identity",streamArchive=section==="archive";
  const actor=await actorFrom(req);
  const slug=requested==="me"?"me":slugifyAuthor(requested);
- const [{entries,author},role]=await Promise.all([findStaticAuthor(slug==="me"?"":slug),getStaff(db,actor?.id??null)]);
  const isMe=slug==="me";
+ const rolePromise=getStaff(db,actor?.id??null);
+ const staticLookup=identityOnly?null:findStaticAuthor(isMe?"":slug);
  let account:{id:string;username:string;display_name:string;avatar_url:string|null;banner_url:string|null;bio:string;links:Array<{label:string;url:string}>;created_at:string}|null=null;
  if(isMe){
   if(!actor)return denied("AUTH_REQUIRED",401);
@@ -80,9 +83,12 @@ export async function handleAuthorProfile(req:NextRequest,requested:string){
   if(institution.author_user_id){const {data:claimed}=await db.from("profiles").select("id,username,display_name,avatar_url,banner_url,bio,links,created_at").eq("id",institution.author_user_id).maybeSingle();account=claimed;}
   else account=null;
  }
+ const [{entries,author},role]=await Promise.all([
+  staticLookup??(!account&&!institution?findStaticAuthor(slug):Promise.resolve({entries:[],author:null})),rolePromise
+ ]);
  if(!account&&!institution&&!author)return denied("PROFILE_NOT_FOUND",404);
  const institutional=!!institution||!account;
- const displayName=institution?.display_name??author??account?.display_name??slug;
+ const displayName=institution?.display_name??account?.display_name??author??slug;
  const profile={
   id:institution?.author_user_id??account?.id??null,username:institution?slug:account?.username??slug,display_name:displayName,
   avatar_url:institution?.avatar_url??account?.avatar_url??null,banner_url:institution?.banner_url??account?.banner_url??null,
@@ -97,7 +103,7 @@ export async function handleAuthorProfile(req:NextRequest,requested:string){
   can_transfer:canTransferInstitutionalProfile(slug,role,actor?.id??null,institution??(account?{owner_user_id:account.id}:null))
  };
  let adminOptions:Array<{id:string;label:string}>=[];
- if(role==="owner"&&slug!=="roforge"){
+ if(!streamArchive&&role==="owner"&&slug!=="roforge"){
   const {data:members}=await db.from("team_members").select("user_id").eq("role","admin").limit(100);
   const ids=(members??[]).map(member=>member.user_id);
   if(ids.length){
@@ -105,6 +111,14 @@ export async function handleAuthorProfile(req:NextRequest,requested:string){
    adminOptions=(staffProfiles??[]).map(member=>({id:member.id,label:member.display_name||member.username}));
   }
  }
+ let manageable_profiles:Array<{slug:string;label:string}>=[];
+ if(!streamArchive&&isMe&&actor&&(role==="owner"||role==="admin")){
+  const query=db.from("institutional_author_profiles").select("slug,display_name,owner_user_id,assigned_admin_id").limit(200);
+  const {data:managed}=await (role==="owner"?query:query.eq("assigned_admin_id",actor.id));
+  manageable_profiles=(managed??[]).filter(row=>canManageInstitutionalProfile(row.slug,role,actor.id,row))
+   .map(row=>({slug:row.slug,label:row.display_name}));
+ }
+ if(identityOnly)return answer({profile,admin_options:adminOptions,manageable_profiles});
  const authorSlugs=new Set([slug]);
  if(isMe){
   const {data:linkedProfiles,error:linkedError}=await db.from("institutional_author_profiles").select("slug").eq("author_user_id",actor!.id);
@@ -122,21 +136,40 @@ export async function handleAuthorProfile(req:NextRequest,requested:string){
   if(error)return denied("PROFILE_PUBLICATIONS_FAILED",503);
   for(const post of posts??[])publications.push(publicEntry({...post,author:profile.display_name,authorUrl:"/perfil/"+profile.username,avatarUrl:profile.avatar_url,origin:"community",sourceUrl:post.source_url,href:"/catalogo/comunidade/"+encodeURIComponent(post.id)+"?namespace="+(post.kind==="asset"?"v3.5":"v3")}));
  }
- let manageable_profiles:Array<{slug:string;label:string}>=[];
- if(isMe&&actor&&(role==="owner"||role==="admin")){
-  const query=db.from("institutional_author_profiles").select("slug,display_name,owner_user_id,assigned_admin_id").limit(200);
-  const {data:managed}=await (role==="owner"?query:query.eq("assigned_admin_id",actor.id));
-  manageable_profiles=(managed??[]).filter(row=>canManageInstitutionalProfile(row.slug,role,actor.id,row))
-   .map(row=>({slug:row.slug,label:row.display_name}));
+ const profileDb=db;
+ async function loadRoadmap(signal?:AbortSignal){
+  const keys=publications.map(p=>p.id.startsWith("catalog:")?p.id:"community:"+p.id);
+  const roadmap:Array<{id:string;resource_key:string;title:string;status:string;progress:number;target_version:string}>=[];
+  for(let i=0;i<keys.length;i+=100){
+   if(signal?.aborted)break;
+   const query=profileDb.from("community_roadmap_items").select("id,resource_key,title,status,progress,target_version")
+    .in("resource_key",keys.slice(i,i+100)).in("status",["planned","in_progress","completed"]).limit(100);
+   const {data,error}=await (signal?query.abortSignal(signal):query);
+   if(!error)roadmap.push(...(data??[]));
+  }
+  return roadmap;
  }
- const keys=publications.map(p=>p.id.startsWith("catalog:")?p.id:"community:"+p.id).filter(k=>/^(catalog:|community:)/.test(k));
- const roadmap:Array<{id:string;resource_key:string;title:string;status:string;progress:number;target_version:string}>=[];
- for(let i=0;i<keys.length;i+=100){
-  const {data,error}=await db.from("community_roadmap_items").select("id,resource_key,title,status,progress,target_version")
-   .in("resource_key",keys.slice(i,i+100)).in("status",["planned","in_progress","completed"]).limit(100);
-  if(!error)roadmap.push(...(data??[]));
+ if(streamArchive){
+  const encoder=new TextEncoder(),abort=new AbortController();
+  const cancel=()=>abort.abort();
+  if(req.signal.aborted)cancel();
+  else req.signal.addEventListener("abort",cancel,{once:true});
+  const body=new ReadableStream<Uint8Array>({
+   async start(controller){
+    const send=(event:unknown)=>controller.enqueue(encoder.encode(JSON.stringify(event)+"\n"));
+    try{
+     send({type:"publications",publications});
+     const roadmap=await loadRoadmap(abort.signal);
+     if(!abort.signal.aborted)send({type:"roadmap",roadmap});
+     controller.close();
+    }catch(error){if(!abort.signal.aborted)controller.error(error);}
+    finally{req.signal.removeEventListener("abort",cancel);}
+   },
+   cancel(){cancel();req.signal.removeEventListener("abort",cancel);}
+  });
+  return new Response(body,{headers:{"Content-Type":"application/x-ndjson; charset=utf-8","Cache-Control":"private, no-store","X-Content-Type-Options":"nosniff"}});
  }
- return answer({profile,publications,admin_options:adminOptions,manageable_profiles,roadmap});
+ return answer({profile,publications,admin_options:adminOptions,manageable_profiles,roadmap:await loadRoadmap()});
 }
 export async function updateAuthorProfile(req:NextRequest,requested:string){
  const db=adminClient();
