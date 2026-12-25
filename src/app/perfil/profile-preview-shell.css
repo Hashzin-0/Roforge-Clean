@@ -20,50 +20,34 @@
   overflow: auto;
 }
 
-/* Two pieces of the portrait, scaled together from the 200px / 60px design. */
-.profile-page-shell .profile-portrait {
+.profile-page-shell .profile-avatar-wrap {
   position: relative;
   flex: none;
-  inline-size: clamp(104px, 24vw, 200px);
+  inline-size: clamp(66px, 12vw, 112px);
   aspect-ratio: 1;
-  filter: drop-shadow(0 8px 8px rgb(0 0 0 / 40%));
 }
-.profile-page-shell .profile-portrait-main {
-  --portrait-cut: polygon(0 0, 100% 0, 100% 65%, 65% 65%, 65% 100%, 0 100%);
-  position: absolute;
-  inset: 0;
-  display: grid;
-  place-items: center;
-  background: #2a313a;
-  color: #cbd5e1;
-  clip-path: var(--portrait-cut);
-}
-.profile-page-shell .profile-portrait-main img {
+.profile-page-shell .profile-avatar-wrap .profile-avatar {
   inline-size: 100%;
-  block-size: 100%;
-  object-fit: cover;
 }
-.profile-page-shell .profile-portrait-frame {
-  position: absolute;
-  inset: 0;
-  inline-size: 100%;
-  block-size: 100%;
-  pointer-events: none;
+.profile-page-shell .profile-avatar-wrap[data-verified="true"] .profile-avatar {
+  clip-path: polygon(0 0, 100% 0, 100% 67%, 67% 67%, 67% 100%, 0 100%);
 }
-.profile-page-shell .profile-portrait-inset {
+.profile-page-shell .profile-avatar-verification {
   box-sizing: border-box;
   position: absolute;
-  inset-inline-end: 0;
-  inset-block-end: 0;
-  inline-size: 30%;
+  right: 0;
+  bottom: 0;
+  inline-size: 29%;
   aspect-ratio: 1;
-  background: #2a313a;
-  border: 2px dashed #cbd5e1;
-  border-radius: 33.333% 20% 233.333% 0;
+  display: grid;
+  place-items: center;
+  border-radius: 38% 25% 55% 12%;
   corner-shape: bevel round round square;
+  border: 1px solid currentColor;
+  background: var(--rf-theme-bg, #0c0a09);
+  color: var(--rf-theme-accent, #ffc15a);
 }
-@supports (border-shape: shape(from 0% 0%, line to 100% 0%, line to 100% 100%, close)) {
-  .profile-page-shell .profile-portrait-main {
-    border-shape: shape(from 0% 0%, line to 100% 0%, line to 100% 65%, line to 65% 65%, line to 65% 100%, line to 0% 100%, close);
-  }
+.profile-page-shell .profile-avatar-verification svg {
+  inline-size: 75%;
+  block-size: 75%;
 }

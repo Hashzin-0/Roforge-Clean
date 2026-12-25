@@ -1,3 +1,4 @@
+import {isVerifiedProfile} from "@/lib/profile-verification";
 import {NextRequest} from "next/server";
 import {invalidatePublicProfile} from "@/lib/server/catalog-cache-invalidation";
 import {z} from "zod";
@@ -87,6 +88,7 @@ export async function handleAuthorProfile(req:NextRequest,requested:string){
   avatar_url:institution?.avatar_url??account?.avatar_url??null,banner_url:institution?.banner_url??account?.banner_url??null,
   bio:institution?.bio??account?.bio??"",links:institution?.links??account?.links??[],
   created_at:institution?.created_at??account?.created_at??null,institutional,
+  verified:isVerifiedProfile({slug,accountId:account?.id??null,institutional,hasInstitutionalOwner:!!institution?.owner_user_id}, process.env.ROFORGE_VERIFIED_PROFILE_IDS),
   can_manage:canManageInstitutionalProfile(slug,role,actor?.id??null,institution??(account?{owner_user_id:account.id}:null)),
   roforge_owner_only:slug==="roforge",
   can_assign_admin:role==="owner"&&slug!=="roforge",
