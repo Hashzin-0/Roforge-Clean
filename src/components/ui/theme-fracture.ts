@@ -1,68 +1,128 @@
-import {fractureBounds,fractureClip,fractureEdge,type FracturePoint} from "./theme-fracture-geometry";
-import type {SiteTheme} from "./theme-preference";
+import { fractureBounds, fractureContact, fractureQueue, makeFractureField, type FractureBox, type FractureLayer, type FracturePoint, type FractureSide } from "./theme-fracture-geometry";
+import { fractureFront } from "./theme-fracture-front";
+import type { SiteTheme } from "./theme-preference";
 
-type Cancel=()=>void;
-let current:Cancel|undefined;
-export function changeThemeWithFracture(next:SiteTheme,point:FracturePoint,commit:()=>void){
- current?.();
- const root=document.documentElement;
- if(matchMedia("(prefers-reduced-motion: reduce)").matches||root.dataset.motion==="off"||document.visibilityState==="hidden"){
-  commit();return;
- }
- const {origin,radius}=fractureBounds(point,innerWidth,innerHeight);
- const edge=document.createElement("div");
- edge.className="rf-theme-fault-light";
- edge.setAttribute("aria-hidden","true");
- edge.dataset.destination=next;
- let alive=true,transition:ViewTransition|undefined;
- const animations:Animation[]=[];
- function cancel(){
-  if(!alive)return;
-  alive=false;
-  transition?.skipTransition();
-  animations.forEach(animation=>animation.cancel());
-  edge.remove();delete root.dataset.themeFracture;
-  if(current===cancel)current=undefined;
- }
- current=cancel;
- const run=(frames:Keyframe[],options:KeyframeAnimationOptions)=>{const animation=root.animate(frames,options);animations.push(animation);return animation;};
- if(typeof document.startViewTransition!=="function"){
-  const veil=document.createElement("div");
-  veil.className="rf-theme-fault-fallback";veil.dataset.destination=next;veil.setAttribute("aria-hidden","true");
-  document.body.appendChild(veil);
-  const start=veil.animate([{clipPath:fractureClip(origin,1)},{clipPath:fractureClip(origin,radius)}],
-   {duration:430,easing:"cubic-bezier(.38,.02,.28,1)",fill:"both"});
-  animations.push(start);
-  void start.finished.then(()=>{
-   if(!alive)return;
-   commit();
-   const clear=veil.animate([{opacity:1},{opacity:0}],{duration:260,easing:"ease-out",fill:"forwards"});
-   animations.push(clear);
-   return clear.finished;
-  }).catch(()=>{}).finally(()=>{veil.remove();cancel();});
-  return;
- }
- root.dataset.themeFracture=next;
- try{
-  transition=document.startViewTransition(()=>{
-   if(!alive)return;
-   commit();document.body.appendChild(edge);
-  });
- }catch{commit();cancel();return;}
- const effect=transition;
- void effect.ready.then(()=>{
-  if(!alive)return;
-  const positions=[.002,.025,.17,.56,.88,1];
-  const times=[0,.10,.24,.55,.80,1];
-  const options={duration:1020,easing:"linear",fill:"both"} as const;
-  // A crooked front replaces the actual old pixels. The advance hesitates
-  // near the switch, cracks open fast, then clears the opposite corners.
-  run(positions.map((value,i)=>({clipPath:fractureClip(origin,radius*value),offset:times[i]})),
-   {...options,pseudoElement:"::view-transition-new(root)"});
-  run(positions.map((value,i)=>({clipPath:fractureEdge(origin,radius*value,[3,11,22,18,9,2][i]),
-   opacity:[0,.91,.85,.64,.26,0][i],offset:times[i]})),{...options,pseudoElement:"::view-transition-new(rf-theme-fault-edge)"});
-  run([{filter:"none"},{filter:next==="light"?"brightness(.87) saturate(.86)":"brightness(.77) saturate(.92)",offset:.60},{filter:"none"}],
-   {...options,pseudoElement:"::view-transition-old(root)"});
- }).catch(()=>{/* Unsupported pseudo animation or an intervening navigation: the palette has already been saved. */});
- void effect.finished.catch(()=>{}).then(()=>{if(alive)cancel();});
+const PROP = {
+  surface: ["backgroundColor", "backgroundImage", "boxShadow"],
+  border: ["borderTopColor", "borderRightColor", "borderBottomColor", "borderLeftColor", "outlineColor"],
+  ink: ["color", "fill", "stroke", "textShadow", "caretColor"],
+} as const;
+type Paint = Record<string, string>;
+const SIDES: readonly FractureSide[] = ["Top", "Right", "Bottom", "Left"];
+const TARGETS = [
+  ".site-shell", ".site-brand", ".rf-home-reference", ".rf-catalog-reference", ".profile-page-shell",
+  "header", "nav", "section", "article", "footer", "aside", "[data-theme-layer]",
+  "button", "summary", "a", "input", "textarea", "select", "[role=button]", "[role=tab]",
+  ".cd", ".ct", ".bar", ".pv", ".row", ".chip", ".rf-seal", ".rf-stat",
+  ".cd .m", ".cd .dc", ".cd .rf-tag", ".rf-floating-label",
+  "h1", "h2", "h3", "h4", "p", "li", "label",
+  "svg", "svg [fill]:not([fill=none])", "svg [stroke]:not([stroke=none])",
+].join(",");
+const DURATION = 930;
+let current: (() => void) | undefined;
+
+function readPaint(node: Element) {
+  const style = getComputedStyle(node);
+  const paint: Paint = {};
+  for (const props of Object.values(PROP)) for (const p of props) paint[p] = style[p];
+  // CSS computes a color even when there is no painted border.
+  for (const side of SIDES) if (!(parseFloat(style[`border${side}Width`]) > 0)) delete paint[`border${side}Color`];
+  if (style.outlineStyle === "none") delete paint.outlineColor;
+  if (!(node instanceof SVGElement)) { delete paint.fill; delete paint.stroke; }
+  return paint;
+}
+
+export function changeThemeWithFracture(next: SiteTheme, point: FracturePoint, commit: () => void) {
+  current?.();
+  const root = document.documentElement;
+  const motion = matchMedia("(prefers-reduced-motion: reduce)");
+  if (motion.matches || root.dataset.motion === "off" || document.visibilityState === "hidden" ||
+      typeof Element.prototype.animate !== "function" || !document.body || !innerWidth || !innerHeight) {
+    commit();
+    return;
+  }
+  const width = innerWidth, height = innerHeight;
+  const { origin } = fractureBounds(point, width, height);
+  const field = makeFractureField(origin, width, height);
+  const targets = [root, document.body, ...document.querySelectorAll(TARGETS)];
+  // Restrict paint work to the viewport, including cards in the visible carousel.
+  // The rest get the final live palette and never require a running animation.
+  const records: { node: Element; box: FractureBox; before: Paint }[] = [];
+  for (const node of targets) {
+    if (records.length >= 200) break;
+    const rect = node.getBoundingClientRect();
+    if (!rect.width || !rect.height || rect.right <= 0 || rect.bottom <= 0 || rect.top >= height || rect.left >= width) continue;
+    // Scroll-snap carousels may contain nodes inside the viewport but clipped by a scroll port.
+    const rail = node.closest(".rf-carousel");
+    const clip = rail && rail !== node ? rail.getBoundingClientRect() : undefined;
+    const box = {
+      left: Math.max(0, clip?.left ?? 0, rect.left), top: Math.max(0, clip?.top ?? 0, rect.top),
+      right: Math.min(width, clip?.right ?? width, rect.right), bottom: Math.min(height, clip?.bottom ?? height, rect.bottom),
+    };
+    if (box.left >= box.right || box.top >= box.bottom) continue;
+    records.push({ node, box, before: readPaint(node) });
+  }
+
+  const active: Animation[] = [];
+  let end = 0;
+  const cancel = () => {
+    clearTimeout(end);
+    for (const a of active) a.cancel();
+    front?.remove();
+    for (const { node } of records) node.removeAttribute("data-rf-theme-animating");
+    delete root.dataset.themeFracture;
+    window.removeEventListener("resize", cancel);
+    motion.removeEventListener("change", cancel);
+    document.removeEventListener("visibilitychange", cancel);
+    if (current === cancel) current = undefined;
+  };
+  const front = fractureFront(field, width, height, next);
+  current = cancel;
+
+  root.dataset.themeFracture = next;
+  for (const { node } of records) node.setAttribute("data-rf-theme-animating", "");
+  // Commit the semantic state/persistence exactly once. Before painting, put
+  // each visible element's original computed paint back via backwards fill.
+  commit();
+  const resolved = records.map(record => ({ ...record, after: readPaint(record.node) }));
+  const run = (node: Element, from: Paint, to: Paint, delay: number, duration: number, easing: string) => {
+    if (!Object.keys(from).length) return;
+    try { active.push(node.animate([from, to], { delay, duration, easing, fill: "backwards" })); } catch {}
+  };
+  for (const { node, box, before, after } of resolved) {
+    const changed = (key: string) => before[key] && after[key] && before[key] !== after[key];
+    const { side, time } = fractureContact(box, origin, field);
+    const shell = node === root || node === document.body || node.matches(".rf-home-reference,.rf-catalog-reference,.site-shell");
+    const delay = time * DURATION;
+    const direction = Math.random() < .5 ? 1 : -1;
+    const first = Math.random() < .72 ? SIDES.indexOf(side) : Math.floor(Math.random() * SIDES.length);
+    fractureQueue(PROP.border.some(changed)).forEach((layer: FractureLayer, index) => {
+      const start = delay + index * (26 + Math.random() * 32);
+      const duration = layer === "border" ? 85 + Math.random() * 115
+        : layer === "surface" ? (shell ? 360 : 155) + Math.random() * 245
+        : 105 + Math.random() * 220;
+      const from: Paint = {}, to: Paint = {};
+      for (const key of PROP[layer]) {
+        if (!changed(key)) continue;
+        if (key === "backgroundImage") {
+          // Incompatible gradient lists cannot interpolate. Keep that layer's
+          // original texture until its own surface has started to change.
+          run(node, { [key]: before[key] }, { [key]: after[key] }, start + duration * .33, 1, "linear");
+        } else if (key.startsWith("border")) {
+          const at = SIDES.findIndex(side => key === `border${side}Color`);
+          const stagger = ((at - first) * direction + SIDES.length) % SIDES.length;
+          run(node, { [key]: before[key] }, { [key]: after[key] }, start + stagger * 14, duration, "ease-out");
+        } else {
+          from[key] = before[key];
+          to[key] = after[key];
+        }
+      }
+      run(node, from, to, start, duration, "cubic-bezier(.19,.64,.32,1)");
+    });
+  }
+  front?.start(DURATION);
+  window.addEventListener("resize", cancel, { once: true });
+  motion.addEventListener("change", cancel, { once: true });
+  document.addEventListener("visibilitychange", cancel, { once: true });
+  end = window.setTimeout(cancel, DURATION + 810);
 }

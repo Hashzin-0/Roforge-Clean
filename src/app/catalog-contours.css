@@ -102,3 +102,25 @@
  animation:rf-card-seal .75s cubic-bezier(.16,1,.3,1) both;
 }
 .rf-presented-card .rf-signal-message {flex-basis:100%;font-size:12px;color:#ffd39b}
+
+:is(.rf-showcase-avatar,.rf-preview-avatar,.rf-card-owner-avatar){position:relative}
+
+/* Images inherit their card's measured contour and never participate in layout. */
+.rf-lazy-art{position:absolute;inset:0;display:grid;place-items:center;overflow:hidden}
+.rf-lazy-art>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;opacity:0;pointer-events:none}
+.rf-lazy-art[data-state=ready]>img{opacity:1;animation:rf-art-develop .28s ease-out both}
+.rf-lazy-art-skeleton{position:absolute;inset:0;display:grid;place-items:center;overflow:hidden;
+ background:repeating-linear-gradient(135deg,transparent 0 14px,#c2875829 15px 16px,transparent 17px 29px),radial-gradient(ellipse at center,#66452f,#2b1d14 78%)}
+.rf-lazy-art-skeleton i{position:absolute;width:20%;max-width:62px;aspect-ratio:1;border:1px solid #e7a96c59;border-radius:10px 2px;transform:rotate(45deg)}
+.rf-lazy-art-skeleton i:nth-child(2){scale:1.48;opacity:.57}
+.rf-lazy-art-skeleton i:nth-child(3){scale:1.97;opacity:.32}
+.rf-lazy-art[data-state=loading]>.rf-lazy-art-skeleton::after{content:"";position:absolute;inset:0;background:linear-gradient(112deg,transparent 24%,#ffbf8344 50%,transparent 67%);translate:-100%;animation:rf-art-scan 1.1s ease-in-out infinite}
+.rf-lazy-art[data-kind=avatar]>.rf-lazy-art-skeleton i{width:37%;border-radius:3px}
+html[data-theme=light] .rf-lazy-art-skeleton{background:repeating-linear-gradient(135deg,transparent 0 14px,#97533122 15px 16px,transparent 17px 29px),radial-gradient(ellipse at center,#f8dfcb,#d5a98e 85%)}
+html[data-theme=light] .rf-lazy-art-skeleton i{border-color:#91482280}
+@keyframes rf-art-scan{to{translate:100%}}
+@keyframes rf-art-develop{from{opacity:0}to{opacity:1}}
+@media (prefers-reduced-motion:reduce){
+ .rf-lazy-art>img,.rf-lazy-art-skeleton::after{animation:none!important}
+}
+html[data-motion=off] .rf-lazy-art>img,html[data-motion=off] .rf-lazy-art-skeleton::after{animation:none!important}

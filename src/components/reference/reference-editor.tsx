@@ -198,7 +198,7 @@ export function ReferenceEditor({heading=false}:{heading?:boolean}){
  },[resetVersion]);
  return <>
   <div className={heading?"editor-heading":"editor-controls"}>
-  {heading&&<h2 className="rv">Mexa na <em><ElasticLabel heading>Forja.</ElasticLabel></em></h2>}
+  {heading&&<h2 className="rv">Mexa na <em><ElasticLabel heading ambient>Forja.</ElasticLabel></em></h2>}
   <div className="bar" id="ed">
    <div className="mode-controls">{(["m2","m3","ml"] as const).map((m,i)=><button type="button" key={m} className={mode===m?"on":""} aria-pressed={mode===m} onClick={()=>changeMode(m)}>{["2D","3D","Camadas"][i]}</button>)}
    <button className="reset-control" type="button" onClick={reset}>Resetar</button></div>

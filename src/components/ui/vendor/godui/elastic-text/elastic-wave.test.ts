@@ -1,0 +1,44 @@
+import { describe, expect, it } from "vitest";
+import { elasticEnergy, elasticTravel, nextElasticSweep } from "./elastic-wave";
+
+describe("horizontal ElasticText wave", () => {
+  it("separates glyphs about a moving spotlight without changing their order", () => {
+    const left = elasticTravel(-2, 1, 3, true);
+    const center = elasticTravel(0, 1, 3, true);
+    const right = elasticTravel(2, 1, 3, true);
+    expect(left).toBeLessThan(center);
+    expect(center).toBeLessThan(right);
+    expect(left).toBeCloseTo(-right);
+    expect(right).toBeGreaterThan(elasticTravel(2, 1, 3, false));
+  });
+
+  it("holds maximum strength over the line and settles beyond its edges", () => {
+    expect(elasticEnergy(2, 0, 5, 4)).toBe(1);
+    expect(elasticEnergy(-2, 0, 5, 4)).toBe(.5);
+    expect(elasticEnergy(9, 0, 5, 4)).toBe(0);
+    expect(elasticTravel(2, 0, 3, true)).toBe(0);
+  });
+});
+
+describe("ambient homepage sweeps", () => {
+  it("draws both directions, independently with or without a midline hold", () => {
+    const sweep = (variant: number) => {
+      const sequence = [.5, .5, variant, .5];
+      return nextElasticSweep(6, 4, 1.3, () => sequence.shift() ?? .5);
+    };
+    expect(sweep(.01).positions).toEqual([-4, 10]);
+    expect(sweep(.26).positions).toEqual([10, -4]);
+    expect(sweep(.51).positions).toEqual([-4, 3, 3, 10]);
+    const reverse = sweep(.76);
+    expect(reverse.positions).toEqual([10, 3, 3, -4]);
+    expect(reverse.duration * (reverse.times[2] - reverse.times[1])).toBeCloseTo(1.5);
+  });
+  it("keeps interval, speed and pause within the requested bounds", () => {
+    expect(nextElasticSweep(5, 4, 1.3, () => 0)).toMatchObject({ intervalMs: 4000, duration: 1.3, pause: 0 });
+    const slow = nextElasticSweep(5, 4, 1.3, () => .9999);
+    expect(slow.intervalMs).toBeLessThanOrEqual(12000);
+    expect(slow.pause).toBeGreaterThanOrEqual(1);
+    expect(slow.pause).toBeLessThanOrEqual(2);
+    expect(slow.duration - slow.pause).toBeLessThan(1.7);
+  });
+});

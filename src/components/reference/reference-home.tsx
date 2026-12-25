@@ -18,22 +18,22 @@ export function ReferenceHome({counts}:{counts:number[]}){
  return <ReferenceShell variant="home">
   <header className="hero" id="topo">
    <ReferenceAtmosphere variant="home"/>
-   <h1><span><i>Construa</i></span><span><i><ElasticLabel heading>o impossível.</ElasticLabel></i></span></h1>
+   <h1><span><i>Construa</i></span><span><i><ElasticLabel heading ambient>o impossível.</ElasticLabel></i></span></h1>
    <div className="lead"><p>A forja de quem cria no Roblox: interfaces 2D e 3D, Studio conectado e uma biblioteca inteira de ferramentas.</p>
     <div className="btns hero-actions"><Link className="btn p mag" href="#estudio" aria-label="Experimentar o editor"><ElasticLabel>Experimentar o editor</ElasticLabel></Link><Link className="btn mag" href="/catalogo" aria-label="Explorar biblioteca"><ElasticLabel>Explorar biblioteca</ElasticLabel></Link></div>
    </div>
   </header>
   <main>
-   <section className="s" id="ferramentas"><span className="k rv">Biblioteca</span><h2 className="rv" style={{"--rfref-i":1} as CSSProperties}>Tudo que você precisa. <em><ElasticLabel heading>Nada além.</ElasticLabel></em></h2>
+   <section className="s" id="ferramentas"><span className="k rv">Biblioteca</span><h2 className="rv" style={{"--rfref-i":1} as CSSProperties}>Tudo que você precisa. <em><ElasticLabel heading ambient>Nada além.</ElasticLabel></em></h2>
     <div className="tools">{tools.map(([name,desc,href],i)=><ReferenceResourceRow key={name} href={href} index={i} title={name} description={desc}><span className="ar"><MorphArrow/></span></ReferenceResourceRow>)}</div>
    </section>
-   <section className="s" id="estudio"><span className="k rv"><ElasticLabel heading>Editor ao vivo</ElasticLabel></span><ReferenceEditor heading/></section>
-   <section className="s" id="numeros"><span className="k rv"><ElasticLabel heading>Em números</ElasticLabel></span>
+   <section className="s" id="estudio"><span className="k rv"><ElasticLabel heading ambient>Editor ao vivo</ElasticLabel></span><ReferenceEditor heading/></section>
+   <section className="s" id="numeros"><span className="k rv"><ElasticLabel heading ambient>Em números</ElasticLabel></span>
     <ReferenceNumbers counts={counts}/>
    </section>
-   <section className="s" id="sobre"><span className="k rv">Sobre</span><h2 className="rv">A forja de quem cria no <em><ElasticLabel heading>Roblox</ElasticLabel>.</em></h2><p className="rv">Ferramentas, documentação e recursos para desenvolver experiências Roblox.</p></section>
-   <section className="s cta"><span className="k rv">Comece agora</span><h2 className="rv">Sua próxima ideia <em><ElasticLabel heading>cabe aqui.</ElasticLabel></em></h2><div className="btns rv"><Link className="btn p mag" href="/catalogo" aria-label="Abrir a biblioteca"><ElasticLabel>Abrir a biblioteca</ElasticLabel></Link></div></section>
+   <section className="s" id="sobre"><span className="k rv">Sobre</span><h2 className="rv">A forja de quem cria no <em><ElasticLabel heading ambient>Roblox</ElasticLabel>.</em></h2><p className="rv">Ferramentas, documentação e recursos para desenvolver experiências Roblox.</p></section>
+   <section className="s cta"><span className="k rv">Comece agora</span><h2 className="rv">Sua próxima ideia <em><ElasticLabel heading ambient>cabe aqui.</ElasticLabel></em></h2><div className="btns rv"><Link className="btn p mag" href="/catalogo" aria-label="Abrir a biblioteca"><ElasticLabel>Abrir a biblioteca</ElasticLabel></Link></div></section>
   </main>
-  <ReferenceFooter home/>
+  <ReferenceFooter top="#topo"/>
  </ReferenceShell>;
 }

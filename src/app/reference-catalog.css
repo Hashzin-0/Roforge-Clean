@@ -179,10 +179,8 @@
 .rf-catalog-reference .cta h2{margin:0 auto;font-size:clamp(2.2rem,6.5vw,6rem);line-height:.95;letter-spacing:-.03em;max-width:13ch}
 .rf-catalog-reference .cta h2 em{font-style:normal;color:var(--rfref-molten)}
 .rf-catalog-reference .cta .btn{margin-top:40px}
-.rf-catalog-reference footer{padding:40px clamp(20px,5vw,72px) 24px;overflow:clip}
 .rf-catalog-reference footer big{display:block;font-size:clamp(4rem,23vw,24rem);line-height:.8;font-weight:900;letter-spacing:-.05em;text-transform:uppercase;color:transparent;-webkit-text-stroke:1px var(--rfref-ember);background:linear-gradient(to top,var(--rfref-ember) calc(var(--rfref-f)*100%),#0000 calc(var(--rfref-f)*100%));-webkit-background-clip:text;background-clip:text;transition:--rfref-f 1.1s var(--rfref-ease);cursor:pointer}
 .rf-catalog-reference footer big:hover{--rfref-f:1}
-.rf-catalog-reference footer p{display:flex;justify-content:space-between;color:var(--rfref-mute);font-size:.85rem;margin:24px 0 0}
 .rf-catalog-reference #mo{position:fixed;inset:0;z-index:70;background:var(--rfref-bg);overflow:auto;display:grid;grid-template-columns:1.15fr 1fr;gap:clamp(20px,4vw,64px);padding:clamp(70px,9vw,110px) clamp(20px,5vw,72px) 40px;align-items:center}
 .rf-catalog-reference .x{position:fixed;right:clamp(20px,5vw,72px);top:calc(env(safe-area-inset-top,0px) + 20px);z-index:2;padding:10px 18px;border-radius:999px;border:1px solid var(--rfref-line);background:var(--rfref-bg);transition:background .3s,color .3s}
 .rf-catalog-reference .x:hover{background:var(--rfref-fg);color:var(--rfref-bg)}
@@ -262,7 +260,6 @@
 .rf-catalog-reference .l{background:linear-gradient(to top,var(--rfref-ember) 0,var(--rfref-molten) calc(max(var(--rfref-f),var(--rfref-p),var(--rfref-b))*100% - 8%),#0000 calc(max(var(--rfref-f),var(--rfref-p),var(--rfref-b))*100%));-webkit-background-clip:text;background-clip:text}
 
 /* A single glyph mask keeps the liquid inside the word's actual outlines. */
-:is(.rf-home-reference,.rf-catalog-reference) .word-footer{padding:40px clamp(20px,5vw,72px) 24px}
 :is(.rf-home-reference,.rf-catalog-reference) .rf-word{display:block;width:100%;height:auto;overflow:visible;cursor:pointer;touch-action:pan-y;user-select:none;--fill-level:.08;--word-scale:1;outline-offset:5px}
 .rf-word text{font-family:Arial,Helvetica,sans-serif;font-size:220px;font-weight:900;letter-spacing:-5px}
 .rf-word .word-scale{transform:scale(var(--word-scale));transform-origin:center;transform-box:view-box;transition:transform .45s cubic-bezier(.2,.8,.2,1)}
@@ -270,10 +267,6 @@
 .rf-word .word-wave{animation:word-wave 2.4s linear infinite}
 @keyframes word-wave{from{transform:translateX(0)}to{transform:translateX(-100px)}}
 
-
-/* Shared vector footer */
-.rf-catalog-reference .footer-word{display:block;width:100%;padding:0;border:0;background:none;cursor:pointer;touch-action:pan-y}
-.rf-catalog-reference .footer-word svg{display:block;width:100%;height:auto;overflow:visible}
 
 /* Shared, measured artwork and recessed controls. */
 .rf-catalog-reference .rf-notched-card.rf-presented-card{

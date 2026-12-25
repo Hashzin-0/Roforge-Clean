@@ -166,6 +166,7 @@ html[data-theme="light"] .rf-theme-cord {
 }
 html[data-motion="off"] .rf-elastic-label [data-elastic-segment] {
   --et-wght: 700 !important;
+  transform:none!important;
 }
 
 .rf-cinema-action-feedback {
@@ -341,27 +342,9 @@ html[data-theme="light"] .rf-floating-field{
 .rf-floating-field > :is(input,textarea)::placeholder{color:transparent}
 .rf-floating-field > :is(input,textarea):focus::placeholder{color:var(--field-label);opacity:.68}
 
-/* The cord lights a fractured seam; only the area behind it changes palette. */
-html[data-theme-fracture]::view-transition{pointer-events:none}
-html[data-theme-fracture]::view-transition-group(root),
-html[data-theme-fracture]::view-transition-group(rf-theme-fault-edge){
- animation-duration:1020ms;animation-timing-function:linear;
-}
-html[data-theme-fracture]::view-transition-group(rf-theme-fault-edge){z-index:2}
-html[data-theme-fracture]::view-transition-old(root),
-html[data-theme-fracture]::view-transition-new(root),
-html[data-theme-fracture]::view-transition-new(rf-theme-fault-edge){
- animation:none;mix-blend-mode:normal;opacity:1;
-}
-html[data-theme-fracture]::view-transition-image-pair(root){isolation:isolate}
-.rf-theme-fault-light,.rf-theme-fault-fallback{position:fixed;inset:0;pointer-events:none;z-index:11000}
-.rf-theme-fault-light{
- view-transition-name:rf-theme-fault-edge;
- background:conic-gradient(from 25deg at 70% 14%,#f7641e97,#ffb360cf,#fff1c69a,#ff824dba,#f7641e97);
-}
-.rf-theme-fault-light[data-destination="dark"]{
- background:conic-gradient(from 26deg at 70% 14%,#2d1724b6,#a54b4cc9,#ffb06abc,#643644cb,#2d1724b6);
-}
-.rf-theme-fault-fallback{background:radial-gradient(ellipse at 77% 14%,#ffce89,#a83e1d 58%,#39211b)}
-.rf-theme-fault-fallback[data-destination="dark"]{background:radial-gradient(ellipse at 77% 14%,#a45c45,#392024 55%,#0c0a09)}
-@media(prefers-reduced-motion:reduce){.rf-theme-fault-light,.rf-theme-fault-fallback{display:none}}
+/* The canvas draws only the loose diamond tips and tapering trails.
+   The live DOM owns each actual paint transition. */
+.rf-theme-tendrils{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:11000}
+html[data-theme-fracture] [data-rf-theme-animating],
+html[data-theme-fracture][data-rf-theme-animating]{transition-property:none!important}
+@media(prefers-reduced-motion:reduce){.rf-theme-tendrils{display:none}}

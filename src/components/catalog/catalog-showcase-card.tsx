@@ -1,4 +1,5 @@
 "use client";
+import {CatalogLazyArt} from "./catalog-lazy-art";
 import {CatalogFeedbackBeam} from "./catalog-feedback-beam";
 import {useId,useLayoutEffect,useEffect,useRef,useState,useImperativeHandle,type Ref,type CSSProperties,type MouseEvent,type ReactNode} from "react";
 import Link from "next/link";
@@ -56,7 +57,9 @@ export function CatalogShowcaseCard({item,kind,favorite,onFavorite,onOpen}:{item
   },75);
  }
  const style=geometry?{"--showcase-outline":`path("${geometry.outline}")`,"--card-contour":`path("${geometry.outline}")`,"--showcase-art":`path("${geometry.art}")`,"--tag-cut":geometry.tagCut+"px"} as CSSProperties:undefined;
- const avatarNode=<span className="rf-showcase-avatar" data-card-field="avatar" data-card-value={avatar??(initials||"default")}>{avatar?<img src={avatar} alt=""/>:initials||<UserRound size={20}/>}</span>;
+ const illustration=<span className="rf-showcase-illustration"><i/><i/><i/><Glyph size={66} strokeWidth={1}/></span>;
+ const avatarFallback=initials||<UserRound size={20}/>;
+ const avatarNode=<span className="rf-showcase-avatar" data-card-field="avatar" data-card-value={avatar??(initials||"default")}>{avatar?<CatalogLazyArt src={avatar} kind="avatar" fallback={avatarFallback}/>:avatarFallback}</span>;
  const stop=(e:MouseEvent)=>e.stopPropagation();
  const nameNode=<span className="rf-showcase-author-name" data-card-field="author">{author}</span>;
  const profileNode=<div className="rf-showcase-owner">{profile?<><Link href={profile} onClick={stop} aria-label={"Perfil de "+author}>{avatarNode}</Link><Link href={profile} onClick={stop}>{nameNode}</Link></>:<>{avatarNode}{nameNode}</>}</div>;
@@ -66,7 +69,7 @@ export function CatalogShowcaseCard({item,kind,favorite,onFavorite,onOpen}:{item
    onPointerMove={tilt.move} onPointerLeave={tilt.leave}>
    <div className="rf-showcase-base"/>
    <div className="rf-showcase-art" aria-hidden="true">
-    {artwork?<img src={artwork} alt="" loading="lazy" decoding="async"/>:<div className="rf-showcase-illustration"><i/><i/><i/><Glyph size={66} strokeWidth={1}/></div>}
+    {artwork?<CatalogLazyArt src={artwork} fallback={illustration}/>:illustration}
     <span className="rf-showcase-shade"/>
    </div>
    {geometry&&<svg className="rf-surface-outline rf-showcase-outline" viewBox={`0 0 ${geometry.width} ${geometry.height}`} preserveAspectRatio="none" aria-hidden="true"><path d={geometry.outline}/></svg>}

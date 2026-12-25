@@ -117,10 +117,8 @@
 .rf-home-reference .cta{text-align:center}
 .rf-home-reference .cta h2{margin-inline:auto;max-width:12ch}
 .rf-home-reference .cta .btns{justify-content:center;margin-top:48px}
-.rf-home-reference footer{padding:40px clamp(20px,5vw,72px) 24px;overflow:clip}
 .rf-home-reference footer big{display:block;font-size:clamp(4rem,23vw,24rem);line-height:.8;font-weight:900;letter-spacing:-.05em;color:transparent;-webkit-text-stroke:1px var(--rfref-ember);transition:color .6s,transform .8s var(--rfref-ease);text-transform:uppercase}
 .rf-home-reference footer big:hover{color:var(--rfref-ember);transform:scale(1.02)}
-.rf-home-reference footer p{display:flex;justify-content:space-between;color:var(--rfref-mute);font-size:.85rem;margin:24px 0 0}
 .rf-home-reference .pg{padding:clamp(120px,16vw,200px) clamp(20px,5vw,72px) 80px;min-height:100svh}
 .rf-home-reference .chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:40px}
 .rf-home-reference .chips button{padding:8px 16px;border-radius:999px;border:1px solid var(--rfref-line);background:none;transition:.3s}
@@ -171,7 +169,6 @@
 }
 
 /* A single glyph mask keeps the liquid inside the word's actual outlines. */
-.rf-home-reference .word-footer{padding:40px clamp(20px,5vw,72px) 24px}
 .rf-home-reference .rf-word{display:block;width:100%;height:auto;overflow:visible;cursor:pointer;touch-action:pan-y;user-select:none;--fill-level:.08;--word-scale:1;outline-offset:5px}
 .rf-word text{font-family:Arial,Helvetica,sans-serif;font-size:220px;font-weight:900;letter-spacing:-5px}
 .rf-word .word-scale{transform:scale(var(--word-scale));transform-origin:center;transform-box:view-box;transition:transform .45s cubic-bezier(.2,.8,.2,1)}
@@ -243,11 +240,7 @@
 }
 
 /* Footer lettering follows the original individual-letter interaction. */
-.rf-home-reference .word-footer{container-type:inline-size}
-.rf-home-reference .footer-word{display:flex;justify-content:space-between;align-items:center;position:relative;width:100%;padding:.12em 0;border:0;background:none;line-height:.85;touch-action:pan-y;user-select:none;-webkit-user-select:none;overflow:visible}
 .rf-home-reference .footer-letter{display:block;font-family:Arial,Helvetica,sans-serif;font-size:19cqw;font-weight:900;letter-spacing:-.055em;color:transparent;-webkit-text-stroke:1.5px #ff6a1f;transform:translateY(calc(var(--near,0)*-7%)) rotate(calc(var(--near,0)*var(--lean,0)*1deg));transition:transform .28s cubic-bezier(.2,.8,.2,1),text-shadow .3s;text-shadow:0 0 calc(var(--near,0)*22px) #ff6a1f66}
-.footer-ember{position:absolute;width:5px;height:5px;border-radius:50%;background:#ffc15a;box-shadow:0 0 12px #ff6a1f;pointer-events:none;z-index:3}
-.rf-home-reference .footer-word:focus-visible{outline-offset:6px}
 .rf-home-reference .resource-row{ -webkit-touch-callout:none;-webkit-user-select:none;user-select:none;touch-action:pan-y }
 .rf-home-reference .editor-heading .bar{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
 .rf-home-reference .bar .reset-control{order:0}
@@ -307,10 +300,6 @@
 .rf-home-reference .number-metric > span{display:block;color:var(--rfref-mute)}
 .page-negative{position:fixed;inset:0;pointer-events:none;z-index:2147483646;backdrop-filter:invert(0);-webkit-backdrop-filter:invert(0)}
 .rf-home-reference .interactive-nums{touch-action:pan-y}
-.rf-home-reference .footer-word svg{display:block;width:100%;height:auto;overflow:visible}
-.rf-home-reference .footer-word svg text{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-size:200px;font-weight:900}
-.rf-home-reference .footer-word{padding:0;touch-action:pan-y}
-.footer-ember{position:fixed;z-index:1000;width:7px;height:7px;background:#ffc15a;box-shadow:0 0 12px #ff6a1f}
 @media(max-width:650px){
  .rf-home-reference .editor-heading{gap:8px}
  .rf-home-reference .editor-heading h2{font-size:clamp(1.2rem,4.8vw,1.8rem);flex:0 1 auto}
@@ -514,9 +503,6 @@ html[data-motion="off"] .rf-home-reference :is(.resource-title-base,.resource-ti
 }
 
 /* A finger can sculpt the liquid inside the wordmark; outside it, scroll normally. */
-.rf-home-reference .footer-word { touch-action:none; }
-@media (prefers-reduced-motion:reduce) { .rf-home-reference .footer-word {touch-action:pan-y;} }
-html[data-motion="off"] .rf-home-reference .footer-word {touch-action:pan-y;}
 
 /* Each bolt owns its travel; the receiving word moves on the SVG impact. */
 .anime-lightning .bolt-reveal{animation:bolt-travel var(--bolt-travel) linear forwards}
