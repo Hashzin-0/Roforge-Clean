@@ -1,9 +1,10 @@
 "use client";
 import type {CSSProperties} from "react";
-import {Film,Mic,Volume2} from "lucide-react";
+import {Film,Mic,Volume2,MousePointer2} from "lucide-react";
 import {useEffect,useState} from "react";
 import {hasWakeConsent,saveWakeConsent} from "@/lib/voice/wake-word";
-import {defaultPreferences,readVisualPreferences,saveVisualPreferences} from "@/lib/visual-preferences";
+import {cursorPets,type CursorPet,defaultPreferences,readVisualPreferences,saveVisualPreferences} from "@/lib/visual-preferences";
+const petLabels:Record<CursorPet,string>={off:"Desativado",black:"Gato preto",orange:"Gato laranja",dog:"Cachorro",pug:"Pug",dachshund:"Dachshund",hamster:"Hamster",rabbit:"Coelho"};
 export function VisualSettings(){
  const [prefs,setPrefs]=useState(defaultPreferences);
  const [consent,setConsent]=useState(false);
@@ -31,6 +32,15 @@ export function VisualSettings(){
   <div className="profile-preferences-grid">
    <section className="profile-setting-card"><Film size={22} aria-hidden="true"/><h3>Movimento da interface</h3><p>Ative as transições, revelações e os efeitos de interação do Roforge.</p>
     <label className="profile-setting-switch"><span>Animações da interface</span><input type="checkbox" role="switch" checked={prefs.motion} onChange={e=>update({...prefs,motion:e.target.checked})}/></label>
+   </section>
+   <section className="profile-setting-card"><MousePointer2 size={22} aria-hidden="true"/><h3>Efeito de cursor</h3>
+    <p>Escolha um mascote animado que acompanha o cursor ou o toque neste navegador.</p>
+    <label className="profile-volume"><span>Mascote</span>
+     <select value={prefs.cursorPet} onChange={e=>update({...prefs,cursorPet:e.target.value as CursorPet})}>
+      {cursorPets.map(pet=><option key={pet} value={pet}>{petLabels[pet]}</option>)}
+     </select>
+    </label>
+    <p>O efeito respeita a preferência de movimento reduzido do sistema e das animações da interface.</p>
    </section>
    <section className="profile-setting-card"><Volume2 size={22} aria-hidden="true"/><h3>Volume de feedback</h3>
     <label className="profile-volume" style={{"--volume":Math.round(prefs.feedbackVolume*100)+"%"} as CSSProperties}><span>Intensidade <output>{Math.round(prefs.feedbackVolume*100)}%</output></span>

@@ -11,7 +11,7 @@ const config = [
   // Obsidian Desktop loads community plugins as CommonJS.
   {files: ["plugins/roforge-offline-sync/*.cjs"],rules: {"@typescript-eslint/no-require-imports": "off"}},
   {
-    ignores: [".next/**", "node_modules/**", "coverage/**", "vaults/**", "**/dist/**", "next-env.d.ts"]
+    ignores: [".next/**", "src/lib/cat-cursor/runtime.js", "node_modules/**", "coverage/**", "vaults/**", "**/dist/**", "next-env.d.ts"]
   }
 ];
 export default config;
