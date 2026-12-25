@@ -1,4 +1,5 @@
 "use client";
+import {FloatingField} from "@/components/ui/floating-field";
 import { useEffect, useRef, useState } from "react";
 import { Download, ImagePlus, RotateCcw, Sparkles, SlidersHorizontal, Settings2 } from "lucide-react";
 import { DEFAULT_HALFTONE, HALFTONE_SHAPES, HALFTONE_PATHS, HalftoneConfigSchema, drawHalftone, generateHalftone, halftoneSvg, halftonePdf, sourceStrength,
@@ -177,7 +178,7 @@ export function HalftoneStudio({onImport,active}:{onImport:()=>void;active:boole
             {numberControl("spread","Abertura",.1,2,.05)}
             {config.source==="linear"&&numberControl("sourceAngle","Direção do gradiente",-180,180,1)}
           </>}
-          {config.source==="text" && <><label>Texto<input value={config.text} maxLength={120} onChange={e=>patch({text:e.target.value})}/></label>
+          {config.source==="text" && <><FloatingField label="Texto" value={config.text} maxLength={120} onChange={e=>patch({text:e.target.value})}/>
             <label>Fonte<select value={config.font} onChange={e=>patch({font:e.target.value as HalftoneConfig["font"]})}>
               {["sans-serif","serif","monospace","cursive"].map(f=><option key={f}>{f}</option>)}</select></label></>}
           {config.source==="image" && <><input ref={fileRef} type="file" hidden accept="image/png,image/jpeg,image/webp,image/gif,image/avif,image/bmp,image/svg+xml" onChange={e=>{const f=e.target.files?.[0];if(f)loadImage(f);e.target.value="";}}/>
@@ -189,7 +190,7 @@ export function HalftoneStudio({onImport,active}:{onImport:()=>void;active:boole
               {shape==="glyph"?<text x="0" y="0" textAnchor="middle" dominantBaseline="central" fontSize="2" fill="currentColor">{config.glyph}</text>:
                 <path d={HALFTONE_PATHS[shape]} fill="currentColor"/>}
             </svg>{shapeLabels[shape]}</button>)}</div>
-          {config.shape==="glyph"&&<label>Símbolo<input value={config.glyph} maxLength={4} onChange={e=>patch({glyph:e.target.value||"✦"})}/></label>}
+          {config.shape==="glyph"&&<FloatingField label="Símbolo" value={config.glyph} maxLength={4} onChange={e=>patch({glyph:e.target.value||"✦"})}/>}
           <label>Distribuição<select value={config.layout} onChange={e=>patch({layout:e.target.value as HalftoneConfig["layout"]})}>
             <option value="grid">Grade</option><option value="staggered">Alternada</option><option value="hex">Hexagonal</option></select></label>
           <label>Variação<select value={config.variation} onChange={e=>patch({variation:e.target.value as HalftoneConfig["variation"]})}>

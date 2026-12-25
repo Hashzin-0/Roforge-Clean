@@ -45,7 +45,7 @@ export function ReferenceFooter({home=false}:{home?:boolean}){
     let d="";
     for(let j=0;j<=16;j++){
      const u=glyph.width*(j/16-.5);
-     const y=FOOTER_FILL_BOTTOM-footerLiquidHeight(glyph.x+u,now,pulses,contact);
+     const y=FOOTER_FILL_BOTTOM-footerLiquidHeight(glyph.x+u,now,pulses,contact,home?width:undefined);
      d+=(j?"L":"M")+u.toFixed(1)+" "+y.toFixed(1);
     }
     fills[i]?.setAttribute("d",d+`L${glyph.width/2} 80H${-glyph.width/2}Z`);
@@ -63,39 +63,54 @@ export function ReferenceFooter({home=false}:{home?:boolean}){
    const r=graphic.getBoundingClientRect();
    return {x:Math.max(0,Math.min(width,(clientX-r.left)*width/Math.max(1,r.width))),y:(clientY-r.top)*height/Math.max(1,r.height)-baseline,strength:1};
   };
+  let touch: {id:number;x:number;y:number;dragged:boolean}|undefined;
+  let handledTouch: {at:number;x:number;y:number}|undefined;
+  let suppressTouchClick=false;
   const move=(e:PointerEvent)=>{
+   if(home&&touch?.id===e.pointerId&&Math.hypot(e.clientX-touch.x,e.clientY-touch.y)>12)touch.dragged=true;
    const p=coords(e.clientX,e.clientY);
    if(contact.strength<.02){contact.x=p.x;contact.y=p.y;}
    next=p;wake();
   };
-  let touch: { id:number; x:number; y:number }|undefined;
-  let suppressTouchClick=false;
   const down=(e:PointerEvent)=>{
-   if(e.pointerType!=="mouse"&&referenceMotion()){
-    touch={id:e.pointerId,x:e.clientX,y:e.clientY};suppressTouchClick=false;
+   if(e.pointerType==="mouse")handledTouch=undefined;
+   else if(referenceMotion()){
+    touch={id:e.pointerId,x:e.clientX,y:e.clientY,dragged:false};suppressTouchClick=false;
     el.setPointerCapture(e.pointerId);
    }
    move(e);
   };
   const leave=()=>{next=undefined;};
+  const fire=(x:number,y:number)=>{
+   referenceFeedback("footer");
+   if(!referenceMotion())return;
+   pulses=pushFooterPulse(pulses,{x:coords(x,y).x,at:performance.now()});
+   for(let i=0;i<12;i++)ember(x,y,true);
+   wake();
+  };
   const up=(e:PointerEvent)=>{
    if(e.pointerType==="mouse")return;
    if(touch?.id===e.pointerId){
-    suppressTouchClick=e.type==="pointercancel"||Math.hypot(e.clientX-touch.x,e.clientY-touch.y)>12;
+    suppressTouchClick=e.type==="pointercancel"||touch.dragged||Math.hypot(e.clientX-touch.x,e.clientY-touch.y)>12;
+    if(home){
+     // Captured taps fire on release; the compatibility click must not fire again.
+     handledTouch={at:performance.now(),x:e.clientX,y:e.clientY};
+     if(!suppressTouchClick)fire(e.clientX,e.clientY);
+    }
     touch=undefined;
    }
    leave();
   };
   const click=(e:MouseEvent)=>{
-   if(e.detail!==0&&suppressTouchClick){suppressTouchClick=false;return;}
-   referenceFeedback("footer");
-   if(!referenceMotion())return;
+   if(e.detail!==0){
+    if(home){
+     const pointerType=(e as PointerEvent).pointerType;
+     if(handledTouch&&performance.now()-handledTouch.at<800&&
+      (pointerType?pointerType!=="mouse":Math.hypot(e.clientX-handledTouch.x,e.clientY-handledTouch.y)<=16))return;
+    }else if(suppressTouchClick){suppressTouchClick=false;return;}
+   }
    const r=graphic.getBoundingClientRect();
-   const x=e.detail===0?r.left+r.width/2:e.clientX;
-   const y=e.detail===0?r.top+r.height/2:e.clientY;
-   pulses=pushFooterPulse(pulses,{x:coords(x,y).x,at:performance.now()});
-   for(let i=0;i<12;i++)ember(x,y,true);
-   wake();
+   fire(e.detail===0?r.left+r.width/2:e.clientX,e.detail===0?r.top+r.height/2:e.clientY);
   };
   const interval=window.setInterval(()=>{
    if(!visible||!referenceMotion())return;
@@ -111,7 +126,7 @@ export function ReferenceFooter({home=false}:{home?:boolean}){
    el.removeEventListener("pointerleave",leave);el.removeEventListener("pointercancel",up);el.removeEventListener("pointerup",up);
    el.removeEventListener("click",click);window.removeEventListener("roforge-visual-preferences",wake);media.removeEventListener("change",wake);
   };
- },[]);
+ },[home]);
  return <footer className="word-footer">
   <button ref={button} className="footer-word" type="button" aria-label="Roforge, ativar onda de brilho">
    <svg ref={svg} viewBox={`0 0 ${width} ${height}`} aria-hidden="true">

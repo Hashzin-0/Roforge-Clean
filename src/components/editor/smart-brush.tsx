@@ -1,4 +1,5 @@
 "use client";
+import {FloatingField} from "@/components/ui/floating-field";
 
 import { useEffect, useRef, useState } from "react";
 import { createSampler, detectBrushCells, sampleBrush, type BrushSettings, type BrushStamp } from "@/lib/brush/engine";
@@ -118,8 +119,7 @@ export function SmartBrushPanel({ settings, onChange, variants, onVariants, acti
       <input type="range" min={min} max={max} step={step} value={settings[key]} onChange={e => change(key, Number(e.target.value))} /></label>;
   return <section className={styles.panel} aria-label="Configuração de brushes">
     <header><strong>Brushes</strong><button type="button" aria-pressed={active} onClick={() => onActive(!active)}>{active ? "Desativar" : "Pintar"}</button></header>
-    <label className={styles.field}>Buscar pincel
-      <input type="search" value={query} placeholder="Pena, corrente..." onChange={e => setQuery(e.target.value)} /></label>
+    <FloatingField label="Buscar pincel" shellClassName={styles.field} type="search" value={query} placeholder="Pena, corrente..." onChange={e => setQuery(e.target.value)}/>
     <div className={styles.categories} role="group" aria-label="Categorias de pincéis">
       {["Todos", "Pintura", "Ornamentos", "Natureza", "Efeitos", "Padrões"].map(name =>
         <button type="button" key={name} aria-pressed={category === name} onClick={() => setCategory(name)}>{name}</button>)}
@@ -185,8 +185,8 @@ export function SmartBrushPanel({ settings, onChange, variants, onVariants, acti
       <label>Ordem <select value={settings.variation} onChange={e => change("variation", e.target.value as BrushSettings["variation"])}>
         <option value="cycle">Em sequência</option><option value="random">Aleatórias</option></select></label>
       <p>Grade de importação opcional. Deixe zero para detectar espaços transparentes.</p>
-      <label>Colunas <input type="number" min={0} max={8} value={columns} onChange={e => setColumns(Math.min(8, Math.max(0, Math.floor(Number(e.target.value) || 0))))} /></label>
-      <label>Linhas <input type="number" min={0} max={8} value={rows} onChange={e => setRows(Math.min(8, Math.max(0, Math.floor(Number(e.target.value) || 0))))} /></label>
+      <FloatingField label="Colunas" type="number" min={0} max={8} value={columns} onChange={e => setColumns(Math.min(8, Math.max(0, Math.floor(Number(e.target.value) || 0))))}/>
+      <FloatingField label="Linhas" type="number" min={0} max={8} value={rows} onChange={e => setRows(Math.min(8, Math.max(0, Math.floor(Number(e.target.value) || 0))))}/>
     </div>}
   </section>;
 }

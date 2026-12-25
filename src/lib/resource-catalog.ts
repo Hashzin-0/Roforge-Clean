@@ -10,6 +10,7 @@ import {loadObjaverseAssets} from "./objaverse-assets";
 import {loadRobloxAssets} from "./roblox-assets";
 import {loadOpenModels} from "./open-models";
 import {releaseOverrides} from "./server/resource-lifecycle";
+const catalogTitleCollator=new Intl.Collator("pt-BR");
 export {assetCategories} from "./asset-categories";
 export type {AssetCategory} from "./asset-categories";
 
@@ -139,13 +140,13 @@ export async function getAssetNeighbors(slug:string):Promise<string[]>{
 
 
 /** Search the asset index while projecting only the requested page. */
-export async function searchReferenceAssets(query:string,offset:number,alphabetical:boolean){
+export async function searchReferenceAssets(query:string,offset:number,alphabetical:boolean,descending=false){
  const records=await assetRecordsBySlug(),term=query.trim().toLocaleLowerCase("pt-BR");
  const matching:AssetItem[]=[];
  for(const item of records.values()){
   if(!term||[item.title,item.description,item.author,...item.categories,...item.tags,item.format].join(" ").toLocaleLowerCase("pt-BR").includes(term))matching.push(item);
  }
- if(alphabetical)matching.sort((a,b)=>a.title.localeCompare(b.title,"pt-BR"));
+ if(alphabetical)matching.sort((a,b)=>catalogTitleCollator.compare(a.title,b.title)*(descending?-1:1));
  const items=matching.slice(offset,offset+12).map(shelfAssetPreview);
  return {items,total:matching.length,nextOffset:offset+items.length<matching.length?offset+items.length:null};
 }

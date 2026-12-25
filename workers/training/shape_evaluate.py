@@ -15,6 +15,7 @@ def main():
     parser.add_argument("--device", choices=["cpu", "cuda"], required=True)
     parser.add_argument("--condition", choices=["text", "image"], required=True)
     parser.add_argument("--limit", type=int, required=True)
+    parser.add_argument("--split", choices=["validation","test"], required=True)
     parser.add_argument("--offset", type=int, default=0)
     args = parser.parse_args()
     if args.limit < 1 or args.offset < 0:
@@ -46,9 +47,9 @@ def main():
     del saved
     transmitter = load_model("transmitter", device, cache_dir=args.cache).eval()
     diffusion = diffusion_from_config(load_config("diffusion", cache_dir=args.cache))
-    rows = [r for r in read_manifest(args.manifest) if r["split"] == "test"][args.offset:args.offset + args.limit]
+    rows = [r for r in read_manifest(args.manifest) if r["split"] == args.split][args.offset:args.offset + args.limit]
     if not rows:
-        raise ValueError("Split de teste vazio")
+        raise ValueError("Split de avaliação vazio")
     with torch.no_grad(), open(args.output, "w", encoding="utf-8") as out:
         for row in rows:
             reference = trimesh.load_mesh(str(row["asset_path"]), process=False, skip_materials=True)

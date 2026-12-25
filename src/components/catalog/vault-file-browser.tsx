@@ -1,4 +1,5 @@
 "use client";
+import {FloatingField} from "@/components/ui/floating-field";
 import {useEffect,useState} from "react";
 import Link from "next/link";
 import {File,FileImage,FileText,Folder,Search} from "lucide-react";
@@ -22,7 +23,7 @@ export function VaultFileBrowser({slug,downloadable=true}:{slug:string;downloada
  },[slug,page,query]);
  const pathToUrl=(path:string)=>"/catalogo/vault/"+encodeURIComponent(slug)+"/arquivo/"+path.split("/").map(encodeURIComponent).join("/");
  const groups=Object.entries(rows.reduce<Record<string,VaultFileInfo[]>>((obj,file)=>{const name=file.path.includes("/")?file.path.split("/")[0]:"Arquivos da raiz";(obj[name]??=[]).push(file);return obj;},{})).sort((a,b)=>a[0].localeCompare(b[0],"pt-BR"));
- return <section className="vault-browser"><label className="catalog-search"><Search size={16}/><input value={query} onChange={e=>{setQuery(e.target.value);setPage(1);setRows([]);}} placeholder="Buscar notas, imagens e arquivos..." aria-label="Buscar arquivos no Vault"/></label>
+ return <section className="vault-browser"><FloatingField label="Buscar arquivos no Vault" shellClassName="catalog-search" leading={<Search size={16}/>} value={query} onChange={e=>{setQuery(e.target.value);setPage(1);setRows([]);}} placeholder="Buscar notas, imagens e arquivos..." aria-label="Buscar arquivos no Vault"/>
  <div role="status" className="vault-browser-summary">{loading?"Consultando índice no servidor…":total+" arquivos encontrados · exibindo "+rows.length}</div>
  {error&&<p role="alert" className="community-error">{error}</p>}
  {groups.map(([group,items],index)=><details className="vault-folder" key={group} open={index===0}><summary><Folder size={16}/><strong>{group}</strong><small>{items.length} nesta página</small></summary><ul>{items.map(file=><li key={file.path}>{downloadable?<Link href={pathToUrl(file.path)}>{file.kind==="image"?<FileImage size={15}/>:file.kind==="text"?<FileText size={15}/>:<File size={15}/>}<span>{file.path.startsWith(group+"/")?file.path.slice(group.length+1):file.path}</span><small>{Math.max(1,Math.round(file.size/1024))} KB</small></Link>:<span className="vault-file-unreleased">{file.path} · {Math.max(1,Math.round(file.size/1024))} KB</span>}</li>)}</ul></details>)}

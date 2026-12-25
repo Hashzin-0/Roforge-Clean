@@ -3,6 +3,7 @@ import React from "react";
 import {useEffect,useLayoutEffect,useState,type CSSProperties,type ReactNode,type MouseEvent,type KeyboardEvent} from "react";
 import {ArrowUpRight,UserRound} from "lucide-react";
 import Link from "next/link";
+import {catalogAuthorLinks} from "@/lib/catalog-author-links";
 import {catalogPresentationUrl} from "./catalog-presentation";
 import {sealContour,roundedPolygon} from "./contour-geometry";
 import {useCardTilt} from "./use-card-tilt";
@@ -48,9 +49,9 @@ export function CatalogCardFrame({children,seals,rail,href,presentation,classNam
   const observer=new IntersectionObserver(entries=>{for(const entry of entries)if(entry.isIntersecting){el.dataset.cardVisible="true";observer.disconnect();}},{threshold:.08});
   observer.observe(el);return()=>observer.disconnect();
  },[root]);
- const github=catalogPresentationUrl(presentation?.githubUrl);
+ const {profile,destination}=catalogAuthorLinks(presentation?.author,presentation?.authorUrl,presentation?.githubUrl);
  const style=frame?{"--card-contour":`path("${frame.path}")`,"--card-image-contour":`path("${frame.imagePath}")`} as CSSProperties:undefined;
- const profile=catalogPresentationUrl(presentation?.authorUrl),avatar=catalogPresentationUrl(presentation?.avatarUrl);
+ const avatar=catalogPresentationUrl(presentation?.avatarUrl);
  const author=presentation?.author;
  const initials=author?.trim().split(/\s+/).slice(0,2).map(word=>word[0]?.toUpperCase()).join("");
  return <article ref={root} className={`catalog-card contour-card rf-surface ${frame?"contour-card-ready":""} ${presentation?"rf-presented-card":""} ${rail?"rf-notched-card":""} ${className}`} style={style}
@@ -60,15 +61,16 @@ export function CatalogCardFrame({children,seals,rail,href,presentation,classNam
    el.animate([{scale:"1"},{scale:".985",offset:.25},{scale:"1"}],{duration:320,easing:"cubic-bezier(.2,.8,.2,1)"});
   }}}>
   {frame&&<><span className="rf-surface-depth" aria-hidden="true"/><svg className="rf-surface-outline" viewBox={`0 0 ${frame.width} ${frame.height}`} preserveAspectRatio="none" aria-hidden="true"><path d={frame.path}/></svg></>}
-  {rail&&author&&<div className="rf-card-owner">
-   {profile?<Link href={profile} className="rf-card-owner-link" aria-label={"Perfil de "+author}>
-    <span className="rf-card-owner-avatar">{avatar?<img src={avatar} alt=""/>:initials||<UserRound size={18}/>}</span><span className="rf-card-owner-name">{author}</span>
-   </Link>:<span className="rf-card-owner-link"><span className="rf-card-owner-avatar">{avatar?<img src={avatar} alt=""/>:initials||<UserRound size={18}/>}</span><span className="rf-card-owner-name">{author}</span></span>}
+  {rail&&author&&<div className="rf-card-owner rf-card-owner-link">
+   {profile?<><Link href={profile} onClick={e=>e.stopPropagation()} aria-label={"Perfil de "+author}>
+    <span className="rf-card-owner-avatar">{avatar?<img src={avatar} alt=""/>:initials||<UserRound size={18}/>}</span>
+   </Link><Link href={profile} onClick={e=>e.stopPropagation()} className="rf-card-owner-name">{author}</Link></>:
+   <><span className="rf-card-owner-avatar">{avatar?<img src={avatar} alt=""/>:initials||<UserRound size={18}/>}</span><span className="rf-card-owner-name">{author}</span></>}
   </div>}
   {seals}
   {rail&&<aside className="rf-card-side">{rail}</aside>}
   {presentation&&<CatalogCardPreview presentation={presentation} href={href} interactive={!onClick} fullBleed={!!rail}/>}
-  {github&&<a className="rf-card-source" href={github} target="_blank" rel="noopener noreferrer" aria-label="Abrir arquivo no GitHub" title="Abrir arquivo no GitHub"><ArrowUpRight size={15}/></a>}
+  {presentation?.githubUrl&&destination&&<a className="rf-card-source" href={destination} target="_blank" rel="noopener noreferrer" aria-label="Abrir rede pública ou GitHub" title="Abrir rede pública ou GitHub" onClick={e=>e.stopPropagation()}><ArrowUpRight size={15}/></a>}
   {children}
  </article>;
 }

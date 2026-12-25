@@ -1,4 +1,5 @@
 "use client";
+import {FloatingField} from "@/components/ui/floating-field";
 
 import { useState } from "react";
 import type { UiMotionAction } from "@/lib/ui/schema";
@@ -35,20 +36,18 @@ export function MotionTimeline({ action, onChange, onPreview, onResetPreview, pr
         onClick={() => setSelectedKeyframe(index)} title={Math.round(point.time * 100) + "%: " + point.value} />)}
     </div>
     <div className="roforge-composition-inline">
-      <label>Tempo (0–1)<input type="number" min="0" max="1" step="0.05" disabled={selectedKeyframe === 0 || selectedKeyframe >= points.length - 1}
-        value={selected.time} onChange={(event) => {
+      <FloatingField label="Tempo (0–1)" type="number" min="0" max="1" step="0.05" disabled={selectedKeyframe === 0 || selectedKeyframe >= points.length - 1} value={selected.time} onChange={(event) => {
           const time = Number(event.target.value);
           const prev = points[selectedKeyframe - 1];
           const next = points[selectedKeyframe + 1];
           if (!Number.isFinite(time) || !prev || !next || time <= prev.time || time >= next.time) return;
           changeFrames(points.map((point, index) => index === selectedKeyframe ? { ...point, time } : point));
-        }} /></label>
-      <label>Valor<input type="number" step={transparency ? "0.05" : "1"} min={minimum} max={maximum}
-        value={selected.value} onChange={(event) => {
+        }}/>
+      <FloatingField label="Valor" type="number" step={transparency ? "0.05" : "1"} min={minimum} max={maximum} value={selected.value} onChange={(event) => {
           const value = Number(event.target.value);
           if (!Number.isFinite(value) || value < minimum || value > maximum) return;
           changeFrames(points.map((point, index) => index === selectedKeyframe ? { ...point, value } : point));
-        }} /></label>
+        }}/>
     </div>
     <div className="roforge-composition-inline">
       <button type="button" disabled={points.length >= 16} onClick={() => {
@@ -71,12 +70,12 @@ export function MotionTimeline({ action, onChange, onPreview, onResetPreview, pr
       <option value="sine">Senoidal</option><option value="saw">Progressiva</option><option value="bounce">Bounce</option><option value="heartbeat">Heartbeat</option>
     </select></label> : null}
     {action.mode === "pointer" ? <>
-      <label>Força <input aria-label="Força de atração" type="number" min="-2" max="2" step="0.05" value={action.settings?.strength ?? 0.65} onChange={(event) => onChange({ ...action, settings: { ...action.settings, strength: Number(event.target.value) } })} /></label>
-      <label>Raio (px) <input aria-label="Raio de influência" type="number" min="1" max="2000" value={action.settings?.radius ?? 140} onChange={(event) => onChange({ ...action, settings: { ...action.settings, radius: Number(event.target.value) } })} /></label>
+      <FloatingField label="Força" aria-label="Força de atração" type="number" min="-2" max="2" step="0.05" value={action.settings?.strength ?? 0.65} onChange={(event) => onChange({ ...action, settings: { ...action.settings, strength: Number(event.target.value) } })}/>
+      <FloatingField label="Raio (px)" aria-label="Raio de influência" type="number" min="1" max="2000" value={action.settings?.radius ?? 140} onChange={(event) => onChange({ ...action, settings: { ...action.settings, radius: Number(event.target.value) } })}/>
       <label>Resposta <input aria-label="Velocidade de resposta" type="range" min="0.01" max="1" step="0.01" value={action.settings?.speed ?? 0.45} onChange={(event) => onChange({ ...action, settings: { ...action.settings, speed: Number(event.target.value) } })} /></label>
     </> : null}
     {action.mode === "shine" ? <>
-      <label>Ângulo (°) <input aria-label="Direção do brilho" type="number" min="-360" max="360" value={action.settings?.angle ?? 35} onChange={(event) => onChange({ ...action, settings: { ...action.settings, angle: Number(event.target.value) } })} /></label>
+      <FloatingField label="Ângulo (°)" aria-label="Direção do brilho" type="number" min="-360" max="360" value={action.settings?.angle ?? 35} onChange={(event) => onChange({ ...action, settings: { ...action.settings, angle: Number(event.target.value) } })}/>
       <label>Largura <input aria-label="Largura do brilho" type="range" min="0.01" max="1" step="0.01" value={action.settings?.width ?? 0.18} onChange={(event) => onChange({ ...action, settings: { ...action.settings, width: Number(event.target.value) } })} /></label>
       <label>Opacidade <input aria-label="Intensidade do brilho" type="range" min="0" max="1" step="0.01" value={action.settings?.opacity ?? 0.7} onChange={(event) => onChange({ ...action, settings: { ...action.settings, opacity: Number(event.target.value) } })} /></label>
     </> : null}
@@ -86,8 +85,8 @@ export function MotionTimeline({ action, onChange, onPreview, onResetPreview, pr
     <label>Direção<select aria-label="Direção do easing" value={action.direction ?? "Out"} onChange={(event) => onChange({ ...action, direction: event.target.value as UiMotionAction["direction"] })}>
       {MOTION_DIRECTIONS.map((option) => <option key={option} value={option}>{option}</option>)}
     </select></label>
-    <label>Atraso (s)<input type="number" min="0" max="30" step="0.05" value={action.delay ?? 0} onChange={(event) =>
-      onChange({ ...action, delay: Number(event.target.value) })} /></label>
+    <FloatingField label="Atraso (s)" type="number" min="0" max="30" step="0.05" value={action.delay ?? 0} onChange={(event) =>
+      onChange({ ...action, delay: Number(event.target.value) })}/>
     <label>Prévia · {Math.round(progress * 100)}%<input aria-label="Posição da prévia" type="range" min="0" max="1" step="0.01" value={progress}
       onChange={(event) => setProgress(Number(event.target.value))} /></label>
     <div className="roforge-composition-inline">

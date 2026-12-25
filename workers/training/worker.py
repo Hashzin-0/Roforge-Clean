@@ -106,6 +106,8 @@ def execute(db, job):
         api = HfApi(token=token)
         if cfg.get("mode", "features") == "native":
             from native_bridge import execute_native
+            if cfg["engine"] != "3d" or (job.get("metrics") or {}).get("trainingPolicy") != "native-validation-first-v2":
+                raise ValueError("Treinamento nativo antigo bloqueado: prepare conjuntos e crie uma execução v2.")
 
             def native_stop():
                 row = db.table("training_runs").select("status,lease_id").eq("id", ident).single().execute().data

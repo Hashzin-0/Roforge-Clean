@@ -475,8 +475,6 @@
   font-weight: 400;
   font-display: swap;
 }
-.rf-home-reference .burnt-highlight { color: #e76b43; }
-html[data-theme="light"] .rf-home-reference .burnt-highlight { color: #a44626; }
 .rf-home-reference .resource-row .resource-index {
   display:block;
   font-weight:800;
@@ -525,7 +523,7 @@ html[data-motion="off"] .rf-home-reference .footer-word {touch-action:pan-y;}
 .metric-bolt{animation:bolt-fade 205ms var(--bolt-travel) linear forwards}
 .rf-home-reference .number-metric .metric-letter{display:inline-block;color:inherit;white-space:pre;transform-origin:50% 78%}
 .rf-home-reference .metric-label[data-sweep] .metric-letter{
- animation:metric-letter-spring .64s cubic-bezier(.2,.7,.3,1) calc(var(--letter-step,0)*43ms) both;
+ animation:metric-letter-spring .64s cubic-bezier(.2,.7,.3,1) calc(var(--letter-step,0)*var(--metric-sweep-step)) both;
 }
 @keyframes metric-letter-spring{
  0%,100%{transform:none;filter:none;font-weight:inherit}
@@ -543,3 +541,26 @@ html[data-motion="off"] .rf-home-reference .footer-word {touch-action:pan-y;}
 }
 [data-motion="off"] .rf-home-reference .metric-label[data-sweep] .metric-letter{animation:none}
 [data-motion="off"] .anime-lightning{display:none}
+
+/* Digits share the label wave's timing and direction, not its spring/stretch. */
+.rf-home-reference .number-metric{--metric-sweep-step:43ms}
+.rf-home-reference .number-metric .metric-figures{display:inline-flex;color:inherit;white-space:nowrap}
+.rf-home-reference .number-metric .metric-digit{display:inline-block;position:relative;color:inherit}
+.rf-home-reference .metric-figures[data-sweep] .metric-digit::after{
+ content:attr(data-glyph);position:absolute;inset:0;color:var(--metric-ion-color);
+ text-shadow:-.035em 0 #fff0bb,.035em 0 #ff5d25,0 0 .22em #ff7b31;
+ clip-path:inset(30% 0 30%);pointer-events:none;opacity:0;
+ animation:metric-digit-discharge var(--metric-ion-duration) steps(12,end) calc(var(--letter-step,0)*var(--metric-sweep-step)) both
+}
+.rf-home-reference .number-metric[data-phase="source"]{--metric-ion-color:#fff4cc;--metric-ion-duration:340ms;--metric-ion-x:.13em}
+.rf-home-reference .number-metric[data-phase="hit"]{--metric-ion-color:#ffffff;--metric-ion-duration:540ms;--metric-ion-x:.18em}
+.rf-home-reference .metric-figures[data-sweep="right"]{--metric-ion-direction:-1}
+@keyframes metric-digit-discharge{
+ 0%{opacity:.95;transform:translate(calc(-1 * var(--metric-ion-x) * var(--metric-ion-direction,1)),-.08em);clip-path:inset(0 0 66%)}
+ 23%{opacity:1;transform:translate(calc(var(--metric-ion-x) * var(--metric-ion-direction,1)),.025em);clip-path:inset(28% 0 32%)}
+ 52%{opacity:.78;transform:translate(calc(-.34 * var(--metric-ion-x) * var(--metric-ion-direction,1)),.045em);clip-path:inset(62% 0 0)}
+ 77%{opacity:.3;transform:none;clip-path:inset(4% 0)}
+ 100%{opacity:0;transform:none;clip-path:inset(0)}
+}
+@media(prefers-reduced-motion:reduce){.rf-home-reference .metric-figures[data-sweep] .metric-digit::after{animation:none!important}}
+html[data-motion="off"] .rf-home-reference .metric-figures[data-sweep] .metric-digit::after{animation:none!important}

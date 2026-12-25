@@ -1,4 +1,5 @@
 "use client";
+import {FloatingField} from "@/components/ui/floating-field";
 
 import { useMemo, useState } from "react";
 import { components, getComponentProperties } from "@/lib/registry/components";
@@ -130,8 +131,7 @@ export function CompositionStudio({ document, selected, selectedIds, commit, sel
         <button type="button" onClick={() => apply(distributeNodes(document, selectedIds, "horizontal"))}>Distribuir X</button>
         <button type="button" onClick={() => apply(distributeNodes(document, selectedIds, "vertical"))}>Distribuir Y</button>
       </div>
-      <div className="roforge-composition-inline"><label>Espaçamento (px)<input type="number" min="0" max="2000" value={spacing}
-        onChange={(event) => setSpacing(Number(event.target.value))} /></label>
+      <div className="roforge-composition-inline"><FloatingField label="Espaçamento (px)" type="number" min="0" max="2000" value={spacing} onChange={(event) => setSpacing(Number(event.target.value))}/>
         <button type="button" onClick={() => apply(distributeNodes(document, selectedIds, "horizontal", spacing))}>Aplicar X</button>
         <button type="button" onClick={() => apply(distributeNodes(document, selectedIds, "vertical", spacing))}>Aplicar Y</button>
       </div>
@@ -231,10 +231,8 @@ export function CompositionStudio({ document, selected, selectedIds, commit, sel
     {isText ? <section className="roforge-inspector-section">
       <div className="roforge-section-title">Typography Studio</div>
       <div className="roforge-composition-inline">
-        <label>Tamanho<input type="number" min="1" max="1000" value={typeof selected.properties.TextSize === "number" ? selected.properties.TextSize : 14}
-          onChange={(event) => changeProperty("TextSize", Number(event.target.value))} /></label>
-        <label>Altura de linha<input type="number" min="0.5" max="4" step="0.05" value={typeof selected.properties.LineHeight === "number" ? selected.properties.LineHeight : 1}
-          onChange={(event) => changeProperty("LineHeight", Number(event.target.value))} /></label>
+        <FloatingField label="Tamanho" type="number" min="1" max="1000" value={typeof selected.properties.TextSize === "number" ? selected.properties.TextSize : 14} onChange={(event) => changeProperty("TextSize", Number(event.target.value))}/>
+        <FloatingField label="Altura de linha" type="number" min="0.5" max="4" step="0.05" value={typeof selected.properties.LineHeight === "number" ? selected.properties.LineHeight : 1} onChange={(event) => changeProperty("LineHeight", Number(event.target.value))}/>
       </div>
       <div className="roforge-composition-inline">
         <label><input type="checkbox" checked={selected.properties.TextScaled === true} onChange={(event) => changeProperty("TextScaled", event.target.checked)} /> Autoescala</label>
@@ -263,8 +261,8 @@ export function CompositionStudio({ document, selected, selectedIds, commit, sel
       <label><input type="checkbox" checked={typeof selected.properties.ScaleType === "object" && selected.properties.ScaleType.type === "EnumItem" && selected.properties.ScaleType.value === "Tile"}
         onChange={(event) => setEnum("ScaleType", "ScaleType", event.target.checked ? "Tile" : "Stretch")} /> Repetir textura (Tile)</label>
       <div className="roforge-composition-inline">
-        <label>Ladrilho X<input type="number" min="1" max="2048" value={textureWidth} onChange={(event) => setTextureWidth(Number(event.target.value))} /></label>
-        <label>Ladrilho Y<input type="number" min="1" max="2048" value={textureHeight} onChange={(event) => setTextureHeight(Number(event.target.value))} /></label>
+        <FloatingField label="Ladrilho X" type="number" min="1" max="2048" value={textureWidth} onChange={(event) => setTextureWidth(Number(event.target.value))}/>
+        <FloatingField label="Ladrilho Y" type="number" min="1" max="2048" value={textureHeight} onChange={(event) => setTextureHeight(Number(event.target.value))}/>
         <button type="button" onClick={setTiling}>Aplicar</button>
       </div>
       <label>Transparência <input aria-label="Transparência da textura" type="range" min="0" max="1" step="0.05"
@@ -276,8 +274,8 @@ export function CompositionStudio({ document, selected, selectedIds, commit, sel
     </section> : selectedIsVisual && selected.className !== "ViewportFrame" ? <section className="roforge-inspector-section">
       <div className="roforge-section-title">Texture Studio</div>
       <div className="roforge-composition-inline">
-        <label>Ladrilho X<input type="number" min="1" max="2048" value={textureWidth} onChange={(event) => setTextureWidth(Number(event.target.value))} /></label>
-        <label>Ladrilho Y<input type="number" min="1" max="2048" value={textureHeight} onChange={(event) => setTextureHeight(Number(event.target.value))} /></label>
+        <FloatingField label="Ladrilho X" type="number" min="1" max="2048" value={textureWidth} onChange={(event) => setTextureWidth(Number(event.target.value))}/>
+        <FloatingField label="Ladrilho Y" type="number" min="1" max="2048" value={textureHeight} onChange={(event) => setTextureHeight(Number(event.target.value))}/>
       </div>
       <button type="button" className="roforge-image-import" onClick={createOverlay}>Adicionar sobreposição de textura</button>
     </section> : null}

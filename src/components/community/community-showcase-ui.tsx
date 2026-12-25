@@ -1,4 +1,5 @@
 "use client";
+import {FloatingField,FloatingNote} from "@/components/ui/floating-field";
 import {useCallback,useEffect,useState,type FormEvent} from "react";
 import Link from "next/link";
 import Image from "next/image";
@@ -48,9 +49,9 @@ export function CommunityShowcaseGallery({resourceKey,namespace}:{resourceKey?:s
  {loading?<p>Carregando Showcases...</p>:rows.length?<div className="phase4-card-grid">{rows.map(s=><div key={s.id}>{card(s)}
  {admin&&mode==="moderation"&&<div className="community-row"><button disabled={busy} onClick={()=>void moderate(s.id,"approved")}>Aprovar</button><button disabled={busy} onClick={()=>void moderate(s.id,"rejected")}>Recusar</button></div>}</div>)}</div>:<p>Não há demonstrações neste filtro.</p>}
  {user&&<form className="community-form phase4-form" onSubmit={e=>void submit(e)}><h3>Publicar demonstração</h3>
- <label>Título<input required minLength={4} maxLength={140} value={title} onChange={e=>setTitle(e.target.value)}/></label>
- <label>Descrição do projeto<textarea required minLength={15} maxLength={4000} value={description} onChange={e=>setDescription(e.target.value)}/></label>
- <label>Link da demonstração (HTTPS, opcional)<input type="url" value={demo} onChange={e=>setDemo(e.target.value)}/></label>
+ <FloatingField label="Título" required minLength={4} maxLength={140} value={title} onChange={e=>setTitle(e.target.value)}/>
+ <FloatingNote label="Descrição do projeto" required minLength={15} maxLength={4000} value={description} onChange={e=>setDescription(e.target.value)}/>
+ <FloatingField label="Link da demonstração (HTTPS, opcional)" type="url" value={demo} onChange={e=>setDemo(e.target.value)}/>
  <h4>Skills, agentes, MCPs, Vaults e assets utilizados</h4>
  <ResourcePicker onPick={r=>setSelected(prev=>prev.includes(r.key)?prev:prev.length>=8?prev:[...prev,r.key])}/>
  {selected.length>0&&<ul className="phase4-linked">{selected.map((key,index)=><li key={key}>{index===0&&<strong>Principal · </strong>}{key} <button type="button" onClick={()=>setSelected(s=>s.filter(v=>v!==key))}>Remover</button></li>)}</ul>}
@@ -96,9 +97,9 @@ export function CommunityShowcaseDetail({id}:{id:string}){
  {error&&<p role="alert" className="community-error">{error}</p>}{message&&<p role="status">{message}</p>}
  {own&&<><button type="button" onClick={()=>setEditing(!editing)}>Editar descrição</button><button type="button" disabled={busy} onClick={async()=>{if(window.confirm("Excluir este Showcase?"))await act("DELETE");}}>Excluir</button>
  {editing&&<form className="community-form phase4-form" onSubmit={e=>{e.preventDefault();void act("PATCH",{title,description,demo_url:demo.trim()||null});}}>
- <label>Título<input required value={title} onChange={e=>setTitle(e.target.value)}/></label>
- <label>Descrição<textarea required value={description} onChange={e=>setDescription(e.target.value)}/></label>
- <label>Demonstração externa<input type="url" value={demo} onChange={e=>setDemo(e.target.value)}/></label>
+ <FloatingField label="Título" required value={title} onChange={e=>setTitle(e.target.value)}/>
+ <FloatingNote label="Descrição" required value={description} onChange={e=>setDescription(e.target.value)}/>
+ <FloatingField label="Demonstração externa" type="url" value={demo} onChange={e=>setDemo(e.target.value)}/>
  <button disabled={busy}>Salvar e reenviar para aprovação</button></form>}</>}
  </section>;
 }

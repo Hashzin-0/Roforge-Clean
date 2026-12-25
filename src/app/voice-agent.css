@@ -184,31 +184,13 @@ html[data-motion=off] .floating-robot.is-hidden .floating-robot-motion{visibilit
  html:not([data-motion=off]) .roforge-voice-agent.is-open .voice-morph-body {animation:voiceBodyTurn 1.35s ease-in-out both}
 }
 
-/* The Dev control sits outside the dock's original three-button alignment. */
-.roforge-voice-agent .roforge-voice-icon.roforge-voice-dev-toggle{
- position:absolute;left:calc(100% + 7px);top:0;background:#24170fee;border:1px solid #9d6035;animation:none;
-}
-.roforge-voice-dev-toggle[aria-pressed=true]{color:#ffdda1;box-shadow:inset 0 0 14px #f18a3a4a}
-.roforge-voice-dev-panel,.roforge-voice-dev-notice{
- position:fixed;top:88px;left:50%;transform:translateX(-50%);
- z-index:154;width:min(294px,calc(100% - 28px));box-sizing:border-box;pointer-events:auto;
- background:#27180f;color:#ffebd2;border:1px solid #aa6940;border-radius:14px;
+/* Status stays with the robot. Mode selection lives in the profile menu. */
+.roforge-voice-dev-notice{
+ position:fixed;top:88px;left:50%;transform:translateX(-50%);z-index:154;width:max-content;max-width:calc(100% - 24px);box-sizing:border-box;pointer-events:none;
+ margin:0;background:#27180f;color:#ffebd2;border:1px solid #aa6940;border-radius:14px;
  padding:11px 13px;box-shadow:0 12px 32px #0008;font-size:13px;
 }
-.roforge-voice-dev-panel{display:grid;gap:8px}
-.roforge-voice-dev-panel>label:first-child{color:#ffc17d;font-weight:700}
-.roforge-voice-dev-panel select{min-height:39px;border:1px solid #925834;border-radius:8px;background:#18100c;color:#fff0dd;padding:4px 8px}
-.roforge-voice-dev-panel small{color:#f4ccad;line-height:1.35}
-.roforge-voice-ping-option{display:flex;align-items:center;gap:8px;min-height:28px}
-.roforge-voice-ping-option input{accent-color:#ff9d54}
-.roforge-voice-dev-notice{pointer-events:none;margin:0;width:max-content;max-width:calc(100% - 24px)}
-.roforge-voice-dev-panel + .roforge-voice-dev-notice{top:278px}
-@media(max-width:700px){
- .roforge-voice-dev-panel,.roforge-voice-dev-notice{top:81px}
- .roforge-voice-dev-panel + .roforge-voice-dev-notice{top:270px}
-}
-.roforge-voice-reconnect{min-height:38px;border:1px solid #ad693a;border-radius:8px;background:#603619;color:#fff0d4;cursor:pointer}
-.roforge-voice-dev-panel + .roforge-voice-dev-notice{top:auto;bottom:calc(100px + env(safe-area-inset-bottom,0px))}
+@media(max-width:700px){.roforge-voice-dev-notice{top:81px}}
 
 .voice-skybox{
  position:absolute;bottom:calc(100% + 13px);z-index:1;width:min(267px,calc(100vw - 20px));

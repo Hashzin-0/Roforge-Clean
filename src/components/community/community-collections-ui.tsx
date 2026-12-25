@@ -1,4 +1,5 @@
 "use client";
+import {FloatingField,FloatingNote} from "@/components/ui/floating-field";
 import {useCallback,useEffect,useState,type FormEvent} from "react";
 import Link from "next/link";
 import Image from "next/image";
@@ -33,11 +34,11 @@ export function CommunityCollectionsPage(){
  {error&&<p role="alert" className="community-error">{error}</p>}{message&&<p role="status">{message}</p>}
  {loading?<p>Carregando coleções...</p>:items.length?<div className="phase4-card-grid">{items.map(c=><article key={c.id} className="phase4-card">{c.cover_url&&<Image unoptimized width={480} height={270} src={c.cover_url} alt="" className="phase4-cover"/>}<h2><Link href={"/catalogo/colecoes/"+c.id}>{c.title}</Link></h2><p>{c.description}</p><small>{c.visibility==="public"?"Pública":c.visibility==="unlisted"?"Não listada":"Privada"} · {c.owner?.display_name??"Comunidade"}</small></article>)}</div>:<p>Não há coleções para exibir.</p>}
  {user&&<form className="community-form phase4-form" onSubmit={e=>void create(e)}><h2>Criar coleção</h2>
- <label>Nome<input required minLength={3} maxLength={120} value={title} onChange={e=>{setTitle(e.target.value);setSlug(e.target.value.toLocaleLowerCase("pt-BR").normalize("NFKD").replace(/[\u0300-\u036f]/g,"").replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,""));}}/></label>
- <label>Identificador<input required pattern="[a-z0-9]+(-[a-z0-9]+)*" value={slug} onChange={e=>setSlug(e.target.value)}/></label>
- <label>Descrição<textarea maxLength={2000} value={description} onChange={e=>setDescription(e.target.value)}/></label>
+ <FloatingField label="Nome" required minLength={3} maxLength={120} value={title} onChange={e=>{setTitle(e.target.value);setSlug(e.target.value.toLocaleLowerCase("pt-BR").normalize("NFKD").replace(/[\u0300-\u036f]/g,"").replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,""));}}/>
+ <FloatingField label="Identificador" required pattern="[a-z0-9]+(-[a-z0-9]+)*" value={slug} onChange={e=>setSlug(e.target.value)}/>
+ <FloatingNote label="Descrição" maxLength={2000} value={description} onChange={e=>setDescription(e.target.value)}/>
  <label>Visibilidade<select value={visibility} onChange={e=>setVisibility(e.target.value)}><option value="private">Privada — só você</option><option value="unlisted">Não listada — com link</option><option value="public">Pública — exibida no catálogo</option></select></label>
- <label>URL HTTPS da capa (opcional)<input type="url" value={cover} onChange={e=>setCover(e.target.value)}/></label>
+ <FloatingField label="URL HTTPS da capa (opcional)" type="url" value={cover} onChange={e=>setCover(e.target.value)}/>
  <button disabled={busy} type="submit">{busy?"Criando...":"Criar coleção"}</button></form>}
  </section>;
 }
@@ -93,7 +94,7 @@ export function CommunityCollectionDetail({id}:{id:string}){
  {plan.length>0&&<section><h3>Ordem sugerida de instalação (não executada)</h3><ol>{plan.map(key=><li key={key}>{key}</li>)}</ol><p>Confirme licença, compatibilidade e auditoria de cada pacote antes da instalação.</p></section>}
  {warnings.length>0&&<p role="status">Atenção: {warnings.join(" · ")}</p>}</>}
  {own&&<><form className="community-form phase4-form" onSubmit={e=>void add(e)}><h2>Adicionar recursos</h2><ResourcePicker onPick={setSelected}/>{selected&&<p>Selecionado: {selected.title} ({selected.key})</p>}
- <label>Observações<textarea value={notes} maxLength={500} onChange={e=>setNotes(e.target.value)}/></label><button disabled={!selected||busy}>Adicionar à coleção</button></form>
+ <FloatingNote label="Observações" value={notes} maxLength={500} onChange={e=>setNotes(e.target.value)}/><button disabled={!selected||busy}>Adicionar à coleção</button></form>
  <button type="button" onClick={()=>void act("/collections/"+id,"PATCH",{visibility:collection.visibility==="private"?"unlisted":collection.visibility==="unlisted"?"public":"private"})}>Alterar visibilidade</button>
  <button type="button" onClick={async()=>{if(!window.confirm("Excluir esta coleção?"))return;await act("/collections/"+id,"DELETE");window.location.assign("/catalogo/colecoes");}}>Excluir coleção</button></>}
  </section>;

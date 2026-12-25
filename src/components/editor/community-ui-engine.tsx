@@ -1,4 +1,5 @@
 "use client";
+import {FloatingField} from "@/components/ui/floating-field";
 
 import { useEffect, useState } from "react";
 import { Download, RefreshCw, Search, ExternalLink } from "lucide-react";
@@ -111,7 +112,7 @@ export function CommunityUiEngine({ onDocument, onImage }: {
     <div className="studio-community-title"><strong>Comunidade UI</strong><button type="button" aria-label="Atualizar comunidade" onClick={() => setRefresh(n => n + 1)}><RefreshCw size={14}/></button></div>
     <p>Interfaces e referências de UX publicadas pela comunidade.</p>
     {preview && <p className="studio-community-note">Exemplos locais da prévia.</p>}
-    <label className="roforge-search"><Search size={14}/><input placeholder="Buscar UI ou UX..." value={query} onChange={e => setQuery(e.target.value)}/></label>
+    <FloatingField label="Buscar UI ou UX..." shellClassName="roforge-search" leading={<Search size={14}/>} value={query} onChange={e => setQuery(e.target.value)}/>
     {loading && <p role="status">Carregando interfaces…</p>}
     {!loading && !filtered.length && !error && <p>Nenhuma interface encontrada.</p>}
     <div className="studio-community-results">{filtered.map(entry => <button key={entry.id} type="button" disabled={busy}

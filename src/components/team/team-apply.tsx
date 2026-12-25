@@ -1,4 +1,5 @@
 "use client";
+import {FloatingNote} from "@/components/ui/floating-field";
 import {useEffect,useState} from "react";
 import {supabaseBrowser} from "@/lib/supabase/client";
 import {useAuthUser} from "@/lib/supabase/use-auth";
@@ -47,7 +48,7 @@ export function TeamApply(){
   {!authLoading&&!user&&openings.length>0&&<p>Para se candidatar, entre com Google usando a opção no cabeçalho.</p>}
   {user&&openings.length>0&&<div className="admin-form">
    <label>Cargo selecionado<select value={selected} onChange={e=>setSelected(e.target.value)}><option value="">Selecione um cargo</option>{openings.map(x=><option value={x.role} key={x.role}>{names[x.role]}</option>)}</select></label>
-   <label>Por que você deseja entrar na equipe?<textarea value={motivation} onChange={e=>setMotivation(e.target.value)} rows={6} minLength={30} maxLength={2500}/></label>
+   <FloatingNote label="Por que você deseja entrar na equipe?" value={motivation} onChange={e=>setMotivation(e.target.value)} rows={6} minLength={30} maxLength={2500}/>
    <button disabled={busy||!selected||motivation.trim().length<30||applications.some(x=>x.role===selected)} onClick={()=>void submit()}>Enviar candidatura</button>
   </div>}
   {user&&applications.length>0&&<section><h2>Minhas candidaturas</h2>{applications.map(a=><p key={a.id}>{names[a.role as keyof typeof names]??a.role}: <strong>{a.status}</strong></p>)}</section>}

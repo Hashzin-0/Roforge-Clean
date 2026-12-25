@@ -3,6 +3,7 @@ import React,{useLayoutEffect,useRef} from "react";
 import Image from "next/image";
 import {catalogPresentationTags,catalogPresentationUrl} from "./catalog-presentation";
 import Link from "next/link";
+import {catalogAuthorLinks} from "@/lib/catalog-author-links";
 import {roundedPolygon} from "./contour-geometry";
 import {Archive,Box,Braces,Bot,Cable,Layers3,ScrollText,ShieldCheck,UserRound} from "lucide-react";
 
@@ -19,7 +20,7 @@ function glyphFor(href?:string){
 export function CatalogCardPreview({presentation,href,interactive=true,fullBleed=false}:{presentation:CatalogCardPresentation;href?:string;interactive?:boolean;fullBleed?:boolean}){
  const {caption,author,authorUrl,avatarUrl,tags=[],previewUrl}=presentation;
 
- const image=catalogPresentationUrl(previewUrl),avatar=catalogPresentationUrl(avatarUrl),profile=catalogPresentationUrl(authorUrl);
+ const image=catalogPresentationUrl(previewUrl),avatar=catalogPresentationUrl(avatarUrl),profile=catalogAuthorLinks(author,authorUrl).profile;
  const Glyph=glyphFor(href);
  const preview=useRef<HTMLDivElement>(null),tagRail=useRef<HTMLDivElement>(null);
  useLayoutEffect(()=>{

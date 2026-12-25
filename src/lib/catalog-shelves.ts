@@ -1,8 +1,9 @@
 import {shelfAssetPreview} from "./catalog-shelf-projection";
-import {getCatalogIndex} from "./catalog";
+import {catalogCarousels,type GroupedShelfKind} from "./catalog-carousel-groups";
+import {getCatalogIndex,type CatalogItem} from "./catalog";
 import {getDirectiveIndex} from "./directives";
 import {getJailbreakIndex} from "./jailbreaks";
-import {getAssetIndexPage,getVaultIndex} from "./resource-catalog";
+import {getAssetIndex,getAssetIndexPage,getVaultIndex} from "./resource-catalog";
 import {CATALOG_SHELF_PAGE_SIZE,sliceCatalogShelf,type CatalogShelfKind} from "./catalog-shelf-pagination";
 
 export const catalogShelfInfo:Record<CatalogShelfKind,{title:string;description:string;href:string}> = {
@@ -16,6 +17,23 @@ export const catalogShelfInfo:Record<CatalogShelfKind,{title:string;description:
   jailbreaks:{title:"Jailbreaks",description:"Pesquisa sobre ameaças, testes e defesas.",href:"/catalogo/jailbreak"}
 };
 
+function catalogItemPreview(x:CatalogItem){
+  const kind={skill:"skills",agent:"agents",mcp:"mcps",api:"apis"} as const;
+  return {
+    href:catalogShelfInfo[kind[x.kind]].href+"/"+encodeURIComponent(x.slug),
+    title:x.title,description:x.description,category:x.category,origin:x.origin,
+    author:x.author,authorUrl:x.authorUrl,tags:x.tags,availability:x.availability??"available" as const,
+    sourceUrl:x.sourceUrl,resourceKey:"catalog:"+x.kind+":"+x.slug,
+    downloadUrl:(!x.availability||x.availability==="available")?x.downloadUrl:undefined
+  };
+}
+
+export async function getCatalogCarousels(kind:GroupedShelfKind,options:Parameters<typeof catalogCarousels>[3]){
+  return kind==="assets"
+    ? catalogCarousels(kind,await getAssetIndex(),shelfAssetPreview,options)
+    : catalogCarousels(kind,await getCatalogIndex("skill"),catalogItemPreview,options);
+}
+
 export async function getCatalogShelfPage(kind:CatalogShelfKind,offset:number) {
   switch(kind) {
     case "skills":
@@ -24,12 +42,7 @@ export async function getCatalogShelfPage(kind:CatalogShelfKind,offset:number) {
     case "apis": {
       const type = {skills:"skill",agents:"agent",mcps:"mcp",apis:"api"} as const;
       const records = await getCatalogIndex(type[kind]);
-      return sliceCatalogShelf(records,offset,x=>({
-        href:catalogShelfInfo[kind].href + "/" + encodeURIComponent(x.slug),
-        title:x.title,description:x.description,category:x.category,origin:x.origin,author:x.author,authorUrl:x.authorUrl,tags:x.tags,availability:x.availability??"available",
-        sourceUrl:x.sourceUrl,resourceKey:"catalog:"+x.kind+":"+x.slug,
-        downloadUrl:(!x.availability||x.availability==="available")?x.downloadUrl:undefined
-      }));
+      return sliceCatalogShelf(records,offset,catalogItemPreview);
     }
     case "directives":
       return sliceCatalogShelf(await getDirectiveIndex(),offset,x=>({href:"/catalogo/diretriz/"+encodeURIComponent(x.slug),title:x.title,description:x.description,category:x.scope,origin:x.origin,author:x.author,authorUrl:x.authorUrl,tags:x.tags,availability:"available",sourceUrl:x.sourceUrl,resourceKey:"catalog:diretriz:"+x.slug,downloadUrl:"/api/v3/catalog/diretriz/"+encodeURIComponent(x.slug)+"/file"}));

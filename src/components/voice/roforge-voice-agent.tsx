@@ -2,7 +2,7 @@
 
 import { useCallback, useEffect, useRef, useState, type MouseEvent } from "react";
 import { useRouter } from "next/navigation";
-import { Code2, Mic, MicOff, Volume2, VolumeX } from "lucide-react";
+import { Mic, MicOff, Volume2, VolumeX } from "lucide-react";
 import { supabaseBrowser } from "@/lib/supabase/client";
 import { LIVE_MODEL, LIVE_VOICE, LIVE_WS_ENDPOINT, voiceRoute, voiceStatusLabel, type VoiceState } from "@/lib/voice/live-config";
 import { normalizeVoiceCatalogKind } from "@/lib/voice/catalog-search";
@@ -11,9 +11,10 @@ import {readVisualPreferences} from "@/lib/visual-preferences";
 import { DraggableRobot } from "./draggable-robot";
 import {
  bufferDevSpeech,createVoiceDevTurn,DEV_MODE_TOOL,DEV_PROGRESS_MS,drainDevSpeech,liveInteractionDone,
- parseVoicePingInquiry,readVoiceDevCommand,recordVoiceDevTool,NOTIFY_SKYBOX_TOOL,shouldConfirmDevCompletion,VOICE_DEV_KEY,VOICE_DEV_PING_KEY,voiceDevInstruction,voiceDevMode,voiceThinkingLevel,
+ parseVoicePingInquiry,readVoiceDevCommand,recordVoiceDevTool,NOTIFY_SKYBOX_TOOL,shouldConfirmDevCompletion,voiceDevInstruction,voiceDevMode,voiceThinkingLevel,
  type VoiceDevMode,type VoiceDevTurn,type VoicePing,
 } from "@/lib/voice/dev-mode";
+import {readVoiceDevPreferences,setVoiceDevConnection,subscribeVoiceDevPreferences,VOICE_DEV_RECONNECT,writeVoiceDevPreferences} from "@/lib/voice/dev-preferences";
 import type {VoiceSkyboxMessage} from "./voice-skybox";
 import {playVoicePing} from "@/lib/voice/dev-ping-audio";
 import {failedVoiceTool} from "@/lib/voice/diagnostics";
@@ -177,7 +178,6 @@ export function RoforgeVoiceAgent() {
   const lastPingRef=useRef<{outcome:"success"|"failure";reason?:string}|null>(null);
   const [connectedMode,setConnectedMode]=useState<VoiceDevMode>("normal");
   const [connectedPing,setConnectedPing]=useState(false);
-  const [devOpen,setDevOpen]=useState(false);
   const [devNotice,setDevNotice]=useState("");
   const [skyboxMessage,setSkyboxMessage]=useState<VoiceSkyboxMessage|null>(null);
   const skyboxSequence=useRef(0);
@@ -226,9 +226,6 @@ export function RoforgeVoiceAgent() {
   useEffect(()=>{
     try{const raw=window.localStorage.getItem("roforge.voice.output-volume");
       if(raw!==null){const saved=Number(raw);if(Number.isFinite(saved)&&saved>=0&&saved<=0.6){setOutputVolume(saved);volumeRef.current=saved;}}
-      const saved=voiceDevMode(window.localStorage.getItem(VOICE_DEV_KEY));
-      if(saved){devModeRef.current=saved;setDevMode(saved);}
-      if(saved&&saved!=="normal"&&window.localStorage.getItem(VOICE_DEV_PING_KEY)==="yes"){pingRef.current=true;setDevPing(true);}
     }catch{/* Browser storage may be disabled; the in-memory control still works. */}
   },[]);
   const changeOutputVolume=(value:number)=>{
@@ -246,7 +243,7 @@ export function RoforgeVoiceAgent() {
     if(completionRef.current){completionRef.current=null;window.speechSynthesis?.cancel();}
   },[]);
 
-  const changeDevMode=useCallback((mode:VoiceDevMode,ping=false)=>{
+  const applyDevPreferences=useCallback((mode:VoiceDevMode,ping:boolean)=>{
     const audiblePing=mode!=="normal"&&ping;
     if(devModeRef.current===mode&&pingRef.current===audiblePing)return;
     pingRef.current=audiblePing;setDevPing(audiblePing);
@@ -254,9 +251,19 @@ export function RoforgeVoiceAgent() {
     setDevMode(mode);
     setDevNotice("");setSkyboxMessage(null);pendingFailure.current=null;
     clearPlayback();
-    try{localStorage.setItem(VOICE_DEV_KEY,mode);localStorage.setItem(VOICE_DEV_PING_KEY,audiblePing?"yes":"no");}catch{/* Keep the choice in this tab. */}
     if(runningRef.current&&!standbyRef.current)setStatus("listening");
   },[clearPlayback]);
+
+  useEffect(()=>{
+    const sync=()=>{const next=readVoiceDevPreferences();applyDevPreferences(next.mode,next.ping);};
+    const dispose=subscribeVoiceDevPreferences(sync);
+    sync();
+    return dispose;
+  },[applyDevPreferences]);
+
+  const changeDevMode=useCallback((mode:VoiceDevMode,ping=false)=>{
+    writeVoiceDevPreferences(mode,ping);
+  },[]);
 
   const notifySkybox=useCallback((message:string)=>{
     setControlsOpen(true);
@@ -930,8 +937,19 @@ export function RoforgeVoiceAgent() {
   };
   const label=status==="error"?(message||voiceStatusLabel(status)):voiceStatusLabel(status);
   const active=status!=="idle"&&status!=="standby";
+  useEffect(()=>{
+    const pending=active&&(connectedMode!==devMode||connectedPing!==devPing);
+    setVoiceDevConnection({pending,canReconnect:pending&&status==="listening"});
+  },[active,connectedMode,connectedPing,devMode,devPing,status]);
+  useEffect(()=>()=>setVoiceDevConnection({pending:false,canReconnect:false}),[]);
+  useEffect(()=>{
+    const reconnect=()=>{
+      if(status==="listening"&&(connectedMode!==devMode||connectedPing!==devPing)){stop();void start(false);}
+    };
+    window.addEventListener(VOICE_DEV_RECONNECT,reconnect);
+    return()=>window.removeEventListener(VOICE_DEV_RECONNECT,reconnect);
+  },[connectedMode,connectedPing,devMode,devPing,status,start,stop]);
   const toggleRobot=()=>{
-    if(controlsOpen)setDevOpen(false);
     setControlsOpen(value=>!value);
     try{
       const feedbackVolume=readVisualPreferences().feedbackVolume;
@@ -948,7 +966,6 @@ export function RoforgeVoiceAgent() {
     }catch{/* Audio feedback is optional when unavailable. */}
   };
   const toggleVolume=(event:MouseEvent<HTMLButtonElement>)=>{
-    setDevOpen(false);
     if(event.detail>1){if(volumeClickTimerRef.current!==null)window.clearTimeout(volumeClickTimerRef.current);volumeClickTimerRef.current=null;setVolumeOpen(false);toggleAssistantMute();return;}
     if(volumeClickTimerRef.current!==null)window.clearTimeout(volumeClickTimerRef.current);
     volumeClickTimerRef.current=window.setTimeout(()=>{volumeClickTimerRef.current=null;setVolumeOpen(value=>!value);},260);
@@ -975,23 +992,8 @@ export function RoforgeVoiceAgent() {
       <button title={status==="standby"?"Escuta por Gui ativa":undefined} ref={voiceTriggerRef} type="button" className="roforge-voice-icon roforge-voice-center" aria-label={(controlsOpen?"Ocultar assistente de voz":"Abrir assistente de voz")+(status==="standby"?" · escuta por Gui ativa":"")} aria-expanded={controlsOpen} onClick={toggleRobot} onKeyDown={(event)=>{if(event.key==="Escape")setControlsOpen(false);}}>
         <RobotMorph/>
       </button>
-      {controlsOpen&&<button type="button" className="roforge-voice-icon roforge-voice-dev-toggle" title="Modo /dev"
-       aria-label="Configurar modo Dev" aria-expanded={devOpen} aria-pressed={devMode!=="normal"}
-       onClick={()=>{setVolumeOpen(false);setDevOpen(value=>!value);}}><Code2 size={18}/></button>}
       {active&&<button type="button" className="roforge-voice-icon" aria-label={assistantMuted?"Ativar áudio":"Volume do assistente"} aria-pressed={assistantMuted} onClick={toggleVolume}>{assistantMuted?<VolumeX size={18}/>:<Volume2 size={18}/>}</button>}
     </div>
-    {controlsOpen&&devOpen&&<div className="roforge-voice-dev-panel">
-      <label htmlFor="roforge-voice-dev-mode">Modo /dev</label>
-      <select id="roforge-voice-dev-mode" value={devMode} onChange={event=>{const mode=voiceDevMode(event.target.value);if(mode)changeDevMode(mode,devPing);}}>
-        <option value="normal">Normal</option><option value="medium">Dev · Medium</option><option value="max">Dev · Max</option>
-      </select>
-      {devMode!=="normal"&&<label className="roforge-voice-ping-option"><input type="checkbox" checked={devPing} onChange={event=>changeDevMode(devMode,event.target.checked)}/> Ping</label>}
-      <small>{devPing?"Bips de sucesso e falha. Pergunte o status ou o motivo do erro.":devMode==="max"?"Silêncio durante o trabalho. Só fala ao concluir tarefas longas.":devMode==="medium"?"Fala curta e poucos avisos.":"Conversa por voz padrão."}</small>
-      {active&&(connectedMode!==devMode||connectedPing!==devPing)&&<>
-        <small>O áudio muda agora. O esforço e a escuta do Ping mudam na próxima conexão.</small>
-        {status==="listening"&&<button type="button" className="roforge-voice-reconnect" onClick={()=>{stop();void start(false);}}>Aplicar na conexão</button>}
-      </>}
-    </div>}
     {controlsOpen&&devNotice&&<p className="roforge-voice-dev-notice" role="status">{devNotice}</p>}
     {status==="error"&&<div className="roforge-voice-slider" role="status">{message||"Falha no áudio."} <button type="button" onClick={()=>void start(false)}>Tentar novamente</button></div>}
     {active&&volumeOpen&&<label className="roforge-voice-slider" title="Volume de reprodução da voz"><Volume2 size={14}/><input type="range" min="0" max="0.6" step="0.01" value={outputVolume} onChange={event=>changeOutputVolume(Number(event.target.value))} aria-label="Volume do assistente"/></label>}

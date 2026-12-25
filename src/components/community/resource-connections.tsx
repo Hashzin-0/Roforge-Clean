@@ -1,4 +1,5 @@
 "use client";
+import {FloatingField,FloatingNote} from "@/components/ui/floating-field";
 import {useCallback,useEffect,useState,type FormEvent} from "react";
 import Link from "next/link";
 import {useAuthUser} from "@/lib/supabase/use-auth";
@@ -86,10 +87,10 @@ export function ResourceConnections({resourceKey,ownerId,full=true,namespace}:{r
  <label>Tipo de relação<select value={relation} onChange={e=>setRelation(e.target.value)}>
  {(canManage?Object.entries(relationNames):Object.entries(relationNames).filter(([id])=>["works_with","similar"].includes(id))).map(([id,label])=><option key={id} value={id}>{label}</option>)}</select></label>
  <ResourcePicker onPick={v=>{setTarget(v.key);setExternalName("");setExternalUrl("");}}/>
- <label>Chave selecionada ou biblioteca externa<input required value={target} placeholder="catalog:skill:slug ou external:library-name" onChange={e=>setTarget(e.target.value)}/></label>
- {target.startsWith("external:")&&<><label>Nome da biblioteca<input required value={externalName} onChange={e=>setExternalName(e.target.value)}/></label><label>Fonte HTTPS<input required type="url" value={externalUrl} onChange={e=>setExternalUrl(e.target.value)}/></label></>}
- <label>Versão necessária (opcional)<input value={version} onChange={e=>setVersion(e.target.value)} placeholder=">=1.2.0, por exemplo"/></label>
- <label>Observações<textarea value={notes} onChange={e=>setNotes(e.target.value)}/></label>
+ <FloatingField label="Chave selecionada ou biblioteca externa" required value={target} placeholder="catalog:skill:slug ou external:library-name" onChange={e=>setTarget(e.target.value)}/>
+ {target.startsWith("external:")&&<><FloatingField label="Nome da biblioteca" required value={externalName} onChange={e=>setExternalName(e.target.value)}/><FloatingField label="Fonte HTTPS" required type="url" value={externalUrl} onChange={e=>setExternalUrl(e.target.value)}/></>}
+ <FloatingField label="Versão necessária (opcional)" value={version} onChange={e=>setVersion(e.target.value)} placeholder=">=1.2.0, por exemplo"/>
+ <FloatingNote label="Observações" value={notes} onChange={e=>setNotes(e.target.value)}/>
  <button type="submit" disabled={busy||!target}>{busy?"Registrando...":"Adicionar relação"}</button></form>}
  </section>;
 }

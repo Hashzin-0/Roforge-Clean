@@ -11,8 +11,8 @@ export function ElasticLabel({ children, heading = false, active = true, row = f
       className={heading ? "rf-elastic-label rf-elastic-dramatic" : "rf-elastic-label"}
       mode={heading ? "auto" : "hover"}
       loop={false}
-      minWeight={heading ? (row ? 510 : 660) : 680}
-      maxWeight={heading ? 920 : 850}
+      minWeight={heading ? (row ? 365 : 470) : 680}
+      maxWeight={heading ? 900 : 850}
       dramatic={heading}
       active={active}
       startOnView={!row}
@@ -30,8 +30,8 @@ export function ElasticFeedbackText({ children, decorative = false, spotlight }:
       className="rf-elastic-label rf-elastic-dramatic"
       mode="auto"
       loop={false}
-      minWeight={575}
-      maxWeight={920}
+      minWeight={350}
+      maxWeight={900}
       dramatic
       duration={1.15}
       startOnView={false}

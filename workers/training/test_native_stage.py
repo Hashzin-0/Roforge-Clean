@@ -1,10 +1,11 @@
 import io
+import json
 from pathlib import Path
 import tarfile
 import tempfile
 import unittest
 
-from native_stage import extract_data, safe_name, sha256
+from native_stage import check_test_partition, extract_data, safe_name, sha256
 
 
 class NativeStageTests(unittest.TestCase):
@@ -43,6 +44,22 @@ class NativeStageTests(unittest.TestCase):
                 tar.addfile(member)
             with self.assertRaises(ValueError):
                 extract_data(root / "bundle.tar", root / "data")
+
+
+    def test_test_partition_checks_source_families_hashes_and_split(self):
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            dev, final = root / "dev.jsonl", root / "test.jsonl"
+            def write(path, records):
+                path.write_text("".join(json.dumps({"split": split, "source_group": family, "sha256": digest * 64}) + "\n"
+                                        for split, family, digest in records))
+            write(dev, [("train", "Family A", "a"), ("validation", "Family B", "b")])
+            write(final, [("test", "Family C", "c")])
+            self.assertEqual(check_test_partition(dev, final), 1)
+            for invalid in [("test", "family a", "c"), ("test", "Family C", "a"), ("train", "Family C", "c")]:
+                write(final, [invalid])
+                with self.assertRaises(ValueError):
+                    check_test_partition(dev, final)
 
 
 if __name__ == "__main__":

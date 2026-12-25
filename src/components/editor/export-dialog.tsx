@@ -1,4 +1,5 @@
 "use client";
+import {FloatingField} from "@/components/ui/floating-field";
 
 import { useEffect, useRef, useState } from "react";
 import { createPortal } from "react-dom";
@@ -136,9 +137,7 @@ export function ExportDialog({ document, initialTarget = "2d", onClose }: Props)
           <button ref={titleRef} type="button" className="roforge-export-close" onClick={onClose} aria-label="Fechar exportação"><X size={18}/></button>
         </header>
         <div className="roforge-export-body">
-          <label className="roforge-export-field">Nome do arquivo
-            <input value={fileName} maxLength={80} onChange={event => setFileName(event.target.value)} aria-label="Nome do arquivo" />
-          </label>
+          <FloatingField label="Nome do arquivo" shellClassName="roforge-export-field" value={fileName} maxLength={80} onChange={event => setFileName(event.target.value)} aria-label="Nome do arquivo"/>
           {format !== "fbx" && <fieldset className="roforge-export-mode">
             <legend>Estrutura Roblox</legend>
             <label><input type="radio" checked={target === "2d"} onChange={() => setTarget("2d")} disabled={busy}/> 2D · ScreenGui</label>

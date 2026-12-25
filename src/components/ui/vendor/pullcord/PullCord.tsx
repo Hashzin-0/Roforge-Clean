@@ -1,6 +1,6 @@
 "use client";
 
-import { useCallback, useEffect, useRef, useState } from 'react'
+import { useCallback, useEffect, useId, useRef, useState } from 'react'
 import { motion, useReducedMotion } from 'motion/react'
 import { DEFAULT_CONFIG, type PullCordConfig } from './config'
 
@@ -65,6 +65,8 @@ export interface PullCordProps {
   ariaLabel?: string
   /** Skip the drop-in entrance and start at rest. */
   noEntrance?: boolean
+  /** Retract above the anchor using the same live rope simulation. */
+  retracted?: boolean
   /** Partial physics overrides, merged over the defaults. */
   config?: Partial<PullCordConfig>
   /** Extra class on the fixed wrapper (position with --pullcord-top / --pullcord-right). */
@@ -76,10 +78,15 @@ export function PullCord({
   pulled = false,
   ariaLabel = 'Pull the cord',
   noEntrance = false,
+  retracted = false,
   config,
   className,
 }: PullCordProps) {
   const reduce = useReducedMotion()
+  const svgId = useId()
+  const anchorY = useRef(retracted ? -REST_Y - 14 : 0)
+  const anchorTarget = useRef(anchorY.current)
+  const beforeRetract = useRef(retracted)
 
   // Per-instance config, merged fresh each render so prop changes apply to the
   // very next frame (the sim reads cfgRef.current inside the rAF loop).
@@ -115,6 +122,9 @@ export function PullCord({
     let prevDt = 0
 
     const render = () => {
+      const dx = pts[last].x - ANCHOR_X
+      const dy = pts[last].y - REST_Y
+      if (knobRef.current) knobRef.current.style.transform = `translate(${dx.toFixed(2)}px, ${dy.toFixed(2)}px)`
       cordRef.current?.setAttribute('d', buildPath(pts))
       groupRef.current?.setAttribute(
         'transform',
@@ -145,8 +155,10 @@ export function PullCord({
         p.x += vx * velCoef
         p.y += vy * velCoef + gravity * accCoef
       }
+      const delta = anchorTarget.current - anchorY.current
+      anchorY.current += Math.abs(delta) < .08 ? delta : delta * (1 - Math.exp(-15 * dt))
       pts[0].x = ANCHOR_X
-      pts[0].y = 0
+      pts[0].y = anchorY.current
       if (dragging.current) {
         pts[last].ox = pts[last].x
         pts[last].oy = pts[last].y
@@ -180,7 +192,7 @@ export function PullCord({
       for (let i = 1; i < pts.length; i++) speed += Math.abs(pts[i].x - pts[i].ox) + Math.abs(pts[i].y - pts[i].oy)
       // speed sums per-frame displacements (smaller at high refresh), so scale the
       // threshold by dt*60 too, else high-refresh frames would sleep prematurely.
-      if (!dragging.current && speed < sleepVelocity * dt * 60) {
+      if (!dragging.current && Math.abs(anchorTarget.current - anchorY.current) < .08 && speed < sleepVelocity * dt * 60) {
         render()
         running = false
         return
@@ -200,20 +212,45 @@ export function PullCord({
     return () => cancelAnimationFrame(raf)
   }, [])
 
+  useEffect(() => {
+    if (beforeRetract.current === retracted) return
+    beforeRetract.current = retracted
+    dragging.current = false
+    anchorTarget.current = retracted ? -REST_Y - 14 : 0
+    const pts = nodesRef.current
+    if (!pts) return
+    const quiet = reduce || document.documentElement.dataset.motion === 'off'
+    if (quiet) {
+      anchorY.current = anchorTarget.current
+      for (const [i,p] of pts.entries()) {
+        p.x = p.ox = ANCHOR_X
+        p.y = p.oy = i * REST_SEG + anchorY.current
+      }
+    } else {
+      // A small off-axis release seeds the physical simulation, not a fixed animation path.
+      const end = pts[pts.length - 1]
+      const lateral = (Math.random() < .5 ? -1 : 1) * (2.2 + Math.random() * 2.8)
+      end.ox -= lateral
+      end.oy += retracted ? 8 : -4
+    }
+    wake.current()
+  }, [retracted, reduce])
+
   // The "click" itself.
-  const doToggle = () => onPullRef.current?.()
+  const doToggle = () => {if (!retracted) onPullRef.current?.()}
 
   // A click / keypress simulates a real pull: the switch clicks and the rope
   // yanks down then retracts under physics.
   const scriptedPull = () => {
     doToggle()
-    if (reduce) return
+    if (retracted || reduce) return
     const pts = nodesRef.current as RopeNode[]
     pts[pts.length - 1].oy -= 22 // downward yank -> the rope recoils + settles
     wake.current()
   }
 
   const onPanStart = () => {
+    if (retracted) return
     dragging.current = true
     didDrag.current = true
     clicked.current = false // arm the switch for this pull
@@ -221,6 +258,7 @@ export function PullCord({
   }
 
   const onPan = (_e: PointerEvent, info: { offset: { x: number; y: number } }) => {
+    if (retracted || !dragging.current) return
     const { stretchMax, stretchToggle } = cfgRef.current
     const rx = info.offset.x
     const ry = REST_Y + info.offset.y
@@ -303,6 +341,7 @@ export function PullCord({
 
   return (
     <div
+      data-retracted={retracted || undefined}
       className={className ? `pullcord ${className}` : 'pullcord'}
       style={{
         position: 'fixed',
@@ -319,11 +358,11 @@ export function PullCord({
       <div className={drop ? 'pullcord-inner pullcord-inner--drop' : 'pullcord-inner'} onAnimationEnd={onDropEnd}>
         <svg viewBox={`0 0 ${W} ${SVG_H}`} width={W} height={SVG_H} aria-hidden="true" style={{ overflow: 'visible' }}>
           <defs>
-            <linearGradient id="pc-knob" x1="0" y1="0" x2="0" y2="1">
+            <linearGradient id={svgId+"-knob"} x1="0" y1="0" x2="0" y2="1">
               <stop offset="0%" stopColor="#ffffff" />
               <stop offset="100%" stopColor="#e7e7ec" />
             </linearGradient>
-            <filter id="pc-knob-sh" x="-70%" y="-70%" width="240%" height="240%">
+            <filter id={svgId+"-shadow"} x="-70%" y="-70%" width="240%" height="240%">
               <feDropShadow dx="0" dy="1.4" stdDeviation="1.5" floodColor="rgba(0,0,0,0.32)" />
             </filter>
           </defs>
@@ -340,12 +379,12 @@ export function PullCord({
           />
 
           <g ref={groupRef}>
-            <g filter="url(#pc-knob-sh)">
+            <g filter={`url(#${svgId}-shadow)`}>
               <circle
                 cx={ANCHOR_X}
                 cy={REST_Y}
                 r={KNOB_R}
-                fill="url(#pc-knob)"
+                fill={`url(#${svgId}-knob)`}
                 stroke="rgba(0,0,0,0.10)"
                 strokeWidth={0.5}
               />
@@ -359,6 +398,8 @@ export function PullCord({
           className="pullcord-knob"
           aria-label={ariaLabel}
           aria-pressed={pulled}
+          disabled={retracted}
+          aria-hidden={retracted || undefined}
           title={ariaLabel}
           onPanStart={reduce ? undefined : onPanStart}
           onPan={reduce ? undefined : onPan}
@@ -376,7 +417,7 @@ export function PullCord({
             background: 'transparent',
             cursor: 'grab',
             touchAction: 'none',
-            pointerEvents: 'auto',
+            pointerEvents: retracted ? 'none' : 'auto',
           }}
         />
       </div>

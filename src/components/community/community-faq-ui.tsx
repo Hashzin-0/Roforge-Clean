@@ -1,4 +1,5 @@
 "use client";
+import {FloatingField,FloatingNote} from "@/components/ui/floating-field";
 import {useCallback,useEffect,useState,type FormEvent} from "react";
 import {useAuthUser} from "@/lib/supabase/use-auth";
 import {communityRequest,enc,errorText,nsForKey,type Resource} from "./phase4-client";
@@ -40,16 +41,16 @@ export function CommunityFAQ({resourceKey,namespace}:{resourceKey:string;namespa
  {items.length?<div className="phase4-faq">{items.map(item=><details key={item.id}><summary>{item.question}</summary><p>{item.answer}</p>
  {own&&<div className="community-row"><button type="button" onClick={()=>{setEdit(item.id);setEditQuestion(item.question);setEditAnswer(item.answer);}}>Editar</button><button type="button" disabled={busy} onClick={()=>void act("/faq/"+item.id,"DELETE")}>Excluir</button></div>}</details>)}</div>:<p>Nenhuma pergunta frequente registrada.</p>}
  {own&&<><form className="community-form phase4-form" onSubmit={e=>void submit(e)}><h3>Adicionar pergunta</h3>
- <label>Pergunta<input required minLength={5} maxLength={250} value={question} onChange={e=>setQuestion(e.target.value)}/></label>
- <label>Resposta<textarea required minLength={5} maxLength={5000} value={answer} onChange={e=>setAnswer(e.target.value)}/></label>
+ <FloatingField label="Pergunta" required minLength={5} maxLength={250} value={question} onChange={e=>setQuestion(e.target.value)}/>
+ <FloatingNote label="Resposta" required minLength={5} maxLength={5000} value={answer} onChange={e=>setAnswer(e.target.value)}/>
  <button disabled={busy} type="submit">Publicar pergunta</button></form>
  {resourceKey.startsWith("community:")&&<form className="community-form phase4-form" onSubmit={e=>void convert(e)}><h3>Converter discussão respondida</h3>
- <label>ID da discussão<input required value={threadId} onChange={e=>setThreadId(e.target.value)}/></label>
- <label>ID da resposta a destacar<input required value={replyId} onChange={e=>setReplyId(e.target.value)}/></label>
+ <FloatingField label="ID da discussão" required value={threadId} onChange={e=>setThreadId(e.target.value)}/>
+ <FloatingField label="ID da resposta a destacar" required value={replyId} onChange={e=>setReplyId(e.target.value)}/>
  <button disabled={busy} type="submit">Converter para FAQ</button></form>}
  {edit&&<form className="community-form phase4-form" onSubmit={e=>void update(e)}><h3>Editar FAQ</h3>
- <label>Pergunta<input required value={editQuestion} onChange={e=>setEditQuestion(e.target.value)}/></label>
- <label>Resposta<textarea required value={editAnswer} onChange={e=>setEditAnswer(e.target.value)}/></label>
+ <FloatingField label="Pergunta" required value={editQuestion} onChange={e=>setEditQuestion(e.target.value)}/>
+ <FloatingNote label="Resposta" required value={editAnswer} onChange={e=>setEditAnswer(e.target.value)}/>
  <div className="community-row"><button disabled={busy}>Salvar</button><button type="button" onClick={()=>setEdit(null)}>Cancelar</button></div></form>}</>}
  </section>;
 }

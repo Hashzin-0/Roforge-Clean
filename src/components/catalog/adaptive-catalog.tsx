@@ -1,4 +1,5 @@
 "use client";
+import {FloatingField} from "@/components/ui/floating-field";
 import {useCallback,useEffect,useMemo,useState} from "react";
 import Link from "next/link";
 import {useRouter,useSearchParams} from "next/navigation";
@@ -96,7 +97,7 @@ export function AdaptiveCatalog({kind,items,initialSlug}:{kind:AdaptiveKind;item
   :mode==="single"?<div className="adaptive-single">{resources[0]&&<ResourceDetail item={resources[0]} kind={kind}/>}</div>
   :<section className="adaptive-browse">
     <div className="adaptive-browse-heading"><h2>{approvedCount} recursos publicados</h2><span>{mode==="drawer"?"Detalhes sem sair do catálogo":"Páginas individuais sob demanda"}</span></div>
-    <div className="adaptive-filters"><label><Search size={16}/><input value={search} onChange={e=>setSearch(e.target.value)} placeholder="Buscar recursos..." aria-label="Buscar recursos"/></label><select value={origin} onChange={e=>setOrigin(e.target.value)} aria-label="Filtrar por origem"><option value="all">Todas as origens</option><option value="own">Próprias</option><option value="external">Externas</option><option value="partner">Parceiros</option><option value="community">Comunidade</option></select></div>
+    <div className="adaptive-filters"><FloatingField label="Buscar recursos" leading={<Search size={16}/>} value={search} onChange={e=>setSearch(e.target.value)} placeholder="Buscar recursos..." aria-label="Buscar recursos"/><select value={origin} onChange={e=>setOrigin(e.target.value)} aria-label="Filtrar por origem"><option value="all">Todas as origens</option><option value="own">Próprias</option><option value="external">Externas</option><option value="partner">Parceiros</option><option value="community">Comunidade</option></select></div>
     <div className="adaptive-resource-scroller" data-cinema-list="">{visible.map(item=><ResourceTile key={item.id} item={item} kind={kind} href={itemHref(item)}/>)}</div>
     {!visible.length&&<p>Nenhum recurso corresponde aos filtros.</p>}
     {mode==="pages"&&communityTotal>community.length&&<p className="adaptive-caption">Exibindo as 100 publicações comunitárias mais recentes. Use os filtros para localizar outras publicações.</p>}

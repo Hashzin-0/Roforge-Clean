@@ -3,6 +3,8 @@ import Link from "next/link";
 import {playCatalogFeedback} from "@/components/catalog/catalog-feedback";
 import {useSearchParams,useRouter} from "next/navigation";
 import {useAuthUser} from "@/lib/supabase/use-auth";
+import {ProfileInteractions} from "./profile-interactions";
+import {ProfileFavicon} from "./profile-favicon";
 import {UserRound,Heart,ShieldCheck,LockKeyhole,SlidersHorizontal} from "lucide-react";
 import dynamic from "next/dynamic";
 import {ProfileSkeleton} from "./profile-skeleton";
@@ -26,7 +28,8 @@ export function AccountHub(){
  const router=useRouter(),params=useSearchParams(),{user,loading}=useAuthUser();
  const selected=sections.find(s=>s.id===params.get("tab"))?.id??"perfil";
  function select(id:SectionId){playCatalogFeedback("next");router.replace(id==="perfil"?"/perfil":"/perfil?tab="+id,{scroll:false});}
- return <section className="account-hub profile-workspace">
+ const avatar=user?.user_metadata?.avatar_url;
+ return <section className="account-hub profile-workspace"><ProfileInteractions/><ProfileFavicon avatar={typeof avatar==="string"?avatar:null}/>
   <header className="account-hub-heading profile-workspace-heading">
    <span className="profile-kicker">Roforge / Área pessoal</span>
    <h1>Meu espaço</h1><p>Gerencie sua identidade, seus recursos e suas preferências.</p>
@@ -38,7 +41,7 @@ export function AccountHub(){
      <Icon size={19}/><span>{title}</span>
     </button>)}
    </nav>
-   <div className="account-hub-content profile-workspace-content" key={selected}>
+   <div className="account-hub-content profile-workspace-content" data-profile-panel={selected} key={selected}>
     {selected==="perfil"?<AuthorProfile username="me"/>:selected==="desejos"?<section><h2>Lista de desejos</h2><WishList/></section>:selected==="seguranca"?<><SecurityCenterPage/><DiscordConnection/></>:selected==="interface"?<VisualSettings/>:<PrivacyDashboard/>}
    </div>
   </>}

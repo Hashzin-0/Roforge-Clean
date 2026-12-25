@@ -31,7 +31,7 @@ export function ReferenceHome({counts}:{counts:number[]}){
    <section className="s" id="numeros"><span className="k rv"><ElasticLabel heading>Em números</ElasticLabel></span>
     <ReferenceNumbers counts={counts}/>
    </section>
-   <section className="s" id="sobre"><span className="k rv">Sobre</span><h2 className="rv">A forja de quem cria no <em className="burnt-highlight"><ElasticLabel heading>Roblox</ElasticLabel>.</em></h2><p className="rv">Ferramentas, documentação e recursos para desenvolver experiências Roblox.</p></section>
+   <section className="s" id="sobre"><span className="k rv">Sobre</span><h2 className="rv">A forja de quem cria no <em><ElasticLabel heading>Roblox</ElasticLabel>.</em></h2><p className="rv">Ferramentas, documentação e recursos para desenvolver experiências Roblox.</p></section>
    <section className="s cta"><span className="k rv">Comece agora</span><h2 className="rv">Sua próxima ideia <em><ElasticLabel heading>cabe aqui.</ElasticLabel></em></h2><div className="btns rv"><Link className="btn p mag" href="/catalogo" aria-label="Abrir a biblioteca"><ElasticLabel>Abrir a biblioteca</ElasticLabel></Link></div></section>
   </main>
   <ReferenceFooter home/>

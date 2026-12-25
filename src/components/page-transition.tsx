@@ -41,6 +41,7 @@ export function PageTransition({children}:{children:ReactNode}){
   if(current.current===key)return;
   const previous=new URL(current.current,location.origin),next=new URL(key,location.origin);
   current.current=key;
+  if(previous.pathname==="/admin"&&next.pathname==="/admin"){if(pending.current)reset();return;}
   if(!pending.current&&previous.pathname===next.pathname&&previous.searchParams.get("tab")===next.searchParams.get("tab"))return;
   if(!motionAllowed()){reset();return;}
   clearTimeout(timer.current);
@@ -55,6 +56,7 @@ export function PageTransition({children}:{children:ReactNode}){
    // Resource links retain their existing card-to-detail motion.
    if(link.hasAttribute("data-cinema-motion"))return;
    const url=new URL(link.href);
+   if(location.pathname==="/admin"&&url.pathname==="/admin")return;
    if(routeKey(url)===routeKey(new URL(location.href)))return;
    if(pending.current)return;
    pending.current=true;

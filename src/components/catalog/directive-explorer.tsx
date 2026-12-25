@@ -1,4 +1,5 @@
 "use client";
+import {FloatingField} from "@/components/ui/floating-field";
 import {CatalogCardFrame} from "./catalog-card-frame";
 import {ResourceSeals,ResourceSignals} from "./resource-seals";
 
@@ -15,7 +16,7 @@ export function DirectiveExplorer({items}:{items:DirectiveItem[]}){
   const [query,setQuery]=useState(""),[origin,setOrigin]=useState<"all"|"community"|DirectiveOrigin>("all"),[scope,setScope]=useState<"all"|DirectiveScope>("all");
   const filtered=useMemo(()=>{const q=query.trim().toLocaleLowerCase("pt-BR");return items.filter(item=>(origin==="all"||item.origin===origin)&&(scope==="all"||item.scope===scope)&&(!q||[item.title,item.description,item.author,...item.tags].join(" ").toLocaleLowerCase("pt-BR").includes(q)));},[items,origin,scope,query]);
   return <section className="catalog-browser" aria-label="Explorar diretrizes">
-    <div className="catalog-controls"><label className="catalog-search"><Search size={17}/><input value={query} onChange={event=>setQuery(event.target.value)} placeholder="Buscar diretrizes por nome, autor ou assunto..." aria-label="Buscar diretrizes"/>{query&&<button type="button" aria-label="Limpar busca" onClick={()=>setQuery("")}>×</button>}</label></div>
+    <div className="catalog-controls"><FloatingField label="Buscar diretrizes" shellClassName="catalog-search" leading={<Search size={17}/>} trailing={query&&<button type="button" aria-label="Limpar busca" onClick={()=>setQuery("")}>×</button>} value={query} onChange={event=>setQuery(event.target.value)} placeholder="Buscar diretrizes por nome, autor ou assunto..." aria-label="Buscar diretrizes"/></div>
     <div className="catalog-filter-bento">
      <FilterCarousel title="Origem" value={origin} onChange={v=>setOrigin(v as typeof origin)} options={[...origins.map(x=>({id:x.id,label:x.label,count:x.id==="all"?items.length:items.filter(item=>item.origin===x.id).length})),{id:"community",label:"Comunidade"}]}/>
      {origin!=="community"&&<FilterCarousel title="Tipo de diretriz" value={scope} onChange={v=>setScope(v as typeof scope)} options={scopes.map(x=>({id:x.id,label:x.id==="all"?x.label:x.label+" · até "+limit[x.id],count:x.id==="all"?items.length:items.filter(item=>item.scope===x.id).length}))}/>}

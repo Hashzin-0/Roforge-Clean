@@ -1,0 +1,21 @@
+{
+  "engines": {
+    "audio": {
+      "repo": "TheSawX0/RoforgeAud",
+      "nativeRevision": "9fe34edc0918c212cbc9ab4e977d4be5165d5871"
+    },
+    "3d": {
+      "repo": "TheSawX0/Roforge3D-Engine",
+      "nativeRevision": "d1e38afb6973bb496fd5db3abe7b1b08f32667e2"
+    }
+  },
+  "smoke": {
+    "repo": "TheSawX0/Roforge-Training-Smoke",
+    "revision": "4993c699b57687aa180622b94c3b484c3251fa92",
+    "manifestSha256": "8b165998f32c3bb43725a9365d9aba69786e778722ffee72cc027ffd73571d88",
+    "train": 96,
+    "validation": 24,
+    "test": 24,
+    "dimensions": 8
+  }
+}

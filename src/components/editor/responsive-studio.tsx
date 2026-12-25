@@ -1,4 +1,5 @@
 "use client";
+import {FloatingField} from "@/components/ui/floating-field";
 
 import { useState } from "react";
 import { UiDocumentSchema, type UiDocument, type UiNode, type UiResponsiveRule } from "@/lib/ui/schema";
@@ -107,10 +108,8 @@ export function ResponsiveStudio({ document, selected, preset, onPreset, onCommi
         {DEVICE_PRESETS.map((device) => <option key={device.id} value={device.id}>{device.label}</option>)}
       </select>
     </label>}
-    <label>Largura mínima (px)<input type="number" min="0" max="8192" step="1" value={minWidth}
-      onChange={(event) => setMinWidth(Number(event.target.value))} /></label>
-    <label>Largura máxima (px)<input type="number" min="1" max="8192" step="1" value={maxWidth}
-      onChange={(event) => setMaxWidth(Number(event.target.value))} /></label>
+    <FloatingField label="Largura mínima (px)" type="number" min="0" max="8192" step="1" value={minWidth} onChange={(event) => setMinWidth(Number(event.target.value))}/>
+    <FloatingField label="Largura máxima (px)" type="number" min="1" max="8192" step="1" value={maxWidth} onChange={(event) => setMaxWidth(Number(event.target.value))}/>
     <label>Orientação
       <select value={orientation} onChange={(event) => setOrientation(event.target.value as UiResponsiveRule["orientation"])}>
         <option value="any">Qualquer</option><option value="portrait">Retrato</option><option value="landscape">Paisagem</option>
@@ -125,12 +124,7 @@ export function ResponsiveStudio({ document, selected, preset, onPreset, onCommi
     {dimension ? <div className="roforge-responsive-dimensions">
       {(["x", "y"] as const).map((axis) => <fieldset key={axis}>
         <legend>{axis.toUpperCase()}</legend>
-        {(["scale", "offset"] as const).map((part) => <label key={part}>
-          {part === "scale" ? "Scale" : "Offset"}
-          <input aria-label={"Regra " + ruleProperty + " " + axis.toUpperCase() + " " + part}
-            type="number" step="any" value={dimension[axis][part]}
-            onChange={(event) => updateDimension(axis, part, event.target.value)} />
-        </label>)}
+        {(["scale", "offset"] as const).map((part) => <FloatingField label={part === "scale" ? "Scale" : "Offset"} key={part} aria-label={"Regra " + ruleProperty + " " + axis.toUpperCase() + " " + part} type="number" step="any" value={dimension[axis][part]} onChange={(event) => updateDimension(axis, part, event.target.value)}/>)}
       </fieldset>)}
     </div> : null}
     {ruleProperty === "AnchorPoint" && anchor ? <div className="roforge-responsive-dimensions">

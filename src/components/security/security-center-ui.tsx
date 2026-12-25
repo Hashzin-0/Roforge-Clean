@@ -1,4 +1,5 @@
 "use client";
+import {FloatingNote,FloatingField} from "@/components/ui/floating-field";
 import {useCallback,useEffect,useState,type FormEvent} from "react";
 import Link from "next/link";
 import {useAuthUser} from "@/lib/supabase/use-auth";
@@ -60,7 +61,7 @@ export function SecurityCenterPage(){
  {state?.frozen_case_id&&<option value={"case:"+state.frozen_case_id}>Congelamento / denúncia</option>}
  {penalties.filter(p=>p.status==="active").map(p=><option key={p.id} value={"penalty:"+p.id}>{p.kind} — {p.warning_number}º aviso</option>)}
  </select></label>
- <label>Justificativa e evidências<textarea required minLength={15} maxLength={4000} value={explanation} onChange={e=>setExplanation(e.target.value)} placeholder="Explique os fatos e apresente informações verificáveis." /></label>
+ <FloatingNote label="Justificativa e evidências" required minLength={15} maxLength={4000} value={explanation} onChange={e=>setExplanation(e.target.value)} placeholder="Explique os fatos e apresente informações verificáveis."/>
  <button disabled={busy||!chosen} type="submit">Enviar recurso para análise</button></form>
  {appeals.length>0&&<><h3>Meus recursos</h3><ul className="phase4-linked">{appeals.map(a=><li key={a.id}><strong>{a.status}</strong> · {new Date(a.created_at).toLocaleDateString("pt-BR")}<p>{a.explanation}</p>{a.response&&<p>Resposta: {a.response}</p>}</li>)}</ul></>}
  </section>
@@ -70,24 +71,24 @@ export function SecurityCenterPage(){
  {selectedCase&&<form className="community-form" onSubmit={e=>{e.preventDefault();void act("/api/v1/community/security/cases/"+selectedCase,"PATCH",{decision,notes:caseNotes}).then(success=>{if(success)setSelectedCase("");});}}>
  <h3>Decisão do processo {selectedCase}</h3>
  <label>Resultado<select value={decision} onChange={e=>setDecision(e.target.value)}><option value="approved">Recurso seguro — restaurar</option><option value="malicious">Malicioso confirmado — bloquear e penalizar</option><option value="dismissed">Remover do catálogo sem punir o autor</option></select></label>
- <label>Justificativa técnica<textarea required minLength={8} maxLength={3000} value={caseNotes} onChange={e=>setCaseNotes(e.target.value)}/></label>
+ <FloatingNote label="Justificativa técnica" required minLength={8} maxLength={3000} value={caseNotes} onChange={e=>setCaseNotes(e.target.value)}/>
  <button disabled={busy}>Registrar decisão</button></form>}
  <h2>Moderação de recursos</h2>
  <ul className="phase4-linked">{allAppeals.filter(a=>a.status==="pending").map(a=><li key={a.id}><strong>{a.explanation}</strong><p>{a.case_id??a.penalty_id}</p><button type="button" onClick={()=>setSelectedAppeal(a.id)}>Avaliar recurso</button></li>)}</ul>
  {selectedAppeal&&<form className="community-form" onSubmit={e=>{e.preventDefault();void act("/api/v1/community/security/appeals/"+selectedAppeal,"PATCH",{decision:appealDecision,response}).then(success=>{if(success)setSelectedAppeal("");});}}>
  <label>Decisão<select value={appealDecision} onChange={e=>setAppealDecision(e.target.value)}><option value="accepted">Aceitar recurso</option><option value="rejected">Rejeitar recurso</option></select></label>
- <label>Motivação<textarea required minLength={10} maxLength={3000} value={response} onChange={e=>setResponse(e.target.value)}/></label><button disabled={busy}>Registrar revisão</button></form>}
+ <FloatingNote label="Motivação" required minLength={10} maxLength={3000} value={response} onChange={e=>setResponse(e.target.value)}/><button disabled={busy}>Registrar revisão</button></form>}
  <h2>Investigação de denúncia abusiva</h2>
  <p>O recurso deve ter sido aprovado após análise e a fraude precisa ser comprovada. Denúncias de boa-fé nunca são sancionadas automaticamente.</p>
  <form className="community-form" onSubmit={e=>{e.preventDefault();void act("/api/v1/community/security/report-fraud/"+reportId,"PATCH",{evidence:fraudEvidence}).then(ok=>{if(ok){setReportId("");setFraudEvidence("");}});}}>
- <label>ID da denúncia<input required value={reportId} onChange={e=>setReportId(e.target.value)} placeholder="UUID da denúncia"/></label>
- <label>Evidências de fraude deliberada<textarea required minLength={30} maxLength={1600} value={fraudEvidence} onChange={e=>setFraudEvidence(e.target.value)}/></label>
+ <FloatingField label="ID da denúncia" required value={reportId} onChange={e=>setReportId(e.target.value)} placeholder="UUID da denúncia"/>
+ <FloatingNote label="Evidências de fraude deliberada" required minLength={30} maxLength={1600} value={fraudEvidence} onChange={e=>setFraudEvidence(e.target.value)}/>
  <button disabled={busy}>Aplicar sanção após confirmação</button></form>
  <h2>Solicitações LGPD</h2>
  {rights.length?<ul className="phase4-linked">{rights.map(r=><li key={r.id}><strong>{r.kind}</strong> · {r.status}<p>{r.message}</p><button type="button" onClick={()=>setRightsId(r.id)}>Responder solicitação</button></li>)}</ul>:<p>Nenhuma solicitação cadastrada.</p>}
  {rightsId&&<form className="community-form" onSubmit={e=>{e.preventDefault();void act("/api/v1/community/privacy/rights/"+rightsId,"PATCH",{status:rightsStatus,reply:rightsReply}).then(ok=>{if(ok){setRightsId("");setRightsReply("");}});}}>
  <label>Resultado<select value={rightsStatus} onChange={e=>setRightsStatus(e.target.value)}><option value="processing">Em análise</option><option value="fulfilled">Atendida</option><option value="rejected">Indeferida com justificativa</option></select></label>
- <label>Resposta ao titular<textarea required minLength={10} maxLength={3000} value={rightsReply} onChange={e=>setRightsReply(e.target.value)}/></label>
+ <FloatingNote label="Resposta ao titular" required minLength={10} maxLength={3000} value={rightsReply} onChange={e=>setRightsReply(e.target.value)}/>
  <button disabled={busy}>Registrar resposta</button></form>}
  </section>}
  </>}
