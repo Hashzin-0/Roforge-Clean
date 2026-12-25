@@ -2,6 +2,7 @@ import {NextRequest,NextResponse} from "next/server";
 import {adminClient,actorFrom,guard,jsonInput} from "@/lib/server/community-phase4-core";
 import {staffRole,roleRank} from "@/lib/server/team-roles";
 import {accountState,blocked} from "@/lib/server/security-access";
+import {readTrainingRuns} from "@/lib/server/admin-panel-data";
 import {trainingConfig} from "@/lib/server/training-config";
 const reply=(data:unknown,status=200)=>NextResponse.json(data,{status,headers:{"Cache-Control":"no-store"}});
 async function authorize(req:NextRequest){
@@ -11,13 +12,15 @@ async function authorize(req:NextRequest){
  try{
   const role=await staffRole(db,actor.id);
   if(!role||roleRank(role)<3||blocked(await accountState(db,actor.id)))return {response:reply({error:"Acesso negado"},403)};
+  return {db,actor,role};
  }catch{return {response:reply({error:"Acesso indisponível"},503)}}
- return {db,actor};
 }
 export async function GET(req:NextRequest){
  const auth=await authorize(req);if(!auth.db)return auth.response!;
- const {data,error}=await auth.db.from("training_runs").select("id,config,status,cycle,metrics,hardware,error,created_at,updated_at").order("created_at",{ascending:false}).limit(30);
- return error?reply({error:"Fila indisponível. Aplique a migration."},503):reply({runs:data});
+ try{
+  const runs=await readTrainingRuns(auth.db,auth.role);
+  return runs?reply({runs}):reply({error:"Acesso negado"},403);
+ }catch{return reply({error:"Fila indisponível. Aplique a migration."},503);}
 }
 export async function POST(req:NextRequest){
  const auth=await authorize(req);if(!auth.db||!auth.actor)return auth.response!;

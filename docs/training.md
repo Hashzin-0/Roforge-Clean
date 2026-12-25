@@ -1,37 +1,59 @@
 # Treinamento pelo painel admin
 
-O painel /admin/training cria trabalhos em Supabase (training_runs). O worker
+O painel [/admin?tab=training](/admin?tab=training) cria trabalhos em Supabase (`training_runs`). O worker
 reivindica uma concessão renovável, detecta o dispositivo e publica checkpoints
 em um repositório HF de saída separado. A fila persiste quando o navegador fecha.
 
-## Modos e métricas
+## O que realmente é treinado
 
-- **Áudio nativo** executa o refinador de textura espectral do RoforgeAud na
-  revisão fixa indicada em native_stage.py. O refinador usa 100 mil arquivos
-  de treino, 50 mil de validação e 50 mil de teste, com lote 256. A pontuação
-  é a fração de previsões dentro da tolerância do refinador. Isso não avalia
-  música completa, timbre perceptual ou todos os componentes do motor.
-- **3D nativo** executa o treinador Shap-E do Roforge3D-Engine e compara
-  malhas geradas com as malhas de referência por F-score. O treino usa um
-  exemplo por passo. Checkpoints incluem o estado do otimizador. O worker
-  publica o progresso a cada até 100 passos e avalia em grupos de até cinco
-  referências. O checkpoint inicial deve ser compatível com --initialize-from
-  do treinador original.
-- **Adaptador vetorial** requer um dataset HF com splits train, validation e
-  test disjuntos, sample_id, prediction e reference. O índice transforma o
-  RMSE relativo. O motor deve aplicar o adaptador no mesmo espaço de vetores.
+O botão **Adicionar à fila** registra o trabalho; ele não treina no navegador ou
+na função da Vercel. O worker precisa receber a tarefa, localizar os dados da
+revisão fixada e executar um treinador compatível. O catálogo e as PRs dos
+motores não são um corpus pronto e não entram automaticamente na fila.
 
-O prompt acompanha a avaliação. A referência de geometria é a malha original;
-no áudio, a referência é a representação espectral preparada. Uma pontuação
-alta não comprova fidelidade perceptiva nem generalização. Reserve um conjunto
-externo inédito para uma avaliação final.
+- **Áudio nativo** chama o [refinador de textura espectral do RoforgeAud fixado no worker](https://huggingface.co/TheSawX0/RoforgeAud/blob/9fe34edc0918c212cbc9ab4e977d4be5165d5871/scripts/audio/refine-prompt-texture.py#L84).
+  O refinador atualiza pesos e vieses sobre 100 mil exemplos de treino, usa
+  50 mil para selecionar o melhor checkpoint e avalia 50 mil no final; lote 256.
+  A métrica é a proporção dentro da tolerância de `1e-4` nas 64 bandas da
+  textura. Isso **não** treina o Transformer musical, o sintetizador de piano,
+  o violão, o codec ou a geração completa. O próprio relatório fixado informa
+  que uma rodada anterior já mediu o conjunto combinado de validação e teste:
+  essa pontuação não deve ser tratada como teste externo inédito.
+- **3D nativo** chama o [treinador fixado do estudante Shap-E](https://huggingface.co/TheSawX0/Roforge3D-Engine/blob/d1e38afb6973bb496fd5db3abe7b1b08f32667e2/workers/shape/train.py#L119).
+  Ele executa passos AdamW de verdade, com um exemplo por passo; a avaliação
+  renderiza a malha do checkpoint e mede F-score contra a referência. O worker
+  registra o progresso em trechos de até 100 passos e avalia até cinco
+  referências por trecho. O checkpoint inicial deve ser compatível com
+  `--initialize-from`. Isso **não** treina automaticamente o núcleo geométrico
+  em expansão na PR.
+- **Adaptador vetorial** treina apenas a correção de vetores, não os pesos
+  do gerador. Exige splits `train`, `validation` e `test` disjuntos e
+  campos `sample_id`, `prediction` e `reference`. O índice transforma o
+  RMSE relativo e só tem efeito se o gerador carregar o adaptador no mesmo
+  espaço de vetores.
+
+Nenhum desses caminhos é um treinador completo dos dois motores atuais. O
+worker do Actions usa a lista de arquivos e os SHAs explícitos de
+[`native_stage.py`](../workers/training/native_stage.py#L11), não o último
+commit das PRs. Para conectar um novo núcleo, é preciso um executor para seu
+treinador, um formato versionado de amostras e checkpoints, uma validação
+independente e um contrato para retomar sem perder estado do otimizador.
+Também falta ao painel um preparador que converta fontes autorizadas nesse
+formato antes de enfileirar. Uma porcentagem alta nas métricas atuais não
+comprova fidelidade perceptiva ou generalização.
 
 ## Dados nativos no Hugging Face
 
-Crie um **dataset** HF com roforge-training.json na raiz. O painel recebe
-o ID autor/dataset. Na primeira execução o worker fixa o SHA do dataset e usa
-essa revisão nas retomadas. Cada arquivo declarado precisa ter tamanho em
-bytes e SHA-256 reais. O formato abaixo é ilustrativo.
+No **GitHub Actions**, crie um dataset HF com `roforge-training.json` na raiz.
+O painel recebe o ID `autor/dataset`. O manifesto descreve as entradas e seus
+alvos de referência, sem os quais não há perda supervisionada para calcular,
+uma validação para escolher checkpoint ou um teste para medir a saída. HF é o
+meio de distribuir esses dados ao runner sem depender do navegador; não é
+uma exigência matemática do treino. O worker fixa a revisão do dataset na
+primeira execução, confere tamanho e SHA-256 dos arquivos e reutiliza a mesma
+revisão nas retomadas. Um **worker próprio** usa seu registro local, descrito
+abaixo, em vez de baixar o manifesto raiz no Actions. Use somente dados
+autorizados e mantenha um teste externo realmente independente.
 
 ```json
 {

@@ -7,6 +7,8 @@ import {adminClient,actorFrom,answer,denied,jsonInput,guard} from "@/lib/server/
 import {canActOnAccount,canManageRole,roleRank,staffRole,type StaffRole} from "@/lib/server/team-roles";
 import {derivePenaltyState} from "@/lib/team/role-rules";
 import type {SupabaseClient} from "@supabase/supabase-js";
+import {adminTab} from "@/lib/admin/navigation";
+import {readAdminArea} from "@/lib/server/admin-panel-data";
 import {accountState,blocked} from "@/lib/server/security-access";
 
 const uuid=z.string().uuid();
@@ -17,13 +19,6 @@ const audit=async(db:SupabaseClient,actor:string,action:string,target?:string,de
  if(error)throw error;
 };
 const forbidden=()=>denied("NOT_FOUND",404);
-const allowedArea=(role:StaffRole,area:string)=>{
- if(["overview","members","users","announcements","openings","applications","logs"].includes(area))return roleRank(role)>=3||area==="overview";
- if(["submissions","reviews","versions","evidence"].includes(area))return roleRank(role)>=1;
- if(["cases","appeals","reports","bans","quarantine"].includes(area))return roleRank(role)>=2;
- if(area==="privacy")return roleRank(role)>=3;
- return false;
-};
 export async function handleTeamAdmin(req:NextRequest){
  const limit=guard(req);if(limit)return limit;
  const db=adminClient();if(!db)return denied("SERVICE_UNAVAILABLE",503);
@@ -35,20 +30,8 @@ export async function handleTeamAdmin(req:NextRequest){
  try{
   if(req.method==="GET"){
    const area=req.nextUrl.searchParams.get("area")||"overview";
-   if(!allowedArea(role,area))return forbidden();
-   if(area==="overview"){
-    const specs=[["publications","community_submissions"],["reviews","community_reviews"],["reports","community_reports"],["cases","security_cases"],["applications","team_recruitment_applications"],["members","team_members"]] as const;
-    const counts=await Promise.all(specs.map(async([name,table])=>{
-     const {count,error}=await db.from(table).select("id",{head:true,count:"exact"});
-     if(error&&name==="members"){
-      const r=await db.from("team_members").select("user_id",{head:true,count:"exact"});
-      return [name,r.count??0];
-     }
-     return [name,count??0];
-    }));
-    return answer({role,counts:Object.fromEntries(counts)});
-   }
    if(area==="quarantine"){
+    if(roleRank(role)<2)return forbidden();
     const id=uuid.safeParse(req.nextUrl.searchParams.get("id"));
     const type=req.nextUrl.searchParams.get("type");
     const path=req.nextUrl.searchParams.get("path")??"";
@@ -67,34 +50,12 @@ export async function handleTeamAdmin(req:NextRequest){
     const {data,error}=await db.storage.from("roforge-community-private").createSignedUrl(stage==="before"?review.before_path:review.after_path,60);
     return error||!data?denied("EVIDENCE_UNAVAILABLE",503):answer({url:data.signedUrl,expires_in:60});
    }
-   const source:Record<string,{table:string;fields:string;order:string}>={
-    members:{table:"team_members",fields:"user_id,role,assigned_by,created_at",order:"created_at"},
-    users:{table:"profiles",fields:"id,username,display_name,created_at",order:"created_at"},
-    announcements:{table:"team_announcements",fields:"id,title,body,href,active,priority,created_at",order:"created_at"},
-    openings:{table:"team_recruitment_openings",fields:"role,is_open,description,updated_at",order:"updated_at"},
-    applications:{table:"team_recruitment_applications",fields:"id,user_id,role,motivation,status,created_at,reviewed_at",order:"created_at"},
-    logs:{table:"team_audit_logs",fields:"id,actor_id,action,target_id,detail,created_at",order:"created_at"},
-    submissions:{table:"community_submissions",fields:"id,owner_id,title,kind,status,audit_status,audit_summary,roforge_verified,file_manifest,created_at",order:"created_at"},
-    reviews:{table:"community_reviews",fields:"id,user_id,submission_id,commentary,status,gemini_triage,created_at",order:"created_at"},
-    versions:{table:"community_versions",fields:"id,submission_id,owner_id,version,status,audit_status,audit_summary,file_manifest,created_at",order:"created_at"},
-    cases:{table:"security_cases",fields:"id,accused_id,submission_id,version_id,status,reason,resolution_notes,publication_hold,lock_account,created_at",order:"created_at"},
-    appeals:{table:"security_appeals",fields:"id,author_id,case_id,penalty_id,explanation,status,response,created_at",order:"created_at"},
-    reports:{table:"community_reports",fields:"id,submission_id,user_id,reason,created_at",order:"created_at"},
-    bans:{table:"security_penalties",fields:"id,user_id,kind,status,reason,ends_at,created_at",order:"created_at"},
-    privacy:{table:"privacy_rights_requests",fields:"id,user_id,kind,message,status,reply,created_at",order:"created_at"}
-   };
-   const item=source[area];if(!item)return forbidden();
-   const query=db.from(item.table).select(item.fields).order(item.order,{ascending:false}).limit(100);
-   const {data,error}=await query;
-   if(error)return denied("ADMIN_DATA_UNAVAILABLE",503);
-   const rows=(data??[]) as unknown as Record<string,unknown>[];
-   if(["applications","members","bans"].includes(area)&&rows.length){
-    const ids=[...new Set(rows.map(x=>String(x.user_id??"")).filter(Boolean))];
-    const {data:profiles}=await db.from("profiles").select("id,display_name,username").in("id",ids).limit(100);
-    const byId=new Map((profiles??[]).map(p=>[p.id,{display_name:p.display_name,username:p.username}]));
-    return answer({role,results:rows.map(x=>({...x,...(byId.get(String(x.user_id))??{})}))});
-   }
-   return answer({role,results:rows});
+   const tab=adminTab(area);
+   if(!tab||tab==="training")return forbidden();
+   try{
+    const data=await readAdminArea(db,role,tab);
+    return data?answer({role,...data}):forbidden();
+   }catch{return denied("ADMIN_DATA_UNAVAILABLE",503);}
   }
   if(req.method!=="POST")return forbidden();
   const input=await jsonInput(req);if("error" in input)return input.error!;
