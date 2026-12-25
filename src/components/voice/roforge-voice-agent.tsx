@@ -736,7 +736,8 @@ export function RoforgeVoiceAgent() {
                 denyTools(response);
                 if(liveInteractionDone(content)){
                   const ask=discarding==="ask";discarding=false;
-                  if(ask){askAfterDiscard();return;}
+                  if(ask)askAfterDiscard();
+                  if(!fragment?.text)return;
                 }else if(!(discarding==="ambient"&&fragment?.finished))return;
                 else discarding=false;
               }
@@ -760,6 +761,12 @@ export function RoforgeVoiceAgent() {
               }
               if(fragment&&!acceptedOngoingInput)intentText=mergeIntentTranscript(intentText,fragment.text??"");
               if(intentDecision===null){
+                if(liveInteractionDone(content)&&!intentText.trim()){
+                  // A completed silent or locally handled turn is not input
+                  // to the next addressed request.
+                  buffered.forEach(denyTools);denyTools(response);buffered=[];
+                  return;
+                }
                 buffered.push(response);
                 if(buffered.length>128){buffered.forEach(denyTools);buffered=[];intentText="";return;}
                 if(!(fragment?.finished||liveInteractionDone(content))||!intentText.trim())return;
