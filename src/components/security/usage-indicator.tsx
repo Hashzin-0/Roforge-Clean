@@ -1,7 +1,7 @@
 "use client";
 import {useEffect,useState} from "react";
 import {compactCount} from "@/components/catalog/compact-count";
-import {Download,Users} from "lucide-react";
+import {CatalogSignalIcon} from "@/components/catalog/catalog-signal-icon";
 import {useAuthUser} from "@/lib/supabase/use-auth";
 import {communityRequest,errorText} from "@/components/community/phase4-client";
 import {usageEndpoint} from "@/lib/community/usage-key";
@@ -52,7 +52,7 @@ export function UsageIndicator({resourceKey,activeOnly=false,compact=false}:{res
  const amount=isDownload?(current==="active"?stats?.downloads?.today:stats?.downloads?.total):current==="active"?stats?.active:stats?.total;
  const label=isDownload?(current==="active"?"Downloads hoje":"Downloads totais"):(current==="active"?"Utilizando agora":"Usaram historicamente");
  return <span className={"community-usage-indicator "+(current==="active"?"is-active":"is-total")} title={amount===undefined?label+" · contagem indisponível":label} aria-label={label+": "+(amount??"contagem indisponível")}>
-  {isDownload?<Download size={14} aria-hidden="true"/>:<Users size={14} aria-hidden="true"/>}<span key={current} className="usage-switch">{amount===undefined?"—":compact?compactCount(amount):amount.toLocaleString("pt-BR")}</span>
+  <CatalogSignalIcon signal={isDownload?"downloads":"usage"}/><span key={current} className="usage-switch">{amount===undefined?"—":compact?compactCount(amount):amount.toLocaleString("pt-BR")}</span>
  </span>;
 }
 export function UsageActivityControl({resourceKey}:{resourceKey:string}){

@@ -227,3 +227,36 @@ a.rf-showcase-owner:hover .rf-showcase-author-name{text-decoration:underline}
 .rf-catalog-reference .rf-catalog-filter-bar .rf-catalog-options{flex:none;flex-wrap:nowrap;padding:0}
 .rf-catalog-filter-bar .rf-catalog-options button,.rf-catalog-filter-bar .rf-catalog-options select{font-size:13px;padding:7px 11px}
 :is(.rf-catalog-reference,.profile-publication-carousels) .rf-showcase-seals .rf-seal.external{color:#9ed3e4;background:#21333a;border-color:#54717a}
+
+/* Etched strokes and sparks slide over a fixed glyph without moving the rail. */
+.rf-signal-glyph{position:relative;display:inline-flex;flex:none;isolation:isolate;line-height:0}
+.rf-signal-glyph .rf-signal-energy{position:absolute;inset:0;overflow:visible;pointer-events:none;stroke:#fff0c4;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;opacity:0}
+.rf-signal-glyph .rf-signal-trail{stroke-dasharray:1;stroke-dashoffset:1}
+.rf-signal-glyph .rf-signal-sparks{stroke:#ffc071;opacity:0}
+.rf-signal-glyph[data-glyph="comments"] .rf-signal-energy{stroke:#c7efff}
+.rf-signal-glyph[data-glyph="usage"] .rf-signal-energy{stroke:#b2f2df}
+.rf-signal-glyph[data-glyph="up"] .rf-signal-energy{stroke:#ddfca1}
+.rf-signal-glyph[data-glyph="down"] .rf-signal-energy{stroke:#ffb7a9}
+.rf-signal-glyph[data-glyph="hype"] .rf-signal-energy{stroke:#ffd885}
+.rf-signal-glyph[data-glyph="favorite"] .rf-signal-energy{stroke:#fff0a7}
+:is(.rf-signal,.rf-showcase-favorite,.community-usage-indicator):is(:focus-visible,:active) .rf-signal-energy{
+ opacity:1;filter:drop-shadow(0 0 4px currentColor)
+}
+:is(.rf-signal,.rf-showcase-favorite,.community-usage-indicator):is(:focus-visible,:active) .rf-signal-trail{
+ animation:rf-signal-etch .64s cubic-bezier(.16,1,.3,1) both
+}
+:is(.rf-signal,.rf-showcase-favorite,.community-usage-indicator):is(:focus-visible,:active) .rf-signal-sparks{
+ animation:rf-signal-spark .56s .14s ease-out both
+}
+@media(hover:hover){
+ :is(.rf-signal,.rf-showcase-favorite,.community-usage-indicator):hover .rf-signal-energy{opacity:1;filter:drop-shadow(0 0 4px currentColor)}
+ :is(.rf-signal,.rf-showcase-favorite,.community-usage-indicator):hover .rf-signal-trail{animation:rf-signal-etch .64s cubic-bezier(.16,1,.3,1) both}
+ :is(.rf-signal,.rf-showcase-favorite,.community-usage-indicator):hover .rf-signal-sparks{animation:rf-signal-spark .56s .14s ease-out both}
+ :is(.rf-signal,.rf-showcase-favorite,.community-usage-indicator):hover .rf-signal-original{animation:rf-signal-arc .64s ease-out both}
+}
+@keyframes rf-signal-etch{0%{stroke-dashoffset:1;opacity:0;filter:brightness(2)}18%{opacity:1}62%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
+@keyframes rf-signal-spark{0%{opacity:0;stroke-width:0}22%{opacity:1;stroke-width:2.6}48%{opacity:.8;stroke-width:1.3}100%{opacity:0;stroke-width:.2}}
+@keyframes rf-signal-arc{0%,100%{opacity:1;filter:none}16%{opacity:.4}43%{opacity:.95;filter:brightness(1.6)}}
+@media(prefers-reduced-motion:reduce){.rf-signal-glyph .rf-signal-energy,.rf-signal-glyph .rf-signal-original,.rf-signal-energy path{animation:none!important}.rf-signal-glyph .rf-signal-energy{display:none}}
+[data-motion="off"] :is(.rf-signal-original,.rf-signal-energy,.rf-signal-energy path){animation:none!important}
+[data-motion="off"] .rf-signal-energy{display:none}
