@@ -53,7 +53,7 @@ export function ReferenceResourceRow({href,index,title,description,children}:{hr
   s.timer=window.setTimeout(()=>{if(!s.nav)set(0);},1100);
  }
  const content=<>
-  <small className="resource-index">0{index+1}</small>
+  <small className="resource-index"><span className="resource-index-base">0{index+1}</span><span className="resource-index-brush" aria-hidden="true">0{index+1}</span></small>
   <div className="resource-copy">
    <h3 className="resource-title"><span className="resource-title-base">{title}</span><span className="resource-title-brush" aria-hidden="true">{title}</span></h3>
    <p><ElasticLabel heading row active={engaged}>{description}</ElasticLabel></p>

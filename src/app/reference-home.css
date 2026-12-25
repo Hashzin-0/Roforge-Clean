@@ -536,3 +536,66 @@ html[data-motion="off"] .rf-home-reference :is(.resource-title-base,.resource-ti
 }
 @media(prefers-reduced-motion:reduce){.rf-home-reference .metric-ion,.rf-home-reference .metric-smoke{display:none}}
 html[data-motion="off"] .rf-home-reference .metric-ion,.rf-home-reference .metric-smoke{display:none}
+
+/* Brush lettering is shown only in the resource row's existing hover state. */
+@font-face {
+  font-family:"Roforge Brush Titles";
+  src:url("/fonts/roforge-brush/titles.ttf") format("truetype");
+  font-style:normal;
+  font-weight:400;
+  font-display:swap;
+}
+@font-face {
+  font-family:"Roforge Brush Numbers";
+  src:url("/fonts/roforge-brush/numbers.ttf") format("truetype");
+  font-style:normal;
+  font-weight:400;
+  font-display:swap;
+}
+.rf-home-reference .resource-title-brush {
+  font-family:"Roforge Brush Titles",serif;
+  font-weight:400;
+  font-synthesis:none;
+}
+.rf-home-reference .resource-index {
+  position:relative;
+}
+.rf-home-reference .resource-index-base,
+.rf-home-reference .resource-index-brush {
+  display:inline-block;
+  transition:opacity .3s ease,transform .48s cubic-bezier(.23,1,.32,1),filter .38s ease;
+}
+.rf-home-reference .resource-index-brush {
+  position:absolute;
+  inset:0 auto auto 0;
+  font-family:"Roforge Brush Numbers",serif;
+  font-weight:400;
+  font-synthesis:none;
+  opacity:0;
+  transform:translateY(.32em) rotate(4deg) scale(.88,1.16);
+  filter:blur(4px);
+}
+.rf-home-reference .resource-row:is(.engaged,:hover,:focus-visible) .resource-index-base {
+  opacity:0;
+  transform:translateY(-.23em) scale(1.14,.64);
+  filter:blur(3px);
+}
+.rf-home-reference .resource-row:is(.engaged,:hover,:focus-visible) .resource-index-brush {
+  opacity:1;
+  transform:none;
+  filter:none;
+}
+@media(prefers-reduced-motion:reduce) {
+  .rf-home-reference .resource-index-base,
+  .rf-home-reference .resource-index-brush {transform:none!important;filter:none!important;transition:none!important}
+}
+html[data-motion="off"] .rf-home-reference :is(.resource-index-base,.resource-index-brush) {
+  transform:none!important;filter:none!important;transition:none!important;
+}
+
+/* The resting title retains the previous hover typeface. */
+.rf-home-reference .resource-title-base {
+  font-family:"Yuji Boku Roforge",serif;
+  font-weight:400;
+  font-synthesis:none;
+}
