@@ -8,6 +8,7 @@ import torch
 from datasets import load_dataset
 from huggingface_hub import hf_hub_download
 from safetensors.torch import load_file, save_file
+from smoke_data import SMOKE, SmokeData
 
 
 def train_features(job, api, device, update, stopped, tensors, batch_limit, similarity):
@@ -18,22 +19,30 @@ def train_features(job, api, device, update, stopped, tensors, batch_limit, simi
     revision = metrics.get("datasetRevision") or api.dataset_info(cfg["dataset"]).sha
     if not revision:
         raise ValueError("Revisão do dataset indisponível")
-    dataset = load_dataset(cfg["dataset"], revision=revision, token=token, trust_remote_code=False)
-    if not {"train", "validation", "test"}.issubset(dataset):
-        raise ValueError("Dataset precisa dos splits train, validation e test")
-    train, valid, test = (dataset[k] for k in ("train", "validation", "test"))
-    if not all(len(s) for s in (train, valid, test)) or cfg["samples"] > len(train):
+    smoke = SmokeData(cfg["dataset"], revision, token, hf_hub_download) if cfg["dataset"] == SMOKE["repo"] else None
+    test = None
+    if smoke:
+        train, valid = smoke.split("train"), smoke.split("validation")
+        test_count = SMOKE["test"]
+        metrics["datasetPurpose"] = "vector-infrastructure-smoke"
+    else:
+        dataset = load_dataset(cfg["dataset"], revision=revision, token=token, trust_remote_code=False)
+        if not {"train", "validation", "test"}.issubset(dataset):
+            raise ValueError("Dataset precisa dos splits train, validation e test")
+        train, valid, test = (dataset[k] for k in ("train", "validation", "test"))
+        test_count = len(test)
+        seen = set()
+        for split in (train, valid, test):
+            if not {"sample_id", "prediction", "reference"}.issubset(split.column_names):
+                raise ValueError("Colunas necessárias ausentes")
+            ids = list(map(str, split["sample_id"]))
+            if len(set(ids)) != len(ids) or seen.intersection(ids):
+                raise ValueError("IDs duplicados ou compartilhados entre splits")
+            seen.update(ids)
+    if not all((len(train), len(valid), test_count)) or cfg["samples"] > len(train):
         raise ValueError("Splits vazios ou treino menor que o solicitado")
-    if cfg["testSamples"] > len(test):
+    if cfg["testSamples"] > test_count:
         raise ValueError("Dataset tem menos referências de teste que o solicitado")
-    seen = set()
-    for split in (train, valid, test):
-        if not {"sample_id", "prediction", "reference"}.issubset(split.column_names):
-            raise ValueError("Colunas necessárias ausentes")
-        ids = list(map(str, split["sample_id"]))
-        if len(set(ids)) != len(ids) or seen.intersection(ids):
-            raise ValueError("IDs duplicados ou compartilhados entre splits")
-        seen.update(ids)
     x0, _ = tensors([train[0]], device)
     dim = x0.shape[1]
     model = torch.nn.Linear(dim, dim, bias=True).to(device)
@@ -100,6 +109,8 @@ def train_features(job, api, device, update, stopped, tensors, batch_limit, simi
                 torch.nn.utils.clip_grad_norm_(model.parameters(), 1.0)
                 optimizer.step()
             else:
+                if phase == "test" and test is None:
+                    test = smoke.split("test")
                 split = valid if phase == "validation" else test
                 with torch.no_grad():
                     x, y = tensors([split[i] for i in range(offset, end)], device)

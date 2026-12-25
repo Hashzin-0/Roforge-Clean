@@ -1,6 +1,8 @@
 """CPU tensor training and checkpoint/resume tests with local storage boundaries."""
 import os
 import shutil
+import subprocess
+from copy import deepcopy
 import tempfile
 import time
 import unittest
@@ -96,6 +98,48 @@ class ResumeTest(unittest.TestCase):
             self.assertEqual(updates[-1]["status"], "completed")
             self.assertEqual(updates[-1]["metrics"]["testSimilarity"], 100)
             self.assertTrue((Path(tmp) / updates[-1]["metrics"]["checkpoint"]).is_file())
+
+
+    def test_analytic_dataset_fetches_test_only_after_real_cpu_validation(self):
+        for goal, expected in ((95, "completed"), (100, "failed")):
+            with self.subTest(goal=goal), tempfile.TemporaryDirectory() as folder:
+                root = Path(folder)
+                fixture = root / "fixture"
+                generator = Path(__file__).resolve().parents[2] / "scripts/training/make-smoke-dataset.mjs"
+                subprocess.run(["node", str(generator), str(fixture)], check=True)
+                source = feature_training.SMOKE
+                job = {"id": "analytic", "lease_id": "lease", "cycle": 0,
+                       "metrics": {"datasetRevision": source["revision"]},
+                       "config": {"dataset": source["repo"], "output": "a/out", "samples": 96,
+                                  "testSamples": 24, "batch": 16, "cycles": 1, "learningRate": .01, "target": goal}}
+                downloads, updates = [], []
+
+                def update(values):
+                    updates.append(deepcopy(values))
+                    return True
+
+                def download(repo, path, **kwargs):
+                    self.assertEqual(repo, source["repo"])
+                    self.assertEqual(kwargs["revision"], source["revision"])
+                    if path == "data/test.jsonl":
+                        self.assertGreaterEqual(updates[-1]["metrics"]["similarity"], goal)
+                        self.assertEqual(updates[-1]["metrics"]["progress"]["phase"], "test")
+                    downloads.append(path)
+                    return fixture / path
+
+                with patch.dict(os.environ, {"HF_TOKEN": "test", "TRAINING_DEADLINE_UNIX": "0",
+                                             "TRAINING_SLICE_SECONDS": "0"}), \
+                     patch.object(feature_training, "hf_hub_download", side_effect=download):
+                    feature_training.train_features(job, Storage(root), torch.device("cpu"), update,
+                                                    lambda: False, tensors, lambda n, *_: n, similarity)
+                self.assertEqual(updates[-1]["status"], expected)
+                self.assertEqual(downloads[:3], ["roforge-training.json", "data/train.jsonl", "data/validation.jsonl"])
+                self.assertEqual(downloads[3:], ["data/test.jsonl"] if expected == "completed" else [])
+                if expected == "completed":
+                    saved = root / updates[-1]["metrics"]["checkpoint"]
+                    weights = feature_training.load_file(saved)
+                    self.assertGreater(torch.count_nonzero(weights["weight"]).item(), 0)
+                    self.assertGreaterEqual(updates[-1]["metrics"]["testSimilarity"], goal)
 
 
 if __name__ == "__main__":
