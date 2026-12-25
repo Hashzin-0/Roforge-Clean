@@ -97,7 +97,16 @@ export function AuthorProfile({username,manage=false}:{username:string;manage?:b
     <div className="profile-art" aria-hidden="true">{payload.profile.banner_url&&<Image unoptimized width={1200} height={360} alt="" src={payload.profile.banner_url}/>}</div>
     {payload.profile.id&&!payload.profile.can_manage&&<div className="profile-follow-seal"><CommunityFollow authorId={payload.profile.id}/></div>}
     <div className="profile-identity">
-     <div className="profile-avatar">{payload.profile.avatar_url?<Image unoptimized width={100} height={100} alt="" src={payload.profile.avatar_url}/>:<UserRound size={36} aria-hidden="true"/>}</div>
+     <div className="profile-portrait" aria-hidden="true">
+      <div className="profile-portrait-main">
+       {payload.profile.avatar_url?<Image unoptimized width={200} height={200} alt="" src={payload.profile.avatar_url}/>:<UserRound size={36}/>}
+      </div>
+      <svg className="profile-portrait-frame" viewBox="0 0 200 200" fill="none" focusable="false">
+       <path d="M1 1H199V129H129V199H1Z M4 4H196V126H126V196H4Z" stroke="#cbd5e1" vectorEffect="non-scaling-stroke"/>
+       <path d="M9 9H191V121H121V191H9Z" stroke="#94a3b8" strokeDasharray="3 3" vectorEffect="non-scaling-stroke"/>
+      </svg>
+      <span className="profile-portrait-inset"/>
+     </div>
      <div className="profile-name"><span className="profile-kicker">{payload.profile.institutional?<><BadgeCheck size={14}/> Perfil institucional</>:"Comunidade Roforge"}</span>
       <h1>{title}</h1><p>@{payload.profile.username}</p></div>
     </div>

@@ -19,3 +19,51 @@
 .profile-page-shell .profile-publication-carousels {
   overflow: auto;
 }
+
+/* Two pieces of the portrait, scaled together from the 200px / 60px design. */
+.profile-page-shell .profile-portrait {
+  position: relative;
+  flex: none;
+  inline-size: clamp(104px, 24vw, 200px);
+  aspect-ratio: 1;
+  filter: drop-shadow(0 8px 8px rgb(0 0 0 / 40%));
+}
+.profile-page-shell .profile-portrait-main {
+  --portrait-cut: polygon(0 0, 100% 0, 100% 65%, 65% 65%, 65% 100%, 0 100%);
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  background: #2a313a;
+  color: #cbd5e1;
+  clip-path: var(--portrait-cut);
+}
+.profile-page-shell .profile-portrait-main img {
+  inline-size: 100%;
+  block-size: 100%;
+  object-fit: cover;
+}
+.profile-page-shell .profile-portrait-frame {
+  position: absolute;
+  inset: 0;
+  inline-size: 100%;
+  block-size: 100%;
+  pointer-events: none;
+}
+.profile-page-shell .profile-portrait-inset {
+  box-sizing: border-box;
+  position: absolute;
+  inset-inline-end: 0;
+  inset-block-end: 0;
+  inline-size: 30%;
+  aspect-ratio: 1;
+  background: #2a313a;
+  border: 2px dashed #cbd5e1;
+  border-radius: 33.333% 20% 233.333% 0;
+  corner-shape: bevel round round square;
+}
+@supports (border-shape: shape(from 0% 0%, line to 100% 0%, line to 100% 100%, close)) {
+  .profile-page-shell .profile-portrait-main {
+    border-shape: shape(from 0% 0%, line to 100% 0%, line to 100% 65%, line to 65% 65%, line to 65% 100%, line to 0% 100%, close);
+  }
+}
