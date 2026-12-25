@@ -41,12 +41,6 @@
 .rf-home-reference #cur b{position:absolute;inset:0;display:grid;place-items:center;font-size:clamp(3rem,12vw,10rem);font-weight:900;letter-spacing:-.04em;color:#0c0a09;text-transform:uppercase;opacity:0;transition:opacity .3s .25s}
 .rf-home-reference #cur.in b{opacity:1}
 .rf-home-reference #cur.out b{opacity:0;transition-delay:0s}
-.rf-home-reference nav{position:fixed;inset:env(safe-area-inset-top,0px) 0 auto;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:20px clamp(20px,5vw,72px);mix-blend-mode:difference;color:#fff}
-.rf-home-reference nav b{letter-spacing:.2em;font-size:.85rem}
-.rf-home-reference nav div{display:flex;gap:28px;font-size:.9rem}
-.rf-home-reference nav a{position:relative}
-.rf-home-reference nav a::after{content:"";position:absolute;left:0;right:0;bottom:-4px;height:1px;background:currentColor;transform:scaleX(0);transform-origin:right;transition:transform .5s var(--rfref-ease)}
-.rf-home-reference nav a:hover::after,.rf-home-reference nav a.on::after{transform:scaleX(1);transform-origin:left}
 .rf-home-reference .hero{position:relative;min-height:100svh;display:grid;align-content:end;padding:clamp(20px,5vw,72px);isolation:isolate;overflow:clip}
 .rf-home-reference #gl{position:absolute;inset:0;width:100%;height:100%;z-index:-2;touch-action:pan-y;background:radial-gradient(90% 60% at 70% 30%,#c93c0a,#0c0a09 70%)}
 .rf-home-reference .hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(to top,#0c0a09ee 0,#0c0a0900 55%);pointer-events:none}
@@ -127,8 +121,6 @@
 .rf-home-reference #lib .row{grid-template-columns:1fr auto;transition:padding .5s var(--rfref-ease),color .3s,opacity .4s}
 .rf-home-reference .sob p{max-width:54ch;color:var(--rfref-mute);font-size:1.2rem;margin-top:32px}
 @media (max-width:520px){
-.rf-home-reference nav div{gap:14px;font-size:.8rem}
-.rf-home-reference nav div a:last-child{display:none}
 .rf-home-reference .bar .sp{display:none}
 .rf-home-reference .bar{gap:10px}
 }
@@ -450,12 +442,7 @@
 .morph-arrow-shadow{fill:#a4d84d;opacity:var(--morph)}
 .morph-arrow-detail{opacity:0}
 
-/* The reference navigation uses the application's authenticated account control. */
-:is(.rf-home-reference,.rf-catalog-reference) nav .roforge-account{display:block;mix-blend-mode:normal;position:relative}
-:is(.rf-home-reference,.rf-catalog-reference) nav .roforge-profile-popover{display:flex;flex-direction:column;gap:2px}
-:is(.rf-home-reference,.rf-catalog-reference) nav .roforge-profile-popover a{display:flex}
 @media(max-width:650px){.rf-home-reference .hero-actions{display:flex;flex-wrap:nowrap;gap:6px;width:100%}.rf-home-reference .hero-actions .btn{flex:1 1 0;min-width:0;text-align:center;white-space:nowrap;padding:14px clamp(5px,2vw,14px);font-size:clamp(.72rem,3.3vw,1rem)}}
-.rf-home-reference nav .roforge-profile-popover a:last-child{display:flex}
 
 @font-face {
   font-family: "Yuji Boku Roforge";
@@ -507,40 +494,39 @@ html[data-motion="off"] .rf-home-reference :is(.resource-title-base,.resource-ti
 /* Each bolt owns its travel; the receiving word moves on the SVG impact. */
 .anime-lightning .bolt-reveal{animation:bolt-travel var(--bolt-travel) linear forwards}
 .metric-bolt{animation:bolt-fade 205ms var(--bolt-travel) linear forwards}
-.rf-home-reference .number-metric .metric-letter{display:inline-block;color:inherit;white-space:pre;transform-origin:50% 78%}
-.rf-home-reference .metric-label[data-sweep] .metric-letter{
- animation:metric-letter-spring .64s cubic-bezier(.2,.7,.3,1) calc(var(--letter-step,0)*var(--metric-sweep-step)) both;
-}
-@keyframes metric-letter-spring{
- 0%,100%{transform:none;filter:none;font-weight:inherit}
- 19%{transform:translateY(-.23em) scale(.74,1.68) skewX(-12deg);filter:brightness(1.8) drop-shadow(0 0 7px #ff964f);font-weight:900}
- 41%{transform:translateY(.1em) scale(1.2,.7) skewX(8deg);filter:brightness(1.2)}
- 64%{transform:translateY(-.065em) scale(.93,1.17) skewX(-3deg)}
- 82%{transform:scale(1.035,.94)}
+@property --metric-lift{syntax:"<number>";inherits:false;initial-value:0}
+@property --metric-sx{syntax:"<number>";inherits:false;initial-value:0}
+@property --metric-sy{syntax:"<number>";inherits:false;initial-value:0}
+@property --metric-skew{syntax:"<number>";inherits:false;initial-value:0}
+.rf-home-reference .number-metric .metric-letter{
+ display:inline-block;color:inherit;white-space:pre;transform-origin:50% 78%;
+ translate:0 calc(clamp(-.95,var(--metric-lift),.42)*1em);
+ scale:clamp(.45,calc(1 + var(--metric-sx)),2.25) clamp(.35,calc(1 + var(--metric-sy)),3.2);
+ transform:skewX(calc(clamp(-38,var(--metric-skew),31)*1deg));
 }
 .rf-home-reference .number-metric strong{font-variant-numeric:tabular-nums}
 @media(max-width:440px){
  .rf-home-reference .number-metric strong{font-size:clamp(1.7rem,8.8vw,2.5rem)}
 }
 @media(prefers-reduced-motion:reduce){
- .rf-home-reference .metric-label[data-sweep] .metric-letter,.anime-lightning .bolt-reveal,.metric-bolt{animation:none}
+ .anime-lightning .bolt-reveal,.metric-bolt{animation:none}
 }
-[data-motion="off"] .rf-home-reference .metric-label[data-sweep] .metric-letter{animation:none}
 [data-motion="off"] .anime-lightning{display:none}
 
 /* Digits share the label wave's timing and direction, not its spring/stretch. */
 .rf-home-reference .number-metric{--metric-sweep-step:43ms}
 .rf-home-reference .number-metric .metric-figures{display:inline-flex;color:inherit;white-space:nowrap}
 .rf-home-reference .number-metric .metric-digit{display:inline-block;position:relative;color:inherit}
-.rf-home-reference .metric-figures[data-sweep] .metric-digit::after{
- content:attr(data-glyph);position:absolute;inset:0;color:var(--metric-ion-color);
+.rf-home-reference .metric-digit > .metric-ion{
+ position:absolute;inset:0;color:var(--metric-ion-color);
  text-shadow:-.035em 0 #fff0bb,.035em 0 #ff5d25,0 0 .22em #ff7b31;
  clip-path:inset(30% 0 30%);pointer-events:none;opacity:0;
- animation:metric-digit-discharge var(--metric-ion-duration) steps(12,end) calc(var(--letter-step,0)*var(--metric-sweep-step)) both
+ animation:metric-digit-discharge var(--metric-ion-duration) steps(12,end) calc(var(--letter-step,0)*var(--metric-sweep-step) - var(--metric-ion-elapsed,0ms)) both
 }
-.rf-home-reference .number-metric[data-phase="source"]{--metric-ion-color:#fff4cc;--metric-ion-duration:340ms;--metric-ion-x:.13em}
-.rf-home-reference .number-metric[data-phase="hit"]{--metric-ion-color:#ffffff;--metric-ion-duration:540ms;--metric-ion-x:.18em}
-.rf-home-reference .metric-figures[data-sweep="right"]{--metric-ion-direction:-1}
+.rf-home-reference .metric-ion + .metric-ion{mix-blend-mode:screen}
+.rf-home-reference .metric-ion[data-ion-phase="source"]{--metric-ion-color:#fff4cc;--metric-ion-duration:340ms;--metric-ion-x:.13em}
+.rf-home-reference .metric-ion[data-ion-phase="hit"]{--metric-ion-color:#ffffff;--metric-ion-duration:540ms;--metric-ion-x:.18em}
+.rf-home-reference .metric-ion[data-sweep="right"]{--metric-ion-direction:-1}
 @keyframes metric-digit-discharge{
  0%{opacity:.95;transform:translate(calc(-1 * var(--metric-ion-x) * var(--metric-ion-direction,1)),-.08em);clip-path:inset(0 0 66%)}
  23%{opacity:1;transform:translate(calc(var(--metric-ion-x) * var(--metric-ion-direction,1)),.025em);clip-path:inset(28% 0 32%)}
@@ -548,5 +534,5 @@ html[data-motion="off"] .rf-home-reference :is(.resource-title-base,.resource-ti
  77%{opacity:.3;transform:none;clip-path:inset(4% 0)}
  100%{opacity:0;transform:none;clip-path:inset(0)}
 }
-@media(prefers-reduced-motion:reduce){.rf-home-reference .metric-figures[data-sweep] .metric-digit::after{animation:none!important}}
-html[data-motion="off"] .rf-home-reference .metric-figures[data-sweep] .metric-digit::after{animation:none!important}
+@media(prefers-reduced-motion:reduce){.rf-home-reference .metric-ion,.rf-home-reference .metric-smoke{display:none}}
+html[data-motion="off"] .rf-home-reference .metric-ion,.rf-home-reference .metric-smoke{display:none}

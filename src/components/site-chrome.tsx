@@ -1,7 +1,7 @@
 "use client";
 import {usePathname} from "next/navigation";
 import {VisualPreferences} from "@/components/visual-preferences";
-import {SiteHeader} from "@/components/site-header";
+import {SiteHeader,type HeaderVariant} from "@/components/site-header";
 import {RoforgeVoiceAgent} from "@/components/voice/roforge-voice-agent";
 import {type ReactNode} from "react";
 import {ThemeCordProvider} from "@/components/ui/theme-cord-context";
@@ -10,14 +10,18 @@ import {ThemePullCord} from "@/components/ui/theme-pull-cord";
 /** Shared header and voice dock mounted at their visual seam. */
 export function SiteChrome({children}:{children:ReactNode}) {
  const pathname=usePathname()??"/";
- const excluded=["/admin","/auth","/oauth"].some(base=>pathname===base||pathname.startsWith(base+"/"));
+ const isAdmin=pathname==="/admin"||pathname.startsWith("/admin/");
+ const utility=["/auth","/oauth"].some(base=>pathname===base||pathname.startsWith(base+"/"));
  const profile=pathname==="/perfil"||pathname.startsWith("/perfil/");
- const isolated=profile||pathname==="/preview/editor"||pathname==="/engines"||pathname==="/"||pathname==="/catalogo"||excluded;
- const cordEnabled=!excluded&&pathname!=="/preview/editor"&&pathname!=="/engines";
+ const studio=pathname==="/preview/editor"||pathname==="/engines";
+ const isolated=studio;
+ const voiceEnabled=!utility&&!isAdmin;
+ const variant:HeaderVariant=profile?"profile":pathname==="/"?"home":pathname==="/catalogo"?"catalog":"standard";
+ const cordEnabled=!utility&&!isAdmin&&!studio;
  return <ThemeCordProvider enabled={cordEnabled}>
   <VisualPreferences/>
-  {!isolated&&<div className="site-shell site-layout-header"><SiteHeader/></div>}
-  {!excluded&&!profile&&<RoforgeVoiceAgent/>}
+  {!isolated&&<div className="site-layout-header" data-header-variant={variant}><SiteHeader variant={variant} voiceDock={voiceEnabled}/></div>}
+  {voiceEnabled&&<RoforgeVoiceAgent/>}
   {cordEnabled&&<ThemePullCord/>}
   {children}
  </ThemeCordProvider>;

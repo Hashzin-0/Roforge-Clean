@@ -1,7 +1,5 @@
 "use client";
 import {useEffect,useRef,type ReactNode} from "react";
-import Link from "next/link";
-import {GoogleAuthControl} from "@/components/auth/google-auth-control";
 
 export function ReferenceShell({variant,children}:{variant:"home"|"catalog";children:ReactNode}){
  const root=useRef<HTMLDivElement>(null);
@@ -54,15 +52,6 @@ export function ReferenceShell({variant,children}:{variant:"home"|"catalog";chil
  return <div ref={root} className={`rf-${variant==="home"?"home":"catalog"}-reference ready`}>
   <svg width="0" height="0" style={{position:"absolute"}} aria-hidden="true"><filter id="goo"><feGaussianBlur in="SourceGraphic" stdDeviation="6"/><feColorMatrix values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 20 -8"/></filter></svg>
   <div id="pg" aria-hidden="true"/><div id="blob" aria-hidden="true"><i/><i/><i/><i/></div><div id="neg" aria-hidden="true"/>
-  <ReferenceNav variant={variant}/>
   {children}
  </div>;
-}
-
-export function ReferenceNav({variant,detail=false,catalogActive=variant==="catalog"}:{variant:"home"|"catalog";detail?:boolean;catalogActive?:boolean}){
- return <nav aria-label="Navegação principal"><Link href="/" aria-label="Roforge"><b>ROFORGE</b></Link><div>
-   <Link href="/catalogo" className={catalogActive?"on":undefined} aria-current={catalogActive?"page":undefined}>{variant==="catalog"||detail?"Catálogo":"Biblioteca"}</Link>
-   <GoogleAuthControl inline={detail}/>
-   <Link href={variant==="home"?"/#estudio":"/engines?tab=interfaces"}>Editor ao vivo</Link>
-  </div></nav>;
 }

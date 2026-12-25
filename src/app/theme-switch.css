@@ -37,10 +37,6 @@ html[data-theme="light"] :is(.rf-home-reference, .rf-catalog-reference) {
 html[data-theme="light"] :is(.site-header, .site-nav, .site-editor-modes-popover) {
   border-color: var(--rf-theme-border);
 }
-html[data-theme="light"] .site-layout-header > .site-header {
-  background: color-mix(in srgb, var(--rf-theme-bg) 96%, transparent);
-  border-color: var(--rf-theme-border);
-}
 html[data-theme="light"] main.site-shell:has([data-cinema-target]:not(.adaptive-drawer *)),
 html[data-theme="light"] .adaptive-detail-content {
   --skill-fg: var(--rf-theme-text);
@@ -61,11 +57,6 @@ html[data-theme="light"] :is(.site-header-cta, .site-brand-mark) {
   color: var(--rf-theme-text);
   background: var(--rf-theme-surface);
   border-color: var(--rf-theme-border);
-}
-html[data-theme="light"] :is(.rf-home-reference, .rf-catalog-reference) nav {
-  mix-blend-mode: normal;
-  background: color-mix(in srgb, var(--rf-theme-bg) 96%, transparent);
-  color: var(--rf-theme-text);
 }
 /* Preserve the reference hero art and contrast of its text on the dark canvas. */
 html[data-theme="light"] .rf-home-reference .hero {

@@ -45,12 +45,6 @@
 .rf-catalog-reference #cur b{position:absolute;inset:0;display:grid;place-items:center;font-size:clamp(3rem,12vw,10rem);font-weight:900;letter-spacing:-.04em;color:#0c0a09;text-transform:uppercase;opacity:0;transition:opacity .3s .25s}
 .rf-catalog-reference #cur.in b{opacity:1}
 .rf-catalog-reference #cur.out b{opacity:0;transition-delay:0s}
-.rf-catalog-reference nav{position:fixed;inset:env(safe-area-inset-top,0px) 0 auto;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:20px clamp(20px,5vw,72px);mix-blend-mode:difference;color:#fff}
-.rf-catalog-reference nav b{letter-spacing:.2em;font-size:.85rem}
-.rf-catalog-reference nav div{display:flex;gap:28px;font-size:.9rem}
-.rf-catalog-reference nav a{position:relative}
-.rf-catalog-reference nav a::after{content:"";position:absolute;left:0;right:0;bottom:-4px;height:1px;background:currentColor;transform:scaleX(0);transform-origin:right;transition:transform .5s var(--rfref-ease)}
-.rf-catalog-reference nav a:hover::after,.rf-catalog-reference nav a.on::after{transform:scaleX(1);transform-origin:left}
 .rf-catalog-reference .hero{position:relative;min-height:84svh;display:grid;align-content:end;padding:clamp(110px,14vw,180px) clamp(20px,5vw,72px) 48px;isolation:isolate;overflow:clip}
 .rf-catalog-reference #fx{position:absolute;inset:0;width:100%;height:100%;z-index:-2;background:radial-gradient(90% 60% at 75% 25%,#b83708,#0c0a09 70%)}
 .rf-catalog-reference .hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(to top,var(--rfref-bg) 0,#0c0a0900 60%);pointer-events:none}
@@ -205,8 +199,6 @@
 .rf-catalog-reference #mo{grid-template-columns:1fr;align-content:start}
 .rf-catalog-reference .big{min-height:300px}
 .rf-catalog-reference .tb .sp{display:none}
-.rf-catalog-reference nav div{gap:14px;font-size:.8rem}
-.rf-catalog-reference nav div a:last-child{display:none}
 .rf-catalog-reference .lst .bd{grid-template-columns:1fr}
 .rf-catalog-reference .lst .mt{margin-top:8px}
 }
@@ -385,10 +377,6 @@
 @media(max-width:700px){.rf-catalog-reference .reference-dialog-face{grid-template-columns:minmax(0,1fr);padding:54px clamp(12px,4vw,22px) 20px}.rf-catalog-reference #mo{align-content:start}}
 @media(prefers-reduced-motion:reduce){.preview-flight,.rf-fusion-wave{display:none!important}}
 
-/* The reference navigation uses the application's authenticated account control. */
-:is(.rf-home-reference,.rf-catalog-reference) nav .roforge-account{display:block;mix-blend-mode:normal;position:relative}
-:is(.rf-home-reference,.rf-catalog-reference) nav .roforge-profile-popover{display:flex;flex-direction:column;gap:2px}
-:is(.rf-home-reference,.rf-catalog-reference) nav .roforge-profile-popover a{display:flex}
 @media(max-width:650px){.rf-home-reference .hero-actions{display:flex;flex-wrap:nowrap;gap:6px;width:100%}.rf-home-reference .hero-actions .btn{flex:1 1 0;min-width:0;text-align:center;white-space:nowrap;padding:14px clamp(5px,2vw,14px);font-size:clamp(.72rem,3.3vw,1rem)}}
 
 .rf-catalog-reference .reference-card-rail{display:grid;gap:3px}
@@ -397,7 +385,6 @@
 .reference-card-waves i:nth-child(2){animation-delay:.14s}.reference-card-waves i:nth-child(3){animation-delay:.28s}
 @keyframes reference-card-wave{0%{transform:translateY(0) scaleX(.65);opacity:0}15%{opacity:.85}75%{opacity:.45}100%{transform:translateY(-600%) scaleX(1.1);opacity:0}}
 @media(prefers-reduced-motion:reduce){.reference-card-waves{display:none}}
-.rf-catalog-reference nav .roforge-profile-popover a:last-child{display:flex}
 
 /* Fixed shell, separate optical planes for the model and its controls. */
 .reference-dialog-face [data-preview-art]{position:relative;min-width:0;max-width:100%;transform-origin:50% 48%}
