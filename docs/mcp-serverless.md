@@ -14,8 +14,18 @@ Configure um cliente MCP com a URL HTTPS do seu deploy no caminho /api/mcp, tran
 ## O que é exposto
 - **Tools de descoberta stateless**: discover, describe, execute, search e validate.
 - **Tools autenticadas**: autentix, sessões, multi_edit, multi_task, btw, pause_task, resume_task, cancel_task, get_task_status/result e schedule/chedule. Veja [especificação live](mcp-live-sessions.md).
-- **Resources**: roforge://docs/2d, roforge://docs/3d, roforge://docs/mcp.
+- **Resources**: roforge://docs/2d, roforge://docs/3d, roforge://docs/mcp, roforge://docs/mcp/tools (JSON).
 - **Prompts**: build-roblox-ui-2d e build-roblox-ui-3d.
+
+### Referência de cada ferramenta
+
+No [catálogo do Roforge MCP](/catalogo/mcp/roforge-serverless), abra **Documentação** para buscar ferramentas por nome, área ou código de erro. A ficha mostra o schema anunciado por `tools/list`, requisitos de acesso, formato de sucesso, erros da operação e capabilities de `execute`. A mesma referência pode ser baixada em JSON na página, ou lida pelo cliente MCP com uma chamada que não executa ferramentas:
+
+```json
+{"jsonrpc":"2.0","id":1,"method":"resources/read","params":{"uri":"roforge://docs/mcp/tools"}}
+```
+
+O JSON fica em `result.contents[0].text`, com `mimeType: application/json`. Em chamadas a tools, um HTTP 200 com `result.isError: true` não é sucesso da operação. Examine o código em `result.content[0].text` (pode ser `error` ou `error.code`). Quando presente, `structuredContent` traz a saída pré-estruturada. HTTP 401 e JSON-RPC -32001 pedem OAuth Supabase nas ferramentas autenticadas; a chave estática do servidor não substitui a identidade da conta. Enfileirar não confirma execução: consulte status e resultado antes de descrever a ação como concluída.
 
 ### Diretriz recomendada para agentes
 

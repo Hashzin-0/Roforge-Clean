@@ -7,7 +7,7 @@ import {CommunityShowcaseGallery} from "@/components/community/community-showcas
 import {ResourceSyncPanel} from "@/components/catalog/resource-sync-panel";
 import Link from "next/link";
 import {notFound} from "next/navigation";
-import {ArrowUpRight,BookOpen,Download,ExternalLink,File,FileText,Folder,FolderOpen,Video,Images} from "lucide-react";
+import {ArrowUpRight,BookOpen,Download,ExternalLink,File,FileText,Folder,FolderOpen} from "lucide-react";
 import {SkillDetailTabs} from "@/components/catalog/skill-detail-tabs";
 import {SkillIdeInstall} from "@/components/catalog/skill-ide-install";
 import {SkillDownloadActions} from "@/components/catalog/skill-download-actions";
@@ -41,19 +41,14 @@ export default async function SkillDetail({params}:Props){
  const hasCompletePackage=available&&files.length>1;
  const hasReferences=(item.references?.length??0)+(item.showcaseResults?.length??0)>0;
  const example=firstCodeExample(item.content);
- const preview=item.showcaseResults?.[0];
- const reference=item.references?.find(r=>r.sourceUrl&&r.mediaType==="video")??item.references?.find(r=>r.sourceUrl);
  const authorSlug=item.author.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().trim().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");
  const resourceKey="catalog:skill:"+slug;
  const tabs=[
-  {id:"overview",title:"Visão geral",content:<section className="skill-overview">
-   <div><h2>Visão geral</h2><p>{item.description}</p>{example&&<SkillCodePreview code={example.code} language={example.language}/>}</div>
-   {preview?<a className="skill-reference-preview" href={preview.sourceUrl} target="_blank" rel="noopener noreferrer"><Video size={38}/><strong>{preview.title}</strong><span>Ver demonstração <ArrowUpRight size={15}/></span></a>:reference?.sourceUrl?<a className="skill-reference-preview" href={reference.sourceUrl} target="_blank" rel="noopener noreferrer">{reference.mediaType==="video"?<Video size={38}/>:<Images size={38}/>}<strong>{reference.title}</strong><span>Referência de {reference.author} <ArrowUpRight size={15}/></span></a>:null}
-  </section>},
   ...(available&&(item.installCommands?.length??0)>0?[{id:"installation",title:"Como usar",content:<CatalogInstallCommands commands={item.installCommands}/>}]:[]),
   ...(files.length?[{id:"package",title:"Arquivos",content:<section className="skill-files-section"><div className="skill-file-tree-panel"><div className="skill-file-tree-root"><FolderOpen size={15}/>{slug}/</div><FileTree nodes={makeFileTree(available?files:files.map(f=>({...f,downloadable:false,url:undefined})))}/></div></section>}]:[]),
   ...(hasReferences?[{id:"references",title:"Exemplos e referências",content:<SkillReferenceGallery references={item.references??[]} results={item.showcaseResults??[]}/>}]:[]),
-  {id:"documentation",title:"Documentação",content:<section className="detail-content">{item.content?<MarkdownContent content={item.content}/>:<div className="external-reference-panel"><BookOpen size={25}/><h3>Esta referência não é reproduzida localmente.</h3><p>O conteúdo integral permanece no repositório original.</p>{item.sourceUrl&&<a href={item.sourceUrl} target="_blank" rel="noreferrer">Abrir fonte original <ArrowUpRight size={15}/></a>}</div>}</section>},
+  {id:"documentation",title:"Documentação",content:<section className="detail-content">{example&&<details className="skill-files-section"><summary>Exemplo copiável</summary><SkillCodePreview code={example.code} language={example.language}/></details>}
+   {item.content?<MarkdownContent content={item.content}/>:<div className="external-reference-panel"><BookOpen size={25}/><h3>Esta referência não é reproduzida localmente.</h3><p>O conteúdo integral permanece no repositório original.</p>{item.sourceUrl&&<a href={item.sourceUrl} target="_blank" rel="noreferrer">Abrir fonte original <ArrowUpRight size={15}/></a>}</div>}</section>},
   ...(item.note?[{id:"license",title:"Licença e origem",content:<section className="skill-overview"><div><p>{item.note}</p>{item.sourceUrl&&<a href={item.sourceUrl} target="_blank" rel="noreferrer">Consultar fonte original <ArrowUpRight size={15}/></a>}</div></section>}]:[]),
   {id:"community",title:"Comunidade",content:<CatalogInteractions resourceKey={resourceKey}/>},
   {id:"relations",title:"Dependências e combinações",content:<ResourceConnections resourceKey={resourceKey} full={false}/>},

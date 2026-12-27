@@ -1,0 +1,906 @@
+[
+  {
+    "name": "community_upload",
+    "success": "{id,slug,status,audit_status,format,antivirus,findings,public} 201",
+    "access": "Escrita autenticada; categoria e namespace compatíveis; inspeção e política de publicação.",
+    "errors": [
+      "INVALID_SUBMISSION",
+      "INVALID_MCP_ENDPOINT",
+      "INVALID_NAMESPACE_KIND",
+      "UNINSPECTABLE_PACKAGE",
+      "DUPLICATE_LOOKUP_FAILED",
+      "DUPLICATE_CONTENT",
+      "SLUG_LOOKUP_FAILED",
+      "SLUG_CAPACITY_EXCEEDED",
+      "UPLOAD_FAILED",
+      "DUPLICATE_SUBMISSION",
+      "SUBMISSION_SAVE_FAILED",
+      "SECURITY_REVIEW_RECORD_FAILED",
+      "PUBLICATION_FROZEN"
+    ]
+  },
+  {
+    "name": "community_list",
+    "success": "{results,total,limit,ranked_sample_limit}",
+    "access": "Consulta pública a publicações aprovadas; ordenação padrão por hype.",
+    "errors": []
+  },
+  {
+    "name": "community_status",
+    "success": "{entry:{...row,author,metrics,audit_summary}}",
+    "access": "Público para aprovados; demais estados só para titular ou administrador; auditoria privada detalhada só para titular.",
+    "errors": [
+      "NOT_FOUND"
+    ]
+  },
+  {
+    "name": "community_audit",
+    "success": "{id,status,audit}",
+    "access": "Titular da publicação ou administrador. Consulta a auditoria existente; não aceita arquivos arbitrários.",
+    "errors": [
+      "NOT_FOUND",
+      "FORBIDDEN"
+    ]
+  },
+  {
+    "name": "community_update",
+    "success": "{updated:true,status}",
+    "access": "Titular. Para lançar, é necessária auditoria limpa; não reabre estado fechado após o lançamento.",
+    "errors": [
+      "INVALID_UPDATE",
+      "RELEASE_AUDIT_REQUIRED",
+      "ALREADY_RELEASED",
+      "UPDATE_FAILED"
+    ]
+  },
+  {
+    "name": "community_delete",
+    "success": "{deleted:true}",
+    "access": "Titular da publicação.",
+    "errors": [
+      "DELETE_FAILED"
+    ]
+  },
+  {
+    "name": "community_star",
+    "success": "{active:boolean}",
+    "access": "Conta autenticada; item aprovado, lançado e de outra pessoa. active omitido significa ativar.",
+    "errors": [
+      "INVALID_REACTION",
+      "NOT_RELEASED",
+      "SELF_REACTION_FORBIDDEN",
+      "COORDINATED_ACTIVITY_REVIEW_REQUIRED",
+      "REACTION_FAILED"
+    ]
+  },
+  {
+    "name": "community_hype",
+    "success": "{active:boolean}",
+    "access": "Conta autenticada; item aprovado, lançado e de outra pessoa. active omitido significa ativar.",
+    "errors": [
+      "INVALID_REACTION",
+      "NOT_RELEASED",
+      "SELF_REACTION_FORBIDDEN",
+      "COORDINATED_ACTIVITY_REVIEW_REQUIRED",
+      "REACTION_FAILED"
+    ]
+  },
+  {
+    "name": "community_comment",
+    "success": "{id} 201",
+    "access": "Conta autenticada; publicação aprovada e lançada.",
+    "errors": [
+      "INVALID_COMMENT",
+      "NOT_RELEASED",
+      "COMMENT_FAILED"
+    ]
+  },
+  {
+    "name": "community_comments",
+    "success": "{results:registros com autoria}",
+    "access": "Consulta pública a publicação aprovada.",
+    "errors": [
+      "NOT_FOUND"
+    ]
+  },
+  {
+    "name": "community_review",
+    "success": "{id,status:\"pending\",evidence_precheck,gemini_triage,message} 201",
+    "access": "Conta autenticada; item aprovado, lançado e de terceiro; evidência antes/depois válida e limpa. A revisão aguarda aprovação.",
+    "errors": [
+      "INVALID_REVIEW",
+      "NOT_RELEASED",
+      "SELF_REVIEW_FORBIDDEN",
+      "COORDINATED_ACTIVITY_REVIEW_REQUIRED",
+      "REVIEW_ALREADY_EXISTS",
+      "EVIDENCE_SIGNATURE_INVALID",
+      "EVIDENCE_ANTIVIRUS_NOT_CLEAN",
+      "EVIDENCE_IDENTICAL_BEFORE_AFTER",
+      "EVIDENCE_UPLOAD_FAILED",
+      "REVIEW_SAVE_FAILED"
+    ]
+  },
+  {
+    "name": "community_reviews",
+    "success": "{results:registros com autoria}",
+    "access": "Consulta pública para publicação aprovada; somente avaliações verificadas.",
+    "errors": [
+      "NOT_FOUND"
+    ]
+  },
+  {
+    "name": "community_evidence",
+    "success": "{url,expires_in:60}",
+    "access": "Evidência antes/depois de avaliação verificada. Autor ou administrador podem acessar conforme a revisão.",
+    "errors": [
+      "INVALID_STAGE",
+      "EVIDENCE_UNAVAILABLE"
+    ]
+  },
+  {
+    "name": "community_evidence_precheck",
+    "success": "{...assessment,antivirus:\"not_performed\",gemini_triage,status:\"prechecked\"}",
+    "access": "Conta autenticada. Verifica formato e integridade inicial; não é varredura antivírus ou aprovação.",
+    "errors": [
+      "INVALID_EVIDENCE",
+      "EVIDENCE_SIGNATURE_INVALID"
+    ]
+  },
+  {
+    "name": "community_rankings",
+    "success": "{results,total,limit,ranked_sample_limit}",
+    "access": "Consulta pública de publicações aprovadas por hype.",
+    "errors": []
+  },
+  {
+    "name": "community_profile",
+    "success": "{profile,publications,metrics}",
+    "access": "Perfil público.",
+    "errors": [
+      "PROFILE_NOT_FOUND"
+    ]
+  },
+  {
+    "name": "community_profile_update",
+    "success": "{updated:true}",
+    "access": "Próprio perfil da conta autenticada.",
+    "errors": [
+      "INVALID_PROFILE",
+      "USERNAME_TAKEN",
+      "PROFILE_UPDATE_FAILED"
+    ]
+  },
+  {
+    "name": "community_report",
+    "success": "{reported:true,notice}",
+    "access": "Conta autenticada e publicação aprovada correspondente.",
+    "errors": [
+      "INVALID_REPORT",
+      "REPORT_FAILED"
+    ]
+  },
+  {
+    "name": "community_moderate",
+    "success": "{id,decision}",
+    "access": "Administrador autorizado; versão pendente ou em revisão; aprovação depende da auditoria.",
+    "errors": [
+      "INVALID_MODERATION",
+      "AUDIT_NOT_CLEAN",
+      "MODERATION_FAILED",
+      "VERSION_NOT_PENDING",
+      "VERSION_AUDIT_NOT_CLEAN"
+    ]
+  },
+  {
+    "name": "community_follow",
+    "success": "{following:true,categories}",
+    "access": "Conta autenticada; outro autor válido.",
+    "errors": [
+      "INVALID_AUTHOR",
+      "INVALID_FOLLOW",
+      "AUTHOR_NOT_FOUND",
+      "FOLLOW_FAILED"
+    ]
+  },
+  {
+    "name": "community_unfollow",
+    "success": "{following:false}",
+    "access": "Conta autenticada; outro autor identificado.",
+    "errors": [
+      "INVALID_AUTHOR",
+      "UNFOLLOW_FAILED"
+    ]
+  },
+  {
+    "name": "community_follows",
+    "success": "{results}",
+    "access": "Lista privada da conta autenticada.",
+    "errors": []
+  },
+  {
+    "name": "community_notifications",
+    "success": "{results:registros com namespace,unread}",
+    "access": "Notificações da própria conta autenticada.",
+    "errors": [
+      "NOTIFICATIONS_UNAVAILABLE"
+    ]
+  },
+  {
+    "name": "community_notification_read",
+    "success": "{read:true}",
+    "access": "Conta autenticada e notificação própria.",
+    "errors": [
+      "INVALID_NOTIFICATION",
+      "NOTIFICATION_UPDATE_FAILED"
+    ]
+  },
+  {
+    "name": "community_notification_read_all",
+    "success": "{read_all:true}",
+    "access": "Notificações da própria conta autenticada.",
+    "errors": [
+      "NOTIFICATION_UPDATE_FAILED"
+    ]
+  },
+  {
+    "name": "community_watch",
+    "success": "{watching:true}",
+    "access": "Conta autenticada e publicação pública correspondente.",
+    "errors": [
+      "INVALID_WATCH",
+      "WATCH_FAILED"
+    ]
+  },
+  {
+    "name": "community_unwatch",
+    "success": "{watching:false}",
+    "access": "Conta autenticada e publicação pública correspondente.",
+    "errors": [
+      "INVALID_WATCH",
+      "UNWATCH_FAILED"
+    ]
+  },
+  {
+    "name": "community_watches",
+    "success": "{results}",
+    "access": "Itens acompanhados pela conta autenticada.",
+    "errors": []
+  },
+  {
+    "name": "community_threads",
+    "success": "{results:registros com autoria/votes,group}",
+    "access": "Consulta pública para item correspondente e grupo válido.",
+    "errors": [
+      "INVALID_KIND",
+      "INVALID_GROUP",
+      "THREAD_QUERY_FAILED"
+    ]
+  },
+  {
+    "name": "community_thread_create",
+    "success": "db thread row 201",
+    "access": "Conta autenticada e item público correspondente.",
+    "errors": [
+      "INVALID_THREAD",
+      "THREAD_SAVE_FAILED"
+    ]
+  },
+  {
+    "name": "community_thread_detail",
+    "success": "{thread:registro com autoria e votos,replies:registros com autoria}",
+    "access": "Tópico vinculado a item público correspondente.",
+    "errors": [
+      "NOT_FOUND"
+    ]
+  },
+  {
+    "name": "community_thread_status",
+    "success": "{id,status}",
+    "access": "Administrador, dono do recurso ou autor da discussão; estado compatível com o tipo do tópico.",
+    "errors": [
+      "INVALID_THREAD_STATUS",
+      "INVALID_REQUEST_STATUS",
+      "INVALID_DISCUSSION_STATUS",
+      "THREAD_UPDATE_FAILED"
+    ]
+  },
+  {
+    "name": "community_request_seen",
+    "success": "{status}",
+    "access": "Dono do item ou administrador; apenas pedidos; idempotente quando já marcado.",
+    "errors": [
+      "NOT_A_REQUEST",
+      "THREAD_UPDATE_FAILED"
+    ]
+  },
+  {
+    "name": "community_thread_reply",
+    "success": "{id} 201",
+    "access": "Conta autenticada; tópico visível e discussão não encerrada.",
+    "errors": [
+      "INVALID_REPLY",
+      "DISCUSSION_CLOSED",
+      "REPLY_SAVE_FAILED"
+    ]
+  },
+  {
+    "name": "community_request_vote",
+    "success": "{active:boolean}",
+    "access": "Conta autenticada; apenas pedidos visíveis.",
+    "errors": [
+      "INVALID_VOTE",
+      "VOTE_FAILED"
+    ]
+  },
+  {
+    "name": "community_versions",
+    "success": "{current_version,results}",
+    "access": "Versões aprovadas para item público correspondente.",
+    "errors": [
+      "NOT_FOUND"
+    ]
+  },
+  {
+    "name": "community_version_upload",
+    "success": "{id,status,audit_status,format,antivirus,message} 201 ou {id,status:\"review\",audit_status,message} 202",
+    "access": "Titular; nova versão, formato compatível e auditoria de publicação.",
+    "errors": [
+      "INVALID_VERSION",
+      "INVALID_MCP_ENDPOINT",
+      "VERSION_ALREADY_CURRENT",
+      "VERSION_ALREADY_EXISTS",
+      "UNINSPECTABLE_VERSION",
+      "VERSION_UPLOAD_FAILED",
+      "VERSION_SAVE_FAILED",
+      "SECURITY_REVIEW_RECORD_FAILED",
+      "PUBLICATION_FROZEN"
+    ]
+  },
+  {
+    "name": "community_version_download",
+    "success": "{url,expires_in:60}",
+    "access": "Item lançado, versão aprovada e arquivo previsto no manifesto.",
+    "errors": [
+      "NOT_RELEASED",
+      "FILE_UNAVAILABLE"
+    ]
+  },
+  {
+    "name": "community_support",
+    "success": "{support_status}",
+    "access": "Dono ou administrador de item público correspondente.",
+    "errors": [
+      "INVALID_SUPPORT",
+      "SUPPORT_UPDATE_FAILED"
+    ]
+  },
+  {
+    "name": "community_resource_search",
+    "success": "{results}",
+    "access": "Consulta pública; texto de até 80 caracteres.",
+    "errors": [
+      "INVALID_QUERY"
+    ]
+  },
+  {
+    "name": "community_relations",
+    "success": "{resource,dependencies,combinations}",
+    "access": "Consulta pública para recurso visível e namespace compatível.",
+    "errors": [
+      "INVALID_RESOURCE_KEY",
+      "RELATIONS_UNAVAILABLE"
+    ]
+  },
+  {
+    "name": "community_dependency_tree",
+    "success": "{resource,install_order,edges,cycles,warnings,note}",
+    "access": "Recurso público. A ordem é teórica; ciclos podem impedir ordenação.",
+    "errors": [
+      "RELATIONS_UNAVAILABLE",
+      "NOT_FOUND"
+    ]
+  },
+  {
+    "name": "community_suggestions",
+    "success": "{resource,results,verified_compatibility:false,method}",
+    "access": "Recurso público. Similaridade textual; não garante compatibilidade.",
+    "errors": [
+      "RELATIONS_UNAVAILABLE",
+      "NOT_FOUND"
+    ]
+  },
+  {
+    "name": "community_relation_add",
+    "success": "registro + {message} 201",
+    "access": "Conta autenticada; dependências/incompatibilidades exigem dono da origem. Destino válido ou procedência externa.",
+    "errors": [
+      "INVALID_RELATION",
+      "SOURCE_NOT_FOUND",
+      "SOURCE_OWNER_REQUIRED",
+      "EXTERNAL_PROVENANCE_REQUIRED",
+      "TARGET_NOT_FOUND",
+      "RELATION_ALREADY_EXISTS",
+      "RELATION_SAVE_FAILED"
+    ]
+  },
+  {
+    "name": "community_relation_moderate",
+    "success": "{id,status}",
+    "access": "Dono do recurso de origem ou administrador.",
+    "errors": [
+      "INVALID_RELATION",
+      "INVALID_STATUS",
+      "RELATION_UPDATE_FAILED"
+    ]
+  },
+  {
+    "name": "community_relation_remove",
+    "success": "{deleted:true}",
+    "access": "Dono da origem, autor da relação ou administrador.",
+    "errors": [
+      "INVALID_RELATION",
+      "RELATION_DELETE_FAILED"
+    ]
+  },
+  {
+    "name": "community_collections",
+    "success": "{results}",
+    "access": "Consulta pública; autenticação para coleções próprias ou seguidas.",
+    "errors": [
+      "COLLECTIONS_UNAVAILABLE"
+    ]
+  },
+  {
+    "name": "community_collection_detail",
+    "success": "{collection:{...row,owner,followers,following},items}",
+    "access": "Coleção visível para o solicitante.",
+    "errors": [
+      "COLLECTION_ITEMS_UNAVAILABLE",
+      "COLLECTIONS_UNAVAILABLE"
+    ]
+  },
+  {
+    "name": "community_collection_for_resource",
+    "success": "{resource?,results}",
+    "access": "Recurso público válido.",
+    "errors": [
+      "INVALID_RESOURCE_KEY",
+      "COLLECTIONS_UNAVAILABLE"
+    ]
+  },
+  {
+    "name": "community_collection_create",
+    "success": "{collection} 201",
+    "access": "Conta autenticada; menos de 100 coleções e slug único.",
+    "errors": [
+      "INVALID_COLLECTION",
+      "COLLECTION_QUOTA",
+      "COLLECTION_SLUG_EXISTS",
+      "COLLECTION_SAVE_FAILED",
+      "COLLECTIONS_UNAVAILABLE"
+    ]
+  },
+  {
+    "name": "community_collection_update",
+    "success": "{updated:true}",
+    "access": "Dono da coleção.",
+    "errors": [
+      "INVALID_COLLECTION",
+      "COLLECTION_UPDATE_FAILED",
+      "COLLECTIONS_UNAVAILABLE"
+    ]
+  },
+  {
+    "name": "community_collection_delete",
+    "success": "{deleted:true}",
+    "access": "Dono da coleção.",
+    "errors": [
+      "COLLECTION_DELETE_FAILED",
+      "COLLECTIONS_UNAVAILABLE"
+    ]
+  },
+  {
+    "name": "community_collection_item_add",
+    "success": "{id} 201",
+    "access": "Dono da coleção; recurso existente e menos de 100 itens.",
+    "errors": [
+      "INVALID_COLLECTION_ITEM",
+      "RESOURCE_NOT_FOUND",
+      "COLLECTION_ITEM_QUOTA",
+      "ALREADY_IN_COLLECTION",
+      "COLLECTION_ITEM_SAVE_FAILED",
+      "COLLECTIONS_UNAVAILABLE"
+    ]
+  },
+  {
+    "name": "community_collection_item_update",
+    "success": "{updated:true}",
+    "access": "Dono da coleção.",
+    "errors": [
+      "INVALID_COLLECTION_ITEM",
+      "COLLECTION_ITEM_UPDATE_FAILED",
+      "COLLECTIONS_UNAVAILABLE"
+    ]
+  },
+  {
+    "name": "community_collection_item_remove",
+    "success": "{deleted:true}",
+    "access": "Dono da coleção.",
+    "errors": [
+      "COLLECTION_ITEM_DELETE_FAILED",
+      "COLLECTIONS_UNAVAILABLE"
+    ]
+  },
+  {
+    "name": "community_collection_follow",
+    "success": "{following:boolean}",
+    "access": "Conta autenticada; coleção visível, não privada nem própria.",
+    "errors": [
+      "SELF_FOLLOW_FORBIDDEN",
+      "FOLLOW_FAILED",
+      "UNFOLLOW_FAILED",
+      "COLLECTIONS_UNAVAILABLE"
+    ]
+  },
+  {
+    "name": "community_roadmap",
+    "success": "{resource,results,groups}",
+    "access": "Recurso público válido no namespace correspondente.",
+    "errors": [
+      "INVALID_RESOURCE_KEY",
+      "ROADMAP_UNAVAILABLE"
+    ]
+  },
+  {
+    "name": "community_roadmap_create",
+    "success": "{item} 201",
+    "access": "Gestor do recurso; pedido associado deve corresponder; até 100 entradas.",
+    "errors": [
+      "INVALID_ROADMAP",
+      "OWNER_REQUIRED",
+      "REQUEST_MISMATCH",
+      "ROADMAP_QUOTA",
+      "REQUEST_ALREADY_PLANNED",
+      "ROADMAP_SAVE_FAILED",
+      "ROADMAP_UNAVAILABLE"
+    ]
+  },
+  {
+    "name": "community_roadmap_update",
+    "success": "{updated:true}",
+    "access": "Gestor do recurso; pedido associado deve corresponder.",
+    "errors": [
+      "INVALID_ROADMAP",
+      "REQUEST_MISMATCH",
+      "ROADMAP_UPDATE_FAILED",
+      "ROADMAP_UNAVAILABLE"
+    ]
+  },
+  {
+    "name": "community_roadmap_delete",
+    "success": "{deleted:true}",
+    "access": "Gestor do recurso.",
+    "errors": [
+      "ROADMAP_DELETE_FAILED",
+      "ROADMAP_UNAVAILABLE"
+    ]
+  },
+  {
+    "name": "community_roadmap_from_request",
+    "success": "{item} 201",
+    "access": "Gestor do recurso e pedido associado correspondente.",
+    "errors": [
+      "INVALID_ROADMAP",
+      "REQUEST_MISMATCH",
+      "REQUEST_NOT_FOUND",
+      "REQUEST_ALREADY_PLANNED",
+      "ROADMAP_SAVE_FAILED",
+      "ROADMAP_UNAVAILABLE"
+    ]
+  },
+  {
+    "name": "community_faq",
+    "success": "{resource,results}",
+    "access": "Recurso público válido no namespace correspondente.",
+    "errors": [
+      "INVALID_RESOURCE_KEY",
+      "FAQ_UNAVAILABLE"
+    ]
+  },
+  {
+    "name": "community_faq_create",
+    "success": "{item} 201",
+    "access": "Gestor do recurso; até 100 entradas.",
+    "errors": [
+      "INVALID_FAQ",
+      "OWNER_REQUIRED",
+      "FAQ_QUOTA",
+      "FAQ_DUPLICATE",
+      "FAQ_SAVE_FAILED",
+      "FAQ_UNAVAILABLE"
+    ]
+  },
+  {
+    "name": "community_faq_update",
+    "success": "{updated:true}",
+    "access": "Gestor do recurso.",
+    "errors": [
+      "INVALID_FAQ",
+      "FAQ_DUPLICATE",
+      "FAQ_UPDATE_FAILED",
+      "FAQ_UNAVAILABLE"
+    ]
+  },
+  {
+    "name": "community_faq_delete",
+    "success": "{deleted:true}",
+    "access": "Gestor do recurso.",
+    "errors": [
+      "FAQ_DELETE_FAILED",
+      "FAQ_UNAVAILABLE"
+    ]
+  },
+  {
+    "name": "community_faq_from_discussion",
+    "success": "{item} 201",
+    "access": "Gestor do recurso; resposta de discussão correspondente.",
+    "errors": [
+      "INVALID_FAQ",
+      "OWNER_REQUIRED",
+      "THREAD_REPLY_MISMATCH",
+      "FAQ_DUPLICATE",
+      "FAQ_SAVE_FAILED",
+      "FAQ_UNAVAILABLE"
+    ]
+  },
+  {
+    "name": "community_showcases",
+    "success": "{results,note?}",
+    "access": "Itens aprovados; autenticação para os próprios; filtro de recurso opcional.",
+    "errors": [
+      "INVALID_RESOURCE_KEY",
+      "SHOWCASE_UNAVAILABLE"
+    ]
+  },
+  {
+    "name": "community_showcase_detail",
+    "success": "{showcase,resources}",
+    "access": "Showcase aprovado, próprio ou consultado por administrador.",
+    "errors": [
+      "SHOWCASE_UNAVAILABLE",
+      "NOT_FOUND"
+    ]
+  },
+  {
+    "name": "community_showcase_create",
+    "success": "{id,status:\"pending\",message} 201",
+    "access": "Conta autenticada, recursos distintos, mídia válida e limpa, dentro da cota.",
+    "errors": [
+      "INVALID_SHOWCASE",
+      "DUPLICATE_SHOWCASE_RESOURCES",
+      "RESOURCE_NOT_FOUND",
+      "SHOWCASE_QUOTA",
+      "INVALID_MEDIA_SIGNATURE",
+      "SHOWCASE_ANTIVIRUS_NOT_CLEAN",
+      "SHOWCASE_SAVE_FAILED",
+      "SHOWCASE_UNAVAILABLE"
+    ]
+  },
+  {
+    "name": "community_showcase_update",
+    "success": "{updated:true,status:\"pending\"}",
+    "access": "Autor ou administrador.",
+    "errors": [
+      "INVALID_SHOWCASE",
+      "SHOWCASE_UPDATE_FAILED",
+      "SHOWCASE_UNAVAILABLE"
+    ]
+  },
+  {
+    "name": "community_showcase_moderate",
+    "success": "{id,status}",
+    "access": "Administrador; somente conteúdo limpo pode ser aprovado.",
+    "errors": [
+      "SHOWCASE_NOT_CLEAN",
+      "SHOWCASE_MODERATION_FAILED",
+      "SHOWCASE_UNAVAILABLE"
+    ]
+  },
+  {
+    "name": "community_showcase_delete",
+    "success": "{deleted:true}",
+    "access": "Autor ou administrador.",
+    "errors": [
+      "SHOWCASE_DELETE_FAILED",
+      "SHOWCASE_UNAVAILABLE"
+    ]
+  },
+  {
+    "name": "community_security_status",
+    "success": "{state,penalties,appeals}",
+    "access": "Conta autenticada; apenas seu próprio estado.",
+    "errors": [
+      "SECURITY_CENTER_UNAVAILABLE"
+    ]
+  },
+  {
+    "name": "community_security_cases",
+    "success": "{results}",
+    "access": "Administrador habilitado.",
+    "errors": [
+      "CASES_UNAVAILABLE",
+      "SECURITY_CENTER_UNAVAILABLE"
+    ]
+  },
+  {
+    "name": "community_security_case_decide",
+    "success": "{resolved:true,status}",
+    "access": "Administrador habilitado com cargo suficiente e permissão sobre o alvo; caso pendente.",
+    "errors": [
+      "INVALID_DECISION",
+      "CASE_NOT_PENDING",
+      "AUDIT_NOT_CLEAN",
+      "RESOURCE_UPDATE_FAILED",
+      "PENALTY_FAILED",
+      "CASE_RESOLUTION_FAILED",
+      "SECURITY_CENTER_UNAVAILABLE"
+    ]
+  },
+  {
+    "name": "community_security_appeal",
+    "success": "{appeal} 201",
+    "access": "Conta autenticada; penalidade ou caso próprio aplicável; até três recursos pendentes.",
+    "errors": [
+      "INVALID_APPEAL",
+      "APPEAL_PENDING_LIMIT",
+      "APPEAL_FAILED",
+      "SECURITY_CENTER_UNAVAILABLE"
+    ]
+  },
+  {
+    "name": "community_security_appeals",
+    "success": "{results}",
+    "access": "Administrador habilitado.",
+    "errors": [
+      "APPEALS_UNAVAILABLE",
+      "SECURITY_CENTER_UNAVAILABLE"
+    ]
+  },
+  {
+    "name": "community_security_appeal_decide",
+    "success": "{status}",
+    "access": "Administrador habilitado com cargo suficiente e permissão sobre o alvo; recurso pendente.",
+    "errors": [
+      "INVALID_DECISION",
+      "APPEAL_NOT_PENDING",
+      "PENALTY_UPDATE_FAILED",
+      "APPEAL_REVIEW_FAILED",
+      "SECURITY_CENTER_UNAVAILABLE"
+    ]
+  },
+  {
+    "name": "community_security_report_fraud",
+    "success": "{penalty}",
+    "access": "Administrador habilitado, com hierarquia suficiente e evidência documentada.",
+    "errors": [
+      "DOCUMENTED_EVIDENCE_REQUIRED",
+      "REPORT_ABUSE_NOT_PROVEN",
+      "SECURITY_CENTER_UNAVAILABLE"
+    ]
+  },
+  {
+    "name": "community_reputation",
+    "success": "{user_id,score,classification,factors,approved_publications,verified_reviews,confirmed_penalties,note}",
+    "access": "Usuário público existente.",
+    "errors": [
+      "REPUTATION_UNAVAILABLE",
+      "SECURITY_CENTER_UNAVAILABLE"
+    ]
+  },
+  {
+    "name": "community_usage",
+    "success": "{resource_key,active,total,downloads?,estimated:false,coverage,active_window_seconds:120}",
+    "access": "Chave pública conhecida. A métrica depende da cobertura do fluxo instrumentado.",
+    "errors": [
+      "INVALID_USAGE_PATH",
+      "INVALID_RESOURCE_KEY",
+      "USAGE_UNAVAILABLE",
+      "SECURITY_CENTER_UNAVAILABLE"
+    ]
+  },
+  {
+    "name": "community_usage_heartbeat",
+    "success": "{recorded:true,kind}",
+    "access": "Conta autenticada e habilitada; recurso válido.",
+    "errors": [
+      "INVALID_USAGE",
+      "USAGE_UPDATE_FAILED",
+      "SECURITY_CENTER_UNAVAILABLE"
+    ]
+  },
+  {
+    "name": "community_privacy_choices",
+    "success": "{choices}",
+    "access": "Apenas as preferências da própria conta autenticada.",
+    "errors": [
+      "PRIVACY_OPERATION_FAILED"
+    ]
+  },
+  {
+    "name": "community_privacy_update",
+    "success": "{saved:true,choices}",
+    "access": "Apenas as preferências da própria conta autenticada.",
+    "errors": [
+      "INVALID_PRIVACY_CHOICES",
+      "PRIVACY_SAVE_FAILED",
+      "PRIVACY_OPERATION_FAILED"
+    ]
+  },
+  {
+    "name": "community_privacy_export",
+    "success": "{auth,profile,preferences,submissions,reviews,comments,collections,showcases,projects,notice,exported_at}",
+    "access": "Apenas os dados da própria conta autenticada.",
+    "errors": [
+      "PRIVACY_OPERATION_FAILED"
+    ]
+  },
+  {
+    "name": "community_privacy_rights",
+    "success": "{results}",
+    "access": "Apenas os pedidos da própria conta autenticada.",
+    "errors": [
+      "PRIVACY_RIGHTS_UNAVAILABLE",
+      "PRIVACY_OPERATION_FAILED"
+    ]
+  },
+  {
+    "name": "community_privacy_rights_request",
+    "success": "{request} 201",
+    "access": "Conta autenticada; menos de cinco pedidos pendentes.",
+    "errors": [
+      "INVALID_RIGHTS_REQUEST",
+      "PENDING_REQUESTS_LIMIT",
+      "RIGHTS_REQUEST_FAILED",
+      "PRIVACY_OPERATION_FAILED"
+    ]
+  },
+  {
+    "name": "community_privacy_delete_challenge",
+    "success": "{challenge,expires_in_seconds:600,warning}",
+    "access": "Conta autenticada. Emite confirmação temporária; não exclui dados.",
+    "errors": [
+      "DELETE_CHALLENGE_FAILED",
+      "PRIVACY_OPERATION_FAILED"
+    ]
+  },
+  {
+    "name": "community_privacy_delete",
+    "success": "{deleted:true,scope:\"full_author_content\"|\"anonymized_public_content_retained\"}",
+    "access": "Operação irreversível da própria conta. Exige confirmação exata e desafio atual válido.",
+    "errors": [
+      "INVALID_DELETE_CONFIRMATION",
+      "DELETE_CHALLENGE_EXPIRED",
+      "INVALID_DELETE_CHALLENGE",
+      "PRIVACY_OPERATION_FAILED",
+      "ACCOUNT_DATA_UNAVAILABLE",
+      "ACCOUNT_DATA_LIMIT",
+      "ACCOUNT_MEDIA_ERASURE_FAILED",
+      "ACCOUNT_CONTENT_ERASURE_FAILED",
+      "ACCOUNT_SHOWCASE_ERASURE_FAILED",
+      "ACCOUNT_COLLECTION_ERASURE_FAILED",
+      "ACCOUNT_PRIVATE_ERASURE_FAILED",
+      "ACCOUNT_PENALTY_ANONYMIZATION_FAILED",
+      "ACCOUNT_AUTH_ERASURE_FAILED",
+      "ACCOUNT_RECEIPT_FAILED"
+    ]
+  },
+  {
+    "name": "community_terms_accept",
+    "success": "{accepted:true,version}",
+    "access": "Própria conta. Envie accepted:true para aceitar explicitamente os termos vigentes.",
+    "errors": [
+      "TERMS_SAVE_FAILED",
+      "PRIVACY_OPERATION_FAILED"
+    ]
+  }
+]

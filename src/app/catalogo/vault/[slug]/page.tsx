@@ -34,7 +34,7 @@ export default async function VaultDetail({params}:Props){
    {available>0&&item.availability==="available"&&<Link className="skill-git-link" href={vaultFileUrl(slug,"00 Start Here/Home.md")}><FolderOpen size={15}/>Começar pela Home</Link>}
    {slug==="doom"&&item.availability==="available"&&<Link className="skill-git-link" href={vaultFileUrl(slug,"24 Catalogo/Doom - Acervo unificado.md")}><FolderOpen size={15}/>Como obter o Doom completo</Link>}
   </>}>
-  <CatalogDetailMaterials resourceKey={key}>
+  <CatalogDetailMaterials resourceKey={key} materialsTitle="Conteúdo do Vault">
    <section className="resource-section"><div className="resource-section-header"><h2>Disponibilidade e direitos da coleção</h2></div><p>{item.notice}</p>{available<(item.itemCount??0)&&<p>O pacote original enviado contém {item.itemCount} entradas; por enquanto, o repositório disponibiliza {available} arquivos coincidentes com esse pacote. O ZIP deste catálogo contém somente a parte já incorporada, não a coleção completa.</p>}</section>
  <section className="resource-section"><div className="resource-section-header"><h2>Áreas de conhecimento</h2><span>{item.sections.length} seções</span></div><div className="resource-tags">{item.sections.map(section=><span key={section}>{section}</span>)}</div></section>
  {item.availability==="available"&&<section className="resource-section"><div className="resource-section-header"><h2>Baixar arquivos</h2><span>{archiveParts.length} pacote(s) ZIP</span></div><VaultDownloadActions slug={slug} parts={archiveParts} individualFiles={individualFiles}/>{item.redistribution==="permitted"&&(slug==="doom"||isDoomTextSource(item))&&<ResourceSyncPanel kind="vault" slug={slug}/>}</section>}

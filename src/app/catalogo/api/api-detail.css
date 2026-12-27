@@ -79,3 +79,17 @@
 .rf-api-statuses>button:focus-visible,.rf-api-copy:focus-visible,.rf-api-raw summary:focus-visible,.rf-api-directory-list a:focus-visible{
  outline:2px solid var(--api-cool);outline-offset:3px;
 }
+.rf-mcp-reference p,.rf-mcp-reference code{overflow-wrap:anywhere}
+.rf-mcp-tool-grid{display:grid;gap:.55rem}
+.rf-mcp-tool{padding:.7rem .8rem}
+.rf-mcp-tool>summary{display:flex;align-items:center;justify-content:space-between;gap:.65rem;min-height:2.65rem;cursor:pointer;list-style:none}
+.rf-mcp-tool>summary::-webkit-details-marker{display:none}
+.rf-mcp-tool>summary>svg{flex:none;transition:transform .25s;color:var(--api-hot)}
+.rf-mcp-tool>summary>div{min-width:0}
+.rf-mcp-tool>summary code{color:var(--api-hot);font-weight:750}
+.rf-mcp-tool>summary p{color:var(--api-muted);margin:.18rem 0;font-size:.84rem}
+.rf-mcp-tool[open]>summary>svg{transform:rotate(180deg)}
+.rf-mcp-tool[open] .rf-mcp-sheet{animation:rf-api-iris .42s cubic-bezier(.2,.7,.12,1) both}
+.rf-mcp-errors{display:flex;flex-wrap:wrap;gap:.33rem}
+.rf-mcp-errors code{display:inline-block;max-width:100%;background:var(--api-surface);border:1px solid var(--api-border);
+ padding:.2rem .32rem;border-radius:.23rem;color:var(--api-ink);font-size:.7rem}

@@ -1,7 +1,7 @@
 "use client";
 import {attachSkillInteractions} from "./skill-interactions";
 import {useCallback,useEffect,useLayoutEffect,useRef,useState,type ReactNode} from "react";
-import {BookOpen,FolderOpen,Images,Terminal,Info,ShieldCheck,MessagesSquare,Network,Milestone,CircleHelp,GalleryHorizontal} from "lucide-react";
+import {BookOpen,FolderOpen,Images,Terminal,ShieldCheck,MessagesSquare,Network,Milestone,CircleHelp,GalleryHorizontal} from "lucide-react";
 type Tab={id:string;title:string;content:ReactNode};
 export function SkillDetailTabs({tabs,layout="horizontal"}:{tabs:Tab[];layout?:"horizontal"|"sidebar"}){
  useEffect(attachSkillInteractions,[]);
@@ -63,7 +63,7 @@ export function SkillDetailTabs({tabs,layout="horizontal"}:{tabs:Tab[];layout?:"
   return()=>{observer.disconnect();window.removeEventListener("resize",sync);};
  },[currentId,vertical]);
  if(!current)return null;
- const icons:Record<string,typeof BookOpen>={overview:Info,package:FolderOpen,documentation:BookOpen,references:Images,installation:Terminal,license:ShieldCheck,community:MessagesSquare,relations:Network,roadmap:Milestone,faq:CircleHelp,showcase:GalleryHorizontal};
+ const icons:Record<string,typeof BookOpen>={package:FolderOpen,documentation:BookOpen,references:Images,installation:Terminal,license:ShieldCheck,community:MessagesSquare,relations:Network,roadmap:Milestone,faq:CircleHelp,showcase:GalleryHorizontal};
  return <section className={"skill-tabs"+(layout==="sidebar"?" skill-tabs--sidebar":"")} aria-label="Materiais da Skill">
   <div ref={nav} className="skill-tabs-nav" role="tablist" aria-orientation={vertical?"vertical":"horizontal"} aria-label="Conteúdo da Skill">
    <span ref={indicator} className="skill-tab-indicator" aria-hidden="true"><span key={current.id} className="skill-tab-paint"><i/><i/></span></span>

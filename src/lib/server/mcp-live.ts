@@ -82,9 +82,14 @@ export const liveToolDefinitions = LIVE_TOOL_NAMES.map(name => ({
     : ["schedule","chedule"].includes(name) ? {type:"object",properties:{session_id:{type:"string",format:"uuid"},task:{type:"object"},at:{type:"string",format:"date-time"}},required:["task","at"],additionalProperties:false}
     : name === "autentix" ? {type:"object",properties:{mode:{type:"string",enum:["auto","manual"]},session_id:{type:"string",format:"uuid"}},additionalProperties:false}
     : name === "get_task_status" ? {type:"object",properties:{task_ids:{type:"array",items:{type:"string",format:"uuid"},minItems:1,maxItems:20}},required:["task_ids"],additionalProperties:false}
-    : ["pause_task","resume_task","cancel_task","get_task_result"].includes(name) ? {type:"object",properties:{task_id:{type:"string",format:"uuid"},session_id:{type:"string",format:"uuid"}},required:["task_id"],additionalProperties:false}
+    : ["pause_task","resume_task","cancel_task","get_task_result"].includes(name) ? {type:"object",properties:{task_id:{type:"string",format:"uuid"},...(name==="resume_task"?{session_id:{type:"string",format:"uuid"}}:{})},required:["task_id"],additionalProperties:false}
     : name === "select_session" ? {type:"object",properties:{session_id:{type:["string","null"],format:"uuid"}},required:["session_id"],additionalProperties:false}
-    : {type:"object",properties:{session_id:{type:"string",format:"uuid"},include_document:{type:"boolean"},mode:{type:"string",enum:["static","scripted"]}},additionalProperties:false}
+    : name==="get_active_session"||name==="list_sessions" ? {type:"object",properties:{},additionalProperties:false}
+    : {type:"object",properties:{
+      session_id:{type:"string",format:"uuid"},
+      ...(name==="get_editor_state"?{include_document:{type:"boolean",default:false}}:{}),
+      ...(name==="export_rbxmx"?{mode:{type:"string",enum:["static","scripted"],default:"static"}}:{})
+    },additionalProperties:false}
 }));
 
 function reply(value: unknown, failed = false): Reply {
