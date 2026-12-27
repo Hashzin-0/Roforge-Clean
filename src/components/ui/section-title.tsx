@@ -90,8 +90,8 @@ export function SectionTitle({children, elastic = false}: {children: string; ela
           "--title-enter": `${index * 30}ms`,
           "--title-exit": `${(cycle.letters.length - 1 - index) * 30}ms`,
           "--title-turn": `${letter.turnMs}ms`,
-          "--title-from": `${letter.direction * -45}deg`,
-          "--title-to": `${letter.direction * 45}deg`,
+          "--title-from": `${-letter.direction * letter.swingDeg}deg`,
+          "--title-to": `${letter.direction * letter.swingDeg}deg`,
         } as CSSProperties;
         return <span key={index} className={`section-title-letter${letter.char.trim() ? "" : " is-space"}`} style={vars} data-finish={titleFinishes[letter.finish]}>
           <span className="section-title-enter"><span className="section-title-exit">

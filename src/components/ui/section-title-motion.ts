@@ -8,6 +8,7 @@ export type TitleLetter = {
   square: boolean;
   turnMs: number;
   direction: number;
+  swingDeg: number;
 };
 
 export type TitleCycle = {
@@ -31,6 +32,7 @@ export function makeTitleCycle(text: string, id: number, previous: TitleCycle | 
       square: (index + id) % 2 === 0 && char.trim() !== "",
       turnMs: Math.round(320 + random() * 760),
       direction: random() < .5 ? -1 : 1,
+      swingDeg: 25 + random() * 20,
     };
   });
   return { id, duration: Math.round(1000 + random() * 4000), letters };

@@ -14,6 +14,8 @@ describe("section title motion", () => {
         expect(letter.finish).toBeLessThan(titleFinishes.length);
         expect(letter.turnMs).toBeGreaterThanOrEqual(320);
         expect(letter.turnMs).toBeLessThanOrEqual(1080);
+        expect(letter.swingDeg).toBeGreaterThanOrEqual(25);
+        expect(letter.swingDeg).toBeLessThanOrEqual(45);
       }
     }
   });
@@ -28,6 +30,17 @@ describe("section title motion", () => {
       expect(second.letters[index].square).toBe(!letter.square);
       expect(third.letters[index].square).toBe(letter.square);
     });
+  });
+
+  it("draws each letter's swing amplitude independently on every cycle", () => {
+    const randomWithSwings = (...values: number[]) => {
+      let calls = 0;
+      return () => (++calls % 5 === 0 ? values.shift() ?? .5 : .5);
+    };
+    const first = makeTitleCycle("UI", 0, null, randomWithSwings(0, 1));
+    const second = makeTitleCycle("UI", 1, first, randomWithSwings(.75, .1));
+    expect(first.letters.map(letter => letter.swingDeg)).toEqual([25, 45]);
+    expect(second.letters.map(letter => letter.swingDeg)).toEqual([40, 27]);
   });
 
   it("keeps spaces clear and normalizes accented letters", () => {
