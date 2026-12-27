@@ -80,23 +80,70 @@ export function renderBuiltin(ctx: Ctx, id: BuiltinBrushId, variant: number, col
       break;
     }
     case "feather": {
-      const vane = [0.31,0.205,0.42,0.33,0.37][v], bend=[.02,.07,-.05,.29,.14][v];
-      const path=(u:number)=>({x:-.66+1.30*u+bend*Math.sin(u*Math.PI),y:.73-1.5*u});
-      const detail = [13,17,16,15,25][v];
-      // Closed, asymmetric vane plus a fine shaft. Barbs follow the feather,
-      // rather than stacking parallel lines at unrelated angles.
-      const x0=path(.19),mid=path(.49),tip=path(1);
-      ctx.beginPath();ctx.moveTo(x0.x,x0.y);
-      ctx.bezierCurveTo(x0.x-vane*.9,x0.y-vane*.5,mid.x-vane*1.55,mid.y-vane*1.3,tip.x,tip.y);
-      ctx.bezierCurveTo(mid.x+vane*1.7,mid.y-vane*.55,x0.x+vane*.85,x0.y+vane*.05,x0.x,x0.y);
-      ctx.globalAlpha=.44;ctx.fill();ctx.globalAlpha=.94;
-      for(let i=0;i<detail;i++){
-        const u=.22+i*.76/detail,p=path(u),w=vane*Math.sin(Math.PI*(u-.17)/.83)*(.87+rand()*.19);
-        curve([p.x,p.y,p.x-w*.7,p.y-w*.49,p.x-w,p.y-w*.84,p.x-w*.89,p.y-w*1.31],.013+t*.01);
-        curve([p.x,p.y,p.x+w*.5,p.y-w*.08,p.x+w,p.y-w*.35,p.x+w*.92,p.y-w*.71],.013+t*.01);
+      const width=[.34,.23,.45,.32,.39][v], sweep=[.14,.06,.10,.37,.19][v];
+      const shape=[.85,.97,.66,.81,.71][v], count=[54,60,62,60,88][v];
+      ctx.rotate(.63);
+      const shaft=(u:number)=>({x:-.11+sweep*Math.sin(u*2.05)+u*.03,y:.88-u*1.83});
+      const edge=(u:number,side:-1|1,mult=1)=>{
+        const root=shaft(u),f=Math.max(0,Math.min(1,(u-.13)/.87));
+        const gate=Math.sin(Math.PI*Math.pow(f,.82));
+        const w=width*Math.pow(gate,shape)*(side===-1?.81:1.08);
+        const tear=(v===4&&(u>.58&&u<.61||u>.73&&u<.76))?.72:1;
+        return {x:root.x+w*side*mult*tear,y:root.y-w*(side===-1?.38:.52)};
+      };
+      const mixColor=(towards:string,q:number)=>{
+        const src=/^#[0-9a-f]{6}$/i.test(color)?color.slice(1):"bd8858";
+        const out=[0,2,4].map(i=>Math.round(parseInt(src.slice(i,i+2),16)*(1-q)+parseInt(towards.slice(i,i+2),16)*q));
+        return "rgb("+out.join(",")+")";
+      };
+      const vaneShape=()=>{
+        const start=shaft(.14);ctx.beginPath();ctx.moveTo(start.x,start.y);
+        for(const side of [-1,1] as const){
+          for(let i=0;i<=count;i++){
+            const seq=side===-1?i:count-i,u=.14+seq/count*.86;
+            const p=edge(u,side,.96+Math.sin(seq*2.57)*.027+Math.sin(seq*.43)*.021);
+            ctx.lineTo(p.x,p.y);
+          }
+        }
+        ctx.closePath();
+      };
+      ctx.save();
+      const vane=ctx.createLinearGradient(-.5,.3,.49,-.3);
+      vane.addColorStop(0,mixColor("291a20",.48));
+      vane.addColorStop(.37,mixColor("e8b98a",.30));
+      vane.addColorStop(.56,mixColor("fff2da",.45));
+      vane.addColorStop(.84,mixColor("775442",.34));
+      vane.addColorStop(1,mixColor("392c34",.32));
+      ctx.fillStyle=vane;vaneShape();ctx.fill();ctx.clip();
+      for(const side of [-1,1] as const){
+        for(let i=0;i<count;i++){
+          const u=.155+i/count*.837,jitter=(rand()-.5)*.005;
+          const p=shaft(u+jitter),b=edge(u,side,.97+rand()*.035),dx=b.x-p.x,dy=b.y-p.y;
+          ctx.globalAlpha=.23+rand()*.54;
+          ctx.strokeStyle=i%6===0?mixColor("332634",.72):mixColor("fff0d9",.23+rand()*.54);
+          curve([p.x,p.y,p.x+dx*.3,p.y+dy*.12,p.x+dx*.76,p.y+dy*.68,b.x,b.y],.005+rand()*.005);
+          if(i%4===0&&u<.81){
+            ctx.globalAlpha=.31;
+            const r=edge(u+.011,side,.98);
+            curve([p.x+dx*.55,p.y+dy*.36,p.x+dx*.73,p.y+dy*.5,r.x-dx*.08,r.y,r.x,r.y],.0044);
+          }
+        }
       }
-      const h=path(.42),q=path(.78);
-      curve([-.75,.84,h.x,h.y,q.x,q.y,tip.x,tip.y],.031+t*.008);
+      ctx.restore();
+      // Fine free-standing down near the calamus.
+      for(let i=0;i<18;i++){
+        const f=.10+rand()*.19,p=shaft(f),side=i%2===0?-1:1,r=.035+rand()*.11;
+        ctx.strokeStyle=mixColor("f5d2af",.45);ctx.globalAlpha=.16+rand()*.24;
+        curve([p.x,p.y,p.x+side*r*.6,p.y-r*.12,p.x+side*r,p.y-r*.48,p.x+side*r*.94,p.y-r*.79],.006);
+      }
+      const foot=shaft(.02),mid=shaft(.43),tip=shaft(1);
+      const quill=ctx.createLinearGradient(0,foot.y,0,tip.y);
+      quill.addColorStop(0,mixColor("eed1aa",.73));quill.addColorStop(.27,mixColor("fff2d9",.7));
+      quill.addColorStop(1,mixColor("ffffff",.18));
+      ctx.fillStyle=quill;ctx.globalAlpha=.93;
+      ctx.beginPath();ctx.moveTo(foot.x-.026,foot.y);
+      ctx.quadraticCurveTo(mid.x-.014,mid.y,tip.x,tip.y);
+      ctx.quadraticCurveTo(mid.x+.023,mid.y,foot.x+.022,foot.y);ctx.closePath();ctx.fill();
       break;
     }
     case "chain": {
