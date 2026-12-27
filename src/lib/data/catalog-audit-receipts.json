@@ -177,12 +177,36 @@
     "root": "public",
     "scope": "asset-file"
   },
+  "catalog:asset:nikoichu-bussola": {
+    "antivirus": "clean",
+    "checkedOn": "2026-12-26",
+    "engine": "clamav+yara",
+    "files": {
+      "assets/files/nikoichu-cc0/nikoichu-bussola.png": "bdeb69d9b8b49d99961a44a4bf1b0951e255c8c4aeb7314e2ae033512856bf61"
+    },
+    "profile": "png-static-allowlist-v1",
+    "review": "supported-format-clean",
+    "root": "public",
+    "scope": "asset-file"
+  },
   "catalog:asset:nikoichu-cachoeira": {
     "antivirus": "clean",
     "checkedOn": "2026-12-26",
     "engine": "clamav+yara",
     "files": {
       "assets/files/nikoichu-cc0/nikoichu-cachoeira.png": "9cf35786789d2224bbc9170b74ea015006716d4d0dd8b9e903facd212bc12391"
+    },
+    "profile": "png-static-allowlist-v1",
+    "review": "supported-format-clean",
+    "root": "public",
+    "scope": "asset-file"
+  },
+  "catalog:asset:nikoichu-carro": {
+    "antivirus": "clean",
+    "checkedOn": "2026-12-26",
+    "engine": "clamav+yara",
+    "files": {
+      "assets/files/nikoichu-cc0/nikoichu-carro.png": "600634b7a04556cf68156e6ca218934e62dd80ea24f8e34212718963e3eb7fc8"
     },
     "profile": "png-static-allowlist-v1",
     "review": "supported-format-clean",
@@ -237,6 +261,18 @@
     "root": "public",
     "scope": "asset-file"
   },
+  "catalog:asset:nikoichu-chuva": {
+    "antivirus": "clean",
+    "checkedOn": "2026-12-26",
+    "engine": "clamav+yara",
+    "files": {
+      "assets/files/nikoichu-cc0/nikoichu-chuva.png": "5fced587c725bcfb22cdb3e2cbb92335a2c3783df547391dfa2953beb36b9b2b"
+    },
+    "profile": "png-static-allowlist-v1",
+    "review": "supported-format-clean",
+    "root": "public",
+    "scope": "asset-file"
+  },
   "catalog:asset:nikoichu-colmeia": {
     "antivirus": "clean",
     "checkedOn": "2026-12-26",
@@ -249,12 +285,48 @@
     "root": "public",
     "scope": "asset-file"
   },
+  "catalog:asset:nikoichu-coroa": {
+    "antivirus": "clean",
+    "checkedOn": "2026-12-26",
+    "engine": "clamav+yara",
+    "files": {
+      "assets/files/nikoichu-cc0/nikoichu-coroa.png": "57302341e7ad371269c75cc74ad2fe636a868693afbcf52e5f6618d4d8150c18"
+    },
+    "profile": "png-static-allowlist-v1",
+    "review": "supported-format-clean",
+    "root": "public",
+    "scope": "asset-file"
+  },
+  "catalog:asset:nikoichu-dado": {
+    "antivirus": "clean",
+    "checkedOn": "2026-12-26",
+    "engine": "clamav+yara",
+    "files": {
+      "assets/files/nikoichu-cc0/nikoichu-dado.png": "4b84091bc26d50814dc04414dae20a27620e1bf2a3bbec0b9f64eb32bcea4859"
+    },
+    "profile": "png-static-allowlist-v1",
+    "review": "supported-format-clean",
+    "root": "public",
+    "scope": "asset-file"
+  },
   "catalog:asset:nikoichu-defesa": {
     "antivirus": "clean",
     "checkedOn": "2026-12-26",
     "engine": "clamav+yara",
     "files": {
       "assets/files/nikoichu-cc0/nikoichu-defesa.png": "ec7e52b417afef7c1e0079e506a20a6745ba3fa82ce64176cbf1657b5899cf05"
+    },
+    "profile": "png-static-allowlist-v1",
+    "review": "supported-format-clean",
+    "root": "public",
+    "scope": "asset-file"
+  },
+  "catalog:asset:nikoichu-encantamento": {
+    "antivirus": "clean",
+    "checkedOn": "2026-12-26",
+    "engine": "clamav+yara",
+    "files": {
+      "assets/files/nikoichu-cc0/nikoichu-encantamento.png": "5f4b894e6bf6cb9294e25a8b15b6206f948714bebb4216e500362fcaa82822a1"
     },
     "profile": "png-static-allowlist-v1",
     "review": "supported-format-clean",
@@ -297,12 +369,36 @@
     "root": "public",
     "scope": "asset-file"
   },
+  "catalog:asset:nikoichu-farol": {
+    "antivirus": "clean",
+    "checkedOn": "2026-12-26",
+    "engine": "clamav+yara",
+    "files": {
+      "assets/files/nikoichu-cc0/nikoichu-farol.png": "94e1aca3198e3f6f32cd504fa219e5ed1295d2b6902d1212e5abd57b421d0cc9"
+    },
+    "profile": "png-static-allowlist-v1",
+    "review": "supported-format-clean",
+    "root": "public",
+    "scope": "asset-file"
+  },
   "catalog:asset:nikoichu-fazenda": {
     "antivirus": "clean",
     "checkedOn": "2026-12-26",
     "engine": "clamav+yara",
     "files": {
       "assets/files/nikoichu-cc0/nikoichu-fazenda.png": "f66f22c8486023377fb08c73201ea12a5240bd286fc6b46eb3c0843a72509f8f"
+    },
+    "profile": "png-static-allowlist-v1",
+    "review": "supported-format-clean",
+    "root": "public",
+    "scope": "asset-file"
+  },
+  "catalog:asset:nikoichu-fogueira": {
+    "antivirus": "clean",
+    "checkedOn": "2026-12-26",
+    "engine": "clamav+yara",
+    "files": {
+      "assets/files/nikoichu-cc0/nikoichu-fogueira.png": "b9ed5ad6bfbc1f30198c21e242e37ba1c6decb2b082278629897c5acf8255efc"
     },
     "profile": "png-static-allowlist-v1",
     "review": "supported-format-clean",
@@ -321,12 +417,48 @@
     "root": "public",
     "scope": "asset-file"
   },
+  "catalog:asset:nikoichu-headset": {
+    "antivirus": "clean",
+    "checkedOn": "2026-12-26",
+    "engine": "clamav+yara",
+    "files": {
+      "assets/files/nikoichu-cc0/nikoichu-headset.png": "f3dde415b57daf883bfaeae6c57d389b135b4b668261025002214d3d4c777e36"
+    },
+    "profile": "png-static-allowlist-v1",
+    "review": "supported-format-clean",
+    "root": "public",
+    "scope": "asset-file"
+  },
+  "catalog:asset:nikoichu-inteligencia": {
+    "antivirus": "clean",
+    "checkedOn": "2026-12-26",
+    "engine": "clamav+yara",
+    "files": {
+      "assets/files/nikoichu-cc0/nikoichu-inteligencia.png": "c47d9713ab02aa7d5f0073b221a951b8f7807b0bb13b70d07185dfbf9ee3b064"
+    },
+    "profile": "png-static-allowlist-v1",
+    "review": "supported-format-clean",
+    "root": "public",
+    "scope": "asset-file"
+  },
   "catalog:asset:nikoichu-livros": {
     "antivirus": "clean",
     "checkedOn": "2026-12-26",
     "engine": "clamav+yara",
     "files": {
       "assets/files/nikoichu-cc0/nikoichu-livros.png": "5c8a815825920c7ae17aefa451519f2934d8ded3b7cccb6e65464bafd4275bc9"
+    },
+    "profile": "png-static-allowlist-v1",
+    "review": "supported-format-clean",
+    "root": "public",
+    "scope": "asset-file"
+  },
+  "catalog:asset:nikoichu-locomotiva": {
+    "antivirus": "clean",
+    "checkedOn": "2026-12-26",
+    "engine": "clamav+yara",
+    "files": {
+      "assets/files/nikoichu-cc0/nikoichu-locomotiva.png": "8df95a07a6e45afbaedcb9577d1dacbff69485e598029ffd0b07535c9ef4ba6d"
     },
     "profile": "png-static-allowlist-v1",
     "review": "supported-format-clean",
@@ -381,12 +513,36 @@
     "root": "public",
     "scope": "asset-file"
   },
+  "catalog:asset:nikoichu-moinho": {
+    "antivirus": "clean",
+    "checkedOn": "2026-12-26",
+    "engine": "clamav+yara",
+    "files": {
+      "assets/files/nikoichu-cc0/nikoichu-moinho.png": "36998474636c4106be6349c5cac93c8513778c17ceec7bed819e9765c88d5382"
+    },
+    "profile": "png-static-allowlist-v1",
+    "review": "supported-format-clean",
+    "root": "public",
+    "scope": "asset-file"
+  },
   "catalog:asset:nikoichu-multiplayer": {
     "antivirus": "clean",
     "checkedOn": "2026-12-26",
     "engine": "clamav+yara",
     "files": {
       "assets/files/nikoichu-cc0/nikoichu-multiplayer.png": "afe0e5b77b67bb27ff4bf9bb6469d4bb4cefc9d11d601ffc90971c471d335721"
+    },
+    "profile": "png-static-allowlist-v1",
+    "review": "supported-format-clean",
+    "root": "public",
+    "scope": "asset-file"
+  },
+  "catalog:asset:nikoichu-nevasca": {
+    "antivirus": "clean",
+    "checkedOn": "2026-12-26",
+    "engine": "clamav+yara",
+    "files": {
+      "assets/files/nikoichu-cc0/nikoichu-nevasca.png": "bf47dba332c9681713c84ec62b90ca26e4332cb5fc9db087fde5c0d1334e6c6a"
     },
     "profile": "png-static-allowlist-v1",
     "review": "supported-format-clean",
@@ -435,6 +591,18 @@
     "engine": "clamav+yara",
     "files": {
       "assets/files/nikoichu-cc0/nikoichu-picareta.png": "0a394c337c713c7719f4a2e1ce98195a673d83f5adb10325286799e44ea583b3"
+    },
+    "profile": "png-static-allowlist-v1",
+    "review": "supported-format-clean",
+    "root": "public",
+    "scope": "asset-file"
+  },
+  "catalog:asset:nikoichu-plantacao": {
+    "antivirus": "clean",
+    "checkedOn": "2026-12-26",
+    "engine": "clamav+yara",
+    "files": {
+      "assets/files/nikoichu-cc0/nikoichu-plantacao.png": "d875862141fce30bc6aa92b727847b843d218981afbddf238edc74bd9a69e320"
     },
     "profile": "png-static-allowlist-v1",
     "review": "supported-format-clean",
@@ -525,6 +693,18 @@
     "root": "public",
     "scope": "asset-file"
   },
+  "catalog:asset:nikoichu-troca": {
+    "antivirus": "clean",
+    "checkedOn": "2026-12-26",
+    "engine": "clamav+yara",
+    "files": {
+      "assets/files/nikoichu-cc0/nikoichu-troca.png": "920bec9e40311a1e7829926d325f5a04fab238d3999e23a00cc1c71e9491a39f"
+    },
+    "profile": "png-static-allowlist-v1",
+    "review": "supported-format-clean",
+    "root": "public",
+    "scope": "asset-file"
+  },
   "catalog:asset:nikoichu-vagonete": {
     "antivirus": "clean",
     "checkedOn": "2026-12-26",
@@ -549,12 +729,36 @@
     "root": "public",
     "scope": "asset-file"
   },
+  "catalog:asset:nikoichu-vento": {
+    "antivirus": "clean",
+    "checkedOn": "2026-12-26",
+    "engine": "clamav+yara",
+    "files": {
+      "assets/files/nikoichu-cc0/nikoichu-vento.png": "b806774ccb2c2ac477eff3dba676f1b47fb443aa015ecf96844a70aac5ba4718"
+    },
+    "profile": "png-static-allowlist-v1",
+    "review": "supported-format-clean",
+    "root": "public",
+    "scope": "asset-file"
+  },
   "catalog:asset:nikoichu-vida": {
     "antivirus": "clean",
     "checkedOn": "2026-12-26",
     "engine": "clamav+yara",
     "files": {
       "assets/files/nikoichu-cc0/nikoichu-vida.png": "27a31a2f3b48d1824101c7b77fbfb2186526c845eab67c72c7986990908acd7f"
+    },
+    "profile": "png-static-allowlist-v1",
+    "review": "supported-format-clean",
+    "root": "public",
+    "scope": "asset-file"
+  },
+  "catalog:asset:nikoichu-vila": {
+    "antivirus": "clean",
+    "checkedOn": "2026-12-26",
+    "engine": "clamav+yara",
+    "files": {
+      "assets/files/nikoichu-cc0/nikoichu-vila.png": "ed3cada11f0f5380caa49d4d3672ff7763bb78d16b80eb2c479da6ab92e50872"
     },
     "profile": "png-static-allowlist-v1",
     "review": "supported-format-clean",
@@ -729,6 +933,34 @@
     "root": "directives",
     "scope": "directive"
   },
+  "catalog:skill:anime-panels": {
+    "antivirus": "clean",
+    "checkedOn": "2026-12-26",
+    "engine": "clamav+yara",
+    "files": {
+      "CHANGELOG.md": "a38e0781d1d9caa30a2847f362754cfdd9296054276c40d71155fbf29eb43a0b",
+      "SKILL.md": "e299221f194b32d84b4f00dbb2bdee75e042446df6c6b9f5cb9cc8fd5b9641fd",
+      "SOURCES.md": "02301189c2aa04d59ca46162fb72cb5919e9a9e36f767c59974ed16b230ea40f",
+      "checklist.md": "92771e4f756d5fa20b0681229316898f2035a262337925617136a80c91046792",
+      "evals/README.md": "a2d9cefd92e1663eee234331fcd4d7d2b278911e08a2ac0e2bee6c29863d00a5",
+      "evals/cases.json": "5b628f43f36c88eca8cb8e9720797255ea112fc6eff18dd2a518093dd5de79b4",
+      "examples/README.md": "a836f784563729c0a6423c6c68d3fcd0e650524bcd3ff14bc21f699020fcde2f",
+      "examples/rewards-panel.md": "ab378c8dea7633231e9c8ffe7f1643ae0b5ac98cf16881937d2b3a558f6908e3",
+      "examples/stats-panel.md": "e83eb307954611eb2d5bc187dea6ad4d98a4a0dcf3ac8f0f0156e3afa98f16fe",
+      "manifest.json": "5f9d8b67ee33033443f7602c4d534d6093289f3149d0b20e0811d16d73bfe069",
+      "references/curated-references.json": "9a32bf16c38bcf4b72eba6fb0436d2d9376a53310e20f187d5630932404692aa",
+      "references/curated-references.md": "a71bee4a3197106d55ba4f8230a150bf06ffc91cb88e1322288accabd19639aa",
+      "references/panel-recipes.md": "46dec502bc4e68886a601287d3ab3d7283ff77bed2d062677b790eaf7a099aff",
+      "references/reference-library.md": "86519b7fefbb9b4be9fce7a670ad7440923e4be80d814a3f7facef65b7143df2",
+      "references/roblox-implementation.md": "00f211071f3521a244a716ec529e41865783e37244c59f5423a19ec92ea86ff1",
+      "references/visual-language.md": "5b5f5f03d82e88a3611c1a6d2c4632d322775798e33041b0c415365eaa08a54a",
+      "scripts/evaluate.mjs": "c9d7210096b98d21b7405e5ed51318d1a0b4e020e54e8a7c032f941ff3fe76af",
+      "scripts/validate.mjs": "68d0fd30e9a95655c34117b6d7e85b20ebfbc2c07f075e46f8e25679433b40e1"
+    },
+    "review": "no-static-indicators",
+    "root": "skills/anime-panels",
+    "scope": "tree"
+  },
   "catalog:skill:game-shop-economy-ui": {
     "antivirus": "clean",
     "checkedOn": "2026-12-26",
@@ -781,6 +1013,38 @@
     },
     "review": "no-static-indicators",
     "root": "skills/kardec-installer",
+    "scope": "tree"
+  },
+  "catalog:skill:responsive-ui-engineer": {
+    "antivirus": "clean",
+    "checkedOn": "2026-12-26",
+    "engine": "clamav+yara",
+    "files": {
+      "CHANGELOG.md": "718388893a75d9b221967b8de99e546f84c25ed9b0b3fa36e652d741f6d78631",
+      "SKILL.md": "d16292ff4632cc4682e8c98cfd894f28531e9745de645e0afb70b236413fc28a",
+      "SOURCES.md": "7ed9a01c56116cd852691ea8b3553a12b4bb471a971e84b6fc48eb9e2786d7a9",
+      "checklist.md": "002e29efa37c0822ea00aca8d05e6c8321320f21b9b1a521dfea7459ae9e621d",
+      "evals/README.md": "66741cb43a18def27f0f213871b12c330dfaeb891f8b4b9017bf82def53908cf",
+      "evals/cases.json": "265a4a1b1df19bad6f7bed486cc884ccd8315568ae41127f4e303023148ca0ce",
+      "examples/README.md": "f79e653a376c8eb0a78369b7164141e7e66ddadacbd953e70813d28c6b80db09",
+      "examples/adaptive-hud.md": "0bf232b7020a825f2abd2254bdcb73450e52bdb0d8e11d3f9cf942099b06ff4e",
+      "examples/adaptive-settings-panel.md": "ead1c5271c911aded5e100a8899804f3c88dbc6e73f3bc0976a4ae1a1885c0ad",
+      "examples/responsive-collection-grid.md": "ab627799a93f2905d6cace18cd3827acd21c69e00fa86ea19e9abae76ff14b32",
+      "manifest.json": "50684acae40538d77b01dbc1ff6f43cda72bc06a27ac8999da320b1472fc8535",
+      "references/curated-references.json": "3a7555801e2596e43fa202e57cb616f006a6c20587a3a8cfb315991536c6aa90",
+      "references/curated-references.md": "3d52685b7df9f5f89c6d97470c92c708b7b4dffdbe5df5cc6e9f3416a1478dfd",
+      "references/input-and-accessibility.md": "a5313767ec68568116e8fa9fcfb10aed9edd07608b02be5b90806243c5fa6d93",
+      "references/layout-primitives.md": "114baa88ec9feb1330afe4ecf7c2d7995b0efa33097caefa856082004fc71eb2",
+      "references/libraries-assets-inspiration.md": "49697bc3d41ce518c4867e95390ae85c9f5cc50fbb4ae2e42e8d6c161854b0fb",
+      "references/responsive-principles.md": "ff6960f48742532dcc7ea99afc72764c3adfe3203c53bceaef23ca52837f0390",
+      "references/safe-areas-and-screen-containers.md": "74e44cc9f5a6752e76a1f41a11c64698adb7f696bd6da546bfe6730b5650a07e",
+      "references/stylequery-and-styling.md": "d43a9e4e00e70a551425045f10ccb5fdda97359903e22c0ae177922b209f3455",
+      "references/testing-and-device-matrix.md": "041375de6405ab108827effd43acea597152fd4e5989905151fead264f4f71b5",
+      "scripts/evaluate.mjs": "566a8bd172be252435477a0ac8df6e211bed887bb9d3ae343d7bf586ad6d9773",
+      "scripts/validate.mjs": "c4a19870ed79609d9052e9b8a17aa6af1c96c395b8732b6886dd5fb18aa3e9f9"
+    },
+    "review": "no-static-indicators",
+    "root": "skills/responsive-ui-engineer",
     "scope": "tree"
   },
   "catalog:skill:roblox-audacity-mono-cancelamento-posicional": {
