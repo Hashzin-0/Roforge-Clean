@@ -1,0 +1,605 @@
+{
+  "newApproved": 19,
+  "newExamined": 19,
+  "png": {
+    "checker_sha256": "e5ead8aeee073e32648378ca6f7358b2b6a3dd748e1e3245c9ad9956365c6d9c",
+    "controls": {
+      "apng": "unsupported-chunk:acTL",
+      "rgb": "fully-decoded-supported-subset",
+      "rgba": "fully-decoded-supported-subset",
+      "text": "unsupported-chunk:tEXt",
+      "trailing": "iend-size-or-trailing",
+      "truncated": "chunk-limit-or-truncation"
+    },
+    "decoder": "Pillow/13.0.0",
+    "head": "9ef63f9194aad4434237df345443ad14ea7b7c8c",
+    "isolated": {
+      "capabilities": 0,
+      "home_mounted": false,
+      "interfaces": [
+        "lo"
+      ],
+      "network_namespace_distinct": true
+    },
+    "items": [
+      {
+        "filename": "nikoichu-chave-ferramenta.png",
+        "format_verdict": {
+          "chunks": {
+            "IDAT": 1,
+            "IEND": 1,
+            "IHDR": 1,
+            "PLTE": 1,
+            "sRGB": 1,
+            "tRNS": 1
+          },
+          "color_type": 3,
+          "depth": 8,
+          "size_px": [
+            16,
+            16
+          ],
+          "status": "fully-decoded-supported-subset"
+        },
+        "git_blob": "68581499d6b27cf6a302872e6dd84f41ba71c595",
+        "id": "catalog:asset:nikoichu-chave-ferramenta",
+        "path": "public/assets/files/nikoichu-cc0/nikoichu-chave-ferramenta.png",
+        "sha256": "25294c7a64044862d75397d85a5aa8b030b25a4836b55a2a0222699575c96000",
+        "size": 172,
+        "slug": "nikoichu-chave-ferramenta"
+      },
+      {
+        "filename": "nikoichu-esquadro.png",
+        "format_verdict": {
+          "chunks": {
+            "IDAT": 1,
+            "IEND": 1,
+            "IHDR": 1,
+            "PLTE": 1,
+            "sRGB": 1,
+            "tRNS": 1
+          },
+          "color_type": 3,
+          "depth": 8,
+          "size_px": [
+            16,
+            16
+          ],
+          "status": "fully-decoded-supported-subset"
+        },
+        "git_blob": "d7d9ef41ed3b0edb0f88d346e15a02548312e616",
+        "id": "catalog:asset:nikoichu-esquadro",
+        "path": "public/assets/files/nikoichu-cc0/nikoichu-esquadro.png",
+        "sha256": "e35874abb0c43301ece462d9aaae26768a3ee4002d0b6dc83f57c7fed8ef4e95",
+        "size": 172,
+        "slug": "nikoichu-esquadro"
+      },
+      {
+        "filename": "nikoichu-vagonete.png",
+        "format_verdict": {
+          "chunks": {
+            "IDAT": 1,
+            "IEND": 1,
+            "IHDR": 1,
+            "PLTE": 1,
+            "sRGB": 1,
+            "tRNS": 1
+          },
+          "color_type": 3,
+          "depth": 8,
+          "size_px": [
+            16,
+            16
+          ],
+          "status": "fully-decoded-supported-subset"
+        },
+        "git_blob": "61ecbeb963e43c55d4b43dd58ec1fab4cb3753c3",
+        "id": "catalog:asset:nikoichu-vagonete",
+        "path": "public/assets/files/nikoichu-cc0/nikoichu-vagonete.png",
+        "sha256": "680c494f5c635348820a2544c2a7a6dc4fdbd84a3d45ca49bfa58146002e5371",
+        "size": 172,
+        "slug": "nikoichu-vagonete"
+      },
+      {
+        "filename": "nikoichu-acampamento.png",
+        "format_verdict": {
+          "chunks": {
+            "IDAT": 1,
+            "IEND": 1,
+            "IHDR": 1,
+            "PLTE": 1,
+            "sRGB": 1,
+            "tRNS": 1
+          },
+          "color_type": 3,
+          "depth": 8,
+          "size_px": [
+            16,
+            16
+          ],
+          "status": "fully-decoded-supported-subset"
+        },
+        "git_blob": "8cb4275974b30b829abf2a806a8c2a918ad53f3a",
+        "id": "catalog:asset:nikoichu-acampamento",
+        "path": "public/assets/files/nikoichu-cc0/nikoichu-acampamento.png",
+        "sha256": "46a4cefca0f0a349ff47bd85506127112f563abb4194541581a6a1469c59860b",
+        "size": 173,
+        "slug": "nikoichu-acampamento"
+      },
+      {
+        "filename": "nikoichu-paus.png",
+        "format_verdict": {
+          "chunks": {
+            "IDAT": 1,
+            "IEND": 1,
+            "IHDR": 1,
+            "PLTE": 1,
+            "sRGB": 1,
+            "tRNS": 1
+          },
+          "color_type": 3,
+          "depth": 8,
+          "size_px": [
+            16,
+            16
+          ],
+          "status": "fully-decoded-supported-subset"
+        },
+        "git_blob": "3fe91bb78be8dbbea80956bd12468809e327e2f6",
+        "id": "catalog:asset:nikoichu-paus",
+        "path": "public/assets/files/nikoichu-cc0/nikoichu-paus.png",
+        "sha256": "d12ada2382fb54718adfb8c760290e8f346749f3ea7ae2b1be83ac7eda98b55d",
+        "size": 173,
+        "slug": "nikoichu-paus"
+      },
+      {
+        "filename": "nikoichu-regador.png",
+        "format_verdict": {
+          "chunks": {
+            "IDAT": 1,
+            "IEND": 1,
+            "IHDR": 1,
+            "PLTE": 1,
+            "sRGB": 1,
+            "tRNS": 1
+          },
+          "color_type": 3,
+          "depth": 8,
+          "size_px": [
+            16,
+            16
+          ],
+          "status": "fully-decoded-supported-subset"
+        },
+        "git_blob": "7b5f442b6a0d7926ff54708d68e8377f4e31c4c3",
+        "id": "catalog:asset:nikoichu-regador",
+        "path": "public/assets/files/nikoichu-cc0/nikoichu-regador.png",
+        "sha256": "5b31ffc4bfc51dde818b4e3e5a959e41fd7a8b8f33d57ea69bcdf5fbe51c53fd",
+        "size": 173,
+        "slug": "nikoichu-regador"
+      },
+      {
+        "filename": "nikoichu-forca.png",
+        "format_verdict": {
+          "chunks": {
+            "IDAT": 1,
+            "IEND": 1,
+            "IHDR": 1,
+            "PLTE": 1,
+            "sRGB": 1,
+            "tRNS": 1
+          },
+          "color_type": 3,
+          "depth": 8,
+          "size_px": [
+            16,
+            16
+          ],
+          "status": "fully-decoded-supported-subset"
+        },
+        "git_blob": "d2f2f3c5807c7c8ca9dfb375bef7321387c3d94b",
+        "id": "catalog:asset:nikoichu-forca",
+        "path": "public/assets/files/nikoichu-cc0/nikoichu-forca.png",
+        "sha256": "c813760cbb87c3ffd5141bdd92eee5159bf7fdc3bef071701d703eeb9ad341ba",
+        "size": 174,
+        "slug": "nikoichu-forca"
+      },
+      {
+        "filename": "nikoichu-microfone.png",
+        "format_verdict": {
+          "chunks": {
+            "IDAT": 1,
+            "IEND": 1,
+            "IHDR": 1,
+            "PLTE": 1,
+            "sRGB": 1,
+            "tRNS": 1
+          },
+          "color_type": 3,
+          "depth": 8,
+          "size_px": [
+            16,
+            16
+          ],
+          "status": "fully-decoded-supported-subset"
+        },
+        "git_blob": "25003d784184e76ff944e12e40241267d19db75c",
+        "id": "catalog:asset:nikoichu-microfone",
+        "path": "public/assets/files/nikoichu-cc0/nikoichu-microfone.png",
+        "sha256": "855fa50d0db471d52d8d7d02b853b0bee3994f144b3fc654eef9e78739c85bf8",
+        "size": 174,
+        "slug": "nikoichu-microfone"
+      },
+      {
+        "filename": "nikoichu-picareta.png",
+        "format_verdict": {
+          "chunks": {
+            "IDAT": 1,
+            "IEND": 1,
+            "IHDR": 1,
+            "PLTE": 1,
+            "sRGB": 1,
+            "tRNS": 1
+          },
+          "color_type": 3,
+          "depth": 8,
+          "size_px": [
+            16,
+            16
+          ],
+          "status": "fully-decoded-supported-subset"
+        },
+        "git_blob": "df9cb2d79ad5728de266c3088750592c00b529bf",
+        "id": "catalog:asset:nikoichu-picareta",
+        "path": "public/assets/files/nikoichu-cc0/nikoichu-picareta.png",
+        "sha256": "0a394c337c713c7719f4a2e1ce98195a673d83f5adb10325286799e44ea583b3",
+        "size": 174,
+        "slug": "nikoichu-picareta"
+      },
+      {
+        "filename": "nikoichu-pocao-sorte.png",
+        "format_verdict": {
+          "chunks": {
+            "IDAT": 1,
+            "IEND": 1,
+            "IHDR": 1,
+            "PLTE": 1,
+            "sRGB": 1,
+            "tRNS": 1
+          },
+          "color_type": 3,
+          "depth": 8,
+          "size_px": [
+            16,
+            16
+          ],
+          "status": "fully-decoded-supported-subset"
+        },
+        "git_blob": "4de1351d21ec3a9cfeaa3004f0141e6bc0989f32",
+        "id": "catalog:asset:nikoichu-pocao-sorte",
+        "path": "public/assets/files/nikoichu-cc0/nikoichu-pocao-sorte.png",
+        "sha256": "05a4b8da18daf06b1f3e3106d3c4701a55d7bad0bc7799d7bb7d6ccd65620320",
+        "size": 174,
+        "slug": "nikoichu-pocao-sorte"
+      },
+      {
+        "filename": "nikoichu-binoculo.png",
+        "format_verdict": {
+          "chunks": {
+            "IDAT": 1,
+            "IEND": 1,
+            "IHDR": 1,
+            "PLTE": 1,
+            "sRGB": 1,
+            "tRNS": 1
+          },
+          "color_type": 3,
+          "depth": 8,
+          "size_px": [
+            16,
+            16
+          ],
+          "status": "fully-decoded-supported-subset"
+        },
+        "git_blob": "b03a3a44d08b1aaf9d444114080c31b095d4bd21",
+        "id": "catalog:asset:nikoichu-binoculo",
+        "path": "public/assets/files/nikoichu-cc0/nikoichu-binoculo.png",
+        "sha256": "2061d1b3a8a686944d9869aac9b64d0f0d5a1e9f42b35d17f46339b51370dddd",
+        "size": 175,
+        "slug": "nikoichu-binoculo"
+      },
+      {
+        "filename": "nikoichu-vara-de-pesca.png",
+        "format_verdict": {
+          "chunks": {
+            "IDAT": 1,
+            "IEND": 1,
+            "IHDR": 1,
+            "PLTE": 1,
+            "sRGB": 1,
+            "tRNS": 1
+          },
+          "color_type": 3,
+          "depth": 8,
+          "size_px": [
+            16,
+            16
+          ],
+          "status": "fully-decoded-supported-subset"
+        },
+        "git_blob": "7690f253ff852b4a6b0119868a235f193c7c8928",
+        "id": "catalog:asset:nikoichu-vara-de-pesca",
+        "path": "public/assets/files/nikoichu-cc0/nikoichu-vara-de-pesca.png",
+        "sha256": "2ecdc42478d8feeea2d9a34732a3584077290023813951471352b74ba50b777f",
+        "size": 175,
+        "slug": "nikoichu-vara-de-pesca"
+      },
+      {
+        "filename": "nikoichu-chapeu-mago.png",
+        "format_verdict": {
+          "chunks": {
+            "IDAT": 1,
+            "IEND": 1,
+            "IHDR": 1,
+            "PLTE": 1,
+            "sRGB": 1,
+            "tRNS": 1
+          },
+          "color_type": 3,
+          "depth": 8,
+          "size_px": [
+            16,
+            16
+          ],
+          "status": "fully-decoded-supported-subset"
+        },
+        "git_blob": "a263f1905f77db2a59f9dd4f5e53c62df0847c5b",
+        "id": "catalog:asset:nikoichu-chapeu-mago",
+        "path": "public/assets/files/nikoichu-cc0/nikoichu-chapeu-mago.png",
+        "sha256": "7f4e98a2dece0f5ba806fa211a7aea29c5cf5b3b5cd663fb0ebf0c4aeb69a321",
+        "size": 176,
+        "slug": "nikoichu-chapeu-mago"
+      },
+      {
+        "filename": "nikoichu-violao.png",
+        "format_verdict": {
+          "chunks": {
+            "IDAT": 1,
+            "IEND": 1,
+            "IHDR": 1,
+            "PLTE": 1,
+            "sRGB": 1,
+            "tRNS": 1
+          },
+          "color_type": 3,
+          "depth": 8,
+          "size_px": [
+            16,
+            16
+          ],
+          "status": "fully-decoded-supported-subset"
+        },
+        "git_blob": "932948de25e3aa727ad29a12ccdf55d1c2c276df",
+        "id": "catalog:asset:nikoichu-violao",
+        "path": "public/assets/files/nikoichu-cc0/nikoichu-violao.png",
+        "sha256": "276c6ba5af3795134760cd527920c1635fc1383ad228509e733ee184e8462251",
+        "size": 176,
+        "slug": "nikoichu-violao"
+      },
+      {
+        "filename": "nikoichu-vulcao.png",
+        "format_verdict": {
+          "chunks": {
+            "IDAT": 1,
+            "IEND": 1,
+            "IHDR": 1,
+            "PLTE": 1,
+            "sRGB": 1,
+            "tRNS": 1
+          },
+          "color_type": 3,
+          "depth": 8,
+          "size_px": [
+            16,
+            16
+          ],
+          "status": "fully-decoded-supported-subset"
+        },
+        "git_blob": "35d928c4829bb2fe4df27ad8876d8cb39b381260",
+        "id": "catalog:asset:nikoichu-vulcao",
+        "path": "public/assets/files/nikoichu-cc0/nikoichu-vulcao.png",
+        "sha256": "30814d98ff184ccab7eb6de4d5bc27dec9c0e7641c183cc1e4cc35e12764068f",
+        "size": 176,
+        "slug": "nikoichu-vulcao"
+      },
+      {
+        "filename": "nikoichu-bola-de-fogo.png",
+        "format_verdict": {
+          "chunks": {
+            "IDAT": 1,
+            "IEND": 1,
+            "IHDR": 1,
+            "PLTE": 1,
+            "sRGB": 1,
+            "tRNS": 1
+          },
+          "color_type": 3,
+          "depth": 8,
+          "size_px": [
+            16,
+            16
+          ],
+          "status": "fully-decoded-supported-subset"
+        },
+        "git_blob": "d53218ab9f236d5eca9a53b5f9ba89e888518029",
+        "id": "catalog:asset:nikoichu-bola-de-fogo",
+        "path": "public/assets/files/nikoichu-cc0/nikoichu-bola-de-fogo.png",
+        "sha256": "f7287b452f4dbd23c5330b82b7a6d057ffaa07bd616298bb6abb1b9a18251221",
+        "size": 177,
+        "slug": "nikoichu-bola-de-fogo"
+      }
+    ]
+  },
+  "pngAntivirus": {
+    "clamav": "1.4.6",
+    "exit": 0,
+    "lines": [
+      "/inputs/nikoichu-acampamento.png: OK",
+      "/inputs/nikoichu-binoculo.png: OK",
+      "/inputs/nikoichu-bola-de-fogo.png: OK",
+      "/inputs/nikoichu-chapeu-mago.png: OK",
+      "/inputs/nikoichu-chave-ferramenta.png: OK",
+      "/inputs/nikoichu-esquadro.png: OK",
+      "/inputs/nikoichu-forca.png: OK",
+      "/inputs/nikoichu-microfone.png: OK",
+      "/inputs/nikoichu-paus.png: OK",
+      "/inputs/nikoichu-picareta.png: OK",
+      "/inputs/nikoichu-pocao-sorte.png: OK",
+      "/inputs/nikoichu-regador.png: OK",
+      "/inputs/nikoichu-vagonete.png: OK",
+      "/inputs/nikoichu-vara-de-pesca.png: OK",
+      "/inputs/nikoichu-violao.png: OK",
+      "/inputs/nikoichu-vulcao.png: OK"
+    ],
+    "network": "off",
+    "rulesSha256": "7374e5bad03aebad37eda681dc59367cea0da6fd6282aa00b5b1e4d475217e4f",
+    "signatureVersions": {
+      "bytecode": 339,
+      "daily": 28222,
+      "main": 63
+    },
+    "yara": "4.5.2",
+    "yaraMatches": 0
+  },
+  "scope": "png-and-skill-full-file-audits",
+  "seeCompanionTriage": "2026-12-26-triagem-seis-frentes.md",
+  "skills": [
+    {
+      "attestation": {
+        "antivirus": {
+          "engine": "clamav+yara",
+          "isolation": "vercel-sandbox",
+          "scannedFiles": 14,
+          "status": "clean",
+          "totalFiles": 14
+        },
+        "findings": [],
+        "pass": true,
+        "rateLimited": false,
+        "sourceRevision": "9ef63f9194aad4434237df345443ad14ea7b7c8c",
+        "status": "no-static-indicators",
+        "submittedFiles": 14
+      },
+      "files": {
+        "skills/kardec-installer/CHANGELOG.md": "efe52189d953e2370749dff25dd7ed03261c21543cce3eabbe36cac8bd76d8cf",
+        "skills/kardec-installer/SKILL.md": "c5a82ceaf3f0cf2e717c9a0ef536d1714318e0d58f466796f220ecd097b0f78d",
+        "skills/kardec-installer/SOURCES.md": "3692110d87dac70d4bd4968b01ff42682739582e04e1a13458b59c71f3ed4bf1",
+        "skills/kardec-installer/checklist.md": "bdbcd7fc17d9cc22fe84dbb19a78876db3798bdbe21c3097182c870c48d333f2",
+        "skills/kardec-installer/evals/README.md": "af6f08960a3f30329f805fd1d0dfe7c053fea90392eccbf8b0744365dc532625",
+        "skills/kardec-installer/evals/cases.json": "710bf1e68a6d46fd120dbd1723c2f30bb5f155c2c74c8cb2bcadce06f3928a98",
+        "skills/kardec-installer/manifest.json": "d386ab008c3febd0fe97f270e79c7ee13b3021baa82cf3b36948939d08f37402",
+        "skills/kardec-installer/references/conversion-contract.md": "2b945bf4970dd795bd5af875608d4b3830ea93b4cfefd6c593b7afd8c4037a78",
+        "skills/kardec-installer/references/curated-references.json": "14b895c20af5cdbce899bb7f6326081fdcd1b49d87ef273ddf87cfc1a33e181a",
+        "skills/kardec-installer/references/curated-references.md": "d9129e0dc26f7b43c06b4fcf3cc31d2295026e8ddd28d51b949e0e0aba1034ce",
+        "skills/kardec-installer/references/platform-adapters.md": "d969633108b8c53654809256224a0db3b2acef1c0694cbe2474c248ced6d20a4",
+        "skills/kardec-installer/references/security-gates.md": "6b835515cee08ca5140ca5f6e709105664e577c9263cb0bc72f2c37c100bffb5",
+        "skills/kardec-installer/scripts/evaluate.mjs": "7e0b4fa54e34e253874ca1aedc1302ab09ed8962d3a9631c544c63ffd064df06",
+        "skills/kardec-installer/scripts/validate.mjs": "d19b3ff8634be37728575a08e12c4bd05a7ace3a871857dcff53f32bf9472d76"
+      },
+      "resourceKey": "catalog:skill:kardec-installer",
+      "root": "skills/kardec-installer",
+      "version": "1.2.0"
+    },
+    {
+      "attestation": {
+        "antivirus": {
+          "engine": "clamav+yara",
+          "isolation": "vercel-sandbox",
+          "scannedFiles": 20,
+          "status": "clean",
+          "totalFiles": 20
+        },
+        "findings": [],
+        "pass": true,
+        "rateLimited": false,
+        "sourceRevision": "9ef63f9194aad4434237df345443ad14ea7b7c8c",
+        "status": "no-static-indicators",
+        "submittedFiles": 20
+      },
+      "files": {
+        "skills/game-shop-economy-ui/CHANGELOG.md": "bd1cc6f2be1ade85527838909cc3e63790e95bd85193362287a48653529dd135",
+        "skills/game-shop-economy-ui/SKILL.md": "3e6a272000876f0989b98ab498f2519c78a4a8e2412e32b7146744916ce6795f",
+        "skills/game-shop-economy-ui/SOURCES.md": "064608af22caa18f9681006d762a838b9840d552a060243b0319f4f84678f317",
+        "skills/game-shop-economy-ui/checklist.md": "a98e0ee2897153475cf28adc8e40359691368e6d99c48927ad3bf04553000d5f",
+        "skills/game-shop-economy-ui/evals/README.md": "69027c092b511d315f6a17d39b61de0bd8f98e65a3ee11fdbf3edcc4c7e533bf",
+        "skills/game-shop-economy-ui/evals/cases.json": "4e2acf1a10577c495b57f1f43a709b7c7078be40e325ca571ec2cf3819f968a5",
+        "skills/game-shop-economy-ui/examples/README.md": "a140b22d504ac366ee5aba8fcc7dd51063689bafd0726662cb11ab6f5a8aa686",
+        "skills/game-shop-economy-ui/examples/robux-product-purchase.md": "aed3ec859acf77290d6109719eb0a869b1c20eb1919e67fc8b307b02ecfde398",
+        "skills/game-shop-economy-ui/examples/soft-currency-checkout.md": "54e3dc7bf529a9772f73f4bd4383b9febfa7d6e94463677d73289557be160a0f",
+        "skills/game-shop-economy-ui/examples/storefront-catalog.md": "6c33fd5a081b22d35cf0c67acc391bc3347aa551c348b1134b72abb08b846ebe",
+        "skills/game-shop-economy-ui/manifest.json": "4eb56639c88903dafdcec790642f9e67f3fc5a0b2c4936da43d5566c398bc966",
+        "skills/game-shop-economy-ui/references/curated-references.json": "9219b4df7d6e1badf5a89d968f921208e76d2e3f8b5a320fa73b859945e250e3",
+        "skills/game-shop-economy-ui/references/curated-references.md": "0342d01f341cadc861ceed1892074dab59cb1f4b9e441b64ca7a32798cac1d30",
+        "skills/game-shop-economy-ui/references/economy-policy-and-transaction-ui.md": "0948bdea7b8c928db060e392778058c2fbb531fd59cbde1eace5a185cc9838bd",
+        "skills/game-shop-economy-ui/references/marketplace-primitives-and-pricing.md": "b75f44ce436421b9d3b79914b1ac368c7d6dbb9f1ce07351715cbaa435a3ff11",
+        "skills/game-shop-economy-ui/references/receipts-entitlements-and-reconciliation.md": "6d69ad40b1ce60bee2353f744e20211a674c4df1c9d648eb0baec79758864a8c",
+        "skills/game-shop-economy-ui/references/shop-domain-and-catalog.md": "71607149b251fb67c3dd578e164c6cc076fe8e3fb067ab67bd5ec0942d32b2a6",
+        "skills/game-shop-economy-ui/references/testing-accessibility-and-assets.md": "3fef0d4e7d626e2b35f7fd8b6d33b4ab9e22c3262e8123c496ce1385757fe940",
+        "skills/game-shop-economy-ui/scripts/evaluate.mjs": "f0a5043f12d5aa92ab52b8e355b331429d77694038ec08fb57d64a6ac4925bdb",
+        "skills/game-shop-economy-ui/scripts/validate.mjs": "3aabdf3c85546841e4421a6589e53807faad23b3650af453b41610e7f2058cab"
+      },
+      "resourceKey": "catalog:skill:game-shop-economy-ui",
+      "root": "skills/game-shop-economy-ui",
+      "version": "1.0.0"
+    },
+    {
+      "attestation": {
+        "antivirus": {
+          "engine": "clamav+yara",
+          "isolation": "vercel-sandbox",
+          "scannedFiles": 21,
+          "status": "clean",
+          "totalFiles": 21
+        },
+        "findings": [],
+        "pass": true,
+        "rateLimited": false,
+        "sourceRevision": "9ef63f9194aad4434237df345443ad14ea7b7c8c",
+        "status": "no-static-indicators",
+        "submittedFiles": 21
+      },
+      "files": {
+        "skills/ui-motion-engine/CHANGELOG.md": "5ab88c0fe2bb1ac16da59f977c46fd35571af279732186a2d48571cafa937374",
+        "skills/ui-motion-engine/SKILL.md": "7a923e27acc66c92512eac7f77b607fb154159681f9a8c700ec614c7d3519d32",
+        "skills/ui-motion-engine/SOURCES.md": "143fa64b77c8afea74ab557eaa44b5a7d9dd152cec17ea324ed380e3dd0274c2",
+        "skills/ui-motion-engine/checklist.md": "1eaac55bd65317489b1d602985d58f1c88d8f220641f6f7ace886242ace22f91",
+        "skills/ui-motion-engine/evals/README.md": "f75ea3a4b8208d7e798788847e2c27a5a8f82ab2e3f85f7b0931931f03720b75",
+        "skills/ui-motion-engine/evals/cases.json": "2d625f5f6bd352bd9526fe4df4c65fdcb3f1751086c1194bdc930b9fee21d8e8",
+        "skills/ui-motion-engine/examples/README.md": "2b83fc225cb6c46319ba1b8f684fa2a545255884469f43c6eb80c0a119cc4de5",
+        "skills/ui-motion-engine/examples/menu-transition.md": "1486ad26585d4cf378af9c5e7d86116f6b6bc39b5eb5785ea1e3d6b72d377d15",
+        "skills/ui-motion-engine/examples/microinteractions.md": "ed58035a9b67426c911db210b080422b86aed17e6dac325deab464a137303118",
+        "skills/ui-motion-engine/examples/reward-reveal-sequence.md": "d5d178121be0b2e34c5994cea99d9b08ab27173eae649f8c1e1ea66d4170afac",
+        "skills/ui-motion-engine/manifest.json": "8c8fb9d4ad1ae62626cdb33d6afecb78827ae6aa0d043780fb53cffbd2bfbb87",
+        "skills/ui-motion-engine/references/accessibility-performance.md": "1d2f7aeccb99c0400362e677a9c1e1a9118fbaf50662514838f706cdc9fec902",
+        "skills/ui-motion-engine/references/curated-references.json": "a6e7dd5f3125f83b02c1c1bbab47d46752455386a55c41c07e66d23d29acb110",
+        "skills/ui-motion-engine/references/curated-references.md": "49420e953158f772650aef31076d7e8bbef31b02b72ce5a7389e187524855487",
+        "skills/ui-motion-engine/references/motion-principles.md": "26b65aa0bfb7f737ddb002f25d2b8681601e0e6c2c3728679881a8aac42e906d",
+        "skills/ui-motion-engine/references/orchestration-lifecycle.md": "2c43763451232401337838e1fd6755f1d98873a2312b2effa12275783b599102",
+        "skills/ui-motion-engine/references/spring-motion.md": "6ee90f91e4cd119ffcbcfe4ef3e2cff9a5c793143a826f10504940db432248f4",
+        "skills/ui-motion-engine/references/studio-workflow-assets.md": "9efc14b553828dae05d7c618cbcd16ed80c1a6f3ae830055cef2cddda9e01138",
+        "skills/ui-motion-engine/references/tweenservice-deep-dive.md": "1282bae0c54c243040d25c36b18666209fb51b7b444427b6ce19d02d42f9f2f1",
+        "skills/ui-motion-engine/scripts/evaluate.mjs": "ea5165e2b66c5d6893d13dbe7e2060c6829ee7cd016d85a2fbf87a4b9d3f57cd",
+        "skills/ui-motion-engine/scripts/validate.mjs": "02bbf4f9eaae327176c266e4bc25c93c706fe9e2d70c0aa165e4dd15182828e7"
+      },
+      "resourceKey": "catalog:skill:ui-motion-engine",
+      "root": "skills/ui-motion-engine",
+      "version": "1.0.0"
+    }
+  ],
+  "sourceRevision": "9ef63f9194aad4434237df345443ad14ea7b7c8c",
+  "totals": {
+    "approved": 84,
+    "examined": 92,
+    "pending": 8
+  }
+}

@@ -6,7 +6,7 @@ import { lstat } from "node:fs/promises";
 import { createReadStream } from "node:fs";
 import { Readable } from "node:stream";
 import { join, sep, extname, basename } from "node:path";
-import { getCatalogIndex, getCatalogEntry, type CatalogKind } from "@/lib/catalog";
+import { getCatalogIndex, getCatalogEntry, ROFORGE_API_SLUG, roforgeApiMatchesEndpoint, type CatalogKind } from "@/lib/catalog";
 import { sketchfabDownloadInfo } from "../objaverse-assets";
 import { getAssetIndex, getAssetEntry, getVaultIndex, getVaultEntry } from "@/lib/resource-catalog";
 import { getVantaFiles, getVantaArchiveParts } from "@/lib/vault-files";
@@ -48,9 +48,11 @@ export async function catalogList(request: NextRequest, kind?: string) {
   if (!f) return fail(400, "INVALID_QUERY", "Filtros inválidos.");
   const origin = f.params.get("origin");
   if (origin && !["own", "external", "partner"].includes(origin)) return fail(400, "INVALID_ORIGIN", "Origem inválida.");
+  const endpointMatch=(!kind||kind==="api")&&f.q&&await roforgeApiMatchesEndpoint(f.q);
   const items = (await getCatalogIndex(kind as CatalogKind | undefined)).filter(item =>
     (!origin || item.origin === origin) && (!f.q ||
-      [item.title, item.description, item.author, ...item.tags].join(" ").toLocaleLowerCase("pt-BR").includes(f.q)));
+      [item.title, item.description, item.author, ...item.tags].join(" ").toLocaleLowerCase("pt-BR").includes(f.q)||
+      (endpointMatch&&item.kind==="api"&&item.slug===ROFORGE_API_SLUG)));
   return NextResponse.json(paged(items, f.page, f.limit), { headers });
 }
 export async function catalogDetail(request: NextRequest, kind: string, entrySlug: string) {

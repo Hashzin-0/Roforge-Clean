@@ -1,3 +1,4 @@
+import {catalogTabHref} from "@/lib/catalog-tabs";
 import {ResourceSyncPanel} from "@/components/catalog/resource-sync-panel";
 import {isDoomTextSource} from "@/lib/doom-mounted-vaults";
 import {PublishedResourceDetail} from "@/components/catalog/published-resource-detail";
@@ -23,7 +24,7 @@ export default async function VaultDetail({params}:Props){
  const available=files.length;const archiveParts=item.availability==="available"?await getVantaArchiveParts(slug):[];
  const individualFiles=item.availability==="available"?await getVantaArchiveOmissions(slug):[];
  const key="catalog:vault:"+slug;
- return <PublishedResourceDetail area="vault" back={{href:"/catalogo/vault",label:"Voltar aos Vaults",category:item.version}}
+ return <PublishedResourceDetail area="vault" back={{href:catalogTabHref("vaults"),label:"Voltar aos Vaults",category:item.version}}
   eyebrow="Biblioteca de conhecimento" title={item.title} description={item.description} resourceKey={key}
   info={[{label:"Autor",value:item.authorUrl?<a href={item.authorUrl} target="_blank" rel="noreferrer">{item.author}</a>:item.author},
    {label:"Versão",value:item.version},{label:"Licença original",value:item.license},{label:"Arquivos incorporados",value:available+" de "+(item.itemCount??"—")}]}
@@ -33,7 +34,7 @@ export default async function VaultDetail({params}:Props){
    {available>0&&item.availability==="available"&&<Link className="skill-git-link" href={vaultFileUrl(slug,"00 Start Here/Home.md")}><FolderOpen size={15}/>Começar pela Home</Link>}
    {slug==="doom"&&item.availability==="available"&&<Link className="skill-git-link" href={vaultFileUrl(slug,"24 Catalogo/Doom - Acervo unificado.md")}><FolderOpen size={15}/>Como obter o Doom completo</Link>}
   </>}>
-  <CatalogDetailMaterials resourceKey={key}>
+  <CatalogDetailMaterials resourceKey={key} materialsTitle="Conteúdo do Vault">
    <section className="resource-section"><div className="resource-section-header"><h2>Disponibilidade e direitos da coleção</h2></div><p>{item.notice}</p>{available<(item.itemCount??0)&&<p>O pacote original enviado contém {item.itemCount} entradas; por enquanto, o repositório disponibiliza {available} arquivos coincidentes com esse pacote. O ZIP deste catálogo contém somente a parte já incorporada, não a coleção completa.</p>}</section>
  <section className="resource-section"><div className="resource-section-header"><h2>Áreas de conhecimento</h2><span>{item.sections.length} seções</span></div><div className="resource-tags">{item.sections.map(section=><span key={section}>{section}</span>)}</div></section>
  {item.availability==="available"&&<section className="resource-section"><div className="resource-section-header"><h2>Baixar arquivos</h2><span>{archiveParts.length} pacote(s) ZIP</span></div><VaultDownloadActions slug={slug} parts={archiveParts} individualFiles={individualFiles}/>{item.redistribution==="permitted"&&(slug==="doom"||isDoomTextSource(item))&&<ResourceSyncPanel kind="vault" slug={slug}/>}</section>}
@@ -42,6 +43,6 @@ export default async function VaultDetail({params}:Props){
 
    <p><Link href={"/perfil/"+encodeURIComponent(item.author)}>Perfil de {item.author}</Link></p>
   </CatalogDetailMaterials>
-  <footer className="site-footer"><Link href="/catalogo/vault">Todos os Vaults</Link><Link href="/catalogo">Catálogo completo</Link></footer>
+  <footer className="site-footer"><Link href={catalogTabHref("vaults")}>Todos os Vaults</Link><Link href="/catalogo">Catálogo completo</Link></footer>
  </PublishedResourceDetail>;
 }

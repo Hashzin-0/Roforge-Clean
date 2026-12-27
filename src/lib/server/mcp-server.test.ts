@@ -114,7 +114,7 @@ describe("Roforge MCP Streamable HTTP stateless", () => {
   it("lista Resources/Prompts e rejeita prompts sem request", async () => {
     const resources = await (await handleMcpPost(request("resources/list"))).json();
     const prompts = await (await handleMcpPost(request("prompts/list"))).json();
-    expect(resources.result.resources).toHaveLength(3);
+    expect(resources.result.resources).toHaveLength(4);
     expect(prompts.result.prompts).toHaveLength(2);
     const invalid = await (await handleMcpPost(request("prompts/get", { name: "build-roblox-ui-3d" }))).json();
     expect(invalid.error.code).toBe(-32602);

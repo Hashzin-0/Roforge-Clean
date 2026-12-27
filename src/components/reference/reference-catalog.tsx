@@ -1,6 +1,8 @@
 "use client";
+import {catalogTabHref,readCatalogTab,type CatalogTab} from "@/lib/catalog-tabs";
 import {useEffect,useLayoutEffect,useMemo,useRef,useState,type CSSProperties,type MouseEvent} from "react";
 import Link from "next/link";
+import {useSearchParams} from "next/navigation";
 import {searchReferenceCarousels,searchReferenceShelf} from "@/app/catalogo/reference-actions";
 import type {CatalogShelfKind,ShelfPage,ShelfPreview} from "@/lib/catalog-shelf-pagination";
 import type {CatalogCarousel} from "@/lib/catalog-carousel-groups";
@@ -19,11 +21,12 @@ import {catalogPresentationUrl} from "@/components/catalog/catalog-presentation"
 import {cardFlight} from "@/components/catalog/card-flight";
 import {previewStepMotion} from "@/components/catalog/preview-step-motion";
 import {useCatalogFieldTransition} from "@/components/catalog/catalog-field-transition";
+import {officialStudioPreview} from "@/lib/official-studio-plugin";
 import {playCatalogFeedback} from "@/components/catalog/catalog-feedback";
 
 
 type Group={kind:CatalogShelfKind;title:string;description:string;href:string;page:ShelfPage};
-type Kind=CatalogShelfKind|"plugins";
+type Kind=Exclude<CatalogTab,"all">;
 type Entry={item:ShelfPreview;kind:Kind;index:number;shape:PreviewShape};
 const toEntries=(items:readonly ShelfPreview[],kind:Kind):Entry[]=>items.map((item,index)=>({
  item,kind,index,shape:previewShape(kind==="plugins"?"mcps":kind,item.title,index)
@@ -38,10 +41,19 @@ async function copyText(text:string){
   const ok=document.execCommand("copy");el.remove();return ok;
  }
 }
-export function ReferenceCatalog({groups}:{groups:Group[]}){
- const [query,setQuery]=useState(""),[term,setTerm]=useState(""),[kind,setKind]=useState<"all"|Kind>("all"),[sort,setSort]=useState<CatalogSort>("top"),[view,setView]=useState<CatalogView>("carousel");
+export function ReferenceCatalog({groups,initialTab="all"}:{groups:Group[];initialTab?:CatalogTab}){
+ const [query,setQuery]=useState(""),[term,setTerm]=useState(""),[kind,setKind]=useState<CatalogTab>(initialTab),[sort,setSort]=useState<CatalogSort>("top"),[view,setView]=useState<CatalogView>("carousel");
  const transition=useCatalogFieldTransition(kind);
- function changeCategory(next:"all"|Kind){if(next===kind)return;transition.capture(next);setKind(next);setExpanded({});}
+ const tabParam=useSearchParams()?.get("tab");
+ const urlTab=tabParam===undefined?initialTab:readCatalogTab(tabParam);
+ useLayoutEffect(()=>{
+  if(urlTab===kind)return;
+  transition.capture(urlTab);setKind(urlTab);setExpanded({});
+ },[urlTab,kind,transition.capture]);
+ function changeCategory(next:CatalogTab){
+  if(next===kind)return;
+  window.history.pushState(null,"",catalogTabHref(next,window.location.search));
+ }
  const [shelves,setShelves]=useState<{key:string;rows:CatalogCarousel[];failed?:boolean}>();
  const shelfRequest=useRef(0);
  const [moreBusy,setMoreBusy]=useState<string>();
@@ -68,21 +80,21 @@ export function ReferenceCatalog({groups}:{groups:Group[]}){
  const [pages,setPages]=useState<Record<string,ShelfPage>>(()=>Object.fromEntries(groups.map(g=>[g.kind,g.page])));
  const [loading,setLoading]=useState(false),[error,setError]=useState(""),[message,setMessage]=useState("");
  const [active,setActive]=useState<Entry|null>(null),[origin,setOrigin]=useState({x:0,y:0}),[accent,setAccent]=useState(color(0));
- const [plugins,setPlugins]=useState<ShelfPreview[]>([]);
+ const [plugins,setPlugins]=useState<ShelfPreview[]>(()=>[officialStudioPreview()]);
  useEffect(()=>{
   const controller=new AbortController();
   type Plugin={audit_status?:string;id:string;title:string;description:string;category:string;status:string;availability?:ShelfPreview["availability"];author?:{display_name:string;username:string;avatar_url?:string}|null;metrics?:ShelfPreview["metrics"]};
   fetch("/api/v3/community/submissions?kind=plugin&sort=recent&limit=100",{cache:"no-store",signal:controller.signal})
    .then(async r=>{if(!r.ok)throw Error();return await r.json() as {results?:Plugin[]};})
-   .then(data=>setPlugins((data.results??[]).filter(x=>x.status==="approved").map(x=>({
+   .then(data=>setPlugins([officialStudioPreview(),...(data.results??[]).filter(x=>x.status==="approved").map(x=>({
     href:"/catalogo/plugin/"+encodeURIComponent(x.id),title:x.title,description:x.description,category:x.category,
     origin:"community",author:x.author?.display_name,avatarUrl:x.author?.avatar_url,authorUrl:x.author?"/perfil/"+encodeURIComponent(x.author.username):undefined,
     availability:x.availability??"available",auditStatus:x.audit_status,submissionId:x.id,resourceKey:"community:"+x.id,metrics:x.metrics
-   })))).catch(()=>{});
+   }))])).catch(()=>{});
   return()=>controller.abort();
  },[]);
  const allGroups=useMemo<Array<{kind:Kind;title:string;description:string;href:string;page:ShelfPage}>>(()=>[
-  ...groups,{kind:"plugins",title:"Plugins",description:"Integrações da comunidade.",href:"/catalogo/plugin",page:{items:plugins,total:plugins.length,nextOffset:null}}
+  ...groups,{kind:"plugins",title:"Plugins",description:"Integração oficial e plugins da comunidade.",href:catalogTabHref("plugins"),page:{items:plugins,total:plugins.length,nextOffset:null}}
  ],[groups,plugins]);
  const [expanded,setExpanded]=useState<Record<string,boolean>>({});
  const search=useRef<HTMLInputElement>(null),close=useRef<HTMLButtonElement>(null),last=useRef<HTMLElement|null>(null),modal=useRef<HTMLDivElement>(null);

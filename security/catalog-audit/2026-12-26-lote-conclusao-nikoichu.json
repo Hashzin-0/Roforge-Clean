@@ -1,0 +1,595 @@
+{
+  "companion": "2026-12-26-triagem-zip-reteste.md",
+  "newApproved": 19,
+  "newExamined": 19,
+  "png": {
+    "checker_sha256": "5c9260edafd4c56c52f3b5cf539d8001a87fd147ab5ff6f31b48f795c3d38cc3",
+    "controls": {
+      "apng": "unsupported-chunk:acTL",
+      "rgb": "fully-decoded-supported-subset",
+      "rgba": "fully-decoded-supported-subset",
+      "text": "unsupported-chunk:tEXt",
+      "trailing": "iend-size-or-trailing",
+      "truncated": "chunk-limit-or-truncation"
+    },
+    "decoder": "Pillow/13.0.0",
+    "head": "c25dfd0295c792c5da96bfc5dfe6fce9b9268c5e",
+    "isolated": {
+      "capabilities": 0,
+      "home_mounted": false,
+      "interfaces": [
+        "lo"
+      ],
+      "net_namespace_distinct": true
+    },
+    "items": [
+      {
+        "filename": "nikoichu-carro.png",
+        "format_verdict": {
+          "chunks": {
+            "IDAT": 1,
+            "IEND": 1,
+            "IHDR": 1,
+            "PLTE": 1,
+            "sRGB": 1,
+            "tRNS": 1
+          },
+          "color_type": 3,
+          "depth": 8,
+          "size_px": [
+            16,
+            16
+          ],
+          "status": "fully-decoded-supported-subset"
+        },
+        "git_blob": "f15d009fe12eaf0e9b940e275ae0f5bfa373b61e",
+        "id": "catalog:asset:nikoichu-carro",
+        "path": "public/assets/files/nikoichu-cc0/nikoichu-carro.png",
+        "sha256": "600634b7a04556cf68156e6ca218934e62dd80ea24f8e34212718963e3eb7fc8",
+        "size": 178,
+        "slug": "nikoichu-carro"
+      },
+      {
+        "filename": "nikoichu-dado.png",
+        "format_verdict": {
+          "chunks": {
+            "IDAT": 1,
+            "IEND": 1,
+            "IHDR": 1,
+            "PLTE": 1,
+            "sRGB": 1,
+            "tRNS": 1
+          },
+          "color_type": 3,
+          "depth": 8,
+          "size_px": [
+            16,
+            16
+          ],
+          "status": "fully-decoded-supported-subset"
+        },
+        "git_blob": "1551c92d448611ebb615842a13069eb353c23295",
+        "id": "catalog:asset:nikoichu-dado",
+        "path": "public/assets/files/nikoichu-cc0/nikoichu-dado.png",
+        "sha256": "4b84091bc26d50814dc04414dae20a27620e1bf2a3bbec0b9f64eb32bcea4859",
+        "size": 178,
+        "slug": "nikoichu-dado"
+      },
+      {
+        "filename": "nikoichu-fogueira.png",
+        "format_verdict": {
+          "chunks": {
+            "IDAT": 1,
+            "IEND": 1,
+            "IHDR": 1,
+            "PLTE": 1,
+            "sRGB": 1,
+            "tRNS": 1
+          },
+          "color_type": 3,
+          "depth": 8,
+          "size_px": [
+            16,
+            16
+          ],
+          "status": "fully-decoded-supported-subset"
+        },
+        "git_blob": "548eeb0b6027ec95cf5d5bef698f90a07cec6132",
+        "id": "catalog:asset:nikoichu-fogueira",
+        "path": "public/assets/files/nikoichu-cc0/nikoichu-fogueira.png",
+        "sha256": "b9ed5ad6bfbc1f30198c21e242e37ba1c6decb2b082278629897c5acf8255efc",
+        "size": 178,
+        "slug": "nikoichu-fogueira"
+      },
+      {
+        "filename": "nikoichu-headset.png",
+        "format_verdict": {
+          "chunks": {
+            "IDAT": 1,
+            "IEND": 1,
+            "IHDR": 1,
+            "PLTE": 1,
+            "sRGB": 1,
+            "tRNS": 1
+          },
+          "color_type": 3,
+          "depth": 8,
+          "size_px": [
+            16,
+            16
+          ],
+          "status": "fully-decoded-supported-subset"
+        },
+        "git_blob": "2bf0f2a236d666e2c58c771086a9979226223041",
+        "id": "catalog:asset:nikoichu-headset",
+        "path": "public/assets/files/nikoichu-cc0/nikoichu-headset.png",
+        "sha256": "f3dde415b57daf883bfaeae6c57d389b135b4b668261025002214d3d4c777e36",
+        "size": 178,
+        "slug": "nikoichu-headset"
+      },
+      {
+        "filename": "nikoichu-inteligencia.png",
+        "format_verdict": {
+          "chunks": {
+            "IDAT": 1,
+            "IEND": 1,
+            "IHDR": 1,
+            "PLTE": 1,
+            "sRGB": 1,
+            "tRNS": 1
+          },
+          "color_type": 3,
+          "depth": 8,
+          "size_px": [
+            16,
+            16
+          ],
+          "status": "fully-decoded-supported-subset"
+        },
+        "git_blob": "4336d42e881adb4dfb8aec2214a6d2731f30407c",
+        "id": "catalog:asset:nikoichu-inteligencia",
+        "path": "public/assets/files/nikoichu-cc0/nikoichu-inteligencia.png",
+        "sha256": "c47d9713ab02aa7d5f0073b221a951b8f7807b0bb13b70d07185dfbf9ee3b064",
+        "size": 179,
+        "slug": "nikoichu-inteligencia"
+      },
+      {
+        "filename": "nikoichu-locomotiva.png",
+        "format_verdict": {
+          "chunks": {
+            "IDAT": 1,
+            "IEND": 1,
+            "IHDR": 1,
+            "PLTE": 1,
+            "sRGB": 1,
+            "tRNS": 1
+          },
+          "color_type": 3,
+          "depth": 8,
+          "size_px": [
+            16,
+            16
+          ],
+          "status": "fully-decoded-supported-subset"
+        },
+        "git_blob": "c639fca4018ce3da5e7ffac430be160b14480ac1",
+        "id": "catalog:asset:nikoichu-locomotiva",
+        "path": "public/assets/files/nikoichu-cc0/nikoichu-locomotiva.png",
+        "sha256": "8df95a07a6e45afbaedcb9577d1dacbff69485e598029ffd0b07535c9ef4ba6d",
+        "size": 179,
+        "slug": "nikoichu-locomotiva"
+      },
+      {
+        "filename": "nikoichu-bussola.png",
+        "format_verdict": {
+          "chunks": {
+            "IDAT": 1,
+            "IEND": 1,
+            "IHDR": 1,
+            "PLTE": 1,
+            "sRGB": 1,
+            "tRNS": 1
+          },
+          "color_type": 3,
+          "depth": 8,
+          "size_px": [
+            16,
+            16
+          ],
+          "status": "fully-decoded-supported-subset"
+        },
+        "git_blob": "49643cff494597da2f00c23c9e475e2467b41ed4",
+        "id": "catalog:asset:nikoichu-bussola",
+        "path": "public/assets/files/nikoichu-cc0/nikoichu-bussola.png",
+        "sha256": "bdeb69d9b8b49d99961a44a4bf1b0951e255c8c4aeb7314e2ae033512856bf61",
+        "size": 180,
+        "slug": "nikoichu-bussola"
+      },
+      {
+        "filename": "nikoichu-plantacao.png",
+        "format_verdict": {
+          "chunks": {
+            "IDAT": 1,
+            "IEND": 1,
+            "IHDR": 1,
+            "PLTE": 1,
+            "sRGB": 1,
+            "tRNS": 1
+          },
+          "color_type": 3,
+          "depth": 8,
+          "size_px": [
+            16,
+            16
+          ],
+          "status": "fully-decoded-supported-subset"
+        },
+        "git_blob": "81f98b6e88803e1e963c1e741e01fab9e60ebb4e",
+        "id": "catalog:asset:nikoichu-plantacao",
+        "path": "public/assets/files/nikoichu-cc0/nikoichu-plantacao.png",
+        "sha256": "d875862141fce30bc6aa92b727847b843d218981afbddf238edc74bd9a69e320",
+        "size": 180,
+        "slug": "nikoichu-plantacao"
+      },
+      {
+        "filename": "nikoichu-moinho.png",
+        "format_verdict": {
+          "chunks": {
+            "IDAT": 1,
+            "IEND": 1,
+            "IHDR": 1,
+            "PLTE": 1,
+            "sRGB": 1,
+            "tRNS": 1
+          },
+          "color_type": 3,
+          "depth": 8,
+          "size_px": [
+            16,
+            16
+          ],
+          "status": "fully-decoded-supported-subset"
+        },
+        "git_blob": "467ee998f239d45ab8bef852f7ac7d3e4bf66eb4",
+        "id": "catalog:asset:nikoichu-moinho",
+        "path": "public/assets/files/nikoichu-cc0/nikoichu-moinho.png",
+        "sha256": "36998474636c4106be6349c5cac93c8513778c17ceec7bed819e9765c88d5382",
+        "size": 181,
+        "slug": "nikoichu-moinho"
+      },
+      {
+        "filename": "nikoichu-troca.png",
+        "format_verdict": {
+          "chunks": {
+            "IDAT": 1,
+            "IEND": 1,
+            "IHDR": 1,
+            "PLTE": 1,
+            "sRGB": 1,
+            "tRNS": 1
+          },
+          "color_type": 3,
+          "depth": 8,
+          "size_px": [
+            16,
+            16
+          ],
+          "status": "fully-decoded-supported-subset"
+        },
+        "git_blob": "015b3de273da852193435aeca33dd0d5a9c91a9c",
+        "id": "catalog:asset:nikoichu-troca",
+        "path": "public/assets/files/nikoichu-cc0/nikoichu-troca.png",
+        "sha256": "920bec9e40311a1e7829926d325f5a04fab238d3999e23a00cc1c71e9491a39f",
+        "size": 181,
+        "slug": "nikoichu-troca"
+      },
+      {
+        "filename": "nikoichu-vento.png",
+        "format_verdict": {
+          "chunks": {
+            "IDAT": 1,
+            "IEND": 1,
+            "IHDR": 1,
+            "PLTE": 1,
+            "sRGB": 1,
+            "tRNS": 1
+          },
+          "color_type": 3,
+          "depth": 8,
+          "size_px": [
+            16,
+            16
+          ],
+          "status": "fully-decoded-supported-subset"
+        },
+        "git_blob": "e9a49f72a996a0cc1754a8681a6a5605c8907746",
+        "id": "catalog:asset:nikoichu-vento",
+        "path": "public/assets/files/nikoichu-cc0/nikoichu-vento.png",
+        "sha256": "b806774ccb2c2ac477eff3dba676f1b47fb443aa015ecf96844a70aac5ba4718",
+        "size": 181,
+        "slug": "nikoichu-vento"
+      },
+      {
+        "filename": "nikoichu-vila.png",
+        "format_verdict": {
+          "chunks": {
+            "IDAT": 1,
+            "IEND": 1,
+            "IHDR": 1,
+            "PLTE": 1,
+            "sRGB": 1,
+            "tRNS": 1
+          },
+          "color_type": 3,
+          "depth": 8,
+          "size_px": [
+            16,
+            16
+          ],
+          "status": "fully-decoded-supported-subset"
+        },
+        "git_blob": "8c8d6dc0ea6da0efa24102f6e404a0b37b531496",
+        "id": "catalog:asset:nikoichu-vila",
+        "path": "public/assets/files/nikoichu-cc0/nikoichu-vila.png",
+        "sha256": "ed3cada11f0f5380caa49d4d3672ff7763bb78d16b80eb2c479da6ab92e50872",
+        "size": 183,
+        "slug": "nikoichu-vila"
+      },
+      {
+        "filename": "nikoichu-coroa.png",
+        "format_verdict": {
+          "chunks": {
+            "IDAT": 1,
+            "IEND": 1,
+            "IHDR": 1,
+            "PLTE": 1,
+            "sRGB": 1,
+            "tRNS": 1
+          },
+          "color_type": 3,
+          "depth": 8,
+          "size_px": [
+            16,
+            16
+          ],
+          "status": "fully-decoded-supported-subset"
+        },
+        "git_blob": "cc64f57ded78b2da8dba170ae3baa31017c3b05f",
+        "id": "catalog:asset:nikoichu-coroa",
+        "path": "public/assets/files/nikoichu-cc0/nikoichu-coroa.png",
+        "sha256": "57302341e7ad371269c75cc74ad2fe636a868693afbcf52e5f6618d4d8150c18",
+        "size": 184,
+        "slug": "nikoichu-coroa"
+      },
+      {
+        "filename": "nikoichu-encantamento.png",
+        "format_verdict": {
+          "chunks": {
+            "IDAT": 1,
+            "IEND": 1,
+            "IHDR": 1,
+            "PLTE": 1,
+            "sRGB": 1,
+            "tRNS": 1
+          },
+          "color_type": 3,
+          "depth": 8,
+          "size_px": [
+            16,
+            16
+          ],
+          "status": "fully-decoded-supported-subset"
+        },
+        "git_blob": "e56ce8402ec535977d20b360c2451509cda3ce99",
+        "id": "catalog:asset:nikoichu-encantamento",
+        "path": "public/assets/files/nikoichu-cc0/nikoichu-encantamento.png",
+        "sha256": "5f4b894e6bf6cb9294e25a8b15b6206f948714bebb4216e500362fcaa82822a1",
+        "size": 185,
+        "slug": "nikoichu-encantamento"
+      },
+      {
+        "filename": "nikoichu-farol.png",
+        "format_verdict": {
+          "chunks": {
+            "IDAT": 1,
+            "IEND": 1,
+            "IHDR": 1,
+            "PLTE": 1,
+            "sRGB": 1,
+            "tRNS": 1
+          },
+          "color_type": 3,
+          "depth": 8,
+          "size_px": [
+            16,
+            16
+          ],
+          "status": "fully-decoded-supported-subset"
+        },
+        "git_blob": "cb4a20937f516922ad567dff2a018f676ef595de",
+        "id": "catalog:asset:nikoichu-farol",
+        "path": "public/assets/files/nikoichu-cc0/nikoichu-farol.png",
+        "sha256": "94e1aca3198e3f6f32cd504fa219e5ed1295d2b6902d1212e5abd57b421d0cc9",
+        "size": 185,
+        "slug": "nikoichu-farol"
+      },
+      {
+        "filename": "nikoichu-nevasca.png",
+        "format_verdict": {
+          "chunks": {
+            "IDAT": 1,
+            "IEND": 1,
+            "IHDR": 1,
+            "PLTE": 1,
+            "sRGB": 1,
+            "tRNS": 1
+          },
+          "color_type": 3,
+          "depth": 8,
+          "size_px": [
+            16,
+            16
+          ],
+          "status": "fully-decoded-supported-subset"
+        },
+        "git_blob": "a70895f5002491d5b2d64504cb5d98668bc8626b",
+        "id": "catalog:asset:nikoichu-nevasca",
+        "path": "public/assets/files/nikoichu-cc0/nikoichu-nevasca.png",
+        "sha256": "bf47dba332c9681713c84ec62b90ca26e4332cb5fc9db087fde5c0d1334e6c6a",
+        "size": 185,
+        "slug": "nikoichu-nevasca"
+      },
+      {
+        "filename": "nikoichu-chuva.png",
+        "format_verdict": {
+          "chunks": {
+            "IDAT": 1,
+            "IEND": 1,
+            "IHDR": 1,
+            "PLTE": 1,
+            "sRGB": 1,
+            "tRNS": 1
+          },
+          "color_type": 3,
+          "depth": 8,
+          "size_px": [
+            16,
+            16
+          ],
+          "status": "fully-decoded-supported-subset"
+        },
+        "git_blob": "cf3d2dc378987b1d43ba1b2fd76ef31a0fc20ceb",
+        "id": "catalog:asset:nikoichu-chuva",
+        "path": "public/assets/files/nikoichu-cc0/nikoichu-chuva.png",
+        "sha256": "5fced587c725bcfb22cdb3e2cbb92335a2c3783df547391dfa2953beb36b9b2b",
+        "size": 186,
+        "slug": "nikoichu-chuva"
+      }
+    ]
+  },
+  "pngAntivirus": {
+    "clamav": "1.4.6",
+    "exit": 0,
+    "lines": [
+      "/inputs/nikoichu-bussola.png: OK",
+      "/inputs/nikoichu-carro.png: OK",
+      "/inputs/nikoichu-chuva.png: OK",
+      "/inputs/nikoichu-coroa.png: OK",
+      "/inputs/nikoichu-dado.png: OK",
+      "/inputs/nikoichu-encantamento.png: OK",
+      "/inputs/nikoichu-farol.png: OK",
+      "/inputs/nikoichu-fogueira.png: OK",
+      "/inputs/nikoichu-headset.png: OK",
+      "/inputs/nikoichu-inteligencia.png: OK",
+      "/inputs/nikoichu-locomotiva.png: OK",
+      "/inputs/nikoichu-moinho.png: OK",
+      "/inputs/nikoichu-nevasca.png: OK",
+      "/inputs/nikoichu-plantacao.png: OK",
+      "/inputs/nikoichu-troca.png: OK",
+      "/inputs/nikoichu-vento.png: OK",
+      "/inputs/nikoichu-vila.png: OK"
+    ],
+    "network": "off",
+    "rulesSha256": "7374e5bad03aebad37eda681dc59367cea0da6fd6282aa00b5b1e4d475217e4f",
+    "signatureVersions": {
+      "bytecode": 339,
+      "daily": 28222,
+      "main": 63
+    },
+    "yara": "4.5.2",
+    "yaraMatches": 0
+  },
+  "scope": "png-and-skill-full-file-audits",
+  "skills": [
+    {
+      "attestation": {
+        "antivirus": {
+          "engine": "clamav+yara",
+          "isolation": "vercel-sandbox",
+          "scannedFiles": 18,
+          "status": "clean",
+          "totalFiles": 18
+        },
+        "findings": [],
+        "pass": true,
+        "rateLimited": false,
+        "sourceRevision": "c25dfd0295c792c5da96bfc5dfe6fce9b9268c5e",
+        "status": "no-static-indicators",
+        "submittedFiles": 18
+      },
+      "files": {
+        "skills/anime-panels/CHANGELOG.md": "a38e0781d1d9caa30a2847f362754cfdd9296054276c40d71155fbf29eb43a0b",
+        "skills/anime-panels/SKILL.md": "e299221f194b32d84b4f00dbb2bdee75e042446df6c6b9f5cb9cc8fd5b9641fd",
+        "skills/anime-panels/SOURCES.md": "02301189c2aa04d59ca46162fb72cb5919e9a9e36f767c59974ed16b230ea40f",
+        "skills/anime-panels/checklist.md": "92771e4f756d5fa20b0681229316898f2035a262337925617136a80c91046792",
+        "skills/anime-panels/evals/README.md": "a2d9cefd92e1663eee234331fcd4d7d2b278911e08a2ac0e2bee6c29863d00a5",
+        "skills/anime-panels/evals/cases.json": "5b628f43f36c88eca8cb8e9720797255ea112fc6eff18dd2a518093dd5de79b4",
+        "skills/anime-panels/examples/README.md": "a836f784563729c0a6423c6c68d3fcd0e650524bcd3ff14bc21f699020fcde2f",
+        "skills/anime-panels/examples/rewards-panel.md": "ab378c8dea7633231e9c8ffe7f1643ae0b5ac98cf16881937d2b3a558f6908e3",
+        "skills/anime-panels/examples/stats-panel.md": "e83eb307954611eb2d5bc187dea6ad4d98a4a0dcf3ac8f0f0156e3afa98f16fe",
+        "skills/anime-panels/manifest.json": "5f9d8b67ee33033443f7602c4d534d6093289f3149d0b20e0811d16d73bfe069",
+        "skills/anime-panels/references/curated-references.json": "9a32bf16c38bcf4b72eba6fb0436d2d9376a53310e20f187d5630932404692aa",
+        "skills/anime-panels/references/curated-references.md": "a71bee4a3197106d55ba4f8230a150bf06ffc91cb88e1322288accabd19639aa",
+        "skills/anime-panels/references/panel-recipes.md": "46dec502bc4e68886a601287d3ab3d7283ff77bed2d062677b790eaf7a099aff",
+        "skills/anime-panels/references/reference-library.md": "86519b7fefbb9b4be9fce7a670ad7440923e4be80d814a3f7facef65b7143df2",
+        "skills/anime-panels/references/roblox-implementation.md": "00f211071f3521a244a716ec529e41865783e37244c59f5423a19ec92ea86ff1",
+        "skills/anime-panels/references/visual-language.md": "5b5f5f03d82e88a3611c1a6d2c4632d322775798e33041b0c415365eaa08a54a",
+        "skills/anime-panels/scripts/evaluate.mjs": "c9d7210096b98d21b7405e5ed51318d1a0b4e020e54e8a7c032f941ff3fe76af",
+        "skills/anime-panels/scripts/validate.mjs": "68d0fd30e9a95655c34117b6d7e85b20ebfbc2c07f075e46f8e25679433b40e1"
+      },
+      "resourceKey": "catalog:skill:anime-panels",
+      "root": "skills/anime-panels",
+      "version": "2.0.0"
+    },
+    {
+      "attestation": {
+        "antivirus": {
+          "engine": "clamav+yara",
+          "isolation": "vercel-sandbox",
+          "scannedFiles": 22,
+          "status": "clean",
+          "totalFiles": 22
+        },
+        "findings": [],
+        "pass": true,
+        "rateLimited": false,
+        "sourceRevision": "c25dfd0295c792c5da96bfc5dfe6fce9b9268c5e",
+        "status": "no-static-indicators",
+        "submittedFiles": 22
+      },
+      "files": {
+        "skills/responsive-ui-engineer/CHANGELOG.md": "718388893a75d9b221967b8de99e546f84c25ed9b0b3fa36e652d741f6d78631",
+        "skills/responsive-ui-engineer/SKILL.md": "d16292ff4632cc4682e8c98cfd894f28531e9745de645e0afb70b236413fc28a",
+        "skills/responsive-ui-engineer/SOURCES.md": "7ed9a01c56116cd852691ea8b3553a12b4bb471a971e84b6fc48eb9e2786d7a9",
+        "skills/responsive-ui-engineer/checklist.md": "002e29efa37c0822ea00aca8d05e6c8321320f21b9b1a521dfea7459ae9e621d",
+        "skills/responsive-ui-engineer/evals/README.md": "66741cb43a18def27f0f213871b12c330dfaeb891f8b4b9017bf82def53908cf",
+        "skills/responsive-ui-engineer/evals/cases.json": "265a4a1b1df19bad6f7bed486cc884ccd8315568ae41127f4e303023148ca0ce",
+        "skills/responsive-ui-engineer/examples/README.md": "f79e653a376c8eb0a78369b7164141e7e66ddadacbd953e70813d28c6b80db09",
+        "skills/responsive-ui-engineer/examples/adaptive-hud.md": "0bf232b7020a825f2abd2254bdcb73450e52bdb0d8e11d3f9cf942099b06ff4e",
+        "skills/responsive-ui-engineer/examples/adaptive-settings-panel.md": "ead1c5271c911aded5e100a8899804f3c88dbc6e73f3bc0976a4ae1a1885c0ad",
+        "skills/responsive-ui-engineer/examples/responsive-collection-grid.md": "ab627799a93f2905d6cace18cd3827acd21c69e00fa86ea19e9abae76ff14b32",
+        "skills/responsive-ui-engineer/manifest.json": "50684acae40538d77b01dbc1ff6f43cda72bc06a27ac8999da320b1472fc8535",
+        "skills/responsive-ui-engineer/references/curated-references.json": "3a7555801e2596e43fa202e57cb616f006a6c20587a3a8cfb315991536c6aa90",
+        "skills/responsive-ui-engineer/references/curated-references.md": "3d52685b7df9f5f89c6d97470c92c708b7b4dffdbe5df5cc6e9f3416a1478dfd",
+        "skills/responsive-ui-engineer/references/input-and-accessibility.md": "a5313767ec68568116e8fa9fcfb10aed9edd07608b02be5b90806243c5fa6d93",
+        "skills/responsive-ui-engineer/references/layout-primitives.md": "114baa88ec9feb1330afe4ecf7c2d7995b0efa33097caefa856082004fc71eb2",
+        "skills/responsive-ui-engineer/references/libraries-assets-inspiration.md": "49697bc3d41ce518c4867e95390ae85c9f5cc50fbb4ae2e42e8d6c161854b0fb",
+        "skills/responsive-ui-engineer/references/responsive-principles.md": "ff6960f48742532dcc7ea99afc72764c3adfe3203c53bceaef23ca52837f0390",
+        "skills/responsive-ui-engineer/references/safe-areas-and-screen-containers.md": "74e44cc9f5a6752e76a1f41a11c64698adb7f696bd6da546bfe6730b5650a07e",
+        "skills/responsive-ui-engineer/references/stylequery-and-styling.md": "d43a9e4e00e70a551425045f10ccb5fdda97359903e22c0ae177922b209f3455",
+        "skills/responsive-ui-engineer/references/testing-and-device-matrix.md": "041375de6405ab108827effd43acea597152fd4e5989905151fead264f4f71b5",
+        "skills/responsive-ui-engineer/scripts/evaluate.mjs": "566a8bd172be252435477a0ac8df6e211bed887bb9d3ae343d7bf586ad6d9773",
+        "skills/responsive-ui-engineer/scripts/validate.mjs": "c4a19870ed79609d9052e9b8a17aa6af1c96c395b8732b6886dd5fb18aa3e9f9"
+      },
+      "resourceKey": "catalog:skill:responsive-ui-engineer",
+      "root": "skills/responsive-ui-engineer",
+      "version": "1.0.0"
+    }
+  ],
+  "sourceRevision": "c25dfd0295c792c5da96bfc5dfe6fce9b9268c5e",
+  "totals": {
+    "approved": 103,
+    "examined": 111,
+    "pending": 8
+  }
+}

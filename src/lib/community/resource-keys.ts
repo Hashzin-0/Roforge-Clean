@@ -1,3 +1,5 @@
+import {getStudioPluginCards} from "@/lib/studio-plugin-catalog";
+import {catalogTabHref} from "@/lib/catalog-tabs";
 import {z} from "zod";
 import {isUsageKey} from "./usage-key";
 import {enginePreview} from "@/lib/resource-lifecycle";
@@ -21,9 +23,9 @@ export function resourceUrl(key:string):string{
  const parts=key.split(":");
  if(parts[0]==="community")return "/catalogo/comunidade/"+parts[1];
  const kind=parts[1],slug=parts[2];
- if(kind==="asset")return "/catalogo/assets";
+ if(kind==="asset")return catalogTabHref("assets");
  if(kind==="vault")return "/catalogo/vault/"+slug;
- if(kind==="agent"||kind==="mcp")return "/catalogo/"+kind+"?item="+encodeURIComponent(slug);
+ if(kind==="agent"||kind==="mcp")return "/catalogo/"+kind+"/"+encodeURIComponent(slug);
  if(kind==="engine")return "/engines?tab="+(slug==="geracao-3d"?"geracao":"editor");
  if(kind==="diretriz")return "/catalogo/diretriz/"+slug;
 
@@ -47,6 +49,10 @@ export async function resolveResource(db:SupabaseClient,key:string):Promise<Reso
  if(["skill","agent","mcp","api"].includes(kind)){
   const x=await getCatalogEntry(kind as CatalogKind,slug);
   return x?{key,author:x.author,title:x.title,description:x.description,kind,tags:x.tags,category:x.category,owner_id:null,url:resourceUrl(key),source_url:x.sourceUrl}:null;
+ }
+ if(kind==="plugin"){
+  const x=getStudioPluginCards().find(item=>item.slug===slug);
+  return x?{key,author:x.author,title:x.title,description:x.description,kind,tags:x.tags,category:x.category,owner_id:null,url:resourceUrl(key),version:x.version,source_url:x.sourceUrl}:null;
  }
  if(kind==="asset"){
   const x=await getAssetEntry(slug);

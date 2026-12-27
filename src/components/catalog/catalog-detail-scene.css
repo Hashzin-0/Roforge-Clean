@@ -15,3 +15,18 @@
 .catalog-detail-scene .skill-detail-download > .resource-actions{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
 .catalog-detail-scene .skill-detail-download > :is(.skill-install-inline,.skill-format){min-width:0}
 .catalog-detail-scene .skill-detail-download > [role=status]{grid-column:1/-1}
+
+.catalog-detail-scene .detail-tags>.rf-catalog-verified{display:inline-flex;align-items:center;gap:.35rem;color:var(--rf-theme-accent,#ffc18f)}
+
+/* Active/focused detail tabs trace the actual four bevels, not a clipped rectangle. */
+.catalog-detail-scene .skill-tabs-nav button{position:relative}
+.catalog-detail-scene .skill-tabs-nav button:after{content:none!important}
+.catalog-detail-scene .skill-tabs-nav button:focus-visible{outline:none!important}
+.catalog-detail-scene .skill-tabs-nav .rf-bevel-tab-stroke{position:absolute;inset:0;width:100%;height:100%;color:#fff4df!important;opacity:0;pointer-events:none;z-index:3}
+.catalog-detail-scene .skill-tabs-nav button:is([aria-selected=true],:focus-visible) .rf-bevel-tab-stroke{opacity:1}
+.catalog-detail-scene .skill-tabs-nav button[aria-selected=true] .rf-bevel-tab-stroke{color:#351607!important}
+.catalog-detail-scene .skill-tabs-nav button:focus-visible .rf-bevel-tab-stroke path{stroke-width:1.8px}
+@media(forced-colors:active){.catalog-detail-scene .skill-tabs-nav .rf-bevel-tab-stroke path{stroke:Highlight}}
+.catalog-detail-scene .skill-detail-download{grid-template-columns:repeat(auto-fit,minmax(min(100%,94px),1fr))}
+.catalog-detail-scene .skill-detail-download .skill-git-link{color:var(--skill-accent);white-space:normal}
+.catalog-detail-scene :is(.skill-detail-more-menu,.skill-detail-action-bar)>:is(a,button,details){border-color:color-mix(in srgb,var(--skill-accent) 30%,transparent)}

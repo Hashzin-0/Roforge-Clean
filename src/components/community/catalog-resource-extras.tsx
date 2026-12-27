@@ -15,9 +15,8 @@ const definitions:{id:TabId;title:string}[]=[
 ];
 export function CatalogResourceExtras({resourceKey,namespace}:{resourceKey:string;namespace?:"v3"|"v3.5"}){
  const [tab,setTab]=useState<TabId>("relations");
- return <section id="avaliacoes" className="community-section phase4-module catalog-resource-extras">
+ return <section className="community-section phase4-module catalog-resource-extras">
   <h2>Comunidade e ecossistema</h2>
-  <span id="avaliacoes-positivas"/><span id="avaliacoes-negativas"/>
   <CatalogInteractions key={resourceKey} resourceKey={resourceKey}/>
   <FilterCarousel title="Explorar conteúdo relacionado" value={tab} onChange={v=>setTab(v as TabId)} options={definitions.map(t=>({id:t.id,label:t.title}))}/>
   {tab==="relations"&&<ResourceConnections resourceKey={resourceKey} namespace={namespace} full={false}/>}

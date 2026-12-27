@@ -1,3 +1,4 @@
+import {catalogTabHref} from "@/lib/catalog-tabs";
 import { NextRequest, NextResponse } from "next/server";
 import { adminAssetsDb, completeRobloxAuth, robloxPublicOrigin } from "@/lib/server/studio-assets";
 
@@ -8,7 +9,7 @@ const headers = { "Cache-Control": "no-store", "X-Content-Type-Options": "nosnif
 type Outcome = "connected" | "denied" | "error";
 function result(outcome: Outcome) {
   try {
-    const url = new URL("/catalogo/plugin", robloxPublicOrigin());
+    const url = new URL(catalogTabHref("plugins"), robloxPublicOrigin());
     url.searchParams.set("roblox", outcome);
     return NextResponse.redirect(url, { headers });
   } catch {

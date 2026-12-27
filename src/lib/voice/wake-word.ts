@@ -33,6 +33,10 @@ export function localVoiceIntent(text:string,conversation:boolean,pending=false)
  if(/^(?:tchau|falou|adeus|pode desligar|desligue|pode ir)[.! ]*$/.test(t))return conversation?"farewell":null;
  if(/^(?:tchau|falou|adeus|ei|oi|hey|ola|opa|fala)\s+(?:amor|mae|pai|luis|luiz|maria|joao|pedro|ana|carlos)\b/.test(t))return "ambient";
  if(!conversation)return null;
+ // In an already open exchange a trailing, separated vocative is explicit too.
+ // "O Gui", "para o Gui", reported speech and unnamed bystanders are not calls.
+ if(/,\s*gui[?!.]*$/.test(t)&&/^(?:(?:voce|tu)\s+(?:pode|poderia|consegue|sabe)|(?:abre|abra|mostre|mostra|busque|procure|explique|explica|crie|cria|pesquise)\b)/.test(t)&&
+    !/^.*(?:[:"“”]|\b(?:disse|falou|perguntou|pergunta|diga|diz)\b).*?,\s*gui[?!.]*$/.test(t))return "addressed";
  if(/^(?:abra|abre|mostre|mostra|crie|cria|busque|procure|pesquise|explique|explica|qual|quais|como|onde|por que|me|pode|quero|obrigad[oa]|valeu|sim|nao)\b/.test(t))return "addressed";
  return "ambiguous";
 }

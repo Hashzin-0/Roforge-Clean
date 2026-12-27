@@ -1,4 +1,6 @@
 "use client";
+import {catalogTabHref} from "@/lib/catalog-tabs";
+import {officialCatalogLabel,isVerifiedCatalogResource} from "@/lib/catalog-verification";
 import {FloatingField} from "@/components/ui/floating-field";
 import {useCallback,useEffect,useMemo,useState} from "react";
 import Link from "next/link";
@@ -46,7 +48,7 @@ function ResourceDetail({item,kind}:{item:AdaptiveItem;kind:AdaptiveKind}){
  </div>;
 }
 function ResourceTile({item,href,kind}:{item:AdaptiveItem;href:string;kind:AdaptiveKind}){
- return <CatalogCardFrame href={href} presentation={{author:item.author,authorUrl:item.community?.author?"/perfil/"+encodeURIComponent(item.community.author.username):item.builtIn?.authorUrl,avatarUrl:item.community?.author?.avatar_url,tags:item.builtIn?.tags??[item.category]}} seals={<ResourceSeals origin={item.origin} availability={item.availability} verified={item.community?.roforge_verified}/>}>
+ return <CatalogCardFrame href={href} presentation={{author:item.author,authorUrl:item.community?.author?"/perfil/"+encodeURIComponent(item.community.author.username):item.builtIn?.authorUrl,avatarUrl:item.community?.author?.avatar_url,tags:item.builtIn?.tags??[item.category]}} seals={<ResourceSeals officialLabel={officialCatalogLabel({resourceKey:"catalog:"+kind+":"+item.slug,submissionId:item.community?.id,origin:item.builtIn?.origin})} origin={item.origin} availability={item.availability} curated={isVerifiedCatalogResource({resourceKey:"catalog:"+kind+":"+item.slug,submissionId:item.community?.id})} verified={item.community?.roforge_verified}/>}>
   <Link className="adaptive-resource-tile" href={href} data-cinema-motion="open" scroll={false}>
    <span className="adaptive-resource-type">{item.category}</span>
    <strong>{item.title}</strong><small>{item.description}</small>
@@ -80,14 +82,15 @@ export function AdaptiveCatalog({kind,items,initialSlug}:{kind:AdaptiveKind;item
  const selected=resources.find(item=>item.slug===selectedSlug);
  const visible=resources.filter(item=>(origin==="all"||item.origin===origin)&&[item.title,item.description,item.category,item.author].join(" ").toLocaleLowerCase("pt-BR").includes(search.toLocaleLowerCase("pt-BR")));
  const root="/catalogo/"+kind;
- const itemHref=(item:AdaptiveItem)=>mode==="pages"?root+"/"+encodeURIComponent(item.slug):root+"?item="+encodeURIComponent(item.slug);
+ const tabHref=catalogTabHref(({agent:"agents",mcp:"mcps",plugin:"plugins"} as const)[kind]);
+ const itemHref=(item:AdaptiveItem)=>root+"/"+encodeURIComponent(item.slug);
  const close=useCallback(()=>{
-  document.dispatchEvent(new CustomEvent("cinema:navigate",{detail:{href:root,mode:"back"}}));
- },[root]);
+  document.dispatchEvent(new CustomEvent("cinema:navigate",{detail:{href:tabHref,mode:"back"}}));
+ },[tabHref]);
  useEffect(()=>{if(!selectedSlug||initialSlug)return;const onKey=(event:KeyboardEvent)=>{if(event.key==="Escape")close();};window.addEventListener("keydown",onKey);return()=>window.removeEventListener("keydown",onKey);},[close,initialSlug,selectedSlug]);
  useEffect(()=>{if(!loading&&mode==="pages"&&!initialSlug&&selectedSlug&&selected)router.replace(root+"/"+encodeURIComponent(selected.slug),{scroll:false});},[loading,mode,initialSlug,selectedSlug,selected,root,router]);
  return <div className="adaptive-catalog" data-mode={mode}>
-  {initialSlug&&<div className="detail-back"><Link href={root} data-cinema-motion="back"><ArrowLeft size={15}/>Todos os {labels[kind].title.toLowerCase()}</Link></div>}
+  {initialSlug&&<div className="detail-back"><Link href={tabHref} data-cinema-motion="back"><ArrowLeft size={15}/>Todos os {labels[kind].title.toLowerCase()}</Link></div>}
   {!initialSlug&&<header className="adaptive-catalog-header"><div><span className="eyebrow">BIBLIOTECA / {kind.toUpperCase()}</span><h1>{labels[kind].title}</h1><p>{labels[kind].description}</p></div>
    <Link className="community-primary adaptive-publish" href={"/catalogo/comunidade/enviar?kind="+kind}><Plug size={16}/>Publicar {labels[kind].singular.toLowerCase()}</Link></header>}
   {loading&&!selected?<div className="adaptive-loading" role="status">Consultando publicações aprovadas…</div>:<>

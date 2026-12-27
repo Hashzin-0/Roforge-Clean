@@ -1,3 +1,4 @@
+import {makeMcpReference,MCP_TOOLS_RESOURCE} from "./mcp-reference";
 import { randomUUID, timingSafeEqual } from "node:crypto";
 import { z } from "zod";
 import { auditCapabilityWithAntivirus } from "@/lib/capabilities/antivirus";
@@ -9,7 +10,7 @@ import { communityToolDefinitions, COMMUNITY_TOOL_NAMES, COMMUNITY_WRITE_TOOLS, 
 import { readFile } from "node:fs/promises";
 import { join } from "node:path";
 import { NextRequest, NextResponse } from "next/server";
-import { getCatalogEntry, getCatalogFile, getCatalogIndex, type CatalogKind } from "@/lib/catalog";
+import { getCatalogEntry, getCatalogFile, getCatalogIndex, ROFORGE_API_SLUG, roforgeApiMatchesEndpoint, type CatalogKind } from "@/lib/catalog";
 import { fetchAssetChunk } from "./asset-fetch";
 import { assetDownloadInfo } from "../asset-download-info";
 import { getAssetEntry, getAssetIndex } from "@/lib/resource-catalog";
@@ -104,7 +105,12 @@ export const toolDefinitions = [
   ...communityToolDefinitions
 ];
 
+export function getMcpToolReference(){
+  return makeMcpReference(toolDefinitions,capabilities,[...supportedVersions],COMMUNITY_WRITE_TOOLS);
+}
+
 const resourceDefinitions = [
+  { uri: MCP_TOOLS_RESOURCE, name: "Contratos das ferramentas MCP", mimeType: "application/json", description: "Schemas de entrada, acesso, saídas e erros por ferramenta e capacidades de execute." },
   { uri: "roforge://docs/2d", name: "Engine 2D", mimeType: "text/markdown", description: "Manual oficial do motor 2D do projeto." },
   { uri: "roforge://docs/3d", name: "Engine 3D", mimeType: "text/markdown", description: "Manual oficial do motor espacial 3D." },
   { uri: "roforge://docs/mcp", name: "MCP Serverless", mimeType: "text/markdown", description: "Conexão, exemplos, segurança e limitações do MCP." }
@@ -313,7 +319,8 @@ export async function callTool(request: NextRequest, name: string, args: unknown
     const kind = args.kind as CatalogKind | "asset" | "jailbreak";
     const entries = kind === "jailbreak" ? getJailbreakIndex() : kind === "asset" ? await getAssetIndex() : await getCatalogIndex(kind);
     const q = String(args.q ?? "").toLocaleLowerCase("pt-BR").trim();
-    const results = entries.filter(item => !q || [item.slug, item.title, item.description, item.author, ...item.tags]
+    const endpointMatch=kind==="api"&&await roforgeApiMatchesEndpoint(q);
+    const results = entries.filter(item => !q || (endpointMatch&&item.slug===ROFORGE_API_SLUG) || [item.slug, item.title, item.description, item.author, ...item.tags]
       .join(" ").toLocaleLowerCase("pt-BR").includes(q)).slice(0, Number(args.limit ?? 15))
       .map(item => ({ slug: item.slug, title: item.title, description: item.description, author: item.author, origin: item.origin, sourceUrl: item.sourceUrl }));
     return toolText({ kind, results, count: results.length });
@@ -327,7 +334,7 @@ async function dispatch(request: NextRequest, method: string, params: unknown, i
     return rpc(id, { protocolVersion: selected, capabilities: {
       tools: { listChanged: false }, resources: { listChanged: false }, prompts: { listChanged: false }
     }, serverInfo: { name: "roforge-serverless", version: "1.0.0" },
-    instructions: "Para usar o Vault Doom, conecte obrigatoriamente o MCP do Obsidian e consulte doom_vault_search/list/read antes de aplicar referências. Se indisponível, solicite ao usuário executar o preparo documentado em docs/doom-obsidian.md. Use discover -> describe -> execute para motores. UI é stateless; valide no Studio." });
+    instructions: "Para usar o Vault Doom, conecte obrigatoriamente o MCP do Obsidian e consulte doom_vault_search/list/read antes de aplicar referências. Se indisponível, solicite ao usuário executar o preparo documentado em docs/doom-obsidian.md. Use discover -> describe -> execute para motores. UI é stateless; valide no Studio. Leia roforge://docs/mcp/tools com resources/read para ver acesso, respostas e erros por ferramenta." });
   }
   if (method === "ping") return rpc(id, {});
   if (method === "tools/list") return rpc(id, { tools: toolDefinitions });
@@ -364,6 +371,11 @@ async function dispatch(request: NextRequest, method: string, params: unknown, i
   if (method === "resources/list") return rpc(id, { resources: resourceDefinitions });
   if (method === "resources/read") {
     const uri = object(params) ? params.uri : null;
+    if (uri === MCP_TOOLS_RESOURCE) {
+      const text=JSON.stringify(getMcpToolReference());
+      if(text.length>MAX_RESULT_CHARS)return rpcError(id,-32603,"Referência acima do limite.",500);
+      return rpc(id,{contents:[{uri,mimeType:"application/json",text}]});
+    }
     if (typeof uri !== "string" || !Object.prototype.hasOwnProperty.call(resources, uri)) return rpcError(id, -32602, "Resource não encontrado.");
     try {
       const value = await readFile(join(process.cwd(), resources[uri]), "utf8");

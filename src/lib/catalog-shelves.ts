@@ -1,3 +1,4 @@
+import {catalogTabHref} from "@/lib/catalog-tabs";
 import {shelfAssetPreview} from "./catalog-shelf-projection";
 import {catalogCarousels,type GroupedShelfKind} from "./catalog-carousel-groups";
 import {getCatalogIndex,type CatalogItem} from "./catalog";
@@ -7,20 +8,20 @@ import {getAssetIndex,getAssetIndexPage,getVaultIndex} from "./resource-catalog"
 import {CATALOG_SHELF_PAGE_SIZE,sliceCatalogShelf,type CatalogShelfKind} from "./catalog-shelf-pagination";
 
 export const catalogShelfInfo:Record<CatalogShelfKind,{title:string;description:string;href:string}> = {
-  skills:{title:"Skills",description:"Fluxos de desenvolvimento e engenharia Roblox.",href:"/catalogo/skill"},
-  agents:{title:"Agents",description:"Agentes especializados para diferentes trabalhos.",href:"/catalogo/agent"},
-  mcps:{title:"MCPs",description:"Ferramentas integradas pelo Model Context Protocol.",href:"/catalogo/mcp"},
-  apis:{title:"APIs",description:"Contratos e referências para integrações.",href:"/catalogo/api"},
-  directives:{title:"Diretrizes",description:"Instruções gerais e de projetos.",href:"/catalogo/diretriz"},
-  vaults:{title:"Vaults",description:"Acervos de conhecimento e arquivos com procedência.",href:"/catalogo/vault"},
-  assets:{title:"Assets",description:"Recursos 2D, 3D e mídia para experiências Roblox.",href:"/catalogo/assets"},
-  jailbreaks:{title:"Jailbreaks",description:"Pesquisa sobre ameaças, testes e defesas.",href:"/catalogo/jailbreak"}
+  skills:{title:"Skills",description:"Fluxos de desenvolvimento e engenharia Roblox.",href:catalogTabHref("skills")},
+  agents:{title:"Agents",description:"Agentes especializados para diferentes trabalhos.",href:catalogTabHref("agents")},
+  mcps:{title:"MCPs",description:"Ferramentas integradas pelo Model Context Protocol.",href:catalogTabHref("mcps")},
+  apis:{title:"APIs",description:"Contratos e referências para integrações.",href:catalogTabHref("apis")},
+  directives:{title:"Diretrizes",description:"Instruções gerais e de projetos.",href:catalogTabHref("directives")},
+  vaults:{title:"Vaults",description:"Acervos de conhecimento e arquivos com procedência.",href:catalogTabHref("vaults")},
+  assets:{title:"Assets",description:"Recursos 2D, 3D e mídia para experiências Roblox.",href:catalogTabHref("assets")},
+  jailbreaks:{title:"Jailbreaks",description:"Pesquisa sobre ameaças, testes e defesas.",href:catalogTabHref("jailbreaks")}
 };
 
 function catalogItemPreview(x:CatalogItem){
-  const kind={skill:"skills",agent:"agents",mcp:"mcps",api:"apis"} as const;
+  const detailPath="/catalogo/"+x.kind;
   return {
-    href:catalogShelfInfo[kind[x.kind]].href+"/"+encodeURIComponent(x.slug),
+    href:detailPath+"/"+encodeURIComponent(x.slug),
     title:x.title,description:x.description,category:x.category,origin:x.origin,
     author:x.author,authorUrl:x.authorUrl,tags:x.tags,availability:x.availability??"available" as const,
     sourceUrl:x.sourceUrl,resourceKey:"catalog:"+x.kind+":"+x.slug,

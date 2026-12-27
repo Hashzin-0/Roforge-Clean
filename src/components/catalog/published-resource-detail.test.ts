@@ -6,14 +6,14 @@ import {PublishedResourceDetail} from "./published-resource-detail";
 describe("catalog detail scene",()=>{
  it("renders shared navigation, provenance and resource actions",()=>{
   const html=renderToStaticMarkup(h(PublishedResourceDetail,{
-   area:"skill",back:{href:"/catalogo/skill",label:"Voltar às Skills",category:"UI"},
+   area:"skill",back:{href:"/catalogo?tab=skill",label:"Voltar às Skills",category:"UI"},
    eyebrow:"Skill",title:"Interface",description:"Descrição",origin:"own",
    info:[{label:"Autor",value:"Kardec"},{label:"Licença",value:"MIT"}],
    tags:h("span",null,"UI"),download:h("a",{href:"/file"},"Baixar"),
    actions:h("button",null,"Favoritar"),children:h("p",null,"Conteúdo")
   }));
   expect(html).toContain("skill-detail-page");
-  expect(html).toContain('href="/catalogo/skill"');
+  expect(html).toContain('href="/catalogo?tab=skill"');
   expect(html).toContain('aria-label="Origem: Própria"');
   expect(html).toContain("skill-hero-backdrop");
   expect(html).toContain("Kardec");
@@ -35,7 +35,7 @@ describe("catalog detail scene",()=>{
  });
  it("does not invent an origin for resources without one",()=>{
   const html=renderToStaticMarkup(h(PublishedResourceDetail,{
-   area:"vault",back:{href:"/catalogo/vault",label:"Voltar",category:"Vault"},
+   area:"vault",back:{href:"/catalogo?tab=vault",label:"Voltar",category:"Vault"},
    eyebrow:"Vault",title:"Biblioteca",description:"Descrição",info:[]
   }));
   expect(html).not.toContain('aria-label="Origem:');

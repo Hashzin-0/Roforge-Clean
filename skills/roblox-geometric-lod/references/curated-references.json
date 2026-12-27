@@ -1,0 +1,40 @@
+{
+  "schemaVersion": "1.0",
+  "skill": "roblox-geometric-lod",
+  "curatedAt": "2026-12-26",
+  "entries": [
+    {
+      "id": "R01",
+      "title": "Meshes e nível de detalhe",
+      "author": "Roblox",
+      "sourceUrl": "https://create.roblox.com/docs/parts/meshes#level-of-detail",
+      "mediaType": "documentation",
+      "studyFocus": "Referência do modo clássico e faixas.",
+      "sourceStatus": "referencia-oficial-verificada",
+      "permissionStatus": "redistribution-not-verified",
+      "reusePolicy": "external-reference-only"
+    },
+    {
+      "id": "R02",
+      "title": "RenderFidelity",
+      "author": "Roblox",
+      "sourceUrl": "https://create.roblox.com/docs/reference/engine/enums/RenderFidelity",
+      "mediaType": "documentation",
+      "studyFocus": "Contrastar armazenamento de variantes com modos nativos.",
+      "sourceStatus": "referencia-oficial-verificada",
+      "permissionStatus": "redistribution-not-verified",
+      "reusePolicy": "external-reference-only"
+    },
+    {
+      "id": "R03",
+      "title": "Mesh Streaming e Cloud LODs",
+      "author": "Roblox",
+      "sourceUrl": "https://devforum.roblox.com/t/introducing-mesh-streaming-and-improved-cloud-lods-in-published-experiences-opt-in-phase/4601232",
+      "mediaType": "documentation",
+      "studyFocus": "Entender quando a propriedade RenderFidelity não é usada.",
+      "sourceStatus": "referencia-oficial-verificada",
+      "permissionStatus": "redistribution-not-verified",
+      "reusePolicy": "external-reference-only"
+    }
+  ]
+}

@@ -35,6 +35,13 @@ function summaryFromMarkdown(markdown:string,fallback:string):string{
  if(clean.length>=35)return clean.length>220?clean.slice(0,217)+"...":clean;}
  return fallback;
 }
+export const ROFORGE_API_SLUG="roforge";
+const roforgeApi:CatalogItem={
+ slug:ROFORGE_API_SLUG,title:"Roforge API",
+ description:"Uma API HTTP com os contratos, versões e endpoints oficiais do Roforge.",
+ category:"Plataforma Roforge",author:"Roforge",origin:"own",kind:"api",
+ tags:["HTTP","REST","OpenAPI"],sourceUrl:"/api/v0.5/docs/openapi",sourceLabel:"Contrato OpenAPI",
+};
 const apiEntries:CatalogItem[]=[...apiNamespaceEntries,
 
  {"slug":"directives-list","title":"Listar diretrizes","description":"Consulta diretrizes versionadas por origem, escopo e texto.","category":"Diretrizes","author":"Roforge","origin":"own","kind":"api","tags":["diretrizes","governança"],"method":"GET","endpoint":"/api/v3/directives","sourceUrl":"https://github.com/Hashzin-0/Roforge/blob/main/docs/api/v3.yaml","sourceLabel":"Ver contrato OpenAPI","content":"## Contrato\n\n**Método:** GET\n\n**Rota:** `/api/v3/directives`\n\n**Autenticação:** pública e anônima; sujeito a validação de entrada e limites de requisição.\n\nQuery opcional: `origin` (`own`, `external`, `partner`), `scope` (`geral`, `projeto`) e `q` (até 80 caracteres). Retorna `data[]` com proveniência, autoria e download e `meta.count` / `meta.catalogStatus`. Respostas: 200, 400, 429."},
@@ -91,8 +98,21 @@ async function loadCatalogRecords():Promise<CatalogRecord[]>{
    contentPath:join(ROOT,"public","agents","agency",fileName),
    note:"MIT © 2025 AgentLand Contributors · Licença em /agents/agency/LICENSE.txt. Revise as instruções antes de instalar."});
  }
+ const ownAgentRoot=join(SKILLS_ROOT,"agents-native");
+ const ownAgents=z.array(z.object({
+  name:z.string().regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/),displayName:z.string().min(1),
+  description:z.string().min(1),entrypoint:z.literal("AGENT.md"),version:z.string(),tags:z.array(z.string()),
+ }).strict()).parse(await readJson<unknown>(join(ownAgentRoot,"visibility.json")));
+ for(const agent of ownAgents){
+  const packageRoot=join(ownAgentRoot,agent.name);
+  records.push({slug:agent.name,title:agent.displayName,description:agent.description,kind:"agent",origin:"own",
+   category:"Otimização de render Roblox",author:"Roforge",authorUrl:"https://github.com/Hashzin-0",tags:agent.tags,
+   sourceLabel:"Ver pacote do agente",sourceUrl:REPOSITORY+"/tree/main/skills/agents-native/"+agent.name,
+   packageUrl:REPOSITORY+"/tree/main/skills/agents-native/"+agent.name,downloadUrl:agentMarkdownUrl(agent.name),
+   contentPath:join(packageRoot,agent.entrypoint),packageRoot,entrypointPath:agent.entrypoint});
+ }
  const directories=await readdir(SKILLS_ROOT,{withFileTypes:true});
- for(const directory of directories){if(!directory.isDirectory()||directory.name==="external")continue;try{
+ for(const directory of directories){if(!directory.isDirectory()||directory.name==="external"||directory.name==="agents-native")continue;try{
   const root=join(SKILLS_ROOT,directory.name),manifest=await readJson<Manifest>(join(root,"manifest.json")),contentPath=join(root,manifest.entrypoint??"SKILL.md");
   let markdown="";try{markdown=await readFile(contentPath,"utf8");}catch{}
   records.push({slug:manifest.name,title:manifest.displayName,description:manifest.description||summaryFromMarkdown(markdown,"Skill especializada para desenvolvimento Roblox."),category:"Desenvolvimento Roblox",author:"Roforge",authorUrl:"https://github.com/Hashzin-0",origin:"own",kind:"skill",tags:manifest.tags??["roblox"],sourceUrl:REPOSITORY+"/tree/main/skills/"+directory.name,sourceLabel:"Ver pacote da Skill",packageUrl:REPOSITORY+"/tree/main/skills/"+directory.name,note:manifest.license?"Licença declarada: "+manifest.license:undefined,contentPath,packageRoot:root,entrypointPath:manifest.entrypoint??"SKILL.md"});
@@ -123,7 +143,7 @@ async function loadCatalogRecords():Promise<CatalogRecord[]>{
   note:"Implementado no código da PR; disponível remotamente somente após hospedagem autorizada. Transporte stateless sem armazenamento de sessão.",
   content:"## Roforge Mini MCP\n\n**Endpoint:** POST /api/mcp\n\n**Transporte:** Streamable HTTP stateless (JSON-RPC).\n\n**Ferramentas:** discover, describe, execute, search e validate, além de ferramentas de sessão, Studio e comunidade.\n\n**Skills:** use search para localizar, execute com catalog.entry para carregar instruções e catalog.file para referências.\n\n**Diretriz recomendada:** [Consulta automática de Skills pelo Roforge MCP](/catalogo/diretriz/roforge-mcp-skills) — copie para as instruções do seu agente/IDE.\n\n**Recursos:** documentação dos motores 2D/3D e do MCP.\n\n**Prompts:** criação de UI 2D e 3D.\n\nOperações protegidas exigem autenticação apropriada; consulte docs/mcp-serverless.md."
  });
- records.push(...apiEntries,...await loadOpenApiCatalogEntries(apiEntries));
+ records.push(roforgeApi,...apiEntries,...await loadOpenApiCatalogEntries(apiEntries));
  const unique=new Set<string>();for(const item of records){const key=item.kind+":"+item.slug;if(unique.has(key))throw new Error("Entrada duplicada no catálogo: "+key);unique.add(key);}
  return records.sort((a,b)=>a.title.localeCompare(b.title,"pt-BR"));
 }
@@ -141,10 +161,23 @@ async function collectPackageFiles(root:string,slug:string,kind:CatalogKind,curr
  }
  return files;
 }
+function isRoforgeEndpoint(item:CatalogItem):boolean{
+ return item.kind==="api"&&item.origin==="own"&&item.author==="Roforge"&&item.slug!==ROFORGE_API_SLUG&&!!item.endpoint;
+}
+export async function getRoforgeApiEndpoints():Promise<CatalogItem[]>{
+ return (await getCatalogRecords()).filter(isRoforgeEndpoint);
+}
+export async function roforgeApiMatchesEndpoint(query:string):Promise<boolean>{
+ const term=query.trim().toLocaleLowerCase("pt-BR");
+ if(!term)return false;
+ return (await getRoforgeApiEndpoints()).some(item=>
+  [item.title,item.description,item.category,item.endpoint,item.method,...item.tags].join(" ").toLocaleLowerCase("pt-BR").includes(term)
+ );
+}
 export async function getCatalogIndex(kind?:CatalogKind):Promise<CatalogItem[]>{
  const records=await getCatalogRecords();
  const overrides=await releaseOverrides();
- return records.filter(item=>!kind||item.kind===kind).map(record=>{const item={...record,availability:overrides.get("catalog:"+record.kind+":"+record.slug)??record.availability??"available"};if(item.availability==="available"&&!item.downloadUrl&&item.kind==="skill"&&item.packageRoot&&item.entrypointPath){
+ return records.filter(item=>(!kind||item.kind===kind)&&!isRoforgeEndpoint(item)).map(record=>{const item={...record,availability:overrides.get("catalog:"+record.kind+":"+record.slug)??record.availability??"available"};if(item.availability==="available"&&!item.downloadUrl&&item.kind==="skill"&&item.packageRoot&&item.entrypointPath){
   item.downloadUrl="/api/v3/catalog/skill/"+encodeURIComponent(item.slug)+"/file?path="+encodeURIComponent(item.entrypointPath);
  }delete item.contentPath;delete item.packageRoot;delete item.entrypointPath;return item;});
 }

@@ -1,13 +1,17 @@
+export type CatPose = {root: {yaw: number; [key: string]: number}};
+type RigPoint = {x:number; y:number; z:number};
 export type CatFrame = {
   x: number;
   y: number;
   scale: number;
-  pose: unknown;
+  pose: CatPose;
 };
 
 export type CatController = {
   pointerMove(x: number, y: number, time: number): void;
   pointerLeave(): void;
+  meow(loudness?:number): void;
+  trigger(clip: "purr360" | "idle"): void;
   press(side: "left" | "right" | "both", x: number, y: number, time: number): void;
   update(seconds: number, time: number): CatFrame;
   setBounds(width: number, height: number): void;
@@ -17,12 +21,18 @@ export function createCatRuntime(): {
   CatRig: {
     coat: string;
     COATS: Record<string, {animal?: string}>;
-    draw(context: CanvasRenderingContext2D, pose: unknown, options: {
+    solve(pose:CatPose): {head:RigPoint};
+    project(point:RigPoint): {x:number;y:number};
+    draw(context: CanvasRenderingContext2D, pose: CatPose, options: {
       x: number;
       y: number;
       scale: number;
       view: number[];
       coat: string;
+      fx?: boolean;
+      shadow?: boolean;
+      headOnly?: boolean;
+      onSilhouette?: (rings: number[][]) => void;
     }): void;
   };
   CatClips: {animal: string};

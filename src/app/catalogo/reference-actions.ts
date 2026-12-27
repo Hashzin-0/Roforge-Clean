@@ -11,10 +11,11 @@ export async function searchReferenceShelf(raw:unknown):Promise<ShelfPage>{
  if(kind==="assets")return searchReferenceAssets(query,offset,alphabetical,descending);
  if(!query.trim()&&!alphabetical)return getCatalogShelfPage(kind,offset);
  const term=query.trim().toLocaleLowerCase("pt-BR"),matches:ShelfPage["items"]=[];
+ const endpointMatch=kind==="apis"&&await roforgeApiMatchesEndpoint(term);
  let cursor:number|null=0;
  while(cursor!==null){
   const page=await getCatalogShelfPage(kind,cursor);
-  matches.push(...page.items.filter(x=>[x.title,x.description,x.category,x.author].join(" ").toLocaleLowerCase("pt-BR").includes(term)));
+  matches.push(...page.items.filter(x=>[x.title,x.description,x.category,x.author].join(" ").toLocaleLowerCase("pt-BR").includes(term)||(endpointMatch&&x.resourceKey==="catalog:api:"+ROFORGE_API_SLUG)));
   cursor=page.nextOffset;
  }
  if(alphabetical)matches.sort((a,b)=>a.title.localeCompare(b.title,"pt-BR")*(descending?-1:1));
@@ -22,7 +23,7 @@ export async function searchReferenceShelf(raw:unknown):Promise<ShelfPage>{
  return {items,total:matches.length,nextOffset:offset+items.length<matches.length?offset+items.length:null};
 }
 
-import {getCatalogEntry} from "@/lib/catalog";
+import {getCatalogEntry,ROFORGE_API_SLUG,roforgeApiMatchesEndpoint} from "@/lib/catalog";
 import {firstCodeExample} from "@/lib/skill-detail";
 export async function loadReferenceCode(raw:unknown){
  const {kind,slug}=z.object({kind:z.enum(["skill","agent","mcp","api"]),slug:z.string().min(1).max(200)}).strict().parse(raw);

@@ -1,4 +1,5 @@
 "use client";
+import {catalogTabHref} from "@/lib/catalog-tabs";
 import React from "react";
 import {useEffect,useState} from "react";
 import Link from "next/link";
@@ -23,8 +24,8 @@ export function PluginShelf(){
   return()=>controller.abort();
  },[attempt]);
  if(state==="loading")return <section className="resource-carousel"><h2>Plugins</h2><p role="status">Consultando publicações…</p></section>;
- if(items.length)return <ResourceCarousel title="Plugins" description="Integrações Roblox e publicações da comunidade." viewAllHref="/catalogo/plugin" items={items}/>;
- return <section className="resource-carousel"><div className="resource-carousel-heading"><div><span className="collection-kicker">COLEÇÃO ROFORGE</span><h2>Plugins</h2><p>{state==="error"?"Não foi possível consultar os plugins.":"Integrações Roblox e publicações da comunidade."}</p></div><Link href="/catalogo/plugin">Explorar plugins</Link></div>
+ if(items.length)return <ResourceCarousel title="Plugins" description="Integrações Roblox e publicações da comunidade." viewAllHref={catalogTabHref("plugins")} items={items}/>;
+ return <section className="resource-carousel"><div className="resource-carousel-heading"><div><span className="collection-kicker">COLEÇÃO ROFORGE</span><h2>Plugins</h2><p>{state==="error"?"Não foi possível consultar os plugins.":"Integrações Roblox e publicações da comunidade."}</p></div><Link href={catalogTabHref("plugins")}>Explorar plugins</Link></div>
   {state==="error"&&<button type="button" onClick={()=>{setState("loading");setAttempt(n=>n+1);}}>Tentar novamente</button>}
  </section>;
 }

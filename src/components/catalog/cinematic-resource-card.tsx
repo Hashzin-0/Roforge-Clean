@@ -1,4 +1,5 @@
 "use client";
+import {officialCatalogLabel,isVerifiedCatalogResource} from "@/lib/catalog-verification";
 import {ElasticFeedbackText} from "@/components/ui/elastic-label";
 import Link from "next/link";
 import React,{useEffect,useState} from "react";
@@ -32,7 +33,7 @@ export function CinematicResourceCard({item,index,title}:{item:ShelfPreview;inde
    setMessage("Link compartilhado ou copiado.");
   }catch(e){if(!(e instanceof Error&&e.name==="AbortError"))setMessage("Não foi possível compartilhar.");}
  }
- return <CatalogCardFrame href={item.href} presentation={{author:item.author,authorUrl:item.authorUrl,avatarUrl:item.avatarUrl,tags:item.tags??(item.category?[item.category]:[]),previewUrl:item.previewUrl}} seals={<ResourceSeals origin={item.origin} availability={item.availability}/>}>
+ return <CatalogCardFrame href={item.href} presentation={{author:item.author,authorUrl:item.authorUrl,avatarUrl:item.avatarUrl,tags:item.tags??(item.category?[item.category]:[]),previewUrl:item.previewUrl}} seals={<ResourceSeals officialLabel={officialCatalogLabel(item)} curated={isVerifiedCatalogResource(item)} origin={item.origin} availability={item.availability}/>}>
   <div className={"cinema-resource tone-"+index%5}>
   <div className="cinema-resource-content">
    <div className="resource-badges"><span>{item.category??title}</span>{item.availability&&<span className={"resource-status "+item.availability}><Activity size={12}/>{statusLabel[item.availability]}</span>}</div>

@@ -1,5 +1,5 @@
 import {describe,expect,it} from "vitest";
-import {changedCardFields} from "./catalog-field-transition";
+import {catalogFieldMotion,changedCardFields} from "./catalog-field-transition";
 const field=(role:string,value:string)=>({role,value});
 
 describe("catalog category change motion",()=>{
@@ -15,4 +15,13 @@ describe("catalog category change motion",()=>{
  it("does not animate unrelated removed information",()=>{
   expect(changedCardFields([field("seal","Verificado")],[])).toEqual([]);
  });
+});
+
+it("dá identidades diferentes aos seis materiais sem deixar transformação no fim",()=>{
+ const effects=["title","author","avatar","tag","seal","downloads"].map(catalogFieldMotion);
+ expect(new Set(effects.map(effect=>effect.name)).size).toBe(6);
+ for(const effect of effects){
+  expect(effect.frames.length).toBeGreaterThan(3);
+  expect(effect.frames.at(-1)).toMatchObject({clipPath:"none",filter:"none",scale:"1",rotate:"0deg"});
+ }
 });

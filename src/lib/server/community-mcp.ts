@@ -1291,7 +1291,7 @@ export const COMMUNITY_TOOL_NAMES=[...defs.map(d=>d[0]),...phase4ToolDefinitions
 const optional=new Set(["namespace","sort","q","limit","active","roforge_verified","categories","group","status","on_release","on_security","on_support","on_discussion","on_request","sentiment"]);
 export const communityToolDefinitions=[...defs.map(([name,description,props])=>({
  name,description,
- inputSchema:{type:"object",properties:props,required:Object.keys(props).filter(key=>!optional.has(key)||(key==="status"&&["community_thread_status","community_support"].includes(name))),additionalProperties:true}
+ inputSchema:{type:"object",properties:props,required:Object.keys(props).filter(key=>(key!=="slug"||name!=="community_upload")&&(!optional.has(key)||(key==="status"&&["community_thread_status","community_support"].includes(name)))),additionalProperties:true}
 })),...phase4ToolDefinitions,...securityToolDefinitions];
 const isObj=(value:unknown):value is Obj=>typeof value==="object"&&value!==null&&!Array.isArray(value);
 function output(data:unknown,error=false):ResponseText {
@@ -1306,7 +1306,9 @@ export async function callCommunityTool(request:NextRequest,name:string,args:unk
  let path="",method="GET",body:Obj|undefined;
  const pick=(...keys:string[]):Obj=>Object.fromEntries(keys.filter(k=>args[k]!==undefined).map(k=>[k,args[k]]));
  switch(name){
-  case "community_upload":method="POST";path=v("submissions");body={...args};delete body.namespace;break;
+  case "community_upload":method="POST";path=v("submissions");body={...args};delete body.namespace;
+   // Older clients are allowed to send slug, but the REST route generates it from the title.
+   delete body.slug;break;
   case "community_list":path=v("submissions")+"?"+new URLSearchParams({sort:String(args.sort??"hype"),q:String(args.q??""),limit:String(args.limit??20)}).toString();break;
   case "community_status":path=v("submissions/"+u("id"));break;
   case "community_audit":path=v("submissions/"+u("id")+"/audit");break;

@@ -1,0 +1,40 @@
+{
+  "schemaVersion": "1.0",
+  "skill": "roblox-render-optimization-master",
+  "curatedAt": "2026-12-26",
+  "entries": [
+    {
+      "id": "R01",
+      "title": "MicroProfiler",
+      "author": "Roblox",
+      "sourceUrl": "https://create.roblox.com/docs/performance-optimization/microprofiler",
+      "mediaType": "documentation",
+      "studyFocus": "Separar tarefas e medir o tempo de quadro no teste combinado.",
+      "sourceStatus": "referencia-oficial-verificada",
+      "permissionStatus": "redistribution-not-verified",
+      "reusePolicy": "external-reference-only"
+    },
+    {
+      "id": "R02",
+      "title": "Otimização de renderização",
+      "author": "Roblox",
+      "sourceUrl": "https://create.roblox.com/docs/performance-optimization/improve#rendering",
+      "mediaType": "documentation",
+      "studyFocus": "Determinar se visibilidade e LOD atacam o custo real.",
+      "sourceStatus": "referencia-oficial-verificada",
+      "permissionStatus": "redistribution-not-verified",
+      "reusePolicy": "external-reference-only"
+    },
+    {
+      "id": "R03",
+      "title": "Streaming de instâncias",
+      "author": "Roblox",
+      "sourceUrl": "https://create.roblox.com/docs/workspace/streaming#technical-behavior",
+      "mediaType": "documentation",
+      "studyFocus": "Evitar tratar replicação como descarte de draw calls.",
+      "sourceStatus": "referencia-oficial-verificada",
+      "permissionStatus": "redistribution-not-verified",
+      "reusePolicy": "external-reference-only"
+    }
+  ]
+}

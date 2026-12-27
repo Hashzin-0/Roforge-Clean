@@ -3792,6 +3792,9 @@ paths:
       - { in: query, name: key, required: true, schema: { type: string }, example: "catalog:vault:doom" }
     get:
       summary: Lista até 100 contribuições aprovadas. Moderadores autenticados também veem pendências.
+      parameters:
+        - { in: query, name: kind, schema: { type: string, enum: [comment, request, discussion, feedback] } }
+      description: Quando houver anexo visível, image_url é uma URL assinada válida por 10 minutos. O campo image_available diferencia a falta de link temporário de um comentário sem anexo.
       responses:
         "200": { description: Lista e permissão para moderação, content: { application/json: { example: { items: [], moderate: false } } } }
     post:
@@ -3805,9 +3808,22 @@ paths:
               required: [kind, body]
               properties:
                 kind: { type: string, enum: [comment, request, discussion, feedback] }
-                body: { type: string, minLength: 2, maxLength: 3000 }
+                body: { type: string, maxLength: 3000, description: "Mínimo de dois caracteres úteis; use vazio se enviar somente uma imagem." }
+                image:
+                  type: object
+                  description: Apenas para comment. Uma imagem de até 1,5 MB, sem animação. O servidor guarda uma cópia WebP, sem metadados.
+                  required: [mediaType, content]
+                  properties:
+                    mediaType: { type: string, enum: [image/png, image/jpeg, image/webp] }
+                    content: { type: string, format: byte, maxLength: 2000000 }
+
       responses:
         "201": { description: Aguardando moderação, content: { application/json: { example: { status: pending } } } }
+        "400": { description: INVALID_POST ou INVALID_IMAGE }
+        "413": { description: Corpo excede o limite do upload }
+        "428": { description: Termos da comunidade precisam ser aceitos }
+        "429": { description: Limite de requisições atingido }
+        "503": { description: Serviço indisponível, falha no upload ou gravação }
         "401":
           description: Autenticação obrigatória
           content:

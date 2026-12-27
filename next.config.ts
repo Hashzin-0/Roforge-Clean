@@ -209,6 +209,7 @@ const nextConfig: NextConfig = {
       "./vaults/mintcodes-manual-roblox/content/**/*.md",
       "./vaults/mintcodes-manual-roblox/content/**/*.txt",
       "./skills/**/*",
+      "./showcase/skills/results.json",
       "./public/agents/agency/*.md",
       "./directives/**/*",
       "./docs/api/*.md",

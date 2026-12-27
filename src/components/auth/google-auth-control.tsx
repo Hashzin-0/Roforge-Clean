@@ -68,7 +68,7 @@ export function GoogleAuthControl({inline=false}:{inline?:boolean}){
        {avatar?<image width="100" height="100" href={avatar} preserveAspectRatio="xMidYMid slice"/>:<UserRound x={26} y={25} size={46} color="#f8fafc" strokeWidth={1.6}/>}
       </g>
       <path d={AVATAR_PATH} stroke={AVATAR_BORDER} strokeWidth=".55" strokeLinejoin="round" vectorEffect="non-scaling-stroke"/>
-      <path d={AVATAR_INNER_PATH} stroke={AVATAR_BORDER} strokeWidth=".50" strokeLinejoin="round" vectorEffect="non-scaling-stroke"/>
+      <path d={AVATAR_INNER_PATH} stroke={AVATAR_BORDER} strokeWidth=".75" strokeDasharray="1.65 1.25" strokeLinejoin="round" vectorEffect="non-scaling-stroke"/>
      </svg>
     </span><span className="roforge-profile-name">{fullName||"Perfil"}</span><ChevronDown size={14} className="roforge-profile-chevron"/></summary>
     <div className="roforge-profile-popover" onClick={e=>{if((e.target as Element).closest("a")&&menuRef.current)menuRef.current.open=false;}}>

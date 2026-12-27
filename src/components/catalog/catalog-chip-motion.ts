@@ -79,11 +79,14 @@ export function illuminateCatalogChip(node:HTMLElement,kind:ChipKind) {
 }
 
 export function reforgeCatalogChip(node:HTMLElement,kind:ChipKind) {
- node.animate([
+ const id="rf-chip-reappear-"+kind;
+ node.getAnimations().filter(animation=>animation.id===id).forEach(animation=>animation.cancel());
+ const ripple=node.animate([
   {opacity:.28,clipPath:"polygon(0 45%,0 45%,0 57%,0 57%)",filter:"brightness(2.9) blur(2px)"},
   {opacity:1,clipPath:"polygon(0 42%,100% 32%,100% 60%,0 69%)",filter:"brightness(2.15)",offset:.35},
   {opacity:1,clipPath:"polygon(0 0,100% 0,100% 100%,0 100%)",filter:"brightness(1.33)",offset:.72},
   {opacity:1,clipPath:"none",filter:"none"},
  ],{duration:kind==="seal"?625:555,easing:"cubic-bezier(.19,.76,.25,1)",fill:"backwards"});
+ ripple.id=id;
  illuminateCatalogChip(node,kind);
 }

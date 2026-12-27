@@ -1,0 +1,9 @@
+# Validação de LOD
+
+- **Transição:** exemplo ilustrativo, desça para LOD1 abaixo de 120 px de diâmetro projetado e volte a LOD0 acima de 145 px. Estabeleça anéis independentes por nível; os valores reais vêm de teste. Ao pausar perto do corte, não oscile entre as duas malhas. Em teleporte e zoom, reavalie a câmera imediatamente e prefira exibir a representação atual até que a variante esteja pronta.
+- **Áreas sensíveis:** caminhe e olhe de ambos os lados, compare bordas finas, vidro e vãos. Rode órbitas sobre o objeto à mesma faixa de tela. Confira silhueta, texturas, transparências, sombras e alinhamento ao trocar. Se usar transição com sobreposição, meça o custo duplicado e evite z-fighting.
+- **Gameplay:** visual por câmera e por cliente, colisões e raycasts antes/depois iguais, nenhum script desativado ou dado do servidor afetado. Não use streaming sozinho para simular percentuais. Valide duas câmeras com perfis diferentes e reentrada quando o jogador chega perto.
+- **Comparação:** A=nativo, B=candidato; mesmo telefone físico, cena, rota, resolução, qualidade e limite de FPS. Faça pelo menos três pares, alternando AB e BA; registre frames p50/p95/p99, orçamento excedido, CPU/GPU, draw calls e triângulos de autoria. Compare a memória e o carregamento das variantes. Aceite só quando o ganho estável justificar a complexidade e não houver regressões.
+- **Interrupção:** se o perfil indicar gargalo de rede, scripts ou preenchimento de pixels, a solução pode não ser LOD geométrico. Se falhar, volte ao nível nativo e preserve LOD0 original.
+
+Fontes: [Melhorar desempenho](https://create.roblox.com/docs/performance-optimization/improve), [MicroProfiler](https://create.roblox.com/docs/performance-optimization/microprofiler), [Streaming de instâncias](https://create.roblox.com/docs/workspace/streaming).
