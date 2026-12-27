@@ -1,3 +1,4 @@
+import {CatalogDetailMaterials} from "@/components/catalog/catalog-detail-materials";
 import {ApiDirectory} from "@/components/catalog/api-directory";
 import {PublishedResourceDetail} from "@/components/catalog/published-resource-detail";
 import {getRoforgeApiEndpoints} from "@/lib/catalog";
@@ -16,6 +17,6 @@ export default async function RoforgeApiPage(){
   title="Roforge API" description="Uma só API para o catálogo, a comunidade, os editores e outras integrações do Roforge."
   origin="own" resourceKey="catalog:api:roforge"
   info={[{label:"Operações documentadas",value:operations.length},{label:"Versões documentadas",value:versionCount},{label:"Formato",value:"HTTP / OpenAPI"}]}>
-  <ApiDirectory operations={operations}/>
+  <CatalogDetailMaterials resourceKey="catalog:api:roforge" materialsTitle="Operações e contratos"><ApiDirectory operations={operations}/></CatalogDetailMaterials>
  </PublishedResourceDetail>;
 }

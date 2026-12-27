@@ -1,14 +1,9 @@
 import {catalogTabHref} from "@/lib/catalog-tabs";
-import {CatalogInteractions} from "@/components/community/catalog-interactions";
-import {ResourceConnections} from "@/components/community/resource-connections";
-import {CommunityRoadmap} from "@/components/community/community-roadmap-ui";
-import {CommunityFAQ} from "@/components/community/community-faq-ui";
-import {CommunityShowcaseGallery} from "@/components/community/community-showcase-ui";
 import {ResourceSyncPanel} from "@/components/catalog/resource-sync-panel";
 import Link from "next/link";
 import {notFound} from "next/navigation";
 import {ArrowUpRight,BookOpen,Download,ExternalLink,File,FileText,Folder,FolderOpen} from "lucide-react";
-import {SkillDetailTabs} from "@/components/catalog/skill-detail-tabs";
+import {CatalogDetailMaterials} from "@/components/catalog/catalog-detail-materials";
 import {SkillIdeInstall} from "@/components/catalog/skill-ide-install";
 import {SkillDownloadActions} from "@/components/catalog/skill-download-actions";
 import {SkillDetailActions,SkillDetailRecommendations,SkillCodePreview} from "@/components/catalog/skill-detail-controls";
@@ -50,11 +45,6 @@ export default async function SkillDetail({params}:Props){
   {id:"documentation",title:"Documentação",content:<section className="detail-content">{example&&<details className="skill-files-section"><summary>Exemplo copiável</summary><SkillCodePreview code={example.code} language={example.language}/></details>}
    {item.content?<MarkdownContent content={item.content}/>:<div className="external-reference-panel"><BookOpen size={25}/><h3>Esta referência não é reproduzida localmente.</h3><p>O conteúdo integral permanece no repositório original.</p>{item.sourceUrl&&<a href={item.sourceUrl} target="_blank" rel="noreferrer">Abrir fonte original <ArrowUpRight size={15}/></a>}</div>}</section>},
   ...(item.note?[{id:"license",title:"Licença e origem",content:<section className="skill-overview"><div><p>{item.note}</p>{item.sourceUrl&&<a href={item.sourceUrl} target="_blank" rel="noreferrer">Consultar fonte original <ArrowUpRight size={15}/></a>}</div></section>}]:[]),
-  {id:"community",title:"Comunidade",content:<CatalogInteractions resourceKey={resourceKey}/>},
-  {id:"relations",title:"Dependências e combinações",content:<ResourceConnections resourceKey={resourceKey} full={false}/>},
-  {id:"roadmap",title:"Roadmap",content:<CommunityRoadmap resourceKey={resourceKey}/>},
-  {id:"faq",title:"Perguntas frequentes",content:<CommunityFAQ resourceKey={resourceKey}/>},
-  {id:"showcase",title:"Showcase",content:<CommunityShowcaseGallery resourceKey={resourceKey}/>}
  ];
  return <PublishedResourceDetail area="skill" back={{href:catalogTabHref("skills"),label:"Voltar ao catálogo",category:item.category}}
   eyebrow="Skill" title={item.title} description={item.description} origin={item.origin} resourceKey={resourceKey}
@@ -68,7 +58,7 @@ export default async function SkillDetail({params}:Props){
    {available&&!hasCompletePackage&&!item.downloadUrl&&item.sourceUrl&&<a className="skill-git-link" href={item.sourceUrl} target="_blank" rel="noreferrer">Abrir fonte original <ExternalLink size={15}/></a>}
   </>}
   actions={<SkillDetailActions slug={slug} title={item.title}/>}>
-  <SkillDetailTabs tabs={tabs} layout="sidebar"/>
+  <CatalogDetailMaterials resourceKey={resourceKey} resourceTabs={tabs}/>
   <SkillDetailRecommendations related={relatedSkills(item,index)} resourceKey={resourceKey}/>
   {available&&item.origin==="own"&&item.files?.some(file=>file.path==="SKILL.md"&&file.downloadable&&file.size<=512000)&&<ResourceSyncPanel kind="skill" slug={slug}/>}
   <footer className="site-footer"><Link href={catalogTabHref("skills")}>Todas as Skills</Link></footer>

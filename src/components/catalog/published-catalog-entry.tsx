@@ -3,9 +3,9 @@ import {PublishedResourceDetail} from "./published-resource-detail";
 import {AvailabilityNotice} from "./wishlist-ui";
 import {CatalogInstallCommands} from "./catalog-install-commands";
 import {SkillDownloadActions} from "./skill-download-actions";
-import {SkillDetailTabs} from "./skill-detail-tabs";
+import {CatalogDetailMaterials} from "./catalog-detail-materials";
 import {MarkdownContent} from "./markdown-content";
-import {CatalogResourceExtras} from "@/components/community/catalog-resource-extras";
+
 import type {CatalogItem} from "@/lib/catalog";
 import type {StudioPluginCard} from "@/lib/studio-plugin-catalog";
 import {Download,ExternalLink} from "lucide-react";
@@ -30,21 +30,21 @@ export function PublishedCatalogEntry({item,kind,documentation}:{item:CatalogIte
    <h3>Antes de instalar</h3><ul>{item.notes.map(line=><li key={line}>{line}</li>)}</ul>
    <p>SHA-256 do ZIP: <code style={{overflowWrap:"anywhere"}}>{item.sha256}</code></p>
    <p>Curadoria estática. O Roforge não instalou nem testou este plugin no Studio.</p></section>}]:[]),
-  ...(item.kind!=="plugin"?[{id:"community",title:"Comunidade",content:<CatalogResourceExtras resourceKey={key}/>}]:[])
+
  ];
  return <PublishedResourceDetail area={kind} back={{href:path,label:labels.back,category:item.category}}
   eyebrow={labels.name} title={item.title} description={item.description} origin={item.origin} resourceKey={key}
   info={[{label:"Autor",value:item.authorUrl?<a href={item.authorUrl} target="_blank" rel="noopener noreferrer">{item.author}</a>:<Link href={"/perfil/"+encodeURIComponent(authorSlug)}>{item.author}</Link>},
    {label:"Formato",value:item.kind==="plugin"?"Roblox Studio / ZIP":kind==="mcp"?"Servidor MCP":"Markdown"},
    {label:item.kind==="plugin"?"Licença":"Origem",value:item.kind==="plugin"?<a href={item.licenseUrl} target="_blank" rel="noopener noreferrer">{item.license}</a>:item.origin}]}
-  note={item.note} tags={item.tags.map(tag=><span key={tag}>{tag.toUpperCase()}</span>)}
+  note={item.note} tags={item.tags.map(tag=><span key={tag}>{tag}</span>)}
   availability={item.kind!=="plugin"&& !ready?<AvailabilityNotice availability={item.availability??"available"} resourceKey={key}/>:null}
   download={<>
    {kind==="agent"&&<SkillDownloadActions kind="agent" slug={item.slug} availability={item.availability} markdownUrl={item.downloadUrl} hasCompletePackage={(item.files?.length??0)>1}/>}
    {ready&&item.kind==="plugin"&&item.downloadUrl&&<a className="skill-git-link" href={item.downloadUrl} download><Download size={16}/>Baixar pacote ZIP</a>}
    {item.sourceUrl&&<a className="skill-git-link" href={item.sourceUrl} target="_blank" rel="noopener noreferrer">Ver fonte <ExternalLink size={15}/></a>}
   </>}>
-  <SkillDetailTabs tabs={tabs} layout="sidebar"/>
+  <CatalogDetailMaterials resourceKey={key} resourceTabs={tabs}/>
   <footer className="site-footer"><Link href={path}>Todos os {labels.section}</Link></footer>
  </PublishedResourceDetail>;
 }
