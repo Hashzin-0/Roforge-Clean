@@ -1,4 +1,5 @@
 "use client";
+import {CatalogDetailLink} from "./catalog-detail-link";
 import {useState} from "react";
 import {Download,FolderDown} from "lucide-react";
 import type {VaultArchivePart} from "@/lib/vault-files";
@@ -20,7 +21,7 @@ export function VaultDownloadActions({slug,parts,individualFiles}:{slug:string;p
    <select id={`vault-part-${slug}`} value={part.number} onChange={event=>setPartNumber(Number(event.target.value))}>
     {parts.map(item=><option key={item.number} value={item.number}>Parte {item.number} de {parts.length} · {item.fileCount} arquivos · {formatBytes(item.size)}{item.integrated?" · cofres integrados":""}</option>)}
    </select>
-   <a className="button-secondary" href={archiveUrl}><Download size={15}/>Baixar parte ZIP</a>
+   <CatalogDetailLink href={archiveUrl} variant="download">Baixar parte ZIP</CatalogDetailLink>
    <p>{parts.reduce((sum,item)=>sum+item.fileCount,0).toLocaleString("pt-BR")} arquivos distribuídos em {parts.length} partes. Extraia todas no mesmo diretório para recompor a estrutura.</p>
   </div>}
   <details className="vault-import-guide">

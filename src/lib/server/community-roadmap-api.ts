@@ -2,7 +2,7 @@ import {NextRequest,NextResponse} from "next/server";
 import {z} from "zod";
 import {RoadmapInput,RoadmapPatch} from "@/lib/community/phase4-schema";
 import {ResourceKey,resolveResource} from "@/lib/community/resource-keys";
-import {adminClient,actorFrom,answer,denied,guard,jsonInput,requireOwnedResource,relevantNamespace,uuid,type DB,type Namespace} from "@/lib/server/community-phase4-core";
+import {adminClient,actorFrom,answer,denied,guard,jsonInput,canManageResource,requireOwnedResource,relevantNamespace,uuid,type DB,type Namespace} from "@/lib/server/community-phase4-core";
 type Row={id:string;resource_key:string;author_id:string;title:string;description:string;status:string;target_version:string;progress:number;position:number;request_thread_id:string|null;created_at:string;updated_at:string};
 const fields="id,resource_key,author_id,title,description,status,target_version,progress,position,request_thread_id,created_at,updated_at";
 const PublicStatus=["planned","in_progress","completed","canceled"] as const;
@@ -26,8 +26,11 @@ export async function handleCommunityRoadmap(req:NextRequest,ns:Namespace,path:s
   if(req.method==="GET"&&id){
    if(!ResourceKey.safeParse(id).success)return denied("INVALID_RESOURCE_KEY");
    const resource=await resolveResource(db,id);if(!resource||!relevantNamespace(ns,resource))return denied("NOT_FOUND",404);
-   const {data,error}=await db.from("community_roadmap_items").select(fields).eq("resource_key",id).order("position").order("created_at",{ascending:false}).limit(100);
-   return error?denied("ROADMAP_UNAVAILABLE",503):answer({resource,results:data??[],groups:groupRoadmap((data??[]) as Row[])});
+   const [{data,error},can_manage]=await Promise.all([
+    db.from("community_roadmap_items").select(fields).eq("resource_key",id).order("position").order("created_at",{ascending:false}).limit(100),
+    canManageResource(db,actor,resource),
+   ]);
+   return error?denied("ROADMAP_UNAVAILABLE",503):answer({resource,results:data??[],groups:groupRoadmap((data??[]) as Row[]),can_manage});
   }
   if(!actor)return denied("AUTH_REQUIRED",401);
   if(req.method==="POST"&&!id){

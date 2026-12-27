@@ -349,7 +349,7 @@ nas permissões, nas tabelas ou no acesso ao conteúdo do autor.
 ## Layout publicado dos detalhes do catálogo
 
 O layout compartilhado `PublishedResourceDetail` preserva a sequência e classes
-do [Blue Roof Inn em produção](https://roforge.vercel.app/catalogo/assets/2d/showcase-build-blue-roof-inn),
+da referência visual Blue Roof Inn (fora do catálogo de assets),
 a partir da revisão `3ea2c22bc0bdb3a2d81b8b37c7f96700a4d585c5` apontada pelo
 deploy. A moldura não substitui os dados do item: os tipos de recurso declaram
 metadados, mídia, ações, downloads e conteúdo técnico próprios. As páginas
@@ -358,3 +358,15 @@ individuais de Skills, Agentes, MCPs e Plugins registrados reutilizam essa moldu
 Na prévia do catálogo, “Próximo modelo” anima arte, título, descrição e controles
 em faixas separadas e mantém o painel e o botão Fechar fixos. A entrada começa
 após o commit do novo conteúdo, sem reaproveitar a camada de voo da abertura.
+
+
+## Imagens de referência não são assets
+
+A regra de curadoria é aplicada na origem do índice, antes de contar, paginar,
+agrupar ou gerar os snapshots do catálogo. Renderizações, capturas, fotografias
+genéricas e referências estáticas sem um asset por trás não são listadas nem
+resolvidas pelas rotas públicas de asset. Fotos tratadas como texturas,
+sprites, tiles, decals, atlas, ícones, fundos feitos para jogos e outros
+recursos 2D utilizáveis não são excluídos apenas por serem PNG, SVG ou WebP.
+Um modelo legítimo pode continuar usando uma imagem como prévia. A regra não
+apaga arquivos nem altera conteúdo ou permissões de submissões da comunidade.

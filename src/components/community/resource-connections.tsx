@@ -1,4 +1,6 @@
 "use client";
+import {Archive,ArrowUpRight,Combine,Info,ListTree,Network,Sparkles} from "lucide-react";
+import {BeveledTabStroke} from "../catalog/beveled-tab-stroke";
 import {FloatingField,FloatingNote} from "@/components/ui/floating-field";
 import {useCallback,useEffect,useState,type FormEvent} from "react";
 import Link from "next/link";
@@ -30,6 +32,7 @@ export function ResourceConnections({resourceKey,ownerId,full=true,namespace}:{r
  const [suggestions,setSuggestions]=useState<Array<Resource&{reason:string}>>([]);
  const [collections,setCollections]=useState<Collections[]>([]),[sourceOwner,setSourceOwner]=useState<string|null>(null);
  const [relation,setRelation]=useState(defaultKind),[target,setTarget]=useState(""),[externalName,setExternalName]=useState(""),[externalUrl,setExternalUrl]=useState(""),[notes,setNotes]=useState(""),[version,setVersion]=useState("");
+ const [loaded,setLoaded]=useState(false),[treeBusy,setTreeBusy]=useState(false);
  const [order,setOrder]=useState<string[]|null>(null),[warnings,setWarnings]=useState<string[]>([]);
  const [error,setError]=useState(""),[message,setMessage]=useState(""),[busy,setBusy]=useState(false);
  const canManage=Boolean(user&&(user.id===(ownerId??sourceOwner)||user.app_metadata?.roforge_role==="admin"));
@@ -42,7 +45,7 @@ export function ResourceConnections({resourceKey,ownerId,full=true,namespace}:{r
   setSourceOwner((a.resource as Resource|undefined)?.owner_id??null);
   setDeps((a.dependencies??[]) as Rel[]);setCombos((a.combinations??[]) as Rel[]);
   setSuggestions((b.results??[]) as Array<Resource&{reason:string}>);
-  setCollections((c.results??[]) as Collections[]);
+  setCollections((c.results??[]) as Collections[]);setLoaded(true);
  },[root,resourceKey]);
  useEffect(()=>{void load().catch(e=>setError(errorText(e)));},[load]);
  async function submit(e:FormEvent){
@@ -64,8 +67,9 @@ export function ResourceConnections({resourceKey,ownerId,full=true,namespace}:{r
   try{await communityRequest(root+"/relations/"+enc(id),"DELETE");await load();}catch(e){setError(errorText(e));}
  }
  async function tree(){
+  setTreeBusy(true);setError("");
   try{const a=await communityRequest(root+"/dependency-tree/"+enc(resourceKey));setOrder((a.install_order??null) as string[]|null);setWarnings((a.warnings??[]) as string[]);}
-  catch(e){setError(errorText(e));}
+  catch(e){setError(errorText(e));}finally{setTreeBusy(false);}
  }
  const draw=(rows:Rel[])=><ul className="phase4-linked">{rows.map(x=><li key={x.id}><div className="community-row"><strong>{relationNames[x.relation]??x.relation}</strong>{x.status==="pending"&&<small>Proposta pendente</small>}</div>
  {x.target?.url?<Link href={x.target.url}>{x.target.title}</Link>:<span>{x.target?.title??x.target_key}</span>}
@@ -73,15 +77,35 @@ export function ResourceConnections({resourceKey,ownerId,full=true,namespace}:{r
  {canManage&&x.status==="pending"&&<div className="community-row"><button type="button" onClick={()=>void moderate(x.id,"approved")}>Aprovar</button><button type="button" onClick={()=>void moderate(x.id,"rejected")}>Recusar</button></div>}
  {(canManage||x.submitted_by===user?.id)&&<button type="button" onClick={()=>void remove(x.id)}>Remover relação</button>}
  </li>)}</ul>;
- return <section className="community-section phase4-module"><h2>Dependências, combinações e semelhantes</h2>
- <p>Requisitos obrigatórios e opcionais ficam separados das sugestões de uso conjunto. Similaridade por tags não é garantia de compatibilidade.</p>
+ const pending=(message:string)=><p className="catalog-connections-empty">{loaded?message:error?"Dados indisponíveis.":"Carregando…"}</p>;
+ return <section className="community-section phase4-module catalog-connections">
+ <header className="catalog-connections-header">
+  <div className="catalog-connections-kicker"><Network size={16} aria-hidden="true"/> Conexões do catálogo</div>
+  <h2>Dependências e combinações</h2>
+  <p><Info size={16} aria-hidden="true"/> Requisitos declarados não são o mesmo que sugestões. Tags parecidas não garantem compatibilidade.</p>
+ </header>
  {error&&<p role="alert" className="community-error">{error}</p>}{message&&<p role="status">{message}</p>}
- <h3>Dependências e requisitos</h3>{deps.length?draw(deps):<p>Nenhuma dependência declarada.</p>}
- <button type="button" onClick={()=>void tree()}>Analisar ordem de dependências</button>
- {order&&<ol>{order.map(key=><li key={key}>{key}</li>)}</ol>}{warnings.length>0&&<p role="status">Avisos: {warnings.join(" · ")}</p>}
- <h3>Skills, agentes, MCPs, Vaults e assets para combinar</h3>{combos.length?draw(combos):<p>Nenhuma combinação confirmada pelo autor ainda.</p>}
- <h3>Recursos semelhantes do catálogo</h3>{suggestions.length?<ul className="phase4-linked">{suggestions.map(x=><li key={x.key}><Link href={x.url}>{x.title}</Link><small> · {x.kind} · {x.reason}</small></li>)}</ul>:<p>Sem sugestões por metadados neste momento.</p>}
- <h3>Coleções em que este recurso aparece</h3>{collections.length?<ul className="phase4-linked">{collections.map(x=><li key={x.id}><Link href={"/catalogo/colecoes/"+x.id}>{x.title}</Link></li>)}</ul>:<p>Não está em coleções públicas.</p>}
+ <div className="catalog-connections-grid">
+  <section className="catalog-connections-card catalog-connections-requirements">
+   <h3><ListTree size={19} aria-hidden="true"/> Dependências e requisitos</h3>
+   {deps.length?draw(deps):pending("Nenhuma dependência declarada.")}
+   <button className="catalog-connections-analyze" type="button" disabled={!loaded||treeBusy} onClick={()=>void tree()}><ListTree size={15} aria-hidden="true"/>{treeBusy?"Analisando…":"Analisar ordem de dependências"}<BeveledTabStroke cut={8} outer/></button>
+   {order&&<div className="catalog-connections-order" role="status">{order.length?<><strong>Ordem de instalação</strong><ol>{order.map(key=><li key={key}>{key}</li>)}</ol></>:<span>Nenhuma etapa adicional de instalação.</span>}</div>}
+   {warnings.length>0&&<p role="status">Avisos: {warnings.join(" · ")}</p>}
+  </section>
+  <section className="catalog-connections-card">
+   <h3><Combine size={19} aria-hidden="true"/> Combinações confirmadas</h3>
+   {combos.length?draw(combos):pending("Nenhuma combinação confirmada pelo autor ainda.")}
+  </section>
+  <section className="catalog-connections-card">
+   <h3><Sparkles size={19} aria-hidden="true"/> Recursos semelhantes</h3>
+   {suggestions.length?<ul className="phase4-linked">{suggestions.map(x=><li key={x.key}><Link href={x.url}>{x.title}<ArrowUpRight size={13} aria-hidden="true"/></Link><small>{x.kind} · {x.reason}</small></li>)}</ul>:pending("Sem sugestões por metadados neste momento.")}
+  </section>
+  <section className="catalog-connections-card">
+   <h3><Archive size={19} aria-hidden="true"/> Coleções públicas</h3>
+   {collections.length?<ul className="phase4-linked">{collections.map(x=><li key={x.id}><Link href={"/catalogo/colecoes/"+x.id}>{x.title}<ArrowUpRight size={13} aria-hidden="true"/></Link></li>)}</ul>:pending("Este recurso não aparece em coleções públicas.")}
+  </section>
+ </div>
  {user&&full&&<form className="community-form phase4-form" onSubmit={e=>void submit(e)}>
  <h3>{canManage?"Gerenciar requisitos e combinações":"Sugerir combinação ao autor"}</h3>
  <label>Tipo de relação<select value={relation} onChange={e=>setRelation(e.target.value)}>

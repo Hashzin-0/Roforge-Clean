@@ -157,8 +157,10 @@ export function HalftoneStudio({onImport,active}:{onImport:()=>void;active:boole
     <header className="roforge-topbar ht-topbar">
       <div className="ht-title"><Sparkles size={19}/><strong>Halftone</strong></div>
       <span className="ht-topbar-detail">Gerador de retículas</span>
-      <button type="button" className="ht-reset" onClick={()=>{setConfig(DEFAULT_HALFTONE);setError("");setStatus("Configuração restaurada");}}><RotateCcw size={15}/> Restaurar</button>
+      <div className="ht-topbar-actions" role="group" aria-label="Ações do gerador">
+        <button type="button" className="ht-reset" onClick={()=>{setConfig(DEFAULT_HALFTONE);setError("");setStatus("Configuração restaurada");}}><RotateCcw size={15}/> Restaurar</button>
       <label className="ht-check"><input type="checkbox" checked={showSource} onChange={e=>setShowSource(e.target.checked)}/> Mostrar origem</label>
+      </div>
     </header>
     <div className="roforge-workspace">
       <div className="studio-panel-rail studio-panel-rail-left">
@@ -221,14 +223,14 @@ export function HalftoneStudio({onImport,active}:{onImport:()=>void;active:boole
           <canvas ref={canvasRef} aria-label="Resultado Halftone" style={{display:showSource?"none":undefined}}/>
           {showSource && <canvas ref={sourceRef} aria-label="Origem do Halftone" style={{aspectRatio:config.width+"/"+config.height}}/>}
         </div>
-        <div className="ht-output"><span>{config.width} × {config.height} · {count.toLocaleString("pt-BR")} formas</span>
+        <footer className="ht-output"><div className="ht-output-controls"><span>{config.width} × {config.height} · {count.toLocaleString("pt-BR")} formas</span>
           <div className="ht-actions">{(["png","webp","jpeg","svg","pdf"] as const).map(format=><button key={format} onClick={()=>exportFile(format)}><Download size={14}/>{format.toUpperCase()}</button>)}
             <button onClick={sendToEditor}>Usar no editor</button></div>
-          <div className="ht-actions"><button onClick={()=>saveBlob(new Blob([JSON.stringify(config,null,2)],{type:"application/json"}),"halftone.json")}>Salvar configuração</button>
+          <div className="ht-actions ht-output-presets"><button onClick={()=>saveBlob(new Blob([JSON.stringify(config,null,2)],{type:"application/json"}),"halftone.json")}>Salvar configuração</button>
             <input ref={presetRef} hidden type="file" accept=".json,application/json" onChange={e=>{const f=e.target.files?.[0];if(f)void importPreset(f);e.target.value="";}}/>
             <button onClick={()=>presetRef.current?.click()}>Abrir configuração</button></div>
           <div role="status" className="ht-status">{error||status||"A prévia é atualizada ao editar."}</div>
-        </div>
+        </div></footer>
       </section>
     </div>
   </main>;

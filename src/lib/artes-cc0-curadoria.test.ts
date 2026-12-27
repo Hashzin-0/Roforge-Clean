@@ -6,12 +6,18 @@ import batch from "../../assets/curadoria-artes-cc0-20261221.json";
 import {getAssetEntry} from "./resource-catalog";
 import {assetDownload} from "./server/catalog-domain-api";
 
-it("serve prévias e downloads de Medieval Pixel UI e Clifton Lambert CC0",async()=>{
+it("oferece a UI 2D e conserva a procedência das pinturas fora da vitrine",async()=>{
  const sha=(b:Buffer)=>createHash("sha256").update(b).digest("hex");
  expect(batch.length).toBeGreaterThan(0);
  expect(new Set(batch.map(x=>x.rgbaSha256)).size).toBe(batch.length);
  for(const row of batch){
   const item=await getAssetEntry(row.slug);
+  if(row.slug.startsWith("lambert-")){
+   expect(item).toBeNull();
+   const response=await assetDownload(new NextRequest("https://example.test/assets/"+row.slug+"/download"),row.slug);
+   expect(response.status).toBe(404);
+   continue;
+  }
   expect(item?.categories).toEqual([row.category]);
   expect(item?.license).toBe("CC0-1.0");
   expect(item?.sourceUrl).toBe(row.sourceUrl);

@@ -1,7 +1,7 @@
 import type {GroupedShelfKind} from "./catalog-carousel-groups";
 import type {ShelfPage,ShelfPreview} from "./catalog-shelf-pagination";
 
-export const CATALOG_LANDING_SNAPSHOT_VERSION=1;
+export const CATALOG_LANDING_SNAPSHOT_VERSION=2;
 // This internal artifact includes the link the item would have if available.
 // The request-facing projection only includes it when release state allows it.
 export type BuiltLandingPreview=Omit<ShelfPreview,"downloadUrl">&{availableDownloadUrl?:string};

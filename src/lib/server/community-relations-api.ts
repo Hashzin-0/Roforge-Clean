@@ -1,5 +1,5 @@
 import {NextRequest,NextResponse} from "next/server";
-import {ResourceKey,isExternalKey,rankRelated,resolveResource,searchResources,type Resource} from "@/lib/community/resource-keys";
+import {ResourceKey,isExternalKey,rankRelated,resolveResource,searchResources,searchResourcesBatch,type Resource} from "@/lib/community/resource-keys";
 import {RelationCreate,RelationModerate} from "@/lib/community/phase4-schema";
 import {actorFrom,adminClient,answer,denied,guard,isAdmin,isOwner,jsonInput,relevantNamespace,uuid,type DB,type Namespace,type User} from "@/lib/server/community-phase4-core";
 
@@ -36,10 +36,8 @@ async function suggest(req:NextRequest,db:DB,namespace:Namespace,key:string){
  if(!source||!allowed(namespace,source))return denied("NOT_FOUND",404);
  const tokens=[...source.tags.filter(t=>t.trim().length>=2),...source.title.split(/\s+/).filter(t=>t.length>3)];
  const byKey=new Map<string,Resource>();
- for(const q of tokens.slice(0,4)){
-  const entries=await searchResources(db,q,35);
-  for(const resource of entries){if(!byKey.has(resource.key))byKey.set(resource.key,resource);}
- }
+ const windows=await searchResourcesBatch(db,[...new Set(tokens)].slice(0,4),35);
+ for(const entries of windows)for(const resource of entries)if(!byKey.has(resource.key))byKey.set(resource.key,resource);
  const candidate=rankRelated(source,[...byKey.values()],12);
  return answer({resource:source,results:candidate,verified_compatibility:false,method:"similaridade_textual_metadados"});
 }
@@ -76,7 +74,7 @@ export async function handleCommunityRelations(req:NextRequest,namespace:Namespa
  const blocked=guard(req);if(blocked)return blocked;
  const db=adminClient();if(!db)return denied("COMMUNITY_SERVER_KEY_NOT_CONFIGURED",503);
  try{
-  const actor=await actorFrom(req);
+  const actor=req.method==="GET"&&(area==="resources"||area==="suggestions"||area==="dependency-tree")?null:await actorFrom(req);
   if(req.method==="GET"){
    if(area==="resources"){
     const q=req.nextUrl.searchParams.get("q")??"";

@@ -11,7 +11,7 @@ export function CatalogDetailMaterials({resourceKey,namespace,children,resourceT
   {id:"community",title:"Comunidade",content:<CatalogInteractions key={resourceKey} resourceKey={resourceKey}/>},
   ...resourceTabs,
   ...(children?[{id:"documentation",title:materialsTitle,content:children}]:[]),
-  {id:"relations",title:"Dependências e combinações",content:<ResourceConnections resourceKey={resourceKey} namespace={namespace} full={false}/>},
+  {id:"relations",title:"Dependências e combinações",prefetch:true,content:<ResourceConnections resourceKey={resourceKey} namespace={namespace} full={false}/>},
   {id:"roadmap",title:"Roadmap",content:<CommunityRoadmap resourceKey={resourceKey} namespace={namespace}/>},
   {id:"faq",title:"Perguntas frequentes",content:<CommunityFAQ resourceKey={resourceKey} namespace={namespace}/>},
   {id:"showcase",title:"Showcase",content:<CommunityShowcaseGallery resourceKey={resourceKey} namespace={namespace}/>}

@@ -61,7 +61,7 @@ export function indexCatalogCarousels<T extends Metadata>(
  return [...rows,other];
 }
 
-export const CATALOG_CAROUSEL_SNAPSHOT_VERSION=1;
+export const CATALOG_CAROUSEL_SNAPSHOT_VERSION=2;
 type SnapshotRow={id:string;title:string;positions:number[]};
 type Snapshot={slugs:string[];rows:SnapshotRow[]};
 

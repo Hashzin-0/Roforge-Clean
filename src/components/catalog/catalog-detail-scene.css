@@ -74,3 +74,92 @@
 .skill-detail-page .connected-download:has(.connected-download-focus):focus-visible{outline:none!important}
 .skill-detail-page .connected-download:focus-visible .connected-download-focus{opacity:1}
 @media(forced-colors:active){.skill-detail-page .connected-download-focus path{stroke:Highlight}}
+
+/* Match the Skill hero; fixed-format downloads don't add an artificial selector. */
+.skill-detail-page .skill-format--single > a{
+ --rf-contour-cut:10px;
+ clip-path:polygon(var(--rf-contour-cut) 0,calc(100% - var(--rf-contour-cut)) 0,100% var(--rf-contour-cut),100% calc(100% - var(--rf-contour-cut)),calc(100% - var(--rf-contour-cut)) 100%,var(--rf-contour-cut) 100%,0 calc(100% - var(--rf-contour-cut)),0 var(--rf-contour-cut));
+ padding-block:5px;text-align:center;overflow-wrap:anywhere;
+}
+.skill-detail-page .skill-detail-download .skill-format--single > a{min-height:44px}
+.catalog-detail-scene .skill-detail-download:has(.catalog-detail-source,.skill-format--single){display:flex;flex-wrap:wrap}
+.catalog-detail-scene .skill-detail-download :is(.catalog-detail-source,.skill-format--single){width:auto;max-width:100%;flex:0 1 auto}
+.catalog-detail-scene .skill-detail-download :is(.catalog-detail-source,.skill-format--single > a){padding-inline:clamp(9px,2.65vw,16px)}
+.catalog-detail-scene .catalog-detail-action-note{flex:1 0 100%;margin:0 0 4px;color:var(--skill-muted);font-size:.875rem}
+.skill-detail-page .catalog-detail-source{
+ --rf-contour-cut:8px;
+ position:relative;isolation:isolate;max-width:100%;gap:.45rem;overflow-wrap:anywhere;
+ clip-path:polygon(var(--rf-contour-cut) 0,calc(100% - var(--rf-contour-cut)) 0,100% var(--rf-contour-cut),100% calc(100% - var(--rf-contour-cut)),calc(100% - var(--rf-contour-cut)) 100%,var(--rf-contour-cut) 100%,0 calc(100% - var(--rf-contour-cut)),0 var(--rf-contour-cut));
+}
+.skill-detail-page .catalog-detail-source:is(:hover,:focus-visible){background:color-mix(in srgb,var(--skill-accent) 13%,transparent);outline:none}
+.skill-detail-page .catalog-detail-source .rf-bevel-tab-stroke{display:block!important;color:var(--skill-accent);opacity:0}
+.skill-detail-page .catalog-detail-source:is(:hover,:focus-visible) .rf-bevel-tab-stroke{opacity:1}
+.skill-detail-page .catalog-detail-source:focus-visible .rf-contour-focus{stroke-width:1.8px}
+.skill-detail-page .catalog-detail-asset-files{
+ margin:0 0 1.25rem;padding:clamp(14px,3.5vw,25px);color:var(--skill-fg);border-color:var(--skill-line);
+ background:var(--rf-theme-surface,#201710);
+}
+.skill-detail-page .catalog-detail-asset-files :is(h2,summary){color:var(--skill-fg)}
+.skill-detail-page .catalog-detail-asset-files p{color:var(--skill-muted)}
+.skill-detail-page .catalog-detail-asset-files .asset-preview{border-color:var(--skill-line)}
+.catalog-detail-scene .skill-detail-download .directive-actions{margin:0}
+.catalog-detail-scene .skill-detail-download .directive-actions button{
+ color:var(--skill-fg);border-color:var(--skill-line);background:var(--rf-theme-surface,#201710)
+}
+
+/* Relationship cards are scoped to the published detail scene. */
+.catalog-detail-scene .catalog-connections{
+ --connections-surface:var(--rf-theme-surface,#201710);
+ --connections-subtle:var(--rf-theme-surface-muted,#2b1d13);
+ box-sizing:border-box;max-width:none;min-width:0;width:100%;margin:0;
+ display:grid;gap:clamp(12px,2.5vw,20px);padding:0;border:0;border-radius:0;background:transparent;color:var(--skill-fg);
+}
+.catalog-detail-scene .catalog-connections-header{
+ padding:clamp(15px,3vw,24px);border:1px solid var(--skill-line);border-radius:12px;
+ background:linear-gradient(135deg,color-mix(in srgb,var(--skill-accent) 10%,var(--connections-surface)),var(--connections-surface) 70%);
+}
+.catalog-detail-scene .catalog-connections-kicker{
+ display:flex;align-items:center;gap:.5rem;font-size:.72rem;font-weight:750;letter-spacing:.09em;text-transform:uppercase;color:var(--skill-accent)
+}
+.catalog-detail-scene .catalog-connections-header h2{
+ margin:.5rem 0;color:var(--skill-fg);font-size:clamp(1.25rem,3vw,1.85rem);font-weight:760;line-height:1.15
+}
+.catalog-detail-scene .catalog-connections-header p{
+ display:flex;align-items:flex-start;gap:.55rem;margin:0;max-width:63ch;color:var(--skill-muted);font-size:.875rem;line-height:1.55
+}
+.catalog-detail-scene .catalog-connections-header p svg{flex:none;margin-top:3px;color:var(--skill-accent)}
+.catalog-detail-scene .catalog-connections-grid{display:grid;gap:clamp(9px,2vw,14px);grid-template-columns:repeat(2,minmax(0,1fr))}
+.catalog-detail-scene .catalog-connections-card{
+ min-width:0;padding:clamp(13px,2.25vw,19px);border:1px solid var(--skill-line);border-radius:12px;background:var(--connections-surface)
+}
+.catalog-detail-scene .catalog-connections-card h3{
+ display:flex;align-items:center;gap:.55rem;margin:0 0 .5rem;color:var(--skill-fg);font-size:1rem;line-height:1.35;font-weight:700;overflow-wrap:anywhere
+}
+.catalog-detail-scene .catalog-connections-card h3 svg{flex:none;color:var(--skill-accent)}
+.catalog-detail-scene .catalog-connections-card p,.catalog-detail-scene .catalog-connections-card small{
+ margin:.25rem 0 0;color:var(--skill-muted);font-size:.875rem;line-height:1.5
+}
+.catalog-detail-scene .catalog-connections-card ul.phase4-linked{display:grid;gap:6px;list-style:none;margin:.65rem 0 0;padding:0}
+.catalog-detail-scene .catalog-connections-card .phase4-linked>li{
+ display:grid;gap:.25rem;min-width:0;padding:.6rem .7rem;background:var(--connections-subtle);border-color:var(--skill-line);border-radius:8px;overflow-wrap:anywhere
+}
+.catalog-detail-scene .catalog-connections-card .phase4-linked a{color:var(--skill-accent);text-underline-offset:.2em}
+.catalog-detail-scene .catalog-connections-card .phase4-linked a svg{display:inline;margin-inline-start:.35rem}
+.catalog-detail-scene .catalog-connections button:not(.catalog-connections-analyze){
+ color:var(--skill-fg);border-color:var(--skill-line);background:var(--connections-subtle)
+}
+.catalog-detail-scene .catalog-connections button.catalog-connections-analyze{
+ --rf-contour-cut:8px;
+ position:relative;display:inline-flex;align-items:center;gap:.45rem;min-height:44px;max-width:100%;margin-top:.85rem;
+ padding:.5rem .8rem;text-align:left;font-size:.8rem;font-weight:700;color:var(--skill-accent);background:var(--connections-subtle);border:0;border-radius:0;
+ clip-path:polygon(var(--rf-contour-cut) 0,calc(100% - var(--rf-contour-cut)) 0,100% var(--rf-contour-cut),100% calc(100% - var(--rf-contour-cut)),calc(100% - var(--rf-contour-cut)) 100%,var(--rf-contour-cut) 100%,0 calc(100% - var(--rf-contour-cut)),0 var(--rf-contour-cut));
+}
+.catalog-detail-scene .catalog-connections-analyze>svg:not(.rf-bevel-tab-stroke){flex:none}
+.catalog-detail-scene .catalog-connections-analyze .rf-contour-focus{opacity:0}
+.catalog-detail-scene .catalog-connections-analyze:is(:hover,:focus-visible):not(:disabled) .rf-contour-focus{opacity:1}
+.catalog-detail-scene .catalog-connections-analyze:focus-visible{outline:none}
+.catalog-detail-scene .catalog-connections-analyze:focus-visible .rf-contour-focus{stroke-width:1.8px}
+.catalog-detail-scene .catalog-connections-analyze:disabled{opacity:.65}
+.catalog-detail-scene .catalog-connections-order{margin-top:.7rem;color:var(--skill-fg);font-size:.875rem;overflow-wrap:anywhere}
+.catalog-detail-scene .catalog-connections-order ol{padding-inline-start:1.4em}
+@media(max-width:560px){.catalog-detail-scene .catalog-connections-grid{grid-template-columns:minmax(0,1fr)}}

@@ -116,10 +116,12 @@ export function TextureStudio({onImport,active}:{onImport:(dataUrl:string)=>void
   return <main className="roforge-editor halftone-studio texture-studio" data-tools-open={panels.tools} data-inspector-open={panels.inspector}>
     <header className="roforge-topbar ht-topbar">
       <div className="ht-title"><Layers3 size={18}/><strong>Texture</strong></div>
-      <button className="ht-reset" onClick={()=>{setConfig(DEFAULT_TEXTURE);setMapKind("color");setRepeat(2);setError("");setStatus("Configuração restaurada");}}><RotateCcw size={14}/> Restaurar</button>
-      <button className="ht-reset" onClick={()=>download(new Blob([JSON.stringify(config,null,2)],{type:"application/json"}),"texture.json")}>Salvar configuração</button>
+      <div className="ht-topbar-actions" role="group" aria-label="Ações do gerador">
+        <button className="ht-reset" onClick={()=>{setConfig(DEFAULT_TEXTURE);setMapKind("color");setRepeat(2);setError("");setStatus("Configuração restaurada");}}><RotateCcw size={14}/> Restaurar</button>
+      <button className="ht-reset" aria-label="Salvar configuração" onClick={()=>download(new Blob([JSON.stringify(config,null,2)],{type:"application/json"}),"texture.json")}><span>Salvar<span className="ht-action-detail"> configuração</span></span></button>
       <input hidden ref={presetRef} type="file" accept=".json,application/json" onChange={e=>{const f=e.target.files?.[0];if(f)void openPreset(f);e.target.value="";}}/>
-      <button className="ht-reset" onClick={()=>presetRef.current?.click()}>Abrir configuração</button>
+      <button className="ht-reset" aria-label="Abrir configuração" onClick={()=>presetRef.current?.click()}><span>Abrir<span className="ht-action-detail"> configuração</span></span></button>
+      </div>
     </header>
     <div className="roforge-workspace">
       <div className="studio-panel-rail studio-panel-rail-left"><button aria-expanded={panels.tools} aria-controls="texture-tools" onClick={()=>toggle("tools")}><SlidersHorizontal size={16}/> Ferramentas</button></div>
@@ -156,14 +158,14 @@ export function TextureStudio({onImport,active}:{onImport:(dataUrl:string)=>void
       <section className="ht-preview roforge-canvas-area" aria-label="Prévia da textura">
         <div className="ht-preview-bar"><strong>{mapLabels[mapKind]} · {config.size} × {config.size}</strong></div>
         <div className="ht-canvas-wrap"><canvas ref={canvasRef} aria-label="Textura repetida" style={{visibility:maps?"visible":"hidden"}}/></div>
-        <div className="ht-output texture-output">
+        <footer className="ht-output texture-output"><div className="ht-output-controls">
           <div className="ht-actions" role="group" aria-label="Mapa da textura">{(Object.keys(mapLabels) as MapKind[]).map(kind=>
             <button key={kind} aria-pressed={mapKind===kind} onClick={()=>setMapKind(kind)}>{mapLabels[kind]}</button>)}</div>
           <label>Repetição <select value={repeat} onChange={e=>setRepeat(Number(e.target.value))}>{[1,2,3,4].map(n=><option key={n} value={n}>{n} × {n}</option>)}</select></label>
           <button className="ht-reset" disabled={!maps} onClick={()=>exportMap()}><Download size={14}/> PNG</button>
           <button className="ht-reset" disabled={!maps} onClick={()=>exportMap(true)}>Usar no editor</button>
           <div className="ht-status" role="status">{error||status||"Prévia de repetição do mapa selecionado."}</div>
-        </div>
+        </div></footer>
       </section>
     </div>
   </main>;

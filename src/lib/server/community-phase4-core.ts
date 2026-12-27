@@ -23,15 +23,19 @@ export async function actorFrom(req:NextRequest):Promise<User|null>{
 }
 export const isAdmin=(actor:User|null)=>actor?.app_metadata?.roforge_role==="admin";
 export const isOwner=(actor:User|null,resource:Resource)=>!!actor&&(resource.owner_id===actor.id||isAdmin(actor));
-export async function requireOwnedResource(db:DB,actor:User|null,key:string):Promise<Resource|null>{
- const resource=await resolveResource(db,key);
- if(!actor||!resource)return null;
- if(isOwner(actor,resource))return resource;
- if(!resource.author||!key.startsWith("catalog:"))return null;
+export async function canManageResource(db:DB,actor:User|null,resource:Resource):Promise<boolean>{
+ if(!actor)return false;
+ if(isOwner(actor,resource))return true;
+ if(!resource.author||!resource.key.startsWith("catalog:"))return false;
  const {data:staff}=await db.from("team_members").select("role").eq("user_id",actor.id).maybeSingle();
- if(staff?.role==="owner"||staff?.role==="admin")return resource;
+ if(staff?.role==="owner"||staff?.role==="admin")return true;
  const {data:profile}=await db.from("catalog_author_profiles").select("manager_id").eq("author",resource.author).maybeSingle();
- return profile?.manager_id===actor.id?resource:null;
+ return profile?.manager_id===actor.id;
+}
+export async function requireOwnedResource(db:DB,actor:User|null,key:string):Promise<Resource|null>{
+ if(!actor)return null;
+ const resource=await resolveResource(db,key);
+ return resource&&await canManageResource(db,actor,resource)?resource:null;
 }
 export async function jsonInput(req:NextRequest){
  const payload=await readBoundedJson(req,9_000_000);

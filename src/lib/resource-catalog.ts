@@ -1,3 +1,4 @@
+import {isCatalogueAsset} from "./catalog-asset-eligibility";
 import {individualAssets} from "./individual-assets";
 import {shelfAssetPreview} from "./catalog-shelf-projection";
 import {cache} from "react";
@@ -79,11 +80,13 @@ function assetRecordsBySlug(){
  if(!assetRecords)assetRecords=(async()=>{
   const data=[...await loadAssets(),...await loadObjaverseAssets(),...await loadSourcePageAssets(),...await loadRobloxAssets(),...await loadOpenModels()];
   const records=new Map<string,AssetItem>();
-  for(const item of data){if(records.has(item.slug))throw new Error("Asset duplicado: "+item.slug);records.set(item.slug,item);}
-  for await(const batch of individualAssets())for(const item of batch){
+  const insert=(item:AssetItem)=>{
+   if(!isCatalogueAsset(item))return;
    if(records.has(item.slug))throw Error("Asset duplicado: "+item.slug);
    records.set(item.slug,item);
-  }
+  };
+  for(const item of data)insert(item);
+  for await(const batch of individualAssets())for(const item of batch)insert(item);
   return records;
  })().catch(error=>{assetRecords=undefined;throw error;});
  return assetRecords;

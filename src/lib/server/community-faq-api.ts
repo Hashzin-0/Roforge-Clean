@@ -2,7 +2,7 @@ import {NextRequest,NextResponse} from "next/server";
 import {z} from "zod";
 import {FAQInput,FAQPatch} from "@/lib/community/phase4-schema";
 import {ResourceKey,resolveResource} from "@/lib/community/resource-keys";
-import {actorFrom,adminClient,answer,denied,guard,jsonInput,requireOwnedResource,relevantNamespace,uuid,type DB,type Namespace} from "@/lib/server/community-phase4-core";
+import {actorFrom,adminClient,answer,canManageResource,denied,guard,jsonInput,requireOwnedResource,relevantNamespace,uuid,type DB,type Namespace} from "@/lib/server/community-phase4-core";
 const fields="id,resource_key,author_id,question,answer,position,created_at,updated_at";
 async function validFAQSource(db:DB,resourceKey:string,threadId:string,replyId:string){
  if(!resourceKey.startsWith("community:"))return null;
@@ -23,7 +23,9 @@ export async function handleCommunityFaq(req:NextRequest,ns:Namespace,path:strin
    if(!ResourceKey.safeParse(id).success)return denied("INVALID_RESOURCE_KEY");
    const resource=await resolveResource(db,id);if(!resource||!relevantNamespace(ns,resource))return denied("NOT_FOUND",404);
    const {data,error}=await db.from("community_faq_items").select(fields).eq("resource_key",id).order("position").order("created_at",{ascending:true}).limit(100);
-   return error?denied("FAQ_UNAVAILABLE",503):answer({resource,results:data??[]});
+   if(error)return denied("FAQ_UNAVAILABLE",503);
+   const can_manage=await canManageResource(db,actor,resource);
+   return answer({resource,results:data??[],can_manage});
   }
   if(!actor)return denied("AUTH_REQUIRED",401);
   if(req.method==="POST"&&!id){

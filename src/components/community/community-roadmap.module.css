@@ -1,0 +1,91 @@
+.wrap {
+ --road-fg:var(--rf-theme-text,var(--skill-fg,#f4e9dc));
+ --road-muted:var(--rf-theme-muted,var(--skill-muted,#c7ae99));
+ --road-accent:var(--rf-theme-accent,var(--skill-accent,#ffae6e));
+ --road-line:var(--rf-theme-border,var(--skill-line,#865735));
+ --road-surface:var(--rf-theme-surface,#201710);
+ --road-muted-surface:var(--rf-theme-surface-muted,#2a1d15);
+ --road-gap:12px;
+ width:min(100%,1140px);
+ min-width:0;
+ margin-inline:auto;
+ display:grid;
+ gap:clamp(12px,3vw,20px);
+ color:var(--road-fg);
+}
+.wrap :is(.header,.form,.column,.empty){
+ min-width:0;
+ margin:0;
+ border:1px solid var(--road-line);
+ border-radius:14px;
+ padding:clamp(14px,3.5vw,24px);
+ background:var(--road-surface);
+ box-sizing:border-box;
+}
+.wrap .header {
+ background:linear-gradient(145deg,color-mix(in srgb,var(--road-accent) 13%,var(--road-surface)),var(--road-surface) 72%);
+}
+.wrap :is(h2,h3){margin:0;color:var(--road-fg);line-height:1.25;font-weight:750}
+.wrap h2{font-size:clamp(1.35rem,4vw,2rem)}
+.wrap h3{font-size:clamp(1rem,3vw,1.2rem)}
+.wrap p{margin:0;color:var(--road-muted);overflow-wrap:anywhere;line-height:1.55}
+.wrap .header p{max-width:64ch;margin-top:.55rem}
+.kicker {display:flex;align-items:center;gap:.45em;margin-bottom:.45rem;color:var(--road-accent);font-size:.73rem;font-weight:750;letter-spacing:.08em;text-transform:uppercase}
+.carousel{display:grid;min-width:0;gap:8px}
+.navigation,.actions{display:flex;flex-wrap:wrap;gap:7px}
+.wrap button{
+ border:1px solid var(--road-line);
+ border-radius:8px;
+ background:var(--road-muted-surface);
+ color:var(--road-fg);
+ min-height:44px;
+ padding:.45rem .8rem;
+ font:inherit;
+ font-size:.85rem;
+ cursor:pointer;
+}
+.wrap button:hover:not(:disabled){background:color-mix(in srgb,var(--road-accent) 13%,var(--road-muted-surface));border-color:var(--road-accent)}
+.wrap :is(button,a,select,input[type=range]):focus-visible{outline:2px solid var(--road-accent);outline-offset:2px}
+.wrap button:disabled{cursor:not-allowed;opacity:.65}
+.navigation button span,.count{
+ color:var(--road-accent);
+ background:color-mix(in srgb,var(--road-accent) 12%,transparent);
+ border-radius:999px;
+ padding:.12em .55em;
+ font-size:.75rem;
+}
+.navigation button span{margin-inline-start:.25em}
+.track{
+ display:grid;
+ grid-auto-flow:column;
+ grid-auto-columns:minmax(0,79%);
+ align-items:start;
+ gap:var(--road-gap);
+ overflow-x:auto;
+ scroll-snap-type:x mandatory;
+ scrollbar-color:var(--road-line) transparent;
+ padding-bottom:8px;
+}
+.track:focus-visible{outline:2px solid var(--road-accent);outline-offset:2px;border-radius:6px}
+.track[data-single=true]{grid-auto-columns:100%}
+.wrap .column{
+ display:grid;
+ gap:9px;
+ scroll-snap-align:start;
+ background:linear-gradient(180deg,color-mix(in srgb,var(--road-accent) 9%,var(--road-surface)),var(--road-surface) 130px);
+}
+.column h3{display:flex;align-items:center;gap:.48rem}
+.count{margin-inline-start:auto}
+.dot{width:8px;height:8px;flex:none;border-radius:50%;background:var(--road-accent)}
+.card{display:grid;gap:.45rem;padding:12px;min-width:0;border:1px solid var(--road-line);border-radius:9px;background:var(--road-surface);overflow-wrap:anywhere}
+.card small{color:var(--road-muted)}
+.card progress{width:100%;height:7px;accent-color:var(--road-accent)}
+.requestLink{display:inline-flex;align-items:center;gap:.35rem;width:fit-content;color:var(--road-accent);text-underline-offset:.2em}
+.wrap .empty{display:flex;gap:.7rem;align-items:center;color:var(--road-muted)}
+.empty svg,.form h3 svg{flex:none;color:var(--road-accent)}
+.wrap .form{display:grid;gap:12px;--rf-field-surface:var(--road-surface)}
+.form h3{display:flex;align-items:center;gap:.5rem}
+.form :is(input,textarea,select){box-sizing:border-box;width:100%;max-width:100%}
+.form select{display:block;margin-top:6px;min-height:44px;padding:.5rem;border:1px solid var(--road-line);border-radius:9px;background:var(--road-muted-surface);color:var(--road-fg)}
+.form > button[type=submit],.form .actions button:first-child{font-weight:700;color:var(--road-fg);background:color-mix(in srgb,var(--road-accent) 21%,var(--road-surface))}
+@media(min-width:740px){.track{grid-auto-columns:minmax(0,calc((100% - var(--road-gap))/2))}}
