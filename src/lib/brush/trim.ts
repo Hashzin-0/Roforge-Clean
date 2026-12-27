@@ -82,7 +82,9 @@ export function drawTrim(
   if (!Number.isFinite(size) || !Number.isFinite(opacity) || size <= 0 || opacity <= 0) return;
   const w = clamp(size, .5, 500);
   const v = Number.isFinite(variant) ? clamp(Math.floor(variant), 0, 4) : 0;
-  const frames = sampleTrimPath(points, Math.max(.85, w / 11));
+  const tap = points.length===1 ? points[0] : null;
+  const input = tap ? [{...tap,x:tap.x-w*.34},{...tap,x:tap.x+w*.34}] : points;
+  const frames = sampleTrimPath(input, Math.max(.85, w / 11));
   if (!frames.length) return;
   const length = frames[frames.length - 1].s;
   const radius = (p: TrimFrame) => w * .42 * scalePressure(p.pressure);

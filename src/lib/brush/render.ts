@@ -1,3 +1,4 @@
+import { drawNaturalStamp, isNaturalStamp } from "./natural-stamps";
 import { drawChain } from "./chain";
 import type { BrushStamp, BrushSettings } from "./engine";
 import { BRUSH_PRESETS, type BuiltinBrushId } from "./presets";
@@ -45,16 +46,20 @@ export function renderBuiltin(ctx: Ctx, id: BuiltinBrushId, variant: number, col
   ctx.transform(0.94-t*0.13, 0, (t-0.5)*0.18, 0.79+t*0.15, 0, 0);
   ctx.fillStyle=color; ctx.strokeStyle=color;
   const thickness = 0.035 + t * 0.08;
+  if(isNaturalStamp(id)){drawNaturalStamp(ctx,id,v,color,rand);ctx.restore();return;}
   switch (id) {
-    case "soft": case "glow": case "watercolor": case "smoke": {
+    case "soft": {
       const g=ctx.createRadialGradient(0,0,0,0,0,0.9);
-      g.addColorStop(0,color); g.addColorStop(id === "glow" ? 0.12 : 0.25+t*0.3,color+"a0");
+      g.addColorStop(0,color); g.addColorStop(0.25+t*0.3,color+"a0");
       g.addColorStop(1,color+"00"); ctx.fillStyle=g;
       ellipse(0,0,0.9,0.9*(0.55+t*0.45));
-      if(id==="watercolor" || id==="smoke") {
-        ctx.globalAlpha *= 0.2;
-        for(let i=0;i<8;i++) ellipse((rand()-0.5)*0.9,(rand()-0.5)*0.8,0.16+t*0.12,0.13);
-      }
+      break;
+    }
+    case "glow": {
+      const aura=ctx.createRadialGradient(0,0,0,0,0,.93);
+      aura.addColorStop(0,"#ffffff");aura.addColorStop(.09,"#fff9ee");aura.addColorStop(.23,color);
+      aura.addColorStop(.54,color+"62");aura.addColorStop(1,"transparent");
+      ctx.fillStyle=aura;ellipse(0,0,.93,.93);
       break;
     }
     case "round": ellipse(0,0,0.85,0.85); break;
@@ -65,11 +70,18 @@ export function renderBuiltin(ctx: Ctx, id: BuiltinBrushId, variant: number, col
       break;
     }
     case "chalk": case "charcoal": case "pencil": {
-      const count=id==="pencil" ? 80+v*20 : 130+v*35;
+      const charcoal=id==="charcoal", count=charcoal?260+v*50:165+v*45;
       for(let i=0;i<count;i++){
-        const a=rand()*TAU,r=Math.sqrt(rand())*0.8;
-        ctx.globalAlpha=0.2+rand()*0.7;
-        ellipse(Math.cos(a)*r,Math.sin(a)*r,0.012+rand()*0.035,0.01+rand()*(id==="pencil"?0.018:0.045));
+        const a=rand()*TAU,r=Math.sqrt(rand())*.81;
+        const x=Math.cos(a)*r,y=Math.sin(a)*r;
+        ctx.globalAlpha=(charcoal?.19:.30)+rand()*(charcoal?.45:.67);
+        if(charcoal){
+          const w=.037+rand()*.105,h=.009+rand()*.019;
+          ellipse(x,y,w,h,-.27+(rand()-.5)*.3);
+        }else{
+          const w=.012+rand()*.044;
+          line([[x-w,y],[x-.48*w,y-w],[x+w,y-.4*w],[x+.46*w,y+w]],.01,true,true);
+        }
       }
       break;
     }
@@ -168,39 +180,6 @@ export function renderBuiltin(ctx: Ctx, id: BuiltinBrushId, variant: number, col
       const n=3+v;for(let i=0;i<n;i++) ellipse(-0.7+(i+0.5)*1.4/n,0,0.9/n,0.34,0,false,thickness*0.65);
       break;
     }
-    case "leaf": case "petal": {
-      const w=0.27+t*0.32;
-      curve([-0.82,0.55,-0.72,-0.55,0.22,-0.85,0.83,-0.55],0.03,true);
-      ctx.save();ctx.globalAlpha*=0.9;
-      curve([-0.82,0.55,-0.25,0.8+w,0.7,0.35,0.83,-0.55],0.03,true);ctx.restore();
-      if(id==="leaf"){ctx.strokeStyle="#000000";ctx.globalAlpha*=0.35;curve([-0.8,0.55,-0.2,0.15,0.2,-0.1,0.8,-0.53],0.025);}
-      break;
-    }
-    case "grass": case "fur": {
-      const n=id==="grass"?7+v*2:25+v*10;
-      for(let i=0;i<n;i++){
-        const x=-0.8+1.6*i/n, bend=(rand()-0.5)*(0.5+t*0.7);
-        curve([x,0.78,x+bend*0.1,0.2,x+bend,-0.3,x+bend*0.8,-0.5-rand()*0.35],id==="grass"?thickness*0.6:0.025);
-      } break;
-    }
-    case "flame": {
-      const w=0.2+t*0.25;
-      curve([0,0.85,-1,0.3,-w,-0.4,0.2,-0.9],0.03,true);
-      curve([0,0.85,1,0.4,0.1,-0.35,0.2,-0.9],0.03,true);break;
-    }
-    case "frost": {
-      for(let i=0;i<6;i++){
-        const a=i*TAU/6,x=Math.cos(a),y=Math.sin(a);
-        line([[0,0],[x*0.85,y*0.85]],thickness*0.7);
-        for(const d of [0.4,0.65]) for(const side of [-1,1]){
-          const b=a+side*(0.6+t*0.4);line([[x*d,y*d],[x*d+Math.cos(b)*0.22,y*d+Math.sin(b)*0.22]],0.035);
-        }
-      }break;
-    }
-    case "cloud": {
-      for(let i=0;i<5+v;i++) ellipse(-0.6+i*1.2/(4+v),Math.sin(i*1.7)*0.16,0.22+t*0.09,0.24+rand()*0.22);
-      break;
-    }
     case "spark": case "star": {
       star(0,0,0.85, id==="star"?5+v:4, id==="star"?0.4+t*0.2:0.12+t*0.15,-Math.PI/2+t*0.3);
       if(id==="spark") {star(-0.65,0.55,0.14,4,0.2);star(0.68,-0.5,0.12,4,0.2);}
@@ -208,9 +187,6 @@ export function renderBuiltin(ctx: Ctx, id: BuiltinBrushId, variant: number, col
     }
     case "lightning":
       line([[-0.05,-0.9],[-0.65,0.12],[-0.06,0.05],[-0.26,0.9],[0.7,-0.2],[0.12,-0.1],[0.42,-0.9]],0.03,true,true);break;
-    case "bubble":
-      ellipse(0,0,0.8,0.8,0,false,thickness*0.6);
-      ctx.globalAlpha*=0.55;ellipse(-0.3,-0.34,0.15+t*0.1,0.09,-0.7);break;
     case "confetti": {
       for(let i=0;i<4+v*2;i++){
         ctx.save();ctx.translate((rand()-0.5)*1.4,(rand()-0.5)*1.4);ctx.rotate(rand()*TAU);

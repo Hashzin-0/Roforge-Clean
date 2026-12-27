@@ -102,11 +102,13 @@ export function stepBrushVariant(settings: BrushSettings, count: number, directi
 }
 
 export function chooseBrushPreset(settings: BrushSettings, preset: BrushPresetId, importedCount = 0): BrushSettings {
-  const isDirectional = preset === "grass" || preset === "fur";
+  const isDirectional = preset === "fur";
+  const organic = isDirectional || preset === "grass" || preset === "smoke" || preset === "cloud";
   const count = preset === "custom" ? importedCount : 5;
   return {...settings, preset, selectedVariants: count ? [0] : [], activeVariant: 0,
     autoAlternate: false, distribution: "stroke", followStroke: isDirectional,
-    scatter: 0, sizeJitter: 0, rotation: 0, spacing: isDirectional ? 0.66 : DEFAULT_BRUSH.spacing };
+    scatter: organic ? .08 : 0, sizeJitter: organic ? .19 : 0, rotation: 0,
+    spacing: organic ? .59 : preset === "splatter" ? .62 : DEFAULT_BRUSH.spacing };
 }
 
 export function addBrushPathPoint(points: BrushPoint[], next: BrushPoint, limit = 1200): boolean {

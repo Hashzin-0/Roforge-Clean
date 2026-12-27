@@ -7,7 +7,8 @@ import { BRUSH_BEHAVIOR, BRUSH_BEHAVIOR_TIP, BRUSH_PRESETS, brushVariantName, se
 import { drawChain } from "@/lib/brush/chain";
 import { drawTrim } from "@/lib/brush/trim";
 import { drawPaintLine, drawPatternFill, drawLightningPath } from "@/lib/brush/composition";
-import { drawBrushStamp, renderBuiltin } from "@/lib/brush/render";
+import { drawBrushStamp } from "@/lib/brush/render";
+import { drawBrushPreview } from "@/lib/brush/preview";
 import type { UploadedImageAsset } from "@/lib/ui/schema";
 import styles from "./smart-brush.module.css";
 
@@ -75,8 +76,7 @@ function BrushThumbnail({ preset, variant = 0, color }: { preset: BuiltinBrushId
   useEffect(() => {
     const ctx = ref.current?.getContext("2d");
     if (!ctx) return;
-    ctx.clearRect(0,0,48,48); ctx.save(); ctx.translate(24,24); ctx.scale(23,23);
-    renderBuiltin(ctx,preset,variant,color); ctx.restore();
+    ctx.clearRect(0,0,48,48); drawBrushPreview(ctx,preset,variant,color);
   }, [preset,variant,color]);
   return <canvas ref={ref} width={48} height={48} aria-hidden="true" />;
 }
@@ -244,7 +244,8 @@ export function BrushSurface({ settings, variants, width = 960, height = 540, pr
     return { ...p, pressure: event.pointerType === "pen" ? Math.max(0.01, event.pressure) : 1 };
   };
   const recompose = (run: NonNullable<typeof stroke.current>, ctx: CanvasRenderingContext2D) => {
-    const {settings:cfg,points,anchor}=run;
+    const {settings:cfg,anchor}=run;
+    const points=cfg.pressure?run.points:run.points.map(p=>({...p,pressure:1}));
     if(!anchor || !points.length)return;
     const last=points[points.length-1], behavior=BRUSH_BEHAVIOR[cfg.preset];
     ctx.clearRect(0,0,width,height);
@@ -324,7 +325,9 @@ export function BrushSurface({ settings, variants, width = 960, height = 540, pr
     }}
     onPointerUp={event => { event.stopPropagation();
       if(stroke.current?.pointer===event.pointerId&&BRUSH_BEHAVIOR[stroke.current.settings.preset]!=="texture"){
-        const p=point(event);if(p)paint(p);
+        const p=point(event);
+        const last=stroke.current.points.at(-1);
+        if(p)paint(event.pointerType==="pen"&&last?{...p,pressure:last.pressure}:p);
       }
       finish(event.pointerId, false);
     }}
