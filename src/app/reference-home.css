@@ -598,10 +598,3 @@ html[data-motion="off"] .rf-home-reference .metric-ion,.rf-home-reference .metri
 html[data-motion="off"] .rf-home-reference :is(.resource-index-base,.resource-index-brush) {
   transform:none!important;filter:none!important;transition:none!important;
 }
-
-/* The resting title retains the previous hover typeface. */
-.rf-home-reference .resource-title-base {
-  font-family:"Yuji Boku Roforge",serif;
-  font-weight:400;
-  font-synthesis:none;
-}
