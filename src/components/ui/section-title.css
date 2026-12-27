@@ -1,0 +1,114 @@
+@font-face {
+  font-family: "Roforge Japanese";
+  src: url("/fonts/section-titles/japanese.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Roforge Horror";
+  src: url("/fonts/section-titles/horror.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Roforge Grunge";
+  src: url("/fonts/section-titles/grunge.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+.rf-home-reference .section-title-motion {
+  display: inline-block;
+  position: relative;
+  vertical-align: baseline;
+}
+.section-title-original { display: inline-block; }
+.section-title-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  white-space: nowrap;
+  pointer-events: none;
+  user-select: none;
+  letter-spacing: normal;
+  text-transform: uppercase;
+}
+.section-title-letter {
+  position: relative;
+  display: inline-block;
+  flex: 1 1 0;
+  min-width: 0;
+  text-align: center;
+  font-family: var(--title-font), serif;
+  font-weight: 400;
+  font-size: 1.35em;
+  line-height: 1;
+  font-synthesis: none;
+  color: var(--rfref-ember);
+}
+.section-title-letter.is-space { flex: .45 1 0; }
+.section-title-enter, .section-title-exit, .section-title-turn {
+  display: block;
+  position: relative;
+}
+.section-title-enter {
+  animation: section-title-enter 340ms cubic-bezier(.2,.8,.25,1.25) var(--title-enter) both;
+}
+.section-title-exit {
+  animation: section-title-exit 340ms ease-in calc(var(--title-duration) + var(--title-exit)) both;
+}
+.section-title-turn {
+  animation: section-title-turn var(--title-turn) ease-in-out infinite alternate;
+  transform-origin: center;
+}
+.section-title-square {
+  position: absolute;
+  width: 145%;
+  height: auto;
+  aspect-ratio: 1;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%) rotate(-3deg);
+  color: #ff792d;
+  opacity: .82;
+}
+.section-title-scratches { stroke: #402014; opacity: .55; }
+.section-title-letter:has(.section-title-square) .section-title-turn {
+  color: #241308;
+  text-shadow: 0 1px #ffce79;
+}
+.section-title-letter[data-finish="karate"] .section-title-turn { text-shadow: .045em .045em #6b2018; }
+.section-title-letter[data-finish="ninja"] .section-title-turn { text-shadow: 0 0 .17em #ff642b, .035em .035em #b52c13; }
+.section-title-letter[data-finish="samurai"] .section-title-turn { text-shadow: .04em .04em #ae4a15, -.025em -.025em #ffd06a; }
+.section-title-letter[data-finish="sushi-roll"] .section-title-turn { text-shadow: .04em .04em #9b3725, -.02em -.02em #f6d5a1; }
+.section-title-letter[data-finish="sushi-seafood"] .section-title-turn { text-shadow: .04em .04em #951c29, 0 0 .1em #ed4935; }
+.section-title-motion.is-playing .section-title-original {
+  animation: section-title-original 340ms ease calc(var(--title-duration) - 80ms) both;
+}
+@keyframes section-title-original {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@keyframes section-title-enter {
+  from { opacity: 0; transform: translateY(.45em) scale(.55); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes section-title-exit {
+  from { opacity: 1; transform: none; }
+  to { opacity: 0; transform: translateY(-.4em) scale(.7); }
+}
+@keyframes section-title-turn {
+  from { transform: rotate(var(--title-from)); }
+  to { transform: rotate(var(--title-to)); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .section-title-overlay { display: none; }
+  .section-title-motion.is-playing .section-title-original { animation: none; opacity: 1; }
+}
+html[data-motion="off"] .section-title-overlay { display: none; }
+html[data-motion="off"] .section-title-motion.is-playing .section-title-original { animation: none; opacity: 1; }
