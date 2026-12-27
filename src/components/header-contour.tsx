@@ -9,7 +9,8 @@ export function HeaderContour({className=""}:{className?:string}) {
   <span className="rf-header-contour-plate" data-theme-layer=""/>
   <span className="rf-header-contour-edge" data-theme-layer=""/>
   <svg className="rf-header-contour-lip" viewBox="0 0 100 100" preserveAspectRatio="none" focusable="false">
-   <path className="rf-header-contour-lip-fill" d={HEADER_LIP_POINTS+"Z"} fill="currentColor"/>
+   {/* Overlap the plate slightly, but never stroke the fill closure over the dock. */}
+   <path className="rf-header-contour-lip-fill" d={HEADER_LIP_POINTS+" V-6 H0 Z"} fill="currentColor" stroke="none"/>
    <path className="rf-header-contour-lip-edge" d={HEADER_LIP_POINTS} fill="none" stroke="currentColor" vectorEffect="non-scaling-stroke"/>
   </svg>
   <span className="rf-header-contour-edge" data-theme-layer=""/>

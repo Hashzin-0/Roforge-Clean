@@ -36,18 +36,18 @@ html .site-layout-header>.rf-site-header-reference{padding-inline:clamp(20px,5vw
  border:1px solid var(--rf-header-line,#795033);border-block:0;border-radius:0;
 }
 .rf-header-contour-edge{height:0;align-self:start;border-top:1px solid var(--rf-header-line,#795033)}
-.rf-header-contour-edge:nth-child(2){grid-area:2/1;margin-inline-end:-.5px}
-.rf-header-contour-edge:last-child{grid-area:2/3;margin-inline-start:-.5px}
+.rf-header-contour-edge:nth-child(2){grid-area:2/1/3/2;margin-inline-end:-.5px}
+.rf-header-contour-edge:last-child{grid-area:2/3/3/4;margin-inline-start:-.5px}
 /* The CSS border spans y=0…1px; put the SVG stroke center at the same +.5px. */
 .rf-header-contour-lip{grid-area:2/2;display:block;width:100%;height:100%;overflow:visible;transform:translateY(.5px)}
-.rf-header-contour-lip-fill{fill:var(--rf-header-paint,#15100d)}
+.rf-header-contour-lip-fill{fill:var(--rf-header-paint,#15100d);stroke:none}
 .rf-header-contour-lip-edge{stroke:var(--rf-header-line,#795033);stroke-width:1px;stroke-linejoin:miter}
 
 /* The actual dock stays mounted across routes, including the standalone
    editor. Only the header skin responds to the dock's existing state. */
 body:has(.rf-header-houses-voice){--rf-voice-seam:calc(var(--rf-header-safe-top) + var(--rf-header-height))}
 body:has(.roforge-voice-agent) .rf-header-houses-voice>.rf-header-contour{
- --rf-header-lip-width:49px;--rf-header-lip-height:25px;
+ --rf-header-lip-width:39px;--rf-header-lip-height:21px;
 }
 body:has(.roforge-voice-agent.is-active) .rf-header-houses-voice>.rf-header-contour{
  --rf-header-lip-width:min(90%,140px);--rf-header-lip-height:34px;
@@ -57,6 +57,9 @@ body:has(.roforge-voice-agent.is-dock-panel-open) .rf-header-houses-voice>.rf-he
 }
 body:has(.rf-header-houses-voice) .roforge-voice-dock-back{display:none}
 body:has(.rf-header-houses-voice) .roforge-voice-dock{top:calc(var(--rf-voice-seam) - 6px);gap:6px}
+/* Lift only the collapsed icon so the smaller visible bay does not cut
+   through the glyph. The full hit area and keyboard outline remain intact. */
+body:has(.rf-header-houses-voice) .roforge-voice-agent:not(.is-active) .roforge-voice-dock{top:calc(var(--rf-voice-seam) - 9px)}
 body:has(.rf-header-houses-voice) .roforge-voice-slider{top:calc(var(--rf-voice-seam) + 34px);max-inline-size:min(52vw,170px)}
 body:has(.rf-header-houses-voice) .roforge-voice-slider input{min-width:0}
 body:has(.rf-header-houses-voice) .roforge-voice-slider[role=status]{top:calc(var(--rf-voice-seam) + 60px);max-inline-size:min(78vw,260px);overflow-wrap:anywhere}
