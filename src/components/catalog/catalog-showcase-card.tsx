@@ -1,4 +1,5 @@
 "use client";
+import {isVerifiedCatalogResource} from "@/lib/catalog-verification";
 import {CatalogLazyArt} from "./catalog-lazy-art";
 import {CatalogFeedbackBeam} from "./catalog-feedback-beam";
 import {useId,useLayoutEffect,useEffect,useRef,useState,useImperativeHandle,type Ref,type CSSProperties,type MouseEvent,type ReactNode} from "react";
@@ -34,7 +35,7 @@ export function CatalogShowcaseCard({item,kind,favorite,onFavorite,onOpen}:{item
  const Glyph=kind==="assets"?Box:kind==="apis"||kind==="mcps"?Braces:kind==="agents"?Bot:kind==="directives"?BookOpen:Layers3;
  // Render a real skin on the server; measurement refines it before the
  // hydrated frame instead of creating the border only after hydration.
- const sealCount=Number(Boolean(item.origin))+Number(item.auditStatus==="no-static-indicators")+Number(Boolean(item.availability&&item.availability!=="available"));
+ const sealCount=Number(Boolean(item.origin))+Number(item.auditStatus==="no-static-indicators"||isVerifiedCatalogResource(item))+Number(Boolean(item.availability&&item.availability!=="available"));
  const firstTagWidth=tags.length?tags.slice(0,3).reduce((n,tag)=>n+Math.min(tag.length,18)*5.5+17,0)+(tags.length>3?26:0):0;
  const initial=showcaseContour(332,300,sealCount?28:0,Math.min(225,firstTagWidth),64,key?259:94);
  useLayoutEffect(()=>{
@@ -58,7 +59,7 @@ export function CatalogShowcaseCard({item,kind,favorite,onFavorite,onOpen}:{item
    const target=tag?.offsetWidth??0;
    const previous=measured.current;
    const from=incoming??(previous?.width===w?previous.current:target);
-   if(incoming===undefined&&previous?.width===w&&previous.target===target){
+   if(incoming===undefined&&previous?.width===w&&previous.target===target&&(previous.frame||previous.current===target)){
     draw(previous.current);return;
    }
    if(previous)cancelAnimationFrame(previous.frame);
@@ -74,7 +75,7 @@ export function CatalogShowcaseCard({item,kind,favorite,onFavorite,onOpen}:{item
     const progress=Math.min(1,(now-start)/590);
     state.current=interpolateTagWidth(from,target,progress,Math.max(0,w-92,target));
     draw(state.current);
-    if(progress<1)state.frame=requestAnimationFrame(tick);
+    state.frame=progress<1?requestAnimationFrame(tick):0;
    };
    draw(from);state.frame=requestAnimationFrame(tick);
   };
@@ -94,8 +95,13 @@ export function CatalogShowcaseCard({item,kind,favorite,onFavorite,onOpen}:{item
    if(Number.isFinite(prior))resize(Math.max(0,Math.min(metrics.width-92,prior)));
   };
   el.addEventListener("rf-tag-notch-carry",onTab);
+  el.addEventListener("rf-tag-queue-rotated",measure);
   measure();const observer=new ResizeObserver(measure);[el,seal,tag,rail].forEach(n=>{if(n)observer.observe(n);});
-  return()=>{observer.disconnect();el.removeEventListener("rf-tag-notch-carry",onTab);cancelAnimationFrame(measured.current?.frame??0);pulse?.cancel();};
+  return()=>{
+   observer.disconnect();el.removeEventListener("rf-tag-notch-carry",onTab);el.removeEventListener("rf-tag-queue-rotated",measure);
+   if(measured.current){cancelAnimationFrame(measured.current.frame);measured.current.frame=0;}
+   pulse?.cancel();
+  };
  },[root,destination,tags.length]);
  useEffect(()=>()=>{clearTimeout(timer.current);clearTimeout(pending.current);},[]);
  function respond(message:string,color:string){
@@ -135,7 +141,7 @@ export function CatalogShowcaseCard({item,kind,favorite,onFavorite,onOpen}:{item
     <path ref={flare} className="rf-showcase-tag-edge" vectorEffect="non-scaling-stroke"/>
    </svg>
    {profileNode}
-   <div className="rf-showcase-seals"><ResourceSeals interactive slots={slots} verified={item.auditStatus==="no-static-indicators"} origin={item.origin} availability={item.availability}/></div>
+   <div className="rf-showcase-seals"><ResourceSeals curated={isVerifiedCatalogResource(item)} interactive slots={slots} verified={item.auditStatus==="no-static-indicators"} origin={item.origin} availability={item.availability}/></div>
    <aside className="rf-showcase-rail" onClick={stop}>
     {key&&<ResourceSignals href={item.href} resourceKey={key} submissionId={item.submissionId} metrics={item.metrics}
      available={!item.availability||item.availability==="available"} namespace={kind==="assets"?"v3.5":"v3"} compact onFeedback={respond}/>}

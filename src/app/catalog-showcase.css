@@ -373,16 +373,14 @@ html[data-theme="light"] .rf-catalog-reference .rf-catalog-search-unit{
    It stops just short of the corner where the right border turns upward. */
 .rf-catalog-reference .rf-catalog-search-unit::before{
  background:var(--search-field-edge);
- clip-path:polygon(9px 0,calc(100% - 9px) 0,100% 9px,100% 100%,calc(100% - 4px) 100%,
-  calc(100% - 4px) calc(var(--lip) + 6px),calc(100% - 10px) var(--lip),
+ clip-path:polygon(9px 0,calc(100% - 9px) 0,100% 9px,100% calc(var(--lip) + 7px),calc(100% - 9px) var(--lip),
   calc(var(--shoulder) + 12px) var(--lip),var(--shoulder) calc(var(--lip) + 12px),
   var(--shoulder) calc(100% - 7px),calc(var(--shoulder) - 7px) 100%,9px 100%,0 calc(100% - 9px),0 9px);
 }
 .rf-catalog-reference .rf-catalog-search-unit::after{
  background:var(--search-field-bg);
  clip-path:polygon(10px 1px,calc(100% - 10px) 1px,calc(100% - 1px) 10px,
-  calc(100% - 1px) calc(100% - 1px),calc(100% - 3px) calc(100% - 1px),
-  calc(100% - 3px) calc(var(--lip) + 5px),calc(100% - 9px) calc(var(--lip) - 1px),
+  calc(100% - 1px) calc(var(--lip) + 5px),calc(100% - 8px) calc(var(--lip) - 1px),
   calc(var(--shoulder) + 11px) calc(var(--lip) - 1px),calc(var(--shoulder) - 1px) calc(var(--lip) + 11px),
   calc(var(--shoulder) - 1px) calc(100% - 8px),calc(var(--shoulder) - 8px) calc(100% - 1px),
   10px calc(100% - 1px),1px calc(100% - 10px),1px 10px);

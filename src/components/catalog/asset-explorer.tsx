@@ -1,4 +1,5 @@
 "use client";
+import {isVerifiedCatalogResource} from "@/lib/catalog-verification";
 import {FloatingField} from "@/components/ui/floating-field";
 import {CatalogCardFrame} from "./catalog-card-frame";
 import {ResourceSeals,ResourceSignals} from "./resource-seals";
@@ -50,7 +51,7 @@ export function AssetExplorer({items,total,selected}:Props){
  {origin==="community"?<CommunityExplorer initialKind={"asset"}/>:<>
  <div className="catalog-results-heading"><div><span className="eyebrow">RECURSOS DISPONÍVEIS</span><h2>{count} {count===1?"asset":"assets"}</h2></div><span aria-live="polite">{status==="loading"?"Buscando…":"Fontes e licenças informadas"}</span></div>
  {status==="error"&&<p role="alert">Não foi possível consultar o catálogo. <button onClick={()=>setRetry(x=>x+1)}>Tentar novamente</button></p>}
- {results.length?<div className="resource-grid" data-cinema-list="">{results.map(item=><CatalogCardFrame key={item.slug} href={"/catalogo/assets/"+item.categories[0]+"/"+item.slug} presentation={{author:item.author,authorUrl:item.authorUrl,tags:[...item.categories,...item.tags],previewUrl:item.previewKind==="image"?item.previewUrl??item.remotePreviewUrl:undefined}} seals={<ResourceSeals origin={item.origin} availability={item.availability}/>}><Link href={"/catalogo/assets/"+item.categories[0]+"/"+item.slug} data-cinema-motion="open" className="rf-resource-main">
+ {results.length?<div className="resource-grid" data-cinema-list="">{results.map(item=><CatalogCardFrame key={item.slug} href={"/catalogo/assets/"+item.categories[0]+"/"+item.slug} presentation={{author:item.author,authorUrl:item.authorUrl,tags:[...item.categories,...item.tags],previewUrl:item.previewKind==="image"?item.previewUrl??item.remotePreviewUrl:undefined}} seals={<ResourceSeals curated={isVerifiedCatalogResource({resourceKey:"catalog:asset:"+item.slug})} origin={item.origin} availability={item.availability}/>}><Link href={"/catalogo/assets/"+item.categories[0]+"/"+item.slug} data-cinema-motion="open" className="rf-resource-main">
  {item.remote?.provider==="open-library"&&<span className="availability-tag">GLB · CC0</span>}
  {item.remote?.provider==="skyrally"&&<span className="availability-tag">GLB disponível · CC BY</span>}
  {item.remote?.provider==="roblox-store"&&<span className="availability-tag">Referência Creator Store</span>}

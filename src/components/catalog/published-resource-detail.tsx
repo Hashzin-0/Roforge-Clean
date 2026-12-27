@@ -1,5 +1,7 @@
 import type {ComponentProps,ReactNode} from "react";
 import Link from "next/link";
+import {CATALOG_VERIFICATION_LABEL,CATALOG_VERIFICATION_NOTE,isVerifiedCatalogResource} from "@/lib/catalog-verification";
+import {BadgeCheck} from "lucide-react";
 import {ArrowLeft,BookOpen,Box,Braces,Bot,Cable,Flame,Globe,Handshake,Layers,Plug,ScrollText,ShieldAlert,Archive,UserRound} from "lucide-react";
 import type {CatalogNav} from "./catalog-nav";
 import {SkillDetailActions} from "./skill-detail-controls";
@@ -46,6 +48,7 @@ export function PublishedResourceDetail({area,back,eyebrow,title,description,inf
       {author&&<span className="skill-creator"><UserRound size={21} aria-hidden="true"/>{author.value}</span>}
      </div>
      <p>{description}</p>
+     {isVerifiedCatalogResource({resourceKey})&&<div className="detail-tags"><span className="rf-catalog-verified" title={CATALOG_VERIFICATION_NOTE}><BadgeCheck size={14} aria-hidden="true"/>{CATALOG_VERIFICATION_LABEL}<span className="sr-only">: {CATALOG_VERIFICATION_NOTE}</span></span></div>}
      {tags&&<div className="detail-tags">{tags}</div>}
     </div>
     <div className="skill-visual">

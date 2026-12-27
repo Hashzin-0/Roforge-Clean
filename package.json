@@ -5,7 +5,7 @@
   "description": "Open-source Roblox UI editor, component registry and Skills library",
   "scripts": {
     "dev": "npm run api:generate && next dev",
-    "build": "npm run api:generate && next build",
+    "build": "npm run api:generate && node scripts/security/verify-catalog-audit-receipts.mjs && next build",
     "start": "next start",
     "lint": "eslint .",
     "typecheck": "npm run api:generate && tsc --noEmit",

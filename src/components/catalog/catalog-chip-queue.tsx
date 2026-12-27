@@ -12,6 +12,7 @@ export function CatalogChipQueue({kind,items,capacity}:{kind:ChipKind;items:read
  const seals=kind==="seal",root=useRef<HTMLDivElement>(null);
  const [order,setOrder]=useState<string[]>([]),[leaving,setLeaving]=useState<string>(),[disclosed,setDisclosed]=useState<string>();
  const [announcement,setAnnouncement]=useState("");
+ const [arrival,setArrival]=useState(0);
  const tooltipId=useId();
  const byKey=new Map(items.map(item=>[item.key,item]));
  const current=reconcileChipOrder(order,items.map(item=>item.key));
@@ -31,6 +32,7 @@ export function CatalogChipQueue({kind,items,capacity}:{kind:ChipKind;items:read
   const change=move.current,rail=root.current;
   if(!change||!rail)return;
   move.current=null;
+  if(kind==="tag")rail.dispatchEvent(new Event("rf-tag-queue-rotated",{bubbles:true}));
   const nodes=[...rail.querySelectorAll<HTMLElement>("[data-chip-key]")];
   if(change.focus){(nodes[change.slot]??nodes.at(-1))?.focus({preventScroll:true});}
   if(!catalogChipMotionAllowed())return;
@@ -44,7 +46,7 @@ export function CatalogChipQueue({kind,items,capacity}:{kind:ChipKind;items:read
     {translate:"0px 0px"},
    ],{duration:365,easing:"cubic-bezier(.2,.72,.24,1)",fill:"backwards"});
   }
- },[order,kind]);
+ },[arrival,kind]);
 
  function activate(event:MouseEvent<HTMLButtonElement>,entry:Item,index:number){
   event.stopPropagation();
@@ -54,6 +56,9 @@ export function CatalogChipQueue({kind,items,capacity}:{kind:ChipKind;items:read
   setDisclosed(undefined);
   const button=event.currentTarget;
   const focus=document.activeElement===button&&button.matches(":focus-visible");
+  const nextOrder=cycleCatalogChip(current,entry.key);
+  const nextVisible=catalogChipSlots(nextOrder,capacity,seals).visible;
+  const returnsInPlace=nextVisible[index]===entry.key;
   const advance=()=>{
    const before=new Map<string,Shift>();
    root.current?.querySelectorAll<HTMLElement>("[data-chip-key]").forEach(node=>{
@@ -61,7 +66,7 @@ export function CatalogChipQueue({kind,items,capacity}:{kind:ChipKind;items:read
     before.set(node.dataset.chipKey??"",{x:rect.left,y:rect.top});
    });
    move.current={key:entry.key,before,focus,slot:index};
-   setOrder(cycleCatalogChip(current,entry.key));setLeaving(undefined);
+   setOrder(nextOrder);setLeaving(undefined);setArrival(n=>n+1);
    setAnnouncement((seals?"Selo ":"Tag ")+entry.label+" foi para o fim da fila.");
    locked.current=false;
   };
@@ -76,7 +81,10 @@ export function CatalogChipQueue({kind,items,capacity}:{kind:ChipKind;items:read
     if(ghosts.current.length>5)ghosts.current.shift()?.();
     setLeaving(entry.key);
    }
-   timer.current=window.setTimeout(advance,seals?126:112);
+   // If the same node returns to the same slot, let its twin clear first;
+   // otherwise the falling chip or spinning seal masks its own reveal.
+   const clearTime=ghost.started&&returnsInPlace?(seals?414:315):(seals?126:112);
+   timer.current=window.setTimeout(advance,clearTime);
   },seals?54:145);
  }
 

@@ -15,3 +15,5 @@
 .catalog-detail-scene .skill-detail-download > .resource-actions{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
 .catalog-detail-scene .skill-detail-download > :is(.skill-install-inline,.skill-format){min-width:0}
 .catalog-detail-scene .skill-detail-download > [role=status]{grid-column:1/-1}
+
+.catalog-detail-scene .detail-tags>.rf-catalog-verified{display:inline-flex;align-items:center;gap:.35rem;color:var(--rf-theme-accent,#ffc18f)}

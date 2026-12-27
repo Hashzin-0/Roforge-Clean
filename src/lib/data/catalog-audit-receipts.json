@@ -1,0 +1,283 @@
+{
+  "catalog:agent:roblox-camera-visibility-specialist": {
+    "root": "skills/agents-native/roblox-camera-visibility-specialist",
+    "scope": "tree",
+    "files": {
+      "AGENT.md": "3b7fb0f5a733f0204e8c7ed629ed1f088fbe4edd1bdbce32a91838b37a044461"
+    },
+    "checkedOn": "2026-12-26",
+    "review": "no-static-indicators",
+    "antivirus": "clean",
+    "engine": "clamav+yara"
+  },
+  "catalog:agent:roblox-visibility-regression-profiler": {
+    "root": "skills/agents-native/roblox-visibility-regression-profiler",
+    "scope": "tree",
+    "files": {
+      "AGENT.md": "e937a48acb54b4675b0f7be87619092caa2a13808c137834ed7ed0298439d587"
+    },
+    "checkedOn": "2026-12-26",
+    "review": "no-static-indicators",
+    "antivirus": "clean",
+    "engine": "clamav+yara"
+  },
+  "catalog:diretriz:roblox-boas-praticas": {
+    "root": "directives",
+    "scope": "directive",
+    "files": {
+      "roblox-boas-praticas.md": "dcae60939835bddc8f1bb70cbc0aadadd5d3ce757ae61cb36e068c68551295ff"
+    },
+    "deliverySha256": "dcae60939835bddc8f1bb70cbc0aadadd5d3ce757ae61cb36e068c68551295ff",
+    "checkedOn": "2026-12-26",
+    "review": "no-static-indicators",
+    "antivirus": "clean",
+    "engine": "clamav+yara"
+  },
+  "catalog:diretriz:roblox-desempenho": {
+    "root": "directives",
+    "scope": "directive",
+    "files": {
+      "roblox-desempenho.md": "33f018a49c4a7428fb8bd9e229f183ec0d2b2a39939da6b2f2320ed2665187e8"
+    },
+    "deliverySha256": "33f018a49c4a7428fb8bd9e229f183ec0d2b2a39939da6b2f2320ed2665187e8",
+    "checkedOn": "2026-12-26",
+    "review": "no-static-indicators",
+    "antivirus": "clean",
+    "engine": "clamav+yara"
+  },
+  "catalog:diretriz:roblox-engenharia-avancada": {
+    "root": "directives",
+    "scope": "directive",
+    "files": {
+      "roblox-engenharia-avancada.md": "3579182f538dcba2b29666390dacf0ef3d223aa475d9b923de94664698aab2de"
+    },
+    "deliverySha256": "36cc764d95bfb8b626c0b3ebfa971fbc75391892a046b5c56fdd92e2b1222c79",
+    "checkedOn": "2026-12-26",
+    "review": "no-static-indicators",
+    "antivirus": "clean",
+    "engine": "clamav+yara"
+  },
+  "catalog:diretriz:roblox-engenharia-compacta": {
+    "root": "directives",
+    "scope": "directive",
+    "files": {
+      "roblox-engenharia-compacta.md": "93c5d79fc86206ddaa85493b089ee7c827f834da472823e151267dda35c429f4"
+    },
+    "deliverySha256": "c6941aa8aa4299af0ba37599a5d522b8a6feb1260955f83e9abfadbf1fe11d52",
+    "checkedOn": "2026-12-26",
+    "review": "no-static-indicators",
+    "antivirus": "clean",
+    "engine": "clamav+yara"
+  },
+  "catalog:diretriz:roblox-essencial": {
+    "root": "directives",
+    "scope": "directive",
+    "files": {
+      "roblox-essencial.md": "1c5721d38c974a602572284ffa5c0663d4f456b716fe4d50f0a336dccfa6e380"
+    },
+    "deliverySha256": "2d5768c07dc7509a1fe2533c734a7c3ef18c8776327165104473b8f539643399",
+    "checkedOn": "2026-12-26",
+    "review": "no-static-indicators",
+    "antivirus": "clean",
+    "engine": "clamav+yara"
+  },
+  "catalog:diretriz:roblox-integral": {
+    "root": "directives",
+    "scope": "directive",
+    "files": {
+      "roblox-integral.md": "f41f468fcdeba8656c342851aa7767d4cdfa977eda84b8ba43c56d8a7cb49c6c"
+    },
+    "deliverySha256": "ecfd5dfa0e4788aaebf3ee04fe45063e551e0ad5e661662d2cb335ff0e4ad7e6",
+    "checkedOn": "2026-12-26",
+    "review": "no-static-indicators",
+    "antivirus": "clean",
+    "engine": "clamav+yara"
+  },
+  "catalog:diretriz:roblox-luau-arquitetura": {
+    "root": "directives",
+    "scope": "directive",
+    "files": {
+      "roblox-luau-arquitetura.md": "5c261cca5c6c732d537846413ecd9fd3fc6bb5f1603f72201bcdad08c14adcfc"
+    },
+    "deliverySha256": "5c261cca5c6c732d537846413ecd9fd3fc6bb5f1603f72201bcdad08c14adcfc",
+    "checkedOn": "2026-12-26",
+    "review": "no-static-indicators",
+    "antivirus": "clean",
+    "engine": "clamav+yara"
+  },
+  "catalog:diretriz:roblox-seguranca": {
+    "root": "directives",
+    "scope": "directive",
+    "files": {
+      "roblox-seguranca.md": "d36fd33d207edb69d1051981760d90fbec2fba55b121706f41ceae0322124f92"
+    },
+    "deliverySha256": "d36fd33d207edb69d1051981760d90fbec2fba55b121706f41ceae0322124f92",
+    "checkedOn": "2026-12-26",
+    "review": "no-static-indicators",
+    "antivirus": "clean",
+    "engine": "clamav+yara"
+  },
+  "catalog:diretriz:roblox-ui-3d": {
+    "root": "directives",
+    "scope": "directive",
+    "files": {
+      "roblox-ui-3d.md": "8dc4a7038609ff21bae1fec1dff8336f33eee03fc926d0c45e0cab0c112b8c08"
+    },
+    "deliverySha256": "8dc4a7038609ff21bae1fec1dff8336f33eee03fc926d0c45e0cab0c112b8c08",
+    "checkedOn": "2026-12-26",
+    "review": "no-static-indicators",
+    "antivirus": "clean",
+    "engine": "clamav+yara"
+  },
+  "catalog:diretriz:roblox-ui-ux": {
+    "root": "directives",
+    "scope": "directive",
+    "files": {
+      "roblox-ui-ux.md": "d87fdd34ded713fa21f5111bfe9286bcf6b3dc1684d315ac8e6ceb680bdac935"
+    },
+    "deliverySha256": "d87fdd34ded713fa21f5111bfe9286bcf6b3dc1684d315ac8e6ceb680bdac935",
+    "checkedOn": "2026-12-26",
+    "review": "no-static-indicators",
+    "antivirus": "clean",
+    "engine": "clamav+yara"
+  },
+  "catalog:diretriz:roforge-mcp-skills": {
+    "root": "directives",
+    "scope": "directive",
+    "files": {
+      "roforge-mcp-skills.md": "b33b8c22491bb076dfac36a62c4ab400527eb28f517f447c5e73f03c7d2bdc91"
+    },
+    "deliverySha256": "b33b8c22491bb076dfac36a62c4ab400527eb28f517f447c5e73f03c7d2bdc91",
+    "checkedOn": "2026-12-26",
+    "review": "no-static-indicators",
+    "antivirus": "clean",
+    "engine": "clamav+yara"
+  },
+  "catalog:skill:roblox-audacity-mono-cancelamento-posicional": {
+    "root": "skills/roblox-audacity-mono-cancelamento-posicional",
+    "scope": "tree",
+    "files": {
+      "LICENSE.txt": "0663f2b10598bea4e2f676e06e47ca318f8952ba30788b4ae59ae027cf5b18df",
+      "SKILL.md": "c8ac667e618bc5cfe145ef8e86773a2cf3bc2c7411a8104503a6b9423662e49c",
+      "SOURCE.md": "6c365e62c9802b2b5eadb9201235cfd879c366dd81008ac97492a9944b33c3a0",
+      "manifest.json": "b2d5b468e212d19a51b169d56bec74dd324d32543492f700010f3cfac1d49664",
+      "references/curated-references.json": "3bf3f28bf87771debd4fc4d4d368202132721e7d0705709e349d00673501ecd0"
+    },
+    "checkedOn": "2026-12-26",
+    "review": "no-static-indicators",
+    "antivirus": "clean",
+    "engine": "clamav+yara"
+  },
+  "catalog:skill:roblox-beam-curva-painel-giratorio": {
+    "root": "skills/roblox-beam-curva-painel-giratorio",
+    "scope": "tree",
+    "files": {
+      "LICENSE.txt": "0663f2b10598bea4e2f676e06e47ca318f8952ba30788b4ae59ae027cf5b18df",
+      "SKILL.md": "5c3aa7d32fc2d1a1e82b8d76fe986f31dd46898ee7709ea97a1a946591401b3e",
+      "SOURCE.md": "de155399e70caba5c463f6299e4c0a03acb7282c87386b35f67050c86edb7f1a",
+      "manifest.json": "f2b9f17cf4eb1e799538f8d7bba80b3985895337843283d0a7ac883c04e1a9ef",
+      "references/curated-references.json": "34ddd7976336424c1d11603ddb62d8df39f2c2cab19e182f30e4adfc8d561b10"
+    },
+    "checkedOn": "2026-12-26",
+    "review": "no-static-indicators",
+    "antivirus": "clean",
+    "engine": "clamav+yara"
+  },
+  "catalog:skill:roblox-blender-icones-ortograficos-inventario": {
+    "root": "skills/roblox-blender-icones-ortograficos-inventario",
+    "scope": "tree",
+    "files": {
+      "LICENSE.txt": "0663f2b10598bea4e2f676e06e47ca318f8952ba30788b4ae59ae027cf5b18df",
+      "SKILL.md": "b7b52e56f219fb2a71697c36e11e44b8db217faf16c0000999b91d2bd41d5002",
+      "SOURCE.md": "cf332bbc5bf67e5f0c3ae0a3bc381d2e6aefa7df098a5dfc98fa2a72db91b56e",
+      "manifest.json": "fe7f4fdda25c208bf54e066e57cd2cfbf2aafaae51eaa2e9bcc8c2ed2a630975",
+      "references/curated-references.json": "ac3e149ecbdd8ecde21628bf80d0dad54cb5fdfca1cdee0b2a09304e8013e339"
+    },
+    "checkedOn": "2026-12-26",
+    "review": "no-static-indicators",
+    "antivirus": "clean",
+    "engine": "clamav+yara"
+  },
+  "catalog:skill:roblox-blender-normalmap-y-uv-tangentes": {
+    "root": "skills/roblox-blender-normalmap-y-uv-tangentes",
+    "scope": "tree",
+    "files": {
+      "LICENSE.txt": "0663f2b10598bea4e2f676e06e47ca318f8952ba30788b4ae59ae027cf5b18df",
+      "SKILL.md": "f64fc0a15237133016c38a4903fe12615087ec45b3d9e0c59ff533a47eb72296",
+      "SOURCE.md": "2a5a7d8a0f08cc8fd02a7ae8b7452e2c1ac59b4eab4554ff4b676f311d0eb7d9",
+      "manifest.json": "b2cbd17514048f78f9dadd629dfbeec38226b6fd18dbb0178e356b0a593670ea",
+      "references/curated-references.json": "dd56c6da031c657d3d67c51f72900e0b00f047dec519922a5883980d9fd1c76b"
+    },
+    "checkedOn": "2026-12-26",
+    "review": "no-static-indicators",
+    "antivirus": "clean",
+    "engine": "clamav+yara"
+  },
+  "catalog:skill:roblox-geometric-lod": {
+    "root": "skills/roblox-geometric-lod",
+    "scope": "tree",
+    "files": {
+      "SKILL.md": "db8b73650f4c53c6230407afb6ec022453f8a16c7bea8e7499d82e08e66e554a",
+      "evals/casos.md": "6362f50d065b2f70c0b9ac4b09129d07db7fc5714d01f864f7c5ceda904758ab",
+      "manifest.json": "bf2d0f7088ac93539f0538747bcf93e71142194456d353b72b48625aacd2ab37",
+      "references/curated-references.json": "94183e8c2fceaa64f976ad84bb588e8ccbbd134848dc094e08bdb9e47ac7f355",
+      "references/niveis.md": "a5005585d1f44c51f5186b8dacaba00714362dae81220960bd112d775485bb6e",
+      "references/validacao.md": "6cb110de3cdbf1341aab04055feed7a628f6428a13f854cac1b61d71466cec7f",
+      "templates/receita-lod.md": "d0a43829152b40d3511caad97469a2dbbd1a12d83f79f542961bcd8dd7161355"
+    },
+    "checkedOn": "2026-12-26",
+    "review": "no-static-indicators",
+    "antivirus": "clean",
+    "engine": "clamav+yara"
+  },
+  "catalog:skill:roblox-render-optimization-master": {
+    "root": "skills/roblox-render-optimization-master",
+    "scope": "tree",
+    "files": {
+      "SKILL.md": "69d725f9423b66454f724811ee8befeccb3e7e9fbfd5bba7e2c33302932cd73d",
+      "evals/casos.md": "e3148ebb102858349cb37380eca3e2d1365de91a1a474c1553b349f89f6959f3",
+      "manifest.json": "cab40df70e5463a52ebed57fcc751ed1110fce711ac5b4351419af4d0ac2802f",
+      "references/benchmark.md": "6f956bc30fcfe918acb43bc261fff1d303659216a549325b42959224da616b17",
+      "references/curated-references.json": "60c88198b69c68776de75793bcc08166fc92b61eb5177c9e575b95066b9d8066",
+      "references/pipeline.md": "522a4c597dfb4b424b1bb6d71e54a41dbb3b3184518d95f0ac5b75cf2572336f",
+      "templates/relatorio.md": "ac813a917cdb06b0bdf2422d88a5a5f2008ec79d1976f5cad674663c99f9396e"
+    },
+    "checkedOn": "2026-12-26",
+    "review": "no-static-indicators",
+    "antivirus": "clean",
+    "engine": "clamav+yara"
+  },
+  "catalog:skill:roblox-render-visibility": {
+    "root": "skills/roblox-render-visibility",
+    "scope": "tree",
+    "files": {
+      "SKILL.md": "afe41b210c3a431084299ce18dca80397d6ab17c582adbacfe58d3e6337959ff",
+      "evals/casos.md": "1b2d8a095ddf7087efa19734a0dc41b55af9d425f30328ceb897ea12be503176",
+      "manifest.json": "6636a1305c38e14580c683a8d6037cbeebdb2a1448f964c613b316c1d7ba1f90",
+      "references/curated-references.json": "9f512a89f06cf227b187375867d3d794c9bff584fe9b038a96af18c73a8419ca",
+      "references/decisoes.md": "d67d3bdea51b97dda6575d1bdf2dea6ff2ac563443ec2b47862012604192c255",
+      "references/medicao-ab.md": "de535ebbe02933504f18e540e1962fb3bd43cb01fbde0162d9fdafafce192b9a",
+      "references/regressao.md": "f09f3f82c507bba71246fa32bac8af455fcb8a8664264aa310eb79737a78e3ba",
+      "templates/relatorio-visibility.md": "f0275feee894d21bce2a2194b053fe1aad13d6e2b6f0f2264f15000778176ac8"
+    },
+    "checkedOn": "2026-12-26",
+    "review": "no-static-indicators",
+    "antivirus": "clean",
+    "engine": "clamav+yara"
+  },
+  "catalog:skill:roblox-surfacegui-camadas-oclusao": {
+    "root": "skills/roblox-surfacegui-camadas-oclusao",
+    "scope": "tree",
+    "files": {
+      "LICENSE.txt": "0663f2b10598bea4e2f676e06e47ca318f8952ba30788b4ae59ae027cf5b18df",
+      "SKILL.md": "a0d937cc53cc096e3a5901d3b3f01cc5e532ad5b2f11473d5ba725a15129b067",
+      "SOURCE.md": "328b0e2443fbfb68f56760bb24d45fd53398f7d53f8283f405fceeb50b7812e7",
+      "manifest.json": "fb8979cad8f4a18369e756033cc58d17b27d8bf3bdb977ccdca8d72e989fc2a7",
+      "references/curated-references.json": "9bbcc3bdbbf728fc6ae15816c99e456bf76f33f3749d41fb683173eb471d270d"
+    },
+    "checkedOn": "2026-12-26",
+    "review": "no-static-indicators",
+    "antivirus": "clean",
+    "engine": "clamav+yara"
+  }
+}
