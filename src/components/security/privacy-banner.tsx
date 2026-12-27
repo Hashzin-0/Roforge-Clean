@@ -68,6 +68,10 @@ export function AccountRestrictionOverlay(){
  </div>;
 }
 export function SiteLegalFooter(){
+ const path=usePathname();
+ // Engines has its own viewport-sized shell. An appended document footer
+ // overlaps that canvas instead of sitting below an ordinary page.
+ if(path==="/engines"||path?.startsWith("/engines/"))return null;
  return <footer className="legal-site-footer" aria-label="Links legais">
  <Link href="/legal">Políticas e regras</Link>
  <Link href="/legal?tab=termos">Termos de uso</Link>

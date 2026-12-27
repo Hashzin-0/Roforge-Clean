@@ -282,6 +282,8 @@ html[data-theme="light"] :is(.word-footer,body .legal-site-footer){
  opacity:.35;
 }
 body:has(.word-footer) .legal-site-footer{margin-top:0;border-top:0}
+/* Resource details end directly at the site's Halftone footer. */
+body:has(main.catalog-detail-scene) > .legal-site-footer{margin-block-start:0}
 html[data-theme="light"] body .legal-site-footer{border-top:0}
 body:not(:has(.word-footer)) .legal-site-footer{
  background:linear-gradient(180deg,color-mix(in srgb,var(--rf-footer-tone),transparent 87%),var(--rf-footer-base));
