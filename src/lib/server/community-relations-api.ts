@@ -1,5 +1,7 @@
+import {readPreparedCommunitySuggestions} from "@/lib/community/prepared-suggestions";
+import {readPreparedNativeSuggestions} from "./catalog-prepared-relations";
 import {NextRequest,NextResponse} from "next/server";
-import {ResourceKey,isExternalKey,rankRelated,resolveResource,searchResources,searchResourcesBatch,type Resource} from "@/lib/community/resource-keys";
+import {ResourceKey,isExternalKey,resolveResource,searchResources,type Resource} from "@/lib/community/resource-keys";
 import {RelationCreate,RelationModerate} from "@/lib/community/phase4-schema";
 import {actorFrom,adminClient,answer,denied,guard,isAdmin,isOwner,jsonInput,relevantNamespace,uuid,type DB,type Namespace,type User} from "@/lib/server/community-phase4-core";
 
@@ -31,15 +33,11 @@ async function getRelations(req:NextRequest,db:DB,actor:User|null,namespace:Name
  const items=await annotate(db,visible);
  return answer({resource:source,dependencies:items.filter(x=>classifyRelation(x.relation)==="dependency"),combinations:items.filter(x=>classifyRelation(x.relation)==="combination")});
 }
-async function suggest(req:NextRequest,db:DB,namespace:Namespace,key:string){
+async function suggest(db:DB,namespace:Namespace,key:string){
  const source=await resolveResource(db,key);
  if(!source||!allowed(namespace,source))return denied("NOT_FOUND",404);
- const tokens=[...source.tags.filter(t=>t.trim().length>=2),...source.title.split(/\s+/).filter(t=>t.length>3)];
- const byKey=new Map<string,Resource>();
- const windows=await searchResourcesBatch(db,[...new Set(tokens)].slice(0,4),35);
- for(const entries of windows)for(const resource of entries)if(!byKey.has(resource.key))byKey.set(resource.key,resource);
- const candidate=rankRelated(source,[...byKey.values()],12);
- return answer({resource:source,results:candidate,verified_compatibility:false,method:"similaridade_textual_metadados"});
+ const results=key.startsWith("community:")?await readPreparedCommunitySuggestions(db,key):await readPreparedNativeSuggestions(key);
+ return answer({resource:source,results,verified_compatibility:false,method:"similaridade_textual_metadados",prepared:true});
 }
 async function tree(db:DB,namespace:Namespace,key:string){
  const source=await resolveResource(db,key);
@@ -83,7 +81,7 @@ export async function handleCommunityRelations(req:NextRequest,namespace:Namespa
     return answer({results:data});
    }
    if(area==="relations"&&id)return getRelations(req,db,actor,namespace,id);
-   if(area==="suggestions"&&id)return suggest(req,db,namespace,id);
+   if(area==="suggestions"&&id)return suggest(db,namespace,id);
    if(area==="dependency-tree"&&id)return tree(db,namespace,id);
    return denied("NOT_FOUND",404);
   }

@@ -1,4 +1,5 @@
 "use client";
+import type {PreparedSuggestion} from "@/lib/catalog-prepared-relations";
 import {Archive,ArrowUpRight,Combine,Info,ListTree,Network,Sparkles} from "lucide-react";
 import {BeveledTabStroke} from "../catalog/beveled-tab-stroke";
 import {FloatingField,FloatingNote} from "@/components/ui/floating-field";
@@ -8,6 +9,7 @@ import {useAuthUser} from "@/lib/supabase/use-auth";
 import {communityRequest,enc,errorText,nsForKey,type Resource} from "./phase4-client";
 type Rel={id:string;source_key:string;target_key:string;relation:string;notes:string;version_constraint:string;status:string;submitted_by:string;target:Resource|null};
 type Collections={id:string;title:string;visibility:string};
+type VisibleSuggestion=Pick<PreparedSuggestion,"key"|"title"|"kind"|"url"|"reason">;
 const relationNames:Record<string,string>={
  requires:"Obrigatória",optional:"Opcional",development:"Desenvolvimento",
  incompatible:"Incompatível",works_with:"Combina com",similar:"Semelhante"
@@ -24,12 +26,14 @@ export function ResourcePicker({onPick}:{onPick:(resource:Resource)=>void}){
  {error&&<p role="alert" className="community-error">{error}</p>}
  {found.length>0&&<ul className="phase4-search-results">{found.map(item=><li key={item.key}><button type="button" onClick={()=>{onPick(item);setFound([]);setQ(item.title);}}>{item.title} <small>{item.kind} · {item.category}</small></button></li>)}</ul>}</div>;
 }
-export function ResourceConnections({resourceKey,ownerId,full=true,namespace}:{resourceKey:string;ownerId?:string|null;full?:boolean;namespace?:"v3"|"v3.5"}){
+export function ResourceConnections({resourceKey,ownerId,full=true,namespace,initialSuggestions}:{resourceKey:string;ownerId?:string|null;full?:boolean;namespace?:"v3"|"v3.5";initialSuggestions?:VisibleSuggestion[]}){
  const {user}=useAuthUser();
  const ns=namespace??nsForKey(resourceKey);
  const root="/api/"+ns+"/community";
  const [deps,setDeps]=useState<Rel[]>([]),[combos,setCombos]=useState<Rel[]>([]);
- const [suggestions,setSuggestions]=useState<Array<Resource&{reason:string}>>([]);
+ const [suggestions,setSuggestions]=useState<VisibleSuggestion[]>(initialSuggestions??[]);
+ const [suggestionsReady,setSuggestionsReady]=useState(initialSuggestions!==undefined);
+ const [suggestionsError,setSuggestionsError]=useState(false);
  const [collections,setCollections]=useState<Collections[]>([]),[sourceOwner,setSourceOwner]=useState<string|null>(null);
  const [relation,setRelation]=useState(defaultKind),[target,setTarget]=useState(""),[externalName,setExternalName]=useState(""),[externalUrl,setExternalUrl]=useState(""),[notes,setNotes]=useState(""),[version,setVersion]=useState("");
  const [loaded,setLoaded]=useState(false),[treeBusy,setTreeBusy]=useState(false);
@@ -37,17 +41,45 @@ export function ResourceConnections({resourceKey,ownerId,full=true,namespace}:{r
  const [error,setError]=useState(""),[message,setMessage]=useState(""),[busy,setBusy]=useState(false);
  const canManage=Boolean(user&&(user.id===(ownerId??sourceOwner)||user.app_metadata?.roforge_role==="admin"));
  const load=useCallback(async()=>{
-  const [a,b,c]=await Promise.all([
+  const [a,c]=await Promise.all([
    communityRequest(root+"/relations/"+enc(resourceKey)),
-   communityRequest(root+"/suggestions/"+enc(resourceKey)),
-   communityRequest(root+"/collections/for/"+enc(resourceKey))
+   communityRequest(root+"/collections/for/"+enc(resourceKey)),
   ]);
   setSourceOwner((a.resource as Resource|undefined)?.owner_id??null);
   setDeps((a.dependencies??[]) as Rel[]);setCombos((a.combinations??[]) as Rel[]);
-  setSuggestions((b.results??[]) as Array<Resource&{reason:string}>);
   setCollections((c.results??[]) as Collections[]);setLoaded(true);
  },[root,resourceKey]);
  useEffect(()=>{void load().catch(e=>setError(errorText(e)));},[load]);
+ // The panel is mounted alongside the default tab. Synchronization never
+ // observes tab selection or replaces the current list with a loading state.
+ useEffect(()=>{
+  const interval=45_000;
+  let request:AbortController|undefined;
+  let last=initialSuggestions===undefined?Number.NEGATIVE_INFINITY:Date.now();
+  let disposed=false;
+  const refresh=()=>{
+   if(disposed||document.visibilityState==="hidden"||request||Date.now()-last<interval)return;
+   const controller=new AbortController();
+   request=controller;
+   last=Date.now();
+   void fetch(root+"/suggestions/"+enc(resourceKey),{cache:"no-store",signal:controller.signal}).then(async response=>{
+    if(!response.ok)throw new Error("SUGGESTIONS_UNAVAILABLE");
+    const data=await response.json() as {results?:VisibleSuggestion[]};
+    if(!Array.isArray(data.results))throw new Error("SUGGESTIONS_UNAVAILABLE");
+    if(!disposed){setSuggestions(data.results.map(({key,title,kind,url,reason})=>({key,title,kind,url,reason})));setSuggestionsReady(true);setSuggestionsError(false);}
+   }).catch(()=>{if(!disposed)setSuggestionsError(true);}).finally(()=>{if(request===controller)request=undefined;});
+  };
+  refresh();
+  const timer=window.setInterval(refresh,interval);
+  document.addEventListener("visibilitychange",refresh);
+  window.addEventListener("online",refresh);
+  return ()=>{
+   disposed=true;request?.abort();
+   window.clearInterval(timer);
+   document.removeEventListener("visibilitychange",refresh);
+   window.removeEventListener("online",refresh);
+  };
+ },[root,resourceKey,initialSuggestions]);
  async function submit(e:FormEvent){
   e.preventDefault();setBusy(true);setError("");setMessage("");
   try{
@@ -99,7 +131,7 @@ export function ResourceConnections({resourceKey,ownerId,full=true,namespace}:{r
   </section>
   <section className="catalog-connections-card">
    <h3><Sparkles size={19} aria-hidden="true"/> Recursos semelhantes</h3>
-   {suggestions.length?<ul className="phase4-linked">{suggestions.map(x=><li key={x.key}><Link href={x.url}>{x.title}<ArrowUpRight size={13} aria-hidden="true"/></Link><small>{x.kind} · {x.reason}</small></li>)}</ul>:pending("Sem sugestões por metadados neste momento.")}
+   {suggestions.length?<ul className="phase4-linked">{suggestions.map(x=><li key={x.key}><Link href={x.url}>{x.title}<ArrowUpRight size={13} aria-hidden="true"/></Link><small>{x.kind} · {x.reason}</small></li>)}</ul>:<p className="catalog-connections-empty">{suggestionsReady?"Sem sugestões por metadados neste momento.":suggestionsError?"Dados indisponíveis.":"Carregando…"}</p>}
   </section>
   <section className="catalog-connections-card">
    <h3><Archive size={19} aria-hidden="true"/> Coleções públicas</h3>

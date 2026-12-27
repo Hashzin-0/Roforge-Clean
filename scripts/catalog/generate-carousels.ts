@@ -1,8 +1,13 @@
+import {prepareResourceRelations} from "../../src/lib/catalog-prepared-relations";
+import {resourceUrl,type Resource} from "../../src/lib/community/resource-keys";
+import {getDirectiveIndex} from "../../src/lib/directives";
+import {getJailbreakIndex} from "../../src/lib/jailbreaks";
+import {getStudioPluginCards} from "../../src/lib/studio-plugin-catalog";
 import {mkdir,rename,writeFile} from "node:fs/promises";
 import {join} from "node:path";
 import {gzipSync} from "node:zlib";
 import {getCatalogGroupingRecords,projectCatalogIndexRecord} from "../../src/lib/catalog";
-import {getAssetGroupingRecords} from "../../src/lib/resource-catalog";
+import {getAssetGroupingRecords,getVaultGroupingRecords} from "../../src/lib/resource-catalog";
 import {CATALOG_CAROUSEL_SNAPSHOT_VERSION,CAROUSEL_PAGE_SIZE,materializeCatalogCarousels} from "../../src/lib/catalog-carousel-groups";
 
 import {catalogItemPreview,shelfAssetPreview} from "../../src/lib/catalog-shelf-projection";
@@ -38,7 +43,10 @@ async function writeSnapshot(dir:string,name:string,data:unknown){
 async function main(){
  // These loaders read only repository metadata. Never call releaseOverrides,
  // download handlers or remote provider APIs while generating these artifacts.
- const [assetMap,skills]=await Promise.all([getAssetGroupingRecords(),getCatalogGroupingRecords("skill")]);
+ const [assetMap,catalog,vaults,directives]=await Promise.all([
+  getAssetGroupingRecords(),getCatalogGroupingRecords(),getVaultGroupingRecords(),getDirectiveIndex(),
+ ]);
+ const skills=catalog.filter(item=>item.kind==="skill");
  const assets=Array.from(assetMap.values());
  const membership={
   version:CATALOG_CAROUSEL_SNAPSHOT_VERSION,
@@ -60,6 +68,25 @@ async function main(){
  const [indexBytes,landingBytes]=await Promise.all([
   writeSnapshot(dir,"catalog-carousels",membership),writeSnapshot(dir,"catalog-landing",landing),
  ]);
+ const resources:Resource[]=[];
+ const add=(kind:string,item:{slug:string;title:string;description:string;tags:string[];category:string;version?:string;author?:string})=>{
+  const key="catalog:"+kind+":"+item.slug;
+  resources.push({key,title:item.title,description:item.description,kind,tags:item.tags,category:item.category,
+   owner_id:null,url:resourceUrl(key),version:item.version,author:item.author});
+ };
+ for(const item of catalog)if((item.availability??"available")==="available")add(item.kind,item);
+ for(const item of assets)if((item.availability??"available")==="available"){
+  resources.push({key:"catalog:asset:"+item.slug,title:item.title,description:item.description,kind:"asset",tags:item.tags,
+   category:item.categories.join(", "),owner_id:null,url:"/catalogo/assets/"+item.categories[0]+"/"+encodeURIComponent(item.slug),author:item.author});
+ }
+ for(const item of vaults)if(item.availability==="available")add("vault",{...item,category:"Vault"});
+ for(const item of directives)add("diretriz",{...item,category:item.scope});
+ for(const item of getJailbreakIndex())add("jailbreak",item);
+ for(const item of getStudioPluginCards())add("plugin",item);
+ const related=prepareResourceRelations(resources);
+ let relatedBytes=await writeSnapshot(dir,"catalog-relations-index",related.index);
+ for(const [i,bucket] of related.buckets.entries())relatedBytes+=await writeSnapshot(dir,"catalog-relations-"+i,bucket);
+ console.log(`Prepared related resources: ${resources.length} entries across ${related.buckets.length} buckets (${relatedBytes} bytes).`);
  console.log(`Prepared catalogue shelves: ${assets.length} Assets, ${skills.length} Skills (${indexBytes} index bytes, ${landingBytes} landing bytes)`);
 }
 

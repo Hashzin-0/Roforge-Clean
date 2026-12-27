@@ -75,6 +75,8 @@ const loadSourcePageAssets=cache(async()=>[
 ]);
 const loadAssets=cache(()=>readCatalog("assets/catalog.json",z.array(assetSchema)));
 const loadVaults=cache(()=>readCatalog("vaults/catalog.json",z.array(vaultSchema)));
+/** Local vault metadata for build snapshots; does not contact Supabase. */
+export async function getVaultGroupingRecords():Promise<VaultItem[]>{return loadVaults();}
 let assetRecords:Promise<Map<string,AssetItem>>|undefined;
 function assetRecordsBySlug(){
  if(!assetRecords)assetRecords=(async()=>{

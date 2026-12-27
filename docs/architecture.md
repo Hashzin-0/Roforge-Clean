@@ -370,3 +370,17 @@ sprites, tiles, decals, atlas, ícones, fundos feitos para jogos e outros
 recursos 2D utilizáveis não são excluídos apenas por serem PNG, SVG ou WebP.
 Um modelo legítimo pode continuar usando uma imagem como prévia. A regra não
 apaga arquivos nem altera conteúdo ou permissões de submissões da comunidade.
+
+## Referências prontas por recurso
+
+A similaridade é uma sugestão automática, nunca uma declaração de compatibilidade.
+A compilação gera o ranking a partir dos metadados públicos já filtrados. O índice
+compacto compartilha perfis equivalentes e separa o mapa das chaves em 64 partes:
+ler um item não requer percorrer ou ordenar o catálogo. Alterações nos arquivos
+curados entram automaticamente na compilação seguinte.
+
+Para publicações da comunidade, o banco mantém as sugestões preparadas a partir
+dos metadados aprovados. A API só lê os resultados vigentes. A aba de detalhes
+recebe as sugestões nativas no HTML inicial e sincroniza o estado em segundo
+plano, independentemente da aba ativa. Trocar de aba não dispara busca nem
+recálculo; o último resultado permanece visível enquanto chega o seguinte.
