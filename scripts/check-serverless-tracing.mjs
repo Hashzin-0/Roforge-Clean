@@ -3,8 +3,10 @@ import {join,dirname} from "node:path";
 import {strict as assert} from "node:assert";
 const root=process.cwd();
 const required={
- "vaults/catalog.json": ["/catalogo/vault/page","/catalogo/vault/[slug]/page","/api/[...path]/route","/api/[...path]/route"],
- "assets/catalog.json": ["/catalogo/assets/page","/api/[...path]/route"],
+ // Category indexes are query tabs on /catalogo, not standalone pages.
+ "vaults/catalog.json": ["/catalogo/page","/catalogo/vault/[slug]/page","/api/[...path]/route"],
+ "assets/catalog.json": ["/catalogo/page","/catalogo/assets/[category]/[slug]/page","/api/[...path]/route"],
+ "assets/member-exact/iconmind-cd-duotone-bold.svg": ["/api/[...path]/route"],
 };
 const server=join(root,".next/server/app");
 const normalize=path=>path.split("/").filter(Boolean).join("/");
