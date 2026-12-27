@@ -137,7 +137,7 @@ export function CatalogShowcaseCard({item,kind,favorite,onFavorite,onOpen}:{item
      <clipPath id={bodyClip} clipPathUnits="objectBoundingBox"><path d={initial.outline} transform={`scale(${1/initial.width} ${1/initial.height})`}/></clipPath>
      <clipPath id={artClip} clipPathUnits="objectBoundingBox"><path d={initial.art} transform={`scale(${1/initial.width} ${1/initial.height})`}/></clipPath>
     </defs>
-    <path ref={outline} d={initial.outline}/>
+    <path ref={outline} className="rf-showcase-card-contour" d={initial.outline}/>
     <path ref={flare} className="rf-showcase-tag-edge" vectorEffect="non-scaling-stroke"/>
    </svg>
    {profileNode}

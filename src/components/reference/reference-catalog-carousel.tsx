@@ -65,7 +65,10 @@ export function ReferenceCatalogCarousel({id,title,caption,count,children,more,p
  return <section className="rf-reference-shelf rf-theme-shelf" data-carousel-id={id} aria-labelledby={heading}>
   <div className="rf-catalog-section-heading">
    <div>
-    <h2 id={heading}>{title}</h2>
+    <div className="rf-catalog-shelf-title">
+     <h2 id={heading}>{title}</h2>
+     {more&&<button type="button" className="rf-reference-more" disabled={pending} onClick={more}>{pending?"Carregando…":"Mais em "+title}</button>}
+    </div>
     {caption&&<p>{caption}</p>}
    </div>
    <div className="rf-theme-shelf-controls">
@@ -79,6 +82,5 @@ export function ReferenceCatalogCarousel({id,title,caption,count,children,more,p
   <div className="grid rf-carousel" data-tab-field-track="" ref={rail}
    onPointerDownCapture={startTouch} onPointerMove={dragTouch} onPointerUp={endTouch} onPointerCancel={endTouch}
    onClickCapture={event=>{if(suppressClick.current&&event.detail>0){suppressClick.current=false;event.preventDefault();event.stopPropagation();}}}>{children}</div>
-  {more&&<button className="rf-reference-more" disabled={pending} onClick={more}>{pending?"Carregando…":"Mais em "+title}</button>}
  </section>;
 }

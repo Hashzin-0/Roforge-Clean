@@ -1,6 +1,6 @@
 "use client";
 import {useId} from "react";
-import {ArrowDownUp,ChevronDown,Grid2X2,Heart,LayoutList,PanelsTopLeft} from "lucide-react";
+import {ArrowDownUp,ChevronDown,Grid2X2,LayoutList,PanelsTopLeft,Star} from "lucide-react";
 import {catalogSortOptions,type CatalogSort} from "@/lib/catalog-order";
 
 export type CatalogView="grid"|"lst"|"carousel";
@@ -32,7 +32,7 @@ export function ReferenceCatalogOptions({view,sort,favorites,onView,onSort,onFav
    </select>
   </div>
   <button type="button" className="rf-search-pill rf-search-favorites" onClick={onFavorites} aria-pressed={favorites} aria-label="Favoritos">
-   <Heart size={16} aria-hidden="true"/><span>Favoritos</span>
+   <Star size={16} aria-hidden="true"/><span>Favoritos</span>
   </button>
  </div>;
 }

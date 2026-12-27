@@ -37,18 +37,24 @@ function release(node:HTMLElement,animation:Animation,done?:()=>void){
  animation.onfinish=animation.oncancel=remove;
 }
 
-export function openDimensionalCut(chip:HTMLElement,kind:ChipKind){
+function dimensionalAnchor(chip:HTMLElement){
  if(!catalogChipMotionAllowed()||!chip.animate)return;
  const box=chip.getBoundingClientRect();
  const viewport={width:window.innerWidth,height:window.innerHeight};
  if(!box.width||!box.height||box.right<=0||box.bottom<=0||box.left>=viewport.width||box.top>=viewport.height)return;
  const center={x:box.left+box.width/2,y:box.top+box.height/2};
  const angle=Math.atan2(-box.height,box.width);
+ return {box,viewport,center,angle};
+}
+
+export function openDimensionalCut(chip:HTMLElement,kind:ChipKind){
+ const anchor=dimensionalAnchor(chip);if(!anchor)return;
+ const {box,center,angle}=anchor;
  const fracture=document.createElement("i"),line=document.createElement("i");
  fracture.className="rf-dimensional-fracture";
  fracture.dataset.kind=kind;
  fracture.setAttribute("aria-hidden","true");
- Object.assign(fracture.style,{left:center.x+"px",top:center.y+"px",width:Math.hypot(box.width,box.height)+12+"px",transform:`translate(-50%,-50%) rotate(${angle}rad)`});
+ Object.assign(fracture.style,{left:center.x+"px",top:center.y+"px",width:Math.hypot(box.width,box.height)+(kind==="tag"?Math.max(32,box.height*1.55):12)+"px",transform:`translate(-50%,-50%) rotate(${angle}rad)`});
  fracture.append(line);
  document.body.append(fracture);
  release(fracture,line.animate([
@@ -58,6 +64,13 @@ export function openDimensionalCut(chip:HTMLElement,kind:ChipKind){
   {clipPath:"inset(-18px -6px -18px 99%)",opacity:0},
  ],{duration:430,easing:"cubic-bezier(.25,.72,.23,1)",fill:"both"}));
 
+ // The tag's negative belongs to its completed arrival. Seals keep their original timing.
+ if(kind==="seal")openDimensionalWave(chip);
+}
+
+export function openDimensionalWave(chip:HTMLElement){
+ const anchor=dimensionalAnchor(chip);if(!anchor)return;
+ const {viewport,center,angle}=anchor;
  if(activeWave?.isConnected||!CSS.supports("clip-path","polygon(evenodd, 0 0, 4px 0, 0 4px)")||
     !(CSS.supports("backdrop-filter","invert(1)")||CSS.supports("-webkit-backdrop-filter","invert(1)")))return;
  const wave=document.createElement("i"),field=dimensionalFront(center,viewport,angle);

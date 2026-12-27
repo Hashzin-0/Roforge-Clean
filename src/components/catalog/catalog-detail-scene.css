@@ -30,3 +30,44 @@
 .catalog-detail-scene .skill-detail-download{grid-template-columns:repeat(auto-fit,minmax(min(100%,94px),1fr))}
 .catalog-detail-scene .skill-detail-download .skill-git-link{color:var(--skill-accent);white-space:normal}
 .catalog-detail-scene :is(.skill-detail-more-menu,.skill-detail-action-bar)>:is(a,button,details){border-color:color-mix(in srgb,var(--skill-accent) 30%,transparent)}
+
+/* A contour belongs to the control, never to the icon's animated plane. */
+.skill-detail-page .rf-bevel-tab-stroke{
+ position:absolute;inset:0;width:100%;height:100%;display:block;pointer-events:none;z-index:3;
+ transform:none!important;translate:none!important;rotate:none!important;scale:none!important;
+ animation:none!important;transition:none!important;
+}
+.skill-detail-page .skill-format{
+ --rf-contour-cut:10px;
+ padding:0;gap:0;background:none;clip-path:none;border-shape:none;
+}
+.skill-detail-page .skill-format>*{
+ position:relative;isolation:isolate;overflow:hidden;border:0;border-radius:0;corner-shape:round;
+}
+.skill-detail-page .skill-format>a{
+ clip-path:polygon(var(--rf-contour-cut) 0,100% 0,100% 100%,0 100%,0 var(--rf-contour-cut));
+}
+.skill-detail-page .skill-format>:last-child{
+ clip-path:polygon(0 0,100% 0,100% calc(100% - var(--rf-contour-cut)),calc(100% - var(--rf-contour-cut)) 100%,0 100%);
+}
+.skill-detail-page :is(.skill-format>a,.skill-format>button):after{content:none!important}
+.skill-detail-page .skill-format .rf-contour-rim{stroke:#ffac54}
+.skill-detail-page .skill-format .rf-contour-focus{opacity:0}
+.skill-detail-page :is(.skill-format>a,.skill-format>button):is(:hover,:focus-visible) .rf-contour-focus{opacity:1}
+.skill-detail-page .skill-format>a .rf-contour-focus{stroke:#351607}
+.skill-detail-page .skill-format>button .rf-contour-focus{stroke:#ffe0a3}
+.skill-detail-page :is(.skill-format>a,.skill-format>button):focus-visible .rf-contour-focus{stroke-width:1.8px}
+@media(forced-colors:active){.skill-detail-page :is(.rf-contour-rim,.rf-contour-focus){stroke:Highlight!important}}
+
+.skill-detail-page .connected-download :is(.connected-download-outline,.connected-download-focus,.organic-download-ext>svg){
+ transform:none!important;rotate:none!important;scale:none!important;translate:none!important
+}
+.skill-detail-page .connected-download-focus{
+ position:absolute;inset:0;display:block;width:100%;height:100%;pointer-events:none;overflow:visible;z-index:2;opacity:0
+}
+.skill-detail-page .connected-download-focus path{
+ fill:none;stroke:#ffdcaa;stroke-width:2.2;stroke-dasharray:4 3;stroke-linejoin:round;vector-effect:non-scaling-stroke
+}
+.skill-detail-page .connected-download:has(.connected-download-focus):focus-visible{outline:none!important}
+.skill-detail-page .connected-download:focus-visible .connected-download-focus{opacity:1}
+@media(forced-colors:active){.skill-detail-page .connected-download-focus path{stroke:Highlight}}

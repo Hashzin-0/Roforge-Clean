@@ -11,7 +11,7 @@ export type CatController = {
   pointerMove(x: number, y: number, time: number): void;
   pointerLeave(): void;
   meow(loudness?:number): void;
-  trigger(clip: "purr360" | "idle"): void;
+  trigger(clip: "purr360" | "idle" | "sit" | "lieDown" | "sleep" | "wake"): void;
   press(side: "left" | "right" | "both", x: number, y: number, time: number): void;
   update(seconds: number, time: number): CatFrame;
   setBounds(width: number, height: number): void;
