@@ -21,7 +21,7 @@ export function CatalogShowcaseCard({item,kind,favorite,onFavorite,onOpen}:{item
  const measured=useRef<{width:number;target:number;current:number;frame:number}|null>(null);
 
  const [feedback,setFeedback]=useState<{message:string;previous:string;color:string;sequence:number}|null>(null);
- const [slots,setSlots]=useState(1);
+ const [slots,setSlots]=useState({seals:1,tags:3});
  const token=useId().replace(/[^a-zA-Z0-9]/g,"");
  const filterId="goo"+token,bodyClip="surface"+token,artClip="art"+token;
  const timer=useRef<ReturnType<typeof setTimeout>|undefined>(undefined),pending=useRef<ReturnType<typeof setTimeout>|undefined>(undefined);
@@ -42,11 +42,12 @@ export function CatalogShowcaseCard({item,kind,favorite,onFavorite,onOpen}:{item
   const el=root.current;if(!el)return;
   const seal=el.querySelector<HTMLElement>(".rf-showcase-seals"),tag=el.querySelector<HTMLElement>(".rf-showcase-tags"),rail=el.querySelector<HTMLElement>(".rf-showcase-rail");
   let pulse:Animation|undefined;
-  let metrics={width:0,height:0,seals:0,sealInset:17,railTop:0,railBottom:0};
+  const mobile=matchMedia("(max-width: 720px)");
+  let metrics={width:0,height:0,seals:0,sealInset:17,railTop:0,railBottom:0,compact:false};
   const draw=(tagWidth:number)=>{
-   const {width,height,seals,sealInset,railTop,railBottom}=metrics;
+   const {width,height,seals,sealInset,railTop,railBottom,compact}=metrics;
    if(!width||!height)return;
-   const g=showcaseContour(width,height,seals,tagWidth,railTop,railBottom,sealInset);
+   const g=showcaseContour(width,height,seals,tagWidth,railTop,railBottom,sealInset,compact);
    outline.current?.setAttribute("d",g.outline);
    flare.current?.setAttribute("d",g.tagEdge);
    el.style.setProperty("--showcase-outline",`path("${g.outline}")`);
@@ -59,6 +60,7 @@ export function CatalogShowcaseCard({item,kind,favorite,onFavorite,onOpen}:{item
    const target=tag?.offsetWidth??0;
    const previous=measured.current;
    const from=incoming??(previous?.width===w?previous.current:target);
+   const reserve=metrics.compact?43:92;
    if(incoming===undefined&&previous?.width===w&&previous.target===target&&(previous.frame||previous.current===target)){
     draw(previous.current);return;
    }
@@ -73,7 +75,7 @@ export function CatalogShowcaseCard({item,kind,favorite,onFavorite,onOpen}:{item
    pulse=flare.current?.animate([{opacity:0},{opacity:1,offset:.17},{opacity:.8,offset:.53},{opacity:0}],{duration:590,easing:"ease-out"});
    const tick=(now:number)=>{
     const progress=Math.min(1,(now-start)/590);
-    state.current=interpolateTagWidth(from,target,progress,Math.max(0,w-92,target));
+    state.current=interpolateTagWidth(from,target,progress,Math.max(0,w-reserve,target));
     draw(state.current);
     state.frame=progress<1?requestAnimationFrame(tick):0;
    };
@@ -82,17 +84,20 @@ export function CatalogShowcaseCard({item,kind,favorite,onFavorite,onOpen}:{item
   const measure=()=>{
    const w=el.offsetWidth,h=el.offsetHeight;if(!w||!h)return;
    const railTop=rail?.offsetTop??65;
+   // Grid and list share mounted cards; inspect the current ancestor on resize.
+   const compact=mobile.matches&&!!el.closest(".rf-double-grid");
    const sealWidth=seal?.offsetWidth??0;
    metrics={width:w,height:h,seals:sealWidth,sealInset:seal?w-seal.offsetLeft-sealWidth:17,
-    railTop,railBottom:railTop+(rail?.offsetHeight??0)};
+    railTop,railBottom:railTop+(rail?.offsetHeight??0),compact};
    outline.current?.ownerSVGElement?.setAttribute("viewBox",`0 0 ${w} ${h}`);
-   setSlots(Math.max(1,Math.floor((w/2-31+3)/31)));
+   const layout={seals:Math.max(1,Math.floor((w/2-31+3)/31)),tags:compact&&w<180?2:3};
+   setSlots(old=>old.seals===layout.seals&&old.tags===layout.tags?old:layout);
    el.style.setProperty("--owner-inset",((seal?.offsetWidth??0)+35)+"px");
    resize();
   };
   const onTab=(event:Event)=>{
    const prior=(event as CustomEvent<number>).detail;
-   if(Number.isFinite(prior))resize(Math.max(0,Math.min(metrics.width-92,prior)));
+   if(Number.isFinite(prior))resize(Math.max(0,Math.min(metrics.width-(metrics.compact?43:92),prior)));
   };
   el.addEventListener("rf-tag-notch-carry",onTab);
   el.addEventListener("rf-tag-queue-rotated",measure);
@@ -141,7 +146,7 @@ export function CatalogShowcaseCard({item,kind,favorite,onFavorite,onOpen}:{item
     <path ref={flare} className="rf-showcase-tag-edge" vectorEffect="non-scaling-stroke"/>
    </svg>
    {profileNode}
-   <div className="rf-showcase-seals"><ResourceSeals officialLabel={officialCatalogLabel(item)} curated={isVerifiedCatalogResource(item)} interactive slots={slots} verified={item.auditStatus==="no-static-indicators"} origin={item.origin} availability={item.availability}/></div>
+   <div className="rf-showcase-seals"><ResourceSeals officialLabel={officialCatalogLabel(item)} curated={isVerifiedCatalogResource(item)} interactive slots={slots.seals} verified={item.auditStatus==="no-static-indicators"} origin={item.origin} availability={item.availability}/></div>
    <aside className="rf-showcase-rail" onClick={stop}>
     {key&&<ResourceSignals href={item.href} resourceKey={key} submissionId={item.submissionId} metrics={item.metrics}
      available={!item.availability||item.availability==="available"} namespace={kind==="assets"?"v3.5":"v3"} compact onFeedback={respond}/>}
@@ -150,7 +155,7 @@ export function CatalogShowcaseCard({item,kind,favorite,onFavorite,onOpen}:{item
    </aside>
    <h3 className="rf-showcase-title" data-card-field="title">{item.title}</h3>
    {destination&&<a className="rf-showcase-source" href={destination} target="_blank" rel="noopener noreferrer" title="Abrir rede pública ou GitHub" aria-label="Abrir rede pública ou GitHub" onClick={stop}><ArrowUpRight size={16}/></a>}
-   <CatalogChipQueue kind="tag" capacity={3} items={tags.map(tag=>({key:tag,label:tag}))}/>
+   <CatalogChipQueue kind="tag" capacity={slots.tags} items={tags.map(tag=>({key:tag,label:tag}))}/>
    {feedback&&<div key={feedback.sequence} className="rf-showcase-wave" aria-hidden="true"><i/><i/><i/></div>}
   </article>
   <div className={"rf-showcase-feedback"+(feedback?" active":"")}><svg width="0" height="0" aria-hidden="true" style={{position:"absolute"}}><filter id={filterId}><feGaussianBlur stdDeviation="3" result="blur"/><feColorMatrix in="blur" type="matrix" values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 18 -7" result="goo"/><feBlend in="SourceGraphic" in2="goo"/></filter></svg>

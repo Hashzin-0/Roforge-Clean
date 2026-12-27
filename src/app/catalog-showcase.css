@@ -447,17 +447,28 @@ html[data-theme="light"] .rf-catalog-reference .rf-catalog-search-unit{
 @media(max-width:720px){
  .rf-catalog-reference .cat,.rf-catalog-reference .rf-catalog-intro{padding-inline:clamp(12px,4vw,25px)}
  .rf-catalog-reference .grid.rf-double-grid:has(.rf-showcase-wrap){grid-template-columns:repeat(2,minmax(0,1fr));gap:13px 9px}
- .rf-catalog-reference .rf-double-grid .rf-showcase-card{height:226px}
- .rf-catalog-reference .rf-double-grid .rf-showcase-owner{top:4px;left:12px;gap:3px}
+ /* Two-column cards scale with the column, with just enough vertical room
+    for the six rail controls and the independent footer hit areas. */
+ .rf-catalog-reference .rf-double-grid .rf-showcase-card{height:auto;aspect-ratio:1/.99;min-height:184px;max-height:280px}
+ .rf-catalog-reference .rf-double-grid .rf-showcase-owner{top:3px;left:7px;gap:3px}
  .rf-catalog-reference .rf-double-grid .rf-showcase-avatar{width:22px;height:22px;font-size:9px}
  .rf-catalog-reference .rf-double-grid .rf-showcase-author-name{font-size:9px}
- .rf-catalog-reference .rf-double-grid .rf-showcase-seals{right:6px;top:0}
- .rf-catalog-reference .rf-double-grid .rf-showcase-rail{top:42px;right:0}
- .rf-catalog-reference .rf-double-grid .rf-showcase-rail :is(.rf-signal,.community-usage-indicator,.rf-showcase-favorite){min-width:27px;height:23px;padding:0 2px;font-size:9px}
- .rf-catalog-reference .rf-double-grid .rf-showcase-title{left:10px;bottom:29px;width:calc(100% - 39px);font-size:13px}
- .rf-catalog-reference .rf-double-grid .rf-showcase-source{left:9px;bottom:0}
- .rf-catalog-reference .rf-double-grid .rf-showcase-tags{max-width:calc(100% - 33px)}
- .rf-catalog-reference .rf-double-grid .rf-showcase-tags span{font-size:9px}
+ .rf-catalog-reference .rf-double-grid .rf-showcase-seals{right:4px;top:0}
+ .rf-catalog-reference .rf-double-grid .rf-showcase-seals .rf-seal{width:23px;height:22px}
+ .rf-catalog-reference .rf-double-grid .rf-showcase-rail{top:30px;right:auto;width:33px;gap:2px}
+ .rf-catalog-reference .rf-double-grid .rf-showcase-rail .rf-signals{gap:2px}
+ .rf-catalog-reference .rf-double-grid .rf-showcase-rail :is(.rf-signal,.community-usage-indicator,.rf-showcase-favorite){
+  width:33px;min-width:0;height:20px;padding:0 2px;font-size:9px;gap:2px;
+ }
+ .rf-catalog-reference .rf-double-grid .rf-showcase-rail svg{width:12px;height:12px}
+ .rf-catalog-reference .rf-double-grid .rf-showcase-illustration svg{width:clamp(38px,12vw,56px);height:auto}
+ .rf-catalog-reference .rf-double-grid .rf-showcase-title{left:44px;right:6px;bottom:34px;width:auto;font-size:12px;line-height:1.13}
+ .rf-catalog-reference .rf-double-grid .rf-showcase-source{left:7px;bottom:0;width:24px;height:22px}
+ .rf-catalog-reference .rf-double-grid .rf-showcase-source svg{width:13px;height:13px}
+ .rf-catalog-reference .rf-double-grid .rf-showcase-tags{max-width:calc(100% - 43px);gap:2px}
+ .rf-catalog-reference .rf-double-grid .rf-showcase-tags :is(.rf-showcase-tag,.rf-showcase-tag-overflow){font-size:9px;padding:4px 3px}
+ .rf-catalog-reference .rf-double-grid .rf-showcase-tags .rf-showcase-tag:first-child{flex-shrink:0;max-width:38%}
+ .rf-catalog-reference .rf-double-grid .rf-showcase-tags .rf-showcase-tag-overflow{flex-shrink:0}
  .rf-catalog-reference .rf-search-pill{min-height:44px;font-size:11px;padding-inline:5px}
  .rf-search-pills{gap:4px}
 }
