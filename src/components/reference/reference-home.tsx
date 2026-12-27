@@ -1,3 +1,4 @@
+import {catalogTabHref} from "@/lib/catalog-tabs";
 import Link from "next/link";
 import type {CSSProperties} from "react";
 import {ReferenceFooter} from "./reference-footer";
@@ -11,8 +12,8 @@ import {ElasticLabel} from "@/components/ui/elastic-label";
 
 const tools=[
  ["Editor de interfaces","Monte UIs 2D e 3D e veja ao vivo no Studio.","/engines?tab=interfaces"],
- ["Studio conectado","Envie mudanças direto para o seu jogo.","/catalogo/plugin"],
- ["Assets e shaders","Modelos, texturas e efeitos prontos.","/catalogo/assets"]
+ ["Studio conectado","Envie mudanças direto para o seu jogo.",catalogTabHref("plugins")],
+ ["Assets e shaders","Modelos, texturas e efeitos prontos.",catalogTabHref("assets")]
 ];
 export function ReferenceHome({counts}:{counts:number[]}){
  return <ReferenceShell variant="home">

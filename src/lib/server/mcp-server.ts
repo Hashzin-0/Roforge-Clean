@@ -9,7 +9,7 @@ import { communityToolDefinitions, COMMUNITY_TOOL_NAMES, COMMUNITY_WRITE_TOOLS, 
 import { readFile } from "node:fs/promises";
 import { join } from "node:path";
 import { NextRequest, NextResponse } from "next/server";
-import { getCatalogEntry, getCatalogFile, getCatalogIndex, type CatalogKind } from "@/lib/catalog";
+import { getCatalogEntry, getCatalogFile, getCatalogIndex, ROFORGE_API_SLUG, roforgeApiMatchesEndpoint, type CatalogKind } from "@/lib/catalog";
 import { fetchAssetChunk } from "./asset-fetch";
 import { assetDownloadInfo } from "../asset-download-info";
 import { getAssetEntry, getAssetIndex } from "@/lib/resource-catalog";
@@ -313,7 +313,8 @@ export async function callTool(request: NextRequest, name: string, args: unknown
     const kind = args.kind as CatalogKind | "asset" | "jailbreak";
     const entries = kind === "jailbreak" ? getJailbreakIndex() : kind === "asset" ? await getAssetIndex() : await getCatalogIndex(kind);
     const q = String(args.q ?? "").toLocaleLowerCase("pt-BR").trim();
-    const results = entries.filter(item => !q || [item.slug, item.title, item.description, item.author, ...item.tags]
+    const endpointMatch=kind==="api"&&await roforgeApiMatchesEndpoint(q);
+    const results = entries.filter(item => !q || (endpointMatch&&item.slug===ROFORGE_API_SLUG) || [item.slug, item.title, item.description, item.author, ...item.tags]
       .join(" ").toLocaleLowerCase("pt-BR").includes(q)).slice(0, Number(args.limit ?? 15))
       .map(item => ({ slug: item.slug, title: item.title, description: item.description, author: item.author, origin: item.origin, sourceUrl: item.sourceUrl }));
     return toolText({ kind, results, count: results.length });

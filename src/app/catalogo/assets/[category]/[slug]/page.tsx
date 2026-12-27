@@ -1,3 +1,4 @@
+import {catalogTabHref} from "@/lib/catalog-tabs";
 import {CatalogDetailMaterials} from "@/components/catalog/catalog-detail-materials";
 import {PublishedResourceDetail} from "@/components/catalog/published-resource-detail";
 import {AvailabilityNotice} from "@/components/catalog/wishlist-ui";
@@ -16,7 +17,7 @@ export async function generateMetadata({params}:Props){const {slug}=await params
 export default async function AssetDetail({params}:Props){
  const {category,slug}=await params;const item=await getAssetEntry(slug);if(!item||!assetCategories.some(entry=>entry.slug===category)||!item.categories.some(name=>name===category))notFound();
  const key="catalog:asset:"+slug;
- return <PublishedResourceDetail area="assets" back={{href:"/catalogo/assets/"+category,label:"Voltar à categoria",category:category.toUpperCase()}}
+ return <PublishedResourceDetail area="assets" back={{href:catalogTabHref("assets"),label:"Voltar aos Assets",category:category.toUpperCase()}}
   eyebrow="Asset" title={item.title} description={item.description} origin={item.origin} resourceKey={key}
   info={[{label:"Autor",value:item.authorUrl?<a href={item.authorUrl} target="_blank" rel="noopener noreferrer">{item.author}</a>:item.author},{label:"Formato",value:item.format},{label:"Licença",value:item.license}]}
   tags={item.categories.map(entry=><span key={entry}>{entry.toUpperCase()}</span>)}
@@ -26,6 +27,6 @@ export default async function AssetDetail({params}:Props){
    <section className="resource-section">{item.socialLinks?.length?<><h2>Redes e referências do autor</h2><div className="resource-actions">{item.socialLinks.map(social=><a key={social.url} className="button-secondary" href={social.url} target="_blank" rel="noopener noreferrer">{social.label} <ExternalLink size={15}/></a>)}</div></>:null}<h2>Pré-visualização</h2><div className="asset-preview">{item.previewUrl&&item.previewKind==="image"?<Image src={item.previewUrl} alt={item.title} width={960} height={540} unoptimized style={{width:"100%",height:"auto",objectFit:"contain"}}/>:item.remotePreviewUrl?<Image src={item.remotePreviewUrl} alt={item.title} width={480} height={480} unoptimized style={{width:"100%",maxWidth:480,height:"auto"}}/>:item.previewUrl&&item.previewKind==="video"?<video controls preload="metadata" src={item.previewUrl}/>:item.previewUrl&&item.previewKind==="audio"?<audio controls preload="none" src={item.previewUrl}/>:item.previewUrl&&item.previewKind==="model"?<ModelPreview src={item.previewUrl} title={item.title}/>:<div className="asset-preview-fallback"><Box size={36}/><p>{"Pré-visualização local não disponível. Se houver download habilitado, baixe o arquivo original; caso contrário consulte a fonte."}</p></div>}</div>{item.remote&&<details><summary>Opções para LLM e download original</summary><pre style={{whiteSpace:"pre-wrap",overflowWrap:"anywhere"}}>{JSON.stringify(assetDownloadInfo(item),null,2)}</pre></details>}</section>
    <p><Link href={"/perfil/"+encodeURIComponent(item.author)}>Perfil de {item.author}</Link></p>
   </CatalogDetailMaterials>
-  <footer className="site-footer"><Link href="/catalogo/assets">Todos os Assets</Link></footer>
+  <footer className="site-footer"><Link href={catalogTabHref("assets")}>Todos os Assets</Link></footer>
  </PublishedResourceDetail>;
 }

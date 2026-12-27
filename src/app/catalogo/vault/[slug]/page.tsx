@@ -1,3 +1,4 @@
+import {catalogTabHref} from "@/lib/catalog-tabs";
 import {ResourceSyncPanel} from "@/components/catalog/resource-sync-panel";
 import {isDoomTextSource} from "@/lib/doom-mounted-vaults";
 import {PublishedResourceDetail} from "@/components/catalog/published-resource-detail";
@@ -23,7 +24,7 @@ export default async function VaultDetail({params}:Props){
  const available=files.length;const archiveParts=item.availability==="available"?await getVantaArchiveParts(slug):[];
  const individualFiles=item.availability==="available"?await getVantaArchiveOmissions(slug):[];
  const key="catalog:vault:"+slug;
- return <PublishedResourceDetail area="vault" back={{href:"/catalogo/vault",label:"Voltar aos Vaults",category:item.version}}
+ return <PublishedResourceDetail area="vault" back={{href:catalogTabHref("vaults"),label:"Voltar aos Vaults",category:item.version}}
   eyebrow="Biblioteca de conhecimento" title={item.title} description={item.description} resourceKey={key}
   info={[{label:"Autor",value:item.authorUrl?<a href={item.authorUrl} target="_blank" rel="noreferrer">{item.author}</a>:item.author},
    {label:"Versão",value:item.version},{label:"Licença original",value:item.license},{label:"Arquivos incorporados",value:available+" de "+(item.itemCount??"—")}]}
@@ -42,6 +43,6 @@ export default async function VaultDetail({params}:Props){
 
    <p><Link href={"/perfil/"+encodeURIComponent(item.author)}>Perfil de {item.author}</Link></p>
   </CatalogDetailMaterials>
-  <footer className="site-footer"><Link href="/catalogo/vault">Todos os Vaults</Link><Link href="/catalogo">Catálogo completo</Link></footer>
+  <footer className="site-footer"><Link href={catalogTabHref("vaults")}>Todos os Vaults</Link><Link href="/catalogo">Catálogo completo</Link></footer>
  </PublishedResourceDetail>;
 }

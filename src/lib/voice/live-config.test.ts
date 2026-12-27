@@ -8,7 +8,7 @@ describe("Gemini Live configuration", () => {
   });
   it("uses exact navigation allowlists, never arbitrary external URLs", () => {
     expect(voiceRoute("editor2d")).toBe("/engines?tab=interfaces");
-    expect(voiceRoute("mcps")).toBe("/catalogo/mcp");
+    expect(voiceRoute("mcps")).toBe("/catalogo?tab=mcp");
     expect(voiceRoute("https://evil.example")).toBeNull();
     expect(voiceRoute("__proto__")).toBeNull();
   });

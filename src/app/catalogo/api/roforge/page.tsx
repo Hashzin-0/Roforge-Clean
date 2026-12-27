@@ -1,13 +1,21 @@
-import Link from "next/link";
-import {CatalogNav} from "@/components/catalog/catalog-nav";
-import {getCatalogIndex} from "@/lib/catalog";
+import {ApiDirectory} from "@/components/catalog/api-directory";
+import {PublishedResourceDetail} from "@/components/catalog/published-resource-detail";
+import {getRoforgeApiEndpoints} from "@/lib/catalog";
+import {catalogTabHref} from "@/lib/catalog-tabs";
+import {apiRouteVersion} from "@/lib/api-contract-model";
+import "../api-detail.css";
 
-export const metadata = {title: "Roforge API — Endpoints"};
-export default async function RoforgeApiPage() {
- const entries = (await getCatalogIndex("api")).filter(item => item.origin === "own");
- const categories = [...new Set(entries.map(item => item.category))].sort();
- return <main className="site-shell"><CatalogNav active="api"/><h1>Roforge API</h1>
-  <p><Link href="/api/v0.5/docs/openapi">Contrato OpenAPI</Link> · <Link href="/api/v0.5/docs/examples">Exemplos de requisições e respostas</Link></p>
-  <div className="catalog-layout"><nav className="catalog-sidebar" aria-label="Categorias de endpoints">{categories.map(category => <a key={category} href={"#"+encodeURIComponent(category)}>{category}</a>)}</nav>
-  <div>{categories.map(category => <section key={category} id={category}><h2>{category}</h2><ul>{entries.filter(item => item.category === category).map(item => <li key={item.slug}><Link href={"/catalogo/api/"+item.slug}><code>{item.method} {item.endpoint}</code> · {item.title}</Link></li>)}</ul></section>)}</div></div></main>;
+export const metadata={title:"Roforge API — Operações e contratos"};
+export default async function RoforgeApiPage(){
+ const entries=await getRoforgeApiEndpoints();
+ const operations=entries.flatMap(x=>x.method&&x.endpoint?[{
+  slug:x.slug,title:x.title,method:x.method,endpoint:x.endpoint,category:x.category,version:apiRouteVersion(x.endpoint)
+ }]:[]);
+ const versionCount=new Set(operations.map(x=>x.version).filter(v=>v!=="Sem versão")).size;
+ return <PublishedResourceDetail area="api" back={{href:catalogTabHref("apis"),label:"Voltar às APIs",category:"Plataforma Roforge"}} eyebrow="REFERÊNCIA DE INTEGRAÇÃO"
+  title="Roforge API" description="Uma só API para o catálogo, a comunidade, os editores e outras integrações do Roforge."
+  origin="own" resourceKey="catalog:api:roforge"
+  info={[{label:"Operações documentadas",value:operations.length},{label:"Versões documentadas",value:versionCount},{label:"Formato",value:"HTTP / OpenAPI"}]}>
+  <ApiDirectory operations={operations}/>
+ </PublishedResourceDetail>;
 }

@@ -1,3 +1,4 @@
+import {catalogTabHref} from "@/lib/catalog-tabs";
 import {CatalogInteractions} from "@/components/community/catalog-interactions";
 import {ResourceConnections} from "@/components/community/resource-connections";
 import {CommunityRoadmap} from "@/components/community/community-roadmap-ui";
@@ -60,7 +61,7 @@ export default async function SkillDetail({params}:Props){
   {id:"faq",title:"Perguntas frequentes",content:<CommunityFAQ resourceKey={resourceKey}/>},
   {id:"showcase",title:"Showcase",content:<CommunityShowcaseGallery resourceKey={resourceKey}/>}
  ];
- return <PublishedResourceDetail area="skill" back={{href:"/catalogo/skill",label:"Voltar ao catálogo",category:item.category}}
+ return <PublishedResourceDetail area="skill" back={{href:catalogTabHref("skills"),label:"Voltar ao catálogo",category:item.category}}
   eyebrow="Skill" title={item.title} description={item.description} origin={item.origin} resourceKey={resourceKey}
   info={[{label:"Autor",value:item.authorUrl?<a href={item.authorUrl} target="_blank" rel="noopener noreferrer">{item.author}</a>:<Link href={"/perfil/"+encodeURIComponent(authorSlug)}>{item.author}</Link>},
    {label:"Categoria",value:item.category},{label:"Formato",value:hasCompletePackage?"ZIP / Markdown":"Markdown"},{label:"Licença e origem",value:item.note}]}
@@ -75,6 +76,6 @@ export default async function SkillDetail({params}:Props){
   <SkillDetailTabs tabs={tabs} layout="sidebar"/>
   <SkillDetailRecommendations related={relatedSkills(item,index)} resourceKey={resourceKey}/>
   {available&&item.origin==="own"&&item.files?.some(file=>file.path==="SKILL.md"&&file.downloadable&&file.size<=512000)&&<ResourceSyncPanel kind="skill" slug={slug}/>}
-  <footer className="site-footer"><Link href="/catalogo/skill">Todas as Skills</Link></footer>
+  <footer className="site-footer"><Link href={catalogTabHref("skills")}>Todas as Skills</Link></footer>
  </PublishedResourceDetail>;
 }

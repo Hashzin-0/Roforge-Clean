@@ -1,3 +1,4 @@
+import {catalogTabHref} from "@/lib/catalog-tabs";
 /** Gemini Live wire constants. Never put a long-lived API key in client code. */
 export const LIVE_MODEL = "gemini-4-live";
 export const LIVE_VOICE = "Charon";
@@ -6,15 +7,15 @@ export type VoiceState = "idle" | "standby" | "connecting" | "listening" | "thin
 export const VOICE_ROUTES = {
   inicio: "/",
   catalogo: "/catalogo",
-  skills: "/catalogo/skill",
-  agentes: "/catalogo/agent",
-  mcps: "/catalogo/mcp",
-  plugins: "/catalogo/plugin",
-  diretrizes: "/catalogo/diretriz",
-  vaults: "/catalogo/vault",
-  assets: "/catalogo/assets",
+  skills: catalogTabHref("skills"),
+  agentes: catalogTabHref("agents"),
+  mcps: catalogTabHref("mcps"),
+  plugins: catalogTabHref("plugins"),
+  diretrizes: catalogTabHref("directives"),
+  vaults: catalogTabHref("vaults"),
+  assets: catalogTabHref("assets"),
   comunidade: "/catalogo/comunidade",
-  api: "/catalogo/api",
+  api: catalogTabHref("apis"),
   editor2d: "/engines?tab=interfaces",
   editor: "/engines?tab=editor",
   geracao: "/engines?tab=geracao",

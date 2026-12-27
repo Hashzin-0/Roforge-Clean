@@ -10,7 +10,7 @@ import {SkillDownloadActions} from "./skill-download-actions";
 describe("Navegação orgânica do catálogo",()=>{
  it("mostra recursos reais em carrossel em vez de links genéricos",()=>{
   const html=renderToStaticMarkup(createElement(ResourceCarousel,{
-   title:"Skills",viewAllHref:"/catalogo/skill",
+   title:"Skills",viewAllHref:"/catalogo?tab=skill",
    items:[{href:"/catalogo/skill/roblox-ui",title:"Engenharia Roblox UI",description:"Componentes nativos",category:"Roblox"}]
   }));
   expect(html).toContain("Engenharia Roblox UI");

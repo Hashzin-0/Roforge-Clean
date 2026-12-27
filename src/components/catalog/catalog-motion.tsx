@@ -1,4 +1,5 @@
 "use client";
+import {catalogTabHref,readCatalogTab} from "@/lib/catalog-tabs";
 import React from "react";
 import {Suspense,useEffect,useRef,useState} from "react";
 import {createPortal} from "react-dom";
@@ -64,7 +65,8 @@ export function CatalogMotion({children}:{children:React.ReactNode}){
    if(!hero||!key.startsWith("/catalogo/")){setPortal(null);return;}
    const node=document.createElement("div");node.dataset.rfSequenceHost="";hero.appendChild(node);
    const segments=key.split("?")[0].split("/");
-   const fallback="/catalogo/"+(segments[2]??"");
+   const tab=readCatalogTab(segments[2]);
+   const fallback=tab==="all"?"/catalogo":catalogTabHref(tab);
    const known=context.current.links.some(h=>routeKey(h)===key);
    setPortal({node,key,links:known?context.current.links:[],back:known?context.current.back:fallback});
    if(!known){
@@ -76,7 +78,7 @@ export function CatalogMotion({children}:{children:React.ReactNode}){
     if(kind&&slug&&slug!==segments[2]){
      void loadCatalogNeighbors({kind,slug:decodeURIComponent(slug)}).then(links=>{
       if(!node.isConnected||current.current!==key||!links.length)return;
-      const adapted=query.has("item")?links.map(h=>segments.slice(0,3).join("/")+"?item="+encodeURIComponent(h.split("/").at(-1)!)):links;
+      const adapted=links;
       setPortal(old=>old?.node===node?{...old,links:adapted}:old);
      }).catch(()=>{/* Collection navigation remains available. */});
     }

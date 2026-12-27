@@ -1,7 +1,7 @@
 import {existsSync as legacyVaultExists} from "node:fs";
 import {describe,expect,it} from "vitest";
 import {readFile as readOwnManifest, readdir} from "node:fs/promises";
-import {getCatalogArchive,getCatalogEntry,getCatalogIndex} from "./catalog";
+import {getCatalogArchive,getCatalogEntry,getCatalogIndex,getRoforgeApiEndpoints,roforgeApiMatchesEndpoint} from "./catalog";
 describe("catálogo Roforge",()=>{
  it("classifica Skills próprias, externas e parceiras",async()=>{
   const items=await getCatalogIndex("skill");
@@ -43,19 +43,23 @@ describe("catálogo Roforge",()=>{
  });
  it("separa os três agentes externos de LihFolk das Skills",async()=>{
   const items=await getCatalogIndex("agent");
-  expect(items.filter(item=>item.tags.includes("lihfolk"))).toHaveLength(3);
-  expect(items.every(item=>item.origin==="external")).toBe(true);
+  const lihfolk=items.filter(item=>item.tags.includes("lihfolk"));
+  expect(lihfolk).toHaveLength(3);
+  expect(lihfolk.every(item=>item.origin==="external")).toBe(true);
  });
  it("lista APIs existentes e a referência oficial externa",async()=>{
   const items=await getCatalogIndex("api");
-  expect(items.filter(item=>item.origin==="own").length).toBeGreaterThan(50);
-  expect(items.some(item=>item.slug==="directives-list"&&item.endpoint==="/api/v3/directives")).toBe(true);
-  expect(items.some(item=>item.slug==="directive-detail"&&item.endpoint==="/api/v3/directives/{slug}")).toBe(true);
+  expect(items.filter(item=>item.origin==="own").map(item=>item.slug)).toEqual(["roforge"]);
+  expect(items.find(item=>item.slug==="roforge")?.endpoint).toBeUndefined();
+  expect(items.some(item=>item.slug==="directives-list")).toBe(false);
+  expect((await getCatalogEntry("api","directives-list"))?.endpoint).toBe("/api/v3/directives");
+  await expect(roforgeApiMatchesEndpoint("/api/v3/directives/{slug}")).resolves.toBe(true);
+  await expect(roforgeApiMatchesEndpoint("inexistente-no-catalogo-solsticio")).resolves.toBe(false);
   expect(items.some(item=>item.slug==="roblox-open-cloud"&&item.origin==="external")).toBe(true);
  });
 
  it("cobre todas as rotas HTTP efetivamente implementadas no catálogo de APIs",async()=>{
-  const own=(await getCatalogIndex("api")).filter(item=>item.origin==="own");
+  const own=await getRoforgeApiEndpoints();
   const versions = ["/api/v0", "/api/v0.5", "/api/v1", "/api/v2", "/api/v2.2", "/api/v2.5", "/api/v2.7", "/api/v3", "/api/v3.5", "/api/mcp"];
   expect(own.every(item=>versions.some(version=>item.endpoint?.startsWith(version)))).toBe(true);
   expect(own.some(item=>item.endpoint?.startsWith("/api/v1.5")||item.endpoint?.startsWith("/api/catalog/"))).toBe(false);

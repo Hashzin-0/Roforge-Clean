@@ -7,7 +7,7 @@ describe("event-driven catalog invalidation",()=>{
  it("invalidates Vault manifest, list, detail and all document pages after release",()=>{
   invalidateVaultAvailability("vanta-v2-5");
   expect(revalidateTag).toHaveBeenCalledWith("catalogo");
-  expect(revalidatePath).toHaveBeenCalledWith("/catalogo/vault");
+  expect(revalidatePath).toHaveBeenCalledWith("/catalogo");
   expect(revalidatePath).toHaveBeenCalledWith("/catalogo/vault/vanta-v2-5");
   expect(revalidatePath).toHaveBeenCalledWith("/catalogo/vault/[slug]/arquivo/[...path]","page");
  });
@@ -21,7 +21,7 @@ describe("event-driven catalog invalidation",()=>{
   invalidatePublicProfile("roforge");
   expect(revalidatePath).toHaveBeenCalledWith("/catalogo/comunidade");
   expect(revalidatePath).toHaveBeenCalledWith("/perfil/roforge");
-  for(const kind of ["agent","mcp","plugin"])expect(revalidatePath).toHaveBeenCalledWith("/catalogo/"+kind);
+  for(const kind of ["agent","mcp","plugin"])expect(revalidatePath).toHaveBeenCalledWith("/catalogo/"+kind+"/[slug]","page");
   expect(revalidateTag).not.toHaveBeenCalled();
  });
 });

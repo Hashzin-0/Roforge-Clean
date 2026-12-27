@@ -1,3 +1,4 @@
+import {catalogTabHref} from "@/lib/catalog-tabs";
 import {PublishedResourceDetail} from "./published-resource-detail";
 import {AvailabilityNotice} from "./wishlist-ui";
 import {CatalogInstallCommands} from "./catalog-install-commands";
@@ -16,7 +17,7 @@ const categoryLabels={
  plugin:{name:"Plugin",section:"Plugins",back:"Voltar aos plugins"}
 };
 export function PublishedCatalogEntry({item,kind}:{item:CatalogItem|StudioPluginCard;kind:keyof typeof categoryLabels}){
- const labels=categoryLabels[kind],path="/catalogo/"+kind,key="catalog:"+kind+":"+item.slug;
+ const labels=categoryLabels[kind],path=catalogTabHref(({agent:"agents",mcp:"mcps",plugin:"plugins"} as const)[kind]),key="catalog:"+kind+":"+item.slug;
  const ready=(item.availability??"available")==="available";
  const authorSlug=item.author.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().trim().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");
  const tabs=[

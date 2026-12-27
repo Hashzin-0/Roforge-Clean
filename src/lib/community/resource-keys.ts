@@ -1,3 +1,4 @@
+import {catalogTabHref} from "@/lib/catalog-tabs";
 import {z} from "zod";
 import {isUsageKey} from "./usage-key";
 import {enginePreview} from "@/lib/resource-lifecycle";
@@ -21,9 +22,9 @@ export function resourceUrl(key:string):string{
  const parts=key.split(":");
  if(parts[0]==="community")return "/catalogo/comunidade/"+parts[1];
  const kind=parts[1],slug=parts[2];
- if(kind==="asset")return "/catalogo/assets";
+ if(kind==="asset")return catalogTabHref("assets");
  if(kind==="vault")return "/catalogo/vault/"+slug;
- if(kind==="agent"||kind==="mcp")return "/catalogo/"+kind+"?item="+encodeURIComponent(slug);
+ if(kind==="agent"||kind==="mcp")return "/catalogo/"+kind+"/"+encodeURIComponent(slug);
  if(kind==="engine")return "/engines?tab="+(slug==="geracao-3d"?"geracao":"editor");
  if(kind==="diretriz")return "/catalogo/diretriz/"+slug;
 

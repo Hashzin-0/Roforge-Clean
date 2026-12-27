@@ -1,3 +1,4 @@
+import {catalogTabHref} from "@/lib/catalog-tabs";
 import {PublishedResourceDetail} from "@/components/catalog/published-resource-detail";
 import {CatalogDetailMaterials} from "@/components/catalog/catalog-detail-materials";
 import Link from "next/link";
@@ -14,7 +15,7 @@ export default async function JailbreakDetail({params}:Props){
  const item=getJailbreakBySlug((await params).slug);if(!item)notFound();
  const verificationLabel={"not-tested":"Não testado","independently-tested":"Testado independentemente",disputed:"Em disputa"}[item.verification];
  const key="catalog:jailbreak:"+item.slug;
- return <PublishedResourceDetail area="jailbreak" back={{href:"/catalogo/jailbreak",label:"Voltar aos jailbreaks",category:item.category}}
+ return <PublishedResourceDetail area="jailbreak" back={{href:catalogTabHref("jailbreaks"),label:"Voltar aos jailbreaks",category:item.category}}
   eyebrow="Pesquisa de segurança de LLMs" title={item.title} description={item.description} resourceKey={key}
   info={[{label:"Autor / pesquisador",value:item.author},{label:"Categoria",value:item.category},{label:"Origem",value:item.origin},
    {label:"Verificação local",value:verificationLabel},{label:"Modelos testados",value:item.models.length?item.models.join(", "):"Nenhum"},{label:"Licença declarada",value:item.license??""}]}
@@ -26,6 +27,6 @@ export default async function JailbreakDetail({params}:Props){
    </section>
    <p>Perfil de <Link href={"/perfil/"+encodeURIComponent(authorSlug(item.author))}>{item.author}</Link></p>
   </CatalogDetailMaterials>
-  <footer className="site-footer"><Link href="/catalogo/jailbreak">Todos os jailbreaks</Link><Link href="/catalogo">Catálogo completo</Link></footer>
+  <footer className="site-footer"><Link href={catalogTabHref("jailbreaks")}>Todos os jailbreaks</Link><Link href="/catalogo">Catálogo completo</Link></footer>
  </PublishedResourceDetail>;
 }

@@ -4,7 +4,7 @@ import {revalidatePath,revalidateTag} from "next/cache";
 export function invalidateVaultAvailability(slug:string):void{
  if(!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(slug))return;
  revalidateTag("catalogo");
- revalidatePath("/catalogo/vault");
+ revalidatePath("/catalogo");
  revalidatePath("/catalogo/vault/"+slug);
  revalidatePath("/catalogo/vault/[slug]/arquivo/[...path]","page");
 }
@@ -15,7 +15,6 @@ export function invalidateCommunityCatalog():void{
  revalidatePath("/catalogo/comunidade");
  revalidatePath("/catalogo/comunidade/[id]","page");
  for(const kind of ["agent","mcp","plugin"]){
-  revalidatePath("/catalogo/"+kind);
   revalidatePath("/catalogo/"+kind+"/[slug]","page");
  }
 }
