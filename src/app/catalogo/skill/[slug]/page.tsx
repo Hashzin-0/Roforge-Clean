@@ -61,7 +61,7 @@ export default async function SkillDetail({params}:Props){
   {id:"showcase",title:"Showcase",content:<CommunityShowcaseGallery resourceKey={resourceKey}/>}
  ];
  return <PublishedResourceDetail area="skill" back={{href:"/catalogo/skill",label:"Voltar ao catálogo",category:item.category}}
-  eyebrow="Skill" title={item.title} description={item.description} origin={item.origin}
+  eyebrow="Skill" title={item.title} description={item.description} origin={item.origin} resourceKey={resourceKey}
   info={[{label:"Autor",value:item.authorUrl?<a href={item.authorUrl} target="_blank" rel="noopener noreferrer">{item.author}</a>:<Link href={"/perfil/"+encodeURIComponent(authorSlug)}>{item.author}</Link>},
    {label:"Categoria",value:item.category},{label:"Formato",value:hasCompletePackage?"ZIP / Markdown":"Markdown"},{label:"Licença e origem",value:item.note}]}
   tags={item.tags.slice(0,9).map(tag=><span key={tag}>{tag}</span>)}
