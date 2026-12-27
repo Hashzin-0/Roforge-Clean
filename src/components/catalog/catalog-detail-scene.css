@@ -56,6 +56,9 @@
 .skill-detail-page :is(.skill-format>a,.skill-format>button):is(:hover,:focus-visible) .rf-contour-focus{opacity:1}
 .skill-detail-page .skill-format>a .rf-contour-focus{stroke:#351607}
 .skill-detail-page .skill-format>button .rf-contour-focus{stroke:#ffe0a3}
+/* ZIP has a resting inner stitch, on the same beveled path as the rim. */
+.skill-detail-page .skill-format>[data-download-format=zip] .rf-contour-focus{opacity:1;stroke:#ffe0a3}
+.skill-detail-page .skill-format>button[data-download-format=zip]:is(:hover,:focus-visible) .rf-contour-focus{stroke:#5b3219}
 .skill-detail-page :is(.skill-format>a,.skill-format>button):focus-visible .rf-contour-focus{stroke-width:1.8px}
 @media(forced-colors:active){.skill-detail-page :is(.rf-contour-rim,.rf-contour-focus){stroke:Highlight!important}}
 
