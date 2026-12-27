@@ -1,4 +1,5 @@
 import { describe, expect, it, vi } from "vitest";
+import { createHash } from "node:crypto";
 import { NextRequest } from "next/server";
 import { GET } from "./route";
 describe("v3.5 download de assets autorizados", () => {
@@ -90,7 +91,11 @@ it("serve a prévia e o SVG original individual sem devolver o ZIP",async()=>{
     expect(response.status).toBe(200);
     expect(response.headers.get("content-disposition")).toContain(query?"inline":"attachment");
     expect(response.headers.get("content-type")).toBe("image/svg+xml");
-    expect(await response.text()).toContain("<svg");
+    const svg=await response.text();
+    expect(svg.startsWith("<svg ")).toBe(true);
+    expect(createHash("sha256").update(svg).digest("hex")).toBe(
+      "fca4414435bfa4d53082613986c7985e11caa3b4c18900446d81274a8f16efd2"
+    );
   }
   expect((await get("?part=2")).status).toBe(400);
 });

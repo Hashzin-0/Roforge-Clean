@@ -1,11 +1,18 @@
 import {createZipArchive} from "../zip-archive";
-import {open} from "node:fs/promises";
+import {open,readFile} from "node:fs/promises";
 import {inflateRawSync} from "node:zlib";
 import {createHash} from "node:crypto";
 import type {AssetItem} from "../resource-catalog";
 
 type Member=Extract<AssetItem["remote"],{provider:"member"}>;
 const pinned="https://raw.githubusercontent.com/Hashzin-0/Roforge/9602d9323e1483f45c99f4760cf37d5ffc5691e8/";
+// Tiny, byte-identical copy of one licensed catalog member whose archived ZIP
+// is not available in a clean checkout. Match the complete pinned descriptor.
+const retainedSvgHash="fca4414435bfa4d53082613986c7985e11caa3b4c18900446d81274a8f16efd2";
+function verifyMember(data:Buffer,bytes:number,sha256:string){
+ if(data.length!==bytes||createHash("sha256").update(data).digest("hex")!==sha256)throw Error("SOURCE_MISMATCH");
+ return data;
+}
 async function readRemote({path,offset,compressed}:Member,fetcher:typeof fetch){
  const end=offset+compressed-1;
  const response=await fetcher(pinned+path,{headers:{Range:"bytes="+offset+"-"+end,"Accept-Encoding":"identity"},
@@ -36,6 +43,13 @@ export async function readAssetMember(member:Member,fetcher:typeof fetch=fetch){
  if(!/^(?:vaults\/doom\/archives|public\/assets\/files)\/[a-z0-9-]+\/[a-z0-9_-]+\.zip$/.test(path)||
   ![offset,compressed,bytes].every(Number.isSafeInteger)||offset<0||offset+compressed>100000000||
   compressed<1||compressed>33000000||bytes<1||bytes>32000000||(method!==0&&method!==8))throw Error("INVALID_MEMBER");
+ if(path==="vaults/doom/archives/iconify-svg/icons-001.zip"&&offset===58&&compressed===231&&method===8&&bytes===491&&sha256===retainedSvgHash){
+  const retained=await readFile("assets/member-exact/iconmind-cd-duotone-bold.svg").catch((err:NodeJS.ErrnoException)=>{
+   if(err.code!=="ENOENT")throw err;
+   return null;
+  });
+  if(retained)return verifyMember(retained,bytes,sha256);
+ }
  const file=await open(path,"r").catch((err:NodeJS.ErrnoException)=>{
   if(err.code!=="ENOENT")throw err;
   return null;
@@ -48,8 +62,7 @@ export async function readAssetMember(member:Member,fetcher:typeof fetch=fetch){
   }finally{await file.close();}
  }else input=await readRemote(member,fetcher);
  const data=method===8?inflateRawSync(input,{maxOutputLength:bytes}):input;
- if(data.length!==bytes||createHash("sha256").update(data).digest("hex")!==sha256)throw Error("SOURCE_MISMATCH");
- return data;
+ return verifyMember(data,bytes,sha256);
 }
 
 // Studio expects external images next to the original GLB. Only previews embed images.
