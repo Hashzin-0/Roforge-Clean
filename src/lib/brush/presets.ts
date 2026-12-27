@@ -28,3 +28,29 @@ export function selectedBrushVariants(selected: number[], count: number): number
   const valid = [...new Set(selected)].filter(n => Number.isInteger(n) && n >= 0 && n < count);
   return valid.length ? valid : count > 0 ? [0] : [];
 }
+
+export type BrushBehavior = "object" | "chain" | "trim" | "line" | "texture" | "fill" | "lightning";
+export const BRUSH_BEHAVIOR: Record<BrushPresetId, BrushBehavior> = {
+  feather: "object", leaf: "object", petal: "object", flame: "object", frost: "object",
+  star: "object", spark: "object", bubble: "object", confetti: "object", custom: "object",
+  chain: "chain", rope: "trim", stitch: "trim", ribbon: "trim", lace: "trim", circuit: "trim",
+  round: "line", ink: "line", marker: "line", oil: "line", pencil: "line",
+  soft: "texture", splatter: "texture", chalk: "texture", watercolor: "texture", charcoal: "texture",
+  grass: "texture", fur: "texture", cloud: "texture", smoke: "texture", glow: "texture",
+  halftone: "fill", grid: "fill", scale: "fill", dots: "fill", crack: "fill",
+  lightning: "lightning",
+};
+export const BRUSH_BEHAVIOR_TIP: Record<BrushBehavior, string> = {
+  object: "Um carimbo por toque. Arraste para orientar, solte para colocar.",
+  chain: "Arraste o percurso. Os elos se encaixam e seguem a curva.",
+  trim: "Arraste o percurso para construir o acabamento.",
+  line: "Trace uma linha contínua; a pressão controla a largura.",
+  texture: "Pinte a textura. Espaçamento e dispersão mudam a aplicação.",
+  fill: "Arraste para preencher uma área com o padrão.",
+  lightning: "Trace o caminho principal; os ramos saem do traço.",
+};
+export function brushVariantName(preset: BrushPresetId, index: number): string {
+  const names = preset === "chain" ? ["Oval", "Alongada", "Grumet", "Náutica", "Losango"] :
+    preset === "feather" ? ["Clássica", "Fina", "Larga", "Curva", "Detalhada"] : undefined;
+  return names?.[index] ?? BRUSH_VARIANTS[index]?.name ?? String(index + 1);
+}

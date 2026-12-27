@@ -1,3 +1,4 @@
+import { drawChain } from "./chain";
 import type { BrushStamp, BrushSettings } from "./engine";
 import { BRUSH_PRESETS, type BuiltinBrushId } from "./presets";
 
@@ -79,23 +80,27 @@ export function renderBuiltin(ctx: Ctx, id: BuiltinBrushId, variant: number, col
       break;
     }
     case "feather": {
-      const bend=0.1+t*0.5, w=0.32+t*0.24;
-      // Quill, vane and alternating barbs.
-      curve([-0.78,0.85,-0.35,0.3,bend,0.05,0.75,-0.83],0.035);
-      for(let i=1;i<=8+v*2;i++){
-        const u=i/(9+v*2), x=-0.42+u*1.12, y=0.43-u*1.13;
-        const span=Math.sin(u*Math.PI)*w;
-        curve([x,y,x-span*0.2,y-span*0.6,x-span,y-span*0.8,x-span*0.8,y-span*1.25],0.025+t*0.025);
-        curve([x,y,x+span*0.5,y-span*0.12,x+span,y-span*0.45,x+span*0.9,y-span*0.8],0.025+t*0.025);
+      const vane = [0.31,0.205,0.42,0.33,0.37][v], bend=[.02,.07,-.05,.29,.14][v];
+      const path=(u:number)=>({x:-.66+1.30*u+bend*Math.sin(u*Math.PI),y:.73-1.5*u});
+      const detail = [13,17,16,15,25][v];
+      // Closed, asymmetric vane plus a fine shaft. Barbs follow the feather,
+      // rather than stacking parallel lines at unrelated angles.
+      const x0=path(.19),mid=path(.49),tip=path(1);
+      ctx.beginPath();ctx.moveTo(x0.x,x0.y);
+      ctx.bezierCurveTo(x0.x-vane*.9,x0.y-vane*.5,mid.x-vane*1.55,mid.y-vane*1.3,tip.x,tip.y);
+      ctx.bezierCurveTo(mid.x+vane*1.7,mid.y-vane*.55,x0.x+vane*.85,x0.y+vane*.05,x0.x,x0.y);
+      ctx.globalAlpha=.44;ctx.fill();ctx.globalAlpha=.94;
+      for(let i=0;i<detail;i++){
+        const u=.22+i*.76/detail,p=path(u),w=vane*Math.sin(Math.PI*(u-.17)/.83)*(.87+rand()*.19);
+        curve([p.x,p.y,p.x-w*.7,p.y-w*.49,p.x-w,p.y-w*.84,p.x-w*.89,p.y-w*1.31],.013+t*.01);
+        curve([p.x,p.y,p.x+w*.5,p.y-w*.08,p.x+w,p.y-w*.35,p.x+w*.92,p.y-w*.71],.013+t*.01);
       }
+      const h=path(.42),q=path(.78);
+      curve([-.75,.84,h.x,h.y,q.x,q.y,tip.x,tip.y],.031+t*.008);
       break;
     }
     case "chain": {
-      const links=3+v, rx=0.72/links+0.13, ry=0.22+t*0.1;
-      for(let i=0;i<links;i++){
-        const x=-0.72+i*1.44/Math.max(1,links-1);
-        ellipse(x,0,rx, i%2 ? ry*0.56 : ry, i%2 ? -0.48 : 0.48, false,thickness);
-      }
+      drawChain(ctx,[{x:-.86,y:.0,pressure:1},{x:.86,y:.0,pressure:1}],.48,v,color,1);
       break;
     }
     case "rope": {

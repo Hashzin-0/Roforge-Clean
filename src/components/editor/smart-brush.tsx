@@ -2,8 +2,11 @@
 import {FloatingField} from "@/components/ui/floating-field";
 
 import { useEffect, useRef, useState } from "react";
-import { createSampler, detectBrushCells, sampleBrush, type BrushSettings, type BrushStamp } from "@/lib/brush/engine";
-import { BRUSH_PRESETS, BRUSH_VARIANTS, selectedBrushVariants, type BrushPresetId, type BuiltinBrushId } from "@/lib/brush/presets";
+import { addBrushPathPoint, chooseBrushPreset, createSampler, detectBrushCells, orientBrushObject, sampleBrush, stepBrushVariant, type BrushPoint, type BrushSettings, type BrushStamp } from "@/lib/brush/engine";
+import { BRUSH_BEHAVIOR, BRUSH_BEHAVIOR_TIP, BRUSH_PRESETS, brushVariantName, selectedBrushVariants, type BrushPresetId, type BuiltinBrushId } from "@/lib/brush/presets";
+import { drawChain } from "@/lib/brush/chain";
+import { drawTrim } from "@/lib/brush/trim";
+import { drawPaintLine, drawPatternFill, drawLightningPath } from "@/lib/brush/composition";
 import { drawBrushStamp, renderBuiltin } from "@/lib/brush/render";
 import type { UploadedImageAsset } from "@/lib/ui/schema";
 import styles from "./smart-brush.module.css";
@@ -85,7 +88,7 @@ export function BrushQuickControls({ settings, variants, onChange, floating = fa
   const index = available.includes(settings.activeVariant) ? available.indexOf(settings.activeVariant) : 0;
   const step = (direction: number) => {
     if (!available.length) return;
-    onChange({ ...settings, autoAlternate: false, activeVariant: available[(index + direction + available.length) % available.length] });
+    onChange(stepBrushVariant(settings, settings.preset === "custom" ? variants.length : 5, direction));
   };
   return <div className={styles.quick + (floating ? " " + styles.floating : "")} role="group" aria-label="Alternância de pincéis">
     <button type="button" title="Variação anterior ([)" aria-label="Variação anterior" onClick={() => step(-1)}>‹</button>
@@ -102,16 +105,18 @@ export function SmartBrushPanel({ settings, onChange, variants, onVariants, acti
   const [rows, setRows] = useState(0);
   const [message, setMessage] = useState("");
   const [category, setCategory] = useState("Todos");
-  const [multi, setMulti] = useState(true);
+  const [multi, setMulti] = useState(false);
   const [query, setQuery] = useState("");
   const count = settings.preset === "custom" ? variants.length : 5;
   const selected = selectedBrushVariants(settings.selectedVariants, count);
-  const selectPreset = (preset: BrushPresetId) => onChange({ ...settings, preset,
-    selectedVariants: Array.from({ length: preset === "custom" ? variants.length : 5 }, (_, i) => i), activeVariant: 0 });
+  const behavior = BRUSH_BEHAVIOR[settings.preset];
+  const selectPreset = (preset: BrushPresetId) => {
+    setMulti(false); onChange(chooseBrushPreset(settings,preset,variants.length));
+  };
   const toggleVariant = (i: number) => {
     const next = !multi ? [i] : selected.includes(i) ? selected.filter(n => n !== i) : [...selected, i].sort((a,b) => a-b);
     if (!next.length) return;
-    onChange({ ...settings, selectedVariants: next, activeVariant: next.includes(settings.activeVariant) ? settings.activeVariant : next[0] });
+    onChange({ ...settings, selectedVariants: next, activeVariant: next.includes(i) ? i : next.includes(settings.activeVariant) ? settings.activeVariant : next[0] });
   };
   const change = <K extends keyof BrushSettings>(key: K, value: BrushSettings[K]) => onChange({ ...settings, [key]: value });
   const slider = (label: string, key: "size" | "opacity" | "spacing" | "scatter" | "rotation" | "sizeJitter", min: number, max: number, step: number) =>
@@ -131,6 +136,7 @@ export function SmartBrushPanel({ settings, onChange, variants, onVariants, acti
           <BrushThumbnail preset={id} color={settings.color} />{name}</button>)}
       {!!variants.length && <button type="button" aria-pressed={settings.preset === "custom"} onClick={() => selectPreset("custom")}>Importado</button>}
     </div>
+    <p className={styles.behavior} role="note">{BRUSH_BEHAVIOR_TIP[behavior]}</p>
     <div className={styles.variantHeader}><strong>Variações · {selected.length}/{count}</strong>
       <div className={styles.selectionActions}>
         <button type="button" aria-pressed={!multi} onClick={() => {
@@ -142,7 +148,7 @@ export function SmartBrushPanel({ settings, onChange, variants, onVariants, acti
     </div>
     <div className={styles.variantChoices}>
       {Array.from({length: count}, (_, i) => <button type="button" key={i} aria-pressed={selected.includes(i)}
-        aria-label={"Variação " + (i+1)} title={settings.preset === "custom" ? variants[i]?.name : BRUSH_VARIANTS[i].name}
+        aria-label={"Variação " + (i+1)} title={settings.preset === "custom" ? variants[i]?.name : brushVariantName(settings.preset,i)}
         onClick={() => toggleVariant(i)}>
         {settings.preset === "custom" ? <img src={variants[i].data} alt="" /> :
           <BrushThumbnail preset={settings.preset} variant={i} color={settings.color} />}
@@ -162,26 +168,27 @@ export function SmartBrushPanel({ settings, onChange, variants, onVariants, acti
           const added = await importVariants(files, columns, rows);
           if (!added.length) throw new Error("Nenhuma variação visível encontrada.");
           const next = [...variants, ...added].slice(-32);
-          onVariants(next); onChange({ ...settings, preset: "custom", selectedVariants: next.map((_,i) => i), activeVariant: 0 });
+          onVariants(next); setMulti(false); onChange(chooseBrushPreset(settings,"custom",next.length));
           setMessage(next.length < variants.length + added.length ? "Biblioteca limitada às 32 variações mais recentes." : added.length + " variações importadas.");
         } catch (error) { setMessage(error instanceof Error ? error.message : "Falha na importação."); }
         e.target.value = "";
       }} />
     </label>
     {variants.length > 0 && <div className={styles.variants}>{variants.map(v => <img key={v.id} src={v.data} alt={v.name} title={v.name} />)}
-      <button type="button" onClick={() => { onVariants([]); if (settings.preset === "custom") change("preset", "soft"); }}>Limpar</button></div>}
+      <button type="button" onClick={() => { onVariants([]); if (settings.preset === "custom") selectPreset("soft"); }}>Limpar</button></div>}
     <p role="status" className={styles.status}>{message}</p>
     <button className={styles.expand} type="button" aria-expanded={expanded} onClick={() => setExpanded(!expanded)}>{expanded ? "Recolher opções" : "Opções avançadas"} {expanded ? "−" : "+"}</button>
     {expanded && <div className={styles.advanced}>
-      {slider("Espaçamento", "spacing", 0.05, 2, 0.05)}
+      {behavior === "texture" && <>{slider("Espaçamento", "spacing", 0.05, 2, 0.05)}
       {slider("Dispersão", "scatter", 0, 1, 0.05)}
-      {slider("Rotação", "rotation", -180, 180, 1)}
+
       {slider("Variação de tamanho", "sizeJitter", 0, 0.9, 0.05)}
-      <label><input type="checkbox" checked={settings.followStroke} onChange={e => change("followStroke", e.target.checked)} /> Seguir direção</label>
+      <label><input type="checkbox" checked={settings.followStroke} onChange={e => change("followStroke", e.target.checked)} /> Seguir direção</label></>}
+      {(behavior === "texture" || behavior === "object") && slider("Rotação", "rotation", -180, 180, 1)}
       <label><input type="checkbox" checked={settings.sound} onChange={e => change("sound", e.target.checked)} /> Feedback sonoro</label>
       <label><input type="checkbox" checked={settings.pressure} onChange={e => change("pressure", e.target.checked)} /> Pressão da caneta</label>
-      <label>Aplicar variações <select value={settings.distribution} onChange={e => change("distribution", e.target.value as BrushSettings["distribution"])}>
-        <option value="stroke">A cada pincelada</option><option value="stamp">A cada carimbo</option></select></label>
+      {behavior === "texture" && <label>Aplicar variações <select value={settings.distribution} onChange={e => change("distribution", e.target.value as BrushSettings["distribution"])}>
+        <option value="stroke">A cada pincelada</option><option value="stamp">A cada carimbo</option></select></label>}
       <label>Ordem <select value={settings.variation} onChange={e => change("variation", e.target.value as BrushSettings["variation"])}>
         <option value="cycle">Em sequência</option><option value="random">Aleatórias</option></select></label>
       <p>Grade de importação opcional. Deixe zero para detectar espaços transparentes.</p>
@@ -218,7 +225,12 @@ export function BrushSurface({ settings, variants, width = 960, height = 540, pr
   const canvas = useRef<HTMLCanvasElement>(null);
   const images = useRef<HTMLImageElement[]>([]);
   const strokeIndex = useRef(0);
-  const stroke = useRef<{ pointer: number; sampler: ReturnType<typeof createSampler>; settings: BrushSettings } | null>(null);
+  const stroke = useRef<{ pointer: number; sampler: ReturnType<typeof createSampler>; settings: BrushSettings;
+    points: BrushPoint[]; anchor: BrushStamp | null; frame: number | null } | null>(null);
+  useEffect(() => () => {
+    const run=stroke.current;if(run?.frame != null)cancelAnimationFrame(run.frame);
+    stroke.current=null;
+  }, []);
   useEffect(() => {
     images.current = variants.map(v => { const image = new Image(); image.src = v.data; return image; });
   }, [variants]);
@@ -231,19 +243,51 @@ export function BrushSurface({ settings, variants, width = 960, height = 540, pr
     if (!p || p.x < 0 || p.y < 0 || p.x > width || p.y > height) return null;
     return { ...p, pressure: event.pointerType === "pen" ? Math.max(0.01, event.pressure) : 1 };
   };
-  const paint = (p: NonNullable<ReturnType<typeof point>>) => {
-    const current = stroke.current, ctx = canvas.current?.getContext("2d");
+  const recompose = (run: NonNullable<typeof stroke.current>, ctx: CanvasRenderingContext2D) => {
+    const {settings:cfg,points,anchor}=run;
+    if(!anchor || !points.length)return;
+    const last=points[points.length-1], behavior=BRUSH_BEHAVIOR[cfg.preset];
+    ctx.clearRect(0,0,width,height);
+    switch (behavior) {
+      case "object": drawBrushStamp(ctx,orientBrushObject(anchor,last,cfg.preset),cfg,images.current); break;
+      case "chain": drawChain(ctx,points,cfg.size,anchor.variant,cfg.color,cfg.opacity); break;
+      case "line": drawPaintLine(ctx,points,cfg,anchor.variant); break;
+      case "fill": drawPatternFill(ctx,points[0],last,cfg,anchor.variant,width,height); break;
+      case "lightning": drawLightningPath(ctx,points,cfg,anchor.variant); break;
+      case "trim":
+        if(cfg.preset==="rope"||cfg.preset==="stitch"||cfg.preset==="ribbon"||cfg.preset==="lace"||cfg.preset==="circuit")
+          drawTrim(ctx,cfg.preset,points,cfg.size,anchor.variant,cfg.color,cfg.opacity);
+        break;
+    }
+  };
+  const paint = (p: BrushPoint) => {
+    const current = stroke.current, ctx = canvas.current?.getContext("2d", { willReadFrequently: true });
     if (!current || !ctx) return;
-    for (const stamp of sampleBrush(current.sampler, p, current.settings, current.settings.preset === "custom" ? images.current.length : 5))
-      drawBrushStamp(ctx, stamp, current.settings, images.current);
+    const behavior=BRUSH_BEHAVIOR[current.settings.preset];
+    const count=current.settings.preset==="custom"?images.current.length:5;
+    if(behavior==="texture"){
+      for(const stamp of sampleBrush(current.sampler,p,current.settings,count))drawBrushStamp(ctx,stamp,current.settings,images.current);
+      return;
+    }
+    if(!current.anchor){
+      current.anchor=sampleBrush(current.sampler,p,current.settings,count)[0]??null;
+      current.points.push(p);recompose(current,ctx);return;
+    }
+    if(behavior==="object"||behavior==="fill"){current.points.length=1;current.points.push(p);}
+    else if(!addBrushPathPoint(current.points,p))return;
+    if(current.frame===null)current.frame=requestAnimationFrame(()=>{
+      current.frame=null;if(stroke.current===current)recompose(current,ctx);
+    });
   };
   const finish = (pointer: number, cancel: boolean) => {
     if (stroke.current?.pointer !== pointer) return;
-    const sound = stroke.current.settings.sound;
+    const run=stroke.current, sound = run.settings.sound;
+    if(run.frame!==null)cancelAnimationFrame(run.frame);
     stroke.current = null;
     const el = canvas.current, ctx = el?.getContext("2d", { willReadFrequently: true });
     if (!el || !ctx) return;
     if (!cancel) {
+      if(BRUSH_BEHAVIOR[run.settings.preset]!=="texture")recompose(run,ctx);
       const data = ctx.getImageData(0, 0, width, height).data;
       let left = width, top = height, right = -1, bottom = -1;
       for (let y = 0; y < height; y++) for (let x = 0; x < width; x++) if (data[(y * width + x) * 4 + 3]) {
@@ -265,7 +309,7 @@ export function BrushSurface({ settings, variants, width = 960, height = 540, pr
       if (event.button !== 0 || stroke.current || (settings.preset === "custom" && !images.current.some(i => i.complete && i.naturalWidth))) return;
       const p = point(event); if (!p) return;
       event.preventDefault(); event.stopPropagation();
-      stroke.current = { pointer: event.pointerId, sampler: createSampler(Date.now(), nextStrokeIndex ? nextStrokeIndex() : strokeIndex.current++), settings: { ...settings } };
+      stroke.current = { pointer: event.pointerId, sampler: createSampler(Date.now(), nextStrokeIndex ? nextStrokeIndex() : strokeIndex.current++), settings: { ...settings }, points: [], anchor: null, frame: null };
       event.currentTarget.setPointerCapture(event.pointerId); paint(p);
       if (stroke.current?.sampler.chosen !== null && stroke.current?.sampler.chosen !== undefined)
         onVariantUsed?.(stroke.current.sampler.chosen);
@@ -278,7 +322,12 @@ export function BrushSurface({ settings, variants, width = 960, height = 540, pr
         const p = point(sample); if (p) paint(p);
       }
     }}
-    onPointerUp={event => { event.stopPropagation(); finish(event.pointerId, false); }}
+    onPointerUp={event => { event.stopPropagation();
+      if(stroke.current?.pointer===event.pointerId&&BRUSH_BEHAVIOR[stroke.current.settings.preset]!=="texture"){
+        const p=point(event);if(p)paint(p);
+      }
+      finish(event.pointerId, false);
+    }}
     onPointerCancel={event => finish(event.pointerId, true)}
     onLostPointerCapture={event => finish(event.pointerId, true)} />;
 }
