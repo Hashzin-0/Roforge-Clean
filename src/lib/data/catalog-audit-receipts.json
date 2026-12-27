@@ -183,6 +183,32 @@
     "antivirus": "clean",
     "engine": "clamav+yara"
   },
+  "catalog:skill:roblox-blender-controle-osso-mapeamento": {
+    "root": "skills/external/roblox-production/roblox-blender-controle-osso-mapeamento",
+    "scope": "tree",
+    "files": {
+      "LICENSE.txt": "f4f33261e9f463b90bb85da5e3c909fed275e8ef3cf31e37a64352cfc9ed7367",
+      "SKILL.md": "14528eb626c3b8e4db03edddd0e4df032ecf7c3801a01f34f4741235525f591d",
+      "SOURCE.md": "5d957c030c3ba08836b90aaf6710b6b813b1b82105fb28324847248973eca11c"
+    },
+    "checkedOn": "2026-12-26",
+    "review": "no-static-indicators",
+    "antivirus": "clean",
+    "engine": "clamav+yara"
+  },
+  "catalog:skill:roblox-blender-export-motor6d-skinned": {
+    "root": "skills/external/roblox-production/roblox-blender-export-motor6d-skinned",
+    "scope": "tree",
+    "files": {
+      "LICENSE.txt": "f4f33261e9f463b90bb85da5e3c909fed275e8ef3cf31e37a64352cfc9ed7367",
+      "SKILL.md": "a3b2b742d89c0614d20dcb82b9eda76ddf02b01a681f6d2cb89267ec109d2e89",
+      "SOURCE.md": "9943249a8e29acba64ba74864a0968ce59c7f71a8a4ad194c89ce9d1ca169c96"
+    },
+    "checkedOn": "2026-12-26",
+    "review": "no-static-indicators",
+    "antivirus": "clean",
+    "engine": "clamav+yara"
+  },
   "catalog:skill:roblox-blender-icones-ortograficos-inventario": {
     "root": "skills/roblox-blender-icones-ortograficos-inventario",
     "scope": "tree",
@@ -213,6 +239,32 @@
     "antivirus": "clean",
     "engine": "clamav+yara"
   },
+  "catalog:skill:roblox-blender-passada-costura-velocidade": {
+    "root": "skills/external/roblox-production/roblox-blender-passada-costura-velocidade",
+    "scope": "tree",
+    "files": {
+      "LICENSE.txt": "f4f33261e9f463b90bb85da5e3c909fed275e8ef3cf31e37a64352cfc9ed7367",
+      "SKILL.md": "ba16ebcdcf899ee98af352ba5d22316946391cd5898697ba9f843db3a9c2f098",
+      "SOURCE.md": "00223d0df14e98434f88bdeb4c48df04955b7e7895531dc3ddd63be6a91cf0ce"
+    },
+    "checkedOn": "2026-12-26",
+    "review": "no-static-indicators",
+    "antivirus": "clean",
+    "engine": "clamav+yara"
+  },
+  "catalog:skill:roblox-blender-previa-gif-tempo-paleta": {
+    "root": "skills/external/roblox-production/roblox-blender-previa-gif-tempo-paleta",
+    "scope": "tree",
+    "files": {
+      "LICENSE.txt": "f4f33261e9f463b90bb85da5e3c909fed275e8ef3cf31e37a64352cfc9ed7367",
+      "SKILL.md": "92e118b974188815f5ac1aa520db22a1c2f73ec2f7b84e36919731e3b47ce604",
+      "SOURCE.md": "cb39ad1d1929fd6fe2b2fe7d4f4a31ebac99c3345b1052ab6d9a966afcc4f07f"
+    },
+    "checkedOn": "2026-12-26",
+    "review": "no-static-indicators",
+    "antivirus": "clean",
+    "engine": "clamav+yara"
+  },
   "catalog:skill:roblox-geometric-lod": {
     "root": "skills/roblox-geometric-lod",
     "scope": "tree",
@@ -224,6 +276,32 @@
       "references/niveis.md": "a5005585d1f44c51f5186b8dacaba00714362dae81220960bd112d775485bb6e",
       "references/validacao.md": "6cb110de3cdbf1341aab04055feed7a628f6428a13f854cac1b61d71466cec7f",
       "templates/receita-lod.md": "d0a43829152b40d3511caad97469a2dbbd1a12d83f79f542961bcd8dd7161355"
+    },
+    "checkedOn": "2026-12-26",
+    "review": "no-static-indicators",
+    "antivirus": "clean",
+    "engine": "clamav+yara"
+  },
+  "catalog:skill:roblox-grade-pecas-modulares-encaixes": {
+    "root": "skills/external/roblox-production/roblox-grade-pecas-modulares-encaixes",
+    "scope": "tree",
+    "files": {
+      "LICENSE.txt": "e6bc9e9c474700b708f568bac9e5a8a9bcb2b1dad53442f5ba449fcb848b8e76",
+      "SKILL.md": "6bda36d5772ae0bc102f6abec037cc1dd7c60d20f0b4e35681d72eef661ce80b",
+      "SOURCE.md": "d2bc4f38479bec95bac8a37147ce54ac9447a216778b4e4f5718f46d023e886a"
+    },
+    "checkedOn": "2026-12-26",
+    "review": "no-static-indicators",
+    "antivirus": "clean",
+    "engine": "clamav+yara"
+  },
+  "catalog:skill:roblox-layout-semente-adjacencia-reproduzivel": {
+    "root": "skills/external/roblox-production/roblox-layout-semente-adjacencia-reproduzivel",
+    "scope": "tree",
+    "files": {
+      "LICENSE.txt": "7e1a5254aae8862d6a23c9833071ef58da8d815b583bb3f0713d2944b74d6c3d",
+      "SKILL.md": "b96b6abe2bae92791d3d999b0943d182d2aa5a88fd561d248a591ae2ee51864d",
+      "SOURCE.md": "2cf5e31993355928924102c8c4faeb2baea771d143a96ce575b052714ea27bf6"
     },
     "checkedOn": "2026-12-26",
     "review": "no-static-indicators",

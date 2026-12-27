@@ -3,6 +3,7 @@ import {readFileSync,readdirSync,lstatSync} from "node:fs";
 import {join} from "node:path";
 
 const digest=data=>createHash("sha256").update(data).digest("hex");
+const production=JSON.parse(readFileSync("skills/external/roblox-production.json","utf8"));
 const entries=JSON.parse(readFileSync("src/lib/data/catalog-audit-receipts.json","utf8"));
 function list(root,prefix=""){
  return readdirSync(join(root,prefix),{withFileTypes:true}).flatMap(entry=>{
@@ -18,7 +19,10 @@ for(const [key,row] of Object.entries(entries)){
  if(!match||row.review!=="no-static-indicators"||row.antivirus!=="clean"||row.engine!=="clamav+yara")fail();
  const [,kind,slug]=match;
  const directive=kind==="diretriz";
- const root=directive?"directives":kind==="agent"?"skills/agents-native/"+slug:"skills/"+slug;
+ const productionRoot="skills/external/roblox-production/"+slug;
+ const bundledProduction=kind==="skill"&&row.root===productionRoot;
+ if(bundledProduction&&production.filter(record=>record.slug===slug&&record.kind===kind).length!==1)fail();
+ const root=directive?"directives":kind==="agent"?"skills/agents-native/"+slug:bundledProduction?productionRoot:"skills/"+slug;
  if(row.root!==root||row.scope!==(directive?"directive":"tree"))fail();
  const names=Object.keys(row.files).sort();
  const required=directive?[slug+".md"]:list(root);
