@@ -34,10 +34,12 @@ export async function flagSuspiciousInteraction(db:SupabaseClient,req:NextReques
  const now=Date.now();
  const young=typeof actor.created_at==="string"&&now-Date.parse(actor.created_at)<10*60_000;
  const since=new Date(now-10*60_000).toISOString();
- const {data:recent}=await db.from("security_behavior_events").select("actor_id,event_type").eq("resource_id",resourceId).eq("token_digest",digest).gte("created_at",since).limit(40);
+ const resourceColumn=resourceId.startsWith("catalog:")?"catalog_resource_key":"resource_id";
+ const {data:recent,error:readError}=await db.from("security_behavior_events").select("actor_id,event_type").eq(resourceColumn,resourceId).eq("token_digest",digest).gte("created_at",since).limit(40);
+ if(readError)throw readError;
  const others=new Set((recent??[]).map(row=>row.actor_id).filter(id=>id&&id!==actor.id));
  const coordinated=young&&others.size>=2;
- const {error}=await db.from("security_behavior_events").insert({actor_id:actor.id,resource_id:resourceId,event_type:eventType,token_digest:digest,suspicious:coordinated});
+ const {error}=await db.from("security_behavior_events").insert({actor_id:actor.id,[resourceColumn]:resourceId,event_type:eventType,token_digest:digest,suspicious:coordinated});
  if(error)throw error;
  return {suspicious:coordinated,reason:coordinated?"NEW_ACCOUNT_COORDINATED_PATTERN":null};
 }

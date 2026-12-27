@@ -6,6 +6,7 @@ const nextConfig: NextConfig = {
   // Arquivos lidos dinamicamente via process.cwd() não são detectados pelo tracer.
   // Incluir somente catálogos e índices pequenos; não empacotar os ZIPs e mídias dos Vaults.
   outputFileTracingIncludes: {
+    "/catalogo": ["./.generated/catalog-carousels.json.gz", "./.generated/catalog-landing.json.gz"],
     // Small metadata files only: functions must not import Vault ZIP archives or media.
     "/*": [
       "./vaults/catalog.json",

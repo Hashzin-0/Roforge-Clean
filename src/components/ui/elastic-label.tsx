@@ -23,7 +23,7 @@ export function ElasticLabel({ children, heading = false, active = true, row = f
   </>;
 }
 
-export function ElasticFeedbackText({ children, decorative = false, spotlight }: { children: string; decorative?: boolean; spotlight?: MotionValue<number> }) {
+export function ElasticFeedbackText({ children, decorative = false, spotlight, bounce = false }: { children: string; decorative?: boolean; spotlight?: MotionValue<number>; bounce?: boolean }) {
   return <>
     {!decorative && <span className="sr-only">{children}</span>}
     <ElasticText
@@ -37,6 +37,7 @@ export function ElasticFeedbackText({ children, decorative = false, spotlight }:
       duration={1.15}
       startOnView={false}
       autoSpotlight={spotlight}
+      feedbackBounce={bounce}
     >{children}</ElasticText>
   </>;
 }

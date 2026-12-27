@@ -88,6 +88,10 @@ function assetRecordsBySlug(){
  })().catch(error=>{assetRecords=undefined;throw error;});
  return assetRecords;
 }
+/** Read raw asset grouping metadata without materializing another complete array. */
+export async function getAssetGroupingRecords():Promise<ReadonlyMap<string,AssetItem>>{
+ return assetRecordsBySlug();
+}
 export async function getAssetIndex(category?:AssetCategory):Promise<AssetItem[]>{
  const records=await assetRecordsBySlug();
  const overrides=await releaseOverrides();

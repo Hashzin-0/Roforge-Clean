@@ -127,7 +127,7 @@ export function CatalogShowcaseCard({item,kind,favorite,onFavorite,onOpen}:{item
  const avatarNode=<span className="rf-showcase-avatar" data-card-field="avatar" data-card-value={avatar??(initials||"default")}>{avatar?<CatalogLazyArt src={avatar} kind="avatar" fallback={avatarFallback}/>:avatarFallback}</span>;
  const stop=(e:MouseEvent)=>e.stopPropagation();
  const nameNode=<span className="rf-showcase-author-name" data-card-field="author">{author}</span>;
- const profileNode=<div className="rf-showcase-owner">{profile?<><Link href={profile} onClick={stop} aria-label={"Perfil de "+author}>{avatarNode}</Link><Link href={profile} onClick={stop}>{nameNode}</Link></>:<>{avatarNode}{nameNode}</>}</div>;
+ const profileNode=<div className="rf-showcase-owner">{profile?<><Link prefetch={false} href={profile} onClick={stop} aria-label={"Perfil de "+author}>{avatarNode}</Link><Link prefetch={false} href={profile} onClick={stop}>{nameNode}</Link></>:<>{avatarNode}{nameNode}</>}</div>;
  return <div className="rf-showcase-wrap" style={{"--rf-feedback-color":feedback?.color??"#ff9a4d"} as CSSProperties}>
   <article ref={root} className="rf-showcase-card" style={style} tabIndex={0} data-cinema-card="" data-cinema-href={item.href}
    onClick={onOpen} onKeyDown={e=>{if(e.target===e.currentTarget&&(e.key==="Enter"||e.key===" ")){e.preventDefault();e.currentTarget.click();}}}

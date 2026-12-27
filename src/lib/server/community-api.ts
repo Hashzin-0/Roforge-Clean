@@ -3,14 +3,16 @@ import {endpointFile} from "@/lib/capabilities/publication-format";
 import {canApproveAudit} from "@/lib/capabilities/audit-approval";
 import {createHash} from "node:crypto";
 import {handleCommunitySocial} from "./community-social-api";
+import {handleCatalogHype} from "./catalog-hype-api";
 import {handleCommunityPhase4} from "./community-phase4-api";
 import {handleSecurityCenter} from "./security-center-api";
 import {restrictWrite,restrictPublication,flagSuspiciousInteraction} from "./security-access";
 import {assessEvidencePair,analyzeEvidenceWithGemini} from "@/lib/community/evidence-engine";
 import {NextRequest,NextResponse} from "next/server";
 import {createClient,type SupabaseClient} from "@supabase/supabase-js";
-import {invalidateCommunityCatalog,invalidatePublicProfile} from "@/lib/server/catalog-cache-invalidation";
+import {invalidateCommunityCatalog,invalidatePublicHype,invalidatePublicProfile} from "@/lib/server/catalog-cache-invalidation";
 import {z} from "zod";
+import {resolveCatalogTheme} from "@/lib/catalog-themes";
 import {SUPABASE_URL,SUPABASE_PUBLISHABLE_KEY} from "@/lib/supabase/config";
 import {auditCapabilityWithAntivirus} from "@/lib/capabilities/antivirus";
 import {checkRateLimit} from "@/lib/server/rate-limit";
@@ -61,7 +63,7 @@ async function metrics(db:Db,ids:string[]):Promise<Record<string,Metric>>{
  return Object.fromEntries((data??[]).map(m=>[m.submission_id,{submission_id:m.submission_id,stars:m.stars,hypes:m.hypes,review_count:m.review_count,efficacy:m.efficacy,positive_reviews:m.positive_reviews,negative_reviews:m.negative_reviews,efficacy_label:efficacyLabel(m.efficacy,m.review_count),community_approved:communityApproved(m.efficacy,m.review_count)}]));
 }
 async function publicEntries(db:Db,version:ApiVersion,sort:string,limit:number,query:string,kind?:string,discipline?:string|null,offset=0){
- let q=db.from("community_submissions").select("id,owner_id,kind,slug,title,description,version,category,license,source_url,tags,status,audit_status,roforge_verified,published_at,created_at,support_status,availability",{count:discipline==="ui"?"exact":undefined}).eq("status","approved");
+ let q=db.from("community_submissions").select("id,owner_id,kind,slug,title,description,version,category,catalog_theme,license,source_url,tags,status,audit_status,roforge_verified,published_at,created_at,support_status,availability",{count:discipline==="ui"?"exact":undefined}).eq("status","approved");
  q=version==="v3.5"?q.eq("kind","asset"):q.neq("kind","asset");
  if(kind)q=q.eq("kind",kind);
  if(discipline==="ui")q=q.or("category.ilike.ui,category.ilike.ux,category.ilike.ui/ux,category.ilike.%interface%,category.ilike.%hud%,tags.cs.{ui},tags.cs.{ux},tags.cs.{ui/ux},tags.cs.{hud},tags.cs.{interface}");
@@ -110,6 +112,7 @@ async function uploadSubmission(req:NextRequest,version:ApiVersion){
  const parsed=SubmissionInput.safeParse(result.value);
  if(!parsed.success)return fail("INVALID_SUBMISSION");
  const input=parsed.data;
+ const catalog_theme=resolveCatalogTheme(input).id;
  const restriction=await restrictPublication(db,user.id);if(restriction)return restriction;
  if(input.endpoint_url){
   try{input.files=[endpointFile(input.endpoint_url)];}catch{return fail("INVALID_MCP_ENDPOINT");}
@@ -156,7 +159,7 @@ async function uploadSubmission(req:NextRequest,version:ApiVersion){
   slug=slugCandidate(baseSlug,candidateIndex++);
   const write=await db.from("community_submissions").insert({
    id,owner_id:user.id,...Object.fromEntries(["kind","title","description","version","category","license","source_url","tags","support_status","availability"].map(k=>[k,input[k as keyof typeof input]??null])),
-   slug,content_sha256:hash,file_manifest:manifest,status,audit_status:audit.status,
+   slug,catalog_theme,content_sha256:hash,file_manifest:manifest,status,audit_status:audit.status,
    audit_summary:{findings:audit.findings,antivirus:audit.antivirus,disclaimer:audit.disclaimer,format:audit.format},
    published_at:status==="approved"?new Date().toISOString():null
   });
@@ -177,7 +180,7 @@ async function uploadSubmission(req:NextRequest,version:ApiVersion){
   if(caseError)return fail("SECURITY_REVIEW_RECORD_FAILED",503);
  }
  if(status==="approved")invalidateCommunityCatalog();
- return ok({id,slug,status,audit_status:audit.status,format:audit.format,antivirus:audit.antivirus,findings:audit.findings,public:status==="approved"},201);
+ return ok({id,slug,status,catalog_theme,audit_status:audit.status,format:audit.format,antivirus:audit.antivirus,findings:audit.findings,public:status==="approved"},201);
 }
 async function reviewSubmit(req:NextRequest,version:ApiVersion){
  const guard=rate(req,5);if(guard)return guard;
@@ -269,8 +272,10 @@ export async function handleCommunity(req:NextRequest,version:ApiVersion,path:st
  if(!communityAreaAllowed(version,area))return fail("NOT_FOUND",404);
  const sec=await handleSecurityCenter(req,version,path);
  if(sec)return sec;
+ let cachedActor:ReturnType<typeof auth>|undefined;
+ const requestActor=()=>cachedActor??=auth(req);
  if(req.method!=="GET"){
-  const user=await auth(req);const admin=dbAdmin();
+  const user=await requestActor();const admin=dbAdmin();
   if(user&&admin){
    const restriction=await restrictWrite(admin,user.id);if(restriction)return restriction;
    const {data:preferences,error:preferencesError}=await admin.from("user_privacy_choices").select("terms_version").eq("user_id",user.id).maybeSingle();
@@ -285,6 +290,11 @@ export async function handleCommunity(req:NextRequest,version:ApiVersion,path:st
  const method=req.method;
  if(["threads","thread","thread-replies","request-votes","follows","notifications","watches","versions","support"].includes(area))return handleCommunitySocial(req,version,path) as Promise<NextResponse>;
  try{
+  if(area==="catalog-hype"){
+   if(version!=="v3"||id||detail)return fail("NOT_FOUND",404);
+   const limited=rate(req,60);if(limited)return limited;
+   return await handleCatalogHype(req,db,requestActor);
+  }
   if(method==="GET"){
    const actor=await auth(req);
    if(area==="submissions"&&!id||area==="rankings"){
@@ -400,10 +410,12 @@ export async function handleCommunity(req:NextRequest,version:ApiVersion,path:st
    // Revisions with different files must be resubmitted and scanned as a new version.
    if(parsed.data.availability==="available"&&entry.availability!=="available"&&(entry.status!=="approved"||entry.audit_status!=="no-static-indicators"||entry.audit_summary?.antivirus?.status!=="clean"))return fail("RELEASE_AUDIT_REQUIRED",422);
    if(entry.availability==="available"&&parsed.data.availability&&parsed.data.availability!=="available")return fail("ALREADY_RELEASED",409);
-   const {error:err}=await db.from("community_submissions").update({...parsed.data,roforge_verified:parsed.data.availability===undefined?false:entry.roforge_verified}).eq("id",id).eq("owner_id",user.id);
+   const metadataChanged=[parsed.data.title,parsed.data.description,parsed.data.category,parsed.data.tags].some(value=>value!==undefined);
+   const catalog_theme=metadataChanged?resolveCatalogTheme({kind:entry.kind,title:parsed.data.title??entry.title,description:parsed.data.description??entry.description,category:parsed.data.category??entry.category,tags:parsed.data.tags??entry.tags}).id:entry.catalog_theme;
+   const {error:err}=await db.from("community_submissions").update({...parsed.data,...(metadataChanged?{catalog_theme}:{}),roforge_verified:parsed.data.availability===undefined?false:entry.roforge_verified}).eq("id",id).eq("owner_id",user.id);
    if(err)return fail("UPDATE_FAILED",503);
    if(entry.status==="approved")invalidateCommunityCatalog();
-   return ok({updated:true,status:entry.status});
+   return ok({updated:true,status:entry.status,catalog_theme});
   }
   if(area==="reactions"&&(method==="PUT"||method==="DELETE")){
    const result=await body(req);if("response" in result)return result.response!;
@@ -412,14 +424,20 @@ export async function handleCommunity(req:NextRequest,version:ApiVersion,path:st
    if(!entry||entry.status!=="approved"||!allowedKind(version,entry.kind))return fail("NOT_FOUND",404);
    if(entry.availability!=="available")return fail("NOT_RELEASED",423);
    if(entry.owner_id===user.id)return fail("SELF_REACTION_FORBIDDEN",403);
+   const response=async(active:boolean)=>{
+    if(parsed.data.kind!=="hype")return ok({active});
+    invalidatePublicHype();
+    const {count,error}=await db.from("community_reactions").select("submission_id",{head:true,count:"exact"}).eq("submission_id",entry.id).eq("kind","hype");
+    return ok(error||count===null?{active}:{active,hypes:count});
+   };
    if(method==="PUT"){
     const risk=await flagSuspiciousInteraction(db,req,user,entry.id,parsed.data.kind==="star"?"star":"hype");
     if(risk.suspicious)return fail("COORDINATED_ACTIVITY_REVIEW_REQUIRED",409);
     const {error:err}=await db.from("community_reactions").upsert({...parsed.data,user_id:user.id},{onConflict:"submission_id,user_id,kind",ignoreDuplicates:true});
-    return err?fail("REACTION_FAILED",503):ok({active:true});
+    return err?fail("REACTION_FAILED",503):await response(true);
    }
    const {error:err}=await db.from("community_reactions").delete().eq("submission_id",entry.id).eq("user_id",user.id).eq("kind",parsed.data.kind);
-   return err?fail("REACTION_FAILED",503):ok({active:false});
+   return err?fail("REACTION_FAILED",503):await response(false);
   }
   if(area==="comments"&&method==="POST"&&!id){
    const result=await body(req);if("response" in result)return result.response!;

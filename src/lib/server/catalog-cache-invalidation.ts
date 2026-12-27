@@ -4,6 +4,7 @@ import {revalidatePath,revalidateTag} from "next/cache";
 export function invalidateVaultAvailability(slug:string):void{
  if(!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(slug))return;
  revalidateTag("catalogo");
+ invalidatePublicHype();
  revalidatePath("/catalogo");
  revalidatePath("/catalogo/vault/"+slug);
  revalidatePath("/catalogo/vault/[slug]/arquivo/[...path]","page");
@@ -11,6 +12,8 @@ export function invalidateVaultAvailability(slug:string):void{
 
 /** Community data is client-fetched without storage in the public Full Route Cache. */
 export function invalidateCommunityCatalog():void{
+ revalidateTag("catalogo-community-theme-shelves");
+ invalidatePublicHype();
  revalidatePath("/catalogo");
  revalidatePath("/catalogo/comunidade");
  revalidatePath("/catalogo/comunidade/[id]","page");
@@ -23,4 +26,8 @@ export function invalidateCommunityCatalog():void{
 export function invalidatePublicProfile(username:string):void{
  if(!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(username))return;
  revalidatePath("/perfil/"+username);
+}
+
+export function invalidatePublicHype():void{
+ revalidateTag("catalog-public-hype");
 }

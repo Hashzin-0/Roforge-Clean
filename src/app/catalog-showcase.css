@@ -1,6 +1,6 @@
 /* The card surface and artwork share measured contours. Controls remain outside
    the artwork so their hit targets and focus rings are never clipped. */
-.rf-catalog-reference .grid:has(.rf-showcase-wrap){align-items:start;gap:18px}
+.rf-catalog-reference .grid:has(:is(.rf-showcase-wrap,.rf-showcase-slot)){align-items:start;gap:18px}
 .rf-showcase-wrap{min-width:0;position:relative;padding-bottom:25px}
 .rf-showcase-card{
  --edge:#b87c51;--surface:#2b2018;position:relative;isolation:isolate;
@@ -172,8 +172,8 @@ a.rf-showcase-owner:hover .rf-showcase-author-name{text-decoration:underline}
 .rf-catalog-reference .rf-catalog-section-heading .rf-reference-shelf-head{margin:0}
 .rf-catalog-reference .rf-catalog-section-heading h2{font-size:clamp(24px,4vw,48px);line-height:1.1;letter-spacing:-.045em}
 .rf-catalog-reference .rf-catalog-section-heading>span{white-space:nowrap}
-.rf-catalog-reference .grid:has(.rf-showcase-wrap){grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:20px}
-.rf-catalog-reference .grid.lst:has(.rf-showcase-wrap){grid-template-columns:1fr}
+.rf-catalog-reference .grid:has(:is(.rf-showcase-wrap,.rf-showcase-slot)){grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:20px}
+.rf-catalog-reference .grid.lst:has(:is(.rf-showcase-wrap,.rf-showcase-slot)){grid-template-columns:1fr}
 :is(.rf-catalog-reference,.profile-publication-carousels) .rf-showcase-card{height:clamp(300px,24vw,380px)}
 .rf-showcase-base{background:#241d16}
 .rf-showcase-art{
@@ -207,7 +207,7 @@ a.rf-showcase-owner:hover .rf-showcase-author-name{text-decoration:underline}
 .rf-showcase-tags{right:0;bottom:0}
 .rf-showcase-tags span{font-size:11px}
 
-.rf-catalog-reference .rf-carousel:has(.rf-showcase-wrap){
+.rf-catalog-reference .rf-carousel:has(:is(.rf-showcase-wrap,.rf-showcase-slot)){
  grid-template-columns:none;grid-auto-columns:minmax(0,calc((100% - 40px)/3));
  gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:0;
  padding:4px 0 16px;
@@ -215,10 +215,10 @@ a.rf-showcase-owner:hover .rf-showcase-author-name{text-decoration:underline}
 .rf-catalog-reference .rf-carousel .rf-showcase-wrap{min-width:0;width:100%;scroll-snap-align:start}
 .rf-catalog-reference .rf-carousel .rf-showcase-card{min-width:0}
 @media(max-width:1050px){
- .rf-catalog-reference .rf-carousel:has(.rf-showcase-wrap){grid-auto-columns:minmax(0,calc((100% - 20px)/2))}
+ .rf-catalog-reference .rf-carousel:has(:is(.rf-showcase-wrap,.rf-showcase-slot)){grid-auto-columns:minmax(0,calc((100% - 20px)/2))}
 }
 @media(max-width:720px){
- .rf-catalog-reference .rf-carousel:has(.rf-showcase-wrap){grid-auto-columns:100%}
+ .rf-catalog-reference .rf-carousel:has(:is(.rf-showcase-wrap,.rf-showcase-slot)){grid-auto-columns:100%}
  .rf-catalog-reference .rf-catalog-intro{padding-top:78px}
  :is(.rf-catalog-reference,.profile-publication-carousels) .rf-showcase-card{height:300px}
  .rf-catalog-reference .rf-catalog-options button,.rf-catalog-reference .rf-catalog-options select{font-size:13px;padding:7px 11px}
@@ -352,7 +352,7 @@ html[data-motion=off] :is(.rf-catalog-seal-queue .rf-queue-seal,.rf-queue-seal .
  scroll-snap-type:x mandatory;
  padding:4px 0 16px;
 }
-.rf-catalog-reference .rf-theme-shelf .grid.rf-carousel > .rf-showcase-wrap{
+.rf-catalog-reference .rf-theme-shelf .grid.rf-carousel > :is(.rf-showcase-wrap,.rf-showcase-slot){
  flex:0 0 var(--rf-shelf-card-width);
  min-width:0;
  width:var(--rf-shelf-card-width);
@@ -372,7 +372,7 @@ html[data-motion=off] :is(.rf-catalog-seal-queue .rf-queue-seal,.rf-queue-seal .
  position:relative;max-width:800px;isolation:isolate;margin-bottom:7px;display:grid;
  grid-template-columns:minmax(0,1fr) var(--search-cut-width);
  min-height:56px;
- --search-pill-height:36px;--search-cut-width:min(50%,310px);--search-cut-depth:45px;
+ --search-pill-skin:26px;--search-cut-width:min(50%,310px);--search-cut-depth:45px;
  --search-field-bg:#201812;--search-field-edge:#9b704f;--search-field-focus:#ffae6f;
  --search-pill-bg:#3b2519;--search-pill-edge:#a97351;--search-pill-ink:#f5d4b7;--search-pill-focus:#ffc08e;
 }
@@ -419,34 +419,37 @@ html[data-theme="light"] .rf-catalog-reference .rf-catalog-search-unit{
  display:inline-flex;align-items:center;justify-content:center;gap:5px;
  border:0;background:transparent;color:var(--search-pill-ink);padding:2px 8px;
  font-size:12px;font-weight:660;white-space:nowrap;
- --pill-shape:polygon(8px 0,calc(100% - 8px) 0,100% 8px,100% calc(100% - 11px),calc(100% - 11px) 100%,11px 100%,0 calc(100% - 11px),0 8px);
- --pill-inset:polygon(7.6px 1px,calc(100% - 7.6px) 1px,calc(100% - 1px) 8.4px,calc(100% - 1px) calc(100% - 11.4px),calc(100% - 11.4px) calc(100% - 1px),11.4px calc(100% - 1px),1px calc(100% - 11.4px),1px 8.4px);
+ --pill-shape:polygon(5px 0,calc(100% - 5px) 0,100% 5px,100% calc(100% - 7px),calc(100% - 7px) 100%,7px 100%,0 calc(100% - 7px),0 5px);
+ --pill-inset:polygon(4.6px 1px,calc(100% - 4.6px) 1px,calc(100% - 1px) 5.4px,calc(100% - 1px) calc(100% - 7.4px),calc(100% - 7.4px) calc(100% - 1px),7.4px calc(100% - 1px),1px calc(100% - 7.4px),1px 5.4px);
 }
-.rf-catalog-reference .rf-search-pill::before,.rf-catalog-reference .rf-search-pill::after{
- content:"";position:absolute;inset:auto 3px;top:50%;height:var(--search-pill-height);
- transform:translateY(-50%);pointer-events:none;z-index:-1;
+.rf-catalog-reference .rf-search-pill-glyph{
+ position:relative;isolation:isolate;display:grid;place-items:center;flex:none;
+ inline-size:var(--search-pill-skin);block-size:var(--search-pill-skin);overflow:visible;
 }
-.rf-catalog-reference .rf-search-pill::before{background:var(--search-pill-edge);clip-path:var(--pill-shape)}
-.rf-catalog-reference .rf-search-pill::after{background:var(--search-pill-bg);clip-path:var(--pill-inset)}
-.rf-search-pill span:not(.rf-showcase-sr){overflow:hidden;text-overflow:ellipsis}
+.rf-catalog-reference .rf-search-pill-glyph::before,.rf-catalog-reference .rf-search-pill-glyph::after{
+ content:"";position:absolute;inset:0;pointer-events:none;z-index:-1;
+}
+.rf-catalog-reference .rf-search-pill-glyph::before{background:var(--search-pill-edge);clip-path:var(--pill-shape)}
+.rf-catalog-reference .rf-search-pill-glyph::after{background:var(--search-pill-bg);clip-path:var(--pill-inset)}
+.rf-search-pill span:not(.rf-showcase-sr,.rf-search-pill-glyph){overflow:hidden;text-overflow:ellipsis}
 .rf-search-pill svg{flex:none}
 .rf-search-pill select{position:absolute;inset:0;appearance:none;width:100%;height:100%;opacity:0;cursor:pointer}
 @media(max-width:600px){
  .rf-catalog-reference .rf-catalog-search-unit{--search-cut-width:153px}
- .rf-search-pill :is(span:not(.rf-showcase-sr),svg:last-of-type:not(:first-child)){display:none}
+ .rf-search-pill>:is(span:not(.rf-showcase-sr,.rf-search-pill-glyph),svg){display:none}
  .rf-catalog-reference .rf-catalog-search-unit .rf-catalog-search{padding-inline:10px;gap:6px}
  .rf-catalog-reference .rf-catalog-search-unit .rf-floating-label{font-size:clamp(.68rem,3.15vw,.9rem);max-width:calc(100% - 30px)}
 }
-.rf-catalog-reference .rf-search-pill:is(:focus-within,:focus-visible)::before{background:var(--search-pill-focus)}
-.rf-catalog-reference .rf-search-pill:is(:focus-within,:focus-visible)::after{clip-path:polygon(8px 2px,calc(100% - 8px) 2px,calc(100% - 2px) 9px,calc(100% - 2px) calc(100% - 12px),calc(100% - 12px) calc(100% - 2px),12px calc(100% - 2px),2px calc(100% - 12px),2px 9px)}
+.rf-catalog-reference .rf-search-pill:is(:focus-within,:focus-visible) .rf-search-pill-glyph::before{background:var(--search-pill-focus)}
+.rf-catalog-reference .rf-search-pill:is(:focus-within,:focus-visible) .rf-search-pill-glyph::after{clip-path:polygon(5px 2px,calc(100% - 5px) 2px,calc(100% - 2px) 6px,calc(100% - 2px) calc(100% - 8px),calc(100% - 8px) calc(100% - 2px),8px calc(100% - 2px),2px calc(100% - 8px),2px 6px)}
 .rf-catalog-reference .rf-search-pill:focus-visible{outline:none}
 .rf-catalog-reference .rf-search-favorites[aria-pressed=true]{--search-pill-bg:#a54827;color:#fff}
 .rf-catalog-reference .rf-search-favorites[aria-pressed=true] svg{fill:currentColor}
 .rf-catalog-reference .rf-catalog-sort-note{color:var(--rfref-mute);font-size:.82rem;margin:0 0 18px}
-.rf-catalog-reference .grid.rf-double-grid:has(.rf-showcase-wrap){grid-template-columns:repeat(auto-fill,minmax(min(45%,320px),1fr))}
+.rf-catalog-reference .grid.rf-double-grid:has(:is(.rf-showcase-wrap,.rf-showcase-slot)){grid-template-columns:repeat(auto-fill,minmax(min(45%,320px),1fr))}
 @media(max-width:720px){
  .rf-catalog-reference .cat,.rf-catalog-reference .rf-catalog-intro{padding-inline:clamp(12px,4vw,25px)}
- .rf-catalog-reference .grid.rf-double-grid:has(.rf-showcase-wrap){grid-template-columns:repeat(2,minmax(0,1fr));gap:13px 9px}
+ .rf-catalog-reference .grid.rf-double-grid:has(:is(.rf-showcase-wrap,.rf-showcase-slot)){grid-template-columns:repeat(2,minmax(0,1fr));gap:13px 9px}
  /* Two-column cards scale with the column, with just enough vertical room
     for the six rail controls and the independent footer hit areas. */
  .rf-catalog-reference .rf-double-grid .rf-showcase-card{height:auto;aspect-ratio:1/.99;min-height:184px;max-height:280px}
@@ -568,4 +571,20 @@ html[data-theme="light"] .rf-showcase-card .rf-showcase-seals .rf-seal-tip{
 
 html[data-theme="light"] .rf-showcase-card .rf-showcase-tags .rf-showcase-tag:is(:hover,:focus-visible){
  background-color:#f8d0a6;color:#442412;border-color:#955939;
+}
+
+/* Unmounted cards reserve their real slot without React card work, art, stats,
+   or animation. A single viewport observer reveals only intersecting slots. */
+.rf-showcase-slot{min-inline-size:0;inline-size:100%;scroll-snap-align:start}
+.rf-showcase-slot:not([data-revealed]){padding-bottom:25px}
+.rf-showcase-slot:not([data-revealed])::before{
+ content:"";display:block;inline-size:100%;block-size:clamp(300px,24vw,380px);pointer-events:none;
+ border-radius:15px 5px;opacity:.42;background:color-mix(in srgb,var(--rfref-mute,#997d6b) 12%,transparent)
+}
+.rf-catalog-reference .rf-carousel > .rf-showcase-slot > .rf-showcase-wrap{width:100%;min-width:0;scroll-snap-align:none}
+@media(max-width:720px){
+ .rf-showcase-slot:not([data-revealed])::before{block-size:300px}
+ .rf-catalog-reference .rf-double-grid>.rf-showcase-slot:not([data-revealed])::before{
+  block-size:auto;aspect-ratio:1/.99;min-block-size:184px;max-block-size:280px
+ }
 }

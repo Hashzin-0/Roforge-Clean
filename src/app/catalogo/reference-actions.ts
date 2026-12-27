@@ -40,3 +40,17 @@ export async function searchReferenceCarousels(raw:unknown){
  if((id&&!validCarouselId(kind,id))||(!id&&options.offset!==0))throw new RangeError("Carrossel inválido");
  return getCatalogCarousels(kind,{...options,id});
 }
+
+
+import {catalogTabSlugs,type CatalogTab} from "@/lib/catalog-tabs";
+import {getCommunityThemeShelves} from "@/lib/reference-catalog-community-shelves";
+const communityCarouselInput=z.object({
+ tab:z.string().refine(v=>Object.hasOwn(catalogTabSlugs,v)),
+ query:z.string().max(80),offset:z.number().int().min(0).max(100000),id:z.string().max(100).optional(),
+}).strict();
+
+export async function searchReferenceCommunityCarousels(raw:unknown){
+ const {tab,...options}=communityCarouselInput.parse(raw);
+ if(options.offset&&!options.id)throw new RangeError("Carrossel inválido");
+ return getCommunityThemeShelves(tab as CatalogTab,options);
+}

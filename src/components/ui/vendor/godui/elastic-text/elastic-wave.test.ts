@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { counterElasticField, elasticEnergy, elasticTravel, nextElasticSweep } from "./elastic-wave";
+import { counterElasticField, elasticEnergy, elasticFeedbackBounce, elasticTravel, nextElasticSweep } from "./elastic-wave";
 
 describe("horizontal ElasticText wave", () => {
   it("separates glyphs about a moving spotlight without changing their order", () => {
@@ -64,5 +64,20 @@ describe("crossing homepage fronts", () => {
     expect(at(0, 12).influence).toBe(1);
     expect(at(12, 12).influence).toBe(1);
     expect(at(0, 16)).toEqual({ influence: 0, translate: 0 });
+  });
+});
+
+describe("catalog feedback bounce", () => {
+  it("follows the spotlight glyph by glyph with one small lift and a softer landing", () => {
+    const glyphs = [0, 1, 2];
+    const position = 1.1;
+    const bounce = glyphs.map(index => elasticFeedbackBounce(index - position));
+    expect(bounce[0]).toBeGreaterThan(0);
+    expect(bounce[1]).toBeCloseTo(-.12);
+    expect(bounce[2]).toBe(0);
+    expect(elasticFeedbackBounce(-1.45)).toBeCloseTo(.025);
+    expect(elasticFeedbackBounce(-3)).toBe(0);
+    expect(elasticFeedbackBounce(3)).toBe(0);
+    expect(elasticFeedbackBounce(-.85)).toBe(0);
   });
 });

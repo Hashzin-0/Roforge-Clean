@@ -3,15 +3,17 @@ import {catalogTabHref,readCatalogTab,type CatalogTab} from "@/lib/catalog-tabs"
 import {useEffect,useLayoutEffect,useMemo,useRef,useState,type CSSProperties,type MouseEvent} from "react";
 import Link from "next/link";
 import {useSearchParams} from "next/navigation";
-import {searchReferenceCarousels,searchReferenceShelf} from "@/app/catalogo/reference-actions";
+import {searchReferenceCarousels,searchReferenceCommunityCarousels,searchReferenceShelf} from "@/app/catalogo/reference-actions";
 import type {CatalogShelfKind,ShelfPage,ShelfPreview} from "@/lib/catalog-shelf-pagination";
-import type {CatalogCarousel} from "@/lib/catalog-carousel-groups";
+import type {CommunityThemeShelf} from "@/lib/reference-catalog-community-shelves";
+import type {CatalogCarousel,GroupedShelfKind} from "@/lib/catalog-carousel-groups";
 import {compareCatalogItems,type CatalogCounters,type CatalogSort} from "@/lib/catalog-order";
 import {observeResourceUsage} from "@/components/security/usage-indicator";
 import {FloatingField} from "@/components/ui/floating-field";
 import {ReferenceCatalogOptions,type CatalogView} from "./reference-catalog-options";
 import {ReferenceCatalogCarousel} from "./reference-catalog-carousel";
-import {getReferenceHype} from "./reference-catalog-hype";
+import {getReferenceHype,REFERENCE_HYPE_CHANGED} from "./reference-catalog-hype";
+import {CatalogRevealSlot} from "./catalog-reveal-slot";
 import {ReferenceFooter} from "./reference-footer";
 import {ReferenceShell} from "./reference-shell";
 import {ReferencePreview,previewShape,type PreviewShape} from "./reference-preview";
@@ -28,9 +30,19 @@ import {playCatalogFeedback} from "@/components/catalog/catalog-feedback";
 type Group={kind:CatalogShelfKind;title:string;description:string;href:string;page:ShelfPage};
 type Kind=Exclude<CatalogTab,"all">;
 type Entry={item:ShelfPreview;kind:Kind;index:number;shape:PreviewShape};
+const EMPTY_PAGES:Record<string,ShelfPage>={};
+const EMPTY_COMMUNITY:CommunityThemeShelf[]=[];
+const INITIAL_HYPE_UNAVAILABLE={items:[] as ShelfPreview[],failed:true};
 const toEntries=(items:readonly ShelfPreview[],kind:Kind):Entry[]=>items.map((item,index)=>({
  item,kind,index,shape:previewShape(kind==="plugins"?"mcps":kind,item.title,index)
 }));
+type RankedPreview = ShelfPreview & {referenceKind?: Kind};
+const rankKinds: Record<string,Kind>={skill:"skills",agent:"agents",mcp:"mcps",api:"apis",diretriz:"directives",vault:"vaults",asset:"assets",jailbreak:"jailbreaks",plugin:"plugins"};
+function rankedKind(item:RankedPreview,fallback:CatalogTab):Kind{
+ return item.referenceKind??rankKinds[item.resourceKey?.split(":")[1]??""]??
+  rankKinds[item.href.split("/")[2]??""]??(fallback==="all"?"skills":fallback);
+}
+const resultKey=(tab:CatalogTab,q:string)=>JSON.stringify([tab,q.trim()]);
 const color=(i:number)=>i%2?"#ffc15a":"#ff6a1f";
 const format=(n:number)=>n>=1000?(n/1000).toFixed(1).replace(".",",")+" mil":String(n);
 function stored<T,>(key:string,fallback:T):T{try{return JSON.parse(localStorage.getItem(key)??"null")??fallback;}catch{return fallback;}}
@@ -41,23 +53,40 @@ async function copyText(text:string){
   const ok=document.execCommand("copy");el.remove();return ok;
  }
 }
-export function ReferenceCatalog({groups,initialTab="all"}:{groups:Group[];initialTab?:CatalogTab}){
+export function ReferenceCatalog({groups,initialTab="all",initialCarousels,initialHype,initialCommunity={}}:{
+ groups:Group[];initialTab?:CatalogTab;
+ initialCarousels:Record<GroupedShelfKind,CatalogCarousel[]>;
+ initialHype:Partial<Record<CatalogTab,ShelfPreview[]>>;
+ initialCommunity?:Partial<Record<CatalogTab,CommunityThemeShelf[]>>;
+}){
  const [query,setQuery]=useState(""),[term,setTerm]=useState(""),[kind,setKind]=useState<CatalogTab>(initialTab),[sort,setSort]=useState<CatalogSort>("top"),[view,setView]=useState<CatalogView>("carousel");
  const transition=useCatalogFieldTransition(kind);
  const tabParam=useSearchParams()?.get("tab");
- const urlTab=tabParam===undefined?initialTab:readCatalogTab(tabParam);
  useLayoutEffect(()=>{
+  const urlTab=readCatalogTab(new URLSearchParams(location.search).get("tab"));
   if(urlTab===kind)return;
   transition.capture(urlTab);setKind(urlTab);setExpanded({});
- },[urlTab,kind,transition.capture]);
+ },[tabParam,kind,transition.capture]);
  function changeCategory(next:CatalogTab){
-  if(next===kind)return;
-  window.history.pushState(null,"",catalogTabHref(next,window.location.search));
+  const href=catalogTabHref(next,window.location.search);
+  if(next===kind&&location.pathname+location.search===href)return;
+  if(next!==kind){transition.capture(next);setKind(next);setExpanded({});}
+  window.history.pushState(null,"",href);
  }
- const [shelves,setShelves]=useState<{key:string;rows:CatalogCarousel[];failed?:boolean}>();
+ const [shelves,setShelves]=useState<Record<string,{rows:CatalogCarousel[];failed?:boolean}>>(()=>{
+  return Object.fromEntries(Object.entries(initialCarousels).map(([k,rows])=>[JSON.stringify([k,"",false,false]),{rows}]));
+ });
  const shelfRequest=useRef(0);
- const [moreBusy,setMoreBusy]=useState<string>();
- const [hype,setHype]=useState<{key:string;items:ShelfPreview[];failed?:boolean}>();
+ const [moreBusy,setMoreBusy]=useState<{key:string;row:string}>();
+ const [hype,setHype]=useState<Record<string,{items:ShelfPreview[];failed?:boolean}>>(
+  ()=>Object.fromEntries(Object.entries(initialHype).map(([k,items])=>[resultKey(k as CatalogTab,""),{items}]))
+ );
+ const [communityShelves,setCommunityShelves]=useState<Record<string,CommunityThemeShelf[]>>(
+  ()=>Object.fromEntries(Object.entries(initialCommunity).map(([k,rows])=>[resultKey(k as CatalogTab,""),rows]))
+ );
+ const [communityBusy,setCommunityBusy]=useState<{key:string;row:string}>();
+ const [recentHypes,setRecentHypes]=useState<Record<string,{entry:Entry;hypes:number}>>({});
+ const [hypeRevision,setHypeRevision]=useState(0);
  const [favorites,setFavorites]=useState<Record<string,Entry>>({}),[onlyFav,setOnlyFav]=useState(false),[uses,setUses]=useState<Record<string,number>>({});
  const grouped=view==="carousel"&&!onlyFav&&(kind==="assets"||kind==="skills")?kind:null;
  const alphabetical=sort==="az"||sort==="za",descending=sort==="za";
@@ -75,9 +104,32 @@ export function ReferenceCatalog({groups,initialTab="all"}:{groups:Group[];initi
   return()=>{cancelAnimationFrame(frame);unsubscribe();};
  },[counterSort]);
  const shelfKey=JSON.stringify([grouped,term,alphabetical,descending]);
- const currentShelves=shelves?.key===shelfKey?shelves:undefined;
- const currentHype=hype?.key===shelfKey?hype:undefined;
- const [pages,setPages]=useState<Record<string,ShelfPage>>(()=>Object.fromEntries(groups.map(g=>[g.kind,g.page])));
+ const currentShelves=shelves[shelfKey];
+ const hypeKey=resultKey(kind,term);
+ const currentHype=hype[hypeKey]??(!term?INITIAL_HYPE_UNAVAILABLE:undefined);
+ const community=communityShelves[hypeKey]??(!term?EMPTY_COMMUNITY:undefined);
+ const communityEnabled=view==="carousel"&&!onlyFav&&kind!=="all"&&kind!=="jailbreaks";
+ useEffect(()=>{
+  if(!communityEnabled||community)return;
+  let live=true;
+  void searchReferenceCommunityCarousels({tab:kind,query:term,offset:0})
+    .then(rows=>{if(live)setCommunityShelves(old=>({...old,[hypeKey]:rows}));})
+    .catch(()=>{if(live)setCommunityShelves(old=>({...old,[hypeKey]:[]}));});
+  return()=>{live=false;};
+ },[communityEnabled,community,kind,hypeKey,term]);
+ useEffect(()=>{
+  if(!new URLSearchParams(location.search).has("tab"))history.replaceState(null,"",catalogTabHref("all",location.search));
+ },[]);
+ const [basePages,setBasePages]=useState<Record<string,ShelfPage>>(()=>Object.fromEntries(groups.map(g=>[g.kind,g.page])));
+ const pageKey=JSON.stringify([kind,term,alphabetical,descending]);
+ const [searchedPages,setSearchedPages]=useState<Record<string,Record<string,ShelfPage>>>({});
+ const filtered=Boolean(term||alphabetical);
+ const queryPages=searchedPages[pageKey];
+ const pages=filtered?(queryPages??(term?EMPTY_PAGES:basePages)):basePages;
+ const setPages=(update:(old:Record<string,ShelfPage>)=>Record<string,ShelfPage>)=>{
+  if(!filtered){setBasePages(update);return;}
+  setSearchedPages(old=>({...old,[pageKey]:update(old[pageKey]??{})}));
+ };
  const [loading,setLoading]=useState(false),[error,setError]=useState(""),[message,setMessage]=useState("");
  const [active,setActive]=useState<Entry|null>(null),[origin,setOrigin]=useState({x:0,y:0}),[accent,setAccent]=useState(color(0));
  const [plugins,setPlugins]=useState<ShelfPreview[]>(()=>[officialStudioPreview()]);
@@ -107,41 +159,56 @@ export function ReferenceCatalog({groups,initialTab="all"}:{groups:Group[];initi
  useEffect(()=>{const timer=setTimeout(()=>setTerm(query.trim()),160);return()=>clearTimeout(timer);},[query]);
  useEffect(()=>{
   let current=true;
-  if(!term&&!alphabetical){setPages(Object.fromEntries(groups.map(g=>[g.kind,g.page])));setLoading(false);setError("");return;}
+  if(!term&&!alphabetical){setLoading(false);setError("");return;}
+  if(queryPages){setLoading(false);setError("");return;}
   setLoading(true);setError("");
   Promise.all(groups.filter(g=>kind==="all"||g.kind===kind).map(async g=>[g.kind,await searchReferenceShelf({kind:g.kind,query:term,offset:0,alphabetical,descending})] as const))
-   .then(rows=>{if(current)setPages(Object.fromEntries(rows));})
+   .then(rows=>{if(current)setSearchedPages(old=>({...old,[pageKey]:Object.fromEntries(rows)}));})
    .catch(()=>{if(current)setError("Não foi possível consultar o catálogo.");})
    .finally(()=>{if(current)setLoading(false);});
   return()=>{current=false;};
- },[term,kind,alphabetical,descending,groups]);
+ },[term,kind,alphabetical,descending,groups,pageKey,queryPages]);
  useEffect(()=>{
-  if(!grouped)return;
-  const request=++shelfRequest.current,controller=new AbortController();
+  if(!grouped||currentShelves)return;
+  const request=++shelfRequest.current;
   setMoreBusy(undefined);
-  setShelves(undefined);
-  setHype(undefined);
   void searchReferenceCarousels({kind:grouped,query:term,offset:0,alphabetical,descending})
-    .then(rows=>{if(shelfRequest.current===request)setShelves({key:shelfKey,rows});})
-    .catch(()=>{if(shelfRequest.current===request)setShelves({key:shelfKey,rows:[],failed:true});});
-  void getReferenceHype(grouped,controller.signal,term)
-    .then(items=>{if(!controller.signal.aborted)setHype({key:shelfKey,items});})
-    .catch(()=>{if(!controller.signal.aborted)setHype({key:shelfKey,items:[],failed:true});});
-  return()=>{if(shelfRequest.current===request)shelfRequest.current=request+1;controller.abort();};
- },[grouped,shelfKey,term,alphabetical,descending]);
+    .then(rows=>{if(shelfRequest.current===request)setShelves(old=>({...old,[shelfKey]:{rows}}));})
+    .catch(()=>{if(shelfRequest.current===request)setShelves(old=>({...old,[shelfKey]:{rows:[],failed:true}}));});
+  return()=>{if(shelfRequest.current===request)shelfRequest.current=request+1;};
+ },[grouped,shelfKey,term,alphabetical,descending,currentShelves]);
+
+ const refreshSeen=useRef(new Map<string,number>());
+ useEffect(()=>{
+  if(currentHype&&(refreshSeen.current.get(hypeKey)??0)===hypeRevision)return;
+  const controller=new AbortController();
+  const refresh=()=>void getReferenceHype(kind,controller.signal,term)
+    .then(items=>{
+     if(controller.signal.aborted)return;
+     refreshSeen.current.set(hypeKey,hypeRevision);
+     setHype(old=>({...old,[hypeKey]:{items}}));
+    })
+    .catch(()=>{
+     if(controller.signal.aborted)return;
+     refreshSeen.current.set(hypeKey,hypeRevision);
+     setHype(old=>old[hypeKey]?old:{...old,[hypeKey]:{items:[],failed:true}});
+    });
+  refresh();
+  return()=>controller.abort();
+ },[kind,hypeKey,term,currentHype,hypeRevision]);
 
  async function moreInCarousel(row:CatalogCarousel){
-  if(!grouped||row.page.nextOffset===null||moreBusy)return;
+  if(!grouped||row.page.nextOffset===null||moreBusy?.key===shelfKey)return;
   const request=shelfRequest.current;
-  setMoreBusy(row.id);
+  setMoreBusy({key:shelfKey,row:row.id});
   try{
    const [next]=await searchReferenceCarousels({kind:grouped,query:term,offset:row.page.nextOffset,alphabetical,descending,id:row.id});
-   if(shelfRequest.current!==request||!next)return;
-   setShelves(old=>old?.key!==shelfKey?old:{...old,rows:old.rows.map(current=>current.id===row.id?{
+   if(!next)return;
+   setShelves(old=>!old[shelfKey]?old:{...old,[shelfKey]:{rows:old[shelfKey].rows.map(current=>current.id===row.id?{
     ...next,page:{...next.page,items:[...current.page.items,...next.page.items]}
-   }:current)});
+   }:current)}});
   }catch{if(shelfRequest.current===request)notify("Não foi possível carregar mais itens deste carrossel.");}
-  finally{if(shelfRequest.current===request)setMoreBusy(undefined);}
+  finally{setMoreBusy(old=>old?.key===shelfKey&&old.row===row.id?undefined:old);}
  }
  const dialogOpen=!!active;
  useEffect(()=>{
@@ -256,7 +323,6 @@ export function ReferenceCatalog({groups,initialTab="all"}:{groups:Group[];initi
  const total=onlyFav?entries.length:allGroups.filter(g=>kind==="all"||g.kind===kind).reduce((n,g)=>n+(g.kind==="plugins"?plugins.filter(x=>[x.title,x.description].join(" ").toLowerCase().includes(term.toLowerCase())).length:pages[g.kind]?.total??0),0);
  // Keep the landing view in the same order as the visual preview, with
  // illustrated assets first. Search, filtering and pagination still use real records.
- const order=(list:Entry[])=>list.sort((a,b)=>compareCatalogItems(a.item,b.item,sort,counters,uses));
  const displayed=(k:Kind)=>entries.filter(e=>e.kind===k).sort((a,b)=>{
   if(sort!=="top")return compareCatalogItems(a.item,b.item,sort,counters,uses);
   if(k==="assets"&&sort==="top")return Number(!!b.item.previewUrl)-Number(!!a.item.previewUrl);
@@ -279,19 +345,66 @@ export function ReferenceCatalog({groups,initialTab="all"}:{groups:Group[];initi
    setPages(old=>{const next={...old};for(const [k,page] of rows)next[k]={...page,items:[...old[k].items,...page.items]};return next;});
   }catch{notify("Não foi possível carregar mais itens.");}finally{setLoading(false);}
  }
- const renderCard=(entry:Entry)=><CatalogShowcaseCard key={entry.kind+":"+entry.item.href} item={entry.item} kind={entry.kind} favorite={!!favorites[entry.item.href]} onFavorite={()=>toggle(entry)} onOpen={e=>open(entry,e)}/>;
+ const renderCard=(entry:Entry)=><CatalogRevealSlot key={entry.kind+":"+entry.item.href} render={()=>
+  <CatalogShowcaseCard item={entry.item} kind={entry.kind} favorite={!!favorites[entry.item.href]} onFavorite={()=>toggle(entry)} onOpen={e=>open(entry,e)}/>
+ }/>;
  const group=allGroups.find(g=>g.kind===kind);
  const shown=group?displayed(group.kind):combined;
  const title=group?.title??"Recursos";
  const gridClass="grid "+(view==="lst"?"lst":"rf-double-grid");
- const trending=grouped?toEntries(currentHype?.items??[],grouped):[];
- const rows=grouped?currentShelves?.rows.map(row=>({...row,entries:order(toEntries(row.page.items,grouped))}))??[]:[];
+ const rows=useMemo(()=>grouped?currentShelves?.rows.map(row=>({
+  ...row,entries:toEntries(row.page.items,grouped).sort((a,b)=>compareCatalogItems(a.item,b.item,sort,counters,uses))
+ }))??[]:[],[grouped,currentShelves,sort,counters,uses]);
+ const rankedItems=useMemo(()=>{
+  const map=new Map((currentHype?.items??[]).map(x=>[x.resourceKey??x.href,x]));
+  for(const [key,{entry,hypes}] of Object.entries(recentHypes)){
+   if(kind!=="all"&&entry.kind!==kind)continue;
+   const item=entry.item;
+   if(term&&![item.title,item.description,item.category,item.author,...item.tags??[]].join(" ").toLocaleLowerCase("pt-BR").includes(term.toLocaleLowerCase("pt-BR")))continue;
+   if(hypes<=0)map.delete(key);
+   else map.set(key,{...item,metrics:{...item.metrics,hypes}});
+  }
+  return [...map.values()].filter(item=>!onlyFav||!!favorites[item.href]).sort((a,b)=>(b.metrics?.hypes??0)-(a.metrics?.hypes??0)).slice(0,12);
+ },[currentHype,recentHypes,kind,term,onlyFav,favorites]);
+ const trending=useMemo(()=>rankedItems.map((item,index)=>{
+  const category=rankedKind(item,kind);
+  return {item,kind:category,index,shape:previewShape(category==="plugins"?"mcps":category,item.title,index)};
+ }),[rankedItems,kind]);
+ const communityRows=useMemo(()=>kind!=="all"&&communityEnabled?(community??[]).map(row=>({
+  ...row,entries:toEntries(row.page.items,kind)
+ })):[],[communityEnabled,community,kind]);
+ async function moreCommunity(row:CommunityThemeShelf){
+  if(row.page.nextOffset===null||communityBusy?.key===hypeKey)return;
+  setCommunityBusy({key:hypeKey,row:row.id});
+  try{
+   const [next]=await searchReferenceCommunityCarousels({tab:kind,query:term,offset:row.page.nextOffset,id:row.id});
+   if(next)setCommunityShelves(old=>!old[hypeKey]?old:{...old,[hypeKey]:old[hypeKey].map(current=>current.id===row.id?
+    {...next,page:{...next.page,items:[...current.page.items,...next.page.items]}}:current)});
+  }catch{notify("Não foi possível carregar mais itens da comunidade.");}
+  finally{setCommunityBusy(old=>old?.key===hypeKey&&old.row===row.id?undefined:old);}
+ }
+ const hypeEntries=useRef<Entry[]>([]);
+ useLayoutEffect(()=>{
+  hypeEntries.current=[...trending,...entries,...rows.flatMap(row=>row.entries),...communityRows.flatMap(row=>row.entries)];
+ },[trending,entries,rows,communityRows]);
+ useEffect(()=>{
+  const changed=(event:Event)=>{
+   const value=(event as CustomEvent<{resourceKey:string;hypes:number}>).detail;
+   if(value&&typeof value.resourceKey==="string"&&Number.isFinite(value.hypes)){
+    const entry=hypeEntries.current.find(e=>(e.item.resourceKey??(e.item.submissionId?"community:"+e.item.submissionId:undefined))===value.resourceKey);
+    if(entry)setRecentHypes(old=>({...old,[value.resourceKey]:{entry,hypes:value.hypes}}));
+   }
+   setHypeRevision(n=>n+1);
+  };
+  window.addEventListener(REFERENCE_HYPE_CHANGED,changed);
+  return()=>window.removeEventListener(REFERENCE_HYPE_CHANGED,changed);
+ },[]);
  function previewEntries(){
   const id=activeShelf.current?.dataset.carouselId;
   if(id==="trending")return trending;
   if(id==="all")return shown;
   if(!group&&id)return displayed(id as Kind).slice(0,8);
-  return rows.find(row=>row.id===id)?.entries??shown;
+  return rows.find(row=>row.id===id)?.entries??communityRows.find(row=>row.id===id)?.entries??shown;
  }
 
  return <ReferenceShell variant="catalog"><span id="top"/>
@@ -313,18 +426,20 @@ export function ReferenceCatalog({groups,initialTab="all"}:{groups:Group[];initi
   <main className="cat" ref={transition.root}>
    {sort!=="top"&&!alphabetical&&<p className="rf-catalog-sort-note">{sort==="copied"?"Copiados neste dispositivo.":"Ordenação pelos dados disponíveis nos cards carregados."}</p>}
    {loading&&<p role="status">Buscando recursos…</p>}{error&&<p role="alert">{error}</p>}
-   {view==="carousel"&&grouped&&currentShelves&&!currentShelves.failed&&(rows.length>0||trending.length>0)?
+   {trending.length>0?
+    <ReferenceCatalogCarousel key={"trending:"+kind} id="trending" title="Em alta" caption="Mais hypados pela comunidade" count={trending.length}>
+     {trending.map(renderCard)}
+    </ReferenceCatalogCarousel>:
+    <section className="rf-reference-shelf rf-theme-shelf rf-trending-empty" data-carousel-id="trending" aria-label="Em alta">
+     <h2>Em alta</h2><p>{!currentHype?"Consultando os hypes da comunidade…":currentHype.failed?"Ranking da comunidade indisponível.":onlyFav?"Nenhum dos seus favoritos está em alta.":term?"Nenhum item encontrado entre os mais hypados.":"Ainda não há hypes públicos nesta categoria."}</p>
+    </section>}
+   {view==="carousel"&&grouped&&currentShelves&&!currentShelves.failed&&rows.length>0?
     <>
-     {trending.length>0?<ReferenceCatalogCarousel id="trending" title="Em alta" caption="Mais hypados pela comunidade" count={trending.length}>
-      {trending.map(renderCard)}
-     </ReferenceCatalogCarousel>:!term&&<section className="rf-reference-shelf rf-theme-shelf rf-trending-empty" aria-label="Em alta">
-      <h2>Em alta</h2><p>{!currentHype?"Consultando os hypes da comunidade…":currentHype.failed?"Ranking da comunidade indisponível.":"Ainda não há hypes públicos nesta categoria."}</p>
-     </section>}
      {rows.map(row=><ReferenceCatalogCarousel key={kind+":"+row.id} id={row.id} title={row.title} count={row.page.total}
-      more={row.page.nextOffset!==null?()=>void moreInCarousel(row):undefined} pending={moreBusy===row.id}>
+      more={row.page.nextOffset!==null?()=>void moreInCarousel(row):undefined} pending={moreBusy?.key===shelfKey&&moreBusy.row===row.id}>
       {row.entries.map(renderCard)}
      </ReferenceCatalogCarousel>)}
-     {group&&<Link className="rf-reference-all" href={group.href}>Explorar {group.title} ↗</Link>}
+     {group&&<Link prefetch={false} className="rf-reference-all" href={group.href}>Explorar {group.title} ↗</Link>}
     </>:
     view==="carousel"&&kind==="all"&&!onlyFav&&total>0?
     orderedGroups.filter(g=>displayed(g.kind).length>0).map(g=>{
@@ -332,13 +447,14 @@ export function ReferenceCatalog({groups,initialTab="all"}:{groups:Group[];initi
      return <ReferenceCatalogCarousel key={g.kind} id={g.kind} title={g.title} caption={g.description} count={count}
       more={count>list.length?()=>changeCategory(g.kind):undefined}>{list.slice(0,8).map(renderCard)}</ReferenceCatalogCarousel>;
     }):
+    view==="carousel"&&grouped&&!currentShelves?<section className="rf-reference-shelf" aria-busy="true" aria-label="Resultados por tema"/>:
     view==="carousel"&&shown.length>0?
     <ReferenceCatalogCarousel id="all" title={title} count={total}
-     caption={grouped&&currentShelves?.failed?"Subcategorias indisponíveis; mostrando os recursos da categoria.":grouped&&!currentShelves?"Organizando por tema…":undefined}
+     caption={grouped&&currentShelves?.failed?"Subcategorias indisponíveis; mostrando os recursos da categoria.":undefined}
      more={!onlyFav&&group&&group.kind!=="plugins"&&pages[group.kind]?.nextOffset!=null?()=>void more(group.kind as CatalogShelfKind):undefined} pending={loading}>
      {shown.map(renderCard)}
     </ReferenceCatalogCarousel>:
-    !loading&&total===0?<div id="empty"><h2>Nada por aqui.</h2><button className="btn p" onClick={()=>{setQuery("");setTerm("");setKind("all");setOnlyFav(false);setSort("top");}}>Limpar filtros</button></div>:
+    !loading&&total===0?<div id="empty"><h2>Nada por aqui.</h2><button className="btn p" onClick={()=>{setQuery("");setTerm("");changeCategory("all");setOnlyFav(false);setSort("top");}}>Limpar filtros</button></div>:
     <section className="rf-reference-shelf" aria-label={title}>
      <div className="rf-catalog-section-heading"><h2>{title}</h2><span>{format(total)} recursos</span></div>
      <div className={gridClass} data-tab-field-track="">{shown.map(renderCard)}</div>
@@ -346,9 +462,13 @@ export function ReferenceCatalog({groups,initialTab="all"}:{groups:Group[];initi
      {group&&<>
       {!onlyFav&&group.kind!=="plugins"&&pages[group.kind]?.nextOffset!=null&&
        <button className="rf-reference-more" disabled={loading} onClick={()=>{if(group.kind!=="plugins")void more(group.kind);}}>Mais de {group.title}</button>}
-      <Link className="rf-reference-all" href={group.href}>Explorar {group.title} ↗</Link>
+      <Link prefetch={false} className="rf-reference-all" href={group.href}>Explorar {group.title} ↗</Link>
      </>}
     </section>}
+   {communityRows.map(row=><ReferenceCatalogCarousel key={row.id} id={row.id} title={row.title} count={row.page.total}
+     more={row.page.nextOffset!==null?()=>void moreCommunity(row):undefined} pending={communityBusy?.key===hypeKey&&communityBusy.row===row.id}>
+    {row.entries.map(renderCard)}
+   </ReferenceCatalogCarousel>)}
 
   </main>
   <section className="cta"><h2 className="rv">Não achou o seu? <em>A gente forja.</em></h2><Link className="btn p mag" href="/catalogo/comunidade/enviar">Pedir um modelo</Link></section>

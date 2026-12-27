@@ -1,6 +1,6 @@
 "use client";
 
-import {useEffect,useLayoutEffect,useRef} from "react";
+import {useCallback,useEffect,useLayoutEffect,useRef} from "react";
 
 type Field={role:string;value:string};
 export type CardFieldSnapshot={id:string;fields:Field[];tagWidth?:number};
@@ -20,14 +20,19 @@ function fieldElements(card:HTMLElement):FieldElement[] {
 }
 
 function visibleCards(root:HTMLElement) {
- let slot=0;
+ let offset=0;
  return Array.from(root.querySelectorAll<HTMLElement>("[data-tab-field-track]")).flatMap(track=>{
-  const bounds=track.classList.contains("rf-carousel")?track.getBoundingClientRect():null;
-  const viewport={left:Math.max(0,bounds?.left??0),top:Math.max(0,bounds?.top??0),
-   right:Math.min(window.innerWidth,bounds?.right??Infinity),bottom:Math.min(window.innerHeight,bounds?.bottom??Infinity)};
-  return Array.from(track.querySelectorAll<HTMLElement>(".rf-showcase-card")).flatMap(node=>{
-   const index=slot++;
-   return within(node.getBoundingClientRect(),viewport)?[{node,slot:index,id:node.dataset.cinemaHref??"",viewport}]:[];
+  const start=offset;
+  offset+=track.children.length;
+  const bounds=track.getBoundingClientRect();
+  const screen={left:0,top:0,right:window.innerWidth,bottom:window.innerHeight};
+  if(!within(bounds,screen))return [];
+  const viewport={left:Math.max(0,bounds.left),top:Math.max(0,bounds.top),
+   right:Math.min(screen.right,bounds.right),bottom:Math.min(screen.bottom,bounds.bottom)};
+  return Array.from(track.children).flatMap((child,index)=>{
+   if(child.classList.contains("rf-showcase-slot")&&!child.hasAttribute("data-revealed"))return [];
+   const node=child.querySelector<HTMLElement>(".rf-showcase-card");
+   return node&&within(node.getBoundingClientRect(),viewport)?[{node,slot:start+index,id:node.dataset.cinemaHref??"",viewport}]:[];
   });
  });
 }
@@ -101,7 +106,7 @@ function reveal(node:HTMLElement,role:string,index:number):Animation {
 export function useCatalogFieldTransition(category:string) {
  const root=useRef<HTMLElement>(null);
  const pending=useRef<{from:string;slots:Map<number,CardFieldSnapshot>;ids:Map<string,CardFieldSnapshot>}|null>(null);
- const capture=(next:string)=>{
+ const capture=useCallback((next:string)=>{
   if(next===category||!root.current||!motionAllowed())return;
   const slots=new Map<number,CardFieldSnapshot>(),ids=new Map<string,CardFieldSnapshot>();
   for(const card of visibleCards(root.current)){
@@ -109,7 +114,7 @@ export function useCatalogFieldTransition(category:string) {
    slots.set(card.slot,snapshot);ids.set(card.id,snapshot);
   }
   pending.current={from:category,slots,ids};
- };
+ },[category]);
  useLayoutEffect(()=>{
   const prior=pending.current,container=root.current;
   if(!prior||prior.from===category||!container)return;
@@ -123,6 +128,9 @@ export function useCatalogFieldTransition(category:string) {
   const scan=()=>{
    if(!motionAllowed())return;
    const visible=visibleCards(container);
+   const pendingMotion:{node:HTMLElement;role:string;index:number}[]=[];
+   const notches:{node:HTMLElement;width:number}[]=[];
+   const rails=new Map<HTMLElement,DOMRect>();
    if(!eligible&&visible.length)eligible=new Set(visible.map(card=>card.slot));
    for(const card of visible){
     if(!eligible?.has(card.slot))continue;
@@ -130,7 +138,7 @@ export function useCatalogFieldTransition(category:string) {
     if(!morphed.has(card.node)){
      morphed.add(card.node);
      if(before&&before.id!==card.id&&before.tagWidth!==undefined)
-      card.node.dispatchEvent(new CustomEvent("rf-tag-notch-carry",{detail:before.tagWidth}));
+      notches.push({node:card.node,width:before.tagWidth});
     }
     const next=fieldElements(card.node);
     const flags=changedCardFields(before?.fields??[],next);
@@ -142,19 +150,29 @@ export function useCatalogFieldTransition(category:string) {
      const signature=JSON.stringify([role,value]),order=ordinal.get(signature)??0;
      ordinal.set(signature,order+1);
      const token=signature+"#"+order;
+     if(!flags[i]||seen.has(token))return;
      const rect=node.getBoundingClientRect();
-     const rail=node.closest(".rf-showcase-tags");
-     if(!flags[i]||seen.has(token)||!within(rect,card.viewport)||(rail&&!within(rect,rail.getBoundingClientRect())))return;
+     if(!within(rect,card.viewport))return;
+     const rail=node.closest<HTMLElement>(".rf-showcase-tags");
+     if(rail){
+      const bounds=rails.get(rail)??rail.getBoundingClientRect();
+      rails.set(rail,bounds);
+      if(!within(rect,bounds))return;
+     }
      seen.add(token);
-     const animation=reveal(node,role,i);
-     active.add(animation);
-     animation.onfinish=animation.oncancel=()=>active.delete(animation);
+     pendingMotion.push({node,role,index:i});
     });
    }
+   for(const {node,width} of notches)node.dispatchEvent(new CustomEvent("rf-tag-notch-carry",{detail:width}));
+   for(const {node,role,index} of pendingMotion){
+    const animation=reveal(node,role,index);active.add(animation);
+    animation.onfinish=animation.oncancel=()=>active.delete(animation);
+   }
   };
-  scan();
+  frame=requestAnimationFrame(scan);
   // Late stats can settle once during this transition; ordinary scrolling does not trigger it.
-  const observer=new MutationObserver(()=>{
+  const observer=new MutationObserver(records=>{
+   if(!records.some(({target})=>(target instanceof Element?target:target.parentElement)?.closest("[data-tab-field-track]")))return;
    cancelAnimationFrame(frame);frame=requestAnimationFrame(scan);
   });
   observer.observe(container,{childList:true,subtree:true,characterData:true});

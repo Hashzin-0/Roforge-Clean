@@ -22,6 +22,7 @@ describe("event-driven catalog invalidation",()=>{
   expect(revalidatePath).toHaveBeenCalledWith("/catalogo/comunidade");
   expect(revalidatePath).toHaveBeenCalledWith("/perfil/roforge");
   for(const kind of ["agent","mcp","plugin"])expect(revalidatePath).toHaveBeenCalledWith("/catalogo/"+kind+"/[slug]","page");
-  expect(revalidateTag).not.toHaveBeenCalled();
+  expect(revalidateTag).not.toHaveBeenCalledWith("catalogo");
+  expect(revalidateTag).toHaveBeenCalledWith("catalog-public-hype");
  });
 });

@@ -174,12 +174,22 @@ export async function roforgeApiMatchesEndpoint(query:string):Promise<boolean>{
   [item.title,item.description,item.category,item.endpoint,item.method,...item.tags].join(" ").toLocaleLowerCase("pt-BR").includes(term)
  );
 }
-export async function getCatalogIndex(kind?:CatalogKind):Promise<CatalogItem[]>{
- const records=await getCatalogRecords();
- const overrides=await releaseOverrides();
- return records.filter(item=>(!kind||item.kind===kind)&&!isRoforgeEndpoint(item)).map(record=>{const item={...record,availability:overrides.get("catalog:"+record.kind+":"+record.slug)??record.availability??"available"};if(item.availability==="available"&&!item.downloadUrl&&item.kind==="skill"&&item.packageRoot&&item.entrypointPath){
+/** Public catalog metadata without lifecycle overrides, for server-side grouping only. */
+export async function getCatalogGroupingRecords(kind?:CatalogKind){
+ return (await getCatalogRecords()).filter(item=>(!kind||item.kind===kind)&&!isRoforgeEndpoint(item));
+}
+export function projectCatalogIndexRecord(record:CatalogRecord,overrides:Awaited<ReturnType<typeof releaseOverrides>>):CatalogItem{
+ const item={...record,availability:overrides.get("catalog:"+record.kind+":"+record.slug)??record.availability??"available"};
+ if(item.availability==="available"&&!item.downloadUrl&&item.kind==="skill"&&item.packageRoot&&item.entrypointPath){
   item.downloadUrl="/api/v3/catalog/skill/"+encodeURIComponent(item.slug)+"/file?path="+encodeURIComponent(item.entrypointPath);
- }delete item.contentPath;delete item.packageRoot;delete item.entrypointPath;return item;});
+ }
+ delete item.contentPath;delete item.packageRoot;delete item.entrypointPath;
+ return item;
+}
+export async function getCatalogIndex(kind?:CatalogKind):Promise<CatalogItem[]>{
+ const records=await getCatalogGroupingRecords(kind);
+ const overrides=await releaseOverrides();
+ return records.map(record=>projectCatalogIndexRecord(record,overrides));
 }
 export async function getCatalogEntry(kind:CatalogKind,slug:string):Promise<CatalogItem|null>{
  const record=(await getCatalogRecords()).find(item=>item.kind===kind&&item.slug===slug);if(!record)return null;
