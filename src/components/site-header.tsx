@@ -6,7 +6,7 @@ import {HeaderContour} from "@/components/header-contour";
 import {CommunityNotificationBell} from "@/components/community/community-social-ui";
 import {GoogleAuthControl} from "@/components/auth/google-auth-control";
 import {Blocks,BookOpen,Home,ChevronDown,Cuboid,Gamepad2} from "lucide-react";
-const navigation=[{href:"/",title:"Início",Icon:Home},{href:"/engines?tab=interfaces",title:"Engines",Icon:Blocks},{href:"/catalogo",title:"Catálogo",Icon:BookOpen}] as const;
+const navigation=[{href:"/",title:"Início",Icon:Home},{href:"/catalogo",title:"Catálogo",Icon:BookOpen},{href:"/engines?tab=interfaces",title:"Engines",Icon:Blocks}] as const;
 export type HeaderVariant="home"|"catalog"|"profile"|"standard";
 export function SiteHeader({variant="standard",voiceDock=true}:{variant?:HeaderVariant;voiceDock?:boolean}){
  const pathname=usePathname()??"/";
@@ -17,10 +17,10 @@ export function SiteHeader({variant="standard",voiceDock=true}:{variant?:HeaderV
   {reference?<>
    <Link href="/" className="rf-site-reference-brand" aria-label="Roforge — início">ROFORGE</Link>
    <nav className="rf-site-reference-nav" aria-label="Navegação principal">
-    <Link href="/catalogo" aria-current={variant==="catalog"?"page":undefined}>{variant==="home"?"Biblioteca":"Catálogo"}</Link>
-    <GoogleAuthControl/>
-    <Link href="/engines?tab=interfaces">Engines</Link>
     {variant==="home"&&<Link href="/#estudio" className="rf-site-reference-editor">Editor ao vivo</Link>}
+    <Link href="/catalogo" aria-current={variant==="catalog"?"page":undefined}>Catálogo</Link>
+    <Link href="/engines?tab=interfaces">Engines</Link>
+    <GoogleAuthControl/>
    </nav>
   </>:<>
   <Link href="/" className="site-brand" aria-label="Roforge — início"><span className="site-brand-mark"><Image src="/icon.svg" alt="" width={25} height={25} unoptimized/></span><strong>ROFORGE</strong></Link>
