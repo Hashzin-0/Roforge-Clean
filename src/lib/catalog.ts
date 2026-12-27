@@ -91,8 +91,21 @@ async function loadCatalogRecords():Promise<CatalogRecord[]>{
    contentPath:join(ROOT,"public","agents","agency",fileName),
    note:"MIT © 2025 AgentLand Contributors · Licença em /agents/agency/LICENSE.txt. Revise as instruções antes de instalar."});
  }
+ const ownAgentRoot=join(SKILLS_ROOT,"agents-native");
+ const ownAgents=z.array(z.object({
+  name:z.string().regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/),displayName:z.string().min(1),
+  description:z.string().min(1),entrypoint:z.literal("AGENT.md"),version:z.string(),tags:z.array(z.string()),
+ }).strict()).parse(await readJson<unknown>(join(ownAgentRoot,"visibility.json")));
+ for(const agent of ownAgents){
+  const packageRoot=join(ownAgentRoot,agent.name);
+  records.push({slug:agent.name,title:agent.displayName,description:agent.description,kind:"agent",origin:"own",
+   category:"Otimização de render Roblox",author:"Roforge",authorUrl:"https://github.com/Hashzin-0",tags:agent.tags,
+   sourceLabel:"Ver pacote do agente",sourceUrl:REPOSITORY+"/tree/main/skills/agents-native/"+agent.name,
+   packageUrl:REPOSITORY+"/tree/main/skills/agents-native/"+agent.name,downloadUrl:agentMarkdownUrl(agent.name),
+   contentPath:join(packageRoot,agent.entrypoint),packageRoot,entrypointPath:agent.entrypoint});
+ }
  const directories=await readdir(SKILLS_ROOT,{withFileTypes:true});
- for(const directory of directories){if(!directory.isDirectory()||directory.name==="external")continue;try{
+ for(const directory of directories){if(!directory.isDirectory()||directory.name==="external"||directory.name==="agents-native")continue;try{
   const root=join(SKILLS_ROOT,directory.name),manifest=await readJson<Manifest>(join(root,"manifest.json")),contentPath=join(root,manifest.entrypoint??"SKILL.md");
   let markdown="";try{markdown=await readFile(contentPath,"utf8");}catch{}
   records.push({slug:manifest.name,title:manifest.displayName,description:manifest.description||summaryFromMarkdown(markdown,"Skill especializada para desenvolvimento Roblox."),category:"Desenvolvimento Roblox",author:"Roforge",authorUrl:"https://github.com/Hashzin-0",origin:"own",kind:"skill",tags:manifest.tags??["roblox"],sourceUrl:REPOSITORY+"/tree/main/skills/"+directory.name,sourceLabel:"Ver pacote da Skill",packageUrl:REPOSITORY+"/tree/main/skills/"+directory.name,note:manifest.license?"Licença declarada: "+manifest.license:undefined,contentPath,packageRoot:root,entrypointPath:manifest.entrypoint??"SKILL.md"});

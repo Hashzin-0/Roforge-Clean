@@ -1,0 +1,8 @@
+# Contrato de sincronização visual
+
+- **Entrada compartilhada:** ID canônico, limites estáveis, transformação vigente, pose e FOV da câmera renderizada, representação pronta, detalhe mínimo e indicação de superfície fina ou transparente.
+- **Resultado por câmera:** visível/potencialmente visível ou inequivocamente fora do quadro, mais LOD recomendado e representação escolhida. Não grave esse estado no servidor nem compartilhe entre jogadores.
+- **Histerese separada:** aplique histerese ao nível de detalhe, não a uma reaparição que precisa ser imediata. Exemplo: trocar por versão leve abaixo de 120 px e retornar acima de 145 px. Na faixa intermediária, mantenha a variante já ativa. Na reentrada, priorize uma variante pronta que mantenha a silhueta; não mostre um buraco.
+- **Sincronização com a câmera:** decida depois de ler o estado final da câmera, não usando apenas a posição do jogador. Trate mudança rápida de FOV, teleporte, corte de câmera, troca de viewport e peça próxima do plano de recorte como motivos para revalidar. Se não for possível provar o descarte, desenhe. ocluído não é permanentemente invisível.
+- **Escopos que não mudam:** o passe de sombra/luz, colisão, raycast, seleção, áudio espacial, atualização de script e replicação conservam seus próprios critérios. LOD manual usa variantes exclusivamente visuais, sem filhos de gameplay, com escala e pivô compatíveis.
+- **Implementação Roblox:** prefira descarte nativo e LOD nativo. Frustum por câmera não é Instance Streaming. Uma curva 100%, 50%, 0,01% é orçamento de autoria para malhas preparadas, não configuração garantida no render nativo. Confira Mesh Streaming antes de interpretar RenderFidelity.

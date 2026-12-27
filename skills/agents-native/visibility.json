@@ -1,0 +1,30 @@
+[
+  {
+    "name": "roblox-camera-visibility-specialist",
+    "displayName": "Especialista de Render por Câmera Roblox",
+    "description": "Agente dedicado a diagnosticar e otimizar visibilidade por câmera, oclusão e faces traseiras sem modificar o comportamento da cena.",
+    "entrypoint": "AGENT.md",
+    "version": "1.0.0",
+    "tags": [
+      "roblox",
+      "otimizacao",
+      "render",
+      "mobile",
+      "culling"
+    ]
+  },
+  {
+    "name": "roblox-visibility-regression-profiler",
+    "displayName": "Auditor de Visibilidade e Performance Roblox",
+    "description": "Agente dedicado a medir ganhos de culling e reproduzir regressões em câmera, sombras, interações e desempenho mobile.",
+    "entrypoint": "AGENT.md",
+    "version": "1.0.0",
+    "tags": [
+      "roblox",
+      "otimizacao",
+      "render",
+      "mobile",
+      "culling"
+    ]
+  }
+]

@@ -1,0 +1,40 @@
+{
+  "schemaVersion": "1.0",
+  "skill": "roblox-render-visibility",
+  "curatedAt": "2026-12-26",
+  "entries": [
+    {
+      "id": "R01",
+      "title": "Renderização: diagnóstico e otimização",
+      "author": "Roblox",
+      "sourceUrl": "https://create.roblox.com/docs/performance-optimization/improve#rendering",
+      "mediaType": "documentation",
+      "studyFocus": "Separar visibilidade, draw calls, materiais e gargalo.",
+      "sourceStatus": "referencia-oficial-verificada",
+      "permissionStatus": "redistribution-not-verified",
+      "reusePolicy": "external-reference-only"
+    },
+    {
+      "id": "R02",
+      "title": "Oclusão no cliente Roblox",
+      "author": "Roblox",
+      "sourceUrl": "https://devforum.roblox.com/t/occlusion-culling-now-live-in-roblox-client/3300953",
+      "mediaType": "documentation",
+      "studyFocus": "Comportamento conservador do descarte nativo.",
+      "sourceStatus": "referencia-oficial-verificada",
+      "permissionStatus": "redistribution-not-verified",
+      "reusePolicy": "external-reference-only"
+    },
+    {
+      "id": "R03",
+      "title": "MeshPart: DoubleSided",
+      "author": "Roblox",
+      "sourceUrl": "https://create.roblox.com/docs/reference/engine/classes/MeshPart#DoubleSided",
+      "mediaType": "documentation",
+      "studyFocus": "Limites para compor faces visíveis dos dois lados.",
+      "sourceStatus": "referencia-oficial-verificada",
+      "permissionStatus": "redistribution-not-verified",
+      "reusePolicy": "external-reference-only"
+    }
+  ]
+}
