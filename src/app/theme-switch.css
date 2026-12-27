@@ -241,15 +241,30 @@ html[data-motion="off"] .roforge-profile-control .roforge-profile-popover :is(a,
 .rf-cord-anchor-holder .rf-theme-cord{left:calc(var(--pullcord-left, 100vw) - 32px);right:auto!important;--pullcord-top:var(--rf-cord-anchor-top, 48px)}
 
 /* Voice preferences are disclosed by the same avatar as the account actions. */
-.roforge-profile-control .roforge-profile-popover{max-height:calc(100dvh - 94px);overflow:auto;overscroll-behavior:contain}
-.roforge-profile-voice-dev{display:grid;gap:6px;min-inline-size:0;margin:.25rem .15rem;padding:.55rem .65rem .65rem;color:inherit;border:1px solid color-mix(in srgb,var(--profile-copper) 42%,transparent);border-radius:10px 3px;background:color-mix(in srgb,var(--rf-theme-bg,#0c0a09) 89%,var(--profile-copper))}
-.roforge-profile-voice-dev legend{display:flex;align-items:center;gap:6px;color:var(--profile-copper);font-size:.72rem;font-weight:740;padding-inline:5px}
-.roforge-profile-voice-dev label{font-size:.76rem;font-weight:650}
-.roforge-profile-voice-dev select{min-height:40px;border:1px solid color-mix(in srgb,var(--profile-copper) 54%,transparent);border-radius:9px 3px;background:var(--rf-theme-bg,#0c0a09);color:inherit;padding:5px 8px;font:inherit;font-size:.81rem}
-.roforge-profile-voice-dev small{font-size:.72rem;line-height:1.4;opacity:.85}
-.roforge-profile-voice-ping{display:flex;align-items:center;gap:8px;min-height:34px;cursor:pointer}
+.roforge-profile-control .roforge-profile-popover{width:min(272px,calc(100vw - 24px));max-height:calc(100dvh - 94px);overflow:auto;overscroll-behavior:contain;gap:4px;padding:6px}
+.roforge-profile-control .roforge-profile-identity{gap:2px;padding:4px 7px 5px;margin:0}
+.roforge-profile-control .roforge-profile-identity :is(strong,small){overflow:hidden;text-overflow:ellipsis;white-space:nowrap;line-height:1.2}
+.roforge-profile-shortcuts,.roforge-profile-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px}
+.roforge-profile-actions>button:last-child{grid-column:2;justify-content:flex-end}
+.roforge-profile-control .roforge-profile-popover :is(a,button,.roforge-profile-voice-dev>summary){min-height:34px;gap:5px;padding:4px 6px;font-size:.75rem;line-height:1.15}
+.roforge-profile-control .roforge-profile-popover :is(a,button,.roforge-profile-voice-dev>summary) svg{flex:none}
+.roforge-profile-control .roforge-profile-popover :is(a,button,.roforge-profile-voice-dev>summary):focus-visible{outline-offset:-2px}
+.roforge-profile-voice-dev{min-inline-size:0;color:inherit;border:1px solid color-mix(in srgb,var(--profile-copper) 42%,transparent);border-radius:10px 3px;background:color-mix(in srgb,var(--rf-theme-bg,#0c0a09) 89%,var(--profile-copper))}
+.roforge-profile-voice-dev>summary{display:flex;align-items:center;list-style:none;cursor:pointer;border-radius:inherit}
+.roforge-profile-voice-dev>summary::-webkit-details-marker{display:none}
+.roforge-profile-voice-dev>summary small{margin-inline-start:auto;color:inherit;opacity:.8;text-align:end}
+.roforge-profile-voice-dev[open]>summary>svg:last-child{rotate:180deg}
+.roforge-profile-voice-fields{display:grid;gap:4px;padding:4px 6px 6px}
+.roforge-profile-voice-mode{display:flex;align-items:center;justify-content:space-between;gap:6px}
+.roforge-profile-voice-dev label{font-size:.75rem;font-weight:650}
+.roforge-profile-voice-dev select{min-height:34px;max-width:100%;border:1px solid color-mix(in srgb,var(--profile-copper) 54%,transparent);border-radius:9px 3px;background:var(--rf-theme-bg,#0c0a09);color:inherit;padding:4px 6px;font:inherit;font-size:.75rem}
+.roforge-profile-voice-dev small{font-size:.7rem;line-height:1.3}
+.roforge-profile-voice-ping{display:flex;align-items:center;gap:6px;min-height:34px;cursor:pointer}
 .roforge-profile-voice-ping input{accent-color:var(--profile-copper)}
 .roforge-profile-voice-dev :is(select,input):focus-visible{outline:2px solid var(--profile-copper);outline-offset:2px}
+@media(max-width:760px),(pointer:coarse){
+ .roforge-profile-control .roforge-profile-popover :is(a,button,.roforge-profile-voice-dev>summary),.roforge-profile-voice-dev select,.roforge-profile-voice-ping{min-height:44px}
+}
 
 /* Ink dots get denser toward the copper wash, not a hard footer divider. */
 .word-footer,body .legal-site-footer{

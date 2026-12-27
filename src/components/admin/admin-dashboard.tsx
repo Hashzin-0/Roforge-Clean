@@ -1,6 +1,7 @@
 "use client";
 import {FloatingField,FloatingNote} from "@/components/ui/floating-field";
 import Link from "next/link";
+import {Archive,FileStack,Flag,Inbox,RefreshCw,ShieldAlert,Star,UserCheck,Users,type LucideIcon} from "lucide-react";
 import {AuditReport} from "@/components/community/audit-report";
 import {useCallback,useState} from "react";
 import {AdminSkeleton} from "@/components/admin/admin-skeleton";
@@ -27,6 +28,11 @@ const adminErrors:Record<string,string>={
  MODERATION_FAILED:"Não foi possível salvar a decisão.",
  REAUDIT_SAVE_FAILED:"Não foi possível salvar a reauditoria.",
  REAUDIT_UNAVAILABLE:"A reauditoria está indisponível. Tente novamente."
+};
+const metrics:Record<string,{label:string;Icon:LucideIcon}>={
+ publications:{label:"Publicações",Icon:FileStack},reviews:{label:"Avaliações",Icon:Star},
+ reports:{label:"Denúncias",Icon:Flag},cases:{label:"Casos",Icon:ShieldAlert},
+ applications:{label:"Candidaturas",Icon:UserCheck},members:{label:"Equipe",Icon:Users},
 };
 const str=(v:unknown)=>v===null||v===undefined?"":typeof v==="string"?v:typeof v==="number"?String(v):JSON.stringify(v);
 export function AdminDashboard({area,role,initial,target}:{area:DashboardTab;role:StaffRole;initial:AdminData|null;target?:string}){
@@ -87,15 +93,19 @@ export function AdminDashboard({area,role,initial,target}:{area:DashboardTab;rol
   }catch(e){popup?.close();setError(e instanceof Error?e.message:"Arquivo indisponível.");}
  }
  return <div className="admin-tab-content">
-   <div className="admin-tab-toolbar"><button type="button" aria-busy={loading} disabled={loading||busy} onClick={()=>void reload()}>Atualizar</button></div>
+   <div className="admin-tab-toolbar"><span className="admin-toolbar-label"><Archive size={15} aria-hidden="true"/>{area==="overview"?"Resumo da operação":"Registros do painel"}</span>
+    <button className="admin-refresh" type="button" aria-busy={loading} disabled={loading||busy} onClick={()=>void reload()}><RefreshCw size={15} aria-hidden="true"/>Atualizar</button></div>
    {error&&<p className="admin-alert" role="alert">{error}</p>}
    {message&&<p className="admin-notice" role="status">{message}</p>}
-   {loading&&!hasData?<AdminSkeleton area={area}/>:hasData&&area==="overview"?<div className="admin-stat-grid">{Object.entries(summary).map(([key,n])=><div className="admin-stat" key={key}><small>{({publications:"Publicações",reviews:"Avaliações",reports:"Denúncias",cases:"Casos",applications:"Candidaturas",members:"Equipe"} as Record<string,string>)[key]??key}</small><strong>{n}</strong></div>)}</div>:null}
+   {loading&&!hasData?<AdminSkeleton area={area}/>:hasData&&area==="overview"?<div className="admin-stat-grid">{Object.entries(summary).map(([key,n])=>{
+    const {label,Icon}=metrics[key]??{label:key,Icon:Archive};
+    return <div className="admin-stat" key={key}><span className="admin-stat-icon"><Icon size={18} aria-hidden="true"/></span><small>{label}</small><strong>{n}</strong></div>;
+   })}</div>:null}
    {area==="bans"&&rank(role)>=2&&<section className="admin-form"><h2>Banir ou desbloquear uma conta</h2><p>Somente contas de cargos inferiores ao seu podem ser penalizadas.</p>
     <FloatingField label="UUID da conta" value={userId} onChange={e=>setUserId(e.target.value)} placeholder="Identificador do usuário"/>
     <FloatingField label="Justificativa" value={notes} onChange={e=>setNotes(e.target.value)} placeholder="Motivo documentado"/>
     <label>Duração<select value={hours} onChange={e=>setHours(e.target.value)}><option value="6">6 horas</option><option value="24">24 horas</option><option value="168">7 dias</option><option value="720">30 dias</option><option value="0">Permanente</option></select></label>
-    <div className="admin-actions"><button disabled={busy||notes.trim().length<12||!userId} onClick={()=>void run({action:"ban",user_id:userId,reason:notes,hours:Number(hours)})}>Aplicar banimento</button>
+    <div className="admin-actions"><button data-admin-tone="danger" disabled={busy||notes.trim().length<12||!userId} onClick={()=>void run({action:"ban",user_id:userId,reason:notes,hours:Number(hours)})}>Aplicar banimento</button>
     <button disabled={busy||notes.trim().length<12||!userId} onClick={()=>void run({action:"unban",user_id:userId,reason:notes})}>Revogar penalidades</button></div></section>}
    {(area==="users"||area==="members")&&rank(role)>=3&&<section className="admin-form"><h2>Atribuir ou remover cargo</h2><p>Os proprietários são protegidos e cargos iguais ou superiores não podem ser alterados.</p>
     <FloatingField label="UUID do usuário" value={userId} onChange={e=>setUserId(e.target.value)} placeholder="UUID do Supabase Auth"/>
@@ -112,7 +122,7 @@ export function AdminDashboard({area,role,initial,target}:{area:DashboardTab;rol
     <button onClick={()=>setAnnouncement({id:"",title:"",body:"",href:"/",active:true,priority:0})}>Novo</button></div></section>}
    {["cases","appeals","privacy"].includes(area)&&<section className="admin-form"><FloatingNote label={area==="privacy"?"Resposta ao titular":area==="appeals"?"Resposta ao recurso":"Fundamentação da decisão"} rows={3} value={notes} onChange={e=>setNotes(e.target.value)} placeholder="Documente o motivo antes de decidir"/></section>}
    {area!=="overview"&&<section className="admin-list"><h2>Registros {records.length?("("+records.length+")"):""}</h2>
-    {hasData&&records.length===0&&<p>Nenhum registro disponível nesta seção.</p>}
+    {hasData&&records.length===0&&<div className="admin-empty"><Inbox size={22} aria-hidden="true"/><p>Nenhum registro disponível nesta seção.</p></div>}
     {records.map((row,index)=>{
      const id=str(row.id??row.user_id);
      const state=str(row.status??(row.is_open?"Aberto":row.active?"Ativo":""));

@@ -59,7 +59,11 @@ export function GoogleAuthControl({inline=false}:{inline?:boolean}){
  const avatar=useOwnAvatar(user?.id,metadata?.avatar_url);
  return <div className={"roforge-account"+(inline?" account-inline":"")}>
   {loading?<span className="roforge-account-loading" aria-live="polite">Conta…</span>:user?
-   <div className="roforge-profile-control" ref={controlRef}><details ref={menuRef} className="roforge-profile-menu">
+   <div className="roforge-profile-control" ref={controlRef}><details ref={menuRef} className="roforge-profile-menu" onToggle={e=>{
+    if(e.target!==e.currentTarget||e.currentTarget.open)return;
+    const voice=e.currentTarget.querySelector<HTMLDetailsElement>(".roforge-profile-voice-dev[open]");
+    if(voice)voice.open=false;
+   }}>
     <summary aria-label="Abrir perfil e configurações" title={fullName||user.email||"Minha conta"}><span className="roforge-account-avatar roforge-header-avatar" ref={headerAvatarRef} aria-hidden="true">
      <svg className="roforge-header-avatar-frame" viewBox="0 0 100 100" fill="none" focusable="false">
       <defs><clipPath id={photoClipId}><path d={AVATAR_PATH}/></clipPath></defs>
@@ -73,14 +77,18 @@ export function GoogleAuthControl({inline=false}:{inline?:boolean}){
      </svg>
     </span><span className="roforge-profile-name">{fullName||"Perfil"}</span><ChevronDown size={14} className="roforge-profile-chevron"/></summary>
     <div className="roforge-profile-popover" onClick={e=>{if((e.target as Element).closest("a")&&menuRef.current)menuRef.current.open=false;}}>
-     <div className="roforge-profile-identity"><strong>{fullName||"Minha conta"}</strong><small>{user.email}</small></div>
-     <Link href="/perfil" onPointerEnter={warmProfile} onFocus={warmProfile} onPointerDown={warmProfile}><Settings size={17}/>Meu perfil e configurações</Link>
-     <Link href="/perfil?tab=desejos"><Heart size={17}/>Lista de desejos</Link>
-     <Link href="/perfil?tab=seguranca"><ShieldCheck size={17}/>Segurança</Link>
-     <Link href="/perfil?tab=privacidade"><LockKeyhole size={17}/>Privacidade e dados</Link>
+     <div className="roforge-profile-identity"><strong title={fullName}>{fullName||"Minha conta"}</strong><small title={user.email}>{user.email}</small></div>
+     <nav className="roforge-profile-shortcuts" aria-label="Área da conta">
+      <Link href="/perfil" aria-label="Meu perfil e configurações" onPointerEnter={warmProfile} onFocus={warmProfile} onPointerDown={warmProfile}><Settings size={15} aria-hidden="true"/>Meu perfil</Link>
+      <Link href="/perfil?tab=desejos"><Heart size={15} aria-hidden="true"/>Lista de desejos</Link>
+      <Link href="/perfil?tab=seguranca"><ShieldCheck size={15} aria-hidden="true"/>Segurança</Link>
+      <Link href="/perfil?tab=privacidade"><LockKeyhole size={15} aria-hidden="true"/>Privacidade e dados</Link>
+     </nav>
      <ProfileVoiceDev/>
-     <AdminHeaderLink/>
-     <button type="button" disabled={busy} onClick={()=>void signOut()}><LogOut size={17}/>Sair</button>
+     <div className="roforge-profile-actions">
+      <AdminHeaderLink/>
+      <button type="button" disabled={busy} onClick={()=>void signOut()}><LogOut size={15} aria-hidden="true"/>Sair</button>
+     </div>
     </div>
    </details>
    {cord&&<button type="button" className="roforge-cord-notch" aria-pressed={!cord.hidden} title={cord.hidden?"Revelar corda do tema":"Recolher corda do tema"} aria-label={cord.hidden?"Revelar corda do tema":"Recolher corda do tema"} onClick={cord.toggle}>

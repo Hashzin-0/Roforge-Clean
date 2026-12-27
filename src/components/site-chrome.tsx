@@ -18,12 +18,12 @@ export function SiteChrome({children}:{children:ReactNode}) {
  const profile=pathname==="/perfil"||pathname.startsWith("/perfil/");
  const studio=pathname==="/preview/editor"||pathname==="/engines";
  const isolated=studio;
- const voiceEnabled=!utility&&!isAdmin;
- const variant:HeaderVariant=profile?"profile":pathname==="/"?"home":pathname==="/catalogo"?"catalog":"standard";
- const cordEnabled=!utility&&!isAdmin&&!studio;
+ const voiceEnabled=!utility;
+ const variant:HeaderVariant=profile?"profile":pathname==="/"?"home":pathname==="/catalogo"?"catalog":isAdmin?"admin":"standard";
+ const cordEnabled=!utility&&!studio;
  return <ThemeCordProvider enabled={cordEnabled}>
   <VisualPreferences/>
-  {!utility&&!isAdmin&&!studio&&<CursorPetEffect/>}
+  {!utility&&!studio&&<CursorPetEffect/>}
   {!isolated&&<div className="site-layout-header" data-header-variant={variant}><SiteHeader variant={variant} voiceDock={voiceEnabled}/></div>}
   {voiceEnabled&&<RoforgeVoiceAgent/>}
   {cordEnabled&&<ThemePullCord/>}
