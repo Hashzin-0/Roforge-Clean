@@ -1,353 +1,546 @@
 {
   "catalog:agent:roblox-camera-visibility-specialist": {
-    "root": "skills/agents-native/roblox-camera-visibility-specialist",
-    "scope": "tree",
+    "antivirus": "clean",
+    "checkedOn": "2026-12-26",
+    "engine": "clamav+yara",
     "files": {
       "AGENT.md": "3b7fb0f5a733f0204e8c7ed629ed1f088fbe4edd1bdbce32a91838b37a044461"
     },
-    "checkedOn": "2026-12-26",
     "review": "no-static-indicators",
-    "antivirus": "clean",
-    "engine": "clamav+yara"
+    "root": "skills/agents-native/roblox-camera-visibility-specialist",
+    "scope": "tree"
   },
   "catalog:agent:roblox-visibility-regression-profiler": {
-    "root": "skills/agents-native/roblox-visibility-regression-profiler",
-    "scope": "tree",
+    "antivirus": "clean",
+    "checkedOn": "2026-12-26",
+    "engine": "clamav+yara",
     "files": {
       "AGENT.md": "e937a48acb54b4675b0f7be87619092caa2a13808c137834ed7ed0298439d587"
     },
-    "checkedOn": "2026-12-26",
     "review": "no-static-indicators",
-    "antivirus": "clean",
-    "engine": "clamav+yara"
+    "root": "skills/agents-native/roblox-visibility-regression-profiler",
+    "scope": "tree"
   },
   "catalog:asset:drummyfish-lixeira-1bit": {
-    "root": "public",
-    "scope": "asset-file",
-    "profile": "png-static-allowlist-v1",
+    "antivirus": "clean",
+    "checkedOn": "2026-12-26",
+    "engine": "clamav+yara",
     "files": {
       "assets/files/drummyfish-sprites-e-tiles-cc0/drummyfish-lixeira-1bit.png": "b9f979812958b615a9541c0b3666997a2c89ce11d7193002c852ca5b15211f23"
     },
-    "checkedOn": "2026-12-26",
+    "profile": "png-static-allowlist-v1",
     "review": "supported-format-clean",
+    "root": "public",
+    "scope": "asset-file"
+  },
+  "catalog:asset:nikoichu-agilidade": {
     "antivirus": "clean",
-    "engine": "clamav+yara"
+    "checkedOn": "2026-12-26",
+    "engine": "clamav+yara",
+    "files": {
+      "assets/files/nikoichu-cc0/nikoichu-agilidade.png": "db94c1d11c9fe8093897d774ef1cc48b85d3f5b52e36bdf9c835d3ee5deb28de"
+    },
+    "profile": "png-static-allowlist-v1",
+    "review": "supported-format-clean",
+    "root": "public",
+    "scope": "asset-file"
+  },
+  "catalog:asset:nikoichu-ampulheta": {
+    "antivirus": "clean",
+    "checkedOn": "2026-12-26",
+    "engine": "clamav+yara",
+    "files": {
+      "assets/files/nikoichu-cc0/nikoichu-ampulheta.png": "ff4d680aee77be16f072ec66bf5402779538b3aaf562d3158a7df017f4d5b711"
+    },
+    "profile": "png-static-allowlist-v1",
+    "review": "supported-format-clean",
+    "root": "public",
+    "scope": "asset-file"
   },
   "catalog:asset:nikoichu-balao": {
-    "root": "public",
-    "scope": "asset-file",
-    "profile": "png-static-allowlist-v1",
+    "antivirus": "clean",
+    "checkedOn": "2026-12-26",
+    "engine": "clamav+yara",
     "files": {
       "assets/files/nikoichu-cc0/nikoichu-balao.png": "8d2d888d4e0fd0b731bc5ad9b9f95b94128c490a87418c53c8c9c363bb7d91d7"
     },
-    "checkedOn": "2026-12-26",
+    "profile": "png-static-allowlist-v1",
     "review": "supported-format-clean",
+    "root": "public",
+    "scope": "asset-file"
+  },
+  "catalog:asset:nikoichu-banco": {
     "antivirus": "clean",
-    "engine": "clamav+yara"
+    "checkedOn": "2026-12-26",
+    "engine": "clamav+yara",
+    "files": {
+      "assets/files/nikoichu-cc0/nikoichu-banco.png": "ed2df4a743848d27d7ed1a0113ec40f091f37de8c6035a1d7f400310e73d7aed"
+    },
+    "profile": "png-static-allowlist-v1",
+    "review": "supported-format-clean",
+    "root": "public",
+    "scope": "asset-file"
+  },
+  "catalog:asset:nikoichu-bateria": {
+    "antivirus": "clean",
+    "checkedOn": "2026-12-26",
+    "engine": "clamav+yara",
+    "files": {
+      "assets/files/nikoichu-cc0/nikoichu-bateria.png": "e356711952f9a5d7aa4c8b00f90ae7ac9e1e27bcf8e961e70d62b09bf9f369ab"
+    },
+    "profile": "png-static-allowlist-v1",
+    "review": "supported-format-clean",
+    "root": "public",
+    "scope": "asset-file"
   },
   "catalog:asset:nikoichu-bau": {
-    "root": "public",
-    "scope": "asset-file",
-    "profile": "png-static-allowlist-v1",
+    "antivirus": "clean",
+    "checkedOn": "2026-12-26",
+    "engine": "clamav+yara",
     "files": {
       "assets/files/nikoichu-cc0/nikoichu-bau.png": "83f159e205a187882b4f5706ee0177bb21083bef31364fd65970cb59c665807e"
     },
-    "checkedOn": "2026-12-26",
+    "profile": "png-static-allowlist-v1",
     "review": "supported-format-clean",
+    "root": "public",
+    "scope": "asset-file"
+  },
+  "catalog:asset:nikoichu-bigorna": {
     "antivirus": "clean",
-    "engine": "clamav+yara"
+    "checkedOn": "2026-12-26",
+    "engine": "clamav+yara",
+    "files": {
+      "assets/files/nikoichu-cc0/nikoichu-bigorna.png": "e84b6d71027c03d9c195ad850e360b2c9bb6267038d75494602a890cbf232157"
+    },
+    "profile": "png-static-allowlist-v1",
+    "review": "supported-format-clean",
+    "root": "public",
+    "scope": "asset-file"
   },
   "catalog:asset:nikoichu-biscoito": {
-    "root": "public",
-    "scope": "asset-file",
-    "profile": "png-static-allowlist-v1",
+    "antivirus": "clean",
+    "checkedOn": "2026-12-26",
+    "engine": "clamav+yara",
     "files": {
       "assets/files/nikoichu-cc0/nikoichu-biscoito.png": "77230e65735ef2f03823c8c4c2ff9da00387ebec0cd88b79e8b59b56efcef4a5"
     },
-    "checkedOn": "2026-12-26",
+    "profile": "png-static-allowlist-v1",
     "review": "supported-format-clean",
+    "root": "public",
+    "scope": "asset-file"
+  },
+  "catalog:asset:nikoichu-bispo": {
     "antivirus": "clean",
-    "engine": "clamav+yara"
+    "checkedOn": "2026-12-26",
+    "engine": "clamav+yara",
+    "files": {
+      "assets/files/nikoichu-cc0/nikoichu-bispo.png": "8dcfd0aa2880f94148522235a6b621e0ffb28a6188119dc1638eb93ec7c060f1"
+    },
+    "profile": "png-static-allowlist-v1",
+    "review": "supported-format-clean",
+    "root": "public",
+    "scope": "asset-file"
+  },
+  "catalog:asset:nikoichu-cachoeira": {
+    "antivirus": "clean",
+    "checkedOn": "2026-12-26",
+    "engine": "clamav+yara",
+    "files": {
+      "assets/files/nikoichu-cc0/nikoichu-cachoeira.png": "9cf35786789d2224bbc9170b74ea015006716d4d0dd8b9e903facd212bc12391"
+    },
+    "profile": "png-static-allowlist-v1",
+    "review": "supported-format-clean",
+    "root": "public",
+    "scope": "asset-file"
   },
   "catalog:asset:nikoichu-cemiterio": {
-    "root": "public",
-    "scope": "asset-file",
-    "profile": "png-static-allowlist-v1",
+    "antivirus": "clean",
+    "checkedOn": "2026-12-26",
+    "engine": "clamav+yara",
     "files": {
       "assets/files/nikoichu-cc0/nikoichu-cemiterio.png": "1740ce46f5f545b56c2ad2feac9c49f35659d3104bc8237be85ae82770f4ad40"
     },
-    "checkedOn": "2026-12-26",
+    "profile": "png-static-allowlist-v1",
     "review": "supported-format-clean",
-    "antivirus": "clean",
-    "engine": "clamav+yara"
+    "root": "public",
+    "scope": "asset-file"
   },
   "catalog:asset:nikoichu-chave": {
-    "root": "public",
-    "scope": "asset-file",
-    "profile": "png-static-allowlist-v1",
+    "antivirus": "clean",
+    "checkedOn": "2026-12-26",
+    "engine": "clamav+yara",
     "files": {
       "assets/files/nikoichu-cc0/nikoichu-chave.png": "9e19e6ca775cb33bb4271fb16b9047d7138e608e34e8f255bca288f3faa5abd5"
     },
-    "checkedOn": "2026-12-26",
+    "profile": "png-static-allowlist-v1",
     "review": "supported-format-clean",
-    "antivirus": "clean",
-    "engine": "clamav+yara"
+    "root": "public",
+    "scope": "asset-file"
   },
   "catalog:asset:nikoichu-colmeia": {
-    "root": "public",
-    "scope": "asset-file",
-    "profile": "png-static-allowlist-v1",
+    "antivirus": "clean",
+    "checkedOn": "2026-12-26",
+    "engine": "clamav+yara",
     "files": {
       "assets/files/nikoichu-cc0/nikoichu-colmeia.png": "7474f85bb3808c5451a9a8614c06929bb2781b04a5f7f1a26def40f85cc1f5c5"
     },
-    "checkedOn": "2026-12-26",
+    "profile": "png-static-allowlist-v1",
     "review": "supported-format-clean",
-    "antivirus": "clean",
-    "engine": "clamav+yara"
+    "root": "public",
+    "scope": "asset-file"
   },
   "catalog:asset:nikoichu-defesa": {
-    "root": "public",
-    "scope": "asset-file",
-    "profile": "png-static-allowlist-v1",
+    "antivirus": "clean",
+    "checkedOn": "2026-12-26",
+    "engine": "clamav+yara",
     "files": {
       "assets/files/nikoichu-cc0/nikoichu-defesa.png": "ec7e52b417afef7c1e0079e506a20a6745ba3fa82ce64176cbf1657b5899cf05"
     },
-    "checkedOn": "2026-12-26",
+    "profile": "png-static-allowlist-v1",
     "review": "supported-format-clean",
-    "antivirus": "clean",
-    "engine": "clamav+yara"
+    "root": "public",
+    "scope": "asset-file"
   },
   "catalog:asset:nikoichu-escadas": {
-    "root": "public",
-    "scope": "asset-file",
-    "profile": "png-static-allowlist-v1",
+    "antivirus": "clean",
+    "checkedOn": "2026-12-26",
+    "engine": "clamav+yara",
     "files": {
       "assets/files/nikoichu-cc0/nikoichu-escadas.png": "1fb3371a35b0104bcb296eaf8e20dd2d6668ed06dcb3cd358701665c0e510fbe"
     },
-    "checkedOn": "2026-12-26",
+    "profile": "png-static-allowlist-v1",
     "review": "supported-format-clean",
-    "antivirus": "clean",
-    "engine": "clamav+yara"
+    "root": "public",
+    "scope": "asset-file"
   },
   "catalog:asset:nikoichu-espinha": {
-    "root": "public",
-    "scope": "asset-file",
-    "profile": "png-static-allowlist-v1",
+    "antivirus": "clean",
+    "checkedOn": "2026-12-26",
+    "engine": "clamav+yara",
     "files": {
       "assets/files/nikoichu-cc0/nikoichu-espinha.png": "6a81e05c7553d2ca1add03dcf2f00a7cbfa4b4788eaf89f0bda3b104b5861de1"
     },
-    "checkedOn": "2026-12-26",
+    "profile": "png-static-allowlist-v1",
     "review": "supported-format-clean",
+    "root": "public",
+    "scope": "asset-file"
+  },
+  "catalog:asset:nikoichu-fazenda": {
     "antivirus": "clean",
-    "engine": "clamav+yara"
+    "checkedOn": "2026-12-26",
+    "engine": "clamav+yara",
+    "files": {
+      "assets/files/nikoichu-cc0/nikoichu-fazenda.png": "f66f22c8486023377fb08c73201ea12a5240bd286fc6b46eb3c0843a72509f8f"
+    },
+    "profile": "png-static-allowlist-v1",
+    "review": "supported-format-clean",
+    "root": "public",
+    "scope": "asset-file"
   },
   "catalog:asset:nikoichu-livros": {
-    "root": "public",
-    "scope": "asset-file",
-    "profile": "png-static-allowlist-v1",
+    "antivirus": "clean",
+    "checkedOn": "2026-12-26",
+    "engine": "clamav+yara",
     "files": {
       "assets/files/nikoichu-cc0/nikoichu-livros.png": "5c8a815825920c7ae17aefa451519f2934d8ded3b7cccb6e65464bafd4275bc9"
     },
-    "checkedOn": "2026-12-26",
+    "profile": "png-static-allowlist-v1",
     "review": "supported-format-clean",
-    "antivirus": "clean",
-    "engine": "clamav+yara"
+    "root": "public",
+    "scope": "asset-file"
   },
   "catalog:asset:nikoichu-marcador": {
-    "root": "public",
-    "scope": "asset-file",
-    "profile": "png-static-allowlist-v1",
+    "antivirus": "clean",
+    "checkedOn": "2026-12-26",
+    "engine": "clamav+yara",
     "files": {
       "assets/files/nikoichu-cc0/nikoichu-marcador.png": "0575de21a46fad3eb507ba46360dc29554ea614f6d416dd865fe3d361f258c0f"
     },
-    "checkedOn": "2026-12-26",
+    "profile": "png-static-allowlist-v1",
     "review": "supported-format-clean",
+    "root": "public",
+    "scope": "asset-file"
+  },
+  "catalog:asset:nikoichu-mochila": {
     "antivirus": "clean",
-    "engine": "clamav+yara"
+    "checkedOn": "2026-12-26",
+    "engine": "clamav+yara",
+    "files": {
+      "assets/files/nikoichu-cc0/nikoichu-mochila.png": "26eb4235ad5de09ce7203cc1f715bda546da2a23b5faa507115fc42498da8d6a"
+    },
+    "profile": "png-static-allowlist-v1",
+    "review": "supported-format-clean",
+    "root": "public",
+    "scope": "asset-file"
+  },
+  "catalog:asset:nikoichu-moedas": {
+    "antivirus": "clean",
+    "checkedOn": "2026-12-26",
+    "engine": "clamav+yara",
+    "files": {
+      "assets/files/nikoichu-cc0/nikoichu-moedas.png": "cdc55660d8fe251c1768c610093c2872ba0068fe92dfe54c7d43a5c7a85233e2"
+    },
+    "profile": "png-static-allowlist-v1",
+    "review": "supported-format-clean",
+    "root": "public",
+    "scope": "asset-file"
+  },
+  "catalog:asset:nikoichu-multiplayer": {
+    "antivirus": "clean",
+    "checkedOn": "2026-12-26",
+    "engine": "clamav+yara",
+    "files": {
+      "assets/files/nikoichu-cc0/nikoichu-multiplayer.png": "afe0e5b77b67bb27ff4bf9bb6469d4bb4cefc9d11d601ffc90971c471d335721"
+    },
+    "profile": "png-static-allowlist-v1",
+    "review": "supported-format-clean",
+    "root": "public",
+    "scope": "asset-file"
+  },
+  "catalog:asset:nikoichu-oculos": {
+    "antivirus": "clean",
+    "checkedOn": "2026-12-26",
+    "engine": "clamav+yara",
+    "files": {
+      "assets/files/nikoichu-cc0/nikoichu-oculos.png": "9c8e7343ed13a8699bf8b1e969bcffdfdb631d8b979637fa3a06801ef7b728e5"
+    },
+    "profile": "png-static-allowlist-v1",
+    "review": "supported-format-clean",
+    "root": "public",
+    "scope": "asset-file"
   },
   "catalog:asset:nikoichu-pao": {
-    "root": "public",
-    "scope": "asset-file",
-    "profile": "png-static-allowlist-v1",
+    "antivirus": "clean",
+    "checkedOn": "2026-12-26",
+    "engine": "clamav+yara",
     "files": {
       "assets/files/nikoichu-cc0/nikoichu-pao.png": "06e049bd3d4ac29b3c77402802799a4fe7ffd33f692456922a52cdc46d2ee65a"
     },
-    "checkedOn": "2026-12-26",
+    "profile": "png-static-allowlist-v1",
     "review": "supported-format-clean",
+    "root": "public",
+    "scope": "asset-file"
+  },
+  "catalog:asset:nikoichu-poste": {
     "antivirus": "clean",
-    "engine": "clamav+yara"
+    "checkedOn": "2026-12-26",
+    "engine": "clamav+yara",
+    "files": {
+      "assets/files/nikoichu-cc0/nikoichu-poste.png": "3b8e2d865f759607673ae413631f0fca700f2cab18ae15f455f7cce9bfd1288c"
+    },
+    "profile": "png-static-allowlist-v1",
+    "review": "supported-format-clean",
+    "root": "public",
+    "scope": "asset-file"
   },
   "catalog:asset:nikoichu-sino": {
-    "root": "public",
-    "scope": "asset-file",
-    "profile": "png-static-allowlist-v1",
+    "antivirus": "clean",
+    "checkedOn": "2026-12-26",
+    "engine": "clamav+yara",
     "files": {
       "assets/files/nikoichu-cc0/nikoichu-sino.png": "d51abed293681749c8d5aa8ba9a76c57df23303d2eea8cf276333a2012884740"
     },
-    "checkedOn": "2026-12-26",
+    "profile": "png-static-allowlist-v1",
     "review": "supported-format-clean",
-    "antivirus": "clean",
-    "engine": "clamav+yara"
+    "root": "public",
+    "scope": "asset-file"
   },
   "catalog:asset:nikoichu-sopa": {
-    "root": "public",
-    "scope": "asset-file",
-    "profile": "png-static-allowlist-v1",
+    "antivirus": "clean",
+    "checkedOn": "2026-12-26",
+    "engine": "clamav+yara",
     "files": {
       "assets/files/nikoichu-cc0/nikoichu-sopa.png": "bbc2b8908749139e93465cfd3684c85cb116293b39f37a3fdb5357eb3f506f7f"
     },
-    "checkedOn": "2026-12-26",
+    "profile": "png-static-allowlist-v1",
     "review": "supported-format-clean",
+    "root": "public",
+    "scope": "asset-file"
+  },
+  "catalog:asset:nikoichu-tambor": {
     "antivirus": "clean",
-    "engine": "clamav+yara"
+    "checkedOn": "2026-12-26",
+    "engine": "clamav+yara",
+    "files": {
+      "assets/files/nikoichu-cc0/nikoichu-tambor.png": "c564263b08e1b009c72dbfd049e66e99266f067e41423d72b172872d2c3d7f17"
+    },
+    "profile": "png-static-allowlist-v1",
+    "review": "supported-format-clean",
+    "root": "public",
+    "scope": "asset-file"
+  },
+  "catalog:asset:nikoichu-torre": {
+    "antivirus": "clean",
+    "checkedOn": "2026-12-26",
+    "engine": "clamav+yara",
+    "files": {
+      "assets/files/nikoichu-cc0/nikoichu-torre.png": "bf752c7830e8126c44cee07ffe0f17506f2317c220861084f23133631da4433c"
+    },
+    "profile": "png-static-allowlist-v1",
+    "review": "supported-format-clean",
+    "root": "public",
+    "scope": "asset-file"
+  },
+  "catalog:asset:nikoichu-vida": {
+    "antivirus": "clean",
+    "checkedOn": "2026-12-26",
+    "engine": "clamav+yara",
+    "files": {
+      "assets/files/nikoichu-cc0/nikoichu-vida.png": "27a31a2f3b48d1824101c7b77fbfb2186526c845eab67c72c7986990908acd7f"
+    },
+    "profile": "png-static-allowlist-v1",
+    "review": "supported-format-clean",
+    "root": "public",
+    "scope": "asset-file"
   },
   "catalog:asset:npcmotion-a-person-throwing-something": {
-    "root": "public",
-    "scope": "asset-file",
-    "profile": "rbxmx-animation-allowlist-v1",
+    "antivirus": "clean",
+    "checkedOn": "2026-12-26",
+    "engine": "clamav+yara",
     "files": {
       "assets/files/npcmotion/a-person-throwing-something.rbxmx": "c8cb4ac2e2757571f956be8aed23b357b61d9c3a1ae94c8029a4e22ef0560558"
     },
-    "checkedOn": "2026-12-26",
+    "profile": "rbxmx-animation-allowlist-v1",
     "review": "supported-format-clean",
-    "antivirus": "clean",
-    "engine": "clamav+yara"
+    "root": "public",
+    "scope": "asset-file"
   },
   "catalog:diretriz:roblox-boas-praticas": {
-    "root": "directives",
-    "scope": "directive",
+    "antivirus": "clean",
+    "checkedOn": "2026-12-26",
+    "deliverySha256": "dcae60939835bddc8f1bb70cbc0aadadd5d3ce757ae61cb36e068c68551295ff",
+    "engine": "clamav+yara",
     "files": {
       "roblox-boas-praticas.md": "dcae60939835bddc8f1bb70cbc0aadadd5d3ce757ae61cb36e068c68551295ff"
     },
-    "deliverySha256": "dcae60939835bddc8f1bb70cbc0aadadd5d3ce757ae61cb36e068c68551295ff",
-    "checkedOn": "2026-12-26",
     "review": "no-static-indicators",
-    "antivirus": "clean",
-    "engine": "clamav+yara"
+    "root": "directives",
+    "scope": "directive"
   },
   "catalog:diretriz:roblox-desempenho": {
-    "root": "directives",
-    "scope": "directive",
+    "antivirus": "clean",
+    "checkedOn": "2026-12-26",
+    "deliverySha256": "33f018a49c4a7428fb8bd9e229f183ec0d2b2a39939da6b2f2320ed2665187e8",
+    "engine": "clamav+yara",
     "files": {
       "roblox-desempenho.md": "33f018a49c4a7428fb8bd9e229f183ec0d2b2a39939da6b2f2320ed2665187e8"
     },
-    "deliverySha256": "33f018a49c4a7428fb8bd9e229f183ec0d2b2a39939da6b2f2320ed2665187e8",
-    "checkedOn": "2026-12-26",
     "review": "no-static-indicators",
-    "antivirus": "clean",
-    "engine": "clamav+yara"
+    "root": "directives",
+    "scope": "directive"
   },
   "catalog:diretriz:roblox-engenharia-avancada": {
-    "root": "directives",
-    "scope": "directive",
+    "antivirus": "clean",
+    "checkedOn": "2026-12-26",
+    "deliverySha256": "36cc764d95bfb8b626c0b3ebfa971fbc75391892a046b5c56fdd92e2b1222c79",
+    "engine": "clamav+yara",
     "files": {
       "roblox-engenharia-avancada.md": "3579182f538dcba2b29666390dacf0ef3d223aa475d9b923de94664698aab2de"
     },
-    "deliverySha256": "36cc764d95bfb8b626c0b3ebfa971fbc75391892a046b5c56fdd92e2b1222c79",
-    "checkedOn": "2026-12-26",
     "review": "no-static-indicators",
-    "antivirus": "clean",
-    "engine": "clamav+yara"
+    "root": "directives",
+    "scope": "directive"
   },
   "catalog:diretriz:roblox-engenharia-compacta": {
-    "root": "directives",
-    "scope": "directive",
+    "antivirus": "clean",
+    "checkedOn": "2026-12-26",
+    "deliverySha256": "c6941aa8aa4299af0ba37599a5d522b8a6feb1260955f83e9abfadbf1fe11d52",
+    "engine": "clamav+yara",
     "files": {
       "roblox-engenharia-compacta.md": "93c5d79fc86206ddaa85493b089ee7c827f834da472823e151267dda35c429f4"
     },
-    "deliverySha256": "c6941aa8aa4299af0ba37599a5d522b8a6feb1260955f83e9abfadbf1fe11d52",
-    "checkedOn": "2026-12-26",
     "review": "no-static-indicators",
-    "antivirus": "clean",
-    "engine": "clamav+yara"
+    "root": "directives",
+    "scope": "directive"
   },
   "catalog:diretriz:roblox-essencial": {
-    "root": "directives",
-    "scope": "directive",
+    "antivirus": "clean",
+    "checkedOn": "2026-12-26",
+    "deliverySha256": "2d5768c07dc7509a1fe2533c734a7c3ef18c8776327165104473b8f539643399",
+    "engine": "clamav+yara",
     "files": {
       "roblox-essencial.md": "1c5721d38c974a602572284ffa5c0663d4f456b716fe4d50f0a336dccfa6e380"
     },
-    "deliverySha256": "2d5768c07dc7509a1fe2533c734a7c3ef18c8776327165104473b8f539643399",
-    "checkedOn": "2026-12-26",
     "review": "no-static-indicators",
-    "antivirus": "clean",
-    "engine": "clamav+yara"
+    "root": "directives",
+    "scope": "directive"
   },
   "catalog:diretriz:roblox-integral": {
-    "root": "directives",
-    "scope": "directive",
+    "antivirus": "clean",
+    "checkedOn": "2026-12-26",
+    "deliverySha256": "ecfd5dfa0e4788aaebf3ee04fe45063e551e0ad5e661662d2cb335ff0e4ad7e6",
+    "engine": "clamav+yara",
     "files": {
       "roblox-integral.md": "f41f468fcdeba8656c342851aa7767d4cdfa977eda84b8ba43c56d8a7cb49c6c"
     },
-    "deliverySha256": "ecfd5dfa0e4788aaebf3ee04fe45063e551e0ad5e661662d2cb335ff0e4ad7e6",
-    "checkedOn": "2026-12-26",
     "review": "no-static-indicators",
-    "antivirus": "clean",
-    "engine": "clamav+yara"
+    "root": "directives",
+    "scope": "directive"
   },
   "catalog:diretriz:roblox-luau-arquitetura": {
-    "root": "directives",
-    "scope": "directive",
+    "antivirus": "clean",
+    "checkedOn": "2026-12-26",
+    "deliverySha256": "5c261cca5c6c732d537846413ecd9fd3fc6bb5f1603f72201bcdad08c14adcfc",
+    "engine": "clamav+yara",
     "files": {
       "roblox-luau-arquitetura.md": "5c261cca5c6c732d537846413ecd9fd3fc6bb5f1603f72201bcdad08c14adcfc"
     },
-    "deliverySha256": "5c261cca5c6c732d537846413ecd9fd3fc6bb5f1603f72201bcdad08c14adcfc",
-    "checkedOn": "2026-12-26",
     "review": "no-static-indicators",
-    "antivirus": "clean",
-    "engine": "clamav+yara"
+    "root": "directives",
+    "scope": "directive"
   },
   "catalog:diretriz:roblox-seguranca": {
-    "root": "directives",
-    "scope": "directive",
+    "antivirus": "clean",
+    "checkedOn": "2026-12-26",
+    "deliverySha256": "d36fd33d207edb69d1051981760d90fbec2fba55b121706f41ceae0322124f92",
+    "engine": "clamav+yara",
     "files": {
       "roblox-seguranca.md": "d36fd33d207edb69d1051981760d90fbec2fba55b121706f41ceae0322124f92"
     },
-    "deliverySha256": "d36fd33d207edb69d1051981760d90fbec2fba55b121706f41ceae0322124f92",
-    "checkedOn": "2026-12-26",
     "review": "no-static-indicators",
-    "antivirus": "clean",
-    "engine": "clamav+yara"
+    "root": "directives",
+    "scope": "directive"
   },
   "catalog:diretriz:roblox-ui-3d": {
-    "root": "directives",
-    "scope": "directive",
+    "antivirus": "clean",
+    "checkedOn": "2026-12-26",
+    "deliverySha256": "8dc4a7038609ff21bae1fec1dff8336f33eee03fc926d0c45e0cab0c112b8c08",
+    "engine": "clamav+yara",
     "files": {
       "roblox-ui-3d.md": "8dc4a7038609ff21bae1fec1dff8336f33eee03fc926d0c45e0cab0c112b8c08"
     },
-    "deliverySha256": "8dc4a7038609ff21bae1fec1dff8336f33eee03fc926d0c45e0cab0c112b8c08",
-    "checkedOn": "2026-12-26",
     "review": "no-static-indicators",
-    "antivirus": "clean",
-    "engine": "clamav+yara"
+    "root": "directives",
+    "scope": "directive"
   },
   "catalog:diretriz:roblox-ui-ux": {
-    "root": "directives",
-    "scope": "directive",
+    "antivirus": "clean",
+    "checkedOn": "2026-12-26",
+    "deliverySha256": "d87fdd34ded713fa21f5111bfe9286bcf6b3dc1684d315ac8e6ceb680bdac935",
+    "engine": "clamav+yara",
     "files": {
       "roblox-ui-ux.md": "d87fdd34ded713fa21f5111bfe9286bcf6b3dc1684d315ac8e6ceb680bdac935"
     },
-    "deliverySha256": "d87fdd34ded713fa21f5111bfe9286bcf6b3dc1684d315ac8e6ceb680bdac935",
-    "checkedOn": "2026-12-26",
     "review": "no-static-indicators",
-    "antivirus": "clean",
-    "engine": "clamav+yara"
+    "root": "directives",
+    "scope": "directive"
   },
   "catalog:diretriz:roforge-mcp-skills": {
-    "root": "directives",
-    "scope": "directive",
+    "antivirus": "clean",
+    "checkedOn": "2026-12-26",
+    "deliverySha256": "b33b8c22491bb076dfac36a62c4ab400527eb28f517f447c5e73f03c7d2bdc91",
+    "engine": "clamav+yara",
     "files": {
       "roforge-mcp-skills.md": "b33b8c22491bb076dfac36a62c4ab400527eb28f517f447c5e73f03c7d2bdc91"
     },
-    "deliverySha256": "b33b8c22491bb076dfac36a62c4ab400527eb28f517f447c5e73f03c7d2bdc91",
-    "checkedOn": "2026-12-26",
     "review": "no-static-indicators",
-    "antivirus": "clean",
-    "engine": "clamav+yara"
+    "root": "directives",
+    "scope": "directive"
   },
   "catalog:skill:roblox-audacity-mono-cancelamento-posicional": {
-    "root": "skills/roblox-audacity-mono-cancelamento-posicional",
-    "scope": "tree",
+    "antivirus": "clean",
+    "checkedOn": "2026-12-26",
+    "engine": "clamav+yara",
     "files": {
       "LICENSE.txt": "0663f2b10598bea4e2f676e06e47ca318f8952ba30788b4ae59ae027cf5b18df",
       "SKILL.md": "c8ac667e618bc5cfe145ef8e86773a2cf3bc2c7411a8104503a6b9423662e49c",
@@ -355,14 +548,27 @@
       "manifest.json": "b2d5b468e212d19a51b169d56bec74dd324d32543492f700010f3cfac1d49664",
       "references/curated-references.json": "3bf3f28bf87771debd4fc4d4d368202132721e7d0705709e349d00673501ecd0"
     },
-    "checkedOn": "2026-12-26",
     "review": "no-static-indicators",
+    "root": "skills/roblox-audacity-mono-cancelamento-posicional",
+    "scope": "tree"
+  },
+  "catalog:skill:roblox-audiocompressor-dialogo-sidechain": {
     "antivirus": "clean",
-    "engine": "clamav+yara"
+    "checkedOn": "2026-12-26",
+    "engine": "clamav+yara",
+    "files": {
+      "LICENSE.txt": "e6bc9e9c474700b708f568bac9e5a8a9bcb2b1dad53442f5ba449fcb848b8e76",
+      "SKILL.md": "5511f14cdc7d42f7bae78d57c1c84138be37a18667dfed0a464bf353b0eb818a",
+      "SOURCE.md": "cd90af3b4d31eb217fca627bd9882a77c262479bc4d696c65d5ae5ec2ceb369e"
+    },
+    "review": "no-static-indicators",
+    "root": "skills/external/roblox-production/roblox-audiocompressor-dialogo-sidechain",
+    "scope": "tree"
   },
   "catalog:skill:roblox-beam-curva-painel-giratorio": {
-    "root": "skills/roblox-beam-curva-painel-giratorio",
-    "scope": "tree",
+    "antivirus": "clean",
+    "checkedOn": "2026-12-26",
+    "engine": "clamav+yara",
     "files": {
       "LICENSE.txt": "0663f2b10598bea4e2f676e06e47ca318f8952ba30788b4ae59ae027cf5b18df",
       "SKILL.md": "5c3aa7d32fc2d1a1e82b8d76fe986f31dd46898ee7709ea97a1a946591401b3e",
@@ -370,40 +576,40 @@
       "manifest.json": "f2b9f17cf4eb1e799538f8d7bba80b3985895337843283d0a7ac883c04e1a9ef",
       "references/curated-references.json": "34ddd7976336424c1d11603ddb62d8df39f2c2cab19e182f30e4adfc8d561b10"
     },
-    "checkedOn": "2026-12-26",
     "review": "no-static-indicators",
-    "antivirus": "clean",
-    "engine": "clamav+yara"
+    "root": "skills/roblox-beam-curva-painel-giratorio",
+    "scope": "tree"
   },
   "catalog:skill:roblox-blender-controle-osso-mapeamento": {
-    "root": "skills/external/roblox-production/roblox-blender-controle-osso-mapeamento",
-    "scope": "tree",
+    "antivirus": "clean",
+    "checkedOn": "2026-12-26",
+    "engine": "clamav+yara",
     "files": {
       "LICENSE.txt": "f4f33261e9f463b90bb85da5e3c909fed275e8ef3cf31e37a64352cfc9ed7367",
       "SKILL.md": "14528eb626c3b8e4db03edddd0e4df032ecf7c3801a01f34f4741235525f591d",
       "SOURCE.md": "5d957c030c3ba08836b90aaf6710b6b813b1b82105fb28324847248973eca11c"
     },
-    "checkedOn": "2026-12-26",
     "review": "no-static-indicators",
-    "antivirus": "clean",
-    "engine": "clamav+yara"
+    "root": "skills/external/roblox-production/roblox-blender-controle-osso-mapeamento",
+    "scope": "tree"
   },
   "catalog:skill:roblox-blender-export-motor6d-skinned": {
-    "root": "skills/external/roblox-production/roblox-blender-export-motor6d-skinned",
-    "scope": "tree",
+    "antivirus": "clean",
+    "checkedOn": "2026-12-26",
+    "engine": "clamav+yara",
     "files": {
       "LICENSE.txt": "f4f33261e9f463b90bb85da5e3c909fed275e8ef3cf31e37a64352cfc9ed7367",
       "SKILL.md": "a3b2b742d89c0614d20dcb82b9eda76ddf02b01a681f6d2cb89267ec109d2e89",
       "SOURCE.md": "9943249a8e29acba64ba74864a0968ce59c7f71a8a4ad194c89ce9d1ca169c96"
     },
-    "checkedOn": "2026-12-26",
     "review": "no-static-indicators",
-    "antivirus": "clean",
-    "engine": "clamav+yara"
+    "root": "skills/external/roblox-production/roblox-blender-export-motor6d-skinned",
+    "scope": "tree"
   },
   "catalog:skill:roblox-blender-icones-ortograficos-inventario": {
-    "root": "skills/roblox-blender-icones-ortograficos-inventario",
-    "scope": "tree",
+    "antivirus": "clean",
+    "checkedOn": "2026-12-26",
+    "engine": "clamav+yara",
     "files": {
       "LICENSE.txt": "0663f2b10598bea4e2f676e06e47ca318f8952ba30788b4ae59ae027cf5b18df",
       "SKILL.md": "b7b52e56f219fb2a71697c36e11e44b8db217faf16c0000999b91d2bd41d5002",
@@ -411,14 +617,14 @@
       "manifest.json": "fe7f4fdda25c208bf54e066e57cd2cfbf2aafaae51eaa2e9bcc8c2ed2a630975",
       "references/curated-references.json": "ac3e149ecbdd8ecde21628bf80d0dad54cb5fdfca1cdee0b2a09304e8013e339"
     },
-    "checkedOn": "2026-12-26",
     "review": "no-static-indicators",
-    "antivirus": "clean",
-    "engine": "clamav+yara"
+    "root": "skills/roblox-blender-icones-ortograficos-inventario",
+    "scope": "tree"
   },
   "catalog:skill:roblox-blender-normalmap-y-uv-tangentes": {
-    "root": "skills/roblox-blender-normalmap-y-uv-tangentes",
-    "scope": "tree",
+    "antivirus": "clean",
+    "checkedOn": "2026-12-26",
+    "engine": "clamav+yara",
     "files": {
       "LICENSE.txt": "0663f2b10598bea4e2f676e06e47ca318f8952ba30788b4ae59ae027cf5b18df",
       "SKILL.md": "f64fc0a15237133016c38a4903fe12615087ec45b3d9e0c59ff533a47eb72296",
@@ -426,40 +632,53 @@
       "manifest.json": "b2cbd17514048f78f9dadd629dfbeec38226b6fd18dbb0178e356b0a593670ea",
       "references/curated-references.json": "dd56c6da031c657d3d67c51f72900e0b00f047dec519922a5883980d9fd1c76b"
     },
-    "checkedOn": "2026-12-26",
     "review": "no-static-indicators",
-    "antivirus": "clean",
-    "engine": "clamav+yara"
+    "root": "skills/roblox-blender-normalmap-y-uv-tangentes",
+    "scope": "tree"
   },
   "catalog:skill:roblox-blender-passada-costura-velocidade": {
-    "root": "skills/external/roblox-production/roblox-blender-passada-costura-velocidade",
-    "scope": "tree",
+    "antivirus": "clean",
+    "checkedOn": "2026-12-26",
+    "engine": "clamav+yara",
     "files": {
       "LICENSE.txt": "f4f33261e9f463b90bb85da5e3c909fed275e8ef3cf31e37a64352cfc9ed7367",
       "SKILL.md": "ba16ebcdcf899ee98af352ba5d22316946391cd5898697ba9f843db3a9c2f098",
       "SOURCE.md": "00223d0df14e98434f88bdeb4c48df04955b7e7895531dc3ddd63be6a91cf0ce"
     },
-    "checkedOn": "2026-12-26",
     "review": "no-static-indicators",
-    "antivirus": "clean",
-    "engine": "clamav+yara"
+    "root": "skills/external/roblox-production/roblox-blender-passada-costura-velocidade",
+    "scope": "tree"
   },
   "catalog:skill:roblox-blender-previa-gif-tempo-paleta": {
-    "root": "skills/external/roblox-production/roblox-blender-previa-gif-tempo-paleta",
-    "scope": "tree",
+    "antivirus": "clean",
+    "checkedOn": "2026-12-26",
+    "engine": "clamav+yara",
     "files": {
       "LICENSE.txt": "f4f33261e9f463b90bb85da5e3c909fed275e8ef3cf31e37a64352cfc9ed7367",
       "SKILL.md": "92e118b974188815f5ac1aa520db22a1c2f73ec2f7b84e36919731e3b47ce604",
       "SOURCE.md": "cb39ad1d1929fd6fe2b2fe7d4f4a31ebac99c3345b1052ab6d9a966afcc4f07f"
     },
-    "checkedOn": "2026-12-26",
     "review": "no-static-indicators",
+    "root": "skills/external/roblox-production/roblox-blender-previa-gif-tempo-paleta",
+    "scope": "tree"
+  },
+  "catalog:skill:roblox-config-compartilhada-estado-estacoes": {
     "antivirus": "clean",
-    "engine": "clamav+yara"
+    "checkedOn": "2026-12-26",
+    "engine": "clamav+yara",
+    "files": {
+      "LICENSE.txt": "e6bc9e9c474700b708f568bac9e5a8a9bcb2b1dad53442f5ba449fcb848b8e76",
+      "SKILL.md": "0fd69d8983b07f7d6c0f4f906befd8721e872b940fe5b83746f733cd0d733e61",
+      "SOURCE.md": "562327b29a3f0a3c67c6a3ecd70be8b7905feaa940e316b44f08a3872ac60459"
+    },
+    "review": "no-static-indicators",
+    "root": "skills/external/roblox-production/roblox-config-compartilhada-estado-estacoes",
+    "scope": "tree"
   },
   "catalog:skill:roblox-console-ferramenta-entrada": {
-    "root": "skills/roblox-console-ferramenta-entrada",
-    "scope": "tree",
+    "antivirus": "clean",
+    "checkedOn": "2026-12-26",
+    "engine": "clamav+yara",
     "files": {
       "LICENSE.txt": "0663f2b10598bea4e2f676e06e47ca318f8952ba30788b4ae59ae027cf5b18df",
       "SKILL.md": "468154fbdf9832deec242f5fb154b96b1a0667a6fd26dd050b3886c89c9c0c44",
@@ -467,14 +686,14 @@
       "manifest.json": "30fb79eb54808f2e303c5a5bba2a8e5ccc40fb26c36c2d70892be039437ae235",
       "references/curated-references.json": "90ddb4a1e101757cd2e3f601d97fbb11af5202ff5f15c2196084cdee3b363612"
     },
-    "checkedOn": "2026-12-26",
     "review": "no-static-indicators",
-    "antivirus": "clean",
-    "engine": "clamav+yara"
+    "root": "skills/roblox-console-ferramenta-entrada",
+    "scope": "tree"
   },
   "catalog:skill:roblox-figma-contorno-proporcional-degrade": {
-    "root": "skills/roblox-figma-contorno-proporcional-degrade",
-    "scope": "tree",
+    "antivirus": "clean",
+    "checkedOn": "2026-12-26",
+    "engine": "clamav+yara",
     "files": {
       "LICENSE.txt": "0663f2b10598bea4e2f676e06e47ca318f8952ba30788b4ae59ae027cf5b18df",
       "SKILL.md": "62fbdc9e18b15c1ba37bd2ab8d3ffcfd4cbe95b0ef87e8806c2eb24b95134016",
@@ -482,14 +701,14 @@
       "manifest.json": "6b0ab0081f90c768855499a2b34e7fa21f4f66f95eee8dcdaa4cc35cef1b799d",
       "references/curated-references.json": "64a86e4c15758a0eef49f008dc3e8b598f51eecacf57dc8650c51ddbe0e239ff"
     },
-    "checkedOn": "2026-12-26",
     "review": "no-static-indicators",
-    "antivirus": "clean",
-    "engine": "clamav+yara"
+    "root": "skills/roblox-figma-contorno-proporcional-degrade",
+    "scope": "tree"
   },
   "catalog:skill:roblox-geometric-lod": {
-    "root": "skills/roblox-geometric-lod",
-    "scope": "tree",
+    "antivirus": "clean",
+    "checkedOn": "2026-12-26",
+    "engine": "clamav+yara",
     "files": {
       "SKILL.md": "db8b73650f4c53c6230407afb6ec022453f8a16c7bea8e7499d82e08e66e554a",
       "evals/casos.md": "6362f50d065b2f70c0b9ac4b09129d07db7fc5714d01f864f7c5ceda904758ab",
@@ -499,14 +718,14 @@
       "references/validacao.md": "6cb110de3cdbf1341aab04055feed7a628f6428a13f854cac1b61d71466cec7f",
       "templates/receita-lod.md": "d0a43829152b40d3511caad97469a2dbbd1a12d83f79f542961bcd8dd7161355"
     },
-    "checkedOn": "2026-12-26",
     "review": "no-static-indicators",
-    "antivirus": "clean",
-    "engine": "clamav+yara"
+    "root": "skills/roblox-geometric-lod",
+    "scope": "tree"
   },
   "catalog:skill:roblox-gimp-tintmask-rgb-oculto": {
-    "root": "skills/roblox-gimp-tintmask-rgb-oculto",
-    "scope": "tree",
+    "antivirus": "clean",
+    "checkedOn": "2026-12-26",
+    "engine": "clamav+yara",
     "files": {
       "LICENSE.txt": "0663f2b10598bea4e2f676e06e47ca318f8952ba30788b4ae59ae027cf5b18df",
       "SKILL.md": "248304f289103ce0b0663de16d0c770a7c8fdbf84e026423364df05c0ea06dbf",
@@ -514,40 +733,53 @@
       "manifest.json": "27ab3ae6b3ae49d35fc58b8a8cab483c5100bcd8b5398b046621318290f0dfcf",
       "references/curated-references.json": "bac4e37c69ccfe7e85987f72188b2f2093c2c18ee27783854ea05393a1c21b68"
     },
-    "checkedOn": "2026-12-26",
     "review": "no-static-indicators",
-    "antivirus": "clean",
-    "engine": "clamav+yara"
+    "root": "skills/roblox-gimp-tintmask-rgb-oculto",
+    "scope": "tree"
   },
   "catalog:skill:roblox-grade-pecas-modulares-encaixes": {
-    "root": "skills/external/roblox-production/roblox-grade-pecas-modulares-encaixes",
-    "scope": "tree",
+    "antivirus": "clean",
+    "checkedOn": "2026-12-26",
+    "engine": "clamav+yara",
     "files": {
       "LICENSE.txt": "e6bc9e9c474700b708f568bac9e5a8a9bcb2b1dad53442f5ba449fcb848b8e76",
       "SKILL.md": "6bda36d5772ae0bc102f6abec037cc1dd7c60d20f0b4e35681d72eef661ce80b",
       "SOURCE.md": "d2bc4f38479bec95bac8a37147ce54ac9447a216778b4e4f5718f46d023e886a"
     },
-    "checkedOn": "2026-12-26",
     "review": "no-static-indicators",
-    "antivirus": "clean",
-    "engine": "clamav+yara"
+    "root": "skills/external/roblox-production/roblox-grade-pecas-modulares-encaixes",
+    "scope": "tree"
   },
   "catalog:skill:roblox-layout-semente-adjacencia-reproduzivel": {
-    "root": "skills/external/roblox-production/roblox-layout-semente-adjacencia-reproduzivel",
-    "scope": "tree",
+    "antivirus": "clean",
+    "checkedOn": "2026-12-26",
+    "engine": "clamav+yara",
     "files": {
       "LICENSE.txt": "7e1a5254aae8862d6a23c9833071ef58da8d815b583bb3f0713d2944b74d6c3d",
       "SKILL.md": "b96b6abe2bae92791d3d999b0943d182d2aa5a88fd561d248a591ae2ee51864d",
       "SOURCE.md": "2cf5e31993355928924102c8c4faeb2baea771d143a96ce575b052714ea27bf6"
     },
-    "checkedOn": "2026-12-26",
     "review": "no-static-indicators",
+    "root": "skills/external/roblox-production/roblox-layout-semente-adjacencia-reproduzivel",
+    "scope": "tree"
+  },
+  "catalog:skill:roblox-paralaxe-tile-imagem-sem-lacuna": {
     "antivirus": "clean",
-    "engine": "clamav+yara"
+    "checkedOn": "2026-12-26",
+    "engine": "clamav+yara",
+    "files": {
+      "LICENSE.txt": "e6bc9e9c474700b708f568bac9e5a8a9bcb2b1dad53442f5ba449fcb848b8e76",
+      "SKILL.md": "4a008eb9bcacc0e18e1d5b28ed1790bc48508b9a63759b0e66c9d5b759387811",
+      "SOURCE.md": "5b3c4ff7ba36e772d236995dec07760eecdfc355f8138a168f4235c6a8b33af5"
+    },
+    "review": "no-static-indicators",
+    "root": "skills/external/roblox-production/roblox-paralaxe-tile-imagem-sem-lacuna",
+    "scope": "tree"
   },
   "catalog:skill:roblox-render-optimization-master": {
-    "root": "skills/roblox-render-optimization-master",
-    "scope": "tree",
+    "antivirus": "clean",
+    "checkedOn": "2026-12-26",
+    "engine": "clamav+yara",
     "files": {
       "SKILL.md": "69d725f9423b66454f724811ee8befeccb3e7e9fbfd5bba7e2c33302932cd73d",
       "evals/casos.md": "e3148ebb102858349cb37380eca3e2d1365de91a1a474c1553b349f89f6959f3",
@@ -557,14 +789,14 @@
       "references/pipeline.md": "522a4c597dfb4b424b1bb6d71e54a41dbb3b3184518d95f0ac5b75cf2572336f",
       "templates/relatorio.md": "ac813a917cdb06b0bdf2422d88a5a5f2008ec79d1976f5cad674663c99f9396e"
     },
-    "checkedOn": "2026-12-26",
     "review": "no-static-indicators",
-    "antivirus": "clean",
-    "engine": "clamav+yara"
+    "root": "skills/roblox-render-optimization-master",
+    "scope": "tree"
   },
   "catalog:skill:roblox-render-visibility": {
-    "root": "skills/roblox-render-visibility",
-    "scope": "tree",
+    "antivirus": "clean",
+    "checkedOn": "2026-12-26",
+    "engine": "clamav+yara",
     "files": {
       "SKILL.md": "afe41b210c3a431084299ce18dca80397d6ab17c582adbacfe58d3e6337959ff",
       "evals/casos.md": "1b2d8a095ddf7087efa19734a0dc41b55af9d425f30328ceb897ea12be503176",
@@ -575,14 +807,14 @@
       "references/regressao.md": "f09f3f82c507bba71246fa32bac8af455fcb8a8664264aa310eb79737a78e3ba",
       "templates/relatorio-visibility.md": "f0275feee894d21bce2a2194b053fe1aad13d6e2b6f0f2264f15000778176ac8"
     },
-    "checkedOn": "2026-12-26",
     "review": "no-static-indicators",
-    "antivirus": "clean",
-    "engine": "clamav+yara"
+    "root": "skills/roblox-render-visibility",
+    "scope": "tree"
   },
   "catalog:skill:roblox-surfacegui-camadas-oclusao": {
-    "root": "skills/roblox-surfacegui-camadas-oclusao",
-    "scope": "tree",
+    "antivirus": "clean",
+    "checkedOn": "2026-12-26",
+    "engine": "clamav+yara",
     "files": {
       "LICENSE.txt": "0663f2b10598bea4e2f676e06e47ca318f8952ba30788b4ae59ae027cf5b18df",
       "SKILL.md": "a0d937cc53cc096e3a5901d3b3f01cc5e532ad5b2f11473d5ba725a15129b067",
@@ -590,9 +822,8 @@
       "manifest.json": "fb8979cad8f4a18369e756033cc58d17b27d8bf3bdb977ccdca8d72e989fc2a7",
       "references/curated-references.json": "9bbcc3bdbbf728fc6ae15816c99e456bf76f33f3749d41fb683173eb471d270d"
     },
-    "checkedOn": "2026-12-26",
     "review": "no-static-indicators",
-    "antivirus": "clean",
-    "engine": "clamav+yara"
+    "root": "skills/roblox-surfacegui-camadas-oclusao",
+    "scope": "tree"
   }
 }

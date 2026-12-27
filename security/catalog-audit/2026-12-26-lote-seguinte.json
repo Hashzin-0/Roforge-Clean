@@ -1,0 +1,544 @@
+{
+  "sourceRevision": "797df506c4c15355808e24929083b1476bf01315",
+  "totals": {
+    "examined": 73,
+    "approved": 65,
+    "pending": 8
+  },
+  "newExamined": 19,
+  "newApproved": 19,
+  "png": {
+    "head": "797df506c4c15355808e24929083b1476bf01315",
+    "isolation": {
+      "distinct_net_namespace": true,
+      "interfaces": [
+        "lo"
+      ],
+      "capabilities": 0,
+      "home_mounted": false
+    },
+    "parser": "png-narrow2+Pillow/13.0.0",
+    "checker_sha256": "d0bc46116d4e8dc4eb4d3f22fbd0b69c66ea643b434e4aed53dc3329098dcfdf",
+    "controls": {
+      "rgb": "fully-decoded-supported-subset",
+      "rgba": "fully-decoded-supported-subset",
+      "apng": "unsupported-chunk:acTL",
+      "text": "unsupported-chunk:tEXt",
+      "truncated": "chunk-limit-or-truncation",
+      "trailing": "iend-size-or-trailing"
+    },
+    "items": [
+      {
+        "id": "catalog:asset:nikoichu-ampulheta",
+        "slug": "nikoichu-ampulheta",
+        "path": "public/assets/files/nikoichu-cc0/nikoichu-ampulheta.png",
+        "size": 163,
+        "git-blob": "98efbb0302727b18694c13af8803821f0569ddcf",
+        "sha256": "ff4d680aee77be16f072ec66bf5402779538b3aaf562d3158a7df017f4d5b711",
+        "filename": "nikoichu-ampulheta.png",
+        "format_verdict": {
+          "status": "fully-decoded-supported-subset",
+          "dimensions": [
+            16,
+            16
+          ],
+          "bit_depth": 8,
+          "color_type": 3,
+          "decoded_row_bytes_total": 272,
+          "chunks": {
+            "IHDR": 1,
+            "sRGB": 1,
+            "PLTE": 1,
+            "tRNS": 1,
+            "IDAT": 1,
+            "IEND": 1
+          }
+        }
+      },
+      {
+        "id": "catalog:asset:nikoichu-moedas",
+        "slug": "nikoichu-moedas",
+        "path": "public/assets/files/nikoichu-cc0/nikoichu-moedas.png",
+        "size": 163,
+        "git-blob": "d59d92b851103dc3e3f723b6bee9d5351e5de973",
+        "sha256": "cdc55660d8fe251c1768c610093c2872ba0068fe92dfe54c7d43a5c7a85233e2",
+        "filename": "nikoichu-moedas.png",
+        "format_verdict": {
+          "status": "fully-decoded-supported-subset",
+          "dimensions": [
+            16,
+            16
+          ],
+          "bit_depth": 8,
+          "color_type": 3,
+          "decoded_row_bytes_total": 272,
+          "chunks": {
+            "IHDR": 1,
+            "sRGB": 1,
+            "PLTE": 1,
+            "tRNS": 1,
+            "IDAT": 1,
+            "IEND": 1
+          }
+        }
+      },
+      {
+        "id": "catalog:asset:nikoichu-bigorna",
+        "slug": "nikoichu-bigorna",
+        "path": "public/assets/files/nikoichu-cc0/nikoichu-bigorna.png",
+        "size": 164,
+        "git-blob": "55651ea7d13529f9c896067887919be7d544af99",
+        "sha256": "e84b6d71027c03d9c195ad850e360b2c9bb6267038d75494602a890cbf232157",
+        "filename": "nikoichu-bigorna.png",
+        "format_verdict": {
+          "status": "fully-decoded-supported-subset",
+          "dimensions": [
+            16,
+            16
+          ],
+          "bit_depth": 8,
+          "color_type": 3,
+          "decoded_row_bytes_total": 272,
+          "chunks": {
+            "IHDR": 1,
+            "sRGB": 1,
+            "PLTE": 1,
+            "tRNS": 1,
+            "IDAT": 1,
+            "IEND": 1
+          }
+        }
+      },
+      {
+        "id": "catalog:asset:nikoichu-vida",
+        "slug": "nikoichu-vida",
+        "path": "public/assets/files/nikoichu-cc0/nikoichu-vida.png",
+        "size": 164,
+        "git-blob": "c12b9aacbe56cebbbaf30a6baa17ad8bfa83feb4",
+        "sha256": "27a31a2f3b48d1824101c7b77fbfb2186526c845eab67c72c7986990908acd7f",
+        "filename": "nikoichu-vida.png",
+        "format_verdict": {
+          "status": "fully-decoded-supported-subset",
+          "dimensions": [
+            16,
+            16
+          ],
+          "bit_depth": 8,
+          "color_type": 3,
+          "decoded_row_bytes_total": 272,
+          "chunks": {
+            "IHDR": 1,
+            "sRGB": 1,
+            "PLTE": 1,
+            "tRNS": 1,
+            "IDAT": 1,
+            "IEND": 1
+          }
+        }
+      },
+      {
+        "id": "catalog:asset:nikoichu-bateria",
+        "slug": "nikoichu-bateria",
+        "path": "public/assets/files/nikoichu-cc0/nikoichu-bateria.png",
+        "size": 166,
+        "git-blob": "6f83060daf057b255c432aea6bc375a243f686ad",
+        "sha256": "e356711952f9a5d7aa4c8b00f90ae7ac9e1e27bcf8e961e70d62b09bf9f369ab",
+        "filename": "nikoichu-bateria.png",
+        "format_verdict": {
+          "status": "fully-decoded-supported-subset",
+          "dimensions": [
+            16,
+            16
+          ],
+          "bit_depth": 8,
+          "color_type": 3,
+          "decoded_row_bytes_total": 272,
+          "chunks": {
+            "IHDR": 1,
+            "sRGB": 1,
+            "PLTE": 1,
+            "tRNS": 1,
+            "IDAT": 1,
+            "IEND": 1
+          }
+        }
+      },
+      {
+        "id": "catalog:asset:nikoichu-bispo",
+        "slug": "nikoichu-bispo",
+        "path": "public/assets/files/nikoichu-cc0/nikoichu-bispo.png",
+        "size": 166,
+        "git-blob": "8bde6a942d5f13f7584c86e9a95d467ac63846e4",
+        "sha256": "8dcfd0aa2880f94148522235a6b621e0ffb28a6188119dc1638eb93ec7c060f1",
+        "filename": "nikoichu-bispo.png",
+        "format_verdict": {
+          "status": "fully-decoded-supported-subset",
+          "dimensions": [
+            16,
+            16
+          ],
+          "bit_depth": 8,
+          "color_type": 3,
+          "decoded_row_bytes_total": 272,
+          "chunks": {
+            "IHDR": 1,
+            "sRGB": 1,
+            "PLTE": 1,
+            "tRNS": 1,
+            "IDAT": 1,
+            "IEND": 1
+          }
+        }
+      },
+      {
+        "id": "catalog:asset:nikoichu-oculos",
+        "slug": "nikoichu-oculos",
+        "path": "public/assets/files/nikoichu-cc0/nikoichu-oculos.png",
+        "size": 168,
+        "git-blob": "a1586f895097d59a2b1253d314b09843398a1843",
+        "sha256": "9c8e7343ed13a8699bf8b1e969bcffdfdb631d8b979637fa3a06801ef7b728e5",
+        "filename": "nikoichu-oculos.png",
+        "format_verdict": {
+          "status": "fully-decoded-supported-subset",
+          "dimensions": [
+            16,
+            16
+          ],
+          "bit_depth": 8,
+          "color_type": 3,
+          "decoded_row_bytes_total": 272,
+          "chunks": {
+            "IHDR": 1,
+            "sRGB": 1,
+            "PLTE": 1,
+            "tRNS": 1,
+            "IDAT": 1,
+            "IEND": 1
+          }
+        }
+      },
+      {
+        "id": "catalog:asset:nikoichu-poste",
+        "slug": "nikoichu-poste",
+        "path": "public/assets/files/nikoichu-cc0/nikoichu-poste.png",
+        "size": 168,
+        "git-blob": "4cb52a56859b3c786513ee4eae03f39b41d223f3",
+        "sha256": "3b8e2d865f759607673ae413631f0fca700f2cab18ae15f455f7cce9bfd1288c",
+        "filename": "nikoichu-poste.png",
+        "format_verdict": {
+          "status": "fully-decoded-supported-subset",
+          "dimensions": [
+            16,
+            16
+          ],
+          "bit_depth": 8,
+          "color_type": 3,
+          "decoded_row_bytes_total": 272,
+          "chunks": {
+            "IHDR": 1,
+            "sRGB": 1,
+            "PLTE": 1,
+            "tRNS": 1,
+            "IDAT": 1,
+            "IEND": 1
+          }
+        }
+      },
+      {
+        "id": "catalog:asset:nikoichu-agilidade",
+        "slug": "nikoichu-agilidade",
+        "path": "public/assets/files/nikoichu-cc0/nikoichu-agilidade.png",
+        "size": 169,
+        "git-blob": "c82bd0fbc52a6709a87a77e927853d06cb3102c9",
+        "sha256": "db94c1d11c9fe8093897d774ef1cc48b85d3f5b52e36bdf9c835d3ee5deb28de",
+        "filename": "nikoichu-agilidade.png",
+        "format_verdict": {
+          "status": "fully-decoded-supported-subset",
+          "dimensions": [
+            16,
+            16
+          ],
+          "bit_depth": 8,
+          "color_type": 3,
+          "decoded_row_bytes_total": 272,
+          "chunks": {
+            "IHDR": 1,
+            "sRGB": 1,
+            "PLTE": 1,
+            "tRNS": 1,
+            "IDAT": 1,
+            "IEND": 1
+          }
+        }
+      },
+      {
+        "id": "catalog:asset:nikoichu-banco",
+        "slug": "nikoichu-banco",
+        "path": "public/assets/files/nikoichu-cc0/nikoichu-banco.png",
+        "size": 169,
+        "git-blob": "bd672698644f9d4c957d43317bf963b5514b43b8",
+        "sha256": "ed2df4a743848d27d7ed1a0113ec40f091f37de8c6035a1d7f400310e73d7aed",
+        "filename": "nikoichu-banco.png",
+        "format_verdict": {
+          "status": "fully-decoded-supported-subset",
+          "dimensions": [
+            16,
+            16
+          ],
+          "bit_depth": 8,
+          "color_type": 3,
+          "decoded_row_bytes_total": 272,
+          "chunks": {
+            "IHDR": 1,
+            "sRGB": 1,
+            "PLTE": 1,
+            "tRNS": 1,
+            "IDAT": 1,
+            "IEND": 1
+          }
+        }
+      },
+      {
+        "id": "catalog:asset:nikoichu-fazenda",
+        "slug": "nikoichu-fazenda",
+        "path": "public/assets/files/nikoichu-cc0/nikoichu-fazenda.png",
+        "size": 169,
+        "git-blob": "10b3eb9b1076be04eb615e0591b2b7aef6e1b343",
+        "sha256": "f66f22c8486023377fb08c73201ea12a5240bd286fc6b46eb3c0843a72509f8f",
+        "filename": "nikoichu-fazenda.png",
+        "format_verdict": {
+          "status": "fully-decoded-supported-subset",
+          "dimensions": [
+            16,
+            16
+          ],
+          "bit_depth": 8,
+          "color_type": 3,
+          "decoded_row_bytes_total": 272,
+          "chunks": {
+            "IHDR": 1,
+            "sRGB": 1,
+            "PLTE": 1,
+            "tRNS": 1,
+            "IDAT": 1,
+            "IEND": 1
+          }
+        }
+      },
+      {
+        "id": "catalog:asset:nikoichu-torre",
+        "slug": "nikoichu-torre",
+        "path": "public/assets/files/nikoichu-cc0/nikoichu-torre.png",
+        "size": 169,
+        "git-blob": "29ba38f891d38ce1bcc1f9d228d5ca4f56a6828d",
+        "sha256": "bf752c7830e8126c44cee07ffe0f17506f2317c220861084f23133631da4433c",
+        "filename": "nikoichu-torre.png",
+        "format_verdict": {
+          "status": "fully-decoded-supported-subset",
+          "dimensions": [
+            16,
+            16
+          ],
+          "bit_depth": 8,
+          "color_type": 3,
+          "decoded_row_bytes_total": 272,
+          "chunks": {
+            "IHDR": 1,
+            "sRGB": 1,
+            "PLTE": 1,
+            "tRNS": 1,
+            "IDAT": 1,
+            "IEND": 1
+          }
+        }
+      },
+      {
+        "id": "catalog:asset:nikoichu-tambor",
+        "slug": "nikoichu-tambor",
+        "path": "public/assets/files/nikoichu-cc0/nikoichu-tambor.png",
+        "size": 170,
+        "git-blob": "295c454ca3e9ad02e9f005fa6ed8191cd29c6498",
+        "sha256": "c564263b08e1b009c72dbfd049e66e99266f067e41423d72b172872d2c3d7f17",
+        "filename": "nikoichu-tambor.png",
+        "format_verdict": {
+          "status": "fully-decoded-supported-subset",
+          "dimensions": [
+            16,
+            16
+          ],
+          "bit_depth": 8,
+          "color_type": 3,
+          "decoded_row_bytes_total": 272,
+          "chunks": {
+            "IHDR": 1,
+            "sRGB": 1,
+            "PLTE": 1,
+            "tRNS": 1,
+            "IDAT": 1,
+            "IEND": 1
+          }
+        }
+      },
+      {
+        "id": "catalog:asset:nikoichu-cachoeira",
+        "slug": "nikoichu-cachoeira",
+        "path": "public/assets/files/nikoichu-cc0/nikoichu-cachoeira.png",
+        "size": 171,
+        "git-blob": "d0a89dcf8d97e9df12e2fdeb32ea1b54cfe3c5e9",
+        "sha256": "9cf35786789d2224bbc9170b74ea015006716d4d0dd8b9e903facd212bc12391",
+        "filename": "nikoichu-cachoeira.png",
+        "format_verdict": {
+          "status": "fully-decoded-supported-subset",
+          "dimensions": [
+            16,
+            16
+          ],
+          "bit_depth": 8,
+          "color_type": 3,
+          "decoded_row_bytes_total": 272,
+          "chunks": {
+            "IHDR": 1,
+            "sRGB": 1,
+            "PLTE": 1,
+            "tRNS": 1,
+            "IDAT": 1,
+            "IEND": 1
+          }
+        }
+      },
+      {
+        "id": "catalog:asset:nikoichu-mochila",
+        "slug": "nikoichu-mochila",
+        "path": "public/assets/files/nikoichu-cc0/nikoichu-mochila.png",
+        "size": 171,
+        "git-blob": "be8fccfd931ebd65c7f5641918c3ce90bd207e33",
+        "sha256": "26eb4235ad5de09ce7203cc1f715bda546da2a23b5faa507115fc42498da8d6a",
+        "filename": "nikoichu-mochila.png",
+        "format_verdict": {
+          "status": "fully-decoded-supported-subset",
+          "dimensions": [
+            16,
+            16
+          ],
+          "bit_depth": 8,
+          "color_type": 3,
+          "decoded_row_bytes_total": 272,
+          "chunks": {
+            "IHDR": 1,
+            "sRGB": 1,
+            "PLTE": 1,
+            "tRNS": 1,
+            "IDAT": 1,
+            "IEND": 1
+          }
+        }
+      },
+      {
+        "id": "catalog:asset:nikoichu-multiplayer",
+        "slug": "nikoichu-multiplayer",
+        "path": "public/assets/files/nikoichu-cc0/nikoichu-multiplayer.png",
+        "size": 171,
+        "git-blob": "b80390ebd9af2de53bb28f8d43d09eeb8ab88d92",
+        "sha256": "afe0e5b77b67bb27ff4bf9bb6469d4bb4cefc9d11d601ffc90971c471d335721",
+        "filename": "nikoichu-multiplayer.png",
+        "format_verdict": {
+          "status": "fully-decoded-supported-subset",
+          "dimensions": [
+            16,
+            16
+          ],
+          "bit_depth": 8,
+          "color_type": 3,
+          "decoded_row_bytes_total": 272,
+          "chunks": {
+            "IHDR": 1,
+            "sRGB": 1,
+            "PLTE": 1,
+            "tRNS": 1,
+            "IDAT": 1,
+            "IEND": 1
+          }
+        }
+      }
+    ]
+  },
+  "pngAntivirus": {
+    "clamav": "1.4.6",
+    "yara": "4.5.2",
+    "signatureVersions": {
+      "main": 63,
+      "daily": 28222,
+      "bytecode": 339
+    },
+    "network": "off",
+    "rulesSha256": "7374e5bad03aebad37eda681dc59367cea0da6fd6282aa00b5b1e4d475217e4f",
+    "exit": 0,
+    "lines": [
+      "/inputs/nikoichu-agilidade.png: OK",
+      "/inputs/nikoichu-ampulheta.png: OK",
+      "/inputs/nikoichu-banco.png: OK",
+      "/inputs/nikoichu-bateria.png: OK",
+      "/inputs/nikoichu-bigorna.png: OK",
+      "/inputs/nikoichu-bispo.png: OK",
+      "/inputs/nikoichu-cachoeira.png: OK",
+      "/inputs/nikoichu-fazenda.png: OK",
+      "/inputs/nikoichu-mochila.png: OK",
+      "/inputs/nikoichu-moedas.png: OK",
+      "/inputs/nikoichu-multiplayer.png: OK",
+      "/inputs/nikoichu-oculos.png: OK",
+      "/inputs/nikoichu-poste.png: OK",
+      "/inputs/nikoichu-tambor.png: OK",
+      "/inputs/nikoichu-torre.png: OK",
+      "/inputs/nikoichu-vida.png: OK"
+    ],
+    "yaraMatches": 0
+  },
+  "skills": {
+    "sourceRevision": "797df506c4c15355808e24929083b1476bf01315",
+    "attestation": {
+      "sourceRevision": "797df506c4c15355808e24929083b1476bf01315",
+      "submittedFiles": 9,
+      "status": "no-static-indicators",
+      "findings": [],
+      "antivirus": {
+        "status": "clean",
+        "engine": "clamav+yara",
+        "isolation": "vercel-sandbox",
+        "totalFiles": 9,
+        "scannedFiles": 9
+      },
+      "rateLimited": false,
+      "pass": true
+    },
+    "packages": [
+      {
+        "resourceKey": "catalog:skill:roblox-audiocompressor-dialogo-sidechain",
+        "root": "skills/external/roblox-production/roblox-audiocompressor-dialogo-sidechain",
+        "files": {
+          "skills/external/roblox-production/roblox-audiocompressor-dialogo-sidechain/LICENSE.txt": "e6bc9e9c474700b708f568bac9e5a8a9bcb2b1dad53442f5ba449fcb848b8e76",
+          "skills/external/roblox-production/roblox-audiocompressor-dialogo-sidechain/SKILL.md": "5511f14cdc7d42f7bae78d57c1c84138be37a18667dfed0a464bf353b0eb818a",
+          "skills/external/roblox-production/roblox-audiocompressor-dialogo-sidechain/SOURCE.md": "cd90af3b4d31eb217fca627bd9882a77c262479bc4d696c65d5ae5ec2ceb369e"
+        }
+      },
+      {
+        "resourceKey": "catalog:skill:roblox-config-compartilhada-estado-estacoes",
+        "root": "skills/external/roblox-production/roblox-config-compartilhada-estado-estacoes",
+        "files": {
+          "skills/external/roblox-production/roblox-config-compartilhada-estado-estacoes/LICENSE.txt": "e6bc9e9c474700b708f568bac9e5a8a9bcb2b1dad53442f5ba449fcb848b8e76",
+          "skills/external/roblox-production/roblox-config-compartilhada-estado-estacoes/SKILL.md": "0fd69d8983b07f7d6c0f4f906befd8721e872b940fe5b83746f733cd0d733e61",
+          "skills/external/roblox-production/roblox-config-compartilhada-estado-estacoes/SOURCE.md": "562327b29a3f0a3c67c6a3ecd70be8b7905feaa940e316b44f08a3872ac60459"
+        }
+      },
+      {
+        "resourceKey": "catalog:skill:roblox-paralaxe-tile-imagem-sem-lacuna",
+        "root": "skills/external/roblox-production/roblox-paralaxe-tile-imagem-sem-lacuna",
+        "files": {
+          "skills/external/roblox-production/roblox-paralaxe-tile-imagem-sem-lacuna/LICENSE.txt": "e6bc9e9c474700b708f568bac9e5a8a9bcb2b1dad53442f5ba449fcb848b8e76",
+          "skills/external/roblox-production/roblox-paralaxe-tile-imagem-sem-lacuna/SKILL.md": "4a008eb9bcacc0e18e1d5b28ed1790bc48508b9a63759b0e66c9d5b759387811",
+          "skills/external/roblox-production/roblox-paralaxe-tile-imagem-sem-lacuna/SOURCE.md": "5b3c4ff7ba36e772d236995dec07760eecdfc355f8138a168f4235c6a8b33af5"
+        }
+      }
+    ]
+  },
+  "unchangedPendingReport": "2026-12-26-sem-selo.md"
+}
