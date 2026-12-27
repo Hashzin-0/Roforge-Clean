@@ -1,7 +1,7 @@
 import React from "react";
 
-// Continuous shoulder to bevel: no vertical step between the two.
-export const HEADER_LIP_POINTS = "M0 0 C7 0 8 23 12 38 L25 100 H75 L88 38 C92 23 93 0 100 0";
+// Flat tangent at each shoulder; the next tangent is shared with the bevel.
+export const HEADER_LIP_POINTS = "M0 0 C4 0 6 14 8 28 L18 98 Q18.29 100 20 100 H80 Q81.71 100 82 98 L92 28 C94 14 96 0 100 0";
 
 /** Skin only: siblings keep their real zero-clipping hit areas and focus rings. */
 export function HeaderContour({className=""}:{className?:string}) {

@@ -2,6 +2,7 @@
 
 - Leia este arquivo e `docs/architecture.md` antes de mudanças.
 - Preserve os limites de domínio e os contratos da API.
+- Efeitos de borda, preenchimento e foco devem seguir exatamente qualquer contorno do componente. Efeitos espaciais, como o corte dimensional, são uma camada separada que pode ultrapassá-lo. Leia [Contornos e efeitos de interface](docs/contornos-e-efeitos.md).
 - Use TypeScript estrito e validação Zod para entradas externas.
 - Não use `any` sem justificativa técnica documentada.
 - Não execute código de Skills, Luau ou scripts enviados por usuários.

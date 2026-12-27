@@ -69,6 +69,7 @@ export function GoogleAuthControl({inline=false}:{inline?:boolean}){
       </g>
       <path d={AVATAR_PATH} stroke={AVATAR_BORDER} strokeWidth=".55" strokeLinejoin="round" vectorEffect="non-scaling-stroke"/>
       <path d={AVATAR_INNER_PATH} stroke={AVATAR_BORDER} strokeWidth=".75" strokeDasharray="1.65 1.25" strokeLinejoin="round" vectorEffect="non-scaling-stroke"/>
+      <path className="roforge-account-contour-focus" d={AVATAR_PATH} vectorEffect="non-scaling-stroke"/>
      </svg>
     </span><span className="roforge-profile-name">{fullName||"Perfil"}</span><ChevronDown size={14} className="roforge-profile-chevron"/></summary>
     <div className="roforge-profile-popover" onClick={e=>{if((e.target as Element).closest("a")&&menuRef.current)menuRef.current.open=false;}}>
@@ -86,6 +87,7 @@ export function GoogleAuthControl({inline=false}:{inline?:boolean}){
     <span className="roforge-cord-notch-art" ref={cord.setAnchor} aria-hidden="true">
      <svg viewBox="0 0 100 100" preserveAspectRatio="none" focusable="false">
       <path d={CORD_TILE_OUTLINE} fill={AVATAR_SURFACE} stroke={AVATAR_BORDER} strokeWidth=".67" strokeDasharray="2.5 1.5" vectorEffect="non-scaling-stroke"/>
+      <path className="roforge-account-contour-focus" d={CORD_TILE_OUTLINE} vectorEffect="non-scaling-stroke"/>
      </svg>
      <Grip className="roforge-cord-notch-mark" size={10} aria-hidden="true"/>
     </span>

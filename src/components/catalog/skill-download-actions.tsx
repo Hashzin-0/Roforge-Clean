@@ -1,5 +1,6 @@
 "use client";
 import React,{useState} from "react";
+import {BeveledTabStroke} from "./beveled-tab-stroke";
 import {Download} from "lucide-react";
 import type {Availability} from "@/lib/resource-lifecycle";
 type Props={kind:"skill"|"agent";slug:string;markdownUrl?:string;hasCompletePackage:boolean;availability?:Availability};
@@ -13,11 +14,11 @@ export function SkillDownloadActions({kind,slug,markdownUrl,hasCompletePackage,a
   const ext=md?".MD":".ZIP";
   return <div className="skill-format" role="group" aria-label="Opções de download">
    <a href={href} download={href.startsWith("/")} target={href.startsWith("http")?"_blank":undefined} rel="noreferrer" aria-label={md?(kind==="skill"?"Baixar SKILL.md":"Baixar agente .md"):"Baixar pacote .ZIP completo"}>
-    <Download size={17}/>Baixar
+    <Download size={17}/>Baixar<BeveledTabStroke corners="start" outer/>
    </a>
    {hasCompletePackage&&markdownUrl?<button type="button" onClick={()=>setMarkdown(value=>!value)} aria-label={ext+" · mudar para "+(md?".ZIP":".MD")}>
-    <span key={ext} aria-live="polite">{ext}</span><span aria-hidden="true">⇄</span>
-   </button>:<span>{ext}</span>}
+    <span key={ext} aria-live="polite">{ext}</span><span aria-hidden="true">⇄</span><BeveledTabStroke corners="end" outer/>
+   </button>:<span>{ext}<BeveledTabStroke corners="end" outer/></span>}
   </div>;
  }
  return null;

@@ -11,14 +11,17 @@ export type HeaderVariant="home"|"catalog"|"profile"|"standard";
 export function SiteHeader({variant="standard",voiceDock=true}:{variant?:HeaderVariant;voiceDock?:boolean}){
  const pathname=usePathname()??"/";
  const active=pathname.startsWith("/catalogo")?"/catalogo":pathname==="/engines"?"/engines?tab=interfaces":"/";
- const reference=variant!=="standard";
+ // Catalog details use the same visible controls as the catalog, while the
+ // layout wrapper keeps the normal header height instead of overlaying content.
+ const catalogDetail=variant==="standard"&&pathname.startsWith("/catalogo/");
+ const reference=variant!=="standard"||catalogDetail;
  return <header className={`site-header rf-site-header ${reference?"rf-site-header-reference":"rf-site-header-standard"}${voiceDock?" rf-header-houses-voice":""}`} data-header-variant={variant}>
   <HeaderContour/>
   {reference?<>
    <Link href="/" className="rf-site-reference-brand" aria-label="Roforge — início">ROFORGE</Link>
    <nav className="rf-site-reference-nav" aria-label="Navegação principal">
     {variant==="home"&&<Link href="/#estudio" className="rf-site-reference-editor">Editor ao vivo</Link>}
-    <Link href="/catalogo" aria-current={variant==="catalog"?"page":undefined}>Catálogo</Link>
+    <Link href="/catalogo" aria-current={active==="/catalogo"?"page":undefined}>Catálogo</Link>
     <Link href="/engines?tab=interfaces">Engines</Link>
     <GoogleAuthControl/>
    </nav>

@@ -351,3 +351,11 @@ html[data-theme="light"] .rf-floating-field{
 html[data-theme-fracture] [data-rf-theme-animating],
 html[data-theme-fracture][data-rf-theme-animating]{transition-property:none!important}
 @media(prefers-reduced-motion:reduce){.rf-theme-tendrils{display:none}}
+
+/* Keyboard focus uses the same silhouette as the two visible pieces. */
+.roforge-profile-control .roforge-account-contour-focus {
+ fill:none!important;stroke:var(--profile-copper)!important;stroke-width:2px;stroke-linejoin:round;opacity:0;
+}
+.roforge-profile-control :is(summary:has(.roforge-header-avatar-frame),.roforge-cord-notch:has(.roforge-cord-notch-art)):focus-visible{outline:none}
+.roforge-profile-control :is(summary,.roforge-cord-notch):focus-visible .roforge-account-contour-focus{opacity:1}
+@media(forced-colors:active){.roforge-profile-control .roforge-account-contour-focus{stroke:Highlight!important}}

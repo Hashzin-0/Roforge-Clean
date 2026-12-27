@@ -1,6 +1,6 @@
 "use client";
 
-import {openDimensionalCut} from "./catalog-dimensional-cut";
+import {openDimensionalCut,openDimensionalWave} from "./catalog-dimensional-cut";
 import {useEffect,useLayoutEffect,useRef,useState,useId,type MouseEvent,type ReactNode} from "react";
 import {catalogChipSlots,cycleCatalogChip,reconcileChipOrder,sealTapAction} from "./catalog-chip-order";
 import {catalogChipMotionAllowed,departCatalogChip,illuminateCatalogChip,reforgeCatalogChip,type ChipKind} from "./catalog-chip-motion";
@@ -37,9 +37,14 @@ export function CatalogChipQueue({kind,items,capacity}:{kind:ChipKind;items:read
   const nodes=[...rail.querySelectorAll<HTMLElement>("[data-chip-key]")];
   if(change.focus){(nodes[change.slot]??nodes.at(-1))?.focus({preventScroll:true});}
   if(!catalogChipMotionAllowed())return;
+  const waveNode=kind==="tag"?(nodes.find(node=>node.dataset.chipKey===change.key)??nodes.find(node=>!change.before.has(node.dataset.chipKey??""))):undefined;
   for(const node of nodes){
    const key=node.dataset.chipKey??"",previous=change.before.get(key);
-   if(!previous||key===change.key){reforgeCatalogChip(node,kind);continue;}
+   if(!previous||key===change.key){
+    const reveal=reforgeCatalogChip(node,kind);
+    if(node===waveNode)reveal.addEventListener("finish",()=>{if(node.isConnected)openDimensionalWave(node);},{once:true});
+    continue;
+   }
    const box=node.getBoundingClientRect();
    if(Math.abs(previous.x-box.left)<1&&Math.abs(previous.y-box.top)<1)continue;
    node.animate([
@@ -104,7 +109,7 @@ export function CatalogChipQueue({kind,items,capacity}:{kind:ChipKind;items:read
     aria-describedby={seals?tip:undefined} title={seals?undefined:entry.label}
     onClick={event=>activate(event,entry,index)}>
     {seals?<>{entry.icon}<span className="rf-seal-tip rf-queue-tooltip" role="tooltip" id={tip}><b>{entry.label}</b>{entry.description&&<>{": "}{entry.description}</>}</span></>:<span>{entry.label}</span>}
-    <i className="rf-chip-light" aria-hidden="true"/>
+    <i className="rf-chip-effect" aria-hidden="true"><i className="rf-chip-sweep"/><i className="rf-chip-light"/></i>
    </button>;
   })}
   {!!hidden.length&&<span className={seals?"rf-seal rf-seal-count":"rf-showcase-tag-overflow"} tabIndex={0}

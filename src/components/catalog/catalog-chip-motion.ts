@@ -89,4 +89,5 @@ export function reforgeCatalogChip(node:HTMLElement,kind:ChipKind) {
  ],{duration:kind==="seal"?625:555,easing:"cubic-bezier(.19,.76,.25,1)",fill:"backwards"});
  ripple.id=id;
  illuminateCatalogChip(node,kind);
+ return ripple;
 }
