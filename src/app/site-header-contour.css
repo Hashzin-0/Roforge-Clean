@@ -33,7 +33,7 @@ html .site-layout-header>.rf-site-header-reference{padding-inline:clamp(20px,5vw
 }
 .rf-header-contour-plate{
  grid-area:1/1/2/-1;background:var(--rf-header-paint,#15100d);
- border:1px solid var(--rf-header-line,#795033);border-bottom:0;border-radius:0;
+ border:1px solid var(--rf-header-line,#795033);border-block:0;border-radius:0;
 }
 .rf-header-contour-edge{height:0;align-self:start;border-top:1px solid var(--rf-header-line,#795033)}
 .rf-header-contour-edge:nth-child(2){grid-area:2/1}
@@ -46,13 +46,13 @@ html .site-layout-header>.rf-site-header-reference{padding-inline:clamp(20px,5vw
    editor. Only the header skin responds to the dock's existing state. */
 body:has(.rf-header-houses-voice){--rf-voice-seam:calc(var(--rf-header-safe-top) + var(--rf-header-height))}
 body:has(.roforge-voice-agent) .rf-header-houses-voice>.rf-header-contour{
- --rf-header-lip-width:max(7.14%,80px);--rf-header-lip-height:44px;
+ --rf-header-lip-width:70px;--rf-header-lip-height:25px;
 }
 body:has(.roforge-voice-agent.is-active) .rf-header-houses-voice>.rf-header-contour{
- --rf-header-lip-width:min(90%,max(7.14%,228px));--rf-header-lip-height:52px;
+ --rf-header-lip-width:min(90%,158px);--rf-header-lip-height:27px;
 }
 body:has(.roforge-voice-agent.is-dock-panel-open) .rf-header-houses-voice>.rf-header-contour{
- --rf-header-lip-width:min(96%,max(7.14%,318px));--rf-header-lip-height:128px;
+ --rf-header-lip-width:min(96%,216px);--rf-header-lip-height:92px;
 }
 body:has(.rf-header-houses-voice) .roforge-voice-dock-back{display:none}
 body:has(.rf-header-houses-voice) .roforge-voice-dock{top:calc(var(--rf-voice-seam) - 6px)}

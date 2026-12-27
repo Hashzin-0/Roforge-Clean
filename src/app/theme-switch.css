@@ -206,7 +206,7 @@ html[data-theme="light"] body .legal-site-footer a { color: #8f371c; }
 
 /* Account popover stays opaque above the page and follows the same theme tokens. */
 .roforge-profile-control{position:relative;--profile-copper:var(--rf-theme-accent,#ff9c63)}
-.roforge-profile-control .roforge-profile-menu>summary{background:color-mix(in srgb,var(--rf-theme-bg,#0c0a09) 90%,var(--profile-copper));border-color:color-mix(in srgb,var(--profile-copper) 48%,transparent);color:var(--rf-theme-text,#f1e9de)}
+.roforge-profile-control .roforge-profile-menu>summary{background:transparent;border-color:transparent;box-shadow:none;color:var(--rf-theme-text,#f1e9de)}
 .roforge-profile-control .roforge-profile-popover{z-index:115;isolation:isolate;background:linear-gradient(140deg,color-mix(in srgb,var(--rf-theme-bg,#0c0a09) 83%,var(--profile-copper)),var(--rf-theme-bg,#0c0a09) 65%);color:var(--rf-theme-text,#f1e9de);border-color:color-mix(in srgb,var(--profile-copper) 48%,transparent);border-radius:16px 4px 16px 4px;corner-shape:bevel round bevel round;box-shadow:0 20px 60px #0008,inset 0 1px color-mix(in srgb,var(--profile-copper) 50%,transparent)}
 .roforge-profile-control .roforge-profile-popover :is(a,button){color:inherit;position:relative;isolation:isolate;overflow:hidden;min-height:42px;border:1px solid transparent;border-radius:10px 3px 10px 3px}
 .roforge-profile-control .roforge-profile-popover :is(a,button):is(:hover,:focus-visible){color:inherit;border-color:color-mix(in srgb,var(--profile-copper) 55%,transparent);background:color-mix(in srgb,var(--rf-theme-bg,#0c0a09) 85%,var(--profile-copper))}

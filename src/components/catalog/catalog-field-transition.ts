@@ -3,7 +3,7 @@
 import {useEffect,useLayoutEffect,useRef} from "react";
 
 type Field={role:string;value:string};
-export type CardFieldSnapshot={id:string;fields:Field[]};
+export type CardFieldSnapshot={id:string;fields:Field[];tagWidth?:number};
 
 type FieldElement=Field&{node:HTMLElement};
 
@@ -66,7 +66,7 @@ export function useCatalogFieldTransition(category:string) {
   if(next===category||!root.current||!motionAllowed())return;
   const slots=new Map<number,CardFieldSnapshot>(),ids=new Map<string,CardFieldSnapshot>();
   for(const card of visibleCards(root.current)){
-   const snapshot={id:card.id,fields:fieldElements(card.node).map(({role,value})=>({role,value}))};
+   const snapshot={id:card.id,fields:fieldElements(card.node).map(({role,value})=>({role,value})),tagWidth:Number(card.node.dataset.tagNotchWidth??0)};
    slots.set(card.slot,snapshot);ids.set(card.id,snapshot);
   }
   pending.current={from:category,slots,ids};
@@ -78,6 +78,7 @@ export function useCatalogFieldTransition(category:string) {
   if(!motionAllowed())return;
   const active=new Set<Animation>();
   const played=new Map<string,Set<string>>();
+  const morphed=new WeakSet<HTMLElement>();
   let frame=0;
   let eligible:Set<number>|undefined;
   const scan=()=>{
@@ -87,6 +88,11 @@ export function useCatalogFieldTransition(category:string) {
    for(const card of visible){
     if(!eligible?.has(card.slot))continue;
     const before=prior.ids.get(card.id)??prior.slots.get(card.slot);
+    if(!morphed.has(card.node)){
+     morphed.add(card.node);
+     if(before&&before.id!==card.id&&before.tagWidth!==undefined)
+      card.node.dispatchEvent(new CustomEvent("rf-tag-notch-carry",{detail:before.tagWidth}));
+    }
     const next=fieldElements(card.node);
     const flags=changedCardFields(before?.fields??[],next);
     const key=card.slot+":"+card.id;

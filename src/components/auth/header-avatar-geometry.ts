@@ -33,4 +33,4 @@ function inset(points:readonly Point[],amount:number):Point[]{
 }
 
 export const AVATAR_PATH=asPath(AVATAR_OUTLINE);
-export const AVATAR_INNER_PATH=asPath(inset(AVATAR_OUTLINE,2.15));
+export const AVATAR_INNER_PATH=asPath(inset(AVATAR_OUTLINE,3.6));
