@@ -557,8 +557,21 @@ export function CursorPetEffect() {
  return <>
   <canvas ref={canvasRef} aria-hidden="true" style={{position:"fixed",top:0,left:0,width:petSprite.width,height:petSprite.height,pointerEvents:"none",zIndex:90}} />
   <canvas ref={markerRef} aria-hidden="true" style={{position:"fixed",top:0,left:0,width:petMarkerSize,height:petMarkerSize,pointerEvents:"none",visibility:"hidden",zIndex:90}} />
+  <style>{`
+   .rf-cursor-pet-hit { outline: none; -webkit-tap-highlight-color: transparent; }
+   .rf-cursor-pet-hit:focus-visible {
+    stroke: #fff5e6;
+    stroke-width: 2px;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    filter: drop-shadow(0 0 1px #25150c) drop-shadow(0 0 2px #25150c);
+   }
+   @media (forced-colors: active) {
+    .rf-cursor-pet-hit:focus-visible { stroke: Highlight; filter: none; }
+   }
+  `}</style>
   <svg style={{...layer,zIndex:91,touchAction:"none",overflow:"hidden",userSelect:"none"}}>
-   <path ref={hitRef} tabIndex={0} role="button" aria-label="Interagir com o mascote" fill="transparent" style={{pointerEvents:"fill",touchAction:"none",cursor:"pointer"}}/>
+   <path ref={hitRef} className="rf-cursor-pet-hit" vectorEffect="non-scaling-stroke" tabIndex={0} role="button" aria-label="Interagir com o mascote" fill="transparent" style={{pointerEvents:"fill",touchAction:"none",cursor:"pointer"}}/>
   </svg>
  </>;
 }

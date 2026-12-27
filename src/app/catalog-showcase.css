@@ -44,7 +44,7 @@ a.rf-showcase-owner:hover .rf-showcase-author-name{text-decoration:underline}
  border-radius:8px 2px 2px 8px;corner-shape:bevel squircle squircle bevel;white-space:nowrap;
 }
 .rf-showcase-rail .rf-signal:hover,.rf-showcase-rail .rf-showcase-favorite:hover{background:#58402b;color:#fff0d8}
-.rf-showcase-rail .community-usage-indicator{color:#ffd28b!important;border-color:#a77a46!important}
+.rf-showcase-rail .community-usage-indicator{color:var(--rf-showcase-usage-ink,#ffd28b)!important;border-color:var(--rf-showcase-usage-line,#a77a46)!important}
 .rf-showcase-rail .rf-showcase-favorite[aria-pressed=true]{color:#ffd178;background:#5c391f}
 .rf-showcase-rail svg{flex:none}
 .rf-showcase-title{
@@ -494,4 +494,67 @@ html[data-motion=off] :is(.rf-dimensional-wave,.rf-dimensional-fracture){display
 }
 @media(forced-colors:active){
  .rf-showcase-card:focus-visible .rf-showcase-outline>.rf-showcase-card-contour{stroke:Highlight!important}
+}
+
+/* Light palette for the real showcase paint owners (not their rails, shape or FX).
+   These layers remain independently paintable during the cord transition. */
+html[data-theme="light"] .rf-showcase-card{
+ --edge:#8e532b;--surface:#fff4e5;
+ --showcase-day-face:#fff4e5;
+ --showcase-day-control:#fee9cf;
+ --showcase-day-ink:#48291a;
+ --showcase-day-line:#936041;
+}
+html[data-theme="light"] .rf-showcase-card .rf-showcase-base{background-color:var(--showcase-day-face)}
+html[data-theme="light"] .rf-showcase-card .rf-showcase-shade{
+ background-image:linear-gradient(to top,#fff4e9fa 0%,#fff4e9d1 17%,transparent 52%,transparent 72%,#fff4e9e6 100%),
+  linear-gradient(to left,#f8dfc18c,transparent 22%);
+ box-shadow:inset -14px 0 18px -14px #be8659,inset 0 -20px 24px -13px #b57949;
+}
+html[data-theme="light"] .rf-showcase-card .rf-showcase-illustration{
+ background-image:radial-gradient(ellipse at 48% 45%,#f0ba8a 0,#fae6cf 40%,#fff4e5 80%);color:#873f20;
+}
+html[data-theme="light"] .rf-showcase-card .rf-showcase-owner{color:#48291a;text-shadow:0 0 4px #fff6eb,0 1px 2px #fff6eb}
+html[data-theme="light"] .rf-showcase-card .rf-showcase-title{color:#321b11;text-shadow:0 1px 5px #fff4e9}
+html[data-theme="light"] .rf-showcase-card .rf-showcase-avatar{background-color:#edc6a2;color:#572b16}
+html[data-theme="light"] .rf-showcase-card .rf-showcase-source{background-color:#f3d6b9;color:#58301d}
+html[data-theme="light"] .rf-showcase-card .rf-showcase-source:hover{background-color:#e5b68d;color:#3c2215}
+html[data-theme="light"] :is(.rf-catalog-reference,.profile-publication-carousels) .rf-showcase-card .rf-showcase-rail :is(.rf-signal,.community-usage-indicator,.rf-showcase-favorite){
+ background-color:var(--showcase-day-control);border-color:var(--showcase-day-line);color:var(--showcase-day-ink);
+}
+html[data-theme="light"] .rf-showcase-card .rf-showcase-rail .community-usage-indicator{
+ --rf-showcase-usage-ink:#623611;--rf-showcase-usage-line:#90613a;
+}
+html[data-theme="light"] :is(.rf-catalog-reference,.profile-publication-carousels) .rf-showcase-card .rf-showcase-rail :is(.rf-signal,.rf-showcase-favorite):hover{
+ background-color:#f8d2aa;color:#48291a;
+}
+html[data-theme="light"] :is(.rf-catalog-reference,.profile-publication-carousels) .rf-showcase-card .rf-showcase-rail .rf-showcase-favorite[aria-pressed=true]{
+ background-color:#f6d3a7;border-color:#874c24;color:#663310;
+}
+html[data-theme="light"] .rf-showcase-card .rf-showcase-tags :is(.rf-showcase-tag,.rf-showcase-tag-overflow){
+ background-color:#f4ddc4;border-color:#956549;color:#60371f;
+}
+html[data-theme="light"] :is(.rf-catalog-reference,.profile-publication-carousels) .rf-showcase-card .rf-showcase-seals .rf-seal{
+ background-color:var(--showcase-seal-day-surface,#f8ddba);
+ border-color:var(--showcase-seal-day-line,#94613d);
+ color:var(--showcase-seal-day-ink,#653711);
+}
+html[data-theme="light"] .rf-showcase-card .rf-showcase-seals .rf-seal.external{
+ --showcase-seal-day-surface:#dceeee;--showcase-seal-day-line:#548389;--showcase-seal-day-ink:#21515a;
+}
+html[data-theme="light"] .rf-showcase-card .rf-showcase-seals .rf-seal.verified{
+ --showcase-seal-day-surface:#e7efd6;--showcase-seal-day-line:#657d41;--showcase-seal-day-ink:#374d23;
+}
+html[data-theme="light"] .rf-showcase-card .rf-showcase-seals .rf-seal.official{
+ --showcase-seal-day-surface:#e3edf8;--showcase-seal-day-line:#5981ad;--showcase-seal-day-ink:#23486e;
+}
+html[data-theme="light"] .rf-showcase-card .rf-showcase-seals .rf-seal.community{
+ --showcase-seal-day-surface:#f0e5f2;--showcase-seal-day-line:#8a6291;--showcase-seal-day-ink:#583661;
+}
+html[data-theme="light"] .rf-showcase-card .rf-showcase-seals .rf-seal-tip{
+ background-color:#fff5e8;border-color:#956549;color:#48291a;
+}
+
+html[data-theme="light"] .rf-showcase-card .rf-showcase-tags .rf-showcase-tag:is(:hover,:focus-visible){
+ background-color:#f8d0a6;color:#442412;border-color:#955939;
 }
