@@ -41,11 +41,17 @@
 .rf-home-reference #cur b{position:absolute;inset:0;display:grid;place-items:center;font-size:clamp(3rem,12vw,10rem);font-weight:900;letter-spacing:-.04em;color:#0c0a09;text-transform:uppercase;opacity:0;transition:opacity .3s .25s}
 .rf-home-reference #cur.in b{opacity:1}
 .rf-home-reference #cur.out b{opacity:0;transition-delay:0s}
-.rf-home-reference .hero{position:relative;min-height:100svh;display:grid;align-content:end;padding:clamp(20px,5vw,72px);isolation:isolate;overflow:clip}
+.rf-home-reference .hero{position:relative;min-height:100svh;display:grid;grid-template-columns:minmax(0,1fr);align-content:end;padding:clamp(20px,5vw,72px);isolation:isolate;overflow:clip}
 .rf-home-reference #gl{position:absolute;inset:0;width:100%;height:100%;z-index:-2;touch-action:pan-y;background:radial-gradient(90% 60% at 70% 30%,#c93c0a,#0c0a09 70%)}
 .rf-home-reference .hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(to top,#0c0a09ee 0,#0c0a0900 55%);pointer-events:none}
 .rf-home-reference h1{margin:0;font-size:clamp(3.2rem,13vw,13rem);line-height:.84;letter-spacing:-.04em;text-transform:uppercase;font-weight:900;pointer-events:none;color:#f1e9de}
 .rf-home-reference h1 > span{display:block;overflow:clip;padding-bottom:.06em}
+/* Keep the two display lines sized to the available column, including room for
+   the widest variable-font sweep. The reveal clips vertically; horizontal
+   motion may paint into the hero gutter without cutting off the period. */
+.rf-home-reference .hero h1{container-type:inline-size;min-inline-size:0}
+.rf-home-reference .hero h1 > span{font-size:min(1em,14cqi);letter-spacing:-.04em}
+.rf-home-reference .hero h1 > span:nth-child(2){white-space:nowrap;overflow:visible clip}
 .rf-home-reference h1 i{display:block;font-style:normal;transform:translateY(105%);transition:transform 1.2s var(--rfref-ease)}
 .rf-home-reference.ready h1 i{transform:none}
 .rf-home-reference h1 > span:nth-child(2) i{transition-delay:.12s;color:var(--rfref-molten)}
