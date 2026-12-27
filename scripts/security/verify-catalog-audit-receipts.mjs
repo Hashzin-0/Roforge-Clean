@@ -4,6 +4,7 @@ import {join} from "node:path";
 
 const digest=data=>createHash("sha256").update(data).digest("hex");
 const production=JSON.parse(readFileSync("skills/external/roblox-production.json","utf8"));
+const assets=JSON.parse(readFileSync("assets/catalog.json","utf8"));
 const entries=JSON.parse(readFileSync("src/lib/data/catalog-audit-receipts.json","utf8"));
 function list(root,prefix=""){
  return readdirSync(join(root,prefix),{withFileTypes:true}).flatMap(entry=>{
@@ -14,10 +15,26 @@ function list(root,prefix=""){
  }).sort();
 }
 for(const [key,row] of Object.entries(entries)){
- const match=/^catalog:(skill|agent|diretriz):([a-z0-9-]+)$/.exec(key);
+ const match=/^catalog:(skill|agent|diretriz|asset):([a-z0-9-]+)$/.exec(key);
  const fail=()=>{throw new Error("Evidência incompleta ou desatualizada para "+key+"; remover o selo ou reauditar.");};
- if(!match||row.review!=="no-static-indicators"||row.antivirus!=="clean"||row.engine!=="clamav+yara")fail();
+ if(!match||row.antivirus!=="clean"||row.engine!=="clamav+yara")fail();
  const [,kind,slug]=match;
+ if(kind==="asset"){
+  const matching=assets.filter(record=>record.slug===slug);
+  if(matching.length!==1||row.scope!=="asset-file"||row.root!=="public"||row.review!=="supported-format-clean")fail();
+  const item=matching[0],source=item.downloadUrl;
+  if(typeof source!=="string"||!/^[\/]assets[\/]files[\/][A-Za-z0-9_-][A-Za-z0-9_./-]+\.(png|rbxmx)$/.test(source)||
+     source.split("/").some(part=>part===".."||part===".")||item.downloadParts?.length||item.remote)fail();
+  const name=source.slice(1),profile=source.endsWith(".png")?"png-static-allowlist-v1":"rbxmx-animation-allowlist-v1";
+  if(row.profile!==profile||Object.keys(row.files).length!==1||!row.files[name])fail();
+  const path=join("public",name);
+  // Refuse links, even if the linked bytes currently happen to match.
+  let current="public";
+  for(const part of name.split("/")){current=join(current,part);if(lstatSync(current).isSymbolicLink())fail();}
+  if(!lstatSync(path).isFile()||digest(readFileSync(path))!==row.files[name])fail();
+  continue;
+ }
+ if(row.review!=="no-static-indicators")fail();
  const directive=kind==="diretriz";
  const productionRoot="skills/external/roblox-production/"+slug;
  const bundledProduction=kind==="skill"&&row.root===productionRoot;

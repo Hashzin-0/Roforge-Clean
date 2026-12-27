@@ -21,6 +21,198 @@
     "antivirus": "clean",
     "engine": "clamav+yara"
   },
+  "catalog:asset:drummyfish-lixeira-1bit": {
+    "root": "public",
+    "scope": "asset-file",
+    "profile": "png-static-allowlist-v1",
+    "files": {
+      "assets/files/drummyfish-sprites-e-tiles-cc0/drummyfish-lixeira-1bit.png": "b9f979812958b615a9541c0b3666997a2c89ce11d7193002c852ca5b15211f23"
+    },
+    "checkedOn": "2026-12-26",
+    "review": "supported-format-clean",
+    "antivirus": "clean",
+    "engine": "clamav+yara"
+  },
+  "catalog:asset:nikoichu-balao": {
+    "root": "public",
+    "scope": "asset-file",
+    "profile": "png-static-allowlist-v1",
+    "files": {
+      "assets/files/nikoichu-cc0/nikoichu-balao.png": "8d2d888d4e0fd0b731bc5ad9b9f95b94128c490a87418c53c8c9c363bb7d91d7"
+    },
+    "checkedOn": "2026-12-26",
+    "review": "supported-format-clean",
+    "antivirus": "clean",
+    "engine": "clamav+yara"
+  },
+  "catalog:asset:nikoichu-bau": {
+    "root": "public",
+    "scope": "asset-file",
+    "profile": "png-static-allowlist-v1",
+    "files": {
+      "assets/files/nikoichu-cc0/nikoichu-bau.png": "83f159e205a187882b4f5706ee0177bb21083bef31364fd65970cb59c665807e"
+    },
+    "checkedOn": "2026-12-26",
+    "review": "supported-format-clean",
+    "antivirus": "clean",
+    "engine": "clamav+yara"
+  },
+  "catalog:asset:nikoichu-biscoito": {
+    "root": "public",
+    "scope": "asset-file",
+    "profile": "png-static-allowlist-v1",
+    "files": {
+      "assets/files/nikoichu-cc0/nikoichu-biscoito.png": "77230e65735ef2f03823c8c4c2ff9da00387ebec0cd88b79e8b59b56efcef4a5"
+    },
+    "checkedOn": "2026-12-26",
+    "review": "supported-format-clean",
+    "antivirus": "clean",
+    "engine": "clamav+yara"
+  },
+  "catalog:asset:nikoichu-cemiterio": {
+    "root": "public",
+    "scope": "asset-file",
+    "profile": "png-static-allowlist-v1",
+    "files": {
+      "assets/files/nikoichu-cc0/nikoichu-cemiterio.png": "1740ce46f5f545b56c2ad2feac9c49f35659d3104bc8237be85ae82770f4ad40"
+    },
+    "checkedOn": "2026-12-26",
+    "review": "supported-format-clean",
+    "antivirus": "clean",
+    "engine": "clamav+yara"
+  },
+  "catalog:asset:nikoichu-chave": {
+    "root": "public",
+    "scope": "asset-file",
+    "profile": "png-static-allowlist-v1",
+    "files": {
+      "assets/files/nikoichu-cc0/nikoichu-chave.png": "9e19e6ca775cb33bb4271fb16b9047d7138e608e34e8f255bca288f3faa5abd5"
+    },
+    "checkedOn": "2026-12-26",
+    "review": "supported-format-clean",
+    "antivirus": "clean",
+    "engine": "clamav+yara"
+  },
+  "catalog:asset:nikoichu-colmeia": {
+    "root": "public",
+    "scope": "asset-file",
+    "profile": "png-static-allowlist-v1",
+    "files": {
+      "assets/files/nikoichu-cc0/nikoichu-colmeia.png": "7474f85bb3808c5451a9a8614c06929bb2781b04a5f7f1a26def40f85cc1f5c5"
+    },
+    "checkedOn": "2026-12-26",
+    "review": "supported-format-clean",
+    "antivirus": "clean",
+    "engine": "clamav+yara"
+  },
+  "catalog:asset:nikoichu-defesa": {
+    "root": "public",
+    "scope": "asset-file",
+    "profile": "png-static-allowlist-v1",
+    "files": {
+      "assets/files/nikoichu-cc0/nikoichu-defesa.png": "ec7e52b417afef7c1e0079e506a20a6745ba3fa82ce64176cbf1657b5899cf05"
+    },
+    "checkedOn": "2026-12-26",
+    "review": "supported-format-clean",
+    "antivirus": "clean",
+    "engine": "clamav+yara"
+  },
+  "catalog:asset:nikoichu-escadas": {
+    "root": "public",
+    "scope": "asset-file",
+    "profile": "png-static-allowlist-v1",
+    "files": {
+      "assets/files/nikoichu-cc0/nikoichu-escadas.png": "1fb3371a35b0104bcb296eaf8e20dd2d6668ed06dcb3cd358701665c0e510fbe"
+    },
+    "checkedOn": "2026-12-26",
+    "review": "supported-format-clean",
+    "antivirus": "clean",
+    "engine": "clamav+yara"
+  },
+  "catalog:asset:nikoichu-espinha": {
+    "root": "public",
+    "scope": "asset-file",
+    "profile": "png-static-allowlist-v1",
+    "files": {
+      "assets/files/nikoichu-cc0/nikoichu-espinha.png": "6a81e05c7553d2ca1add03dcf2f00a7cbfa4b4788eaf89f0bda3b104b5861de1"
+    },
+    "checkedOn": "2026-12-26",
+    "review": "supported-format-clean",
+    "antivirus": "clean",
+    "engine": "clamav+yara"
+  },
+  "catalog:asset:nikoichu-livros": {
+    "root": "public",
+    "scope": "asset-file",
+    "profile": "png-static-allowlist-v1",
+    "files": {
+      "assets/files/nikoichu-cc0/nikoichu-livros.png": "5c8a815825920c7ae17aefa451519f2934d8ded3b7cccb6e65464bafd4275bc9"
+    },
+    "checkedOn": "2026-12-26",
+    "review": "supported-format-clean",
+    "antivirus": "clean",
+    "engine": "clamav+yara"
+  },
+  "catalog:asset:nikoichu-marcador": {
+    "root": "public",
+    "scope": "asset-file",
+    "profile": "png-static-allowlist-v1",
+    "files": {
+      "assets/files/nikoichu-cc0/nikoichu-marcador.png": "0575de21a46fad3eb507ba46360dc29554ea614f6d416dd865fe3d361f258c0f"
+    },
+    "checkedOn": "2026-12-26",
+    "review": "supported-format-clean",
+    "antivirus": "clean",
+    "engine": "clamav+yara"
+  },
+  "catalog:asset:nikoichu-pao": {
+    "root": "public",
+    "scope": "asset-file",
+    "profile": "png-static-allowlist-v1",
+    "files": {
+      "assets/files/nikoichu-cc0/nikoichu-pao.png": "06e049bd3d4ac29b3c77402802799a4fe7ffd33f692456922a52cdc46d2ee65a"
+    },
+    "checkedOn": "2026-12-26",
+    "review": "supported-format-clean",
+    "antivirus": "clean",
+    "engine": "clamav+yara"
+  },
+  "catalog:asset:nikoichu-sino": {
+    "root": "public",
+    "scope": "asset-file",
+    "profile": "png-static-allowlist-v1",
+    "files": {
+      "assets/files/nikoichu-cc0/nikoichu-sino.png": "d51abed293681749c8d5aa8ba9a76c57df23303d2eea8cf276333a2012884740"
+    },
+    "checkedOn": "2026-12-26",
+    "review": "supported-format-clean",
+    "antivirus": "clean",
+    "engine": "clamav+yara"
+  },
+  "catalog:asset:nikoichu-sopa": {
+    "root": "public",
+    "scope": "asset-file",
+    "profile": "png-static-allowlist-v1",
+    "files": {
+      "assets/files/nikoichu-cc0/nikoichu-sopa.png": "bbc2b8908749139e93465cfd3684c85cb116293b39f37a3fdb5357eb3f506f7f"
+    },
+    "checkedOn": "2026-12-26",
+    "review": "supported-format-clean",
+    "antivirus": "clean",
+    "engine": "clamav+yara"
+  },
+  "catalog:asset:npcmotion-a-person-throwing-something": {
+    "root": "public",
+    "scope": "asset-file",
+    "profile": "rbxmx-animation-allowlist-v1",
+    "files": {
+      "assets/files/npcmotion/a-person-throwing-something.rbxmx": "c8cb4ac2e2757571f956be8aed23b357b61d9c3a1ae94c8029a4e22ef0560558"
+    },
+    "checkedOn": "2026-12-26",
+    "review": "supported-format-clean",
+    "antivirus": "clean",
+    "engine": "clamav+yara"
+  },
   "catalog:diretriz:roblox-boas-praticas": {
     "root": "directives",
     "scope": "directive",
@@ -265,6 +457,36 @@
     "antivirus": "clean",
     "engine": "clamav+yara"
   },
+  "catalog:skill:roblox-console-ferramenta-entrada": {
+    "root": "skills/roblox-console-ferramenta-entrada",
+    "scope": "tree",
+    "files": {
+      "LICENSE.txt": "0663f2b10598bea4e2f676e06e47ca318f8952ba30788b4ae59ae027cf5b18df",
+      "SKILL.md": "468154fbdf9832deec242f5fb154b96b1a0667a6fd26dd050b3886c89c9c0c44",
+      "SOURCE.md": "9bc3b6553dcf4d12c7fdacadf0da439bdb4f1533a2208e94853dcffd0e31055f",
+      "manifest.json": "30fb79eb54808f2e303c5a5bba2a8e5ccc40fb26c36c2d70892be039437ae235",
+      "references/curated-references.json": "90ddb4a1e101757cd2e3f601d97fbb11af5202ff5f15c2196084cdee3b363612"
+    },
+    "checkedOn": "2026-12-26",
+    "review": "no-static-indicators",
+    "antivirus": "clean",
+    "engine": "clamav+yara"
+  },
+  "catalog:skill:roblox-figma-contorno-proporcional-degrade": {
+    "root": "skills/roblox-figma-contorno-proporcional-degrade",
+    "scope": "tree",
+    "files": {
+      "LICENSE.txt": "0663f2b10598bea4e2f676e06e47ca318f8952ba30788b4ae59ae027cf5b18df",
+      "SKILL.md": "62fbdc9e18b15c1ba37bd2ab8d3ffcfd4cbe95b0ef87e8806c2eb24b95134016",
+      "SOURCE.md": "f9ddb74e79a7c94f29e507a34e5490709d55d43d2042ddf68157422a66fd02c7",
+      "manifest.json": "6b0ab0081f90c768855499a2b34e7fa21f4f66f95eee8dcdaa4cc35cef1b799d",
+      "references/curated-references.json": "64a86e4c15758a0eef49f008dc3e8b598f51eecacf57dc8650c51ddbe0e239ff"
+    },
+    "checkedOn": "2026-12-26",
+    "review": "no-static-indicators",
+    "antivirus": "clean",
+    "engine": "clamav+yara"
+  },
   "catalog:skill:roblox-geometric-lod": {
     "root": "skills/roblox-geometric-lod",
     "scope": "tree",
@@ -276,6 +498,21 @@
       "references/niveis.md": "a5005585d1f44c51f5186b8dacaba00714362dae81220960bd112d775485bb6e",
       "references/validacao.md": "6cb110de3cdbf1341aab04055feed7a628f6428a13f854cac1b61d71466cec7f",
       "templates/receita-lod.md": "d0a43829152b40d3511caad97469a2dbbd1a12d83f79f542961bcd8dd7161355"
+    },
+    "checkedOn": "2026-12-26",
+    "review": "no-static-indicators",
+    "antivirus": "clean",
+    "engine": "clamav+yara"
+  },
+  "catalog:skill:roblox-gimp-tintmask-rgb-oculto": {
+    "root": "skills/roblox-gimp-tintmask-rgb-oculto",
+    "scope": "tree",
+    "files": {
+      "LICENSE.txt": "0663f2b10598bea4e2f676e06e47ca318f8952ba30788b4ae59ae027cf5b18df",
+      "SKILL.md": "248304f289103ce0b0663de16d0c770a7c8fdbf84e026423364df05c0ea06dbf",
+      "SOURCE.md": "b4f0c313b64ffb1bfc19bdf6bc6fd892dc83fdeec7765764eda3756d9f93ab99",
+      "manifest.json": "27ab3ae6b3ae49d35fc58b8a8cab483c5100bcd8b5398b046621318290f0dfcf",
+      "references/curated-references.json": "bac4e37c69ccfe7e85987f72188b2f2093c2c18ee27783854ea05393a1c21b68"
     },
     "checkedOn": "2026-12-26",
     "review": "no-static-indicators",

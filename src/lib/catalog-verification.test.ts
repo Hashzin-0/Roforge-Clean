@@ -16,7 +16,7 @@ function list(root:string,prefix=""):string[]{
 describe("selo com evidência por versão",()=>{
  it.each(Object.entries(receipts))("confere os bytes de %s", (key,receipt)=>{
   expect(isVerifiedCatalogResource({resourceKey:key})).toBe(true);
-  expect(receipt.review).toBe("no-static-indicators");
+  expect(receipt.review).toBe(key.startsWith("catalog:asset:")?"supported-format-clean":"no-static-indicators");
   expect(receipt.antivirus).toBe("clean");
   expect(receipt.engine).toBe("clamav+yara");
   const names=Object.keys(receipt.files).sort();

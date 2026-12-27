@@ -4,7 +4,8 @@ export const CATALOG_VERIFICATION_LABEL="Verificado";
 export const CATALOG_VERIFICATION_NOTE="Esta versão passou pela inspeção estática e pela varredura ClamAV/YARA do Roforge.";
 
 const verified=new Set(Object.entries(receipts)
- .filter(([,receipt])=>receipt.review==="no-static-indicators"&&receipt.antivirus==="clean"&&Object.keys(receipt.files).length>0)
+ .filter(([key,receipt])=>receipt.antivirus==="clean"&&receipt.engine==="clamav+yara"&&Object.keys(receipt.files).length>0&&
+  (receipt.review==="no-static-indicators"||(key.startsWith("catalog:asset:")&&receipt.scope==="asset-file"&&receipt.review==="supported-format-clean")))
  .map(([key])=>key));
 
 export function isVerifiedCatalogResource(record:{resourceKey?:string;submissionId?:string;origin?:string}) {

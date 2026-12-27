@@ -1,0 +1,218 @@
+{
+  "revision": "0e875259f27c472eb17f876a0ea2b48ac914067a",
+  "priorItemsRechecked": 27,
+  "newlyApproved": 19,
+  "pending": [
+    {
+      "key": "catalog:api:docs-llms",
+      "decision": "official-only",
+      "why": "O documento servido é idêntico ao arquivo com varredura limpa, mas o serviço não recebeu auditoria de segurança."
+    },
+    {
+      "key": "catalog:api:docs-full",
+      "decision": "official-only",
+      "why": "A análise estática encontrou caracteres invisíveis em um identificador do documento, na linha 65. O serviço não foi auditado."
+    },
+    {
+      "key": "catalog:api:docs-engine2d",
+      "decision": "official-only",
+      "why": "O documento servido é idêntico ao arquivo com varredura limpa, mas o serviço não recebeu auditoria de segurança."
+    },
+    {
+      "key": "catalog:api:docs-engine3d",
+      "decision": "official-only",
+      "why": "O documento servido é idêntico ao arquivo com varredura limpa, mas o serviço não recebeu auditoria de segurança."
+    },
+    {
+      "key": "catalog:api:docs-changelog",
+      "decision": "official-only",
+      "why": "O documento servido é idêntico ao arquivo com varredura limpa, mas o serviço não recebeu auditoria de segurança."
+    },
+    {
+      "key": "catalog:api:core-health",
+      "decision": "official-only",
+      "why": "Somente o contrato OpenAPI foi varrido. O serviço não recebeu auditoria de segurança."
+    },
+    {
+      "key": "catalog:api:engine-game-editor",
+      "decision": "official-only",
+      "why": "Somente o contrato OpenAPI foi varrido. O serviço não recebeu auditoria de segurança."
+    },
+    {
+      "key": "catalog:api:engine-generate-3d",
+      "decision": "official-only",
+      "why": "Somente o contrato OpenAPI foi varrido. O serviço não recebeu auditoria de segurança."
+    }
+  ],
+  "totalExamined": 54,
+  "totalApproved": 46,
+  "approved": [
+    {
+      "key": "catalog:skill:roblox-console-ferramenta-entrada",
+      "review": "package-static-and-antivirus-clean",
+      "antivirusIsolation": "vercel-sandbox",
+      "fileCount": 5
+    },
+    {
+      "key": "catalog:skill:roblox-figma-contorno-proporcional-degrade",
+      "review": "package-static-and-antivirus-clean",
+      "antivirusIsolation": "vercel-sandbox",
+      "fileCount": 5
+    },
+    {
+      "key": "catalog:skill:roblox-gimp-tintmask-rgb-oculto",
+      "review": "package-static-and-antivirus-clean",
+      "antivirusIsolation": "vercel-sandbox",
+      "fileCount": 5
+    },
+    {
+      "key": "catalog:asset:nikoichu-escadas",
+      "review": "png-static-allowlist-v1",
+      "path": "public/assets/files/nikoichu-cc0/nikoichu-escadas.png",
+      "sha256": "1fb3371a35b0104bcb296eaf8e20dd2d6668ed06dcb3cd358701665c0e510fbe",
+      "size": 150
+    },
+    {
+      "key": "catalog:asset:nikoichu-livros",
+      "review": "png-static-allowlist-v1",
+      "path": "public/assets/files/nikoichu-cc0/nikoichu-livros.png",
+      "sha256": "5c8a815825920c7ae17aefa451519f2934d8ded3b7cccb6e65464bafd4275bc9",
+      "size": 150
+    },
+    {
+      "key": "catalog:asset:nikoichu-marcador",
+      "review": "png-static-allowlist-v1",
+      "path": "public/assets/files/nikoichu-cc0/nikoichu-marcador.png",
+      "sha256": "0575de21a46fad3eb507ba46360dc29554ea614f6d416dd865fe3d361f258c0f",
+      "size": 154
+    },
+    {
+      "key": "catalog:asset:nikoichu-sopa",
+      "review": "png-static-allowlist-v1",
+      "path": "public/assets/files/nikoichu-cc0/nikoichu-sopa.png",
+      "sha256": "bbc2b8908749139e93465cfd3684c85cb116293b39f37a3fdb5357eb3f506f7f",
+      "size": 155
+    },
+    {
+      "key": "catalog:asset:nikoichu-chave",
+      "review": "png-static-allowlist-v1",
+      "path": "public/assets/files/nikoichu-cc0/nikoichu-chave.png",
+      "sha256": "9e19e6ca775cb33bb4271fb16b9047d7138e608e34e8f255bca288f3faa5abd5",
+      "size": 158
+    },
+    {
+      "key": "catalog:asset:drummyfish-lixeira-1bit",
+      "review": "png-static-allowlist-v1",
+      "path": "public/assets/files/drummyfish-sprites-e-tiles-cc0/drummyfish-lixeira-1bit.png",
+      "sha256": "b9f979812958b615a9541c0b3666997a2c89ce11d7193002c852ca5b15211f23",
+      "size": 158
+    },
+    {
+      "key": "catalog:asset:nikoichu-cemiterio",
+      "review": "png-static-allowlist-v1",
+      "path": "public/assets/files/nikoichu-cc0/nikoichu-cemiterio.png",
+      "sha256": "1740ce46f5f545b56c2ad2feac9c49f35659d3104bc8237be85ae82770f4ad40",
+      "size": 159
+    },
+    {
+      "key": "catalog:asset:nikoichu-espinha",
+      "review": "png-static-allowlist-v1",
+      "path": "public/assets/files/nikoichu-cc0/nikoichu-espinha.png",
+      "sha256": "6a81e05c7553d2ca1add03dcf2f00a7cbfa4b4788eaf89f0bda3b104b5861de1",
+      "size": 159
+    },
+    {
+      "key": "catalog:asset:nikoichu-colmeia",
+      "review": "png-static-allowlist-v1",
+      "path": "public/assets/files/nikoichu-cc0/nikoichu-colmeia.png",
+      "sha256": "7474f85bb3808c5451a9a8614c06929bb2781b04a5f7f1a26def40f85cc1f5c5",
+      "size": 160
+    },
+    {
+      "key": "catalog:asset:nikoichu-pao",
+      "review": "png-static-allowlist-v1",
+      "path": "public/assets/files/nikoichu-cc0/nikoichu-pao.png",
+      "sha256": "06e049bd3d4ac29b3c77402802799a4fe7ffd33f692456922a52cdc46d2ee65a",
+      "size": 160
+    },
+    {
+      "key": "catalog:asset:nikoichu-sino",
+      "review": "png-static-allowlist-v1",
+      "path": "public/assets/files/nikoichu-cc0/nikoichu-sino.png",
+      "sha256": "d51abed293681749c8d5aa8ba9a76c57df23303d2eea8cf276333a2012884740",
+      "size": 162
+    },
+    {
+      "key": "catalog:asset:nikoichu-bau",
+      "review": "png-static-allowlist-v1",
+      "path": "public/assets/files/nikoichu-cc0/nikoichu-bau.png",
+      "sha256": "83f159e205a187882b4f5706ee0177bb21083bef31364fd65970cb59c665807e",
+      "size": 162
+    },
+    {
+      "key": "catalog:asset:nikoichu-balao",
+      "review": "png-static-allowlist-v1",
+      "path": "public/assets/files/nikoichu-cc0/nikoichu-balao.png",
+      "sha256": "8d2d888d4e0fd0b731bc5ad9b9f95b94128c490a87418c53c8c9c363bb7d91d7",
+      "size": 163
+    },
+    {
+      "key": "catalog:asset:nikoichu-biscoito",
+      "review": "png-static-allowlist-v1",
+      "path": "public/assets/files/nikoichu-cc0/nikoichu-biscoito.png",
+      "sha256": "77230e65735ef2f03823c8c4c2ff9da00387ebec0cd88b79e8b59b56efcef4a5",
+      "size": 163
+    },
+    {
+      "key": "catalog:asset:nikoichu-defesa",
+      "review": "png-static-allowlist-v1",
+      "path": "public/assets/files/nikoichu-cc0/nikoichu-defesa.png",
+      "sha256": "ec7e52b417afef7c1e0079e506a20a6745ba3fa82ce64176cbf1657b5899cf05",
+      "size": 163
+    },
+    {
+      "key": "catalog:asset:npcmotion-a-person-throwing-something",
+      "review": "rbxmx-animation-allowlist-v1",
+      "path": "public/assets/files/npcmotion/a-person-throwing-something.rbxmx",
+      "sha256": "c8cb4ac2e2757571f956be8aed23b357b61d9c3a1ae94c8029a4e22ef0560558",
+      "size": 709755
+    }
+  ],
+  "binaryScan": {
+    "clamavVersion": "1.4.6",
+    "yaraVersion": "4.5.2",
+    "filesScanned": 16,
+    "infectedFiles": 0,
+    "yaraMatches": 0,
+    "signatureRevisions": {
+      "daily": 28222,
+      "main": 63,
+      "bytecode": 339
+    },
+    "signatureSha256": {
+      "bytecode.cvd": "6d4aa01f219e988060fc419f495d07f27e0cdf1a2cccc065971da922c76f7ffb",
+      "daily.cvd": "75718babef3ebdd2f7f31c4ac03a59a0e412147a4f6da26fd566d9fe1d72564a",
+      "main.cvd": "0b2182d229f46981ec8f535382222f7c9dfdd656b250ad47988b910a8d302365",
+      "roforge.yar": "7374e5bad03aebad37eda681dc59367cea0da6fd6282aa00b5b1e4d475217e4f"
+    },
+    "isolation": "no-network-no-home-read-only-input"
+  },
+  "formatControls": {
+    "rgb": "fully-decoded-supported-subset",
+    "rgba": "fully-decoded-supported-subset",
+    "apng": "unsupported-chunk:acTL",
+    "text-metadata": "unsupported-chunk:tEXt",
+    "truncated": "chunk-limit-or-truncation",
+    "trailing-benign-byte": "iend-length-or-trailing"
+  },
+  "rbxmx": {
+    "bytes": 709755,
+    "lines": 20710,
+    "classes": {
+      "KeyframeSequence": 1,
+      "Keyframe": 90,
+      "Pose": 1440
+    },
+    "structuralProfile": "rbxmx-animation-allowlist-v1"
+  }
+}
