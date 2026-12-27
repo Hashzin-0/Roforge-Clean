@@ -3,21 +3,22 @@ import {ElasticFeedbackText} from "@/components/ui/elastic-label";
 import React from "react";
 import {useState,useEffect} from "react";
 import Link from "next/link";
-import {BadgeCheck,ShieldCheck,Handshake,ExternalLink,Clock3,Layers3} from "lucide-react";
+import {Award,BadgeCheck,ShieldCheck,Handshake,ExternalLink,Clock3,Layers3} from "lucide-react";
 import {playCatalogFeedback} from "./catalog-feedback";
 import {supabaseBrowser} from "@/lib/supabase/client";
 import {useAuthUser} from "@/lib/supabase/use-auth";
 import {compactCount} from "./compact-count";
 import {CatalogSignalIcon} from "./catalog-signal-icon";
 import {CatalogChipQueue} from "./catalog-chip-queue";
-import {CATALOG_VERIFICATION_LABEL,CATALOG_VERIFICATION_NOTE} from "@/lib/catalog-verification";
+import {CATALOG_VERIFICATION_LABEL,CATALOG_VERIFICATION_NOTE,OFFICIAL_CATALOG_NOTE,type OfficialCatalogLabel} from "@/lib/catalog-verification";
 import {UsageIndicator} from "@/components/security/usage-indicator";
 
 export type ResourceMetrics={positive_reviews?:number;negative_reviews?:number;hypes?:number;review_count?:number};
 type Seal={label:string;description:string;icon:typeof ShieldCheck;tone:string};
-export function ResourceSeals({origin,availability,verified=false,curated=false,slots=Infinity,interactive=false}:{slots?:number;origin?:string;availability?:string;verified?:boolean;curated?:boolean;interactive?:boolean}){
+export function ResourceSeals({origin,availability,verified=false,curated=false,officialLabel,slots=Infinity,interactive=false}:{slots?:number;origin?:string;availability?:string;verified?:boolean;curated?:boolean;officialLabel?:OfficialCatalogLabel;interactive?:boolean}){
  const seals:Seal[]=[];
- if(origin==="own")seals.push({label:"Própria",description:"Recurso mantido pelo Roforge.",icon:ShieldCheck,tone:"own"});
+ if(officialLabel)seals.push({label:officialLabel,description:OFFICIAL_CATALOG_NOTE,icon:Award,tone:"official"});
+ else if(origin==="own")seals.push({label:"Própria",description:"Recurso mantido pelo Roforge.",icon:ShieldCheck,tone:"own"});
  if(origin==="partner")seals.push({label:"Parceiro",description:"Recurso de um parceiro identificado.",icon:Handshake,tone:"partner"});
  if(origin==="external")seals.push({label:"Externa",description:"Recurso de uma fonte externa identificada.",icon:ExternalLink,tone:"external"});
  if(origin==="community")seals.push({label:"Comunidade",description:"Publicação da comunidade.",icon:Layers3,tone:"community"});

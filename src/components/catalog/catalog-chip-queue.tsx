@@ -1,5 +1,6 @@
 "use client";
 
+import {openDimensionalCut} from "./catalog-dimensional-cut";
 import {useEffect,useLayoutEffect,useRef,useState,useId,type MouseEvent,type ReactNode} from "react";
 import {catalogChipSlots,cycleCatalogChip,reconcileChipOrder,sealTapAction} from "./catalog-chip-order";
 import {catalogChipMotionAllowed,departCatalogChip,illuminateCatalogChip,reforgeCatalogChip,type ChipKind} from "./catalog-chip-motion";
@@ -73,6 +74,7 @@ export function CatalogChipQueue({kind,items,capacity}:{kind:ChipKind;items:read
   if(!catalogChipMotionAllowed()){advance();return;}
   locked.current=true;
   illuminateCatalogChip(button,kind);
+  openDimensionalCut(button,kind);
   // Let the strike register before freeing the slot. The twin continues after the reflow.
   timer.current=window.setTimeout(()=>{
    const ghost=departCatalogChip(button,kind,entry.label);

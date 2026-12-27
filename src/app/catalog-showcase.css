@@ -438,3 +438,27 @@ html[data-theme="light"] .rf-catalog-reference .rf-catalog-search-unit{
 }
 .rf-catalog-reference .rf-theme-shelf .grid.rf-carousel{touch-action:pan-y pinch-zoom}
 .rf-catalog-reference .rf-theme-shelf .grid.rf-carousel[data-dragging]{scroll-snap-type:none;user-select:none}
+
+/* Viewport layer, never a filter on body. Only the passing annulus samples
+   the negative; the chip keeps its real DOM, click target and existing glow. */
+.rf-dimensional-wave{
+ position:fixed;inset:0;z-index:298;display:block;pointer-events:none;opacity:0;
+ -webkit-backdrop-filter:invert(1);backdrop-filter:invert(1);
+}
+.rf-dimensional-fracture{
+ position:fixed;z-index:299;height:1px;display:block;pointer-events:none;color:#ffe3ab;
+}
+.rf-dimensional-fracture[data-kind=seal]{color:#c5fdff}
+.rf-dimensional-fracture>i{
+ position:absolute;inset:-2px 0;display:block;opacity:0;
+ background:linear-gradient(180deg,transparent 0%,#170a29 25%,currentColor 43%,white 53%,currentColor 66%,transparent 100%);
+ box-shadow:0 -3px 6px -2px currentColor,0 3px 8px -2px #a14bfa;
+}
+@media (prefers-reduced-motion:reduce){.rf-dimensional-wave,.rf-dimensional-fracture{display:none}}
+html[data-motion=off] :is(.rf-dimensional-wave,.rf-dimensional-fracture){display:none}
+:is(.rf-catalog-reference,.profile-publication-carousels) .rf-showcase-seals>.rf-seals .rf-seal.official{
+ color:#b8dcff;border-color:#658fbd;background:#202e41;
+}
+:is(.rf-catalog-reference,.profile-publication-carousels) .rf-showcase-seals .rf-seal.official:is(:hover,:focus-visible,[data-disclosed=true]){
+ color:#28180e;
+}

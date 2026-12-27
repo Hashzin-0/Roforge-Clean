@@ -1,5 +1,5 @@
 "use client";
-import {isVerifiedCatalogResource} from "@/lib/catalog-verification";
+import {officialCatalogLabel,isVerifiedCatalogResource} from "@/lib/catalog-verification";
 import {CatalogLazyArt} from "./catalog-lazy-art";
 import {CatalogFeedbackBeam} from "./catalog-feedback-beam";
 import {useId,useLayoutEffect,useEffect,useRef,useState,useImperativeHandle,type Ref,type CSSProperties,type MouseEvent,type ReactNode} from "react";
@@ -141,7 +141,7 @@ export function CatalogShowcaseCard({item,kind,favorite,onFavorite,onOpen}:{item
     <path ref={flare} className="rf-showcase-tag-edge" vectorEffect="non-scaling-stroke"/>
    </svg>
    {profileNode}
-   <div className="rf-showcase-seals"><ResourceSeals curated={isVerifiedCatalogResource(item)} interactive slots={slots} verified={item.auditStatus==="no-static-indicators"} origin={item.origin} availability={item.availability}/></div>
+   <div className="rf-showcase-seals"><ResourceSeals officialLabel={officialCatalogLabel(item)} curated={isVerifiedCatalogResource(item)} interactive slots={slots} verified={item.auditStatus==="no-static-indicators"} origin={item.origin} availability={item.availability}/></div>
    <aside className="rf-showcase-rail" onClick={stop}>
     {key&&<ResourceSignals href={item.href} resourceKey={key} submissionId={item.submissionId} metrics={item.metrics}
      available={!item.availability||item.availability==="available"} namespace={kind==="assets"?"v3.5":"v3"} compact onFeedback={respond}/>}

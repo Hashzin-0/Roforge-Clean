@@ -1,5 +1,5 @@
 "use client";
-import {isVerifiedCatalogResource} from "@/lib/catalog-verification";
+import {officialCatalogLabel,isVerifiedCatalogResource} from "@/lib/catalog-verification";
 import {FloatingField} from "@/components/ui/floating-field";
 import {useCallback,useEffect,useMemo,useState} from "react";
 import Link from "next/link";
@@ -47,7 +47,7 @@ function ResourceDetail({item,kind}:{item:AdaptiveItem;kind:AdaptiveKind}){
  </div>;
 }
 function ResourceTile({item,href,kind}:{item:AdaptiveItem;href:string;kind:AdaptiveKind}){
- return <CatalogCardFrame href={href} presentation={{author:item.author,authorUrl:item.community?.author?"/perfil/"+encodeURIComponent(item.community.author.username):item.builtIn?.authorUrl,avatarUrl:item.community?.author?.avatar_url,tags:item.builtIn?.tags??[item.category]}} seals={<ResourceSeals origin={item.origin} availability={item.availability} curated={isVerifiedCatalogResource({resourceKey:"catalog:"+kind+":"+item.slug,submissionId:item.community?.id})} verified={item.community?.roforge_verified}/>}>
+ return <CatalogCardFrame href={href} presentation={{author:item.author,authorUrl:item.community?.author?"/perfil/"+encodeURIComponent(item.community.author.username):item.builtIn?.authorUrl,avatarUrl:item.community?.author?.avatar_url,tags:item.builtIn?.tags??[item.category]}} seals={<ResourceSeals officialLabel={officialCatalogLabel({resourceKey:"catalog:"+kind+":"+item.slug,submissionId:item.community?.id,origin:item.builtIn?.origin})} origin={item.origin} availability={item.availability} curated={isVerifiedCatalogResource({resourceKey:"catalog:"+kind+":"+item.slug,submissionId:item.community?.id})} verified={item.community?.roforge_verified}/>}>
   <Link className="adaptive-resource-tile" href={href} data-cinema-motion="open" scroll={false}>
    <span className="adaptive-resource-type">{item.category}</span>
    <strong>{item.title}</strong><small>{item.description}</small>

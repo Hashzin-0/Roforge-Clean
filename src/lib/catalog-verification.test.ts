@@ -2,7 +2,7 @@ import {createHash} from "node:crypto";
 import {readFileSync,readdirSync,lstatSync} from "node:fs";
 import {join} from "node:path";
 import {describe,expect,it} from "vitest";
-import {isVerifiedCatalogResource} from "./catalog-verification";
+import {officialCatalogLabel,isVerifiedCatalogResource} from "./catalog-verification";
 import receipts from "./data/catalog-audit-receipts.json";
 
 function list(root:string,prefix=""):string[]{
@@ -36,4 +36,17 @@ describe("selo com evidência por versão",()=>{
   expect(isVerifiedCatalogResource({resourceKey:audited,submissionId:"abc"})).toBe(false);
   expect(isVerifiedCatalogResource({resourceKey:audited,origin:"community"})).toBe(false);
  });
+});
+
+it("sela só recursos oficiais do conjunto autorizado, sem confundir origem com auditoria",()=>{
+ const api={resourceKey:"catalog:api:core-health",origin:"own"};
+ expect(officialCatalogLabel(api)).toBe("API oficial");
+ expect(isVerifiedCatalogResource(api)).toBe(false);
+ expect(officialCatalogLabel({resourceKey:"catalog:api:roblox-open-cloud",origin:"external"})).toBeUndefined();
+ expect(officialCatalogLabel({...api,submissionId:"123"})).toBeUndefined();
+ expect(officialCatalogLabel({resourceKey:"catalog:mcp:roforge",origin:"own"})).toBe("MCP oficial");
+ expect(officialCatalogLabel({resourceKey:"catalog:plugin:roforge-studio",origin:"own"})).toBe("Plugin oficial");
+ expect(officialCatalogLabel({resourceKey:"catalog:skill:built-in",origin:"own"})).toBe("Skill oficial");
+ expect(officialCatalogLabel({resourceKey:"catalog:agent:built-in",origin:"own"})).toBe("Agente oficial");
+ expect(officialCatalogLabel({resourceKey:"catalog:asset:raw-image",origin:"own"})).toBeUndefined();
 });

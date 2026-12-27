@@ -1,0 +1,75 @@
+import {catalogChipMotionAllowed,type ChipKind} from "./catalog-chip-motion";
+
+type Point={x:number;y:number};
+const WAVE_MS=1020;
+const ASPECT=.8;
+const TURN=Math.PI*2;
+// One negative layer at a time. Individual diagonal cuts still play if a
+// previous wave is crossing the page; overlapping inversions would cancel.
+let activeWave:HTMLElement|undefined;
+
+export function dimensionalFront(center:Point,viewport:{width:number;height:number},angle:number){
+ const ca=Math.cos(angle),sa=Math.sin(angle);
+ const reach=Math.max(...[0,viewport.width].flatMap(x=>[0,viewport.height].map(y=>{
+  const dx=x-center.x,dy=y-center.y;
+  return Math.hypot(dx*ca+dy*sa,(-dx*sa+dy*ca)/ASPECT);
+ })))+8;
+ const front=(progress:number)=>{
+  const t=Math.max(0,Math.min(1,progress));
+  return {outer:1+(reach+reach*.21)*t,inner:Math.max(.01,reach*((t-.17)/.83))};
+ };
+ return {reach,front,clip(progress:number){
+  const {outer,inner}=front(progress);
+  const ring=(radius:number,reverse:boolean)=>Array.from({length:41},(_,i)=>{
+   const phase=(reverse?-i:i)*TURN/40;
+   const x=radius*Math.cos(phase),y=radius*ASPECT*Math.sin(phase);
+   return `${(center.x+x*ca-y*sa).toFixed(1)}px ${(center.y+x*sa+y*ca).toFixed(1)}px`;
+  });
+  // Both loops close at the same angle. The repeated bridge has zero area.
+  return `polygon(evenodd, ${[...ring(outer,false),...ring(inner,true),ring(outer,false)[0]].join(",")})`;
+ }};
+}
+
+function release(node:HTMLElement,animation:Animation,done?:()=>void){
+ const remove=()=>{
+  animation.onfinish=animation.oncancel=null;node.remove();done?.();
+ };
+ animation.onfinish=animation.oncancel=remove;
+}
+
+export function openDimensionalCut(chip:HTMLElement,kind:ChipKind){
+ if(!catalogChipMotionAllowed()||!chip.animate)return;
+ const box=chip.getBoundingClientRect();
+ const viewport={width:window.innerWidth,height:window.innerHeight};
+ if(!box.width||!box.height||box.right<=0||box.bottom<=0||box.left>=viewport.width||box.top>=viewport.height)return;
+ const center={x:box.left+box.width/2,y:box.top+box.height/2};
+ const angle=Math.atan2(-box.height,box.width);
+ const fracture=document.createElement("i"),line=document.createElement("i");
+ fracture.className="rf-dimensional-fracture";
+ fracture.dataset.kind=kind;
+ fracture.setAttribute("aria-hidden","true");
+ Object.assign(fracture.style,{left:center.x+"px",top:center.y+"px",width:Math.hypot(box.width,box.height)+12+"px",transform:`translate(-50%,-50%) rotate(${angle}rad)`});
+ fracture.append(line);
+ document.body.append(fracture);
+ release(fracture,line.animate([
+  {clipPath:"inset(-18px 100% -18px -6px)",opacity:0},
+  {clipPath:"inset(-18px 0 -18px -6px)",opacity:1,offset:.28},
+  {clipPath:"inset(-18px 0 -18px 19%)",opacity:.68,offset:.54},
+  {clipPath:"inset(-18px -6px -18px 99%)",opacity:0},
+ ],{duration:430,easing:"cubic-bezier(.25,.72,.23,1)",fill:"both"}));
+
+ if(activeWave?.isConnected||!CSS.supports("clip-path","polygon(evenodd, 0 0, 4px 0, 0 4px)")||
+    !(CSS.supports("backdrop-filter","invert(1)")||CSS.supports("-webkit-backdrop-filter","invert(1)")))return;
+ const wave=document.createElement("i"),field=dimensionalFront(center,viewport,angle);
+ wave.className="rf-dimensional-wave";
+ wave.setAttribute("aria-hidden","true");
+ document.body.append(wave);
+ activeWave=wave;
+ const keyframes=Array.from({length:13},(_,i)=>{
+  const t=i/12;
+  // Show the front as it leaves the cut, then let the trailing edge carry
+  // away the negative. No page-wide filter or reset is applied to the body.
+  return {offset:t,clipPath:field.clip(t),opacity:Math.min(t*8,1,(1-t)*5)*.86};
+ });
+ release(wave,wave.animate(keyframes,{duration:WAVE_MS,easing:"linear",fill:"both"}),()=>{if(activeWave===wave)activeWave=undefined;});
+}
