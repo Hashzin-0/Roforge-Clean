@@ -4,6 +4,7 @@ import {CatalogLazyArt} from "./catalog-lazy-art";
 import {CatalogFeedbackBeam} from "./catalog-feedback-beam";
 import {useId,useLayoutEffect,useEffect,useRef,useState,useImperativeHandle,type Ref,type CSSProperties,type MouseEvent,type ReactNode} from "react";
 import Link from "next/link";
+import {Slingshot} from "@/components/ui/Slingshot";
 import {ArrowUpRight,Layers3,UserRound,Box,Braces,Bot,BookOpen} from "lucide-react";
 import {CatalogChipQueue} from "./catalog-chip-queue";
 import {CatalogSignalIcon} from "./catalog-signal-icon";
@@ -154,7 +155,7 @@ export function CatalogShowcaseCard({item,kind,favorite,onFavorite,onOpen}:{item
      onClick={()=>{onFavorite();playCatalogFeedback("hype");respond(favorite?"Favorito removido":"Favorito salvo neste dispositivo","#f5d47b");}}><CatalogSignalIcon signal="favorite" size={15} filled={favorite}/></button>
    </aside>
    <h3 className="rf-showcase-title" data-card-field="title">{item.title}</h3>
-   {destination&&<a className="rf-showcase-source" href={destination} target="_blank" rel="noopener noreferrer" title="Abrir rede pública ou GitHub" aria-label="Abrir rede pública ou GitHub" onClick={stop}><ArrowUpRight size={16}/></a>}
+   {destination&&<a className="rf-showcase-source" href={destination} target="_blank" rel="noopener noreferrer" title="Abrir rede pública ou GitHub" aria-label="Abrir rede pública ou GitHub" onClick={stop}><Slingshot stage="card"><ArrowUpRight size={16}/></Slingshot></a>}
    <CatalogChipQueue kind="tag" capacity={slots.tags} items={tags.map(tag=>({key:tag,label:tag}))}/>
    {feedback&&<div key={feedback.sequence} className="rf-showcase-wave" aria-hidden="true"><i/><i/><i/></div>}
   </article>

@@ -1030,3 +1030,48 @@ button:disabled { cursor: not-allowed; opacity: .35; }
 .connected-download .organic-download-word:hover,.connected-download .organic-download-label:hover{background:radial-gradient(ellipse,#bddf8733,transparent 70%);border-radius:16px}
 .catalog-info-cell>svg{display:none}
 .site-hero--detail .catalog-info-cell>svg{display:block;color:#c8e5a6;flex:none;margin-bottom:3px}
+
+/* ══ Slingshot ════════════════════════════════════════════
+   ui/Slingshot.tsx. No frame or ball: only the existing arrow and
+   the band it pulls. The liquid fill's two ink layers share one flight. */
+.sls{
+ position:relative;
+ display:block;
+ width:fit-content;
+ /* The real foreground is inherited from the row's ordinary or inverted ink.
+    No Bencho globals, slab fill or font overrides are needed on an icon. */
+ --sls-ink:currentColor;
+ color:inherit;
+ font-family:inherit;
+ user-select:none;
+ -webkit-user-select:none;
+ touch-action:none;
+}
+.sls[data-sls-stage="card"]{display:grid;place-items:center;line-height:0}
+.sls[data-sls-mirror]{pointer-events:none}
+.sls-svg{
+ position:absolute;
+ width:276.923077%;height:auto;
+ left:50%;top:50%;transform:translate(-50%,-50%);
+ overflow:visible;pointer-events:none;
+}
+/* the socket, and the band it becomes: one wash, hugging the arrow */
+.sls-band{
+ fill:color-mix(in srgb,var(--sls-ink) 18%,transparent);
+}
+/* the sparks: the block's own ink; each carries its own fade */
+.sls-dust line{
+ stroke:var(--sls-ink);stroke-linecap:round;
+}
+.sls-arrow{
+ display:block;
+ transform:translate(var(--sls-x,0px),var(--sls-y,0px)) rotate(var(--sls-angle,0rad)) scale(var(--sls-sx,1),var(--sls-sy,1));
+ opacity:var(--sls-opacity,1);
+ pointer-events:none;
+}
+html[data-motion="off"] .sls{touch-action:inherit}
+@media(prefers-reduced-motion:reduce){
+ .sls{touch-action:inherit}
+ .sls-svg{display:none}
+ .sls-arrow{transform:none;opacity:1}
+}

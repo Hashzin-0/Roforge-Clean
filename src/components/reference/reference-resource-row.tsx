@@ -1,9 +1,10 @@
 "use client";
 import Link from "next/link";
 import {useEffect,useId,useRef,useState,type CSSProperties,type ReactNode} from "react";
+import {Slingshot} from "@/components/ui/Slingshot";
 import {ElasticLabel} from "@/components/ui/elastic-label";
 import {referenceFeedback,referenceMotion} from "@/lib/reference-feedback";
-export function ReferenceResourceRow({href,index,title,description,children}:{href:string;index:number;title:string;description:string;children:ReactNode}){
+export function ReferenceResourceRow({href,index,title,description,children,slingshot=false}:{href:string;index:number;title:string;description:string;children:ReactNode;slingshot?:boolean}){
  const id="goo-"+useId().replace(/[^a-zA-Z0-9_-]/g,"");
  const row=useRef<HTMLAnchorElement>(null),wave=useRef<SVGPathElement>(null),ink=useRef<SVGPathElement>(null),bubbles=useRef<HTMLDivElement>(null);
  const state=useRef({level:0,target:0,focus:.5,phase:0,frame:0,last:0,spawn:0,timer:0,nav:false,touch:false,particles:new Set<Animation>()});
@@ -52,13 +53,13 @@ export function ReferenceResourceRow({href,index,title,description,children}:{hr
   const s=state.current;if(!s.touch)return;s.touch=false;clearTimeout(s.timer);
   s.timer=window.setTimeout(()=>{if(!s.nav)set(0);},1100);
  }
- const content=<>
+ const content=(mirror:boolean)=><>
   <small className="resource-index"><span className="resource-index-base">0{index+1}</span><span className="resource-index-brush" aria-hidden="true">0{index+1}</span></small>
   <div className="resource-copy">
    <h3 className="resource-title"><span className="resource-title-base">{title}</span><span className="resource-title-brush" aria-hidden="true">{title}</span></h3>
    <p><ElasticLabel heading row active={engaged}>{description}</ElasticLabel></p>
   </div>
-  {children}
+  {slingshot?<span className="ar"><Slingshot mirror={mirror}>{children}</Slingshot></span>:children}
  </>;
  return <Link ref={row} href={href} className="row resource-row" style={{"--resource-color":color} as CSSProperties}
   onPointerEnter={e=>{if(e.pointerType==="mouse"&&matchMedia("(hover:hover)").matches)set(1,position(e.clientX));}}
@@ -79,7 +80,7 @@ export function ReferenceResourceRow({href,index,title,description,children}:{hr
   <span className="resource-fill" aria-hidden="true"><svg viewBox="0 0 1000 100" preserveAspectRatio="none"><path ref={wave}/></svg></span>
   <svg width="0" height="0" className="goo-defs" aria-hidden="true"><defs><clipPath id={id+"-ink"} clipPathUnits="objectBoundingBox"><path ref={ink}/></clipPath><filter id={id} x="-30%" y="-100%" width="160%" height="300%"><feGaussianBlur stdDeviation="3"/><feColorMatrix values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 18 -7"/></filter></defs></svg>
   <div ref={bubbles} className="liquid-bubbles" style={{filter:`url(#${id})`}} aria-hidden="true"/>
-  {content}
-  <div className="resource-ink" aria-hidden="true" style={{clipPath:`url(#${id}-ink)`}}>{content}</div>
+  {content(false)}
+  <div className="resource-ink" aria-hidden="true" style={{clipPath:`url(#${id}-ink)`}}>{content(true)}</div>
  </Link>;
 }

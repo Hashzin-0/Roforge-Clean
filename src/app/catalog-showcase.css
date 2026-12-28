@@ -467,7 +467,7 @@ html[data-theme="light"] .rf-catalog-reference .rf-catalog-search-unit{
  .rf-catalog-reference .rf-double-grid .rf-showcase-illustration svg{width:clamp(38px,12vw,56px);height:auto}
  .rf-catalog-reference .rf-double-grid .rf-showcase-title{left:44px;right:6px;bottom:34px;width:auto;font-size:12px;line-height:1.13}
  .rf-catalog-reference .rf-double-grid .rf-showcase-source{left:7px;bottom:0;width:24px;height:22px}
- .rf-catalog-reference .rf-double-grid .rf-showcase-source svg{width:13px;height:13px}
+ .rf-catalog-reference .rf-double-grid .rf-showcase-source .sls-arrow svg{width:13px;height:13px}
  .rf-catalog-reference .rf-double-grid .rf-showcase-tags{max-width:calc(100% - 43px);gap:2px}
  .rf-catalog-reference .rf-double-grid .rf-showcase-tags :is(.rf-showcase-tag,.rf-showcase-tag-overflow){font-size:9px;padding:4px 3px}
  .rf-catalog-reference .rf-double-grid .rf-showcase-tags .rf-showcase-tag:first-child{flex-shrink:0;max-width:38%}
