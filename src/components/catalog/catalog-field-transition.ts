@@ -1,7 +1,3 @@
-"use client";
-
-import {useCallback,useEffect,useLayoutEffect,useRef} from "react";
-
 type Field={role:string;value:string};
 export type CardFieldSnapshot={id:string;fields:Field[];tagWidth?:number};
 
@@ -102,25 +98,18 @@ function reveal(node:HTMLElement,role:string,index:number):Animation {
  return animation;
 }
 
-/** Capture the outgoing visible slots on category intent, then reveal changed fields after commit. */
-export function useCatalogFieldTransition(category:string) {
- const root=useRef<HTMLElement>(null);
- const pending=useRef<{from:string;slots:Map<number,CardFieldSnapshot>;ids:Map<string,CardFieldSnapshot>}|null>(null);
- const capture=useCallback((next:string)=>{
-  if(next===category||!root.current||!motionAllowed())return;
-  const slots=new Map<number,CardFieldSnapshot>(),ids=new Map<string,CardFieldSnapshot>();
-  for(const card of visibleCards(root.current)){
-   const snapshot={id:card.id,fields:fieldElements(card.node).map(({role,value})=>({role,value})),tagWidth:Number(card.node.dataset.tagNotchWidth??0)};
-   slots.set(card.slot,snapshot);ids.set(card.id,snapshot);
-  }
-  pending.current={from:category,slots,ids};
- },[category]);
- useLayoutEffect(()=>{
-  const prior=pending.current,container=root.current;
-  if(!prior||prior.from===category||!container)return;
-  pending.current=null;
-  if(!motionAllowed())return;
-  const active=new Set<Animation>();
+export type CatalogFieldCapture={from:string;slots:Map<number,CardFieldSnapshot>;ids:Map<string,CardFieldSnapshot>};
+export function takeCatalogFieldSnapshot(root:HTMLElement,category:string):CatalogFieldCapture{
+ const slots=new Map<number,CardFieldSnapshot>(),ids=new Map<string,CardFieldSnapshot>();
+ for(const card of visibleCards(root)){
+  const snapshot={id:card.id,fields:fieldElements(card.node).map(({role,value})=>({role,value})),tagWidth:Number(card.node.dataset.tagNotchWidth??0)};
+  slots.set(card.slot,snapshot);ids.set(card.id,snapshot);
+ }
+ return {from:category,slots,ids};
+}
+export function animateCatalogFieldChanges(container:HTMLElement,prior:CatalogFieldCapture) {
+ if(!motionAllowed())return ()=>{};
+ const active=new Set<Animation>();
   const played=new Map<string,Set<string>>();
   const morphed=new WeakSet<HTMLElement>();
   let frame=0;
@@ -178,7 +167,4 @@ export function useCatalogFieldTransition(category:string) {
   observer.observe(container,{childList:true,subtree:true,characterData:true});
   const timeout=window.setTimeout(()=>observer.disconnect(),1800);
   return()=>{observer.disconnect();window.clearTimeout(timeout);cancelAnimationFrame(frame);active.forEach(animation=>animation.cancel());};
- },[category]);
- useEffect(()=>()=>{pending.current=null;},[]);
- return {root,capture};
 }

@@ -381,3 +381,12 @@ html[data-theme-fracture][data-rf-theme-animating]{transition-property:none!impo
 .roforge-profile-control :is(summary:has(.roforge-header-avatar-frame),.roforge-cord-notch:has(.roforge-cord-notch-art)):focus-visible{outline:none}
 .roforge-profile-control :is(summary,.roforge-cord-notch):focus-visible .roforge-account-contour-focus{opacity:1}
 @media(forced-colors:active){.roforge-profile-control .roforge-account-contour-focus{stroke:Highlight!important}}
+
+.rf-basic-theme-switch{
+ position:fixed;right:max(.55rem,env(safe-area-inset-right,0px));top:calc(env(safe-area-inset-top,0px) + 60px);
+ z-index:48;display:grid;place-items:center;width:38px;height:38px;border:1px solid currentColor;
+ background:#261810;color:#f2a96b;border-radius:50%;cursor:pointer;
+}
+html[data-theme="light"] .rf-basic-theme-switch{background:#f9f2e8;color:#844020}
+.rf-basic-theme-switch:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+.rf-basic-theme-switch:active{transform:scale(.94)}

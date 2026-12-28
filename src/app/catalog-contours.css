@@ -123,3 +123,14 @@ html .profile-page-shell .rf-lazy-art-skeleton,html .rf-lazy-art-skeleton[data-p
  .rf-lazy-art>img{animation:none!important}
 }
 html[data-motion=off] .rf-lazy-art>img{animation:none!important}
+
+/* Lower modes retain the measured contour, tab/focus state and a text confirmation. */
+.rf-showcase-feedback.is-simple .rf-beam-visual{animation:none;filter:none}
+.rf-showcase-simple-feedback{
+ display:inline-block;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;
+ color:var(--rf-feedback-color,#ff9a4d);font-size:.77rem;
+}
+html[data-theme="light"] .rf-showcase-simple-feedback{color:#742f1b}
+html[data-visual-card-depth="off"] :is(.rf-showcase-holographic,.rf-showcase-card,.rf-surface){
+ --rf-rx:0deg;--rf-ry:0deg;--rf-holo-strength:0;
+}

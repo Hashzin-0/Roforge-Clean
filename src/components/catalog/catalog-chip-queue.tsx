@@ -1,9 +1,12 @@
 "use client";
 
-import {openDimensionalCut,openDimensionalWave} from "./catalog-dimensional-cut";
+import {useVisualFeature} from "@/lib/use-visual-experience";
+import {useLazyVisualModule} from "@/lib/use-lazy-visual-module";
 import {useEffect,useLayoutEffect,useRef,useState,useId,type MouseEvent,type ReactNode} from "react";
 import {catalogChipSlots,cycleCatalogChip,reconcileChipOrder,sealTapAction} from "./catalog-chip-order";
-import {catalogChipMotionAllowed,departCatalogChip,illuminateCatalogChip,reforgeCatalogChip,type ChipKind} from "./catalog-chip-motion";
+import type {ChipKind} from "./catalog-chip-motion";
+const loadChips=()=>Promise.all([import("./catalog-chip-motion"),import("./catalog-dimensional-cut")])
+ .then(([motion,dimensions])=>({...motion,...dimensions}));
 
 type Item={key:string;label:string;description?:string;tone?:string;icon?:ReactNode};
 type Shift={x:number;y:number};
@@ -20,8 +23,25 @@ export function CatalogChipQueue({kind,items,capacity}:{kind:ChipKind;items:read
  const {visible,hidden}=catalogChipSlots(current,capacity,seals);
  const locked=useRef(false),timer=useRef<number|undefined>(undefined),move=useRef<Move|null>(null);
  const ghosts=useRef<Array<()=>void>>([]);
+ const extras=useLazyVisualModule(useVisualFeature("cardFeedback"),loadChips);
+ const lastExtras=useRef<typeof extras>(undefined),commit=useRef<(()=>void)|undefined>(undefined);
+ const running=useRef(new Set<Animation>());
+ function track(animation:Animation|undefined){
+  if(!animation)return;
+  running.current.add(animation);
+  const done=()=>running.current.delete(animation);
+  void animation.finished.then(done,done);
+ }
+ useLayoutEffect(()=>{
+  if(extras){lastExtras.current=extras;return;}
+  window.clearTimeout(timer.current);ghosts.current.forEach(remove=>remove());ghosts.current=[];
+  running.current.forEach(animation=>animation.cancel());running.current.clear();
+  root.current?.getAnimations({subtree:true}).filter(a=>a.id.startsWith("rf-chip-")).forEach(a=>a.cancel());
+  lastExtras.current?.cancelDimensionalEffects();lastExtras.current=undefined;
+  commit.current?.();
+ },[extras]);
 
- useEffect(()=>()=>{window.clearTimeout(timer.current);ghosts.current.forEach(remove=>remove());},[]);
+ useEffect(()=>()=>{window.clearTimeout(timer.current);ghosts.current.forEach(remove=>remove());running.current.forEach(a=>a.cancel());},[]);
  useEffect(()=>{
   if(disclosed===undefined)return;
   const close=(event:PointerEvent)=>{if(event.target instanceof Node&&!root.current?.contains(event.target))setDisclosed(undefined);};
@@ -36,23 +56,23 @@ export function CatalogChipQueue({kind,items,capacity}:{kind:ChipKind;items:read
   if(kind==="tag")rail.dispatchEvent(new Event("rf-tag-queue-rotated",{bubbles:true}));
   const nodes=[...rail.querySelectorAll<HTMLElement>("[data-chip-key]")];
   if(change.focus){(nodes[change.slot]??nodes.at(-1))?.focus({preventScroll:true});}
-  if(!catalogChipMotionAllowed())return;
+  if(!extras||!extras.catalogChipMotionAllowed())return;
   const waveNode=kind==="tag"?(nodes.find(node=>node.dataset.chipKey===change.key)??nodes.find(node=>!change.before.has(node.dataset.chipKey??""))):undefined;
   for(const node of nodes){
    const key=node.dataset.chipKey??"",previous=change.before.get(key);
    if(!previous||key===change.key){
-    const reveal=reforgeCatalogChip(node,kind);
-    if(node===waveNode)reveal.addEventListener("finish",()=>{if(node.isConnected)openDimensionalWave(node);},{once:true});
+    const reveal=extras.reforgeCatalogChip(node,kind);track(reveal);
+    if(node===waveNode)reveal.addEventListener("finish",()=>{if(node.isConnected)extras.openDimensionalWave(node);},{once:true});
     continue;
    }
    const box=node.getBoundingClientRect();
    if(Math.abs(previous.x-box.left)<1&&Math.abs(previous.y-box.top)<1)continue;
-   node.animate([
+   track(node.animate([
     {translate:`${previous.x-box.left}px ${previous.y-box.top}px`},
     {translate:"0px 0px"},
-   ],{duration:365,easing:"cubic-bezier(.2,.72,.24,1)",fill:"backwards"});
+   ],{duration:365,easing:"cubic-bezier(.2,.72,.24,1)",fill:"backwards"}));
   }
- },[arrival,kind]);
+ },[arrival,kind,extras]);
 
  function activate(event:MouseEvent<HTMLButtonElement>,entry:Item,index:number){
   event.stopPropagation();
@@ -66,6 +86,7 @@ export function CatalogChipQueue({kind,items,capacity}:{kind:ChipKind;items:read
   const nextVisible=catalogChipSlots(nextOrder,capacity,seals).visible;
   const returnsInPlace=nextVisible[index]===entry.key;
   const advance=()=>{
+   commit.current=undefined;
    const before=new Map<string,Shift>();
    root.current?.querySelectorAll<HTMLElement>("[data-chip-key]").forEach(node=>{
     const rect=node.getBoundingClientRect();
@@ -76,13 +97,13 @@ export function CatalogChipQueue({kind,items,capacity}:{kind:ChipKind;items:read
    setAnnouncement((seals?"Selo ":"Tag ")+entry.label+" foi para o fim da fila.");
    locked.current=false;
   };
-  if(!catalogChipMotionAllowed()){advance();return;}
-  locked.current=true;
-  illuminateCatalogChip(button,kind);
-  openDimensionalCut(button,kind);
+  if(!extras||!extras.catalogChipMotionAllowed()){advance();return;}
+  locked.current=true;commit.current=advance;
+  track(extras.illuminateCatalogChip(button,kind));
+  extras.openDimensionalCut(button,kind);
   // Let the strike register before freeing the slot. The twin continues after the reflow.
   timer.current=window.setTimeout(()=>{
-   const ghost=departCatalogChip(button,kind,entry.label);
+   const ghost=extras.departCatalogChip(button,kind,entry.label);
    if(ghost.started){
     ghosts.current.push(ghost.remove);
     if(ghosts.current.length>5)ghosts.current.shift()?.();
@@ -109,7 +130,7 @@ export function CatalogChipQueue({kind,items,capacity}:{kind:ChipKind;items:read
     aria-describedby={seals?tip:undefined} title={seals?undefined:entry.label}
     onClick={event=>activate(event,entry,index)}>
     {seals?<>{entry.icon}<span className="rf-seal-tip rf-queue-tooltip" role="tooltip" id={tip}><b>{entry.label}</b>{entry.description&&<>{": "}{entry.description}</>}</span></>:<span>{entry.label}</span>}
-    <i className="rf-chip-effect" aria-hidden="true"><i className="rf-chip-sweep"/><i className="rf-chip-light"/></i>
+    {extras&&<i className="rf-chip-effect" aria-hidden="true"><i className="rf-chip-sweep"/><i className="rf-chip-light"/></i>}
    </button>;
   })}
   {!!hidden.length&&<span className={seals?"rf-seal rf-seal-count":"rf-showcase-tag-overflow"} tabIndex={0}

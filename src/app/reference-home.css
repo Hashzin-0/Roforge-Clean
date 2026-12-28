@@ -598,3 +598,17 @@ html[data-motion="off"] .rf-home-reference .metric-ion,.rf-home-reference .metri
 html[data-motion="off"] .rf-home-reference :is(.resource-index-base,.resource-index-brush) {
   transform:none!important;filter:none!important;transition:none!important;
 }
+
+/* Lightweight rows retain the original readable title and ordinal on focus/touch. */
+.rf-home-reference .rf-resource-quiet:is(:hover,:focus-visible,:active) :is(.resource-title-base,.resource-index-base) {
+ opacity:1;transform:none;filter:none;
+}
+.rf-home-reference .rf-resource-quiet:is(:hover,:focus-visible,:active) .resource-index {transform:none}
+.rf-home-reference .rf-resource-quiet:is(:hover,:focus-visible,:active) .resource-title {color:var(--ink)}
+html[data-visual-mode="light"] .rf-home-reference .rv {
+ transition:opacity .25s ease;
+ transform:none;filter:none;transition-delay:0;
+}
+html[data-motion="off"] .rf-home-reference .rv {
+ opacity:1;transform:none;filter:none;transition:none;
+}

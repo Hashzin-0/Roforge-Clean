@@ -20,9 +20,9 @@ import {ReferencePreview,previewShape,type PreviewShape} from "./reference-previ
 import {CatalogShowcaseCard,ShowcaseTilt} from "@/components/catalog/catalog-showcase-card";
 import {Download,ArrowUpRight,Share2,Search,ScanLine,ArrowRight} from "lucide-react";
 import {catalogPresentationUrl} from "@/components/catalog/catalog-presentation";
-import {cardFlight} from "@/components/catalog/card-flight";
-import {previewStepMotion} from "@/components/catalog/preview-step-motion";
-import {useCatalogFieldTransition} from "@/components/catalog/catalog-field-transition";
+import {useLazyVisualModule} from "@/lib/use-lazy-visual-module";
+import {useVisualFeature} from "@/lib/use-visual-experience";
+import {useCatalogFieldTransition} from "@/components/catalog/use-catalog-field-transition";
 import {officialStudioPreview} from "@/lib/official-studio-plugin";
 import {playCatalogFeedback} from "@/components/catalog/catalog-feedback";
 
@@ -30,6 +30,9 @@ import {playCatalogFeedback} from "@/components/catalog/catalog-feedback";
 type Group={kind:CatalogShelfKind;title:string;description:string;href:string;page:ShelfPage};
 type Kind=Exclude<CatalogTab,"all">;
 type Entry={item:ShelfPreview;kind:Kind;index:number;shape:PreviewShape};
+const loadPreviewExtras=()=>Promise.all([
+ import("@/components/catalog/card-flight"),import("@/components/catalog/preview-step-motion"),
+]).then(([flight,step])=>({...flight,...step}));
 const EMPTY_PAGES:Record<string,ShelfPage>={};
 const EMPTY_COMMUNITY:CommunityThemeShelf[]=[];
 const INITIAL_HYPE_UNAVAILABLE={items:[] as ShelfPreview[],failed:true};
@@ -61,6 +64,7 @@ export function ReferenceCatalog({groups,initialTab="all",initialCarousels,initi
 }){
  const [query,setQuery]=useState(""),[term,setTerm]=useState(""),[kind,setKind]=useState<CatalogTab>(initialTab),[sort,setSort]=useState<CatalogSort>("top"),[view,setView]=useState<CatalogView>("carousel");
  const transition=useCatalogFieldTransition(kind);
+ const cinematic=useVisualFeature("cardFeedback"),extras=useLazyVisualModule(cinematic,loadPreviewExtras);
  const tabParam=useSearchParams()?.get("tab");
  useLayoutEffect(()=>{
   const urlTab=readCatalogTab(new URLSearchParams(location.search).get("tab"));
@@ -152,7 +156,8 @@ export function ReferenceCatalog({groups,initialTab="all",initialCarousels,initi
  const search=useRef<HTMLInputElement>(null),close=useRef<HTMLButtonElement>(null),last=useRef<HTMLElement|null>(null),modal=useRef<HTMLDivElement>(null);
  const activeShelf=useRef<HTMLElement|null>(null);
  const opening=useRef(false),face=useRef<HTMLDivElement>(null),flight=useRef<()=>void>(()=>{}),closing=useRef(false);
- const stageStep=useRef<{phase:"exit"|"enter";href:string;returnFocus:boolean;cancel:()=>void}|null>(null);
+ const stageStep=useRef<{phase:"exit"|"enter";href:string;returnFocus:boolean;cancel:()=>void;commit:()=>void}|null>(null);
+ const closeCommit=useRef<(()=>void)|null>(null),backdropAnimation=useRef<Animation|null>(null);
  const toastTimer=useRef<ReturnType<typeof setTimeout>|undefined>(undefined);
  const notify=(text:string)=>{setMessage(text);clearTimeout(toastTimer.current);toastTimer.current=setTimeout(()=>setMessage(""),2400);};
  useEffect(()=>{setFavorites(stored("rf-reference-favorites",{}));setUses(stored("rf-reference-uses",{}));return()=>clearTimeout(toastTimer.current);},[]);
@@ -219,15 +224,15 @@ export function ReferenceCatalog({groups,initialTab="all",initialCarousels,initi
  useLayoutEffect(()=>{
   if(!active||!opening.current)return;
   opening.current=false;closing.current=false;
-  if(last.current&&face.current){
-   flight.current=cardFlight(last.current,face.current,false,()=>close.current?.focus({preventScroll:true}));
+  if(extras&&last.current&&face.current){
+   flight.current=extras.cardFlight(last.current,face.current,false,()=>close.current?.focus({preventScroll:true}));
   }
  },[active]);
  useLayoutEffect(()=>{
   const change=stageStep.current,root=face.current;
-  if(!change||change.phase!=="enter"||!root||change.href!==active?.item.href)return;
+  if(!change||change.phase!=="enter"||!root||!extras||change.href!==active?.item.href)return;
   change.cancel();
-  const ready=previewStepMotion(root,"enter");
+  const ready=extras.previewStepMotion(root,"enter");
   change.cancel=ready.cancel;
   playCatalogFeedback("lock");
   void ready.finished.then(()=>{
@@ -236,7 +241,17 @@ export function ReferenceCatalog({groups,initialTab="all",initialCarousels,initi
    if(change.returnFocus)root.querySelector<HTMLButtonElement>("[data-preview-next]")?.focus({preventScroll:true});
   });
  },[active]);
- useEffect(()=>()=>{flight.current();stageStep.current?.cancel();stageStep.current=null;},[]);
+ useLayoutEffect(()=>{
+  if(cinematic)return;
+  flight.current();backdropAnimation.current?.cancel();
+  const step=stageStep.current;
+  cancelStep();
+  if(step?.phase==="exit")step.commit();
+  if(step?.returnFocus)requestAnimationFrame(()=>face.current?.querySelector<HTMLButtonElement>("[data-preview-next]")?.focus({preventScroll:true}));
+  closeCommit.current?.();
+ },[cinematic]);
+ useEffect(()=>()=>{flight.current();backdropAnimation.current?.cancel();stageStep.current?.cancel();stageStep.current=null;},[]);
+ useEffect(()=>()=>{extras?.cancelCardFusions();},[extras]);
  const entries=useMemo(()=>{
   if(onlyFav)return Object.values(favorites).filter(e=>(kind==="all"||e.kind===kind)&&[e.item.title,e.item.description].join(" ").toLowerCase().includes(term.toLowerCase()));
   return allGroups.flatMap(g=>kind!=="all"&&kind!==g.kind?[]:(g.kind==="plugins"?plugins.filter(x=>[x.title,x.description].join(" ").toLowerCase().includes(term.toLowerCase())):pages[g.kind]?.items??[]).map((item,i)=>({item,kind:g.kind,index:i,shape:previewShape(g.kind==="plugins"?"mcps":g.kind,item.title,i)})));
@@ -260,10 +275,11 @@ export function ReferenceCatalog({groups,initialTab="all",initialCarousels,initi
   closing.current=true;playCatalogFeedback("back");flight.current();
   const el=modal.current;
   cancelStep();
-  const finish=()=>{if(el)el.style.visibility="hidden";setActive(null);closing.current=false;last.current?.focus({preventScroll:true});};
-  if(el&&last.current&&face.current&&!matchMedia("(prefers-reduced-motion: reduce)").matches&&document.documentElement.dataset.motion!=="off"){
-   el.animate([{backgroundColor:"var(--rfref-bg)"},{backgroundColor:"transparent"}],{duration:800,easing:"cubic-bezier(.22,.68,.22,1)",fill:"forwards"});
-   flight.current=cardFlight(last.current,face.current,true,finish);
+  const finish=()=>{closeCommit.current=null;if(el)el.style.visibility="hidden";setActive(null);closing.current=false;last.current?.focus({preventScroll:true});};
+  if(extras&&el&&last.current&&face.current){
+   closeCommit.current=finish;
+   backdropAnimation.current=el.animate([{backgroundColor:"var(--rfref-bg)"},{backgroundColor:"transparent"}],{duration:800,easing:"cubic-bezier(.22,.68,.22,1)",fill:"forwards"});
+   flight.current=extras.cardFlight(last.current,face.current,true,finish);
   }else finish();
  }
  function cancelStep(){
@@ -281,14 +297,14 @@ export function ReferenceCatalog({groups,initialTab="all",initialCarousels,initi
    last.current=[...(activeShelf.current?.querySelectorAll<HTMLElement>("[data-cinema-href]")??[])].find(el=>el.dataset.cinemaHref===next.item.href)??last.current;
    setActive(next);setAccent(color(next.index));
   };
-  if(!root||document.documentElement.dataset.motion==="off"||matchMedia("(prefers-reduced-motion: reduce)").matches){select();return;}
+  if(!root||!extras){select();return;}
   playCatalogFeedback("travel");
   const artwork=catalogPresentationUrl(next.item.previewUrl);
   if(artwork){const image=new Image();image.src=artwork;}
   const focused=root.contains(document.activeElement)&&document.activeElement?.matches("[data-preview-next]");
   if(focused)close.current?.focus({preventScroll:true});
-  const depart=previewStepMotion(root,"exit");
-  const change={phase:"exit" as "exit"|"enter",href:next.item.href,returnFocus:!!focused,cancel:depart.cancel};
+  const depart=extras.previewStepMotion(root,"exit");
+  const change={phase:"exit" as "exit"|"enter",href:next.item.href,returnFocus:!!focused,cancel:depart.cancel,commit:select};
   stageStep.current=change;root.dataset.previewStep="exit";root.setAttribute("aria-busy","true");
   void depart.finished.then(()=>{
    if(stageStep.current!==change||closing.current)return;
@@ -484,7 +500,7 @@ export function ReferenceCatalog({groups,initialTab="all",initialCarousels,initi
     <h2 aria-label={active.item.title}>{active.item.title.split(/(\s+)/).map((word,i)=>word.trim()?<span key={i} data-preview-word="" aria-hidden="true">{word}</span>:word)}</h2>
     <p data-preview-description="">{active.item.description}</p>
     <div className="rf-preview-bento" aria-label="Ações da prévia" role="group" onPointerMove={event=>{
-     if(event.pointerType!=="mouse"||document.documentElement.dataset.motion==="off"||matchMedia("(prefers-reduced-motion: reduce)").matches)return;
+     if(event.pointerType!=="mouse"||!cinematic)return;
      const tile=(event.target as Element).closest<HTMLElement>(".rf-preview-tile");
      if(!tile)return;
      const bounds=tile.getBoundingClientRect();
@@ -498,7 +514,7 @@ export function ReferenceCatalog({groups,initialTab="all",initialCarousels,initi
      {previewEntries().length>1&&<button type="button" className="rf-preview-tile" data-preview-next="" onClick={step}><ArrowRight size={18} aria-hidden="true"/><span>Próximo modelo</span></button>}
     </div>
    </div>
-   <div className="rf-preview-projector" data-preview-projector="" aria-hidden="true"><i/><i/></div>
+   {cinematic&&<div className="rf-preview-projector" data-preview-projector="" aria-hidden="true"><i/><i/></div>}
    </ShowcaseTilt>
   </div>}
  </ReferenceShell>;

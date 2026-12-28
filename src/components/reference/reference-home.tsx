@@ -8,7 +8,6 @@ import {ReferenceAtmosphere} from "./reference-atmosphere";
 import {ReferenceResourceRow} from "./reference-resource-row";
 import {ReferenceNumbers} from "./reference-numbers";
 import {ReferenceEditor} from "./reference-editor";
-import {MorphArrow} from "./morph-arrow";
 import {ElasticLabel} from "@/components/ui/elastic-label";
 
 const tools=[
@@ -27,7 +26,7 @@ export function ReferenceHome({counts}:{counts:number[]}){
   </header>
   <main>
    <section className="s" id="ferramentas"><span className="k rv"><SectionTitle>Biblioteca</SectionTitle></span><h2 className="rv" style={{"--rfref-i":1} as CSSProperties}>Tudo que você precisa. <em><ElasticLabel heading ambient>Nada além.</ElasticLabel></em></h2>
-    <div className="tools">{tools.map(([name,desc,href],i)=><ReferenceResourceRow key={name} href={href} index={i} title={name} description={desc} slingshot><MorphArrow/></ReferenceResourceRow>)}</div>
+    <div className="tools">{tools.map(([name,desc,href],i)=><ReferenceResourceRow key={name} href={href} index={i} title={name} description={desc} slingshot/>)}</div>
    </section>
    <section className="s" id="estudio"><span className="k rv"><SectionTitle elastic>Editor ao vivo</SectionTitle></span><ReferenceEditor heading/></section>
    <section className="s" id="numeros"><span className="k rv"><SectionTitle elastic>Em números</SectionTitle></span>

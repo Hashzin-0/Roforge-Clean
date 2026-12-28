@@ -34,6 +34,7 @@ const DURATION = 930;
 const RADII = { surface: "--rf-fr-surface-radius", border: "--rf-fr-border-radius", ink: "--rf-fr-ink-radius" } as const;
 let current: (() => void) | undefined;
 let typedRadius = false;
+export function cancelThemeFracture(){current?.();}
 
 function initRadii() {
   if (typedRadius) return true;

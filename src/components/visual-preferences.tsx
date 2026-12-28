@@ -1,11 +1,16 @@
 "use client";
-import {useEffect} from "react";
-import {readVisualPreferences} from "@/lib/visual-preferences";
+
+import {useLayoutEffect} from "react";
+import {useVisualExperience} from "@/lib/use-visual-experience";
+
 export function VisualPreferences(){
- useEffect(()=>{
-  const apply=()=>{document.documentElement.dataset.motion=readVisualPreferences().motion?"on":"off";};
-  apply();window.addEventListener("roforge-visual-preferences",apply);window.addEventListener("storage",apply);
-  return()=>{window.removeEventListener("roforge-visual-preferences",apply);window.removeEventListener("storage",apply);delete document.documentElement.dataset.motion;};
- },[]);
+ const {preferences,motion,hydrated,gates}=useVisualExperience();
+ useLayoutEffect(()=>{
+  if(!hydrated)return;
+  document.documentElement.dataset.visualMode=preferences.mode;
+  document.documentElement.dataset.motion=motion?"on":"off";
+  document.documentElement.dataset.visualCardDepth=gates.cardDepth?"on":"off";
+  document.documentElement.dataset.visualCardFeedback=gates.cardFeedback?"on":"off";
+ },[motion,preferences.mode,hydrated,gates.cardDepth,gates.cardFeedback]);
  return null;
 }

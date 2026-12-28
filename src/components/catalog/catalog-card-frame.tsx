@@ -7,6 +7,7 @@ import Link from "next/link";
 import {catalogAuthorLinks} from "@/lib/catalog-author-links";
 import {catalogPresentationUrl} from "./catalog-presentation";
 import {sealContour,roundedPolygon} from "./contour-geometry";
+import {useVisualFeature} from "@/lib/use-visual-experience";
 import {useCardTilt} from "./use-card-tilt";
 import {CatalogCardPreview,type CatalogCardPresentation} from "./catalog-card-preview";
 
@@ -14,7 +15,7 @@ type Props={children:ReactNode;seals?:ReactNode;rail?:ReactNode;href?:string;pre
  className?:string;tabIndex?:number;onClick?:(event:MouseEvent<HTMLElement>)=>void;onKeyDown?:(event:KeyboardEvent<HTMLElement>)=>void};
 /** The outline follows the actual size and position of the seal group. */
 export function CatalogCardFrame({children,seals,rail,href,presentation,className="",tabIndex,onClick,onKeyDown}:Props){
- const tilt=useCardTilt(7);
+ const tilt=useCardTilt(7),depth=useVisualFeature("cardDepth");
  const root=tilt.ref;
  const [frame,setFrame]=useState<{path:string;imagePath:string;width:number;height:number}>();
  useLayoutEffect(()=>{
@@ -61,7 +62,7 @@ export function CatalogCardFrame({children,seals,rail,href,presentation,classNam
   onPointerDown={e=>{if((e.target as Element).closest("a,button"))return;const el=e.currentTarget;if(!matchMedia("(prefers-reduced-motion: reduce)").matches&&document.documentElement.dataset.motion!=="off"){
    el.animate([{scale:"1"},{scale:".985",offset:.25},{scale:"1"}],{duration:320,easing:"cubic-bezier(.2,.8,.2,1)"});
   }}}>
-  {frame&&<><span className="rf-surface-depth" aria-hidden="true"/><svg className="rf-surface-outline" viewBox={`0 0 ${frame.width} ${frame.height}`} preserveAspectRatio="none" aria-hidden="true"><path d={frame.path}/></svg></>}
+  {frame&&<>{depth&&<span className="rf-surface-depth" aria-hidden="true"/>}<svg className="rf-surface-outline" viewBox={`0 0 ${frame.width} ${frame.height}`} preserveAspectRatio="none" aria-hidden="true"><path d={frame.path}/></svg></>}
   {rail&&author&&<div className="rf-card-owner rf-card-owner-link">
    {profile?<><Link href={profile} onClick={e=>e.stopPropagation()} aria-label={"Perfil de "+author}>
     <span className="rf-card-owner-avatar">{avatar?<CatalogLazyArt src={avatar} kind="avatar" fallback={initials||<UserRound size={18}/>}/>:initials||<UserRound size={18}/>}</span>

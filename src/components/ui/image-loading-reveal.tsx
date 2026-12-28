@@ -1,6 +1,7 @@
 "use client";
 
 import {Component,useEffect,useRef,useState,type ReactNode} from "react";
+import {useVisualFeature} from "@/lib/use-visual-experience";
 import type {ImageGenerationHandle} from "img-fx";
 
 const BURNT_ORANGE=["#201008","#62301b","#a95025","#29140b","#cf7440","#371a0e","#502412"];
@@ -18,7 +19,10 @@ function watchVisibility(el:Element,callback:(visible:boolean)=>void) {
  });
  visibility.set(el,callback);
  visibleObserver.observe(el);
- return ()=>{visibility.delete(el);visibleObserver?.unobserve(el);};
+ return ()=>{
+  visibility.delete(el);visibleObserver?.unobserve(el);
+  if(!visibility.size){visibleObserver?.disconnect();visibleObserver=undefined;}
+ };
 }
 
 function supportsEffect() {
@@ -39,9 +43,14 @@ class RevealBoundary extends Component<{children:ReactNode;onFailure:()=>void},{
  render(){return this.state.failed?null:this.props.children;}
 }
 
-export function ImageLoadingReveal({src,ready=false,profile=false}:{
- src?:string;ready?:boolean;profile?:boolean;
-}){
+type RevealProps={src?:string;ready?:boolean;profile?:boolean};
+export function ImageLoadingReveal(props:RevealProps){
+ const enabled=useVisualFeature("imageShaders");
+ if(!enabled)return props.ready?null:<span aria-hidden="true" className="rf-lazy-art-skeleton" data-static-reveal="true" data-profile-reveal={props.profile||undefined}/>;
+ return <ShaderReveal {...props}/>;
+}
+
+function ShaderReveal({src,ready=false,profile=false}:RevealProps){
  const container=useRef<HTMLSpanElement>(null);
  const handle=useRef<ImageGenerationHandle>(null);
  const [visible,setVisible]=useState(false);
@@ -59,18 +68,10 @@ export function ImageLoadingReveal({src,ready=false,profile=false}:{
  },[show]);
 
  useEffect(()=>{
-  const motion=matchMedia("(prefers-reduced-motion: reduce)");
-  const sync=()=>setEnabled(!motion.matches&&document.documentElement.dataset.motion!=="off"&&!document.hidden);
-  const obs=new MutationObserver(sync);
-  obs.observe(document.documentElement,{attributes:true,attributeFilter:["data-motion"]});
-  motion.addEventListener("change",sync);
+  const sync=()=>setEnabled(!document.hidden);
   document.addEventListener("visibilitychange",sync);
   sync();
-  return ()=>{
-   obs.disconnect();
-   motion.removeEventListener("change",sync);
-   document.removeEventListener("visibilitychange",sync);
-  };
+  return ()=>document.removeEventListener("visibilitychange",sync);
  },[]);
 
  useEffect(()=>{

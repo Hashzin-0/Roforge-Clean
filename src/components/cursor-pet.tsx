@@ -1,6 +1,6 @@
 "use client";
 
-import {useEffect, useRef, useState} from "react";
+import {useEffect, useRef} from "react";
 import {readVisualPreferences, type CursorPet} from "@/lib/visual-preferences";
 import {drawPetTarget, playPetCall, silhouettePath, targetForPet, trackStroke, type Point} from "@/lib/cat-cursor/interactions";
 import {isControlTouch,mobilePetInterval,petBitmapBudget,controlTapDelayMs,petMarkerSize,petSprite,petSpritePosition,trackPetScroll,scrollContinuityMs,idleSceneReturnMs} from "@/lib/cat-cursor/render-budget";
@@ -12,27 +12,12 @@ const clamp=(v:number,min:number,max:number)=>Math.min(max,Math.max(min,v));
 const lerp=(a:number,b:number,t:number)=>a+(b-a)*t;
 
 /** The drawing is decorative; only the current, painted silhouette accepts gestures. */
-export function CursorPetEffect() {
+export function CursorPetEffect({pet}:{pet:Exclude<CursorPet,"off">}) {
  const canvasRef=useRef<HTMLCanvasElement>(null);
  const markerRef=useRef<HTMLCanvasElement>(null);
  const hitRef=useRef<SVGPathElement>(null);
- const [pet,setPet]=useState<CursorPet>("off");
- useEffect(()=>{
-  const reduced=window.matchMedia("(prefers-reduced-motion: reduce)");
-  const sync=()=>{const p=readVisualPreferences();setPet(p.motion&&!reduced.matches?p.cursorPet:"off");};
-  sync();
-  reduced.addEventListener("change",sync);
-  window.addEventListener("storage",sync);
-  window.addEventListener("roforge-visual-preferences",sync);
-  return ()=>{
-   reduced.removeEventListener("change",sync);
-   window.removeEventListener("storage",sync);
-   window.removeEventListener("roforge-visual-preferences",sync);
-  };
- },[]);
 
  useEffect(()=>{
-  if(pet==="off")return;
   const drawing=canvasRef.current,shape=hitRef.current,marker=markerRef.current;
   const paint=drawing?.getContext("2d"),markerPaint=marker?.getContext("2d");
   if(!drawing||!shape||!paint||!marker||!markerPaint)return;
@@ -548,11 +533,11 @@ export function CursorPetEffect() {
     window.removeEventListener("blur",reset);
     document.removeEventListener("visibilitychange",reset);
     if(audio)void audio.close().catch(()=>{});
+    canvas.width=canvas.height=1;targetCanvas.width=targetCanvas.height=1;
    };
   }).catch(()=>{/* The effect must never interrupt navigation. */});
   return()=>{disposed=true;cleanup?.();};
  },[pet]);
- if(pet==="off")return null;
  const layer={position:"fixed",inset:0,width:"100vw",height:"100dvh",pointerEvents:"none"} as const;
  return <>
   <canvas ref={canvasRef} aria-hidden="true" style={{position:"fixed",top:0,left:0,width:petSprite.width,height:petSprite.height,pointerEvents:"none",zIndex:90}} />

@@ -1,43 +1,23 @@
 "use client";
+import {lazy,Suspense} from "react";
+import {useVisualExperience} from "@/lib/use-visual-experience";
+import type {MotionValue} from "motion/react";
 
-import type { MotionValue } from "motion/react";
-import { ElasticText } from "./vendor/godui/elastic-text/elastic-text";
+const Visual=lazy(()=>import("./elastic-label-effects").then(m=>({default:m.ElasticLabelEffects})));
+type LabelProps={children:string;heading?:boolean;active?:boolean;row?:boolean;ambient?:boolean};
+type FeedbackProps={children:string;decorative?:boolean;spotlight?:MotionValue<number>;bounce?:boolean};
 
-export function ElasticLabel({ children, heading = false, active = true, row = false, ambient = false }: { children: string; heading?: boolean; active?: boolean; row?: boolean; ambient?: boolean }) {
-  return <>
-    <span className="sr-only">{children}</span>
-    <ElasticText
-      aria-hidden
-      className={heading ? "rf-elastic-label rf-elastic-dramatic" : "rf-elastic-label"}
-      mode={heading ? "auto" : "hover"}
-      loop={false}
-      minWeight={heading ? (row ? 365 : 470) : 680}
-      maxWeight={heading ? 900 : 850}
-      dramatic={heading}
-      active={active}
-      ambient={ambient}
-      startOnView={!row}
-      radius={72}
-      duration={row ? 1.04 : heading ? 1.3 : 1.5}
-    >{children}</ElasticText>
-  </>;
+const Feedback=lazy(()=>import("./elastic-label-effects").then(m=>({default:m.ElasticFeedbackTextEffects})));
+
+export function ElasticLabel(props:LabelProps){
+ const {preferences,gates}=useVisualExperience();
+ const plain=<span className="rf-elastic-label">{props.children}</span>;
+ const ambient=props.ambient&&(preferences.mode==="full"||preferences.overrides.textEffects===true);
+ return gates.textEffects?<Suspense fallback={plain}><Visual {...props} ambient={ambient}/></Suspense>:plain;
 }
 
-export function ElasticFeedbackText({ children, decorative = false, spotlight, bounce = false }: { children: string; decorative?: boolean; spotlight?: MotionValue<number>; bounce?: boolean }) {
-  return <>
-    {!decorative && <span className="sr-only">{children}</span>}
-    <ElasticText
-      aria-hidden
-      className="rf-elastic-label rf-elastic-dramatic"
-      mode="auto"
-      loop={false}
-      minWeight={350}
-      maxWeight={900}
-      dramatic
-      duration={1.15}
-      startOnView={false}
-      autoSpotlight={spotlight}
-      feedbackBounce={bounce}
-    >{children}</ElasticText>
-  </>;
+export function ElasticFeedbackText(props:FeedbackProps){
+ const {gates}=useVisualExperience();
+ const plain=<span aria-hidden={props.decorative||undefined}>{props.children}</span>;
+ return gates.textEffects?<Suspense fallback={plain}><Feedback {...props}/></Suspense>:plain;
 }

@@ -23,6 +23,7 @@ import "@fontsource-variable/inter";
 import "../components/ui/vendor/pullcord/pullcord.css";
 import "./theme-switch.css";
 import "./site-header-contour.css";
+import {VISUAL_EXPERIENCE_BOOTSTRAP} from "@/lib/visual-experience";
 import {THEME_BOOTSTRAP} from "@/components/ui/theme-preference";
 import {PageTransition} from "@/components/page-transition";
 import {CatalogMotion} from "@/components/catalog/catalog-motion";
@@ -35,4 +36,4 @@ export const metadata:Metadata={
  appleWebApp:{capable:true,title:"Roforge",statusBarStyle:"black-translucent"}
 };
 export const viewport:Viewport={themeColor:"#101910",width:"device-width",initialScale:1};
-export default function RootLayout({children}:Readonly<{children:React.ReactNode}>){return <html lang="pt-BR" data-theme="dark" suppressHydrationWarning><head><script dangerouslySetInnerHTML={{__html:THEME_BOOTSTRAP}}/></head><body><PwaRegistration/><StudioInbox/><PageTransition><CatalogMotion><SiteChrome>{children}</SiteChrome></CatalogMotion></PageTransition><SiteLegalFooter/><PrivacyConsentBanner/><TermsAcceptanceBanner/><AccountRestrictionOverlay/></body></html>;}
+export default function RootLayout({children}:Readonly<{children:React.ReactNode}>){return <html lang="pt-BR" data-theme="dark" suppressHydrationWarning><head><script dangerouslySetInnerHTML={{__html:THEME_BOOTSTRAP+";"+VISUAL_EXPERIENCE_BOOTSTRAP}}/></head><body><PwaRegistration/><StudioInbox/><PageTransition><CatalogMotion><SiteChrome>{children}</SiteChrome></CatalogMotion></PageTransition><SiteLegalFooter/><PrivacyConsentBanner/><TermsAcceptanceBanner/><AccountRestrictionOverlay/></body></html>;}
