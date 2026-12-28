@@ -11,3 +11,13 @@ Importe PNG, JPEG ou WebP para criar pincéis próprios. Folhas com espaços tra
 Tamanho, opacidade e cor ficam no painel principal. Espaçamento, dispersão, rotação, variação de tamanho, direção, pressão e áudio ficam nas opções avançadas. Esc encerra a pintura. Cada traço gera um ImageLabel com PNG transparente e uma entrada no histórico.
 
 A pintura 3D atua na superfície SurfaceGui da Part, inclusive nas Parts secundárias. O fluxo de exportação segue o exportador de imagens do editor.
+
+## Como cada família desenha
+
+- Pena, folha, pétala, bolha, chama, cristal, faísca, estrela e confete: um carimbo por gesto. Em vez de acrescentar cópias, o arraste orienta o desenho.
+- Corrente, corda, costura, fita, renda e circuito: um acabamento contínuo que acompanha o caminho. Cada gesto usa uma única variante.
+- Redondo, nanquim, marcador, lápis e óleo: traços contínuos. O marcador tem ponta oblíqua; lápis e óleo têm texturas próprias.
+- Aquarela, giz, carvão, grama, pelagem e outros pincéis de textura: aplicações sucessivas. A grama cresce para cima; a pelagem pode acompanhar o traço.
+- Grade, pontilhado, escama, halftone e rachadura: preenchem a área arrastada sem ultrapassá-la. O raio tem trajetória principal com ramificações.
+
+As miniaturas de traços e padrões usam o mesmo desenho do canvas. A pressão da caneta é opcional; com o controle desligado, os caminhos mantêm a espessura.

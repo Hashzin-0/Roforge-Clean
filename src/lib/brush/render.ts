@@ -1,3 +1,5 @@
+import { drawNaturalStamp, isNaturalStamp } from "./natural-stamps";
+import { drawChain } from "./chain";
 import type { BrushStamp, BrushSettings } from "./engine";
 import { BRUSH_PRESETS, type BuiltinBrushId } from "./presets";
 
@@ -44,16 +46,20 @@ export function renderBuiltin(ctx: Ctx, id: BuiltinBrushId, variant: number, col
   ctx.transform(0.94-t*0.13, 0, (t-0.5)*0.18, 0.79+t*0.15, 0, 0);
   ctx.fillStyle=color; ctx.strokeStyle=color;
   const thickness = 0.035 + t * 0.08;
+  if(isNaturalStamp(id)){drawNaturalStamp(ctx,id,v,color,rand);ctx.restore();return;}
   switch (id) {
-    case "soft": case "glow": case "watercolor": case "smoke": {
+    case "soft": {
       const g=ctx.createRadialGradient(0,0,0,0,0,0.9);
-      g.addColorStop(0,color); g.addColorStop(id === "glow" ? 0.12 : 0.25+t*0.3,color+"a0");
+      g.addColorStop(0,color); g.addColorStop(0.25+t*0.3,color+"a0");
       g.addColorStop(1,color+"00"); ctx.fillStyle=g;
       ellipse(0,0,0.9,0.9*(0.55+t*0.45));
-      if(id==="watercolor" || id==="smoke") {
-        ctx.globalAlpha *= 0.2;
-        for(let i=0;i<8;i++) ellipse((rand()-0.5)*0.9,(rand()-0.5)*0.8,0.16+t*0.12,0.13);
-      }
+      break;
+    }
+    case "glow": {
+      const aura=ctx.createRadialGradient(0,0,0,0,0,.93);
+      aura.addColorStop(0,"#ffffff");aura.addColorStop(.09,"#fff9ee");aura.addColorStop(.23,color);
+      aura.addColorStop(.54,color+"62");aura.addColorStop(1,"transparent");
+      ctx.fillStyle=aura;ellipse(0,0,.93,.93);
       break;
     }
     case "round": ellipse(0,0,0.85,0.85); break;
@@ -64,11 +70,18 @@ export function renderBuiltin(ctx: Ctx, id: BuiltinBrushId, variant: number, col
       break;
     }
     case "chalk": case "charcoal": case "pencil": {
-      const count=id==="pencil" ? 80+v*20 : 130+v*35;
+      const charcoal=id==="charcoal", count=charcoal?260+v*50:165+v*45;
       for(let i=0;i<count;i++){
-        const a=rand()*TAU,r=Math.sqrt(rand())*0.8;
-        ctx.globalAlpha=0.2+rand()*0.7;
-        ellipse(Math.cos(a)*r,Math.sin(a)*r,0.012+rand()*0.035,0.01+rand()*(id==="pencil"?0.018:0.045));
+        const a=rand()*TAU,r=Math.sqrt(rand())*.81;
+        const x=Math.cos(a)*r,y=Math.sin(a)*r;
+        ctx.globalAlpha=(charcoal?.19:.30)+rand()*(charcoal?.45:.67);
+        if(charcoal){
+          const w=.037+rand()*.105,h=.009+rand()*.019;
+          ellipse(x,y,w,h,-.27+(rand()-.5)*.3);
+        }else{
+          const w=.012+rand()*.044;
+          line([[x-w,y],[x-.48*w,y-w],[x+w,y-.4*w],[x+.46*w,y+w]],.01,true,true);
+        }
       }
       break;
     }
@@ -79,23 +92,74 @@ export function renderBuiltin(ctx: Ctx, id: BuiltinBrushId, variant: number, col
       break;
     }
     case "feather": {
-      const bend=0.1+t*0.5, w=0.32+t*0.24;
-      // Quill, vane and alternating barbs.
-      curve([-0.78,0.85,-0.35,0.3,bend,0.05,0.75,-0.83],0.035);
-      for(let i=1;i<=8+v*2;i++){
-        const u=i/(9+v*2), x=-0.42+u*1.12, y=0.43-u*1.13;
-        const span=Math.sin(u*Math.PI)*w;
-        curve([x,y,x-span*0.2,y-span*0.6,x-span,y-span*0.8,x-span*0.8,y-span*1.25],0.025+t*0.025);
-        curve([x,y,x+span*0.5,y-span*0.12,x+span,y-span*0.45,x+span*0.9,y-span*0.8],0.025+t*0.025);
+      const width=[.34,.23,.45,.32,.39][v], sweep=[.14,.06,.10,.37,.19][v];
+      const shape=[.85,.97,.66,.81,.71][v], count=[54,60,62,60,88][v];
+      ctx.rotate(.63);
+      const shaft=(u:number)=>({x:-.11+sweep*Math.sin(u*2.05)+u*.03,y:.88-u*1.83});
+      const edge=(u:number,side:-1|1,mult=1)=>{
+        const root=shaft(u),f=Math.max(0,Math.min(1,(u-.13)/.87));
+        const gate=Math.sin(Math.PI*Math.pow(f,.82));
+        const w=width*Math.pow(gate,shape)*(side===-1?.81:1.08);
+        const tear=(v===4&&(u>.58&&u<.61||u>.73&&u<.76))?.72:1;
+        return {x:root.x+w*side*mult*tear,y:root.y-w*(side===-1?.38:.52)};
+      };
+      const mixColor=(towards:string,q:number)=>{
+        const src=/^#[0-9a-f]{6}$/i.test(color)?color.slice(1):"bd8858";
+        const out=[0,2,4].map(i=>Math.round(parseInt(src.slice(i,i+2),16)*(1-q)+parseInt(towards.slice(i,i+2),16)*q));
+        return "rgb("+out.join(",")+")";
+      };
+      const vaneShape=()=>{
+        const start=shaft(.14);ctx.beginPath();ctx.moveTo(start.x,start.y);
+        for(const side of [-1,1] as const){
+          for(let i=0;i<=count;i++){
+            const seq=side===-1?i:count-i,u=.14+seq/count*.86;
+            const p=edge(u,side,.96+Math.sin(seq*2.57)*.027+Math.sin(seq*.43)*.021);
+            ctx.lineTo(p.x,p.y);
+          }
+        }
+        ctx.closePath();
+      };
+      ctx.save();
+      const vane=ctx.createLinearGradient(-.5,.3,.49,-.3);
+      vane.addColorStop(0,mixColor("291a20",.48));
+      vane.addColorStop(.37,mixColor("e8b98a",.30));
+      vane.addColorStop(.56,mixColor("fff2da",.45));
+      vane.addColorStop(.84,mixColor("775442",.34));
+      vane.addColorStop(1,mixColor("392c34",.32));
+      ctx.fillStyle=vane;vaneShape();ctx.fill();ctx.clip();
+      for(const side of [-1,1] as const){
+        for(let i=0;i<count;i++){
+          const u=.155+i/count*.837,jitter=(rand()-.5)*.005;
+          const p=shaft(u+jitter),b=edge(u,side,.97+rand()*.035),dx=b.x-p.x,dy=b.y-p.y;
+          ctx.globalAlpha=.23+rand()*.54;
+          ctx.strokeStyle=i%6===0?mixColor("332634",.72):mixColor("fff0d9",.23+rand()*.54);
+          curve([p.x,p.y,p.x+dx*.3,p.y+dy*.12,p.x+dx*.76,p.y+dy*.68,b.x,b.y],.005+rand()*.005);
+          if(i%4===0&&u<.81){
+            ctx.globalAlpha=.31;
+            const r=edge(u+.011,side,.98);
+            curve([p.x+dx*.55,p.y+dy*.36,p.x+dx*.73,p.y+dy*.5,r.x-dx*.08,r.y,r.x,r.y],.0044);
+          }
+        }
       }
+      ctx.restore();
+      // Fine free-standing down near the calamus.
+      for(let i=0;i<18;i++){
+        const f=.10+rand()*.19,p=shaft(f),side=i%2===0?-1:1,r=.035+rand()*.11;
+        ctx.strokeStyle=mixColor("f5d2af",.45);ctx.globalAlpha=.16+rand()*.24;
+        curve([p.x,p.y,p.x+side*r*.6,p.y-r*.12,p.x+side*r,p.y-r*.48,p.x+side*r*.94,p.y-r*.79],.006);
+      }
+      const foot=shaft(.02),mid=shaft(.43),tip=shaft(1);
+      const quill=ctx.createLinearGradient(0,foot.y,0,tip.y);
+      quill.addColorStop(0,mixColor("eed1aa",.73));quill.addColorStop(.27,mixColor("fff2d9",.7));
+      quill.addColorStop(1,mixColor("ffffff",.18));
+      ctx.fillStyle=quill;ctx.globalAlpha=.93;
+      ctx.beginPath();ctx.moveTo(foot.x-.026,foot.y);
+      ctx.quadraticCurveTo(mid.x-.014,mid.y,tip.x,tip.y);
+      ctx.quadraticCurveTo(mid.x+.023,mid.y,foot.x+.022,foot.y);ctx.closePath();ctx.fill();
       break;
     }
     case "chain": {
-      const links=3+v, rx=0.72/links+0.13, ry=0.22+t*0.1;
-      for(let i=0;i<links;i++){
-        const x=-0.72+i*1.44/Math.max(1,links-1);
-        ellipse(x,0,rx, i%2 ? ry*0.56 : ry, i%2 ? -0.48 : 0.48, false,thickness);
-      }
+      drawChain(ctx,[{x:-.86,y:.0,pressure:1},{x:.86,y:.0,pressure:1}],.48,v,color,1);
       break;
     }
     case "rope": {
@@ -116,39 +180,6 @@ export function renderBuiltin(ctx: Ctx, id: BuiltinBrushId, variant: number, col
       const n=3+v;for(let i=0;i<n;i++) ellipse(-0.7+(i+0.5)*1.4/n,0,0.9/n,0.34,0,false,thickness*0.65);
       break;
     }
-    case "leaf": case "petal": {
-      const w=0.27+t*0.32;
-      curve([-0.82,0.55,-0.72,-0.55,0.22,-0.85,0.83,-0.55],0.03,true);
-      ctx.save();ctx.globalAlpha*=0.9;
-      curve([-0.82,0.55,-0.25,0.8+w,0.7,0.35,0.83,-0.55],0.03,true);ctx.restore();
-      if(id==="leaf"){ctx.strokeStyle="#000000";ctx.globalAlpha*=0.35;curve([-0.8,0.55,-0.2,0.15,0.2,-0.1,0.8,-0.53],0.025);}
-      break;
-    }
-    case "grass": case "fur": {
-      const n=id==="grass"?7+v*2:25+v*10;
-      for(let i=0;i<n;i++){
-        const x=-0.8+1.6*i/n, bend=(rand()-0.5)*(0.5+t*0.7);
-        curve([x,0.78,x+bend*0.1,0.2,x+bend,-0.3,x+bend*0.8,-0.5-rand()*0.35],id==="grass"?thickness*0.6:0.025);
-      } break;
-    }
-    case "flame": {
-      const w=0.2+t*0.25;
-      curve([0,0.85,-1,0.3,-w,-0.4,0.2,-0.9],0.03,true);
-      curve([0,0.85,1,0.4,0.1,-0.35,0.2,-0.9],0.03,true);break;
-    }
-    case "frost": {
-      for(let i=0;i<6;i++){
-        const a=i*TAU/6,x=Math.cos(a),y=Math.sin(a);
-        line([[0,0],[x*0.85,y*0.85]],thickness*0.7);
-        for(const d of [0.4,0.65]) for(const side of [-1,1]){
-          const b=a+side*(0.6+t*0.4);line([[x*d,y*d],[x*d+Math.cos(b)*0.22,y*d+Math.sin(b)*0.22]],0.035);
-        }
-      }break;
-    }
-    case "cloud": {
-      for(let i=0;i<5+v;i++) ellipse(-0.6+i*1.2/(4+v),Math.sin(i*1.7)*0.16,0.22+t*0.09,0.24+rand()*0.22);
-      break;
-    }
     case "spark": case "star": {
       star(0,0,0.85, id==="star"?5+v:4, id==="star"?0.4+t*0.2:0.12+t*0.15,-Math.PI/2+t*0.3);
       if(id==="spark") {star(-0.65,0.55,0.14,4,0.2);star(0.68,-0.5,0.12,4,0.2);}
@@ -156,9 +187,6 @@ export function renderBuiltin(ctx: Ctx, id: BuiltinBrushId, variant: number, col
     }
     case "lightning":
       line([[-0.05,-0.9],[-0.65,0.12],[-0.06,0.05],[-0.26,0.9],[0.7,-0.2],[0.12,-0.1],[0.42,-0.9]],0.03,true,true);break;
-    case "bubble":
-      ellipse(0,0,0.8,0.8,0,false,thickness*0.6);
-      ctx.globalAlpha*=0.55;ellipse(-0.3,-0.34,0.15+t*0.1,0.09,-0.7);break;
     case "confetti": {
       for(let i=0;i<4+v*2;i++){
         ctx.save();ctx.translate((rand()-0.5)*1.4,(rand()-0.5)*1.4);ctx.rotate(rand()*TAU);

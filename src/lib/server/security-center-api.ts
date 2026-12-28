@@ -1,3 +1,4 @@
+import {invalidateCommunityCatalog} from "./catalog-cache-invalidation";
 import {canApproveAudit} from "@/lib/capabilities/audit-approval";
 import {NextRequest,NextResponse} from "next/server";
 import {z} from "zod";
@@ -146,12 +147,14 @@ export async function handleSecurityCenter(req:NextRequest,ns:Namespace,path:str
    if(found.accused_id&&!await canActOnAccount(db,actor.id,activeRole,found.accused_id))return denied("FORBIDDEN",403);
    const {decision,notes}=parsed.data;
    if(found.submission_id){
-    const {data:entry}=await db.from("community_submissions").select("status,audit_status,audit_summary").eq("id",found.submission_id).maybeSingle();
+    const {data:entry}=await db.from("community_submissions").select("kind,catalog_theme,status,audit_status,audit_summary").eq("id",found.submission_id).maybeSingle();
     if(decision==="approved"&&!canApproveAudit(entry?.audit_status,entry?.audit_summary))return denied("AUDIT_NOT_CLEAN",422);
     // Close with a clear public state: approved only after clean audit; otherwise removed from catalog.
     const status=decision==="approved"?"approved":"blocked";
     const {error}=await db.from("community_submissions").update({status,published_at:status==="approved"?new Date().toISOString():null}).eq("id",found.submission_id);
     if(error)return denied("RESOURCE_UPDATE_FAILED",503);
+    if(entry)invalidateCommunityCatalog({kind:entry.kind,id:found.submission_id,themes:[entry.catalog_theme??null]});
+    else invalidateCommunityCatalog();
    }
    if(decision==="malicious"&&found.accused_id){
     const {error}=await db.rpc("security_confirm_malicious",{p_user:found.accused_id,p_case:found.id,p_reason:notes});

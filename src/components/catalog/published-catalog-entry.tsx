@@ -8,7 +8,7 @@ import {MarkdownContent} from "./markdown-content";
 
 import type {CatalogItem} from "@/lib/catalog";
 import type {StudioPluginCard} from "@/lib/studio-plugin-catalog";
-import {Download,ExternalLink} from "lucide-react";
+import {CatalogDetailLink} from "./catalog-detail-link";
 import Link from "next/link";
 import type {ReactNode} from "react";
 
@@ -41,8 +41,8 @@ export function PublishedCatalogEntry({item,kind,documentation}:{item:CatalogIte
   availability={item.kind!=="plugin"&& !ready?<AvailabilityNotice availability={item.availability??"available"} resourceKey={key}/>:null}
   download={<>
    {kind==="agent"&&<SkillDownloadActions kind="agent" slug={item.slug} availability={item.availability} markdownUrl={item.downloadUrl} hasCompletePackage={(item.files?.length??0)>1}/>}
-   {ready&&item.kind==="plugin"&&item.downloadUrl&&<a className="skill-git-link" href={item.downloadUrl} download><Download size={16}/>Baixar pacote ZIP</a>}
-   {item.sourceUrl&&<a className="skill-git-link" href={item.sourceUrl} target="_blank" rel="noopener noreferrer">Ver fonte <ExternalLink size={15}/></a>}
+   {ready&&item.kind==="plugin"&&item.downloadUrl&&<CatalogDetailLink variant="download" href={item.downloadUrl} download>Baixar pacote ZIP</CatalogDetailLink>}
+   {item.sourceUrl&&<CatalogDetailLink href={item.sourceUrl} target="_blank" rel="noopener noreferrer">Ver fonte</CatalogDetailLink>}
   </>}>
   <CatalogDetailMaterials resourceKey={key} resourceTabs={tabs}/>
   <footer className="site-footer"><Link href={path}>Todos os {labels.section}</Link></footer>

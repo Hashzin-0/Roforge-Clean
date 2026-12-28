@@ -1,3 +1,4 @@
+import {CatalogDetailLink} from "@/components/catalog/catalog-detail-link";
 import "../api-detail.css";
 import {catalogTabHref} from "@/lib/catalog-tabs";
 import {ApiOperation} from "@/components/catalog/api-operation";
@@ -6,7 +7,6 @@ import {CatalogDetailMaterials} from "@/components/catalog/catalog-detail-materi
 import {MarkdownContent} from "@/components/catalog/markdown-content";
 import Link from "next/link";
 import {notFound} from "next/navigation";
-import {ExternalLink} from "lucide-react";
 import {getCatalogEntry} from "@/lib/catalog";
 type Props={params:Promise<{slug:string}>};
 export const dynamic="force-static";
@@ -20,7 +20,7 @@ export default async function ApiDetail({params}:Props){
  return <PublishedResourceDetail area="api" back={{href:ownEndpoint?"/catalogo/api/roforge":catalogTabHref("apis"),label:ownEndpoint?"Voltar à Roforge API":"Voltar às APIs",category:item.category}} eyebrow={ownEndpoint?"ROFORGE API / OPERAÇÃO":"REFERÊNCIA EXTERNA"}
   title={item.title} description={item.description} origin={item.origin} resourceKey={key} note={item.note}
   info={[{label:"Mantenedor",value:item.author},{label:"Categoria",value:item.category}]}
-  download={item.sourceUrl&&<a className="skill-git-link" href={item.sourceUrl} target={item.sourceUrl.startsWith("http")?"_blank":undefined} rel="noreferrer"><ExternalLink size={16}/>{item.sourceLabel}</a>}>
+  download={item.sourceUrl&&<CatalogDetailLink href={item.sourceUrl} target={item.sourceUrl.startsWith("http")?"_blank":undefined} rel="noreferrer">{item.sourceLabel}</CatalogDetailLink>}>
   <CatalogDetailMaterials resourceKey={key}>
    {ownEndpoint&&item.method&&item.endpoint&&<ApiOperation method={item.method} endpoint={item.endpoint}/>}
    <section className="detail-content rf-api-documentation">

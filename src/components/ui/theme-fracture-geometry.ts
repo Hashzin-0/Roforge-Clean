@@ -29,8 +29,8 @@ export function makeFractureField(point: FracturePoint, width: number, height: n
     const theta = Math.atan2(dy, dx) + rotation + twist * r;
     const lobe = Math.cos(theta * arms + .49 * Math.sin(theta * 3 + r * 8));
     const fork = Math.max(0, Math.min(1, (r - split) * 4));
-    const stem = Math.pow(Math.max(0, lobe), 6);
-    const branch = Math.pow(Math.max(0, Math.cos(theta * arms * 2 + r * 7)), 9) * fork;
+    const stem = Math.pow(Math.max(0, lobe), 11);
+    const branch = Math.pow(Math.max(0, Math.cos(theta * arms * 2 + r * 7)), 16) * fork;
     const reach = Math.max(stem, branch * .75);
     return Math.min(1, Math.pow(r, .87) * (.96 - .63 * reach));
   };
@@ -46,6 +46,7 @@ export function fractureContact(box: FractureBox, point: FracturePoint, field: R
   ];
   let side = sides.sort((a, b) => a[1] - b[1])[0][0];
   let time = field(x, y);
+  let contact = { x, y };
   // Scan the exposed perimeter, not merely the centre. This also catches a
   // thin tendril touching a long horizontal control near one of its ends.
   const steps = (width: number) => Math.min(36, Math.max(2, Math.ceil(width / 16)));
@@ -55,26 +56,50 @@ export function fractureContact(box: FractureBox, point: FracturePoint, field: R
     const px = left + (right - left) * i / alongX;
     for (const [edge, py] of [["Top", top], ["Bottom", bottom]] as const) {
       const arrival = field(px, py);
-      if (arrival < time) { time = arrival; side = edge; }
+      if (arrival < time) { time = arrival; side = edge; contact = { x: px, y: py }; }
     }
   }
   for (let i = 0; i <= alongY; i++) {
     const py = top + (bottom - top) * i / alongY;
     for (const [edge, px] of [["Left", left], ["Right", right]] as const) {
       const arrival = field(px, py);
-      if (arrival < time) { time = arrival; side = edge; }
+      if (arrival < time) { time = arrival; side = edge; contact = { x: px, y: py }; }
     }
   }
-  return { time, side };
+  return { time, side, point: contact };
+}
+
+function orderFractureLayers(input: readonly FractureLayer[], random: () => number) {
+  const layers = [...input];
+  if (layers.length < 2) return layers;
+  const weight = (layer: FractureLayer) => layer === "border" ? 1.12 : 1;
+  let ticket = random() * layers.reduce((total, layer) => total + weight(layer), 0);
+  const selected = layers.findIndex(layer => (ticket -= weight(layer)) < 0);
+  const [first] = layers.splice(Math.max(0, selected), 1);
+  if (layers.length === 2 && random() < .5) layers.reverse();
+  return [first, ...layers];
 }
 
 export function fractureQueue(hasBorder: boolean, random = Math.random): FractureLayer[] {
-  const layers: FractureLayer[] = hasBorder ? ["border", "surface", "ink"] : ["surface", "ink"];
-  // Borders win most draws, but corners, icon ink and surfaces can strike first.
-  const start = hasBorder && random() < .58 ? 1 : 0;
-  for (let i = layers.length - 1; i > start; i--) {
-    const j = start + Math.floor(random() * (i - start + 1));
-    [layers[i], layers[j]] = [layers[j], layers[i]];
-  }
-  return layers;
+  return orderFractureLayers(hasBorder ? ["border", "surface", "ink"] : ["surface", "ink"], random);
+}
+
+export const fractureSpeeds = [160, 255, 380] as const;
+
+export function fractureTimeline(layers: readonly FractureLayer[], arrival: number, random = Math.random) {
+  const speed = fractureSpeeds[Math.min(2, Math.floor(random() * 3))];
+  let start = arrival;
+  return orderFractureLayers(layers, random).map(layer => {
+    const duration = Math.round(speed * (layer === "border" ? .72 : layer === "ink" ? .87 : 1));
+    const phase = { layer, start, end: start + duration };
+    start += Math.round(duration * .62);
+    return phase;
+  });
+}
+
+export function localFracture(box: FractureBox, source: FracturePoint) {
+  const x = Math.max(0, Math.min(box.right - box.left, source.x - box.left));
+  const y = Math.max(0, Math.min(box.bottom - box.top, source.y - box.top));
+  const radius = Math.hypot(Math.max(x, box.right - box.left - x), Math.max(y, box.bottom - box.top - y)) + 2;
+  return { x, y, radius };
 }

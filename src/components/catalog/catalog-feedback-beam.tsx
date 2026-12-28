@@ -53,6 +53,6 @@ export function CatalogFeedbackBeam({ filterId, message, previous }: { filterId:
   return <>
     <div className="rf-showcase-goo" style={{ filter: "url(#" + filterId + ")" }}><i ref={lead}/><i/><i/></div>
     {previous && <span className="rf-beam-out">{previous}</span>}
-    <span className="rf-beam-in" ref={incoming}><ElasticFeedbackText decorative spotlight={position}>{message}</ElasticFeedbackText></span>
+    <span className="rf-beam-in" ref={incoming}><ElasticFeedbackText decorative spotlight={position} bounce>{message}</ElasticFeedbackText></span>
   </>;
 }

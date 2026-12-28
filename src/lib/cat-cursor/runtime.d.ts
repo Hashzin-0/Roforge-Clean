@@ -5,13 +5,16 @@ export type CatFrame = {
   y: number;
   scale: number;
   pose: CatPose;
+  state?: string;
 };
 
 export type CatController = {
   pointerMove(x: number, y: number, time: number): void;
   pointerLeave(): void;
+  scroll(dx:number,dy:number,time:number): void;
+  setBodyPosition(x: number, y: number): void;
   meow(loudness?:number): void;
-  trigger(clip: "purr360" | "idle" | "sit" | "lieDown" | "sleep" | "wake"): void;
+  trigger(clip: "purr360" | "spinFall" | "roll" | "idle" | "sit" | "lieDown" | "sleep" | "wake"): void;
   press(side: "left" | "right" | "both", x: number, y: number, time: number): void;
   update(seconds: number, time: number): CatFrame;
   setBounds(width: number, height: number): void;

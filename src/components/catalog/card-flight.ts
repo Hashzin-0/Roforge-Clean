@@ -57,6 +57,8 @@ export function cardFlight(source:HTMLElement,panel:HTMLElement,reverse:boolean,
  return cleanup;
 }
 
+const fusions=new Set<()=>void>();
+export function cancelCardFusions(){fusions.forEach(cancel=>cancel());}
 function playCardFusion(source:HTMLElement){
  if(matchMedia("(prefers-reduced-motion: reduce)").matches||document.documentElement.dataset.motion==="off")return;
  const outline=source.querySelector<SVGSVGElement>(".rf-surface-outline");
@@ -69,5 +71,8 @@ function playCardFusion(source:HTMLElement){
  const animations=[wave.animate([{opacity:0},{opacity:1,offset:.15},{opacity:.8,offset:.55},{opacity:0}],{duration:950,easing:"ease-out"}),
   beam.animate([{transform:"translateY(120%)",opacity:0},{opacity:1,offset:.2},{transform:"translateY(-420%)",opacity:0}],{duration:850,easing:"cubic-bezier(.18,.65,.3,1)"} )];
  if(path)animations.push(path.animate([{strokeDashoffset:"100",opacity:0},{opacity:1,offset:.18},{strokeDashoffset:"0",opacity:0}],{duration:950,easing:"ease-out"}));
- void Promise.allSettled(animations.map(a=>a.finished)).then(()=>wave.remove());
+ const clear=()=>{wave.remove();fusions.delete(cancel);};
+ const cancel=()=>{animations.forEach(animation=>animation.cancel());clear();};
+ fusions.add(cancel);
+ void Promise.allSettled(animations.map(a=>a.finished)).then(clear);
 }

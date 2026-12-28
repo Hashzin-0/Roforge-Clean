@@ -5,7 +5,7 @@ import {isUsageKey} from "./usage-key";
 import {enginePreview} from "@/lib/resource-lifecycle";
 import type {SupabaseClient} from "@supabase/supabase-js";
 import {getCatalogEntry,getCatalogIndex,type CatalogKind} from "@/lib/catalog";
-import {getAssetEntry,getAssetIndex,getVaultEntry,getVaultIndex} from "@/lib/resource-catalog";
+import {getAssetEntry,getAssetGroupingRecords,getVaultEntry,getVaultIndex} from "@/lib/resource-catalog";
 import {getDirectiveBySlug,getDirectiveIndex} from "@/lib/directives";
 import {getJailbreakBySlug,getJailbreakIndex} from "@/lib/jailbreaks";
 
@@ -82,18 +82,58 @@ export function rankRelated(source:Resource,candidates:Resource[],limit=8):Array
  }).filter(c=>c.shared_tags.length>0).sort((a,b)=>b.score-a.score||a.title.localeCompare(b.title,"pt-BR")).slice(0,limit).map(({score:unused,...c})=>{void unused;return c;});
 }
 export async function searchResources(db:SupabaseClient,q:string,limit=20):Promise<Resource[]>{
- const query=q.trim().toLocaleLowerCase("pt-BR");
- if(query.length<2)return [];
- const rows:Resource[]=[];
- const [c,assets,vaults,directives,jailbreaks,community]=await Promise.all([
-  getCatalogIndex(),getAssetIndex(),getVaultIndex(),getDirectiveIndex(),getJailbreakIndex(),
-  db.from("community_submissions").select("id,owner_id,kind,title,description,category,tags,version,source_url").eq("status","approved").ilike("title","%"+query.replace(/[%_]/g,"")+"%").limit(40)
+ return (await searchResourcesBatch(db,[q],limit))[0];
+}
+
+/** Resolve several bounded query windows in one pass over the same metadata. */
+export async function searchResourcesBatch(db:SupabaseClient,input:string[],limit=20):Promise<Resource[][]>{
+ limit=Math.max(0,Math.trunc(limit));
+ const terms=input.map(q=>q.trim().toLocaleLowerCase("pt-BR"));
+ const results=terms.map(()=>[] as Resource[]);
+ const open=new Set(terms.flatMap((q,i)=>q.length>=2?[i]:[]));
+ if(!open.size||!limit)return results;
+
+ const communityPromise=Promise.all(terms.map(q=>q.length<2?null:
+  db.from("community_submissions").select("id,owner_id,kind,title,description,category,tags,version,source_url").eq("status","approved").ilike("title","%"+q.replace(/[%_]/g,"")+"%").limit(40)));
+ const [catalog,assets,vaults,directives,jailbreaks]=await Promise.all([
+  getCatalogIndex(),getAssetGroupingRecords(),getVaultIndex(),getDirectiveIndex(),getJailbreakIndex(),
  ]);
- for(const x of c)rows.push({key:"catalog:"+x.kind+":"+x.slug,title:x.title,description:x.description,kind:x.kind,tags:x.tags,category:x.category,owner_id:null,url:resourceUrl("catalog:"+x.kind+":"+x.slug),source_url:x.sourceUrl});
- for(const x of assets)rows.push({key:"catalog:asset:"+x.slug,title:x.title,description:x.description,kind:"asset",tags:x.tags,category:x.categories.join(", "),owner_id:null,url:"/catalogo/assets/"+x.categories[0]+"/"+x.slug,source_url:x.sourceUrl});
- for(const x of vaults)rows.push({key:"catalog:vault:"+x.slug,title:x.title,description:x.description,kind:"vault",tags:x.tags,category:"Vault",owner_id:null,url:resourceUrl("catalog:vault:"+x.slug),source_url:x.sourceUrl});
- for(const x of directives)rows.push({key:"catalog:diretriz:"+x.slug,title:x.title,description:x.description,kind:"diretriz",tags:x.tags,category:x.scope,owner_id:null,url:resourceUrl("catalog:diretriz:"+x.slug),source_url:x.sourceUrl});
- for(const x of jailbreaks)rows.push({key:"catalog:jailbreak:"+x.slug,title:x.title,description:x.description,kind:"jailbreak",tags:x.tags,category:x.category,owner_id:null,url:resourceUrl("catalog:jailbreak:"+x.slug),source_url:x.sourceUrl});
- for(const x of community.data??[])rows.push({key:"community:"+x.id,title:x.title,description:x.description,kind:x.kind,tags:x.tags??[],category:x.category,owner_id:x.owner_id,url:resourceUrl("community:"+x.id)+"?namespace="+resourceNamespace(x.kind),version:x.version,source_url:x.source_url});
- return rows.filter(r=>[r.title,r.kind,r.description,...r.tags].some(s=>s.toLocaleLowerCase("pt-BR").includes(query))).slice(0,limit);
+ const add=(value:{title:string;description:string;tags:readonly string[]},kind:string,make:()=>Resource)=>{
+  if(!open.size)return;
+  const text=[value.title,kind,value.description,...value.tags].map(v=>v.toLocaleLowerCase("pt-BR"));
+  let row:Resource|undefined;
+  for(const i of open){
+   if(!text.some(v=>v.includes(terms[i])))continue;
+   results[i].push(row??=make());
+   if(results[i].length>=limit)open.delete(i);
+  }
+ };
+ for(const x of catalog)add(x,x.kind,()=>{
+  const key="catalog:"+x.kind+":"+x.slug;return {key,title:x.title,description:x.description,kind:x.kind,tags:x.tags,category:x.category,owner_id:null,url:resourceUrl(key),source_url:x.sourceUrl};
+ });
+ for(const x of assets.values()){
+  if(!open.size)break;
+  add(x,"asset",()=>({key:"catalog:asset:"+x.slug,title:x.title,description:x.description,kind:"asset",tags:x.tags,category:x.categories.join(", "),owner_id:null,url:"/catalogo/assets/"+x.categories[0]+"/"+x.slug,source_url:x.sourceUrl}));
+ }
+ for(const x of vaults)add(x,"vault",()=>{
+  const key="catalog:vault:"+x.slug;return {key,title:x.title,description:x.description,kind:"vault",tags:x.tags,category:"Vault",owner_id:null,url:resourceUrl(key),version:x.version,source_url:x.sourceUrl};
+ });
+ for(const x of directives)add(x,"diretriz",()=>{
+  const key="catalog:diretriz:"+x.slug;return {key,title:x.title,description:x.description,kind:"diretriz",tags:x.tags,category:x.scope,owner_id:null,url:resourceUrl(key),source_url:x.sourceUrl};
+ });
+ for(const x of jailbreaks)add(x,"jailbreak",()=>{
+  const key="catalog:jailbreak:"+x.slug;return {key,title:x.title,description:x.description,kind:"jailbreak",tags:x.tags,category:x.category,owner_id:null,url:resourceUrl(key),source_url:x.sourceUrl};
+ });
+ const community=await communityPromise;
+ for(const i of open){
+  const q=terms[i];
+  for(const x of community[i]?.data??[]){
+   const tags=x.tags??[];
+   if(![x.title,x.kind,x.description,...tags].some(v=>v.toLocaleLowerCase("pt-BR").includes(q)))continue;
+   const key="community:"+x.id;
+   results[i].push({key,title:x.title,description:x.description,kind:x.kind,tags,category:x.category,owner_id:x.owner_id,url:resourceUrl(key)+"?namespace="+resourceNamespace(x.kind),version:x.version,source_url:x.source_url});
+   if(results[i].length>=limit)break;
+  }
+ }
+ return results;
 }

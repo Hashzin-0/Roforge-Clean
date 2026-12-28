@@ -1,6 +1,7 @@
 "use client";
 
 import {useEffect,useRef,useState,type ReactNode} from "react";
+import {ImageLoadingReveal} from "@/components/ui/image-loading-reveal";
 
 // One observer for the catalog, including horizontally clipped shelf cards.
 const pending = new Map<Element, () => void>();
@@ -28,27 +29,28 @@ function nearViewport(element: HTMLElement, load: () => void) {
  };
 }
 
-export function CatalogLazyArt({src,kind="artwork",fallback}:{src:string;kind?:"artwork"|"avatar";fallback:ReactNode}) {
- return <LazyImage key={src} src={src} kind={kind} fallback={fallback}/>;
+export function CatalogLazyArt({src,kind="artwork",fallback,priority=false}:{src:string;kind?:"artwork"|"avatar";fallback:ReactNode;priority?:boolean}) {
+ return <LazyImage key={src} src={src} kind={kind} fallback={fallback} priority={priority}/>;
 }
 
-function LazyImage({src,kind,fallback}:{src:string;kind:"artwork"|"avatar";fallback:ReactNode}) {
+function LazyImage({src,kind,fallback,priority}:{src:string;kind:"artwork"|"avatar";fallback:ReactNode;priority:boolean}) {
  const element=useRef<HTMLSpanElement>(null);
- const [status,setStatus]=useState<"waiting"|"loading"|"ready"|"missing">("waiting");
+ const [status,setStatus]=useState<"waiting"|"loading"|"ready"|"missing">(priority?"loading":"waiting");
  useEffect(()=>{
-  if (element.current) return nearViewport(element.current,()=>setStatus("loading"));
- },[]);
- const skeleton=status==="waiting"||status==="loading";
+  if (!priority&&element.current) return nearViewport(element.current,()=>setStatus("loading"));
+ },[priority]);
+ const [profile,setProfile]=useState(priority);
+ useEffect(()=>{if(!priority)setProfile(Boolean(element.current?.closest(".profile-page-shell")));},[priority]);
 
  return <span ref={element} className="rf-lazy-art" data-state={status} data-kind={kind} aria-hidden="true">
   {status==="missing"?fallback:null}
-  {skeleton&&<span className="rf-lazy-art-skeleton"><i/><i/><i/></span>}
   {(status==="loading"||status==="ready")&&
    // Catalog sources are already validated by catalogPresentationUrl; no image optimizer fetch.
    // eslint-disable-next-line @next/next/no-img-element
-   <img src={src} alt="" loading="lazy" decoding="async" ref={image=>{
+   <img src={src} alt="" loading={priority?"eager":"lazy"} decoding="async" ref={image=>{
     // A cached image can be complete by the time React installs its listeners.
     if(image?.complete) setStatus(image.naturalWidth>0?"ready":"missing");
    }} onLoad={()=>setStatus("ready")} onError={()=>setStatus("missing")}/>}
+  {status!=="missing"&&<ImageLoadingReveal src={status==="waiting"?undefined:src} ready={status==="ready"} profile={profile}/>}
  </span>;
 }

@@ -35,6 +35,38 @@ NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY=sb_publishable_...
 
 O catálogo permanece público. O editor pode ser usado sem login, mas salvar/carregar na nuvem exige Google. O salvamento automático entra em ação após o primeiro salvamento e aguarda 1,8 s de inatividade. Mudanças pendentes são salvas antes de alternar documentos. Em falhas, o documento em memória permanece disponível, com mensagem de erro; recomendamos exportar também o arquivo RBXMX como cópia de segurança.
 
+## Sincronização granular do editor e das notificações
+
+A migração `20261228214213_roforge_private_project_deltas.sql` adiciona um feed
+privado **a ser aplicado antes da publicação do frontend**. A abertura lê só os
+100 projetos mais recentes (e uma linha de margem), sem o JSON de suas cenas.
+Um Broadcast privado por proprietário atualiza a lista pelo ID do projeto.
+Apenas o projeto aberto busca um novo documento quando sua revisão mudou.
+Salvar devolve o resumo canônico da mesma transação; não há leitura extra da
+lista ou do resumo no caminho migrado. Uma mudança Live não troca a revisão
+local de base se houver edições pendentes; o editor sinaliza o conflito
+sem sobrescrever a cena. Se o projeto for excluído em outro aparelho, a cópia
+aberta fica disponível localmente, sem recriar automaticamente o original.
+
+Cada proprietário tem uma sequência serializada na transação do projeto.
+Na reconexão, o cliente recupera só mudanças posteriores ao cursor, incluindo
+exclusões. O histórico guarda as últimas 512 mudanças por proprietário,
+com recuperação pela lista de resumos se o cursor expirar. O canal e o
+histórico têm regras por conta e não contêm documentos. Sem a nova migração,
+o editor usa as operações existentes com leitura de resumos na abertura e
+na recuperação, sem recorrer a um canal global de exclusões.
+
+Sino e tela de notificações compartilham uma sessão em memória por conta, uma
+assinatura de INSERT/UPDATE e uma contagem por lote de eventos. O sino sozinho
+não busca mensagens; a caixa aberta integra as linhas recebidas, e uma marcação
+atualiza o item pela resposta do servidor. Sem sondagem periódica; reconexão
+e retorno à aba permitem conciliar a contagem e, se aberta, a caixa. Alterações
+cascateadas e mensagens de notificação perdidas durante a suspensão da aba são
+conciliadas nessa leitura privada; a caixa não tem o histórico durável do
+editor. O endpoint V1 de notificações conserva a resposta padrão e também
+aceita `count_only=1`, `rows_only=1` ou o ID de uma notificação da própria
+conta. Nenhum desses dados usa cache público.
+
 ## Verificações
 
 Execute os testes habituais: `npm run typecheck`, `npm run lint`, `npm run test` e `npm run build`. Para autenticação Google real, é necessário terminar a configuração OAuth e efetuar login interativo no domínio autorizado.

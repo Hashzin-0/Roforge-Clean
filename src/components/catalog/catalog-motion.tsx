@@ -1,27 +1,22 @@
 "use client";
 import {catalogTabHref,readCatalogTab} from "@/lib/catalog-tabs";
 import React from "react";
-import {Suspense,useEffect,useRef,useState} from "react";
+import {Suspense,useLayoutEffect,useEffect,useRef,useState} from "react";
 import {createPortal} from "react-dom";
 import {usePathname,useRouter,useSearchParams} from "next/navigation";
 import Link from "next/link";
 import {loadCatalogNeighbors} from "@/app/catalogo/cinematic-actions";
 import {playCatalogFeedback} from "./catalog-feedback";
 import {ArrowLeft,ChevronLeft,ChevronRight} from "lucide-react";
+import {useVisualExperience} from "@/lib/use-visual-experience";
+import {useLazyVisualModule} from "@/lib/use-lazy-visual-module";
+const loadRoute=()=>import("./catalog-route-extra");
 
 type Motion = "open"|"back"|"next";
 type Pending = {layer:HTMLElement;mode:Motion;href:string;returnKey:string;timer:ReturnType<typeof setTimeout>;origin:DOMRect};
 const reduced=()=>window.matchMedia("(prefers-reduced-motion: reduce)").matches||document.documentElement.dataset.motion==="off";
 const routeKey=(url:string)=>{const u=new URL(url,location.origin);return u.pathname+u.search;};
 const target=()=>document.querySelector<HTMLElement>("[data-cinema-target]");
-function copyLayer(el:HTMLElement){
- const box=el.getBoundingClientRect(),layer=document.createElement("div"),clone=el.cloneNode(true) as HTMLElement;
- clone.querySelectorAll("[id]").forEach(n=>n.removeAttribute("id"));clone.removeAttribute("id");
- layer.className="rf-motion-layer";layer.inert=true;layer.setAttribute("aria-hidden","true");
- Object.assign(layer.style,{left:box.left+"px",top:box.top+"px",width:box.width+"px",height:box.height+"px"});
- clone.classList.add("rf-motion-clone");layer.appendChild(clone);document.body.appendChild(layer);
- return {layer,box};
-}
 function RouteSignal({onRoute}:{onRoute:(key:string)=>void}){
  const path=usePathname(),query=useSearchParams();
  const key=path+(query.size?"?"+query.toString():"");
@@ -41,24 +36,24 @@ function DetailControls({links,back,current}:{links:string[];back:string;current
 }
 export function CatalogMotion({children}:{children:React.ReactNode}){
  const router=useRouter(),pending=useRef<Pending|null>(null),current=useRef("");
+ const {gates,preferences}=useVisualExperience();
+ const extra=useLazyVisualModule(gates.routeCinema,loadRoute);
+ const depth=gates.cardDepth,cardFeedback=gates.cardFeedback,balanced=preferences.mode==="balanced";
  const context=useRef<{links:string[];back:string}>({links:[],back:"/catalogo"});
  const [portal,setPortal]=useState<{node:HTMLElement;key:string;links:string[];back:string}|null>(null);
  const observer=useRef<MutationObserver|null>(null);
  const routeHandler=useRef<(key:string)=>void>(()=>{});
- useEffect(()=>{
-  const clear=()=>{if(pending.current){clearTimeout(pending.current.timer);pending.current.layer.remove();pending.current=null;}};
-  const wave=(card:HTMLElement)=>{
-   if(reduced())return;
-   const list=card.closest("[data-cinema-list]");if(!list)return;
-   const base=card.getBoundingClientRect();
-   list.querySelectorAll<HTMLElement>("[data-cinema-card]").forEach(el=>{
-    if(el===card)return;
-    const b=el.getBoundingClientRect(),distance=Math.hypot(b.x+b.width/2-base.x-base.width/2,b.y+b.height/2-base.y-base.height/2);
-    if(distance>850)return;
-    el.animate([{translate:"0 0"},{translate:"0 -5px",offset:.28},{translate:"0 2px",offset:.62},{translate:"0 0"}],
-     {duration:480,delay:Math.min(260,distance*.32),easing:"cubic-bezier(.2,.7,.2,1)"});
-   });
+ useLayoutEffect(()=>{
+  const layers=new Set<HTMLElement>(),animations=new Set<Animation>();
+  const copyLayer=(el:HTMLElement)=>{const result=extra!.makeCatalogFlightLayer(el);layers.add(result.layer);return result;};
+  const animate=(el:Element,frames:Keyframe[],options:KeyframeAnimationOptions)=>{
+   const a=el.animate(frames,options);animations.add(a);
+   const untrack=()=>{animations.delete(a);};
+   void a.finished.then(untrack,untrack);return a;
   };
+  const drop=(layer:HTMLElement)=>{layer.remove();layers.delete(layer);};
+  const clear=()=>{if(pending.current){clearTimeout(pending.current.timer);drop(pending.current.layer);pending.current=null;}};
+  const wave=(card:HTMLElement)=>{if(!reduced())extra?.echoCatalogFlight(card,animate);};
   const mountControls=(key:string)=>{
    document.querySelectorAll("[data-rf-sequence-host]").forEach(n=>n.remove());
    const hero=target();
@@ -101,39 +96,39 @@ export function CatalogMotion({children}:{children:React.ReactNode}){
    mountControls(key);
    if(!p)return;
    clearTimeout(p.timer);pending.current=null;
-   if(reduced()){p.layer.remove();return;}
+   if(!extra||reduced()){drop(p.layer);return;}
    if(p.mode==="back"){
     const card=Array.from(document.querySelectorAll<HTMLElement>("[data-cinema-card]")).find(el=>el.dataset.cinemaHref&&routeKey(el.dataset.cinemaHref)===p.returnKey);
-    if(!card){p.layer.remove();return;}
+    if(!card){drop(p.layer);return;}
     let b=card.getBoundingClientRect();
     if(b.bottom<0||b.top>innerHeight||b.right<0||b.left>innerWidth){
      card.scrollIntoView({block:"center",inline:"nearest",behavior:"instant"});b=card.getBoundingClientRect();
     }
-    const animation=p.layer.animate([
+    const animation=animate(p.layer,[
      {transform:"none",opacity:1},
      {transform:"translateY(-14px) rotateY(190deg) scale(.9)",offset:.42,opacity:1},
      {transform:`translate(${b.x-p.origin.x}px,${b.y-p.origin.y}px) rotateY(360deg) scale(${b.width/p.origin.width},${b.height/p.origin.height})`,opacity:.9}
     ],{duration:720,easing:"cubic-bezier(.3,.65,.15,1)",fill:"forwards"});
-    animation.onfinish=()=>{p.layer.remove();wave(card);};return;
+    animation.onfinish=()=>{drop(p.layer);wave(card);};return;
    }
-   if(!hero){p.layer.remove();return;}
+   if(!hero){drop(p.layer);return;}
    const b=hero.getBoundingClientRect();
    if(p.mode==="next"){
-    p.layer.remove();
+    drop(p.layer);
     const fresh=copyLayer(hero);
-    const a=fresh.layer.animate([{transform:"rotateY(-90deg)",opacity:.9},{transform:"rotateY(0)",opacity:0}],
+    const a=animate(fresh.layer,[{transform:"rotateY(-90deg)",opacity:.9},{transform:"rotateY(0)",opacity:0}],
       {duration:410,easing:"cubic-bezier(.2,.7,.2,1)",fill:"forwards"});
-    a.onfinish=()=>fresh.layer.remove();
+    a.onfinish=()=>drop(fresh.layer);
    }else{
-    const a=p.layer.animate([{transform:"translateY(-10px) rotateX(4deg)",opacity:1},
+    const a=animate(p.layer,[{transform:"translateY(-10px) rotateX(4deg)",opacity:1},
      {transform:`translate(${b.x-p.origin.x}px,${b.y-p.origin.y}px) scale(${b.width/p.origin.width},${b.height/p.origin.height})`,opacity:0}],
      {duration:610,easing:"cubic-bezier(.16,1,.3,1)",fill:"forwards"});
-    a.onfinish=()=>p.layer.remove();
+    a.onfinish=()=>drop(p.layer);
    }
    const siblings=hero.parentElement?Array.from(hero.parentElement.children):[];
    const after=siblings.slice(siblings.indexOf(hero)+1);
    after.filter(el=>!el.hasAttribute("data-rf-sequence-host")).slice(0,12).forEach((el,i)=>{
-    (el as HTMLElement).animate([{opacity:0,translate:"0 12px"},{opacity:1,translate:"0 0"}],
+    animate(el,[{opacity:0,translate:"0 12px"},{opacity:1,translate:"0 0"}],
      {duration:430,delay:80+i*38,easing:"ease-out",fill:"backwards"});
    });
   };
@@ -145,11 +140,11 @@ export function CatalogMotion({children}:{children:React.ReactNode}){
     context.current={links:Array.from(new Set(links)),back:location.pathname+location.search};
     try{sessionStorage.setItem("rf-cinema-sequence",JSON.stringify(context.current));}catch{/* Storage is optional. */}
    }
-   if(reduced()){router.push(href,{scroll:mode!=="back"&&!source.closest("[data-cinema-drawer]")});return;}
+   if(!extra||reduced()){router.push(href,{scroll:mode!=="back"&&!source.closest("[data-cinema-drawer]")});return;}
    const {layer,box}=copyLayer(source);
    const timer=setTimeout(clear,10000);
    pending.current={layer,origin:box,mode,href,returnKey:routeKey(location.href),timer};
-   const a=layer.animate(mode==="next"?
+   const a=animate(layer,mode==="next"?
     [{transform:"rotateY(0)"},{transform:"rotateY(90deg)",opacity:.95}]:
     [{transform:"none",opacity:1},{transform:"translateY(-12px) rotateX(5deg) scale(1.02)",opacity:1}],
     {duration:mode==="next"?350:190,easing:"ease-out",fill:"forwards"});
@@ -182,21 +177,21 @@ export function CatalogMotion({children}:{children:React.ReactNode}){
    if(event instanceof KeyboardEvent&&(!tab||!["ArrowLeft","ArrowRight","ArrowUp","ArrowDown","Home","End"].includes(event.key)))return;
    const node=event instanceof KeyboardEvent&&document.activeElement instanceof HTMLElement?document.activeElement:control;
    playCatalogFeedback(tab?"next":control.matches("summary[open]")?"back":"open");
-   node.animate?.([
+   if(!cardFeedback)return;
+   animate(node,[
     {scale:"1",boxShadow:"0 0 0 0 #ff8a4066"},
     {scale:".96",boxShadow:"0 0 0 3px #ff8a4088",offset:.2},
     {scale:"1.025",boxShadow:"0 0 0 7px #ff8a4022",offset:.55},
     {scale:"1",boxShadow:"0 0 0 10px #ff8a4000"}
    ],{duration:410,easing:"ease-out"});
-   scope.querySelector(".skill-hero-orbit-inner,.catalog-detail-art span")?.animate?.(
-    [{rotate:"y 0deg"},{rotate:"y 360deg"}],{duration:690,easing:"cubic-bezier(.2,.75,.25,1)"}
-   );
+   const art=scope.querySelector(".skill-hero-orbit-inner,.catalog-detail-art span");
+   if(art)animate(art,[{rotate:"y 0deg"},{rotate:"y 360deg"}],{duration:690,easing:"cubic-bezier(.2,.75,.25,1)"});
   };
   document.addEventListener("click",detailPulse,true);
   document.addEventListener("keydown",detailPulse);
   let active:HTMLElement|null=null;
   const move=(e:PointerEvent)=>{
-   if(e.pointerType!=="mouse"||reduced())return;
+   if(!depth||e.pointerType!=="mouse"||reduced())return;
    const el=(e.target as Element|null)?.closest<HTMLElement>(".rf-surface,.studio-hero,.catalog-studio,[data-cinema-target]");
    if(el!==active){
     cancelAnimationFrame(frame);
@@ -207,23 +202,30 @@ export function CatalogMotion({children}:{children:React.ReactNode}){
    cancelAnimationFrame(frame);
    frame=requestAnimationFrame(()=>{
     const b=el.getBoundingClientRect(),x=Math.max(0,Math.min(1,(e.clientX-b.left)/b.width)),y=Math.max(0,Math.min(1,(e.clientY-b.top)/b.height));
-    el.style.setProperty("--rf-rx",((.5-y)*7)+"deg");el.style.setProperty("--rf-ry",((x-.5)*9)+"deg");
+    el.style.setProperty("--rf-rx",((.5-y)*(balanced?4.5:7))+"deg");el.style.setProperty("--rf-ry",((x-.5)*(balanced?6:9))+"deg");
     el.style.setProperty("--rf-glint-x",x*100+"%");el.style.setProperty("--rf-glint-y",y*100+"%");
     el.style.setProperty("--rf-shift-x",(x-.5)*12+"px");el.style.setProperty("--rf-shift-y",(y-.5)*9+"px");el.style.setProperty("--rf-light-x",x*100+"%");
    });
   };
   const leave=()=>{cancelAnimationFrame(frame);if(active)for(const v of ["--rf-rx","--rf-ry","--rf-glint-x","--rf-glint-y","--rf-shift-x","--rf-shift-y","--rf-light-x"])active.style.removeProperty(v);active=null;};
   const pop=()=>{
-   clear();const hero=target();if(!hero||reduced())return;
+   clear();const hero=target();if(!extra||!hero||reduced())return;
    const {layer,box}=copyLayer(hero),timer=setTimeout(clear,10000);
    pending.current={layer,origin:box,mode:"back",href:location.pathname+location.search,returnKey:current.current,timer};
   };
-  document.addEventListener("pointermove",move,{passive:true});document.addEventListener("pointerleave",leave);
+  if(depth){document.addEventListener("pointermove",move,{passive:true});document.addEventListener("pointerleave",leave);}
   try{const saved=sessionStorage.getItem("rf-cinema-sequence");if(saved)context.current=JSON.parse(saved) as typeof context.current;}catch{/* Storage is optional. */}
   document.addEventListener("click",click,true);document.addEventListener("cinema:navigate",custom);window.addEventListener("popstate",pop);
   routeHandler.current(routeKey(location.href));
-  return()=>{document.removeEventListener("click",detailPulse,true);document.removeEventListener("keydown",detailPulse);clear();observer.current?.disconnect();leave();document.removeEventListener("pointermove",move);document.removeEventListener("pointerleave",leave);document.removeEventListener("click",click,true);document.removeEventListener("cinema:navigate",custom);window.removeEventListener("popstate",pop);};
- },[router]);
+  return()=>{
+   const next=pending.current;
+   document.removeEventListener("click",detailPulse,true);document.removeEventListener("keydown",detailPulse);
+   clear();animations.forEach(a=>a.cancel());layers.forEach(drop);observer.current?.disconnect();leave();
+   document.removeEventListener("pointermove",move);document.removeEventListener("pointerleave",leave);
+   document.removeEventListener("click",click,true);document.removeEventListener("cinema:navigate",custom);window.removeEventListener("popstate",pop);
+   if(next?.mode==="next"&&routeKey(location.href)===next.returnKey)router.push(next.href);
+  };
+ },[router,extra,depth,cardFeedback,balanced]);
  return <><Suspense fallback={null}><RouteSignal onRoute={key=>routeHandler.current(key)}/></Suspense>{children}
   {portal&&createPortal(<DetailControls links={portal.links} back={portal.back} current={portal.key}/>,portal.node)}
  </>;

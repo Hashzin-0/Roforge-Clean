@@ -7,7 +7,7 @@ import {CommunityNotificationBell} from "@/components/community/community-social
 import {GoogleAuthControl} from "@/components/auth/google-auth-control";
 import {Blocks,BookOpen,Home,ChevronDown,Cuboid,Gamepad2} from "lucide-react";
 const navigation=[{href:"/",title:"Início",Icon:Home},{href:"/catalogo",title:"Catálogo",Icon:BookOpen},{href:"/engines?tab=interfaces",title:"Engines",Icon:Blocks}] as const;
-export type HeaderVariant="home"|"catalog"|"profile"|"standard";
+export type HeaderVariant="home"|"catalog"|"profile"|"admin"|"standard";
 export function SiteHeader({variant="standard",voiceDock=true}:{variant?:HeaderVariant;voiceDock?:boolean}){
  const pathname=usePathname()??"/";
  const active=pathname.startsWith("/catalogo")?"/catalogo":pathname==="/engines"?"/engines?tab=interfaces":"/";

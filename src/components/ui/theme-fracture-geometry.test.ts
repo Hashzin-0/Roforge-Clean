@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { fractureBounds, fractureContact, fractureQueue, makeFractureField } from "./theme-fracture-geometry";
+import { fractureBounds, fractureContact, fractureQueue, fractureTimeline, fractureSpeeds, localFracture, makeFractureField } from "./theme-fracture-geometry";
 
 describe("cord tendrils", () => {
   it("starts at the physical cord and always reaches the visible corners", () => {
@@ -31,12 +31,30 @@ describe("cord tendrils", () => {
     const contact = fractureContact(box, p, field);
     expect(contact.side).toBe("Top");
     expect(contact.time).toBeLessThan(field(195, 125));
+    expect(contact.point.y).toBe(100);
+    expect(contact.point.x).toBeCloseTo(80, -1);
+    const local = localFracture(box, contact.point);
+    expect(local.y).toBe(0);
+    expect(local.radius).toBeGreaterThan(310);
+
   });
 
-  it("usually puts borders first without forcing them or creating phantom borders", () => {
-    expect(fractureQueue(true, () => .1)[0]).toBe("border");
-    expect(fractureQueue(true, () => .75)[0]).toBe("border");
-    expect(fractureQueue(true, (() => { const values = [.9, .01, .7]; return () => values.shift() ?? 0; })())[0]).toBe("ink");
-    expect(fractureQueue(false, () => .1)).toEqual(["ink", "surface"]);
+  it("gives the border only a slight advantage without inventing absent layers", () => {
+    const first = Array.from({length:3120},(_,i)=>fractureQueue(true,()=>i/3120)[0]);
+    expect(first.filter(x=>x==="border").length).toBeCloseTo(1120, -1);
+    expect(first.filter(x=>x==="ink").length).toBeCloseTo(1000, -1);
+    expect(first.filter(x=>x==="surface").length).toBeCloseTo(1000, -1);
+    expect(fractureQueue(false,()=>.1)).toEqual(["surface","ink"]);
   });
+  it("independently assigns the three speeds and the first available paint layer", () => {
+    const layers = ["border", "surface", "ink"] as const;
+    const first = fractureTimeline(layers, 230, () => .1);
+    const slow = fractureTimeline(layers, 230, () => .92);
+    expect(first[0]).toEqual({layer:"border",start:230,end:230+Math.round(fractureSpeeds[0]*.72)});
+    expect(slow[0].start).toBe(230);
+    expect(slow.at(-1)!.end).toBeGreaterThan(first.at(-1)!.end);
+    expect(fractureTimeline(["ink"], 470, () => .4)).toEqual([{layer:"ink",start:470,end:692}]);
+    expect(fractureTimeline(["surface","ink"], 35, () => .3)[0].layer).toBe("surface");
+  });
+
 });

@@ -5,7 +5,7 @@
 .studio-mode-switch button[aria-pressed=true],.studio-mode-switch button:hover {background:#ff6a1f25;color:var(--studio-gold)}
 .studio-shell:has(.studio-workspace) #studio-mode-controls,.studio-shell:has(.studio-workspace) #studio-view-controls {display:flex;align-items:center}
 .studio-shell:has(.studio-workspace:not([data-mode=interfaces])) #studio-view-controls {display:none}
-.studio-shell .halftone-studio .ht-topbar {gap:12px;justify-content:flex-start;align-items:center;display:flex;overflow-x:auto;white-space:nowrap}
+
 .ht-title {display:flex;align-items:center;gap:8px;color:var(--studio-gold)}
 .ht-topbar-detail {color:var(--studio-muted);font-size:12px}
 .ht-reset,.ht-upload,.ht-actions button {display:inline-flex;align-items:center;gap:6px;cursor:pointer;padding:6px 9px;border:1px solid var(--studio-line);border-radius:4px 10px 4px 10px;background:#30231a;color:var(--studio-ink);font-size:12px}
@@ -28,17 +28,16 @@
 .halftone-studio .ht-check {display:flex;align-items:center;gap:7px;font-size:12px}
 .ht-check input {accent-color:var(--studio-orange)}
 .studio-shell .halftone-studio .ht-preview {
-  display:flex;align-items:center;justify-content:center;flex-direction:column;gap:10px;
-  padding:70px 12px 100px;overflow:auto;
+  display:grid;grid-template-rows:auto minmax(0,1fr) auto;align-items:center;justify-content:stretch;gap:8px;
+  padding:8px 0 0;overflow:hidden;
   background-color:#100e0c;background-image:radial-gradient(#6b4a3566 1px,transparent 1px),radial-gradient(ellipse at 50% 38%,#4d241c44,transparent 70%);
   background-size:18px 18px,100% 100%;
 }
-.ht-preview-bar {font-size:12px;color:var(--studio-muted)}
-.ht-canvas-wrap {max-width:100%;min-height:0;display:grid;place-items:center;border:1px solid #805536;box-shadow:0 0 0 5px #ffffff09,0 20px 65px #0009;
+.ht-preview-bar {font-size:12px;color:var(--studio-muted);text-align:center;margin-inline:136px}
+.ht-canvas-wrap {max-width:calc(100% - 26px);max-height:100%;min-height:0;min-width:0;justify-self:center;display:grid;place-items:center;border:1px solid #805536;box-shadow:0 0 0 5px #ffffff09,0 20px 65px #0009;
   background-color:#231b15;background-image:conic-gradient(#ffffff0c 25%,transparent 0 50%,#ffffff0c 0 75%,transparent 0);background-size:24px 24px;animation:studio-card-surface .4s var(--studio-ease) both}
-.ht-canvas-wrap canvas {display:block;max-width:100%;max-height:55dvh;width:auto;height:auto}
-.ht-output {position:absolute;bottom:5px;left:50%;transform:translateX(-50%);display:flex;align-items:center;justify-content:center;gap:7px;flex-wrap:wrap;
-  max-width:calc(100% - 24px);width:max-content;padding:7px 10px;border:1px solid var(--studio-line);border-radius:5px 16px 5px 16px;background:var(--studio-panel);font-size:11px;color:var(--studio-muted);z-index:16;pointer-events:auto}
+.ht-canvas-wrap canvas {display:block;max-width:100%;max-height:100%;width:auto;height:auto}
+.ht-output {font-size:11px;color:var(--studio-muted)}
 .ht-status {width:100%;text-align:center;color:var(--studio-gold)}
 @media(min-width:1101px) {
   .studio-shell:has(.studio-workspace) .studio-site-header {gap:8px}
@@ -50,8 +49,7 @@
   .studio-shell:has(.studio-workspace) .studio-wordmark {font-size:15px}
   .studio-shell:has(.studio-workspace) .studio-view-switch button {padding:3px 4px;font-size:10px}
   .ht-topbar-detail {display:none}
-  .ht-canvas-wrap canvas {max-height:44dvh}
-  .ht-output {gap:4px;padding:4px}
+  .ht-preview-bar {margin-inline:12px}
 }
 @media(prefers-reduced-motion:reduce) {.studio-mode-switch button,.ht-controls button {transition:none}.ht-canvas-wrap {animation:none}}
 
@@ -62,4 +60,66 @@
   .studio-shell:has(.studio-workspace) .studio-site-header {max-width:calc(100% - 20px)}
   .studio-shell:has(.studio-workspace) .studio-export-float {top:58px;right:12px;height:40px}
   .studio-shell:has(.studio-workspace) .roforge-topbar:not(.ht-topbar) {right:88px}
+}
+
+/* The generator docks own their height: rows can wrap without leaving the
+   shell's bevel or covering the preview. Interfaces retains its own docks. */
+.studio-shell:has(.studio-workspace:is([data-mode=halftone],[data-mode=texture]))::before,
+.studio-shell:has(.studio-workspace:is([data-mode=halftone],[data-mode=texture]))::after {display:none}
+
+.studio-shell .halftone-studio {
+  display:grid;grid-template-rows:auto minmax(0,1fr);
+  --ht-bevel-inset:36px;
+  --ht-voice-clearance:90px;
+  --ht-dock-border:#c17347;
+  --ht-dock-surface:linear-gradient(155deg,#35251b,#1c1410 65%,#241811);
+}
+.studio-shell .halftone-studio .ht-topbar {
+  position:relative;inset:auto;z-index:20;isolation:isolate;
+  width:min(100%,1600px);height:auto;min-width:0;justify-self:center;
+  display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:5px 10px;
+  padding:var(--ht-voice-clearance) var(--ht-bevel-inset) 10px;
+  overflow:visible;white-space:normal;border-radius:0;
+}
+.studio-shell .halftone-studio .ht-topbar > div {flex-shrink:1}
+.ht-topbar::before,.ht-topbar::after,.ht-output::before,.ht-output::after {
+  content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:var(--ht-dock-border);
+}
+.ht-topbar::before,.ht-topbar::after {clip-path:var(--top-cut)}
+.ht-output::before,.ht-output::after {clip-path:var(--bottom-cut)}
+.ht-topbar::after,.ht-output::after {inset:1px;background:var(--ht-dock-surface)}
+.ht-topbar-actions {display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:4px 7px}
+.ht-topbar-actions > :is(button,label) {min-height:34px}
+
+.studio-shell .halftone-studio .roforge-workspace {position:relative;inset:auto;min-height:0;min-width:0}
+.studio-shell .halftone-studio .studio-panel-rail {top:5px}
+.studio-shell .halftone-studio .ht-controls {top:48px;bottom:12px;max-height:calc(100% - 60px)}
+.ht-output {
+  position:relative;isolation:isolate;overflow:hidden;align-self:end;justify-self:center;
+  width:min(100%,1100px);z-index:16;pointer-events:auto;
+}
+.ht-output-controls {
+  display:flex;align-items:center;justify-content:center;gap:5px 8px;flex-wrap:wrap;
+  min-width:0;max-height:39dvh;overflow:auto;
+  padding:9px var(--ht-bevel-inset) max(8px,env(safe-area-inset-bottom));
+}
+.ht-output-controls .ht-actions {justify-content:center}
+.ht-output-controls :is(button,select) {min-height:32px}
+
+@media(max-width:700px) {
+  .studio-shell .halftone-studio {--ht-voice-clearance:76px;--ht-bevel-inset:30px}
+  .studio-shell .halftone-studio .ht-preview {padding-top:51px}
+  .ht-title {width:100%;justify-content:center}
+  .ht-action-detail {display:none}
+  .ht-topbar-actions > :is(button,label) {min-height:38px}
+  .ht-output-controls :is(button,select) {min-height:38px}
+  .ht-output-controls .ht-output-presets {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));width:100%}
+  .ht-output-presets button {min-width:0;white-space:normal;text-align:center;justify-content:center;line-height:1.15}
+  .ht-output-controls .ht-actions button {padding-inline:6px}
+}
+/* In the default corner, the movable mascot must not block output buttons. */
+@media(max-width:1100px) {
+  html:has(.floating-robot.is-visible) .halftone-studio .ht-output-controls {
+    padding-inline-end:max(var(--ht-bevel-inset),108px);
+  }
 }

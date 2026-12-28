@@ -7,6 +7,8 @@ const TURN=Math.PI*2;
 // One negative layer at a time. Individual diagonal cuts still play if a
 // previous wave is crossing the page; overlapping inversions would cancel.
 let activeWave:HTMLElement|undefined;
+const cleanupDimensions=new Set<()=>void>();
+export function cancelDimensionalEffects(){cleanupDimensions.forEach(cancel=>cancel());}
 
 export function dimensionalFront(center:Point,viewport:{width:number;height:number},angle:number){
  const ca=Math.cos(angle),sa=Math.sin(angle);
@@ -31,9 +33,13 @@ export function dimensionalFront(center:Point,viewport:{width:number;height:numb
 }
 
 function release(node:HTMLElement,animation:Animation,done?:()=>void){
+ let removed=false;
  const remove=()=>{
-  animation.onfinish=animation.oncancel=null;node.remove();done?.();
+  if(removed)return;removed=true;
+  animation.onfinish=animation.oncancel=null;node.remove();cleanupDimensions.delete(cancel);done?.();
  };
+ const cancel=()=>{animation.cancel();remove();};
+ cleanupDimensions.add(cancel);
  animation.onfinish=animation.oncancel=remove;
 }
 

@@ -6,13 +6,13 @@ import {Bell} from "lucide-react";
 import {useAuthUser} from "@/lib/supabase/use-auth";
 import {supabaseBrowser} from "@/lib/supabase/client";
 import {Kind,requestGroup} from "@/lib/community/schema";
+import {useNotifications} from "@/lib/community/use-notifications";
 
 type Namespace="v3"|"v3.5";
 type Author={username:string;display_name:string};
 type Thread={id:string;submission_id:string;author_id:string;kind:"discussion"|"request";title:string;body:string;status:string;created_at:string;author?:Author|null;votes?:number};
 type Reply={id:string;author_id:string;body:string;created_at:string;author?:Author|null};
 type Entry={id:string;owner_id:string;kind:string;title:string;version:string;support_status:string;status:string};
-type Notify={id:string;kind:string;title:string;body:string;target_url?:string|null;submission_id:string|null;namespace?:Namespace;created_at:string;read_at:string|null};
 type Version={id:string;version:string;changelog:string;status:string;file_manifest:Array<{path:string;bytes:number}>;published_at:string};
 const categories=Kind.options;
 const label:Record<string,string>={
@@ -216,47 +216,15 @@ export function CommunityVersions({id,namespace}:{id:string;namespace:Namespace}
  </section>;
 }
 export function CommunityNotifications(){
- const {user}=useAuthUser(),[rows,setRows]=useState<Notify[]>([]),[unread,setUnread]=useState(0),[error,setError]=useState("");
- const refresh=useCallback(async()=>{
-  if(!user)return;
-  const data=await api("/api/v1/community/notifications");setRows((data.results??[]) as Notify[]);setUnread(Number(data.unread??0));
- },[user]);
- useEffect(()=>{
-  if(!user)return;
-  void refresh().catch(e=>setError(errText(e)));
-  const client=supabaseBrowser();
-  const realtime=client.channel("community-notifications-"+user.id).on("postgres_changes",{event:"INSERT",schema:"public",table:"community_notifications",filter:"recipient_id=eq."+user.id},()=>void refresh()).subscribe();
-  const ticker=setInterval(()=>void refresh(),45000);
-  return()=>{clearInterval(ticker);void client.removeChannel(realtime);};
- },[user,refresh]);
- async function mark(id?:string){
-  setError("");
-  try{await api("/api/v1/community/notifications/"+(id??"read-all"),id?"PATCH":"POST");await refresh();}
-  catch(e){setError(errText(e));}
- }
- return <section className="community-section"><h1>Notificações</h1><div className="community-row"><p>{unread} não lida(s)</p><button onClick={()=>void mark()} disabled={!unread}>Marcar todas como lidas</button></div>{!user&&<p>Entre para receber e gerenciar notificações.</p>}{error&&<p className="community-error" role="alert">{error}</p>}
- <div className="community-thread-list">{rows.map(n=><article key={n.id} className={"community-card "+(!n.read_at?"community-unread":"")}><div className="community-row"><strong>{n.title}</strong><small>{new Date(n.created_at).toLocaleString("pt-BR")}</small></div><p>{n.body}</p>{n.target_url?.startsWith("/")&&!n.target_url.startsWith("//")?<Link href={n.target_url}>Ver recurso lançado</Link>:n.submission_id&&<Link href={detailUrl(n.submission_id,n.namespace??"v3")}>Abrir publicação</Link>}{!n.read_at&&<button onClick={()=>void mark(n.id)}>Marcar como lida</button>}</article>)}</div>
- {user&&!rows.length&&<p>Nenhuma notificação por enquanto.</p>}</section>;
+ const {user}=useAuthUser();
+ const {rows,unread,loading,error,mark}=useNotifications(user?.id??null,true);
+ return <section className="community-section" aria-busy={loading}><h1>Notificações</h1><div className="community-row"><p>{unread} não lida(s)</p><button onClick={()=>void mark()} disabled={!unread}>Marcar todas como lidas</button></div>{!user&&<p>Entre para receber e gerenciar notificações.</p>}{error&&<p className="community-error" role="alert">{error}</p>}
+ <div className="community-thread-list">{rows.map(n=><article key={n.id} className={"community-card "+(!n.read_at?"community-unread":"")}><div className="community-row"><strong>{n.title}</strong><small>{new Date(n.created_at).toLocaleString("pt-BR")}</small></div><p>{n.body}</p>{n.target_url?.startsWith("/")&&!n.target_url.startsWith("//")?<Link href={n.target_url}>Ver recurso lançado</Link>:n.submission_id&&n.namespace&&<Link href={detailUrl(n.submission_id,n.namespace)}>Abrir publicação</Link>}{!n.read_at&&<button onClick={()=>void mark(n.id)}>Marcar como lida</button>}</article>)}</div>
+ {user&&!rows.length&&!loading&&!error&&<p>Nenhuma notificação por enquanto.</p>}</section>;
 }
 
 export function CommunityNotificationBell(){
- const {user}=useAuthUser(),[count,setCount]=useState(0);
- const refresh=useCallback(async()=>{
-  if(!user)return;
-  try{
-   const result=await api("/api/v1/community/notifications?limit=1");
-   setCount(Number(result.unread??0));
-  }catch{setCount(0);}
- },[user]);
- useEffect(()=>{
-  if(!user){setCount(0);return;}
-  void refresh();
-  const client=supabaseBrowser();
-  const channel=client.channel("community-header-"+user.id).on("postgres_changes",
-   {event:"INSERT",schema:"public",table:"community_notifications",filter:"recipient_id=eq."+user.id},
-   ()=>void refresh()).subscribe();
-  const interval=setInterval(()=>void refresh(),60000);
-  return()=>{clearInterval(interval);void client.removeChannel(channel);};
- },[user,refresh]);
+ const {user}=useAuthUser();
+ const {unread:count}=useNotifications(user?.id??null);
  return <Link href="/notificacoes" aria-label={"Notificações"+(count?" · "+count+" não lidas":"")} className="community-notifications-link"><Bell size={18}/>{count>0&&<span className="community-notifications-count">{count>99?"99+":count}</span>}</Link>;
 }

@@ -6,353 +6,342 @@ import type { UiDocument } from "@/lib/ui/schema";
 import { supabaseBrowser } from "@/lib/supabase/client";
 import { useAuthUser } from "@/lib/supabase/use-auth";
 import { cloudProjectPayload, parseCloudDocument } from "./project-document";
+import { missingProjectFeed, PROJECT_COLUMNS, projectSummarySchema, type ProjectSummary } from "./project-feed";
+import { useCloudProjectIndex } from "./use-cloud-project-index";
 
-type ProjectSummary = { id: string; name: string; updated_at: string; live_revision?: number; live_session_id?: string | null };
-type ProjectRow = ProjectSummary & { document_json: unknown; live_origin?: string | null };
 type CloudStatus = "local" | "loading" | "pending" | "saving" | "saved" | "conflict" | "error";
-
-function sameDocument(first: UiDocument, second: UiDocument) {
-  return JSON.stringify(first) === JSON.stringify(second);
-}
+type RemoteNotice = { id: string; summary: ProjectSummary | null };
+const DOCUMENT_COLUMNS = `${PROJECT_COLUMNS},document_json` as const;
 
 function failureMessage(error: unknown) {
-  return error instanceof Error ? error.message : "Erro ao sincronizar o projeto.";
+  return error instanceof Error ? error.message
+    : typeof error === "object" && error !== null && "message" in error && typeof error.message === "string"
+      ? error.message : "Erro ao sincronizar o projeto.";
 }
 
 export function useCloudProjects(document: UiDocument, onOpen: (next: UiDocument) => void) {
   const { user, loading: authLoading } = useAuthUser();
-  const [projects, setProjects] = useState<ProjectSummary[]>([]);
+  const ownerId = user?.id ?? null;
   const [projectId, setProjectId] = useState<string | null>(null);
   const [liveSessionId, setLiveSessionId] = useState<string | null>(null);
   const [liveRevision, setLiveRevision] = useState(0);
   const [status, setStatus] = useState<CloudStatus>("local");
   const [error, setError] = useState<string | null>(null);
-  const [listLoading, setListLoading] = useState(false);
 
-  const userRef = useRef(user);
+  const owner = useRef(ownerId);
   const documentRef = useRef(document);
   const onOpenRef = useRef(onOpen);
   const projectIdRef = useRef<string | null>(null);
-  const liveRevisionRef = useRef(0);
-  const lastSavedRef = useRef<string | null>(null);
-  const savePromiseRef = useRef<Promise<boolean> | null>(null);
-  const savingSignatureRef = useRef<string | null>(null);
-  const lastUserIdRef = useRef<string | null>(null);
+  const base = useRef({ revision: 0, signature: null as string | null });
+  const savePromise = useRef<Promise<boolean> | null>(null);
+  const liveRead = useRef<Promise<void> | null>(null);
+  const pendingLive = useRef<ProjectSummary | null>(null);
+  const accountEpoch = useRef(0);
+  const switchEpoch = useRef(0);
+  const conflict = useRef(false);
+  const deleting = useRef<{ id: string; ownerId: string } | null>(null);
+  const legacySave = useRef(false);
 
   useEffect(() => {
-    userRef.current = user;
     documentRef.current = document;
     onOpenRef.current = onOpen;
-    projectIdRef.current = projectId;
-    liveRevisionRef.current = liveRevision;
-  }, [user, document, onOpen, projectId, liveRevision]);
+  }, [document, onOpen]);
+
+  const clearCloudBinding = useCallback(() => {
+    projectIdRef.current = null;
+    base.current = { revision: 0, signature: null };
+    pendingLive.current = null;
+    conflict.current = false;
+    setProjectId(null);
+    setLiveRevision(0);
+    setLiveSessionId(null);
+  }, []);
 
   useEffect(() => {
-    let cancelled = false;
-    const userId = user?.id ?? null;
-    if (lastUserIdRef.current && lastUserIdRef.current !== userId) {
+    const previous = owner.current;
+    if (previous === ownerId) return;
+    owner.current = ownerId;
+    accountEpoch.current++;
+    switchEpoch.current++;
+    savePromise.current = null;
+    liveRead.current = null;
+    deleting.current = null;
+    if (previous) {
       const blank = createDefaultDocument();
-      onOpenRef.current(blank);
       documentRef.current = blank;
+      onOpenRef.current(blank);
     }
-    lastUserIdRef.current = userId;
-    projectIdRef.current = null;
-    liveRevisionRef.current = 0;
-    lastSavedRef.current = null;
-    setProjectId(null);
-    setLiveSessionId(null);
-    setLiveRevision(0);
-    setProjects([]);
+    clearCloudBinding();
     setError(null);
     setStatus("local");
+  }, [ownerId, clearCloudBinding]);
 
-    if (!userId) return;
-    setListLoading(true);
-    void supabaseBrowser().from("ui_projects")
-      .select("id,name,updated_at,live_revision,live_session_id")
-      .eq("owner_id", userId)
-      .order("updated_at", { ascending: false })
-      .limit(100)
-      .then(({ data, error: queryError }) => {
-        if (cancelled) return;
-        if (queryError) {
-          setError(queryError.message);
-          setStatus("error");
-        } else {
-          setProjects((data ?? []) as ProjectSummary[]);
-        }
-        setListLoading(false);
-      });
-    return () => { cancelled = true; };
-  }, [user?.id]);
+  const showConflict = useCallback(() => {
+    conflict.current = true;
+    setStatus("conflict");
+    setError("Chegou uma alteração Live enquanto este editor tinha mudanças locais pendentes. Reabra o projeto para carregar a versão sincronizada.");
+  }, []);
 
-  useEffect(() => {
-    if (!user) return;
-    const client = supabaseBrowser();
-    const channel = client.channel("roforge-ui-project-list-" + user.id)
-      .on("postgres_changes", { event: "*", schema: "public", table: "ui_projects" }, () => {
-        void client.from("ui_projects").select("id,name,updated_at,live_revision,live_session_id")
-          .eq("owner_id", user.id).order("updated_at", { ascending: false }).limit(100)
-          .then(({ data }) => { if (data) setProjects(data as ProjectSummary[]); });
-      }).subscribe();
-    return () => { void client.removeChannel(channel); };
-  }, [user?.id]);
+  const receive = useCallback((notice: RemoteNotice) => {
+    const id = projectIdRef.current;
+    if (notice.id !== id) return;
+    if (!notice.summary) {
+      if (deleting.current?.id === id && deleting.current?.ownerId === owner.current) return;
+      // A deletion elsewhere must not re-upload or discard the local document.
+      clearCloudBinding();
+      setStatus("local");
+      setError("Este projeto foi excluído da nuvem. O documento aberto segue neste editor e pode ser salvo como uma nova cópia.");
+      return;
+    }
+    const { summary } = notice;
+    if (summary.live_revision < base.current.revision) return;
+    if (summary.live_revision === base.current.revision) {
+      setLiveSessionId(summary.live_session_id);
+      return;
+    }
+    if (!pendingLive.current || summary.live_revision >= pendingLive.current.live_revision) pendingLive.current = summary;
+    if (liveRead.current) return;
+    const viewer = owner.current;
+    const epoch = accountEpoch.current;
+    const matches = () => viewer && owner.current === viewer && accountEpoch.current === epoch && projectIdRef.current === id;
+    const task = (async () => {
+      // An echo of our own save may arrive before its HTTP acknowledgement.
+      if (savePromise.current) await savePromise.current;
+      if (!matches()) return;
+      const planned = pendingLive.current;
+      pendingLive.current = null;
+      if (!planned || planned.id !== id) return;
+      if (planned.live_revision <= base.current.revision) return;
+      if (JSON.stringify(documentRef.current) !== base.current.signature) { showConflict(); return; }
+      const { data, error: queryError } = await supabaseBrowser().from("ui_projects").select(DOCUMENT_COLUMNS)
+        .eq("id", id).eq("owner_id", viewer!).maybeSingle();
+      if (!matches()) return;
+      if (queryError) throw queryError;
+      if (!data) {
+        clearCloudBinding();
+        setStatus("local");
+        setError("Este projeto não está mais disponível na nuvem. O documento aberto foi mantido neste editor.");
+        return;
+      }
+      const row = projectSummarySchema.parse(data);
+      if (row.live_revision < planned.live_revision || row.live_revision <= base.current.revision) return;
+      if (JSON.stringify(documentRef.current) !== base.current.signature) { showConflict(); return; }
+      const incoming = parseCloudDocument(data.document_json);
+      const signature = JSON.stringify(incoming);
+      if (signature !== base.current.signature) {
+        documentRef.current = incoming;
+        onOpenRef.current(incoming);
+      }
+      // The base revision only advances when we have received this document
+      // or saved it ourselves. A conflict never enables overwriting it later.
+      base.current = { revision: row.live_revision, signature };
+      conflict.current = false;
+      setLiveRevision(row.live_revision);
+      setLiveSessionId(row.live_session_id);
+      setStatus("saved");
+      setError(null);
+    })();
+    liveRead.current = task;
+    void task.catch((cause) => {
+      if (matches()) { setError(failureMessage(cause)); setStatus("error"); }
+    }).finally(() => {
+      if (liveRead.current !== task) return;
+      liveRead.current = null;
+      if (matches() && pendingLive.current) receive({ id: pendingLive.current.id, summary: pendingLive.current });
+    });
+  }, [clearCloudBinding, showConflict]);
 
-  useEffect(() => {
-    if (!user || !projectId) return;
-    const client = supabaseBrowser();
-    const refreshLive = () => {
-        void client.from("ui_projects").select("id,name,updated_at,document_json,live_revision,live_session_id,live_origin")
-          .eq("id", projectId).eq("owner_id", user.id).maybeSingle().then(({ data, error: queryError }) => {
-            if (queryError || !data || projectIdRef.current !== projectId) return;
-            try {
-              const row = data as ProjectRow;
-              if ((row.live_revision ?? 0) < liveRevisionRef.current) return;
-              const incoming = parseCloudDocument(row.document_json);
-              const signature = JSON.stringify(incoming);
-              setLiveSessionId(row.live_session_id ?? null);
-              liveRevisionRef.current = row.live_revision ?? 0;
-              setLiveRevision(liveRevisionRef.current);
-              if (signature === lastSavedRef.current) return;
-              if (savingSignatureRef.current === signature) {
-                lastSavedRef.current = signature;
-                setProjects((previous) => previous.map((item) => item.id === row.id ? {
-                  ...item, name: row.name, updated_at: row.updated_at,
-                  live_revision: row.live_revision, live_session_id: row.live_session_id
-                } : item));
-                return;
-              }
-              if (JSON.stringify(documentRef.current) !== lastSavedRef.current) {
-                setStatus("conflict");
-                setError("Chegou uma alteração Live enquanto este editor tinha mudanças locais pendentes. Reabra o projeto para carregar a versão sincronizada.");
-                return;
-              }
-              documentRef.current = incoming;
-              lastSavedRef.current = signature;
-              onOpenRef.current(incoming);
-              setStatus("saved");
-              setError(null);
-              setProjects((previous) => previous.map((item) => item.id === row.id ? {
-                ...item, name: row.name, updated_at: row.updated_at,
-                live_revision: row.live_revision, live_session_id: row.live_session_id
-              } : item));
-            } catch (cause) {
-              setStatus("error");
-              setError(failureMessage(cause));
-            }
-          });
-    };
-    const channel = client.channel("roforge-ui-project-live-" + projectId)
-      .on("postgres_changes", { event: "UPDATE", schema: "public", table: "ui_projects", filter: "id=eq." + projectId }, refreshLive)
-      .subscribe(status => { if (status === "SUBSCRIBED") refreshLive(); });
-    return () => { void client.removeChannel(channel); };
-  }, [user?.id, projectId]);
+  const index = useCloudProjectIndex(ownerId, { activeId: () => projectIdRef.current, onActive: receive });
+  const { record, hint } = index;
 
   const saveNow = useCallback(async (documentOverride?: UiDocument): Promise<boolean> => {
-    if (savePromiseRef.current) {
-      const completed = await savePromiseRef.current;
-      if (!completed) return false;
-      if (documentOverride && JSON.stringify(documentOverride) !== lastSavedRef.current) return saveNow(documentOverride);
-      return true;
+    const viewer = owner.current;
+    const epoch = accountEpoch.current;
+    const selected = projectIdRef.current;
+    const matches = () => owner.current === viewer && accountEpoch.current === epoch && projectIdRef.current === selected;
+    if (savePromise.current) {
+      const completed = await savePromise.current;
+      if (!completed || owner.current !== viewer || accountEpoch.current !== epoch ||
+          (selected && projectIdRef.current !== selected)) return false;
+      const latest = documentOverride ?? documentRef.current;
+      return JSON.stringify(latest) === base.current.signature || saveNow(latest);
     }
-    const currentUser = userRef.current;
-    const currentDoc = documentOverride ?? documentRef.current;
-    const currentId = projectIdRef.current;
-    if (!currentUser) {
+    if (!viewer) {
       setError("Entre com Google para salvar na nuvem.");
       return false;
     }
+    if (conflict.current) { showConflict(); return false; }
+    const currentDoc = documentOverride ?? documentRef.current;
     const signature = JSON.stringify(currentDoc);
-    if (currentId && signature === lastSavedRef.current) return true;
-    savingSignatureRef.current = signature;
-    const task = (async (): Promise<boolean> => {
+    if (selected && signature === base.current.signature) return true;
+
+    const task = (async () => {
       setError(null);
       setStatus("saving");
       try {
         const payload = cloudProjectPayload(currentDoc);
         const client = supabaseBrowser();
-        let data: ProjectSummary | null = null;
-        if (currentId) {
-          const { data: result, error: saveError } = await client.rpc("save_live_ui_project", {
-            p_id: currentId, p_expected_revision: liveRevisionRef.current, p_document: payload.document_json
-          });
-          if (saveError) {
-            if (saveError.message.includes("LIVE_REVISION_CONFLICT")) {
-              setStatus("conflict");
-              throw new Error("Conflito Live: outro lado alterou este projeto. Reabra o projeto para carregar a versao mais recente.");
+        let summary: ProjectSummary;
+        let savedRevision: number;
+        if (selected) {
+          const args = { p_id: selected, p_expected_revision: base.current.revision, p_document: payload.document_json };
+          const result = legacySave.current ? null : await client.rpc("save_live_ui_project_summary", args);
+          if (!matches()) return false;
+          if (!result || missingProjectFeed(result.error)) {
+            legacySave.current = true;
+            // Compatible with the deployed schema until the migration is applied.
+            const legacy = await client.rpc("save_live_ui_project", args);
+            if (!matches()) return false;
+            if (legacy.error) throw legacy.error;
+            savedRevision = Number(legacy.data?.[0]?.saved_revision);
+            if (!Number.isSafeInteger(savedRevision) || savedRevision <= args.p_expected_revision) {
+              throw new Error("O salvamento não retornou uma revisão válida.");
             }
-            throw saveError;
+            const read = await client.from("ui_projects").select(PROJECT_COLUMNS).eq("id", selected).eq("owner_id", viewer).single();
+            if (!matches()) return false;
+            if (read.error) throw read.error;
+            summary = projectSummarySchema.parse(read.data);
+          } else {
+            if (result.error) throw result.error;
+            summary = projectSummarySchema.parse(result.data);
+            savedRevision = summary.live_revision;
           }
-          const rows = Array.isArray(result) ? result as Array<{ saved_revision: number }> : [];
-          liveRevisionRef.current = Number(rows[0]?.saved_revision ?? liveRevisionRef.current + 1);
-          setLiveRevision(liveRevisionRef.current);
-          const { data: savedRow, error: readError } = await client.from("ui_projects")
-            .select("id,name,updated_at,live_revision,live_session_id").eq("id", currentId).single();
-          if (readError) throw readError;
-          data = savedRow as ProjectSummary;
-          setLiveSessionId(data.live_session_id ?? null);
         } else {
-          const { data: savedRow, error: queryError } = await client.from("ui_projects")
-            .insert({ ...payload, owner_id: currentUser.id })
-            .select("id,name,updated_at,live_revision,live_session_id").single();
-          if (queryError) throw queryError;
-          data = savedRow as ProjectSummary;
-          liveRevisionRef.current = data.live_revision ?? 0;
-          setLiveRevision(liveRevisionRef.current);
+          const result = await client.from("ui_projects").insert({ ...payload, owner_id: viewer })
+            .select(PROJECT_COLUMNS).single();
+          if (!matches()) return false;
+          if (result.error) throw result.error;
+          summary = projectSummarySchema.parse(result.data);
+          savedRevision = summary.live_revision;
         }
-        if (!data) throw new Error("O projeto n\u00e3o retornou ap\u00f3s o salvamento.");
-        const saved = data as ProjectSummary;
-        lastSavedRef.current = signature;
-        projectIdRef.current = saved.id;
-        setProjectId(saved.id);
-        setProjects((previous) => [saved, ...previous.filter((item) => item.id !== saved.id)]
-          .sort((a, b) => b.updated_at.localeCompare(a.updated_at)).slice(0, 100));
-        if (documentRef.current === currentDoc) {
-          setStatus("saved");
-        } else {
-          setStatus("pending");
-          window.setTimeout(() => {
-            if (projectIdRef.current === saved.id) void saveNow();
-          }, 1100);
-        }
+        if (!matches()) return false;
+        base.current = { revision: savedRevision, signature };
+        projectIdRef.current = summary.id;
+        setProjectId(summary.id);
+        setLiveRevision(savedRevision);
+        setLiveSessionId(summary.live_session_id);
+        record(viewer, { id: summary.id, summary });
+        setStatus(JSON.stringify(documentRef.current) === signature ? "saved" : "pending");
+        if (summary.live_revision > savedRevision) receive({ id: summary.id, summary });
         return true;
       } catch (cause) {
-        const message = failureMessage(cause);
-        setError(message);
-        setStatus(message.includes("Conflito Live") || message.includes("LIVE_REVISION_CONFLICT") ? "conflict" : "error");
+        if (!matches()) return false;
+        if ((cause instanceof Error || (typeof cause === "object" && cause !== null && "message" in cause)) &&
+          String(cause.message).includes("LIVE_REVISION_CONFLICT")) showConflict();
+        else { setError(failureMessage(cause)); setStatus("error"); }
         return false;
       }
     })();
-    savePromiseRef.current = task;
+    savePromise.current = task;
     try { return await task; }
-    finally {
-      savePromiseRef.current = null;
-      if (savingSignatureRef.current === signature) savingSignatureRef.current = null;
-    }
-  }, []);
+    finally { if (savePromise.current === task) savePromise.current = null; }
+  }, [receive, record, showConflict]);
 
   useEffect(() => {
-    if (!user || !projectId) return;
-    if (JSON.stringify(document) === lastSavedRef.current) return;
+    if (!ownerId || !projectId || conflict.current || JSON.stringify(document) === base.current.signature) return;
     setStatus("pending");
     const timeout = window.setTimeout(() => { void saveNow(); }, liveSessionId ? 500 : 1800);
     return () => window.clearTimeout(timeout);
-  }, [document, projectId, user, saveNow, liveSessionId]);
+  }, [document, projectId, ownerId, saveNow, liveSessionId]);
 
   const flushBeforeSwitch = useCallback(async () => {
     const currentId = projectIdRef.current;
-    if (currentId && JSON.stringify(documentRef.current) !== lastSavedRef.current) {
+    if (currentId && JSON.stringify(documentRef.current) !== base.current.signature) {
       if (!await saveNow()) return false;
       // An edit may have occurred during the request; don't discard it.
-      if (JSON.stringify(documentRef.current) !== lastSavedRef.current && !await saveNow()) return false;
-      return JSON.stringify(documentRef.current) === lastSavedRef.current;
+      if (JSON.stringify(documentRef.current) !== base.current.signature && !await saveNow()) return false;
+      return JSON.stringify(documentRef.current) === base.current.signature;
     }
-    if (!currentId && !sameDocument(documentRef.current, createDefaultDocument())) {
+    if (!currentId && JSON.stringify(documentRef.current) !== JSON.stringify(createDefaultDocument())) {
       return window.confirm("O projeto local ainda não foi salvo. Deseja descartá-lo?");
     }
     return true;
   }, [saveNow]);
 
-  const openProject = useCallback(async (id: string) => {
-    if (!userRef.current || !id || id === projectIdRef.current) return;
-    if (!await flushBeforeSwitch()) return;
+  const openCloudDocument = useCallback(async (id: string, reload: boolean) => {
+    const viewer = owner.current;
+    const previous = projectIdRef.current;
+    if (!viewer || !id || (!reload && id === previous)) return;
+    const epoch = ++switchEpoch.current;
+    const matches = () => owner.current === viewer && switchEpoch.current === epoch && projectIdRef.current === previous;
+    if (!reload && !await flushBeforeSwitch()) return;
+    if (!matches()) return;
     setStatus("loading");
     setError(null);
-    const { data, error: queryError } = await supabaseBrowser().from("ui_projects")
-          .select("id,name,updated_at,document_json,live_revision,live_session_id,live_origin").eq("id", id)
-      .eq("owner_id", userRef.current.id).single();
-    if (queryError) { setError(queryError.message); setStatus("error"); return; }
     try {
-      const saved = data as ProjectRow;
-      const opened = parseCloudDocument(saved.document_json);
+      const { data, error: queryError } = await supabaseBrowser().from("ui_projects").select(DOCUMENT_COLUMNS)
+        .eq("id", id).eq("owner_id", viewer).single();
+      if (!matches()) return;
+      if (queryError) throw queryError;
+      const row = projectSummarySchema.parse(data);
+      const latestHint = hint(viewer, row.id);
+      if (latestHint === null) throw new Error("Este projeto já foi excluído da nuvem.");
+      const opened = parseCloudDocument(data.document_json);
+      const activeRevision = projectIdRef.current === id ? base.current.revision : 0;
+      if (row.live_revision < activeRevision) { setStatus("saved"); return; }
       documentRef.current = opened;
       onOpenRef.current(opened);
-      projectIdRef.current = saved.id;
-      liveRevisionRef.current = saved.live_revision ?? 0;
-      setLiveRevision(liveRevisionRef.current);
-      setLiveSessionId(saved.live_session_id ?? null);
-      lastSavedRef.current = JSON.stringify(opened);
-      setProjectId(saved.id);
+      projectIdRef.current = row.id;
+      base.current = { revision: row.live_revision, signature: JSON.stringify(opened) };
+      conflict.current = false;
+      setLiveRevision(row.live_revision);
+      setLiveSessionId(row.live_session_id);
+      setProjectId(row.id);
       setStatus("saved");
+      record(viewer, { id: row.id, summary: row });
+      if (latestHint) receive({ id: row.id, summary: latestHint });
     } catch (cause) {
-      setError(failureMessage(cause));
-      setStatus("error");
+      if (matches()) { setError(failureMessage(cause)); setStatus("error"); }
     }
-  }, [flushBeforeSwitch]);
+  }, [flushBeforeSwitch, record, receive, hint]);
 
+  const openProject = useCallback((id: string) => openCloudDocument(id, false), [openCloudDocument]);
   const reloadProject = useCallback(async () => {
     const id = projectIdRef.current;
-    const currentUser = userRef.current;
-    if (!id || !currentUser) return;
-    setStatus("loading");
-    setError(null);
-    const { data, error: queryError } = await supabaseBrowser().from("ui_projects")
-      .select("id,name,updated_at,document_json,live_revision,live_session_id,live_origin")
-      .eq("id", id).eq("owner_id", currentUser.id).single();
-    if (queryError) { setError(queryError.message); setStatus("error"); return; }
-    try {
-      const row = data as ProjectRow;
-      const incoming = parseCloudDocument(row.document_json);
-      documentRef.current = incoming;
-      onOpenRef.current(incoming);
-      lastSavedRef.current = JSON.stringify(incoming);
-      liveRevisionRef.current = row.live_revision ?? 0;
-      setLiveRevision(liveRevisionRef.current);
-      setLiveSessionId(row.live_session_id ?? null);
-      setProjects((previous) => previous.map((item) => item.id === row.id ? {
-        ...item, name: row.name, updated_at: row.updated_at,
-        live_revision: row.live_revision, live_session_id: row.live_session_id
-      } : item));
-      setStatus("saved");
-    } catch (cause) {
-      setError(failureMessage(cause));
-      setStatus("error");
-    }
-  }, []);
+    if (id) await openCloudDocument(id, true);
+  }, [openCloudDocument]);
 
   const newProject = useCallback(async () => {
-    if (!await flushBeforeSwitch()) return;
+    const epoch = ++switchEpoch.current;
+    if (!await flushBeforeSwitch() || epoch !== switchEpoch.current) return;
     const blank = createDefaultDocument();
     documentRef.current = blank;
     onOpenRef.current(blank);
-    projectIdRef.current = null;
-    liveRevisionRef.current = 0;
-    setLiveRevision(0);
-    setLiveSessionId(null);
-    lastSavedRef.current = null;
-    setProjectId(null);
+    clearCloudBinding();
     setStatus("local");
     setError(null);
-  }, [flushBeforeSwitch]);
+  }, [clearCloudBinding, flushBeforeSwitch]);
 
   const deleteProject = useCallback(async () => {
-    const currentId = projectIdRef.current;
-    const currentUser = userRef.current;
-    if (!currentId || !currentUser ||
-      !window.confirm("Excluir este projeto da nuvem permanentemente?")) return;
-    const { error: queryError } = await supabaseBrowser().from("ui_projects")
-      .delete().eq("id", currentId).eq("owner_id", currentUser.id);
-    if (queryError) { setError(queryError.message); setStatus("error"); return; }
-    setProjects((previous) => previous.filter((item) => item.id !== currentId));
+    const id = projectIdRef.current;
+    const viewer = owner.current;
+    const epoch = accountEpoch.current;
+    if (!id || !viewer || !window.confirm("Excluir este projeto da nuvem permanentemente?")) return;
+    const pendingDelete = { id, ownerId: viewer };
+    deleting.current = pendingDelete;
+    const result = await supabaseBrowser().from("ui_projects").delete().eq("id", id).eq("owner_id", viewer);
+    if (deleting.current === pendingDelete) deleting.current = null;
+    if (owner.current !== viewer || accountEpoch.current !== epoch) return;
+    if (result.error) { setError(result.error.message); setStatus("error"); return; }
+    record(viewer, { id, summary: null });
+    if (projectIdRef.current !== id) return;
     const blank = createDefaultDocument();
     documentRef.current = blank;
     onOpenRef.current(blank);
-    projectIdRef.current = null;
-    liveRevisionRef.current = 0;
-    setLiveRevision(0);
-    setLiveSessionId(null);
-    lastSavedRef.current = null;
-    setProjectId(null);
+    clearCloudBinding();
     setError(null);
     setStatus("local");
-  }, []);
+  }, [clearCloudBinding, record]);
 
+  const listOnlyError = status === "local" && !error && index.listError;
   return {
-    user, authLoading, projects, projectId, live: Boolean(liveSessionId), liveSessionId, liveRevision, status, error, listLoading,
+    user, authLoading, projects: index.projects, projectId, live: Boolean(liveSessionId), liveSessionId, liveRevision,
+    status: listOnlyError ? "error" as const : status, error: error ?? index.listError, listLoading: index.listLoading,
     saveNow, openProject, reloadProject, newProject, deleteProject,
-    statusLabel: status === "local" ? "Local" : status === "loading" ? "Abrindo…"
+    statusLabel: listOnlyError ? "Erro ao carregar projetos"
+      : status === "local" ? "Local" : status === "loading" ? "Abrindo…"
       : status === "pending" ? "Pendente" : status === "saving" ? "Salvando…"
       : status === "saved" ? (liveSessionId ? "Live sincronizado" : "Salvo na nuvem")
-      : status === "conflict" ? "Conflito Live" : "Erro ao salvar"
+      : status === "conflict" ? "Conflito Live" : "Erro ao salvar",
   };
 }

@@ -42,8 +42,8 @@ body:has(.profile-page-shell) .legal-site-footer{padding:20px;text-align:center;
 .profile-skeleton-bar,.profile-skeleton-avatar,.profile-skeleton-banner{
  background:color-mix(in srgb,var(--profile-accent,#ffc15a) 12%,var(--rf-theme-bg,#0c0a09));
  border:1px solid color-mix(in srgb,var(--profile-accent,#ffc15a) 18%,transparent);
- animation:profile-skeleton-pulse 1.6s ease-in-out infinite alternate;
 }
+.profile-skeleton-bar{animation:profile-skeleton-pulse 1.6s ease-in-out infinite alternate}
 .profile-skeleton-bar{display:block;block-size:.85rem;margin-block:.55rem;border-radius:5px;max-inline-size:100%}
 .profile-skeleton-bar.short{inline-size:7rem}
 .profile-skeleton-bar.medium{inline-size:12rem}
@@ -135,3 +135,6 @@ body:has(.profile-page-shell) .legal-site-footer{
 body:has(.profile-page-shell) .legal-site-footer::before{
  mask-image:linear-gradient(180deg,transparent 0%,#0004 22%,#000 72%,#0007 100%);
 }
+
+.profile-skeleton-avatar{position:relative;overflow:hidden}
+.profile-page-shell .profile-avatar{position:relative}

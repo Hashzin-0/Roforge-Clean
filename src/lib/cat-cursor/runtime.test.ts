@@ -4,6 +4,25 @@ import {cursorPets, readVisualPreferences, saveVisualPreferences, defaultPrefere
 import {afterEach, vi} from "vitest";
 
 describe("cursor pet runtime", () => {
+ it("keeps the original paw clips and dizziness after seeding a scene position",()=>{
+  const {CatRig,CatClips,CatController}=createCatRuntime();
+  CatRig.coat="rabbit";CatClips.animal="rabbit";
+  for(const [side,clip] of [["left","pawLeft"],["right","pawRight"],["both","pawBoth"]] as const){
+   const pet=CatController.create({x:100,y:150,scale:.65,reducedMotion:false});
+   pet.setBounds(390,830);pet.setBodyPosition(180,235);
+   pet.press(side,181,210,1);
+   const clips=new Set(Array.from({length:90},(_,i)=>pet.update(1/60,2+i*1000/60).state));
+   expect(clips.has(clip),side+":"+[...clips].join(",")).toBe(true);
+  }
+  const pet=CatController.create({x:130,y:400,scale:.65,reducedMotion:false});
+  pet.setBounds(390,830);
+  const clips=new Set<string|undefined>();
+  for(let i=0;i<16;i++){
+   pet.pointerMove(i%2===0?110:265,405,50+i*45);
+   clips.add(pet.update(.04,51+i*45).state);
+  }
+  expect(clips).toContain("spinFall");
+ });
  it.each(cursorPets.filter(pet => pet !== "off"))("animates %s with finite coordinates", pet => {
   const {CatRig, CatClips, CatController} = createCatRuntime();
   expect(CatRig.COATS[pet]).toBeDefined();

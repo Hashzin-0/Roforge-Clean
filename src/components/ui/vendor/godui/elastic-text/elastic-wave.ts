@@ -4,6 +4,18 @@ export function elasticTravel(offset: number, energy: number, reach: number, dra
   return Math.tanh(offset / Math.max(.5, reach)) * energy * (dramatic ? .25 : .13);
 }
 
+// A small lift as the light passes each glyph, then a softer landing.
+// The offset uses the same spotlight clock as the horizontal wave.
+export function elasticFeedbackBounce(offset: number) {
+  if (offset > -.85 && offset < .65) {
+    return -.12 * Math.sin(Math.PI * (.65 - offset) / 1.5) ** 2;
+  }
+  if (offset > -2.05 && offset < -.85) {
+    return .025 * Math.sin(Math.PI * (-.85 - offset) / 1.2) ** 2;
+  }
+  return 0;
+}
+
 export function elasticEnergy(spot: number, first: number, last: number, spread: number) {
   const outside = Math.max(first - spot, spot - last, 0);
   return Math.max(0, 1 - outside / Math.max(.5, spread));

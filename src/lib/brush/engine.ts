@@ -1,4 +1,4 @@
-import { selectedBrushVariants, type BrushPresetId } from "./presets";
+import { BRUSH_BEHAVIOR, selectedBrushVariants, type BrushPresetId } from "./presets";
 
 export type BrushPoint = { x: number; y: number; pressure: number };
 export type BrushSettings = {
@@ -27,6 +27,8 @@ export function sampleBrush(state: BrushSampler, point: BrushPoint, settings: Br
   const stamps: BrushStamp[] = [];
   const available = selectedBrushVariants(settings.selectedVariants, Math.max(1, Math.floor(variants) || 1));
   const count = available.length;
+  const texture = BRUSH_BEHAVIOR[settings.preset] === "texture";
+  if (!texture && state.last) return stamps;
   const emit = (p: BrushPoint, direction: number) => {
     const index = state.index++;
     const offset = settings.scatter * settings.size;
@@ -35,7 +37,7 @@ export function sampleBrush(state: BrushSampler, point: BrushPoint, settings: Br
     if (state.chosen === null) state.chosen = !settings.autoAlternate
       ? (available.includes(settings.activeVariant) ? settings.activeVariant : available[0])
       : settings.variation === "random" ? available[Math.floor(random(state) * count)] : available[state.strokeIndex % count];
-    const variant = !settings.autoAlternate || settings.distribution === "stroke" ? state.chosen :
+    const variant = !texture || !settings.autoAlternate || settings.distribution === "stroke" ? state.chosen :
       settings.variation === "random" ? available[Math.floor(random(state) * count)] : available[index % count];
     stamps.push({ ...p, x: p.x + Math.cos(a) * radius, y: p.y + Math.sin(a) * radius,
       angle: settings.rotation + (settings.followStroke ? direction : 0),
@@ -93,6 +95,38 @@ export function detectBrushCells(alpha: Uint8ClampedArray, width: number, height
 export function stepBrushVariant(settings: BrushSettings, count: number, direction: number): BrushSettings {
   const available = selectedBrushVariants(settings.selectedVariants, count);
   if (!available.length) return { ...settings, autoAlternate: false };
-  const index = Math.max(0, available.indexOf(settings.activeVariant));
-  return { ...settings, autoAlternate: false, activeVariant: available[(index + direction + available.length) % available.length] };
+  const choices = available.length === 1 ? Array.from({ length: count }, (_, i) => i) : available;
+  const index = Math.max(0, choices.indexOf(settings.activeVariant));
+  const activeVariant = choices[(index + direction + choices.length) % choices.length];
+  return { ...settings, autoAlternate: false, activeVariant, selectedVariants: available.length === 1 ? [activeVariant] : available };
+}
+
+export function chooseBrushPreset(settings: BrushSettings, preset: BrushPresetId, importedCount = 0): BrushSettings {
+  const isDirectional = preset === "fur";
+  const organic = isDirectional || preset === "grass" || preset === "smoke" || preset === "cloud";
+  const count = preset === "custom" ? importedCount : 5;
+  return {...settings, preset, selectedVariants: count ? [0] : [], activeVariant: 0,
+    autoAlternate: false, distribution: "stroke", followStroke: isDirectional,
+    scatter: organic ? .08 : 0, sizeJitter: organic ? .19 : 0, rotation: 0,
+    spacing: organic ? .59 : preset === "splatter" ? .62 : DEFAULT_BRUSH.spacing };
+}
+
+export function addBrushPathPoint(points: BrushPoint[], next: BrushPoint, limit = 1200): boolean {
+  const last = points[points.length - 1];
+  if (last && Math.hypot(next.x - last.x, next.y - last.y) < 0.85) return false;
+  if (points.length >= limit) {
+    // Preserve the start/end and coarsen older input rather than freezing a long gesture.
+    const half = Math.floor(points.length / 2);
+    for (let read=2,write=1;read<half;read+=2,write++) points[write]=points[read];
+    points.splice(Math.ceil(half/2), Math.floor(half/2));
+  }
+  points.push(next);
+  return true;
+}
+
+export function orientBrushObject(origin: BrushStamp, cursor: BrushPoint, preset: BrushPresetId): BrushStamp {
+  const dx=cursor.x-origin.x,dy=cursor.y-origin.y;
+  if(Math.hypot(dx,dy)<4)return origin;
+  const rest=preset==="feather"||preset==="leaf"||preset==="petal"?-45:-90;
+  return {...origin,angle:origin.angle+Math.atan2(dy,dx)*180/Math.PI-rest};
 }

@@ -10,10 +10,11 @@ describe("catalog category URLs",()=>{
    expect(readCatalogTab(url.searchParams.get("tab"))).toBe(tab);
   }
   expect(catalogTabHref("apis")).toBe("/catalogo?tab=api");
+  expect(catalogTabHref("all")).toBe("/catalogo?tab=todos");
  });
- it("preserves unrelated parameters, validates the tab, and removes only tab for Todos",()=>{
+ it("preserves unrelated parameters, validates the tab, and keeps Todos as an explicit tab",()=>{
   expect(catalogTabHref("plugins","tab=api&roblox=connected")).toBe("/catalogo?tab=plugin&roblox=connected");
-  expect(catalogTabHref("all","tab=api&roblox=connected")).toBe("/catalogo?roblox=connected");
+  expect(catalogTabHref("all","tab=api&roblox=connected")).toBe("/catalogo?tab=todos&roblox=connected");
   for(const value of [null,"invalid","__proto__",["api","skill"]])expect(readCatalogTab(value)).toBe("all");
  });
  it("does not leave pages or route handlers under the old categories",()=>{

@@ -1,7 +1,7 @@
 export const assetCategories=[
  {slug:"roblox",title:"Roblox",description:"Modelos e módulos de código para Roblox Studio, além de referências do Creator Store."},
  {slug:"3d",title:"Modelos 3D",description:"Objetos, cenários e criaturas tridimensionais."},
- {slug:"2d",title:"Assets 2D",description:"Sprites, imagens e ilustrações."},
+ {slug:"2d",title:"Assets 2D",description:"Sprites, tiles, atlas e arte de jogo pronta para uso."},
  {slug:"r6",title:"Rigs R6",description:"Personagens e modelos compatíveis com R6."},
  {slug:"r15",title:"R15 — Rigs e animações",description:"Personagens, rigs e animações compatíveis com R15."},
  {slug:"vfx",title:"VFX",description:"Partículas, explosões, efeitos e flipbooks."},

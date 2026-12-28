@@ -1,3 +1,4 @@
+import {isCatalogueAsset} from "./catalog-asset-eligibility";
 import {individualAssets} from "./individual-assets";
 import {shelfAssetPreview} from "./catalog-shelf-projection";
 import {cache} from "react";
@@ -74,19 +75,27 @@ const loadSourcePageAssets=cache(async()=>[
 ]);
 const loadAssets=cache(()=>readCatalog("assets/catalog.json",z.array(assetSchema)));
 const loadVaults=cache(()=>readCatalog("vaults/catalog.json",z.array(vaultSchema)));
+/** Local vault metadata for build snapshots; does not contact Supabase. */
+export async function getVaultGroupingRecords():Promise<VaultItem[]>{return loadVaults();}
 let assetRecords:Promise<Map<string,AssetItem>>|undefined;
 function assetRecordsBySlug(){
  if(!assetRecords)assetRecords=(async()=>{
   const data=[...await loadAssets(),...await loadObjaverseAssets(),...await loadSourcePageAssets(),...await loadRobloxAssets(),...await loadOpenModels()];
   const records=new Map<string,AssetItem>();
-  for(const item of data){if(records.has(item.slug))throw new Error("Asset duplicado: "+item.slug);records.set(item.slug,item);}
-  for await(const batch of individualAssets())for(const item of batch){
+  const insert=(item:AssetItem)=>{
+   if(!isCatalogueAsset(item))return;
    if(records.has(item.slug))throw Error("Asset duplicado: "+item.slug);
    records.set(item.slug,item);
-  }
+  };
+  for(const item of data)insert(item);
+  for await(const batch of individualAssets())for(const item of batch)insert(item);
   return records;
  })().catch(error=>{assetRecords=undefined;throw error;});
  return assetRecords;
+}
+/** Read raw asset grouping metadata without materializing another complete array. */
+export async function getAssetGroupingRecords():Promise<ReadonlyMap<string,AssetItem>>{
+ return assetRecordsBySlug();
 }
 export async function getAssetIndex(category?:AssetCategory):Promise<AssetItem[]>{
  const records=await assetRecordsBySlug();

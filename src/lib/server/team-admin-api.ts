@@ -151,7 +151,7 @@ export async function handleTeamAdmin(req:NextRequest){
     if(files)return denied(files.error,files.status);
    }
    if(entity==="submission"){
-    const {data:entry}=await db.from("community_submissions").select("id,audit_status,audit_summary").eq("id",id).maybeSingle();
+    const {data:entry}=await db.from("community_submissions").select("id,kind,catalog_theme,audit_status,audit_summary").eq("id",id).maybeSingle();
     if(!entry)return forbidden();
     if(decision==="approve"&&!canApproveAudit(entry.audit_status,entry.audit_summary))return denied("AUDIT_NOT_CLEAN",422);
     const update:{status:string;published_at:string|null;roforge_verified?:boolean}={
@@ -160,23 +160,25 @@ export async function handleTeamAdmin(req:NextRequest){
     update.roforge_verified=decision==="approve";
     const {error}=await db.from("community_submissions").update(update).eq("id",id);
     if(error)return denied("MODERATION_FAILED",503);
+    invalidateCommunityCatalog({kind:entry.kind,id,themes:[entry.catalog_theme??null]});
    }else if(entity==="review"){
     const {error}=await db.from("community_reviews").update({status:decision==="approve"?"verified":"rejected"}).eq("id",id);
     if(error)return denied("MODERATION_FAILED",503);
    }else{
-    const {data:v}=await db.from("community_versions").select("status,audit_status,audit_summary").eq("id",id).maybeSingle();
+    const {data:v}=await db.from("community_versions").select("status,audit_status,audit_summary,submission_id").eq("id",id).maybeSingle();
     if(!v||v.status!=="review")return denied("VERSION_NOT_PENDING",409);
     if(decision==="approve"){
      const {error}=await db.rpc("community_activate_version",{p_version_id:id});
      if(error)return denied(error.message?.includes("VERSION_NOT_PROMOTABLE")?"VERSION_NOT_PROMOTABLE":"VERSION_AUDIT_NOT_CLEAN",
        error.message?.includes("VERSION_NOT_PROMOTABLE")?409:422);
+     const {data:entry}=await db.from("community_submissions").select("kind,catalog_theme").eq("id",v.submission_id).maybeSingle();
+     if(entry)invalidateCommunityCatalog({kind:entry.kind,id:v.submission_id,themes:[entry.catalog_theme??null]});
+     else invalidateCommunityCatalog();
     }else{
      const {error}=await db.from("community_versions").update({status:"blocked"}).eq("id",id);
      if(error)return denied("MODERATION_FAILED",503);
     }
    }
-   // Invalidate immediately after the write, even if recording the audit fails.
-   if(entity==="submission"||entity==="version")invalidateCommunityCatalog();
    try{
     await audit(db,actor.id,"moderation_"+decision,id,{entity,roforge_verified:entity==="submission"&&decision==="approve"});
    }catch{
@@ -216,19 +218,24 @@ export async function handleTeamAdmin(req:NextRequest){
    if(!found||found.status!=="pending")return denied("CASE_NOT_PENDING",409);
    if(found.accused_id&&!await canActOnAccount(db,actor.id,role,found.accused_id))return forbidden();
    if(found.submission_id){
-    const {data:entry}=await db.from("community_submissions").select("audit_status,audit_summary").eq("id",found.submission_id).maybeSingle();
+    const {data:entry}=await db.from("community_submissions").select("kind,catalog_theme,audit_status,audit_summary").eq("id",found.submission_id).maybeSingle();
     if(p.data.decision==="approved"&&!canApproveAudit(entry?.audit_status,entry?.audit_summary))return denied("AUDIT_NOT_CLEAN",422);
     const {error}=await db.from("community_submissions").update({status:p.data.decision==="approved"?"approved":"blocked",published_at:p.data.decision==="approved"?new Date().toISOString():null}).eq("id",found.submission_id);
     if(error)return denied("CASE_FAILED",503);
+    if(entry)invalidateCommunityCatalog({kind:entry.kind,id:found.submission_id,themes:[entry.catalog_theme??null]});
+    else invalidateCommunityCatalog();
    }
    if(found.version_id){
-    const {data:version}=await db.from("community_versions").select("status,audit_status,audit_summary").eq("id",found.version_id).maybeSingle();
+    const {data:version}=await db.from("community_versions").select("status,audit_status,audit_summary,submission_id").eq("id",found.version_id).maybeSingle();
     if(!version)return forbidden();
     if(p.data.decision==="approved"){
      if(!canApproveAudit(version.audit_status,version.audit_summary))return denied("AUDIT_NOT_CLEAN",422);
      const {error}=await db.rpc("community_activate_version",{p_version_id:found.version_id});
      if(error)return denied(error.message?.includes("VERSION_NOT_PROMOTABLE")?"VERSION_NOT_PROMOTABLE":"VERSION_AUDIT_NOT_CLEAN",
        error.message?.includes("VERSION_NOT_PROMOTABLE")?409:422);
+     const {data:entry}=await db.from("community_submissions").select("kind,catalog_theme").eq("id",version.submission_id).maybeSingle();
+     if(entry)invalidateCommunityCatalog({kind:entry.kind,id:version.submission_id,themes:[entry.catalog_theme??null]});
+     else invalidateCommunityCatalog();
     }else{
      const {error}=await db.from("community_versions").update({status:"blocked"}).eq("id",found.version_id);
      if(error)return denied("CASE_FAILED",503);
@@ -241,7 +248,6 @@ export async function handleTeamAdmin(req:NextRequest){
    const {error}=await db.from("security_cases").update({status:p.data.decision,resolution_notes:p.data.notes,resolved_by:actor.id,resolved_at:new Date().toISOString()}).eq("id",found.id);
    if(error)return denied("CASE_FAILED",503);
    await audit(db,actor.id,"case_"+p.data.decision,found.accused_id??undefined,{case_id:found.id});
-   if(found.submission_id)invalidateCommunityCatalog();
    return answer({updated:true});
   }
   if(a==="appeal"){

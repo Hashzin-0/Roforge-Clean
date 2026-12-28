@@ -30,6 +30,19 @@ describe("contornos do catálogo",()=>{
   expect(a.tagEdge).not.toBe(b.tagEdge);
   expect(showcaseContour(332,300,28,0,64,259).tagEdge).toBe("");
  });
+ it("usa a geometria compacta apenas quando a grade mobile pede",()=>{
+  for(const width of [143,175,192]){
+   const ring=showcaseContour(width,184,49,width-43,30,160,4,true);
+   const regular=showcaseContour(width,184,49,width-43,30,160,4);
+   expect(ring.outline).not.toBe(regular.outline);
+   expect(ring.art).not.toBe(ring.outline);
+   expect(ring.art).not.toMatch(/NaN|Infinity/);
+   expect(ring.tagCut).toBeGreaterThan(regular.tagCut);
+   expect(ring.tagCut).toBeLessThanOrEqual(width-40);
+   expect(ring.tagEdge).toContain(" 155");
+   expect(showcaseContour(width,184,0,0,30,160,4,true).tagEdge).toBe("");
+  }
+ });
  it("gera caminhos finitos para cards estreitos",()=>{
   expect(showcaseContour(250,250,60,180,55,232).art).not.toMatch(/NaN|Infinity/);
  });

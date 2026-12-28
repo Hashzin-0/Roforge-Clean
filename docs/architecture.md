@@ -349,7 +349,7 @@ nas permissões, nas tabelas ou no acesso ao conteúdo do autor.
 ## Layout publicado dos detalhes do catálogo
 
 O layout compartilhado `PublishedResourceDetail` preserva a sequência e classes
-do [Blue Roof Inn em produção](https://roforge.vercel.app/catalogo/assets/2d/showcase-build-blue-roof-inn),
+da referência visual Blue Roof Inn (fora do catálogo de assets),
 a partir da revisão `3ea2c22bc0bdb3a2d81b8b37c7f96700a4d585c5` apontada pelo
 deploy. A moldura não substitui os dados do item: os tipos de recurso declaram
 metadados, mídia, ações, downloads e conteúdo técnico próprios. As páginas
@@ -358,3 +358,63 @@ individuais de Skills, Agentes, MCPs e Plugins registrados reutilizam essa moldu
 Na prévia do catálogo, “Próximo modelo” anima arte, título, descrição e controles
 em faixas separadas e mantém o painel e o botão Fechar fixos. A entrada começa
 após o commit do novo conteúdo, sem reaproveitar a camada de voo da abertura.
+
+
+## Imagens de referência não são assets
+
+A regra de curadoria é aplicada na origem do índice, antes de contar, paginar,
+agrupar ou gerar os snapshots do catálogo. Renderizações, capturas, fotografias
+genéricas e referências estáticas sem um asset por trás não são listadas nem
+resolvidas pelas rotas públicas de asset. Fotos tratadas como texturas,
+sprites, tiles, decals, atlas, ícones, fundos feitos para jogos e outros
+recursos 2D utilizáveis não são excluídos apenas por serem PNG, SVG ou WebP.
+Um modelo legítimo pode continuar usando uma imagem como prévia. A regra não
+apaga arquivos nem altera conteúdo ou permissões de submissões da comunidade.
+
+## Referências prontas por recurso
+
+A similaridade é uma sugestão automática, nunca uma declaração de compatibilidade.
+A compilação gera o ranking a partir dos metadados públicos já filtrados. O índice
+compacto compartilha perfis equivalentes e separa o mapa das chaves em 64 partes:
+ler um item não requer percorrer ou ordenar o catálogo. Alterações nos arquivos
+curados entram automaticamente na compilação seguinte.
+
+Para publicações da comunidade, o banco mantém as sugestões preparadas a partir
+dos metadados aprovados. A API só lê os resultados vigentes. A aba de detalhes
+recebe as sugestões nativas no HTML inicial e sincroniza o estado em segundo
+plano, independentemente da aba ativa. Trocar de aba não dispara busca nem
+recálculo; o último resultado permanece visível enquanto chega o seguinte.
+
+## Cache granular do catálogo público
+
+- **Plugins:** “Todos” prepara o Studio oficial e um card comunitário. A aba
+  Plugins prepara uma página de até 12 itens comunitários (quando abre a partir
+  de “Todos”, aproveita o card existente). As demais abas não solicitam a lista
+  de Plugins. Busca e paginação consultam o conjunto de Plugins aprovados, não
+  a amostra genérica de 500 registros; tipo, disponibilidade, autoria pública e
+  selo continuam na projeção. O identificador do Studio local não avança o
+  cursor da comunidade.
+- **Prateleiras:** a primeira janela pública fica em cache por categoria; as
+  páginas temáticas próximas usam uma chave separada por tema. Mudanças de
+  publicação atingem só a categoria, a janela temática antiga/nova e os
+  detalhes daquele recurso. Consultas livres e páginas distantes não ocupam
+  chaves permanentes. Retirada e revisão usam invalidação explícita; os handlers
+  ainda verificam a disponibilidade real antes de gerar downloads.
+- **Em alta:** os votos existentes continuam como fonte de verdade. O contador
+  de cada recurso é mantido na mesma transação do voto (inclusive exclusões por
+  cascata) e o ranking lê uma janela indexada dos totais públicos válidos. A
+  confirmação retorna a contagem do recurso; a interface a aplica logo e
+  reconcilia o ranking com breve agrupamento. Cada categoria tem seu cache de
+  30 s e “Todos” combina as janelas; um voto não limpa plugins, prateleiras nem
+  rankings de outras categorias. Busca mantém a mesma amostra delimitada.
+- **Perfis:** somente o índice versionado dos itens nativos é reaproveitado por
+  autor. A disponibilidade atual é aplicada ao compor a resposta. Acervo
+  publicado de outro autor dispensa consulta de sessão e equipe, mas identidade
+  pessoal e permissões gerenciais continuam privadas e sem cache compartilhado.
+- **Banco:** antes de publicar, aplique `20261228214200_public_plugin_shelf.sql`
+  e `20261228214300_catalog_incremental_hype_totals.sql` por migração. A segunda
+  deve rodar em uma única transação para bloquear votos enquanto faz a carga
+  inicial e instala os gatilhos; valide a duração em staging antes de produção.
+  Durante transição de schema, a listagem usa uma janela PostgREST igualmente
+  limitada e o contador usa a leitura anterior por recurso. Nenhuma das
+  projeções expõe votos individuais ou libera escrita para o cliente.

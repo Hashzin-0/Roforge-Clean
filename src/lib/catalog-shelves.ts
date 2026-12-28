@@ -1,10 +1,15 @@
 import {catalogTabHref} from "@/lib/catalog-tabs";
-import {shelfAssetPreview} from "./catalog-shelf-projection";
-import {catalogCarousels,type GroupedShelfKind} from "./catalog-carousel-groups";
-import {getCatalogIndex,type CatalogItem} from "./catalog";
+import {catalogItemPreview,shelfAssetPreview} from "./catalog-shelf-projection";
+import {indexCatalogCarousels,readIndexedCarousels,hydrateCatalogCarousels,CATALOG_CAROUSEL_SNAPSHOT_VERSION,type CarouselOptions,type GroupedShelfKind,type CatalogCarousel} from "./catalog-carousel-groups";
+import {getCatalogGroupingRecords,getCatalogIndex,projectCatalogIndexRecord} from "./catalog";
 import {getDirectiveIndex} from "./directives";
 import {getJailbreakIndex} from "./jailbreaks";
-import {getAssetIndex,getAssetIndexPage,getVaultIndex} from "./resource-catalog";
+import {getAssetGroupingRecords,getAssetIndexPage,getVaultIndex} from "./resource-catalog";
+import {readFile} from "node:fs/promises";
+import {join} from "node:path";
+import {gunzipSync} from "node:zlib";
+import {CATALOG_LANDING_SNAPSHOT_VERSION,releaseBuiltLandingPage,type CatalogLandingSnapshot} from "./catalog-landing-snapshot";
+import {releaseOverrides} from "./server/resource-lifecycle";
 import {CATALOG_SHELF_PAGE_SIZE,sliceCatalogShelf,type CatalogShelfKind} from "./catalog-shelf-pagination";
 
 export const catalogShelfInfo:Record<CatalogShelfKind,{title:string;description:string;href:string}> = {
@@ -18,24 +23,75 @@ export const catalogShelfInfo:Record<CatalogShelfKind,{title:string;description:
   jailbreaks:{title:"Jailbreaks",description:"Pesquisa sobre ameaças, testes e defesas.",href:catalogTabHref("jailbreaks")}
 };
 
-function catalogItemPreview(x:CatalogItem){
-  const detailPath="/catalogo/"+x.kind;
-  return {
-    href:detailPath+"/"+encodeURIComponent(x.slug),
-    title:x.title,description:x.description,category:x.category,origin:x.origin,
-    author:x.author,authorUrl:x.authorUrl,tags:x.tags,availability:x.availability??"available" as const,
-    sourceUrl:x.sourceUrl,resourceKey:"catalog:"+x.kind+":"+x.slug,
-    downloadUrl:(!x.availability||x.availability==="available")?x.downloadUrl:undefined
-  };
+// Static rows are built once per warm server process. Release decisions and previews
+// are deliberately excluded from the cache. A failed load is retryable.
+function once<T>(load:()=>Promise<T>){
+ let pending:Promise<T>|undefined;
+ return ()=>pending??=(load().catch(error=>{pending=undefined;throw error;}));
+}
+const builtLanding=once(async()=>{
+ if(process.env.NODE_ENV!=="production")return;
+ try{
+  const data=JSON.parse(gunzipSync(await readFile(join(process.cwd(),".generated","catalog-landing.json.gz"))).toString()) as CatalogLandingSnapshot;
+  if(data?.version===CATALOG_LANDING_SNAPSHOT_VERSION&&Array.isArray(data?.groups?.assets)&&Array.isArray(data?.groups?.skills)&&data.flat?.assets&&data.flat?.skills)return data;
+ }catch{
+  // Local and legacy deployments still work without a build artifact.
+ }
+});
+const builtRows=once(async()=>{
+ if(process.env.NODE_ENV!=="production")return;
+ try{
+  const data=JSON.parse(gunzipSync(await readFile(join(process.cwd(),".generated","catalog-carousels.json.gz"))).toString());
+  if(data?.version===CATALOG_CAROUSEL_SNAPSHOT_VERSION)return data as Partial<Record<GroupedShelfKind,unknown>>;
+ }catch{
+  // Development, standalone tests and legacy artifacts can lack a snapshot.
+ }
+});
+const assetCarousels=once(async()=>{
+ const [records,prepared]=await Promise.all([getAssetGroupingRecords(),builtRows()]);
+ return hydrateCatalogCarousels("assets",prepared?.assets,records)
+  ??indexCatalogCarousels("assets",records.values());
+});
+const skillCarousels=once(async()=>{
+ const [records,prepared]=await Promise.all([getCatalogGroupingRecords("skill"),builtRows()]);
+ return hydrateCatalogCarousels("skills",prepared?.skills,new Map(records.map(item=>[item.slug,item])))
+  ??indexCatalogCarousels("skills",records);
+});
+
+async function readCatalogCarousels(
+ kind:GroupedShelfKind,overrides:Awaited<ReturnType<typeof releaseOverrides>>,options?:CarouselOptions,
+):Promise<CatalogCarousel[]>{
+ return kind==="assets"
+  ? readIndexedCarousels(await assetCarousels(),item=>{
+    const availability=overrides.get("catalog:asset:"+item.slug)??item.availability;
+    return shelfAssetPreview({...item,availability});
+   },options)
+  : readIndexedCarousels(await skillCarousels(),item=>catalogItemPreview(projectCatalogIndexRecord(item,overrides)),options);
 }
 
-export async function getCatalogCarousels(kind:GroupedShelfKind,options:Parameters<typeof catalogCarousels>[3]){
-  return kind==="assets"
-    ? catalogCarousels(kind,await getAssetIndex(),shelfAssetPreview,options)
-    : catalogCarousels(kind,await getCatalogIndex("skill"),catalogItemPreview,options);
+export async function getCatalogCarousels(kind:GroupedShelfKind,options:CarouselOptions){
+ return readCatalogCarousels(kind,await releaseOverrides(),options);
+}
+
+export async function getInitialCatalogCarousels():Promise<Record<GroupedShelfKind,CatalogCarousel[]>>{
+ const [overrides,landing]=await Promise.all([releaseOverrides(),builtLanding()]);
+ if(landing){
+  return {
+   assets:landing.groups.assets.map(row=>({...row,page:releaseBuiltLandingPage(row.page,overrides)})),
+   skills:landing.groups.skills.map(row=>({...row,page:releaseBuiltLandingPage(row.page,overrides)})),
+  };
+ }
+ const [assets,skills]=await Promise.all([
+  readCatalogCarousels("assets",overrides),readCatalogCarousels("skills",overrides),
+ ]);
+ return {assets,skills};
 }
 
 export async function getCatalogShelfPage(kind:CatalogShelfKind,offset:number) {
+  if(offset===0&&(kind==="assets"||kind==="skills")){
+    const landing=await builtLanding();
+    if(landing)return releaseBuiltLandingPage(landing.flat[kind],await releaseOverrides());
+  }
   switch(kind) {
     case "skills":
     case "agents":

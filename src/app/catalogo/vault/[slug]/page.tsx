@@ -1,3 +1,4 @@
+import {CatalogDetailLink} from "@/components/catalog/catalog-detail-link";
 import {catalogTabHref} from "@/lib/catalog-tabs";
 import {ResourceSyncPanel} from "@/components/catalog/resource-sync-panel";
 import {isDoomTextSource} from "@/lib/doom-mounted-vaults";
@@ -7,7 +8,7 @@ import {AvailabilityNotice} from "@/components/catalog/wishlist-ui";
 import {availabilityLabel} from "@/lib/resource-lifecycle";
 import Link from "next/link";
 import {notFound} from "next/navigation";
-import {ExternalLink,FolderOpen} from "lucide-react";
+import {FolderOpen} from "lucide-react";
 import {VaultFileBrowser} from "@/components/catalog/vault-file-browser";
 import {VaultDownloadActions} from "@/components/catalog/vault-download-actions";
 import {getVaultEntry} from "@/lib/resource-catalog";
@@ -39,7 +40,7 @@ export default async function VaultDetail({params}:Props){
  <section className="resource-section"><div className="resource-section-header"><h2>Áreas de conhecimento</h2><span>{item.sections.length} seções</span></div><div className="resource-tags">{item.sections.map(section=><span key={section}>{section}</span>)}</div></section>
  {item.availability==="available"&&<section className="resource-section"><div className="resource-section-header"><h2>Baixar arquivos</h2><span>{archiveParts.length} pacote(s) ZIP</span></div><VaultDownloadActions slug={slug} parts={archiveParts} individualFiles={individualFiles}/>{item.redistribution==="permitted"&&(slug==="doom"||isDoomTextSource(item))&&<ResourceSyncPanel kind="vault" slug={slug}/>}</section>}
  <section className="resource-section"><div className="resource-section-header"><h2>Explorar arquivos</h2><span>{available} catalogados · {availabilityLabel(item.availability)}</span></div><VaultFileBrowser slug={slug} downloadable={item.availability==="available"}/></section>
- {item.sourceUrl&&item.availability==="available"&&<a className="resource-source" href={item.sourceUrl} target="_blank" rel="noreferrer">Arquivos no GitHub <ExternalLink size={15}/></a>}
+ {item.sourceUrl&&item.availability==="available"&&<CatalogDetailLink href={item.sourceUrl} target="_blank" rel="noreferrer">Arquivos no GitHub</CatalogDetailLink>}
 
    <p><Link href={"/perfil/"+encodeURIComponent(item.author)}>Perfil de {item.author}</Link></p>
   </CatalogDetailMaterials>

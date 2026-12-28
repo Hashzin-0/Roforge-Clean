@@ -4,27 +4,29 @@ export type ShowcaseGeometry={outline:string;art:string;width:number;height:numb
 
 /** Match the measured recesses used by the catalog preview. The image has its
  * own avatar recess while the surface extends to the left edge of the rail. */
-export function showcaseContour(width:number,height:number,sealWidth:number,tagWidth:number,railTop:number,railBottom:number,sealInset=17):ShowcaseGeometry{
- const right=width-1,bottom=height-1,left=36,notch=49;
+export function showcaseContour(width:number,height:number,sealWidth:number,tagWidth:number,railTop:number,railBottom:number,sealInset=17,compact=false):ShowcaseGeometry{
+ const right=width-1,bottom=height-1,left=compact?28:36,notch=compact?38:49;
+ const sealDepth=compact?25:31,tagDepth=compact?29:37,avatarRise=compact?30:47;
+ const avatarRun=compact?34:46,topFloor=compact?23:48;
  const sealRight=Math.min(right-2,width-sealInset+6),sealLeft=width-sealInset-sealWidth-6;
  const base:Point[]=sealWidth>0?[
-  {x:left,y:1},{x:sealLeft-6,y:1},{x:sealLeft,y:31},
-  {x:sealRight,y:31},{x:Math.min(right,sealRight+5),y:1},{x:right,y:1}
+  {x:left,y:1},{x:sealLeft-6,y:1},{x:sealLeft,y:sealDepth},
+  {x:sealRight,y:sealDepth},{x:Math.min(right,sealRight+5),y:1},{x:right,y:1}
  ]:[{x:left,y:1},{x:right,y:1}];
- const tagLeft=Math.max(left+55,width-1-tagWidth-12);
+ const tagLeft=Math.max(left+(compact?12:55),width-1-tagWidth-12);
  const corner:Point[]=tagWidth>0?[
-  {x:right,y:height-37},{x:tagLeft+7,y:height-37},
-  {x:tagLeft,y:height-28},{x:tagLeft,y:bottom}
+  {x:right,y:height-tagDepth},{x:tagLeft+7,y:height-tagDepth},
+  {x:tagLeft,y:height-tagDepth+9},{x:tagLeft,y:bottom}
  ]:[{x:right,y:bottom}];
- const top=Math.max(48,railTop-6),low=Math.min(height-9,railBottom+6);
+ const top=Math.max(topFloor,railTop-6),low=Math.min(height-9,railBottom+6);
  const rest:Point[]=[{x:left,y:bottom},{x:left,y:low+5},{x:notch,y:low-3},
   {x:notch,y:top+5},{x:left,y:top-3}];
  const points=[...base,...corner,...rest];
- const radii:number[]=points.map(p=>p.x===notch?2:p.x===right?8:5);radii[0]=22;
+ const radii:number[]=points.map(p=>p.x===notch?2:p.x===right?8:5);radii[0]=compact?15:22;
  const outline=roundedPolygon(points,radii);
- const imagePoints=[{x:left+46,y:1},...base.slice(1),...corner,...rest,{x:left,y:47},{x:left+46,y:47}];
+ const imagePoints=[{x:left+avatarRun,y:1},...base.slice(1),...corner,...rest,{x:left,y:avatarRise},{x:left+avatarRun,y:avatarRise}];
  const art=roundedPolygon(imagePoints,[5,...radii.slice(1),5,22]);
- const tagEdge=tagWidth>0?`M ${right} ${height-53} L ${right} ${height-44} Q ${right} ${height-37} ${right-7} ${height-37} H ${tagLeft+12} Q ${tagLeft} ${height-37} ${tagLeft} ${height-25} V ${bottom-6}`:"";
+ const tagEdge=tagWidth>0?`M ${right} ${height-tagDepth-16} L ${right} ${height-tagDepth-7} Q ${right} ${height-tagDepth} ${right-7} ${height-tagDepth} H ${tagLeft+12} Q ${tagLeft} ${height-tagDepth} ${tagLeft} ${height-tagDepth+12} V ${bottom-6}`:"";
  return {outline,art,width,height,tagCut:tagWidth?width-1-tagLeft:0,tagEdge};
 }
 

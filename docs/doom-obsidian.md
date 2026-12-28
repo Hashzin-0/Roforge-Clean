@@ -47,3 +47,13 @@ O plugin detecta quando uma nota que ele já conhecia não está mais no destino
 ### Instalar manualmente o plugin de sincronização
 
 Baixe `roforge-offline-sync.zip` no painel de detalhes e extraia a pasta `roforge-offline-sync` em `.obsidian/plugins` do cofre escolhido. Reinicie o Obsidian Desktop e habilite o plugin explicitamente nas configurações de plugins da comunidade. A checagem inicial e a periódica ficam desativadas até você habilitar. O painel web apenas abre um pedido no aplicativo; é lá que você escolhe o destino e confirma. O MVP não sincroniza com o Obsidian mobile nem atualiza arquivos em outra IDE.
+
+## Testes dos lotes históricos
+
+O CI público verifica tamanho, conteúdo, integridade, deduplicação e caminhos de montagem com pequenos dados sintéticos. Não baixa o acervo privado nem exige que o checkout contenha `vaults/doom`. Esse teste não certifica os bytes do arquivo histórico.
+
+Para verificar o acervo real, use uma cópia autorizada e extraída do backup privado. A raiz deve conter `content/`, `ingest/` e `index.json`. A opção é explícita: um diretório inválido ou incompleto faz a auditoria falhar.
+
+```sh
+ROFORGE_DOOM_AUDIT_ROOT=/caminho/absoluto/doom npm test -- src/lib/lihfolk-vault-merge.test.ts src/lib/shinju-vault.test.ts src/lib/vanta-doom-merge.test.ts
+```

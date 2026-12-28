@@ -11,7 +11,7 @@ import {
 } from "motion/react";
 import * as React from "react";
 import { clamp, getTextContent, lerp } from "../lib/text-utils";
-import { counterElasticField, elasticEnergy, elasticFrontInfluence, elasticTravel, nextElasticSweep } from "./elastic-wave";
+import { counterElasticField, elasticEnergy, elasticFeedbackBounce, elasticFrontInfluence, elasticTravel, nextElasticSweep } from "./elastic-wave";
 
 /**
  * How the weight emphasis is driven:
@@ -37,6 +37,8 @@ export type ElasticTextProps = React.HTMLAttributes<HTMLSpanElement> & {
   ambient?: boolean;
   /** Optional position supplied by a companion effect instead of the auto clock. */
   autoSpotlight?: MotionValue<number>;
+  /** Add a small vertical accent to an externally driven feedback sweep. */
+  feedbackBounce?: boolean;
   /** Optional activation gate for compound controls, such as a card hover. */
   active?: boolean;
   /** Push the moving font-weight spotlight and its horizontal elastic reach farther. */
@@ -65,6 +67,7 @@ type SegmentProps = {
   maxWeight: number;
   reducedMotion: boolean;
   synchronized: boolean;
+  feedbackBounce: boolean;
   dramatic: boolean;
   mode: ElasticTextMode;
   spotlight: ReturnType<typeof useMotionValue<number>>;
@@ -83,6 +86,7 @@ function Segment({
   maxWeight,
   reducedMotion,
   synchronized,
+  feedbackBounce,
   dramatic,
   mode,
   spotlight,
@@ -129,6 +133,9 @@ function Segment({
     return 1 + (baseline + overlap) * (dramatic ? .18 : .09);
   });
   const autoX = useTransform(autoField, ({ translate }) => translate + "em");
+  const bounceY = useTransform(() =>
+    (feedbackBounce && synchronized ? elasticFeedbackBounce(index - spotlight.get()) : 0) + "em"
+  );
   const hoverX = useTransform([pointerX, pointerActive], (values) => {
     const [x, active] = values as [number, number];
     return elasticTravel(getCenter(index) - x, active, radius * .6, dramatic) + "em";
@@ -147,7 +154,7 @@ function Segment({
     );
   }
 
-  const segmentStyle = { "--et-wght": weight, x: mode === "hover" ? hoverX : autoX, scaleX };
+  const segmentStyle = { "--et-wght": weight, x: mode === "hover" ? hoverX : autoX, scaleX, ...(feedbackBounce && synchronized ? { y: bounceY } : {}) };
   return (
     <motion.span
       className={SEGMENT_CLASS}
@@ -173,6 +180,7 @@ const ElasticText = React.forwardRef<HTMLSpanElement, ElasticTextProps>(
       ambient = false,
       startOnView = true,
       autoSpotlight,
+      feedbackBounce = false,
       active = true,
       dramatic = false,
       radius = 120,
@@ -400,6 +408,7 @@ const ElasticText = React.forwardRef<HTMLSpanElement, ElasticTextProps>(
             maxWeight={maxWeight}
             reducedMotion={reducedMotion}
             synchronized={mode === "auto" && !!autoSpotlight}
+            feedbackBounce={feedbackBounce}
             dramatic={dramatic}
             mode={mode}
             spotlight={autoSpotlight ?? spotlight}

@@ -2,7 +2,7 @@ import type {CatalogShelfKind} from "./catalog-shelf-pagination";
 
 export type CatalogTab=CatalogShelfKind|"plugins"|"all";
 export const catalogTabSlugs={
- all:"",
+ all:"todos",
  skills:"skill",
  agents:"agent",
  mcps:"mcp",

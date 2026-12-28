@@ -3,7 +3,7 @@ import {attachSkillInteractions} from "./skill-interactions";
 import {useCallback,useEffect,useLayoutEffect,useRef,useState,type ReactNode} from "react";
 import {BookOpen,FolderOpen,Images,Terminal,ShieldCheck,MessagesSquare,Network,Milestone,CircleHelp,GalleryHorizontal} from "lucide-react";
 import {BeveledTabStroke} from "./beveled-tab-stroke";
-export type DetailTab={id:string;title:string;content:ReactNode};
+export type DetailTab={id:string;title:string;content:ReactNode;prefetch?:boolean};
 export function SkillDetailTabs({tabs,layout="horizontal"}:{tabs:DetailTab[];layout?:"horizontal"|"sidebar"}){
  useEffect(attachSkillInteractions,[]);
  const [selected,setSelected]=useState(tabs[0]?.id??"");
@@ -71,7 +71,7 @@ export function SkillDetailTabs({tabs,layout="horizontal"}:{tabs:DetailTab[];lay
    {tabs.map(tab=>{const Icon=icons[tab.id]??BookOpen;return <button key={tab.id} type="button" role="tab" id={"skill-tab-"+tab.id} aria-controls={"skill-panel-"+tab.id} aria-selected={current.id===tab.id} tabIndex={current.id===tab.id?0:-1} onClick={()=>select(tab.id)} onKeyDown={e=>{if(!["ArrowRight","ArrowLeft","ArrowUp","ArrowDown","Home","End"].includes(e.key))return;e.preventDefault();const i=tabs.findIndex(t=>t.id===current.id);const next=e.key==="Home"?0:e.key==="End"?tabs.length-1:(i+((e.key==="ArrowRight"||e.key==="ArrowDown")?1:-1)+tabs.length)%tabs.length;select(tabs[next].id);document.getElementById("skill-tab-"+tabs[next].id)?.focus();}}><Icon size={16}/>{tab.title}<BeveledTabStroke/>{current.id===tab.id&&<span key={current.id} className="skill-tab-beam" aria-hidden="true"/>}</button>;})}
   </div>
   <div ref={stage} className="skill-tab-stage" data-direction={direction===1?"forward":"back"}>
-  {tabs.map(tab=><div key={tab.id} role="tabpanel" id={"skill-panel-"+tab.id} aria-labelledby={"skill-tab-"+tab.id} tabIndex={tab.id===current.id?0:-1} hidden={tab.id!==current.id&&tab.id!==leaving} inert={tab.id!==current.id} aria-hidden={tab.id!==current.id} data-phase={tab.id===current.id?(leaving?"enter":"active"):tab.id===leaving?"leave":"hidden"} className="skill-tabs-panel">{tab.id===current.id||opened.includes(tab.id)||!["community","relations","roadmap","faq","showcase"].includes(tab.id)?tab.content:null}</div>)}
+  {tabs.map(tab=><div key={tab.id} role="tabpanel" id={"skill-panel-"+tab.id} aria-labelledby={"skill-tab-"+tab.id} tabIndex={tab.id===current.id?0:-1} hidden={tab.id!==current.id&&tab.id!==leaving} inert={tab.id!==current.id} aria-hidden={tab.id!==current.id} data-phase={tab.id===current.id?(leaving?"enter":"active"):tab.id===leaving?"leave":"hidden"} className="skill-tabs-panel">{tab.id===current.id||opened.includes(tab.id)||tab.prefetch||!["community","relations","roadmap","faq","showcase"].includes(tab.id)?tab.content:null}</div>)}
   </div>
  </section>;
 }

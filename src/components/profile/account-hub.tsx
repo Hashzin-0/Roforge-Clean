@@ -22,7 +22,7 @@ const sections=[
  {id:"perfil" as const,title:"Meu perfil",Icon:UserRound,summary:"Identidade, publicações e informações públicas"},
  {id:"desejos" as const,title:"Desejos",Icon:Heart,summary:"Lançamentos que você acompanha"},
  {id:"seguranca" as const,title:"Segurança",Icon:ShieldCheck,summary:"Restrições, recursos e proteção"},
- {id:"interface" as const,title:"Interface",Icon:SlidersHorizontal,summary:"Animações e volume de feedback"},
+ {id:"interface" as const,title:"Interface",Icon:SlidersHorizontal,summary:"Modo visual, animações e volume de feedback"},
  {id:"privacidade" as const,title:"Privacidade",Icon:LockKeyhole,summary:"Preferências e direitos sobre dados"}
 ];
 export function AccountHub(){
@@ -35,7 +35,9 @@ export function AccountHub(){
    <span className="profile-kicker">Roforge / Área pessoal</span>
    <h1>Meu espaço</h1><p>Gerencie sua identidade, seus recursos e suas preferências.</p>
   </header>
-  {loading?<ProfileSkeleton part="account"/>:!user?<div className="profile-state"><strong>Entre para acessar seu perfil</strong><p>Utilize o botão de acesso no cabeçalho.</p><Link href="/catalogo">Explorar catálogo</Link></div>:<>
+  {loading?<ProfileSkeleton part="account"/>:!user?(selected==="interface"?<VisualSettings visualOnly/>:
+   <div className="profile-state"><strong>Entre para acessar seu perfil</strong><p>Utilize o botão de acesso no cabeçalho.</p>
+    <Link href="/perfil?tab=interface">Preferências de interface</Link> <Link href="/catalogo">Explorar catálogo</Link></div>):<>
    <p className="account-hub-identity">{user.email}</p>
    <nav className="profile-workspace-nav" aria-label="Seções da área pessoal">
     {sections.map(({id,title,Icon,summary})=><button type="button" key={id} onClick={()=>select(id)} aria-current={selected===id?"page":undefined} title={summary}>

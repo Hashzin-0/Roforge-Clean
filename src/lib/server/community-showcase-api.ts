@@ -4,7 +4,7 @@ import {z} from "zod";
 import {ResourceKey,resolveResource} from "@/lib/community/resource-keys";
 import {ShowcaseCreate,ShowcaseModerate} from "@/lib/community/phase4-schema";
 import {auditCapabilityWithAntivirus} from "@/lib/capabilities/antivirus";
-import {adminClient,actorFrom,answer,denied,guard,isAdmin,jsonInput,uuid,type DB,type User,type Namespace} from "@/lib/server/community-phase4-core";
+import {adminClient,actorFrom,answer,canManageResource,denied,guard,isAdmin,jsonInput,relevantNamespace,requireOwnedResource,uuid,type DB,type User,type Namespace} from "@/lib/server/community-phase4-core";
 const BUCKET="roforge-community-private";
 const fields="id,owner_id,primary_resource_key,title,description,demo_url,media_manifest,status,audit_status,created_at,updated_at";
 type Media={path:string;name:string;mediaType:string;bytes:number;sha256:string};
@@ -56,25 +56,30 @@ export async function handleCommunityShowcase(req:NextRequest,ns:Namespace,path:
     else if(id==="mine")q=q.eq("owner_id",actor!.id);
     else q=q.eq("status","approved");
     const key=req.nextUrl.searchParams.get("resource_key");
+    let can_manage=isAdmin(actor);
     if(key){
      if(!ResourceKey.safeParse(key).success)return denied("INVALID_RESOURCE_KEY");
-     if(!await resolveResource(db,key))return denied("NOT_FOUND",404);
+     const resource=await resolveResource(db,key);
+     if(!resource||!relevantNamespace(ns,resource))return denied("NOT_FOUND",404);
+     can_manage=await canManageResource(db,actor,resource);
+     if(id==="mine"&&!can_manage)return denied("OWNER_REQUIRED",403);
      const {data:links}=await db.from("community_showcase_resources").select("showcase_id").eq("resource_key",key).limit(100);
      const keys=[...new Set((links??[]).map(x=>x.showcase_id))];
-     if(!keys.length)return answer({results:[]});
+     if(!keys.length)return answer({results:[],can_manage});
      q=q.in("id",keys);
     }
     const {data,error}=await q.order("created_at",{ascending:false}).limit(40);
     if(error)return denied("SHOWCASE_UNAVAILABLE",503);
     const visible=await enrich(db,(data??[]) as Item[]);
-    return answer({results:visible.filter(Boolean),note:"Projetos são demonstrações da comunidade, não provas automáticas de uso ou eficácia."});
+    return answer({results:visible.filter(Boolean),can_manage,note:"Projetos são demonstrações da comunidade, não provas automáticas de uso ou eficácia."});
    }
    if(id==="media"&&detail)return denied("NOT_FOUND",404);
    const item=await find(db,id);if(!item||item.status!=="approved"&&!owned(item,actor))return denied("NOT_FOUND",404);
    const {data:links}=await db.from("community_showcase_resources").select("resource_key").eq("showcase_id",item.id);
    const refs=await Promise.all((links??[]).map(async r=>await resolveResource(db,r.resource_key)));
    const populated=(await enrich(db,[item],true))[0];
-   return answer({showcase:populated,resources:refs.filter(Boolean)});
+   const can_edit=Boolean(actor&&owned(item,actor)&&await requireOwnedResource(db,actor,item.primary_resource_key));
+   return answer({showcase:populated,resources:refs.filter(Boolean),can_edit});
   }
   if(!actor)return denied("AUTH_REQUIRED",401);
   if(req.method==="POST"&&!id){
@@ -83,7 +88,9 @@ export async function handleCommunityShowcase(req:NextRequest,ns:Namespace,path:
    const x=parsed.data;
    const keys=[...new Set(x.resource_keys)];
    if(keys.length!==x.resource_keys.length)return denied("DUPLICATE_SHOWCASE_RESOURCES");
-   const resources=await Promise.all(keys.map(k=>resolveResource(db,k)));
+   const primary=await requireOwnedResource(db,actor,x.primary_resource_key);
+   if(!primary||!relevantNamespace(ns,primary))return denied("OWNER_REQUIRED",403);
+   const resources=await Promise.all(keys.map(k=>k===primary.key?primary:resolveResource(db,k)));
    if(resources.some(r=>!r))return denied("RESOURCE_NOT_FOUND",404);
    const media=x.media;
    const {count}=await db.from("community_showcases").select("id",{count:"exact",head:true}).eq("owner_id",actor.id);
@@ -131,7 +138,7 @@ export async function handleCommunityShowcase(req:NextRequest,ns:Namespace,path:
       return error?denied("SHOWCASE_MODERATION_FAILED",503):answer({id,status:moderate.data.status});
      }
     }
-    if(!owned(item,actor))return denied("FORBIDDEN",403);
+    if(!owned(item,actor)||!await requireOwnedResource(db,actor,item.primary_resource_key))return denied("FORBIDDEN",403);
     const parsed=z.object({title:z.string().trim().min(4).max(140).optional(),
       description:z.string().trim().min(15).max(4000).optional(),
       demo_url:z.string().url().startsWith("https://").max(2048).nullable().optional()

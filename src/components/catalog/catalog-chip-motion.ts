@@ -71,11 +71,13 @@ export function illuminateCatalogChip(node:HTMLElement,kind:ChipKind) {
  const flame=node.querySelector<HTMLElement>(".rf-chip-light");
  if(!flame||!flame.animate)return;
  flame.getAnimations().forEach(animation=>animation.cancel());
- flame.animate([
+ const light=flame.animate([
   {clipPath:"polygon(0 0,0 0,0 100%,0 100%)",opacity:1},
   {clipPath:"polygon(0 0,100% 0,100% 100%,0 100%)",opacity:1,offset:.46},
   {clipPath:"polygon(100% 0,100% 0,100% 100%,100% 100%)",opacity:.22},
  ],{duration:kind==="tag"?390:270,easing:"cubic-bezier(.16,.72,.21,1)"});
+ light.id="rf-chip-light";
+ return light;
 }
 
 export function reforgeCatalogChip(node:HTMLElement,kind:ChipKind) {
