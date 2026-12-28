@@ -4,17 +4,14 @@ import {catalogAuthorSlug,defaultGitHub,githubDestination,preferredCatalogSocial
 export {slugifyAuthor} from "@/lib/catalog-author-links";
 import {invalidatePublicProfile} from "@/lib/server/catalog-cache-invalidation";
 import {z} from "zod";
-import {getCatalogIndex} from "@/lib/catalog";
-import {getAssetIndex,getVaultIndex} from "@/lib/resource-catalog";
-import {getDirectiveIndex} from "@/lib/directives";
-import {getJailbreakIndex} from "@/lib/jailbreaks";
+import {authoredPublications,findBundledAuthor,publicAuthorCatalogIndex,type BundledPublication} from "./public-author-catalog-index";
+import {releaseOverrides} from "./resource-lifecycle";
 import {ProfileInput} from "@/lib/community/schema";
 import {adminClient,actorFrom,answer,denied} from "@/lib/server/community-phase4-core";
 import {staffRole} from "@/lib/server/team-roles";
 import type {SupabaseClient} from "@supabase/supabase-js";
 
 type DB=SupabaseClient;
-type CatalogRecord={tags?:string[];authorUrl?:string;sourceUrl?:string;previewUrl?:string;category?:string;availability?:"available"|"development"|"soon";kind:string;slug:string;title:string;description:string;author:string;origin?:string;categories?:string[]};
 const linkSchema=z.object({label:z.string().trim().min(1).max(40),url:z.string().url().refine(v=>v.startsWith("https://"))}).strict();
 const managerInput=z.object({
  display_name:z.string().trim().min(1).max(120).optional(),
@@ -27,22 +24,12 @@ const managerInput=z.object({
  assigned_admin_can_transfer:z.boolean().optional()
 }).strict();
 const publicEntry=<T extends {id:string;kind:string;slug:string;title:string;description:string;href:string;created_at?:string|null;origin?:string}>(item:T)=>({...item,status:"approved",created_at:item.created_at??null});
-const authorHref=(item:CatalogRecord)=>{
+const authorHref=(item:BundledPublication)=>{
  if(item.kind==="asset")return "/catalogo/assets/"+encodeURIComponent(item.categories?.[0]??"")+"/"+encodeURIComponent(item.slug);
  if(item.kind==="vault")return "/catalogo/vault/"+encodeURIComponent(item.slug);
  if(item.kind==="diretriz")return "/catalogo/diretriz/"+encodeURIComponent(item.slug);
  return "/catalogo/"+encodeURIComponent(item.kind)+"/"+encodeURIComponent(item.slug);
 };
-async function staticEntries():Promise<CatalogRecord[]>{
- const [catalog,assets,vaults,directives]=await Promise.all([getCatalogIndex(),getAssetIndex(),getVaultIndex(),getDirectiveIndex()]);
- return [
-  ...catalog.map(item=>({...item,kind:item.kind})),
-  ...assets.map(item=>({...item,kind:"asset"})),
-  ...vaults.map(item=>({...item,kind:"vault"})),
-  ...directives.map(item=>({...item,kind:"diretriz"})),
-  ...getJailbreakIndex().map(item=>({...item,kind:"jailbreak"}))
- ];
-}
 async function getStaff(db:DB,id:string|null){return id?staffRole(db,id).catch(()=>null):null;}
 export function canManageInstitutionalProfile(slug:string,role:string|null,actorId:string|null,row:{owner_user_id?:string|null;assigned_admin_id?:string|null}|null){
  if(slug==="roforge")return role==="owner";
@@ -54,10 +41,6 @@ export const canTransferInstitutionalProfile=(slug:string,role:string|null,actor
  if(role==="admin")return !!actorId&&row?.assigned_admin_id===actorId&&row?.assigned_admin_can_transfer===true;
  return false;
 };
-async function findStaticAuthor(slug:string){
- const entries=await staticEntries();
- return {entries,author:entries.find(item=>slugifyAuthor(item.author)===slug)?.author??null};
-}
 /** Only public links are read. Never accept an arbitrary fallback redirect. */
 async function handleCatalogAuthorLink(req:NextRequest,requested:string){
  const slug=catalogAuthorSlug(requested);
@@ -80,11 +63,12 @@ export async function handleAuthorProfile(req:NextRequest,requested:string){
  if(!db)return denied("SERVICE_UNAVAILABLE",503);
  const section=req.nextUrl.searchParams.get("section");
  const identityOnly=section==="identity",streamArchive=section==="archive";
- const actor=await actorFrom(req);
  const slug=requested==="me"?"me":slugifyAuthor(requested);
  const isMe=slug==="me";
- const rolePromise=getStaff(db,actor?.id??null);
- const staticLookup=identityOnly?null:findStaticAuthor(isMe?"":slug);
+ // The public archive contains approved publications and public roadmap only.
+ // Never load a viewer session or privileges just to stream that projection.
+ const actor=streamArchive&&!isMe?null:await actorFrom(req);
+ const rolePromise=streamArchive?Promise.resolve(null):getStaff(db,actor?.id??null);
  let account:{id:string;username:string;display_name:string;avatar_url:string|null;banner_url:string|null;bio:string;links:Array<{label:string;url:string}>;created_at:string}|null=null;
  if(isMe){
   if(!actor)return denied("AUTH_REQUIRED",401);
@@ -101,8 +85,8 @@ export async function handleAuthorProfile(req:NextRequest,requested:string){
   if(institution.author_user_id){const {data:claimed}=await db.from("profiles").select("id,username,display_name,avatar_url,banner_url,bio,links,created_at").eq("id",institution.author_user_id).maybeSingle();account=claimed;}
   else account=null;
  }
- const [{entries,author},role]=await Promise.all([
-  staticLookup??(!account&&!institution?findStaticAuthor(slug):Promise.resolve({entries:[],author:null})),rolePromise
+ const [author,role]=await Promise.all([
+  !account&&!institution?findBundledAuthor(slug):Promise.resolve(null),rolePromise
  ]);
  if(!account&&!institution&&!author)return denied("PROFILE_NOT_FOUND",404);
  const institutional=!!institution||!account;
@@ -143,10 +127,12 @@ export async function handleAuthorProfile(req:NextRequest,requested:string){
   if(linkedError)return denied("PROFILE_LOOKUP_FAILED",503);
   for(const linked of linkedProfiles??[])authorSlugs.add(linked.slug);
  }
- const matchName=(item:CatalogRecord)=>authorSlugs.has(slugifyAuthor(item.author))||!!account&&slugifyAuthor(item.author)===slugifyAuthor(account.display_name);
- const publications:Array<{id:string;kind:string;slug:string;title:string;description:string;href:string;status:string;created_at:string|null;origin?:string;author?:string;authorUrl?:string;avatarUrl?:string|null;tags?:string[];category?:string;sourceUrl?:string|null;previewUrl?:string;availability?:"available"|"development"|"soon"}>=entries.filter(matchName).map(item=>publicEntry({
+ if(account)authorSlugs.add(slugifyAuthor(account.display_name));
+ const [staticIndex,overrides]=await Promise.all([publicAuthorCatalogIndex(),releaseOverrides()]);
+ const publications:Array<{id:string;kind:string;slug:string;title:string;description:string;href:string;status:string;created_at:string|null;origin?:string;author?:string;authorUrl?:string;avatarUrl?:string|null;tags?:string[];category?:string;sourceUrl?:string|null;previewUrl?:string;availability?:"available"|"development"|"soon"}>=authoredPublications(staticIndex,authorSlugs).map(item=>publicEntry({
   id:"catalog:"+item.kind+":"+item.slug,kind:item.kind,slug:item.slug,title:item.title,description:item.description,
-  href:authorHref(item),origin:item.origin,author:item.author,authorUrl:item.authorUrl,tags:item.tags,category:item.category,sourceUrl:item.sourceUrl,previewUrl:item.previewUrl,availability:item.availability
+  href:authorHref(item),origin:item.origin,author:item.author,authorUrl:item.authorUrl,tags:item.tags,category:item.category,sourceUrl:item.sourceUrl,previewUrl:item.previewUrl,
+  availability:overrides.get("catalog:"+item.kind+":"+item.slug)??item.availability
  }));
  const ownerId=institution?institution.author_user_id??null:account?.id??null;
  if(ownerId){
@@ -199,9 +185,9 @@ export async function updateAuthorProfile(req:NextRequest,requested:string){
  const parsed=managerInput.safeParse(await req.json().catch(()=>null));
  if(!parsed.success)return denied("INVALID_PROFILE",400);
  const input=parsed.data;
- const [{data:row},role,{author}]=await Promise.all([
+ const [{data:row},role,author]=await Promise.all([
   db.from("institutional_author_profiles").select("slug,display_name,bio,avatar_url,banner_url,links,owner_user_id,manager_user_id,assigned_admin_id,assigned_admin_can_transfer,author_user_id,created_by").eq("slug",slug).maybeSingle(),
-  getStaff(db,actor.id),findStaticAuthor(slug)
+  getStaff(db,actor.id),findBundledAuthor(slug)
  ]);
  const {data:account}=await db.from("profiles").select("id,username,display_name").eq("username",slug).maybeSingle();
  if(!row&&!author&&!account)return denied("PROFILE_NOT_FOUND",404);

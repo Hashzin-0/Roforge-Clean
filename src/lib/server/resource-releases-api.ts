@@ -5,7 +5,7 @@ import {staffRole,roleRank} from "@/lib/server/team-roles";
 import {ResourceKey,resolveResource} from "@/lib/community/resource-keys";
 import {resourceAvailability} from "@/lib/server/resource-wishlist-api";
 import {restrictWrite} from "@/lib/server/security-access";
-import {invalidateVaultAvailability} from "@/lib/server/catalog-cache-invalidation";
+import {invalidatePublicHype,invalidateVaultAvailability} from "@/lib/server/catalog-cache-invalidation";
 export async function handleReleases(req:NextRequest){
  const rate=guard(req);if(rate)return rate;
  const db=adminClient();if(!db)return denied("SERVICE_UNAVAILABLE",503);
@@ -30,6 +30,7 @@ export async function handleReleases(req:NextRequest){
  const {error}=await db.from("resource_launches").upsert({resource_key:key,title:resource.title,target_url:resource.url,availability,updated_by:user.id,updated_at:new Date().toISOString()},{onConflict:"resource_key"});
  if(error)return denied("RELEASE_UPDATE_FAILED",503);
  if(key.startsWith("catalog:vault:"))invalidateVaultAvailability(key.slice("catalog:vault:".length));
+ else if(key.startsWith("catalog:"))invalidatePublicHype(key.split(":")[1]);
  await db.from("team_audit_logs").insert({actor_id:user.id,action:"resource_availability_changed",detail:{resource_key:key,previous:existing?.availability??null,availability}});
  return answer({resource_key:key,availability,notification_triggered:existing?.availability!=="available"&&availability==="available"});
 }

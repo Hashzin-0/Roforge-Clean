@@ -1,3 +1,4 @@
+import {invalidateCommunityCatalog} from "./catalog-cache-invalidation";
 import {restrictWrite} from "./security-access";
 import {createHash,randomBytes,timingSafeEqual} from "node:crypto";
 import {NextRequest,NextResponse} from "next/server";
@@ -118,6 +119,8 @@ async function eraseAccount(db:DB,id:string,erasePublic:boolean):Promise<void>{
  // Only report success after Auth deletion and an anonymous receipt.
  const {error:deleteError}=await db.auth.admin.deleteUser(id);
  if(deleteError)throw new Error("ACCOUNT_AUTH_ERASURE_FAILED");
+ // Erasure may remove public attribution and votes in multiple kinds.
+ invalidateCommunityCatalog();
  const {error:receiptError}=await db.from("privacy_erasure_receipts").insert({scope:erasePublic?"all_author_owned_data":"account_private_and_anonymized_public"});
  if(receiptError)throw new Error("ACCOUNT_RECEIPT_FAILED");
 }

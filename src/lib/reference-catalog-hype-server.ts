@@ -12,6 +12,7 @@ import {isUsageKey} from "./community/usage-key";
 import {adminClient,type DB} from "./server/community-phase4-core";
 import {HYPE_KINDS,HYPE_LIMIT,HYPE_SAMPLE_LIMIT,comparePublicHype,hypeTabByKind,isHypeKind,type HypeKind,type RankedShelfPreview,type ReferenceHypeSnapshot} from "./catalog-hype";
 import type {CatalogTab} from "./catalog-tabs";
+import {publicHypeTag} from "./catalog-public-scopes";
 
 type NativePreview=ShelfPreview&{resourceKey:string};
 type RankedRow={resource_key:string;resource_kind:HypeKind;hypes:number;entry?:{
@@ -106,22 +107,52 @@ export async function loadReferenceHype(db:DB,kinds:readonly HypeKind[],term="")
  return snapshot;
 }
 
-const cachedPublicHype=unstable_cache(async():Promise<ReferenceHypeSnapshot>=>{
- const db=adminClient();
- if(!db)return {};
- return loadReferenceHype(db,HYPE_KINDS);
-},["reference-catalog-public-hype-v1"],{tags:["catalog-public-hype"],revalidate:30});
+// Next persists actual entries by category. Coalesce simultaneous cache misses
+// within a worker so cold Todos does not have to fan out a database call per tab.
+let hypeMisses=new Map<HypeKind,Array<{resolve:(rows:RankedShelfPreview[])=>void;reject:(error:unknown)=>void}>>();
+let hypeBatchQueued=false;
+function loadHypeKind(kind:HypeKind){
+ return new Promise<RankedShelfPreview[]>((resolve,reject)=>{
+  const waiters=hypeMisses.get(kind)??[];
+  waiters.push({resolve,reject});hypeMisses.set(kind,waiters);
+  if(hypeBatchQueued)return;
+  hypeBatchQueued=true;
+  setTimeout(()=>{
+   const batch=hypeMisses;hypeMisses=new Map();hypeBatchQueued=false;
+   const db=adminClient();
+   const snapshot=db?loadReferenceHype(db,[...batch.keys()]):Promise.reject(new Error("Ranking indisponível"));
+   void snapshot.then(result=>{
+    for(const [kind,waiters] of batch)for(const waiter of waiters)waiter.resolve(result[hypeTabByKind[kind]]??[]);
+   },error=>{
+    for(const waiters of batch.values())for(const waiter of waiters)waiter.reject(error);
+   });
+  },0);
+ });
+}
+const deployment=process.env.VERCEL_GIT_COMMIT_SHA??process.env.GITHUB_SHA??"local";
+const cacheByKind=new Map(HYPE_KINDS.map(kind=>[kind,unstable_cache(
+ ()=>loadHypeKind(kind),["reference-catalog-public-hype-v2",deployment,kind],{tags:[publicHypeTag(kind)],revalidate:30},
+)]));
+const rankedAll=(buckets:RankedShelfPreview[][])=>buckets.flat().sort(comparePublicHype).slice(0,HYPE_LIMIT);
 
 export const getInitialReferenceHype=cache(async():Promise<ReferenceHypeSnapshot>=>{
- try{return await cachedPublicHype();}catch(error){
-  console.error("catalog-hype snapshot unavailable",error);return {};
+ const snapshot:ReferenceHypeSnapshot={};
+ const settled=await Promise.allSettled(HYPE_KINDS.map(kind=>cacheByKind.get(kind)!()));
+ for(const [index,result] of settled.entries()){
+  if(result.status==="fulfilled")snapshot[hypeTabByKind[HYPE_KINDS[index]]]=result.value;
  }
+ const available=Object.values(snapshot);
+ if(available.length)snapshot.all=rankedAll(available);
+ return snapshot;
 });
 
 export async function getReferenceHypeServer(tab:CatalogTab,term=""):Promise<RankedShelfPreview[]>{
- const db=adminClient();
- if(!db)throw Error("Ranking indisponível");
  const kinds=tab==="all"?HYPE_KINDS:HYPE_KINDS.filter(kind=>hypeTabByKind[kind]===tab);
- return (await loadReferenceHype(db,kinds,term))[tab]??[];
+ if(term.trim()){
+  const db=adminClient();
+  if(!db)throw Error("Ranking indisponível");
+  return (await loadReferenceHype(db,kinds,term))[tab]??[];
+ }
+ const results=await Promise.all(kinds.map(kind=>cacheByKind.get(kind)!()));
+ return tab==="all"?rankedAll(results):results[0]??[];
 }
-

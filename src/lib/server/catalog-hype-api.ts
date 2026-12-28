@@ -8,6 +8,7 @@ import {readBoundedJson} from "./request-guard";
 import {answer,denied,type DB} from "./community-phase4-core";
 import {invalidatePublicHype} from "./catalog-cache-invalidation";
 import {flagSuspiciousInteraction} from "./security-access";
+import {readResourceHypeCount} from "./read-resource-hype-count";
 
 const input=z.object({key:z.string().refine(key=>isUsageKey(key)&&key.startsWith("catalog:")&&isHypeKind(key.split(":")[1]))}).strict();
 type Actor={id:string;created_at?:string};
@@ -49,11 +50,11 @@ export async function handleCatalogHype(req:NextRequest,db:DB,authenticate:()=>P
     ?await reactions.upsert({resource_key:key,user_id:actor.id},{onConflict:"resource_key,user_id",ignoreDuplicates:true})
     :await reactions.delete().eq("resource_key",key).eq("user_id",actor.id);
   if(update.error)throw update.error;
-  invalidatePublicHype();
+  invalidatePublicHype(key.split(":")[1]);
  }
- const stat=await db.from("catalog_public_hypes").select("resource_key",{count:"exact",head:true}).eq("resource_key",key);
+ const count=await readResourceHypeCount(db,key);
  // A write has already committed here; avoid presenting a readback failure as
  // a rejected reaction. The client reconciles independently with the ranking.
- return answer(stat.error||stat.count===null?{active}:{active,hypes:stat.count});
+ return answer(count===null?{active}:{active,hypes:count});
 }
 

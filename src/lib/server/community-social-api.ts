@@ -133,14 +133,27 @@ export async function handleCommunitySocial(req:NextRequest,namespace:Namespace,
    }
    if(area==="notifications"){
     if(!actor)return fail("AUTH_REQUIRED",401);
-    const limit=Math.min(100,Math.max(1,Number(req.nextUrl.searchParams.get("limit")??30)||30));
-    const {data,error}=await db.from("community_notifications").select("id,submission_id,kind,title,body,created_at,read_at,target_url").eq("recipient_id",actor.id).order("created_at",{ascending:false}).limit(limit);
-    if(error)return fail("NOTIFICATIONS_UNAVAILABLE",503);
-    const {count}=await db.from("community_notifications").select("id",{head:true,count:"exact"}).eq("recipient_id",actor.id).is("read_at",null);
-    const ids=[...new Set((data??[]).map(n=>n.submission_id).filter((n):n is string=>typeof n==="string"))];
+    if(id&&!isUUID(id))return fail("INVALID_NOTIFICATION");
+    const countOnly=!id&&req.nextUrl.searchParams.get("count_only")==="1";
+    const rowsOnly=Boolean(id)||req.nextUrl.searchParams.get("rows_only")==="1";
+    if(countOnly&&rowsOnly)return fail("INVALID_NOTIFICATION_QUERY");
+    const limit=Math.min(100,Math.max(1,Math.trunc(Number(req.nextUrl.searchParams.get("limit")??30)||30)));
+    let list=db.from("community_notifications").select("id,submission_id,kind,title,body,created_at,read_at,target_url")
+     .eq("recipient_id",actor.id).order("created_at",{ascending:false}).order("id",{ascending:false}).limit(id?1:limit);
+    if(id)list=list.eq("id",id);
+    const [items,unread]=await Promise.all([
+     countOnly?null:list,
+     rowsOnly?null:db.from("community_notifications").select("id",{head:true,count:"exact"})
+      .eq("recipient_id",actor.id).is("read_at",null)
+    ]);
+    if(items?.error||unread?.error)return fail("NOTIFICATIONS_UNAVAILABLE",503);
+    const data=items?.data??[];
+    if(id&&!data.length)return fail("NOT_FOUND",404);
+    const ids=[...new Set(data.map(n=>n.submission_id).filter((n):n is string=>typeof n==="string"))];
     const {data:resources}=ids.length?await db.from("community_submissions").select("id,kind").in("id",ids):{data:[] as Array<{id:string;kind:string}>};
     const kinds=new Map((resources??[]).map(r=>[r.id,r.kind]));
-    return send({results:(data??[]).map(n=>({...n,namespace:kinds.get(n.submission_id)==="asset"?"v3.5":"v3"})),unread:count??0});
+    const results=data.map(n=>({...n,namespace:kinds.get(n.submission_id)==="asset"?"v3.5":"v3"}));
+    return send(id?{result:results[0]}:{results,...(rowsOnly?{}:{unread:unread?.count??0})});
    }
    if(area==="watches"){
     if(!actor)return fail("AUTH_REQUIRED",401);
@@ -221,12 +234,13 @@ export async function handleCommunitySocial(req:NextRequest,namespace:Namespace,
   if(area==="notifications"){
    if(method==="PATCH"&&id){
     if(!isUUID(id))return fail("INVALID_NOTIFICATION");
-    const {data,error}=await db.from("community_notifications").update({read_at:new Date().toISOString()}).eq("id",id).eq("recipient_id",actor.id).select("id").maybeSingle();
-    return error?fail("NOTIFICATION_UPDATE_FAILED",503):data?send({read:true}):fail("NOT_FOUND",404);
+    const {data,error}=await db.from("community_notifications").update({read_at:new Date().toISOString()}).eq("id",id).eq("recipient_id",actor.id).select("id,read_at").maybeSingle();
+    return error?fail("NOTIFICATION_UPDATE_FAILED",503):data?send({read:true,read_at:data.read_at}):fail("NOT_FOUND",404);
    }
    if(method==="POST"&&id==="read-all"){
-    const {error}=await db.from("community_notifications").update({read_at:new Date().toISOString()}).eq("recipient_id",actor.id).is("read_at",null);
-    return error?fail("NOTIFICATION_UPDATE_FAILED",503):send({read_all:true});
+    const read_at=new Date().toISOString();
+    const {error}=await db.from("community_notifications").update({read_at}).eq("recipient_id",actor.id).is("read_at",null);
+    return error?fail("NOTIFICATION_UPDATE_FAILED",503):send({read_all:true,read_at});
    }
   }
   if(namespace==="v1")return fail("NOT_FOUND",404);

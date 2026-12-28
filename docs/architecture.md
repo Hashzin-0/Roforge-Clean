@@ -384,3 +384,37 @@ dos metadados aprovados. A API só lê os resultados vigentes. A aba de detalhes
 recebe as sugestões nativas no HTML inicial e sincroniza o estado em segundo
 plano, independentemente da aba ativa. Trocar de aba não dispara busca nem
 recálculo; o último resultado permanece visível enquanto chega o seguinte.
+
+## Cache granular do catálogo público
+
+- **Plugins:** “Todos” prepara o Studio oficial e um card comunitário. A aba
+  Plugins prepara uma página de até 12 itens comunitários (quando abre a partir
+  de “Todos”, aproveita o card existente). As demais abas não solicitam a lista
+  de Plugins. Busca e paginação consultam o conjunto de Plugins aprovados, não
+  a amostra genérica de 500 registros; tipo, disponibilidade, autoria pública e
+  selo continuam na projeção. O identificador do Studio local não avança o
+  cursor da comunidade.
+- **Prateleiras:** a primeira janela pública fica em cache por categoria; as
+  páginas temáticas próximas usam uma chave separada por tema. Mudanças de
+  publicação atingem só a categoria, a janela temática antiga/nova e os
+  detalhes daquele recurso. Consultas livres e páginas distantes não ocupam
+  chaves permanentes. Retirada e revisão usam invalidação explícita; os handlers
+  ainda verificam a disponibilidade real antes de gerar downloads.
+- **Em alta:** os votos existentes continuam como fonte de verdade. O contador
+  de cada recurso é mantido na mesma transação do voto (inclusive exclusões por
+  cascata) e o ranking lê uma janela indexada dos totais públicos válidos. A
+  confirmação retorna a contagem do recurso; a interface a aplica logo e
+  reconcilia o ranking com breve agrupamento. Cada categoria tem seu cache de
+  30 s e “Todos” combina as janelas; um voto não limpa plugins, prateleiras nem
+  rankings de outras categorias. Busca mantém a mesma amostra delimitada.
+- **Perfis:** somente o índice versionado dos itens nativos é reaproveitado por
+  autor. A disponibilidade atual é aplicada ao compor a resposta. Acervo
+  publicado de outro autor dispensa consulta de sessão e equipe, mas identidade
+  pessoal e permissões gerenciais continuam privadas e sem cache compartilhado.
+- **Banco:** antes de publicar, aplique `20261228214200_public_plugin_shelf.sql`
+  e `20261228214300_catalog_incremental_hype_totals.sql` por migração. A segunda
+  deve rodar em uma única transação para bloquear votos enquanto faz a carga
+  inicial e instala os gatilhos; valide a duração em staging antes de produção.
+  Durante transição de schema, a listagem usa uma janela PostgREST igualmente
+  limitada e o contador usa a leitura anterior por recurso. Nenhuma das
+  projeções expõe votos individuais ou libera escrita para o cliente.

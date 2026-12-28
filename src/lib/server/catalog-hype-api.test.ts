@@ -33,8 +33,9 @@ function makeDb(manager?:string){
    eq:(_field:string,id:string)=>({maybeSingle:async()=>({data:vote.has(id)?{resource_key:key}:null,error:null})}),
   }})),
  };
+ const total=vi.fn(async()=>({data:vote.size?{hypes:vote.size}:null,error:null}));
  const db={from:vi.fn((name:string)=>name==="catalog_public_hypes"?native:{
-  select:()=>({eq:()=>({maybeSingle:async()=>({data:manager?{manager_id:manager}:null,error:null})})}),
+  select:()=>({eq:()=>({maybeSingle:name==="catalog_hype_totals"?total:async()=>({data:manager?{manager_id:manager}:null,error:null})})}),
  })} as unknown as DB;
  return {db,native};
 }
@@ -81,6 +82,6 @@ describe("catalog public hype API",()=>{
    {onConflict:"resource_key,user_id",ignoreDuplicates:true});
   const removed=await handleCatalogHype(req("DELETE",{key}),db,async()=>actor);
   expect(await removed.json()).toEqual({active:false,hypes:0});
-  expect(invalidatePublicHype).toHaveBeenCalledTimes(3);
+  expect(vi.mocked(invalidatePublicHype).mock.calls).toEqual([["skill"],["skill"],["skill"]]);
  });
 });

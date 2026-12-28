@@ -4,6 +4,7 @@ import {canApproveAudit} from "@/lib/capabilities/audit-approval";
 import {createHash} from "node:crypto";
 import {handleCommunitySocial} from "./community-social-api";
 import {handleCatalogHype} from "./catalog-hype-api";
+import {readResourceHypeCount} from "./read-resource-hype-count";
 import {handleCommunityPhase4} from "./community-phase4-api";
 import {handleSecurityCenter} from "./security-center-api";
 import {restrictWrite,restrictPublication,flagSuspiciousInteraction} from "./security-access";
@@ -179,7 +180,7 @@ async function uploadSubmission(req:NextRequest,version:ApiVersion){
    p_hold:disposition.hold,p_lock:disposition.lock});
   if(caseError)return fail("SECURITY_REVIEW_RECORD_FAILED",503);
  }
- if(status==="approved")invalidateCommunityCatalog();
+ if(status==="approved")invalidateCommunityCatalog({kind:input.kind,id,themes:[catalog_theme]});
  return ok({id,slug,status,catalog_theme,audit_status:audit.status,format:audit.format,antivirus:audit.antivirus,findings:audit.findings,public:status==="approved"},201);
 }
 async function reviewSubmit(req:NextRequest,version:ApiVersion){
@@ -238,21 +239,24 @@ async function moderation(req:NextRequest){
     next_action:"Corrija os achados e envie novamente o pacote."},422);
   const {error:err}=await db.from("community_submissions").update({status:decision==="approve"?"approved":"blocked",roforge_verified:decision==="approve",published_at:decision==="approve"?new Date().toISOString():null}).eq("id",id);
   if(err)return fail("MODERATION_FAILED",503);
+  invalidateCommunityCatalog({kind:row.kind,id,themes:[row.catalog_theme??null]});
  }else if(entity==="review"){
   const {error:err}=await db.from("community_reviews").update({status:decision==="approve"?"verified":"rejected"}).eq("id",id);
   if(err)return fail("MODERATION_FAILED",503);
  }else{
-  const {data:version}=await db.from("community_versions").select("id,status").eq("id",id).maybeSingle();
+  const {data:version}=await db.from("community_versions").select("id,status,submission_id").eq("id",id).maybeSingle();
   if(!version||version.status!=="review")return fail("VERSION_NOT_PENDING",409);
   if(decision==="approve"){
    const {error:err}=await db.rpc("community_activate_version",{p_version_id:id});
    if(err)return fail("VERSION_AUDIT_NOT_CLEAN",422);
+   const {data:parent}=await db.from("community_submissions").select("kind,catalog_theme").eq("id",version.submission_id).maybeSingle();
+   if(parent)invalidateCommunityCatalog({kind:parent.kind,id:version.submission_id,themes:[parent.catalog_theme??null]});
+   else invalidateCommunityCatalog();
   }else{
    const {error:err}=await db.from("community_versions").update({status:"blocked"}).eq("id",id);
    if(err)return fail("MODERATION_FAILED",503);
   }
  }
- if(entity==="submission"||entity==="version")invalidateCommunityCatalog();
  return ok({id,decision});
 }
 async function fileLink(db:Db,entry:Record<string,unknown>,path:string){
@@ -401,7 +405,7 @@ export async function handleCommunity(req:NextRequest,version:ApiVersion,path:st
     if(paths.length)await db.storage.from(BUCKET).remove(paths);
     const {error:err}=await db.from("community_submissions").delete().eq("id",id).eq("owner_id",user.id);
     if(err)return fail("DELETE_FAILED",503);
-    if(entry.status==="approved")invalidateCommunityCatalog();
+    if(entry.status==="approved")invalidateCommunityCatalog({kind:entry.kind,id,themes:[entry.catalog_theme??null]});
     return ok({deleted:true});
    }
    const result=await body(req);if("response" in result)return result.response!;
@@ -414,7 +418,8 @@ export async function handleCommunity(req:NextRequest,version:ApiVersion,path:st
    const catalog_theme=metadataChanged?resolveCatalogTheme({kind:entry.kind,title:parsed.data.title??entry.title,description:parsed.data.description??entry.description,category:parsed.data.category??entry.category,tags:parsed.data.tags??entry.tags}).id:entry.catalog_theme;
    const {error:err}=await db.from("community_submissions").update({...parsed.data,...(metadataChanged?{catalog_theme}:{}),roforge_verified:parsed.data.availability===undefined?false:entry.roforge_verified}).eq("id",id).eq("owner_id",user.id);
    if(err)return fail("UPDATE_FAILED",503);
-   if(entry.status==="approved")invalidateCommunityCatalog();
+   const previewChanged=metadataChanged||parsed.data.availability!==undefined||parsed.data.source_url!==undefined;
+   if(entry.status==="approved"&&previewChanged)invalidateCommunityCatalog({kind:entry.kind,id,themes:[entry.catalog_theme??null,catalog_theme??null]});
    return ok({updated:true,status:entry.status,catalog_theme});
   }
   if(area==="reactions"&&(method==="PUT"||method==="DELETE")){
@@ -426,9 +431,9 @@ export async function handleCommunity(req:NextRequest,version:ApiVersion,path:st
    if(entry.owner_id===user.id)return fail("SELF_REACTION_FORBIDDEN",403);
    const response=async(active:boolean)=>{
     if(parsed.data.kind!=="hype")return ok({active});
-    invalidatePublicHype();
-    const {count,error}=await db.from("community_reactions").select("submission_id",{head:true,count:"exact"}).eq("submission_id",entry.id).eq("kind","hype");
-    return ok(error||count===null?{active}:{active,hypes:count});
+    invalidatePublicHype(entry.kind);
+    const count=await readResourceHypeCount(db,"community:"+entry.id);
+    return ok(count===null?{active}:{active,hypes:count});
    };
    if(method==="PUT"){
     const risk=await flagSuspiciousInteraction(db,req,user,entry.id,parsed.data.kind==="star"?"star":"hype");
@@ -464,6 +469,8 @@ export async function handleCommunity(req:NextRequest,version:ApiVersion,path:st
    if(!entry||entry.status!=="approved"||!allowedKind(version,entry.kind))return fail("NOT_FOUND",404);
    const {error:err}=await db.from("community_reports").upsert({...parsed.data,user_id:user.id},{onConflict:"submission_id,user_id"});
    if(err)return fail("REPORT_FAILED",503);
+   const {data:after}=await db.from("community_submissions").select("status").eq("id",entry.id).maybeSingle();
+   if(after?.status!=="approved")invalidateCommunityCatalog({kind:entry.kind,id:entry.id,themes:[entry.catalog_theme??null]});
    return ok({reported:true,notice:"Denúncias de boa-fé não são punidas por resultado inconclusivo. Denúncias deliberadamente fraudulentas podem ser sancionadas."});
   }
   return fail("NOT_FOUND",404);
