@@ -99,7 +99,7 @@ export function ImageLoadingReveal({src,ready=false,profile=false}:{
  if(!show)return null;
  return <span ref={container} aria-hidden="true" className="rf-lazy-art-skeleton" data-profile-reveal={profile||undefined}>
   {Effect&&allow&&(!ready||armed)&&<RevealBoundary onFailure={()=>setDone(true)}>
-   <Effect ref={handle} className="rf-img-fx-layer" preset="pixels-organic"
+   <Effect ref={handle} className="rf-img-fx-layer" preset="sweep-gradient"
     theme={profile?"dark":"auto"} cardBg={profile?"#241108":undefined}
     colors={profile?BURNT_ORANGE:undefined} images={src} revealInitialDelay={0}
     onCycle={event=>{if(event.phase==="visible")setDone(true);}}>
