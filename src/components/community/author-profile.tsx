@@ -4,7 +4,7 @@ import {ProfileFavicon} from "@/components/profile/profile-favicon";
 import {ProfileInteractions} from "@/components/profile/profile-interactions";
 import {useCallback,useEffect,useRef,useState,type FormEvent} from "react";
 import Link from "next/link";
-import Image from "next/image";
+import {CatalogLazyArt} from "@/components/catalog/catalog-lazy-art";
 import {supabaseBrowser} from "@/lib/supabase/client";
 import {useAuthUser} from "@/lib/supabase/use-auth";
 import {CommunityFollow} from "@/components/community/community-social-ui";
@@ -144,11 +144,11 @@ export function AuthorProfile({username,manage=false,publicView=false}:{username
   {notice&&<p role="status">{notice}</p>}
   {!payload?(error?<div className="profile-state" role="alert"><strong>Perfil indisponível</strong><p>{error==="PROFILE_NOT_FOUND"?"Não encontramos um perfil com esse endereço.":"Não foi possível abrir o perfil agora."}</p></div>:<ProfileSkeleton part="public"/>):<>
    <header className="profile-hero profile-stream-reveal">
-    <div className="profile-art" aria-hidden="true">{payload.profile.banner_url&&<Image unoptimized width={1200} height={360} alt="" src={payload.profile.banner_url}/>}</div>
+    <div className="profile-art" aria-hidden="true">{payload.profile.banner_url&&<CatalogLazyArt priority src={payload.profile.banner_url} fallback={null}/>}</div>
     {payload.profile.id&&!payload.profile.can_manage&&<div className="profile-follow-seal"><CommunityFollow authorId={payload.profile.id}/></div>}
     <div className="profile-identity">
      <div className="profile-avatar-wrap" data-verified={payload.profile.verified===true}>
-      <div className="profile-avatar">{payload.profile.avatar_url?<Image unoptimized width={112} height={112} alt="" src={payload.profile.avatar_url}/>:<UserRound size={36} aria-hidden="true"/>}</div>
+      <div className="profile-avatar">{payload.profile.avatar_url?<CatalogLazyArt priority kind="avatar" src={payload.profile.avatar_url} fallback={<UserRound size={36} aria-hidden="true"/>}/>:<UserRound size={36} aria-hidden="true"/>}</div>
       {payload.profile.verified===true&&<span className="profile-avatar-verification" title="Perfil verificado"><BadgeCheck size={18} aria-hidden="true"/><span className="sr-only">Perfil verificado</span></span>}
      </div>
      <div className="profile-name"><span className="profile-kicker">{payload.profile.institutional?<><BadgeCheck size={14}/> Perfil institucional</>:"Comunidade Roforge"}</span>
