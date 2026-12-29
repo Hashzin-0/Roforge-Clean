@@ -1,5 +1,5 @@
 import {describe, expect, it} from "vitest";
-import {createCatRuntime} from "./runtime";
+import {createCatRuntime,type CatFrame} from "./runtime";
 import {cursorPets, readVisualPreferences, saveVisualPreferences, defaultPreferences} from "../visual-preferences";
 import {afterEach, vi} from "vitest";
 
@@ -48,6 +48,51 @@ describe("cursor pet runtime", () => {
   pet.pointerMove(350,400,now+80);tick();
   const woke=Array.from({length:150},tick);
   expect(woke.some(frame=>frame.x>195)).toBe(true);
+ });
+ it("keeps hosted rest awake, preserves the seated phase and lies from the seat without a busy glyph",()=>{
+  const {CatRig,CatClips,CatController}=createCatRuntime();
+  CatRig.coat="orange";CatClips.animal="cat";
+  const make=()=>{
+   const c=CatController.create({x:180,y:500,scale:.65,reducedMotion:false,managedRest:true});
+   c.setBounds(390,760);c.settleBody(180,500);
+   return c;
+  };
+  const pet=make(), reference=make();
+  const paint=(f:CatFrame)=>f.pose as CatFrame["pose"]&{
+   pelvis:{y:number};head:{z:number;roll:number};spinner:{alpha:number};
+  };
+  let now=0;
+  const step=(ms=1000/60)=>pet.update(ms/1000,now+=ms);
+  const idle=step();
+  reference.update(1/60,now);
+  expect(idle.state).toBe("idle");
+  const stand=paint(idle).pelvis.y;
+  for(let i=0;i<100;i++){
+   expect(step().state).toBe("idle");
+   reference.update(1/60,now);
+  }
+  pet.setRestClip("sit");
+  reference.setRestClip("sit");
+  for(let i=0;i<290;i++){
+   if(i%8===0)pet.setRestClip("sit");
+   const current=step();
+   expect(current.state).toBe("sit");
+   expect(current.pose).toEqual(reference.update(1/60,now).pose);
+  }
+  const seated=paint(step()).pelvis.y;
+  pet.setRestClip("loading");
+  const awake=Array.from({length:78},()=>step());
+  expect(awake.every(f=>f.state==="loading"&&paint(f).spinner.alpha===0)).toBe(true);
+  expect(new Set(awake.map(f=>paint(f).head.roll)).size).toBeGreaterThan(5);
+  pet.setRestClip("sit");
+  const reseat=Array.from({length:40},()=>step());
+  expect(reseat.every(f=>f.state==="sit"&&paint(f).pelvis.y<=seated+1)).toBe(true);
+  pet.setRestClip("lieDown");
+  const rest=Array.from({length:150},()=>step());
+  expect(rest[0].state).toBe("lieDown");
+  expect(rest.at(-1)?.state).toBe("sleep");
+  expect(Math.max(...rest.map(f=>paint(f).pelvis.y))).toBeLessThan(stand-3);
+  expect(rest.every(f=>Math.abs(f.x-180)<.01&&Math.abs(f.y-500)<.01)).toBe(true);
  });
  it.each(cursorPets.filter(pet => pet !== "off"))("animates %s with finite coordinates", pet => {
   const {CatRig, CatClips, CatController} = createCatRuntime();

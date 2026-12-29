@@ -33,3 +33,12 @@ export function trackPetScroll(now:number,last:number,started:number){
  const start=Number.isFinite(started)&&now-last<=scrollContinuityMs?started:now;
  return {start,exhausted:now-start>=longScrollReturnMs};
 }
+
+/** Harmonic intervals avoid a 33→50ms cliff from small paint-cost changes.
+ * Locomotion/coordinates still advance on every display frame.
+ */
+export function movingPetPoseInterval(recentPaintMs:number,frameMs=1000/60){
+ const display=Math.max(7,Math.min(frameMs,20));
+ const fraction=.43;
+ return display*Math.max(1,Math.min(Math.floor(84/display),Math.ceil(recentPaintMs/(display*fraction))));
+}
