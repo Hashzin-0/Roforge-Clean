@@ -202,20 +202,9 @@ export function changeThemeWithFracture(next: SiteTheme, point: FracturePoint, c
   const width = innerWidth, height = innerHeight;
   const { origin } = fractureBounds(point, width, height);
   const field = makeFractureField(origin, width, height);
-  // Give the cord and the carrier their first frame immediately. Gather the
-  // old paint while the old theme can still render, in short read-only slices.
-  const rootTokens = getComputedStyle(root);
-  const prefix = next === "light" ? "--rf-fracture-day-" : "--rf-fracture-night-";
-  const color = (key: string, fallback: string) => rootTokens.getPropertyValue(prefix + key).trim() || fallback;
-  const spectrum = [
-    color("deep", next === "light" ? "#f6efe6" : "#0c0a09"),
-    color("mid", next === "light" ? "#f1d8c0" : "#8b5639"),
-    color("bright", next === "light" ? "#a34c28" : "#de8a50"),
-    color("tip", next === "light" ? "#fffaf4" : "#f9d9b4"),
-  ] as const;
-  const front = fractureFront(field, width, height, spectrum);
+  // The existing field still schedules element paint, without any visible
+  // particles travelling over those elements.
   const started = performance.now();
-  front?.start(DURATION);
   const railBoxes = new Map<Element, DOMRect>();
   const visibleCards = new Map<Element, boolean>();
   const samples: { node: Element; box: FractureBox; visible: FractureBox; page: boolean; before: Paint }[] = [];
@@ -231,7 +220,6 @@ export function changeThemeWithFracture(next: SiteTheme, point: FracturePoint, c
   };
   const cancelPreparation = () => {
     unsubscribePreparation();
-    front?.remove();
     if (current === cancelPreparation) current = undefined;
   };
   const abortPreparation = () => { cancelPreparation();commitOnce(); };
@@ -299,6 +287,20 @@ export function changeThemeWithFracture(next: SiteTheme, point: FracturePoint, c
     }).filter(r => r.layers.length > 0);
     for (const { node } of records) node.setAttribute("data-rf-theme-animating", "");
     delete root.dataset.rfThemeMeasuring;
+    // Flat background colors of the document shells live below the DOM while
+    // the mask is active. Their artwork, borders and ink are never hoisted.
+    const viewport = { left: 0, top: 0, right: width, bottom: height };
+    const backdrops = records.filter(r => r.page && r.node !== root && r.node !== body &&
+      r.before.backgroundColor !== r.after.backgroundColor);
+    const backgrounds = [
+      ...[root, body].map(node => {
+        const before = samples.find(sample => sample.node === node)?.before.backgroundColor;
+        const after = getComputedStyle(node).backgroundColor;
+        return { box: viewport, before: before ?? after, after };
+      }),
+      ...backdrops.map(r => ({ box: r.visible, before: r.before.backgroundColor, after: r.after.backgroundColor })),
+    ];
+
     const groups = new Map<Element, { layers: Set<FractureLayer>; visible: FractureBox }>();
     const byNode = new Map(samples.map(x => [x.node, x]));
     for (const record of records) {
@@ -323,6 +325,11 @@ export function changeThemeWithFracture(next: SiteTheme, point: FracturePoint, c
     const duration = pagePhase.end;
     const allowBorderArea = CSS.supports("background-clip", "border-area");
     const active: Animation[] = [];
+    const front = fractureFront(field, width, height, backgrounds);
+    if (front) {
+      for (const { node } of backdrops) node.setAttribute("data-rf-theme-backdrop", "");
+      root.dataset.rfThemeBackdrop = "";
+    }
     const playSvg: (() => void)[] = [];
     let svgDefs: SVGSVGElement | undefined;
     let svgSerial = 0;
@@ -377,6 +384,8 @@ export function changeThemeWithFracture(next: SiteTheme, point: FracturePoint, c
       for (const a of active) a.cancel();
       while (inlineIndex < inline.length) inline[inlineIndex++].restore();
       front?.remove();
+      delete root.dataset.rfThemeBackdrop;
+      for (const { node } of backdrops) node.removeAttribute("data-rf-theme-backdrop");
       svgDefs?.remove();
       for (const { node } of records) node.removeAttribute("data-rf-theme-animating");
       delete root.dataset.themeFracture;
@@ -397,7 +406,7 @@ export function changeThemeWithFracture(next: SiteTheme, point: FracturePoint, c
       for (const phase of phases) {
         if (!record.layers.includes(phase.layer)) continue;
         for (const key of keysFor(node,phase.layer)) {
-          if (covered.has(key) || !before[key] || !after[key] || before[key] === after[key]) continue;
+          if ((front && key === "backgroundColor" && backdrops.includes(record)) || covered.has(key) || !before[key] || !after[key] || before[key] === after[key]) continue;
           if (svgReveal(record,phase,key,result.contact.point)) continue;
           const isSide = BORDER_KEYS.includes(key);
           const side = isSide ? BORDER_KEYS.indexOf(key) : 0;
@@ -415,6 +424,7 @@ export function changeThemeWithFracture(next: SiteTheme, point: FracturePoint, c
       } catch { /* The semantic theme is already committed. */ }
     }
     const began = performance.now();
+    front?.start(began, pagePhase.start, pagePhase.end);
     const timeline = document.timeline.currentTime;
     for (const animation of active) { if (timeline !== null) animation.startTime = timeline; else animation.play(); }
     for (const play of playSvg) play();

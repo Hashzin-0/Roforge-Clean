@@ -103,3 +103,15 @@ export function localFracture(box: FractureBox, source: FracturePoint) {
   const radius = Math.hypot(Math.max(x, box.right - box.left - x), Math.max(y, box.bottom - box.top - y)) + 2;
   return { x, y, radius };
 }
+
+export const backgroundMaskLead = .64;
+
+// Before settling, only the leading branches can tint the background.
+// Their pockets finish filling after the final component has changed.
+export function backgroundMaskProgress(elapsed: number, settlingAt: number, end: number) {
+  if (elapsed <= 0) return 0;
+  if (elapsed >= end) return 1;
+  if (elapsed <= settlingAt) return backgroundMaskLead * elapsed / Math.max(1, settlingAt);
+  const tail = (elapsed - settlingAt) / Math.max(1, end - settlingAt);
+  return backgroundMaskLead + (1 - backgroundMaskLead) * (tail * (2 - tail));
+}

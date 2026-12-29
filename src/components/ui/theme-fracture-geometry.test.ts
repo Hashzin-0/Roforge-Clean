@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { fractureBounds, fractureContact, fractureQueue, fractureTimeline, fractureSpeeds, localFracture, makeFractureField } from "./theme-fracture-geometry";
+import { backgroundMaskProgress, fractureBounds, fractureContact, fractureQueue, fractureTimeline, fractureSpeeds, localFracture, makeFractureField } from "./theme-fracture-geometry";
 
 describe("cord tendrils", () => {
   it("starts at the physical cord and always reaches the visible corners", () => {
@@ -57,4 +57,18 @@ describe("cord tendrils", () => {
     expect(fractureTimeline(["surface","ink"], 35, () => .3)[0].layer).toBe("surface");
   });
 
+  it("reveals some backdrop inside the mask without finishing before the elements", () => {
+    const lastElement = 1097;
+    const settling = lastElement + 56;
+    const end = lastElement + 360;
+    expect(backgroundMaskProgress(0, settling, end)).toBe(0);
+    expect(backgroundMaskProgress(420, settling, end)).toBeGreaterThan(0);
+    expect(backgroundMaskProgress(lastElement, settling, end)).toBeLessThan(.65);
+    expect(backgroundMaskProgress(settling, settling, end)).toBeLessThan(1);
+    expect(backgroundMaskProgress(end - 1, settling, end)).toBeLessThan(1);
+    expect(backgroundMaskProgress(end, settling, end)).toBe(1);
+    expect(backgroundMaskProgress(end + 64, settling, end)).toBe(1);
+    const samples = Array.from({ length: end + 1 }, (_, ms) => backgroundMaskProgress(ms, settling, end));
+    expect(samples.every((value, i) => i === 0 || value >= samples[i - 1])).toBe(true);
+  });
 });

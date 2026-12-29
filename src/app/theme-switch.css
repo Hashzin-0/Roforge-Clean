@@ -360,15 +360,11 @@ html[data-theme="light"] .rf-floating-field{
 .rf-floating-field > :is(input,textarea)::placeholder{color:transparent}
 .rf-floating-field > :is(input,textarea):focus::placeholder{color:var(--field-label);opacity:.68}
 
-/* Independent palette paint for the carrier, never a full-page wash. */
-:root {
- --rf-fracture-day-deep:#f6efe6;--rf-fracture-day-mid:#f1d8c0;--rf-fracture-day-bright:#a34c28;--rf-fracture-day-tip:#fffaf4;
- --rf-fracture-night-deep:#0c0a09;--rf-fracture-night-mid:#8b5639;--rf-fracture-night-bright:#de8a50;--rf-fracture-night-tip:#f9d9b4;
-}
-
-/* The canvas draws only the loose diamond tips and tapering trails.
-   The live DOM owns each actual paint transition. */
-.rf-theme-tendrils{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:11000}
+/* The moving mask lives on the backdrop plane. Live components, artwork
+   and text paint above it even when they have no opaque fill. */
+html[data-rf-theme-backdrop] body { isolation:isolate; }
+html[data-rf-theme-backdrop] [data-rf-theme-backdrop] { background-color:transparent!important; }
+.rf-theme-tendrils{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:-1}
 html[data-rf-theme-measuring],html[data-rf-theme-measuring] *,
 html[data-theme-fracture] [data-rf-theme-animating],
 html[data-theme-fracture][data-rf-theme-animating]{transition-property:none!important}
