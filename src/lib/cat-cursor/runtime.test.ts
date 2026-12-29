@@ -23,6 +23,32 @@ describe("cursor pet runtime", () => {
   }
   expect(clips).toContain("spinFall");
  });
+ it("stops the gait on arrival but still swats, sits, lies down, and wakes",()=>{
+  const {CatRig,CatClips,CatController}=createCatRuntime();
+  CatRig.coat="orange";CatClips.animal="cat";
+  const pet=CatController.create({x:30,y:440,scale:.65,reducedMotion:false});
+  pet.setBounds(390,780);
+  let now=0;
+  const tick=()=>pet.update(1/60,now+=1000/60);
+  pet.pointerMove(352,215,0);
+  const gait=new Set(Array.from({length:22},tick).map(frame=>frame.state));
+  expect(gait.has("run")||gait.has("walk")).toBe(true);
+  pet.settleBody(190,220);
+  const arrived=tick();
+  expect(arrived.state).toBe("idle");
+  expect(arrived.x).toBeCloseTo(190,8);expect(arrived.y).toBeCloseTo(220,8);
+  pet.press("left",212,206,now);
+  expect(tick().state).toBe("pawLeft");
+  expect(Array.from({length:60},tick).every(frame=>Math.abs(frame.x-190)<.01&&Math.abs(frame.y-220)<.01)).toBe(true);
+  pet.trigger("sit");expect(tick().state).toBe("sit");
+  pet.trigger("lieDown");expect(tick().state).toBe("lieDown");
+  const rest=Array.from({length:140},tick);
+  expect(rest.some(frame=>frame.state==="sleep")).toBe(true);
+  expect(JSON.stringify(rest.at(-1)?.pose)).not.toBe(JSON.stringify(rest.at(-12)?.pose));
+  pet.pointerMove(350,400,now+80);tick();
+  const woke=Array.from({length:150},tick);
+  expect(woke.some(frame=>frame.x>195)).toBe(true);
+ });
  it.each(cursorPets.filter(pet => pet !== "off"))("animates %s with finite coordinates", pet => {
   const {CatRig, CatClips, CatController} = createCatRuntime();
   expect(CatRig.COATS[pet]).toBeDefined();

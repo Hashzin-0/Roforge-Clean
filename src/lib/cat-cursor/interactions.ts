@@ -91,3 +91,15 @@ export function playPetCall(ctx:AudioContext,kind:PetTarget,volume:number){
  voice.start(t);overtone.start(t);voice.stop(t+length+.02);overtone.stop(t+length+.02);
  voice.onended=()=>{voice.disconnect();overtone.disconnect();mix.disconnect();filter.disconnect();amp.disconnect();};
 }
+
+export type PetTouchIntent = "pending" | "drag" | "scroll" | "control";
+
+/** Only the first movement beyond slop owns the gesture. A turn is not a new swipe. */
+export function petTouchIntent(
+ intent:PetTouchIntent, start:Point, point:Point, control:boolean, threshold=8,
+):PetTouchIntent {
+ if(intent!=="pending"||!trackStroke(start,point,false,threshold))return intent;
+ const dx=Math.abs(point.x-start.x),dy=Math.abs(point.y-start.y);
+ if(dy>=dx)return "scroll";
+ return control?"control":"drag";
+}

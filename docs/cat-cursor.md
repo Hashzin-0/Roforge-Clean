@@ -4,8 +4,10 @@ Em Meu espaço → Interface, a opção Efeito de cursor permite selecionar um m
 
 O motor usa poses, desenho em canvas, animações e controlador adaptados de [jiji262/cat-cursor](https://github.com/jiji262/cat-cursor), commit `8803d6aa897d755585956f4e090c7be00235b8ba`. O projeto original credita bitan_builds. O repositório consultado não contém arquivo de licença explícito. Confirme os direitos de redistribuição antes de distribuir o código ou os elementos originais publicamente.
 
-O cursor nativo permanece disponível. A mira é desenhada nas coordenadas reais da entrada: o ponteiro no desktop e o toque ativo no mobile. Cada mascote tem uma mira própria: laser vermelho, laser âmbar, osso, bola, corda, semente ou cenoura. Durante o gesto comum de toque o pet segue com um pequeno deslocamento visual, sem impedir scroll, pinça, links ou botões.
+O cursor nativo permanece disponível. Só o arraste mostra a mira, desenhada nas coordenadas reais da entrada. Tocar ou clicar na página, inclusive em controles, continua sendo uma interação e não mostra mira. Cada mascote mantém seu tipo de mira.
 
-Só a silhueta desenhada do pet recebe interações. Um toque curto ou clique dispara a animação vocal; arrastar sobre a silhueta dispara carinho. O volume respeita a preferência de feedback, e o efeito vocal é sintetizado localmente após a interação, sem carregar sons da demonstração original. No fim da interação, o pet volta ao canto esquerdo, com só a cabeça visível. Fora de animação, ele não mantém um loop de desenho ativo.
+No mobile, a primeira direção acima do limiar decide o gesto inteiro: movimento lateral em área livre puxa o pet mesmo que depois vire para cima ou para baixo; movimento que já começa na vertical mantém o scroll nativo e o pet no ponto em que estava. Para mudar a intenção, solte o dedo e inicie outro gesto. Arrastes dos controles e gestos com vários dedos mantêm o comportamento da página.
+
+Só a silhueta desenhada do pet recebe a reação vocal e o carinho. O áudio respeita a preferência de feedback e é sintetizado localmente. Ao chegar ao alvo, o motor encerra a marcha e troca para a reação ou o repouso. Depois de inatividade prolongada, o pet anda até o canto esquerdo, senta, deita e dorme. A borda da tela recorta naturalmente a parte do corpo que fica de fora; o motor não troca por um frame isolado do rosto. O sono continua animado a uma cadência menor.
 
 O efeito fica suspenso quando o sistema solicita movimento reduzido ou as animações da interface estão desativadas.

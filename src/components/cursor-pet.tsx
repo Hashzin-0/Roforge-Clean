@@ -2,12 +2,12 @@
 
 import {useEffect, useRef} from "react";
 import {readVisualPreferences, type CursorPet} from "@/lib/visual-preferences";
-import {drawPetTarget, playPetCall, silhouettePath, targetForPet, trackStroke, type Point} from "@/lib/cat-cursor/interactions";
+import {drawPetTarget, playPetCall, silhouettePath, targetForPet, trackStroke, petTouchIntent, type PetTouchIntent, type Point} from "@/lib/cat-cursor/interactions";
 import {isControlTouch,mobilePetInterval,petBitmapBudget,controlTapDelayMs,petMarkerSize,petSprite,petSpritePosition,trackPetScroll,scrollContinuityMs,idleSceneReturnMs} from "@/lib/cat-cursor/render-budget";
 import {advancePet,trailBehind,trailGoal,pawForPress,petChaseReach,petHoldMs,type PawSide} from "@/lib/cat-cursor/travel";
 import type {CatFrame} from "@/lib/cat-cursor/runtime";
 
-type Mode = "parked" | "following" | "returning" | "reaction" | "pinned" | "pinning";
+type Mode = "parked" | "following" | "returning" | "reaction" | "pinned";
 const clamp=(v:number,min:number,max:number)=>Math.min(max,Math.max(min,v));
 const lerp=(a:number,b:number,t:number)=>a+(b-a)*t;
 
@@ -34,20 +34,19 @@ export function CursorPetEffect({pet}:{pet:Exclude<CursorPet,"off">}) {
    let mode:Mode="parked";
    let target:Point|null=null,trail:Point|null=null,lastDragAim:Point|null=null;
    let shown:CatFrame|null=null;
-   let parkAnchor:Point|null=null,pinTarget:Point|null=null;
-   let settleRequested=false;
+   let parkAnchor:Point|null=null;
+   let showAim=false;
+   let settleRequested=false,motionSettled=false;
    let pawQueued:PawSide|null=null;
-   let lastPawAt=0;
    let aimSamples:{point:Point;time:number}[]=[];
-   let mouseDown:{button:number;at:number;point:Point;held:boolean}|null=null;
+   let mouseDown:{button:number;at:number;point:Point;held:boolean;moved:boolean;control:boolean}|null=null;
    let multiTouch:{count:number;point:Point;origins:Map<number,Point>;dragged:boolean;control:boolean}|null=null;
    let holdTimer:ReturnType<typeof setTimeout>|undefined;
-   let activeTouch:{id:number;start:Point;dragged:boolean;control:boolean;scrolled:boolean;held:boolean;at:number}|null=null;
-   let lastTap:Point|null=null,pinned:Point|null=null;
-   let pinnedForScroll=false,scrollParked=false;
+   let activeTouch:{id:number;start:Point;intent:PetTouchIntent;control:boolean;held:boolean;at:number}|null=null;
+   let pinned:Point|null=null;
+   let scrollParked=false;
    let scrollAt=-Infinity,scrollStarted=-Infinity,lastInteractionAt:number|null=null;
-   let wakeUntil=0;
-   let restAt:number|null=null,restPhase:"sit"|"lie"|"sleep"="sit";
+   let restAt:number|null=null,sitSince:number|null=null,restPhase:"sit"|"lie"|"sleep"="sit";
    let lastHitPath="";
    let ratio=0,paintMs=0;
    let touchMode=window.matchMedia("(pointer: coarse)").matches;
@@ -56,12 +55,14 @@ export function CursorPetEffect({pet}:{pet:Exclude<CursorPet,"off">}) {
    let reaction:{pos:CatFrame;peek:boolean;until:number;at:number}|null=null;
    let timer:ReturnType<typeof setTimeout>|undefined;
    let controlTap:ReturnType<typeof setTimeout>|undefined;
-   let pendingDrag:ReturnType<typeof setTimeout>|undefined;
-   let dragCandidate:Point|null=null;
+   let sleepFrame:ReturnType<typeof setTimeout>|undefined;
    let audio:AudioContext|undefined;
    const kind=targetForPet(pet);
    const controller=CatController.create({x:0,y:0,scale:.65,reducedMotion:false});
-   const schedule=()=>{if(!frame&&controlTap===undefined&&!document.hidden)frame=requestAnimationFrame(draw);};
+   const schedule=()=>{
+    clearTimeout(sleepFrame);sleepFrame=undefined;
+    if(!frame&&controlTap===undefined&&!document.hidden)frame=requestAnimationFrame(draw);
+   };
    const state=(next:Mode)=>{
     if(mode!==next){mode=next;canvas.dataset.cursorPetState=next;}
    };
@@ -108,13 +109,13 @@ export function CursorPetEffect({pet}:{pet:Exclude<CursorPet,"off">}) {
     const yaw=frame.pose.root.yaw,d=Math.PI/2-yaw;
     return {...frame,pose:{...frame.pose,root:{...frame.pose.root,yaw:yaw+Math.atan2(Math.sin(d),Math.cos(d))*weight}}};
    };
-   function finishPin(point:Point,scroll:boolean){
-    pinned=point;pinTarget=null;target=null;trail=null;lastDragAim=null;aimSamples=[];settleRequested=false;
-    controller.pointerLeave();placeMarker(null);restAt=null;wakeUntil=0;pinnedForScroll=scroll;
+   function finishPin(point:Point){
+    pinned={x:point.x,y:point.y};target=null;trail=null;lastDragAim=null;aimSamples=[];settleRequested=false;showAim=false;
+    controller.settleBody(point.x,point.y);placeMarker(null);restAt=null;
     state("pinned");deferIdlePark();
    }
    function sit(at:number){
-    restAt=at;restPhase="sit";controller.trigger("sit");canvas.dataset.cursorPetRest="sitting";
+    restAt=at;sitSince=null;restPhase="sit";controller.trigger("sit");canvas.dataset.cursorPetRest="settling";
    }
    function draw(time:number){
     frame=0;
@@ -125,30 +126,43 @@ export function CursorPetEffect({pet}:{pet:Exclude<CursorPet,"off">}) {
      for(const sample of aimSamples)controller.pointerMove(sample.point.x,sample.point.y,sample.time);
      aimSamples=[];
     }
-    const dt=last?Math.min((time-last)/1000,.084):1/60;last=time;
-    if((mode==="parked"||mode==="pinned")&&time>=wakeUntil){
-     if(restAt===null)sit(time);
-     else if(restPhase==="sit"&&time-restAt>=830){
-      restPhase="lie";canvas.dataset.cursorPetRest="settling";controller.trigger("lieDown");
-     }else if(restPhase==="lie"&&time-restAt>=2960){
-      restPhase="sleep";canvas.dataset.cursorPetRest="sleeping";controller.trigger("sleep");
+    const resting=mode==="parked"||mode==="pinned";
+    const asleep=resting&&restPhase==="sleep";
+    const dt=last?Math.min((time-last)/1000,asleep?.15:.084):1/60;last=time;
+    if(resting&&restAt===null){
+     const origin=pinned??shown??parkPoint(controller.update(1/60,time));
+     controller.settleBody(origin.x,origin.y);sit(time);
+    }
+    // The rig integrates at most 50 ms at once. Keep its pose clock alive
+    // even when the canvas budget renders slowly; paint once per visible frame.
+    const ticks=Math.max(1,Math.ceil(dt/.05));
+    let live=controller.update(dt/ticks,time-dt*1000*(ticks-1)/ticks);
+    for(let i=1;i<ticks;i++)live=controller.update(dt/ticks,time-dt*1000*(ticks-i-1)/ticks);
+    if(resting){
+     if(restPhase==="sit"&&live.state==="sit"){
+      sitSince??=time;
+      canvas.dataset.cursorPetRest="sitting";
+      if(time-sitSince>=770){restPhase="lie";canvas.dataset.cursorPetRest="settling";controller.trigger("lieDown");}
+     }else if(live.state==="lieDown"){
+      restPhase="lie";canvas.dataset.cursorPetRest="settling";
+     }else if(live.state==="sleep"){
+      restPhase="sleep";canvas.dataset.cursorPetRest="sleeping";
      }
     }
-    const live=controller.update(dt,time);
-    let model=live,headOnly=false;
+    let model=live;
     const originPoint=shown??parkPoint(live);
     if(mode==="returning"){
      const end=parkPoint(live),step=advancePet(originPoint,end,dt);
      model={...live,...step.point};
      model=parkFacing(model,1-clamp(Math.hypot(end.x-model.x,end.y-model.y)/56,0,1));
-     if(step.arrived){state("parked");restAt=null;headOnly=true;controller.pointerLeave();}
+     if(step.arrived){
+      controller.settleBody(model.x,model.y);
+      live=controller.update(.008,time);
+      model=parkFacing({...live,...step.point});
+      state("parked");restAt=null;
+     }
     }else if(mode==="parked"){
-     const end=parkPoint(live),step=advancePet(originPoint,end,dt);
-     model=parkFacing({...live,...step.point});headOnly=step.arrived;
-    }else if(mode==="pinning"&&pinTarget){
-     const step=advancePet(originPoint,pinTarget,dt);
-     model={...live,...step.point};
-     if(step.arrived)finishPin(step.point,true);
+     model=parkFacing({...live,...parkPoint(live)});
     }else if(mode==="following"&&target){
      const special=live.state==="spinFall"||live.state==="purr360";
      const aim=trail?trailGoal(target,trail):target;
@@ -156,20 +170,36 @@ export function CursorPetEffect({pet}:{pet:Exclude<CursorPet,"off">}) {
      const step=special?{point:originPoint,arrived:false}:advancePet(originPoint,goal,dt,trail?0:petChaseReach);
      model={...live,x:step.point.x,y:step.point.y};
      if(step.arrived&&pawQueued){
-      const paw=pawQueued;pawQueued=null;lastPawAt=time;
+      // The chase ends at the rendered position. The swat is its own
+      // anchored clip, so the legacy gait cannot walk in place afterwards.
+      const paw=pawQueued,point=target;
+      pawQueued=null;target=null;showAim=false;settleRequested=false;aimSamples=[];
+      controller.settleBody(model.x,model.y);
+      controller.press(paw,point.x,point.y,time);controller.pointerLeave();
+      live=controller.update(.008,time);model={...live,...step.point};
       canvas.dataset.cursorPetPaw=paw;
-      controller.press(paw,target.x,target.y,time);
+      reaction={pos:model,peek:false,at:time,until:time+950};
+      state("reaction");
+     }else if(step.arrived){
+      if(settleRequested){
+       finishPin(step.point);
+       sit(time);
+       live=controller.update(.008,time);model={...live,...step.point};
+      }else if(!motionSettled){
+       motionSettled=true;
+       controller.settleBody(model.x,model.y);
+       live=controller.update(.008,time);model={...live,...step.point};
+      }
      }
-     if(step.arrived&&settleRequested&&!pawQueued&&time-lastPawAt>1000)finishPin(step.point,false);
     }else if(mode==="pinned"&&pinned){
      model={...live,...pinned};
     }else if(mode==="reaction"&&reaction){
-     headOnly=reaction.peek;
      model={...live,x:reaction.pos.x,y:reaction.pos.y};
-     if(headOnly)model=parkFacing(model);
-     if(!gesture&&time>=reaction.until){
-      if(headOnly){reaction=null;state("parked");restAt=null;}
-      else{reaction=null;finishPin(model,false);}
+     if(reaction.peek)model=parkFacing(model);
+     const pawActive=live.state==="pawLeft"||live.state==="pawRight"||live.state==="pawBoth";
+     if(!gesture&&time>=reaction.until&&(!pawActive||time-reaction.at>=2000)){
+      if(reaction.peek){reaction=null;state("parked");restAt=null;controller.pointerLeave();}
+      else{reaction=null;finishPin(model);}
      }
     }
     controller.setBodyPosition(model.x,model.y);
@@ -178,11 +208,12 @@ export function CursorPetEffect({pet}:{pet:Exclude<CursorPet,"off">}) {
     const origin=petSpritePosition(model.x,model.y);
     canvas.style.transform="translate3d("+origin.x+"px,"+origin.y+"px,0)";
     context.clearRect(0,0,petSprite.width,petSprite.height);
-    placeMarker(mode==="following"?target:null);
+    placeMarker(mode==="following"&&showAim?target:null);
     CatRig.draw(context,model.pose,{
      x:petSprite.anchorX,y:petSprite.anchorY,scale:model.scale,coat:pet,
      view:[0,0,petSprite.width,petSprite.height],
-     headOnly,shadow:!headOnly,
+     // Preserve the full pose; the viewport itself hides the body at the edge.
+     shadow:true,
      onSilhouette(rings){
       const path=silhouettePath(rings);
       if(path!==lastHitPath){hit.setAttribute("d",path);lastHitPath=path;}
@@ -190,12 +221,15 @@ export function CursorPetEffect({pet}:{pet:Exclude<CursorPet,"off">}) {
     });
     hit.setAttribute("transform",`translate(${model.x} ${model.y}) scale(${model.scale})`);
     if(touchMode)paintMs=lerp(paintMs,performance.now()-drawStart,.32);
-    const settling=(mode==="parked"||mode==="pinned")&&(time<wakeUntil||restAt===null||time-restAt<3600);
-    if((mode!=="parked"&&mode!=="pinned")||(mode==="parked"&&!headOnly)||settling)schedule();else last=0;
+    if((mode==="parked"||mode==="pinned")&&restPhase==="sleep"&&live.state==="sleep"){
+     // No 60 Hz loop while asleep, but still draw the breathing/sleep clip.
+     sleepFrame=setTimeout(()=>{sleepFrame=undefined;schedule();},100);
+    }else schedule();
    }
    function startPark(at=performance.now()){
-    clearTimeout(timer);target=null;reaction=null;pinned=null;pinTarget=null;pinnedForScroll=false;aimSamples=[];pawQueued=null;wakeUntil=0;placeMarker(null);
+    clearTimeout(timer);target=null;reaction=null;pinned=null;aimSamples=[];pawQueued=null;showAim=false;placeMarker(null);
     if(mode==="parked"||mode==="returning")return;
+    delete canvas.dataset.cursorPetRest;
     if(!shown){state("parked");schedule();return;}
     controller.pointerLeave();
     queueAim(parkPoint(shown),at);
@@ -216,42 +250,43 @@ export function CursorPetEffect({pet}:{pet:Exclude<CursorPet,"off">}) {
     if(gesture)return;
     clearTimeout(timer);
     const time=performance.now(),previous=mode;
-    scrollParked=false;lastInteractionAt=time;
+    scrollParked=false;scrollStarted=-Infinity;scrollAt=-Infinity;lastInteractionAt=time;
     if(previous!=="following"){
      if(previous==="parked"||previous==="pinned")controller.trigger("wake");
      pawQueued=null;
     }
-    reaction=null;pinned=null;pinTarget=null;pinnedForScroll=false;restAt=null;wakeUntil=0;
-    delete canvas.dataset.cursorPetRest;settleRequested=false;
+    reaction=null;pinned=null;restAt=null;
+    delete canvas.dataset.cursorPetRest;settleRequested=false;motionSettled=false;
     target={x,y};
     if(dragging){
      if(lastDragAim)trail=trailBehind(target,lastDragAim)??trail;
      lastDragAim=target;
     }else{trail=null;lastDragAim=null;}
-    state("following");placeMarker(target);
+    showAim=dragging;state("following");placeMarker(showAim?target:null);
     queueAim(target,time);schedule();
    }
    const settleChase=()=>{
     if(mode!=="following")return;
-    settleRequested=true;schedule();
+    settleRequested=true;showAim=false;placeMarker(null);schedule();
    };
    const deferChaseRest=(ms:number)=>{clearTimeout(timer);timer=setTimeout(settleChase,ms);};
    const onMouseMove=(e:PointerEvent)=>{
     if(e.pointerType==="touch"||activeTouch!==null||gesture||e.composedPath().includes(hit))return;
-    if(mouseDown&&trackStroke(mouseDown.point,{x:e.clientX,y:e.clientY},false)){
-     clearTimeout(holdTimer);mouseDown=null;
+    if(mouseDown&&!mouseDown.moved&&trackStroke(mouseDown.point,{x:e.clientX,y:e.clientY},false)){
+     clearTimeout(holdTimer);mouseDown.moved=true;
     }
     const samples=e.getCoalescedEvents?.()??[];
     if(samples.length>1&&mode==="following")for(const sample of samples.slice(-10,-1)){
      queueAim({x:sample.clientX,y:sample.clientY},sample.timeStamp);
     }
-    follow(e.clientX,e.clientY);deferChaseRest(450);
+    follow(e.clientX,e.clientY,!!mouseDown?.moved&&!mouseDown.control);deferChaseRest(450);
    };
    const onMouseDown=(e:PointerEvent)=>{
     if(e.pointerType==="touch"||e.button>2||e.composedPath().includes(hit))return;
-    const press={button:e.button,point:{x:e.clientX,y:e.clientY},at:performance.now(),held:false};
+    const control=isControlTouch(e.composedPath(),(node,selector)=>node instanceof Element&&node.matches(selector));
+    const press={button:e.button,point:{x:e.clientX,y:e.clientY},at:performance.now(),held:false,moved:false,control};
     mouseDown=press;
-    if(e.button===0&&!isControlTouch(e.composedPath(),(node,selector)=>node instanceof Element&&node.matches(selector))){
+    if(e.button===0&&!control){
      clearTimeout(holdTimer);
      holdTimer=setTimeout(()=>{
       if(mouseDown===press){press.held=true;acknowledgeTap(press.point,"both");}
@@ -261,27 +296,27 @@ export function CursorPetEffect({pet}:{pet:Exclude<CursorPet,"off">}) {
    const onMouseUp=(e:PointerEvent)=>{
     const press=mouseDown;
     if(!press||e.pointerType==="touch"||e.button!==press.button)return;
-    mouseDown=null;clearTimeout(holdTimer);
-    if(press.held)return;
+    mouseDown=null;clearTimeout(holdTimer);showAim=false;placeMarker(null);
+    if(press.held||press.moved)return;
     const point={x:e.clientX,y:e.clientY};
     if(trackStroke(press.point,point,false))return;
     const paw=pawForPress(press.button,performance.now()-press.at);
     const action=()=>acknowledgeTap(point,paw);
-    if(isControlTouch(e.composedPath(),(node,selector)=>node instanceof Element&&node.matches(selector)))afterControl(action);
+    if(press.control||isControlTouch(e.composedPath(),(node,selector)=>node instanceof Element&&node.matches(selector)))afterControl(action);
     else action();
    };
    const onMouseOut=(e:PointerEvent)=>{
-    if(e.pointerType!=="touch"&&!e.relatedTarget&&!gesture&&mode==="following")deferPark(260);
+    if(e.pointerType!=="touch"&&!e.relatedTarget&&!gesture&&mode==="following"){
+     mouseDown=null;clearTimeout(holdTimer);showAim=false;placeMarker(null);deferPark(260);
+    }
    };
-   // Touch events remain passive. A tap on a control must not compete
-   // with that control's first paint, but still counts as interaction.
    const onTouchStart=(e:TouchEvent)=>{
     const path=e.composedPath();
     if(path.includes(hit)||gesture)return;
     if(e.touches.length!==1){
      clearTimeout(holdTimer);
      const session=activeTouch;
-     if(!multiTouch&&session&&!session.dragged&&!session.held){
+     if(!multiTouch&&session&&session.intent==="pending"&&!session.held){
       multiTouch={count:e.touches.length,point:session.start,origins:new Map(),dragged:false,control:session.control};
      }
      if(multiTouch){
@@ -290,7 +325,7 @@ export function CursorPetEffect({pet}:{pet:Exclude<CursorPet,"off">}) {
        multiTouch.origins.set(touch.identifier,{x:touch.clientX,y:touch.clientY});
       }
      }
-     activeTouch=null;cancelPendingDrag();
+     activeTouch=null;showAim=false;placeMarker(null);
      if(mode==="following")deferChaseRest(150);
      return;
     }
@@ -300,18 +335,25 @@ export function CursorPetEffect({pet}:{pet:Exclude<CursorPet,"off">}) {
     const touch=e.changedTouches[0];
     if(touch){
      if(!touchMode){touchMode=true;resize();}
-     const session={id:touch.identifier,start:{x:touch.clientX,y:touch.clientY},dragged:false,control,scrolled:false,held:false,at:performance.now()};
+     const session={id:touch.identifier,start:{x:touch.clientX,y:touch.clientY},intent:"pending" as PetTouchIntent,control,held:false,at:performance.now()};
      activeTouch=session;lastDragAim=session.start;trail=null;
      if(!control)holdTimer=setTimeout(()=>{
-      if(activeTouch===session&&!session.dragged&&!session.scrolled){
-       session.held=true;lastTap=session.start;acknowledgeTap(session.start,"both");
+      if(activeTouch===session&&session.intent==="pending"){
+       session.held=true;acknowledgeTap(session.start,"both");
       }
      },petHoldMs);
     }
    };
-   const cancelPendingDrag=()=>{
-    clearTimeout(pendingDrag);pendingDrag=undefined;dragCandidate=null;
-   };
+   function pinForScroll(){
+    if(scrollParked||mode==="parked"||mode==="returning")return;
+    if(mode==="pinned")return;
+    if(!shown)return;
+    clearTimeout(timer);clearTimeout(holdTimer);reaction=null;pawQueued=null;
+    // Preserve the actual painted position rather than pursuing the scroll
+    // origin or the previous tap. Repeated scrolls do not wake the pet.
+    delete canvas.dataset.cursorPetRest;
+    finishPin(shown);schedule();
+   }
    const onTouchMove=(e:TouchEvent)=>{
     if(multiTouch){
      for(const touch of Array.from(e.touches)){
@@ -323,50 +365,40 @@ export function CursorPetEffect({pet}:{pet:Exclude<CursorPet,"off">}) {
     if(!activeTouch||gesture||e.touches.length!==1)return;
     const touch=e.touches[0];
     if(!touch||touch.identifier!==activeTouch.id)return;
-    const point={x:touch.clientX,y:touch.clientY};
-    if(!trackStroke(activeTouch.start,point,activeTouch.dragged,8))return;
-    activeTouch.dragged=true;clearTimeout(holdTimer);
-    if(activeTouch.control||activeTouch.scrolled)return;
-    // Across repeated swipes, let native scroll confirm a vertical pan
-    // before interpreting it as a drag that wakes the pet.
-    if((pinnedForScroll||scrollParked)&&Math.abs(point.y-activeTouch.start.y)>=Math.abs(point.x-activeTouch.start.x)){
-     const session=activeTouch;
-     dragCandidate=point;
-     pendingDrag??=setTimeout(()=>{
-      const next=dragCandidate;cancelPendingDrag();
-      if(next&&activeTouch===session&&!session.scrolled){follow(next.x,next.y,true);deferChaseRest(800);}
-     },95);
+    const session=activeTouch,point={x:touch.clientX,y:touch.clientY},previous=session.intent;
+    session.intent=petTouchIntent(previous,session.start,point,session.control);
+    if(session.intent==="pending")return;
+    clearTimeout(holdTimer);
+    if(session.intent==="scroll"){
+     if(previous!=="scroll"){
+      const now=performance.now(),span=trackPetScroll(now,scrollAt,scrollStarted);
+      scrollStarted=span.start;scrollAt=now;pinForScroll();
+     }
      return;
     }
-    cancelPendingDrag();
+    if(session.intent!=="drag")return;
+    // A track starting sideways belongs to the pet until finger-up. A
+    // vertical change of direction isn't a new gesture. Do not cancel
+    // native scrolling for vertical starts, controls, or multitouch.
+    if(e.cancelable)e.preventDefault();
     follow(point.x,point.y,true);deferChaseRest(800);
    };
    const onScroll=()=>{
     if(!touchMode||gesture)return;
     if(multiTouch){multiTouch.dragged=true;return;}
+    if(activeTouch&&activeTouch.intent!=="scroll")return;
     const now=performance.now();
-    if(!activeTouch?.dragged&&now-scrollAt>scrollContinuityMs)return;
+    if(!activeTouch&&now-scrollAt>scrollContinuityMs)return;
     const span=trackPetScroll(now,scrollAt,scrollStarted);
     scrollStarted=span.start;scrollAt=now;
-    if(activeTouch?.dragged){activeTouch.scrolled=true;cancelPendingDrag();}
-    if(scrollParked)return;
-    if(span.exhausted){
+    if(span.exhausted&&!scrollParked){
      scrollParked=true;
-     if(mode==="pinned"||mode==="pinning"||mode==="following")startPark(now);
-     return;
-    }
-    if((mode!=="pinned"&&mode!=="pinning")||!pinnedForScroll){
-     const goal=lastTap??activeTouch?.start??null;
-     if(!goal)return;
-     clearTimeout(timer);clearTimeout(holdTimer);aimSamples=[];reaction=null;pawQueued=null;
-     restAt=null;delete canvas.dataset.cursorPetRest;
-     controller.pointerLeave();target=null;placeMarker(null);pinnedForScroll=true;
-     pinTarget=goal;queueAim(goal,now);state("pinning");schedule();deferIdlePark();
+     if(mode==="pinned"||mode==="following")startPark(now);
     }
    };
    const acknowledgeTap=(point:Point,paw:PawSide)=>{
     scrollParked=false;lastInteractionAt=performance.now();scrollStarted=-Infinity;scrollAt=-Infinity;
-    follow(point.x,point.y);pawQueued=paw;deferChaseRest(250);
+    follow(point.x,point.y);pawQueued=paw;
    };
    function afterControl(action:()=>void){
     clearTimeout(controlTap);
@@ -379,7 +411,6 @@ export function CursorPetEffect({pet}:{pet:Exclude<CursorPet,"off">}) {
      if(!e.touches.length){
       const multi=multiTouch;multiTouch=null;
       if(!multi.dragged&&e.type==="touchend"){
-       lastTap=multi.point;
        const action=()=>acknowledgeTap(multi.point,multi.count>=3?"both":"right");
        if(multi.control)afterControl(action);else action();
       }
@@ -392,10 +423,9 @@ export function CursorPetEffect({pet}:{pet:Exclude<CursorPet,"off">}) {
      const touch=e.changedTouches[i];
      if(touch.identifier!==session.id)continue;
      const ended=e.type==="touchend",point={x:touch.clientX,y:touch.clientY};
-     activeTouch=null;clearTimeout(holdTimer);cancelPendingDrag();
-     if(session.dragged&&mode==="following")deferChaseRest(150);
-     if(!session.dragged&&!session.scrolled&&!session.held&&ended){
-      lastTap=point;
+     activeTouch=null;clearTimeout(holdTimer);
+     if(session.intent==="drag"){showAim=false;placeMarker(null);settleChase();}
+     if(session.intent==="pending"&&!session.held&&ended){
       const paw=pawForPress(0,performance.now()-session.at),action=()=>acknowledgeTap(point,paw);
       if(session.control)afterControl(action);else action();
      }
@@ -418,8 +448,9 @@ export function CursorPetEffect({pet}:{pet:Exclude<CursorPet,"off">}) {
     if(!shown)return;
     const time=performance.now();
     reaction={pos:shown,peek:peekOnly,until:time+(stroke?2700:1130),at:time};
-    lastInteractionAt=time;lastTap={x:shown.x,y:shown.y};scrollParked=false;target=null;pinTarget=null;aimSamples=[];pawQueued=null;pinned=null;restAt=null;wakeUntil=0;delete canvas.dataset.cursorPetRest;
+    lastInteractionAt=time;scrollParked=false;target=null;showAim=false;aimSamples=[];pawQueued=null;pinned=null;restAt=null;delete canvas.dataset.cursorPetRest;
     state("reaction");
+    controller.settleBody(shown.x,shown.y);
     if(stroke)controller.trigger("purr360");
     else{
      const pos=shown;
@@ -440,7 +471,7 @@ export function CursorPetEffect({pet}:{pet:Exclude<CursorPet,"off">}) {
     },petHoldMs);
     hit.setPointerCapture(e.pointerId);
     reaction={pos:shown,peek:keepHead,until:Infinity,at:performance.now()};
-    target=null;pinTarget=null;aimSamples=[];pawQueued=null;controller.pointerLeave();state("reaction");schedule();
+    target=null;showAim=false;aimSamples=[];pawQueued=null;controller.settleBody(shown.x,shown.y);delete canvas.dataset.cursorPetRest;state("reaction");schedule();
    };
    const petMove=(e:PointerEvent)=>{
     if(!gesture||e.pointerId!==gesture.id)return;
@@ -456,7 +487,7 @@ export function CursorPetEffect({pet}:{pet:Exclude<CursorPet,"off">}) {
     lastInteractionAt=performance.now();
     if(e.type!=="pointerup"){
      if(g.peek){reaction=null;state("parked");restAt=null;schedule();}
-     else if(shown){reaction=null;finishPin({x:shown.x,y:shown.y},false);schedule();}
+     else if(shown){reaction=null;finishPin({x:shown.x,y:shown.y});schedule();}
      return;
     }
     if(!g.moved&&!g.held){
@@ -468,11 +499,11 @@ export function CursorPetEffect({pet}:{pet:Exclude<CursorPet,"off">}) {
     if(e.ctrlKey||!shown||gesture)return;
     const now=performance.now();
     const peek=mode==="parked"||!!reaction?.peek;
-    scrollParked=false;lastInteractionAt=now;lastTap={x:shown.x,y:shown.y};
+    scrollParked=false;lastInteractionAt=now;
     if(!reaction){
      clearTimeout(timer);
      reaction={pos:shown,peek,until:now+1250,at:now};
-     target=null;pawQueued=null;state("reaction");
+     target=null;pawQueued=null;controller.settleBody(shown.x,shown.y);state("reaction");
     }else reaction.until=now+1250;
     const unit=e.deltaMode===1?16:e.deltaMode===2?height:1;
     controller.scroll(e.deltaX*unit,e.deltaY*unit,now);
@@ -483,7 +514,7 @@ export function CursorPetEffect({pet}:{pet:Exclude<CursorPet,"off">}) {
     e.preventDefault();clearTimeout(timer);clearTimeout(controlTap);controlTap=undefined;react(mode==="parked"||!!reaction?.peek,false);
    };
    const reset=()=>{
-    gesture=null;activeTouch=null;mouseDown=null;multiTouch=null;cancelPendingDrag();clearTimeout(holdTimer);clearTimeout(timer);clearTimeout(controlTap);controlTap=undefined;
+    gesture=null;activeTouch=null;mouseDown=null;multiTouch=null;clearTimeout(sleepFrame);clearTimeout(holdTimer);clearTimeout(timer);clearTimeout(controlTap);controlTap=undefined;
     cancelAnimationFrame(frame);frame=0;last=0;scrollAt=-Infinity;scrollStarted=-Infinity;lastInteractionAt=null;
     startPark();schedule();
    };
@@ -496,7 +527,7 @@ export function CursorPetEffect({pet}:{pet:Exclude<CursorPet,"off">}) {
    window.addEventListener("pointerdown",onMouseDown,passive);
    window.addEventListener("pointerup",onMouseUp,passive);
    window.addEventListener("touchstart",onTouchStart,passive);
-   window.addEventListener("touchmove",onTouchMove,passive);
+   window.addEventListener("touchmove",onTouchMove,{capture:true,passive:false});
    window.addEventListener("touchend",onTouchEnd,passive);
    window.addEventListener("touchcancel",onTouchEnd,passive);
    document.addEventListener("scroll",onScroll,{capture:true,passive:true});
@@ -510,7 +541,7 @@ export function CursorPetEffect({pet}:{pet:Exclude<CursorPet,"off">}) {
    window.addEventListener("blur",reset);
    document.addEventListener("visibilitychange",reset);
    cleanup=()=>{
-    cancelAnimationFrame(frame);cancelPendingDrag();clearTimeout(timer);clearTimeout(controlTap);clearTimeout(holdTimer);hit.removeAttribute("d");controller.pointerLeave();
+    cancelAnimationFrame(frame);clearTimeout(sleepFrame);clearTimeout(timer);clearTimeout(controlTap);clearTimeout(holdTimer);hit.removeAttribute("d");controller.pointerLeave();
     context.clearRect(0,0,petSprite.width,petSprite.height);placeMarker(null);
     window.removeEventListener("resize",resize);
     window.visualViewport?.removeEventListener("resize",resize);
@@ -519,7 +550,7 @@ export function CursorPetEffect({pet}:{pet:Exclude<CursorPet,"off">}) {
     window.removeEventListener("pointerdown",onMouseDown);
     window.removeEventListener("pointerup",onMouseUp);
     window.removeEventListener("touchstart",onTouchStart);
-    window.removeEventListener("touchmove",onTouchMove);
+    window.removeEventListener("touchmove",onTouchMove,true);
     window.removeEventListener("touchend",onTouchEnd);
     window.removeEventListener("touchcancel",onTouchEnd);
     document.removeEventListener("scroll",onScroll,true);
