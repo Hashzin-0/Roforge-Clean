@@ -17,6 +17,9 @@
  mask-image:linear-gradient(to bottom,#0008,#000 27%),linear-gradient(to right,#0009,#000 26%);
  -webkit-mask-composite:source-in;mask-composite:intersect;
 }
+/* The shader and its fallback paint only the image well; the outer art
+   still supplies the measured contour. Keep the frame and controls separate. */
+.rf-showcase-art>.rf-lazy-art[data-kind=artwork]{contain:paint}
 .rf-showcase-art>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;transform:none!important}
 .rf-showcase-illustration{position:absolute;inset:0;display:grid;place-items:center;overflow:hidden;color:#e4a56e;background:radial-gradient(ellipse at 67% 27%,#84502d88,transparent 60%),linear-gradient(140deg,#39281c,#211812)}
 .rf-showcase-illustration:before{content:"";position:absolute;inset:-35%;background:repeating-linear-gradient(0deg,transparent 0 29px,#c18b5940 30px 31px),repeating-linear-gradient(90deg,transparent 0 29px,#c18b5940 30px 31px);transform:perspective(450px) rotateX(45deg)}
@@ -590,13 +593,12 @@ html[data-theme="light"] .rf-showcase-card .rf-showcase-tags .rf-showcase-tag:is
  background-color:#f8d0a6;color:#442412;border-color:#955939;
 }
 
-/* Unmounted cards reserve their real slot without React card work, art, stats,
-   or animation. A single viewport observer reveals only intersecting slots. */
+/* Unmounted cards reserve their existing slots invisibly. Only a revealed card
+   paints a loader, clipped to its measured artwork rather than a fake full-card skin. */
 .rf-showcase-slot{min-inline-size:0;inline-size:100%;scroll-snap-align:start}
 .rf-showcase-slot:not([data-revealed]){padding-bottom:25px}
 .rf-showcase-slot:not([data-revealed])::before{
- content:"";display:block;inline-size:100%;block-size:clamp(300px,24vw,380px);pointer-events:none;
- border-radius:15px 5px;opacity:.42;background:color-mix(in srgb,var(--rfref-mute,#997d6b) 12%,transparent)
+ content:"";display:block;inline-size:100%;block-size:clamp(300px,24vw,380px);pointer-events:none
 }
 .rf-catalog-reference .rf-carousel > .rf-showcase-slot > .rf-showcase-wrap{width:100%;min-width:0;scroll-snap-align:none}
 @media(max-width:720px){

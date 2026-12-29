@@ -4,6 +4,7 @@ import {useEffect,type RefObject} from "react";
 export function ReferenceShellEffects({root}:{root:RefObject<HTMLDivElement|null>}){
  useEffect(()=>{
   const el=root.current;if(!el)return;
+  const catalog=el.classList.contains("rf-catalog-reference");
   const reduced=matchMedia("(prefers-reduced-motion: reduce)").matches,fine=matchMedia("(pointer:fine)").matches;
   const blobs=Array.from(el.querySelectorAll<HTMLElement>("#blob i")),neg=el.querySelector<HTMLElement>("#neg");
   let frame=0,px=0,py=0,x=0,y=0,seen=false;
@@ -27,23 +28,42 @@ export function ReferenceShellEffects({root}:{root:RefObject<HTMLDivElement|null
   };
   const out=(e:PointerEvent)=>{const mag=(e.target as Element)?.closest<HTMLElement>(".mag");if(mag&&!mag.contains(e.relatedTarget as Node|null))mag.style.translate="";};
   const ripples=new Map<HTMLElement,number>();
-  const down=(e:PointerEvent)=>{
-   if(reduced)return;
+  const clearRipples=()=>{
+   ripples.forEach((timer,node)=>{clearTimeout(timer);node.remove();});
+   ripples.clear();
+  };
+  const rippleAt=(e:MouseEvent)=>{
    const ripple=document.createElement("i");ripple.className="rip";ripple.style.left=e.clientX+"px";ripple.style.top=e.clientY+"px";el.appendChild(ripple);ripples.set(ripple,window.setTimeout(()=>{ripple.remove();ripples.delete(ripple);},700));
+  };
+  const down=(e:PointerEvent)=>{if(!reduced)rippleAt(e);};
+  const catalogClick=(e:MouseEvent)=>{
+   const target=e.target;
+   if(reduced||!(target instanceof Element)||!el.contains(target))return;
+   const controls=target.closest(".rf-catalog-categories,.rf-catalog-search-unit,.rf-catalog-arrows,.rf-reference-more,.rf-showcase-slot:not([data-revealed])");
+   const pending=target.closest(".rf-showcase-card")?.querySelector('.rf-showcase-art>.rf-lazy-art:is([data-state="waiting"],[data-state="loading"])');
+   if(controls||pending){clearRipples();return;}
+   // A pan/drag starts with pointerdown but is not a click. Ignore it here
+   // without disturbing the real controls, card-local effects, or the Home.
+   if(e.detail>0&&e.button===0&&!e.defaultPrevented)rippleAt(e);
   };
   const visibility=()=>{
    cancelAnimationFrame(frame);frame=0;
    if(!document.hidden&&fine&&!reduced&&seen)frame=requestAnimationFrame(loop);
   };
   window.addEventListener("pointermove",move,{passive:true});window.addEventListener("pointerover",move,{passive:true});
-  window.addEventListener("pointerout",out);window.addEventListener("pointerdown",down);
+  window.addEventListener("pointerout",out);
+  if(catalog){
+   el.addEventListener("click",catalogClick);
+   window.addEventListener("popstate",clearRipples);
+  }else window.addEventListener("pointerdown",down);
   document.addEventListener("visibilitychange",visibility);
   return()=>{
    cancelAnimationFrame(frame);
    window.removeEventListener("pointermove",move);window.removeEventListener("pointerover",move);
    window.removeEventListener("pointerout",out);window.removeEventListener("pointerdown",down);
+   el.removeEventListener("click",catalogClick);window.removeEventListener("popstate",clearRipples);
    document.removeEventListener("visibilitychange",visibility);
-   ripples.forEach((timer,node)=>{clearTimeout(timer);node.remove();});
+   clearRipples();
    el.querySelectorAll<HTMLElement>(".mag").forEach(node=>node.style.removeProperty("translate"));
   };
  },[root]);
