@@ -419,7 +419,7 @@ html[data-theme="light"] .rf-catalog-reference .rf-catalog-search-unit{
 }
 .rf-search-pills{
  position:relative;grid-area:1/2;align-self:end;z-index:1;display:grid;
- grid-template-columns:repeat(3,var(--search-pill-hit));padding:0 0 1px;
+ grid-template-columns:repeat(3,var(--search-pill-hit));gap:0;padding:0 0 1px;
 }
 .rf-catalog-reference .rf-search-pill{
  position:relative;isolation:isolate;min-width:0;min-height:var(--search-pill-hit);
