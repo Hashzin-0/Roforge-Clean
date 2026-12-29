@@ -27,7 +27,13 @@ export function fractureFront(
   const context = canvas.getContext("2d");
   if (!context) return;
   const ctx = context;
-  ctx.scale(canvas.width / width, canvas.height / height);
+  const scaleX = canvas.width / width, scaleY = canvas.height / height;
+  ctx.scale(scaleX, scaleY);
+  // Include antialiasing coverage on both sides of the exact clip.
+  const padX = 2 / scaleX, padY = 2 / scaleY;
+  const rectangles = backgrounds.map(({ box, before, after }) => ({
+    ...box, before, after, width: box.right - box.left, height: box.bottom - box.top,
+  }));
 
   const size = Math.max(8, Math.ceil(Math.sqrt(width * height / 18000)));
   const cells: Cell[] = [];
@@ -39,12 +45,12 @@ export function fractureFront(
   cells.sort((a, b) => a.time - b.time);
   const max = Math.max(.001, cells.at(-1)?.time ?? 1);
 
-  function paint(key: "before" | "after") {
-    for (const entry of backgrounds) {
-      const { left, top, right, bottom } = entry.box;
-      if (!entry[key]) continue;
+  function paint(key: "before" | "after", clip?: FractureBox) {
+    for (const entry of rectangles) {
+      const { left, top, right, bottom } = entry;
+      if (!entry[key] || (clip && (left >= clip.right || right <= clip.left || top >= clip.bottom || bottom <= clip.top))) continue;
       ctx.fillStyle = entry[key];
-      ctx.fillRect(left, top, right - left, bottom - top);
+      ctx.fillRect(left, top, entry.width, entry.height);
     }
   }
   paint("before");
@@ -57,28 +63,44 @@ export function fractureFront(
     // painted across the whole page while the other elements are moving.
     const fillUntil = Math.max(0, progress - (settling ? .045 * (1 - progress) / (1 - backgroundMaskLead) : .045)) * max;
     let path: Path2D | undefined;
+    let left = width, top = height, right = 0, bottom = 0;
+    const include = (l: number, t: number, r: number, b: number) => {
+      left = Math.min(left, l);
+      top = Math.min(top, t);
+      right = Math.max(right, r);
+      bottom = Math.max(bottom, b);
+    };
     if (covered < cells.length && cells[covered].time <= fillUntil) {
       path = new Path2D();
       while (covered < cells.length && cells[covered].time <= fillUntil) {
         const { x, y } = cells[covered++];
         path.rect(x, y, size + .75, size + .75);
+        include(x, y, x + size + .75, y + size + .75);
       }
     }
     while (pointed < cells.length && cells[pointed].time <= until) {
       const i = pointed++, { px, py, tip } = cells[i];
       if (i < covered) continue;
       path ??= new Path2D();
-      path.moveTo(px, py - tip * 1.63);
+      const tipY = tip * 1.63;
+      path.moveTo(px, py - tipY);
       path.lineTo(px + tip, py);
-      path.lineTo(px, py + tip * 1.63);
+      path.lineTo(px, py + tipY);
       path.lineTo(px - tip, py);
       path.closePath();
+      include(px - tip, py - tipY, px + tip, py + tipY);
     }
     if (!path) return;
     ctx.save();
     ctx.clip(path);
-    ctx.clearRect(0, 0, width, height);
-    paint("after");
+    const clip = {
+      left: Math.max(0, left - padX), top: Math.max(0, top - padY),
+      right: Math.min(width, right + padX), bottom: Math.min(height, bottom + padY),
+    };
+    // Preserve the original nonzero path and ordered paint stack. Just avoid
+    // clearing the full buffer or issuing paints outside its padded extent.
+    ctx.clearRect(clip.left, clip.top, clip.right - clip.left, clip.bottom - clip.top);
+    paint("after", clip);
     ctx.restore();
   }
 

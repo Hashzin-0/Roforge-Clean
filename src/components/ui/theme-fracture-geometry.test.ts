@@ -39,6 +39,20 @@ describe("cord tendrils", () => {
 
   });
 
+  it("keeps the exact contact order for coincident field arrivals and fractional bounds", () => {
+    const box = { left: 1.25, top: 13.5, right: 24.75, bottom: 37 };
+    const sampled: number[][] = [];
+    const field = (x: number, y: number) => { sampled.push([x, y]); return y > 20 ? .1 : .2; };
+    expect(fractureContact(box, { x: 13, y: 15 }, field)).toEqual({
+      point: { x: 1.25, y: 37 }, side: "Bottom", time: .1,
+    });
+    expect(sampled).toEqual([
+      [13, 15], [1.25, 13.5], [1.25, 37], [13, 13.5], [13, 37], [24.75, 13.5], [24.75, 37],
+      [1.25, 13.5], [24.75, 13.5], [1.25, 25.25], [24.75, 25.25], [1.25, 37], [24.75, 37],
+    ]);
+    expect(fractureContact(box, { x: 13, y: 25.25 }, () => .5).side).toBe("Top");
+  });
+
   it("gives the border only a slight advantage without inventing absent layers", () => {
     const first = Array.from({length:3120},(_,i)=>fractureQueue(true,()=>i/3120)[0]);
     expect(first.filter(x=>x==="border").length).toBeCloseTo(1120, -1);
