@@ -36,6 +36,12 @@ describe("cursor pet awake rest",()=>{
   }
   expect(high.edges.at(-1)?.[0]).toBeGreaterThan(low.edges.at(-1)?.[0]??0);
  });
+ it("chooses the standing idle sometimes without skipping loading or lying down",()=>{
+  const {edges}=replay(()=>.999);
+  expect(edges.some(([,clip])=>clip==="idle")).toBe(true);
+  expect(edges.some(([,clip])=>clip==="loading")).toBe(true);
+  expect(edges.at(-1)?.[1]).toBe("lieDown");
+ });
  it("does not sleep before fatigue, requests lying once, and waits for the real sleep clip",()=>{
   const {rest,edges}=replay(()=>0);
   expect(edges.at(-1)?.[0]).toBeGreaterThanOrEqual(petRestLimits.fatigue[0]);

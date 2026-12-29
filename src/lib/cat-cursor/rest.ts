@@ -1,4 +1,4 @@
-export type PetRestClip = "sit" | "loading" | "lieDown";
+export type PetRestClip = "sit" | "loading" | "idle" | "lieDown";
 type AwakeClip = Exclude<PetRestClip, "lieDown">;
 type RestPhase = PetRestClip | "sleep";
 
@@ -6,6 +6,7 @@ export const petRestLimits = {
  fatigue: [8500, 13400],
  sit: [1550, 3200],
  loading: [1250, 2700],
+ idle: [1300, 2400],
 } as const;
 
 const between = ([from,to]: readonly [number,number],random:()=>number)=>from+(to-from)*random();
@@ -27,7 +28,7 @@ export function createPetRest(random:()=>number=Math.random){
    if(rigClip==="sleep")phase="sleep";
    return null;
   }
-  if((phase!=="sit"&&phase!=="loading")||limit===null||!Number.isFinite(ms)||ms<=0)return null;
+  if((phase!=="sit"&&phase!=="loading"&&phase!=="idle")||limit===null||!Number.isFinite(ms)||ms<=0)return null;
   fatigue+=ms;
   remaining-=ms;
   if(remaining>0)return null;
@@ -38,7 +39,8 @@ export function createPetRest(random:()=>number=Math.random){
   }
   // Repeated choices extend the current pose, never replay the same clip.
   // Cap repeats so both behaviors show before this bout falls asleep.
-  const draw:AwakeClip=random()<.5?"sit":"loading";
+  const roll=random();
+  const draw:AwakeClip=roll<.45?"sit":roll<.8?"loading":"idle";
   const next:AwakeClip=fatigue>=limit&&!playedLoading?"loading":
    draw===phase&&repeats>=2?(phase==="sit"?"loading":"sit"):draw;
   remaining=between(petRestLimits[next],random);

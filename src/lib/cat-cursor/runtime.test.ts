@@ -94,6 +94,36 @@ describe("cursor pet runtime", () => {
   expect(Math.max(...rest.map(f=>paint(f).pelvis.y))).toBeLessThan(stand-3);
   expect(rest.every(f=>Math.abs(f.x-180)<.01&&Math.abs(f.y-500)<.01)).toBe(true);
  });
+ it("holds and renders the last frame of the complete native wake before permitting input",()=>{
+  const {CatRig,CatClips,CatController}=createCatRuntime();
+  CatRig.coat="orange";CatClips.animal="cat";
+  const pet=CatController.create({x:180,y:500,scale:.65,reducedMotion:false,managedRest:true});
+  pet.setBounds(390,760);pet.settleBody(180,500);
+  let now=0;
+  const tick=()=>pet.update(.02,now+=20);
+  expect(tick().state).toBe("idle");
+  pet.setRestClip("lieDown");
+  expect(tick().state).toBe("lieDown");
+  expect(Array.from({length:120},tick).at(-1)?.state).toBe("sleep");
+  expect(pet.beginRestWake()).toBe(true);
+  for(let i=0;i<139;i++){
+   pet.settleBody(230,610);
+   pet.press("right",254,129,now);
+   pet.pointerMove(310,110,now);pet.scroll(0,200,now);pet.trigger("purr360");
+   const frame=tick();
+   expect(frame.state).toBe("wake");
+   expect(frame.wakeComplete).toBe(false);
+   expect(frame.x).toBeCloseTo(180,8);expect(frame.y).toBeCloseTo(500,8);
+  }
+  let completed=tick();
+  if(!completed.wakeComplete)completed=tick();
+  expect(completed.state).toBe("wake");
+  expect(completed.wakeComplete).toBe(true);
+  expect(tick().wakeComplete).toBe(true);
+  pet.finishRestWake();
+  pet.press("right",200,519,now);
+  expect(tick().state).toBe("pawRight");
+ });
  it.each(cursorPets.filter(pet => pet !== "off"))("animates %s with finite coordinates", pet => {
   const {CatRig, CatClips, CatController} = createCatRuntime();
   expect(CatRig.COATS[pet]).toBeDefined();

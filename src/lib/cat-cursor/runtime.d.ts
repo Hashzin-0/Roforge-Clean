@@ -8,6 +8,7 @@ export type CatFrame = {
   scale: number;
   pose: CatPose;
   state?: string;
+  wakeComplete?: boolean;
 };
 
 export type CatController = {
@@ -17,6 +18,8 @@ export type CatController = {
   setBodyPosition(x: number, y: number): void;
   settleBody(x: number, y: number): void;
   setRestClip(clip: PetRestClip): void;
+  beginRestWake(): boolean;
+  finishRestWake(): void;
   meow(loudness?:number): void;
   trigger(clip: "purr360" | "spinFall" | "roll" | "idle" | "sit" | "lieDown" | "sleep" | "wake"): void;
   press(side: "left" | "right" | "both", x: number, y: number, time: number): void;
