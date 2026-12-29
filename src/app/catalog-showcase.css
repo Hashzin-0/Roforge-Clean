@@ -370,9 +370,16 @@ html[data-motion=off] :is(.rf-catalog-seal-queue .rf-queue-seal,.rf-queue-seal .
    clipped, never the native selects, hit targets or focus rings. */
 .rf-catalog-reference .rf-catalog-search-unit{
  position:relative;max-width:800px;isolation:isolate;margin-bottom:7px;display:grid;
- grid-template-columns:minmax(0,1fr) var(--search-cut-width);
+ grid-template-columns:minmax(0,1fr) var(--search-tools-width);
  min-height:56px;
- --search-pill-skin:26px;--search-cut-width:min(50%,310px);--search-cut-depth:45px;
+ --search-pill-skin:26px;--search-pill-hit:44px;
+ --search-tools-width:calc(3 * var(--search-pill-hit));
+ --search-pill-slack:calc((var(--search-pill-hit) - var(--search-pill-skin)) / 2);
+ --search-pill-nudge:calc(var(--search-pill-slack) - 1px);
+ --search-pill-top-gap:3px;--search-cut-side-gap:8px;
+ /* Place the bevel against the painted glyphs, not the extent of the hitboxes. */
+ --search-cut-width:calc(var(--search-tools-width) - var(--search-pill-slack) - var(--search-pill-nudge) + var(--search-cut-side-gap));
+ --search-cut-depth:calc(var(--search-pill-hit) + 1px);
  --search-field-bg:#201812;--search-field-edge:#9b704f;--search-field-focus:#ffae6f;
  --search-pill-bg:#3b2519;--search-pill-edge:#a97351;--search-pill-ink:#f5d4b7;--search-pill-focus:#ffc08e;
 }
@@ -411,13 +418,13 @@ html[data-theme="light"] .rf-catalog-reference .rf-catalog-search-unit{
  max-width:calc(100% - 54px);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
 }
 .rf-search-pills{
- position:relative;grid-area:1/2;align-self:end;z-index:1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));
- align-items:stretch;gap:2px;padding:0 7px 1px 5px;
+ position:relative;grid-area:1/2;align-self:end;z-index:1;display:grid;
+ grid-template-columns:repeat(3,var(--search-pill-hit));padding:0 0 1px;
 }
 .rf-catalog-reference .rf-search-pill{
- position:relative;isolation:isolate;min-width:0;min-height:44px;
- display:inline-flex;align-items:center;justify-content:center;gap:5px;
- border:0;background:transparent;color:var(--search-pill-ink);padding:2px 8px;
+ position:relative;isolation:isolate;min-width:0;min-height:var(--search-pill-hit);
+ display:grid;place-items:center;
+ border:0;background:transparent;color:var(--search-pill-ink);padding:0;
  font-size:12px;font-weight:660;white-space:nowrap;
  --pill-shape:polygon(5px 0,calc(100% - 5px) 0,100% 5px,100% calc(100% - 7px),calc(100% - 7px) 100%,7px 100%,0 calc(100% - 7px),0 5px);
  --pill-inset:polygon(4.6px 1px,calc(100% - 4.6px) 1px,calc(100% - 1px) 5.4px,calc(100% - 1px) calc(100% - 7.4px),calc(100% - 7.4px) calc(100% - 1px),7.4px calc(100% - 1px),1px calc(100% - 7.4px),1px 5.4px);
@@ -425,18 +432,30 @@ html[data-theme="light"] .rf-catalog-reference .rf-catalog-search-unit{
 .rf-catalog-reference .rf-search-pill-glyph{
  position:relative;isolation:isolate;display:grid;place-items:center;flex:none;
  inline-size:var(--search-pill-skin);block-size:var(--search-pill-skin);overflow:visible;
+ translate:var(--search-pill-x,0px) calc(var(--search-pill-top-gap) - var(--search-pill-slack));
 }
+/* Pull only the skin inward. Its 26px shape stays inside each untouched, non-overlapping 44px cell. */
+.rf-catalog-reference .rf-search-pill:first-child{--search-pill-x:var(--search-pill-nudge)}
+.rf-catalog-reference .rf-search-pill:last-child{--search-pill-x:calc(0px - var(--search-pill-nudge))}
 .rf-catalog-reference .rf-search-pill-glyph::before,.rf-catalog-reference .rf-search-pill-glyph::after{
  content:"";position:absolute;inset:0;pointer-events:none;z-index:-1;
 }
 .rf-catalog-reference .rf-search-pill-glyph::before{background:var(--search-pill-edge);clip-path:var(--pill-shape)}
 .rf-catalog-reference .rf-search-pill-glyph::after{background:var(--search-pill-bg);clip-path:var(--pill-inset)}
-.rf-search-pill span:not(.rf-showcase-sr,.rf-search-pill-glyph){overflow:hidden;text-overflow:ellipsis}
-.rf-search-pill svg{flex:none}
+/* The full desktop labels remain available on hover or keyboard focus, but no longer
+   spread the icons apart. The controls still have their original accessible names. */
+.rf-catalog-reference .rf-search-pill>span:not(.rf-showcase-sr,.rf-search-pill-glyph){
+ position:absolute;z-index:2;inset-block-end:100%;inset-inline-end:0;
+ padding:4px 8px;border:1px solid var(--search-pill-edge);border-radius:6px 3px;
+ background:var(--search-pill-bg);color:var(--search-pill-ink);visibility:hidden;pointer-events:none;
+}
+.rf-catalog-reference .rf-search-pill>svg{display:none}
+.rf-catalog-reference .rf-search-pill:is(:focus-visible,:has(select:focus-visible))>span:not(.rf-showcase-sr,.rf-search-pill-glyph){visibility:visible}
+@media(hover:hover){
+ .rf-catalog-reference .rf-search-pill:hover>span:not(.rf-showcase-sr,.rf-search-pill-glyph){visibility:visible}
+}
 .rf-search-pill select{position:absolute;inset:0;appearance:none;width:100%;height:100%;opacity:0;cursor:pointer}
 @media(max-width:600px){
- .rf-catalog-reference .rf-catalog-search-unit{--search-cut-width:153px}
- .rf-search-pill>:is(span:not(.rf-showcase-sr,.rf-search-pill-glyph),svg){display:none}
  .rf-catalog-reference .rf-catalog-search-unit .rf-catalog-search{padding-inline:10px;gap:6px}
  .rf-catalog-reference .rf-catalog-search-unit .rf-floating-label{font-size:clamp(.68rem,3.15vw,.9rem);max-width:calc(100% - 30px)}
 }
@@ -472,8 +491,6 @@ html[data-theme="light"] .rf-catalog-reference .rf-catalog-search-unit{
  .rf-catalog-reference .rf-double-grid .rf-showcase-tags :is(.rf-showcase-tag,.rf-showcase-tag-overflow){font-size:9px;padding:4px 3px}
  .rf-catalog-reference .rf-double-grid .rf-showcase-tags .rf-showcase-tag:first-child{flex-shrink:0;max-width:38%}
  .rf-catalog-reference .rf-double-grid .rf-showcase-tags .rf-showcase-tag-overflow{flex-shrink:0}
- .rf-catalog-reference .rf-search-pill{min-height:44px;font-size:11px;padding-inline:5px}
- .rf-search-pills{gap:4px}
 }
 .rf-catalog-reference .rf-theme-shelf .grid.rf-carousel{touch-action:pan-y pinch-zoom}
 .rf-catalog-reference .rf-theme-shelf .grid.rf-carousel[data-dragging]{scroll-snap-type:none;user-select:none}
