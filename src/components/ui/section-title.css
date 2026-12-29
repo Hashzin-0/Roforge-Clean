@@ -24,48 +24,52 @@
   display: inline-block;
   position: relative;
   vertical-align: baseline;
+  max-inline-size: 100%;
 }
-.section-title-original { display: inline-block; }
 .section-title-overlay {
   position: absolute;
   inset: 0;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  white-space: nowrap;
   pointer-events: none;
   user-select: none;
-  letter-spacing: normal;
-  text-transform: uppercase;
+  animation: section-title-show 36ms linear both,
+    section-title-show 36ms linear var(--title-source-in) reverse forwards;
 }
 .section-title-letter {
-  position: relative;
-  display: inline-block;
-  flex: 1 1 0;
-  min-width: 0;
-  text-align: center;
+  position: absolute;
+  white-space: nowrap;
+}
+.section-title-spacing,
+.section-title-turn {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+}
+.section-title-spacing {
+  animation: section-title-space var(--title-spacing-ms) ease-in-out both,
+    section-title-space var(--title-spacing-ms) ease-in-out var(--title-spacing-out) reverse forwards;
+}
+.section-title-turn { transform-origin: center; }
+.section-title-glyph {
+  display: block;
+  transform-origin: center;
+  line-height: 1;
+}
+.section-title-glyph-original {
+  animation: section-title-morph-original var(--title-morph-ms) ease-in-out var(--title-morph-in) both,
+    section-title-morph-original var(--title-morph-ms) ease-in-out var(--title-morph-out) reverse forwards;
+}
+.section-title-glyph-new {
   font-family: var(--title-font), serif;
   font-weight: 400;
   font-size: 1.35em;
-  line-height: 1;
   font-synthesis: none;
+  letter-spacing: normal;
   color: var(--rfref-ember);
+  animation: section-title-morph-new var(--title-morph-ms) ease-in-out var(--title-morph-in) both,
+    section-title-morph-new var(--title-morph-ms) ease-in-out var(--title-morph-out) reverse forwards;
 }
-.section-title-letter.is-space { flex: .45 1 0; }
-.section-title-enter, .section-title-exit, .section-title-turn {
-  display: block;
-  position: relative;
-}
-.section-title-enter {
-  animation: section-title-enter 340ms cubic-bezier(.2,.8,.25,1.25) var(--title-enter) both;
-}
-.section-title-exit {
-  animation: section-title-exit 340ms ease-in calc(var(--title-duration) + var(--title-exit)) both;
-}
-.section-title-turn {
-  animation: section-title-turn var(--title-turn) ease-in-out infinite alternate;
-  transform-origin: center;
-}
+.section-title-letter[data-font="japanese"] .section-title-glyph-new { font-size: 1.42em; }
 .section-title-square {
   position: absolute;
   width: 145%;
@@ -73,38 +77,45 @@
   aspect-ratio: 1;
   left: 50%;
   top: 50%;
-  transform: translate(-50%, -50%) rotate(-3deg);
   color: #ff792d;
-  opacity: .82;
+  animation: section-title-square var(--title-square-ms) ease-in-out var(--title-square-in) both,
+    section-title-square var(--title-square-ms) ease-in-out var(--title-square-out) reverse forwards;
 }
 .section-title-scratches { stroke: #402014; opacity: .55; }
-.section-title-letter:has(.section-title-square) .section-title-turn {
+.section-title-letter:has(.section-title-square) .section-title-glyph-new {
   color: #241308;
   text-shadow: 0 1px #ffce79;
 }
-.section-title-letter[data-finish="karate"] .section-title-turn { text-shadow: .045em .045em #6b2018; }
-.section-title-letter[data-finish="ninja"] .section-title-turn { text-shadow: 0 0 .17em #ff642b, .035em .035em #b52c13; }
-.section-title-letter[data-finish="samurai"] .section-title-turn { text-shadow: .04em .04em #ae4a15, -.025em -.025em #ffd06a; }
-.section-title-letter[data-finish="sushi-roll"] .section-title-turn { text-shadow: .04em .04em #9b3725, -.02em -.02em #f6d5a1; }
-.section-title-letter[data-finish="sushi-seafood"] .section-title-turn { text-shadow: .04em .04em #951c29, 0 0 .1em #ed4935; }
+.section-title-letter[data-finish="karate"] .section-title-glyph-new { text-shadow: .045em .045em #6b2018; }
+.section-title-letter[data-finish="ninja"] .section-title-glyph-new { text-shadow: 0 0 .17em #ff642b, .035em .035em #b52c13; }
+.section-title-letter[data-finish="samurai"] .section-title-glyph-new { text-shadow: .04em .04em #ae4a15, -.025em -.025em #ffd06a; }
+.section-title-letter[data-finish="sushi-roll"] .section-title-glyph-new { text-shadow: .04em .04em #9b3725, -.02em -.02em #f6d5a1; }
+.section-title-letter[data-finish="sushi-seafood"] .section-title-glyph-new { text-shadow: .04em .04em #951c29, 0 0 .1em #ed4935; }
 .section-title-motion.is-playing .section-title-original {
-  animation: section-title-original 340ms ease calc(var(--title-duration) - 80ms) both;
+  animation: section-title-show 36ms linear reverse both,
+    section-title-show 36ms linear var(--title-source-in) forwards;
 }
-@keyframes section-title-original {
+@keyframes section-title-show {
   from { opacity: 0; }
   to { opacity: 1; }
 }
-@keyframes section-title-enter {
-  from { opacity: 0; transform: translateY(.45em) scale(.55); }
-  to { opacity: 1; transform: none; }
+@keyframes section-title-space {
+  from { transform: none; }
+  to { transform: translateX(var(--title-spread)); }
 }
-@keyframes section-title-exit {
-  from { opacity: 1; transform: none; }
-  to { opacity: 0; transform: translateY(-.4em) scale(.7); }
+@keyframes section-title-square {
+  from { opacity: 0; transform: translate(-50%, -50%) rotate(-3deg) scale(.58); }
+  to { opacity: .82; transform: translate(-50%, -50%) rotate(-3deg) scale(1); }
 }
-@keyframes section-title-turn {
-  from { transform: rotate(var(--title-from)); }
-  to { transform: rotate(var(--title-to)); }
+@keyframes section-title-morph-original {
+  from { opacity: 1; transform: none; clip-path: inset(-30%); }
+  45% { opacity: .83; }
+  to { opacity: 0; transform: skewX(6deg) scale(.78, 1.1); clip-path: inset(47% -30%); }
+}
+@keyframes section-title-morph-new {
+  from { opacity: 0; transform: skewX(-6deg) scale(.78, .88); clip-path: inset(47% -30%); }
+  55% { opacity: .83; }
+  to { opacity: 1; transform: none; clip-path: inset(-30%); }
 }
 @media (prefers-reduced-motion: reduce) {
   .section-title-overlay { display: none; }

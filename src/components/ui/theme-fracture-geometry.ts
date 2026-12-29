@@ -36,37 +36,37 @@ export function makeFractureField(point: FracturePoint, width: number, height: n
   };
 }
 
+const perimeterSteps = (length: number) => Math.min(36, Math.max(2, Math.ceil(length / 16)));
+
 export function fractureContact(box: FractureBox, point: FracturePoint, field: ReturnType<typeof makeFractureField>) {
   const { left, right, top, bottom } = box;
   const x = Math.max(left, Math.min(right, point.x));
   const y = Math.max(top, Math.min(bottom, point.y));
-  const sides: [FractureSide, number][] = [
-    ["Top", Math.abs(top - y)], ["Right", Math.abs(right - x)],
-    ["Bottom", Math.abs(bottom - y)], ["Left", Math.abs(left - x)],
-  ];
-  let side = sides.sort((a, b) => a[1] - b[1])[0][0];
-  let time = field(x, y);
-  let contact = { x, y };
-  // Scan the exposed perimeter, not merely the centre. This also catches a
-  // thin tendril touching a long horizontal control near one of its ends.
-  const steps = (width: number) => Math.min(36, Math.max(2, Math.ceil(width / 16)));
-  const alongX = steps(right - left);
-  const alongY = steps(bottom - top);
+  // Keep the previous stable tie break (top, right, bottom, left).
+  let side: FractureSide = "Top";
+  let distance = Math.abs(top - y);
+  const toRight = Math.abs(right - x), toBottom = Math.abs(bottom - y), toLeft = Math.abs(left - x);
+  if (toRight < distance) { distance = toRight; side = "Right"; }
+  if (toBottom < distance) { distance = toBottom; side = "Bottom"; }
+  if (toLeft < distance) side = "Left";
+  let time = field(x, y), hitX = x, hitY = y;
+  // Traverse the same exposed perimeter, in the same evaluation order and
+  // at the same coordinates; don't allocate edge tuples or trial points.
+  const width = right - left, height = bottom - top;
+  const alongX = perimeterSteps(width), alongY = perimeterSteps(height);
   for (let i = 0; i <= alongX; i++) {
-    const px = left + (right - left) * i / alongX;
-    for (const [edge, py] of [["Top", top], ["Bottom", bottom]] as const) {
-      const arrival = field(px, py);
-      if (arrival < time) { time = arrival; side = edge; contact = { x: px, y: py }; }
-    }
+    const px = left + width * i / alongX;
+    const arrivalTop = field(px, top), arrivalBottom = field(px, bottom);
+    if (arrivalTop < time) { time = arrivalTop; side = "Top"; hitX = px; hitY = top; }
+    if (arrivalBottom < time) { time = arrivalBottom; side = "Bottom"; hitX = px; hitY = bottom; }
   }
   for (let i = 0; i <= alongY; i++) {
-    const py = top + (bottom - top) * i / alongY;
-    for (const [edge, px] of [["Left", left], ["Right", right]] as const) {
-      const arrival = field(px, py);
-      if (arrival < time) { time = arrival; side = edge; contact = { x: px, y: py }; }
-    }
+    const py = top + height * i / alongY;
+    const arrivalLeft = field(left, py), arrivalRight = field(right, py);
+    if (arrivalLeft < time) { time = arrivalLeft; side = "Left"; hitX = left; hitY = py; }
+    if (arrivalRight < time) { time = arrivalRight; side = "Right"; hitX = right; hitY = py; }
   }
-  return { time, side, point: contact };
+  return { time, side, point: { x: hitX, y: hitY } };
 }
 
 function orderFractureLayers(input: readonly FractureLayer[], random: () => number) {
@@ -102,4 +102,16 @@ export function localFracture(box: FractureBox, source: FracturePoint) {
   const y = Math.max(0, Math.min(box.bottom - box.top, source.y - box.top));
   const radius = Math.hypot(Math.max(x, box.right - box.left - x), Math.max(y, box.bottom - box.top - y)) + 2;
   return { x, y, radius };
+}
+
+export const backgroundMaskLead = .64;
+
+// Before settling, only the leading branches can tint the background.
+// Their pockets finish filling after the final component has changed.
+export function backgroundMaskProgress(elapsed: number, settlingAt: number, end: number) {
+  if (elapsed <= 0) return 0;
+  if (elapsed >= end) return 1;
+  if (elapsed <= settlingAt) return backgroundMaskLead * elapsed / Math.max(1, settlingAt);
+  const tail = (elapsed - settlingAt) / Math.max(1, end - settlingAt);
+  return backgroundMaskLead + (1 - backgroundMaskLead) * (tail * (2 - tail));
 }

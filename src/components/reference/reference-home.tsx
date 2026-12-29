@@ -28,8 +28,8 @@ export function ReferenceHome({counts}:{counts:number[]}){
    <section className="s" id="ferramentas"><span className="k rv"><SectionTitle>Biblioteca</SectionTitle></span><h2 className="rv" style={{"--rfref-i":1} as CSSProperties}>Tudo que você precisa. <em><ElasticLabel heading ambient>Nada além.</ElasticLabel></em></h2>
     <div className="tools">{tools.map(([name,desc,href],i)=><ReferenceResourceRow key={name} href={href} index={i} title={name} description={desc} slingshot/>)}</div>
    </section>
-   <section className="s" id="estudio"><span className="k rv"><SectionTitle elastic>Editor ao vivo</SectionTitle></span><ReferenceEditor heading/></section>
-   <section className="s" id="numeros"><span className="k rv"><SectionTitle elastic>Em números</SectionTitle></span>
+   <section className="s" id="estudio"><span className="k rv"><SectionTitle>Editor ao vivo</SectionTitle></span><ReferenceEditor heading/></section>
+   <section className="s" id="numeros"><span className="k rv"><SectionTitle>Em números</SectionTitle></span>
     <ReferenceNumbers counts={counts}/>
    </section>
    <section className="s" id="sobre"><span className="k rv"><SectionTitle>Sobre</SectionTitle></span><h2 className="rv">A forja de quem cria no <em><ElasticLabel heading ambient>Roblox</ElasticLabel>.</em></h2><p className="rv">Ferramentas, documentação e recursos para desenvolver experiências Roblox.</p></section>

@@ -9,9 +9,15 @@ const PROP = {
 } as const;
 const LAYERS = ["border", "surface", "ink"] as const;
 const SIDES: readonly FractureSide[] = ["Top", "Right", "Bottom", "Left"];
-const BORDER_KEYS = SIDES.map(side => `border${side}Color`);
+const BORDER_KEYS = ["borderTopColor", "borderRightColor", "borderBottomColor", "borderLeftColor"] as const;
+const PAINT_ONLY = {
+  svg: { ...PROP, border: [...PROP.border, "stroke"], ink: PROP.ink.filter(key => key !== "stroke") },
+  lip: { ...PROP, surface: [...PROP.surface, "fill"], ink: PROP.ink.filter(key => key !== "fill") },
+} as const;
+type PaintKeys = Record<FractureLayer, readonly string[]>;
 type Paint = Record<string, string>;
-type RecordPaint = { node: Element; box: FractureBox; before: Paint; after: Paint; layers: FractureLayer[]; page: boolean };
+type Sample = { node: Element; box: FractureBox; visible: FractureBox; before: Paint; page: boolean };
+type RecordPaint = Sample & { after: Paint; layers: FractureLayer[]; keys: PaintKeys; owner: Element };
 type Phase = { layer: FractureLayer; start: number; end: number };
 const PAGE = ".rf-home-reference,.rf-catalog-reference,.site-shell,.profile-page-shell,.profile-page-content";
 const CHIP = ".rf-showcase-tag,.rf-showcase-tag-overflow,.rf-showcase-seals .rf-seal";
@@ -47,40 +53,50 @@ function initRadii() {
   return true;
 }
 
+function hasOwnText(node: Element) {
+  for (let child = node.firstChild; child; child = child.nextSibling) {
+    if (child.nodeType === Node.TEXT_NODE && child.nodeValue?.trim()) return true;
+  }
+  return false;
+}
+
 function readPaint(node: Element): Paint {
   const style = getComputedStyle(node);
-  const paint: Paint = {};
+  const paint: Paint = {
+    backgroundColor: style.backgroundColor,
+    backgroundImage: style.backgroundImage,
+    boxShadow: style.boxShadow,
+  };
   // Check visible paint ownership first; don't animate inherited defaults on
   // every child, or run a border animation for a border that is not drawn.
-  for (const p of PROP.surface) paint[p] = style[p];
-  for (const side of SIDES) if (parseFloat(style[`border${side}Width`]) > 0 && style[`border${side}Style`] !== "none") {
-    paint[`border${side}Color`] = style[`border${side}Color`];
-  }
+  if (parseFloat(style.borderTopWidth) > 0 && style.borderTopStyle !== "none") paint.borderTopColor = style.borderTopColor;
+  if (parseFloat(style.borderRightWidth) > 0 && style.borderRightStyle !== "none") paint.borderRightColor = style.borderRightColor;
+  if (parseFloat(style.borderBottomWidth) > 0 && style.borderBottomStyle !== "none") paint.borderBottomColor = style.borderBottomColor;
+  if (parseFloat(style.borderLeftWidth) > 0 && style.borderLeftStyle !== "none") paint.borderLeftColor = style.borderLeftColor;
   if (style.outlineStyle !== "none") paint.outlineColor = style.outlineColor;
-  if (node instanceof HTMLElement && (node.matches("input,textarea,button,select") ||
-      Array.from(node.childNodes).some(child => child.nodeType === Node.TEXT_NODE && child.textContent?.trim()))) {
+  const caret = node.matches("input,textarea");
+  if (node instanceof HTMLElement && (caret || node.matches("button,select") || hasOwnText(node))) {
     paint.color = style.color;
-    if (style.textShadow !== "none") paint.textShadow = style.textShadow;
+    const textShadow = style.textShadow;
+    if (textShadow !== "none") paint.textShadow = textShadow;
   }
-  if (node.matches("input,textarea,[contenteditable]")) paint.caretColor = style.caretColor;
+  if (caret || node.hasAttribute("contenteditable")) paint.caretColor = style.caretColor;
   if (node instanceof SVGElement) {
-    if (style.fill !== "none") paint.fill = style.fill;
-    if (style.stroke !== "none") paint.stroke = style.stroke;
+    const fill = style.fill, stroke = style.stroke;
+    if (fill !== "none") paint.fill = fill;
+    if (stroke !== "none") paint.stroke = stroke;
   }
   return paint;
 }
 
-function keysFor(node: Element, layer: FractureLayer): readonly string[] {
+function paintKeys(node: Element): PaintKeys {
   if (node.matches(SVG_BORDER)) {
-    if (layer === "border") return [...PROP.border, "stroke"];
-    if (layer === "ink") return PROP.ink.filter(key => key !== "stroke");
+    // The lip's fill may still be classified as surface on a dual-role node.
+    return node.matches(".rf-header-contour-lip-fill") ? SVG_LIP_KEYS : PAINT_ONLY.svg;
   }
-  if (node.matches(".rf-header-contour-lip-fill")) {
-    if (layer === "surface") return [...PROP.surface, "fill"];
-    if (layer === "ink") return PROP.ink.filter(key => key !== "fill");
-  }
-  return PROP[layer];
+  return node.matches(".rf-header-contour-lip-fill") ? PAINT_ONLY.lip : PROP;
 }
+const SVG_LIP_KEYS = { ...PAINT_ONLY.svg, surface: PAINT_ONLY.lip.surface };
 
 function paintOwner(node: Element) {
   if (node.matches(HEADER_PAINT)) return node.closest("header") ?? node;
@@ -95,8 +111,11 @@ function boxOf(rect: DOMRect): FractureBox {
 type PropertyTrack = { key: string; before: string; after: string; start: number; end: number; discrete?: boolean };
 function runTracks(node: Element, tracks: PropertyTrack[]) {
   if (!tracks.length) return;
-  const delay = Math.min(...tracks.map(x => x.start));
-  const end = Math.max(...tracks.map(x => x.end));
+  let delay = Infinity, end = -Infinity;
+  for (const track of tracks) {
+    delay = Math.min(delay, track.start);
+    end = Math.max(end, track.end);
+  }
   const duration = Math.max(1, end - delay);
   // One WAAPI timeline per live node, even with independent surface, ink
   // and border tracks. Sparse keyframes preserve the timings per property.
@@ -113,7 +132,6 @@ function runTracks(node: Element, tracks: PropertyTrack[]) {
     if (track.discrete) add(Math.max(start, end - 1), key, before);
     else add(start, key, before);
     add(end, key, after);
-    add(end, key, after);
   }
   const effect = new KeyframeEffect(node,
     [...frames.values()].sort((a, b) => (a.offset ?? 0) - (b.offset ?? 0)), {
@@ -128,8 +146,7 @@ function applySpatial(
   cleanup: { at: number; restore: () => void }[], allowBorderArea: boolean,
 ) {
   const { node, before, after } = record;
-  const covered = new Set<string>();
-  if (!initRadii() || record.page || !(node instanceof HTMLElement)) return covered;
+  if (record.page || !(node instanceof HTMLElement) || !initRadii()) return;
   const surface = phases.find(x => x.layer === "surface");
   const ink = phases.find(x => x.layer === "ink");
   const border = phases.find(x => x.layer === "border");
@@ -140,8 +157,9 @@ function applySpatial(
     !!node.firstChild && node.firstChild.nodeType === Node.TEXT_NODE &&
     Boolean(node.textContent?.trim()) && !node.matches("input,textarea,select,[contenteditable]");
   const paintSurface = surface && before.backgroundColor !== after.backgroundColor;
-  if (!paintBorder && !paintInk && !paintSurface) return covered;
+  if (!paintBorder && !paintInk && !paintSurface) return;
 
+  const covered = new Set<string>();
   const original: [string, string, string][] = [];
   const style = (key: string, value: string) => {
     original.push([key, node.style.getPropertyValue(key), node.style.getPropertyPriority(key)]);
@@ -202,23 +220,12 @@ export function changeThemeWithFracture(next: SiteTheme, point: FracturePoint, c
   const width = innerWidth, height = innerHeight;
   const { origin } = fractureBounds(point, width, height);
   const field = makeFractureField(origin, width, height);
-  // Give the cord and the carrier their first frame immediately. Gather the
-  // old paint while the old theme can still render, in short read-only slices.
-  const rootTokens = getComputedStyle(root);
-  const prefix = next === "light" ? "--rf-fracture-day-" : "--rf-fracture-night-";
-  const color = (key: string, fallback: string) => rootTokens.getPropertyValue(prefix + key).trim() || fallback;
-  const spectrum = [
-    color("deep", next === "light" ? "#f6efe6" : "#0c0a09"),
-    color("mid", next === "light" ? "#f1d8c0" : "#8b5639"),
-    color("bright", next === "light" ? "#a34c28" : "#de8a50"),
-    color("tip", next === "light" ? "#fffaf4" : "#f9d9b4"),
-  ] as const;
-  const front = fractureFront(field, width, height, spectrum);
+  // The existing field still schedules element paint, without any visible
+  // particles travelling over those elements.
   const started = performance.now();
-  front?.start(DURATION);
-  const railBoxes = new Map<Element, DOMRect>();
+  const railBoxes = new Map<Element, FractureBox | null>();
   const visibleCards = new Map<Element, boolean>();
-  const samples: { node: Element; box: FractureBox; visible: FractureBox; page: boolean; before: Paint }[] = [];
+  const samples: Sample[] = [];
   let nodes: Element[] | undefined;
   let index = 0, initialFrame = 0, work = 0, committed = false;
   const commitOnce = () => { if (!committed) { committed = true;commit(); } };
@@ -231,33 +238,44 @@ export function changeThemeWithFracture(next: SiteTheme, point: FracturePoint, c
   };
   const cancelPreparation = () => {
     unsubscribePreparation();
-    front?.remove();
     if (current === cancelPreparation) current = undefined;
   };
   const abortPreparation = () => { cancelPreparation();commitOnce(); };
   const sample = (node: Element) => {
     const rail = node.closest(".rf-carousel");
-    let clip: DOMRect | undefined;
+    let clip: FractureBox | null | undefined, rect: DOMRect | undefined;
     if (rail && rail !== node) {
-      clip = railBoxes.get(rail) ?? rail.getBoundingClientRect();
-      railBoxes.set(rail, clip);
+      clip = railBoxes.get(rail);
+      if (clip === undefined) {
+        const r = rail.getBoundingClientRect();
+        const bounds = {
+          left: Math.max(0, r.left), top: Math.max(0, r.top),
+          right: Math.min(width, r.right), bottom: Math.min(height, r.bottom),
+        };
+        clip = bounds.left < bounds.right && bounds.top < bounds.bottom ? bounds : null;
+        railBoxes.set(rail, clip);
+      }
+      // No descendant of a fully clipped rail can contribute visible paint
+      // under the existing clip rule, even if it has its own transform.
+      if (!clip) return;
       const card = node.closest(".rf-showcase-card,.cd");
       if (card) {
         let intersects = visibleCards.get(card);
         if (intersects === undefined) {
           const r = card.getBoundingClientRect();
-          intersects = r.right > Math.max(0, clip.left) && r.bottom > Math.max(0, clip.top) &&
-            r.left < Math.min(width, clip.right) && r.top < Math.min(height, clip.bottom);
+          if (card === node) rect = r;
+          intersects = r.right > clip.left && r.bottom > clip.top &&
+            r.left < clip.right && r.top < clip.bottom;
           visibleCards.set(card, intersects);
         }
         if (!intersects) return;
       }
     }
-    const rect = node.getBoundingClientRect();
+    rect ??= node.getBoundingClientRect();
     if (!rect.width || !rect.height || rect.right <= 0 || rect.bottom <= 0 || rect.top >= height || rect.left >= width) return;
     const visible = {
-      left: Math.max(0, clip?.left ?? 0, rect.left), top: Math.max(0, clip?.top ?? 0, rect.top),
-      right: Math.min(width, clip?.right ?? width, rect.right), bottom: Math.min(height, clip?.bottom ?? height, rect.bottom),
+      left: Math.max(clip?.left ?? 0, rect.left), top: Math.max(clip?.top ?? 0, rect.top),
+      right: Math.min(clip?.right ?? width, rect.right), bottom: Math.min(clip?.bottom ?? height, rect.bottom),
     };
     if (visible.left < visible.right && visible.top < visible.bottom) {
       samples.push({ node, box: boxOf(rect), visible, before: readPaint(node), page: node === root || node === body || node.matches(PAGE) });
@@ -265,7 +283,14 @@ export function changeThemeWithFracture(next: SiteTheme, point: FracturePoint, c
   };
   const prepare = () => {
     const stop = performance.now() + 7;
-    nodes ??= [...new Set([root, body, ...document.querySelectorAll(TARGETS)])];
+    if (!nodes) {
+      nodes = [root, body];
+      // querySelectorAll deduplicates matches. The two explicit shells may
+      // also match by class, so keep their leading positions only.
+      for (const node of document.querySelectorAll(TARGETS)) {
+        if (node !== root && node !== body) nodes.push(node);
+      }
+    }
     do { sample(nodes[index++]); } while (index < nodes.length && performance.now() < stop);
     if (index < nodes.length) work = window.setTimeout(prepare, 0);
     else {
@@ -292,21 +317,48 @@ export function changeThemeWithFracture(next: SiteTheme, point: FracturePoint, c
     // snapshot, otherwise computed styles may still report the old palette.
     root.dataset.rfThemeMeasuring = "";
     commitOnce();
-    const records = samples.filter(r => r.node.isConnected).map(r => {
-      const after = readPaint(r.node);
-      const layers = LAYERS.filter(layer => keysFor(r.node, layer).some(key => r.before[key] && after[key] && r.before[key] !== after[key]));
-      return { ...r, after, layers };
-    }).filter(r => r.layers.length > 0);
+    const records: RecordPaint[] = [];
+    const byNode = new Map<Element, Sample>();
+    const groups = new Map<Element, { layers: Set<FractureLayer>; visible: FractureBox }>();
+    const viewport = { left: 0, top: 0, right: width, bottom: height };
+    const shellPaint = new Map<Element, string>();
+    const backdrops = new Set<RecordPaint>();
+    for (const sample of samples) byNode.set(sample.node, sample);
+    for (const sample of samples) {
+      const { node, before, visible, page } = sample;
+      if (!node.isConnected) continue;
+      const after = readPaint(node);
+      if (node === root || node === body) {
+        shellPaint.set(node, after.backgroundColor);
+      }
+      const keys = paintKeys(node);
+      const layers = LAYERS.filter(layer => keys[layer].some(key => before[key] && after[key] && before[key] !== after[key]));
+      if (!layers.length) continue;
+      const owner = paintOwner(node);
+      const record = { ...sample, after, layers, keys, owner };
+      records.push(record);
+      if (page && node !== root && node !== body && before.backgroundColor !== after.backgroundColor) {
+        backdrops.add(record);
+      }
+      let group = groups.get(owner);
+      if (!group) {
+        group = { layers: new Set(), visible: byNode.get(owner)?.visible ?? visible };
+        groups.set(owner, group);
+      }
+      for (const layer of layers) if (!(page && layer === "surface")) group.layers.add(layer);
+    }
+    const backgrounds = [root, body].map(node => {
+      const after = shellPaint.get(node) ?? getComputedStyle(node).backgroundColor;
+      return { box: viewport, before: byNode.get(node)?.before.backgroundColor ?? after, after };
+    });
+    // Flat background colors of the document shells live below the DOM while
+    // the mask is active. Their artwork, borders and ink are never hoisted.
+    for (const { visible: box, before, after } of backdrops) {
+      backgrounds.push({ box, before: before.backgroundColor, after: after.backgroundColor });
+    }
     for (const { node } of records) node.setAttribute("data-rf-theme-animating", "");
     delete root.dataset.rfThemeMeasuring;
-    const groups = new Map<Element, { layers: Set<FractureLayer>; visible: FractureBox }>();
-    const byNode = new Map(samples.map(x => [x.node, x]));
-    for (const record of records) {
-      const owner = paintOwner(record.node);
-      const group = groups.get(owner) ?? { layers: new Set(), visible: byNode.get(owner)?.visible ?? record.visible };
-      for (const layer of record.layers) if (!(record.page && layer === "surface")) group.layers.add(layer);
-      groups.set(owner, group);
-    }
+
     // Cache SVG transforms before any per-element paint write invalidates styles.
     const svgTransforms = new Map<SVGGeometryElement, DOMMatrix>();
     for (const { node } of records) if (node instanceof SVGGeometryElement) {
@@ -314,24 +366,50 @@ export function changeThemeWithFracture(next: SiteTheme, point: FracturePoint, c
       if (transform) svgTransforms.set(node, transform.inverse());
     }
     const elapsed = performance.now() - started;
-    const schedules = new Map([...groups].map(([owner, group]) => {
-      const contact = fractureContact(group.visible, origin, field);
-      return [owner, { contact, phases: fractureTimeline([...group.layers], Math.max(0,contact.time * DURATION - elapsed)) }] as const;
-    }));
-    const lastElement = Math.max(Math.max(0,DURATION-elapsed), ...[...schedules.values()].flatMap(g => g.phases.map(p => p.end)));
+    const schedules = new Map<Element, { contact: ReturnType<typeof fractureContact>; phases: Phase[] }>();
+    let lastElement = Math.max(0, DURATION - elapsed);
+    // Distinct owners can share identical clipped bounds. Only the contact
+    // is cached here: each owner still draws its own speeds and layer order.
+    const contacts = new Map<string, ReturnType<typeof fractureContact>>();
+    for (const [owner, group] of groups) {
+      const { left, top, right, bottom } = group.visible;
+      const key = `${left},${top},${right},${bottom}`;
+      let contact = contacts.get(key);
+      if (!contact) {
+        contact = fractureContact(group.visible, origin, field);
+        contacts.set(key, contact);
+      }
+      const phases = fractureTimeline([...group.layers], Math.max(0, contact.time * DURATION - elapsed));
+      schedules.set(owner, { contact, phases });
+      for (const phase of phases) lastElement = Math.max(lastElement, phase.end);
+    }
     const pagePhase: Phase = { layer: "surface", start: lastElement + 56, end: lastElement + 360 };
     const duration = pagePhase.end;
     const allowBorderArea = CSS.supports("background-clip", "border-area");
     const active: Animation[] = [];
+    const front = fractureFront(field, width, height, backgrounds);
+    if (front) {
+      for (const { node } of backdrops) node.setAttribute("data-rf-theme-backdrop", "");
+      root.dataset.rfThemeBackdrop = "";
+    }
     const playSvg: (() => void)[] = [];
     let svgDefs: SVGSVGElement | undefined;
     let svgSerial = 0;
     const ns = "http://www.w3.org/2000/svg";
     const svgNonce = Math.floor(performance.now() * 1000).toString(36);
+    const svgColors = new Map<string, boolean>();
+    function isSvgColor(value: string) {
+      let supported = svgColors.get(value);
+      if (supported === undefined) {
+        supported = CSS.supports("color", value);
+        svgColors.set(value, supported);
+      }
+      return supported;
+    }
     function svgReveal(record: RecordPaint, phase: Phase, key: string, point: FracturePoint) {
       const { node, before, after } = record;
       if (!(node instanceof SVGGeometryElement) || (key !== "fill" && key !== "stroke") ||
-          !CSS.supports("color", before[key]) || !CSS.supports("color", after[key])) return false;
+          !isSvgColor(before[key]) || !isSvgColor(after[key])) return false;
       const matrix = svgTransforms.get(node);
       if (!matrix || ![matrix.a,matrix.b,matrix.c,matrix.d,matrix.e,matrix.f].every(Number.isFinite)) return false;
       const animate = document.createElementNS(ns, "animate");
@@ -341,7 +419,6 @@ export function changeThemeWithFracture(next: SiteTheme, point: FracturePoint, c
         svgDefs.setAttribute("aria-hidden", "true");
         svgDefs.setAttribute("style", "position:fixed;width:0;height:0;pointer-events:none");
         svgDefs.append(document.createElementNS(ns, "defs"));
-        body.append(svgDefs);
       }
       const gradient = document.createElementNS(ns, "radialGradient");
       const id = `rf-fr-${svgNonce}-${++svgSerial}`;
@@ -377,6 +454,8 @@ export function changeThemeWithFracture(next: SiteTheme, point: FracturePoint, c
       for (const a of active) a.cancel();
       while (inlineIndex < inline.length) inline[inlineIndex++].restore();
       front?.remove();
+      delete root.dataset.rfThemeBackdrop;
+      for (const { node } of backdrops) node.removeAttribute("data-rf-theme-backdrop");
       svgDefs?.remove();
       for (const { node } of records) node.removeAttribute("data-rf-theme-animating");
       delete root.dataset.themeFracture;
@@ -388,20 +467,21 @@ export function changeThemeWithFracture(next: SiteTheme, point: FracturePoint, c
     current = cancel;
 
     for (const record of records) {
-      const { node, before, after, page } = record;
-      const result = schedules.get(paintOwner(node));
+      const { node, before, after, page, keys, owner } = record;
+      const result = schedules.get(owner);
       if (!result) continue;
       const phases = page && record.layers.includes("surface") ? [...result.phases, pagePhase] : result.phases;
       const tracks: PropertyTrack[] = [];
       const covered = applySpatial(record, phases, result.contact.point, tracks, inline, allowBorderArea);
+      const paintsBackdrop = front && backdrops.has(record);
+      const contactSide = SIDES.indexOf(result.contact.side);
       for (const phase of phases) {
         if (!record.layers.includes(phase.layer)) continue;
-        for (const key of keysFor(node,phase.layer)) {
-          if (covered.has(key) || !before[key] || !after[key] || before[key] === after[key]) continue;
+        for (const key of keys[phase.layer]) {
+          if ((paintsBackdrop && key === "backgroundColor") || covered?.has(key) || !before[key] || !after[key] || before[key] === after[key]) continue;
           if (svgReveal(record,phase,key,result.contact.point)) continue;
-          const isSide = BORDER_KEYS.includes(key);
-          const side = isSide ? BORDER_KEYS.indexOf(key) : 0;
-          const offset = isSide ? Math.round(((side - SIDES.indexOf(result.contact.side) + 4) % 4) * (phase.end - phase.start) * .1) : 0;
+          const side = BORDER_KEYS.indexOf(key as typeof BORDER_KEYS[number]);
+          const offset = side >= 0 ? Math.round(((side - contactSide + 4) % 4) * (phase.end - phase.start) * .1) : 0;
           tracks.push({ key, before: before[key], after: after[key], start: phase.start + offset,
             end: phase.end, discrete: key === "backgroundImage" });
         }
@@ -414,7 +494,9 @@ export function changeThemeWithFracture(next: SiteTheme, point: FracturePoint, c
         }
       } catch { /* The semantic theme is already committed. */ }
     }
+    if (svgDefs) body.append(svgDefs);
     const began = performance.now();
+    front?.start(began, pagePhase.start, pagePhase.end);
     const timeline = document.timeline.currentTime;
     for (const animation of active) { if (timeline !== null) animation.startTime = timeline; else animation.play(); }
     for (const play of playSvg) play();

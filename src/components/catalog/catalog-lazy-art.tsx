@@ -39,8 +39,13 @@ function LazyImage({src,kind,fallback,priority}:{src:string;kind:"artwork"|"avat
  useEffect(()=>{
   if (!priority&&element.current) return nearViewport(element.current,()=>setStatus("loading"));
  },[priority]);
- const [profile,setProfile]=useState(priority);
- useEffect(()=>{if(!priority)setProfile(Boolean(element.current?.closest(".profile-page-shell")));},[priority]);
+ const [surface,setSurface]=useState<"profile"|"catalog"|"other">(priority?"profile":"catalog");
+ useEffect(()=>{
+  if(priority)return;
+  const host=element.current;
+  setSurface(host?.closest(".profile-page-shell")?"profile":host?.closest(".rf-catalog-reference")?"catalog":"other");
+ },[priority]);
+ const staticAvatar=kind==="avatar"&&surface==="catalog";
 
  return <span ref={element} className="rf-lazy-art" data-state={status} data-kind={kind} aria-hidden="true">
   {status==="missing"?fallback:null}
@@ -51,6 +56,8 @@ function LazyImage({src,kind,fallback,priority}:{src:string;kind:"artwork"|"avat
     // A cached image can be complete by the time React installs its listeners.
     if(image?.complete) setStatus(image.naturalWidth>0?"ready":"missing");
    }} onLoad={()=>setStatus("ready")} onError={()=>setStatus("missing")}/>}
-  {status!=="missing"&&<ImageLoadingReveal src={status==="waiting"?undefined:src} ready={status==="ready"} profile={profile}/>}
+  {status!=="missing"&&(staticAvatar?
+   status!=="ready"&&<span className="rf-lazy-art-skeleton" data-static-reveal="true" aria-hidden="true"/>:
+   <ImageLoadingReveal src={status==="waiting"?undefined:src} ready={status==="ready"} profile={surface==="profile"}/>)}
  </span>;
 }

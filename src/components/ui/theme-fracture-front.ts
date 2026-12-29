@@ -1,93 +1,116 @@
-import type { makeFractureField } from "./theme-fracture-geometry";
+import { backgroundMaskLead, backgroundMaskProgress, type FractureBox, type makeFractureField } from "./theme-fracture-geometry";
 
-type Spectrum = readonly [string, string, string, string];
-const ANGLES = 9;
-const TILE = 40;
+export type FractureBackground = {
+  box: FractureBox;
+  before: string;
+  after: string;
+};
 
-// Rasterize the repeated diamond geometry once. Canvas draws every original
-// particle with its own time, scale, hue and alpha, without rebuilding paths.
-function diamondAtlas(spectrum: Spectrum) {
-  const atlas = document.createElement("canvas");
-  atlas.width = TILE * ANGLES;
-  atlas.height = TILE * spectrum.length;
-  const ctx = atlas.getContext("2d");
-  if (!ctx) return;
-  for (let c = 0; c < spectrum.length; c++) for (let a = 0; a < ANGLES; a++) {
-    const x = (a + .5) * TILE, y = (c + .5) * TILE;
-    const side = 12, skew = (a / (ANGLES - 1) - .5) * .51 * side;
-    ctx.fillStyle = spectrum[c];
-    ctx.beginPath();
-    ctx.moveTo(x + skew, y - side * 1.46);
-    ctx.lineTo(x + side, y + skew);
-    ctx.lineTo(x - skew, y + side * 1.46);
-    ctx.lineTo(x - side, y - skew);
-    ctx.closePath();
-    ctx.fill();
-  }
-  return atlas;
-}
+type Cell = { x: number; y: number; px: number; py: number; tip: number; time: number };
 
+/**
+ * This canvas is a page backdrop, never a foreground effect. Each grain is
+ * a stencil for the actual incoming page paint, not its own colored particle.
+ * Reached pixels stay painted; only the new batch needs to be composited.
+ */
 export function fractureFront(
-  field: ReturnType<typeof makeFractureField>, width: number, height: number, spectrum: Spectrum,
+  field: ReturnType<typeof makeFractureField>, width: number, height: number,
+  backgrounds: readonly FractureBackground[],
 ) {
+  if (!backgrounds.some(p => p.before !== p.after)) return;
   const canvas = document.createElement("canvas");
   canvas.className = "rf-theme-tendrils";
   canvas.setAttribute("aria-hidden", "true");
   const density = Math.min(devicePixelRatio || 1, 1.5, Math.sqrt(2_800_000 / (width * height)));
   canvas.width = Math.ceil(width * density);
   canvas.height = Math.ceil(height * density);
-  const ctx = canvas.getContext("2d");
-  const atlas = diamondAtlas(spectrum);
-  if (!ctx || !atlas) return;
-  ctx.scale(density, density);
+  const context = canvas.getContext("2d");
+  if (!context) return;
+  const ctx = context;
+  const scaleX = canvas.width / width, scaleY = canvas.height / height;
+  ctx.scale(scaleX, scaleY);
+  // Include antialiasing coverage on both sides of the exact clip.
+  const padX = 2 / scaleX, padY = 2 / scaleY;
+  const rectangles = backgrounds.map(({ box, before, after }) => ({
+    ...box, before, after, width: box.right - box.left, height: box.bottom - box.top,
+  }));
 
   const size = Math.max(8, Math.ceil(Math.sqrt(width * height / 18000)));
-  const cells: { x: number; y: number; time: number; grain: number; angle: number }[] = [];
-  for (let row = 0, y = 0; y < height + size; row++, y += size) {
-    for (let x = (row % 2) * size / 2; x < width + size; x += size) {
-      const px = x + (Math.random() - .5) * size * .43;
-      const py = y + (Math.random() - .5) * size * .43;
-      cells.push({ x: px, y: py, time: field(px, py), grain: .52 + Math.random() * .76, angle: Math.round(Math.random() * (ANGLES - 1)) });
-    }
+  const cells: Cell[] = [];
+  for (let y = 0; y < height; y += size) for (let x = 0; x < width; x += size) {
+    const px = x + size * (.5 + (Math.random() - .5) * .43);
+    const py = y + size * (.5 + (Math.random() - .5) * .43);
+    cells.push({ x, y, px, py, tip: size * (.52 + Math.random() * .76) * .57, time: field(px, py) });
   }
   cells.sort((a, b) => a.time - b.time);
-  document.body.append(canvas);
-  let from = 0, to = 0, frame = 0;
-  let dirty: [number, number, number, number] | undefined;
-  function render(progress: number, fade: number) {
-    if (!ctx || !atlas) return;
-    if (dirty) {
-      const [l, t, r, b] = dirty;
-      ctx.clearRect(l, t, r - l, b - t);
+  const max = Math.max(.001, cells.at(-1)?.time ?? 1);
+
+  function paint(key: "before" | "after", clip?: FractureBox) {
+    for (const entry of rectangles) {
+      const { left, top, right, bottom } = entry;
+      if (!entry[key] || (clip && (left >= clip.right || right <= clip.left || top >= clip.bottom || bottom <= clip.top))) continue;
+      ctx.fillStyle = entry[key];
+      ctx.fillRect(left, top, entry.width, entry.height);
     }
-    while (from < cells.length && cells[from].time < progress - .17) from++;
-    to = Math.max(from, to);
-    while (to < cells.length && cells[to].time < progress + .026) to++;
-    let l = Infinity, t = Infinity, r = -Infinity, b = -Infinity;
-    for (let i = from; i < to; i++) {
-      const { x, y, time, grain, angle } = cells[i];
-      const d = progress - time;
-      const energy = d < 0 ? (1 + d / .026) * .77 : Math.max(0, 1 - d / .17) ** 2;
-      if (energy * grain < .12) continue;
-      const half = TILE / 24 * size * .52 * energy * grain;
-      const color = Math.min(3, Math.floor(energy * grain * 3.3));
-      ctx.globalAlpha = fade * energy * .84;
-      ctx.drawImage(atlas, angle * TILE, color * TILE, TILE, TILE, x - half, y - half, half * 2, half * 2);
-      l = Math.min(l, x - half); t = Math.min(t, y - half);
-      r = Math.max(r, x + half); b = Math.max(b, y + half);
-    }
-    dirty = Number.isFinite(l) ? [Math.floor(l) - 1, Math.floor(t) - 1, Math.ceil(r) + 1, Math.ceil(b) + 1] : undefined;
   }
-  function start(duration: number) {
-    const began = performance.now();
+  paint("before");
+  document.body.prepend(canvas);
+  let pointed = 0, covered = 0, frame = 0;
+
+  function render(progress: number, settling: boolean) {
+    const until = progress * max;
+    // Settle coverage with a trailing, pocket-by-pocket pass; not a veil
+    // painted across the whole page while the other elements are moving.
+    const fillUntil = Math.max(0, progress - (settling ? .045 * (1 - progress) / (1 - backgroundMaskLead) : .045)) * max;
+    let path: Path2D | undefined;
+    let left = width, top = height, right = 0, bottom = 0;
+    const include = (l: number, t: number, r: number, b: number) => {
+      left = Math.min(left, l);
+      top = Math.min(top, t);
+      right = Math.max(right, r);
+      bottom = Math.max(bottom, b);
+    };
+    if (covered < cells.length && cells[covered].time <= fillUntil) {
+      path = new Path2D();
+      while (covered < cells.length && cells[covered].time <= fillUntil) {
+        const { x, y } = cells[covered++];
+        path.rect(x, y, size + .75, size + .75);
+        include(x, y, x + size + .75, y + size + .75);
+      }
+    }
+    while (pointed < cells.length && cells[pointed].time <= until) {
+      const i = pointed++, { px, py, tip } = cells[i];
+      if (i < covered) continue;
+      path ??= new Path2D();
+      const tipY = tip * 1.63;
+      path.moveTo(px, py - tipY);
+      path.lineTo(px + tip, py);
+      path.lineTo(px, py + tipY);
+      path.lineTo(px - tip, py);
+      path.closePath();
+      include(px - tip, py - tipY, px + tip, py + tipY);
+    }
+    if (!path) return;
+    ctx.save();
+    ctx.clip(path);
+    const clip = {
+      left: Math.max(0, left - padX), top: Math.max(0, top - padY),
+      right: Math.min(width, right + padX), bottom: Math.min(height, bottom + padY),
+    };
+    // Preserve the original nonzero path and ordered paint stack. Just avoid
+    // clearing the full buffer or issuing paints outside its padded extent.
+    ctx.clearRect(clip.left, clip.top, clip.right - clip.left, clip.bottom - clip.top);
+    paint("after", clip);
+    ctx.restore();
+  }
+
+  function start(began: number, settlingAt: number, end: number) {
     const tick = (now: number) => {
-      const progress = Math.max(0, (now - began) / duration);
-      render(progress, Math.min(1, (1.17 - progress) / .19));
-      if (progress < 1.17) frame = requestAnimationFrame(tick);
-      else canvas.remove();
+      const elapsed = Math.max(0, now - began);
+      render(backgroundMaskProgress(elapsed, settlingAt, end), elapsed >= settlingAt);
+      if (elapsed < end) frame = requestAnimationFrame(tick);
     };
     frame = requestAnimationFrame(tick);
   }
-
   return { start, remove: () => { cancelAnimationFrame(frame); canvas.remove(); } };
 }
