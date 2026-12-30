@@ -1,3 +1,4 @@
+import { sculptFlameGlyph } from "./graphy-flame-shape";
 import { clamp, deformMask, glyphMask, insideDistance, pixelsOf, shapeHash, shapeNoise } from "./graphy-shape";
 import type { FireRaster } from "./graphy-fire-renderer";
 import type { FireVariant } from "./graphy-fire-presets";
@@ -94,7 +95,10 @@ function graphic(text:string,font:string,size:number):FireRaster {
   ctx.restore();
   const warped=deformMask(shape,(x,y)=>{
     const u=x/size,v=y/size;
-    return [x+size*.015*(shapeNoise(u*5,v*4)-.5),y+size*.018*(shapeNoise(u*6+4,v*5)-.5)];
+    // Bend the body as well as the crest: flame lettering has flowing
+    // vertical strokes, not straight font stems below a decorative cap.
+    return [x+size*(.030*Math.sin(v*7+u*2.8)+.018*Math.sin(v*11-u*4)),
+      y+size*(.018*Math.sin(u*8+v*3)+.012*(shapeNoise(u*6+4,v*5)-.5))];
   });
   const alpha=pixelsOf(warped),d=insideDistance(alpha,w,h);
   const face=document.createElement("canvas");face.width=w;face.height=h;
@@ -148,10 +152,7 @@ export function renderFireStudy(text:string,font:string,size:number,variant:Fire
   if(!ctx)throw new Error("Canvas indisponível.");
   ctx.font=font;ctx.textBaseline="alphabetic";ctx.lineJoin="round";ctx.strokeStyle="#fff";
   ctx.lineWidth=size*.055;ctx.strokeText(text||"Texto",left,baseline);
-  const source=deformMask(g.canvas,(x,y)=>{
-    const u=x/size,v=y/size;
-    return [x+size*.014*(shapeNoise(u*4,v*4)-.5),y+size*.016*(shapeNoise(u*5+7,v*4)-.5)];
-  });
+  const source=sculptFlameGlyph(g,size,variant==="torch"?1.05:1);
   const alpha=pixelsOf(source),dist=insideDistance(alpha,w,h),heat=new Float32Array(w*h);
   for(let y=h-2;y>=0;y--)for(let x=1;x<w-1;x++){
     const i=y*w+x,u=x/size,v=y/size;
@@ -179,12 +180,15 @@ export function renderFireStudy(text:string,font:string,size:number,variant:Fire
     let [r,green,b]=palette(t,variant);
     let opacity=smooth((t-.035)/.37)*(.46+.54*filament)*smooth(y/Math.max(2,size*.65));
     if(ink>0){
-      const core=smooth(dist[i]/Math.max(1,size*.036));
-      const bottom=1-.12*smooth((y-(baseline-size*.10))/(size*.10));
-      if(variant==="blue"){r=25+206*core;green=116+139*core;b=255;}
-      else if(variant==="neon"){r=255;green=61+163*core;b=8+113*core;}
-      else {r=255;green=78+173*core*bottom;b=5+221*core*bottom;}
-
+      const top=baseline-g.ascent,core=smooth(dist[i]/Math.max(1,size*.036));
+      const lower=smooth((y-(top-size*.025))/(size*.18));
+      const edge=Math.exp(-Math.pow((dist[i]-size*.010)/(size*.012),2));
+      const flameHeat=clamp(.23+.32*(1-clamp((top-y)/(size*.95)))+.28*edge+.10*filament);
+      [r,green,b]=palette(flameHeat,variant);
+      const white=core*lower;
+      if(variant==="blue"){r+=(231-r)*white;green+=(255-green)*white;b+=(255-b)*white;}
+      else if(variant==="neon"){green+=(224-green)*white;b+=(121-b)*white;}
+      else {green+=(251-green)*white;b+=(226-b)*white;}
       opacity=Math.max(opacity,ink);
     }
     const grain=(shapeHash(x,y)-.5)*5,k=i*4;

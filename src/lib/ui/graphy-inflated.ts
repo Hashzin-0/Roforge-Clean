@@ -1,7 +1,7 @@
-import { clamp, deformMask, glyphMask, insideDistance, pixelsOf, shapeHash, shapeNoise } from "./graphy-shape";
+import { clamp, deformMask, glyphMask, insideDistance, pixelsOf, shapeHash, shapeNoise, topAt } from "./graphy-shape";
 import type { FireRaster } from "./graphy-fire-renderer";
 
-type Kind="water"|"wax"|"soap";
+type Kind="water"|"wave"|"splash"|"wax"|"soap";
 /** Two separable box passes smooth the distance field, not the silhouette.
  * This gives the film a continuous normal even at the glyph's medial axis. */
 function soften(input:Float32Array,w:number,h:number,r:number) {
@@ -32,47 +32,118 @@ function bottomAt(p:Uint8ClampedArray,w:number,h:number,x:number) {
   return -1;
 }
 function waxDrop(ctx:CanvasRenderingContext2D,x:number,y:number,r:number,len:number,lean:number) {
-  // Broad meniscus, narrow neck and rounded heavy drop, all one silhouette.
-  ctx.beginPath();ctx.moveTo(x-r*1.8,y-r);
-  ctx.bezierCurveTo(x-r*.60,y+len*.12,x+lean-r*.48,y+len*.53,x+lean-r*.91,y+len*.74);
-  ctx.bezierCurveTo(x+lean-r*1.07,y+len*1.01,x+lean+r*1.03,y+len*1.06,x+lean+r*.92,y+len*.76);
-  ctx.bezierCurveTo(x+lean+r*.48,y+len*.52,x+r*.58,y+len*.12,x+r*1.8,y-r);
+  // Thick meniscus with a viscous neck and a round weighted bead.
+  ctx.beginPath();ctx.moveTo(x-r*2.8,y-r*1.4);
+  ctx.bezierCurveTo(x-r*.55,y+len*.06,x+lean-r*.42,y+len*.42,x+lean-r*.78,y+len*.68);
+  ctx.bezierCurveTo(x+lean-r*1.20,y+len*.99,x+lean+r*1.18,y+len*1.05,x+lean+r*.84,y+len*.72);
+  ctx.bezierCurveTo(x+lean+r*.40,y+len*.46,x+r*.65,y+len*.09,x+r*2.8,y-r*1.4);
   ctx.closePath();ctx.fill();
+}
+function splashArc(ctx:CanvasRenderingContext2D,x:number,y:number,r:number,len:number,dir:number) {
+  ctx.save();ctx.translate(x,y);ctx.scale(dir,1);
+  ctx.beginPath();ctx.moveTo(-r*1.7,r);
+  ctx.bezierCurveTo(-r*.4,-len*.44,len*.12,-len*.95,len*.78,-len);
+  ctx.bezierCurveTo(len*.99,-len*1.03,len*.99,-len*.83,len*.77,-len*.82);
+  ctx.bezierCurveTo(len*.40,-len*.72,r*.90,-len*.20,r*1.7,r);
+  ctx.closePath();ctx.fill();
+  ctx.beginPath();ctx.ellipse(len*1.11,-len*1.10,r*.57,r*.88,.5,0,Math.PI*2);ctx.fill();
+  ctx.restore();
+}
+/** Threshold a gently blurred union to round the joins of molten wax. */
+function meltUnion(source:HTMLCanvasElement,size:number) {
+  const c=document.createElement("canvas");c.width=source.width;c.height=source.height;
+  const ctx=c.getContext("2d",{willReadFrequently:true});if(!ctx)throw new Error("Canvas indisponível.");
+  ctx.filter=`blur(${Math.max(1,size*.019)}px)`;ctx.drawImage(source,0,0);ctx.filter="none";
+  const im=ctx.getImageData(0,0,c.width,c.height),p=im.data;
+  for(let i=0;i<p.length;i+=4){
+    const t=clamp((p[i+3]/255-.35)/.26);
+    p[i]=p[i+1]=p[i+2]=255;p[i+3]=Math.round(255*t*t*(3-2*t));
+  }
+  ctx.putImageData(im,0,0);return c;
+}
+/** Raised, irregular runs on the face of each wax letter. This is a
+ * height field used for lighting, not a painted highlight or a decal. */
+function waxRelief(text:string,font:string,g:ReturnType<typeof glyphMask>,size:number) {
+  const {width:w,height:h,left}=g,src=pixelsOf(g.canvas);
+  const raw=document.createElement("canvas");raw.width=w;raw.height=h;
+  const ctx=raw.getContext("2d");if(!ctx)throw new Error("Canvas indisponível.");
+  ctx.font=font;ctx.lineCap="round";ctx.strokeStyle="#fff";ctx.fillStyle="#fff";
+  let prefix="";
+  Array.from(text||"Texto").forEach((ch,n)=>{
+    const x=left+ctx.measureText(prefix).width;prefix+=ch;
+    if(/\s/u.test(ch))return;
+    const cw=ctx.measureText(ch).width;
+    let bestX=-1,bestTop=0,bestRun=0;
+    for(const f of [.16,.29,.43,.58,.73,.86]){
+      const px=Math.round(x+cw*f);if(px<1||px>=w-1)continue;
+      const top=topAt(src,w,h,px);let run=0;
+      while(top+run<h-1&&src[((top+run)*w+px)*4+3]>130)run++;
+      if(run>bestRun){bestX=px;bestTop=top;bestRun=run;}
+    }
+    if(bestX<0||bestRun<size*.11)return;
+    const len=bestRun*(.40+.49*shapeHash(n,19)),bend=size*(shapeHash(n,44)-.5)*.08;
+    ctx.lineWidth=size*(.024+.030*shapeHash(n,7));
+    ctx.beginPath();ctx.moveTo(bestX,bestTop+size*.008);
+    ctx.bezierCurveTo(bestX+bend,bestTop+len*.27,bestX-bend*.3,bestTop+len*.68,bestX+bend*.34,bestTop+len);
+    ctx.stroke();ctx.beginPath();
+    ctx.ellipse(bestX+bend*.34,bestTop+len,size*(.018+.015*shapeHash(n,29)),size*.032,0,0,Math.PI*2);ctx.fill();
+  });
+  const blurred=document.createElement("canvas");blurred.width=w;blurred.height=h;
+  const bc=blurred.getContext("2d",{willReadFrequently:true});if(!bc)throw new Error("Canvas indisponível.");
+  bc.filter=`blur(${Math.max(1,size*.014)}px)`;bc.drawImage(raw,0,0);
+  return pixelsOf(blurred);
 }
 /** One continuous inflated film/liquid body per glyph. No circles or font
  * fill are composited behind the result. All lighting follows its surface. */
 export function renderGraphyInflated(text:string,font:string,size=160,kind:Kind="soap"):FireRaster {
-  const g=glyphMask(text,font,size,kind==="wax"?.28:.32,kind==="wax"?.62:.30,.38);
+  const g=glyphMask(text,font,size,kind==="wax"?.28:kind==="splash"?.72:.42,
+    kind==="wax"?.62:.32,.42);
   const {width:w,height:h,baseline,left}=g;
   const base=g.canvas.getContext("2d");if(!base)throw new Error("Canvas indisponível.");
   base.font=font;base.textBaseline="alphabetic";base.lineJoin="round";
-  base.strokeStyle="#fff";base.lineWidth=size*(kind==="soap"?.047:.030);
+  base.strokeStyle="#fff";base.lineWidth=size*(kind==="soap"?.047:kind==="wax"?.052:.030);
   base.strokeText(text||"Texto",left,baseline);
   const mask=document.createElement("canvas");mask.width=w;mask.height=h;
   const mc=mask.getContext("2d");if(!mc)throw new Error("Canvas indisponível.");
   mc.fillStyle="#fff";mc.drawImage(g.canvas,0,0);
   const original=pixelsOf(g.canvas);
   if(kind==="wax"){
-    // Irregular spacing/length keeps the wax from looking like a row of icicles.
-    for(let x=left,n=0;x<w-left;x+=size*(.15+shapeHash(n++,6)*.23)){
-      const px=x+(shapeHash(n,12)-.5)*size*.035,y=bottomAt(original,w,h,px);
-      if(y<0||shapeHash(n,27)<.28)continue;
-      const r=size*(.021+.035*shapeHash(n,31));
-      waxDrop(mc,px,y,r,size*(.09+.35*shapeHash(n,42)),size*(shapeHash(n,56)-.5)*.045);
+    // Anchor only at substantial lower strokes. Broad, short pools alternate
+    // with occasional heavy drips rather than a uniform row of icicles.
+    for(let x=left,n=0;x<w-left;x+=size*(.21+.30*shapeHash(n++,6))){
+      const px=x+(shapeHash(n,12)-.5)*size*.055,y=bottomAt(original,w,h,px);
+      if(y<0||shapeHash(n,27)<.18)continue;
+      const r=size*(.040+.055*shapeHash(n,31));
+      const len=size*(.07+.43*Math.pow(shapeHash(n,42),1.45));
+      waxDrop(mc,px,y,r,len,size*(shapeHash(n,56)-.5)*.080);
     }
   }
-  const shaped=deformMask(mask,(x,y)=>{
+  if(kind==="splash"){
+    for(let x=left,n=0;x<w-left;x+=size*(.34+.30*shapeHash(n++,18))){
+      const px=x+size*(shapeHash(n,9)-.5)*.04,py=topAt(original,w,h,px);
+      if(py>=h||shapeHash(n,14)<.23)continue;
+      splashArc(mc,px,py,size*(.030+.028*shapeHash(n,17)),
+        size*(.19+.32*shapeHash(n,31)),n%2?1:-1);
+    }
+  }
+  const union=kind==="wax"?meltUnion(mask,size):mask;
+  const shaped=deformMask(union,(x,y)=>{
     const u=x/size,v=y/size;
-    if(kind==="water"){
+    if(kind==="wave"){
+      return [x+size*.042*Math.sin(v*5.4+u*3),
+        y+size*(.115*Math.sin(u*5.8+v*1.6)+.032*Math.sin(u*10.5-v*2.2))];
+    }
+    if(kind==="water"||kind==="splash"){
       // Long, smooth swells move the whole edge. No sharp frozen spikes.
       return [x+size*(.023*Math.sin(v*7+u*3)+.025*(shapeNoise(u*3,v*3)-.5)),
         y+size*(.026*Math.sin(u*10+v*3+Math.sin(u*3))+.020*(shapeNoise(u*5,v*4)-.5))];
     }
-    if(kind==="wax")return [x+size*.018*(shapeNoise(u*5,v*3)-.5),
-      y+size*.018*(shapeNoise(u*6+3,v*4)-.5)];
+    if(kind==="wax")return [x+size*(.033*(shapeNoise(u*5,v*3)-.5)+.015*Math.sin(v*7+u*2)),
+      y+size*(.030*(shapeNoise(u*6+3,v*4)-.5)+.012*Math.sin(u*7+v*3))];
     return [x+size*.012*(shapeNoise(u*3,v*3)-.5),y+size*.012*(shapeNoise(u*4,v*4)-.5)];
   });
-  const alpha=pixelsOf(shaped),dist=soften(insideDistance(alpha,w,h),w,h,Math.max(1,Math.round(size*.013)));
+  const alpha=pixelsOf(shaped),dist=soften(insideDistance(alpha,w,h),w,h,Math.max(1,Math.round(size*(kind==="wax"?.030:.013))));
+  const relief=kind==="wax"?waxRelief(text,font,g,size):undefined;
   const canvas=document.createElement("canvas");canvas.width=w;canvas.height=h;
   const ctx=canvas.getContext("2d");if(!ctx)throw new Error("Canvas indisponível.");
   const im=ctx.createImageData(w,h),out=im.data;
@@ -81,9 +152,16 @@ export function renderGraphyInflated(text:string,font:string,size=160,kind:Kind=
     const d=dist[i],u=x/size,v=y/size,round=Math.max(1,size*.080);
     const slope=Math.cos(Math.PI*.5*clamp(d/round))*1.35;
     let nx=(dist[i-1]-dist[i+1])*.5*slope,ny=(dist[i-w]-dist[i+w])*.5*slope;
-    if(kind==="water"){
+    if(kind==="water"||kind==="wave"||kind==="splash"){
       nx+=.19*Math.sin(u*13+v*7+Math.sin(v*5)*2);
       ny+=.25*Math.cos(v*15-u*6+Math.sin(u*5)*2);
+    } else if(kind==="wax"){
+      nx+=.11*Math.sin(u*5.1+v*4.2);
+      ny+=.14*Math.cos(u*4.6-v*3.2);
+      if(relief){
+        nx+=(relief[(i-1)*4+3]-relief[(i+1)*4+3])/255*size*.043;
+        ny+=(relief[(i-w)*4+3]-relief[(i+w)*4+3])/255*size*.043;
+      }
     } else if(kind==="soap"){
       nx+=.13*Math.sin(u*3+v*2);ny+=.18*Math.cos(v*4-u*2);
     }
@@ -103,7 +181,7 @@ export function renderGraphyInflated(text:string,font:string,size=160,kind:Kind=
         out[k+c]=Math.round(255*clamp((.35+.65*ir)*(1-glint)+glint));
       }
       out[k+3]=Math.round(a*clamp(.44+fr*.50+glint*.75));
-    } else if(kind==="water"){
+    } else if(kind==="water"||kind==="wave"||kind==="splash"){
       const reflected=ny*.82+nx*.26+.28*Math.sin(u*10+v*6+Math.sin(u*3-v*2)*2);
       const stripe=Math.exp(-Math.pow((reflected+.28)/.070,2));
       const ripple=Math.sin(u*19-v*11+Math.sin(v*5)*2.1);
@@ -116,14 +194,16 @@ export function renderGraphyInflated(text:string,font:string,size=160,kind:Kind=
       out[k+2]=Math.round(clamp(128+104*l+56*glint,0,255));
       out[k+3]=Math.round(a*clamp(.60+fr*.29+glint*.32));
     } else {
-      // Broad subsurface scattering and soft reflections in warm wax.
-      const lit=clamp(.60-ny*.35-nx*.24),spec=Math.exp(-((nx+.32)**2/.07+(ny+.46)**2/.11));
-      const rim=clamp(1-d/(size*.035)),warm=clamp(lit-rim*.10);
-      const pool=.5+.5*Math.sin(u*5+v*3+Math.sin(v*4));
-      out[k]=Math.round(clamp(169+77*warm+spec*15+pool*7,0,255));
-      out[k+1]=Math.round(clamp(86+137*warm+spec*29+pool*9,0,255));
-      out[k+2]=Math.round(clamp(28+158*warm+spec*43+pool*10,0,255));
-      out[k+3]=Math.round(a*clamp(.88+spec*.12-rim*.10));
+      // Warm subsurface scattering, broad softbox reflections and a soft
+      // amber meniscus. Wax is matte and creamy rather than metallic gold.
+      const diffuse=clamp(.66-ny*.43-nx*.35);
+      const spec=Math.exp(-((nx+.34)**2/.11+(ny+.48)**2/.15));
+      const rim=clamp(1-d/(size*.050)),scatter=clamp(.29+diffuse*.71-rim*.12);
+      const depth=clamp(.5+ny*.32+nx*.15);
+      out[k]=Math.round(clamp(190+63*scatter+spec*11+depth*4,0,255));
+      out[k+1]=Math.round(clamp(127+109*scatter+spec*24+depth*6,0,255));
+      out[k+2]=Math.round(clamp(63+128*scatter+spec*39+depth*8,0,255));
+      out[k+3]=Math.round(a*clamp(.91+spec*.09-rim*.07));
     }
   }
   ctx.putImageData(im,0,0);
