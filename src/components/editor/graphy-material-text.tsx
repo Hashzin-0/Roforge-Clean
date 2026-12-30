@@ -21,7 +21,7 @@ function raster(text:string,font:string,id:GraphyMaterialId,size=SIZE) {
 }
 function fluid(id:GraphyMaterialId) {
   return Boolean(fireVariantForMaterial(id)) && id!=="fireIllustrated" ||
-    id==="water" || id==="smoke" || id==="stellar" || id==="galaxy" || id==="soapBubble" || id==="soapFoam";
+    id==="water" || id==="smoke" || id==="stellar" || id==="galaxy" || id==="soapBubble" || id==="soapFoam" || id==="soapLetter";
 }
 /** Animate the already rendered silhouette in bands. No per-frame font
  * rasterization, distance field, noise generation or React state updates. */

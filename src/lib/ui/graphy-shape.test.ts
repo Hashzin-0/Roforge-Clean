@@ -29,6 +29,9 @@ describe("geometria dos materiais Graphy",()=>{
       expect(applyGraphyMaterial(createNodeForClass("TextLabel",id),id).editorData?.graphyText?.material).toBe(id);
     }
     expect(GRAPHY_MATERIALS.candleWax.texture).toBe("wax");
+    expect(GraphyMaterialIdSchema.parse("soapLetter")).toBe("soapLetter");
+    expect(GRAPHY_MATERIALS.soapLetter.texture).toBe("bubble");
+    expect(GRAPHY_MATERIALS.water.texture).toBe("water");
     for(const id of ["soapBubble","soapFoam"] as const){
       expect(GraphyMaterialIdSchema.parse(id)).toBe(id);
       expect(GRAPHY_MATERIALS[id].texture).toBe("bubble");

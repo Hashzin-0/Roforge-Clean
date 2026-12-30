@@ -4,7 +4,7 @@ export const GraphyMaterialIdSchema = z.enum([
   "amethyst","emerald","copper","obsidian","candy","galaxy","bronze","prism",
   "fireIllustrated","fireNeon","fireTorch","fireEmbers","fireBlue","fireLava",
   "earth","water","smoke","stellar","wood","stone","sand","electric",
-  "plantVines","plantBranches","plantFlowers","plantHedge","plantMoss","plantRoots","soapBubble","soapFoam","candleWax"
+  "plantVines","plantBranches","plantFlowers","plantHedge","plantMoss","plantRoots","soapBubble","soapFoam","soapLetter","candleWax"
 ]);
 export type GraphyMaterialId = z.infer<typeof GraphyMaterialIdSchema>;
 export const GraphyTextSchema = z.object({

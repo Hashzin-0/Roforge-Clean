@@ -1,3 +1,4 @@
+import { renderFireStudy } from "./graphy-flame-study";
 import type { FireVariant } from "./graphy-fire-presets";
 import { clamp, deformMask, glyphMask, insideDistance, pixelsOf, shapeHash, shapeNoise, topAt } from "./graphy-shape";
 
@@ -17,6 +18,8 @@ function tongue(ctx:CanvasRenderingContext2D,x:number,y:number,w:number,h:number
 }
 
 export function renderGraphyFire(text:string,font:string,size=160,variant:FireVariant="realistic"):FireRaster {
+  if(["realistic","illustrated","neon","torch","blue"].includes(variant))
+    return renderFireStudy(text,font,size,variant);
   const short=variant==="lava"||variant==="volcano"||variant==="embers";
   const g=glyphMask(text,font,size,short?.75:variant==="torch"?1.28:1.12,variant==="lava"?.52:.27,.38);
   // Melted rims thicken the original outline very slightly, without replacing

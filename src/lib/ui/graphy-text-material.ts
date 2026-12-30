@@ -10,6 +10,7 @@ type Material = {
 };
 export const GRAPHY_MATERIALS: Record<GraphyMaterialId,Material> = {
   candleWax:{label:"Cera de vela",category:"Natureza",colors:["#a46b32","#e3b66b","#fff1c5","#ffdea0"],edge:"#d19a51",depth:"#85542b",texture:"wax"},
+  soapLetter:{label:"Letra-bolha",category:"Natureza",colors:["#c1faff","#ae8aff","#ff9acb"],edge:"#a3c8ff",depth:"#536ba0",texture:"bubble"},
   soapBubble:{label:"Bolha de sabão",category:"Natureza",colors:["#b6f8ff","#a38aff","#ff96cc","#91f5cc"],edge:"#9dcaff",depth:"#40659a",texture:"bubble"},
   soapFoam:{label:"Espuma de sabão",category:"Natureza",colors:["#e0ffff","#9fb9ff","#e3a4f2"],edge:"#a6caff",depth:"#547197",texture:"bubble"},
   plantVines:{label:"Trepadeiras",category:"Natureza",colors:["#254b21","#63a43d","#b0d866"],edge:"#578432",depth:"#253c1b",texture:"botanical"},
