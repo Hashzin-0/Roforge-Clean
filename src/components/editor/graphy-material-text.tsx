@@ -5,7 +5,7 @@ import type { FireRaster } from "@/lib/ui/graphy-fire-renderer";
 import { renderGraphyRaster } from "@/lib/ui/graphy-text-raster";
 import { fireVariantForMaterial } from "@/lib/ui/graphy-fire-presets";
 import { graphyFontCss, GRAPHY_MATERIALS } from "@/lib/ui/graphy-text-material";
-import type { GraphyMaterialId } from "@/lib/ui/graphy-text-types";
+import { splitGraphyMaterial, type GraphyMaterialId } from "@/lib/ui/graphy-text-types";
 
 const SIZE=160;
 // Rasterization is independent of selection, zoom and animation time.
@@ -20,6 +20,7 @@ function raster(text:string,font:string,id:GraphyMaterialId,size=SIZE) {
   return result;
 }
 function fluid(id:GraphyMaterialId) {
+  id=splitGraphyMaterial(id).base;
   return Boolean(fireVariantForMaterial(id)) && id!=="fireIllustrated" ||
     id==="water" || id==="waterDrops" || id==="waterSplash" || id==="waterWave" || id==="smoke" || id==="stellar" || id==="galaxy" || id==="soapBubble" || id==="soapFoam" || id==="soapLetter";
 }
@@ -83,14 +84,14 @@ export function GraphyMaterialText({text,font,id}:{text:string;font:string;id:Gr
 }
 /** Swatches use the very same geometry as the document and PNG, at a smaller
  * raster size, and are only prepared when the swatch enters the viewport. */
-export function GraphyMaterialSwatch({id,font}:{id:GraphyMaterialId;font:string}) {
+export function GraphyMaterialSwatch({id,font,sample}:{id:GraphyMaterialId;font:string;sample?:string}) {
   const ref=useRef<HTMLCanvasElement>(null);
   useEffect(()=>{
     const canvas=ref.current;if(!canvas)return;
     let done=false;
     const render=()=>{
       if(done)return;done=true;
-      const result=raster(GRAPHY_MATERIALS[id].label,font,id,64);
+      const result=raster(sample??GRAPHY_MATERIALS[id].label,font,id,64);
       canvas.width=result.canvas.width;canvas.height=result.canvas.height;
       canvas.getContext("2d")?.drawImage(result.canvas,0,0);
     };
@@ -99,6 +100,6 @@ export function GraphyMaterialSwatch({id,font}:{id:GraphyMaterialId;font:string}
       if(entries[0].isIntersecting){render();observer.disconnect();}
     },{rootMargin:"80px"});
     observer.observe(canvas);return ()=>observer.disconnect();
-  },[id,font]);
+  },[id,font,sample]);
   return <canvas ref={ref} aria-hidden="true" className="graphy-material-swatch"/>;
 }

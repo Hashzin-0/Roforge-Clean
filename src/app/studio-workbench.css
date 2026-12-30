@@ -359,3 +359,10 @@
 .studio-device-switch button[aria-pressed=true] {color:var(--studio-gold);background:#ff6a1f25}
 .studio-responsive-rules {border-bottom:1px solid #ffffff25;padding:8px 0}
 .studio-responsive-rules summary {cursor:pointer;color:var(--studio-gold);font-size:12px;padding:0 8px}
+
+/* The original material grid stays compact; variants are shown only for the
+   selected effect. */
+.graphy-variants {margin:10px 0;padding:8px;border:1px solid var(--studio-line);border-radius:8px}
+.graphy-variants > button {font-size:11px;border:1px solid var(--studio-line);border-radius:6px;padding:4px 8px}
+.graphy-variants > button[aria-pressed=true] {border-color:var(--studio-orange)}
+.graphy-variants .graphy-material-grid {grid-template-columns:repeat(3,minmax(0,1fr))}

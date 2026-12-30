@@ -1,7 +1,8 @@
 import { clamp, deformMask, glyphMask, insideDistance, pixelsOf, shapeHash, shapeNoise, topAt } from "./graphy-shape";
+import { waterDropShape } from "./graphy-water-drop-shape";
 import type { FireRaster } from "./graphy-fire-renderer";
 
-type Kind="water"|"wave"|"splash"|"wax"|"soap";
+type Kind="water"|"wave"|"splash"|"drop"|"wax"|"soap";
 /** Two separable box passes smooth the distance field, not the silhouette.
  * This gives the film a continuous normal even at the glyph's medial axis. */
 function soften(input:Float32Array,w:number,h:number,r:number) {
@@ -105,7 +106,7 @@ export function renderGraphyInflated(text:string,font:string,size=160,kind:Kind=
   base.strokeText(text||"Texto",left,baseline);
   const mask=document.createElement("canvas");mask.width=w;mask.height=h;
   const mc=mask.getContext("2d");if(!mc)throw new Error("Canvas indisponível.");
-  mc.fillStyle="#fff";mc.drawImage(g.canvas,0,0);
+  mc.fillStyle="#fff";mc.drawImage(kind==="drop"?waterDropShape(g,text,font,size):g.canvas,0,0);
   const original=pixelsOf(g.canvas);
   if(kind==="wax"){
     // Anchor only at substantial lower strokes. Broad, short pools alternate
@@ -133,7 +134,7 @@ export function renderGraphyInflated(text:string,font:string,size=160,kind:Kind=
       return [x+size*.042*Math.sin(v*5.4+u*3),
         y+size*(.115*Math.sin(u*5.8+v*1.6)+.032*Math.sin(u*10.5-v*2.2))];
     }
-    if(kind==="water"||kind==="splash"){
+    if(kind==="water"||kind==="splash"||kind==="drop"){
       // Long, smooth swells move the whole edge. No sharp frozen spikes.
       return [x+size*(.023*Math.sin(v*7+u*3)+.025*(shapeNoise(u*3,v*3)-.5)),
         y+size*(.026*Math.sin(u*10+v*3+Math.sin(u*3))+.020*(shapeNoise(u*5,v*4)-.5))];
@@ -152,7 +153,7 @@ export function renderGraphyInflated(text:string,font:string,size=160,kind:Kind=
     const d=dist[i],u=x/size,v=y/size,round=Math.max(1,size*.080);
     const slope=Math.cos(Math.PI*.5*clamp(d/round))*1.35;
     let nx=(dist[i-1]-dist[i+1])*.5*slope,ny=(dist[i-w]-dist[i+w])*.5*slope;
-    if(kind==="water"||kind==="wave"||kind==="splash"){
+    if(kind==="water"||kind==="wave"||kind==="splash"||kind==="drop"){
       nx+=.19*Math.sin(u*13+v*7+Math.sin(v*5)*2);
       ny+=.25*Math.cos(v*15-u*6+Math.sin(u*5)*2);
     } else if(kind==="wax"){
@@ -181,6 +182,23 @@ export function renderGraphyInflated(text:string,font:string,size=160,kind:Kind=
         out[k+c]=Math.round(255*clamp((.35+.65*ir)*(1-glint)+glint));
       }
       out[k+3]=Math.round(a*clamp(.44+fr*.50+glint*.75));
+    } else if(kind==="drop"){
+      // Dielectric water: broad sky reflection, curved softbox and
+      // thickness-dependent blue transmission. No crosshatched caustic grid.
+      const rx=2*nz*nx,ry=2*nz*ny,rz=2*nz*nz-1;
+      const fresnel=.020+.980*Math.pow(1-nz,5);
+      const sky=clamp(.53-ry*.33+rz*.10);
+      const drift=shapeNoise(u*2.7+nx*.24,v*3.1+ny*.24);
+      const refract=clamp(.40+.24*drift+.18*Math.sin(u*5.2+v*3.1+drift*2));
+      const box=Math.exp(-Math.pow((ry+.47+rx*.17)/.105,2))*clamp(.62-rx*.30);
+      const soft=Math.exp(-((rx+.45)**2/.21+(ry+.43)**2/.12));
+      const rim=Math.exp(-Math.pow((d-size*.009)/Math.max(.8,size*.007),2));
+      const glint=clamp(box*.70+soft*.48+rim*clamp(.38-ny*.22-nx*.12));
+      const light=clamp(refract*.58+sky*.42);
+      out[k]=Math.round(clamp(5+36*light+210*glint,0,255));
+      out[k+1]=Math.round(clamp(62+139*light+92*glint+38*fresnel,0,255));
+      out[k+2]=Math.round(clamp(126+101*light+58*glint+28*fresnel,0,255));
+      out[k+3]=Math.round(a*clamp(.52+.34*fresnel+glint*.40));
     } else if(kind==="water"||kind==="wave"||kind==="splash"){
       const reflected=ny*.82+nx*.26+.28*Math.sin(u*10+v*6+Math.sin(u*3-v*2)*2);
       const stripe=Math.exp(-Math.pow((reflected+.28)/.070,2));

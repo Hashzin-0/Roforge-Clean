@@ -1,14 +1,15 @@
 import { createNodeForClass } from "./editor-document";
 import type { UiNode } from "./schema";
 
-import { type GraphyMaterialId } from "./graphy-text-types";
+import { GRAPHY_BASE_IDS, GRAPHY_VARIANT_SLOTS, graphyVariantId, type GraphyBaseMaterialId, type GraphyMaterialId } from "./graphy-text-types";
+import { graphyVariantName } from "./graphy-variant-registry";
 export type { GraphyMaterialId } from "./graphy-text-types";
 
 type Material = {
   label:string; category:"Metal"|"Energia"|"Cristal"|"Cor"|"Natureza"; colors:readonly string[];
   edge:string; depth:string; texture:"metal"|"fire"|"ice"|"space"|"smooth"|"film"|"neon"|"earth"|"water"|"smoke"|"stellar"|"wood"|"stone"|"sand"|"electric"|"botanical"|"bubble"|"wax";
 };
-export const GRAPHY_MATERIALS: Record<GraphyMaterialId,Material> = {
+export const GRAPHY_BASE_MATERIALS: Record<GraphyBaseMaterialId,Material> = {
   candleWax:{label:"Cera de vela",category:"Natureza",colors:["#a46b32","#e3b66b","#fff1c5","#ffdea0"],edge:"#d19a51",depth:"#85542b",texture:"wax"},
   soapLetter:{label:"Letra-bolha",category:"Natureza",colors:["#c1faff","#ae8aff","#ff9acb"],edge:"#a3c8ff",depth:"#536ba0",texture:"bubble"},
   soapBubble:{label:"Bolha de sabão",category:"Natureza",colors:["#b6f8ff","#a38aff","#ff96cc","#91f5cc"],edge:"#9dcaff",depth:"#40659a",texture:"bubble"},
@@ -53,6 +54,13 @@ export const GRAPHY_MATERIALS: Record<GraphyMaterialId,Material> = {
   bronze:{label:"Bronze",category:"Metal",colors:["#ffe2a7","#ae7030","#e2a858","#68401a"],edge:"#724418",depth:"#47290e",texture:"metal"},
   prism:{label:"Prism",category:"Cor",colors:["#ff8a9c","#ffdd7e","#8af7b4","#74cfff","#c08bff"],edge:"#6e7ab5",depth:"#414577",texture:"film"}
 };
+// Variant IDs are stable and backwards compatible. Their visual geometry is
+// produced by the family renderer; native Roblox receives a safe color fallback.
+export const GRAPHY_MATERIALS:Record<GraphyMaterialId,Material>={...GRAPHY_BASE_MATERIALS} as Record<GraphyMaterialId,Material>;
+for(const base of GRAPHY_BASE_IDS)for(const slot of GRAPHY_VARIANT_SLOTS){
+  const m=GRAPHY_BASE_MATERIALS[base];
+  GRAPHY_MATERIALS[graphyVariantId(base,slot)]={...m,label:m.label+" · "+graphyVariantName(base,slot)};
+}
 export const GRAPHY_FONTS = ["GothamBlack","GothamBold","Gotham","SourceSansBold","SourceSans","Bangers","Arcade","SciFi","Antique","Fantasy","Code","Cartoon","Bodoni","Garamond","PatrickHand","PermanentMarker"] as const;
 
 const color=(hex:string)=>({type:"Color3" as const,r:parseInt(hex.slice(1,3),16)/255,g:parseInt(hex.slice(3,5),16)/255,b:parseInt(hex.slice(5,7),16)/255});
