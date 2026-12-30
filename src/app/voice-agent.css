@@ -221,3 +221,11 @@ html[data-motion=off] .floating-robot.is-hidden .floating-robot-motion{visibilit
 @keyframes voiceSkyboxTyping{0%{opacity:0;translate:0 2px}40%,100%{opacity:1;translate:0 0}}
 @media(prefers-reduced-motion:reduce){.voice-skybox::before,.voice-skybox::after,.voice-skybox-outline path,.voice-skybox-dots i{animation:none}}
 [data-motion="off"] :is(.voice-skybox-outline path,.voice-skybox-dots i),[data-motion="off"] .voice-skybox::before,[data-motion="off"] .voice-skybox::after{animation:none}
+
+/* The header control represents input level without a microphone drawing.
+   Muting remains visible and accessible; browser capture indicators are not hidden. */
+.voice-input-meter {position:relative;display:grid;place-items:center}
+.voice-input-meter.is-muted::after {
+ content:"";position:absolute;left:0;right:0;top:50%;height:1.5px;
+ background:currentColor;transform:rotate(-45deg);border-radius:2px;
+}

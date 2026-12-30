@@ -2,11 +2,11 @@
 
 import { useCallback, useEffect, useRef, useState, type MouseEvent } from "react";
 import { useRouter } from "next/navigation";
-import { Mic, MicOff, Volume2, VolumeX } from "lucide-react";
+import { AudioLines, Volume2, VolumeX } from "lucide-react";
 import { supabaseBrowser } from "@/lib/supabase/client";
 import { LIVE_MODEL, LIVE_VOICE, LIVE_WS_ENDPOINT, voiceRoute, voiceStatusLabel, type VoiceState } from "@/lib/voice/live-config";
 import { normalizeVoiceCatalogKind } from "@/lib/voice/catalog-search";
-import {appendWakeTranscript,mergeIntentTranscript,hasWakeConsent,matchesWakeWord,localVoiceIntent} from "@/lib/voice/wake-word";
+import {appendWakeTranscript,mergeIntentTranscript,hasWakeConsent,isWakeSessionArmed,setWakeSessionArmed,matchesWakeWord,localVoiceIntent} from "@/lib/voice/wake-word";
 import {AddressConfirmation,CONFIRM_FOR_MS,confirmedTurn,resolveAddressIntent,isWakeGreeting,wakeToIntent} from "@/lib/voice/addressed-dialogue";
 import {readVisualPreferences} from "@/lib/visual-preferences";
 import { DraggableRobot } from "./draggable-robot";
@@ -201,16 +201,25 @@ export function RoforgeVoiceAgent() {
   const captureWatchRef=useRef<number|null>(null);
   const [wakeEnabled,setWakeEnabled]=useState(false);
   const [wakeConsent,setWakeConsent]=useState(false);
+  const [wakeArmed,setWakeArmed]=useState(false);
   const [pageVisible,setPageVisible]=useState(true);
   useEffect(()=>{
-    const sync=()=>{setWakeEnabled(readVisualPreferences().wakeWord);setWakeConsent(hasWakeConsent());};
-    const visibility=()=>setPageVisible(document.visibilityState==="visible");
+    const sync=()=>{
+      const enabled=readVisualPreferences().wakeWord,consent=hasWakeConsent();
+      if(!enabled||!consent)setWakeSessionArmed(false);
+      setWakeEnabled(enabled);setWakeConsent(consent);setWakeArmed(isWakeSessionArmed());
+    };
+    const visibility=()=>{
+      const visible=document.visibilityState==="visible";setPageVisible(visible);
+      if(!visible)setWakeSessionArmed(false);
+    };
     sync();visibility();
     window.addEventListener("roforge-visual-preferences",sync);
     window.addEventListener("roforge-wake-consent",sync);
+    window.addEventListener("roforge-wake-session",sync);
     window.addEventListener("storage",sync);
     document.addEventListener("visibilitychange",visibility);
-    return()=>{window.removeEventListener("roforge-visual-preferences",sync);window.removeEventListener("roforge-wake-consent",sync);window.removeEventListener("storage",sync);document.removeEventListener("visibilitychange",visibility);};
+    return()=>{window.removeEventListener("roforge-visual-preferences",sync);window.removeEventListener("roforge-wake-consent",sync);window.removeEventListener("roforge-wake-session",sync);window.removeEventListener("storage",sync);document.removeEventListener("visibilitychange",visibility);};
   },[]);
   const generationRef=useRef(0);
   const retryRef=useRef(0);
@@ -916,23 +925,29 @@ export function RoforgeVoiceAgent() {
   },[changeDevMode,clearPlayback,executeTool,notifySkybox,play,pingAction,requestToken,speakDevLine,stop,outputVolume]);
 
   useEffect(()=>{
-    if(standbyRef.current&&(!wakeEnabled||!wakeConsent||!pageVisible)){stop();return;}
-    if(!wakeEnabled||!wakeConsent||!pageVisible||status!=="idle"||runningRef.current)return;
+    if(standbyRef.current&&(!wakeEnabled||!wakeConsent||!wakeArmed||!pageVisible)){stop();return;}
+    if(!wakeEnabled||!wakeConsent||!wakeArmed||!pageVisible||status!=="idle"||runningRef.current)return;
     let cancelled=false;
     const begin=async()=>{
       // Query where supported so a revoked permission never triggers a background prompt.
       try{
-        if(!navigator.permissions)return;
         const {data:{session}}=await supabaseBrowser().auth.getSession();
         if(!session)return;
-        const permission=await navigator.permissions.query({name:"microphone" as PermissionName});
-        if(permission.state!=="granted")return;
+        // Some mobile browsers do not expose microphone permission queries.
+        // Here the user explicitly armed this visit, so getUserMedia may
+        // request permission on those browsers; never do so on page load.
+        if(navigator.permissions){
+          try{
+            const permission=await navigator.permissions.query({name:"microphone" as PermissionName});
+            if(permission.state==="denied")return;
+          }catch{/* Unsupported permission name. */}
+        }
       }catch{return;}
       if(!cancelled&&!runningRef.current)void start(true);
     };
     void begin();
     return()=>{cancelled=true;};
-  },[wakeEnabled,wakeConsent,pageVisible,status,start,stop]);
+  },[wakeEnabled,wakeConsent,wakeArmed,pageVisible,status,start,stop]);
 
   useEffect(()=>{
     const resumeAudio=()=>{
@@ -963,8 +978,11 @@ export function RoforgeVoiceAgent() {
     mutedRef.current=!mutedRef.current;
     setMuted(mutedRef.current);
   };
-  const label=status==="error"?(message||voiceStatusLabel(status)):voiceStatusLabel(status);
-  const active=status!=="idle"&&status!=="standby";
+  // Connecting a background wake session is not an active conversation.
+  // Keep its visuals asleep rather than flashing the mic/thinking state.
+  const visualStatus=standbyRef.current?"standby":status;
+  const label=visualStatus==="error"?(message||voiceStatusLabel(visualStatus)):voiceStatusLabel(visualStatus);
+  const active=!standbyRef.current&&status!=="idle"&&status!=="standby"&&status!=="error";
   useEffect(()=>{
     const pending=active&&(connectedMode!==devMode||connectedPing!==devPing);
     setVoiceDevConnection({pending,canReconnect:pending&&status==="listening"});
@@ -1013,11 +1031,11 @@ export function RoforgeVoiceAgent() {
     const timer=window.setTimeout(()=>{if(!pingRef.current&&devModeRef.current!=="max")playVoiceImpact();},1350);
     return()=>window.clearTimeout(timer);
   },[controlsOpen]);
-  return <aside className={`roforge-voice-agent ${controlsOpen?"is-open":""} ${active?"is-active":""} ${status==="standby"?"is-standby":""} ${active&&volumeOpen&&status!=="error"?"is-dock-panel-open":""}`} data-status={status} aria-label="Assistente por voz Roforge">
+  return <aside className={`roforge-voice-agent ${controlsOpen?"is-open":""} ${active?"is-active":""} ${visualStatus==="standby"?"is-standby":""} ${active&&volumeOpen?"is-dock-panel-open":""}`} data-status={visualStatus} aria-label="Assistente por voz Roforge">
     <span className="roforge-voice-dock-back" aria-hidden="true"/>
     <div className="roforge-voice-dock" ref={dockRef}>
-      {active&&<button type="button" className="roforge-voice-icon" aria-label={muted?"Reativar microfone":"Silenciar microfone"} aria-pressed={muted} onClick={toggleMute}>{muted?<MicOff size={18}/>:<Mic size={18}/>}</button>}
-      <button title={status==="standby"?"Escuta por Gui ativa":undefined} ref={voiceTriggerRef} type="button" className="roforge-voice-icon roforge-voice-center" aria-label={(controlsOpen?"Ocultar assistente de voz":"Abrir assistente de voz")+(status==="standby"?" · escuta por Gui ativa":"")} aria-expanded={controlsOpen} onClick={toggleRobot} onKeyDown={(event)=>{if(event.key==="Escape")setControlsOpen(false);}}>
+      {active&&<button type="button" className="roforge-voice-icon" aria-label={muted?"Reativar microfone":"Silenciar microfone"} aria-pressed={muted} onClick={toggleMute}><span className={"voice-input-meter"+(muted?" is-muted":"")} aria-hidden="true"><AudioLines size={18}/></span></button>}
+      <button title={visualStatus==="standby"?"Escuta por Gui ativa":undefined} ref={voiceTriggerRef} type="button" className="roforge-voice-icon roforge-voice-center" aria-label={(controlsOpen?"Ocultar assistente de voz":"Abrir assistente de voz")+(visualStatus==="standby"?" · escuta por Gui ativa":"")} aria-expanded={controlsOpen} onClick={toggleRobot} onKeyDown={(event)=>{if(event.key==="Escape")setControlsOpen(false);}}>
         <RobotMorph/>
       </button>
       {active&&<button type="button" className="roforge-voice-icon" aria-label={assistantMuted?"Ativar áudio":"Volume do assistente"} aria-pressed={assistantMuted} onClick={toggleVolume}>{assistantMuted?<VolumeX size={18}/>:<Volume2 size={18}/>}</button>}
@@ -1025,7 +1043,7 @@ export function RoforgeVoiceAgent() {
     {controlsOpen&&devNotice&&<p className="roforge-voice-dev-notice" role="status">{devNotice}</p>}
     {status==="error"&&<div className="roforge-voice-slider" role="status">{message||"Falha no áudio."} <button type="button" onClick={()=>void start(false)}>Tentar novamente</button></div>}
     {active&&volumeOpen&&<label className="roforge-voice-slider" title="Volume de reprodução da voz"><Volume2 size={14}/><input type="range" min="0" max="0.6" step="0.01" value={outputVolume} onChange={event=>changeOutputVolume(Number(event.target.value))} aria-label="Volume do assistente"/></label>}
-    <DraggableRobot visible={controlsOpen} status={status} label={active?"Encerrar conversa por voz. "+label:label} onActivate={activateRobot} skyboxMessage={skyboxMessage} onDismissSkybox={()=>setSkyboxMessage(null)}/>
+    <DraggableRobot visible={controlsOpen} status={visualStatus} label={active?"Encerrar conversa por voz. "+label:label} onActivate={activateRobot} skyboxMessage={skyboxMessage} onDismissSkybox={()=>setSkyboxMessage(null)}/>
     <span className="sr-only" aria-live="polite">{label}</span>
   </aside>;
 }

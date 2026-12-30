@@ -41,11 +41,23 @@ export function localVoiceIntent(text:string,conversation:boolean,pending=false)
  return "ambiguous";
 }
 
+// Permission is not a request to keep the microphone open. Arming is
+// deliberately memory-only: a navigation within this app can retain it, but
+// a refresh/new tab must never resume capture on its own.
+let wakeSessionArmed=false;
+export function isWakeSessionArmed():boolean { return wakeSessionArmed; }
+export function setWakeSessionArmed(armed:boolean):void {
+ if(wakeSessionArmed===armed)return;
+ wakeSessionArmed=armed;
+ if(typeof window!=="undefined")window.dispatchEvent(new Event("roforge-wake-session"));
+}
+
 const consentKey="roforge.voice.wake-consent";
 export function hasWakeConsent():boolean {
  try{return localStorage.getItem(consentKey)==="yes";}catch{return false;}
 }
 export function saveWakeConsent(allowed:boolean):void {
+ if(!allowed)setWakeSessionArmed(false);
  try{if(allowed)localStorage.setItem(consentKey,"yes");else localStorage.removeItem(consentKey);}catch{/* Storage unavailable. */}
  window.dispatchEvent(new Event("roforge-wake-consent"));
 }
