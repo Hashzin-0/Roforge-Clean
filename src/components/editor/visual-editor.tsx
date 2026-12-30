@@ -18,10 +18,11 @@ import {
 } from "@/lib/ui/editor-document";
 import { ExportDialog } from "./export-dialog";
 import { GraphyTextStudio } from "./graphy-text-studio";
+import { GraphyMaterialText } from "./graphy-material-text";
 import { CommunityUiEngine } from "./community-ui-engine";
 import { IconStudio } from "./icon-studio";
 import { importCommunityUiDocument } from "@/lib/ui/community-ui";
-import { applyGraphyMaterial, graphyMaterialTextStyle, graphyFontCss, replaceGraphyNode, type GraphyMaterialId } from "@/lib/ui/graphy-text-material";
+import { applyGraphyMaterial, graphyFontCss, replaceGraphyNode, isGraphyTextGradient, type GraphyMaterialId } from "@/lib/ui/graphy-text-material";
 import { remapMotionActions } from "@/lib/ui/motion-clipboard";
 import { motionPreviewOverrides, motionSourceValue, type MotionPreviewValue, type MotionPointer } from "@/lib/ui/motion-engine";
 import { advanceMotionTest, dispatchMotionTestEvent, motionTestSummary, newMotionTest, type TestMotionResult, type TestMotionState } from "@/lib/ui/motion-test-runtime";
@@ -410,7 +411,9 @@ function RenderNode({
     const alpha = 1 - getNumber(item.properties.Transparency);
     return `drop-shadow(${offset.x.offset}px ${offset.y.offset}px ${Math.max(0, blur)}px color-mix(in srgb, ${color} ${Math.round(alpha * 100)}%, transparent))`;
   }).join(" ");
-  const gradientFillCss = gradient ? previewGradientCss(gradient, 1 - transparency) : undefined;
+  // Graphy owns a text material. Its generated native gradient must not fill the GUI rectangle.
+  const graphyGradient = isGraphyTextGradient(node, gradient);
+  const gradientFillCss = gradient && !graphyGradient ? previewGradientCss(gradient, 1 - transparency) : undefined;
   const vectorGradientId = "roforge-vector-gradient-" + node.id.replace(/[^a-zA-Z0-9_-]/g, "");
   const vectorClipId = "roforge-vector-clip-" + node.id.replace(/[^a-zA-Z0-9_-]/g, "");
   const insetVectorShadows = shadow.filter((item) => getBoolean(item.properties.Inset));
@@ -470,7 +473,10 @@ function RenderNode({
     !isPlaceholder && getBoolean(node.properties.RichText, false),
     getNumber(node.properties.MaxVisibleGraphemes, -1));
   const textContent = textRuns.map((run, index) => <span key={index} style={run.style}>{run.text}</span>);
-  const renderedText = node.editorData?.graphyText && !isPlaceholder ? <span className={"graphy-text-"+node.editorData.graphyText.material} style={graphyMaterialTextStyle(node.editorData.graphyText.material)}>{textContent}</span> : textContent;
+  const graphyId = !isPlaceholder ? node.editorData?.graphyText?.material : undefined;
+  const renderedText = graphyId
+    ? <GraphyMaterialText text={textRuns.map(run => run.text).join("")} font={textFont} id={graphyId} />
+    : textContent;
   const style: CSSProperties = {
     position: managedByLayout ? "relative" : "absolute",
     left: managedByLayout ? 0 : dimension(position, "x") ?? "32px",
@@ -639,8 +645,8 @@ function RenderNode({
         direction: isTyped(node.properties.TextDirection, "EnumItem") && node.properties.TextDirection.value === "RightToLeft" ? "rtl" : "ltr"
       }}>{getBoolean(node.properties.TextScaled, false)
          ? <ScaledText text={textRuns.map((run) => run.text).join("")} minTextSize={minTextSize} maxTextSize={maxTextSize}
-             wrapped={getBoolean(node.properties.TextWrapped, false)} weight={node.className === "TextButton" ? 600 : 400}>{renderedText}</ScaledText>
-         : <span style={{ display: "block", minWidth: 0, overflow: "hidden", textOverflow: "inherit" }}>{renderedText}</span>}</span> : null}
+             wrapped={getBoolean(node.properties.TextWrapped, false)} allowOverflow={Boolean(graphyId)} weight={node.className === "TextButton" ? 600 : 400}>{renderedText}</ScaledText>
+         : <span style={{ display: "block", minWidth: 0, overflow: graphyId ? "visible" : "hidden", textOverflow: "inherit" }}>{renderedText}</span>}</span> : null}
       {vectorShape ? <svg viewBox="0 0 1000 1000" preserveAspectRatio="none" width="100%" height="100%" aria-hidden="true">
         {gradient && isTyped(gradient.properties.Color, "ColorSequence") ? (
           <defs><linearGradient id={vectorGradientId} gradientTransform={"rotate(" + getNumber(gradient.properties.Rotation) + " 500 500)"}>
@@ -905,7 +911,7 @@ export default function VisualEditor({ initialDocument, initialSelectedId = "scr
     });
   };
   const openLayers = () => setPanels(p => window.matchMedia("(max-width: 1199px)").matches ? { tools: false, layers: true, inspector: false } : { ...p, layers: true });
-  const [activeEngine, setActiveEngine] = useState<"graphy" | "motion" | "game-ui" | "community-ui" | "icon" | "brush">("graphy");
+  const [activeEngine, setActiveEngine] = useState<"graphy" | "elements" | "motion" | "game-ui" | "community-ui" | "icon" | "brush">("graphy");
   const [spatialView, setSpatialView] = useState<SpatialView>("surface");
   const isSpatial = spatialView !== "surface";
   const [selectedPartId, setSelectedPartId] = useState("main");
@@ -2430,6 +2436,7 @@ export default function VisualEditor({ initialDocument, initialSelectedId = "scr
             <div className="roforge-export-tabs" role="tablist" aria-label="Motores do editor">
               <button type="button" role="tab" aria-selected={activeEngine === "graphy"} className={activeEngine === "graphy" ? "active" : ""} onClick={() => setActiveEngine("graphy")}>Graphy</button>
 
+              <button type="button" role="tab" aria-selected={activeEngine === "elements"} className={activeEngine === "elements" ? "active" : ""} onClick={() => setActiveEngine("elements")}>Elementos</button>
               <button type="button" role="tab" aria-selected={activeEngine === "brush"} className={activeEngine === "brush" ? "active" : ""} onClick={() => setActiveEngine("brush")}>Brushes</button>
               <button type="button" role="tab" aria-selected={activeEngine === "motion"} className={activeEngine === "motion" ? "active" : ""} onClick={() => setActiveEngine("motion")}>Motion</button>
               <button type="button" role="tab" aria-selected={activeEngine === "game-ui"} className={activeEngine === "game-ui" ? "active" : ""} onClick={() => setActiveEngine("game-ui")}>Game UI</button>
@@ -2445,10 +2452,8 @@ export default function VisualEditor({ initialDocument, initialSelectedId = "scr
                 }} />
               {brushError && <p role="alert" className="roforge-image-error">{brushError}</p>}
               {brushActive && <p className="roforge-inspector-description">Pinte no canvas. Esc encerra o pincel.</p>}
-            </> : activeEngine === "icon" ? <IconStudio onImage={importCommunityImage} /> : activeEngine === "community-ui" ? <CommunityUiEngine onDocument={importCommunityDocument} onImage={importCommunityImage} /> : activeEngine === "graphy" ? <>
-            <GraphyTextStudio selected={selected} onMaterial={changeGraphyMaterial} onFont={font=>changeProperty("Font",{type:"EnumItem",enumType:"Font",value:font})}/>
-            {graphyError && <p role="alert" className="roforge-image-error">{graphyError}</p>}
-            <div className="roforge-panel-heading">Catálogo Roblox <span>{components.length}</span></div>
+            </> : activeEngine === "icon" ? <IconStudio onImage={importCommunityImage} /> : activeEngine === "community-ui" ? <CommunityUiEngine onDocument={importCommunityDocument} onImage={importCommunityImage} /> : activeEngine === "elements" ? <>
+            <div className="roforge-panel-heading">Elementos Roblox <span>{components.length}</span></div>
             <button type="button" className="roforge-image-import" onClick={() => { setImageImportMode("new"); imageInputRef.current?.click(); }}>
               <ImageIcon size={14} /> Adicionar imagem como elemento
             </button>
@@ -2469,6 +2474,9 @@ export default function VisualEditor({ initialDocument, initialSelectedId = "scr
               </div> : null)}
               {!filteredComponents.length ? <p className="roforge-empty">Nenhum elemento encontrado.</p> : null}
             </div>
+            </> : activeEngine === "graphy" ? <>
+            <GraphyTextStudio selected={selected} onMaterial={changeGraphyMaterial} onFont={font=>changeProperty("Font",{type:"EnumItem",enumType:"Font",value:font})}/>
+            {graphyError && <p role="alert" className="roforge-image-error">{graphyError}</p>}
             {isSpatial && <details className="studio-spatial-settings"><summary>Part e câmera</summary><Editor3DStudio config={document.spatial3d}
                 onChange={next=>commit({...document,spatial3d:next,
                   spatialMode:(document.spatialParts?.length??0)>0?"advanced":"normal",

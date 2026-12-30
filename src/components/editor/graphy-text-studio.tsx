@@ -25,7 +25,7 @@ export function GraphyTextStudio({selected,onMaterial,onFont}:{selected:UiNode|u
       </select>
     </label>
     <div className="graphy-material-categories" aria-label="Categorias">
-      {["Todos","Metal","Energia","Cristal","Cor"].map(item=><button key={item} type="button" aria-pressed={category===item} onClick={()=>setCategory(item)}>{item}</button>)}
+      {["Todos","Metal","Energia","Cristal","Cor","Natureza"].map(item=><button key={item} type="button" aria-pressed={category===item} onClick={()=>setCategory(item)}>{item}</button>)}
     </div>
     <input className="graphy-material-search" aria-label="Buscar material" placeholder="Buscar material" value={query} onChange={event=>setQuery(event.target.value)}/>
     <div className="graphy-material-grid">
@@ -43,6 +43,6 @@ export function GraphyTextStudio({selected,onMaterial,onFont}:{selected:UiNode|u
       }}>Baixar textura PNG</button>
       <button type="button" className="roforge-image-import" onClick={()=>onMaterial(null)}>Remover material</button>
     </>}
-    <p className="roforge-inspector-description">O material aplica gradiente e contorno editáveis no Roblox. Para textura e profundidade, baixe o PNG e importe como imagem no Studio.</p>
+    <p className="roforge-inspector-description">A prévia e o PNG usam a mesma textura transparente. No Roblox, o texto nativo mantém gradiente e contorno simplificados; para reproduzir o material, importe o PNG como imagem.</p>
   </section>;
 }
