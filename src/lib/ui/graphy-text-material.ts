@@ -6,9 +6,18 @@ export type { GraphyMaterialId } from "./graphy-text-types";
 
 type Material = {
   label:string; category:"Metal"|"Energia"|"Cristal"|"Cor"|"Natureza"; colors:readonly string[];
-  edge:string; depth:string; texture:"metal"|"fire"|"ice"|"space"|"smooth"|"film"|"neon"|"earth"|"water"|"smoke"|"stellar"|"wood"|"stone"|"sand"|"electric";
+  edge:string; depth:string; texture:"metal"|"fire"|"ice"|"space"|"smooth"|"film"|"neon"|"earth"|"water"|"smoke"|"stellar"|"wood"|"stone"|"sand"|"electric"|"botanical"|"bubble"|"wax";
 };
 export const GRAPHY_MATERIALS: Record<GraphyMaterialId,Material> = {
+  candleWax:{label:"Cera de vela",category:"Natureza",colors:["#a46b32","#e3b66b","#fff1c5","#ffdea0"],edge:"#d19a51",depth:"#85542b",texture:"wax"},
+  soapBubble:{label:"Bolha de sabão",category:"Natureza",colors:["#b6f8ff","#a38aff","#ff96cc","#91f5cc"],edge:"#9dcaff",depth:"#40659a",texture:"bubble"},
+  soapFoam:{label:"Espuma de sabão",category:"Natureza",colors:["#e0ffff","#9fb9ff","#e3a4f2"],edge:"#a6caff",depth:"#547197",texture:"bubble"},
+  plantVines:{label:"Trepadeiras",category:"Natureza",colors:["#254b21","#63a43d","#b0d866"],edge:"#578432",depth:"#253c1b",texture:"botanical"},
+  plantBranches:{label:"Ramos vivos",category:"Natureza",colors:["#50351d","#7c9b40","#a5ce5c"],edge:"#69552b",depth:"#372617",texture:"botanical"},
+  plantFlowers:{label:"Plantas floridas",category:"Natureza",colors:["#437b2d","#ef83ad","#ffe2bb"],edge:"#558336",depth:"#284a23",texture:"botanical"},
+  plantHedge:{label:"Muro de arbustos",category:"Natureza",colors:["#204728","#418731","#90bd4a"],edge:"#39692b",depth:"#1a3822",texture:"botanical"},
+  plantMoss:{label:"Musgo vivo",category:"Natureza",colors:["#344322","#66843b","#abc46b"],edge:"#5e7831",depth:"#2a351d",texture:"botanical"},
+  plantRoots:{label:"Raízes",category:"Natureza",colors:["#392416","#73502e","#b28b57"],edge:"#79542f",depth:"#362212",texture:"botanical"},
   earth:{label:"Terra",category:"Natureza",colors:["#312015","#765035","#aa7848","#503421","#c4935e"],edge:"#53351f",depth:"#26170d",texture:"earth"},
   water:{label:"Água",category:"Natureza",colors:["#062953","#087ca8","#2bcce0","#9af5ff","#167aaf"],edge:"#158eb4",depth:"#07385e",texture:"water"},
   smoke:{label:"Fumaça",category:"Natureza",colors:["#30333b","#777f8c","#b3bbc5","#e0e4eb"],edge:"#858e99",depth:"#30343b",texture:"smoke"},
@@ -42,33 +51,6 @@ export const GRAPHY_MATERIALS: Record<GraphyMaterialId,Material> = {
 };
 export const GRAPHY_FONTS = ["GothamBlack","GothamBold","Gotham","SourceSansBold","SourceSans","Bangers","Arcade","SciFi","Antique","Fantasy","Code","Cartoon","Bodoni","Garamond","PatrickHand","PermanentMarker"] as const;
 
-export function materialGradient(id:GraphyMaterialId):string {
-  return "linear-gradient(180deg,"+GRAPHY_MATERIALS[id].colors.map((color,i,colors)=>color+" "+Math.round(i*100/(colors.length-1))+"%").join(",")+")";
-}
-export function graphyMaterialTextStyle(id:GraphyMaterialId) {
-  const material=GRAPHY_MATERIALS[id];
-  const textures:Record<Material["texture"],string> = {
-    smooth:"",
-    earth:"", water:"", smoke:"", stellar:"", wood:"", stone:"", sand:"", electric:"",
-    film:"",
-    neon:"",
-    metal:'<filter id="n"><feTurbulence type="fractalNoise" baseFrequency=".04 .7" numOctaves="2" stitchTiles="stitch"/></filter><rect width="120" height="120" opacity=".17" filter="url(#n)"/>',
-    ice:'<filter id="n"><feTurbulence type="fractalNoise" baseFrequency=".25" numOctaves="4" stitchTiles="stitch"/></filter><rect width="120" height="120" opacity=".28" filter="url(#n)"/><path d="M0 35L30 8 48 40 70 15 100 42 120 20" fill="none" stroke="white" opacity=".55"/>',
-    fire:'<path d="M0 120V78Q10 86 13 55Q22 74 29 83Q39 69 42 35Q53 57 56 70Q72 55 74 20Q93 49 90 71Q105 61 110 42L120 66V120Z" fill="#ff971b" opacity=".62"/><path d="M0 120Q13 96 23 87Q26 104 40 109Q49 91 58 75Q65 101 78 108Q95 92 104 80Q112 103 120 107V120Z" fill="#fff29b" opacity=".72"/>',
-    space:'<filter id="n"><feTurbulence type="fractalNoise" baseFrequency=".07" numOctaves="3" stitchTiles="stitch"/></filter><rect width="120" height="120" opacity=".23" filter="url(#n)"/><path d="M18 15v9m-4-4h8M77 49v12m-6-6h12M103 9v6m-3-3h6" stroke="white" opacity=".9"/>'
-  };
-  const svg=textures[material.texture];
-  const texture=svg ? 'url("data:image/svg+xml,'+encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120">'+svg+'</svg>')+'")' : "";
-  return {
-    backgroundImage:[texture,materialGradient(id)].filter(Boolean).join(","),
-    backgroundSize:texture ? "120px 120px, 100% 100%" : "100% 100%",
-    backgroundBlendMode:"normal",
-    backgroundClip:"text" as const, WebkitBackgroundClip:"text" as const,
-    color:"transparent", WebkitTextFillColor:"transparent",
-    WebkitTextStroke:"0.5px "+material.edge,
-    filter:"drop-shadow(1px 2px 0 "+material.depth+") drop-shadow(1px 2px 0 "+material.depth+")"
-  };
-}
 const color=(hex:string)=>({type:"Color3" as const,r:parseInt(hex.slice(1,3),16)/255,g:parseInt(hex.slice(3,5),16)/255,b:parseInt(hex.slice(5,7),16)/255});
 const prefix="__GraphyText";
 

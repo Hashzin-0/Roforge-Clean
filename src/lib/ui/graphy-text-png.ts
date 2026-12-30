@@ -1,13 +1,10 @@
 import { graphyFontCss, type GraphyMaterialId } from "./graphy-text-material";
-import { fireVariantForMaterial } from "./graphy-fire-presets";
-import { renderGraphyFire } from "./graphy-fire-renderer";
-import { renderGraphySurface } from "./graphy-surface-renderer";
+import { renderGraphyRaster } from "./graphy-text-raster";
 
-/** The PNG and canvas preview use the same glyph-only renderer and transparent background. */
+/** Preview and PNG use identical transparent material geometry. */
 export function renderGraphyTextPng(text:string,font:string,materialId:GraphyMaterialId):HTMLCanvasElement {
-  const css=graphyFontCss(font), spec=css.fontStyle+" "+css.fontWeight+" 160px "+css.fontFamily;
-  const variant=fireVariantForMaterial(materialId);
-  return (variant ? renderGraphyFire(text,spec,160,variant) : renderGraphySurface(text,spec,materialId)).canvas;
+  const css=graphyFontCss(font),spec=css.fontStyle+" "+css.fontWeight+" 160px "+css.fontFamily;
+  return renderGraphyRaster(text,spec,materialId,160).canvas;
 }
 export function downloadGraphyTextPng(text:string,font:string,material:GraphyMaterialId) {
   const canvas=renderGraphyTextPng(text,font,material);

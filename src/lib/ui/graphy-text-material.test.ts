@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { createDefaultDocument, createNodeForClass } from "./editor-document";
-import { applyGraphyMaterial, isGraphyTextGradient, GRAPHY_MATERIALS, graphyFontCss, graphyMaterialTextStyle, replaceGraphyNode } from "./graphy-text-material";
+import { applyGraphyMaterial, isGraphyTextGradient, GRAPHY_MATERIALS, graphyFontCss, replaceGraphyNode } from "./graphy-text-material";
 import { fireVariantForMaterial } from "./graphy-fire-presets";
 import { GraphyMaterialIdSchema } from "./graphy-text-types";
 import { UiDocumentSchema } from "./schema";
@@ -16,7 +16,6 @@ describe("materiais Graphy",()=>{
       expect(parsed.success, id).toBe(true);
       expect(node.children.map(child=>child.className)).toEqual(["UIGradient","UIStroke"]);
       expect(GRAPHY_MATERIALS[id].colors.length).toBeGreaterThan(1);
-      expect(graphyMaterialTextStyle(id).backgroundImage).toContain("linear-gradient");
       const xml=exportRbxmx({...doc,root},"static").xml;
       expect(xml).toContain('class="UIGradient"');
       expect(xml).toContain('class="UIStroke"');

@@ -1,8 +1,9 @@
 "use client";
 import { useState } from "react";
-import { GRAPHY_MATERIALS, graphyMaterialTextStyle, type GraphyMaterialId } from "@/lib/ui/graphy-text-material";
+import { GRAPHY_MATERIALS, type GraphyMaterialId } from "@/lib/ui/graphy-text-material";
 import { downloadGraphyTextPng } from "@/lib/ui/graphy-text-png";
 import { GraphyMaterialIdSchema } from "@/lib/ui/graphy-text-types";
+import { GraphyMaterialSwatch } from "./graphy-material-text";
 import { robloxEnumOptions } from "@/lib/ui/roblox-enums";
 import type { UiNode } from "@/lib/ui/schema";
 
@@ -31,7 +32,7 @@ export function GraphyTextStudio({selected,onMaterial,onFont}:{selected:UiNode|u
     <div className="graphy-material-grid">
       {ids.map(id=><button key={id} type="button" disabled={!isText} aria-label={"Aplicar "+GRAPHY_MATERIALS[id].label}
         aria-pressed={selected?.editorData?.graphyText?.material===id} onClick={()=>onMaterial(id)}>
-        <span style={graphyMaterialTextStyle(id)}>{GRAPHY_MATERIALS[id].label}</span>
+        <GraphyMaterialSwatch id={id} font={currentFont}/>
         <small>{GRAPHY_MATERIALS[id].category}</small>
       </button>)}
     </div>

@@ -1,10 +1,12 @@
 import { GRAPHY_MATERIALS } from "./graphy-text-material";
 import type { GraphyMaterialId } from "./graphy-text-types";
 import type { FireRaster } from "./graphy-fire-renderer";
+import { insideDistance, pixelsOf } from "./graphy-shape";
+import { shapeSurface } from "./graphy-surface-shape";
 
 type RGB = [number, number, number];
 type Surface = "metal" | "gem" | "film" | "space" | "neon" | "candy" |
-  "earth" | "water" | "smoke" | "stellar" | "wood" | "stone" | "sand" | "electric";
+  "earth" | "water" | "smoke" | "stellar" | "wood" | "stone" | "sand" | "electric" | "wax";
 const clamp = (x: number, a = 0, b = 1) => Math.max(a, Math.min(b, x));
 function hash(x: number, y: number) {
   let n = Math.imul(x, 374761393) + Math.imul(y, 668265263);
@@ -47,26 +49,10 @@ function facet(x: number, y: number) {
 /** Rasterizes a lit, bevelled surface inside the actual glyph mask. No background is painted. */
 export function renderGraphySurface(text: string, font: string, id: GraphyMaterialId, size=160): FireRaster {
   const material=GRAPHY_MATERIALS[id], surface=(material.texture==="ice"?"gem":material.texture==="fire"?"metal":material.texture) as Surface;
-  const mask=document.createElement("canvas"), mc=mask.getContext("2d",{willReadFrequently:true});
-  if(!mc) throw new Error("Canvas indisponível.");
-  mc.font=font;
-  const value=text||"Texto", metrics=mc.measureText(value);
-  const ascent=Math.ceil(metrics.actualBoundingBoxAscent||size*.8), descent=Math.ceil(metrics.actualBoundingBoxDescent||size*.22);
-  const left=Math.ceil(size*.20), baseline=Math.ceil(size*.18)+ascent;
-  const width=Math.min(2048,Math.max(32,Math.ceil(metrics.width)+2*left)), height=Math.min(1024,baseline+descent+Math.ceil(size*.23));
-  mask.width=width;mask.height=height;mc.font=font;mc.textBaseline="alphabetic";mc.fillStyle="#fff";mc.fillText(value,left,baseline);
-  const alpha=mc.getImageData(0,0,width,height).data, n=width*height;
-  // Chamfer distance to the glyph boundary gives a stable bevel at every inner and outer edge.
-  const dist=new Float32Array(n);
-  for(let i=0;i<n;i++) dist[i]=alpha[i*4+3]>127?10000:0;
-  for(let y=1;y<height-1;y++) for(let x=1;x<width-1;x++) {
-    const i=y*width+x;
-    dist[i]=Math.min(dist[i],dist[i-1]+1,dist[i-width]+1,dist[i-width-1]+1.414,dist[i-width+1]+1.414);
-  }
-  for(let y=height-2;y>0;y--) for(let x=width-2;x>0;x--) {
-    const i=y*width+x;
-    dist[i]=Math.min(dist[i],dist[i+1]+1,dist[i+width]+1,dist[i+width-1]+1.414,dist[i+width+1]+1.414);
-  }
+  const g=shapeSurface(text,font,size,surface);
+  const {width,height,baseline,left,ascent}=g;
+  const alpha=pixelsOf(g.canvas);
+  const dist=insideDistance(alpha,width,height);
   const canvas=document.createElement("canvas"), ctx=canvas.getContext("2d");
   if(!ctx) throw new Error("Canvas indisponível.");
   canvas.width=width;canvas.height=height;
@@ -74,7 +60,7 @@ export function renderGraphySurface(text: string, font: string, id: GraphyMateri
   const fc=face.getContext("2d");if(!fc) throw new Error("Canvas indisponível.");
   const image=fc.createImageData(width,height), out=image.data;
   const palette=material.colors.map(rgb), edge=rgb(material.edge), dark=rgb(material.depth);
-  const bevel=Math.max(2,size*(surface==="gem"?.055:.035));
+  const bevel=Math.max(2,size*(surface==="gem"?.055:surface==="metal"?.060:.035));
   const metal=id==="gold"||id==="copper"||id==="bronze"||id==="silver"||id==="chrome";
   for(let y=1;y<height-1;y++) for(let x=1;x<width-1;x++) {
     const i=y*width+x, a=alpha[i*4+3]; if(!a) continue;
@@ -88,12 +74,12 @@ export function renderGraphySurface(text: string, font: string, id: GraphyMateri
     let color:RGB;
     if(surface==="metal" || metal) {
       const brush=noise(x*.055,y*1.8)-.5;
-      nx+=brush*.035; ny+=brush*.06;
-      const reflection=clamp(.52 + ny*.77 + nx*.32 + .15*Math.sin(v*10+nx*3));
+      nx+=brush*.022; ny+=brush*.032;
+      const reflection=clamp(.50 + ny*.91 + nx*.40 + .19*Math.sin(v*8+nx*3));
       // Studio environment: dark horizon and two narrow softboxes.
       const strip=Math.exp(-Math.pow((reflection-.78)/.065,2))*.34+
         Math.exp(-Math.pow((reflection-.24)/.035,2))*.20;
-      const light=clamp(reflection+strip+brush*.035+grain*.025);
+      const light=clamp(reflection+strip+brush*.022+grain*.012);
       color=ramp(palette,light);
       if(id==="chrome") color=mix(color,[255,255,255],clamp(strip*1.7));
     } else if(surface==="gem" || surface==="film") {
@@ -108,21 +94,29 @@ export function renderGraphySurface(text: string, font: string, id: GraphyMateri
       const clod=facet(u*19,v*19), grit=hash(x,y), soil=noise(u*13,v*13);
       const light=clamp(.20+soil*.34+clod.tone*.25+(grit-.5)*.26);
       color=ramp(palette,light);
-      if(clod.edge<.04) color=mix(color,dark,.52);
+      if(clod.edge<.065) color=mix(color,dark,.64);
+      if(clod.edge>.065&&clod.edge<.095)color=mix(color,[201,159,109],.29);
     } else if(surface==="water") {
-      const warp=noise(u*5,v*5)*1.6;
-      const wave=Math.sin(u*29+v*11+warp*6)*Math.sin(v*24-u*8+warp*4);
-      const caustic=Math.pow(clamp(1-Math.abs(wave)*2.8),4);
-      color=ramp(palette,clamp(.43+wave*.19+ny*.24+caustic*.38));
-      color=mix(color,[220,255,255],caustic*.35);
+      const warp=noise(u*3,v*3)*1.8;
+      const wave=Math.sin(u*12+v*6+warp*5)*.62+Math.sin(u*7-v*16+warp*3)*.38;
+      const glint=Math.exp(-Math.pow((wave-.30)/.19,2));
+      const rim=Math.exp(-Math.pow((d-size*.024)/(size*.013),2));
+      color=ramp(palette,clamp(.35+wave*.23+ny*.26+glint*.13));
+      color=mix(color,[220,255,255],clamp(glint*.19+rim*.44));
     } else if(surface==="smoke") {
       const drift=noise(u*3,v*3)*2;
       const cloud=noise(u*7+drift,v*7)*.48+noise(u*17+drift,v*17)*.31+noise(u*38,v*38)*.21;
-      color=ramp(palette,clamp(cloud*.90+ny*.16));
+      const curl=Math.sin(u*19+v*9+drift*6);
+      color=ramp(palette,clamp(cloud*.76+curl*.12+ny*.16+.06));
     } else if(surface==="stellar" || surface==="space") {
       const cloud=noise(u*3,v*3)*.48+noise(u*8,v*8)*.32+noise(u*21,v*21)*.20;
       color=ramp(palette,clamp(cloud*.88+ny*.16+.08));
       if(hash(x+31,y-18)>.9975) color=[236,246,255];
+    } else if(surface==="wax") {
+      // Warm subsurface scattering, soft rounded highlights and pooled wax.
+      const soft=Math.exp(-Math.pow((v-.18+nx*.18)/.19,2));
+      color=ramp(palette,clamp(.46+ny*.24+nx*.10+soft*.19));
+      color=mix(color,[255,246,210],clamp(bevelAmount*.18+soft*.12));
     } else if(surface==="wood") {
       const warp=noise(u*3,v*5)*.30+noise(u*8,v*12)*.045;
       const ring=Math.sin((u+warp)*100+Math.sin(v*5)*3);
@@ -146,16 +140,23 @@ export function renderGraphySurface(text: string, font: string, id: GraphyMateri
       color=mix(color,lit>.55?[255,249,226]:dark,bevelAmount*Math.abs(lit-.52)*1.35);
       if(d<1.5) color=mix(color,edge,.34);
     }
-    const k=i*4;out[k]=clamp(color[0],0,255);out[k+1]=clamp(color[1],0,255);out[k+2]=clamp(color[2],0,255);out[k+3]=surface==="smoke"?Math.round(a*(.66+.30*noise(u*9,v*9))):a;
+    const k=i*4;out[k]=clamp(color[0],0,255);out[k+1]=clamp(color[1],0,255);out[k+2]=clamp(color[2],0,255);out[k+3]=surface==="smoke"?Math.round(a*clamp(.43+.41*noise(u*9,v*9)+d/size*1.3)):a;
   }
   fc.putImageData(image,0,0);
-  ctx.font=font;ctx.textBaseline="alphabetic";ctx.lineJoin="round";
-  const depth=Math.max(2,Math.round(size*.045));
-  ctx.fillStyle=material.depth;
-  for(let k=depth;k>0;k--) ctx.fillText(value,left+k*.42,baseline+k);
+  // Extrude the actual shaped contour for solid materials; do not put an
+  // undeformed copy of the font behind a liquid, plume or crystal.
+  const solid=surface!=="water"&&surface!=="smoke"&&surface!=="stellar"&&surface!=="space"&&surface!=="electric";
+  if(solid) {
+    const side=document.createElement("canvas");side.width=width;side.height=height;
+    const sc=side.getContext("2d");if(!sc)throw new Error("Canvas indisponível.");
+    sc.drawImage(g.canvas,0,0);sc.globalCompositeOperation="source-in";
+    sc.fillStyle=material.depth;sc.fillRect(0,0,width,height);
+    const depth=Math.max(2,Math.round(size*.038));
+    for(let k=depth;k>0;k--)ctx.drawImage(side,k*.42,k);
+  }
   if(surface==="neon") {
     ctx.save();ctx.shadowColor=material.edge;ctx.shadowBlur=size*.10;ctx.drawImage(face,0,0);ctx.restore();
   }
   ctx.drawImage(face,0,0);
-  return {canvas,baseline,left,fontAscent:metrics.fontBoundingBoxAscent||size*.8,fontDescent:metrics.fontBoundingBoxDescent||size*.2};
+  return {canvas,baseline,left,fontAscent:g.fontAscent,fontDescent:g.fontDescent};
 }
