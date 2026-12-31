@@ -1,7 +1,7 @@
-import {YEAR_ROLL_MS,GREETING_START_MS,greetingGlyphs,greetingSequence,greetingLineRanges,yearRollProgress} from "@/lib/header-clock";
+import {YEAR_ROLL_MS,GREETING_START_MS,greetingGlyphs,greetingSequence,greetingLineRanges,yearRollProgress,clockReadoutMode,localClockFace} from "@/lib/header-clock";
 const TAU=Math.PI*2;
 type Stage={cx:number;cy:number;radius:number};
-type ClockState={anchor:Date;targetMs:number;year:number;preview:boolean;angles:{hour:number;minute:number;second:number}};
+type ClockState={anchor:Date;targetMs:number;year:number;preview:boolean;zone?:string;angles:{hour:number;minute:number;second:number}};
 type Countdown={days:number;hours:number;minutes:number;seconds:number;remaining:number};
 const pad=(n:number)=>String(n).padStart(2,"0");
 
@@ -106,7 +106,7 @@ export function paintLivingClock(ctx:CanvasRenderingContext2D,stage:Stage,colors
   const elapsed=clock?Math.floor(localNow/1000)-Math.floor(clock.anchor.getTime()/1000):0;
   const angle=clock?{hour:clock.angles.hour+elapsed/120,minute:clock.angles.minute+elapsed*.1,
     second:clock.angles.second+elapsed*6}:{hour:0,minute:0,second:0};
-  const count=clock?countdownParts(localNow,clock.targetMs):null,done=count?.remaining===0;
+  const count=clock?countdownParts(localNow,clock.targetMs):null,mode=clock?clockReadoutMode(localNow,clock.targetMs):"countdown";
   const gears=[
     {x:cx-r*.98,y:cy+r*.62,r:r*.235,teeth:15,angle:t*.11},
     {x:cx-r*.67,y:cy+r*.84,r:r*.18,teeth:12,angle:-t*.14+.26},
@@ -157,11 +157,12 @@ export function paintLivingClock(ctx:CanvasRenderingContext2D,stage:Stage,colors
     }else ctx.fillText(year,cx,yearY);
     ctx.shadowBlur=0;
     ctx.fillStyle=rgba(colors.cold,.89);ctx.font=`600 ${Math.max(10,r*.043)}px system-ui,sans-serif`;
-    ctx.fillText(clock.preview?"PRÉVIA DA VIRADA":done?"UMA NOVA ÓRBITA":"ATÉ MEIA-NOITE LOCAL",cx,cy+r*.29);
+    ctx.fillText(mode==="time"?"HORA LOCAL":clock.preview?"PRÉVIA DA VIRADA":mode==="greeting"?"UMA NOVA ÓRBITA":"ATÉ MEIA-NOITE LOCAL",cx,cy+r*.29);
     ctx.fillStyle=colors.hour;
     const time=`${count.days?`${pad(count.days)}d `:""}${pad(count.hours)}:${pad(count.minutes)}:${pad(count.seconds)}`;
     ctx.font=`600 ${Math.max(14,r*.088)}px ui-monospace,monospace`;
-    if(done){
+    if(mode==="time")ctx.fillText(localClockFace(localNow,clock.zone).time,cx,cy+r*.42);
+    else if(mode==="greeting"){
       const since=localNow-clock.targetMs,elapsed=since-GREETING_START_MS;
       if(elapsed>=0){
         const phase=greetingSequence(elapsed,animated,clock.year);

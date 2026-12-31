@@ -23,14 +23,27 @@ export type FireworkFlight={
  visibleAscent:boolean;
 };
 const bound=(n:number,a:number,b:number)=>Math.min(b,Math.max(a,n));
-/** The touch is the explosion center, not the launch center. Height is
- * selected from the available headroom and jittered per interaction. A
- * low-screen rocket can enter from below the viewport, never reverse. */
+// Height is independent of the touch position: the burst stays at the
+// touch. A higher launch needs enough clear space above it. The 45% bound
+// keeps the origin visible below the burst without exceeding that space.
+const RISE_FRACTIONS=[.10,.18,.28] as const;
+export function fireworkRiseHeight(headroom:number,height:number,random:()=>number=Math.random){
+ if(!Number.isFinite(headroom)||!Number.isFinite(height)||height<=0||
+   headroom<Math.min(64,height*.10))return 0;
+ const maxRise=headroom*.45;
+ // Only include bands whose full jitter range fits. At the top there is
+ // no visible tail; near the middle only short/medium flights fit; lower
+ // down the same touch can independently pick short, medium or tall.
+ const fitting=RISE_FRACTIONS.filter(f=>height*f*1.15<=maxRise);
+ const candidates=fitting.length?fitting:[RISE_FRACTIONS[0]];
+ const index=Math.min(candidates.length-1,Math.floor(bound(random(),0,1)*candidates.length));
+ return Math.min(maxRise,height*candidates[index]*(.85+bound(random(),0,1)*.30));
+}
+/** The touch is the explosion center, not the launch center. A low-screen
+ * rocket can enter from below the viewport, never reverse. */
 export function makeFireworkFlight(x:number,y:number,w:number,h:number,now:number,choice:FireworkChoice,random:()=>number=Math.random):FireworkFlight{
- const px=bound(x,0,w),py=bound(y,0,h),headroom=py;
- const visibleAscent=headroom>=Math.min(64,h*.10);
- const level=py/h<.35?.10:py/h<.68?.18:.28;
- const rise=visibleAscent?Math.min(headroom,h*level*(.85+random()*.30)):0;
+ const px=bound(x,0,w),py=bound(y,0,h),rise=fireworkRiseHeight(py,h,random);
+ const visibleAscent=rise>0;
  const drift=(random()-.5)*Math.min(rise*.35,w*.12);
  const speed=Math.min(2,Math.max(0,Math.floor(random()*3)));
  const [min,max]=[[.64,.75],[.82,.93],[1.02,1.13]][speed];

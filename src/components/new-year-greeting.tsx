@@ -1,11 +1,11 @@
 "use client";
 import {useEffect,useState} from "react";
-import {greetingGlyphs,greetingSequence} from "@/lib/header-clock";
+import {greetingGlyphs,greetingSequence,GREETING_DURATION_MS,localClockFace} from "@/lib/header-clock";
 import styles from "./new-year-greeting.module.css";
 
 /** Animate only the active pop or beam. Holds use a single timeout, not a
  * continuous RAF. Accessible text never exposes the scrambling glyphs. */
-export function NewYearGreeting({startsAt,now,animated,year}:{startsAt:number;now:()=>number;animated:boolean;year:number}){
+export function NewYearGreeting({startsAt,now,animated,year,zone}:{startsAt:number;now:()=>number;animated:boolean;year:number;zone?:string}){
  const [elapsed,setElapsed]=useState(-1);
  const [allowMotion,setAllowMotion]=useState(true);
  useEffect(()=>{
@@ -16,10 +16,14 @@ export function NewYearGreeting({startsAt,now,animated,year}:{startsAt:number;no
    const t=now()-startsAt,enabled=animated&&!reduced.matches&&document.documentElement.dataset.motion!=="off";
    setAllowMotion(enabled);
    if(t<0){setElapsed(-1);timer=window.setTimeout(render,-t);return;}
+   if(t>=GREETING_DURATION_MS){
+    setElapsed(t);
+    const wall=now();timer=window.setTimeout(render,Math.max(1,1000-wall%1000));return;
+   }
    const phase=greetingSequence(t,enabled,year);
    if(t-last>=30||!phase.moving){setElapsed(t);last=t;}
-   if(!enabled||!Number.isFinite(phase.next))return;
-   if(phase.moving)frame=requestAnimationFrame(render);
+   if(!Number.isFinite(phase.next))return;
+   if(enabled&&phase.moving)frame=requestAnimationFrame(render);
    else timer=window.setTimeout(render,Math.max(1,phase.next-t));
   };
   render();
@@ -34,6 +38,7 @@ export function NewYearGreeting({startsAt,now,animated,year}:{startsAt:number;no
   if(glyph.char===" "){words.push([]);return;}
   words[words.length-1].push({glyph,index});
  });
+ if(elapsed>=GREETING_DURATION_MS)return <span>{localClockFace(startsAt+elapsed,zone).time}</span>;
  return <span className={styles.greeting} aria-label={phase.text} data-long={phase.text.length>20?"true":undefined}>
   <span aria-hidden="true" className={styles.glyphs} style={phase.beam?{clipPath:`inset(0 0 0 ${phase.wipe*100}%)`}:undefined}>
    {elapsed>=0&&words.map((word,w)=><span className={styles.word} key={w}>

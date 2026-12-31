@@ -37,15 +37,27 @@ describe("New Year pointer fireworks",()=>{
   expect(f.duration).toBeGreaterThan(.78);
   expect(f.choice.launch).toBe(0);
  });
- it.each([[320,700],[390,844],[1440,900]])("varies rise low/medium/high for %i × %i, always exploding on the touch",(w,h)=>{
-  const levels=[.20,.50,.85].map(k=>makeFireworkFlight(w/2,h*k,w,h,0,{launch:0,burst:-1},()=>.5));
-  expect(levels.every(f=>f.visibleAscent)).toBe(true);
-  const heights=levels.map(f=>f.y-f.endY);
+ it.each([[320,700],[390,844],[1440,900]])("selects multiple heights at the same touch on %i × %i",(w,h)=>{
+  const flight=(y:number,r:number)=>makeFireworkFlight(w/2,y,w,h,0,{launch:0,burst:-1},()=>r);
+  const bottom=[.01,.50,.99].map(r=>flight(h*.85,r));
+  const heights=bottom.map(f=>f.y-f.endY);
   expect(heights[0]).toBeLessThan(heights[1]);expect(heights[1]).toBeLessThan(heights[2]);
-  for(const f of levels){expect(f.endX).toBe(w/2);expect(fireworkFlightPoint(f,1)).toEqual({x:f.endX,y:f.endY});}
-  const [a,b]=[.1,.9].map(r=>makeFireworkFlight(w/2,h*.5,w,h,0,{launch:0,burst:-1},()=>r));
+  for(const f of bottom){
+   expect(f.visibleAscent).toBe(true);expect(f.endX).toBe(w/2);expect(f.endY).toBe(h*.85);
+   expect(fireworkFlightPoint(f,1)).toEqual({x:f.endX,y:f.endY});
+   expect(f.y-f.endY).toBeLessThanOrEqual(f.endY*.45);
+  }
+  const middle=[.01,.99].map(r=>flight(h*.5,r));
+  expect(middle[0].y-middle[0].endY).toBeLessThan(middle[1].y-middle[1].endY);
+  expect(middle[1].y-middle[1].endY).toBeLessThan(heights[2]);
+  const top=flight(1,.99);expect(top.visibleAscent).toBe(false);expect(top.endY).toBe(1);
+ });
+ it("keeps bounded height jitter independent of the selected band",()=>{
+  const values=(jitter:number)=>{let n=0;return ()=>n++===0?.5:jitter;};
+  const a=makeFireworkFlight(180,700,390,844,0,{launch:0,burst:-1},values(.1));
+  const b=makeFireworkFlight(180,700,390,844,0,{launch:0,burst:-1},values(.9));
   expect(a.y-a.endY).toBeLessThan(b.y-b.endY);
-  expect(a.endY).toBe(h*.5);expect(b.endY).toBe(h*.5);
+  expect((b.y-b.endY)/(a.y-a.endY)).toBeLessThan(1.4);
  });
  it("uses distinct moderate ascent speeds, with a silent apex interval before synchronized burst",()=>{
   const flights=[.1,.5,.9].map(r=>makeFireworkFlight(180,420,390,844,100,{launch:0,burst:-1},()=>r));
