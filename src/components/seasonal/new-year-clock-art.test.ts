@@ -1,7 +1,7 @@
 import {describe,expect,it} from "vitest";
 import {GREETING_WINDOW_MS,GREETING_DURATION_MS,GREETING_WIPE_MS,greetingSequence,localClockFace,clockReadoutMode} from "@/lib/header-clock";
 import {nextLocalNewYear,zonedNewYearMidnight} from "@/lib/utc-clock";
-import {paintLivingClock,skyColors} from "./new-year-clock-art";
+import {paintLivingClock,paintClockPlate,fullscreenClockLayout,skyColors} from "./new-year-clock-art";
 
 /** Capture the actual text painted by the clock, not just helper values.
  * The remaining Canvas operations are irrelevant to this regression. */
@@ -22,6 +22,33 @@ function readout(wall:number,target:number,zone:string,preview=false,animated=tr
 }
 
 describe("finite New Year clock inscription",()=>{
+ it.each([[320,700],[390,844],[844,390],[1440,900]])("centers the complete clock at %i × %i", (w,h)=>{
+  const stage=fullscreenClockLayout(w,h),{cx,cy,radius:r}=stage;
+  expect(cx).toBe(w/2);expect(cy).toBe(h/2);
+  expect(cx-r*1.42).toBeGreaterThanOrEqual(0);
+  expect(cx+r*1.42).toBeLessThanOrEqual(w);
+  expect(cy-r*1.42).toBeGreaterThanOrEqual(0);
+  expect(cy+r*1.42).toBeLessThanOrEqual(h);
+ });
+ it("engraves a larger year inside the dial, clear of XII",()=>{
+  const labels:Array<{text:string;x:number;y:number;font:string}>=[];let font="";
+  const ctx=new Proxy({},{
+   get(_,key){
+    if(key==="font")return font;
+    if(key==="fillText")return (text:string,x:number,y:number)=>labels.push({text,x,y,font});
+    if(key==="createRadialGradient")return ()=>({addColorStop:()=>{}});
+    return ()=>{};
+   },
+   set(_,key,value){if(key==="font")font=String(value);return true;}
+  }) as CanvasRenderingContext2D;
+  const stage={cx:195,cy:422,radius:130},wall=Date.UTC(2026,11,31,12);
+  paintClockPlate(ctx,stage,skyColors(false),false);
+  paintLivingClock(ctx,stage,skyColors(false),{anchor:new Date(wall),targetMs:wall+1000,year:2026,
+    preview:false,angles:{hour:0,minute:0,second:0}},wall,0,0,false,false,false,"inscription");
+  const xii=labels.find(l=>l.text==="XII")!,year=labels.find(l=>l.text==="2026")!;
+  expect(year.x).toBe(stage.cx);expect(year.y).toBeGreaterThan(xii.y+stage.radius*.15);
+  expect(year.y).toBeLessThan(stage.cy);expect(year.font).toContain(`${stage.radius*.18}px`);
+ });
  for(const zone of ["America/Sao_Paulo","Asia/Kathmandu","Pacific/Kiritimati","UTC"]){
   it(`returns to normal time after the local midnight window in ${zone}`,()=>{
    const midnight=zonedNewYearMidnight(2027,zone);

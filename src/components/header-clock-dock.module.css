@@ -6,14 +6,18 @@
  position:fixed;top:calc(var(--rf-header-safe-top,0px) + var(--rf-header-height,64px));z-index:141;
  --rf-base-lip-width:39px;--rf-base-lip-height:21px;
  --rf-header-paint:#15100d;--rf-header-line:#795033;
+ --rf-header-lip-width:calc(var(--rf-base-lip-width) + (min(94vw,360px) - var(--rf-base-lip-width)) * var(--rf-clock-pull,0));
+ --rf-header-lip-height:calc(var(--rf-base-lip-height) + clamp(220px,62vw,270px) * var(--rf-clock-pull,0));
 }
 :global(html[data-theme=light]) .standalone {
  --rf-header-paint:var(--rf-theme-bg,#f6efe6);--rf-header-line:var(--rf-theme-border,#98836d);
 }
 .standaloneSkin {
  position:absolute;left:0;top:0;transform:translateX(-50%);overflow:visible;pointer-events:none;
- width:var(--rf-base-lip-width,39px);height:var(--rf-base-lip-height,21px);
+ width:var(--rf-header-lip-width,var(--rf-base-lip-width,39px));height:var(--rf-header-lip-height,var(--rf-base-lip-height,21px));
+ transition:width .46s cubic-bezier(.16,1,.3,1),height .46s cubic-bezier(.16,1,.3,1);
 }
+.standalone[data-clock-dragging=true] .standaloneSkin {transition:none}
 .skinFill {fill:var(--rf-header-paint,#15100d)}
 .skinLine {fill:none;stroke:var(--rf-header-line,#795033);stroke-width:1px}
 .handle {
@@ -29,20 +33,23 @@
    context. The reveal originates at the handle and reaches every viewport corner. */
 .fullscreen {
  --clock-reveal:0;
- position:fixed;inset:0;z-index:1500;overflow:hidden;isolation:isolate;
+ /* Above the non-modal privacy banner, below the finale and security lock. */
+ position:fixed;inset:0;z-index:2000;overflow:hidden;isolation:isolate;
  background:
   radial-gradient(ellipse at 13% 18%,rgba(50,72,158,.26),transparent 63%),
   radial-gradient(ellipse at 86% 68%,rgba(229,116,58,.14),transparent 47%),
   #070a15;
  color:#f8d9a6;
- clip-path:circle(calc(var(--clock-reveal) * 170vmax) at 50% calc(var(--rf-header-height,64px) + var(--rf-header-safe-top,0px)));
+ clip-path:circle(calc(var(--clock-reveal) * 170vmax) at 50% calc(
+   var(--clock-reveal) * 50% + (1 - var(--clock-reveal)) * (var(--rf-header-height,64px) + var(--rf-header-safe-top,0px) + 21px)
+ ));
  transition:clip-path .52s cubic-bezier(.16,1,.3,1);
  pointer-events:none;
 }
 .fullscreen[data-open=true] {pointer-events:auto}
 .fullscreen[data-dragging=true] {transition:none}
 .close {
- position:absolute;z-index:1;inset-block-start:max(14px,env(safe-area-inset-top));
+ position:absolute;z-index:2;inset-block-start:max(14px,env(safe-area-inset-top));
  inset-inline-end:max(14px,env(safe-area-inset-right));
  display:grid;place-items:center;width:44px;height:44px;border:1px solid #aa835d;
  border-radius:50%;background:#111321;color:#f8d9a6;cursor:pointer;font:400 26px/1 system-ui,sans-serif;

@@ -2,6 +2,7 @@
  * 3-D positions and the individual start, life, color, radius and trail of each
  * spark. These are particles, not a text overlay or an image of a numeral. */
 import data from "./fireworks-numerals-data.json";
+import {fireworkVisibility} from "./firework-canvas-visibility";
 import type {V2PaintOptions} from "./fireworks-v2";
 
 export const NUMERAL_FORMS=["plain","heart","star","cascade","sequence"] as const;
@@ -80,18 +81,22 @@ function sprite(index:number){
 export function paintNumeralFirework(ctx:CanvasRenderingContext2D,form:NumeralForm,o:V2PaintOptions,effect:string){
  if(o.burst<0||o.radius<=0)return;
  ctx.save();ctx.globalCompositeOperation="lighter";ctx.lineCap="round";
- const progress=clamp(o.burst),opacity=o.opacity??1;
+ const progress=clamp(o.burst),opacity=o.opacity??1,visible=fireworkVisibility(ctx);
+ const angle=o.rotation??0,ca=Math.cos(angle),sa=Math.sin(angle);
+ const position=(s:Spark,t:number)=>{const p=numeralPoint(s,t);return {x:o.x+(p[0]*ca+p[1]*sa)*o.radius,y:o.y-p[2]*o.radius};};
  for(const s of numeralParticles(form)){
   const age=(progress-s.start)/Math.max(.001,s.life);if(age<=0||age>=1)continue;
-  const pos=numeralPosition(s,age,o),prev=numeralPosition(s,Math.max(0,age-.015),o);
+  const pos=position(s,age),prev=position(s,Math.max(0,age-.015));
   const dx=pos.x-prev.x,dy=pos.y-prev.y,len=Math.hypot(dx,dy)||1;
+  const r=Math.max(.35,s.r*o.radius),tail=Math.max(.6,s.trail*o.radius*(1-age*.8)),width=Math.max(.45,r*.62);
+  const tx=pos.x-dx/len*tail,ty=pos.y-dy/len*tail;
+  if(!visible(Math.min(pos.x,tx),Math.min(pos.y,ty),Math.max(pos.x,tx),Math.max(pos.y,ty),Math.max(r*3.4,width/2)))continue;
   const rise=Math.min(1,age/.22),fade=age>.66?(1-age)/.34:1;
   const blink=s.kind===1||effect==="strobe"?(.15+.85*Math.pow(.5+.5*Math.cos(age*31+s.color*1.7),4)):
    s.kind===2||effect==="glitter"?(.28+.72*Math.pow(.5+.5*Math.cos(age*43+s.r*900),3)):1;
   ctx.globalAlpha=clamp(opacity*rise*fade*blink);
-  const r=Math.max(.35,s.r*o.radius),tail=Math.max(.6,s.trail*o.radius*(1-age*.8));
-  ctx.strokeStyle=numeralColor(s.color);ctx.lineWidth=Math.max(.45,r*.62);
-  ctx.beginPath();ctx.moveTo(pos.x-dx/len*tail,pos.y-dy/len*tail);ctx.lineTo(pos.x,pos.y);ctx.stroke();
+  ctx.strokeStyle=numeralColor(s.color);ctx.lineWidth=width;
+  ctx.beginPath();ctx.moveTo(tx,ty);ctx.lineTo(pos.x,pos.y);ctx.stroke();
   const glow=sprite(s.color);
   if(glow){const rr=r*3.4;ctx.drawImage(glow,pos.x-rr,pos.y-rr,rr*2,rr*2);}
   else{ctx.fillStyle=numeralColor(s.color);ctx.beginPath();ctx.arc(pos.x,pos.y,r,0,Math.PI*2);ctx.fill();}

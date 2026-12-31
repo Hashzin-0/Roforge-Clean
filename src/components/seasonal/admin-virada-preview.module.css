@@ -1,6 +1,6 @@
 .control {
   position:fixed;
-  z-index:160;
+  z-index:2001;
   left:max(16px,env(safe-area-inset-left));
   bottom:calc(18px + env(safe-area-inset-bottom));
   display:flex;

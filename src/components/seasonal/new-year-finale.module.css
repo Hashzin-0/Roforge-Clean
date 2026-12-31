@@ -1,4 +1,4 @@
-.stage {position:fixed;inset:0;z-index:1901;pointer-events:none;overflow:hidden;isolation:isolate}
+.stage {position:fixed;inset:0;z-index:2100;pointer-events:none;overflow:hidden;isolation:isolate}
 .stage[data-cover=true]{pointer-events:auto}
 .canvas {position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
 .celestialClock {position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);pointer-events:none}

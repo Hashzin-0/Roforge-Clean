@@ -1,5 +1,15 @@
 import {cornerDepth,cssLength} from "./snow-surface-geometry";
 
+/** A separate canvas cannot rely on the browser's DOM clipping/opacity.
+ * Reconstruct visibility down the ancestry, including closed native details. */
+export function paintBranchOpacity(el:Element,style:CSSStyleDeclaration,ancestorOpacity:number){
+ const parent=el.parentElement;
+ const closedDetails=parent?.tagName==="DETAILS"&&!parent.hasAttribute("open")&&el.tagName!=="SUMMARY";
+ if(el.hasAttribute("hidden")||el.tagName==="DIALOG"&&!el.hasAttribute("open")||
+  style.display==="none"||style.visibility==="hidden"||style.contentVisibility==="hidden"||closedDetails)return 0;
+ return ancestorOpacity*Math.max(0,Math.min(1,Number(style.opacity)||0));
+}
+
 export function hasPaint(color:string){
  return color!==""&&color!=="transparent"&&!/(?:,|\/)\s*0(?:\.0+)?\s*\)$/.test(color);
 }

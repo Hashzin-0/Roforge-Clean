@@ -13,11 +13,20 @@ type Props={
  audio:RefObject<Session|null>;
  animated:boolean;
  ambient:boolean;
+ fullscreen?:boolean;
  preview:boolean;
 };
 type VisualFlight={flight:FireworkFlight;composition:FireworkComposition;
  lights:ReturnType<typeof compositionLightEvents>;lit:number;played:boolean;radius:number};
 const clamp=(x:number,a:number,b:number)=>Math.max(a,Math.min(b,x));
+// Header and hero interactions have no visible room for an ascending tail.
+// Use the event target rather than a fixed screen percentage after scrolling.
+export function isFireworkTopRegion(target:EventTarget|null,documentY:number){
+ return documentY<=64||typeof Element!=="undefined"&&target instanceof Element&&Boolean(target.closest(
+  ".site-header, .hero, .site-hero, .studio-hero, .skill-detail-hero, .profile-hero, [data-firework-top]"
+ ));
+}
+
 export function isFireworkTap(start:{x:number;y:number;at:number;travel:number},end:{x:number;y:number;at:number}){
  return end.at-start.at<=750&&start.travel<=10&&Math.hypot(end.x-start.x,end.y-start.y)<=10;
 }
@@ -25,7 +34,7 @@ export function isFireworkTap(start:{x:number;y:number;at:number;travel:number},
 /** The cursor overlay is intentionally separate from the occluded sky:
  * a tap on a card can launch a rocket without changing the card's geometry,
  * hit testing, focus or scroll. It sleeps completely between interactions. */
-export function NewYearCursorFireworks({root,audio,animated,ambient,preview}:Props){
+export function NewYearCursorFireworks({root,audio,animated,ambient,fullscreen=false,preview}:Props){
  useEffect(()=>{
   const host=root.current;if(!host)return;
   const canvas=document.createElement("canvas");
@@ -34,7 +43,8 @@ export function NewYearCursorFireworks({root,audio,animated,ambient,preview}:Pro
   if(preview)canvas.dataset.preview="true";
   canvas.setAttribute("aria-hidden","true");
   const ctx=canvas.getContext("2d",{alpha:true,desynchronized:true});if(!ctx)return;
-  document.body.appendChild(canvas);
+  if(fullscreen){canvas.dataset.fullscreen="true";host.appendChild(canvas);}
+  else document.body.appendChild(canvas);
   const reduced=window.matchMedia("(prefers-reduced-motion: reduce)");
   const pick=createFireworkPicker();
   const flights:VisualFlight[]=[];
@@ -80,7 +90,8 @@ export function NewYearCursorFireworks({root,audio,animated,ambient,preview}:Pro
    if(dead||document.hidden||!event.isTrusted||!width||!height)return;
    const rect=host.getBoundingClientRect();
    if(x<rect.left||x>rect.right||y<rect.top||y>rect.bottom)return;
-   const f=makeFireworkFlight(x,y,width,height,performance.now(),{launch:pick.launch(),burst:-1});
+   const topRegion=fullscreen?y<=64:isFireworkTopRegion(event.target,window.scrollY+y);
+   const f=makeFireworkFlight(x,y,width,height,performance.now(),{launch:pick.launch(),burst:-1},Math.random,topRegion);
    const session=audio.current;
    if(session)session.controller.interactionLaunch(event,f.choice.launch,clamp(2*x/width-1,-1,1),f.duration,session.lease);
    if(!motion()){
@@ -147,6 +158,6 @@ export function NewYearCursorFireworks({root,audio,animated,ambient,preview}:Pro
    window.removeEventListener("keydown",key,true);document.removeEventListener("visibilitychange",visibility);
    reduced.removeEventListener("change",motionChange);
   };
- },[root,audio,animated,ambient,preview]);
+ },[root,audio,animated,ambient,fullscreen,preview]);
  return null;
 }

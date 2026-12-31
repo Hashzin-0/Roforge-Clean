@@ -3,6 +3,7 @@
  * 3-D emissive star center or centerline, radius and original palette slot.
  * The exporter preserves all 100 V2 seeds and every particle. */
 import data from "./fireworks-v2-data.json";
+import {fireworkVisibility} from "./firework-canvas-visibility";
 
 type Point = readonly [number,number,number];
 export type V2Particle = {kind:"star"|"tube";color:number;radius:number;points:readonly Point[]};
@@ -128,10 +129,12 @@ export function paintV2Firework(ctx:CanvasRenderingContext2D,model:V2Firework,o:
   const progress=clamp(o.ascent),burst=o.burst>=0?v2BurstState(o.burst):null;
   const scale=radius/2;
   ctx.save();ctx.globalCompositeOperation="lighter";ctx.lineCap="round";
+  const visible=fireworkVisibility(ctx);
   const star=(x:number,y:number,r:number,slot:number)=>{
+    if(!visible(x,y,x,y,r*3.8))return;
     const sprite=glowSprite(slot);
     if(sprite){const rr=r*3.8;ctx.drawImage(sprite,x-rr,y-rr,2*rr,2*rr);}
-    else {ctx.beginPath();ctx.arc(x,y,r,0,Math.PI*2);ctx.fill();}
+    else {ctx.fillStyle=colors[slot];ctx.beginPath();ctx.arc(x,y,r,0,Math.PI*2);ctx.fill();}
   };
   // The rising geometry is stretched from launch point to burst center;
   // its original X/Y branch offsets and normalized Blender Z are retained.
@@ -171,13 +174,12 @@ export function paintV2Firework(ctx:CanvasRenderingContext2D,model:V2Firework,o:
   }else if(riseAlpha>0&&progress>0){
     ctx.globalAlpha=opacity*riseAlpha;
     for(const p of model.ascent){
-      ctx.fillStyle=ctx.strokeStyle=colors[p.color];
       if(p.kind==="star"){
         const q=p.points[0],t=clamp((q[2]+3.5)/3.5);if(t>progress)continue;
         const [x,y]=risePoint(q),r=Math.max(.35,p.radius*scale);
         star(x,y,r,p.color);
       }else{
-        ctx.lineWidth=Math.max(.48,p.radius*scale*1.6);ctx.beginPath();
+        ctx.strokeStyle=colors[p.color];ctx.lineWidth=Math.max(.48,p.radius*scale*1.6);ctx.beginPath();
         let prev:Point|undefined;
         for(const q of p.points){
           const t=(q[2]+3.5)/3.5;
@@ -193,15 +195,16 @@ export function paintV2Firework(ctx:CanvasRenderingContext2D,model:V2Firework,o:
     const pos=(p:Point):[number,number]=>[o.x+projectX(p)*sz,o.y-p[2]*sz+fall];
     ctx.globalAlpha=opacity*burst.alpha;
     for(const p of model.burst){
-      ctx.strokeStyle=ctx.fillStyle=colors[p.color];
       const [a,b,d]=p.points;
       if(p.kind==="star"){
         const [x,y]=pos(a),r=Math.max(.35,p.radius*sz);
         star(x,y,r,p.color);
       }else{
         const [x,y]=pos(a),[mx,my]=pos(b),[ex,ey]=pos(d);
-        ctx.lineWidth=Math.max(.45,p.radius*sz*1.7);ctx.beginPath();ctx.moveTo(x,y);
-        ctx.quadraticCurveTo(2*mx-(x+ex)/2,2*my-(y+ey)/2,ex,ey);ctx.stroke();
+        const cx=2*mx-(x+ex)/2,cy=2*my-(y+ey)/2,width=Math.max(.45,p.radius*sz*1.7);
+        if(!visible(Math.min(x,cx,ex),Math.min(y,cy,ey),Math.max(x,cx,ex),Math.max(y,cy,ey),width/2))continue;
+        ctx.strokeStyle=colors[p.color];ctx.lineWidth=width;ctx.beginPath();ctx.moveTo(x,y);
+        ctx.quadraticCurveTo(cx,cy,ex,ey);ctx.stroke();
       }
     }
   }

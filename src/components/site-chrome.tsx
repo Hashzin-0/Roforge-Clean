@@ -29,19 +29,22 @@ export function SiteChrome({children}:{children:ReactNode}) {
  const cordEnabled=!utility&&!studio;
  const [previewRun,setPreviewRun]=useState(0);
  const previewSequence=useRef(0);
- const startPreview=useCallback(()=>setPreviewRun(++previewSequence.current),[]);
+ const startPreview=useCallback(()=>{
+  previewSequence.current=Math.max(performance.now(),previewSequence.current+.01);
+  setPreviewRun(previewSequence.current);
+ },[]);
  const endPreview=useCallback(()=>setPreviewRun(0),[]);
+ const clockPreview={previewRun,onPreviewEnd:endPreview,adminControl:!utility?<AdminViradaPreview onPreview={startPreview}/>:undefined};
  return <ThemeCordProvider enabled={cordEnabled&&immersiveTheme}>
   <VisualPreferences/>
   {!utility&&!studio&&!isAdmin&&!pathname.startsWith("/discord/")&&!pathname.startsWith("/studio/")&&pathname!=="/equipe"&&<GoogleOneTap/>}
   {!utility&&!studio&&<CursorPetGate/>}
-  {!isolated&&<div className="site-layout-header" data-header-variant={variant}><SiteHeader variant={variant} voiceDock={voiceEnabled}/></div>}
-  {isolated&&<HeaderClockDock standalone/>}
+  {!isolated&&<div className="site-layout-header" data-header-variant={variant}><SiteHeader variant={variant} voiceDock={voiceEnabled} clockPreview={clockPreview}/></div>}
+  {isolated&&<HeaderClockDock standalone {...clockPreview}/>}
   {voiceEnabled&&<RoforgeVoiceAgent/>}
   {cordEnabled&&<ThemePullCord/>}
   {children}
-  <SeasonalExperience previewRun={previewRun} onPreviewEnd={endPreview}/>
-  {!utility&&<AdminViradaPreview onPreview={startPreview}/>}
+  <SeasonalExperience previewActive={previewRun>0}/>
  </ThemeCordProvider>;
 }
 
