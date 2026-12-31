@@ -49,11 +49,22 @@ const noEffects=resolveVisualExperience(defaultVisualExperience,{motion:false,cu
 export const deferredVisualPolicy={...noEffects,hydrated:false,gates:{...noEffects.gates,vehicle3d:false}};
 // Pre-paint only typography/style state. Heavy components still check the persisted policy
 // synchronously before their first possible import in useVisualExperience().
-export const VISUAL_EXPERIENCE_BOOTSTRAP=`(()=>{let mode="full",motion=true;try{
+export const VISUAL_EXPERIENCE_BOOTSTRAP=`(()=>{let mode="full",motion=true,intro=true,ambient=true;try{
  const p=JSON.parse(localStorage.getItem("${VISUAL_EXPERIENCE_KEY}")||"null");
- if(p&&p.version===1&&["light","balanced","full"].includes(p.mode))mode=p.mode;
+ if(p&&p.version===1&&["light","balanced","full"].includes(p.mode)){
+  mode=p.mode;
+  const flags=p.overrides||{};
+  intro=typeof flags.cinematicIntro==="boolean"?flags.cinematicIntro:mode==="full";
+  ambient=typeof flags.ambientScene==="boolean"?flags.ambientScene:mode==="full";
+ }
  const prior=JSON.parse(localStorage.getItem("roforge.visual.preferences")||"null");
  if(prior&&prior.motion===false)motion=false;
  }catch{}if(matchMedia("(prefers-reduced-motion: reduce)").matches)motion=false;
  const el=document.documentElement;el.dataset.visualMode=mode;el.dataset.motion=motion?"on":"off";
+ // Initial home document only; deep links must remain immediately accessible.
+ if(location.pathname==="/"&&!location.hash&&motion&&intro&&ambient){
+  el.dataset.forgeIntro="on";
+  // Fail open if hydration or the atmosphere renderer cannot load.
+  setTimeout(()=>{if(el.dataset.forgeIntro==="on"){el.dataset.forgeIntro="off";el.style.removeProperty("--forge-intro-content");}},7000);
+ }
 })();`;

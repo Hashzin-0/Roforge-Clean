@@ -1,7 +1,8 @@
 /* eslint-disable */
 // Adapted from robot-heads 0.4.0 (MIT). Adds a live Y-axis rotation input.
+import { drawSantaHat, santaHatMetrics } from "./santa-hat.js";
 import { jsx as Kt } from "react/jsx-runtime";
-import { forwardRef as vn, useRef as U, useImperativeHandle as Cn, useId as Rn, useEffect as An } from "react";
+import { forwardRef as vn, useRef as U, useImperativeHandle as Cn, useId as Rn, useEffect as An, useState as useHatState } from "react";
 const X = {
   /* radius of the rolled edge round the front and the back */
   bevel: 0.075,
@@ -717,7 +718,7 @@ class Vn {
         m.closePath(), m.fillStyle = Dt, m.strokeStyle = Dt, m.fill(), m.stroke();
       }
     }, at = () => this.drawAntenna(t, E, c, o, l, i, b, w, k, h.antenna);
-    V && at(), O < 0 && W(t, $, l.trim), K < 0 && W(t, C, l.trim), d.setTransform(1, 0, 0, 1, 0, 0), d.globalCompositeOperation = "source-over", d.clearRect(0, 0, this.layer.width, this.layer.height), W(d, T, l.shell);
+    V && !h.santaHat && at(), O < 0 && W(t, $, l.trim), K < 0 && W(t, C, l.trim), d.setTransform(1, 0, 0, 1, 0, 0), d.globalCompositeOperation = "source-over", d.clearRect(0, 0, this.layer.width, this.layer.height), W(d, T, l.shell);
     const q = x[8], Z = r.depth / 2, Y = Math.abs(q) > 5e-3 ? q > 0 ? 1 : -1 : 0;
     if (Y) {
       A(d, Y * Z, Y < 0);
@@ -741,7 +742,11 @@ class Vn {
       const m = -0.05 - o.yaw * 0.9 + o.pitch * 0.5, g = t.createLinearGradient(-0.55 + m, -0.35, 0.15 + m, 0.35);
       g.addColorStop(0, "rgba(255,255,255,0)"), g.addColorStop(0.36, "rgba(255,255,255,0)"), g.addColorStop(0.43, "rgba(220,232,255,0.075)"), g.addColorStop(0.5, "rgba(255,255,255,0)"), g.addColorStop(0.58, "rgba(255,255,255,0)"), g.addColorStop(0.61, "rgba(220,232,255,0.04)"), g.addColorStop(0.65, "rgba(255,255,255,0)"), t.fillStyle = g, t.fillRect(-M.hx, -M.hy, M.hx * 2, M.hy * 2), t.restore(), t.drawImage(this.front, -f.hx, -f.hy, f.hx * 2, f.hy * 2), t.restore();
     } else Y < 0 && (t.save(), A(t, -Z, !0), t.drawImage(this.back, -f.hx, -f.hy, f.hx * 2, f.hy * 2), t.restore());
-    O >= 0 && W(t, $, l.trim), K >= 0 && W(t, C, l.trim), V || at(), t.setTransform(1, 0, 0, 1, 0, 0);
+    O >= 0 && W(t, $, l.trim), K >= 0 && W(t, C, l.trim), (V || h.santaHat) || at(), t.setTransform(1, 0, 0, 1, 0, 0);
+    if (h.santaHat) {
+      const [tone,pulse]=antennaSignal(i,w,b);
+      drawSantaHat(t,h.santaHat,E,c,o,tone,pulse);
+    }
   }
   drawAntenna(t, s, e, o, i, a, r, l, h, c) {
     const f = Vt(o.yaw, o.pitch, o.roll), M = this.proj, u = h.pos.length / 3;
@@ -765,12 +770,7 @@ class Vn {
     if (!c) return;
     const S = -this.shape.hy - 0.028, d = X.stem, x = o.antennaX, y = o.antennaZ, P = [Math.sin(x), -Math.cos(x) * Math.cos(y), Math.sin(y)], p = s(0, S, 0), v = s(0, S - d * 0.55, 0), E = s(P[0] * d, S + P[1] * d, P[2] * d), A = s(P[0] * (d + X.ball * 0.8), S + P[1] * (d + X.ball * 0.8), P[2] * (d + X.ball * 0.8));
     t.lineCap = "round", t.beginPath(), t.moveTo(p[0], p[1]), t.quadraticCurveTo(v[0], v[1], E[0], E[1]), t.lineWidth = e * 0.02, t.strokeStyle = "#4a5260", t.stroke(), t.lineWidth = e * 9e-3, t.strokeStyle = "#9aa3b1", t.stroke(), t.save(), t.translate(-e * 4e-3, 0), t.lineWidth = e * 4e-3, t.strokeStyle = "rgba(255,255,255,0.75)", t.stroke(), t.restore();
-    let T = l.ball, $ = l.pulse(a ? a.face.time : 0.3);
-    if (a && a.switched < 0.3) {
-      const m = Xt[a.previous], g = a.switched / 0.3;
-      T = Q(m.ball, T, g), $ = m.pulse(a.face.time + 10) * (1 - g) + $ * g;
-    }
-    a && a.age < 0.55 && ($ *= Ct(0.1, 0.5, a.age));
+    const [T,$]=antennaSignal(a,l,r);
     const C = X.ball * e * o.sx, [k, O] = A, _ = Q([168, 174, 186], Q(T, [255, 255, 255], 0.35), $), V = Q([150, 158, 172], T, 0.5), W = Q(_, V, 0.48), at = Q([70, 76, 88], Q(T, [90, 96, 108], 0.5), $ * 0.55), q = t.createRadialGradient(k - C * 0.18, O - C * 0.22, C * 0.05, k, O, C);
     if (q.addColorStop(0, `rgb(${Q(_, [255, 255, 255], 0.6 + $ * 0.3).map(Math.round).join(",")})`), q.addColorStop(0.38, `rgb(${_.map(Math.round).join(",")})`), q.addColorStop(0.78, `rgb(${W.map(Math.round).join(",")})`), q.addColorStop(1, `rgb(${at.map(Math.round).join(",")})`), $ > 0.01) {
       t.globalCompositeOperation = "lighter";
@@ -782,6 +782,16 @@ class Vn {
     const Y = t.createRadialGradient(k - C * 0.38, O - C * 0.42, 0, k - C * 0.38, O - C * 0.42, C * 0.38);
     Y.addColorStop(0, "rgba(255,255,255,0.95)"), Y.addColorStop(1, "rgba(255,255,255,0)"), t.fillStyle = Y, t.fill();
   }
+}
+/** Original MIT renderer antenna signal, also used by the Christmas pompom. */
+function antennaSignal(model, style, state) {
+  let color=style.ball,pulse=style.pulse(model ? model.face.time : 0.3);
+  if(model && model.switched < 0.3) {
+    const old=Xt[model.previous], g=model.switched / 0.3;
+    color=Q(old.ball,color,g);pulse=old.pulse(model.face.time + 10)*(1-g)+pulse*g;
+  }
+  if(model && model.age < 0.55)pulse*=Ct(0.1,0.5,model.age);
+  return [color,pulse];
 }
 function Bt(n) {
   const t = n.trim(), s = t.match(/^#([0-9a-f]{3}|[0-9a-f]{6})$/i);
@@ -861,6 +871,7 @@ const es = vn(function({
   interactive: f = !0,
   floorShadow: M = !0,
   antenna: u = !0,
+  santaHat = false,
   seed: b,
   rotationYRef: rotationYRef,
   className: w,
@@ -881,7 +892,16 @@ const es = vn(function({
   W.current = M;
   const at = U(u);
   at.current = u, k.current || (k.current = new On($, A)), k.current.setState(A);
-  const q = Bn(Jt(T), u, o), Z = U(q);
+  const [hatImage,setHatImage]=useHatState(null);
+  An(()=>{
+    if(!santaHat){setHatImage(null);return;}
+    let active=true;const image=new Image();
+    image.onload=()=>{if(active)setHatImage(image);};
+    image.src="/branding/gui-santa-hat.webp";
+    return()=>{active=false;};
+  },[santaHat]);
+  const activeHat=santaHat?hatImage:null;
+  const q=santaHatMetrics(Bn(Jt(T),u,o),activeHat), Z = U(q);
   Z.current = q;
   const Y = (g) => {
     const L = v.current;
@@ -893,7 +913,7 @@ const es = vn(function({
     O.current || (O.current = new Vn());
     const H = k.current;
     const pose = g ? H.pose : c ? pn : Xn(A);
-    O.current.draw(G, R, I, rotationYRef ? { ...pose, yaw: pose.yaw + rotationYRef.current } : pose, g ? H : null, A, Jt(T), K.current, { floorShadow: W.current, antenna: at.current });
+    O.current.draw(G, R, I, rotationYRef ? { ...pose, yaw: pose.yaw + rotationYRef.current } : pose, g ? H : null, A, Jt(T), K.current, { floorShadow: W.current, antenna: at.current, santaHat: activeHat });
   };
   An(() => {
     if (C || Qn()) {
@@ -908,7 +928,7 @@ const es = vn(function({
       } else L.pointer = null;
       L.update(g * _.current), Y(!0);
     });
-  }, [C, c, o, A, T, i, a, r, M, u]);
+  }, [C, c, o, A, T, i, a, r, M, u, activeHat]);
   const m = (g) => {
     var L;
     f && !C && ((L = k.current) == null || L.poke()), d == null || d(g);

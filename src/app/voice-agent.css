@@ -229,3 +229,19 @@ html[data-motion=off] .floating-robot.is-hidden .floating-robot-motion{visibilit
  content:"";position:absolute;left:0;right:0;top:50%;height:1.5px;
  background:currentColor;transform:rotate(-45deg);border-radius:2px;
 }
+
+
+/* Guidance is spatial motion, not a second entrance animation. */
+.floating-robot.is-visible[data-guiding] .floating-robot-motion,
+.floating-robot.is-visible[data-guided]:not(.is-dragging) .floating-robot-motion {
+  animation: none;
+  visibility: visible;
+}
+.floating-robot[data-guiding] .floating-robot-motion {
+  transform: translateY(var(--gui-travel-bob, 0px)) rotate(var(--gui-travel-tilt, 0deg));
+}
+.floating-robot.is-visible[data-guided]:not([data-guiding]):not(.is-dragging) .floating-robot-motion { transform: none; }
+@media (prefers-reduced-motion: reduce) {
+  .floating-robot[data-guiding] .floating-robot-motion { transform: none; }
+}
+html[data-motion=off] .floating-robot[data-guiding] .floating-robot-motion { transform: none; }
