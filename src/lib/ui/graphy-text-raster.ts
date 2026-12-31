@@ -18,7 +18,8 @@ import { renderMineralVariant } from "./graphy-variant-mineral";
 import { renderNatureVariant } from "./graphy-variant-nature";
 import { renderOpticsVariant } from "./graphy-variant-optics";
 import { renderIceMudVariant, renderMudStudy } from "./graphy-extra-ice-mud";
-import { renderCosmicVariant, renderGalaxyOriginal } from "./graphy-extra-cosmic";
+import { renderCosmicVariant } from "./graphy-extra-cosmic";
+import { renderGalaxyLetterform } from "./graphy-galaxy-letterform";
 import { graphyHasLegacy, graphyIsLegacySlot, graphyStudySlot, splitGraphyMaterial, type GraphyBaseMaterialId, type GraphyLegacyBaseMaterialId, type GraphyMaterialId, type GraphyStudySlot } from "./graphy-text-types";
 import { graphyFamily as legacyFamily } from "./graphy-legacy-registry";
 import { renderFireVariant as legacyFire } from "./graphy-legacy-fire";
@@ -70,9 +71,9 @@ export function renderGraphyFlatRaster(text:string,font:string,id:GraphyMaterial
   if(originalStudy){
     const chosenFont=graphyVariantFont(font,size,1,{...options,typeStyle:
       !options?.typeStyle||options.typeStyle==="auto"?"original":options.typeStyle});
-    // The Galaxy original has its own astronomical field. Historical
+    // The stellar populations form the glyphs themselves. Historical
     // galaxy~1..6 still use original()/legacyVariant() below.
-    if(base==="galaxy")return applyGraphyVariantOptions(renderGalaxyOriginal(text,chosenFont,size,options),options);
+    if(base==="galaxy")return applyGraphyVariantOptions(renderGalaxyLetterform(text,chosenFont,size,undefined,options),options);
     return applyGraphyVariantOptions(original(text,chosenFont,base,size,graphyHasLegacy(base)),options);
   }
   const requestedSlot=options?.form??parsed.slot??7;
@@ -95,7 +96,9 @@ export function renderGraphyFlatRaster(text:string,font:string,id:GraphyMaterial
   switch(graphyFamily(base)){
     case "mud":result=renderMudStudy(size,text,effectiveFont,slot,options);break;
     case "ice":result=renderIceMudVariant(source,base,slot,size,text,effectiveFont,options);break;
-    case "cosmic":result=renderCosmicVariant(source,base,slot,size,text,effectiveFont,options);break;
+    case "cosmic":result=base==="galaxy"
+      ?renderGalaxyLetterform(text,effectiveFont,size,slot,options)
+      :renderCosmicVariant(source,base,slot,size,text,effectiveFont,options);break;
     case "fire":result=renderFireVariant(source,base,slot,size,text,effectiveFont,options);break;
     case "wax":result=renderWaxVariant(source,base,slot,size,text,effectiveFont,options);break;
     case "water":result=base==="water"&&slot<=5

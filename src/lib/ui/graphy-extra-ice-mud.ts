@@ -334,6 +334,87 @@ export function renderIceMudVariant(base:FireRaster,id:string,slot:VariantSlot,s
  * OF12-1204 p30 (cohesive debris flow), USGS 2001 Peru deposits (laminae).
  * The geometry and the micro-height field are synthesized, not pasted
  * photographs. Viscoplastic arrest is a visual model, not a fluid solver. */
+/** Cohesive descending lobes share the same curved drainage paths in the
+ * silhouette and the height field. Adjacent catchments overlap; the lobe
+ * width and hanging depth are independent. There are no detached particles
+ * or replicated teardrop shapes. */
+function runoffSampler(seed:number,k:Controls){
+  const pitch=.174+.035*(1-k.density),params=new Map<number,{r:number;q:number;b:number;w:number}>();
+  const rows=new Map<number,Map<number,number>>();
+  return (u:number,v:number)=>{
+    const i=Math.floor(u/pitch);let row=rows.get(v);
+    if(!row){row=new Map();rows.set(v,row);}
+    let crest=0,depth=0,groove=0,rim=0;
+    for(let j=i-1;j<=i+1;j++){
+      let p=params.get(j);
+      if(!p){
+        const r=shapeHash(j+seed,31),q=shapeHash(j+seed,53),b=shapeHash(j+seed,91);
+        p={r,q,b,w:pitch*(.28+.24*b)*(.84+.24*k.density)};params.set(j,p);
+      }
+      const {r,q,b,w}=p;let cx=row.get(j);
+      if(cx===undefined){
+        // Curved streamlines remain vertical overall; only local bends vary.
+        const meander=.024*Math.sin(v*4.4+r*6.28)+.024*(fbm(j*.49,v*2.7,seed)-.5);
+        cx=(j+.5+(q-.5)*.49)*pitch+meander;row.set(j,cx);
+      }
+      const x=(u-cx)/w,f=gauss(x,1.0);
+      crest=Math.max(crest,f);depth=Math.max(depth,f*(.080+.219*r*r));
+      groove=Math.max(groove,gauss(Math.abs(x)-(1.03+.20*q),.28+.13*k.fracture)*(.46+.54*r));
+      rim=Math.max(rim,gauss(x+.35,.54)*(.58+.42*b));
+    }
+    return {crest,depth,groove,rim};
+  };
+}
+function runoffSilhouette(c:HTMLCanvasElement,g:ReturnType<typeof glyphMask>,size:number,seed:number,k:Controls){
+  const top=g.baseline-size*.73,flow=.55+k.flow*.9,bulk=.66+k.density*.68,laneAt=runoffSampler(seed,k);
+  // Broad viscous body sags before its free undersides extend. The font
+  // remains legible but its silhouette no longer has straight cut edges.
+  c=deformMask(c,(x,y)=>{
+    const u=(x-g.left)/size,v=(y-top)/size,lane=laneAt(u,v);
+    const q=fbm(u*6,v*3.4,seed)-.5;
+    const sag=(.016+.044*lane.crest+.020*q)*flow*smooth((v+.22)/.87);
+    return [x+size*(.025*Math.sin(u*8.9+v*3.5)+.032*q)*flow,y-size*sag];
+  });
+  c=sculpt(c,(x,y,d)=>{
+    if(d < -size*.032-2)return 0;
+    const u=(x-g.left)/size,v=(y-top)/size,lane=laneAt(u,v);
+    const swell=.009+.010*lane.crest+.020*(fbm(u*9,v*4.7,seed+17)-.5);
+    return smooth((d+size*bulk*swell+1)/2.3);
+  });
+  // Advect each vertically connected run of solid clay down to a rounded
+  // gravity lobe. Interior ledges (for example the top of an A's counter)
+  // drain too, but cannot fill the aperture. The extension follows a
+  // continuous field across neighboring columns instead of adding stamps.
+  const w=c.width,h=c.height,{canvas,ctx}=blank(w,h);
+  ctx.drawImage(c,0,0);
+  const im=ctx.getImageData(0,0,w,h),data=im.data;
+  for(let x=1;x<w-1;x++){
+    const runs:{first:number;last:number}[]=[];let first=-1;
+    for(let y=1;y<h-1;y++){
+      const solid=data[(y*w+x)*4+3]>144;
+      if(solid&&first<0)first=y;
+      if(!solid&&first>=0){runs.push({first,last:y-1});first=-1;}
+    }
+    if(first>=0)runs.push({first,last:h-2});
+    for(let j=0;j<runs.length;j++){
+      const {first:y0,last:y1}=runs[j],thickness=y1-y0+1;
+      if(thickness<size*.009)continue;
+      const next=runs[j+1]?.first??h-1,space=next-y1-1;
+      const u=(x-g.left)/size,v=(y1-top)/size,lane=laneAt(u,v);
+      const volume=smooth(thickness/(size*.081));
+      const drift=fbm(u*7,v*2,seed+29)-.5;
+      const limit=space*(j+1<runs.length?.29:.88);
+      const length=Math.min(limit,size*(.012+lane.depth*(.70+.30*volume)+drift*.014)*flow*bulk*volume);
+      if(length<.75)continue;
+      for(let y=y1;y<=Math.min(h-2,Math.ceil(y1+length+.8));y++){
+        const i=(y*w+x)*4,a=255*smooth((y1+length+.9-y)/1.7);
+        if(a>data[i+3]){data[i]=data[i+1]=data[i+2]=255;data[i+3]=a;}
+      }
+    }
+  }
+  ctx.putImageData(im,0,0);
+  return roundedUnion(canvas,size*.027);
+}
 function mudStudyGeometry(text:string,font:string,size:number,slot:VariantSlot,k:Controls):FireRaster{
   if(slot===5)return mudGeometry(text,font,size,5,k); // user liked this exact silhouette
   const g=glyphMask(text,font,size,.42,.49,.36),top=g.baseline-g.ascent,flow=.55+k.flow*.9,bulk=.66+k.density*.68;
@@ -398,26 +479,8 @@ function mudStudyGeometry(text:string,font:string,size:number,slot:VariantSlot,k
         return smooth((d+size*(.010+.035*crest+.062*f)*bulk+.9)/1.8);
       });c=roundedUnion(c,size*.010);break;
     }
-    case 4:{
-      // Gravity draws the whole lower contour into broad, cohesive drapes.
-      // Width/curvature vary, unlike slender repetitive water droplets.
-      c=deformMask(c,(x,y)=>{
-        const u=(x-g.left)/size,v=(y-top)/size,q=fbm(u*4.8,v*3.5,seed)-.5;
-        const sag=(.024+.058*Math.pow(.5+.5*Math.sin(u*12+q*4),2))*flow*smooth((v+.12)/.94);
-        return [x+size*flow*(.025*Math.sin(v*5+u*7)+q*.042),y-size*sag];
-      });
-      const ctx=c.getContext("2d")!;ctx.fillStyle="#fff";
-      for(const {x,y,rand,sign} of anchors(c,g,size,seed,true,.20)){
-        const len=Math.min(c.height-y-4,size*(.045+.225*rand*rand)*flow),r=size*(.038+.042*rand)*bulk;
-        if(len<size*.035)continue;
-        const lean=sign*r*(.24+.30*rand);
-        ctx.beginPath();ctx.moveTo(x-r*1.45,y-r*.57);
-        ctx.bezierCurveTo(x-r*.83,y+len*.26,x+lean-r*.92,y+len*.69,x+lean-r*.49,y+len*.90);
-        ctx.bezierCurveTo(x+lean-r*.12,y+len*1.14,x+lean+r*.78,y+len*1.05,x+lean+r*.88,y+len*.69);
-        ctx.bezierCurveTo(x+lean+r*.94,y+len*.33,x+r*.68,y+len*.10,x+r*1.58,y-r*.34);
-        ctx.closePath();ctx.fill();
-      }c=roundedUnion(c,size*.010);break;
-    }
+    case 4:
+      c=runoffSilhouette(c,g,size,seed,k);break;
     case 6:{
       // Cohesive river-bank layers settle at different thicknesses. Sheared
       // laminae change the silhouette and leave erosion notches, not tiles.
@@ -438,7 +501,7 @@ function mudStudyGeometry(text:string,font:string,size:number,slot:VariantSlot,k
   return {canvas:c,baseline:g.baseline,left:g.left,fontAscent:g.fontAscent,fontDescent:g.fontDescent};
 }
 type MudHeight={z:number;albedo:number;rough:number;wet:number;color:number};
-function studyField(x:number,y:number,u:number,v:number,d:number,size:number,slot:VariantSlot,k:Controls):MudHeight{
+function studyField(x:number,y:number,u:number,v:number,d:number,size:number,slot:VariantSlot,k:Controls,laneAt?:ReturnType<typeof runoffSampler>):MudHeight{
   const seed=337+slot*101,cap=1-Math.exp(-Math.max(0,d)/(size*.031)),roughness=9+36*k.grain;
   const broad=fbm(u*4.6,v*4.4,seed)-.5,grit=fbm(u*roughness,v*roughness,seed+17)-.5;
   const speck=shapeHash(x+seed,y)-.5,detail=.48+.96*k.detail,relief=.55+1.15*k.relief;
@@ -471,10 +534,22 @@ function studyField(x:number,y:number,u:number,v:number,d:number,size:number,slo
       albedo=.77+.28*plume+streak*.20-join*.06;rough=.32+.18*streak;wet=.68+.14*broad;color=(streak-.45)*.55;break;
     }
     case 4:{
-      const river=u*19.2+Math.sin(v*5.6)*.57+fbm(u*5,v*3,seed)*2.1;
-      const thick=.5+.5*Math.sin(river),channel=gauss(thick,.18);
-      z=cap*size*(.061+.028*thick-.011*channel)+size*broad*.007;
-      albedo=.91+.13*thick-.15*channel+.11*broad;rough=.29+.20*(1-thick);wet=.68+.19*thick;color=-.20+.13*broad;break;
+      // The convex free surface rounds at the silhouette. A dense suspended
+      // sediment softens glints, while runoff channels preserve a continuous
+      // wet film and collect darker mineral grains at their recessed edges.
+      const lane=laneAt!(u,v);
+      const q=clamp(d/(size*(.047+.016*k.density))),bulge=Math.sqrt(q*(2-q));
+      const flowGrain=fbm(u*27+lane.crest*.15,v*6.5,seed+11)-.5;
+      const deposits=fbm(u*9,v*13,seed+35)-.5;
+      const sediment=fbm(u*38,v*32,seed+57)-.5;
+      const torn=gauss(lane.groove-.76,.23)*(.38+.62*k.fracture);
+      const z0=size*bulge*(.071+.025*lane.crest+.012*lane.rim-.013*torn+deposits*.026+flowGrain*.007);
+      z=z0+size*(grit*.0017+speck*.00020)*detail;
+      albedo=.88+.16*lane.crest+.06*lane.rim-.12*torn+.25*deposits+.18*sediment+.15*flowGrain;
+      albedo+=grit*(.14+.16*k.detail)+speck*(.021+.040*k.grain);
+      rough=.29+.13*torn+.11*sediment+.10*k.grain-.06*deposits;
+      wet=.77-.12*torn+.06*lane.rim+.22*deposits;color=-.20+.45*deposits+.25*sediment;
+      return {z:z*relief,albedo:clamp(albedo,.19,1.6),rough:clamp(rough+(1-k.density)*.07,.18,.99),wet:clamp(wet+(k.density-.5)*.18),color};
     }
     case 5:{
       // Keep the approved macro-crack alpha EXACTLY. Each remaining plate
@@ -524,7 +599,7 @@ const mudStudyPalette:readonly [number,number,number][]=[
   [128,88,60], // raw kneaded iron-rich clay
   [102,76,49], // rich aggregated loam
   [94,76,58],  // turbulence mixes fine grey/brown sediments
-  [108,86,65], // darker organic sludge, still legible on dark UI
+  [117,85,58], // warm muddy suspension beneath a wet film
   [165,130,92],// faded dry sediment, varied plate minerals
   [140,116,86],// alluvial laminae
 ];
@@ -534,10 +609,10 @@ const mudStudyPalette:readonly [number,number,number][]=[
 function paintMudStudy(g:FireRaster,size:number,slot:VariantSlot,k:Controls):FireRaster{
   const {canvas,width,height}= {canvas:g.canvas,width:g.canvas.width,height:g.canvas.height};
   const src=pixelsOf(canvas),d=insideDistance(src,width,height),length=width*height,hm=new Float32Array(length),tone=new Float32Array(length),roughness=new Float32Array(length),water=new Float32Array(length),mineral=new Float32Array(length);
-  const top=g.baseline-size*.73;
+  const top=g.baseline-size*.73,laneAt=slot===4?runoffSampler(337+slot*101,k):undefined;
   for(let y=1;y<height-1;y++)for(let x=1;x<width-1;x++){
     const i=y*width+x;if(src[i*4+3]===0)continue;
-    const p=studyField(x,y,(x-g.left)/size,(y-top)/size,d[i],size,slot,k);
+    const p=studyField(x,y,(x-g.left)/size,(y-top)/size,d[i],size,slot,k,laneAt);
     hm[i]=p.z;tone[i]=p.albedo;roughness[i]=p.rough;water[i]=p.wet;mineral[i]=p.color;
   }
   const {canvas:out,ctx}=blank(width,height),im=ctx.createImageData(width,height),pal=mudStudyPalette[slot-1];
@@ -555,7 +630,13 @@ function paintMudStudy(g:FireRaster,size:number,slot:VariantSlot,k:Controls):Fir
     const broad=gauss(rx+.20,.35+rough*.22)*gauss(ry+.51,.12+rough*.30);
     const reflected=gauss(rx-.33,.23+rough*.28)*gauss(ry-.33,.20+rough*.22)*.32;
     const fresnel=.018+.982*Math.pow(1-n.nz,5);
-    const spec=moisture*clamp((broad*.56+reflected+fresnel*.59)*(.56+k.reflection*.84)*(1-rough*.35),0,.70);
+    // Water film on runoff reflects a narrow, vertically elongated softbox
+    // over broader muddy diffusion. No flat white overlay and no changes
+    // to the reflectance of the five other approved materials.
+    const runoffGlint=slot===4?
+      gauss(rx+.29,.13+rough*.20)*gauss(ry+.15,.41)*.35+
+      gauss(rx-.41,.18+rough*.16)*gauss(ry-.31,.27)*.14:0;
+    const spec=moisture*clamp((broad*.56+reflected+fresnel*.59+runoffGlint)*(.56+k.reflection*.84)*(1-rough*.35),0,slot===4?.93:.70);
     const drift=mineral[i],scale=tone[i]*diffuse,grit=(shapeHash(x+83,y+47)-.5)*(slot===5?14:7)*(.4+k.grain*.8);
     im.data[i*4]=clamp((pal[0]+drift*28)*scale+spec*126+grit,0,255);
     im.data[i*4+1]=clamp((pal[1]+drift*15)*scale+spec*121+grit,0,255);
