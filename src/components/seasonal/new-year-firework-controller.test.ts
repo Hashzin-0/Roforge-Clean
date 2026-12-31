@@ -7,7 +7,7 @@ function fixture(){
  const player:FireworkSamplePlayer={preload:vi.fn(),activate:vi.fn(),setVolume:vi.fn(),play:vi.fn(async()=>true),stop:vi.fn(),dispose:vi.fn()};
  const ctx={state:"suspended",currentTime:0,resume:vi.fn(async()=>{ctx.state="running";}),close:vi.fn(async()=>{ctx.state="closed";})};
  const makeContext=vi.fn(()=>ctx as unknown as AudioContext),makePlayer=vi.fn(()=>player);
- const audio=createNewYearAudio({createContext:makeContext,createInteractionPlayer:makePlayer,
+ const audio=createNewYearAudio({authorized:()=>true,createContext:makeContext,createInteractionPlayer:makePlayer,
   readVolume:()=>volume,visible:()=>visible,gestureAllowed:e=>e.isTrusted,listen:false,idleDelayMs:0});
  const event=(trusted=true)=>({isTrusted:trusted}) as Event;
  return {audio,player,ctx,makeContext,makePlayer,event,setVolume:(v:number)=>{volume=v;},setVisible:(v:boolean)=>{visible=v;audio.setVisible(v);}};

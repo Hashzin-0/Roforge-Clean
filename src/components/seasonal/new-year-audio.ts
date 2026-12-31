@@ -3,6 +3,7 @@
 import {audioStartForDelay,createCeremonyTrack,CEREMONY_SECONDS_AFTER,type CeremonyTrack} from "./new-year-ceremony-track";
 import {createFireworkSamplePlayer,type FireworkSamplePlayer} from "./new-year-firework-samples";
 import {readVisualPreferences} from "@/lib/visual-preferences";
+import {readSeasonalAudioConsent,SEASONAL_AUDIO_EVENT} from "@/lib/seasonal-audio-consent";
 
 /**
  * Original non-musical procedural sound effects for the celestial clock.
@@ -389,6 +390,8 @@ export type NewYearAudioDependencies={
  /** Set to null for isolated synthesis tests. */
  createCeremonyTrack?:(()=>CeremonyTrack)|null;
  readVolume?:()=>number;
+ /** Explicit, separate permission; a generic gesture or terms acceptance is not consent. */
+ authorized?:()=>boolean;
  visible?:()=>boolean;
  now?:()=>number;
  gestureAllowed?:(event:Event)=>boolean;
@@ -424,6 +427,7 @@ function defaultVisible(){return typeof document==="undefined"||!document.hidden
  * a unique preview ID), even when a route remounts the controller. */
 export function createNewYearAudio(deps:NewYearAudioDependencies={}):NewYearAudioController{
  const getVolume=deps.readVolume??(()=>readVisualPreferences().feedbackVolume);
+ const authorized=deps.authorized??(()=>readSeasonalAudioConsent()==="allowed");
  const getVisible=deps.visible??defaultVisible;
  const wallNow=deps.now??(()=>typeof performance!=="undefined"?performance.now():Date.now());
  const ledger=deps.ledger??completedRuns,gestureAllowed=deps.gestureAllowed??defaultGesture;
@@ -467,7 +471,7 @@ export function createNewYearAudio(deps:NewYearAudioDependencies={}):NewYearAudi
  const ready=()=>{
   // Read global volume on every synchronization, never create nodes at zero.
   volume=validVolume(getVolume());
-  if(dead||!visible||!getVisible()||!volume){silence();scheduleIdle();return false;}
+  if(dead||!authorized()||!visible||!getVisible()||!volume){silence();scheduleIdle();return false;}
   if(!context||!unlocked)return false;
   if(run?.trackScheduled&&context.state==="running"){cancelIdle();track?.setVolume(volume);return true;}
   // Outside the last ten seconds (and the actual celebration), there is
@@ -511,7 +515,7 @@ export function createNewYearAudio(deps:NewYearAudioDependencies={}):NewYearAudi
   silence();releaseInteractions();releaseTrack();run=undefined;activeLease=undefined;activeId=undefined;skipTick=false;scheduleIdle();
  };
  async function unlock(event:Event):Promise<boolean>{
-  if(dead||!gestureAllowed(event)||!visible||!getVisible()||!validVolume(getVolume()))return false;
+  if(dead||!authorized()||!gestureAllowed(event)||!visible||!getVisible()||!validVolume(getVolume()))return false;
   cancelIdle();
   try{
    // Context construction + resume happen synchronously within the
@@ -529,7 +533,7 @@ export function createNewYearAudio(deps:NewYearAudioDependencies={}):NewYearAudi
   }catch{return false;}
  }
  function scheduleTrack(){
-  if(!track||!run||run.seenMidnight||run.trackScheduled||!context||context.state!=="running"||!unlocked||!visible||!getVisible())return;
+  if(!authorized()||!track||!run||run.seenMidnight||run.trackScheduled||!context||context.state!=="running"||!unlocked||!visible||!getVisible())return;
   const v=validVolume(getVolume()),remaining=run.targetMs-estimatedNow();
   if(!v||remaining<=0||remaining>60000)return;
   // AudioContext time is monotonic. Schedule the entire mix at T-10s;
@@ -541,7 +545,7 @@ export function createNewYearAudio(deps:NewYearAudioDependencies={}):NewYearAudi
  }
  function prepareTrack(r:Run){
   const remaining=r.targetMs-(r.nowMs+Math.max(0,wallNow()-r.wallMs));
-  if(!makeTrack||r.seenMidnight||remaining<=0||remaining>60000||!visible||!getVisible()||!validVolume(getVolume()))return;
+  if(!authorized()||!makeTrack||r.seenMidnight||remaining<=0||remaining>60000||!visible||!getVisible()||!validVolume(getVolume()))return;
   track??=makeTrack();
   const current=track;
   if(!trackPrepared){
@@ -642,12 +646,12 @@ export function createNewYearAudio(deps:NewYearAudioDependencies={}):NewYearAudi
  }
  const onVisibility=()=>setVisible(getVisible());
  function prepareInteractions(lease?:number){
-  if(dead||!owns(lease)||!validVolume(getVolume())||!visible||!getVisible())return;
+  if(dead||!authorized()||!owns(lease)||!validVolume(getVolume())||!visible||!getVisible())return;
   const player=getInteractionPlayer();player.setVolume(validVolume(getVolume()));player.preload();
   if(context&&unlocked)player.activate(context);
  }
  function interactionLaunch(event:Event,variant:number,pan:number,duration:number,lease?:number){
-  if(dead||!owns(lease)||!gestureAllowed(event)||!validVolume(getVolume())||!visible||!getVisible())return false;
+  if(dead||!authorized()||!owns(lease)||!gestureAllowed(event)||!validVolume(getVolume())||!visible||!getVisible())return false;
   const owner=activeLease;
   // unlock() creates/resumes the context synchronously inside this trusted
   // event. A stale scene must never start a sound after the promise resolves.
@@ -660,12 +664,15 @@ export function createNewYearAudio(deps:NewYearAudioDependencies={}):NewYearAudi
   return true;
  }
  function interactionBurst(variant:number,pan:number,lease?:number){
-  if(dead||!owns(lease)||!visible||!getVisible()||!unlocked||!context||context.state!=="running"||!interactionPlayer)return false;
+  if(dead||!authorized()||!owns(lease)||!visible||!getVisible()||!unlocked||!context||context.state!=="running"||!interactionPlayer)return false;
   const v=validVolume(getVolume());if(!v)return false;
   interactionPlayer.setVolume(v);interactionPlayer.activate(context);
   cancelIdle();void interactionPlayer.play("burst",variant,pan).catch(()=>false);scheduleIdle();return true;
  }
  const onPreferences=()=>{
+  // Revocation stops already scheduled sources immediately, including tails.
+  if(!authorized()){silence();scheduleIdle();return;}
+  if(activeLease!==undefined)prepareInteractions(activeLease);
   track?.setVolume(validVolume(getVolume()));
   interactionPlayer?.setVolume(validVolume(getVolume()));
   if(run)prepareTrack(run);
@@ -675,6 +682,7 @@ export function createNewYearAudio(deps:NewYearAudioDependencies={}):NewYearAudi
  if(listen){
   document.addEventListener("visibilitychange",onVisibility);
   window.addEventListener("roforge-visual-preferences",onPreferences);
+  window.addEventListener(SEASONAL_AUDIO_EVENT,onPreferences);
   window.addEventListener("storage",onPreferences);
  }
  function dispose(){
@@ -682,6 +690,7 @@ export function createNewYearAudio(deps:NewYearAudioDependencies={}):NewYearAudi
   if(listen){
    document.removeEventListener("visibilitychange",onVisibility);
    window.removeEventListener("roforge-visual-preferences",onPreferences);
+   window.removeEventListener(SEASONAL_AUDIO_EVENT,onPreferences);
    window.removeEventListener("storage",onPreferences);
   }
   synth?.dispose();synth=undefined;

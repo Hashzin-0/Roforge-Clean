@@ -18,7 +18,7 @@ function fixture(ledger=new Set<string>(),idleDelayMs=0){
   firework:vi.fn(),stopAll:vi.fn(),dispose:vi.fn(),
  };
  const makeContext=vi.fn(()=>ctx as unknown as AudioContext),makeSynth=vi.fn(()=>synth);
- const audio=createNewYearAudio({createContext:makeContext,createSynth:makeSynth,readVolume:()=>volume,
+ const audio=createNewYearAudio({authorized:()=>true,createContext:makeContext,createSynth:makeSynth,readVolume:()=>volume,
   visible:()=>visible,now:()=>wall,gestureAllowed:e=>e.isTrusted,listen:false,ledger,idleDelayMs});
  const setVolume=(n:number)=>{volume=n;};
  const setVisible=(v:boolean)=>{visible=v;audio.setVisible(v);};

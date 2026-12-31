@@ -10,7 +10,7 @@ function fixture(){
   setVolume:vi.fn(),stop:vi.fn(),dispose:vi.fn()};
  const synth={setVolume:vi.fn(),tick:vi.fn(),riser:vi.fn(()=>()=>{}),midnight:vi.fn(),scheduleMidnight:vi.fn(()=>()=>{}),
   firework:vi.fn(),stopAll:vi.fn(),dispose:vi.fn()};
- const audio=createNewYearAudio({createContext:()=>ctx as unknown as AudioContext,createCeremonyTrack:()=>track,
+ const audio=createNewYearAudio({authorized:()=>true,createContext:()=>ctx as unknown as AudioContext,createCeremonyTrack:()=>track,
   createSynth:()=>synth,readVolume:()=>volume,visible:()=>visible,now:()=>wall,gestureAllowed:e=>e.isTrusted,
   listen:false,ledger:new Set(),idleDelayMs:0});
  const lease=audio.start("live:100000");

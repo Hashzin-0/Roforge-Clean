@@ -10,6 +10,7 @@ import {useVisualFeature} from "@/lib/use-visual-experience";
 import {ThemePullCord} from "@/components/ui/theme-pull-cord";
 import {SeasonalExperience} from "@/components/seasonal/seasonal-experience";
 import {AdminViradaPreview} from "@/components/seasonal/admin-virada-preview";
+import {GoogleOneTap} from "@/components/auth/google-one-tap";
 
 
 
@@ -31,6 +32,7 @@ export function SiteChrome({children}:{children:ReactNode}) {
  const endPreview=useCallback(()=>setPreviewRun(0),[]);
  return <ThemeCordProvider enabled={cordEnabled&&immersiveTheme}>
   <VisualPreferences/>
+  {!utility&&!studio&&!isAdmin&&!pathname.startsWith("/discord/")&&!pathname.startsWith("/studio/")&&pathname!=="/equipe"&&<GoogleOneTap/>}
   {!utility&&!studio&&<CursorPetGate/>}
   {!isolated&&<div className="site-layout-header" data-header-variant={variant}><SiteHeader variant={variant} voiceDock={voiceEnabled}/></div>}
   {voiceEnabled&&<RoforgeVoiceAgent/>}

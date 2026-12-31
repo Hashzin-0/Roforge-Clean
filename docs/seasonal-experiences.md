@@ -27,6 +27,15 @@ contagem, ao voltar à aba e a cada quinze minutos. Se a rede falhar, o relógio
 do dispositivo é usado como fallback, sem garantia de precisão externa.
 A assimetria da rede e a saída física de áudio limitam a precisão.
 
+A autorização para sons é separada dos termos, da análise e do volume geral.
+Na primeira visita, os termos e o aviso de privacidade explicam a opção. Em
+31/12 e 01/01 locais, quando a experiência de Ano Novo está ativa, quem ainda
+não escolheu vê “Permitir som” e “Manter sem som”. A decisão é lembrada neste
+navegador e pode ser alterada em Perfil → Interface. Sem autorização, não são
+carregados os arquivos de áudio sazonais e a cena continua visualmente ativa.
+Revogar a permissão interrompe sons já agendados. Um navegador pode exigir
+um gesto adicional para liberar a saída de áudio.
+
 O mix aprovado começa em T−10 s e contém o impacto e a primeira badalada
 em T=00:00, seguidos das outras notas, cauda do impacto e fogos. O áudio é
 pré-carregado apenas no último minuto e agendado no relógio do Web Audio,

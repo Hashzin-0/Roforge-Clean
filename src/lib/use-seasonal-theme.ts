@@ -44,7 +44,8 @@ function scheduleMidnight(){
 }
 function syncClock(){
  const current=clock,preferences=readPreferences();
- if(!current||document.hidden||!preferences.automatic||preferences.selection!=="auto")return;
+ if(!current||document.hidden||(!preferences.automatic&&preferences.selection!=="newYear")||
+  (preferences.selection!=="auto"&&preferences.selection!=="newYear"))return;
  void current.sync().catch(()=>false).then(()=>{
   if(clock!==current)return;
   clockReady=true;notify();scheduleMidnight();
@@ -95,4 +96,15 @@ export function setSeasonalSelection(selection:SeasonalSelection){
 export function dismissSeasonalTheme(){
  const state=readSeasonalState();
  if(state.source==="automatic")save(dismissAutomaticSeason(state));
+}
+
+/** A stable local date snapshot, using the same UTC-synchronized clock as the
+ * seasonal calendar. Subscribers are notified at local midnight. */
+function localDateKey(){
+ if(typeof window==="undefined"||!clockReady)return "";
+ const d=seasonalNow();
+ return [d.getFullYear(),String(d.getMonth()+1).padStart(2,"0"),String(d.getDate()).padStart(2,"0")].join("-");
+}
+export function useSeasonalDateKey(){
+ return useSyncExternalStore(subscribe,localDateKey,()=>"");
 }

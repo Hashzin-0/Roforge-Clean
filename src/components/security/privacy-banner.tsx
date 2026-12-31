@@ -29,6 +29,7 @@ export function PrivacyConsentBanner(){
  return <aside className="privacy-consent-banner" role="dialog" aria-modal="false" aria-label="Preferências de privacidade">
   <h2>Privacidade e cookies do Roforge</h2>
   <p>Utilizamos autenticação e armazenamento essenciais para a plataforma. Análise e personalização opcionais ficam desativadas até sua escolha. <Link href="/legal?tab=privacidade">Política de privacidade</Link> · <Link href="/legal?tab=cookies">Cookies</Link></p>
+  <p>Na virada, efeitos sonoros são opcionais e pedem autorização separada. Saiba mais nos <Link href="/legal?tab=termos">Termos de uso</Link>.</p>
   <label><input type="checkbox" checked disabled/> Essenciais (obrigatórios)</label>
   <label><input type="checkbox" checked={analytics} onChange={e=>setAnalytics(e.target.checked)}/> Análise opcional</label>
   <label><input type="checkbox" checked={personalization} onChange={e=>setPersonalization(e.target.checked)}/> Personalização opcional</label>

@@ -6,6 +6,8 @@ import {supabaseBrowser} from "@/lib/supabase/client";
 import {useOwnAvatar} from "@/components/profile/use-own-avatar";
 import {useAuthUser} from "@/lib/supabase/use-auth";
 import {useThemeCord} from "@/components/ui/theme-cord-context";
+import {disableGoogleAutoSelect} from "./google-one-tap";
+import {suppressGoogleOneTap,clearGoogleOneTapSuppression} from "@/lib/google-one-tap";
 import {ProfileVoiceDev} from "./profile-voice-dev";
 import {AdminHeaderLink} from "@/components/admin/admin-header-link";
 import {AVATAR_BORDER,AVATAR_INNER_PATH,AVATAR_PATH,AVATAR_SURFACE,CORD_TILE_BOX,CORD_TILE_OUTLINE} from "./header-avatar-geometry";
@@ -43,6 +45,7 @@ export function GoogleAuthControl({inline=false}:{inline?:boolean}){
  },[]);
  const [busy,setBusy]=useState(false),[error,setError]=useState<string|null>(null);
  async function signIn(){
+  clearGoogleOneTapSuppression();
   setBusy(true);setError(null);
   const {error:authError}=await supabaseBrowser().auth.signInWithOAuth({provider:"google",options:{redirectTo:window.location.origin+"/auth/callback"+(window.location.pathname==="/equipe"?"?next=%2Fequipe":"")}});
   if(authError)setError("Não foi possível iniciar o login Google: "+authError.message);
@@ -50,8 +53,10 @@ export function GoogleAuthControl({inline=false}:{inline?:boolean}){
  }
  async function signOut(){
   setBusy(true);setError(null);
+  suppressGoogleOneTap();
+  disableGoogleAutoSelect();
   const {error:authError}=await supabaseBrowser().auth.signOut();
-  if(authError)setError("Não foi possível sair: "+authError.message);
+  if(authError){clearGoogleOneTapSuppression();setError("Não foi possível sair: "+authError.message);}
   setBusy(false);
  }
  const metadata=user?.user_metadata as Record<string,unknown>|undefined;
