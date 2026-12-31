@@ -1,5 +1,6 @@
 "use client";
 import {FloatingField,FloatingNote} from "@/components/ui/floating-field";
+import {BannerParticleReveal} from "@/components/profile/banner-particle-reveal";
 import {ProfileFavicon} from "@/components/profile/profile-favicon";
 import {ProfileInteractions} from "@/components/profile/profile-interactions";
 import {useCallback,useEffect,useRef,useState,type FormEvent} from "react";
@@ -144,7 +145,7 @@ export function AuthorProfile({username,manage=false,publicView=false}:{username
   {notice&&<p role="status">{notice}</p>}
   {!payload?(error?<div className="profile-state" role="alert"><strong>Perfil indisponível</strong><p>{error==="PROFILE_NOT_FOUND"?"Não encontramos um perfil com esse endereço.":"Não foi possível abrir o perfil agora."}</p></div>:<ProfileSkeleton part="public"/>):<>
    <header className="profile-hero profile-stream-reveal">
-    <div className="profile-art" aria-hidden="true">{payload.profile.banner_url&&<CatalogLazyArt priority src={payload.profile.banner_url} fallback={null}/>}</div>
+    <div className="profile-art" aria-hidden="true">{payload.profile.banner_url&&<BannerParticleReveal priority src={payload.profile.banner_url}/>}</div>
     {payload.profile.id&&!payload.profile.can_manage&&<div className="profile-follow-seal"><CommunityFollow authorId={payload.profile.id}/></div>}
     <div className="profile-identity">
      <div className="profile-avatar-wrap" data-verified={payload.profile.verified===true}>
