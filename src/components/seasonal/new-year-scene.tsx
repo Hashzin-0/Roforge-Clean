@@ -4,6 +4,9 @@ import { useEffect, useRef, useState, type CSSProperties } from "react";
 import styles from "./new-year-scene.module.css";
 import {createNewYearDomDistortion} from "./new-year-distortion-dom";
 import {getNewYearAudio} from "./new-year-audio";
+import {NewYearCursorFireworks} from "./new-year-cursor-fireworks";
+import {CEREMONY_BURSTS_MS,CEREMONY_SECONDS_AFTER} from "./new-year-ceremony-track";
+import {browserTimeZone,createUtcClock,nextLocalNewYear,zonedCalendar} from "@/lib/utc-clock";
 
 const TAU=Math.PI*2;
 type Countdown={days:number;hours:number;minutes:number;seconds:number;remaining:number};
@@ -163,24 +166,24 @@ export type NewYearSceneProps={
   onPreviewEnd?:()=>void;
 };
 
-/** Local calendar midnight, not UTC; on New Year's Day the celebration stays
- * active after a reload instead of suddenly counting down another year. */
-export function localNewYear(now:Date):Date {
-  return new Date(now.getFullYear()+(now.getMonth()===0&&now.getDate()===1?0:1),0,1,0,0,0,0);
+/** The target is midnight in the visitor's IANA time zone, evaluated
+ * against synchronized UTC. No fixed country offset or device wall clock. */
+export function localNewYear(now:Date,zone=browserTimeZone()):Date {
+  return new Date(nextLocalNewYear(now.getTime(),zone));
 }
 export function countdownParts(nowMs:number,targetMs:number):Countdown {
   const remaining=Math.max(0,targetMs-nowMs),whole=Math.ceil(remaining/1000);
   return {remaining,days:Math.floor(whole/86400),hours:Math.floor(whole%86400/3600),minutes:Math.floor(whole%3600/60),seconds:whole%60};
 }
-export function clockAngles(anchor:Date,nowMs:number){
-  const elapsed=(nowMs-anchor.getTime())/1000,sec=anchor.getSeconds()+anchor.getMilliseconds()/1000+elapsed;
-  const minute=anchor.getMinutes()+sec/60,hour=anchor.getHours()%12+minute/60;
+export function clockAngles(anchor:Date,nowMs:number,zone=browserTimeZone()){
+  const p=zonedCalendar(anchor.getTime(),zone);
+  const elapsed=(nowMs-anchor.getTime())/1000,sec=p.second+anchor.getUTCMilliseconds()/1000+elapsed;
+  const minute=p.minute+sec/60,hour=p.hour%12+minute/60;
   return {hour:hour*30,minute:minute*6,second:sec*6};
 }
-export function previewNewYearWindow(realStartMs:number){
-  // Two seconds of context followed by the complete ten-second sound build.
-  const targetMs=localNewYear(new Date(realStartMs)).getTime(),realTargetMs=realStartMs+12000;
-  return {targetMs,realTargetMs,offset:targetMs-realTargetMs,realEndMs:realTargetMs+6700};
+export function previewNewYearWindow(realStartMs:number,zone=browserTimeZone()){
+  const targetMs=localNewYear(new Date(realStartMs),zone).getTime(),realTargetMs=realStartMs+12000;
+  return {targetMs,realTargetMs,offset:targetMs-realTargetMs,realEndMs:realTargetMs+19000};
 }
 const pad=(n:number)=>String(n).padStart(2,"0");
 function randomGenerator(seed:number){
@@ -222,7 +225,7 @@ function paintBackground(ctx:CanvasRenderingContext2D,w:number,h:number,mode:"in
 }
 
 
-type ClockState={count:Countdown;angles:ReturnType<typeof clockAngles>;year:number;anchor:Date;targetMs:number;offset:number;preview:boolean};
+type ClockState={count:Countdown;angles:ReturnType<typeof clockAngles>;year:number;anchor:Date;targetMs:number;zone:string;now:()=>number;preview:boolean;synced:boolean};
 type SkyColors={cold:string;warm:string;soft:string;hour:string;minute:string;second:string};
 const skyColors=(light:boolean):SkyColors=>light?
   {cold:"91,105,157",warm:"163,87,36",soft:"109,93,148",hour:"#97521e",minute:"#384e83",second:"#be6c2e"}:
@@ -315,8 +318,10 @@ function drawHand(ctx:CanvasRenderingContext2D,cx:number,cy:number,len:number,an
  * not mounted as a floating button or a separate UI reminder. */
 function paintLivingClock(ctx:CanvasRenderingContext2D,stage:Stage,colors:SkyColors,clock:ClockState|null,wallMs:number,t:number,energy:number,focused:boolean,light:boolean){
   const {cx,cy,radius:r}=stage;
-  const localNow=wallMs+(clock?.offset??0);
-  const angle=clock?clockAngles(clock.anchor,localNow):{hour:0,minute:0,second:0};
+  const localNow=wallMs;
+  const elapsed=clock?(localNow-clock.anchor.getTime())/1000:0;
+  const angle=clock?{hour:clock.angles.hour+elapsed/120,minute:clock.angles.minute+elapsed*.1,
+    second:clock.angles.second+elapsed*6}:{hour:0,minute:0,second:0};
   const count=clock?countdownParts(localNow,clock.targetMs):null,done=count?.remaining===0;
   const gears=[
     {x:cx-r*.98,y:cy+r*.62,r:r*.235,teeth:15,angle:t*.11},
@@ -365,56 +370,82 @@ export function NewYearScene({className="",compact=false,animated=true,mode="inl
   const pulseRef=useRef<(x?:number,y?:number)=>void>(()=>{});
   const redrawRef=useRef<(()=>void)|null>(null),midnightRef=useRef<(()=>void)|null>(null);
   const prepareDistortionRef=useRef<(()=>boolean)|null>(null);
-  const audioRef=useRef<{controller:ReturnType<typeof getNewYearAudio>;lease:number;offset:number}|null>(null);
+  const audioRef=useRef<{controller:ReturnType<typeof getNewYearAudio>;lease:number;now:()=>number}|null>(null);
   const keyboardFocused=useRef(false);
   const callback=useRef(onMidnight);callback.current=onMidnight;
   const previewCallback=useRef(onPreviewEnd);previewCallback.current=onPreviewEnd;
   const targetTime=target?.getTime();
 
   useEffect(()=>{
-    const realStart=Date.now(),simulated=preview?previewNewYearWindow(realStart):null,offset=simulated?.offset??0;
-    const anchor=new Date(realStart+offset),chosen=simulated?new Date(simulated.targetMs):
-      typeof targetTime==="number"&&Number.isFinite(targetTime)?new Date(targetTime):localNewYear(anchor);
-    const at=chosen.getTime();let delivered=false,prepared=false,ended=false,previous=anchor.getTime(),timer=0,endTimer=0,dead=false;
-    const runId=preview?"preview:"+realStart:"live:"+at;
-    const controller=getNewYearAudio(),lease=controller.start(runId);
-    const audioSession={controller,lease,offset};audioRef.current=audioSession;
-    // Browsers require a trusted gesture before audio can play. Touch
-    // activation often occurs on pointerup, not pointerdown.
+    const utc=createUtcClock(),startMono=performance.now();
+    let zone=browserTimeZone();
+    const simulated=preview?previewNewYearWindow(utc.now(),zone):null;
+    const getNow=()=>simulated?simulated.targetMs-12000+(performance.now()-startMono):utc.now();
+    const targetFor=()=>simulated?.targetMs??(typeof targetTime==="number"&&Number.isFinite(targetTime)?
+      targetTime:localNewYear(new Date(getNow()),zone).getTime());
+    let at=targetFor(),runId=preview?"preview:"+startMono:"live:"+at;
+    let delivered=false,prepared=false,ended=false,previous=getNow(),timer=0,endTimer=0,dead=false,nearSync=false,clockReady=preview;
+    const controller=getNewYearAudio();let lease=controller.start(runId);
+    controller.prepareInteractions(lease);
+    const audioSession={controller,lease,now:getNow};audioRef.current=audioSession;
+    const finishPreview=()=>{if(!dead&&!ended){ended=true;previewCallback.current?.();}};
+    if(simulated)endTimer=window.setTimeout(finishPreview,31000);
     const unlock=(event:Event)=>{void controller.unlock(event);};
     window.addEventListener("pointerdown",unlock,{capture:true,passive:true});
     window.addEventListener("pointerup",unlock,{capture:true,passive:true});
     window.addEventListener("keydown",unlock,true);
-    const finishPreview=()=>{if(!dead&&!ended){ended=true;previewCallback.current?.();}};
-    if(simulated)endTimer=window.setTimeout(finishPreview,Math.max(1,simulated.realEndMs-Date.now()));
+    const refreshTarget=()=>{
+      if(preview)return;
+      const next=targetFor();
+      if(next===at)return;
+      controller.stop(lease);at=next;runId="live:"+at;lease=controller.start(runId);
+      audioSession.lease=lease;controller.prepareInteractions(lease);
+      delivered=false;prepared=false;nearSync=false;previous=getNow();
+    };
     const tick=()=>{
       if(dead)return;
-      const realNow=Date.now(),now=realNow+offset,count=countdownParts(now,at),
-        value={count,angles:clockAngles(anchor,now),year:chosen.getFullYear(),anchor,targetMs:at,offset,preview};
+      refreshTarget();
+      const now=getNow(),count=countdownParts(now,at),anchor=new Date(now);
+      const value={count,angles:clockAngles(anchor,now,zone),year:zonedCalendar(at,zone).year,
+        anchor,targetMs:at,zone,now:getNow,preview,synced:preview||utc.synced()};
       clockRef.current=value;setClock(value);redrawRef.current?.();
-      controller.update({nowMs:now,targetMs:at,runId,lease,visible:!document.hidden});
-      // Warm the private shader before midnight, never on ordinary days.
+      if(clockReady)controller.update({nowMs:now,targetMs:at,runId,lease,visible:!document.hidden,clockRevision:preview?0:utc.revision()});
+      if(!preview&&!nearSync&&at-now<=60000&&at-now>10000){
+        nearSync=true;requestSync();
+      }
       if(!prepared&&at>now&&at-now<=12000)prepared=prepareDistortionRef.current?.()??false;
-      if(!delivered&&previous<at&&now>=at){
+      if(clockReady&&!delivered&&previous<at&&now>=at){
         delivered=true;
-        if(now-at<=2500&&!document.hidden)midnightRef.current?.();
-        if(motionReduced.current&&!document.hidden)controller.firework(now,0,lease);
+        if(now-at<=1250&&!document.hidden)midnightRef.current?.();
         if(!preview)callback.current?.();
       }
       previous=now;
-      if(simulated&&realNow>=simulated.realEndMs){finishPreview();return;}
-      const nextSecond=1000-now%1000,until=at>now?at-now:Infinity;
-      timer=window.setTimeout(tick,Math.max(1,Math.min(nextSecond,until)+1));
+      if(simulated&&now>=at+19000){finishPreview();return;}
+      const nextSecond=(Math.floor(now/1000)+1)*1000-now,until=at>now?at-now:Infinity;
+      timer=window.setTimeout(tick,Math.max(1,Math.min(nextSecond,until)));
     };
-    tick();
+    function requestSync(){
+      if(preview||dead||document.hidden)return;
+      void utc.sync().then(()=>{
+        if(dead)return;
+        if(!clockReady){clockReady=true;previous=getNow();}
+        zone=browserTimeZone();window.clearTimeout(timer);tick();
+      }).catch(()=>{
+        if(dead||clockReady)return;
+        clockReady=true;previous=getNow();window.clearTimeout(timer);tick();
+      });
+    }
+    tick();requestSync();
+    // One low-frequency refresh avoids device-clock drift during long visits.
+    const syncTimer=window.setInterval(requestSync,900000);
     const visible=()=>{
       controller.setVisible(!document.hidden,lease);
-      if(!document.hidden){window.clearTimeout(timer);tick();}
+      if(!document.hidden){window.clearTimeout(timer);tick();requestSync();}
     };
     document.addEventListener("visibilitychange",visible);
     return ()=>{
-      dead=true;window.clearTimeout(timer);if(endTimer)window.clearTimeout(endTimer);
-      document.removeEventListener("visibilitychange",visible);
+      dead=true;window.clearTimeout(timer);window.clearInterval(syncTimer);if(endTimer)window.clearTimeout(endTimer);
+      utc.dispose();document.removeEventListener("visibilitychange",visible);
       window.removeEventListener("pointerdown",unlock,true);window.removeEventListener("pointerup",unlock,true);window.removeEventListener("keydown",unlock,true);
       controller.stop(lease);if(audioRef.current===audioSession)audioRef.current=null;
     };
@@ -434,7 +465,7 @@ export function NewYearScene({className="",compact=false,animated=true,mode="inl
     const rand=randomGenerator(3127007),stage:Stage={w:0,h:0,dpr:1,cx:0,cy:0,radius:0};
     let light=ambient&&document.documentElement.dataset.theme==="light",colors=skyColors(light);
     const pulses:Pulse[]=[],sparks:Spark[]=[];
-    let stars:Star[]=[],raf=0,visible=true,dead=false,burstUntil=0,nextBurst=0;
+    let stars:Star[]=[],raf=0,visible=true,dead=false,burstUntil=0,ceremonyStart=0,burstIndex=0;
     let deadline:number|null=null;
     let candidateObserver:IntersectionObserver|null=null,dirtyFrame=0,refreshCandidates=true,occlusionPending=false;
     let candidates:Element[]=[],protectedBoxes:ProtectedBox[]=[];
@@ -453,7 +484,8 @@ export function NewYearScene({className="",compact=false,animated=true,mode="inl
       occlusionPending=false;
       if(refreshCandidates){
         refreshCandidates=false;candidateObserver?.disconnect();visibleCandidates.clear();
-        candidates=Array.from(document.querySelectorAll(protectedSelector)).filter(e=>!element.contains(e)&&!e.contains(element));
+        candidates=Array.from(document.querySelectorAll(protectedSelector)).filter(e=>
+          !e.hasAttribute("data-new-year-cursor-fireworks")&&!element.contains(e)&&!e.contains(element));
         const rootRect=element.getBoundingClientRect();
         for(const e of candidates){const r=e.getBoundingClientRect();if(r.right>rootRect.left&&r.bottom>rootRect.top&&r.left<rootRect.right&&r.top<rootRect.bottom)visibleCandidates.add(e);}
         if(typeof IntersectionObserver!=="undefined"){
@@ -560,7 +592,7 @@ export function NewYearScene({className="",compact=false,animated=true,mode="inl
       if(ambient){
         let energy=0;
         for(const p of pulses){const age=Math.max(0,(now-p.started)/1350);energy=Math.max(energy,Math.max(0,1-age)*Math.exp(-Math.hypot(cx-p.x,cy-p.y)/Math.max(1,r*1.9)));}
-        paintLivingClock(ctx,stage,colors,clockRef.current,Date.now(),t,energy,keyboardFocused.current,light);
+        paintLivingClock(ctx,stage,colors,clockRef.current,clockRef.current?.now()??Date.now(),t,energy,keyboardFocused.current,light);
       }
       if(reducedPulse){
         ctx.strokeStyle=rgba(colors.warm,.60);ctx.lineWidth=1.5;ctx.beginPath();ctx.arc(reducedPulse.x,reducedPulse.y,19,0,TAU);ctx.stroke();
@@ -602,12 +634,16 @@ export function NewYearScene({className="",compact=false,animated=true,mode="inl
       const maskChanged=flushOcclusion();
       const next=newYearFrameDeadline(now,deadline);deadline=next.deadline;
       if(next.draw||maskChanged){
-        if(now<burstUntil&&now>=nextBurst){
-          const x=stage.w*(.16+rand()*.68),y=stage.h*(.18+rand()*.32);
-          burst(x,y,now);
-          const sound=audioRef.current;
-          if(sound)sound.controller.firework(Date.now()+sound.offset,2*x/Math.max(1,stage.w)-1,sound.lease);
-          nextBurst=now+410+rand()*330;
+        // Follow the approved mix's prominent bursts. A background stall
+        // drops missed flashes instead of replaying a pile of fireworks.
+        while(burstUntil>0&&burstIndex<CEREMONY_BURSTS_MS.length&&now-ceremonyStart>=CEREMONY_BURSTS_MS[burstIndex]){
+          const due=CEREMONY_BURSTS_MS[burstIndex++];
+          if(now<burstUntil&&now-ceremonyStart-due<180){
+            const x=stage.w*(.16+rand()*.68),y=stage.h*(.18+rand()*.32);
+            burst(x,y,now);
+            const sound=audioRef.current;
+            if(sound)sound.controller.firework(sound.now(),2*x/Math.max(1,stage.w)-1,sound.lease);
+          }
         }
         render(now);
       }
@@ -622,19 +658,13 @@ export function NewYearScene({className="",compact=false,animated=true,mode="inl
       if(!stage.w||!stage.h)return;
       if(motionReduced.current){reducedPulse={x,y};render(performance.now());return;}
       const now=performance.now();pulses.push({x,y,started:now});if(pulses.length>5)pulses.shift();
-      if(sparks.length<112)burst(x,y,now);wake();
+      wake();
     };
     redrawRef.current=()=>{if(motionReduced.current&&visible&&!document.hidden)render(performance.now());};
     midnightRef.current=()=>{
       if(motionReduced.current||document.hidden)return;
       const now=performance.now();distortion.start({now,x:stage.cx,y:stage.cy,light});
-      burst(stage.w*.22,stage.h*.26,now);burst(stage.w*.78,stage.h*.22,now);
-      const sound=audioRef.current;
-      if(sound){
-        const at=Date.now()+sound.offset;
-        sound.controller.firework(at,-.56,sound.lease);sound.controller.firework(at,.56,sound.lease);
-      }
-      burstUntil=now+6400;nextBurst=now+560;wake();
+      ceremonyStart=now;burstIndex=0;burstUntil=now+CEREMONY_SECONDS_AFTER*1000;wake();
     };
     let gesture:{id:number;x:number;y:number;at:number;travel:number}|null=null;
     const pointerDown=(event:PointerEvent)=>{
@@ -712,10 +742,11 @@ export function NewYearScene({className="",compact=false,animated=true,mode="inl
   const time=count?`${count.days?pad(count.days)+"d ":""}${pad(count.hours)}:${pad(count.minutes)}:${pad(count.seconds)}`:"--:--:--";
   const readable=count?`${count.days} dias, ${count.hours} horas, ${count.minutes} minutos, ${count.seconds} segundos até o ano novo`:"Carregando relógio";
   const angleStyle=clock?{"--ny-hour":`${clock.angles.hour}deg`,"--ny-minute":`${clock.angles.minute}deg`,"--ny-second":`${clock.angles.second}deg`} as CSSProperties:undefined;
-  return <section ref={root} className={`${styles.scene} ${mode==="ambient"?styles.ambient:""} ${compact?styles.compact:""} ${!animated?styles.noMotion:""} ${className}`} aria-label={preview?"Prévia da celebração de Ano Novo":"Celebração de Ano Novo"} data-new-year-preview={preview?"true":undefined}>
+  return <section ref={root} className={`${styles.scene} ${mode==="ambient"?styles.ambient:""} ${compact?styles.compact:""} ${!animated?styles.noMotion:""} ${className}`} aria-label={preview?"Prévia da celebração de Ano Novo":"Celebração de Ano Novo"} data-new-year-preview={preview?"true":undefined} data-new-year-clock-sync={clock?.synced?"server":"device"}>
     <canvas ref={canvas} className={styles.sky} data-new-year-sky aria-hidden="true"/>
     <canvas ref={waveCanvas} className={styles.distortion} data-new-year-distortion aria-hidden="true"/>
     <canvas ref={fireworksCanvas} className={styles.fireworks} aria-hidden="true"/>
+    <NewYearCursorFireworks root={root} audio={audioRef} animated={animated} ambient={mode==="ambient"} preview={preview}/>
     {mode==="ambient"?<>
       <span className={styles.visuallyHidden} role="timer" aria-live="off" aria-label={preview?"Prévia: "+readable:readable} data-new-year-clock>{done?"Feliz Ano Novo!":time}</span>
       <button type="button" className={styles.skyAction} data-new-year-pulse aria-label="Disparar pulso gravitacional no relógio celeste"

@@ -17,9 +17,39 @@ Ano Novo integra relógio e contagem local, órbitas e estrelas ao ambiente da p
 
 O controle pequeno e arrastável de prévia é exibido apenas a administradores e donos verificados no servidor. Ele simula a virada somente naquele navegador, sem alterar o relógio ou as preferências de outros usuários. A prévia inclui os dez segundos finais da contagem.
 
-Nos dez segundos finais, um *riser*, o clique do contator e os ticks crescentes do ponteiro acompanham a contagem. À meia-noite soam badaladas e fogos sincronizados aos disparos visuais. Os sons são sintetizados localmente com Web Audio, sem arquivos ou serviços externos, e respeitam o volume de feedback. O navegador exige uma interação confiável antes de permitir áudio; quando a aba fica oculta, os sons são interrompidos sem reproduzir eventos perdidos ao voltar.
+### Hora e áudio da virada
 
-O riser usa glissandos tonais sobrepostos, em vez de apenas ruído crescente. Ticks têm ressonâncias metálicas e reflexões curtas; sinos usam modos inarmônicos com decaimentos próprios; fogos separam ataque, corpo grave e estalos dispersos. As referências de método são [Web Audio API](https://www.w3.org/TR/2021/REC-webaudio-20210617/), [Shepard–Risset](https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2016.00300/full), [síntese de sinos por modos](https://www.dafx.de/paper-archive/2002/DAFX02_Karjalainen_Valimaki_Esquef_bell-like_sounds.pdf) e [texturas sonoras](https://mcdermottlab.mit.edu/papers/McDermott_Oxenham_Simoncelli_2009_sound_texture_synthesis.pdf). São referências de técnica, não gravações incorporadas.
+A virada usa o fuso IANA informado pelo navegador, não um fuso fixo do servidor.
+O instante-alvo é a primeira meia-noite local de 1º de janeiro. O relógio UTC
+é estimado por três consultas curtas a `GET /api/v1/clock` (sem cache); a de
+menor latência ajusta o relógio monotônico local. Há nova aferição perto da
+contagem, ao voltar à aba e a cada quinze minutos. Se a rede falhar, o relógio
+do dispositivo é usado como fallback, sem garantia de precisão externa.
+A assimetria da rede e a saída física de áudio limitam a precisão.
+
+O mix aprovado começa em T−10 s e contém o impacto e a primeira badalada
+em T=00:00, seguidos das outras notas, cauda do impacto e fogos. O áudio é
+pré-carregado apenas no último minuto e agendado no relógio do Web Audio,
+compensando a latência informada por `getOutputTimestamp` quando disponível.
+Uma ativação tardia busca a posição correta no mix, sem deslocar a virada.
+Se o arquivo falhar, há síntese local de reserva; se o navegador bloquear
+áudio, é necessário um gesto confiável do usuário. Ao ocultar a aba, os sons
+são interrompidos, sem reproduzir eventos antigos ao retornar.
+
+Toques e cliques lançam um foguete no ponto escolhido. Os sons de subida
+(quatro) e explosão (cinco) são escolhidos independentemente, sem repetir a
+variante anterior de cada tipo. Os sons locais são derivados dos arquivos
+fornecidos pelo proprietário: `minecraft-firework-launch.mp3`,
+`firework-whistle-3-times.mp3`, `big-fireworks.mp3` e
+`fireworks_shatter01.mp3`. Os scripts em `scripts/seasonal/` documentam a
+edição. A origem não estabelece, por si só, licença de redistribuição:
+confirme os direitos antes de publicar esses arquivos. O volume global e o
+movimento reduzido são respeitados; rolagem e arraste não disparam fogos.
+
+Os efeitos de reserva usam Web Audio, glissandos tonais, modos de sino e
+ruído filtrado. Referências de técnica: [Web Audio API](https://www.w3.org/TR/2021/REC-webaudio-20210617/),
+[Shepard–Risset](https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2016.00300/full)
+e [síntese de sinos por modos](https://www.dafx.de/paper-archive/2002/DAFX02_Karjalainen_Valimaki_Esquef_bell-like_sounds.pdf).
 
 As cenas não devem capturar a rolagem ou impedir o uso dos controles existentes. O limitador de quadros preserva a fase de 30 Hz para evitar perder um quadro por arredondamento dos tempos de atualização.
 

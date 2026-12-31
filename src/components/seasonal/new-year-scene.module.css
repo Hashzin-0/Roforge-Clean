@@ -233,3 +233,17 @@
 .noMotion .dial, .noMotion .hour, .noMotion .minute, .noMotion .second { transition: none; }
 .noMotion .dial:hover, .noMotion .dial:active { transform: none; }
 
+
+/* Pointer-only fireworks sit above the page, but never intercept input.
+   The admin preview owns a higher layer than normal site dialogs. */
+.cursorFireworks {
+  position: fixed;
+  inset: 0;
+  inline-size: 100%;
+  block-size: 100%;
+  pointer-events: none;
+  z-index: 55;
+  mix-blend-mode: screen;
+}
+.cursorFireworks[data-preview="true"] { z-index: 170; }
+:global(html[data-theme="light"]) .cursorFireworks { mix-blend-mode: normal; }

@@ -36,6 +36,7 @@ export const staticRouteModules = {
   "v1/admin": () => import("@/lib/server/api-route-handlers/v1/admin/route"),
   "v1/admin/virada-preview": () => import("@/lib/server/api-route-handlers/v1/admin/virada-preview/route"),
   "v1/announcements": () => import("@/lib/server/api-route-handlers/v1/announcements/route"),
+  "v1/clock": () => import("@/lib/server/api-route-handlers/v1/clock/route"),
   "v1/discord/bridge": () => import("@/lib/server/api-route-handlers/v1/discord/bridge/route"),
   "v1/discord/link": () => import("@/lib/server/api-route-handlers/v1/discord/link/route"),
   "v1/discord/oauth": () => import("@/lib/server/api-route-handlers/v1/discord/oauth/route"),

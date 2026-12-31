@@ -1,5 +1,7 @@
 "use client";
 
+import {audioStartForDelay,createCeremonyTrack,CEREMONY_SECONDS_AFTER,type CeremonyTrack} from "./new-year-ceremony-track";
+import {createFireworkSamplePlayer,type FireworkSamplePlayer} from "./new-year-firework-samples";
 import {readVisualPreferences} from "@/lib/visual-preferences";
 
 /**
@@ -18,6 +20,7 @@ export interface NewYearAudioSynth {
  tick(at:number,intensity:number,counter:boolean):void;
  riser(at:number,duration:number,progress:number):Cancel;
  midnight(at:number):void;
+ scheduleMidnight?(at:number):Cancel;
  firework(at:number,seed:number,pan?:number):void;
  stopAll():void;
  dispose():void;
@@ -253,20 +256,26 @@ export function createNewYearAudioSynth(context:BaseAudioContext,initialVolume:n
   bronzeBell();
   return ()=>cancels.forEach(cancel=>cancel());
  }
- function midnight(at:number){
-  const route=createRouting();if(!route)return;
-  // Three strikes of one physical bronze bell, inharmonic resonances
-  // with their own T60 and slow beating. The strike itself has a hard
-  // clapper impact, then a long vibrating tail (not three sine notes).
-  for(const [offset,strength,pan] of [[0,1,0],[.96,.86,-.055],[2.04,.73,.055]] as const){
-   const strike=at+offset;
-   const source=context.createBufferSource();source.buffer=bronzeBell();
-   const env=context.createGain();env.gain.value=.77*strength;
+ function midnight(at:number):Cancel{
+  const route=createRouting();if(!route)return ()=>{};
+  const pending:Cancel[]=[];
+  const keep=(c:Cancel|undefined)=>{if(c)pending.push(c);};
+  // The impact has a long low tail independent of the four bell notes.
+  keep(ring(at,53,.49,.004,2.45,.47,0));
+  keep(ring(at+.003,106,.19,.004,1.15,.35,0));
+  keep(hiss(at,.14,.19,780,"lowpass",.25,5901,0,.002));
+  for(const [offset,rate,strength,pan] of [
+   [0,1,.88,-.08],[.35,Math.pow(2,-5/12),.79,.08],
+   [.73,Math.pow(2,-8/12),.78,-.04],[1.15,.5,.93,0]
+  ] as const){
+   const strike=at+offset,source=context.createBufferSource();
+   source.buffer=bronzeBell();source.playbackRate.value=rate;
+   const env=context.createGain();env.gain.value=.69*strength;
    const owned=wireSource(source,env,[],route,.64,pan);
-   beginVoice(source,owned,strike,strike+5.65,()=>source.start(strike));
-   hiss(strike,.073,.23*strength,1850,"bandpass",.56,Math.round(strike*1000)+59,pan,.0015);
-   ring(strike+.004,89,.13*strength,.003,.21,.38,pan);
+   keep(beginVoice(source,owned,strike,strike+Math.min(7,5.65/rate),()=>source.start(strike)));
+   keep(hiss(strike,.073,.20*strength,1850,"bandpass",.56,Math.round(strike*1000)+59,pan,.0015));
   }
+  return ()=>pending.forEach(cancel=>cancel());
  }
  function firework(at:number,seed:number,pan?:number){
   const route=createRouting();if(!route)return;
@@ -340,15 +349,21 @@ export function createNewYearAudioSynth(context:BaseAudioContext,initialVolume:n
     graph.master.gain.setTargetAtTime(.87*volume,at,.018);
    }
   },
-  tick,riser,midnight,firework,stopAll,
+  tick,riser,midnight,scheduleMidnight:midnight,firework,stopAll,
   dispose(){dead=true;stopAll();noiseBuffer=undefined;bellBuffer=undefined;},
  };
 }
 
 export type NewYearAudioUpdate={
- nowMs:number;targetMs:number;runId?:string;lease?:number;visible?:boolean;
+ nowMs:number;targetMs:number;runId?:string;lease?:number;visible?:boolean;clockRevision?:number;
 };
 export type NewYearAudioController={
+ /** Preload optional local cursor cues only while the seasonal scene is active. */
+ prepareInteractions(lease?:number):void;
+ /** A trusted pointer/key gesture unlocks audio; the burst is called only
+  * when the matching visual rocket reaches its apex. */
+ interactionLaunch(event:Event,variant:number,pan:number,duration:number,lease?:number):boolean;
+ interactionBurst(variant:number,pan:number,lease?:number):boolean;
  /** Reserve ownership for the currently mounted scene. Older leases
   * cannot stop, rewind or speak over the new scene. */
  start(runId:string):number;
@@ -370,6 +385,9 @@ export type NewYearAudioController={
 export type NewYearAudioDependencies={
  createContext?:()=>AudioContext|undefined;
  createSynth?:(context:BaseAudioContext,volume:number)=>NewYearAudioSynth;
+ createInteractionPlayer?:()=>FireworkSamplePlayer;
+ /** Set to null for isolated synthesis tests. */
+ createCeremonyTrack?:(()=>CeremonyTrack)|null;
  readVolume?:()=>number;
  visible?:()=>boolean;
  now?:()=>number;
@@ -381,7 +399,7 @@ export type NewYearAudioDependencies={
 };
 type Run={
  id:string;key:string;targetMs:number;nowMs:number;wallMs:number;second:number;
- seenMidnight:boolean;celebrating:boolean;bursts:number[];
+ seenMidnight:boolean;celebrating:boolean;bursts:number[];trackScheduled:boolean;clockRevision:number;
 };
 const completedRuns=new Set<string>();
 const remember=(ledger:Set<string>,key:string)=>{
@@ -407,10 +425,20 @@ function defaultVisible(){return typeof document==="undefined"||!document.hidden
 export function createNewYearAudio(deps:NewYearAudioDependencies={}):NewYearAudioController{
  const getVolume=deps.readVolume??(()=>readVisualPreferences().feedbackVolume);
  const getVisible=deps.visible??defaultVisible;
- const wallNow=deps.now??Date.now;
+ const wallNow=deps.now??(()=>typeof performance!=="undefined"?performance.now():Date.now());
  const ledger=deps.ledger??completedRuns,gestureAllowed=deps.gestureAllowed??defaultGesture;
  const makeContext=deps.createContext??defaultContext,makeSynth=deps.createSynth??createNewYearAudioSynth;
  let context:AudioContext|undefined,synth:NewYearAudioSynth|undefined,riserCancel:Cancel|undefined;
+ let interactionPlayer:FireworkSamplePlayer|undefined;
+ let track:CeremonyTrack|undefined,trackPrepared=false,trackActivated=false;
+ let fallbackMidnight:Cancel|undefined,fallbackScheduled=false;
+ const makeTrack=deps.createCeremonyTrack===null?undefined:
+  deps.createCeremonyTrack??(typeof window!=="undefined"?()=>createCeremonyTrack():undefined);
+ const cancelFallback=()=>{fallbackMidnight?.();fallbackMidnight=undefined;fallbackScheduled=false;};
+ const releaseTrack=()=>{track?.dispose();track=undefined;trackPrepared=false;trackActivated=false;};
+ const makeInteractionPlayer=deps.createInteractionPlayer??(()=>createFireworkSamplePlayer());
+ const getInteractionPlayer=()=>interactionPlayer??=makeInteractionPlayer();
+ const releaseInteractions=()=>{interactionPlayer?.dispose();interactionPlayer=undefined;};
  let activeLease:number|undefined,activeId:string|undefined,leaseCounter=0;
  let visible=getVisible(),run:Run|undefined,dead=false,unlocked=false,skipTick=false,volume=0;
  let seed=1901,idleTimer:ReturnType<typeof setTimeout>|undefined,resuming=false;
@@ -423,27 +451,28 @@ export function createNewYearAudio(deps:NewYearAudioDependencies={}):NewYearAudi
   if(!run)return false;
   const remaining=run.targetMs-estimatedNow();
   return (!run.seenMidnight&&remaining<=10000&&remaining>=-1250)||
-   (run.celebrating&&remaining<=0&&remaining>=-6700);
+   (run.celebrating&&remaining<=0&&remaining>=-(CEREMONY_SECONDS_AFTER*1000));
  };
  const scheduleIdle=()=>{
   if(dead||idleDelay<=0||idleTimer!==undefined||!context||context.state!=="running"||typeof context.suspend!=="function")return;
   idleTimer=setTimeout(()=>{
    idleTimer=undefined;
-   if(dead||!context||context.state!=="running"||(visible&&getVisible()&&validVolume(getVolume())&&soundWindow()))return;
+   if(dead||!context||context.state!=="running"||(visible&&getVisible()&&validVolume(getVolume())&&(soundWindow()||run?.trackScheduled&&estimatedNow()<run.targetMs+CEREMONY_SECONDS_AFTER*1000)))return;
    silence();
    try{void context.suspend().catch(()=>{});}catch{/* Browser already suspended. */}
   },idleDelay);
  };
  const cancelRiser=()=>{riserCancel?.();riserCancel=undefined;};
- const silence=()=>{cancelRiser();synth?.stopAll();if(run){run.celebrating=false;run.bursts=[];}};
+ const silence=()=>{cancelRiser();cancelFallback();track?.stop();synth?.stopAll();interactionPlayer?.stop();if(run){run.celebrating=false;run.bursts=[];run.trackScheduled=false;}};
  const ready=()=>{
   // Read global volume on every synchronization, never create nodes at zero.
   volume=validVolume(getVolume());
   if(dead||!visible||!getVisible()||!volume){silence();scheduleIdle();return false;}
   if(!context||!unlocked)return false;
+  if(run?.trackScheduled&&context.state==="running"){cancelIdle();track?.setVolume(volume);return true;}
   // Outside the last ten seconds (and the actual celebration), there is
   // no ticking, riser, sound graph allocation or audible loop.
-  if(!soundWindow()){scheduleIdle();return false;}
+  if(!soundWindow()&&!run?.trackScheduled){scheduleIdle();return false;}
   cancelIdle();
   if(context.state!=="running"){
    if(synth)silence();
@@ -452,7 +481,9 @@ export function createNewYearAudio(deps:NewYearAudioDependencies={}):NewYearAudi
    if(context.state!=="closed"&&!resuming){
     const requested=context;resuming=true;
     try{void requested.resume().then(()=>{
-     if(!dead&&context===requested&&requested.state==="running"&&ready()&&run&&!run.seenMidnight)ensureRiser(run);
+     if(!dead&&context===requested&&requested.state==="running"&&ready()&&run){
+      prepareTrack(run);if(!run.seenMidnight)ensureRiser(run);
+     }
     }).catch(()=>{}).finally(()=>{resuming=false;});}catch{resuming=false;}
    }
    return false;
@@ -471,13 +502,13 @@ export function createNewYearAudio(deps:NewYearAudioDependencies={}):NewYearAudi
  };
  const start=(runId:string)=>{
   if(dead)return -1;
-  cancelIdle();silence();run=undefined;skipTick=false;
+  cancelIdle();silence();releaseInteractions();releaseTrack();run=undefined;skipTick=false;
   activeId=runId;activeLease=++leaseCounter;
   return activeLease;
  };
  const stop=(lease?:number|string)=>{
   if(dead||!owns(lease))return;
-  silence();run=undefined;activeLease=undefined;activeId=undefined;skipTick=false;scheduleIdle();
+  silence();releaseInteractions();releaseTrack();run=undefined;activeLease=undefined;activeId=undefined;skipTick=false;scheduleIdle();
  };
  async function unlock(event:Event):Promise<boolean>{
   if(dead||!gestureAllowed(event)||!visible||!getVisible()||!validVolume(getVolume()))return false;
@@ -490,16 +521,54 @@ export function createNewYearAudio(deps:NewYearAudioDependencies={}):NewYearAudi
    if(context.state!=="running"&&context.state!=="closed")await context.resume();
    if(dead||context.state!=="running")return false;
    unlocked=true;
+   if(interactionPlayer)interactionPlayer.activate(context);
    const ok=ready();
+   if(run)prepareTrack(run);
    if(ok&&run&&!run.seenMidnight)ensureRiser(run);
    return true;
   }catch{return false;}
  }
+ function scheduleTrack(){
+  if(!track||!run||run.seenMidnight||run.trackScheduled||!context||context.state!=="running"||!unlocked||!visible||!getVisible())return;
+  const v=validVolume(getVolume()),remaining=run.targetMs-estimatedNow();
+  if(!v||remaining<=0||remaining>60000)return;
+  // AudioContext time is monotonic. Schedule the entire mix at T-10s;
+  // a late unlock seeks into it instead of delaying the midnight impact.
+  const start=audioStartForDelay(context,(remaining-10000)/1000);
+  if(track.schedule(start.at,start.late,v)){
+   run.trackScheduled=true;cancelRiser();cancelFallback();synth?.stopAll();cancelIdle();
+  }
+ }
+ function prepareTrack(r:Run){
+  const remaining=r.targetMs-(r.nowMs+Math.max(0,wallNow()-r.wallMs));
+  if(!makeTrack||r.seenMidnight||remaining<=0||remaining>60000||!visible||!getVisible()||!validVolume(getVolume()))return;
+  track??=makeTrack();
+  const current=track;
+  if(!trackPrepared){
+   trackPrepared=true;
+   void current.prepare().then(ok=>{if(!ok&&track===current)trackActivated=true;}).catch(()=>{});
+  }
+  if(context&&unlocked&&!trackActivated){
+   trackActivated=true;
+   void current.activate(context).then(ok=>{if(ok&&track===current)scheduleTrack();}).catch(()=>{});
+  }
+  // Wake a previously unlocked, idle context early enough to schedule T−10
+  // on the audio device. A browser may still require another user gesture.
+  if(context&&unlocked&&context.state==="suspended"&&!resuming){
+   const requested=context;resuming=true;cancelIdle();
+   try{void requested.resume().then(()=>{
+    if(!dead&&context===requested&&track===current)scheduleTrack();
+   }).catch(()=>{}).finally(()=>{resuming=false;});}catch{resuming=false;}
+  }
+  scheduleTrack();
+ }
  function ensureRiser(r:Run){
   const remaining=r.targetMs-(r.nowMs+Math.max(0,wallNow()-r.wallMs));
-  if(riserCancel||r.seenMidnight||remaining<=0||remaining>10000||!synth)return;
-  const duration=remaining/1000;
-  riserCancel=synth.riser(at(),duration,1-remaining/10000);
+  if(r.trackScheduled||r.seenMidnight||remaining<=0||remaining>10000||!synth)return;
+  if(!riserCancel)riserCancel=synth.riser(at(),remaining/1000,1-remaining/10000);
+  if(!fallbackScheduled&&synth.scheduleMidnight){
+   fallbackMidnight=synth.scheduleMidnight(context?audioStartForDelay(context,remaining/1000).at:at()+remaining/1000);fallbackScheduled=true;
+  }
  }
  function update(sample:NewYearAudioUpdate){
   if(dead||!owns(sample.lease))return;
@@ -510,12 +579,14 @@ export function createNewYearAudio(deps:NewYearAudioDependencies={}):NewYearAudi
   // support a single owner and reset on an actual different target.
   if(activeLease!==undefined&&activeId!==id)return;
   if(sample.visible!==undefined)setVisible(sample.visible,sample.lease);
-  const key=id+"@"+targetMs,second=Math.floor(nowMs/1000),received=wallNow();
+  const key=id+"@"+targetMs,second=Math.floor(nowMs/1000),received=wallNow(),revision=sample.clockRevision??0;
+  if(run&&run.key===key&&run.clockRevision!==revision){silence();run=undefined;}
   if(!run||run.key!==key){
    silence();
    const already=ledger.has(key)||nowMs>=targetMs;
-   run={id,key,targetMs,nowMs,wallMs:received,second,seenMidnight:already,celebrating:false,bursts:[]};
+   run={id,key,targetMs,nowMs,wallMs:received,second,seenMidnight:already,celebrating:false,bursts:[],trackScheduled:false,clockRevision:revision};
    if(already)remember(ledger,key);
+   if(!already)prepareTrack(run);
    if(ready()&&!already)ensureRiser(run);
    skipTick=false;return;
   }
@@ -525,6 +596,7 @@ export function createNewYearAudio(deps:NewYearAudioDependencies={}):NewYearAudi
   run.nowMs=nowMs;run.wallMs=received;run.second=second;
   const gap=nowMs-previous,skipped=skipTick||gap>1600;
   skipTick=false;
+  prepareTrack(run);
   const audible=ready(),remaining=targetMs-nowMs;
   if(remaining<=0){
    cancelRiser();
@@ -532,14 +604,15 @@ export function createNewYearAudio(deps:NewYearAudioDependencies={}):NewYearAudi
     run.seenMidnight=true;
     const fresh=previous<targetMs&&nowMs-targetMs<=1250&&!skipped&&!ledger.has(key);
     remember(ledger,key);
-    if(fresh&&audible&&synth){
-     run.celebrating=true;synth.midnight(at());
+    if(fresh&&audible){
+     run.celebrating=true;
+     if(!run.trackScheduled&&!fallbackScheduled)synth?.midnight(at());
     }
    }
-   if(nowMs-targetMs>6700){run.celebrating=false;run.bursts=[];scheduleIdle();}
+   if(nowMs-targetMs>(CEREMONY_SECONDS_AFTER*1000)){run.celebrating=false;run.bursts=[];scheduleIdle();}
    return;
   }
-  if(!audible||run.seenMidnight||!synth)return;
+  if(!audible||run.seenMidnight||run.trackScheduled||!synth)return;
   if(!skipped&&second===previousSecond+1&&remaining<=10000)
    synth.tick(at(),clamp(1-remaining/10000),true);
   ensureRiser(run);
@@ -556,7 +629,10 @@ export function createNewYearAudio(deps:NewYearAudioDependencies={}):NewYearAudi
   if(dead||!owns(lease)||!run||!run.celebrating)return false;
   const when=Number.isFinite(nowMs)?nowMs!:run.nowMs+Math.max(0,wallNow()-run.wallMs);
   const elapsed=when-run.targetMs;
-  if(elapsed<0||elapsed>6700||!ready()||!synth)return false;
+  // The recorded ceremony already contains the fireworks. Do not double it
+  // with the procedural fallback; pointer fireworks have their own player.
+  if(run.trackScheduled)return false;
+  if(elapsed<0||elapsed>CEREMONY_SECONDS_AFTER*1000||!ready()||!synth)return false;
   // Midnight has two simultaneous visual bursts; allow that pair while
   // rejecting accidental duplicate loops and keeping the graph bounded.
   run.bursts=run.bursts.filter(t=>when-t<170);
@@ -565,7 +641,36 @@ export function createNewYearAudio(deps:NewYearAudioDependencies={}):NewYearAudi
   synth.firework(at(),++seed,pan);return true;
  }
  const onVisibility=()=>setVisible(getVisible());
- const onPreferences=()=>{if(ready()&&run&&!run.seenMidnight)ensureRiser(run);};
+ function prepareInteractions(lease?:number){
+  if(dead||!owns(lease)||!validVolume(getVolume())||!visible||!getVisible())return;
+  const player=getInteractionPlayer();player.setVolume(validVolume(getVolume()));player.preload();
+  if(context&&unlocked)player.activate(context);
+ }
+ function interactionLaunch(event:Event,variant:number,pan:number,duration:number,lease?:number){
+  if(dead||!owns(lease)||!gestureAllowed(event)||!validVolume(getVolume())||!visible||!getVisible())return false;
+  const owner=activeLease;
+  // unlock() creates/resumes the context synchronously inside this trusted
+  // event. A stale scene must never start a sound after the promise resolves.
+  void unlock(event).then(ok=>{
+   if(!ok||dead||owner!==activeLease||!owns(lease)||!visible||!getVisible()||!context)return;
+   const v=validVolume(getVolume());if(!v)return;
+   const player=getInteractionPlayer();player.setVolume(v);player.preload();player.activate(context);
+   cancelIdle();void player.play("launch",variant,pan,duration).catch(()=>false);scheduleIdle();
+  }).catch(()=>{});
+  return true;
+ }
+ function interactionBurst(variant:number,pan:number,lease?:number){
+  if(dead||!owns(lease)||!visible||!getVisible()||!unlocked||!context||context.state!=="running"||!interactionPlayer)return false;
+  const v=validVolume(getVolume());if(!v)return false;
+  interactionPlayer.setVolume(v);interactionPlayer.activate(context);
+  cancelIdle();void interactionPlayer.play("burst",variant,pan).catch(()=>false);scheduleIdle();return true;
+ }
+ const onPreferences=()=>{
+  track?.setVolume(validVolume(getVolume()));
+  interactionPlayer?.setVolume(validVolume(getVolume()));
+  if(run)prepareTrack(run);
+  if(ready()&&run&&!run.seenMidnight)ensureRiser(run);
+ };
  const listen=deps.listen!==false&&typeof window!=="undefined"&&typeof document!=="undefined";
  if(listen){
   document.addEventListener("visibilitychange",onVisibility);
@@ -583,7 +688,7 @@ export function createNewYearAudio(deps:NewYearAudioDependencies={}):NewYearAudi
   if(context&&context.state!=="closed")try{void context.close().catch(()=>{});}catch{/* Closed by the browser. */}
   context=undefined;unlocked=false;
  }
- return {start,unlock,update,midnight,firework,setVisible,stop,dispose};
+ return {start,unlock,update,midnight,firework,prepareInteractions,interactionLaunch,interactionBurst,setVisible,stop,dispose};
 }
 let singleton:NewYearAudioController|undefined;
 /** Shared across the isolated live/admin preview remount. Use stop(lease)

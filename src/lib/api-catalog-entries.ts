@@ -352,6 +352,7 @@ const endpointDefinitions: Array<[string,string,string,"GET"|"POST"|"PUT"|"PATCH
   ],
   ["engine-game-editor","EditorJogo: painel de parâmetros dentro do jogo","v2.5","POST","/api/v2.5/game-editor","EM DESENVOLVIMENTO (HTTP 501). Contrato reservado para alteração de loot, atributos e regras procedurais dentro do Roblox; não aplica mudanças ainda."],
   ["engine-generate-3d","Geração3D de modelos tridimensionais","v2.7","POST","/api/v2.7/generate-3d","EM BREVE (HTTP 501). Geração de objetos, personagens e cenários 3D indisponível por enquanto."],
+  ["server-clock","Consultar a hora UTC do servidor","v1","GET","/api/v1/clock","Horário UTC em milissegundos para sincronização; resposta sem cache e sem autenticação."],
   ["engine-status","Consultar o estado das engines","v1","GET","/api/v1/engines","Metadados públicos com estados de disponibilidade e execução false."],
   ["wishlist-status","Consultar meus desejos","v1","GET","/api/v1/wishlist","JWT obrigatório; apenas recursos ainda não lançados."],
   ["wishlist-add","Adicionar recurso aos desejos","v1","PUT","/api/v1/wishlist","JWT obrigatório; rejeita recursos já disponíveis com HTTP 409."],

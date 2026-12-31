@@ -1,5 +1,6 @@
 "use client";
 import {useSyncExternalStore} from "react";
+import {createUtcClock,type UtcClock} from "./utc-clock";
 import {
  defaultSeasonalPreferences,dismissAutomaticSeason,nextLocalMidnight,parseSeasonalPreferences,
  resolveSeasonalTheme,seasonalOccurrence,SEASONAL_STORAGE_KEY,
@@ -10,7 +11,9 @@ const serverState=resolveSeasonalTheme(defaultSeasonalPreferences,new Date(2000,
 let memory:SeasonalPreferences|undefined;
 let cached:SeasonalState=serverState,cachedKey="";
 const listeners=new Set<()=>void>();
-let timer:ReturnType<typeof setTimeout>|undefined;
+let timer:ReturnType<typeof setTimeout>|undefined,refreshTimer:ReturnType<typeof setInterval>|undefined;
+let clock:UtcClock|undefined,clockReady=false;
+const seasonalNow=()=>new Date(clock?.now()??Date.now());
 function readPreferences():SeasonalPreferences{
  if(memory)return memory;
  try{return parseSeasonalPreferences(window.localStorage.getItem(SEASONAL_STORAGE_KEY));}
@@ -18,7 +21,11 @@ function readPreferences():SeasonalPreferences{
 }
 export function readSeasonalState():SeasonalState{
  if(typeof window==="undefined")return serverState;
- const preferences=readPreferences(),now=new Date(),resolved=resolveSeasonalTheme(preferences,now);
+ const preferences=readPreferences(),now=seasonalNow();
+ // Do not auto-enable a holiday from an unverified device date while the
+ // first UTC probe is pending. Manual selections remain immediate.
+ const resolved=!clockReady&&preferences.selection==="auto"&&preferences.automatic?
+  {preferences,active:null,source:null,occurrence:null}:resolveSeasonalTheme(preferences,now);
  const key=JSON.stringify(resolved);
  if(key!==cachedKey){cachedKey=key;cached=resolved;}
  return cached;
@@ -28,13 +35,22 @@ function save(preferences:SeasonalPreferences){
  try{window.localStorage.setItem(SEASONAL_STORAGE_KEY,JSON.stringify(preferences));memory=undefined;}
  catch{memory=preferences;}
  notify();
+ if(clock)syncClock();
 }
 function scheduleMidnight(){
  if(timer)clearTimeout(timer);
- const now=new Date();
+ const now=seasonalNow();
  timer=setTimeout(()=>{notify();scheduleMidnight();},Math.max(1000,nextLocalMidnight(now)-now.getTime()+30));
 }
-function onRefresh(){notify();scheduleMidnight();}
+function syncClock(){
+ const current=clock,preferences=readPreferences();
+ if(!current||document.hidden||!preferences.automatic||preferences.selection!=="auto")return;
+ void current.sync().catch(()=>false).then(()=>{
+  if(clock!==current)return;
+  clockReady=true;notify();scheduleMidnight();
+ });
+}
+function onRefresh(){notify();scheduleMidnight();syncClock();}
 function onStorage(event:StorageEvent){
  if(event.key===SEASONAL_STORAGE_KEY||event.key===null){memory=undefined;onRefresh();}
 }
@@ -45,7 +61,9 @@ function subscribe(listener:()=>void){
   window.addEventListener("pageshow",onRefresh);
   window.addEventListener("focus",onRefresh);
   document.addEventListener("visibilitychange",onRefresh);
-  scheduleMidnight();
+  clock=createUtcClock({samples:1});clockReady=false;
+  scheduleMidnight();syncClock();
+  refreshTimer=setInterval(syncClock,900000);
  }
  return ()=>{
   listeners.delete(listener);
@@ -53,6 +71,8 @@ function subscribe(listener:()=>void){
    window.removeEventListener("storage",onStorage);window.removeEventListener("pageshow",onRefresh);
    window.removeEventListener("focus",onRefresh);document.removeEventListener("visibilitychange",onRefresh);
    if(timer)clearTimeout(timer);timer=undefined;
+   if(refreshTimer)clearInterval(refreshTimer);refreshTimer=undefined;
+   clock?.dispose();clock=undefined;clockReady=false;
   }
  };
 }
@@ -62,13 +82,13 @@ export function useSeasonalTheme(){
 export function setSeasonalAutomatic(automatic:boolean){
  const preferences=readPreferences();
  // Re-enabling is an explicit request to let today's event activate again.
- const current=seasonalOccurrence(new Date()),dismissed={...preferences.dismissed};
+ const current=seasonalOccurrence(seasonalNow()),dismissed={...preferences.dismissed};
  if(automatic&&current)delete dismissed[current.theme];
  save({...preferences,automatic,dismissed});
 }
 export function setSeasonalSelection(selection:SeasonalSelection){
  const preferences=readPreferences(),dismissed={...preferences.dismissed};
- const current=seasonalOccurrence(new Date());
+ const current=seasonalOccurrence(seasonalNow());
  if(selection==="auto"&&current)delete dismissed[current.theme];
  save({...preferences,selection,dismissed});
 }

@@ -28,7 +28,7 @@ describe("new-year clock",()=>{
     expect(p.realTargetMs-now).toBe(12000);
     expect(countdownParts(now+p.offset,p.targetMs).seconds).toBe(12);
     expect(countdownParts(p.realTargetMs+p.offset,p.targetMs).remaining).toBe(0);
-    expect(p.realEndMs-p.realTargetMs).toBe(6700);
+    expect(p.realEndMs-p.realTargetMs).toBe(19000);
   });
 });
 describe("environmental clock and passive interactions",()=>{

@@ -72,8 +72,8 @@ describe("new-year audio timeline and gesture gating",()=>{
   expect(f.audio.firework(100010,0)).toBe(false);
   f.setWall(100600);expect(f.audio.firework(100600)).toBe(true);
   expect(f.synth.firework).toHaveBeenCalledTimes(3);
-  expect(f.audio.firework(106701)).toBe(false);
-  f.update(107000);expect(f.audio.midnight()).toBe(false);
+  expect(f.audio.firework(119001)).toBe(false);
+  f.update(119001);expect(f.audio.midnight()).toBe(false);
  });
  it("does not catch up when hidden, paused, or opening after midnight",async()=>{
   const f=fixture();f.update(98000);await f.audio.unlock(gesture());
@@ -159,7 +159,7 @@ function webAudioMock(){
   nodes.push(n);return n;
  }
  function source(){
-  const n={...node(),start:vi.fn(),stop:vi.fn(),loop:false,buffer:null as AudioBuffer|null,onended:null as (()=>void)|null};
+  const n={...node(),start:vi.fn(),stop:vi.fn(),playbackRate:param(),loop:false,buffer:null as AudioBuffer|null,onended:null as (()=>void)|null};
   sources.push(n);return n;
  }
  const renderedBuffers:Float32Array[]=[];
