@@ -158,8 +158,9 @@ A base original permanece intacta. Os seis estudos novos usam construções
 próprias: argila amassada, barro em torrões, lama revolvida, lodo escorrente,
 lama ressecada e lama sedimentar. O ressecado preserva a silhueta anterior e
 ganha fissuras secundárias, bordas levantadas e relevo mineral irregular.
-No lodo escorrente, massas conectadas formam pregas gravitacionais com sulcos,
-pontas arredondadas e filme úmido irregular, em vez de gotas isoladas.
+No lodo escorrente, massas conectadas formam lóbulos gravitacionais irregulares.
+A superfície usa agregados isotrópicos, sedimento e manchas de umidade, sem
+sulcos paralelos, fibras de madeira ou gotas isoladas.
 A superfície é uma aproximação procedural de altura, normais, oclusão e
 reflexão dielétrica; não é uma simulação de fluido completa nem uma foto
 colada na letra. Os controles alteram a construção e a resposta óptica.
