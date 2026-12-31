@@ -4,7 +4,7 @@
   position: fixed;
   inset: 0;
   pointer-events: none;
-  z-index: 41;
+  z-index: 141;
   isolation: isolate;
   font-family: "Inter Variable", system-ui, sans-serif;
   color: #edf2e5;
@@ -267,3 +267,32 @@
 .moveMan:active{cursor:grabbing;}
 .worldPart:disabled { opacity:1; }
 .worldMan[data-snow-jumping] :is(.worldBall,.worldPart,.moveMan,.removeMan) { pointer-events:none; }
+
+/* These are created by a gesture, never scattered as idle collection handles. */
+.rollingGhost {position:absolute;left:0;top:0;width:0;height:0;pointer-events:none;z-index:12;will-change:transform}
+.rollingGhost[hidden] {display:none}
+.rollingBall {
+ display:block;width:var(--ball-size,28px);height:var(--ball-size,28px);border-radius:50%;
+ background:radial-gradient(circle at 32% 19%,#fff 0 3%,#f5fcff 26%,#d9edf8 56%,#a9cbde 79%,#759bb1 100%);
+ box-shadow:inset 1px 2px 3px #fff9,0 2px 4px #14334852;
+ transform:translate(-50%,-100%) rotate(var(--roll-angle,0rad));transform-origin:50% 50%;
+}
+.rollingBall::after {content:"";position:absolute;inset:14% 37% 63% 17%;border-radius:50%;background:#fff7}
+.looseWorld {position:absolute;inset:0;pointer-events:none;z-index:3}
+.looseBall {position:absolute;width:var(--ball-size,28px);height:var(--ball-size,28px);border:0;padding:0;background:none;pointer-events:auto;touch-action:none;cursor:grab}
+.looseBall .rollingBall {position:absolute;left:50%;top:100%}
+.looseBall[data-dragging=true] {z-index:15;cursor:grabbing;will-change:left,top}
+.looseBall:focus-visible {outline:2px solid #e8c982;outline-offset:4px;border-radius:50%}
+
+/* Live pointer and exact snapped attachment are separate: the second is a
+   preview of the very coordinates committed on release, not a guessed slot. */
+.partDragVisual {
+ position:absolute;display:grid;place-items:center;pointer-events:none;z-index:15;
+ width:var(--part-size,30px);height:calc(var(--part-size,30px) * .63);
+ transform:translate(calc(-1 * var(--part-root,50%)),-50%) rotate(var(--part-angle,0rad));
+ transform-origin:var(--part-root,50%) 50%;will-change:left,top;--twig-flex:16deg;
+}
+.partSnapPreview {z-index:14;opacity:.58;filter:drop-shadow(0 0 3px #b2e8ff)}
+.worldPart.partGrab {opacity: .28}
+.rollingBall {position:relative}
+.looseBall {transform:translate(-50%,-100%)}

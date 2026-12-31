@@ -1,6 +1,6 @@
 /* eslint-disable */
 // Adapted from robot-heads 0.4.0 (MIT). Adds a live Y-axis rotation input.
-import { drawSantaHat, santaHatMetrics } from "./santa-hat.js";
+import { drawSantaHat, santaHatMetrics, loadSantaHat } from "./santa-hat.js";
 import { jsx as Kt } from "react/jsx-runtime";
 import { forwardRef as vn, useRef as U, useImperativeHandle as Cn, useId as Rn, useEffect as An, useState as useHatState } from "react";
 const X = {
@@ -895,9 +895,8 @@ const es = vn(function({
   const [hatImage,setHatImage]=useHatState(null);
   An(()=>{
     if(!santaHat){setHatImage(null);return;}
-    let active=true;const image=new Image();
-    image.onload=()=>{if(active)setHatImage(image);};
-    image.src="/branding/gui-santa-hat.webp";
+    let active=true;
+    loadSantaHat().then(image=>{if(active)setHatImage(image);}).catch(()=>{});
     return()=>{active=false;};
   },[santaHat]);
   const activeHat=santaHat?hatImage:null;

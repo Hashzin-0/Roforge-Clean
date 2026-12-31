@@ -50,4 +50,17 @@ describe("local New Year firework samples",()=>{
   expect(await f.player.play("launch",0,0,.9)).toBe(false);
   f.player.dispose();
  });
+ it("fades the launch before apex even when the playback rate is bounded, without shortening the burst reverb",async()=>{
+  const f=fixture();f.player.setVolume(.7);f.player.activate(f.ctx);
+  f.raw.decodeAudioData.mockResolvedValue({duration:2.5});
+  expect(await f.player.play("launch",0,0,.65)).toBe(true);
+  const launchGain=f.raw.createGain.mock.results[0].value.gain;
+  expect(f.sources[0].playbackRate.value).toBe(1.4);
+  const end=launchGain.linearRampToValueAtTime.mock.calls.at(-1);
+  expect(end[0]).toBe(0);expect(end[1]).toBeLessThanOrEqual(1.65);
+  expect(await f.player.play("burst",0,0)).toBe(true);
+  const burstGain=f.raw.createGain.mock.results[2].value.gain;
+  expect(burstGain.linearRampToValueAtTime.mock.calls).toEqual([[.58,1.005]]);
+  f.player.dispose();
+ });
 });

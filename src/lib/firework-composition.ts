@@ -30,24 +30,62 @@ const hash=(seed:number,i:number)=>{
 const burstProfile=(c:FireworkComposition)=>c.tail<10?c.tail:(c.seed>>>0)%10;
 const loopCount=(c:FireworkComposition):1|2|undefined=>c.tail===10?1:c.tail===11?2:undefined;
 export const compositionModel=(c:FireworkComposition)=>getV2Firework(burstProfile(c)*10+c.family);
+const starCache=new WeakMap<V2Firework,V2Firework["burst"]>();
+function burstStars(model:V2Firework){
+ let stars=starCache.get(model);
+ if(!stars){stars=model.burst.filter(p=>p.kind==="star");starCache.set(model,stars);}
+ return stars;
+}
+// Per-flight deterministic attributes are computed once, never per spark per
+// animation frame. Weak ownership releases them with the flight/composition.
+type SparkVariation={r:number;r2:number;children:{k:number;life:number;offset:number}[]};
+const variationCache=new WeakMap<FireworkComposition,{seed:number;model:V2Firework;effect:FireworkEffect;values:SparkVariation[]}>();
+function sparkVariations(c:FireworkComposition,model:V2Firework){
+ const cached=variationCache.get(c);
+ if(cached&&cached.seed===c.seed&&cached.model===model&&cached.effect===c.effect)return cached.values;
+ const count=c.effect==="strobe"?0:c.effect==="glitter"?2:3;
+ const values=burstStars(model).map((_,i)=>({
+  r:hash(c.seed,i),r2:hash(c.seed,i+1001),
+  children:Array.from({length:count},(_,j)=>{
+   const k=hash(c.seed,i*7+j+400);
+   return {k,life:.55+.45*k,offset:hash(c.seed,i*11+j+800)-.5};
+  }),
+ }));
+ variationCache.set(c,{seed:c.seed,model,effect:c.effect,values});
+ return values;
+}
 type Child={x:number;y:number;radius:number;id:number;at:number};
 function children(c:FireworkComposition,o:V2PaintOptions,model:V2Firework):Child[]{
  if(c.effect==="nested"){
   // A heart can bloom into a star; the inner figure is an actual V2
   // geometry model, not an overlaid symbol or text glyph.
   const family=c.family===7?6:c.family===6?7:((c.family+3)%10);
-  return [{x:o.x,y:o.y,radius:o.radius*.43,id:burstProfile(c)*10+family,at:.35}];
+  const at=.35;
+  return [{x:o.x,y:o.y+o.radius*.5*v2BurstState(at).fall,radius:o.radius*.43,id:burstProfile(c)*10+family,at}];
  }
  if(c.effect!=="multi")return [];
- const stars=model.burst.filter(p=>p.kind==="star");
+ const stars=burstStars(model);
  if(!stars.length)return [];
  const count=3+Math.floor(hash(c.seed,19)*4),result:Child[]=[];
  for(let i=0;i<count;i++){
   const p=stars[Math.floor((i+.3)*stars.length/count)%stars.length].points[0];
-  result.push({x:o.x+p[0]*o.radius*.36,y:o.y-p[2]*o.radius*.36,
-   radius:o.radius*(.17+hash(c.seed,i+60)*.13),id:((burstProfile(c)+i)%10)*10+(c.family+i+1)%10,at:.28+i*.055});
+  const at=.28+i*.055,state=v2BurstState(at),angle=o.rotation??0,size=o.radius*.5;
+  const px=p[0]*Math.cos(angle)+p[1]*Math.sin(angle);
+  // A secondary charge is born at its parent's actual moving ember, not
+  // at a fixed location inside the shell.
+  result.push({x:o.x+px*size*state.scale,y:o.y-p[2]*size*state.scale+size*state.fall,
+   radius:o.radius*(.17+hash(c.seed,i+60)*.13),id:((burstProfile(c)+i)%10)*10+(c.family+i+1)%10,at});
  }
  return result;
+}
+/** Carry the parent's velocity into the secondary bloom. Coordinates in
+ * children() are launch positions; never pull a child back to the center. */
+function childPosition(c:FireworkComposition,o:V2PaintOptions,child:Child,progress:number){
+ const then=v2BurstState(child.at),now=v2BurstState(progress),size=o.radius*.5;
+ const dy=size*then.fall;
+ const ratio=now.scale/then.scale;
+ return {x:o.x+(child.x-o.x)*ratio,
+  y:o.y+(child.y-o.y-dy)*ratio+size*now.fall};
 }
 /** Returns the real locations and colors of secondary bursts for synchronized
  * light/sound. Call only when crossing their progress threshold. */
@@ -78,7 +116,7 @@ export function compositionLightEvents(c:FireworkComposition,o:V2PaintOptions){
  // moving pools of light follow falling embers and staggered glints, rather
  // than lighting the whole page or producing a uniform strobe.
  if(c.effect==="glitter"||c.effect==="cascade"||c.effect==="strobe"){
-  const stars=model.burst.filter(p=>p.kind==="star");
+  const stars=burstStars(model);
   if(stars.length)for(let i=0;i<9;i++){
    const index=Math.floor(hash(c.seed,i+2700)*stars.length),star=stars[index],p=star.points[0];
    // Follow the same projected point, gravity and phase as the painted star.
@@ -127,19 +165,20 @@ export function paintFireworkComposition(ctx:CanvasRenderingContext2D,c:Firework
  if(c.effect==="multi"||c.effect==="nested"){
   for(const child of children(c,o,model)){
    if(p<child.at)continue;
-   const q=(p-child.at)/(1-child.at);
-   paintV2Firework(ctx,getV2Firework(child.id),{x:child.x,y:child.y,fromX:child.x,fromY:child.y,
-    radius:child.radius,ascent:0,burst:q,opacity:alpha,rotation:o.rotation});
+   const q=(p-child.at)/(1-child.at),pos=childPosition(c,o,child,p);
+   paintV2Firework(ctx,getV2Firework(child.id),{x:pos.x,y:pos.y,fromX:pos.x,fromY:pos.y,
+    radius:child.radius,ascent:0,burst:q,opacity:o.opacity,rotation:o.rotation});
   }
   return;
  }
  if(c.effect==="classic")return;
- const stars=model.burst.filter(p=>p.kind==="star"),scale=o.radius/2,angle=o.rotation??0,ca=Math.cos(angle),sa=Math.sin(angle);
+ const stars=burstStars(model),variations=sparkVariations(c,model),scale=o.radius/2,angle=o.rotation??0,ca=Math.cos(angle),sa=Math.sin(angle);
+ const age=Math.max(0,p-.12);
  ctx.save();ctx.globalCompositeOperation="lighter";ctx.lineCap="round";
  for(let i=0;i<stars.length;i++){
-  const star=stars[i],q=star.points[0],r=hash(c.seed,i),r2=hash(c.seed,i+1001);
+  const star=stars[i],q=star.points[0],{r,r2,children}=variations[i];
   const x=o.x+(q[0]*ca+q[1]*sa)*scale*state.scale,y=o.y-q[2]*scale*state.scale+scale*state.fall;
-  const age=Math.max(0,p-.12),color=v2FireworkColor(star.color);
+  const color=v2FireworkColor(star.color);
   ctx.strokeStyle=ctx.fillStyle=color;
   if(c.effect==="strobe"){
    // A few small, out-of-phase twinkles, never a full-screen flash.
@@ -147,12 +186,11 @@ export function paintFireworkComposition(ctx:CanvasRenderingContext2D,c:Firework
    ctx.globalAlpha=alpha*(.12+.88*Math.pow(flicker,4));
    ctx.beginPath();ctx.arc(x,y,Math.max(.6,star.radius*scale*(.55+.65*flicker)),0,Math.PI*2);ctx.fill();
   }else{
-   const count=c.effect==="glitter"?2:3;
-   for(let j=0;j<count;j++){
-    const k=hash(c.seed,i*7+j+400),life=.55+.45*k;if(age>life)continue;
-    const fall=c.effect==="cascade"?o.radius*age*age*(.32+.60*r):o.radius*age*age*.14;
-    const drift=(r2-.5)*o.radius*age*.13;
-    const sx=x+drift+(hash(c.seed,i*11+j+800)-.5)*o.radius*age*.16;
+   const fall=c.effect==="cascade"?o.radius*age*age*(.32+.60*r):o.radius*age*age*.14;
+   const drift=(r2-.5)*o.radius*age*.13;
+   for(let j=0;j<children.length;j++){
+    const {k,life,offset}=children[j];if(age>life)continue;
+    const sx=x+drift+offset*o.radius*age*.16;
     const sy=y+fall+age*(j+1)*o.radius*.027;
     const twinkle=c.effect==="glitter"?(.25+.75*Math.pow(.5+.5*Math.cos((p*4+k)*Math.PI*2),3)):1;
     ctx.globalAlpha=alpha*(1-age/life)*twinkle*.8;

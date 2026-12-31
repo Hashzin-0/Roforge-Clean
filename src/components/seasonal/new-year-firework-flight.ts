@@ -18,20 +18,31 @@ export function createFireworkPicker(random:()=>number=Math.random){
  };
 }
 export type FireworkFlight={
- x:number;y:number;endX:number;endY:number;started:number;duration:number;hue:number;choice:FireworkChoice;
+ x:number;y:number;endX:number;endY:number;started:number;duration:number;apexWait:number;hue:number;choice:FireworkChoice;
+ /** Near the top the audio still travels, but no visual rocket is drawn. */
+ visibleAscent:boolean;
 };
 const bound=(n:number,a:number,b:number)=>Math.min(b,Math.max(a,n));
-/** Launch at the pointer. At the very top, launch from just below the
- * pointer instead, so there is still room for a visible ascent. */
+/** The touch is the explosion center, not the launch center. Height is
+ * selected from the available headroom and jittered per interaction. A
+ * low-screen rocket can enter from below the viewport, never reverse. */
 export function makeFireworkFlight(x:number,y:number,w:number,h:number,now:number,choice:FireworkChoice,random:()=>number=Math.random):FireworkFlight{
- const margin=Math.min(14,w/2,h/2);
- const px=bound(x,margin,Math.max(margin,w-margin)),py=bound(y,margin,Math.max(margin,h-margin));
- const rise=Math.min(Math.max(70,h*(.14+random()*.12)),Math.max(0,h-2*margin));
- const endY=Math.max(margin,py-rise);
- const startY=endY===margin&&py-margin<rise?Math.min(h-margin,py+rise*.8):py;
- const drift=(random()-.5)*Math.min(140,w*.28);
- return {x:px,y:startY,endX:bound(px+drift,margin,Math.max(margin,w-margin)),endY,
-  started:now,duration:.78+random()*.24,hue:[43,190,268,16][Math.min(3,Math.floor(random()*4))]??43,choice};
+ const px=bound(x,0,w),py=bound(y,0,h),headroom=py;
+ const visibleAscent=headroom>=Math.min(64,h*.10);
+ const level=py/h<.35?.10:py/h<.68?.18:.28;
+ const rise=visibleAscent?Math.min(headroom,h*level*(.85+random()*.30)):0;
+ const drift=(random()-.5)*Math.min(rise*.35,w*.12);
+ const speed=Math.min(2,Math.max(0,Math.floor(random()*3)));
+ const [min,max]=[[.64,.75],[.82,.93],[1.02,1.13]][speed];
+ const duration=min+random()*(max-min),apexWait=.12+random()*.10;
+ return {x:bound(px+drift,0,w),y:py+rise,endX:px,endY:py,visibleAscent,
+  started:now,duration,apexWait,hue:[43,190,268,16][Math.min(3,Math.floor(random()*4))]??43,choice};
+}
+/** Shared cue clock: the visual and all explosion sounds/lights begin on the
+ * same frame after a real silent pause at the end of the ascent. */
+export function fireworkFlightPhase(f:FireworkFlight,now:number){
+ const elapsed=now-f.started,travel=f.duration*1000,burstAt=travel+f.apexWait*1000;
+ return {ascent:bound(elapsed/travel,0,1),burst:(elapsed-burstAt)/2100,waiting:elapsed>=travel&&elapsed<burstAt};
 }
 export function fireworkFlightPoint(f:FireworkFlight,t:number){
  const u=bound(t,0,1),s=1-u,dx=f.endX-f.x,dy=f.endY-f.y;

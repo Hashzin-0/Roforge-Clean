@@ -27,11 +27,37 @@ describe("approved Blender V2 fireworks",()=>{
     expect(Math.max(...radii)).toBeGreaterThan(1.8);
     expect(()=>getV2Firework(100)).toThrow(RangeError);
   });
-  it("starts collapsed, reaches full extent, then sinks and disappears",()=>{
+  it("starts at launch, reaches authored extent, then falls and fades without imploding",()=>{
     expect(v2BurstState(0).scale).toBeCloseTo(.0001);
     expect(v2BurstState(17/55).scale).toBeCloseTo(1);
-    expect(v2BurstState(41/55).fall).toBeCloseTo(.6);
+    expect(v2BurstState(41/55).fall).toBeCloseTo(.6,1);
     expect(v2BurstState(1).alpha).toBe(0);
+    expect(v2BurstState(1).scale).toBeGreaterThan(v2BurstState(41/55).scale);
+  });
+  it("integrates outward momentum and gravity for the entire visible life",()=>{
+    let previous=v2BurstState(0),lastVelocity=Infinity;
+    for(let i=1;i<=1000;i++){
+      const now=v2BurstState(i/1000),velocity=now.scale-previous.scale;
+      expect(velocity).toBeGreaterThan(0);
+      expect(velocity).toBeLessThanOrEqual(lastVelocity+1e-12);
+      expect(now.fall).toBeGreaterThan(previous.fall);
+      expect(now.alpha).toBeLessThanOrEqual(previous.alpha);
+      previous=now;lastVelocity=velocity;
+    }
+  });
+  it("keeps every family's projected sparks moving outward in the falling frame",()=>{
+    for(let id=0;id<V2_FIREWORK_COUNT;id++){
+      const model=getV2Firework(id);
+      for(const p of model.burst)for(const q of p.points){
+        const angle=.73,px=q[0]*Math.cos(angle)+q[1]*Math.sin(angle);
+        const distances=[.15,.31,.55,.75,.95].map(t=>{
+          const state=v2BurstState(t);
+          const x=px*state.scale,y=-q[2]*state.scale+state.fall;
+          return Math.hypot(x,y-state.fall);
+        });
+        for(let i=1;i<distances.length;i++)expect(distances[i]).toBeGreaterThanOrEqual(distances[i-1]-1e-10);
+      }
+    }
   });
   it("draws multiple shapes in both phases and stops at end",()=>{
     let stars=0,tubes=0;const ctx={save(){},restore(){},beginPath(){},arc(){stars++;},fill(){},stroke(){},moveTo(){},lineTo(){},quadraticCurveTo(){tubes++;}} as unknown as CanvasRenderingContext2D;
