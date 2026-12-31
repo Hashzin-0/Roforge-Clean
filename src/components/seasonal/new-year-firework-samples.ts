@@ -79,9 +79,17 @@ export function createFireworkSamplePlayer(fetcher:typeof fetch=fetch):FireworkS
   }
   const source=ctx.createBufferSource(),gain=ctx.createGain(),owned:AudioNode[]=[source,gain],at=ctx.currentTime;
   source.buffer=buffer;
-  if(kind==="launch"&&duration&&duration>0)source.playbackRate.value=clamp(buffer.duration/duration,.7,1.4);
+  const tailTime=kind==="launch"&&duration&&duration>0?duration-Math.max(0,now()-started)/1000:undefined;
+  if(tailTime!==undefined&&tailTime<=.03){disconnect(owned);return false;}
+  if(tailTime!==undefined)source.playbackRate.value=clamp(buffer.duration/tailTime,.7,1.4);
   gain.gain.setValueAtTime(0,at);
   gain.gain.linearRampToValueAtTime(kind==="launch"?.50:.58,at+.005);
+  // When rate limits would make a longer sample overrun, end its audible
+  // envelope at arrival. Burst samples retain their full reverb tails.
+  if(tailTime!==undefined){
+   gain.gain.setValueAtTime(.50,at+Math.max(.005,tailTime-.035));
+   gain.gain.linearRampToValueAtTime(0,at+tailTime);
+  }
   source.connect(gain);
   const output=route(ctx);
   if(typeof ctx.createStereoPanner==="function"){

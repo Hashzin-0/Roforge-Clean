@@ -1,5 +1,6 @@
 import {describe,expect,it} from "vitest";
-import {pickFireworkComposition,compositionModel,compositionChildren,compositionLightEvents} from "./firework-composition";
+import {pickFireworkComposition,compositionModel,compositionChildren,compositionLightEvents,paintFireworkComposition} from "./firework-composition";
+import {v2BurstState} from "./fireworks-v2";
 describe("independent firework composition",()=>{
  it("draws tail, shape and effect independently, without an exact repeat",()=>{
   const values=[.71,.22,.71,.5,.1];let i=0;
@@ -17,6 +18,18 @@ describe("independent firework composition",()=>{
   const kids=compositionChildren(c,{x:100,y:100,fromX:100,fromY:200,radius:80,ascent:1,burst:.4});
   expect(kids.length).toBeGreaterThanOrEqual(3);
   expect(new Set(kids.map(k=>k.at)).size).toBe(kids.length);
+ });
+ it("launches every secondary bloom from a real parent ember in screen space",()=>{
+  const c={family:1,tail:4,effect:"multi" as const,seed:42,scale:1};
+  const o={x:100,y:100,fromX:100,fromY:300,radius:80,ascent:1,burst:.4,rotation:.73};
+  const stars=compositionModel(c).burst.filter(p=>p.kind==="star");
+  const kids=compositionChildren(c,o);
+  kids.forEach((kid,i)=>{
+   const p=stars[Math.floor((i+.3)*stars.length/kids.length)%stars.length].points[0];
+   const state=v2BurstState(kid.at),size=o.radius*.5;
+   expect(kid.x).toBeCloseTo(o.x+(p[0]*Math.cos(o.rotation)+p[1]*Math.sin(o.rotation))*size*state.scale);
+   expect(kid.y).toBeCloseTo(o.y-p[2]*size*state.scale+size*state.fall);
+  });
  });
 });
 
@@ -50,5 +63,17 @@ describe("light follows the particles",()=>{
   const o={x:100,y:100,fromX:100,fromY:300,radius:80,ascent:1,burst:0};
   const child=compositionChildren(c,o)[0],light=compositionLightEvents(c,o)[1];
   expect(light).toMatchObject({x:child.x,y:child.y,at:child.at,color:child.color});
+ });
+});
+describe("cursor top-edge ascent",()=>{
+ it("omits all visual ascent profiles including numerical rockets, but paints the burst",()=>{
+  let marks=0;
+  const ctx={save(){},restore(){},beginPath(){},arc(){marks++;},fill(){},stroke(){marks++;},moveTo(){},lineTo(){},quadraticCurveTo(){}} as unknown as CanvasRenderingContext2D;
+  const options={x:3,y:3,fromX:3,fromY:3,radius:80,ascent:.9,burst:-1,hideAscent:true};
+  for(const tail of [0,10,11])for(const numberForm of [undefined,"plain","sequence"] as const){
+   const c={family:1,tail,effect:"classic" as const,seed:42,scale:1,numberForm};
+   marks=0;paintFireworkComposition(ctx,c,options);expect(marks).toBe(0);
+   paintFireworkComposition(ctx,c,{...options,ascent:1,burst:.5});expect(marks).toBeGreaterThan(0);
+  }
  });
 });

@@ -677,14 +677,18 @@ export function createNewYearAudio(deps:NewYearAudioDependencies={}):NewYearAudi
  }
  function interactionLaunch(event:Event,variant:number,pan:number,duration:number,lease?:number){
   if(dead||!authorized()||!owns(lease)||!gestureAllowed(event)||!validVolume(getVolume())||!visible||!getVisible())return false;
-  const owner=activeLease;
+  const owner=activeLease,requested=wallNow();
   // unlock() creates/resumes the context synchronously inside this trusted
   // event. A stale scene must never start a sound after the promise resolves.
   void unlock(event).then(ok=>{
    if(!ok||dead||owner!==activeLease||!owns(lease)||!visible||!getVisible()||!context)return;
    const v=validVolume(getVolume());if(!v)return;
    const player=getInteractionPlayer();player.setVolume(v);player.preload();player.activate(context);
-   cancelIdle();void player.play("launch",variant,pan,duration).catch(()=>false);scheduleIdle();
+   // An unlock/decode may cost a few milliseconds. Never extend the tail
+   // into the quiet apex interval, nor play a launch that already elapsed.
+   const remaining=duration-Math.max(0,wallNow()-requested)/1000;
+   if(remaining<=.03)return;
+   cancelIdle();void player.play("launch",variant,pan,remaining).catch(()=>false);scheduleIdle();
   }).catch(()=>{});
   return true;
  }

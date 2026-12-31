@@ -21,6 +21,8 @@ export type V2PaintOptions = {
   rotation?:number;
   /** Optional procedural loop substitute for the original ascent. */
   loopCount?:1|2;
+  /** Cursor launches with insufficient headroom retain audio timing only. */
+  hideAscent?:boolean;
 };
 export const V2_FIREWORK_COUNT=100;
 export const v2FireworkFamilies:readonly string[]=data.families;
@@ -102,11 +104,18 @@ function sampledLoop(count:1|2,side:number){
   loopPaths.set(key,samples);return samples;
 }
 export function v2BurstState(progress:number) {
-  const frame=23+55*clamp(progress);
-  if(frame<=28)return {scale:mix(.0001,.53,smooth((frame-23)/5)),fall:0,alpha:1};
-  if(frame<=40)return {scale:mix(.53,1,smooth((frame-28)/12)),fall:0,alpha:1};
-  if(frame<=64){const t=smooth((frame-40)/24);return {scale:mix(1,1.28,t),fall:.6*t,alpha:1-.18*t};}
-  const t=smooth((frame-64)/14);return {scale:mix(1.28,.0001,t),fall:mix(.6,1,t),alpha:.82*(1-t)};
+  const t=clamp(progress);
+  // Integrate a velocity damped by linear air resistance. The authored
+  // full-size shape occurs at frame 40 (17/55); after that the stars keep
+  // travelling outwards, ever more slowly. Never animate scale back to zero:
+  // that reverses every trajectory and reconstructs the explosion in mid-air.
+  const drag=3.8,full=17/55,launch=.0001;
+  const scale=launch+(1-launch)*(-Math.expm1(-drag*t))/(-Math.expm1(-drag*full));
+  // Gravity is independent of the radial expansion, and begins at launch.
+  // Extinguish through opacity alone, retaining the outward momentum.
+  const fall=1.08*t*t;
+  const alpha=1-smooth((t-.40)/.60);
+  return {scale,fall,alpha};
 }
 /** Draw all V2 particles without a DOM node, texture or per-particle gradient.
  * The camera projects Blender X/Z to screen X/Y; Y remains depth and can be
@@ -126,7 +135,7 @@ export function paintV2Firework(ctx:CanvasRenderingContext2D,model:V2Firework,o:
   };
   // The rising geometry is stretched from launch point to burst center;
   // its original X/Y branch offsets and normalized Blender Z are retained.
-  const riseAlpha=burst?clamp(1-o.burst*55/29):1;
+  const riseAlpha=o.hideAscent?0:burst?clamp(1-o.burst*55/29):1;
   const dx=o.x-o.fromX,dy=o.y-o.fromY;
   const length=Math.hypot(dx,dy)||1,perpX=-dy/length,perpY=dx/length;
   const risePoint=(p:Point):[number,number]=>{const t=clamp((p[2]+3.5)/3.5);const off=projectX(p)*scale;return [o.fromX+dx*t+perpX*off,o.fromY+dy*t+perpY*off];};

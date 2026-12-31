@@ -14,7 +14,7 @@ type Props={
   placeOn:(id:string)=>void;
   animated:boolean;
 };
-type Drag={id:string;kind:PartKind|"body";pointer:number;x:number;y:number;offsetX:number;offsetY:number;moved:boolean};
+type Drag={id:string;kind:PartKind|"body";pointer:number;x:number;y:number;offsetX:number;offsetY:number;rootX:number;rootY:number;angle:number;root:string;moved:boolean};
 const partSize=(kind:PartKind)=>partIsBranch(kind)?62:kind==="hat"?36:kind==="scarf"?43:kind==="nose"?30:18;
 const partDelay=(kind:PartKind)=>({leftBranch:0,rightBranch:100,leftEye:250,rightEye:340,nose:480,hat:0,scarf:160})[kind];
 export function PartArt({kind,id,grip=0}:{kind:PartKind;id:string;grip?:number}){
@@ -51,22 +51,44 @@ function localPart(model:SnowmanModel,p:SnowPart,at:SurfacePoint){
 /** Every interactive affordance is a small actual snow object. Empty
  * space and the scenery remain pointer transparent, preserving scroll. */
 export function SnowmanWorld({models,locate,surface,update,remove,status,armed,placeOn,animated}:Props){
-  const drag=useRef<Drag|null>(null),ghost=useRef<HTMLDivElement>(null),entityRefs=useRef(new Map<string,HTMLDivElement>()),suppress=useRef(0);
+  const drag=useRef<Drag|null>(null),ghost=useRef<HTMLDivElement>(null),preview=useRef<HTMLDivElement>(null),entityRefs=useRef(new Map<string,HTMLDivElement>()),suppress=useRef(0);
   const [grab,setGrab]=useState<Drag|null>(null),[selected,setSelected]=useState<string|null>(null);
   const modelBy=(id:string)=>models.find(m=>m.id===id);
   function start(e:ReactPointerEvent<HTMLButtonElement>,id:string,kind:Drag["kind"]){
     if(e.button!==0||drag.current)return;e.stopPropagation();suppress.current=0;
-    const m=modelBy(id),at=m?locate(m):null;const d={id,kind,pointer:e.pointerId,x:e.clientX,y:e.clientY,offsetX:(at?.x??e.clientX)-e.clientX,offsetY:(at?.y??e.clientY)-e.clientY,moved:false};drag.current=d;setGrab(d);
-    e.currentTarget.setPointerCapture(e.pointerId);
-    if(kind!=="body"&&ghost.current){ghost.current.style.transform=`translate3d(${e.clientX}px,${e.clientY}px,0)`;ghost.current.style.setProperty("--twig-flex","18deg");}
+    const m=modelBy(id),at=m?locate(m):null,p=m?.parts.find(p=>p.kind===kind);
+    if(!m||!at)return;
+    const pt=p?localPart(m,p,at):{x:0,y:0,angle:0};
+    // Preserve the exact point grabbed, including on a long branch. The same
+    // root coordinates drive both the live ghost and the final attachment.
+    const d:Drag={id,kind,pointer:e.pointerId,x:e.clientX,y:e.clientY,
+      offsetX:at.x+pt.x-e.clientX,offsetY:at.y+pt.y-e.clientY,
+      rootX:at.x+pt.x,rootY:at.y+pt.y,angle:pt.angle,root:p&&partIsBranch(p.kind)&&p.ball!==null?"14%":"50%",moved:false};
+    drag.current=d;setGrab({...d});e.currentTarget.setPointerCapture(e.pointerId);
+  }
+  function showPreview(d:Drag,x:number,y:number){
+    if(d.kind==="body")return;
+    const m=modelBy(d.id),at=m?locate(m):null;
+    const g=ghost.current,pr=preview.current;
+    if(g){g.style.visibility="visible";g.style.left=x+"px";g.style.top=y+"px";
+      g.style.setProperty("--part-angle",d.angle+"rad");}
+    if(!pr||!m||!at)return;
+    const snapped=snapSnowPart(m,d.kind,x-at.x,y-at.y);
+    if(!snapped){pr.style.visibility="hidden";return;}
+    const pt=localPart(m,snapped,at);
+    pr.style.visibility="visible";pr.style.left=(at.x+pt.x)+"px";pr.style.top=(at.y+pt.y)+"px";
+    pr.style.setProperty("--part-angle",pt.angle+"rad");
   }
   function move(e:ReactPointerEvent<HTMLButtonElement>){
     const d=drag.current;if(!d||e.pointerId!==d.pointer)return;
     const dx=e.clientX-d.x,dy=e.clientY-d.y;
-    if(!d.moved&&Math.hypot(dx,dy)<6)return;
+    if(!d.moved&&Math.hypot(dx,dy)<4)return;
     if(!d.moved){d.moved=true;setGrab({...d});}
     if(d.kind==="body")entityRefs.current.get(d.id)?.style.setProperty("transform",`translate3d(${dx}px,${dy}px,0)`);
-    else if(ghost.current){ghost.current.style.transform=`translate3d(${e.clientX}px,${e.clientY}px,0)`;ghost.current.style.setProperty("--twig-flex",`${Math.max(-28,Math.min(34,dx*.11+dy*.08))}deg`);}
+    else{
+      showPreview(d,e.clientX+d.offsetX,e.clientY+d.offsetY);
+      ghost.current?.style.setProperty("--twig-flex",Math.max(-28,Math.min(34,dx*.11+dy*.08))+"deg");
+    }
     e.stopPropagation();
   }
   function pressPart(m:SnowmanModel,kind:PartKind){
@@ -90,7 +112,7 @@ export function SnowmanWorld({models,locate,surface,update,remove,status,armed,p
       if(point){update(m.id,{...m,anchor:point.anchor});status("Boneco reposicionado sobre uma superfície.");}
       else status("Solte o boneco acima de uma superfície de verdade.");return;
     }
-    const snapped=snapSnowPart(m,d.kind,e.clientX-at.x,e.clientY-at.y);
+    const snapped=snapSnowPart(m,d.kind,e.clientX+d.offsetX-at.x,e.clientY+d.offsetY-at.y);
     if(snapped){
       update(m.id,{...m,parts:m.parts.map(p=>p.kind===d.kind?snapped:p)});status(partNames[d.kind]+" encaixado na neve.");
     }else status("A peça permanece onde estava.");
@@ -115,24 +137,35 @@ export function SnowmanWorld({models,locate,surface,update,remove,status,armed,p
         {stacks.map((c,i)=><button key={i} type="button" className={styles.worldBall+(armed?" "+styles.ballReady:"")}
           aria-label={armed?"Adicionar bola ao boneco":"Mover boneco; setas para reposicionar"} data-snow-radius={c.r}
           style={{left:c.x-c.r,top:c.y-c.r,width:2*c.r,height:2*c.r,"--ball-delay":i*.10+"s"} as CSSProperties}
-          onPointerDown={e=>start(e,m.id,"body")} onPointerMove={move} onPointerUp={e=>finish(e)} onPointerCancel={e=>finish(e,true)}
+          onPointerDown={e=>start(e,m.id,"body")} onPointerMove={move} onPointerUp={e=>finish(e)} onPointerCancel={e=>finish(e,true)} onLostPointerCapture={e=>finish(e,true)}
           onKeyDown={e=>key(e,m,"body")} onClick={()=>click(m,"body")} />)}
         {m.parts.map(p=>{
           const pt=localPart(m,p,at),loose=p.ball===null,size=partSize(p.kind),branch=partIsBranch(p.kind),active=grab?.id===m.id&&grab.kind===p.kind;
           return <button type="button" key={p.kind} className={styles.worldPart+(loose?" "+styles.loosePart:"")+(active?" "+styles.partGrab:"")}
             data-snow-part={p.kind} data-part-ball={p.ball??"loose"} data-branch-grip={partIsBranch(p.kind)?p.grip:undefined} data-attached={!loose} disabled={armed} aria-label={partNames[p.kind]+(loose?"; arraste ou pressione Enter para encaixar":"; arraste ou use setas para reposicionar")}
             title={partNames[p.kind]} style={{left:pt.x,top:pt.y,width:Math.max(26,size),height:Math.max(26,size*.63),"--part-size":size+"px","--part-angle":pt.angle+"rad","--part-delay":animated?partDelay(p.kind)+"ms":"0ms","--part-root":branch&&!loose?"14%":"50%"} as CSSProperties}
-            onPointerDown={e=>start(e,m.id,p.kind)} onPointerMove={move} onPointerUp={e=>finish(e)} onPointerCancel={e=>finish(e,true)} onKeyDown={e=>key(e,m,p.kind)} onClick={()=>click(m,p.kind)}>
+            onPointerDown={e=>start(e,m.id,p.kind)} onPointerMove={move} onPointerUp={e=>finish(e)} onPointerCancel={e=>finish(e,true)} onLostPointerCapture={e=>finish(e,true)} onKeyDown={e=>key(e,m,p.kind)} onClick={()=>click(m,p.kind)}>
             <PartArt kind={p.kind} id={m.id+p.kind} grip={p.grip}/>
           </button>;
         })}
         {!armed&&<button type="button" className={styles.moveMan} aria-label="Arrastar boneco; setas para reposicionar" style={{left:-r-13,top:-r-9}}
-          onPointerDown={e=>start(e,m.id,"body")} onPointerMove={move} onPointerUp={e=>finish(e)} onPointerCancel={e=>finish(e,true)}
+          onPointerDown={e=>start(e,m.id,"body")} onPointerMove={move} onPointerUp={e=>finish(e)} onPointerCancel={e=>finish(e,true)} onLostPointerCapture={e=>finish(e,true)}
           onKeyDown={e=>key(e,m,"body")} onClick={()=>click(m,"body")}>
           <svg width="12" height="12" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1V15M1 8H15M5 4L8 1L11 4M5 12L8 15L11 12M4 5L1 8L4 11M12 5L15 8L12 11" fill="none" stroke="currentColor" strokeLinecap="round" strokeWidth="1.1"/></svg>
         </button>}
         {selected===m.id&&!armed&&<button type="button" className={styles.removeMan} aria-label="Remover boneco" onClick={()=>{remove(m.id);setSelected(null);status("Boneco removido.");}}>×</button>}
       </div>;})}
-    {grab&&grab.kind!=="body"&&grab.moved&&<div ref={ghost} className={styles.partGhost} style={{transform:`translate3d(${grab.x}px,${grab.y}px,0)`,"--part-size":partSize(grab.kind)+"px"} as CSSProperties}><PartArt kind={grab.kind} id="ghost" grip={10}/></div>}
+    {grab&&grab.kind!=="body"&&<>
+      <div ref={ghost} aria-hidden="true" className={styles.partDragVisual}
+        style={{left:grab.rootX,top:grab.rootY,"--part-size":partSize(grab.kind)+"px",
+          "--part-angle":grab.angle+"rad","--part-root":grab.root,visibility:"hidden"} as CSSProperties}>
+        <PartArt kind={grab.kind} id="drag" grip={10}/>
+      </div>
+      <div ref={preview} aria-hidden="true" className={styles.partDragVisual+" "+styles.partSnapPreview}
+        style={{left:grab.rootX,top:grab.rootY,"--part-size":partSize(grab.kind)+"px",
+          "--part-angle":grab.angle+"rad","--part-root":partIsBranch(grab.kind)?"14%":"50%",visibility:"hidden"} as CSSProperties}>
+        <PartArt kind={grab.kind} id="snap-preview" grip={10}/>
+      </div>
+    </>}
   </div>;
 }

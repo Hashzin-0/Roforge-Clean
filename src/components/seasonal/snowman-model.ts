@@ -19,7 +19,7 @@ export const partNames:Record<PartKind,string>={
 const clamp=(v:number,a:number,b:number)=>Math.max(a,Math.min(b,v));
 const twoParts:readonly PartKind[]=["leftBranch","rightBranch","leftEye","rightEye","nose"];
 const threeParts:readonly PartKind[]=["hat","scarf"];
-export function ballRadius(mass:number){return clamp(11+Math.cbrt(Math.max(0,mass))*2.15,14,23);}
+export function ballRadius(mass:number){return clamp(11+Math.cbrt(Math.max(0,mass))*2.15,14,60);}
 export function circles(radii:readonly number[]):SnowCircle[]{
   let y=0;return radii.map((r,i)=>{y=i===0?-r:y-(r+radii[i-1])*.93;return {x:0,y,r};});
 }

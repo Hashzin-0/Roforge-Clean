@@ -36,11 +36,13 @@ export function numeralPoint(s:Spark,age:number):Point{
  while(i<times.length-2&&t>times[i+1])i++;
  const a=s.path[i],b=s.path[i+1],prev=s.path[Math.max(0,i-1)],next=s.path[Math.min(times.length-1,i+2)];
  const d=times[i+1]-times[i],u=clamp((t-times[i])/d),u2=u*u,u3=u2*u;
- return [0,1,2].map(k=>{
+ const k0=2*u3-3*u2+1,k1=u3-2*u2+u,k2=-2*u3+3*u2,k3=u3-u2;
+ const component=(k:number)=>{
   const m0=(b[k]-prev[k])/(times[i+1]-times[Math.max(0,i-1)])*d;
   const m1=(next[k]-a[k])/(times[Math.min(times.length-1,i+2)]-times[i])*d;
-  return (2*u3-3*u2+1)*a[k]+(u3-2*u2+u)*m0+(-2*u3+3*u2)*b[k]+(u3-u2)*m1;
- }) as unknown as Point;
+  return k0*a[k]+k1*m0+k2*b[k]+k3*m1;
+ };
+ return [component(0),component(1),component(2)];
 }
 export function numeralPosition(s:Spark,t:number,o:V2PaintOptions){
  const p=numeralPoint(s,t),angle=o.rotation??0;
@@ -49,14 +51,18 @@ export function numeralPosition(s:Spark,t:number,o:V2PaintOptions){
 }
 /** The four digit studies have four independent rockets and burst times.
  * Their centers come from the start of the actual Blender particle paths. */
+type NumeralRocket={x:number;z:number;at:number;color:number;count:number};
+let rockets:NumeralRocket[]|undefined;
 export function numeralRockets(){
+ if(rockets)return rockets;
  const groups:Array<{x:number;z:number;at:number;color:number;count:number}> =
   Array.from({length:4},()=>({x:0,z:0,at:1,color:0,count:0}));
  for(const s of numeralParticles("sequence")){
   const p=s.path[0],i=Math.max(0,Math.min(3,Math.round((p[0]+.75)/.5))),g=groups[i];
   g.x+=p[0];g.z+=p[2];g.at=Math.min(g.at,s.start);g.color=s.color;g.count++;
  }
- return groups.map(g=>({...g,x:g.x/Math.max(1,g.count),z:g.z/Math.max(1,g.count)}));
+ rockets=groups.map(g=>({...g,x:g.x/Math.max(1,g.count),z:g.z/Math.max(1,g.count)}));
+ return rockets;
 }
 export function numeralColor(index:number){return colors[index]??colors[0];}
 const sprites=new Map<number,HTMLCanvasElement>();

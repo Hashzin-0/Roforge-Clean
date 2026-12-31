@@ -1,7 +1,7 @@
 "use client";
 import {useEffect,type RefObject} from "react";
 import type {NewYearAudioController} from "./new-year-audio";
-import {createFireworkPicker,makeFireworkFlight,type FireworkFlight} from "./new-year-firework-flight";
+import {createFireworkPicker,makeFireworkFlight,fireworkFlightPhase,type FireworkFlight} from "./new-year-firework-flight";
 import {pickFireworkComposition,paintFireworkComposition,compositionLightEvents,type FireworkComposition} from "@/lib/firework-composition";
 import {browserTimeZone,nextLocalNewYear,zonedCalendar} from "@/lib/utc-clock";
 import {emitFireworkLight} from "./new-year-firework-lighting";
@@ -60,8 +60,7 @@ export function NewYearCursorFireworks({root,audio,animated,ambient,preview}:Pro
    raf=0;if(dead||document.hidden)return;
    ctx.clearRect(0,0,width,height);
    for(let i=flights.length-1;i>=0;i--){
-    const v=flights[i],f=v.flight,elapsed=now-f.started,travel=f.duration*1000;
-    const burst=(elapsed-travel)/2100;
+    const v=flights[i],f=v.flight,{ascent,burst}=fireworkFlightPhase(f,now);
     if(burst>1){flights.splice(i,1);continue;}
     if(burst>=0){
      if(!v.played){
@@ -73,7 +72,7 @@ export function NewYearCursorFireworks({root,audio,animated,ambient,preview}:Pro
      }
     }
     paintFireworkComposition(ctx,v.composition,{x:f.endX,y:f.endY,fromX:f.x,fromY:f.y,radius:v.radius,
-      ascent:clamp(elapsed/travel,0,1),burst:burst<0?-1:clamp(burst,0,1)});
+      ascent,burst:burst<0?-1:clamp(burst,0,1),hideAscent:!f.visibleAscent});
    }
    if(flights.length)raf=requestAnimationFrame(draw);
   };
@@ -86,19 +85,20 @@ export function NewYearCursorFireworks({root,audio,animated,ambient,preview}:Pro
    if(session)session.controller.interactionLaunch(event,f.choice.launch,clamp(2*x/width-1,-1,1),f.duration,session.lease);
    if(!motion()){
     // A static star, no travelling rocket or particles, for reduced motion.
-    ctx.clearRect(0,0,width,height);
-    ctx.strokeStyle="hsla("+f.hue+",85%,58%,.85)";ctx.lineWidth=2;
-    ctx.beginPath();ctx.arc(x,y,13,0,Math.PI*2);ctx.stroke();
-    for(let i=0;i<8;i++){
-     const a=i*Math.PI/4;ctx.beginPath();ctx.moveTo(x+Math.cos(a)*5,y+Math.sin(a)*5);
-     ctx.lineTo(x+Math.cos(a)*20,y+Math.sin(a)*20);ctx.stroke();
-    }
-    if(flashTimer)window.clearTimeout(flashTimer);
-    flashTimer=window.setTimeout(()=>{ctx.clearRect(0,0,width,height);flashTimer=0;},450);
     const id=window.setTimeout(()=>{
      timers.delete(id);const s=audio.current;
-     if(!dead&&!document.hidden&&s)s.controller.interactionBurst(pick.burst(),clamp(2*x/width-1,-1,1),s.lease);
-    },300);timers.add(id);return;
+     if(dead||document.hidden)return;
+     if(s)s.controller.interactionBurst(pick.burst(),clamp(2*x/width-1,-1,1),s.lease);
+     ctx.clearRect(0,0,width,height);
+     ctx.strokeStyle="hsla("+f.hue+",85%,58%,.85)";ctx.lineWidth=2;
+     ctx.beginPath();ctx.arc(x,y,13,0,Math.PI*2);ctx.stroke();
+     for(let i=0;i<8;i++){
+      const a=i*Math.PI/4;ctx.beginPath();ctx.moveTo(x+Math.cos(a)*5,y+Math.sin(a)*5);
+      ctx.lineTo(x+Math.cos(a)*20,y+Math.sin(a)*20);ctx.stroke();
+     }
+     if(flashTimer)window.clearTimeout(flashTimer);
+     flashTimer=window.setTimeout(()=>{ctx.clearRect(0,0,width,height);flashTimer=0;},450);
+    },(f.duration+f.apexWait)*1000);timers.add(id);return;
    }
    if(flights.length>=8)flights.shift();
    const zone=browserTimeZone(),time=audio.current?.now()??Date.now();
