@@ -7,6 +7,7 @@ import {cursorPets,type CursorPet,defaultPreferences,readStoredCursorPet,readVis
 import {saveVisualExperience,setVisualMode,setVisualOverride,useVisualExperience} from "@/lib/use-visual-experience";
 import {visualModes,type VisualFeature} from "@/lib/visual-experience";
 import "./visual-settings.css";
+import {SeasonalSettings} from "@/components/seasonal/seasonal-settings";
 const labels={light:"Leve",balanced:"Equilibrado",full:"Completo"} as const;
 const summaries={
  light:"Transições breves, sem cenas ou efeitos pesados por padrão.",
@@ -84,6 +85,7 @@ export function VisualSettings({visualOnly=false}:{visualOnly?:boolean}={}){
       <button type="button" className="profile-action" onClick={()=>window.location.reload()}>Carregar agora no modo Leve</button>
     </div>}
    </section>
+   <SeasonalSettings/>
    <section className="profile-setting-card"><Film size={22} aria-hidden="true"/><h3>Movimento da interface</h3><p>Ative as transições, revelações e os efeitos de interação do Roforge.</p>
     <label className="profile-setting-switch"><span>Animações da interface</span><input type="checkbox" role="switch" checked={prefs.motion} onChange={e=>update({...prefs,motion:e.target.checked})}/></label>
    </section>

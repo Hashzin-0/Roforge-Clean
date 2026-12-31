@@ -1,7 +1,8 @@
 import { createNodeForClass } from "./editor-document";
+import { GraphyVariantOptionsSchema, type GraphyVariantOptions } from "./graphy-variant-options";
 import type { UiNode } from "./schema";
 
-import { GRAPHY_BASE_IDS, GRAPHY_VARIANT_SLOTS, graphyVariantId, type GraphyBaseMaterialId, type GraphyMaterialId } from "./graphy-text-types";
+import { GRAPHY_BASE_IDS, graphySlotsForBase, graphyVariantId, graphyHasLegacy, graphyIsLegacySlot, splitGraphyMaterial, type GraphyBaseMaterialId, type GraphyMaterialId } from "./graphy-text-types";
 import { graphyVariantName } from "./graphy-variant-registry";
 export type { GraphyMaterialId } from "./graphy-text-types";
 
@@ -21,6 +22,9 @@ export const GRAPHY_BASE_MATERIALS: Record<GraphyBaseMaterialId,Material> = {
   plantMoss:{label:"Musgo vivo",category:"Natureza",colors:["#344322","#66843b","#abc46b"],edge:"#5e7831",depth:"#2a351d",texture:"botanical"},
   plantRoots:{label:"Raízes",category:"Natureza",colors:["#392416","#73502e","#b28b57"],edge:"#79542f",depth:"#362212",texture:"botanical"},
   earth:{label:"Terra",category:"Natureza",colors:["#312015","#765035","#aa7848","#503421","#c4935e"],edge:"#53351f",depth:"#26170d",texture:"earth"},
+  mud:{label:"Lama",category:"Natureza",colors:["#25160e","#4a3320","#76543a","#966c49","#d6b28a"],edge:"#57402d",depth:"#23170f",texture:"earth"},
+  space:{label:"Espaço",category:"Energia",colors:["#070a1d","#172552","#39468d","#8148a9","#c5e9ff"],edge:"#565b9b",depth:"#0a0927",texture:"space"},
+  spaceTime:{label:"Espaço-tempo",category:"Energia",colors:["#0b0922","#442379","#8b57db","#3d9ee5","#ffd694"],edge:"#6d58aa",depth:"#161234",texture:"space"},
   waterDrops:{label:"Gotas d’água",category:"Natureza",colors:["#03529a","#16a9dc","#b7f5ff"],edge:"#118fc5",depth:"#063568",texture:"water"},
   waterSplash:{label:"Respingos",category:"Natureza",colors:["#03529a","#16a9dc","#b7f5ff"],edge:"#118fc5",depth:"#063568",texture:"water"},
   waterWave:{label:"Ondas d’água",category:"Natureza",colors:["#03529a","#16a9dc","#b7f5ff"],edge:"#118fc5",depth:"#063568",texture:"water"},
@@ -57,7 +61,7 @@ export const GRAPHY_BASE_MATERIALS: Record<GraphyBaseMaterialId,Material> = {
 // Variant IDs are stable and backwards compatible. Their visual geometry is
 // produced by the family renderer; native Roblox receives a safe color fallback.
 export const GRAPHY_MATERIALS:Record<GraphyMaterialId,Material>={...GRAPHY_BASE_MATERIALS} as Record<GraphyMaterialId,Material>;
-for(const base of GRAPHY_BASE_IDS)for(const slot of GRAPHY_VARIANT_SLOTS){
+for(const base of GRAPHY_BASE_IDS)for(const slot of graphySlotsForBase(base)){
   const m=GRAPHY_BASE_MATERIALS[base];
   GRAPHY_MATERIALS[graphyVariantId(base,slot)]={...m,label:m.label+" · "+graphyVariantName(base,slot)};
 }
@@ -103,7 +107,7 @@ export function applyGraphyMaterial(node:UiNode, id:GraphyMaterialId|null):UiNod
   const original=node.editorData?.graphyText?.originalColor ??
     (node.properties.TextColor3 && typeof node.properties.TextColor3==="object" && node.properties.TextColor3.type==="Color3" ? node.properties.TextColor3 : color("#ffffff"));
   return {...node,properties:{...node.properties,TextColor3:color("#ffffff")},
-    editorData:{...node.editorData,graphyText:{material:id,originalColor:original}},
+    editorData:{...node.editorData,graphyText:{...node.editorData?.graphyText,material:id,originalColor:original}},
     children:[...children,
       {...gradient,name:prefix+"Gradient",properties:{...gradient.properties,Enabled:true,Rotation:90,
         Color:{type:"ColorSequence",keypoints:material.colors.map((hex,i)=>{
@@ -112,6 +116,21 @@ export function applyGraphyMaterial(node:UiNode, id:GraphyMaterialId|null):UiNod
       {...stroke,name:prefix+"Stroke",properties:{...stroke.properties,Enabled:true,Color:color(material.edge),Thickness:1.5,
         ApplyStrokeMode:{type:"EnumItem",enumType:"ApplyStrokeMode",value:"Contextual"}}}
     ]};
+}
+
+/** Each material stores its settings independently. Reset removes only the
+ * active preset override, leaving its siblings untouched. */
+export function updateGraphyVariantOptions(node:UiNode,id:GraphyMaterialId,options:GraphyVariantOptions|null):UiNode {
+  const graphy=node.editorData?.graphyText;
+  if(!graphy || graphy.material!==id) return node;
+  const variantOptions={...graphy.variantOptions};
+  if(options===null)delete variantOptions[id];
+  else {
+    const parsed=GraphyVariantOptionsSchema.parse(options);
+    if(parsed.form!==undefined&&!graphyHasLegacy(splitGraphyMaterial(id).base)&&graphyIsLegacySlot(parsed.form))throw new Error("Este material não possui construções anteriores.");
+    variantOptions[id]=parsed;
+  }
+  return {...node,editorData:{...node.editorData,graphyText:{...graphy,variantOptions:Object.keys(variantOptions).length?variantOptions:undefined}}};
 }
 
 export function replaceGraphyNode(root:UiNode, updated:UiNode):UiNode {

@@ -19,10 +19,11 @@ import {
 import { ExportDialog } from "./export-dialog";
 import { GraphyTextStudio } from "./graphy-text-studio";
 import { GraphyMaterialText } from "./graphy-material-text";
+import type { GraphyVariantOptions } from "@/lib/ui/graphy-variant-options";
 import { CommunityUiEngine } from "./community-ui-engine";
 import { IconStudio } from "./icon-studio";
 import { importCommunityUiDocument } from "@/lib/ui/community-ui";
-import { applyGraphyMaterial, graphyFontCss, replaceGraphyNode, isGraphyTextGradient, type GraphyMaterialId } from "@/lib/ui/graphy-text-material";
+import { applyGraphyMaterial, graphyFontCss, replaceGraphyNode, updateGraphyVariantOptions, isGraphyTextGradient, type GraphyMaterialId } from "@/lib/ui/graphy-text-material";
 import { remapMotionActions } from "@/lib/ui/motion-clipboard";
 import { motionPreviewOverrides, motionSourceValue, type MotionPreviewValue, type MotionPointer } from "@/lib/ui/motion-engine";
 import { advanceMotionTest, dispatchMotionTestEvent, motionTestSummary, newMotionTest, type TestMotionResult, type TestMotionState } from "@/lib/ui/motion-test-runtime";
@@ -475,7 +476,7 @@ function RenderNode({
   const textContent = textRuns.map((run, index) => <span key={index} style={run.style}>{run.text}</span>);
   const graphyId = !isPlaceholder ? node.editorData?.graphyText?.material : undefined;
   const renderedText = graphyId
-    ? <GraphyMaterialText text={textRuns.map(run => run.text).join("")} font={textFont} id={graphyId} />
+    ? <GraphyMaterialText text={textRuns.map(run => run.text).join("")} font={textFont} id={graphyId} options={node.editorData?.graphyText?.variantOptions?.[graphyId]} />
     : textContent;
   const style: CSSProperties = {
     position: managedByLayout ? "relative" : "absolute",
@@ -1853,6 +1854,16 @@ export default function VisualEditor({ initialDocument, initialSelectedId = "scr
     } catch (error) { setGraphyError(error instanceof Error ? error.message : "Não foi possível aplicar o material."); }
   };
 
+  const changeGraphyOptions = (id:GraphyMaterialId,options:GraphyVariantOptions|null) => {
+    if(!selected || selected.editorData?.graphyText?.material!==id) return;
+    try {
+      const next=updateGraphyVariantOptions(selected,id,options);
+      if (selectedPartId !== "main" && !findNode(document.root,selected.id)) updateSpatialNode(selectedPartId,next);
+      else commit({...document,root:replaceGraphyNode(document.root,next)});
+      setGraphyError(null);
+    } catch(error){setGraphyError(error instanceof Error ? error.message : "Não foi possível personalizar o material.");}
+  };
+
   const renameSelected = (name:string) => {
     if (!selected) return;
     if (selectedPartId !== "main" && !findNode(document.root, selected.id)) updateSpatialNode(selectedPartId, {...selected,name});
@@ -2475,7 +2486,7 @@ export default function VisualEditor({ initialDocument, initialSelectedId = "scr
               {!filteredComponents.length ? <p className="roforge-empty">Nenhum elemento encontrado.</p> : null}
             </div>
             </> : activeEngine === "graphy" ? <>
-            <GraphyTextStudio selected={selected} onMaterial={changeGraphyMaterial} onFont={font=>changeProperty("Font",{type:"EnumItem",enumType:"Font",value:font})}/>
+            <GraphyTextStudio selected={selected} onMaterial={changeGraphyMaterial} onOptions={changeGraphyOptions} onFont={font=>changeProperty("Font",{type:"EnumItem",enumType:"Font",value:font})}/>
             {graphyError && <p role="alert" className="roforge-image-error">{graphyError}</p>}
             {isSpatial && <details className="studio-spatial-settings"><summary>Part e câmera</summary><Editor3DStudio config={document.spatial3d}
                 onChange={next=>commit({...document,spatial3d:next,

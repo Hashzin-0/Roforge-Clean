@@ -366,3 +366,40 @@
 .graphy-variants > button {font-size:11px;border:1px solid var(--studio-line);border-radius:6px;padding:4px 8px}
 .graphy-variants > button[aria-pressed=true] {border-color:var(--studio-orange)}
 .graphy-variants .graphy-material-grid {grid-template-columns:repeat(3,minmax(0,1fr))}
+
+/* Per-material editor: compact, native-accessible controls, no nested modal. */
+.graphy-configurator {display:grid;gap:8px;padding:9px;margin:10px 0;border:1px solid var(--studio-line);border-radius:4px 12px 4px 12px;background:color-mix(in srgb,var(--studio-ink) 4%,transparent)}
+.graphy-config-heading {display:flex;align-items:center;justify-content:space-between;gap:8px;min-width:0}
+.graphy-config-heading>div {display:grid;gap:3px;min-width:0}
+.graphy-config-heading small {color:var(--studio-muted);font-size:10px}
+.graphy-config-heading strong {font-size:12px;overflow-wrap:anywhere;color:var(--studio-ink)}
+.graphy-config-reset {flex:none;font-size:10px;color:var(--studio-orange);border:1px solid var(--studio-line);padding:4px 7px;border-radius:4px}
+.graphy-config-reset:disabled {opacity:.45}
+.graphy-render-switch {display:grid;grid-template-columns:1fr 1fr;gap:4px}
+.graphy-render-switch button {font-size:11px;padding:5px;border:1px solid var(--studio-line);border-radius:4px 8px 4px 8px;color:var(--studio-muted)}
+.graphy-render-switch button[aria-pressed=true] {color:var(--studio-gold);border-color:var(--studio-orange);background:color-mix(in srgb,var(--studio-orange) 12%,transparent)}
+.graphy-config-group {border-top:1px solid var(--studio-line);padding:6px 0 0;min-width:0}
+.graphy-config-group summary {font-size:11px;color:var(--studio-ink);cursor:pointer;padding:3px 0;user-select:none}
+.graphy-field-grid {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 6px;margin-top:7px;min-width:0}
+.graphy-field-grid .graphy-font-label {grid-column:1/-1;font-size:10px;min-width:0}
+.graphy-range-field {display:grid;gap:4px;min-width:0;color:var(--studio-muted);font-size:10px}
+.graphy-range-field>span {display:flex;align-items:baseline;justify-content:space-between;gap:3px;min-width:0}
+.graphy-range-field output {font-size:10px;font-variant-numeric:tabular-nums;color:var(--studio-ink);flex:none}
+.graphy-range-field input[type=range] {display:block;width:100%;min-width:0;accent-color:var(--studio-orange);height:22px;margin:0;touch-action:pan-y}
+.graphy-config-colors {display:grid;gap:7px;font-size:11px;color:var(--studio-muted);margin-top:6px}
+.graphy-config-colors input[type=checkbox] {accent-color:var(--studio-orange);vertical-align:middle}
+.graphy-color-field,.graphy-color-pair label {display:flex;align-items:center;gap:5px;justify-content:space-between;min-width:0}
+.graphy-color-pair {display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.graphy-config-colors input[type=color] {min-width:28px;width:34px;height:25px;padding:0;border:1px solid var(--studio-line);background:transparent;border-radius:4px;cursor:pointer}
+.graphy-config-actions {display:grid;gap:5px;margin:7px 0 12px}
+.graphy-config-scene {display:grid;gap:6px;min-width:0;overflow:hidden}
+.graphy-config-scene canvas {max-width:100%;touch-action:none}
+@media(max-width:480px){.graphy-field-grid{gap:8px 5px}.graphy-configurator{padding:7px}.graphy-range-field input[type=range]{height:30px}}
+
+.graphy-config-live {min-width:0;min-height:65px;display:grid;place-items:center;border:1px solid var(--studio-line);border-radius:4px 8px 4px 8px;overflow:hidden;background:color-mix(in srgb,var(--studio-ink) 3%,transparent)}
+.graphy-config-live .graphy-material-swatch {height:60px;max-width:100%;object-fit:contain}
+
+.graphy-gradient-stops {display:grid;gap:5px}
+.graphy-gradient-stop {display:grid;grid-template-columns:30px minmax(0,1fr) 24px;gap:6px;align-items:center}
+.graphy-gradient-stop button {font-size:16px;line-height:1;border:1px solid var(--studio-line);height:24px;border-radius:4px;color:var(--studio-muted)}
+.graphy-gradient-stop button:hover,.graphy-gradient-stop button:focus-visible {color:var(--studio-orange);border-color:var(--studio-orange)}

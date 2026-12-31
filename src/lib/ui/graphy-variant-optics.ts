@@ -1,4 +1,6 @@
 import type { FireRaster } from "./graphy-fire-renderer";
+import { opticalEnergy, opticalGeometry } from "./graphy-optics-geometry";
+import { graphyParam, type GraphyVariantOptions } from "./graphy-variant-options";
 import { clamp, shapeHash, shapeNoise, smooth, variantRaster, type VariantPixel, type VariantSlot } from "./graphy-variant-kernel";
 
 type RGB = [number, number, number];
@@ -134,38 +136,6 @@ function prism(p: VariantPixel, slot: VariantSlot, size: number): RGBA {
   const caustic = gaussian(seam, .04) * .54 + gaussian(ray - .44, .045) * .22;
   const c = mix(lift(bands, sky + spectralEdge * .42 + .22), white, caustic);
   return rgba(c, p.a);
-}
-
-/** Glass sleeves and heated emissive cores share the shaped outline. Lower
- * alpha from the source's exterior halo remains lower alpha on every preset. */
-function neon(p: VariantPixel, slot: VariantSlot, size: number): RGBA {
-  const d = p.d / Math.max(1, size), { u, v } = p;
-  const [nx, ny, nz] = normal(p, size, Math.sin(v * 8) * .12, Math.sin(u * 7) * .08);
-  let core: number, shell: number, c: RGB, alpha = p.a;
-  switch (slot) {
-    case 1:
-      c = [18, 223, 249]; core = smooth(d / .065); shell = gaussian(d - .017, .017); break;
-    case 2:
-      c = [15, 219, 255]; core = Math.max(gaussian(d - .019, .011), gaussian(d - .077, .021));
-      shell = gaussian(d - .038, .013); alpha *= .57 + .43 * core; break;
-    case 3:
-      c = [71, 167, 255]; core = smooth((d - .025) / .053);
-      shell = gaussian(d - .045, .013); alpha *= .44 + .56 * smooth(d / .045); break;
-    case 4:
-      c = [79, 247, 214]; core = smooth(d / .071);
-      shell = gaussian(d - .015, .022) * (.5 + .5 * Math.sin(u * 8 + v * 4) ** 2);
-      break;
-    case 5:
-      c = [112, 178, 255]; core = gaussian(d - .052 + Math.sin(u * 11 + v * 8) * .014, .028);
-      shell = gaussian(d - .018, .010); alpha *= .50 + .50 * core; break;
-    default:
-      c = [106, 216, 254]; core = smooth((d - .012) / .073);
-      shell = gaussian(d - .016, .009) * (.48 + .52 * clamp(-ny + nx * .3));
-      alpha *= .72 + .28 * clamp(core + shell);
-  }
-  const envelope = clamp(.52 + nz * .30 - nx * .10 - ny * .10);
-  const lum = mix(lift(c, envelope + core * .25), white, clamp(core * .80 + shell * .38));
-  return rgba(lum, alpha);
 }
 
 /** Hard sugar, pulled candy and caramel are dielectric solids; glassy
@@ -305,126 +275,50 @@ function stellar(p: VariantPixel, slot: VariantSlot, size: number): RGBA {
   return rgba(c,p.a*(.84+.16*clamp(intensity+filament+corona)));
 }
 
-/** The leader takes connected deterministic steps, and branch offsets start at
- * zero at each junction. This is a bounded visual proxy of DBM-like channel
- * growth, not a Poisson solver or a physical electric field computation. */
-function channel(u:number,v:number,slot:VariantSlot){
-  const count = [0,2.2,3.6,2.5,3.1,4.3,1.8][slot];
-  const x = u * count, group = Math.floor(x), local = frac(x);
-  const seed = slot * 31 + group * 7;
-  const bend = shapeNoise(v * 8 + seed, seed *.3);
-  const bend2 = shapeNoise(v * 25 + seed, seed *.8);
-  const lead = .50 + (bend-.5)*.53 + (bend2-.5)*.24;
-  const surge = gaussian(local-lead, slot===6?.105:slot===3?.047:.027);
-  const t = frac(v*(slot===4?4:2.8) + shapeHash(seed,12));
-  const branchSign = shapeHash(seed,Math.floor(v*2.8))>.5 ? 1 : -1;
-  const rootDistance = Math.abs(local-lead);
-  const divergence = .30 * t * (slot===2?1.45:1) + Math.sin(t * 4) * .035;
-  const branch = gaussian(local-lead-branchSign*divergence, (.012 + (1-t)*.022))*(1-t*.70);
-  const returnBranch = gaussian(local-lead+divergence*.59, .015)*(slot===1||slot===4?.55:slot===5?.18:.38)*(1-t);
-  const halo = gaussian(rootDistance,slot===6?.22:.095);
-  return { core: clamp(Math.max(surge,branch,returnBranch)), halo };
-}
-
-function electric(p:VariantPixel,slot:VariantSlot,size:number):RGBA {
-  let u=p.u,v=p.v;
-  if(slot===2){u+=Math.sin(v*6)*.17;v+=Math.sin(u*3)*.12;}
-  if(slot===3){const q=u;u=v*.67+u*.30;v=q*.7-v*.21;}
-  if(slot===4){u+=Math.sin(v*15)*.07;}
-  if(slot===5){v+=u*.62;}
-  const {core,halo}=channel(u,v,slot);
-  const edge=1-smooth(p.d/(size*.038));
-  const low=shapeNoise(u*9+slot,v*8);
-  const base:RGB=slot===6?[49,64,136]:slot===3?[33,87,182]:[21,35,104];
-  const discharge:RGB=slot===2?[73,149,255]:slot===4?[85,112,249]:[66,180,255];
-  const c=mix(mix(lift(base,.68+low*.34),discharge,clamp(halo*.7+edge*.36)),[244,255,255],clamp(core*.92+edge*.18));
-  return rgba(c,p.a*(.70+.30*clamp(core+halo+edge)));
-}
-
-/** Deformation acts on the sampled glyph geometry, not the background. Every
- * family has its own silhouette profiles; the old base raster is read-only. */
-function warpFor(id: OpticalSurface, slot: VariantSlot, size: number) {
-  return (x: number, y: number, u: number, v: number): [number,number] => {
-    let dx = 0, dy = 0;
-    const wave = (f:number, g:number, k:number) => Math.sin(u*f+v*g+k);
-    switch (id) {
-      case "holographic":
-        if(slot===1){dx=(triangle(u*3+v*3)-.5)*.052;dy=(triangle(v*4-u*1.5)-.5)*.049;}
-        else if(slot===2){dx=wave(20,4,1)*.014;dy=wave(8,-25,0)*.006;}
-        else if(slot===3){dx=wave(3.2,7,0)*.055;dy=wave(-6,4,1)*.038;}
-        else if(slot===4){dx=(shapeNoise(u*8,v*10)-.5)*.039;dy=(shapeNoise(u*11+8,v*9)-.5)*.036;}
-        else if(slot===5){dx=wave(22,5,0)*.022;dy=wave(3,7,1)*.019;}
-        else {dx=wave(3,4,0)*.026;dy=wave(-4,2,.8)*.015;}
-        break;
-      case "prism":
-        if(slot===1){dx=(triangle(u*4+v*4)-.5)*.043;dy=(triangle(v*4-u*3)-.5)*.046;}
-        else if(slot===2){dx=(triangle(u*6)-.5)*.045;dy=(triangle(v*6)-.5)*.039;}
-        else if(slot===3){dx=(triangle(u*4-v*5)-.5)*.048;dy=dx*.42;}
-        else if(slot===4){dx=wave(13,8,0)*.04;dy=wave(8,-9,0)*.025;}
-        else if(slot===5){dx=(triangle(u*12+v*2)-.5)*.027;dy=wave(11,-15,0)*.012;}
-        else {dx=(triangle(u*3+v*1.6)-.5)*.068;dy=(triangle(v*3-u*2)-.5)*.044;}
-        break;
-      case "neon":
-        if(slot===1){dx=wave(5,9,0)*.012;dy=wave(7,2,.4)*.014;}
-        else if(slot===2){dx=wave(6,16,0)*.026;dy=wave(11,-8,.8)*.022;}
-        else if(slot===3){dx=wave(12,8,0)*.01;dy=wave(22,9,0)*.008;}
-        else if(slot===4){dx=wave(2.8,6,0)*.065;dy=wave(4.2,5,.7)*.032;}
-        else if(slot===5){dx=wave(11,9,0)*.04;dy=wave(9,-11,1)*.03;}
-        else {dx=wave(3.9,6,0)*.025;dy=wave(6,3,1.1)*.014;}
-        break;
-      case "candy":
-        if(slot===1){dx=wave(4,9,0)*.035;dy=wave(8,4,1)*.019;}
-        else if(slot===2){dx=(shapeNoise(u*19,v*21)-.5)*.018;dy=(shapeNoise(v*22,u*17)-.5)*.023;}
-        else if(slot===3){dx=wave(4.2,5.1,.4)*.026;dy=wave(4.9,-5,1.1)*.024;}
-        else if(slot===4){dx=wave(4,14,0)*.03;dy=wave(9,5,.5)*.035;}
-        else if(slot===5){dx=wave(3.8,13,0)*.055;dy=wave(6.2,9,0)*.045;}
-        else {dx=wave(3,7,0)*.028;dy=wave(7.2,-4,.6)*.042*smooth(v+.25);}
-        break;
-      case "galaxy":
-        if(slot===1){dx=wave(3.1,7.2,0)*.042;dy=wave(6,2,1)*.046;}
-        else if(slot===2){dx=wave(4.6,3,.3)*.035;dy=wave(5,7,0)*.014;}
-        else if(slot===3){dx=wave(4,9,0)*.012;dy=wave(4,-6,1)*.051;}
-        else if(slot===4){dx=(shapeNoise(u*5,v*7)-.5)*.091;dy=(shapeNoise(v*7,u*5)-.5)*.096;}
-        else if(slot===5){dx=wave(3,5,0)*.021;dy=wave(3,-3,.7)*.018;}
-        else {dx=(shapeNoise(u*9,v*8)-.5)*.048;dy=(shapeNoise(v*8,u*8)-.5)*.051;}
-        break;
-      case "stellar":
-        if(slot===1){dx=(shapeNoise(u*17,v*17)-.5)*.023;dy=(shapeNoise(v*16,u*18)-.5)*.025;}
-        else if(slot===2){dx=wave(3,8,0)*.035;dy=wave(7,-6,0)*.047;}
-        else if(slot===3){dx=wave(7,10,0)*.024;dy=wave(6,-12,0)*.029;}
-        else if(slot===4){dx=wave(14,8,0)*.055;dy=wave(11,14,0)*.048;}
-        else if(slot===5){dx=wave(10,16,0)*.038;dy=wave(14,-7,0)*.04;}
-        else {dx=(shapeNoise(u*7,v*9)-.5)*.064;dy=(shapeNoise(u*8+15,v*7)-.5)*.079;}
-        break;
-      case "electric": {
-        const scale = [0,14,22,8,19,27,11][slot];
-        const amount = [0,.048,.065,.042,.068,.035,.075][slot];
-        dx=(shapeNoise(u*scale,v*scale+slot*7)-.5)*amount;
-        dy=(shapeNoise(u*scale+slot*11,v*scale)-.5)*amount;
-        if(slot===3)dx+=wave(4,9,0)*.018;
-        if(slot===6)dy+=wave(3,6,0)*.022;
-      }
-    }
-    return [x + dx*size, y + dy*size];
-  };
-}
-
 function isOpticalSurface(id:string):id is OpticalSurface {
   return id==="holographic"||id==="prism"||id==="neon"||id==="candy"||id==="galaxy"||id==="stellar"||id==="electric";
 }
 
-export function renderOpticsVariant(base: FireRaster, id: string, slot: VariantSlot, size: number): FireRaster {
+/** Optical parameter mapping: reflection controls specular contribution,
+ * glow drives emissive luminance, iridescence adds angle-dependent phase,
+ * detail drives local microstructure and saturation changes chroma. */
+function opticalGrade(c:RGBA,p:VariantPixel,size:number,options:GraphyVariantOptions|undefined):RGBA{
+  if(!options)return c;
+  const spec=graphyParam(options,"reflection")-.5, emit=graphyParam(options,"glow")-.5;
+  const iris=graphyParam(options,"iridescence")-.5, sat=graphyParam(options,"saturation")-.5, detail=graphyParam(options,"detail")-.5;
+  const lum=(c[0]*.2126+c[1]*.7152+c[2]*.0722);
+  const grazing=1-smooth(p.d/(size*.07));
+  const highlight=Math.exp(-(((p.ny+p.nx*.4+.30)/.22)**2));
+  const phase=p.u*4+p.v*5+p.nx*3;
+  const texture=(shapeNoise(p.u*31,p.v*29)-.5)*detail*28;
+  const channels:RGB=[c[0],c[1],c[2]].map((value,k)=>{
+    const chroma=lum+(value-lum)*(1+sat*1.65);
+    return clamp(chroma+spec*highlight*65+emit*(.22+.78*lum/255)*55+iris*Math.cos(phase+k*2.094)*grazing*72+texture,0,255);
+  }) as RGB;
+  return rgba(channels,c[3]);
+}
+
+function gradeEnergy(raster:FireRaster,size:number,options?:GraphyVariantOptions):FireRaster{
+  if(!options)return raster;
+  // Energy geometry already has its physical halo/glass layers. Grade only
+  // the occupied alpha, not the transparent background.
+  return variantRaster(raster,size,{normalRadius:.012,shade:p=>opticalGrade([p.r,p.g,p.b,p.a],p,size,options)});
+}
+
+export function renderOpticsVariant(base: FireRaster, id: string, slot: VariantSlot, size: number, text: string, font: string, options?:GraphyVariantOptions): FireRaster {
   if(!isOpticalSurface(id)) return base;
+  if(id==="neon"||id==="electric")return gradeEnergy(opticalEnergy(base,id,slot,size,text,font,options),size,options);
+  const geometry=opticalGeometry(base,id,slot,size,text,font,options);
   const shade = (p:VariantPixel):RGBA => {
+    let c:RGBA;
     switch(id){
-      case "holographic": return hologram(p,slot,size);
-      case "prism": return prism(p,slot,size);
-      case "neon": return neon(p,slot,size);
-      case "candy": return candy(p,slot,size);
-      case "galaxy": return galaxy(p,slot,size);
-      case "stellar": return stellar(p,slot,size);
-      case "electric": return electric(p,slot,size);
+      case "holographic": c=hologram(p,slot,size);break;
+      case "prism": c=prism(p,slot,size);break;
+      case "candy": c=candy(p,slot,size);break;
+      case "galaxy": c=galaxy(p,slot,size);break;
+      case "stellar": c=stellar(p,slot,size);break;
     }
+    return opticalGrade(c,p,size,options);
   };
-  return variantRaster(base,size,{warp:warpFor(id,slot,size),shade});
+  return variantRaster(geometry,size,{normalRadius:.012,shade});
 }

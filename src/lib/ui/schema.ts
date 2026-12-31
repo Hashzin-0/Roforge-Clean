@@ -1,5 +1,5 @@
 import { z } from "zod";
-import { GraphyTextSchema, type GraphyMaterialId } from "./graphy-text-types";
+import { GraphyTextSchema } from "./graphy-text-types";
 import { GraphicAppearanceSchema, type GraphicAppearance } from "./graphic-appearance";
 import { components, getComponentProperties } from "@/lib/registry/components";
 import { matchesRobloxPropertyType, RobloxPropertyValueSchema, type RobloxPropertyValue } from "./roblox-values";
@@ -97,7 +97,7 @@ export type UiNode = {
   name: string;
   properties: Record<string, RobloxPropertyValue>;
   children: UiNode[];
-  editorData?: { booleanSources?: { ids: [string, string]; visibility: [boolean, boolean] }; responsiveMode?: "auto" | "fixed"; graphyText?: {material:GraphyMaterialId; originalColor?:{type:"Color3";r:number;g:number;b:number}}; graphicAppearance?: GraphicAppearance; graphicStroke?: GraphicStroke; vectorShape?: VectorShape; uploadedImage?: UploadedImageAsset; componentRef?: z.infer<typeof ComponentReferenceSchema>; tokenBindings?: Record<string, string> };
+  editorData?: { booleanSources?: { ids: [string, string]; visibility: [boolean, boolean] }; responsiveMode?: "auto" | "fixed"; graphyText?: z.infer<typeof GraphyTextSchema>; graphicAppearance?: GraphicAppearance; graphicStroke?: GraphicStroke; vectorShape?: VectorShape; uploadedImage?: UploadedImageAsset; componentRef?: z.infer<typeof ComponentReferenceSchema>; tokenBindings?: Record<string, string> };
 };
 
 type UiNodeInput = {

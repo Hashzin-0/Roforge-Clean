@@ -1,8 +1,17 @@
 import type { FireRaster } from "./graphy-fire-renderer";
+import { mineralGeometry, compositeMineral } from "./graphy-mineral-geometry";
+import { graphyParam, type GraphyVariantOptions } from "./graphy-variant-options";
 import { clamp, smooth, shapeNoise, shapeHash, variantRaster, type VariantPixel, type VariantSlot } from "./graphy-variant-kernel";
 
 type Vec = [number, number, number];
 type RGBA = [number, number, number, number];
+type Controls=ReturnType<typeof mineralControls>;
+function mineralControls(options?:GraphyVariantOptions){
+  return {roughness:graphyParam(options,"roughness"), relief:graphyParam(options,"relief"),
+    reflection:graphyParam(options,"reflection"),grain:graphyParam(options,"grain"),
+    fracture:graphyParam(options,"fracture"), detail:graphyParam(options,"detail"),
+    transmission:graphyParam(options,"transmission"),clarity:graphyParam(options,"clarity")};
+}
 const TAU = Math.PI * 2;
 
 const dot = (a:Vec,b:Vec) => a[0]*b[0]+a[1]*b[1]+a[2]*b[2];
@@ -83,27 +92,29 @@ const metals:Record<string,Vec>={
   copper:[.97,.55,.36],bronze:[.84,.58,.30],
 };
 const metalRoughness:Record<string,number>={gold:.18,silver:.15,chrome:.075,copper:.22,bronze:.28};
-function metalShade(p:VariantPixel,id:string,slot:VariantSlot,size:number):RGBA {
-  const n0=normal(p.nx*2.15,p.ny*2.15+(p.v-.5)*.38);
+function metalShade(p:VariantPixel,id:string,slot:VariantSlot,size:number,k:Controls):RGBA {
+  const n0=slot===1?contourNormal(p,size,.17,1.14):
+    slot===2?contourNormal(p,size,.032,.38):
+    slot===6?contourNormal(p,size,.082,.48):contourNormal(p,size,.095,.72);
   let dx=n0[0],dy=n0[1],rough=metalRoughness[id]??.2,detail=1;
   if(slot===2) {
     // Tiny longitudinal tool marks make the specular response anisotropic.
-    const hair=shapeNoise(p.u*4,p.v*170)-.5;
+    const hair=shapeNoise(p.u*4,p.v*(90+k.grain*160))-.5;
     const cross=shapeNoise(p.u*9,p.v*80)-.5;
-    dy+=hair*.36;dx+=cross*.045;rough+=.20;
+    dy+=hair*.36+.72*Math.cos(p.v*17);dx+=cross*.045;rough+=.20;
     detail=1+hair*.20;
   } else if(slot===3) {
     // Hammered depressions on a metal sheet reflect individually. Continuous
     // height noise and its local derivative make real dent normals.
-    const slope=noiseSlope(p.u,p.v,22);
-    dx+=slope[0]*1.35;dy+=slope[1]*1.35;rough+=.13;
-    detail=.88+shapeNoise(p.u*22,p.v*22)*.22;
+    const slope=noiseSlope(p.u,p.v,7+k.detail*10);
+    dx+=slope[0]*2.4;dy+=slope[1]*2.4;rough+=.14;
+    detail=.80+shapeNoise(p.u*12,p.v*12)*.36;
   } else if(slot===4) {
     // The engraving is a recessed line cut into the surface, not a second
     // outline floating above the text. Curves turn around the bevel.
     const z=p.u*20+p.v*7+Math.sin(p.v*13)*.78;
     const stripe=(1+Math.cos(z*TAU))*.5;
-    const groove=Math.pow(stripe,16)*smooth(p.d/(size*.045+1));
+    const groove=Math.pow(stripe,11)*smooth(p.d/(size*.026+1));
     const edge=Math.sin(z*TAU)*Math.pow(stripe,9);
     dx+=edge*.56;dy+=edge*.31;rough+=.11+groove*.14;
     detail=1-groove*.54;
@@ -116,23 +127,18 @@ function metalShade(p:VariantPixel,id:string,slot:VariantSlot,size:number):RGBA 
     detail=.70+.36*smooth(grains);
   } else if(slot===6) {
     // Diamond-cut finish, with crisp reflective flat planes across each glyph.
-    const f=facets(p.u,p.v,id==="chrome"?7:10,13);
+    const f=facets(p.u,p.v,(id==="chrome"?7:10)*(.6+k.detail*.8),13);
     dx+=f[0]*1.6;dy+=f[1]*1.6;rough=Math.max(.075,rough*.68);
   }
-  const n=normal(dx,dy,Math.max(.18,n0[2]));
-  const r=reflected(n),env=metalStudio(r,clamp(rough,.07,.85));
+  const relief=.72+k.relief*.56, microGrain=.4+k.grain*1.2;
+  const n=normal(dx*relief,dy*relief,Math.max(.18,n0[2]));
+  const r=reflected(n),env=metalStudio(r,clamp(rough*(.52+.96*k.roughness),.035,.95))*(.55+.90*k.reflection);
   const grazing=Math.pow(1-clamp(n[2]),5), f0=metals[id]??metals.silver;
   const micro=shapeHash(p.x,p.y)-.5;
   const surface=(i:number)=>(f0[i]+(1-f0[i])*grazing)*
-    (env*detail*(1+micro*(slot===5?.12:.032))+.04);
+    (env*detail*(1+micro*microGrain*(slot===5?.12:.032))+.04);
   // Ambient term is reflected environment too; a conductor has no diffuse lobe.
-  const lit=output([surface(0),surface(1),surface(2)],p);
-  // Retain the base material's authored micro-etching and bevel lighting.
-  // The reflected studio light modulates it; it must not erase its gold,
-  // silver or copper character when a dark flag is reflected.
-  const keep=slot===1?.58:slot===2?.53:slot===6?.38:.46;
-  return [lit[0]*(1-keep)+p.r*keep,lit[1]*(1-keep)+p.g*keep,
-    lit[2]*(1-keep)+p.b*keep,p.a];
+  return output([surface(0),surface(1),surface(2)],p);
 }
 
 type Gem = {ior:number; absorption:Vec; tint:Vec; opacity:number};
@@ -142,21 +148,22 @@ const gems:Record<string,Gem>={
   emerald:{ior:1.58,absorption:[3.0,.30,1.37],tint:[.17,.97,.45],opacity:.98},
   obsidian:{ior:1.5,absorption:[5.6,5.8,5.4],tint:[.11,.08,.13],opacity:1},
 };
-function gemShade(p:VariantPixel,id:string,slot:VariantSlot,size:number):RGBA {
+function gemShade(p:VariantPixel,id:string,slot:VariantSlot,size:number,k:Controls):RGBA {
   const gem=gems[id]??gems.ice,obsidian=id==="obsidian";
   const n0=contourNormal(p,size,slot===4?.125:.078,slot===4?1.25:.36);
   let dx=n0[0],dy=n0[1],rough=slot===4?.14:.085,volume=1,inclusion=0;
   if(slot===1) {
     // Lapidary terraces are larger, coherent rectangular cuts. The emerald
     // profile uses elongated, aligned step planes rather than round ice cells.
-    const a=p.u*(id==="emerald"?7:5),b=p.v*5;
-    const fx=a-Math.floor(a),fy=b-Math.floor(b);
-    const xstep=fx<.18?-.78:fx>.82?.78:0;
-    const ystep=fy<.19?-.74:fy>.81?.74:0;
-    dx+=xstep*.72;dy+=ystep*.82;
-    volume=.72+.28*(1-Math.max(Math.abs(xstep),Math.abs(ystep)));
+    const step=p.d/Math.max(1,size*.033);
+    const terrace=Math.floor(step);
+    const bevel=step-terrace;
+    const plane=bevel<.28?1.15:bevel>.82?-.55:.12;
+    dx=p.nx*plane;dy=p.ny*plane;
+    const rect=Math.abs((p.u*5)%1-.5);dx+=(rect>.37?.34:-.11)*(id==="emerald"?1:.6);
+    volume=.42+.26*Math.min(3,terrace);
   } else if(slot===2) {
-    const f=facets(p.u,p.v,7,91);
+    const f=facets(p.u,p.v,4+6*k.detail,91);
     dx+=f[0]*2.5;dy+=f[1]*2.5;volume=.73+Math.abs(f[0]+f[1])*.26;
     rough=.055;
   } else if(slot===3) {
@@ -188,10 +195,12 @@ function gemShade(p:VariantPixel,id:string,slot:VariantSlot,size:number):RGBA {
   } else if(slot===6) {
     // Drusy surface: very small crystal planes with sparse sharp reflections,
     // rooted in the same material instead of a sprite layer over the letters.
-    const f=facets(p.u,p.v,22,177);dx+=f[0]*2.2;dy+=f[1]*2.2;
+    const f=facets(p.u,p.v,12+20*k.detail,177);dx+=f[0]*2.2;dy+=f[1]*2.2;
     inclusion=.17*shapeNoise(p.u*17,p.v*17);rough=.16;volume=.8;
   }
-  const n=normal(dx,dy,Math.max(.15,n0[2])),r=reflected(n);
+  const relief=.70+k.relief*.60;
+  const n=normal(dx*relief,dy*relief,Math.max(.15,n0[2])),r=reflected(n);
+  rough=clamp(rough*(1.50-k.clarity),.035,.6);
   const ndv=clamp(n[2]),f0=Math.pow((gem.ior-1)/(gem.ior+1),2);
   const fresnel=f0+(1-f0)*Math.pow(1-ndv,5);
   // Thickness-dependent transmission and absorption. This is a deterministic
@@ -203,48 +212,33 @@ function gemShade(p:VariantPixel,id:string,slot:VariantSlot,size:number):RGBA {
   const env=environment(r,rough);
   const direct=Math.pow(clamp(dot(r,KEY)),1/(.018+rough*rough*.6))*.94+
     Math.pow(clamp(dot(r,FILL)),1/(.012+rough*rough*.5))*.55;
-  const shine=(env*fresnel+direct*(.3+fresnel))*1.55;
+  const shine=(env*fresnel+direct*(.3+fresnel))*1.55*(.45+k.reflection*1.1);
   const glimmer=slot===6?Math.pow(clamp(dot(r,RIM)),36)*.32:0;
   const channel=(i:number)=>{
-    const transmitted=back*Math.exp(-gem.absorption[i]*path);
+    const transmitted=back*Math.exp(-gem.absorption[i]*path*(1.40-k.transmission*.80))*(.60+k.transmission*.80);
     const bulk=gem.tint[i]*(.08+.14*env)*(obsidian?.45:1);
     return (1-fresnel)*(transmitted*.68+bulk)+shine+
-      inclusion*(obsidian?.18:.41)+glimmer;
+      inclusion*(obsidian?.18:.41)*(.55+k.fracture*.90)+glimmer;
   };
-  return output([channel(0),channel(1),channel(2)],p,gem.opacity);
+  const opacity=obsidian?1:clamp(gem.opacity+(0.5-k.transmission)*.27+(0.5-k.clarity)*.1,.65,1);
+  return output([channel(0),channel(1),channel(2)],p,opacity);
 }
 
-/** Every preset modifies the actual sampled silhouette and material response.
- * Small bounded warps retain accents, counters and baseline; large shape
- * changes are supplied by the base raster. No background pixels are painted. */
-export function renderMineralVariant(base:FireRaster,id:string,slot:VariantSlot,size:number):FireRaster {
-  const metal=id in metals;
-  return variantRaster(base,size,{
-    normalRadius:metal?.065:undefined,
-    warp(x,y,u,v){
-      let dx=0,dy=0;
-      if(metal){
-        switch(slot){
-          case 1:dx=.012*Math.sin(v*7);dy=.009*Math.sin(u*5);break;
-          case 2:dx=.009*(shapeNoise(u*4,v*17)-.5);dy=.006*Math.sin(v*35);break;
-          case 3:dx=.034*(shapeNoise(u*14,v*14)-.5);dy=.030*(shapeNoise(u*14+3,v*14)-.5);break;
-          case 4:dx=.010*Math.sin(u*18+v*9);dy=.009*Math.cos(u*12+v*9);break;
-          case 5:dx=.056*(shapeNoise(u*6,v*6)-.5);dy=.053*(shapeNoise(u*6,v*6+7)-.5);break;
-          case 6:dx=.022*(shapeNoise(u*10,v*10)-.5);dy=.022*(shapeNoise(u*10+5,v*10)-.5);break;
-        }
-      }else{
-        switch(slot){
-          case 1:dx=.018*Math.sin(v*16);dy=.013*Math.sin(u*11);break;
-          case 2:dx=.023*(shapeNoise(u*7,v*7)-.5);dy=.022*(shapeNoise(u*7+7,v*7)-.5);break;
-          case 3:dx=.075*(shapeNoise(u*8,v*8)-.5);dy=.057*(shapeNoise(u*8,v*8+4)-.5);break;
-          case 4:dx=.015*Math.sin(v*6);dy=.015*Math.sin(u*6);break;
-          case 5:dx=.030*(shapeNoise(u*15,v*15)-.5);dy=.027*(shapeNoise(u*15,v*15+6)-.5);break;
-          case 6:dx=.041*(shapeNoise(u*21,v*21)-.5);dy=.041*(shapeNoise(u*21,v*21+3)-.5);break;
-        }
-      }
-      return [x+dx*size,y+dy*size];
-    },
-    shade:p=>metal?metalShade(p,id,slot,size):gemShade(p,id,slot,size),
+/** Every preset creates its own manufacturing geometry before lighting.
+ * The original raster is never modified; this fallback only supports older
+ * consumers lacking text metadata. The Graphy dispatcher passes clean text
+ * and font, so no styled silhouette is reused when creating a new preset. */
+export function renderMineralVariant(base:FireRaster,id:string,slot:VariantSlot,size:number,
+  text?:string,font?:string,options?:GraphyVariantOptions):FireRaster {
+  const metal=id in metals,k=mineralControls(options);
+  if(text===undefined||font===undefined)return variantRaster(base,size,{
+    normalRadius:metal?.04:.024,
+    shade:p=>metal?metalShade(p,id,slot,size,k):gemShade(p,id,slot,size,k),
   });
+  const {mask,crystals}=mineralGeometry(text,font,id,slot,size,metal,options);
+  const face=variantRaster(mask,size,{
+    normalRadius:slot===1||slot===4?.033:slot===6?.012:.020,
+    shade:p=>metal?metalShade(p,id,slot,size,k):gemShade(p,id,slot,size,k)
+  });
+  return compositeMineral(face,mask,crystals,metal,id,slot,size,options);
 }
-

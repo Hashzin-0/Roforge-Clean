@@ -8,6 +8,7 @@ import {type ReactNode} from "react";
 import {ThemeCordProvider} from "@/components/ui/theme-cord-context";
 import {useVisualFeature} from "@/lib/use-visual-experience";
 import {ThemePullCord} from "@/components/ui/theme-pull-cord";
+import {SeasonalExperience} from "@/components/seasonal/seasonal-experience";
 
 
 
@@ -30,6 +31,7 @@ export function SiteChrome({children}:{children:ReactNode}) {
   {voiceEnabled&&<RoforgeVoiceAgent/>}
   {cordEnabled&&<ThemePullCord/>}
   {children}
+  <SeasonalExperience/>
  </ThemeCordProvider>;
 }
 

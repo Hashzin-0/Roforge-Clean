@@ -1,13 +1,14 @@
 import { graphyFontCss, type GraphyMaterialId } from "./graphy-text-material";
-import { renderGraphyRaster } from "./graphy-text-raster";
+import { renderGraphyOutput } from "./graphy-text-raster";
+import type { GraphyVariantOptions } from "./graphy-variant-options";
 
 /** Preview and PNG use identical transparent material geometry. */
-export function renderGraphyTextPng(text:string,font:string,materialId:GraphyMaterialId):HTMLCanvasElement {
+export async function renderGraphyTextPng(text:string,font:string,materialId:GraphyMaterialId,options?:GraphyVariantOptions):Promise<HTMLCanvasElement> {
   const css=graphyFontCss(font),spec=css.fontStyle+" "+css.fontWeight+" 160px "+css.fontFamily;
-  return renderGraphyRaster(text,spec,materialId,160).canvas;
+  return (await renderGraphyOutput(text,spec,materialId,160,options)).canvas;
 }
-export function downloadGraphyTextPng(text:string,font:string,material:GraphyMaterialId) {
-  const canvas=renderGraphyTextPng(text,font,material);
+export async function downloadGraphyTextPng(text:string,font:string,material:GraphyMaterialId,options?:GraphyVariantOptions) {
+  const canvas=await renderGraphyTextPng(text,font,material,options);
   canvas.toBlob(blob=>{
     if(!blob)return;
     const url=URL.createObjectURL(blob),link=document.createElement("a");
