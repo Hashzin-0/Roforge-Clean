@@ -63,3 +63,50 @@ e [síntese de sinos por modos](https://www.dafx.de/paper-archive/2002/DAFX02_Ka
 As cenas não devem capturar a rolagem ou impedir o uso dos controles existentes. O limitador de quadros preserva a fase de 30 Hz para evitar perder um quadro por arredondamento dos tempos de atualização.
 
 Os módulos são carregados apenas quando uma cena está ativa. Movimento reduzido e os modos visuais leves usam versões estáticas; interações essenciais permanecem operáveis por teclado. Ao sair da cena, listeners, observers e ciclos de animação são liberados. Veja os módulos em `src/components/seasonal/` e a regra de calendário em `src/lib/seasonal-theme.ts`.
+
+
+### Relógio global e encerramento cinematográfico
+
+A borda inferior da saliência do cabeçalho pode ser puxada em qualquer página
+para revelar o relógio mecânico. Também abre por clique ou teclado e fecha
+com Escape. O segundo avança em passos de 1 s, no fuso IANA local; o ano fica
+acima dos ponteiros. Na virada, somente o último dígito gira para o ano novo;
+depois vem a onda. As mensagens passam por entrada elástica leve com letras
+embaralhadas e limpeza por feixe, terminando com o ano dinâmico.
+
+Os fogos continuam até o fim da última mensagem. O foguete final sobe do centro
+inferior e explode no centro; a caixa, o mostrador, o mecanismo e a tampa do
+relógio se recolhem em grupos e peças independentes. Os ponteiros dão a volta
+final, chegam às doze com uma única badalada e desaparecem após “Até {ano+1}”.
+A ocorrência automática termina sem alterar a preferência para anos futuros.
+A prévia administrativa não consome a ocorrência real.
+
+### Modelos e luz dos fogos
+
+Os 100 modelos V2 aprovados preservam centros, trajetórias e paleta da
+modelagem Blender. Há também caudas procedurais de um e dois loopings completos,
+em que o foguete desce temporariamente no arco. A forma, a cauda, a escala e o
+efeito são sorteados independentemente, inclusive em toques. Cintilação,
+cascata, pisca-pisca, explosões-filhas e combinações como coração e estrela
+têm trajetórias e tempos próprios. As variantes aprovadas de 2027 (número,
+coração, estrela, cascata e sequência de quatro foguetes) usam trajetórias
+extraídas da modelagem Blender, não caracteres desenhados sobre a explosão.
+Elas só aparecem no ano correspondente. O código editável está em
+`scripts/blender/roforge-firework-numerals.py`; para exportar, abra o
+`.blend` gerado com `scripts/seasonal/export-fireworks-numerals.py`. Eventos luminosos acompanham a posição e
+a cor de explosões e amostras das brasas. A iluminação da interface é uma
+aproximação em espaço de tela, com recorte de superfícies e texto, não um
+traçador de raios 3D. A camada não intercepta a entrada.
+
+O relógio GLB é uma modelagem original em Blender, com peças nomeadas para
+movimento independente. Recrie-o com
+`ROFORGE_CLOCK_OUTPUT=/tmp/clock-output blender -b -P scripts/blender/roforge-mechanical-clock.py`.
+O exportador das geometrias V2 está em
+`scripts/seasonal/export-fireworks-v2.py` e a referência dos loopings em
+`scripts/seasonal/looping-firework-paths.py`. O relógio usa um SVG de reserva
+quando WebGL não está disponível.
+
+Referências visuais e técnicas:
+- [PBS: tipos de fogos e suas silhuetas](https://www.pbs.org/a-capitol-fourth/fireworks-fun/name-that-firework/).
+- [Seiko Presage Style60s: mostrador e mecanismo visível](https://www.seikowatches.com/br-pt/products/presage/special/style60s/).
+- [Blender: formas e animação](https://docs.blender.org/manual/en/latest/animation/shape_keys/workflow.html).

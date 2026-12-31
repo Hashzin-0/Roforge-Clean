@@ -1,1 +1,10 @@
-{"$schema":"https://openapi.vercel.sh/vercel.json","git":{"deploymentEnabled":{"fix/pet-perseguicao-e-saliencia":false,"fix/pet-repouso-e-viradas-suaves":false}}}
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "git": {
+    "deploymentEnabled": {
+      "fix/pet-perseguicao-e-saliencia": false,
+      "fix/pet-repouso-e-viradas-suaves": false,
+      "fix/relogio-global-virada": false
+    }
+  }
+}

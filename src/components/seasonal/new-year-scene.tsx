@@ -5,14 +5,21 @@ import styles from "./new-year-scene.module.css";
 import {createNewYearDomDistortion} from "./new-year-distortion-dom";
 import {getNewYearAudio} from "./new-year-audio";
 import {NewYearCursorFireworks} from "./new-year-cursor-fireworks";
-import {CEREMONY_BURSTS_MS,CEREMONY_SECONDS_AFTER} from "./new-year-ceremony-track";
+import {CEREMONY_BURSTS_MS} from "./new-year-ceremony-track";
 import {browserTimeZone,createUtcClock,nextLocalNewYear,zonedCalendar} from "@/lib/utc-clock";
+import {YEAR_ROLL_MS,GREETING_START_MS,greetingGlyphs,greetingSequence,greetingLineRanges,waveDelayAfterYearRoll,yearRollProgress} from "@/lib/header-clock";
+import {NewYearGreeting} from "@/components/new-year-greeting";
+import {pickFireworkComposition,paintFireworkComposition,compositionLightEvents,type FireworkComposition} from "@/lib/firework-composition";
+import {emitFireworkLight} from "./new-year-firework-lighting";
+import {NewYearFinale} from "./new-year-finale";
+import {FINALE_CLOCK_IN,FINALE_END} from "@/lib/new-year-finale";
 
 const TAU=Math.PI*2;
 type Countdown={days:number;hours:number;minutes:number;seconds:number;remaining:number};
 type Star={x:number;y:number;radius:number;phase:number;speed:number;warm:boolean};
 type Pulse={x:number;y:number;started:number};
-type Spark={x:number;y:number;vx:number;vy:number;born:number;life:number;radius:number;hue:number};
+type SkyFirework={x:number;y:number;fromX:number;fromY:number;radius:number;launch:number;burst:number;
+ composition:FireworkComposition;lights:ReturnType<typeof compositionLightEvents>;lit:number};
 type Stage={w:number;h:number;dpr:number;cx:number;cy:number;radius:number};
 type ProtectedText={value:string;font:string;letterSpacing:string};
 type ProtectedBox={x:number;y:number;w:number;h:number;weight:number;radius:number;clip?:string;text?:ProtectedText};
@@ -160,6 +167,7 @@ export type NewYearSceneProps={
   /** An injectable local target, primarily useful for previews and tests. */
   target?:Date;
   onMidnight?:()=>void;
+  onCeremonyFinished?:(year:number)=>void;
   /** Authorized caller mounts a separate ephemeral preview. It has an
    * independent five-second virtual countdown and never alters real time. */
   preview?:boolean;
@@ -177,13 +185,13 @@ export function countdownParts(nowMs:number,targetMs:number):Countdown {
 }
 export function clockAngles(anchor:Date,nowMs:number,zone=browserTimeZone()){
   const p=zonedCalendar(anchor.getTime(),zone);
-  const elapsed=(nowMs-anchor.getTime())/1000,sec=p.second+anchor.getUTCMilliseconds()/1000+elapsed;
+  const elapsed=Math.floor(nowMs/1000)-Math.floor(anchor.getTime()/1000),sec=p.second+elapsed;
   const minute=p.minute+sec/60,hour=p.hour%12+minute/60;
   return {hour:hour*30,minute:minute*6,second:sec*6};
 }
 export function previewNewYearWindow(realStartMs:number,zone=browserTimeZone()){
   const targetMs=localNewYear(new Date(realStartMs),zone).getTime(),realTargetMs=realStartMs+12000;
-  return {targetMs,realTargetMs,offset:targetMs-realTargetMs,realEndMs:realTargetMs+19000};
+  return {targetMs,realTargetMs,offset:targetMs-realTargetMs,realEndMs:realTargetMs+FINALE_END};
 }
 const pad=(n:number)=>String(n).padStart(2,"0");
 function randomGenerator(seed:number){
@@ -316,10 +324,10 @@ function drawHand(ctx:CanvasRenderingContext2D,cx:number,cy:number,len:number,an
 }
 /** Real wall-clock time and countdown are engraved onto the same instrument,
  * not mounted as a floating button or a separate UI reminder. */
-function paintLivingClock(ctx:CanvasRenderingContext2D,stage:Stage,colors:SkyColors,clock:ClockState|null,wallMs:number,t:number,energy:number,focused:boolean,light:boolean){
+function paintLivingClock(ctx:CanvasRenderingContext2D,stage:Stage,colors:SkyColors,clock:ClockState|null,wallMs:number,t:number,energy:number,focused:boolean,light:boolean,animated:boolean){
   const {cx,cy,radius:r}=stage;
   const localNow=wallMs;
-  const elapsed=clock?(localNow-clock.anchor.getTime())/1000:0;
+  const elapsed=clock?Math.floor(localNow/1000)-Math.floor(clock.anchor.getTime()/1000):0;
   const angle=clock?{hour:clock.angles.hour+elapsed/120,minute:clock.angles.minute+elapsed*.1,
     second:clock.angles.second+elapsed*6}:{hour:0,minute:0,second:0};
   const count=clock?countdownParts(localNow,clock.targetMs):null,done=count?.remaining===0;
@@ -349,30 +357,79 @@ function paintLivingClock(ctx:CanvasRenderingContext2D,stage:Stage,colors:SkyCol
   ctx.fillStyle=colors.hour;ctx.beginPath();ctx.arc(cx,cy,Math.max(2,r*.015),0,TAU);ctx.fill();
   if(clock&&count){
     ctx.save();ctx.textAlign="center";ctx.textBaseline="middle";ctx.fillStyle=rgba(colors.warm,.91);
-    ctx.font=`500 ${Math.max(18,r*.15)}px Georgia,serif`;
+    const size=Math.max(19,r*.14),year=String(clock.year);
+    ctx.font=`500 ${size}px Georgia,serif`;
     ctx.shadowColor=rgba(colors.warm,light?.08:.21);ctx.shadowBlur=6;
-    ctx.fillText(String(clock.year),cx,cy-r*.29);
+    // Keep the year clear of the hands, above their maximum reach. The
+    // final digit rolls upward on the first bell, not during the countdown.
+    const yearY=cy-r*.92,roll=localNow-clock.targetMs;
+    if(roll>=0&&roll<YEAR_ROLL_MS){
+      const p=yearRollProgress(roll),ease=p*p*(3-2*p),prefix=year.slice(0,-1);
+      const width=ctx.measureText(year).width,last=ctx.measureText(year.slice(-1)).width;
+      const x=cx-width/2,dx=x+width-last;
+      ctx.textAlign="left";ctx.fillText(prefix,x,yearY);
+      ctx.save();ctx.beginPath();ctx.rect(dx-1,yearY-size*.65,last+2,size*1.3);ctx.clip();
+      ctx.fillText(String(clock.year-1).slice(-1),dx,yearY-ease*size*1.3);
+      ctx.fillText(year.slice(-1),dx,yearY+(1-ease)*size*1.3);ctx.restore();
+      ctx.textAlign="center";
+    }else ctx.fillText(year,cx,yearY);
     ctx.shadowBlur=0;
     ctx.fillStyle=rgba(colors.cold,.89);ctx.font=`600 ${Math.max(10,r*.043)}px system-ui,sans-serif`;
     ctx.fillText(clock.preview?"PRÉVIA DA VIRADA":done?"UMA NOVA ÓRBITA":"ATÉ MEIA-NOITE LOCAL",cx,cy+r*.29);
     ctx.fillStyle=colors.hour;
     const time=`${count.days?`${pad(count.days)}d `:""}${pad(count.hours)}:${pad(count.minutes)}:${pad(count.seconds)}`;
     ctx.font=`600 ${Math.max(14,r*.088)}px ui-monospace,monospace`;
-    ctx.fillText(done?"FELIZ ANO NOVO":time,cx,cy+r*.42);
+    if(done){
+      const since=localNow-clock.targetMs,elapsed=since-GREETING_START_MS;
+      if(elapsed>=0){
+        const phase=greetingSequence(elapsed,animated,clock.year);
+        const chars=Array.from(phase.text);
+        const size=Math.max(14,r*.088),charWidth=ctx.measureText("M").width||size*.6;
+        const maxChars=Math.floor(r*1.45/charWidth);
+        const lines=greetingLineRanges(phase.text,maxChars);
+        const widthsOfLines=lines.map(line=>(line.end-line.start)*charWidth);
+        const width=Math.max(...widthsOfLines),left=cx-width/2,y=cy+r*.92;
+        ctx.save();
+        if(phase.beam){
+          const cut=left+width*phase.wipe;
+          ctx.beginPath();ctx.rect(cut,y-size*2,Math.max(0,left+width-cut),size*4);ctx.clip();
+        }
+        const glyphs=phase.moving?greetingGlyphs(phase.age,animated,phase.text):null;
+        lines.forEach((line,row)=>{
+          let x=cx-widthsOfLines[row]/2;
+          const lineY=y+(row-(lines.length-1)/2)*size*1.2;
+          ctx.textAlign="left";
+          if(!glyphs){ctx.fillText(chars.slice(line.start,line.end).join(""),x,lineY);return;}
+          for(let i=line.start;i<line.end;i++){
+            const g=glyphs[i];
+            ctx.save();ctx.globalAlpha=g.opacity;ctx.translate(x,lineY+g.y*size);ctx.scale(g.scale,g.scale);
+            ctx.fillText(g.char,0,0);ctx.restore();x+=charWidth;
+          }
+        });
+        ctx.restore();
+        if(phase.beam){
+          const cut=left+width*phase.wipe;
+          ctx.save();ctx.shadowColor=rgba(colors.warm,1);ctx.shadowBlur=12;
+          ctx.fillStyle=rgba(colors.warm,.9);ctx.fillRect(cut-1,y-size*lines.length*.65,2,size*lines.length*1.3);ctx.restore();
+        }
+      }
+    }else ctx.fillText(time,cx,cy+r*.42);
     ctx.restore();
   }
 }
-export function NewYearScene({className="",compact=false,animated=true,mode="inline",target,onMidnight,preview=false,onPreviewEnd}:NewYearSceneProps){
+export function NewYearScene({className="",compact=false,animated=true,mode="inline",target,onMidnight,onCeremonyFinished,preview=false,onPreviewEnd}:NewYearSceneProps){
   const root=useRef<HTMLElement>(null),canvas=useRef<HTMLCanvasElement>(null);
   const waveCanvas=useRef<HTMLCanvasElement>(null),fireworksCanvas=useRef<HTMLCanvasElement>(null);
   const [clock,setClock]=useState<ClockState|null>(null);
+  const [ceremonyStarted,setCeremonyStarted]=useState(false);
   const clockRef=useRef<ClockState|null>(null),motionReduced=useRef(false);
   const pulseRef=useRef<(x?:number,y?:number)=>void>(()=>{});
-  const redrawRef=useRef<(()=>void)|null>(null),midnightRef=useRef<(()=>void)|null>(null);
+  const redrawRef=useRef<(()=>void)|null>(null),midnightRef=useRef<((elapsed:number)=>void)|null>(null);
   const prepareDistortionRef=useRef<(()=>boolean)|null>(null);
   const audioRef=useRef<{controller:ReturnType<typeof getNewYearAudio>;lease:number;now:()=>number}|null>(null);
   const keyboardFocused=useRef(false);
   const callback=useRef(onMidnight);callback.current=onMidnight;
+  const finishedCallback=useRef(onCeremonyFinished);finishedCallback.current=onCeremonyFinished;
   const previewCallback=useRef(onPreviewEnd);previewCallback.current=onPreviewEnd;
   const targetTime=target?.getTime();
 
@@ -389,7 +446,7 @@ export function NewYearScene({className="",compact=false,animated=true,mode="inl
     controller.prepareInteractions(lease);
     const audioSession={controller,lease,now:getNow};audioRef.current=audioSession;
     const finishPreview=()=>{if(!dead&&!ended){ended=true;previewCallback.current?.();}};
-    if(simulated)endTimer=window.setTimeout(finishPreview,31000);
+    if(simulated)endTimer=window.setTimeout(finishPreview,12000+FINALE_END+500);
     const unlock=(event:Event)=>{void controller.unlock(event);};
     window.addEventListener("pointerdown",unlock,{capture:true,passive:true});
     window.addEventListener("pointerup",unlock,{capture:true,passive:true});
@@ -401,12 +458,13 @@ export function NewYearScene({className="",compact=false,animated=true,mode="inl
       controller.stop(lease);at=next;runId="live:"+at;lease=controller.start(runId);
       audioSession.lease=lease;controller.prepareInteractions(lease);
       delivered=false;prepared=false;nearSync=false;previous=getNow();
+      setCeremonyStarted(false);
     };
     const tick=()=>{
       if(dead)return;
       refreshTarget();
       const now=getNow(),count=countdownParts(now,at),anchor=new Date(now);
-      const value={count,angles:clockAngles(anchor,now,zone),year:zonedCalendar(at,zone).year,
+      const value={count,angles:clockAngles(anchor,now,zone),year:zonedCalendar(now,zone).year,
         anchor,targetMs:at,zone,now:getNow,preview,synced:preview||utc.synced()};
       clockRef.current=value;setClock(value);redrawRef.current?.();
       if(clockReady)controller.update({nowMs:now,targetMs:at,runId,lease,visible:!document.hidden,clockRevision:preview?0:utc.revision()});
@@ -416,11 +474,11 @@ export function NewYearScene({className="",compact=false,animated=true,mode="inl
       if(!prepared&&at>now&&at-now<=12000)prepared=prepareDistortionRef.current?.()??false;
       if(clockReady&&!delivered&&previous<at&&now>=at){
         delivered=true;
-        if(now-at<=1250&&!document.hidden)midnightRef.current?.();
+        if(now-at<=1250&&!document.hidden){setCeremonyStarted(true);midnightRef.current?.(now-at);}
         if(!preview)callback.current?.();
       }
       previous=now;
-      if(simulated&&now>=at+19000){finishPreview();return;}
+      if(simulated&&now>=at+FINALE_END+250){finishPreview();return;}
       const nextSecond=(Math.floor(now/1000)+1)*1000-now,until=at>now?at-now:Infinity;
       timer=window.setTimeout(tick,Math.max(1,Math.min(nextSecond,until)));
     };
@@ -464,9 +522,10 @@ export function NewYearScene({className="",compact=false,animated=true,mode="inl
     motionReduced.current=!animated||reducedQuery.matches;
     const rand=randomGenerator(3127007),stage:Stage={w:0,h:0,dpr:1,cx:0,cy:0,radius:0};
     let light=ambient&&document.documentElement.dataset.theme==="light",colors=skyColors(light);
-    const pulses:Pulse[]=[],sparks:Spark[]=[];
-    let stars:Star[]=[],raf=0,visible=true,dead=false,burstUntil=0,ceremonyStart=0,burstIndex=0;
-    let deadline:number|null=null;
+    const pulses:Pulse[]=[],fireworks:SkyFirework[]=[];
+    let previousComposition:FireworkComposition|undefined;
+    let stars:Star[]=[],raf=0,visible=true,dead=false,burstUntil=0,ceremonyStart=0,burstIndex=0,launchIndex=0;
+    let deadline:number|null=null,waveTimer=0,clockPlateVisible=true;
     let candidateObserver:IntersectionObserver|null=null,dirtyFrame=0,refreshCandidates=true,occlusionPending=false;
     let candidates:Element[]=[],protectedBoxes:ProtectedBox[]=[];
     const visibleCandidates=new Set<Element>();let maskSignature="",maskReady=!ambient,maskRevision=0,fxVisible=false;
@@ -474,7 +533,7 @@ export function NewYearScene({className="",compact=false,animated=true,mode="inl
     let reducedPulse:{x:number;y:number}|null=null;
     const paintStatic=()=>{
       paintBackground(bgCtx,stage.w,stage.h,mode);
-      if(ambient)paintClockPlate(bgCtx,stage,colors,light);
+      if(ambient&&clockPlateVisible)paintClockPlate(bgCtx,stage,colors,light);
     };
     // A mask update and an animation tick share the same RAF/paint.
     // This avoids two full Canvas submissions in one vsync while scrolling,
@@ -537,14 +596,22 @@ export function NewYearScene({className="",compact=false,animated=true,mode="inl
       paintStatic();stars=newStars(Math.max(30,Math.min(compact?100:150,Math.round(w*h/3400))));
       if(ambient){maskReady=false;maskSignature="";paintOcclusion(maskCtx,protectedBoxes,w,h);scheduleOcclusion(true);}else render(performance.now());
     };
-    const burst=(x:number,y:number,now:number)=>{
+    const showTimes=[...CEREMONY_BURSTS_MS,16300,17100];
+    const launchFirework=(due:number)=>{
       if(motionReduced.current||document.hidden)return;
-      const hue=[43,190,268,16][Math.floor(rand()*4)],count=compact?35:56;
-      for(let i=0;i<count;i++){
-        const a=(i/count)*TAU+(rand()-.5)*.11,v=(46+rand()**.65*146)*(compact?.68:1);
-        sparks.push({x,y,vx:Math.cos(a)*v,vy:Math.sin(a)*v,born:now,life:1.25+rand()*1.02,radius:.65+rand()*1.35,hue});
-      }
-      if(sparks.length>224)sparks.splice(0,sparks.length-224);
+      const x=stage.w*(.16+rand()*.68),y=stage.h*(.18+rand()*.32);
+      const current=clockRef.current,year=current?zonedCalendar(current.targetMs,current.zone).year:undefined;
+      const composition=pickFireworkComposition(Math.random,previousComposition,year);
+      // Give the approved 2027 studies a place in the celebration even when
+      // random draws would otherwise miss them.
+      if(year===2027&&due===16300)composition.numberForm="heart";
+      if(year===2027&&due===17100)composition.numberForm="sequence";
+      if(composition.numberForm&&(composition.effect==="nested"||composition.effect==="multi"))composition.effect="classic";
+      previousComposition=composition;
+      const options={x,y,fromX:Math.max(0,Math.min(stage.w,x+(rand()-.5)*stage.w*.18)),
+       fromY:stage.h+20,radius:Math.min(stage.w,stage.h)*(.09+rand()*.15),ascent:1,burst:0};
+      fireworks.push({...options,launch:ceremonyStart+due-800,burst:ceremonyStart+due,composition,
+       lights:compositionLightEvents(composition,options),lit:0});
     };
     const drawPulse=(p:Pulse,now:number)=>{
       const age=(now-p.started)/1000;if(age<0||age>1.35)return;
@@ -565,6 +632,9 @@ export function NewYearScene({className="",compact=false,animated=true,mode="inl
     };
     const render=(now:number)=>{
       if(!stage.w||!stage.h||dead||!maskReady)return;
+      const activeClock=clockRef.current;
+      const showClock=!activeClock||activeClock.now()-activeClock.targetMs<FINALE_CLOCK_IN;
+      if(ambient&&showClock!==clockPlateVisible){clockPlateVisible=showClock;paintStatic();}
       const {w,h,dpr,cx,cy,radius:r}=stage;
       if(motionReduced.current&&fxVisible){fx.clearRect(0,0,w,h);fxVisible=false;}
       ctx.clearRect(0,0,w,h);ctx.drawImage(bg,0,0,bg.width,bg.height,0,0,w,h);
@@ -589,10 +659,10 @@ export function NewYearScene({className="",compact=false,animated=true,mode="inl
           ctx.lineWidth=.6;ctx.beginPath();ctx.moveTo(p.x-3,p.y);ctx.lineTo(p.x+3,p.y);ctx.moveTo(p.x,p.y-3);ctx.lineTo(p.x,p.y+3);ctx.stroke();
         }
       }
-      if(ambient){
+      if(ambient&&clockPlateVisible){
         let energy=0;
         for(const p of pulses){const age=Math.max(0,(now-p.started)/1350);energy=Math.max(energy,Math.max(0,1-age)*Math.exp(-Math.hypot(cx-p.x,cy-p.y)/Math.max(1,r*1.9)));}
-        paintLivingClock(ctx,stage,colors,clockRef.current,clockRef.current?.now()??Date.now(),t,energy,keyboardFocused.current,light);
+        paintLivingClock(ctx,stage,colors,clockRef.current,clockRef.current?.now()??Date.now(),t,energy,keyboardFocused.current,light,!motionReduced.current);
       }
       if(reducedPulse){
         ctx.strokeStyle=rgba(colors.warm,.60);ctx.lineWidth=1.5;ctx.beginPath();ctx.arc(reducedPulse.x,reducedPulse.y,19,0,TAU);ctx.stroke();
@@ -610,13 +680,18 @@ export function NewYearScene({className="",compact=false,animated=true,mode="inl
         if(gpuVisible||fxVisible)fx.clearRect(0,0,w,h);
         fxVisible=gpuVisible;
         sparksCtx.save();sparksCtx.globalCompositeOperation=light?"source-over":"lighter";
-        for(let i=sparks.length-1;i>=0;i--){
-          const s=sparks[i],age=(now-s.born)/1000;
-          if(age>s.life){sparks.splice(i,1);continue;}
-          const drag=(1-Math.exp(-age*1.45))/1.45,x=s.x+s.vx*drag,y=s.y+s.vy*drag+39*age*age,fade=(1-age/s.life)**1.5,trail=.042+.075*fade;
-          sparksCtx.strokeStyle=`hsla(${s.hue},88%,${light?45:77}%,${fade*.85})`;sparksCtx.lineWidth=s.radius;
-          sparksCtx.beginPath();sparksCtx.moveTo(x-s.vx*trail,y-s.vy*trail);sparksCtx.lineTo(x,y);sparksCtx.stroke();
-          sparksCtx.fillStyle=`hsla(${s.hue},92%,${light?42:89}%,${fade*.8})`;sparksCtx.beginPath();sparksCtx.arc(x,y,s.radius*.52,0,TAU);sparksCtx.fill();
+        for(let i=fireworks.length-1;i>=0;i--){
+          const f=fireworks[i],age=now-f.burst;
+          if(age>2300){fireworks.splice(i,1);continue;}
+          const progress=age<0?-1:Math.min(1,age/2300);
+          while(progress>=0&&f.lit<f.lights.length&&progress>=f.lights[f.lit].at){
+            const l=f.lights[f.lit++];emitFireworkLight({x:l.x,y:l.y,color:l.color,energy:l.energy,radius:Math.max(100,l.radius*3.2)});
+          }
+          paintFireworkComposition(sparksCtx,f.composition,{
+            x:f.x,y:f.y,fromX:f.fromX,fromY:f.fromY,radius:f.radius,
+            ascent:Math.max(0,Math.min(1,(now-f.launch)/(f.burst-f.launch))),
+            burst:progress
+          });
         }
         sparksCtx.restore();
         if(gpuVisible&&ambient){
@@ -636,13 +711,18 @@ export function NewYearScene({className="",compact=false,animated=true,mode="inl
       if(next.draw||maskChanged){
         // Follow the approved mix's prominent bursts. A background stall
         // drops missed flashes instead of replaying a pile of fireworks.
-        while(burstUntil>0&&burstIndex<CEREMONY_BURSTS_MS.length&&now-ceremonyStart>=CEREMONY_BURSTS_MS[burstIndex]){
-          const due=CEREMONY_BURSTS_MS[burstIndex++];
+        while(burstUntil>0&&launchIndex<showTimes.length&&now-ceremonyStart>=showTimes[launchIndex]-800){
+          const due=showTimes[launchIndex++];
+          if(now-ceremonyStart-due<180)launchFirework(due);
+        }
+        while(burstUntil>0&&burstIndex<showTimes.length&&now-ceremonyStart>=showTimes[burstIndex]){
+          const due=showTimes[burstIndex++];
           if(now<burstUntil&&now-ceremonyStart-due<180){
-            const x=stage.w*(.16+rand()*.68),y=stage.h*(.18+rand()*.32);
-            burst(x,y,now);
-            const sound=audioRef.current;
-            if(sound)sound.controller.firework(sound.now(),2*x/Math.max(1,stage.w)-1,sound.lease);
+            const f=fireworks.find(f=>Math.abs(f.burst-ceremonyStart-due)<1);
+            if(f){
+              const sound=audioRef.current;
+              if(sound)sound.controller.firework(sound.now(),2*f.x/Math.max(1,stage.w)-1,sound.lease);
+            }
           }
         }
         render(now);
@@ -661,10 +741,18 @@ export function NewYearScene({className="",compact=false,animated=true,mode="inl
       wake();
     };
     redrawRef.current=()=>{if(motionReduced.current&&visible&&!document.hidden)render(performance.now());};
-    midnightRef.current=()=>{
+    midnightRef.current=(elapsed)=>{
       if(motionReduced.current||document.hidden)return;
-      const now=performance.now();distortion.start({now,x:stage.cx,y:stage.cy,light});
-      ceremonyStart=now;burstIndex=0;burstUntil=now+CEREMONY_SECONDS_AFTER*1000;wake();
+      const now=performance.now();ceremonyStart=now-elapsed;
+      launchIndex=0;burstIndex=0;burstUntil=ceremonyStart+18000;
+      window.clearTimeout(waveTimer);
+      const launch=()=>{
+        waveTimer=0;if(dead||document.hidden||motionReduced.current)return;
+        distortion.start({now:performance.now(),x:stage.cx,y:stage.cy,light});wake();
+      };
+      const delay=waveDelayAfterYearRoll(elapsed);
+      if(delay>0)waveTimer=window.setTimeout(launch,delay);else launch();
+      wake();
     };
     let gesture:{id:number;x:number;y:number;at:number;travel:number}|null=null;
     const pointerDown=(event:PointerEvent)=>{
@@ -700,20 +788,21 @@ export function NewYearScene({className="",compact=false,animated=true,mode="inl
     },{threshold:0}):null;
     intersection?.observe(element);
     const onVisibility=()=>{
-      if(document.hidden){gesture=null;cancel();distortion.stop();if(dirtyFrame){cancelAnimationFrame(dirtyFrame);dirtyFrame=0;}}
+      if(document.hidden){gesture=null;window.clearTimeout(waveTimer);cancel();distortion.stop();if(dirtyFrame){cancelAnimationFrame(dirtyFrame);dirtyFrame=0;}}
       else{flushOcclusion();render(performance.now());wake();}
     };
     const onMotion=()=>{
       motionReduced.current=!animated||reducedQuery.matches;
       if(motionReduced.current){
-        cancel();distortion.stop();if(dirtyFrame){cancelAnimationFrame(dirtyFrame);dirtyFrame=0;}flushOcclusion();
-        sparks.length=0;pulses.length=0;burstUntil=0;render(performance.now());
+        window.clearTimeout(waveTimer);cancel();distortion.stop();if(dirtyFrame){cancelAnimationFrame(dirtyFrame);dirtyFrame=0;}flushOcclusion();
+        fireworks.length=0;pulses.length=0;burstUntil=0;render(performance.now());
       }else{if(dirtyFrame){cancelAnimationFrame(dirtyFrame);dirtyFrame=0;}reducedPulse=null;wake();}
     };
     document.addEventListener("visibilitychange",onVisibility);reducedQuery.addEventListener("change",onMotion);
     const onScroll=()=>scheduleOcclusion(),onWindowResize=()=>scheduleOcclusion(true);
     const observer=ambient&&typeof MutationObserver!=="undefined"?new MutationObserver(records=>{
-      const external=records.filter(record=>!element.contains(record.target)&&!element.contains(record.target.parentElement));
+      const decorative=(node:Node)=>Boolean((node instanceof Element?node:node.parentElement)?.closest(".rf-clock-dock, [data-ny-finale-layer], [data-firework-lighting]"));
+      const external=records.filter(record=>!element.contains(record.target)&&!element.contains(record.target.parentElement)&&!decorative(record.target));
       if(external.length){
         const refresh=external.some(record=>record.type==="childList"&&[...Array.from(record.addedNodes),...Array.from(record.removedNodes)].some(n=>n.nodeType===Node.ELEMENT_NODE));
         scheduleOcclusion(refresh);
@@ -728,7 +817,7 @@ export function NewYearScene({className="",compact=false,animated=true,mode="inl
     if(ambient){window.addEventListener("scroll",onScroll,{passive:true,capture:true});window.addEventListener("resize",onWindowResize,{passive:true});}
     resize();wake();
     return ()=>{
-      dead=true;cancel();if(dirtyFrame)cancelAnimationFrame(dirtyFrame);
+      dead=true;window.clearTimeout(waveTimer);cancel();if(dirtyFrame)cancelAnimationFrame(dirtyFrame);
       resizeObserver?.disconnect();intersection?.disconnect();candidateObserver?.disconnect();observer?.disconnect();themeObserver?.disconnect();
       window.removeEventListener("scroll",onScroll,true);window.removeEventListener("resize",onWindowResize);
       input.removeEventListener("pointerdown",pointerDown as EventListener);input.removeEventListener("pointermove",pointerMove as EventListener);
@@ -747,6 +836,9 @@ export function NewYearScene({className="",compact=false,animated=true,mode="inl
     <canvas ref={waveCanvas} className={styles.distortion} data-new-year-distortion aria-hidden="true"/>
     <canvas ref={fireworksCanvas} className={styles.fireworks} aria-hidden="true"/>
     <NewYearCursorFireworks root={root} audio={audioRef} animated={animated} ambient={mode==="ambient"} preview={preview}/>
+    {ceremonyStarted&&clock&&<NewYearFinale target={clock.targetMs} year={clock.year} now={clock.now} animated={animated}
+      onBell={()=>{const audio=audioRef.current;if(audio)audio.controller.finalBell(audio.lease);}}
+      onDone={()=>{setCeremonyStarted(false);if(!preview)finishedCallback.current?.(clock.year);}}/>}
     {mode==="ambient"?<>
       <span className={styles.visuallyHidden} role="timer" aria-live="off" aria-label={preview?"Prévia: "+readable:readable} data-new-year-clock>{done?"Feliz Ano Novo!":time}</span>
       <button type="button" className={styles.skyAction} data-new-year-pulse aria-label="Disparar pulso gravitacional no relógio celeste"
@@ -768,7 +860,9 @@ export function NewYearScene({className="",compact=false,animated=true,mode="inl
         <span className={styles.hour} aria-hidden="true"/><span className={styles.minute} aria-hidden="true"/><span className={styles.second} aria-hidden="true"/>
         <span className={styles.pivot} aria-hidden="true"/><span className={styles.dialYear} aria-hidden="true">{clock?.year??""}</span>
       </button>
-      <span className={styles.timer} role="timer" aria-live="off" aria-label={readable}>{done?"Feliz Ano Novo!":time}</span>
+      <span className={styles.timer} role="timer" aria-live="off" aria-label={done?"Feliz Ano Novo":readable}>
+       {done&&clock?<NewYearGreeting startsAt={clock.targetMs+GREETING_START_MS} now={clock.now} animated={animated} year={clock.year}/>:time}
+      </span>
       <p className={styles.caption}>{done?`Bem-vindo, ${clock?.year??""}.`:"Toque no relógio para acender o céu."}</p>
     </div>}
     <span className={styles.visuallyHidden} role="status">{done?`Feliz Ano Novo de ${clock?.year??""}!`:""}</span>

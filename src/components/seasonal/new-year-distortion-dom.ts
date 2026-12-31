@@ -2,7 +2,7 @@ import {
   type WaveRenderer,makeParticles,newFront,particleAt,rimLumps,waveFront,type DotBuffer,type Spot,
 } from "distortion-waves";
 import {
-  NEW_YEAR_DISTORTION_DURATION_MS,newYearDistortionGeometry,newYearDistortionSource,newYearDistortionStyle,
+  NEW_YEAR_DISTORTION_DURATION_MS,newYearDistortionGeometry,newYearDistortionSource,newYearDistortionStyle,themeWaveAccent,
 } from "./new-year-distortion";
 import {createExactCenterWaveRenderer} from "./new-year-distortion-center-shader";
 
@@ -13,6 +13,10 @@ function motionAllowed(){
     !(typeof window.matchMedia==="function"&&window.matchMedia("(prefers-reduced-motion: reduce)").matches);
 }
 const clamp=(v:number,lo:number,hi:number)=>Math.max(lo,Math.min(hi,v));
+function currentThemeAccent(){
+  try{return themeWaveAccent(getComputedStyle(document.documentElement).getPropertyValue("--rf-theme-accent"));}
+  catch{return themeWaveAccent();}
+}
 function ground(light:boolean,provided?:string){
   if(provided)return provided;
   const missing=light?"#f6efe6":"#0c0a09";
@@ -153,6 +157,7 @@ export function createNewYearDomDistortion(output:HTMLCanvasElement){
   }
   function prepare(ctx:CanvasRenderingContext2D,w:number,h:number,light:boolean,groundColor?:string){
     if(start||!motionAllowed()||w<=0||h<=0)return false;
+    style.palette=newYearDistortionStyle(currentThemeAccent()).palette;
     if(!ensure())return backend==="unavailable";
     try{
       const g=geometry(ctx,w,h);upload(ctx,g,light,ground(light,groundColor));
@@ -172,6 +177,8 @@ export function createNewYearDomDistortion(output:HTMLCanvasElement){
   }
   function begin(value:NewYearWaveStart){
     if(disposed||!motionAllowed())return false;
+    // A visitor may have switched themes since the prewarm.
+    style.palette=newYearDistortionStyle(currentThemeAccent()).palette;
     cancelRelease();start={...value};anchor=null;dirty=true;
     return true;
   }

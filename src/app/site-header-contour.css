@@ -8,6 +8,10 @@ html .site-layout-header>.rf-site-header{
  position:fixed;top:var(--rf-header-safe-top);inset-inline:0;height:var(--rf-header-height);min-height:var(--rf-header-height);
  isolation:isolate;overflow:visible;background:none;backdrop-filter:none;border:0!important;box-shadow:none;
  --rf-header-paint:#15100d;--rf-header-line:#795033;
+ --rf-base-lip-width:39px;--rf-base-lip-height:21px;--rf-clock-pull:0;
+ --rf-clock-extra-height:clamp(220px,62vw,270px);
+ --rf-header-lip-width:calc(var(--rf-base-lip-width) + (min(94vw,360px) - var(--rf-base-lip-width)) * var(--rf-clock-pull));
+ --rf-header-lip-height:calc(var(--rf-base-lip-height) + var(--rf-clock-extra-height) * var(--rf-clock-pull));
 }
 html[data-theme=light] .site-layout-header>.rf-site-header{
  --rf-header-paint:var(--rf-theme-bg);--rf-header-line:var(--rf-theme-border);background:none;
@@ -46,15 +50,14 @@ html .site-layout-header>.rf-site-header-reference{padding-inline:clamp(20px,5vw
 /* The actual dock stays mounted across routes, including the standalone
    editor. Only the header skin responds to the dock's existing state. */
 body:has(.rf-header-houses-voice){--rf-voice-seam:calc(var(--rf-header-safe-top) + var(--rf-header-height))}
-body:has(.roforge-voice-agent) .rf-header-houses-voice>.rf-header-contour{
- --rf-header-lip-width:39px;--rf-header-lip-height:21px;
+html .rf-site-header:not(.rf-header-houses-voice){--rf-base-lip-width:32px;--rf-base-lip-height:16px}
+body:has(.roforge-voice-agent.is-active) .rf-header-houses-voice{
+ --rf-base-lip-width:140px;--rf-base-lip-height:34px;
 }
-body:has(.roforge-voice-agent.is-active) .rf-header-houses-voice>.rf-header-contour{
- --rf-header-lip-width:min(90%,140px);--rf-header-lip-height:34px;
+body:has(.roforge-voice-agent.is-dock-panel-open) .rf-header-houses-voice{
+ --rf-base-lip-width:216px;--rf-base-lip-height:92px;
 }
-body:has(.roforge-voice-agent.is-dock-panel-open) .rf-header-houses-voice>.rf-header-contour{
- --rf-header-lip-width:min(96%,216px);--rf-header-lip-height:92px;
-}
+.rf-site-header[data-clock-dragging=true] .rf-header-contour{transition:none}
 body:has(.rf-header-houses-voice) .roforge-voice-dock-back{display:none}
 body:has(.rf-header-houses-voice) .roforge-voice-dock{top:calc(var(--rf-voice-seam) - 6px);gap:6px}
 /* Lift only the collapsed icon so the smaller visible bay does not cut
@@ -103,3 +106,8 @@ html[data-theme=light] body:has(.rf-header-houses-voice) .roforge-voice-dock>.ro
  grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:clamp(4px,1vw,12px)
 }
 .engine-mode-header>.rf-seasonal-brand{padding-inline-start:8px}
+
+/* At the giant burst the same instrument moves to the center of the stage.
+   Hide its header dock until the finale ends; the user's open state survives. */
+html[data-ny-finale=transfer] .rf-site-header{--rf-clock-pull:0!important}
+html[data-ny-finale=transfer] .rf-clock-dock{visibility:hidden;pointer-events:none}

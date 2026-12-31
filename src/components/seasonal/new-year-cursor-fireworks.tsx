@@ -1,7 +1,10 @@
 "use client";
 import {useEffect,type RefObject} from "react";
 import type {NewYearAudioController} from "./new-year-audio";
-import {createFireworkPicker,fireworkFlightPoint,makeFireworkFlight,type FireworkFlight} from "./new-year-firework-flight";
+import {createFireworkPicker,makeFireworkFlight,type FireworkFlight} from "./new-year-firework-flight";
+import {pickFireworkComposition,paintFireworkComposition,compositionLightEvents,type FireworkComposition} from "@/lib/firework-composition";
+import {browserTimeZone,nextLocalNewYear,zonedCalendar} from "@/lib/utc-clock";
+import {emitFireworkLight} from "./new-year-firework-lighting";
 import styles from "./new-year-scene.module.css";
 
 type Session={controller:NewYearAudioController;lease:number;now:()=>number};
@@ -12,7 +15,8 @@ type Props={
  ambient:boolean;
  preview:boolean;
 };
-type Spark={x:number;y:number;vx:number;vy:number;born:number;life:number;size:number;hue:number};
+type VisualFlight={flight:FireworkFlight;composition:FireworkComposition;
+ lights:ReturnType<typeof compositionLightEvents>;lit:number;played:boolean;radius:number};
 const clamp=(x:number,a:number,b:number)=>Math.max(a,Math.min(b,x));
 export function isFireworkTap(start:{x:number;y:number;at:number;travel:number},end:{x:number;y:number;at:number}){
  return end.at-start.at<=750&&start.travel<=10&&Math.hypot(end.x-start.x,end.y-start.y)<=10;
@@ -33,7 +37,8 @@ export function NewYearCursorFireworks({root,audio,animated,ambient,preview}:Pro
   document.body.appendChild(canvas);
   const reduced=window.matchMedia("(prefers-reduced-motion: reduce)");
   const pick=createFireworkPicker();
-  const flights:FireworkFlight[]=[],sparks:Spark[]=[];
+  const flights:VisualFlight[]=[];
+  let previous:FireworkComposition|undefined;
   const timers=new Set<number>();
   let width=0,height=0,raf=0,dead=false,flashTimer=0;
   let gesture:{id:number;x:number;y:number;at:number;travel:number}|null=null;
@@ -42,7 +47,7 @@ export function NewYearCursorFireworks({root,audio,animated,ambient,preview}:Pro
    if(raf)cancelAnimationFrame(raf);raf=0;
    for(const id of timers)window.clearTimeout(id);timers.clear();
    if(flashTimer)window.clearTimeout(flashTimer);flashTimer=0;
-   flights.length=0;sparks.length=0;gesture=null;
+   flights.length=0;gesture=null;
    ctx.clearRect(0,0,width,height);
   };
   const resize=()=>{
@@ -51,46 +56,26 @@ export function NewYearCursorFireworks({root,audio,animated,ambient,preview}:Pro
    canvas.width=Math.max(1,Math.round(width*dpr));canvas.height=Math.max(1,Math.round(height*dpr));
    ctx.setTransform(dpr,0,0,dpr,0,0);
   };
-  const burst=(f:FireworkFlight,at:number)=>{
-   const session=audio.current;
-   if(session)session.controller.interactionBurst(pick.burst(),clamp(2*f.endX/Math.max(1,width)-1,-1,1),session.lease);
-   const count=width<600?38:56;
-   for(let i=0;i<count;i++){
-    const a=2*Math.PI*(i/count)+(Math.random()-.5)*.12,v=55+Math.random()**.65*145;
-    sparks.push({x:f.endX,y:f.endY,vx:Math.cos(a)*v,vy:Math.sin(a)*v,
-     born:at,life:1.0+Math.random()*.95,size:.75+Math.random()*1.35,hue:f.hue+(Math.random()-.5)*13});
-   }
-   if(sparks.length>360)sparks.splice(0,sparks.length-360);
-  };
   const draw=(now:number)=>{
    raf=0;if(dead||document.hidden)return;
    ctx.clearRect(0,0,width,height);
-   ctx.save();ctx.globalCompositeOperation="lighter";
    for(let i=flights.length-1;i>=0;i--){
-    const f=flights[i],t=(now-f.started)/(f.duration*1000);
-    if(t>=1){flights.splice(i,1);burst(f,now);continue;}
-    const p=fireworkFlightPoint(f,Math.max(0,t));
-    // Draw a curved, tapered trail along the actual trajectory.
-    for(let j=10;j>=1;j--){
-     const a=fireworkFlightPoint(f,Math.max(0,t-j*.014)),b=fireworkFlightPoint(f,Math.max(0,t-(j-1)*.014));
-     ctx.strokeStyle="hsla("+f.hue+",96%,72%,"+(.75*(1-j/12))+")";
-     ctx.lineWidth=1+(10-j)*.17;ctx.beginPath();ctx.moveTo(a.x,a.y);ctx.lineTo(b.x,b.y);ctx.stroke();
+    const v=flights[i],f=v.flight,elapsed=now-f.started,travel=f.duration*1000;
+    const burst=(elapsed-travel)/2100;
+    if(burst>1){flights.splice(i,1);continue;}
+    if(burst>=0){
+     if(!v.played){
+      v.played=true;const s=audio.current;
+      if(s)s.controller.interactionBurst(pick.burst(),clamp(2*f.endX/Math.max(1,width)-1,-1,1),s.lease);
+     }
+     while(v.lit<v.lights.length&&burst>=v.lights[v.lit].at){
+      const l=v.lights[v.lit++];emitFireworkLight({x:l.x,y:l.y,color:l.color,energy:l.energy,radius:Math.max(100,l.radius*3.5)});
+     }
     }
-    ctx.fillStyle="hsla("+f.hue+",100%,87%,.95)";
-    ctx.beginPath();ctx.arc(p.x,p.y,2.4,0,Math.PI*2);ctx.fill();
+    paintFireworkComposition(ctx,v.composition,{x:f.endX,y:f.endY,fromX:f.x,fromY:f.y,radius:v.radius,
+      ascent:clamp(elapsed/travel,0,1),burst:burst<0?-1:clamp(burst,0,1)});
    }
-   for(let i=sparks.length-1;i>=0;i--){
-    const s=sparks[i],age=(now-s.born)/1000;
-    if(age>s.life){sparks.splice(i,1);continue;}
-    const travel=(1-Math.exp(-age*1.6))/1.6,x=s.x+s.vx*travel,y=s.y+s.vy*travel+39*age*age;
-    const fade=(1-age/s.life)**1.5,trail=.035+.065*fade;
-    ctx.strokeStyle="hsla("+s.hue+",94%,73%,"+(fade*.88)+")";ctx.lineWidth=s.size;
-    ctx.beginPath();ctx.moveTo(x-s.vx*trail,y-s.vy*trail);ctx.lineTo(x,y);ctx.stroke();
-    ctx.fillStyle="hsla("+s.hue+",96%,88%,"+fade+")";
-    ctx.beginPath();ctx.arc(x,y,s.size*.5,0,Math.PI*2);ctx.fill();
-   }
-   ctx.restore();
-   if(flights.length||sparks.length)raf=requestAnimationFrame(draw);
+   if(flights.length)raf=requestAnimationFrame(draw);
   };
   const start=(x:number,y:number,event:Event)=>{
    if(dead||document.hidden||!event.isTrusted||!width||!height)return;
@@ -116,7 +101,13 @@ export function NewYearCursorFireworks({root,audio,animated,ambient,preview}:Pro
     },300);timers.add(id);return;
    }
    if(flights.length>=8)flights.shift();
-   flights.push(f);if(!raf)raf=requestAnimationFrame(draw);
+   const zone=browserTimeZone(),time=audio.current?.now()??Date.now();
+   const year=zonedCalendar(nextLocalNewYear(time,zone),zone).year;
+   const composition=pickFireworkComposition(Math.random,previous,year);previous=composition;
+   const radius=Math.max(24,Math.min(width,height)*.125);
+   const options={x:f.endX,y:f.endY,fromX:f.x,fromY:f.y,radius,ascent:1,burst:0};
+   flights.push({flight:f,composition,radius,lights:compositionLightEvents(composition,options),lit:0,played:false});
+   if(!raf)raf=requestAnimationFrame(draw);
   };
   const down=(e:PointerEvent)=>{
    if(e.button!==0||!e.isPrimary||document.hidden)return;

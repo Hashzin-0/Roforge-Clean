@@ -1,0 +1,10 @@
+.greeting {position:relative;display:inline-block;overflow:hidden;vertical-align:middle;line-height:1.5;padding:.12em .08em .22em}
+.glyphs {display:inline-flex;align-items:baseline;justify-content:center;flex-wrap:wrap;gap:0 .45em;max-width:100%}
+.word {display:inline-flex;white-space:nowrap}
+.word>span {display:inline-block;transform-origin:center bottom}
+.beam {
+ position:absolute;top:-20%;bottom:-20%;width:3px;pointer-events:none;
+ background:currentColor;box-shadow:0 0 5px 2px currentColor,0 0 11px 3px currentColor;
+ transform:translateX(-50%) skewX(-18deg);
+}
+.greeting[data-long=true]{font-size:clamp(10px,3vw,13px);letter-spacing:0;line-height:1.2}

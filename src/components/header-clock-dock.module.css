@@ -1,0 +1,69 @@
+.dock {
+ position:absolute; top:100%; left:50%; width:0; height:0; z-index:2;
+ color:var(--rf-clock-ink,#f5dec3); pointer-events:none;
+ --rf-clock-extra-height:clamp(220px,62vw,270px);
+}
+.standalone {
+ position:fixed; top:calc(var(--rf-header-safe-top,0px) + var(--rf-header-height,64px)); z-index:141;
+ --rf-base-lip-width:39px; --rf-base-lip-height:21px; --rf-clock-pull:0;
+ --rf-header-paint:#15100d; --rf-header-line:#795033;
+}
+:global(html[data-theme=light]) .standalone {
+ --rf-header-paint:var(--rf-theme-bg,#f6efe6);--rf-header-line:var(--rf-theme-border,#98836d);
+}
+.standaloneSkin {
+ position:absolute;left:0;top:0;transform:translateX(-50%);overflow:visible;pointer-events:none;
+ width:calc(var(--rf-base-lip-width) + (min(94vw,360px) - var(--rf-base-lip-width)) * var(--rf-clock-pull,0));
+ height:calc(var(--rf-base-lip-height) + var(--rf-clock-extra-height) * var(--rf-clock-pull,0));
+}
+.skinFill {fill:var(--rf-header-paint,#15100d)}
+.skinLine {fill:none;stroke:var(--rf-header-line,#795033);stroke-width:1px}
+.panel {
+ position:absolute;left:0;top:calc(var(--rf-base-lip-height,21px) + 2px);
+ transform:translateX(-50%);
+ width:min(57vw,216px);height:var(--rf-clock-extra-height);
+ display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;
+ clip-path:inset(0 0 calc((1 - var(--rf-clock-pull,0)) * 100%) 0);
+ opacity:var(--rf-clock-pull,0);pointer-events:none;
+ transition:clip-path .42s cubic-bezier(.16,1,.3,1),opacity .22s ease;
+}
+.year {
+ display:flex;align-items:center;justify-content:center;line-height:1;
+ font:600 clamp(20px,6vw,28px)/1 Georgia,serif;letter-spacing:.12em;
+ color:var(--rf-clock-ink,#f5dec3);font-variant-numeric:tabular-nums;
+}
+.digit {position:relative;display:inline-block;overflow:hidden;min-width:.65em;height:1.1em;text-align:center}
+.digitOut,.digitIn {position:absolute;inset:0;display:grid;place-items:center;animation-duration:var(--year-roll-ms,700ms);animation-timing-function:cubic-bezier(.4,0,.2,1);animation-fill-mode:both}
+.digitOut {animation-name:yearOut}.digitIn {animation-name:yearIn}
+@keyframes yearOut {from{transform:translateY(0)}to{transform:translateY(-110%)}}
+@keyframes yearIn {from{transform:translateY(110%)}to{transform:translateY(0)}}
+.face {display:block;flex:0 1 auto;width:min(49vw,185px);max-height:70%;overflow:visible}
+.fallbackFace {display:block;width:100%;height:100%;overflow:visible}
+.outerRing,.innerRing {fill:none;stroke:var(--rf-clock-ink,#f5dec3)}
+.outerRing {stroke-width:1.2;opacity:.85}.innerRing{stroke-width:.7;opacity:.32}
+.mark,.majorMark,.hand {stroke:var(--rf-clock-ink,#f5dec3);stroke-linecap:round}
+.mark{stroke-width:.7;opacity:.5}.majorMark{stroke-width:1.7;opacity:.9}
+.hand {opacity:.95}.hand[data-hand=second]{stroke:var(--rf-clock-hot,#ff9b58)}
+.pivot{fill:var(--rf-clock-ink,#f5dec3)}
+.readout {font:600 14px/1.2 ui-monospace,monospace;letter-spacing:.06em;font-variant-numeric:tabular-nums;text-align:center}
+.handle {
+ position:absolute;left:0;
+ top:calc(var(--rf-base-lip-height,21px) + var(--rf-clock-extra-height) * var(--rf-clock-pull,0) - 2px);
+ transform:translateX(-50%);width:44px;height:17px;padding:0;border:0;background:transparent;
+ display:grid;place-items:center;pointer-events:auto;touch-action:none;cursor:ns-resize;
+ color:var(--rf-clock-ink,#f5dec3);border-radius:4px;
+ transition:top .42s cubic-bezier(.16,1,.3,1);
+}
+.handle span {width:18px;height:2px;border-radius:2px;background:currentColor;opacity:.62}
+.handle:hover span,.handle:focus-visible span {opacity:1}
+.handle:focus-visible {outline:2px solid currentColor;outline-offset:2px}
+:global([data-clock-dragging=true]) .panel,:global([data-clock-dragging=true]) .handle,
+.standalone:global([data-clock-dragging=true]) .handle,.standalone:global([data-clock-dragging=true]) .panel {transition:none}
+:global(html[data-theme=light]) .dock {--rf-clock-ink:#663514;--rf-clock-hot:#ad4b08}
+@media(prefers-reduced-motion:reduce){
+ .panel,.handle {transition:none}
+ .digitOut{display:none}.digitIn{animation:none;transform:none}
+}
+:global(html[data-motion=off]) .panel,:global(html[data-motion=off]) .handle {transition:none}
+:global(html[data-motion=off]) .digitOut{display:none}
+:global(html[data-motion=off]) .digitIn{animation:none;transform:none}

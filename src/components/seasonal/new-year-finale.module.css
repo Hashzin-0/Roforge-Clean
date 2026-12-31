@@ -1,0 +1,10 @@
+.stage {position:fixed;inset:0;z-index:1901;pointer-events:none;overflow:hidden;isolation:isolate}
+/* During the full-screen bloom, do not click through to covered controls.
+   Security locks and system dialogs retain their higher stacking layers. */
+.stage[data-cover=true]{pointer-events:auto}
+.canvas {position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.clock {position:absolute;left:50%;top:50%;width:min(64vw,64vh,590px);aspect-ratio:1;transform:translate(-50%,-50%);filter:drop-shadow(0 0 18px #f99a4855)}
+.fallback {width:100%;height:100%;overflow:visible}
+.farewell {position:absolute;left:50%;top:50%;transform:translate(-50%,calc(-50% + min(28vw,25vh,225px)));white-space:nowrap;
+ font:600 clamp(24px,5vw,64px)/1.1 Georgia,serif;letter-spacing:.08em;color:#ffe1af;text-shadow:0 0 20px #ff9d55,0 2px 8px #000}
+@media(prefers-reduced-motion:reduce){.clock{display:none}.stage[data-cover=true]{pointer-events:none}}
