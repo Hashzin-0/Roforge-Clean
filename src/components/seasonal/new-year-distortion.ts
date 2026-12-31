@@ -1,4 +1,4 @@
-import {defaultStyle,duration,type Rect,type WaveStyle} from "distortion-waves";
+import {defaultStyle,duration,hexToRgb,singlePalette,type Rect,type WaveStyle} from "distortion-waves";
 
 /** Shared geometry and official MIT center recipe for the GPU and optical
  * renderer. The scene owns timing, controls and foreground masks.
@@ -23,9 +23,16 @@ export function newYearDistortionSource(x:number,y:number,w:number,h:number,scal
   const size=18;
   return {x:clamp(x,0,w)/scale-size/2,y:clamp(y,0,h)/scale-size/2,w:size,h:size};
 }
-export function newYearDistortionStyle():WaveStyle{
-  // The viewport is not a rounded card. Otherwise the official center
-  // timing, lens, chromatic parameters, particles and green palette stand.
-  return {...defaultStyle("center"),cornerRadius:0};
+export const DEFAULT_WAVE_ACCENT="#ff6a1f";
+/** Resolve once when preparing/starting, so a theme change before midnight
+ * is respected without reading computed styles on every GPU frame. */
+export function themeWaveAccent(value?:string){
+ const hex=value?.trim();
+ return hex&&/^#[0-9a-f]{6}$/i.test(hex)?hex:DEFAULT_WAVE_ACCENT;
+}
+export function newYearDistortionStyle(accent=DEFAULT_WAVE_ACCENT):WaveStyle{
+  // Keep the complete center recipe; only replace its palette with tonal
+  // variations of the active theme accent. No particle or timing reduction.
+  return {...defaultStyle("center"),cornerRadius:0,palette:singlePalette(hexToRgb(themeWaveAccent(accent)))};
 }
 export const NEW_YEAR_DISTORTION_DURATION_MS=duration(newYearDistortionStyle())*1000;

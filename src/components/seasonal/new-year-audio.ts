@@ -21,6 +21,7 @@ export interface NewYearAudioSynth {
  tick(at:number,intensity:number,counter:boolean):void;
  riser(at:number,duration:number,progress:number):Cancel;
  midnight(at:number):void;
+ bellOnly?(at:number):void;
  scheduleMidnight?(at:number):Cancel;
  firework(at:number,seed:number,pan?:number):void;
  stopAll():void;
@@ -278,6 +279,21 @@ export function createNewYearAudioSynth(context:BaseAudioContext,initialVolume:n
   }
   return ()=>pending.forEach(cancel=>cancel());
  }
+ /** The closing chimes contain only the bronze modes and their reflections.
+  * No impact, riser, noise burst or firework is added. */
+ function bellOnly(at:number){
+  const route=createRouting();if(!route)return;
+  for(const [offset,rate,strength,pan] of [
+   [0,1,.88,-.08],[.35,Math.pow(2,-5/12),.79,.08],
+   [.73,Math.pow(2,-8/12),.78,-.04],[1.15,.5,.93,0]
+  ] as const){
+   const strike=at+offset,source=context.createBufferSource();
+   source.buffer=bronzeBell();source.playbackRate.value=rate;
+   const env=context.createGain();env.gain.value=.69*strength;
+   const owned=wireSource(source,env,[],route,.64,pan);
+   beginVoice(source,owned,strike,strike+Math.min(7,5.65/rate),()=>source.start(strike));
+  }
+ }
  function firework(at:number,seed:number,pan?:number){
   const route=createRouting();if(!route)return;
   const spread=pan===undefined?seeded(seed+1)*1.36-.68:clamp(pan,-.85,.85),
@@ -350,7 +366,7 @@ export function createNewYearAudioSynth(context:BaseAudioContext,initialVolume:n
     graph.master.gain.setTargetAtTime(.87*volume,at,.018);
    }
   },
-  tick,riser,midnight,scheduleMidnight:midnight,firework,stopAll,
+  tick,riser,midnight,bellOnly,scheduleMidnight:midnight,firework,stopAll,
   dispose(){dead=true;stopAll();noiseBuffer=undefined;bellBuffer=undefined;},
  };
 }
@@ -375,6 +391,8 @@ export type NewYearAudioController={
  /** The update already recognizes midnight; calling this next to the
   * visual crossing is safe and idempotent. */
  midnight(lease?:number):boolean;
+ /** Closing chimes only, once per run; never includes the midnight impact. */
+ finalBell(lease?:number):boolean;
  /** Call only for each actual visual burst; no fabricated extra bursts. */
  firework(nowMs?:number,pan?:number,lease?:number):boolean;
  setVisible(visible:boolean,lease?:number):void;
@@ -402,7 +420,7 @@ export type NewYearAudioDependencies={
 };
 type Run={
  id:string;key:string;targetMs:number;nowMs:number;wallMs:number;second:number;
- seenMidnight:boolean;celebrating:boolean;bursts:number[];trackScheduled:boolean;clockRevision:number;
+ seenMidnight:boolean;celebrating:boolean;finalEligible:boolean;bursts:number[];trackScheduled:boolean;clockRevision:number;
 };
 const completedRuns=new Set<string>();
 const remember=(ledger:Set<string>,key:string)=>{
@@ -467,8 +485,8 @@ export function createNewYearAudio(deps:NewYearAudioDependencies={}):NewYearAudi
   },idleDelay);
  };
  const cancelRiser=()=>{riserCancel?.();riserCancel=undefined;};
- const silence=()=>{cancelRiser();cancelFallback();track?.stop();synth?.stopAll();interactionPlayer?.stop();if(run){run.celebrating=false;run.bursts=[];run.trackScheduled=false;}};
- const ready=()=>{
+ const silence=()=>{cancelRiser();cancelFallback();track?.stop();synth?.stopAll();interactionPlayer?.stop();if(run){run.celebrating=false;run.finalEligible=false;run.bursts=[];run.trackScheduled=false;}};
+ const ready=(allowFinal=false)=>{
   // Read global volume on every synchronization, never create nodes at zero.
   volume=validVolume(getVolume());
   if(dead||!authorized()||!visible||!getVisible()||!volume){silence();scheduleIdle();return false;}
@@ -476,7 +494,7 @@ export function createNewYearAudio(deps:NewYearAudioDependencies={}):NewYearAudi
   if(run?.trackScheduled&&context.state==="running"){cancelIdle();track?.setVolume(volume);return true;}
   // Outside the last ten seconds (and the actual celebration), there is
   // no ticking, riser, sound graph allocation or audible loop.
-  if(!soundWindow()&&!run?.trackScheduled){scheduleIdle();return false;}
+  if(!allowFinal&&!soundWindow()&&!run?.trackScheduled){scheduleIdle();return false;}
   cancelIdle();
   if(context.state!=="running"){
    if(synth)silence();
@@ -588,7 +606,7 @@ export function createNewYearAudio(deps:NewYearAudioDependencies={}):NewYearAudi
   if(!run||run.key!==key){
    silence();
    const already=ledger.has(key)||nowMs>=targetMs;
-   run={id,key,targetMs,nowMs,wallMs:received,second,seenMidnight:already,celebrating:false,bursts:[],trackScheduled:false,clockRevision:revision};
+   run={id,key,targetMs,nowMs,wallMs:received,second,seenMidnight:already,celebrating:false,finalEligible:false,bursts:[],trackScheduled:false,clockRevision:revision};
    if(already)remember(ledger,key);
    if(!already)prepareTrack(run);
    if(ready()&&!already)ensureRiser(run);
@@ -609,7 +627,7 @@ export function createNewYearAudio(deps:NewYearAudioDependencies={}):NewYearAudi
     const fresh=previous<targetMs&&nowMs-targetMs<=1250&&!skipped&&!ledger.has(key);
     remember(ledger,key);
     if(fresh&&audible){
-     run.celebrating=true;
+     run.celebrating=true;run.finalEligible=true;
      if(!run.trackScheduled&&!fallbackScheduled)synth?.midnight(at());
     }
    }
@@ -628,6 +646,13 @@ export function createNewYearAudio(deps:NewYearAudioDependencies={}):NewYearAudi
    if(estimated>=run.targetMs)update({nowMs:estimated,targetMs:run.targetMs,runId:run.id,lease});
   }
   return Boolean(run?.celebrating);
+ }
+ let finalBellRun:string|undefined;
+ function finalBell(lease?:number){
+  if(dead||!owns(lease)||!run||!run.finalEligible||finalBellRun===run.key)return false;
+  const elapsed=estimatedNow()-run.targetMs;
+  if(elapsed<20000||elapsed>35000||!ready(true)||!synth?.bellOnly)return false;
+  finalBellRun=run.key;synth.bellOnly(at());return true;
  }
  function firework(nowMs?:number,pan?:number,lease?:number){
   if(dead||!owns(lease)||!run||!run.celebrating)return false;
@@ -697,7 +722,7 @@ export function createNewYearAudio(deps:NewYearAudioDependencies={}):NewYearAudi
   if(context&&context.state!=="closed")try{void context.close().catch(()=>{});}catch{/* Closed by the browser. */}
   context=undefined;unlocked=false;
  }
- return {start,unlock,update,midnight,firework,prepareInteractions,interactionLaunch,interactionBurst,setVisible,stop,dispose};
+ return {start,unlock,update,midnight,finalBell,firework,prepareInteractions,interactionLaunch,interactionBurst,setVisible,stop,dispose};
 }
 let singleton:NewYearAudioController|undefined;
 /** Shared across the isolated live/admin preview remount. Use stop(lease)

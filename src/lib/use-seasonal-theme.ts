@@ -8,12 +8,19 @@ import {
 } from "./seasonal-theme";
 
 const serverState=resolveSeasonalTheme(defaultSeasonalPreferences,new Date(2000,5,1));
+const NEW_YEAR_FINISHED_KEY="roforge:new-year-finished:v1";
+let finishedMemory:number|undefined;
+function finishedYear(){
+ try{const value=Number(window.localStorage.getItem(NEW_YEAR_FINISHED_KEY));return value||finishedMemory;}
+ catch{return finishedMemory;}
+}
 let memory:SeasonalPreferences|undefined;
 let cached:SeasonalState=serverState,cachedKey="";
 const listeners=new Set<()=>void>();
 let timer:ReturnType<typeof setTimeout>|undefined,refreshTimer:ReturnType<typeof setInterval>|undefined;
 let clock:UtcClock|undefined,clockReady=false;
-const seasonalNow=()=>new Date(clock?.now()??Date.now());
+export const seasonalEpochNow=()=>clock?.now()??Date.now();
+const seasonalNow=()=>new Date(seasonalEpochNow());
 function readPreferences():SeasonalPreferences{
  if(memory)return memory;
  try{return parseSeasonalPreferences(window.localStorage.getItem(SEASONAL_STORAGE_KEY));}
@@ -24,8 +31,11 @@ export function readSeasonalState():SeasonalState{
  const preferences=readPreferences(),now=seasonalNow();
  // Do not auto-enable a holiday from an unverified device date while the
  // first UTC probe is pending. Manual selections remain immediate.
- const resolved=!clockReady&&preferences.selection==="auto"&&preferences.automatic?
+ let resolved:SeasonalState=!clockReady&&preferences.selection==="auto"&&preferences.automatic?
   {preferences,active:null,source:null,occurrence:null}:resolveSeasonalTheme(preferences,now);
+ const year=resolved.occurrence??now.getFullYear();
+ if(resolved.active==="newYear"&&resolved.source==="automatic"&&finishedYear()===year)
+  resolved={preferences,active:null,source:null,occurrence:null};
  const key=JSON.stringify(resolved);
  if(key!==cachedKey){cachedKey=key;cached=resolved;}
  return cached;
@@ -53,7 +63,7 @@ function syncClock(){
 }
 function onRefresh(){notify();scheduleMidnight();syncClock();}
 function onStorage(event:StorageEvent){
- if(event.key===SEASONAL_STORAGE_KEY||event.key===null){memory=undefined;onRefresh();}
+ if(event.key===SEASONAL_STORAGE_KEY||event.key===NEW_YEAR_FINISHED_KEY||event.key===null){memory=undefined;finishedMemory=undefined;onRefresh();}
 }
 function subscribe(listener:()=>void){
  listeners.add(listener);
@@ -89,9 +99,18 @@ export function setSeasonalAutomatic(automatic:boolean){
 }
 export function setSeasonalSelection(selection:SeasonalSelection){
  const preferences=readPreferences(),dismissed={...preferences.dismissed};
+ if(selection==="newYear"){
+  finishedMemory=undefined;try{window.localStorage.removeItem(NEW_YEAR_FINISHED_KEY);}catch{/* memory only */}
+ }
  const current=seasonalOccurrence(seasonalNow());
  if(selection==="auto"&&current)delete dismissed[current.theme];
  save({...preferences,selection,dismissed});
+}
+/** Finish this occurrence, not the user's future automatic preference. */
+export function finishNewYearSeason(year:number){
+ if(!Number.isInteger(year))return;
+ finishedMemory=year;try{window.localStorage.setItem(NEW_YEAR_FINISHED_KEY,String(year));}catch{/* memory only */}
+ notify();
 }
 export function dismissSeasonalTheme(){
  const state=readSeasonalState();

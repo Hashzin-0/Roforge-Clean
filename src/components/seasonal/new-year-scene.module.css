@@ -130,7 +130,8 @@
   background: #f4b76d;
   box-shadow: 0 0 5px #f1b76a;
   transform: rotate(var(--ny-second));
-  transition: transform 1000ms linear;
+  /* A real ticking second hand jumps once per second, never sweeps. */
+  transition: none;
 }
 .pivot {
   position: absolute;
@@ -143,15 +144,15 @@
 }
 .dialYear {
   position: absolute;
-  inset-block-start: 67%;
-  font: 600 .58rem/1 var(--font-ui, system-ui, sans-serif);
+  inset-block-start: -1.4em;
+  font: 600 1.1rem/1 var(--font-ui, system-ui, sans-serif);
   letter-spacing: .18em;
   color: #92a7cf;
   pointer-events: none;
 }
 .timer {
   color: #fff2df;
-  font-size: clamp(1.22rem, 3.2vw, 1.9rem);
+  font-size: clamp(1.4rem, 3.7vw, 2.1rem);
   font-variant-numeric: tabular-nums;
   font-weight: 600;
   line-height: 1.1;

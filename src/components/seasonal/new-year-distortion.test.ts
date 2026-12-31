@@ -1,10 +1,15 @@
 import {describe,expect,it} from "vitest";
 import {defaultStyle,duration} from "distortion-waves";
-import {newYearDistortionGeometry,newYearDistortionSource,newYearDistortionStyle,NEW_YEAR_DISTORTION_DURATION_MS} from "./new-year-distortion";
+import {newYearDistortionGeometry,newYearDistortionSource,newYearDistortionStyle,NEW_YEAR_DISTORTION_DURATION_MS,themeWaveAccent} from "./new-year-distortion";
 
 describe("New Year midnight Distortion Waves Center adapter",()=>{
-  it("uses the official center settings and palette, except viewport corner radius",()=>{
-    expect(newYearDistortionStyle()).toEqual({...defaultStyle("center"),cornerRadius:0});
+  it("keeps the full center recipe with the active theme palette",()=>{
+    const {palette,...rest}=newYearDistortionStyle("#9a3809");
+    const {palette:original,...expected}=defaultStyle("center");
+    expect(rest).toEqual({...expected,cornerRadius:0});
+    expect(palette).not.toEqual(original);
+    expect(palette.colors[0]).toEqual([154,56,9]);
+    expect(themeWaveAccent("not-a-color")).toBe("#ff6a1f");
     expect(NEW_YEAR_DISTORTION_DURATION_MS).toBe(duration(defaultStyle("center"))*1000);
   });
   it("scales using the actual viewport and bounds the backing texture",()=>{
