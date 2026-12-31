@@ -1,4 +1,6 @@
 import {catalogChipMotionAllowed,type ChipKind} from "./catalog-chip-motion";
+import {dimensionalCutReady,dimensionalSpriteKeyframes,dimensionalSprites,warmDimensionalCut} from "./catalog-dimensional-sprite";
+export {warmDimensionalCut} from "./catalog-dimensional-sprite";
 
 type Point={x:number;y:number};
 const WAVE_MS=1020;
@@ -60,15 +62,32 @@ export function openDimensionalCut(chip:HTMLElement,kind:ChipKind){
  fracture.className="rf-dimensional-fracture";
  fracture.dataset.kind=kind;
  fracture.setAttribute("aria-hidden","true");
- Object.assign(fracture.style,{left:center.x+"px",top:center.y+"px",width:Math.hypot(box.width,box.height)+(kind==="tag"?Math.max(32,box.height*1.55):12)+"px",transform:`translate(-50%,-50%) rotate(${angle}rad)`});
- fracture.append(line);
- document.body.append(fracture);
- release(fracture,line.animate([
-  {clipPath:"inset(-18px 100% -18px -6px)",opacity:0},
-  {clipPath:"inset(-18px 0 -18px -6px)",opacity:1,offset:.28},
-  {clipPath:"inset(-18px 0 -18px 19%)",opacity:.68,offset:.54},
-  {clipPath:"inset(-18px -6px -18px 99%)",opacity:0},
- ],{duration:430,easing:"cubic-bezier(.25,.72,.23,1)",fill:"both"}));
+ const cutLength=Math.hypot(box.width,box.height)+(kind==="tag"?Math.max(32,box.height*1.55):12);
+ // Prefer the approved Blender strike when its atlas is decoded. An offline
+ // or slow first visit retains the original strike instead of a blank effect.
+ warmDimensionalCut(kind);
+ if(dimensionalCutReady(kind)){
+  const sprite=dimensionalSprites[kind],width=cutLength/sprite.tipSpan;
+  fracture.dataset.sprite="blender-v3";
+  Object.assign(fracture.style,{left:center.x+"px",top:center.y+"px",width:width+"px",
+   height:(width*sprite.height/sprite.width)+"px",transform:`translate(-50%,-50%) rotate(${angle}rad)`});
+  line.className="rf-dimensional-sprite-crop";
+  const sheet=document.createElement("i");
+  sheet.className="rf-dimensional-sprite-sheet";
+  Object.assign(sheet.style,{width:(100*sprite.atlasWidth/sprite.width)+"%",
+   height:(100*sprite.atlasHeight/sprite.height)+"%",backgroundImage:`url("${sprite.url}")`});
+  line.append(sheet);fracture.append(line);document.body.append(fracture);
+  release(fracture,sheet.animate(dimensionalSpriteKeyframes(kind),{duration:430,easing:"linear",fill:"both"}));
+ }else{
+  Object.assign(fracture.style,{left:center.x+"px",top:center.y+"px",width:cutLength+"px",transform:`translate(-50%,-50%) rotate(${angle}rad)`});
+  fracture.append(line);document.body.append(fracture);
+  release(fracture,line.animate([
+   {clipPath:"inset(-18px 100% -18px -6px)",opacity:0},
+   {clipPath:"inset(-18px 0 -18px -6px)",opacity:1,offset:.28},
+   {clipPath:"inset(-18px 0 -18px 19%)",opacity:.68,offset:.54},
+   {clipPath:"inset(-18px -6px -18px 99%)",opacity:0},
+  ],{duration:430,easing:"cubic-bezier(.25,.72,.23,1)",fill:"both"}));
+ }
 
  // The tag's negative belongs to its completed arrival. Seals keep their original timing.
  if(kind==="seal")openDimensionalWave(chip);

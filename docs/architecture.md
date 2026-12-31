@@ -418,3 +418,7 @@ recálculo; o último resultado permanece visível enquanto chega o seguinte.
   Durante transição de schema, a listagem usa uma janela PostgREST igualmente
   limitada e o contador usa a leitura anterior por recurso. Nenhuma das
   projeções expõe votos individuais ou libera escrita para o cliente.
+
+## Experiências sazonais
+
+O calendário local e a seleção manual são independentes do tema claro/escuro. A composição do layout carrega as cenas sob demanda e a preferência do usuário controla ativação e dispensa. Consulte [Experiências sazonais](seasonal-experiences.md).

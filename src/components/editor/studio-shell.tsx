@@ -1,11 +1,12 @@
 import Link from "next/link";
 import { ArrowUpRight, Layers3 } from "lucide-react";
 import type { ReactNode } from "react";
+import {SeasonalBrand} from "@/components/seasonal/seasonal-brand";
 
 export function StudioShell({ children, preview = false }: { children: ReactNode; preview?: boolean }) {
   return <div className="studio-shell">
     <header className="studio-site-header">
-      <Link href="/" className="studio-wordmark" aria-label="Roforge, início">ROFORGE<span>®</span></Link>
+      <SeasonalBrand><Link href="/" className="studio-wordmark" aria-label="Roforge, início">ROFORGE<span>®</span></Link></SeasonalBrand>
       <div id="studio-mode-controls"/><div id="studio-view-controls"/>
       <nav aria-label="Navegação do estúdio">
         <details className="studio-engine-menu">

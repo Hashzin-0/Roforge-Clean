@@ -1,0 +1,57 @@
+.control {
+  position:fixed;
+  z-index:160;
+  left:max(16px,env(safe-area-inset-left));
+  bottom:calc(18px + env(safe-area-inset-bottom));
+  display:flex;
+  align-items:center;
+  gap:1px;
+  width:max-content;
+  min-height:44px;
+  border:1px solid color-mix(in srgb,var(--rf-theme-text,#f1e9de) 44%,transparent);
+  border-radius:999px;
+  background:color-mix(in srgb,var(--rf-theme-bg,#12121a) 92%,transparent);
+  color:var(--rf-theme-text,#f1e9de);
+  box-shadow:0 5px 18px #0005;
+  user-select:none;
+  -webkit-user-select:none;
+  pointer-events:auto;
+}
+.control button {
+  display:grid;
+  place-items:center;
+  padding:0;
+  border:0;
+  background:transparent;
+  color:inherit;
+  min-height:44px;
+  border-radius:999px;
+  -webkit-tap-highlight-color:transparent;
+}
+.handle {
+  width:30px;
+  cursor:grab;
+  touch-action:none;
+  opacity:.72;
+}
+.control[data-moving=true] .handle {
+  cursor:grabbing;
+  opacity:1;
+}
+.trigger {
+  width:44px;
+  cursor:pointer;
+  touch-action:manipulation;
+  color:var(--rf-theme-accent,#f2c777) !important;
+}
+.trigger:disabled {opacity:.4;cursor:wait}
+.control button:focus-visible {
+  outline:2px solid var(--rf-theme-accent,#f2c777);
+  outline-offset:-3px;
+}
+@media(hover:hover) {
+  .control button:hover:not(:disabled) {
+    background:color-mix(in srgb,currentColor 12%,transparent);
+  }
+}
+

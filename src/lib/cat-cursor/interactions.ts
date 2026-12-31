@@ -61,37 +61,6 @@ export function drawPetTarget(ctx:CanvasRenderingContext2D,{x,y}:Point,kind:PetT
  ctx.restore();
 }
 
-/** Short original sound effects; no recording, looping, or autoplay. */
-export function playPetCall(ctx:AudioContext,kind:PetTarget,volume:number){
- if(volume<=0)return;
- const specs={
-  laser:[540,845,350,.32,870,1.15],
-  carrot:[1040,1500,660,.19,1500,2.8],
-  bone:[188,284,116,.18,600,.6],
-  seed:[1320,1980,890,.15,2000,2.3]
- } as const;
- const voiceKind=kind==="amber-laser"?"laser":kind==="ball"||kind==="rope"?"bone":kind;
- const [from,peak,end,length,resonance,modulation]=specs[voiceKind];
- const t=ctx.currentTime+0.008;
- const voice=ctx.createOscillator(),filter=ctx.createBiquadFilter(),amp=ctx.createGain();
- voice.type=voiceKind==="bone"?"triangle":"sine";
- voice.frequency.setValueAtTime(from,t);
- voice.frequency.exponentialRampToValueAtTime(peak,t+length*.3);
- voice.frequency.exponentialRampToValueAtTime(end,t+length);
- const overtone=ctx.createOscillator(),mix=ctx.createGain();
- overtone.type="triangle";overtone.frequency.setValueAtTime(from*2,t);
- overtone.frequency.exponentialRampToValueAtTime(peak*2,t+length*.3);
- overtone.frequency.exponentialRampToValueAtTime(end*2,t+length);
- mix.gain.value=.22;
- filter.type="bandpass";filter.frequency.value=resonance;filter.Q.value=.85*modulation;
- amp.gain.setValueAtTime(.0001,t);
- amp.gain.exponentialRampToValueAtTime(.072*volume+.0001,t+.024);
- amp.gain.exponentialRampToValueAtTime(.0001,t+length);
- voice.connect(filter);overtone.connect(mix).connect(filter);filter.connect(amp).connect(ctx.destination);
- voice.start(t);overtone.start(t);voice.stop(t+length+.02);overtone.stop(t+length+.02);
- voice.onended=()=>{voice.disconnect();overtone.disconnect();mix.disconnect();filter.disconnect();amp.disconnect();};
-}
-
 export type PetTouchIntent = "pending" | "drag" | "scroll" | "control";
 
 /** Only the first movement beyond slop owns the gesture. A turn is not a new swipe. */

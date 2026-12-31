@@ -29,13 +29,14 @@ const markerIsVisible=page=>marker(page).evaluate(n=>getComputedStyle(n).visibil
 try{
  const touch=await browser.newPage({viewport:{width:390,height:760},isMobile:true,hasTouch:true});
  const errors=[];touch.on("pageerror",e=>errors.push(e.message));
+ await touch.addInitScript(()=>{Math.random=()=>0;});
  await touch.goto(url);
  await pet(touch).waitFor();
  await touch.evaluate(()=>{
   window.__petTrace=[];
   const node=document.querySelector("canvas[data-cursor-pet-state]"), aim=document.querySelectorAll("#pet canvas")[1];
   const save=()=>window.__petTrace.push({state:node.dataset.cursorPetState,clip:node.dataset.cursorPetClip,
-   rest:node.dataset.cursorPetRest,aim:getComputedStyle(aim).visibility,pos:node.style.transform,y:window.scrollY});
+   rest:node.dataset.cursorPetRest,at:performance.now(),aim:getComputedStyle(aim).visibility,pos:node.style.transform,y:window.scrollY});
   new MutationObserver(save).observe(node,{attributes:true});
   new MutationObserver(save).observe(aim,{attributes:true}); save();
  });
@@ -71,16 +72,22 @@ try{
  await touch.waitForFunction(()=>window.scrollY>30);
  assert.equal(await markerIsVisible(touch),false,"fresh vertical swipe is native scroll without an aim");
  assert.equal(await pet(touch).evaluate(n=>n.style.transform),pinned,"scroll preserves the last painted anchor");
- await rest(touch).waitFor({timeout:8000}); // at the pinned point first
- await waitForState(touch,"returning",15000);
+ // Fatigue can finish before or after the existing idle-return timer.
+ // Do not force the bookmarked point to sleep before moving to the corner.
+ await touch.waitForFunction(()=>window.__petTrace.some(f=>f.state==="returning"),undefined,{timeout:15000});
  await waitForState(touch,"parked");
- await rest(touch).waitFor({timeout:6000});
- const nativeMoves=await touch.evaluate(()=>window.__petTrace.filter(f=>f.state==="returning").map(f=>f.pos));
- assert(new Set(nativeMoves).size>=3,"return to corner must not teleport");
+ await rest(touch).waitFor({timeout:19500});
  const trace=await touch.evaluate(()=>window.__petTrace);
+ const nativeMoves=trace.filter(f=>f.state==="returning").map(f=>f.pos);
+ assert(new Set(nativeMoves).size>=3,"return to corner must not teleport");
+ const chair=trace.find(f=>f.state==="pinned"&&f.clip==="sit"&&f.pos===pinned);
+ const slept=trace.find(f=>f.state==="parked"&&f.clip==="sleep");
+ assert(chair&&slept&&slept.at-chair.at>=8400,"scroll and corner return must not skip the awake rest");
+ assert(trace.some(f=>f.clip==="loading"&&f.at>=chair.at&&f.at<slept.at));
+ const firstSleep=trace.find(f=>f.clip==="sleep"&&f.at>=chair.at);
+ assert(firstSleep&&firstSleep.at-chair.at>=8400);
  assert(trace.some(f=>f.state==="parked"&&f.clip==="sit"));
  assert(trace.some(f=>f.state==="parked"&&f.clip==="lieDown"));
- assert(trace.some(f=>f.state==="parked"&&f.clip==="sleep"));
  const drawing=touch.locator(".rf-cursor-pet-hit");
  const first=await drawing.getAttribute("d");
  await touch.waitForFunction(d=>document.querySelector(".rf-cursor-pet-hit").getAttribute("d")!==d,first,{timeout:3500});
@@ -90,6 +97,41 @@ try{
  assert.equal(await markerIsVisible(touch),false);
  assert.deepEqual(errors,[]);
  await touch.close();
+
+ const phone=await browser.newPage({viewport:{width:390,height:760},isMobile:true,hasTouch:true});
+ await phone.goto(url);await pet(phone).waitFor();
+ await phone.touchscreen.tap(52,492);await waitForState(phone,"pinned");
+ const cdp=await phone.context().newCDPSession(phone);
+ const touch=(type,x,y)=>cdp.send("Input.dispatchTouchEvent",{type,touchPoints:type==="touchEnd"?[]:[{x,y,id:1}]});
+ await phone.evaluate(()=>{
+  window.chaseFrames=[];
+  const layer=document.querySelector("canvas[data-cursor-pet-state]");
+  let ticks=0;
+  const scan=(time)=>{
+   const m=new DOMMatrix(getComputedStyle(layer).transform);
+   window.chaseFrames.push({time,x:m.m41+122,y:m.m42+139,state:layer.dataset.cursorPetState});
+   if(++ticks<240)requestAnimationFrame(scan);
+  };
+  requestAnimationFrame(scan);
+ });
+ await touch("touchStart",160,532);
+ for(const x of [197,221,242,267,290,316,344,361]){await touch("touchMove",x,532);await phone.waitForTimeout(34);}
+ await touch("touchMove",175,490);
+ await phone.waitForTimeout(110);
+ await touch("touchMove",135,438);await phone.waitForTimeout(90);
+ await touch("touchMove",123,367);
+ const markerEnd=await marker(phone).evaluate(n=>{const m=new DOMMatrix(getComputedStyle(n).transform);return [m.m41+16,m.m42+16]});
+ assert.deepEqual(markerEnd,[123,367]);
+ await touch("touchEnd");
+ await waitForState(phone,"pinned");
+ const fs=await phone.evaluate(()=>window.chaseFrames.filter((a,i,s)=>a.state==="following"&&i>0&&s[i-1].state==="following"));
+ let max=0,moves=0;for(let i=1;i<fs.length;i++){
+  const d=Math.hypot(fs[i].x-fs[i-1].x,fs[i].y-fs[i-1].y);max=Math.max(max,d);if(d>.05)moves++;
+ }
+ assert(moves>=12);assert(max<=28,"cannot teleport during changes of direction");
+ assert.equal(await phone.evaluate(()=>window.scrollY),0);
+ console.log("PASS: U-turn and diagonal, exact marker, native frame motion",JSON.stringify({sampled:fs.length,moving:moves,peakPx:max}));
+ await phone.close();
 
  const desktop=await browser.newPage({viewport:{width:820,height:760}});
  await desktop.goto(url);await pet(desktop).waitFor();

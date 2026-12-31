@@ -1,3 +1,4 @@
+import {BannerParticleReveal} from "./banner-particle-reveal";
 import type {ProfileImageKind,ImageProgress} from "./profile-image-request";
 import {profileImageTypes} from "./profile-image-request";
 
@@ -18,7 +19,7 @@ export function ProfileImageField({kind,url,transfer,disabled,onSelect}:{
   progress?.phase==="failed"?"O envio falhou. A imagem anterior não foi substituída.":"PNG, JPEG ou WebP, até 3 MB.";
  return <div className={"profile-image-field profile-image-field--"+kind}>
   <div className="profile-image-field-preview">
-   {src?<img src={src} alt={transfer?.preview?"Prévia de "+label.toLowerCase():label+" atual"}/>:<span aria-hidden="true">Sem imagem</span>}
+   {src?(kind==="banner"?<BannerParticleReveal src={src} priority alt={transfer?.preview?"Prévia do banner":"Banner atual"}/>:<img src={src} alt={transfer?.preview?"Prévia de "+label.toLowerCase():label+" atual"}/>):<span aria-hidden="true">Sem imagem</span>}
   </div>
   <div className="profile-image-field-info" aria-busy={sending||confirming}>
    <label>{label}<input type="file" accept={profileImageTypes.join(",")} disabled={disabled}

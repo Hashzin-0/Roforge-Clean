@@ -24,12 +24,13 @@ function measureLines(context: CanvasRenderingContext2D, text: string, width: nu
   return { count: Math.max(1, count), maxWidth };
 }
 
-export function ScaledText({ text, minTextSize = 1, maxTextSize = 100, wrapped = false, weight = 400, children }: {
+export function ScaledText({ text, minTextSize = 1, maxTextSize = 100, wrapped = false, weight = 400, allowOverflow = false, children }: {
   text: string;
   minTextSize?: number;
   maxTextSize?: number;
   wrapped?: boolean;
   weight?: number;
+  allowOverflow?: boolean;
   children?: ReactNode;
 }) {
   const elementRef = useRef<HTMLSpanElement | null>(null);
@@ -64,6 +65,6 @@ export function ScaledText({ text, minTextSize = 1, maxTextSize = 100, wrapped =
   }, [text, minTextSize, maxTextSize, wrapped, weight]);
   return <span ref={elementRef} style={{
     display: "block", width: "100%", height: "100%", fontSize, lineHeight: 1.2,
-    whiteSpace: wrapped ? "normal" : "nowrap", overflow: "hidden", overflowWrap: wrapped ? "anywhere" : "normal"
+    whiteSpace: wrapped ? "normal" : "nowrap", overflow: allowOverflow ? "visible" : "hidden", overflowWrap: wrapped ? "anywhere" : "normal"
   }}>{children ?? text}</span>;
 }

@@ -607,3 +607,14 @@ html[data-theme="light"] .rf-showcase-card .rf-showcase-tags .rf-showcase-tag:is
   block-size:auto;aspect-ratio:1/.99;min-block-size:184px;max-block-size:280px
  }
 }
+
+/* Approved Blender V3 cut only. It deliberately exceeds the chip contour;
+   the negative wave, the chip's own light and every interaction remain separate. */
+.rf-dimensional-fracture[data-sprite="blender-v3"]>.rf-dimensional-sprite-crop{
+ position:absolute;inset:0;display:block;overflow:hidden;opacity:1;
+ background:none;box-shadow:none;pointer-events:none;
+}
+.rf-dimensional-sprite-sheet{
+ position:absolute;left:0;top:0;display:block;background-repeat:no-repeat;
+ background-size:100% 100%;transform-origin:0 0;will-change:transform;pointer-events:none;
+}

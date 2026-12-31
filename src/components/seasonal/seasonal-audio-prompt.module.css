@@ -1,0 +1,25 @@
+.prompt {
+ position:fixed; z-index:1801; inset-inline-end:max(16px,env(safe-area-inset-right));
+ inset-block-end:max(16px,env(safe-area-inset-bottom)); box-sizing:border-box;
+ inline-size:min(370px,calc(100vw - 32px)); padding:16px;
+ color:var(--foreground,#e9edf3); background:var(--surface,#18202b);
+ border:1px solid color-mix(in srgb,currentColor 25%,transparent);
+ border-radius:14px; box-shadow:0 10px 32px #0005;
+}
+.heading,.actions {display:flex;align-items:center;gap:9px;flex-wrap:wrap;}
+.heading h2 {margin:0;font-size:1rem;}
+.prompt p {font-size:.87rem;line-height:1.45;margin:8px 0 12px;}
+.prompt button {min-block-size:40px;border:1px solid currentColor;border-radius:8px;padding:6px 12px;background:transparent;color:inherit;cursor:pointer;font:inherit;font-size:.86rem;}
+.prompt .allow {background:#e9a45c;color:#21160b;border-color:#e9a45c;font-weight:650;}
+.prompt a {display:inline-block;margin-block-start:9px;font-size:.75rem;color:inherit;text-decoration:underline;}
+.prompt :is(button,a):focus-visible {outline:2px solid currentColor;outline-offset:3px;}
+/* Leave the first-visit privacy controls unobscured. */
+:global(body:has(.privacy-consent-banner)) .prompt,
+:global(body:has(.privacy-terms-banner)) .prompt {
+ inset-block-end:auto;inset-block-start:max(72px,env(safe-area-inset-top));
+}
+@media(max-width:480px){
+ /* Google may place its native account chooser at the bottom on mobile. */
+ .prompt {inset-inline-end:10px;inline-size:calc(100vw - 20px);padding:12px;
+  inset-block-end:auto;inset-block-start:max(72px,env(safe-area-inset-top));}
+}

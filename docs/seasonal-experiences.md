@@ -1,0 +1,65 @@
+# Experiências sazonais
+
+As cenas sazonais são independentes do tema claro/escuro. Não alteram os dados do catálogo nem os controles do site.
+
+## Calendário e preferências
+
+- A ativação automática vem ligada. Usa a data **local do navegador**: Natal em 24 e 25 de dezembro, Ano Novo em 31 de dezembro e 1º de janeiro.
+- O pequeno X ao lado do nome Roforge aparece **somente** quando a cena foi ativada automaticamente. Ele dispensa a ocorrência atual (inclusive a virada de meia-noite), sem desligar a preferência anual.
+- Em Perfil → Interface, o usuário pode desligar a ativação automática, escolher uma cena manualmente ou desativar as cenas. Escolher “Seguir a configuração automática” retorna ao calendário. A seleção manual continua até ser alterada e não exibe o X.
+- A preferência é salva neste navegador, sincronizada entre suas abas. Uma mudança de data é reavaliada à meia-noite local e ao retornar à aba. A seleção manual não depende do calendário.
+
+## Interações
+
+Natal combina neve em queda, acúmulo nas superfícies e nos contornos de texto, coleta da neve e montagem de bonecos, além de uma árvore 3D interativa. Duas bolas liberam galhos, olhos e cenoura; a terceira libera chapéu e cachecol. Os bonecos acompanham o ponteiro ou o toque intencional por superfícies válidas, sem roubar a rolagem ou desfazer a montagem.
+
+Ano Novo integra relógio e contagem local, órbitas e estrelas ao ambiente da página, sem um modal fixo. Um toque no fundo produz um pulso; à meia-noite, a contagem muda, a onda [Distortion Waves](https://libraries.dev/waves) em modo `center` distorce o céu e os fogos são disparados. O adaptador usa o renderizador MIT de [Libraries.dev](https://github.com/Jakubantalik/Libraries.dev/tree/main/packages/distortion-waves) sem capturar o DOM ou bloquear controles. A onda mantém o shader, os parâmetros e a resolução da cena; sem WebGL2, ela não é reproduzida. Em movimento reduzido, a onda é omitida.
+
+O controle pequeno e arrastável de prévia é exibido apenas a administradores e donos verificados no servidor. Ele simula a virada somente naquele navegador, sem alterar o relógio ou as preferências de outros usuários. A prévia inclui os dez segundos finais da contagem.
+
+### Hora e áudio da virada
+
+A virada usa o fuso IANA informado pelo navegador, não um fuso fixo do servidor.
+O instante-alvo é a primeira meia-noite local de 1º de janeiro. O relógio UTC
+é estimado por três consultas curtas a `GET /api/v1/clock` (sem cache); a de
+menor latência ajusta o relógio monotônico local. Há nova aferição perto da
+contagem, ao voltar à aba e a cada quinze minutos. Se a rede falhar, o relógio
+do dispositivo é usado como fallback, sem garantia de precisão externa.
+A assimetria da rede e a saída física de áudio limitam a precisão.
+
+A autorização para sons é separada dos termos, da análise e do volume geral.
+Na primeira visita, os termos e o aviso de privacidade explicam a opção. Em
+31/12 e 01/01 locais, quando a experiência de Ano Novo está ativa, quem ainda
+não escolheu vê “Permitir som” e “Manter sem som”. A decisão é lembrada neste
+navegador e pode ser alterada em Perfil → Interface. Sem autorização, não são
+carregados os arquivos de áudio sazonais e a cena continua visualmente ativa.
+Revogar a permissão interrompe sons já agendados. Um navegador pode exigir
+um gesto adicional para liberar a saída de áudio.
+
+O mix aprovado começa em T−10 s e contém o impacto e a primeira badalada
+em T=00:00, seguidos das outras notas, cauda do impacto e fogos. O áudio é
+pré-carregado apenas no último minuto e agendado no relógio do Web Audio,
+compensando a latência informada por `getOutputTimestamp` quando disponível.
+Uma ativação tardia busca a posição correta no mix, sem deslocar a virada.
+Se o arquivo falhar, há síntese local de reserva; se o navegador bloquear
+áudio, é necessário um gesto confiável do usuário. Ao ocultar a aba, os sons
+são interrompidos, sem reproduzir eventos antigos ao retornar.
+
+Toques e cliques lançam um foguete no ponto escolhido. Os sons de subida
+(quatro) e explosão (cinco) são escolhidos independentemente, sem repetir a
+variante anterior de cada tipo. Os sons locais são derivados dos arquivos
+fornecidos pelo proprietário: `minecraft-firework-launch.mp3`,
+`firework-whistle-3-times.mp3`, `big-fireworks.mp3` e
+`fireworks_shatter01.mp3`. Os scripts em `scripts/seasonal/` documentam a
+edição. A origem não estabelece, por si só, licença de redistribuição:
+confirme os direitos antes de publicar esses arquivos. O volume global e o
+movimento reduzido são respeitados; rolagem e arraste não disparam fogos.
+
+Os efeitos de reserva usam Web Audio, glissandos tonais, modos de sino e
+ruído filtrado. Referências de técnica: [Web Audio API](https://www.w3.org/TR/2021/REC-webaudio-20210617/),
+[Shepard–Risset](https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2016.00300/full)
+e [síntese de sinos por modos](https://www.dafx.de/paper-archive/2002/DAFX02_Karjalainen_Valimaki_Esquef_bell-like_sounds.pdf).
+
+As cenas não devem capturar a rolagem ou impedir o uso dos controles existentes. O limitador de quadros preserva a fase de 30 Hz para evitar perder um quadro por arredondamento dos tempos de atualização.
+
+Os módulos são carregados apenas quando uma cena está ativa. Movimento reduzido e os modos visuais leves usam versões estáticas; interações essenciais permanecem operáveis por teclado. Ao sair da cena, listeners, observers e ciclos de animação são liberados. Veja os módulos em `src/components/seasonal/` e a regra de calendário em `src/lib/seasonal-theme.ts`.

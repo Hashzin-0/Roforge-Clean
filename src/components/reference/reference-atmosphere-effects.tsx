@@ -84,6 +84,8 @@ export function ReferenceAtmosphereEffects({variant}:{variant:"home"|"catalog"})
   visibility.observe(host);
   const doc=()=>{cancelAnimationFrame(frame);frame=0;if(!document.hidden&&visible)loop();};
   document.addEventListener("visibilitychange",doc);loop();
+  // The home intro only masks this existing renderer; it never creates a second GL context.
+  if(variant==="home")canvas.dataset.atmosphereReady=gl&&program?"webgl":"fallback";
   return()=>{
    cancelAnimationFrame(frame);observer.disconnect();visibility.disconnect();document.removeEventListener("visibilitychange",doc);
    host.removeEventListener("pointermove",point);host.removeEventListener("pointerdown",down);host.removeEventListener("pointerleave",leave);

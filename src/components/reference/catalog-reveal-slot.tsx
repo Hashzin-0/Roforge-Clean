@@ -1,6 +1,7 @@
 "use client";
 
 import React,{useLayoutEffect,useRef,useState,type ReactNode} from "react";
+import {catalogSlotIntersects} from "./catalog-slot-visibility";
 
 const pending = new Map<Element, () => void>();
 let intersection: IntersectionObserver | undefined;
@@ -14,15 +15,18 @@ function reveal(node: Element) {
  show();
 }
 
+/** Synchronous viewport test: layout effects run before the first painted frame.
+ * Offscreen slots still wait for IntersectionObserver and mount nothing. */
+function visibleNow(node:Element){
+ const r=node.getBoundingClientRect(),track=node.closest(".rf-carousel")?.getBoundingClientRect();
+ return catalogSlotIntersects(r,{left:0,top:0,right:innerWidth,bottom:innerHeight},track);
+}
 function measureFallback() {
  if(scrollFrame)return;
  scrollFrame=requestAnimationFrame(()=>{
   scrollFrame=0;
   for(const node of pending.keys()){
-   const r=node.getBoundingClientRect(),track=node.closest(".rf-carousel")?.getBoundingClientRect();
-   if(r.width>0&&r.height>0&&r.left<Math.min(innerWidth,track?.right??Infinity)&&
-      r.right>Math.max(0,track?.left??0)&&r.top<Math.min(innerHeight,track?.bottom??Infinity)&&
-      r.bottom>Math.max(0,track?.top??0))reveal(node);
+   if(visibleNow(node))reveal(node);
   }
   if(!pending.size){
    window.removeEventListener("scroll",measureFallback,true);
@@ -38,6 +42,7 @@ export function CatalogRevealSlot({render}:{render:()=>ReactNode}){
  useLayoutEffect(()=>{
   const node=slot.current;
   if(!node||shown)return;
+  if(visibleNow(node)){setShown(true);return;}
   pending.set(node,()=>setShown(true));
   if(typeof IntersectionObserver!=="undefined"){
    // With a viewport root, IntersectionObserver also intersects each

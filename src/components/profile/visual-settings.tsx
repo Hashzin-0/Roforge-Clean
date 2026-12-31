@@ -2,11 +2,12 @@
 import type {CSSProperties} from "react";
 import {Film,Mic,Volume2,MousePointer2,SlidersHorizontal} from "lucide-react";
 import {useEffect,useState} from "react";
-import {hasWakeConsent,saveWakeConsent} from "@/lib/voice/wake-word";
+import {hasWakeConsent,saveWakeConsent,isWakeSessionArmed,setWakeSessionArmed} from "@/lib/voice/wake-word";
 import {cursorPets,type CursorPet,defaultPreferences,readStoredCursorPet,readVisualPreferences,saveVisualPreferences,setStoredCursorPet} from "@/lib/visual-preferences";
 import {saveVisualExperience,setVisualMode,setVisualOverride,useVisualExperience} from "@/lib/use-visual-experience";
 import {visualModes,type VisualFeature} from "@/lib/visual-experience";
 import "./visual-settings.css";
+import {SeasonalSettings} from "@/components/seasonal/seasonal-settings";
 const labels={light:"Leve",balanced:"Equilibrado",full:"Completo"} as const;
 const summaries={
  light:"Transições breves, sem cenas ou efeitos pesados por padrão.",
@@ -37,13 +38,14 @@ export function VisualSettings({visualOnly=false}:{visualOnly?:boolean}={}){
  }
  const [prefs,setPrefs]=useState(defaultPreferences);
  const [consent,setConsent]=useState(false);
+ const [wakeArmed,setWakeArmed]=useState(false);
  const [micMessage,setMicMessage]=useState("");
  const [requesting,setRequesting]=useState(false);
  useEffect(()=>{
   if(visualOnly)return;
-  const sync=()=>setConsent(hasWakeConsent());
-  sync();window.addEventListener("roforge-wake-consent",sync);
-  return()=>window.removeEventListener("roforge-wake-consent",sync);
+  const sync=()=>{setConsent(hasWakeConsent());setWakeArmed(isWakeSessionArmed());};
+  sync();window.addEventListener("roforge-wake-consent",sync);window.addEventListener("roforge-wake-session",sync);
+  return()=>{window.removeEventListener("roforge-wake-consent",sync);window.removeEventListener("roforge-wake-session",sync);};
  },[visualOnly]);
  async function allowMicrophone(){
   if(!navigator.mediaDevices?.getUserMedia){setMicMessage("Microfone indisponível neste navegador.");return;}
@@ -51,7 +53,7 @@ export function VisualSettings({visualOnly=false}:{visualOnly?:boolean}={}){
   try{
    const stream=await navigator.mediaDevices.getUserMedia({audio:true,video:false});
    stream.getTracks().forEach(track=>track.stop());
-   saveWakeConsent(true);setMicMessage("Permissão concedida para a ativação por voz.");
+   saveWakeConsent(true);setWakeSessionArmed(true);setMicMessage("Escuta ativada nesta visita.");
   }catch{setMicMessage("Permissão de microfone não concedida. Verifique as configurações do navegador.");}
   finally{setRequesting(false);}
  }
@@ -83,6 +85,7 @@ export function VisualSettings({visualOnly=false}:{visualOnly?:boolean}={}){
       <button type="button" className="profile-action" onClick={()=>window.location.reload()}>Carregar agora no modo Leve</button>
     </div>}
    </section>
+   <SeasonalSettings/>
    <section className="profile-setting-card"><Film size={22} aria-hidden="true"/><h3>Movimento da interface</h3><p>Ative as transições, revelações e os efeitos de interação do Roforge.</p>
     <label className="profile-setting-switch"><span>Animações da interface</span><input type="checkbox" role="switch" checked={prefs.motion} onChange={e=>update({...prefs,motion:e.target.checked})}/></label>
    </section>
@@ -105,8 +108,9 @@ export function VisualSettings({visualOnly=false}:{visualOnly?:boolean}={}){
      if(!e.target.checked)saveWakeConsent(false);
      update({...prefs,wakeWord:e.target.checked});
     }}/></label>
-    <p>Com sua permissão, o microfone envia áudio ao Gemini Live enquanto a escuta estiver ativa. A sessão pode consumir cota da API. A transcrição não é exibida nem salva pelo Roforge.</p>
+    <p>A escuta não inicia ao entrar ou atualizar. Se você a ativar nesta visita, o microfone envia áudio ao Gemini Live enquanto estiver ativo e pode consumir cota da API. A transcrição não é exibida nem salva pelo Roforge.</p>
     {prefs.wakeWord&&!consent&&<button className="profile-action" type="button" disabled={requesting} onClick={()=>void allowMicrophone()}>{requesting?"Solicitando permissão…":"Permitir microfone para Gui"}</button>}
+    {prefs.wakeWord&&consent&&<button className="profile-action" type="button" onClick={()=>setWakeSessionArmed(!wakeArmed)}>{wakeArmed?"Desativar escuta nesta visita":"Ativar escuta nesta visita"}</button>}
     {micMessage&&<p role="status">{micMessage}</p>}
    </section></>}
   </div>

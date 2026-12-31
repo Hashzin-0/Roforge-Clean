@@ -1,0 +1,249 @@
+.scene {
+  --ny-ink: #dce7ff;
+  --ny-warm: #efb775;
+  --ny-mark: #7b8baa;
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  place-items: center;
+  width: 100%;
+  min-block-size: clamp(275px, 39vw, 430px);
+  overflow: hidden;
+  color: var(--ny-ink);
+  background: #070a15;
+}
+.sky {
+  position: absolute;
+  inset: 0;
+  inline-size: 100%;
+  block-size: 100%;
+  pointer-events: none;
+  z-index: -1;
+}
+.distortion,.fireworks {
+  position:absolute;
+  inset:0;
+  inline-size:100%;
+  block-size:100%;
+  pointer-events:none;
+}
+/* The GPU wave is composited directly, never read back into the 2D sky.
+   Live sparks sit above it. Both layers retain the scene's content mask. */
+.distortion { z-index:0; visibility:hidden; }
+.fireworks { z-index:1; mix-blend-mode:screen; }
+:global(html[data-theme="light"]) .fireworks { mix-blend-mode:normal; }
+.content { position:relative; z-index:2; }
+.content {
+  display: grid;
+  place-items: center;
+  gap: 9px;
+  padding: 20px 14px 22px;
+  max-inline-size: 100%;
+  text-align: center;
+}
+.kicker {
+  margin: 0;
+  font: 600 .66rem/1.2 var(--font-ui, system-ui, sans-serif);
+  text-transform: uppercase;
+  letter-spacing: .19em;
+  color: #bdcced;
+}
+.kicker span {
+  display: inline-block;
+  inline-size: 5px;
+  block-size: 5px;
+  margin-inline-end: 7px;
+  margin-block-end: 1px;
+  border-radius: 50%;
+  background: var(--ny-warm);
+  box-shadow: 0 0 10px #ecac77;
+}
+.dial {
+  --ny-hour: 0deg;
+  --ny-minute: 0deg;
+  --ny-second: 0deg;
+  position: relative;
+  display: grid;
+  place-items: center;
+  inline-size: clamp(124px, 24vw, 185px);
+  aspect-ratio: 1;
+  margin: 5px;
+  padding: 0;
+  border: 1px solid rgba(190,209,250,.53);
+  border-radius: 50%;
+  background:
+    radial-gradient(ellipse at 35% 25%, rgba(53,81,152,.24), transparent 60%),
+    radial-gradient(circle, rgba(12,18,37,.85), rgba(6,10,24,.98));
+  box-shadow: 0 0 24px rgba(88,129,241,.14), inset 0 0 25px rgba(141,180,255,.12);
+  color: var(--ny-ink);
+  cursor: pointer;
+  transform: translateZ(0);
+  transition: box-shadow 260ms ease, border-color 260ms ease, transform 260ms ease;
+  -webkit-tap-highlight-color: transparent;
+}
+.dial:hover {
+  border-color: #e9c493;
+  box-shadow: 0 0 36px rgba(224,161,92,.22), inset 0 0 24px rgba(161,183,255,.16);
+  transform: translateZ(0) scale(1.025);
+}
+.dial:active { transform: translateZ(0) scale(.985); }
+.dial:focus-visible {
+  outline: 2px dashed #ffdaa9;
+  outline-offset: 5px;
+}
+.rim {
+  position: absolute;
+  inset: 5px;
+  border: 1px dashed rgba(182,202,249,.22);
+  border-radius: 50%;
+  pointer-events: none;
+}
+.marks { inline-size: 91%; block-size: 91%; color: #c9ddff; pointer-events: none; }
+.hour, .minute, .second {
+  position: absolute;
+  inset-inline-start: 50%;
+  inset-block-end: 50%;
+  border-radius: 999px;
+  transform-origin: 50% 100%;
+  pointer-events: none;
+}
+.hour {
+  inline-size: 4px;
+  block-size: 23%;
+  margin-inline-start: -2px;
+  background: linear-gradient(#faf0d7, #b88c55);
+  transform: rotate(var(--ny-hour));
+  transition: transform 900ms ease-out;
+}
+.minute {
+  inline-size: 2px;
+  block-size: 34%;
+  margin-inline-start: -1px;
+  background: linear-gradient(#e6eeff, #88a1d9);
+  transform: rotate(var(--ny-minute));
+  transition: transform 900ms cubic-bezier(.2,.75,.25,1);
+}
+.second {
+  inline-size: 1px;
+  block-size: 40%;
+  margin-inline-start: -.5px;
+  background: #f4b76d;
+  box-shadow: 0 0 5px #f1b76a;
+  transform: rotate(var(--ny-second));
+  transition: transform 1000ms linear;
+}
+.pivot {
+  position: absolute;
+  inline-size: 8px;
+  block-size: 8px;
+  border-radius: 50%;
+  background: #ffe0ac;
+  box-shadow: 0 0 9px #e7b87d;
+  pointer-events: none;
+}
+.dialYear {
+  position: absolute;
+  inset-block-start: 67%;
+  font: 600 .58rem/1 var(--font-ui, system-ui, sans-serif);
+  letter-spacing: .18em;
+  color: #92a7cf;
+  pointer-events: none;
+}
+.timer {
+  color: #fff2df;
+  font-size: clamp(1.22rem, 3.2vw, 1.9rem);
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+  line-height: 1.1;
+  letter-spacing: .08em;
+  text-shadow: 0 0 18px rgba(244,186,112,.22);
+}
+.caption {
+  margin: 0;
+  color: #b5c3df;
+  line-height: 1.35;
+  font-size: .72rem;
+}
+.compact { min-block-size: 220px; }
+.compact .content { gap: 5px; padding: 13px 10px; }
+.compact .dial { inline-size: 110px; }
+.compact .timer { font-size: 1.16rem; }
+.ambient {
+  position: absolute;
+  inset: 0;
+  min-block-size: 0;
+  pointer-events: none;
+  background: transparent;
+  z-index: 1;
+  display: block;
+  isolation: isolate;
+}
+.ambient .sky { z-index: 0; }
+/* Keyboard-only action: no visible, pointer-intercepting reminder or dock.
+   Focus provides a small textual indication and the canvas clock's own halo;
+   all visual clock art is drawn behind the page through the content mask. */
+.skyAction {
+  position: absolute;
+  inline-size: 1px;
+  block-size: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  border: 0;
+  white-space: nowrap;
+  pointer-events: none;
+  z-index: 3;
+}
+.skyAction:focus-visible {
+  clip-path: none;
+  inline-size: max-content;
+  block-size: auto;
+  margin: 0;
+  inset-inline-start: 10px;
+  inset-block-end: max(10px,env(safe-area-inset-bottom));
+  background: transparent;
+  color: #f6cd9b;
+  font: 600 12px/1.4 var(--font-ui, system-ui, sans-serif);
+  text-shadow: 0 1px 4px #111727;
+  outline: 1px dashed currentColor;
+  outline-offset: 3px;
+}
+:global(html[data-theme="light"]) .skyAction:focus-visible { color:#824515; text-shadow:0 1px 3px #fff; }
+.visuallyHidden {
+  position: absolute;
+  inline-size: 1px;
+  block-size: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  border: 0;
+  white-space: nowrap;
+}
+@media (max-width: 480px) {
+  .scene { min-block-size: 270px; }
+  .compact { min-block-size: 220px; }
+  .ambient { min-block-size: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .dial, .hour, .minute, .second { transition: none; }
+  .dial:hover, .dial:active { transform: none; }
+}
+.noMotion .dial, .noMotion .hour, .noMotion .minute, .noMotion .second { transition: none; }
+.noMotion .dial:hover, .noMotion .dial:active { transform: none; }
+
+
+/* Pointer-only fireworks sit above the page, but never intercept input.
+   The admin preview owns a higher layer than normal site dialogs. */
+.cursorFireworks {
+  position: fixed;
+  inset: 0;
+  inline-size: 100%;
+  block-size: 100%;
+  pointer-events: none;
+  z-index: 55;
+  mix-blend-mode: screen;
+}
+.cursorFireworks[data-preview="true"] { z-index: 170; }
+:global(html[data-theme="light"]) .cursorFireworks { mix-blend-mode: normal; }

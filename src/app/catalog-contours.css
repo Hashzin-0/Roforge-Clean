@@ -134,3 +134,75 @@ html[data-theme="light"] .rf-showcase-simple-feedback{color:#742f1b}
 html[data-visual-card-depth="off"] :is(.rf-showcase-holographic,.rf-showcase-card,.rf-surface){
  --rf-rx:0deg;--rf-ry:0deg;--rf-holo-strength:0;
 }
+
+/* Artwork-only handoff. The already decoded layer remains completely laid
+ * out and visible until the replacement has loaded; promotion never restarts
+ * the old opacity animation. Shader/CSS fallback share the diagonal sweep
+ * and remain clipped by the existing artwork contour, not the whole card. */
+.rf-lazy-art[data-stable-art=true]>img[data-art-layer=current]{opacity:1;animation:none;z-index:0}
+.rf-lazy-art[data-stable-art=true]>img[data-art-layer=incoming]{opacity:0;z-index:1;animation:none}
+.rf-lazy-art[data-stable-art=true][data-state=revealing]>img[data-art-layer=incoming]{
+ opacity:1;animation:rf-art-slot-sweep .58s cubic-bezier(.2,.75,.25,1) both;
+}
+@keyframes rf-art-slot-sweep{
+ 0%{clip-path:polygon(0 0,0 0,0 100%,-26% 100%);opacity:0}
+ 18%{opacity:1}
+ 100%{clip-path:polygon(0 0,126% 0,100% 100%,0 100%);opacity:1}
+}
+html .rf-lazy-art[data-stable-art=true] .rf-lazy-art-skeleton[data-art-transition=true]{
+ z-index:2;background:transparent;opacity:1;
+}
+.rf-lazy-art[data-stable-art=true] .rf-lazy-art-skeleton[data-art-transition=true][data-reveal-mode=shader] .rf-img-fx-layer{opacity:.84}
+.rf-lazy-art[data-stable-art=true] .rf-lazy-art-skeleton[data-art-transition=true][data-reveal-mode=fallback]::after{
+ content:"";position:absolute;inset:0;pointer-events:none;
+ background:linear-gradient(112deg,transparent 28%,rgba(180,198,219,.28) 47%,rgba(236,231,222,.53) 51%,transparent 68%) 100% 0/240% 100%;
+ animation:rf-art-slot-wait 1.25s linear infinite;
+}
+.rf-lazy-art[data-stable-art=true] .rf-lazy-art-skeleton[data-art-transition=true][data-reveal-mode=fallback][data-reveal-stage=revealing]::after{
+ animation:rf-art-slot-wait .58s cubic-bezier(.2,.75,.25,1) both;
+}
+@keyframes rf-art-slot-wait{from{background-position:100% 0}to{background-position:0 0}}
+/* A fast cache hit leaves the old decoded art untouched. If the next
+ * resource needs time, fade an art-only, opaque loading surface over it.
+ * This preserves the old image underneath for the sweep/cancel without
+ * visually identifying a new resource with stale artwork. */
+html .rf-lazy-art[data-stable-art=true] .rf-lazy-art-skeleton[data-art-transition=true][data-reveal-stage=loading]{
+ background:radial-gradient(circle at 2px 2px,#b9b9b948 1px,transparent 1.6px) 0 0/9px 9px,
+ linear-gradient(135deg,#242323,#101010 78%);
+ animation:rf-art-slot-cover .17s ease-out .10s both;
+}
+html[data-theme=light] .rf-lazy-art[data-stable-art=true] .rf-lazy-art-skeleton[data-art-transition=true][data-reveal-stage=loading]{
+ background:radial-gradient(circle at 2px 2px,#5f5a554d 1px,transparent 1.6px) 0 0/9px 9px,
+ linear-gradient(135deg,#e4e2df,#f5f5f5);
+}
+@keyframes rf-art-slot-cover{from{opacity:0}to{opacity:1}}
+/* The logical deadline also covers a stalled compositor: once the authored
+ * 100ms delay + 170ms fade has elapsed, stale art must not remain exposed. */
+html .rf-lazy-art[data-stable-art=true][data-art-delayed=true] .rf-lazy-art-skeleton[data-art-transition=true][data-reveal-stage=loading]{
+ animation:none;opacity:1;
+}
+
+/* Once a slow loader has covered the outgoing art, do not flash the old
+ * resource again on ready. Reveal the candidate over that same loading
+ * surface; a live shader paints the target, and CSS reveals above fallback. */
+html .rf-lazy-art[data-stable-art=true][data-art-delayed=true] .rf-lazy-art-skeleton[data-art-transition=true][data-reveal-stage=revealing]{
+ background:radial-gradient(circle at 2px 2px,#b9b9b948 1px,transparent 1.6px) 0 0/9px 9px,
+ linear-gradient(135deg,#242323,#101010 78%);
+}
+html[data-theme=light] .rf-lazy-art[data-stable-art=true][data-art-delayed=true] .rf-lazy-art-skeleton[data-art-transition=true][data-reveal-stage=revealing]{
+ background:radial-gradient(circle at 2px 2px,#5f5a554d 1px,transparent 1.6px) 0 0/9px 9px,
+ linear-gradient(135deg,#e4e2df,#f5f5f5);
+}
+.rf-lazy-art[data-stable-art=true][data-art-delayed=true][data-state=revealing]>img[data-art-layer=incoming]{z-index:3}
+.rf-lazy-art[data-stable-art=true][data-art-delayed=true][data-state=revealing]:has(.rf-lazy-art-skeleton[data-reveal-mode=shader])>img[data-art-layer=incoming]{z-index:1}
+
+html .rf-lazy-art[data-stable-art=true] .rf-lazy-art-skeleton[data-art-transition=true][data-static-reveal=true]{
+ animation:none;opacity:1;
+}
+@media(prefers-reduced-motion:reduce){
+ .rf-lazy-art[data-stable-art=true][data-state=revealing]>img[data-art-layer=incoming]{clip-path:none!important;animation:none!important}
+ .rf-lazy-art[data-stable-art=true] .rf-lazy-art-skeleton[data-art-transition=true]::after{animation:none!important}
+ .rf-lazy-art[data-stable-art=true] .rf-lazy-art-skeleton[data-art-transition=true][data-reveal-stage=loading]{animation:none!important;opacity:1}
+}
+html[data-motion=off] .rf-lazy-art[data-stable-art=true][data-state=revealing]>img[data-art-layer=incoming]{clip-path:none!important;animation:none!important}
+html[data-motion=off] .rf-lazy-art[data-stable-art=true] .rf-lazy-art-skeleton[data-art-transition=true]::after{animation:none!important}

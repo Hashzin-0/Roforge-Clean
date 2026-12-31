@@ -6,6 +6,22 @@ info:
 servers:
   - url: /api/v1
 paths:
+  /clock:
+    get:
+      summary: Consultar a hora UTC do servidor
+      description: Relógio público sem cache para estimar a diferença de tempo e a latência do cliente. Não requer autenticação.
+      security: []
+      responses:
+        "200":
+          description: Instantes UTC em milissegundos na entrada e na saída do handler.
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [receivedAtMs, sentAtMs]
+                properties:
+                  receivedAtMs: { type: integer, format: int64 }
+                  sentAtMs: { type: integer, format: int64 }
   /wishlist:
     get:
       summary: Consultar a lista pessoal de desejos ou um recurso pelo resource_key

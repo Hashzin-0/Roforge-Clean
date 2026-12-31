@@ -34,6 +34,15 @@ export function CatalogShowcaseCard({item,kind,favorite,onFavorite,onOpen}:{item
  const filterId="goo"+token,bodyClip="surface"+token,artClip="art"+token;
  const timer=useRef<ReturnType<typeof setTimeout>|undefined>(undefined),pending=useRef<ReturnType<typeof setTimeout>|undefined>(undefined);
  const sequence=useRef(0);
+ const cardIdentity=item.resourceKey??item.href;
+ const previousIdentity=useRef(cardIdentity);
+ useLayoutEffect(()=>{
+  if(previousIdentity.current===cardIdentity)return;
+  previousIdentity.current=cardIdentity;
+  clearTimeout(timer.current);clearTimeout(pending.current);
+  shake.current?.cancel();shake.current=undefined;
+  setFeedback(null);
+ },[cardIdentity]);
  const tags=catalogPresentationTags(item.displayTags??item.tags??[]);
  const artwork=catalogPresentationUrl(item.previewUrl),avatar=catalogPresentationUrl(item.avatarUrl);
  const {profile,destination}=catalogAuthorLinks(item.author,item.authorUrl,item.sourceUrl);
@@ -137,7 +146,7 @@ export function CatalogShowcaseCard({item,kind,favorite,onFavorite,onOpen}:{item
  const style={"--showcase-fallback-outline":`url(#${bodyClip})`,"--showcase-fallback-art":`url(#${artClip})`,"--tag-cut-initial":initial.tagCut+"px"} as CSSProperties;
  const illustration=<span className="rf-showcase-illustration"><i/><i/><i/><Glyph size={66} strokeWidth={1}/></span>;
  const avatarFallback=initials||<UserRound size={20}/>;
- const avatarNode=<span className="rf-showcase-avatar" data-card-field="avatar" data-card-value={avatar??(initials||"default")}>{avatar?<CatalogLazyArt src={avatar} kind="avatar" fallback={avatarFallback}/>:avatarFallback}</span>;
+ const avatarNode=<span className="rf-showcase-avatar" data-card-field="avatar" data-card-value={avatar??(initials||"default")}><CatalogLazyArt stableSlot src={avatar} kind="avatar" fallback={avatarFallback}/></span>;
  const stop=(e:MouseEvent)=>e.stopPropagation();
  const nameNode=<span className="rf-showcase-author-name" data-card-field="author">{author}</span>;
  const profileNode=<div className="rf-showcase-owner">{profile?<><Link prefetch={false} href={profile} onClick={stop} aria-label={"Perfil de "+author}>{avatarNode}</Link><Link prefetch={false} href={profile} onClick={stop}>{nameNode}</Link></>:<>{avatarNode}{nameNode}</>}</div>;
@@ -147,7 +156,7 @@ export function CatalogShowcaseCard({item,kind,favorite,onFavorite,onOpen}:{item
    onPointerMove={tilt.move} onPointerLeave={tilt.leave}>
    <div className="rf-showcase-base"/>
    <div className="rf-showcase-art" aria-hidden="true">
-    {artwork?<CatalogLazyArt src={artwork} fallback={illustration}/>:illustration}
+    <CatalogLazyArt stableSlot src={artwork} fallback={illustration}/>
     <span className="rf-showcase-shade"/>
    </div>
    <svg className="rf-surface-outline rf-showcase-outline" viewBox="0 0 332 300" preserveAspectRatio="none" aria-hidden="true">
@@ -159,7 +168,7 @@ export function CatalogShowcaseCard({item,kind,favorite,onFavorite,onOpen}:{item
     <path ref={flare} className="rf-showcase-tag-edge" vectorEffect="non-scaling-stroke"/>
    </svg>
    {profileNode}
-   <div className="rf-showcase-seals"><ResourceSeals officialLabel={officialCatalogLabel(item)} curated={isVerifiedCatalogResource(item)} interactive slots={slots.seals} verified={item.auditStatus==="no-static-indicators"} origin={item.origin} availability={item.availability}/></div>
+   <div className="rf-showcase-seals"><ResourceSeals officialLabel={officialCatalogLabel(item)} curated={isVerifiedCatalogResource(item)} interactive ownerKey={cardIdentity} slots={slots.seals} verified={item.auditStatus==="no-static-indicators"} origin={item.origin} availability={item.availability}/></div>
    <aside className="rf-showcase-rail" onClick={stop}>
     {key&&<ResourceSignals href={item.href} resourceKey={key} submissionId={item.submissionId} metrics={item.metrics}
      available={!item.availability||item.availability==="available"} namespace={kind==="assets"?"v3.5":"v3"} compact onFeedback={respond}/>}
@@ -168,7 +177,7 @@ export function CatalogShowcaseCard({item,kind,favorite,onFavorite,onOpen}:{item
    </aside>
    <h3 className="rf-showcase-title" data-card-field="title">{item.title}</h3>
    {destination&&<a className="rf-showcase-source" href={destination} target="_blank" rel="noopener noreferrer" title="Abrir rede pública ou GitHub" aria-label="Abrir rede pública ou GitHub" onClick={stop}><Slingshot stage="card"><ArrowUpRight size={16}/></Slingshot></a>}
-   <CatalogChipQueue kind="tag" capacity={slots.tags} items={tags.map(tag=>({key:tag,label:tag}))}/>
+   <CatalogChipQueue kind="tag" capacity={slots.tags} ownerKey={cardIdentity} items={tags.map(tag=>({key:tag,label:tag}))}/>
    {feedback&&spectacle&&<div key={feedback.sequence} className="rf-showcase-wave" aria-hidden="true"><i/><i/><i/></div>}
   </article>
   <div className={"rf-showcase-feedback"+(feedback?" active":"")+(!Beam?" is-simple":"")}>{Beam&&<svg width="0" height="0" aria-hidden="true" style={{position:"absolute"}}><filter id={filterId}><feGaussianBlur stdDeviation="3" result="blur"/><feColorMatrix in="blur" type="matrix" values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 18 -7" result="goo"/><feBlend in="SourceGraphic" in2="goo"/></filter></svg>}

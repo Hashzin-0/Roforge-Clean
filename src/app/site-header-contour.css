@@ -84,3 +84,22 @@ html[data-theme=light] body:has(.rf-header-houses-voice) .roforge-voice-dock>.ro
 html[data-theme=light] body:has(.rf-header-houses-voice) .roforge-voice-dock>.roforge-voice-icon:focus-visible{
  outline-color:var(--rf-theme-accent);
 }
+
+/* Seasonal dismissal stays inline with the wordmark; its glyph is deliberately
+   tiny, while the transparent hit target remains easier to operate by touch. */
+.rf-seasonal-brand{display:inline-flex;align-items:center;gap:1px;flex:none;min-width:0}
+.rf-seasonal-dismiss{
+ display:inline-grid;place-items:center;flex:none;width:25px;height:28px;padding:0;
+ border:0;background:transparent;color:inherit;opacity:.72;cursor:pointer;border-radius:4px
+}
+.rf-seasonal-dismiss:is(:hover,:focus-visible){opacity:1;background:color-mix(in srgb,currentColor 10%,transparent)}
+.rf-seasonal-dismiss:focus-visible{outline:1px solid currentColor;outline-offset:1px}
+@media(max-width:375px){
+ .rf-seasonal-brand:has(.rf-seasonal-dismiss) .site-brand strong{display:block;font-size:9px}
+}
+/* A viewport-sized, non-blocking sky. Only the little clock itself is interactive. */
+.rf-seasonal-sky{position:fixed;inset:0;z-index:3;pointer-events:none;overflow:hidden}
+.engine-mode-header:has(>.rf-seasonal-brand){
+ grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:clamp(4px,1vw,12px)
+}
+.engine-mode-header>.rf-seasonal-brand{padding-inline-start:8px}

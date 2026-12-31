@@ -12,7 +12,7 @@ type Item={key:string;label:string;description?:string;tone?:string;icon?:ReactN
 type Shift={x:number;y:number};
 type Move={key:string;before:Map<string,Shift>;focus:boolean;slot:number};
 
-export function CatalogChipQueue({kind,items,capacity}:{kind:ChipKind;items:readonly Item[];capacity:number}){
+export function CatalogChipQueue({kind,items,capacity,ownerKey}:{kind:ChipKind;items:readonly Item[];capacity:number;ownerKey?:string}){
  const seals=kind==="seal",root=useRef<HTMLDivElement>(null);
  const [order,setOrder]=useState<string[]>([]),[leaving,setLeaving]=useState<string>(),[disclosed,setDisclosed]=useState<string>();
  const [announcement,setAnnouncement]=useState("");
@@ -26,6 +26,17 @@ export function CatalogChipQueue({kind,items,capacity}:{kind:ChipKind;items:read
  const extras=useLazyVisualModule(useVisualFeature("cardFeedback"),loadChips);
  const lastExtras=useRef<typeof extras>(undefined),commit=useRef<(()=>void)|undefined>(undefined);
  const running=useRef(new Set<Animation>());
+ const previousOwner=useRef(ownerKey);
+ useLayoutEffect(()=>{
+  if(previousOwner.current===ownerKey)return;
+  previousOwner.current=ownerKey;
+  // The same visual rail can now represent another resource. Finish no
+  // pending click, tooltip, ghost or animation on that new resource.
+  window.clearTimeout(timer.current);locked.current=false;commit.current=undefined;move.current=null;
+  ghosts.current.forEach(remove=>remove());ghosts.current=[];
+  running.current.forEach(animation=>animation.cancel());running.current.clear();
+  setLeaving(undefined);setDisclosed(undefined);setAnnouncement("");
+ },[ownerKey]);
  function track(animation:Animation|undefined){
   if(!animation)return;
   running.current.add(animation);
@@ -40,6 +51,19 @@ export function CatalogChipQueue({kind,items,capacity}:{kind:ChipKind;items:read
   lastExtras.current?.cancelDimensionalEffects();lastExtras.current=undefined;
   commit.current?.();
  },[extras]);
+
+ useEffect(()=>{
+  const node=root.current;
+  if(!extras||!node||!extras.catalogChipMotionAllowed())return;
+  // Only nearby, revealed queues warm the shared sprite. This does not
+  // schedule downloads for offscreen catalog cards.
+  if(typeof IntersectionObserver==="undefined"){extras.warmDimensionalCut(kind);return;}
+  const observer=new IntersectionObserver(entries=>{
+   if(entries.some(entry=>entry.isIntersecting)){extras.warmDimensionalCut(kind);observer.disconnect();}
+  },{rootMargin:"180px"});
+  observer.observe(node);
+  return()=>observer.disconnect();
+ },[extras,kind,items.length]);
 
  useEffect(()=>()=>{window.clearTimeout(timer.current);ghosts.current.forEach(remove=>remove());running.current.forEach(a=>a.cancel());},[]);
  useEffect(()=>{
@@ -118,7 +142,7 @@ export function CatalogChipQueue({kind,items,capacity}:{kind:ChipKind;items:read
 
  if(!items.length)return null;
  const hiddenLabels=hidden.map(key=>byKey.get(key)?.label??key).join(", ");
- return <div ref={root} className={seals?"rf-seals rf-catalog-seal-queue":"rf-showcase-tags"} aria-label={seals?"Selos":"Tags"}>
+ return <div ref={root} onPointerDownCapture={()=>{if(extras?.catalogChipMotionAllowed())extras.warmDimensionalCut(kind);}} onFocusCapture={()=>{if(extras?.catalogChipMotionAllowed())extras.warmDimensionalCut(kind);}} className={seals?"rf-seals rf-catalog-seal-queue":"rf-showcase-tags"} aria-label={seals?"Selos":"Tags"}>
   {visible.map((key,index)=>{
    const entry=byKey.get(key)!;
    const tip=tooltipId+"-"+entry.key;
