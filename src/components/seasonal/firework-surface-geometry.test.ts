@@ -1,5 +1,5 @@
 import {afterEach,describe,expect,it,vi} from "vitest";
-import {clipShape,elementSurface,hasPaint,surfacePaint} from "./firework-surface-geometry";
+import {clipShape,elementSurface,hasPaint,surfacePaint,paintBranchOpacity} from "./firework-surface-geometry";
 
 class PathRecorder{
  commands:unknown[][]=[];
@@ -43,5 +43,27 @@ describe("firework geometry masks",()=>{
   expect(querySelector).toHaveBeenCalledTimes(1);
   expect(actual).toMatchObject({fill:true,border:true});
   expect((actual!.path as unknown as PathRecorder).commands).toEqual([["add",[["svg",d]],matrix]]);
+ });
+});
+
+describe("paint visibility for independent lighting canvas",()=>{
+ const node=(tagName:string,attrs:string[]=[],parentElement:Element|null=null)=>({
+  tagName,parentElement,hasAttribute:(name:string)=>attrs.includes(name),
+ }) as unknown as Element;
+ it("never lights descendants of a closed profile details, but allows its summary",()=>{
+  const details=node("DETAILS"),summary=node("SUMMARY",[],details),popover=node("DIV",[],details);
+  expect(paintBranchOpacity(summary,style({opacity:"1"}),1)).toBe(1);
+  expect(paintBranchOpacity(popover,style({opacity:"1"}),1)).toBe(0);
+  const open=node("DETAILS",["open"]);
+  expect(paintBranchOpacity(node("DIV",[],open),style({opacity:"1"}),1)).toBe(1);
+ });
+ it("multiplies ancestor opacity and suppresses hidden dialogs and subtrees",()=>{
+  const hidden=paintBranchOpacity(node("DIV"),style({opacity:"0"}),1);
+  expect(paintBranchOpacity(node("BUTTON"),style({opacity:"1"}),hidden)).toBe(0);
+  expect(paintBranchOpacity(node("DIV"),style({opacity:".5"}),.4)).toBeCloseTo(.2);
+  expect(paintBranchOpacity(node("DIALOG"),style({opacity:"1"}),1)).toBe(0);
+  expect(paintBranchOpacity(node("DIALOG",["open"]),style({opacity:"1"}),1)).toBe(1);
+  expect(paintBranchOpacity(node("DIV",["hidden"]),style({opacity:"1"}),1)).toBe(0);
+  expect(paintBranchOpacity(node("DIV"),style({opacity:"1",visibility:"hidden"}),1)).toBe(0);
  });
 });

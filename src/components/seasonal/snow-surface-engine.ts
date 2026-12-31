@@ -1,8 +1,9 @@
 import {anchorIndex,hitBandSample,nextSnowStep,resolveFollowPoint,type SnowSurfaceAPI,type SurfacePoint} from "./snowman-model";
+import {surfacePaint,paintBranchOpacity} from "./firework-surface-geometry";
 import {contentMotion,cssTop,projectOutline,svgOutline,topEnvelope,viewportFixed,type SnowRect} from "./snow-surface-geometry";
 
 type Band={key:string;label:string;x:number;step:number;heights:Float32Array;tops:Float32Array;limit:number;fixed:boolean;dirty:boolean;sprite?:HTMLCanvasElement;spriteBox?:SnowRect};
-type Binding={element:Element;measure:()=>SnowRect;fixed:boolean;band:Band;base:SnowRect;offsetX:number;offsetY:number;relative:Float32Array;last:SnowRect;svg?:SVGGeometryElement;outline?:NonNullable<ReturnType<typeof svgOutline>>;matrix?:string};
+type Binding={owner:Element;element:Element;measure:()=>SnowRect;fixed:boolean;band:Band;base:SnowRect;offsetX:number;offsetY:number;relative:Float32Array;last:SnowRect;svg?:SVGGeometryElement;outline?:NonNullable<ReturnType<typeof svgOutline>>;matrix?:string};
 export type SnowSurfaceStore={values:WeakMap<Element,Map<string,Float32Array>>;ids:WeakMap<Element,number>;nextId:number};
 export const createSnowSurfaceStore=():SnowSurfaceStore=>({values:new WeakMap(),ids:new WeakMap(),nextId:0});
 export type SnowHit={key:string;index:number;x:number;y:number};
@@ -13,9 +14,9 @@ export type SnowEngine=SnowSurfaceAPI&{
  redraw:()=>void;setPaused:(value:boolean)=>void;
 };
 const clamp=(v:number,a:number,b:number)=>Math.max(a,Math.min(b,v));
-export function depositSnow(heights:Float32Array,index:number,mass:number,limit:number){
+export function depositSnow(heights:Float32Array,index:number,mass:number,limit:number,tops?:Float32Array){
  const center=clamp(Math.round(index),0,heights.length-1);
- for(let dx=-2;dx<=2;dx++){const i=center+dx;if(i>=0&&i<heights.length)
+ for(let dx=-2;dx<=2;dx++){const i=center+dx;if(i>=0&&i<heights.length&&(!tops||Number.isFinite(tops[i])))
   heights[i]=Math.min(limit,heights[i]+mass*(dx===0?.44:Math.abs(dx)===1?.22:.06));}
 }
 export function gatherSnow(heights:Float32Array,index:number,radius:number,reserve=.12){
@@ -25,21 +26,41 @@ export function gatherSnow(heights:Float32Array,index:number,radius:number,reser
   const collected=amount*weight;heights[i]-=collected;mass+=collected;
  }return mass;
 }
+export function detachSnowSegments(tops:Float32Array,heights:Float32Array,amount:number,capacity:number){
+ const result:Array<{start:number;tops:Float32Array;heights:Float32Array}>=[];
+ const fraction=clamp(amount,0,1),limit=Math.min(tops.length,heights.length);
+ let i=0;
+ while(i<limit&&result.length<capacity){
+  while(i<limit&&(!Number.isFinite(tops[i])||heights[i]*fraction<.28))i++;
+  if(i>=limit)break;
+  const start=i;
+  while(i<limit&&i-start<24&&Number.isFinite(tops[i])&&heights[i]*fraction>=.28)i++;
+  const bottom=new Float32Array(i-start),depth=new Float32Array(i-start);
+  for(let j=start;j<i;j++){
+   const drop=heights[j]*fraction;heights[j]-=drop;
+   depth[j-start]=drop;bottom[j-start]=tops[j]-heights[j];
+  }
+  result.push({start,tops:bottom,heights:depth});
+ }
+ return result;
+}
 const SUPPORT=[
- "[data-christmas-snow]",".site-header",".rf-showcase-card",".rf-notched-card",".rf-catalog-reference .cd",
+ "[data-christmas-snow]",".rf-header-contour-edge",".rf-theme-cord svg circle",".rf-showcase-card",".rf-notched-card",".rf-catalog-reference .cd",
  ".rf-home-reference .pnl",".rf-home-reference .row",".rf-home-reference .cd",".rf-catalog-search-unit",
  ".adaptive-detail-content .profile-stage",".profile-workspace",".profile-stage",".profile-hero",
  ".profile-roadmap article",".profile-setting-card",".reference-footer",".legal-site-footer",
  ".studio-site-header",".studio-panel",".rf-catalog-filter-bar",".btn","button:not([aria-hidden=true])"
 ].join(",");
-// Include ordinary inline text as well as headings. Only elements with
-// direct visible text are indexed, so nested spans are never painted twice.
-const TEXT="h1,h2,h3,h4,h5,h6,p,li,div,span,a,button,label,strong,small,em,b,i,code,pre,summary,figcaption,blockquote,dt,dd,td,th,time,sub,sup,mark,output";
+// Only real headings/highlight titles, including their animated glyph spans.
+const TITLE="h1,h2,h3,h4,h5,h6,.section-title-motion,.roforge-section-title,.rf-site-reference-brand,.site-brand strong,[data-snow-title]";
+const TEXT=TITLE.split(",").flatMap(selector=>[selector,selector+" *"]).join(",");
+const EXCLUDE=".floating-robot,.roforge-voice-agent,.pullcord-knob,.roforge-cord-notch,[data-snow-exclude]";
 const hasDirectText=(el:Element)=>Array.from(el.childNodes).some(n=>n.nodeType===Node.TEXT_NODE&&!!n.textContent?.trim());
 const SVG_TEXT=".word-footer .rf-glyph";
 const SELECT=[SUPPORT,TEXT,SVG_TEXT].join(",");
 const OVERSCAN=220;
-type Flake={x:number;y:number;vx:number;vy:number;radius:number;turn:number;alpha:number;near:boolean;active:boolean;falling:boolean};
+type SnowFragment={band:Band;vx:number;vy:number;dx:number;dy:number};
+type Flake={x:number;y:number;vx:number;vy:number;radius:number;turn:number;alpha:number;near:boolean;active:boolean;falling:boolean;};
 function sprite(){
  const c=document.createElement("canvas");c.width=c.height=32;const ctx=c.getContext("2d");if(!ctx)return c;
  ctx.translate(16,16);ctx.strokeStyle="#f8fcff";ctx.lineWidth=1.65;ctx.lineCap="round";
@@ -52,15 +73,15 @@ function paintBand(ctx:CanvasRenderingContext2D,b:Band){
  while(i<tops.length){
   while(i<tops.length&&(!Number.isFinite(tops[i])||heights[i]<.28))i++;
   const start=i;if(i>=tops.length)break;
-  while(i<tops.length&&Number.isFinite(tops[i])&&heights[i]>=.28)i++;
+  while(i<tops.length&&Number.isFinite(tops[i])&&heights[i]>=.28&&(i===start||Math.abs(tops[i]-tops[i-1])<=step*1.5))i++;
   const end=i-1;
-  if(end===start){ctx.fillStyle="rgba(245,253,255,.95)";ctx.beginPath();ctx.ellipse(x+start*step,tops[start]-heights[start]*.4,step*.54,heights[start]*.56,0,0,Math.PI*2);ctx.fill();continue;}
+  if(end===start){ctx.fillStyle="rgba(245,253,255,.95)";ctx.beginPath();ctx.ellipse(x+start*step,tops[start]-heights[start]*.4,step*.42,heights[start]*.5,0,0,Math.PI*2);ctx.fill();continue;}
   const y=tops[start],dep=Math.max(1,limit*.85),g=ctx.createLinearGradient(x,y-dep-1,x,y+2);
   g.addColorStop(0,"rgba(255,255,255,.96)");g.addColorStop(.42,"rgba(244,252,255,.98)");g.addColorStop(.86,"rgba(188,220,239,.93)");g.addColorStop(1,"rgba(121,169,197,.64)");
-  ctx.fillStyle=g;ctx.beginPath();ctx.moveTo(x+start*step-step*.3,tops[start]+.65);
+  ctx.fillStyle=g;ctx.beginPath();ctx.moveTo(x+start*step,tops[start]+.65);
   for(let j=start;j<=end;j++){
    const y=tops[j]-heights[j];if(j<end)ctx.quadraticCurveTo(x+j*step,y,x+(j+.5)*step,(y+tops[j+1]-heights[j+1])*.5);
-   else ctx.lineTo(x+j*step+step*.25,y+.5);
+   else ctx.lineTo(x+j*step,y+.5);
   }
   for(let j=end;j>=start;j--)ctx.lineTo(x+j*step,tops[j]+Math.min(1.1,heights[j]*.2));
   ctx.closePath();ctx.fill();
@@ -74,12 +95,13 @@ function words(el:Element){
  const style=getComputedStyle(el);if(style.display==="none"||style.visibility==="hidden"||+style.opacity===0)return out;
  for(const node of el.childNodes){
   if(!(node instanceof Text)||!node.data.trim())continue;
-  const re=/\S+/gu;let m:RegExpExecArray|null;
-  while((m=re.exec(node.data))){
-   const range=document.createRange();range.setStart(node,m.index);range.setEnd(node,m.index+m[0].length);
+  const parts=typeof Intl.Segmenter==="function"?Array.from(new Intl.Segmenter(undefined,{granularity:"grapheme"}).segment(node.data),p=>({value:p.segment,index:p.index})):Array.from(node.data.matchAll(/[^]/gu),m=>({value:m[0],index:m.index!}));
+  for(const {value,index} of parts){
+   if(!value.trim())continue;
+   const range=document.createRange();range.setStart(node,index);range.setEnd(node,index+value.length);
    // Never bridge transparent gutters between wrapped line fragments.
    const rects=Array.from(range.getClientRects());
-   if(rects.length===1&&rects[0].width>=1&&rects[0].height>=5)out.push({value:m[0],range,root:el,rect:rects[0]});
+   if(rects.length===1&&rects[0].width>=1&&rects[0].height>=5)out.push({value,range,root:el,rect:rects[0]});
   }
  }
  return out;
@@ -119,19 +141,55 @@ export function createSnowSurfaceEngine(canvas:HTMLCanvasElement,host:HTMLElemen
  Object.assign(docCanvas.style,{position:"absolute",left:"0",top:"0",pointerEvents:"none",zIndex:"41"});
  docCanvas.setAttribute("aria-hidden","true");docCanvas.dataset.snowDocumentLayer="true";document.body.appendChild(docCanvas);
  const flake= sprite(),tracked=new Set<Element>(),near=new Set<Element>(),bindings:Binding[]=[];
- let bands:Band[]=[],flakes:Flake[]=[],shed:Flake[]=[],w=0,h=0,dpr=1,frame=0,last=0,disposed=false,paused=false;
+ let bands:Band[]=[],flakes:Flake[]=[],shed:SnowFragment[]=[],w=0,h=0,dpr=1,frame=0,last=0,disposed=false,paused=false;
  let indexTimer=0,dirty=true,needsMeasure=true,scrollX=window.scrollX,scrollY=window.scrollY,docTop=0,docHeight=0;
  const rectCache=new Map<Element,SnowRect>(),svgBindings=new Set<SVGGeometryElement>();
  function readRect(el:Element){let r=rectCache.get(el);if(!r){r=el.getBoundingClientRect();rectCache.set(el,r);}return r;}
  let bins:Band[][]=[],occluderBins:SnowRect[][]=[];
+ const moving=new Set<Element>();
+ const animationTargets=new Set<Element>();
+ const interest=new Set<Element>(),measureTargets=new Set<Element>();
+ let fullMeasure=true,measuringOwner:Element|undefined;
+
+ // A style mutation can affect a binding through an ancestor or a child.
+ // Index those ancestors once; do not compare every binding with every
+ // unrelated animation or mutation on the page on each frame.
+ function related(el:Element){
+  if(interest.has(el))return true;
+  for(let p=el.parentElement;p&&p!==document.body;p=p.parentElement)if(tracked.has(p))return true;
+  return false;
+ }
+ function motionIndex(){
+  const targets=new Set<Element>([...moving,...animationTargets]),ancestors=new Set<Element>();
+  for(const target of targets){
+   if(!target.isConnected){targets.delete(target);animationTargets.delete(target);continue;}
+   for(let p=target.parentElement;p&&p!==document.body;p=p.parentElement)ancestors.add(p);
+  }
+  return (b:Binding)=>{
+   if(b.fixed||ancestors.has(b.element))return true;
+   for(let p:Element|null=b.element;p&&p!==document.body;p=p.parentElement)if(targets.has(p))return true;
+   return false;
+  };
+ }
+ function animationStart(e:Event){if(e.target instanceof Element&&related(e.target))animationTargets.add(e.target);}
+ function animationEnd(e:Event){if(e.target instanceof Element&&related(e.target)){
+  moving.add(e.target);
+  if(!e.target.getAnimations().some(a=>a.playState==="running"&&a.effect instanceof KeyframeEffect&&
+   a.effect.getKeyframes().some(k=>Object.keys(k).some(p=>/^(transform|translate|scale|rotate|width|height|top|left|--)/.test(p)))))animationTargets.delete(e.target);
+  if(!frame&&!disposed)frame=requestAnimationFrame(renderFrame);
+ }}
+
  const stepBin=38;
  const io=typeof IntersectionObserver!=="undefined"?new IntersectionObserver(entries=>{
-  let changed=false;for(const e of entries){if(e.isIntersecting){if(!near.has(e.target)){near.add(e.target);if(e.target.matches(SUPPORT))ro?.observe(e.target);changed=true;}}
-   else if(near.delete(e.target)){ro?.unobserve(e.target);changed=true;}}if(changed)scheduleMeasure();
+  for(const e of entries){if(e.isIntersecting){if(!near.has(e.target)){near.add(e.target);if(e.target.matches(SUPPORT))ro?.observe(e.target);scheduleMeasure(e.target);}}
+   else if(near.delete(e.target)){ro?.unobserve(e.target);scheduleMeasure(e.target);}}
  },{rootMargin:OVERSCAN+"px 0px",threshold:0}):undefined;
- const ro=typeof ResizeObserver!=="undefined"?new ResizeObserver(()=>scheduleMeasure()):undefined;
+ const ro=typeof ResizeObserver!=="undefined"?new ResizeObserver(entries=>{for(const e of entries)scheduleMeasure(e.target);}):undefined;
  function keyOf(el:Element){let id=store.ids.get(el);if(id===undefined){id=++store.nextId;store.ids.set(el,id);}return id;}
- function scheduleMeasure(){needsMeasure=true;dirty=true;if(!frame&&!disposed)frame=requestAnimationFrame(renderFrame);}
+ function scheduleMeasure(target?:Element){
+  if(target)measureTargets.add(target);else fullMeasure=true;
+  needsMeasure=true;dirty=true;if(!frame&&!disposed)frame=requestAnimationFrame(renderFrame);
+ }
  function bandFor(el:Element,part:string,x:number,step:number,tops:Float32Array,limit:number,fixed:boolean):Band{
   let data=store.values.get(el);if(!data){data=new Map();store.values.set(el,data);}
   const old=data.get(part),id=keyOf(el),n=tops.length;
@@ -151,20 +209,44 @@ export function createSnowSurfaceEngine(canvas:HTMLCanvasElement,host:HTMLElemen
  }
  function addBinding(el:Element,part:string,source:SnowRect,measure:()=>SnowRect,tops:Float32Array,x:number,step:number,limit:number,svg?:SVGGeometryElement){
   if(source.width<1||source.height<1)return;
-  const base=measure();if(base.width<.1||base.height<.1)return;
+  const base=source;if(base.width<.1||base.height<.1)return;
   const fixed=viewportFixed(el),band=bandFor(el,part,x,step,tops,limit,fixed);
   const relative=new Float32Array(tops.length);for(let i=0;i<tops.length;i++)relative[i]=tops[i]-source.top;
   const matrix=svg?.getScreenCTM();
-  bindings.push({element:el,measure,fixed,band,base,offsetX:x-base.left,offsetY:source.top-base.top,relative,last:base,
+  bindings.push({owner:measuringOwner??el,element:el,measure,fixed,band,base,offsetX:x-base.left,offsetY:source.top-base.top,relative,last:base,
    svg,outline:svg?svgOutline(svg)??undefined:undefined,matrix:matrix?[matrix.a,matrix.b,matrix.c,matrix.d].join(","):undefined});
   bands.push(band);if(svg)svgBindings.add(svg);
  }
  function measure(){
-  needsMeasure=false;bindings.length=0;bands=[];occluderBins=[];svgBindings.clear();
-  for(const el of near){
-   if(!el.isConnected||host.contains(el))continue;
-   const r=el.getBoundingClientRect();if(!visible(r,w,h)||r.width<1||r.height<1)continue;
-   const style=getComputedStyle(el);if(style.visibility==="hidden"||style.display==="none"||+style.opacity===0)continue;
+  needsMeasure=false;
+  const owners=fullMeasure?null:new Set(measureTargets);
+  fullMeasure=false;measureTargets.clear();
+  const keep=owners?bindings.filter(b=>!owners.has(b.owner)):[];
+  bindings.length=0;bindings.push(...keep);bands=keep.map(b=>b.band);occluderBins=[];svgBindings.clear();
+  for(const b of keep)if(b.svg)svgBindings.add(b.svg);
+  for(const el of owners??near){
+   measuringOwner=el;
+   if(!near.has(el))continue;
+   if(!el.isConnected||host.contains(el)||el.closest(EXCLUDE))continue;
+   const raw=el.getBoundingClientRect(),isHeaderEdge=el.matches(".rf-header-contour-edge");
+   const r=isHeaderEdge?{left:raw.left,top:raw.top,width:raw.width,height:Math.max(1,raw.height)}:raw;
+   if(!visible(r,w,h)||r.width<1||r.height<1)continue;
+   const style=getComputedStyle(el);
+   if(style.visibility==="hidden"||style.display==="none"||+style.opacity===0||typeof el.checkVisibility==="function"&&!el.checkVisibility({checkOpacity:true,checkVisibilityCSS:true}))continue;
+   let opacity=1;for(let a:Element|null=el;a&&opacity>0;a=a.parentElement)opacity=paintBranchOpacity(a,getComputedStyle(a),opacity);
+   if(opacity<=0)continue;
+   if(el.matches(".rf-header-contour-edge")){
+    const step=2.5,n=Math.max(2,Math.ceil(r.width/step)),tops=new Float32Array(n).fill(r.top+.5);
+    addBinding(el,"header-edge",r,()=>{const e=readRect(el);return {left:e.left,top:e.top,width:e.width,height:Math.max(1,e.height)};},tops,r.left+step*.35,step,4);continue;
+   }
+   if(el.matches(".rf-theme-cord svg circle")&&el instanceof SVGGeometryElement){
+    const step=1.5,n=Math.max(2,Math.ceil(r.width/step)),x=r.left+.5;
+    const shape=svgOutline(el),proj=shape&&projectOutline(el,shape);
+    if(proj){
+     const tops=topEnvelope(proj.points,x,step,n,proj.jump);
+     addBinding(el,"actual-edge",r,()=>readRect(el),tops,x,step,3,el);
+    }continue;
+   }
    if(el.matches(SVG_TEXT)){
     const paths=el.querySelectorAll<SVGGeometryElement>("path[d]"),p=paths[paths.length-1];if(!p)continue;
     const sr=p.getBoundingClientRect(),shape=svgOutline(p),projected=shape&&projectOutline(p,shape);if(!projected||!visible(sr,w,h))continue;
@@ -174,8 +256,11 @@ export function createSnowSurfaceEngine(canvas:HTMLCanvasElement,host:HTMLElemen
    }
    if(el.matches(TEXT)&&hasDirectText(el)){
     for(const [i,word] of words(el).entries()){
-     const g=glyph(word.value,word.rect,getComputedStyle(word.root));if(!g)continue;
+     const g=glyph(word.value,word.rect,style);if(!g)continue;
      const tops=new Float32Array(g.length);for(let j=0;j<g.length;j++)tops[j]=word.rect.top+g[j];
+     // A vertical filament or isolated antialiased pixel cannot bear snow.
+     for(let j=0;j<g.length;j++)if(!Number.isFinite(g[j-1])&&!Number.isFinite(g[j+1]))tops[j]=NaN;
+     if(!tops.some(Number.isFinite))continue;
      // Each animated elastic glyph is measured separately, not as a whole line.
      const parent=word.root,baseParent=parent.getBoundingClientRect(),initial=word.rect;
      const measure=()=>{
@@ -183,13 +268,15 @@ export function createSnowSurfaceEngine(canvas:HTMLCanvasElement,host:HTMLElemen
       return {left:pr.left+(initial.left-baseParent.left)*sx,top:pr.top+(initial.top-baseParent.top)*sy,width:initial.width*sx,height:initial.height*sy};
      };
      addBinding(el,"word"+i,word.rect,measure,tops,word.rect.left,2,
-      word.rect.height>=30?clamp(word.rect.height*.16,4,7):clamp(word.rect.height*.065,1.15,2.2));
+      word.rect.height>=30?clamp(word.rect.height*.12,3,6):clamp(word.rect.height*.065,1.15,2.2));
     }
    }
    if(!el.matches(SUPPORT)||r.width<33||r.height<14||r.height>h*1.45)continue;
    const step=w<640?2.5:3,x=r.left+step*.35,n=Math.max(2,Math.ceil(r.width/step));
    const path=el.querySelector<SVGGeometryElement>(".rf-showcase-card-contour");
    const shape=path&&svgOutline(path),proj=path&&shape&&projectOutline(path,shape);
+   const paint=surfacePaint(style);
+   if(!proj&&!paint.fill&&!paint.border)continue;
    let tops:Float32Array;
    if(proj)tops=topEnvelope(proj.points,x,step,n,proj.jump);
    else{
@@ -213,7 +300,8 @@ export function createSnowSurfaceEngine(canvas:HTMLCanvasElement,host:HTMLElemen
    // rectangular article bounds (including during perspective/tilt).
    addBinding(el,"box",r,()=>readRect(el),tops,x,step,w<640?8:11,path??undefined);
   }
-  dirty=true;onGeometry();
+  measuringOwner=undefined;dirty=true;onGeometry();
+  return owners;
  }
  function resize(){
   const nw=document.documentElement.clientWidth||window.innerWidth,nh=window.innerHeight;
@@ -222,7 +310,7 @@ export function createSnowSurfaceEngine(canvas:HTMLCanvasElement,host:HTMLElemen
   w=nw;h=nh;dpr=nd;
   canvas.width=Math.ceil(w*dpr);canvas.height=Math.ceil(h*dpr);ctx!.setTransform(dpr,0,0,dpr,0,0);
   flakes=Array.from({length:(w<640?72:Math.min(160,Math.round(w/7)))+36},(_,i)=>newFlake(i<(w<640?72:Math.min(160,Math.round(w/7))),true));
-  needsMeasure=true;dirty=true;
+  fullMeasure=true;needsMeasure=true;dirty=true;
  }
  function newFlake(active:boolean,randomY=false):Flake{
   const near=Math.random()>.78,radius=near?1.6+Math.random()*2.5:.55+Math.random()*1.45;
@@ -241,27 +329,41 @@ export function createSnowSurfaceEngine(canvas:HTMLCanvasElement,host:HTMLElemen
    for(let i=from;i<=to;i++)bins[i].push(b);
   }
  }
- function shedAt(x:number,y:number,dx:number,dy:number,mass:number){
-  if(!animated||mass<.25)return;
-  // Recycle a small additional pool; the normal snowfall pool is untouched.
-  const n=Math.min(5,Math.max(1,Math.ceil(mass*1.4)));
-  for(let i=0;i<n;i++){
-   let f=shed.find(p=>!p.active);
-   if(!f){f=newFlake(false);shed.push(f);}
-   Object.assign(f,{x:x+(Math.random()-.5)*5,y:y-Math.random()*3,vx:clamp(dx*15,-100,100)+(Math.random()-.5)*25,
-    vy:Math.max(-20,dy*15)+18,radius:.6+Math.random()*1.6,alpha:.84,near:Math.random()>.6,active:true,falling:true});
+ function shedBand(b:Band,amount:number,dx:number,dy:number){
+  // Transfer the exact upper layer of each connected snow strip. This uses
+  // its own sampled relief and location, not newly generated snowflakes.
+  const capacity=384-shed.length;
+  if(capacity<=0)return false;
+  const fragments=detachSnowSegments(b.tops,b.heights,amount,capacity);
+  for(const part of fragments){
+   const band:Band={key:b.key,label:b.label,x:b.x+part.start*b.step,step:b.step,
+    tops:part.tops,heights:part.heights,limit:b.limit,fixed:true,dirty:true};
+   shed.push({band,dx:0,dy:0,vx:clamp(-dx*10,-100,100),vy:Math.max(0,-dy*8)+18});
   }
+  return fragments.length>0;
  }
  function sync(){
   rectCache.clear();
   const sx=window.scrollX,sy=window.scrollY,dx=sx-scrollX,dy=sy-scrollY;
   const rebuilding=needsMeasure;
   let changed=needsMeasure;
-  if(needsMeasure)measure();
+  const rebuilt=needsMeasure?measure():undefined;
+  if(rebuilding&&rebuilt===null){
+   animationTargets.clear();
+   for(const a of document.getAnimations()){const effect=a.effect;
+    if(a.playState==="running"&&effect instanceof KeyframeEffect&&effect.target instanceof Element&&related(effect.target)&&effect.getKeyframes().some(k=>Object.keys(k).some(p=>/^(transform|translate|scale|rotate|width|height|top|left|--)/.test(p))))animationTargets.add(effect.target);
+   }
+  }
   // All DOM reads first. Range geometry follows the actual transformed glyph.
+  // Determine targeted binding elements once, rather than walking the same
+  // animation ancestry for every sampled glyph and frame.
+  const readMoving=motionIndex();
   const updates: Array<{binding:Binding;r:SnowRect;shapeChanged:boolean}>=[];
   for(const b of bindings){
-   const r=b.measure(),d=b.svg?.getAttribute("d");
+   const justMeasured=rebuilt===null||rebuilt?.has(b.owner);
+   if(justMeasured)continue;
+   const movingNow=readMoving(b);
+   const r=movingNow?b.measure():{...b.last,left:b.last.left-dx,top:b.last.top-dy},d=movingNow?b.svg?.getAttribute("d"):undefined;
    const shapeChanged=!!b.svg&&d!==undefined&&d!==b.outline?.d;
    if(shapeChanged){b.outline=svgOutline(b.svg!)??undefined;b.band.dirty=true;dirty=true;}
    if(shapeChanged||!rectEqual(r,b.last))updates.push({binding:b,r,shapeChanged});
@@ -270,6 +372,10 @@ export function createSnowSurfaceEngine(canvas:HTMLCanvasElement,host:HTMLElemen
    const old=b.last,motion=contentMotion(r.left-old.left,r.top-old.top,dx,dy,b.fixed);
    const xscale=r.width/b.base.width,yscale=r.height/b.base.height;
    if(!Number.isFinite(xscale)||!Number.isFinite(yscale)||xscale<=0||yscale<=0)continue;
+   const speed=Math.hypot(motion.x,motion.y);
+   if(speed>.22&&animated&&shedBand(b.band,Math.min(1,speed*.24),motion.x,motion.y)){
+    b.band.dirty=true;dirty=true;
+   }
    const shiftX=b.band.x;
    b.band.x=r.left+b.offsetX*xscale;
    const originalStep=(b as Binding&{initialStep?:number}).initialStep??b.band.step/(b.last.width/b.base.width||1);
@@ -293,23 +399,12 @@ export function createSnowSurfaceEngine(canvas:HTMLCanvasElement,host:HTMLElemen
    else if(b.band.spriteBox){
     b.band.spriteBox={...b.band.spriteBox,left:b.band.spriteBox.left+b.band.x-shiftX,top:b.band.spriteBox.top+r.top-old.top};
    }
-   const speed=rebuilding?0:Math.hypot(motion.x,motion.y);
-   // A pure document scroll is handled by the compositor. Do not repaint
-   // the document layer until its overscan window moves or content changes.
+   // Pure document scroll is handled by the compositor.
    if(!b.fixed&&(speed>.03||movedShape))dirty=true;
-   if(speed>.22&&animated){
-    const amount=Math.min(.34,speed*.055);
-    let mass=0,at=0;
-    for(let i=0;i<b.band.heights.length;i++){
-     if(!Number.isFinite(b.band.tops[i])||b.band.heights[i]<.4)continue;
-     const drop=b.band.heights[i]*amount*.06;b.band.heights[i]-=drop;mass+=drop;at=i;
-    }
-    if(mass>0){b.band.dirty=true;shedAt(b.band.x+at*b.band.step,b.band.tops[at],motion.x,motion.y,mass);}
-   }
    b.last=r;changed=true;
   }
   if(dx||dy)changed=true;
-  scrollX=sx;scrollY=sy;
+  moving.clear();scrollX=sx;scrollY=sy;
   if(changed)rebuildBins();
  }
  function raster(b:Band){
@@ -356,7 +451,7 @@ export function createSnowSurfaceEngine(canvas:HTMLCanvasElement,host:HTMLElemen
   for(const b of list){const j=Math.round((f.x-b.x)/b.step);if(j<0||j>=b.tops.length||!Number.isFinite(b.tops[j]))continue;
    const y=b.tops[j]-b.heights[j];if(prev<=y&&f.y+f.radius>=y&&y<top){landed=b;at=j;top=y;}}
   if(!landed)return false;
-  depositSnow(landed.heights,at,f.radius*(landed.key.includes(":word")?.25:.69),landed.limit);landed.dirty=true;dirty=true;return true;
+  depositSnow(landed.heights,at,f.radius*(landed.key.includes(":word")?.25:.69),landed.limit,landed.tops);landed.dirty=true;dirty=true;return true;
  }
  function renderFrame(time:number){
   frame=0;if(disposed||document.hidden)return;
@@ -368,10 +463,8 @@ export function createSnowSurfaceEngine(canvas:HTMLCanvasElement,host:HTMLElemen
     if(f.x< -14)f.x=w+12;if(f.x>w+14)f.x=-12;
     if(f.y>h+15||landing(f,py))Object.assign(f,newFlake(i<flakes.length-36,false));
    }
-   for(const f of shed){if(!f.active)continue;const py=f.y;f.vy+=115*dt;f.x+=f.vx*dt;f.y+=f.vy*dt;f.turn+=dt;
-    if(f.y>h+15||landing(f,py))f.active=false;}
-   // Avoid unbounded allocations during prolonged shaking.
-   if(shed.length>512)shed=shed.filter(f=>f.active).concat(shed.filter(f=>!f.active).slice(0,128));
+   for(const f of shed){f.vy+=115*dt;f.dx+=f.vx*dt;f.dy+=f.vy*dt;}
+   shed=shed.filter(f=>!f.band.spriteBox||f.band.spriteBox.top+f.dy<h+30);
   }else last=0;
   paintCaps();
   // Fixed canvas also carries transient flakes; clear only once per frame.
@@ -379,7 +472,9 @@ export function createSnowSurfaceEngine(canvas:HTMLCanvasElement,host:HTMLElemen
   for(const b of bands)if(b.fixed){raster(b);if(b.sprite&&b.spriteBox){const s=b.spriteBox;ctx!.drawImage(b.sprite,s.left,s.top,s.width,s.height);}}
   if(animated){
    for(const f of flakes)if(f.active&&f.y>=0&&f.y<=h&&!(occluderBins[clamp(Math.floor(f.x/stepBin),0,occluderBins.length-1)]??[]).some(r=>f.x>r.left&&f.x<r.left+r.width&&f.y>r.top&&f.y<r.top+r.height))drawFlake(f);
-   for(const f of shed)if(f.active)drawFlake(f);
+   for(const f of shed){raster(f.band);const box=f.band.spriteBox;
+    if(f.band.sprite&&box)ctx!.drawImage(f.band.sprite,box.left+f.dx,box.top+f.dy,box.width,box.height);
+   }
   }
   ctx!.globalAlpha=1;
   if(animated&&!paused)frame=requestAnimationFrame(renderFrame);
@@ -432,21 +527,26 @@ export function createSnowSurfaceEngine(canvas:HTMLCanvasElement,host:HTMLElemen
  };
  function reindex(){
   if(disposed)return;const next=new Set(Array.from(document.querySelectorAll(SELECT)).filter(el=>
-   !host.contains(el)&&!docCanvas.contains(el)&&(el.matches(SUPPORT)||el.matches(SVG_TEXT)||hasDirectText(el))));
+   !host.contains(el)&&!docCanvas.contains(el)&&!el.closest(EXCLUDE)&&(el.matches(SUPPORT)||el.matches(SVG_TEXT)||hasDirectText(el))));
   for(const el of tracked)if(!next.has(el)){io?.unobserve(el);ro?.unobserve(el);tracked.delete(el);near.delete(el);}
   for(const el of next)if(!tracked.has(el)){tracked.add(el);if(io)io.observe(el);else{near.add(el);if(el.matches(SUPPORT))ro?.observe(el);}}
+  interest.clear();
+  for(const el of tracked)for(let p:Element|null=el;p&&p!==document.body;p=p.parentElement)interest.add(p);
   scheduleMeasure();wake();
  }
  function queueIndex(){if(!indexTimer&&!disposed)indexTimer=window.setTimeout(()=>{indexTimer=0;reindex();},120);}
  function onResize(){resize();scheduleMeasure();wake();}
- function onScroll(){if(!frame&&!disposed&&!document.hidden)frame=requestAnimationFrame(renderFrame);}
+ function onScroll(event:Event){if(event.target instanceof Element&&related(event.target))moving.add(event.target);if(!frame&&!disposed&&!document.hidden)frame=requestAnimationFrame(renderFrame);}
  function onVisibility(){if(document.hidden){cancelAnimationFrame(frame);frame=0;last=0;}else{last=0;onResize();}}
  const observer=new MutationObserver(records=>{
   // Card notches are animated by their own RAF. Synchronize the snow in the
   // mutation microtask before paint, rather than one frame after the card.
+  let changed=false;
+  for(const r of records)if(r.type==="attributes"&&r.target instanceof Element&&related(r.target)){moving.add(r.target);changed=true;}
+  if(changed&&!frame&&!disposed&&!document.hidden)frame=requestAnimationFrame(renderFrame);
   if(records.some(r=>r.type==="attributes"&&r.target instanceof SVGGeometryElement&&
     svgBindings.has(r.target))){
-   sync();paintCaps();
+   if(!frame&&!disposed)frame=requestAnimationFrame(renderFrame);
   }
   if(records.some(r=>{
    if(r.type==="attributes"||host.contains(r.target)||r.target===docCanvas)return false;
@@ -455,13 +555,16 @@ export function createSnowSurfaceEngine(canvas:HTMLCanvasElement,host:HTMLElemen
     n instanceof Text?!!n.textContent?.trim():n instanceof Element&&(n.matches(SELECT)||!!n.querySelector(SELECT)));
   }))queueIndex();
  });
- observer.observe(document.body,{subtree:true,childList:true,characterData:true,attributes:true,attributeFilter:["d","transform"]});
+ observer.observe(document.body,{subtree:true,childList:true,characterData:true,attributes:true,attributeFilter:["d","transform","style","class","open","hidden"]});
+ document.addEventListener("animationstart",animationStart,true);document.addEventListener("transitionrun",animationStart,true);
+ document.addEventListener("animationend",animationEnd,true);document.addEventListener("transitionend",animationEnd,true);
+ document.addEventListener("animationcancel",animationEnd,true);document.addEventListener("transitioncancel",animationEnd,true);
  window.addEventListener("scroll",onScroll,{passive:true,capture:true});window.addEventListener("resize",onResize,{passive:true});
  document.addEventListener("visibilitychange",onVisibility);
  document.fonts?.ready.then(()=>{if(!disposed){scheduleMeasure();wake();}});
  resize();reindex();if(!animated)wake();
  return {api,dispose(){disposed=true;cancelAnimationFrame(frame);window.clearTimeout(indexTimer);
-  io?.disconnect();ro?.disconnect();observer.disconnect();docCanvas.remove();window.removeEventListener("scroll",onScroll,true);
+  io?.disconnect();ro?.disconnect();observer.disconnect();document.removeEventListener("animationstart",animationStart,true);document.removeEventListener("transitionrun",animationStart,true);document.removeEventListener("animationend",animationEnd,true);document.removeEventListener("transitionend",animationEnd,true);document.removeEventListener("animationcancel",animationEnd,true);document.removeEventListener("transitioncancel",animationEnd,true);docCanvas.remove();window.removeEventListener("scroll",onScroll,true);
   window.removeEventListener("resize",onResize);document.removeEventListener("visibilitychange",onVisibility);
   ctx.clearRect(0,0,w,h);bindings.length=0;bands=[];flakes=[];shed=[];}};
 }

@@ -180,6 +180,13 @@
   isolation: isolate;
 }
 .ambient .sky { z-index: 0; }
+/* The administrative preview uses the same instrument and timeline as the
+   ambient scene, but owns the opened pocket-watch viewport without DOM masks. */
+.fullscreen {
+  position:absolute;inset:0;display:block;min-block-size:0;
+  width:100%;height:100%;background:#070a15;pointer-events:auto;
+}
+.fullscreen .sky { z-index: 0; }
 /* Keyboard-only action: no visible, pointer-intercepting reminder or dock.
    Focus provides a small textual indication and the canvas clock's own halo;
    all visual clock art is drawn behind the page through the content mask. */
@@ -247,4 +254,5 @@
   mix-blend-mode: screen;
 }
 .cursorFireworks[data-preview="true"] { z-index: 170; }
+.cursorFireworks[data-fullscreen="true"] { position:absolute;z-index:3; }
 :global(html[data-theme="light"]) .cursorFireworks { mix-blend-mode: normal; }

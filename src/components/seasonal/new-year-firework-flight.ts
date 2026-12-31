@@ -23,32 +23,30 @@ export type FireworkFlight={
  visibleAscent:boolean;
 };
 const bound=(n:number,a:number,b:number)=>Math.min(b,Math.max(a,n));
-// Height is independent of the touch position: the burst stays at the
-// touch. A higher launch needs enough clear space above it. The 45% bound
-// keeps the origin visible below the burst without exceeding that space.
+// The touch is the launch point. Limit ascent to the visible space above it,
+// retaining independently randomized low, medium and high flights.
 const RISE_FRACTIONS=[.10,.18,.28] as const;
 export function fireworkRiseHeight(headroom:number,height:number,random:()=>number=Math.random){
  if(!Number.isFinite(headroom)||!Number.isFinite(height)||height<=0||
    headroom<Math.min(64,height*.10))return 0;
- const maxRise=headroom*.45;
- // Only include bands whose full jitter range fits. At the top there is
- // no visible tail; near the middle only short/medium flights fit; lower
- // down the same touch can independently pick short, medium or tall.
+ // Reserve space for the burst itself above the rocket's apex.
+ const maxRise=Math.max(0,headroom-Math.min(48,height*.065))*.62;
  const fitting=RISE_FRACTIONS.filter(f=>height*f*1.15<=maxRise);
  const candidates=fitting.length?fitting:[RISE_FRACTIONS[0]];
  const index=Math.min(candidates.length-1,Math.floor(bound(random(),0,1)*candidates.length));
  return Math.min(maxRise,height*candidates[index]*(.85+bound(random(),0,1)*.30));
 }
-/** The touch is the explosion center, not the launch center. A low-screen
- * rocket can enter from below the viewport, never reverse. */
-export function makeFireworkFlight(x:number,y:number,w:number,h:number,now:number,choice:FireworkChoice,random:()=>number=Math.random):FireworkFlight{
- const px=bound(x,0,w),py=bound(y,0,h),rise=fireworkRiseHeight(py,h,random);
+/** In the header/hero, or at the viewport's upper edge, the burst stays
+ * under the finger. Launch audio still plays on the same cue clock. */
+export function makeFireworkFlight(x:number,y:number,w:number,h:number,now:number,choice:FireworkChoice,
+ random:()=>number=Math.random,topRegion=false):FireworkFlight{
+ const px=bound(x,0,w),py=bound(y,0,h),rise=topRegion?0:fireworkRiseHeight(py,h,random);
  const visibleAscent=rise>0;
- const drift=(random()-.5)*Math.min(rise*.35,w*.12);
+ const drift=visibleAscent?(random()-.5)*Math.min(rise*.35,w*.12):0;
  const speed=Math.min(2,Math.max(0,Math.floor(random()*3)));
  const [min,max]=[[.64,.75],[.82,.93],[1.02,1.13]][speed];
  const duration=min+random()*(max-min),apexWait=.12+random()*.10;
- return {x:bound(px+drift,0,w),y:py+rise,endX:px,endY:py,visibleAscent,
+ return {x:px,y:py,endX:bound(px+drift,0,w),endY:py-rise,visibleAscent,
   started:now,duration,apexWait,hue:[43,190,268,16][Math.min(3,Math.floor(random()*4))]??43,choice};
 }
 /** Shared cue clock: the visual and all explosion sounds/lights begin on the

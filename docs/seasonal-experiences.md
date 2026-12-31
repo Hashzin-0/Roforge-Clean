@@ -15,7 +15,7 @@ Natal combina neve em queda, acúmulo nas superfícies e nos contornos de texto,
 
 Ano Novo integra relógio e contagem local, órbitas e estrelas ao ambiente da página, sem um modal fixo. Um toque no fundo produz um pulso; à meia-noite, a contagem muda, a onda [Distortion Waves](https://libraries.dev/waves) em modo `center` distorce o céu e os fogos são disparados. O adaptador usa o renderizador MIT de [Libraries.dev](https://github.com/Jakubantalik/Libraries.dev/tree/main/packages/distortion-waves) sem capturar o DOM ou bloquear controles. A onda mantém o shader, os parâmetros e a resolução da cena; sem WebGL2, ela não é reproduzida. Em movimento reduzido, a onda é omitida.
 
-O controle pequeno e arrastável de prévia é exibido apenas a administradores e donos verificados no servidor. Ele simula a virada somente naquele navegador, sem alterar o relógio ou as preferências de outros usuários. A prévia inclui os dez segundos finais da contagem.
+O controle pequeno e arrastável de prévia é exibido apenas a administradores e donos verificados no servidor. Ele abre o mesmo relógio em tela cheia e simula a virada somente naquele navegador, sem alterar o relógio ou as preferências de outros usuários. A prévia inclui os doze segundos finais da contagem e pode ser encerrada ao fechar o relógio.
 
 ### Hora e áudio da virada
 
@@ -41,11 +41,18 @@ em T=00:00, seguidos das outras notas, cauda do impacto e fogos. O áudio é
 pré-carregado apenas no último minuto e agendado no relógio do Web Audio,
 compensando a latência informada por `getOutputTimestamp` quando disponível.
 Uma ativação tardia busca a posição correta no mix, sem deslocar a virada.
+O impacto tem harmônicos centrais derivados do próprio áudio para continuar
+perceptível em alto-falantes pequenos e mono, preservando os graves, os sinos
+e a cauda. A mesma intenção é aplicada à síntese de reserva. Medições de banda
+não substituem uma escuta em aparelho físico.
 Se o arquivo falhar, há síntese local de reserva; se o navegador bloquear
 áudio, é necessário um gesto confiável do usuário. Ao ocultar a aba, os sons
 são interrompidos, sem reproduzir eventos antigos ao retornar.
 
-Toques e cliques lançam um foguete no ponto escolhido. Os sons de subida
+Fora do topo, toques e cliques lançam a cauda no ponto escolhido e a explosão
+acontece acima, com altura e velocidade variadas dentro do espaço visível.
+No Header, hero e topo, a explosão acontece no toque, sem cauda visível; o som
+de subida continua. Os sons de subida
 (quatro) e explosão (cinco) são escolhidos independentemente, sem repetir a
 variante anterior de cada tipo. Os sons locais são derivados dos arquivos
 fornecidos pelo proprietário: `minecraft-firework-launch.mp3`,
@@ -62,6 +69,16 @@ e [síntese de sinos por modos](https://www.dafx.de/paper-archive/2002/DAFX02_Ka
 
 As cenas não devem capturar a rolagem ou impedir o uso dos controles existentes. O limitador de quadros preserva a fase de 30 Hz para evitar perder um quadro por arredondamento dos tempos de atualização.
 
+No Natal, neve sobre texto se limita a títulos e destaques; não usa as caixas
+transparentes do Gui ou da corda como superfície. Os glifos são amostrados
+separadamente, e a camada desprendida leva seu próprio perfil e espessura.
+O índice de superfícies próximas é atualizado por observadores, sem medir de
+novo toda a página a cada quadro de rolagem. Na virada, a máscara distingue
+conteúdo comum, fixo e sticky; a geometria próxima e os contornos dos fogos
+são reutilizados sem descartar partículas visíveis. Referências:
+[Chrome: reflow forçado](https://developer.chrome.com/docs/performance/insights/forced-reflow)
+e [MDN: otimização de Canvas](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial/Optimizing_canvas).
+
 Os módulos são carregados apenas quando uma cena está ativa. Movimento reduzido e os modos visuais leves usam versões estáticas; interações essenciais permanecem operáveis por teclado. Ao sair da cena, listeners, observers e ciclos de animação são liberados. Veja os módulos em `src/components/seasonal/` e a regra de calendário em `src/lib/seasonal-theme.ts`.
 
 
@@ -70,7 +87,8 @@ Os módulos são carregados apenas quando uma cena está ativa. Movimento reduzi
 A borda inferior da saliência do cabeçalho pode ser puxada em qualquer página
 para revelar o relógio mecânico. Também abre por clique ou teclado e fecha
 com Escape. O segundo avança em passos de 1 s, no fuso IANA local; o ano fica
-acima dos ponteiros. Na virada, somente o último dígito gira para o ano novo;
+dentro do mostrador, abaixo do XII. Em tela cheia o instrumento fica centralizado
+nos dois eixos e a saliência se expande a partir do cabeçalho. Na virada, somente o último dígito gira para o ano novo;
 depois vem a onda. As mensagens passam por entrada elástica leve com letras
 embaralhadas e limpeza por feixe, terminando com o ano dinâmico.
 

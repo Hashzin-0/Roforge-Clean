@@ -1,13 +1,13 @@
 "use client";
 import {useEffect} from "react";
-import {elementSurface,hasPaint} from "./firework-surface-geometry";
+import {elementSurface,hasPaint,paintBranchOpacity} from "./firework-surface-geometry";
 import {cssLength} from "./snow-surface-geometry";
 
 export type FireworkLight = {x:number;y:number; color:string; energy?:number; radius?:number};
 type RGB = [number,number,number];
 type Pulse = {x:number;y:number;rgb:RGB;energy:number;radius:number;at:number};
 type Affine=readonly [number,number,number,number,number,number];
-type Surface = {rect:DOMRect; path?:Path2D; fill?:boolean; border?:boolean; text?:{value:string;font:string;x:number;y:number;letterSpacing:string;direction:CanvasDirection;matrix:Affine;opacity:number;clip?:readonly [number,number,number,number];glyphs?:{value:string;offset:number}[]}; kind:"surface"|"text"};
+type Surface = {rect:DOMRect; path?:Path2D; fill?:boolean; border?:boolean; text?:{value:string;font:string;x:number;y:number;letterSpacing:string;direction:CanvasDirection;matrix:Affine;opacity:number;clip?:readonly [number,number,number,number];glyphs?:{value:string;offset:number}[]}; opacity?:number; kind:"surface"|"text"};
 type SurfaceLight={surface:Surface;gx:number;gy:number;dist:number;span:number};
 const clamp=(n:number,a:number,b:number)=>Math.max(a,Math.min(b,n));
 
@@ -86,7 +86,7 @@ function textAncestors(parent:Element,cache:WeakMap<Element,TextAncestors>):Text
   if(style.scale&&style.scale!=="none"){const [x,y=x,z="1"]=style.scale.split(/\s+/);const n=(s:string)=>s.endsWith("%")?parseFloat(s)/100:parseFloat(s);local.scaleSelf(n(x),n(y),n(z));}
   if(style.transform&&style.transform!=="none")local=local.multiply(new DOMMatrix(style.transform));
  }
- const result={matrix:above.matrix.multiply(local),opacity:above.opacity*(style.display==="none"||style.visibility==="hidden"?0:Number(style.opacity)||0)};
+ const result={matrix:above.matrix.multiply(local),opacity:paintBranchOpacity(parent,style,above.opacity)};
  cache.set(parent,result);return result;
 }
 function textClip(style:CSSStyleDeclaration,w:number,h:number):readonly [number,number,number,number]|undefined{
@@ -113,34 +113,62 @@ export function FireworkLightingLayer({enabled=true}:{enabled?:boolean}){
   let width=0,height=0,raf=0,dirty=true,dead=false;
   let surfaces:Surface[]=[];let pulses:Pulse[]=[];
   let animatedTitles:Element[]=[];
-  const geometryAnimations=new Set<Animation>();
+  const candidates=new Set<Element>(),near=new Set<Element>(),pendingTargets=new Set<Element>();
+  let inventoryDirty=true,viewportDirty=true;
+  const decoration='[data-firework-lighting], [data-ny-finale-layer], .rf-seasonal-sky, .rf-clock-dock, [data-new-year-cursor-fireworks]';
+  const isDecoration=(node:Node)=>Boolean((node instanceof Element?node:node.parentElement)?.closest(decoration));
+  const sizeObserver=typeof ResizeObserver!=="undefined"?new ResizeObserver(entries=>{
+   for(const entry of entries)if(near.has(entry.target))pendingTargets.add(entry.target);
+  }):null;
+  const onIntersect=typeof IntersectionObserver!=="undefined"?new IntersectionObserver(entries=>{
+   for(const entry of entries){
+    if(entry.isIntersecting){near.add(entry.target);pendingTargets.add(entry.target);sizeObserver?.observe(entry.target);}
+    else{near.delete(entry.target);sizeObserver?.unobserve(entry.target);surfaceCache.delete(entry.target);viewportDirty=true;}
+   }
+  },{rootMargin:"120px 0px"}):null;
+  const index=(el:Element)=>{
+   if(candidates.has(el)||isDecoration(el))return;
+   candidates.add(el);onIntersect?.observe(el);
+  };
+  const addSubtree=(target:Element)=>{
+   if(target.matches(surfacesSelector))index(target);
+   for(const child of target.querySelectorAll(surfacesSelector))index(child);
+  };
+
+  const surfaceCache=new Map<Element,Surface[]>();
+  const geometryAnimations=new Map<Animation,{target:Element;layout:boolean}>();
   const trackAnimation=(animation:Animation)=>{
    const effect=animation.effect;
    if(!(effect instanceof KeyframeEffect)||!(effect.target instanceof Element))return;
    const target=effect.target;
-   if(!target.closest(surfacesSelector)&&!target.querySelector(surfacesSelector))return;
+   if(isDecoration(target)||!target.closest(surfacesSelector)&&!target.querySelector(surfacesSelector))return;
    // Ignore paint-only animations. Only geometry, clipping and visibility
    // changes can invalidate measured outlines or the position of glyphs.
-   if(!effect.getKeyframes().some(frame=>Object.keys(frame).some(key=>
-    /^(transform|translate|rotate|scale|perspective|width|height|min|max|top|right|bottom|left|inset|margin|padding|border|corner|clipPath|font|letterSpacing|lineHeight|gap|grid|flex|display|visibility|opacity|--)/.test(key))))return;
-   geometryAnimations.add(animation);
+   const keys=[...new Set(effect.getKeyframes().flatMap(frame=>Object.keys(frame)))];
+   if(!keys.some(key=>/^(transform|translate|rotate|scale|perspective|width|height|min|max|top|right|bottom|left|inset|margin|padding|border|corner|clipPath|font|letterSpacing|lineHeight|gap|grid|flex|display|visibility|opacity|--)/.test(key)))return;
+   const layout=keys.some(key=>/^(width|height|min|max|margin|padding|font|letterSpacing|lineHeight|gap|grid|flex|display)/.test(key));
+   geometryAnimations.set(animation,{target,layout});
   };
   const animationsChanged=(event:Event)=>{
-   if(event.target instanceof Element){
+   if(event.target instanceof Element&&!isDecoration(event.target)){
     event.target.getAnimations().forEach(trackAnimation);
-    dirty=true;
+    pendingTargets.add(event.target);
    }
   };
+  const animationEnded=(event:Event)=>{
+   if(event.target instanceof Element&&!isDecoration(event.target))pendingTargets.add(event.target);
+  };
   const geometryMoving=()=>{
-   let moving=false;
-   for(const animation of geometryAnimations){
-    if(animation.playState==="finished"||animation.playState==="idle"){geometryAnimations.delete(animation);dirty=true;}
-    else if(animation.playState==="running"||animation.pending)moving=true;
+   const targets=new Set<Element>();
+   for(const [animation,{target,layout}] of geometryAnimations){
+    if(!target.isConnected||animation.playState==="finished"||animation.playState==="idle"){
+     geometryAnimations.delete(animation);pendingTargets.add(layout?target.parentElement??target:target);continue;
+    }
+    if(animation.playState!=="running"&&!animation.pending)continue;
+    targets.add(layout?target.parentElement??target:target);
    }
-   // WAAPI title turns can start after CSS animationstart; the title's own
-   // active state is authoritative. Only previously measured visible titles
-   // are checked here, not the whole document.
-   return moving||animatedTitles.some(title=>title.isConnected&&title.classList.contains("is-playing"));
+   for(const title of animatedTitles)if(title.isConnected&&title.classList.contains("is-playing"))targets.add(title);
+   return targets;
   };
   // A pulse's origin/radius and measured surface bounds do not move during
   // its life. Cache their intersections until geometry is invalidated.
@@ -159,27 +187,49 @@ export function FireworkLightingLayer({enabled=true}:{enabled?:boolean}){
    }
    intersections.set(pulse,{version:surfaces,lit});return lit;
   };
-  const invalidate=()=>{dirty=true;};
+  const invalidate=()=>{viewportDirty=true;};
   const resize=()=>{
    width=window.innerWidth;height=window.innerHeight;
    const dpr=Math.min(window.devicePixelRatio||1,1.5);
    canvas.width=Math.round(width*dpr);canvas.height=Math.round(height*dpr);
-   ctx.setTransform(dpr,0,0,dpr,0,0);dirty=true;
+   ctx.setTransform(dpr,0,0,dpr,0,0);viewportDirty=true;
   };
-  const measure=()=>{
-   dirty=false;const result:Surface[]=[],ancestorCache=new WeakMap<Element,TextAncestors>();
-   const activeTitles=new Set<Element>();
-   for(const el of document.querySelectorAll(surfacesSelector)){
-    if(el===canvas||el.closest('[aria-hidden="true"], [data-firework-lighting]'))continue;
+  const measure=(targets:Set<Element>)=>{
+   const ancestorCache=new WeakMap<Element,TextAncestors>();
+   let elements=new Set<Element>();
+   if(inventoryDirty){
+    inventoryDirty=false;
+    for(const el of document.querySelectorAll(surfacesSelector))index(el);
+    // Prime the first frame, before IntersectionObserver's async delivery.
+    elements=new Set(candidates);
+   }else if(viewportDirty){
+    elements=new Set(onIntersect?near:candidates);
+   }
+   for(const target of targets){
+    if(!target.isConnected||isDecoration(target))continue;
+    const nearest=target.closest(surfacesSelector);
+    if(nearest){index(nearest);elements.add(nearest);}
+    if(target.matches(surfacesSelector)){index(target);elements.add(target);}
+    for(const child of target.querySelectorAll(surfacesSelector)){
+     const known=candidates.has(child);index(child);if(!onIntersect||near.has(child)||!known)elements.add(child);
+    }
+   }
+   viewportDirty=false;
+   const measureElement=(el:Element)=>{
+    const result:Surface[]=[];
+    if(el===canvas||el.closest('[aria-hidden="true"], [data-firework-lighting]'))return result;
     const r=el.getBoundingClientRect();
-    if(r.width<8||r.height<8||r.right<0||r.bottom<0||r.left>width||r.top>height)continue;
+    if(r.right>=0&&r.bottom>=-120&&r.left<=width&&r.top<=height+120)near.add(el);
+    if(r.width<8||r.height<8||r.right<0||r.bottom<0||r.left>width||r.top>height)return result;
     const style=getComputedStyle(el);
-    if(style.visibility==="hidden"||style.display==="none"||+style.opacity===0)continue;
+    if(style.visibility==="hidden"||style.display==="none"||+style.opacity===0)return result;
+    const surfaceOpacity=textAncestors(el,ancestorCache).opacity;
+    if(surfaceOpacity<=0)return result;
     const actual=elementSurface(el,r,style);
-    if(actual)result.push({rect:r,...actual,kind:"surface"});
+    if(actual)result.push({rect:r,...actual,kind:"surface",opacity:surfaceOpacity});
     // Transparent actions/links and headings contribute glyphs only, never
     // their rectangular layout, and each text node is visited just once.
-    if(!el.matches(textSelector))continue;
+    if(!el.matches(textSelector))return result;
     const walker=document.createTreeWalker(el,NodeFilter.SHOW_TEXT);
     let node:Node|null;
     while((node=walker.nextNode())){
@@ -192,7 +242,7 @@ export function FireworkLightingLayer({enabled=true}:{enabled?:boolean}){
      const ts=getComputedStyle(parent);
      if(ts.visibility==="hidden"||ts.display==="none"||+ts.opacity===0||(!hasPaint(ts.color)&&!ts.backgroundClip.includes("text")))continue;
      const {matrix:linear,opacity}=textAncestors(parent,ancestorCache);
-     const title=parent.closest(".section-title-motion.is-playing");if(title)activeTitles.add(title);
+
      if(opacity<=0)continue;
      const range=document.createRange();range.selectNodeContents(node);
      const rects=Array.from(range.getClientRects());
@@ -240,14 +290,26 @@ export function FireworkLightingLayer({enabled=true}:{enabled?:boolean}){
      }
      if(line)add(run,line);
     }
+    return result;
+   };
+   for(const el of elements)surfaceCache.set(el,measureElement(el));
+   // Remove disconnected nodes; never retain detached menus or old routes.
+   for(const el of candidates)if(!el.isConnected){onIntersect?.unobserve(el);sizeObserver?.unobserve(el);candidates.delete(el);near.delete(el);surfaceCache.delete(el);}
+   for(const el of surfaceCache.keys())if(onIntersect&&!near.has(el))surfaceCache.delete(el);
+   surfaces=[...surfaceCache.values()].flat();
+   animatedTitles=animatedTitles.filter(title=>title.isConnected&&title.classList.contains("is-playing"));
+   for(const target of [...targets,...elements]){
+    const title=target.closest(".section-title-motion.is-playing");
+    if(title&&!animatedTitles.includes(title))animatedTitles.push(title);
    }
-   surfaces=result;animatedTitles=[...activeTitles];
+   pendingTargets.clear();dirty=false;
   };
   const draw=(now:number)=>{
    raf=0;if(dead)return;
    if(reduced.matches||document.hidden){pulses=[];ctx.clearRect(0,0,width,height);return;}
    const moving=geometryMoving();
-   if(dirty||moving)measure();
+   for(const target of pendingTargets)moving.add(target);
+   if(dirty||inventoryDirty||viewportDirty||moving.size)measure(moving);
    ctx.clearRect(0,0,width,height);ctx.globalCompositeOperation="screen";
    pulses=pulses.filter(p=>now-p.at<1600);
    for(const p of pulses){
@@ -260,7 +322,7 @@ export function FireworkLightingLayer({enabled=true}:{enabled?:boolean}){
     ctx.fillStyle=halo;ctx.fillRect(p.x-p.radius,p.y-p.radius,2*p.radius,2*p.radius);
     for(const {surface:s,gx,gy,dist,span} of litSurfaces(p)){
      const r=s.rect;
-     const a=fireworkLightStrength(dist,p.radius,age,p.energy);
+     const a=fireworkLightStrength(dist,p.radius,age,p.energy)*(s.opacity??1);
      if(a<.015)continue;
      ctx.save();
      if(s.kind==="text"&&s.text){
@@ -299,36 +361,45 @@ export function FireworkLightingLayer({enabled=true}:{enabled?:boolean}){
     // One initial inventory per active lighting session, then only track
     // the animation/transition events and the small relevant set above.
     geometryAnimations.clear();document.getAnimations().forEach(trackAnimation);
-    dirty=true;raf=requestAnimationFrame(draw);
+    viewportDirty=true;raf=requestAnimationFrame(draw);
    }
   };
   const visibility=()=>{if(document.hidden){cancelAnimationFrame(raf);raf=0;pulses=[];ctx.clearRect(0,0,width,height);}};
-  // Do not rescan the whole page for our own decorative animation or the
-  // scrambler's changing glyphs. Real content and layout changes still
-  // invalidate the cached geometry.
-  const decoration='[data-firework-lighting], [data-ny-finale-layer], .rf-seasonal-sky, .rf-clock-dock';
-  const isDecoration=(node:Node)=>Boolean((node instanceof Element?node:node.parentElement)?.closest(decoration));
+  // Collect only affected branches; overlay paint/style mutations do not
+  // invalidate unrelated cards or glyphs. A real new node is indexed once.
   const observer=new MutationObserver(records=>{
-   if(raf)for(const r of records){
-    // A freshly inserted title overlay starts WAAPI rotations from its
-    // layout effect rather than CSS animationstart. Discover that subtree
-    // once, without rescanning document animations each frame.
-    for(const node of r.addedNodes)if(node instanceof Element&&!isDecoration(node)&&
-     (node.closest(textSelector)||node.querySelector(textSelector)))node.getAnimations({subtree:true}).forEach(trackAnimation);
+   for(const r of records){
+    if(isDecoration(r.target)||inventoryDirty)continue;
+    const target=r.target instanceof Element?r.target:r.target.parentElement;
+    if(!target)continue;
+    if(r.type==="childList"){
+     for(const node of r.addedNodes)if(node instanceof Element&&!isDecoration(node)){
+      addSubtree(node);
+      if(raf)node.getAnimations({subtree:true}).forEach(trackAnimation);
+     }
+     for(const node of r.removedNodes)if(node instanceof Element&&!isDecoration(node)&&!target.closest(".section-title-motion,.rf-elastic-label"))viewportDirty=true;
+    }
+    if(target===document.body||target===document.documentElement){
+     viewportDirty=true;continue;
+    }
+    if(target.closest(surfacesSelector)||target.querySelector(surfacesSelector)){
+     pendingTargets.add(target);
+     // A real text/layout edit can move siblings, but no global inventory.
+     if(!target.closest(".section-title-motion,.rf-elastic-label")&&
+       (r.type==="childList"||r.type==="characterData"||r.attributeName==="open"||r.attributeName==="hidden"))viewportDirty=true;
+    }
    }
-   if(records.some(r=>!isDecoration(r.target)&&
-    (r.type==="attributes"||r.type==="characterData"||[...r.addedNodes,...r.removedNodes].some(n=>!isDecoration(n)))))invalidate();
   });
-  observer.observe(document.body,{childList:true,subtree:true,characterData:true,attributes:true,attributeFilter:["class","style","d","transform","viewBox"]});
+  observer.observe(document.body,{childList:true,subtree:true,characterData:true,attributes:true,attributeFilter:["class","style","d","transform","viewBox","open","hidden","aria-hidden"]});
   resize();
   window.addEventListener(eventName,onLight);window.addEventListener("resize",resize);
   window.addEventListener("scroll",invalidate,{passive:true,capture:true});
   document.addEventListener("animationstart",animationsChanged,true);
   document.addEventListener("transitionrun",animationsChanged,true);
-  document.addEventListener("animationend",invalidate,true);
-  document.addEventListener("transitionend",invalidate,true);
+  document.addEventListener("animationend",animationEnded,true);
+  document.addEventListener("transitionend",animationEnded,true);
   document.addEventListener("visibilitychange",visibility);
-  return ()=>{dead=true;observer.disconnect();geometryAnimations.clear();cancelAnimationFrame(raf);window.removeEventListener(eventName,onLight);window.removeEventListener("resize",resize);window.removeEventListener("scroll",invalidate,true);document.removeEventListener("animationstart",animationsChanged,true);document.removeEventListener("transitionrun",animationsChanged,true);document.removeEventListener("animationend",invalidate,true);document.removeEventListener("transitionend",invalidate,true);document.removeEventListener("visibilitychange",visibility);canvas.remove();};
+  return ()=>{dead=true;observer.disconnect();onIntersect?.disconnect();sizeObserver?.disconnect();geometryAnimations.clear();cancelAnimationFrame(raf);window.removeEventListener(eventName,onLight);window.removeEventListener("resize",resize);window.removeEventListener("scroll",invalidate,true);document.removeEventListener("animationstart",animationsChanged,true);document.removeEventListener("transitionrun",animationsChanged,true);document.removeEventListener("animationend",animationEnded,true);document.removeEventListener("transitionend",animationEnded,true);document.removeEventListener("visibilitychange",visibility);canvas.remove();};
  },[enabled]);
  return null;
 }

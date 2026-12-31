@@ -2,7 +2,7 @@
 import {useEffect,useRef} from "react";
 import {browserTimeZone,nextLocalNewYear} from "@/lib/utc-clock";
 import {localClockFace} from "@/lib/header-clock";
-import {paintClockPlate,paintLivingClock,paintClockOrbits,skyClockLayout,skyColors} from "./seasonal/new-year-clock-art";
+import {paintClockPlate,paintLivingClock,paintClockOrbits,fullscreenClockLayout,skyColors} from "./seasonal/new-year-clock-art";
 import styles from "./header-sky-clock.module.css";
 
 /** The header uses the very same astronomical plate and living clock painter
@@ -16,14 +16,14 @@ export function HeaderSkyClock({now,animated,time}:{now:()=>number;animated:bool
   if(!ctx||!base)return;
   const motion=window.matchMedia("(prefers-reduced-motion: reduce)");
   let w=0,h=0,dpr=1,raf=0,timer=0,deadline:number|null=null,second=-1,dead=false,light=false;
-  let stage=skyClockLayout(1,1,true),colors=skyColors(false);
+  let stage=fullscreenClockLayout(1,1),colors=skyColors(false);
   let clock:{anchor:Date;targetMs:number;year:number;preview:boolean;angles:{hour:number;minute:number;second:number}}|null=null;
   const resize=()=>{
    w=window.innerWidth;h=window.innerHeight;
    dpr=Math.min(window.devicePixelRatio||1,1.5,Math.sqrt(2200000/Math.max(1,w*h)));
    for(const c of [el,plate]){c.width=Math.max(1,Math.round(w*dpr));c.height=Math.max(1,Math.round(h*dpr));}
    ctx.setTransform(dpr,0,0,dpr,0,0);base.setTransform(dpr,0,0,dpr,0,0);
-   stage=skyClockLayout(w,h,true);light=document.documentElement.dataset.theme==="light";colors=skyColors(light);
+   stage=fullscreenClockLayout(w,h);light=document.documentElement.dataset.theme==="light";colors=skyColors(light);
    paintClockPlate(base,stage,colors,light);deadline=null;second=-1;
   };
   const stop=()=>{cancelAnimationFrame(raf);window.clearTimeout(timer);raf=0;timer=0;deadline=null;};

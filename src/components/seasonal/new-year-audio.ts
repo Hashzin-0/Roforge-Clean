@@ -266,6 +266,13 @@ export function createNewYearAudioSynth(context:BaseAudioContext,initialVolume:n
   keep(ring(at,53,.49,.004,2.45,.47,0));
   keep(ring(at+.003,106,.19,.004,1.15,.35,0));
   keep(hiss(at,.14,.19,780,"lowpass",.25,5901,0,.002));
+  // Centered upper body survives mono phone speakers even when the
+  // sub-bass is inaudible. Short, inharmonic modes keep the strike distinct
+  // from the sustained bell notes; its low tail and reverb remain intact.
+  keep(ring(at+.001,264,.16,.002,.48,.28,0));
+  keep(ring(at+.002,397,.10,.002,.34,.24,0));
+  keep(ring(at+.003,529,.065,.002,.22,.20,0));
+  keep(hiss(at,.085,.09,680,"bandpass",.22,5902,0,.001));
   for(const [offset,rate,strength,pan] of [
    [0,1,.88,-.08],[.35,Math.pow(2,-5/12),.79,.08],
    [.73,Math.pow(2,-8/12),.78,-.04],[1.15,.5,.93,0]

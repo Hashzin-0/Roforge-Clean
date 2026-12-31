@@ -21,31 +21,31 @@ describe("New Year pointer fireworks",()=>{
   const first=p.launch(),second=p.launch(),a=p.burst(),b=p.burst();
   expect(first).not.toBe(second);expect(a).not.toBe(b);
  });
- it("ends exactly at the touch and follows an ascending arc",()=>{
+ it("launches exactly at the touch and bursts above it",()=>{
   const f=makeFireworkFlight(180,420,390,844,100,{launch:0,burst:-1},()=>.5);
-  expect(f.endX).toBe(180);expect(f.endY).toBe(420);expect(f.endY).toBeLessThan(f.y);
+  expect(f.x).toBe(180);expect(f.y).toBe(420);expect(f.endY).toBeLessThan(f.y);
   expect(f.visibleAscent).toBe(true);
   expect(fireworkFlightPoint(f,0)).toEqual({x:f.x,y:f.y});
   expect(fireworkFlightPoint(f,1)).toEqual({x:f.endX,y:f.endY});
   const mid=fireworkFlightPoint(f,.5);expect(mid.y).toBeLessThan(f.y);expect(mid.y).toBeGreaterThan(f.endY);
  });
- it("shows no tail at the top edge, but still retains the exact burst and launch duration",()=>{
-  const f=makeFireworkFlight(2,1,320,700,0,{launch:0,burst:-1},()=>.8);
-  expect(f.visibleAscent).toBe(false);
-  expect(f.x).toBe(2);expect(f.y).toBe(1);
-  expect(f.endX).toBe(2);expect(f.endY).toBe(1);
-  expect(f.duration).toBeGreaterThan(.78);
-  expect(f.choice.launch).toBe(0);
+ it("bursts at the touch without a visible tail in header/hero or near viewport top",()=>{
+  for(const [y,top] of [[350,true],[1,false]] as const){
+   const f=makeFireworkFlight(2,y,320,700,0,{launch:0,burst:-1},()=>.8,top);
+   expect(f.visibleAscent).toBe(false);
+   expect([f.x,f.y,f.endX,f.endY]).toEqual([2,y,2,y]);
+   expect(f.duration).toBeGreaterThan(.78);expect(f.choice.launch).toBe(0);
+  }
  });
- it.each([[320,700],[390,844],[1440,900]])("selects multiple heights at the same touch on %i × %i",(w,h)=>{
+ it.each([[320,700],[390,844],[1440,900]])("varies rise within visible headroom at %i × %i",(w,h)=>{
   const flight=(y:number,r:number)=>makeFireworkFlight(w/2,y,w,h,0,{launch:0,burst:-1},()=>r);
   const bottom=[.01,.50,.99].map(r=>flight(h*.85,r));
   const heights=bottom.map(f=>f.y-f.endY);
   expect(heights[0]).toBeLessThan(heights[1]);expect(heights[1]).toBeLessThan(heights[2]);
   for(const f of bottom){
-   expect(f.visibleAscent).toBe(true);expect(f.endX).toBe(w/2);expect(f.endY).toBe(h*.85);
+   expect(f.visibleAscent).toBe(true);expect(f.x).toBe(w/2);expect(f.y).toBe(h*.85);
+   expect(f.endY).toBeGreaterThan(0);expect(f.endY).toBeLessThan(f.y);
    expect(fireworkFlightPoint(f,1)).toEqual({x:f.endX,y:f.endY});
-   expect(f.y-f.endY).toBeLessThanOrEqual(f.endY*.45);
   }
   const middle=[.01,.99].map(r=>flight(h*.5,r));
   expect(middle[0].y-middle[0].endY).toBeLessThan(middle[1].y-middle[1].endY);

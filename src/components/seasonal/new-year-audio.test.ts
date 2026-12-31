@@ -214,6 +214,20 @@ describe("procedural synthesis resources",()=>{
   const again=webAudioMock();createNewYearAudioSynth(again.context,.9).riser(0,10,0);
   expect(again.renderedBuffers[1]).toEqual(bell);
  });
+ it("keeps a centered audible impact body separate from closing bells",()=>{
+  const m=webAudioMock(),audio=createNewYearAudioSynth(m.context,.7);
+  const cancel=audio.scheduleMidnight?.(10);
+  // ring() sets frequency.value on the oscillator; the upper body is
+  // deliberately independent of the original low fundamental.
+  const body=m.sources.filter(s=>s.frequency.value>=260&&s.frequency.value<=530);
+  expect(body.map(s=>s.frequency.value).sort((a,b)=>a-b)).toEqual([264,397,529]);
+  expect(body.every(s=>Number(s.start.mock.calls[0]?.[0])>=10)).toBe(true);
+  cancel?.();audio.dispose();
+  const closing=webAudioMock(),bell=createNewYearAudioSynth(closing.context,.7);
+  bell.bellOnly?.(30);
+  expect(closing.sources.every(s=>s.frequency.value===0)).toBe(true);
+  bell.dispose();
+ });
  it("adds independent explosive pressure, boom and crackling stages with bounded source count",()=>{
   const m=webAudioMock(),audio=createNewYearAudioSynth(m.context,.7);
   audio.firework(10,1123,-.6);

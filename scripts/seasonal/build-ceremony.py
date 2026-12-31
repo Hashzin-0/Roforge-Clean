@@ -6,7 +6,7 @@ The 10.000s mark is local midnight; original source files are not bundled.
 """
 from pathlib import Path
 import subprocess, sys, numpy as np
-from scipy.signal import fftconvolve, butter, sosfilt
+from scipy.signal import fftconvolve, butter, sosfilt, sosfiltfilt
 from scipy.signal import resample_poly
 
 ROOT=Path(sys.argv[1]).resolve()
@@ -125,6 +125,28 @@ head*=((1-blend)[:,None])
 impact+=head
 impact=fade(impact,.001,.55)
 impact=norm(impact,-4.6)
+# Small phone speakers reproduce little of the 80–160 Hz impact. Derive
+# coherent, centered 2nd/3rd harmonics from that same recorded impact,
+# rather than turning up the whole mix or layering another bell. This is a
+# psychoacoustic bass translation, not a replacement for the original tail.
+def phone_impact(x):
+    mono=x.mean(axis=1)
+    bass=sosfiltfilt(butter(4,[65,190],btype='bandpass',fs=SR,output='sos'),mono)
+    drive=bass/max(peak(bass),1e-9)
+    even=drive**2
+    odd=np.tanh(3.8*drive)-3.8*drive
+    harmonics=sosfiltfilt(butter(4,[230,1250],btype='bandpass',fs=SR,output='sos'),
+                         even+.20*odd)
+    # Restrict reinforcement to the attack and early body. The source's
+    # untouched low-frequency and reverberant tail continue underneath.
+    t=np.arange(len(harmonics))/SR
+    env=np.minimum(1,t/.003)*np.exp(-t/.39)
+    harmonics*=env
+    n=min(round(.35*SR),len(harmonics))
+    rms=np.sqrt(np.mean(harmonics[:n]**2))
+    harmonics*=10**(-18.5/20)/max(rms,1e-9)
+    return np.column_stack((harmonics,harmonics))
+impact+=phone_impact(impact)
 add('impact',room(impact,1.1,.11,.025),10.0)
 # A real tick and tock alternate every second.  The tock is pitched lower
 # and gets a separate low body; the wet tail and level rise with the count.

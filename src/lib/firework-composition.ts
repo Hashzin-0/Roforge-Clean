@@ -1,5 +1,6 @@
 import {FIREWORK_TAIL_COUNT,getV2Firework,paintV2Firework,v2BurstState,v2FireworkColor,type V2PaintOptions,type V2Firework} from "./fireworks-v2";
 
+import {fireworkVisibility} from "./firework-canvas-visibility";
 import {NUMERAL_FORMS,numeralParticles,numeralPosition,numeralColor,numeralRockets,paintNumeralFirework,type NumeralForm} from "./fireworks-numerals";
 
 export const FIREWORK_EFFECTS=["classic","glitter","cascade","strobe","multi","nested"] as const;
@@ -149,7 +150,7 @@ export function paintFireworkComposition(ctx:CanvasRenderingContext2D,c:Firework
     if(progress>0&&fade>0){
      const x=o.x+r.x*o.radius,y=o.y-r.z*o.radius;
      paintV2Firework(ctx,getV2Firework((burstProfile(c)*10+c.family+i)%100),{
-      ...o,x,y,fromX:x,fromY:o.fromY,radius:o.radius*.2,ascent:progress,burst:-1,
+      ...o,x,y,fromX:o.fromX,fromY:o.fromY,radius:o.radius*.2,ascent:progress,burst:-1,
       loopCount:loopCount(c),opacity:(o.opacity??1)*fade});
     }
    });
@@ -173,32 +174,38 @@ export function paintFireworkComposition(ctx:CanvasRenderingContext2D,c:Firework
  }
  if(c.effect==="classic")return;
  const stars=burstStars(model),variations=sparkVariations(c,model),scale=o.radius/2,angle=o.rotation??0,ca=Math.cos(angle),sa=Math.sin(angle);
- const age=Math.max(0,p-.12);
+ const age=Math.max(0,p-.12),visible=fireworkVisibility(ctx);
  ctx.save();ctx.globalCompositeOperation="lighter";ctx.lineCap="round";
  for(let i=0;i<stars.length;i++){
   const star=stars[i],q=star.points[0],{r,r2,children}=variations[i];
   const x=o.x+(q[0]*ca+q[1]*sa)*scale*state.scale,y=o.y-q[2]*scale*state.scale+scale*state.fall;
   const color=v2FireworkColor(star.color);
-  ctx.strokeStyle=ctx.fillStyle=color;
   if(c.effect==="strobe"){
    // A few small, out-of-phase twinkles, never a full-screen flash.
    const flicker=.5+.5*Math.cos((p*5+r*2)*Math.PI*2);
-   ctx.globalAlpha=alpha*(.12+.88*Math.pow(flicker,4));
-   ctx.beginPath();ctx.arc(x,y,Math.max(.6,star.radius*scale*(.55+.65*flicker)),0,Math.PI*2);ctx.fill();
+   const radius=Math.max(.6,star.radius*scale*(.55+.65*flicker));
+   if(!visible(x,y,x,y,radius))continue;
+   ctx.fillStyle=color;ctx.globalAlpha=alpha*(.12+.88*Math.pow(flicker,4));
+   ctx.beginPath();ctx.arc(x,y,radius,0,Math.PI*2);ctx.fill();
   }else{
    const fall=c.effect==="cascade"?o.radius*age*age*(.32+.60*r):o.radius*age*age*.14;
    const drift=(r2-.5)*o.radius*age*.13;
+   let styled=false;
    for(let j=0;j<children.length;j++){
     const {k,life,offset}=children[j];if(age>life)continue;
     const sx=x+drift+offset*o.radius*age*.16;
     const sy=y+fall+age*(j+1)*o.radius*.027;
+    const radius=Math.max(.48,star.radius*scale*.42),width=Math.max(.55,star.radius*scale*.42);
+    const tail=c.effect==="cascade"?o.radius*age*.045:0;
+    if(!visible(sx,sy-tail,sx,sy,Math.max(radius,width/2)))continue;
+    if(!styled){ctx.fillStyle=color;if(c.effect==="cascade")ctx.strokeStyle=color;styled=true;}
     const twinkle=c.effect==="glitter"?(.25+.75*Math.pow(.5+.5*Math.cos((p*4+k)*Math.PI*2),3)):1;
     ctx.globalAlpha=alpha*(1-age/life)*twinkle*.8;
     if(c.effect==="cascade"){
-     ctx.lineWidth=Math.max(.55,star.radius*scale*.42);
+     ctx.lineWidth=width;
      ctx.beginPath();ctx.moveTo(sx,sy-o.radius*age*.045);ctx.lineTo(sx,sy);ctx.stroke();
     }
-    ctx.beginPath();ctx.arc(sx,sy,Math.max(.48,star.radius*scale*.42),0,Math.PI*2);ctx.fill();
+    ctx.beginPath();ctx.arc(sx,sy,radius,0,Math.PI*2);ctx.fill();
    }
   }
  }

@@ -139,12 +139,12 @@ export function paintLivingClock(ctx:CanvasRenderingContext2D,stage:Stage,colors
   }
   if((!part||part==="inscription")&&clock&&count){
     ctx.save();ctx.textAlign="center";ctx.textBaseline="middle";ctx.fillStyle=rgba(colors.warm,.91);
-    const size=Math.max(19,r*.14),year=String(clock.year);
+    const size=Math.max(15,r*.18),year=String(clock.year);
     ctx.font=`500 ${size}px Georgia,serif`;
     ctx.shadowColor=rgba(colors.warm,light?.08:.21);ctx.shadowBlur=6;
-    // Keep the year clear of the hands, above their maximum reach. The
-    // final digit rolls upward on the first bell, not during the countdown.
-    const yearY=cy-r*.92,roll=localNow-clock.targetMs;
+    // Engrave the year inside the dial, below XII (at -.76r), rather than
+    // outside the instrument or over the numeral. Only the final digit rolls.
+    const yearY=cy-r*.51,roll=localNow-clock.targetMs;
     if(roll>=0&&roll<YEAR_ROLL_MS){
       const p=yearRollProgress(roll),ease=p*p*(3-2*p),prefix=year.slice(0,-1);
       const width=ctx.measureText(year).width,last=ctx.measureText(year.slice(-1)).width;
@@ -205,6 +205,13 @@ export function skyClockLayout(w:number,h:number,compact=false){
   const mobile=w<600;
   const radius=mobile?Math.min(w*.48,h*.31):Math.min(w*.30,h*.405,compact?410:460);
   return {cx:w*(mobile?.50:.66),cy:h*(mobile?.39:.43),radius:Math.max(1,radius)};
+}
+
+/** The opened pocket clock is centered on both axes. Reserve space for the
+ * outer 1.42r engraving and gears, including on narrow landscape screens.
+ * The ambient sky intentionally keeps its separate, off-center composition. */
+export function fullscreenClockLayout(w:number,h:number){
+  return {cx:w/2,cy:h/2,radius:Math.max(1,Math.min(w/2.95,h/2.95,460))};
 }
 
 /** The orbital paths and their moving lights are part of the celestial clock.

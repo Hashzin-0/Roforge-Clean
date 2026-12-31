@@ -10,6 +10,9 @@
 .roforge-voice-slider{position:fixed;z-index:152;top:88px;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:8px;padding:8px 12px;background:#17231d;border:1px solid #607c5d;border-radius:18px;color:#cbe6bf;pointer-events:auto}
 .roforge-voice-slider input{width:110px;accent-color:#a8d98d}
 .floating-robot{position:fixed;right:12px;bottom:12px;width:92px;height:92px;z-index:125;pointer-events:none;perspective:550px}
+/* Falling Christmas flakes pass behind Gui and his real hat silhouette.
+   The snow engine also excludes his transparent hit area from accumulation. */
+html:has([data-christmas-scene]) .floating-robot{z-index:142}
 .floating-robot-motion{width:100%;height:100%;transform-origin:50% 70%;will-change:transform,opacity}
 .floating-robot.is-visible .floating-robot-motion{animation:robot-arrive .85s cubic-bezier(.16,.8,.24,1) both;visibility:visible}
 .floating-robot.is-hidden .floating-robot-motion{animation:robot-depart .58s cubic-bezier(.55,.05,.8,.45) both;visibility:hidden}
