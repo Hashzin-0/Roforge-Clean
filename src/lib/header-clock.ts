@@ -26,6 +26,13 @@ export const waveDelayAfterYearRoll=(elapsedSinceMidnight:number)=>Math.max(0,YE
 export const NEW_YEAR_GREETING="Feliz Ano Novo";
 export const GREETING_START_MS=YEAR_ROLL_MS;
 export const GREETING_WINDOW_MS=19000;
+export const GREETING_DURATION_MS=GREETING_WINDOW_MS-GREETING_START_MS;
+/** The ceremony keeps its original midnight target; presentation alone
+ * expires at the end of the window, including virtual preview time. */
+export function clockReadoutMode(nowMs:number,targetMs:number){
+ const since=nowMs-targetMs;
+ return since<0?"countdown":since<GREETING_WINDOW_MS?"greeting":"time";
+}
 export const GREETING_ANIMATION_MS=2400;
 export const greetingRevealDuration=(text:string)=>680+Math.max(0,Array.from(text).length-1)*36;
 export function greetingLineRanges(text:string,maxChars:number){
@@ -61,9 +68,10 @@ const GREETING_STAGES=[
  {text:"Boas festas e um ótimo ano",start:6100,wipe:8800},
 ] as const;
 export function greetingSequence(elapsed:number,animated=true,year=0){
- if(!animated)return {text:NEW_YEAR_GREETING,age:GREETING_ANIMATION_MS,wipe:0,beam:false,moving:false,next:Infinity};
  const t=Math.max(0,elapsed);
- const stage=t>=9150?{text:`Obrigado por levar o Roforge para o seu ${year}`,start:9150,wipe:Infinity}:
+ if(t>=GREETING_DURATION_MS)return {text:"",age:0,wipe:1,beam:false,moving:false,next:Infinity};
+ if(!animated)return {text:NEW_YEAR_GREETING,age:GREETING_ANIMATION_MS,wipe:0,beam:false,moving:false,next:GREETING_DURATION_MS};
+ const stage=t>=9150?{text:`Obrigado por levar o Roforge para o seu ${year}`,start:9150,wipe:GREETING_DURATION_MS-GREETING_WIPE_MS}:
   GREETING_STAGES[2].start<=t?GREETING_STAGES[2]:GREETING_STAGES[1].start<=t?GREETING_STAGES[1]:GREETING_STAGES[0];
  const age=t-stage.start,wipe=Math.max(0,Math.min(1,(t-stage.wipe)/GREETING_WIPE_MS));
  const beam=t>=stage.wipe&&t<stage.wipe+GREETING_WIPE_MS;

@@ -663,7 +663,7 @@ export function NewYearScene({className="",compact=false,animated=true,mode="inl
         <span className={styles.pivot} aria-hidden="true"/><span className={styles.dialYear} aria-hidden="true">{clock?.year??""}</span>
       </button>
       <span className={styles.timer} role="timer" aria-live="off" aria-label={done?"Feliz Ano Novo":readable}>
-       {done&&clock?<NewYearGreeting startsAt={clock.targetMs+GREETING_START_MS} now={clock.now} animated={animated} year={clock.year}/>:time}
+       {done&&clock?<NewYearGreeting startsAt={clock.targetMs+GREETING_START_MS} now={clock.now} animated={animated} year={clock.year} zone={clock.zone}/>:time}
       </span>
       <p className={styles.caption}>{done?`Bem-vindo, ${clock?.year??""}.`:"Toque no relógio para acender o céu."}</p>
     </div>}
