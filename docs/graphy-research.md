@@ -169,14 +169,13 @@ colada na letra. Os controles alteram a construção e a resposta óptica.
 - [Blender Principled BSDF](https://docs.blender.org/manual/en/4.3/render/shader_nodes/shader/principled.html): rugosidade e resposta do filme superficial.
 - [Iben e O’Brien, Graphical Modeling and Animation of Brittle Fracture](https://jamesobrien.com/papers/Iben-GSC-2006-09/index.html): referência para hierarquia de fraturas.
 
-## Galáxia: glifos construídos por morfologia
+## Galáxia: projeção por morfologia
 
-O original e os seis estudos novos constroem cada glifo separadamente com
-braços estelares curvos, núcleos, poeira e lacunas transparentes. A letra é
-a própria estrutura: não existe um disco ou halo independente atrás da palavra.
-As morfologias são espiral, barrada, elíptica, anelar, interação de marés e
-irregular. Não há fotografia incorporada nem simulação gravitacional N-body.
-Os IDs legados de Galáxia e os estudos de Espaço/Espaço-Tempo mantêm o fluxo anterior.
+O original e os seis estudos novos usam populações estelares procedurais,
+bojo, disco, braços de espiral logarítmica e poeira, conforme a morfologia:
+espiral, barrada, elíptica, anelar, interação de marés e irregular. Não há
+fotografia incorporada nem simulação gravitacional N-body. Os IDs legados de
+Galáxia e todos os estudos de Espaço/Espaço-Tempo continuam no fluxo anterior.
 
 - [NASA/Hubble: galáxias](https://science.nasa.gov/mission/hubble/science/universe-uncovered/hubble-galaxies/): morfologias e populações estelares.
 - [NASA: M51](https://science.nasa.gov/3d-resources/whirlpool-galaxy/): braços de gás, poeira e estrelas jovens.
