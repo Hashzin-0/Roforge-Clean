@@ -303,25 +303,193 @@ function temporal(g:CosmicMask,layer:HTMLCanvasElement,size:number,p:Controls){
   }
   ctx.drawImage(layer,0,0);return c;
 }
-function tidal(g:CosmicMask,layer:HTMLCanvasElement,size:number,p:Controls){
-  const {c,ctx}=fresh(g.width,g.height);
-  const curl=deformMask(layer,(x,y)=>[x+Math.sin(y/size*7+x/size)*size*.11*p.flow,y+Math.sin(x/size*4)*size*.055]);
-  const q=curl.getContext("2d");if(q){q.globalCompositeOperation="source-in";q.fillStyle="#cd6da5";q.fillRect(0,0,c.width,c.height);}
-  ctx.globalAlpha=.34+p.density*.19;ctx.drawImage(curl,-size*.071,size*.052);ctx.globalAlpha=1;ctx.drawImage(layer,0,0);return c;
+/**
+ * Astronomical morphology, rather than a colored nebula stamped into the
+ * font. This is a bounded procedural optical projection, not an N-body
+ * simulation or an astronomical photograph.
+ *
+ * Empirical references: NASA's Hubble galaxy types and M51 young stellar
+ * arms (https://science.nasa.gov/mission/hubble/science/universe-uncovered/hubble-galaxies/);
+ * ESA/Hubble NGC 1672 (https://esahubble.org/news/heic0706/), where arms
+ * leave the two ends of a stellar bar and dust runs along the inner edges;
+ * collision-generated star-forming ring and tail morphologies
+ * (https://science.nasa.gov/universe/galaxies/evolution/).
+ */
+type GalaxyFlux={old:number;young:number;ion:number;dust:number;structure:number;core:number};
+function spiralFlux(x:number,y:number,p:Controls,n:number,fine:number,barred=false,phase=0):GalaxyFlux{
+  const r=Math.hypot(x,y),theta=Math.atan2(y,x);
+  const barLength=.32+.11*p.spread,pitch=.32+.14*p.flow,
+    winding=1/Math.tan(pitch);
+  const rr=Math.max(barred?barLength:r<.055?.055:r,r);
+  // r = r0 * exp(theta * tan(pitch)). Two arms begin at opposite
+  // azimuths; a slight stochastic ridge displacement is coherent along
+  // each arm. A barred galaxy begins at the two actual bar ends.
+  const armPhase=2*(theta-winding*Math.log(rr/(barred?barLength:.16))+phase)+.34*(n-.5)*(1+2*p.turbulence);
+  const az=Math.atan2(Math.sin(armPhase),Math.cos(armPhase))*.5;
+  const separation=az*Math.max(.09,r)*Math.sin(pitch);
+  const width=(.045+.028*p.spread+.028*p.relief)*(.66+.54*r);
+  const fall=smooth((1.25-r)/.30);
+  const arms=gauss(separation,width)*fall*(barred?smooth((r-barLength*.77)/.15):smooth(r/.12));
+  const dust=gauss(separation+width*.64,width*.42)*fall*arms**.45;
+  const asym=.75+.25*Math.sin(theta+.61+r*3.6),clumps=.36+.95*Math.pow(n,1.65)+.16*fine;
+  const bulge=Math.exp(-3.65*Math.pow(r/.16,.64))*4.6+gauss(r,.105)*.8;
+  const disk=Math.exp(-r/.46)*fall*(.43+.11*p.density);
+  const bar=barred?Math.exp(-Math.pow(x/(barLength*.91),4)-Math.pow(y/(.055+.025*p.relief),2))*.90:0;
+  return {old:bulge+disk+bar+arms*.18,young:arms*clumps*asym*1.27,
+    ion:arms*Math.pow(Math.max(0,(fine-.36)/.64),2.9)*(.47+.54*n),
+    dust:dust*(.42+.60*n),structure:arms+bar*.66,core:bulge};
+}
+function galaxyFlux(slot:VariantSlot,x:number,y:number,p:Controls,n:number,fine:number):GalaxyFlux{
+  const r=Math.hypot(x,y),theta=Math.atan2(y,x),fall=smooth((1.22-r)/.32);
+  if(slot===1)return spiralFlux(x,y,p,n,fine,false,.64+(p.flow-.5)*.8);
+  if(slot===2)return spiralFlux(x,y,p,n,fine,true,.06);
+  if(slot===3){
+    // Old hot core and a smooth Sersic-like spheroid; no blue arms or
+    // arbitrary gas stain. The logarithmic profile extends as a stellar halo.
+    const angle=(p.flow-.5)*.54,rotX=x*Math.cos(angle)-y*Math.sin(angle),rotY=x*Math.sin(angle)+y*Math.cos(angle),
+      rr=Math.hypot(rotX,rotY*(.72+.30*p.relief)),core=2.2*Math.exp(-3.3*Math.pow(rr/.27,.39)),
+      halo=.94*Math.exp(-1.85*Math.pow(rr/.58,.64))*fall;
+    return {old:core+halo,young:.018*halo,ion:0,dust:0,structure:halo,core};
+  }
+  if(slot===4){
+    // A rare collision ring is a spatial ring of compressed star birth,
+    // disconnected from its compact nucleus, never a glyph's outline.
+    const target=.73+(p.spread-.5)*.18+.036*Math.sin(theta*3+.8)+(n-.5)*(.03+.045*p.turbulence);
+    const ridge=gauss(r-target,.077+.03*p.relief),
+      inner=gauss(r-target+.035,.027+.017*p.turbulence);
+    const clump=.50+.92*Math.pow(fine,.9)+.20*Math.sin(theta*9+.9);
+    const core=gauss(Math.hypot(x+.09,y+.04),.115)*.97;
+    return {old:core+ridge*.16+.09*Math.exp(-r/.36),young:ridge*clump*1.27,
+      ion:ridge*Math.pow(fine,4)*1.6,dust:inner*(.32+.52*n),structure:ridge,core};
+  }
+  if(slot===5){
+    // Two interacting disks; their own nuclei, stellar populations, tidal
+    // bridge and curved stream carry matter between them. No duplicate
+    // shifted text, mirrored stamps or generic gradients.
+    const a=spiralFlux((x+.43)*1.62,(y-.10)*1.23,p,n,fine,false,.50),
+      b=spiralFlux((x-.47)*1.78,(y+.16)*1.40,p,n,fine,true,0);
+    const bridge=gauss(y-.13*Math.sin(x*3.8),.078+.03*p.spread)*gauss(x,.58)*.70;
+    const tailA=gauss(y-(.08+.65*(x+.47)**2),.078)*gauss(x+.70,.50);
+    const tailB=gauss(y-(-.11-.74*(x-.44)**2),.065)*gauss(x-.73,.40);
+    const stream=(tailA+tailB)*(.45+.38*n)*fall;
+    return {old:a.old*.88+b.old*.68+bridge*.29,young:a.young*.84+b.young*.69+bridge*.67+stream,
+      ion:a.ion*.74+b.ion*.62+bridge*Math.pow(fine,4),dust:Math.max(a.dust,b.dust)*.80,
+      structure:Math.max(a.structure,b.structure,bridge,stream),core:a.core*.94+b.core*.71};
+  }
+  // Irregular: unequal patches of star-forming gas around several smaller
+  // stellar concentrations, rather than changing the pitch of a spiral.
+  const width=.79+.42*p.relief;
+  const c1=gauss(Math.hypot((x+.49)*1.3,(y-.15)*.76),.34*width),
+    c2=gauss(Math.hypot((x-.12)*.88,(y+.28)*1.37),.27*width),
+    c3=gauss(Math.hypot((x-.65)*1.4,(y-.08)*1.1),.30*width);
+  const clouds=(c1*.78+c2+c3*.88)*(.45+.9*n),filament=gauss(n-.52,.13)*clouds,
+    core=c1*.24+c2*.32+c3*.12;
+  return {old:core+fall*.10,young:clouds*(.55+.49*fine),
+    ion:clouds*Math.pow(fine,3.5)*1.35,dust:gauss(fine-.25,.12)*clouds*.75,
+    structure:clouds+filament*.20,core};
+}
+function galaxyLayer(g:CosmicMask,raw:HTMLCanvasElement,slot:VariantSlot,size:number,p:Controls,original=false){
+  const {c,ctx}=fresh(g.width,g.height),w=c.width,h=c.height,alpha=pixelsOf(raw),inside=insideDistance(alpha,w,h);
+  const inverse=alpha.slice();for(let i=3;i<inverse.length;i+=4)inverse[i]=255-inverse[i];
+  const outside=insideDistance(inverse,w,h),im=ctx.createImageData(w,h),out=im.data;
+  let left=w,right=0,top=h,bottom=0;
+  for(let y=1;y<h-1;y++)for(let x=1;x<w-1;x++)if(alpha[(y*w+x)*4+3]>127){
+    left=Math.min(left,x);right=Math.max(right,x);top=Math.min(top,y);bottom=Math.max(bottom,y);
+  }
+  if(right<left||bottom<top)return c;
+  const midX=(left+right)/2,midY=(top+bottom)/2;
+  // Locate the nucleus on a genuine central occupied stroke so the light
+  // is part of the lettering. It won't fall into a transparent character gap.
+  let cx=midX,cy=midY,best=-Infinity;
+  for(let y=Math.max(top,Math.floor(midY-size*.24));y<=Math.min(bottom,Math.ceil(midY+size*.24));y++)
+    for(let x=Math.max(left,Math.floor(midX-size*.44));x<=Math.min(right,Math.ceil(midX+size*.44));x++){
+      const d=inside[y*w+x];if(d<1)continue;
+      const value=d-Math.hypot((x-midX)*.31,(y-midY)*.42);
+      if(value>best){best=value;cx=x;cy=y;}
+    }
+  const rx=Math.max(size*.53,(right-left)*(.58+.035*p.spread)),
+    ry=Math.max(size*.57,(bottom-top)*(original?1.12:.90+.27*p.spread)),seed=137+slot*79+(original?443:0);
+  // All generated light originates in the glyph or its immediately
+  // recirculating stellar halo. No full-canvas starfield/background.
+  const reach=size*(.48+.27*p.spread);
+  for(let y=1;y<h-1;y++)for(let x=1;x<w-1;x++){
+    const i=y*w+x,a=alpha[i*4+3]/255,d=outside[i];
+    if(a<.001&&d>reach)continue;
+    const u=(x-g.left)/size,v=(y-g.baseline)/size;
+    let xx=(x-cx)/rx,yy=(y-cy)/ry;
+    const warp=.028+.061*p.turbulence;
+    xx+=(shapeNoise(u*4.8+seed,v*5.3)-.5)*warp;
+    yy+=(shapeNoise(u*5,v*4.1+seed)-.5)*warp;
+    const n=noiseField(u+.07*p.flow,v,seed,p.detail),
+      fine=shapeNoise(u*21+seed,v*25+n*2.4);
+    const flux=galaxyFlux(slot,xx,yy,p,n,fine);
+    const star=stars(u,v,seed,p,.83)*(.14+.68*Math.min(1,flux.old*.45+flux.young)),
+      grain=shapeHash(x+seed,y+27)*(.035+.055*p.detail);
+    const absorb=Math.exp(-flux.dust*(1.25+1.36*p.turbulence));
+    // Warm old stars vs blue luminous young clusters and sparse pink HII
+    // knots. Screen-projected extinction and exposure, not opaque paint.
+    const exp=.78+.85*p.glow,pop=.62+.58*p.density;
+    const old=flux.old*absorb*(.76+.24*p.density),young=flux.young*absorb*pop,
+      ion=flux.ion*pop*(.62+.76*p.iridescence),core=flux.core*.70;
+    const base:RGB=[.018,.024,.047],warm:RGB=[1,.69,.36],blue:RGB=[.12,.43,1],pink:RGB=[1,.13,.38],stellar:RGB=[1,.97,.88];
+    const color:RGB=[0,0,0];
+    const soft=smooth((flux.structure-.055)/.56),halo=Math.exp(-d/Math.max(1,reach*.53));
+    const photon=(old*.28+young*.45+ion*.26+core*.15);
+    // A low-surface-brightness outer disk is allowed only immediately
+    // around the text. Its recognizable bright spiral/annular/tidal
+    // branches emerge farther along their own projected densities.
+    const wing=clamp((soft*.77+Math.min(.24,photon*.69)+star*.42)*halo*
+      smooth((reach-d)/Math.max(1,reach*.36))*(slot===3?.62:1));
+    const insideAlpha=a*clamp(.78+.18*soft+.10*Math.min(1,photon)+.16*star);
+    const opacity=clamp(insideAlpha+(1-a)*wing,0,1);
+    if(opacity<.006)continue;
+    const edge=inside[i]>0?1-smooth(inside[i]/Math.max(1,size*.042)):0;
+    // The letters themselves consist of a diffuse, unresolved stellar
+    // population; the large-scale galaxy morphology floats through this
+    // readable matter, not through an almost black silhouette. The
+    // population is locally heterogeneous (dust, clumps, small stars).
+    const population=a*(.20+.26*n+.19*fine+.10*(1-edge))*(.76+.46*p.density)*Math.exp(-flux.dust*.50);
+    const starColor=slot===3?mix([.86,.43,.16],warm,n):mix([.18,.36,1],[.78,.40,.64],n*.50+flux.old*.13);
+    for(let j=0;j<3;j++){
+      const E=base[j]*(a>.03?1.45:0)+warm[j]*old*.95+blue[j]*young*.84+pink[j]*ion*.53
+        +starColor[j]*population+stellar[j]*(star*1.45+core*.42+grain*(photon+population))+edge*photon*.015*p.reflection;
+      color[j]=255*(1-Math.exp(-E*exp));
+    }
+    // Preserve physical population palette; saturation and iridescence
+    // subtly grade stellar temperatures without converting dust to neon.
+    const luminous=color[0]*.2126+color[1]*.7152+color[2]*.0722,
+      sat=.68+.64*p.saturation,shift=(p.iridescence-.5)*.10*luminous;
+    const k=i*4;
+    out[k]=clamp(luminous+(color[0]-luminous)*sat+shift,0,255);
+    out[k+1]=clamp(luminous+(color[1]-luminous)*sat-shift*.26,0,255);
+    out[k+2]=clamp(luminous+(color[2]-luminous)*sat-shift,0,255);
+    out[k+3]=Math.round(255*opacity);
+  }
+  ctx.putImageData(im,0,0);return c;
 }
 
-/** The existing galaxy material is left alone by the dispatcher when it has
- * no variant. These are independent procedural visual grammars for opt-in
- * slots; space/time use the same typed entry. No scene background is painted. */
+/** Canonical modern Galaxy: ordinary chosen typography is retained; a
+ * face-on spiral's star populations form the strokes, with the projected
+ * arms curving around them. This is explicit and does not change the
+ * old genre renderer needed by saved slots 1–6. */
+export function renderGalaxyOriginal(text:string,font:string,size:number,options?:GraphyVariantOptions):FireRaster{
+  const g=glyphMask(text,font,size,.77,.71,.63),p=controls(options);
+  const raw=thicker(g,text,font,size*(.015+.025*p.spread));
+  const canvas=galaxyLayer(g,raw,1,size,p,true);
+  return {canvas,left:g.left,baseline:g.baseline,fontAscent:g.fontAscent,fontDescent:g.fontDescent};
+}
+
+/** Six independently projected galaxy morphologies for opted-in studies;
+ * space/time still use the prior typed entry and the exact prior algorithms.
+ * No scene background is painted. */
 export function renderCosmicVariant(base:FireRaster,id:string,slot:VariantSlot,size:number,text:string,font:string,options?:GraphyVariantOptions):FireRaster{
   if(id!=="space"&&id!=="spaceTime"&&id!=="galaxy")return base;
-  const g=glyphMask(text,font,size,.56,.52,.48),p=controls(options);
-  const raw=rawGeometry(g,id,slot,size,text,font,p),layer=cosmicLayer(g,raw,id,slot,size,p);
+  const g=id==="galaxy"?glyphMask(text,font,size,.77,.71,.63):glyphMask(text,font,size,.56,.52,.48),p=controls(options);
+  const raw=rawGeometry(g,id,slot,size,text,font,p),layer=id==="galaxy"?galaxyLayer(g,raw,slot,size,p):cosmicLayer(g,raw,id,slot,size,p);
   let canvas=layer;
   if(id==="space"&&slot===4)canvas=orbit(g,layer,size,p);
   if(id==="space"&&slot===6)canvas=constellation(g,raw,layer,size,p);
   if(id==="spaceTime"&&slot===4)canvas=temporal(g,layer,size,p);
-  if(id==="galaxy"&&slot===5)canvas=tidal(g,layer,size,p);
   const ctx=canvas.getContext("2d");if(ctx){ctx.clearRect(0,0,canvas.width,1);ctx.clearRect(0,canvas.height-1,canvas.width,1);ctx.clearRect(0,0,1,canvas.height);ctx.clearRect(canvas.width-1,0,1,canvas.height);}
   return {canvas,left:g.left,baseline:g.baseline,fontAscent:g.fontAscent,fontDescent:g.fontDescent};
 }

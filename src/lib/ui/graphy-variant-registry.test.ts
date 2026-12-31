@@ -41,6 +41,14 @@ describe("Graphy material variants", () => {
     expect(GRAPHY_MATERIALS["water~2"].label).toContain("Onda longa");
     expect(GRAPHY_NEW_VARIANT_SLOTS.map(graphyStudySlot)).toEqual([1,2,3,4,5,6]);
   });
+  it("names the distinct mud constructions and astronomical galaxy studies", () => {
+    expect(GRAPHY_NEW_VARIANT_SLOTS.map(slot=>graphyVariantName("mud",slot))).toEqual([
+      "Argila amassada","Barro em torrões","Lama revolvida","Lodo escorrente","Lama ressecada","Lama sedimentar",
+    ]);
+    expect(GRAPHY_NEW_VARIANT_SLOTS.map(slot=>graphyVariantName("galaxy",slot))).toEqual([
+      "Espiral de braços finos","Espiral barrada","Elíptica de halo","Anel de formação estelar","Interação de marés","Galáxia irregular",
+    ]);
+  });
   it("rejects unknown effects/slots and historical IDs for entirely new materials", () => {
     for (const id of ["fire~0","fire~13","unknown~1","fire~1~2","mud~1","space~6","spaceTime~3"]) {
       expect(GraphyMaterialIdSchema.safeParse(id).success).toBe(false);

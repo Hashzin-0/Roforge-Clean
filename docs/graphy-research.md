@@ -86,6 +86,20 @@ CFD ou refração do cenário desconhecido atrás de um PNG.
 - [PBRT, Specular Reflection and Transmission](https://pbr-book.org/4ed/Reflection_Models/Specular_Reflection_and_Transmission):
   interface dielétrica, vetores de reflexão e transmissão, Fresnel.
 
+### Refinamento de onda, jato e redemoinho
+
+Os estudos de água 8, 9 e 11 receberam geometria própria mais marcada:
+crista que se dobra sobre uma cavidade, jato com pescoço e fragmentos
+alinhados à trajetória, e espiral ligada ao traço com núcleo aberto.
+A água original, os seis estudos históricos e o menisco final (12)
+permanecem no renderizador anterior. Não se trata de simulação CFD:
+são aproximações visuais parametrizadas e exportáveis.
+
+- [Laboratory recreation of the Draupner wave](https://www.cambridge.org/core/journals/journal-of-fluid-mechanics/article/laboratory-recreation-of-the-draupner-wave-and-the-role-of-breaking-in-crossing-seas/65EA3294DAFD97A50C8046140B45F759): cristas que se projetam e jatos de quebra.
+- [Driessen et al., Control of jet breakup](https://doi.org/10.1017/jfm.2014.178): estreitamento e formação de gotas de velocidades distintas.
+- [U.S. Bureau of Reclamation, formação de vórtices](https://www.usbr.gov/tsc/techreferences/hydraulics_lab/pubs/PAP/PAP-0829.pdf): circulação e núcleo em escoamentos com superfície livre.
+- [PBRT, Dielectric BSDF](https://www.pbr-book.org/4ed/Reflection_Models/Dielectric_BSDF): reflexão e transmissão dependentes de Fresnel.
+
 ## Refinamento óptico dos cinco estudos de fogo `fire~7,9,10,11,12`
 
 Somente os cinco IDs acima usam o novo campo de combustível esculpido a
@@ -136,3 +150,31 @@ variar por glifo, com ombros mais arredondados, manto translúcido e zona
 azul basal estreita. Nova rodada dos mesmos hashes manteve 43/43 estudos
 não selecionados idênticos, com 81–120 ms nos cinco estudos novos desta
 amostra.
+
+
+## Lama: geometria e material por comportamento
+
+A base original permanece intacta. Os seis estudos novos usam construções
+próprias: argila amassada, barro em torrões, lama revolvida, lodo escorrente,
+lama ressecada e lama sedimentar. O ressecado preserva a silhueta anterior e
+ganha fissuras secundárias, bordas levantadas e relevo mineral irregular.
+A superfície é uma aproximação procedural de altura, normais, oclusão e
+reflexão dielétrica; não é uma simulação de fluido completa nem uma foto
+colada na letra. Os controles alteram a construção e a resposta óptica.
+
+- [JFM, A viscoplastic slump](https://www.cambridge.org/core/journals/journal-of-fluid-mechanics/article/viscoplastic-slump-on-a-horizontally-oscillating-plate/D23C8EBF388758E3E251F2D1B1FBE9B8): limite de escoamento e forma de massa coesa.
+- [Poly Haven: Red Dirt Mud](https://polyhaven.com/a/red_dirt_mud_01) e [Mud Cracked Dry 03](https://polyhaven.com/a/mud_cracked_dry_03): referências visuais de agregados e placas ressecadas.
+- [Blender Principled BSDF](https://docs.blender.org/manual/en/4.3/render/shader_nodes/shader/principled.html): rugosidade e resposta do filme superficial.
+- [Iben e O’Brien, Graphical Modeling and Animation of Brittle Fracture](https://jamesobrien.com/papers/Iben-GSC-2006-09/index.html): referência para hierarquia de fraturas.
+
+## Galáxia: projeção por morfologia
+
+O original e os seis estudos novos usam populações estelares procedurais,
+bojo, disco, braços de espiral logarítmica e poeira, conforme a morfologia:
+espiral, barrada, elíptica, anelar, interação de marés e irregular. Não há
+fotografia incorporada nem simulação gravitacional N-body. Os IDs legados de
+Galáxia e todos os estudos de Espaço/Espaço-Tempo continuam no fluxo anterior.
+
+- [NASA/Hubble: galáxias](https://science.nasa.gov/mission/hubble/science/universe-uncovered/hubble-galaxies/): morfologias e populações estelares.
+- [NASA: M51](https://science.nasa.gov/3d-resources/whirlpool-galaxy/): braços de gás, poeira e estrelas jovens.
+- [ESA/Hubble: NGC 1672](https://esahubble.org/news/heic0706/): barra central e braços em suas extremidades.

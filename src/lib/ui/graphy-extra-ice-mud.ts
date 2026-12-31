@@ -327,3 +327,243 @@ export function renderIceMudVariant(base:FireRaster,id:string,slot:VariantSlot,s
   if(id==="ice")return variantRaster(iceGeometry(text,font,size,slot,k),size,{normalRadius:slot===3?.008:slot===1?.014:.011,shade:p=>iceShade(p,size,slot,k)});
   return base;
 }
+
+/* Six independent studies of real muddy materials. Visual reference:
+ * ambientCG Ground025 (wet clay), Ground083 (wet river sediment), Poly
+ * Haven mud_cracked_dry_riverbed_002 (curled desiccated plates), USGS
+ * OF12-1204 p30 (cohesive debris flow), USGS 2001 Peru deposits (laminae).
+ * The geometry and the micro-height field are synthesized, not pasted
+ * photographs. Viscoplastic arrest is a visual model, not a fluid solver. */
+function mudStudyGeometry(text:string,font:string,size:number,slot:VariantSlot,k:Controls):FireRaster{
+  if(slot===5)return mudGeometry(text,font,size,5,k); // user liked this exact silhouette
+  const g=glyphMask(text,font,size,.42,.49,.36),top=g.baseline-g.ascent,flow=.55+k.flow*.9,bulk=.66+k.density*.68;
+  const seed=337+slot*101;let c=g.canvas;
+  switch(slot){
+    case 1: {
+      // Thick raw clay molded into letters, plastically compressed in
+      // uneven rolls. Broad, low thumb-dents vary the real contour.
+      c=deformMask(c,(x,y)=>{
+        const u=(x-g.left)/size,v=(y-top)/size,m=fbm(u*4.1,v*3.5,seed)-.5;
+        return [x-size*flow*(.031*Math.sin(v*5.9+u*4.3)+m*.051),y-size*bulk*(.020*Math.sin(u*8.3-v*1.7)+m*.035)];
+      });
+      c=sculpt(c,(x,y,d)=>{
+        const u=(x-g.left)/size,v=(y-top)/size,q=fbm(u*6.2,v*5.1,seed+17)-.5;
+        const compression=gauss(Math.sin(u*9.8+v*5.1+q*2.7),.22);
+        const swelling=.014+q*.084+.021*Math.sin(u*7-v*4)-compression*.018*k.relief;
+        return smooth((d+size*bulk*swelling+.9)/1.84);
+      });c=roundedUnion(c,size*.014);break;
+    }
+    case 2:{
+      // Sticky clods have rounded irregular cap volumes, separated by
+      // shallow muddy contacts rather than brittle dry polygon plates.
+      c=sculpt(c,(x,y,d)=>{
+        const uu=x/size,vv=y/size,w=fbm(uu*5,vv*5,seed)-.5;
+        const q=cell(uu+w*.10,vv+w*.07,5.8+k.grain*5.5,seed),cap=clamp(1-q.radius/.74);
+        const rim=(cap-.27)*size*.056+(q.g-.5)*size*.023+w*size*.033;
+        const seam=.012+.018*k.fracture;
+        const contact=.88+.12*smooth((q.margin-seam)/.044);
+        const cut=smooth((d+rim+.8)/1.78);
+        // The continuous clay matrix occupies the space between clods.
+        // Only the very outer profile is chipped, never an internal void.
+        return cut*(d>size*.010?1:contact);
+      });
+      // A few attached secondary lumps in the rolled silhouette: unlike
+      // isolated repeated stamps they intersect the original clay mass.
+      const ctx=c.getContext("2d")!;ctx.fillStyle="#fff";
+      const src=pixelsOf(c),w=c.width,h=c.height;
+      for(const {x,y,rand,sign} of anchors(c,g,size,seed,true,.19)){
+        if(rand<.51)continue;
+        const r=size*(.019+.018*rand)*bulk,cy=y-r*.65,cx=x+sign*r*.29;
+        if(edgeAt(src,w,h,cx,true)<0)continue;
+        ctx.beginPath();ctx.moveTo(cx-r,cy);
+        ctx.bezierCurveTo(cx-r*.92,cy-r*.76,cx+r*.21,cy-r*.94,cx+r*.74,cy-r*.34);
+        ctx.bezierCurveTo(cx+r*1.16,cy+r*.31,cx+r*.30,cy+r*.83,cx-r*.47,cy+r*.54);
+        ctx.bezierCurveTo(cx-r*.94,cy+r*.41,cx-r*1.2,cy+r*.09,cx-r,cy);ctx.fill();
+      }break;
+    }
+    case 3:{
+      // Revolved sludge accumulates in a curved shear sheet. The inverse
+      // map rotates a neighborhood around individually placed flow centers.
+      c=deformMask(c,(x,y)=>{
+        const u=(x-g.left)/size,v=(y-top)/size,block=Math.floor(u/.66);
+        const cx=(block+.43+.13*shapeHash(block,seed))*.66,cy=.32+.25*shapeHash(block,seed+21);
+        const dx=u-cx,dy=v-cy,rr=dx*dx+dy*dy,dir=block%2?1:-1;
+        const theta=dir*flow*.60*Math.exp(-rr/.080),s=Math.sin(theta),co=Math.cos(theta);
+        const shear=(fbm(u*4,v*4,seed)-.5)*.057;
+        return [g.left+size*(cx+dx*co-dy*s+.091*flow*(v-.45)+shear),top+size*(cy+dx*s+dy*co+.029*Math.sin(u*7+v*3))];
+      });
+      c=sculpt(c,(x,y,d)=>{
+        const u=(x-g.left)/size,v=(y-top)/size,f=fbm(u*5,v*5,seed+9)-.5;
+        const crest=.5+.5*Math.cos(v*7.9-u*5+f*3.7);
+        return smooth((d+size*(.010+.035*crest+.062*f)*bulk+.9)/1.8);
+      });c=roundedUnion(c,size*.010);break;
+    }
+    case 4:{
+      // Gravity draws the whole lower contour into broad, cohesive drapes.
+      // Width/curvature vary, unlike slender repetitive water droplets.
+      c=deformMask(c,(x,y)=>{
+        const u=(x-g.left)/size,v=(y-top)/size,q=fbm(u*4.8,v*3.5,seed)-.5;
+        const sag=(.024+.058*Math.pow(.5+.5*Math.sin(u*12+q*4),2))*flow*smooth((v+.12)/.94);
+        return [x+size*flow*(.025*Math.sin(v*5+u*7)+q*.042),y-size*sag];
+      });
+      const ctx=c.getContext("2d")!;ctx.fillStyle="#fff";
+      for(const {x,y,rand,sign} of anchors(c,g,size,seed,true,.20)){
+        const len=Math.min(c.height-y-4,size*(.045+.225*rand*rand)*flow),r=size*(.038+.042*rand)*bulk;
+        if(len<size*.035)continue;
+        const lean=sign*r*(.24+.30*rand);
+        ctx.beginPath();ctx.moveTo(x-r*1.45,y-r*.57);
+        ctx.bezierCurveTo(x-r*.83,y+len*.26,x+lean-r*.92,y+len*.69,x+lean-r*.49,y+len*.90);
+        ctx.bezierCurveTo(x+lean-r*.12,y+len*1.14,x+lean+r*.78,y+len*1.05,x+lean+r*.88,y+len*.69);
+        ctx.bezierCurveTo(x+lean+r*.94,y+len*.33,x+r*.68,y+len*.10,x+r*1.58,y-r*.34);
+        ctx.closePath();ctx.fill();
+      }c=roundedUnion(c,size*.010);break;
+    }
+    case 6:{
+      // Cohesive river-bank layers settle at different thicknesses. Sheared
+      // laminae change the silhouette and leave erosion notches, not tiles.
+      c=deformMask(c,(x,y)=>{
+        const u=(x-g.left)/size,v=(y-top)/size,warp=fbm(u*3,v*3,seed)*.62;
+        const ph=v*(14.5+3.0*(fbm(u*2.7,v*1.9,seed+12)-.5))+Math.sin(u*4.4)*.42+warp,i=Math.floor(ph),t=ph-i;
+        const slip=(shapeHash(i,seed)-.5)*size*.045*flow;
+        return [x-slip*(.65+.35*Math.sin(t*Math.PI)),y+size*.023*Math.sin(u*5.5+v*2.9)];
+      });
+      c=sculpt(c,(x,y,d)=>{
+        const u=(x-g.left)/size,v=(y-top)/size,lam=v*(14.5+3.0*(fbm(u*2.7,v*1.9,seed+12)-.5))+Math.sin(u*5)*.61+fbm(u*2.7,v*4,seed)*1.1;
+        const i=Math.floor(lam),f=lam-i,shoulder=smooth(Math.min(f,1-f)/.14),erosion=fbm(u*14,v*7,seed+5);
+        const shelf=(shapeHash(i,seed)-.5)*size*.039+(shoulder-.46)*size*.011;
+        return smooth((d+shelf+(erosion-.5)*size*.033+.8)/1.72);
+      });c=roundedUnion(c,size*.006);break;
+    }
+  }
+  return {canvas:c,baseline:g.baseline,left:g.left,fontAscent:g.fontAscent,fontDescent:g.fontDescent};
+}
+type MudHeight={z:number;albedo:number;rough:number;wet:number;color:number};
+function studyField(x:number,y:number,u:number,v:number,d:number,size:number,slot:VariantSlot,k:Controls):MudHeight{
+  const seed=337+slot*101,cap=1-Math.exp(-Math.max(0,d)/(size*.031)),roughness=9+36*k.grain;
+  const broad=fbm(u*4.6,v*4.4,seed)-.5,grit=fbm(u*roughness,v*roughness,seed+17)-.5;
+  const speck=shapeHash(x+seed,y)-.5,detail=.48+.96*k.detail,relief=.55+1.15*k.relief;
+  let z=cap*size*.064,albedo=.99+.21*broad,wet=.42,rough=.53,color=0;
+  switch(slot){
+    case 1:{
+      // Kneading compresses and raises broad seams in a smooth raw clay
+      // matrix; subtle fingertip depressions are nonperiodic, unlike a grid.
+      const p=u*8.4+v*5.8+fbm(u*3.7,v*4.3,seed)*3.1;
+      const fold=.5+.5*Math.sin(p);
+      const crease=gauss(Math.cos(p*.93+.5*Math.sin(v*5)),.13);
+      const impressions=gauss(Math.sin(v*8.7-u*2.8+fbm(u*6,v*4,seed+1)*2.4),.12);
+      z+=size*cap*(.021*fold-.016*crease-.009*impressions);
+      albedo+=fold*.06-crease*.12-impressions*.045;rough=.61;wet=.32+.17*k.density;color=.18;break;
+    }
+    case 2:{
+      const uu=x/size,vv=y/size,w=fbm(uu*5,vv*5,seed)-.5,q=cell(uu+w*.10,vv+w*.07,5.8+k.grain*5.5,seed);
+      const round=Math.sqrt(Math.max(0,1-(q.radius/.80)**2)),seam=gauss(q.margin,.068);
+      const bump=fbm(u*19,v*19,seed+31)-.5;
+      const embedded=cell(uu+w*.04,vv+w*.04,15+k.grain*9,seed+81);
+      const crumbs=clamp(1-embedded.radius/.65)*(.40+.60*embedded.g);
+      z=size*(round*.043+q.g*.011+bump*.015+cap*.045-seam*.010+crumbs*.007);
+      albedo=.87+q.g*.18+round*.10-seam*.12+broad*.14+(crumbs-.3)*.10;rough=.60;wet=.41+q.g*.15;color=q.g*.35;break;
+    }
+    case 3:{
+      const p=u*8+v*12+fbm(u*3,v*4,seed)*4.7;
+      const streak=fbm(u*4+Math.sin(p)*.31,v*27+Math.sin(p)*2.4,seed+11);
+      const plume=.5+.5*Math.sin(p+streak*2.7),join=gauss(Math.sin(p*.71),.11);
+      z+=cap*size*(.018*plume+.011*(streak-.5)-join*.009);
+      albedo=.77+.28*plume+streak*.20-join*.06;rough=.32+.18*streak;wet=.68+.14*broad;color=(streak-.45)*.55;break;
+    }
+    case 4:{
+      const river=u*19.2+Math.sin(v*5.6)*.57+fbm(u*5,v*3,seed)*2.1;
+      const thick=.5+.5*Math.sin(river),channel=gauss(thick,.18);
+      z=cap*size*(.061+.028*thick-.011*channel)+size*broad*.007;
+      albedo=.91+.13*thick-.15*channel+.11*broad;rough=.29+.20*(1-thick);wet=.68+.19*thick;color=-.20+.13*broad;break;
+    }
+    case 5:{
+      // Keep the approved macro-crack alpha EXACTLY. Each remaining plate
+      // is a curled clay flake with locally variable thickness, weathered
+      // edges and secondary shrinkage fissures inside its solid surface.
+      const q=cell(x/size,y/size,7+k.grain*8,43+5*17),dist=q.margin;
+      const grainField=fbm(u*38,v*41,seed+31)-.5;
+      const weather=fbm(u*12,v*14,seed+67)-.5;
+      const rimNoise=fbm(q.dx*7+q.g*13,q.dy*7-q.g*19,seed);
+      const phi=q.g*Math.PI*2+.65,co=Math.cos(phi),si=Math.sin(phi);
+      const along=q.dx*co+q.dy*si,cross=-q.dx*si+q.dy*co;
+      const curlAt=.044+rimNoise*.053;
+      const curl=gauss(dist-curlAt,.024+.027*rimNoise)*(.32+.68*rimNoise);
+      const mainCrack=1-smooth((dist-.018)/(.083+.024*rimNoise));
+      // Sparse secondary cracks start at a parent rim and arrest before
+      // crossing the whole plate; the bifurcation is narrower than its trunk.
+      const bend=(fbm(q.dx*8+q.g*43,q.dy*8,seed+71)-.5)*.10;
+      const trunk=gauss(cross+bend+(q.g-.5)*.14,.014+.014*k.fracture)
+        *smooth((along+.36)/.16)*smooth((.18-along)/.16)*(.25+.75*smooth((q.g-.25)/.39));
+      const fork=gauss(cross-bend-(along+.075)*.59,.012+.010*k.fracture)
+        *smooth((along+.29)/.11)*smooth((.025-along)/.08)*trunk*.58;
+      const haircell=cell(u+weather*.013,v+weather*.012,25+13*k.grain,seed+53);
+      const hair=gauss(haircell.margin,.013)*smooth((haircell.g-.67)/.30)*(.14+.22*k.detail);
+      const micro=fbm(u*83,v*78,seed+5)-.5;
+      const pit=gauss(grainField+.37,.11)*smooth((shapeHash(x+seed,y)-.52)/.45);
+      const plate=smooth(dist/.16),tilt=(along*.018+cross*.020)*(q.g-.4);
+      z=size*(.012+.038*plate+.038*curl+q.g*.024+tilt+grainField*.012*detail
+        +micro*.004*detail+cap*.019-trunk*.018-fork*.011-hair*.006-pit*.006);
+      albedo=.79+q.g*.19+.10*plate+.17*weather+.16*grainField+.09*micro
+        -mainCrack*.33-trunk*.37-fork*.25-hair*.27-pit*.16+curl*.12;
+      rough=.96;wet=.008;color=(q.g-.5)*.64+weather*.43+grainField*.20;break;
+    }
+    case 6:{
+      const lam=v*(14.5+3.0*(fbm(u*2.7,v*1.9,seed+12)-.5))+Math.sin(u*5)*.61+fbm(u*2.7,v*4,seed)*1.1;
+      const i=Math.floor(lam),t=lam-i,grain=shapeHash(i,seed),rim=Math.sin(t*Math.PI);
+      const fine=fbm(u*43,v*13,seed+9)-.5,bank=gauss(t-.06,.093);
+      const erosion=fbm(u*9,v*6,seed+37)-.5;
+      z=cap*size*.057+size*(.007*rim+.009*grain+.008*fine-.006*bank+erosion*.012);
+      albedo=.82+.19*grain+.04*rim-bank*.085+broad*.14+erosion*.13;rough=.68+.14*grain;wet=.20+.30*(1-grain);color=(grain-.5)*1.15;break;
+    }
+  }
+  z+=size*(.0028+.0041*k.grain)*grit*detail+size*.0014*speck*detail;
+  albedo+=grit*(.15+.26*k.detail)+speck*(.035+.08*k.grain);
+  return {z:z*relief,albedo:clamp(albedo,.19,1.6),rough:clamp(rough+(1-k.density)*.07,.18,.99),wet:clamp(wet+(k.density-.5)*.18),color};
+}
+const mudStudyPalette:readonly [number,number,number][]=[
+  [128,88,60], // raw kneaded iron-rich clay
+  [102,76,49], // rich aggregated loam
+  [94,76,58],  // turbulence mixes fine grey/brown sediments
+  [108,86,65], // darker organic sludge, still legible on dark UI
+  [165,130,92],// faded dry sediment, varied plate minerals
+  [140,116,86],// alluvial laminae
+];
+/** Render actual height-derived normals, rough wet/dry dielectric response,
+ * local recess occlusion and granular albedo. Unlike the original mud
+ * shader, specular sheen and clay color do not follow the same noise map. */
+function paintMudStudy(g:FireRaster,size:number,slot:VariantSlot,k:Controls):FireRaster{
+  const {canvas,width,height}= {canvas:g.canvas,width:g.canvas.width,height:g.canvas.height};
+  const src=pixelsOf(canvas),d=insideDistance(src,width,height),length=width*height,hm=new Float32Array(length),tone=new Float32Array(length),roughness=new Float32Array(length),water=new Float32Array(length),mineral=new Float32Array(length);
+  const top=g.baseline-size*.73;
+  for(let y=1;y<height-1;y++)for(let x=1;x<width-1;x++){
+    const i=y*width+x;if(src[i*4+3]===0)continue;
+    const p=studyField(x,y,(x-g.left)/size,(y-top)/size,d[i],size,slot,k);
+    hm[i]=p.z;tone[i]=p.albedo;roughness[i]=p.rough;water[i]=p.wet;mineral[i]=p.color;
+  }
+  const {canvas:out,ctx}=blank(width,height),im=ctx.createImageData(width,height),pal=mudStudyPalette[slot-1];
+  const rad=Math.max(1,Math.round(size*.007));
+  for(let y=1;y<height-1;y++)for(let x=1;x<width-1;x++){
+    const i=y*width+x,a=src[i*4+3];if(!a)continue;
+    const z=hm[i],neighbor=(j:number)=>src[j*4+3]>128?hm[j]:Math.max(0,z-size*(slot===5?.032:.011));
+    const l=neighbor(y*width+Math.max(0,x-rad)),r=neighbor(y*width+Math.min(width-1,x+rad)),t=neighbor(Math.max(0,y-rad)*width+x),b=neighbor(Math.min(height-1,y+rad)*width+x);
+    const n=nrm((l-r)/(rad*2),(t-b)/(rad*2));
+    const lambert=clamp(-n.nx*.46-n.ny*.53+n.nz*.71,0,1);
+    const recessed=clamp((Math.max(l,r,t,b)-z)/(size*.028))*clamp(1-n.nz*.29);
+    const occlusion=1-recessed*(slot===5?.48:.34);
+    const diffuse=(.56+.44*lambert)*occlusion;
+    const moisture=water[i],rough=roughness[i],rx=2*n.nz*n.nx,ry=2*n.nz*n.ny;
+    const broad=gauss(rx+.20,.35+rough*.22)*gauss(ry+.51,.12+rough*.30);
+    const reflected=gauss(rx-.33,.23+rough*.28)*gauss(ry-.33,.20+rough*.22)*.32;
+    const fresnel=.018+.982*Math.pow(1-n.nz,5);
+    const spec=moisture*clamp((broad*.56+reflected+fresnel*.59)*(.56+k.reflection*.84)*(1-rough*.35),0,.70);
+    const drift=mineral[i],scale=tone[i]*diffuse,grit=(shapeHash(x+83,y+47)-.5)*(slot===5?14:7)*(.4+k.grain*.8);
+    im.data[i*4]=clamp((pal[0]+drift*28)*scale+spec*126+grit,0,255);
+    im.data[i*4+1]=clamp((pal[1]+drift*15)*scale+spec*121+grit,0,255);
+    im.data[i*4+2]=clamp((pal[2]+drift*6)*scale+spec*114+grit,0,255);
+    im.data[i*4+3]=a;
+  }
+  ctx.putImageData(im,0,0);return {...g,canvas:out};
+}
+export function renderMudStudy(size:number,text:string,font:string,slot:VariantSlot,options?:GraphyVariantOptions):FireRaster{
+  const k=controls(options);return paintMudStudy(mudStudyGeometry(text,font,size,slot,k),size,slot,k);
+}

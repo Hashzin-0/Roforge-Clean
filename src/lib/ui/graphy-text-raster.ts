@@ -17,8 +17,8 @@ import { renderWaterStudy } from "./graphy-water-studies";
 import { renderMineralVariant } from "./graphy-variant-mineral";
 import { renderNatureVariant } from "./graphy-variant-nature";
 import { renderOpticsVariant } from "./graphy-variant-optics";
-import { renderIceMudVariant } from "./graphy-extra-ice-mud";
-import { renderCosmicVariant } from "./graphy-extra-cosmic";
+import { renderIceMudVariant, renderMudStudy } from "./graphy-extra-ice-mud";
+import { renderCosmicVariant, renderGalaxyOriginal } from "./graphy-extra-cosmic";
 import { graphyHasLegacy, graphyIsLegacySlot, graphyStudySlot, splitGraphyMaterial, type GraphyBaseMaterialId, type GraphyLegacyBaseMaterialId, type GraphyMaterialId, type GraphyStudySlot } from "./graphy-text-types";
 import { graphyFamily as legacyFamily } from "./graphy-legacy-registry";
 import { renderFireVariant as legacyFire } from "./graphy-legacy-fire";
@@ -70,6 +70,9 @@ export function renderGraphyFlatRaster(text:string,font:string,id:GraphyMaterial
   if(originalStudy){
     const chosenFont=graphyVariantFont(font,size,1,{...options,typeStyle:
       !options?.typeStyle||options.typeStyle==="auto"?"original":options.typeStyle});
+    // The Galaxy original has its own astronomical field. Historical
+    // galaxy~1..6 still use original()/legacyVariant() below.
+    if(base==="galaxy")return applyGraphyVariantOptions(renderGalaxyOriginal(text,chosenFont,size,options),options);
     return applyGraphyVariantOptions(original(text,chosenFont,base,size,graphyHasLegacy(base)),options);
   }
   const requestedSlot=options?.form??parsed.slot??7;
@@ -90,7 +93,8 @@ export function renderGraphyFlatRaster(text:string,font:string,id:GraphyMaterial
   if(legacy&&graphyHasLegacy(base))return applyGraphyVariantOptions(legacyVariant(source,base,slot,size),options);
   let result:FireRaster;
   switch(graphyFamily(base)){
-    case "mud":case "ice":result=renderIceMudVariant(source,base,slot,size,text,effectiveFont,options);break;
+    case "mud":result=renderMudStudy(size,text,effectiveFont,slot,options);break;
+    case "ice":result=renderIceMudVariant(source,base,slot,size,text,effectiveFont,options);break;
     case "cosmic":result=renderCosmicVariant(source,base,slot,size,text,effectiveFont,options);break;
     case "fire":result=renderFireVariant(source,base,slot,size,text,effectiveFont,options);break;
     case "wax":result=renderWaxVariant(source,base,slot,size,text,effectiveFont,options);break;

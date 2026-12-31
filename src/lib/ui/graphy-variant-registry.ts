@@ -14,7 +14,7 @@ const families:Record<GraphyBaseMaterialId,GraphyFamily>={
 export const graphyFamily=(base:GraphyBaseMaterialId)=>families[base];
 type Names=readonly [string,string,string,string,string,string];
 const familyNames:Record<GraphyFamily,Names>={
- mud:["Lama molhada","Barro em torrões","Lama salpicada","Lodo escorrente","Lama ressecada","Lama com poças"],
+ mud:["Argila amassada","Barro em torrões","Lama revolvida","Lodo escorrente","Lama ressecada","Lama sedimentar"],
  ice:["Gelo vítreo","Gelo facetado","Geada dendrítica","Gelo glacial","Gelo trincado","Estalactites de gelo"],
  cosmic:["Espiral","Anel gravitacional","Nuvem estelar","Lente cósmica","Órbita","Rastro temporal"],
  fire:["Chama de vela","Fogueira turbulenta","Fita ao vento","Contorno de chama","Jato de maçarico","Chama em gancho"],
@@ -35,13 +35,13 @@ const special:Partial<Record<GraphyBaseMaterialId,Names>>={
   holographic:["Folha amarrotada","Rede de difração","Filme ondulado","Opala","Lenticular","Película tensionada"],
   neon:["Tubo de gás","Duplo tubo","Filamento","Letreiro flexível","Néon torcido","Néon de vidro"],
   candy:["Fita de açúcar","Cristais de açúcar","Bala vítrea","Espiral","Bala puxada","Caramelo"],
-  galaxy:["Espiral","Espiral barrada","Elíptica","Galáxia anelar","Interação de marés","Galáxia irregular"],
+  galaxy:["Espiral de braços finos","Espiral barrada","Elíptica de halo","Anel de formação estelar","Interação de marés","Galáxia irregular"],
   space:["Campo profundo","Nebulosa volumétrica","Campo de asteroides","Anel orbital","Cortina auroral","Constelação"],
   spaceTime:["Lente gravitacional","Túnel de espaço-tempo","Malha espaço-temporal","Ecos temporais","Ondas gravitacionais","Cone de luz"],
   prism:["Cristal lapidado","Pirâmides","Lâminas","Facetas curvas","Prisma estriado","Cristal dispersivo"],
   stellar:["Fotosfera","Gigante vermelha","Estrela azul","Proeminências","Filamentos","Superfície convectiva"],
   electric:["Ramo","Descarga","Arco","Relâmpago","Faíscas canalizadas","Plasma"],
-  mud:["Lama molhada","Barro em torrões","Lama salpicada","Lodo escorrente","Lama ressecada","Lama com poças"],
+  mud:["Argila amassada","Barro em torrões","Lama revolvida","Lodo escorrente","Lama ressecada","Lama sedimentar"],
   ice:["Gelo vítreo","Gelo facetado","Geada dendrítica","Gelo glacial","Gelo trincado","Estalactites de gelo"],
   earth:["Solo úmido","Torrões","Terra seca","Sedimento","Argila","Solo fraturado"],
   wood:["Veios ondulados","Nó profundo","Corte radial","Corte tangencial","Madeira rugosa","Madeira polida"],

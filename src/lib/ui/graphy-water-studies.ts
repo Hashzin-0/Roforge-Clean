@@ -46,30 +46,71 @@ function rounded(ctx:CanvasRenderingContext2D,x:number,y:number,rx:number,ry:num
   ctx.beginPath();ctx.ellipse(x,y,rx,ry,angle,0,TAU);ctx.fill();
 }
 function crown(ctx:CanvasRenderingContext2D,x:number,y:number,dir:number,s:number,thick:number,seed:number){
-  // Breaking wave: a broad accelerating sheet and an irregular overturning
-  // lip. No perfect circular hook; the thick base flows into the glyph.
-  ctx.save();ctx.translate(x,y);ctx.rotate((seed-.5)*.26);ctx.scale(dir,1);ctx.beginPath();
-  ctx.moveTo(-thick*2.35,thick*.95);
-  ctx.bezierCurveTo(-s*.21,-s*.23,s*.14,-s*.76,s*.61,-s*.72);
-  ctx.bezierCurveTo(s*.86,-s*.74,s*(.91+seed*.09),-s*.49,s*.97,-s*.38);
-  ctx.bezierCurveTo(s*.80,-s*.58,s*.64,-s*.46,s*.70,-s*.29);
-  ctx.bezierCurveTo(s*.52,-s*.39,s*.32,-s*.34,s*.22,-s*.15);
-  ctx.bezierCurveTo(s*.08,-s*.01,thick*.42,thick*.24,thick*1.95,thick*.77);
-  ctx.closePath();ctx.fill();ctx.restore();
+  // The crest is a continuous overturning sheet: broad accelerating
+  // shoulder, hollow curl, rolled lip and a short collapsing tongue.
+  // All meet the actual glyph's wet stroke, not a pasted wave icon.
+  ctx.save();ctx.translate(x,y);ctx.rotate((seed-.5)*.12);ctx.scale(dir,1);ctx.beginPath();
+  ctx.moveTo(-thick*2.8,thick*1.8);
+  ctx.bezierCurveTo(-s*.38,s*.14,-s*.25,-s*.72,s*.36,-s*.88);
+  ctx.bezierCurveTo(s*.72,-s*1.01,s*1.08,-s*.83,s*1.11,-s*.47);
+  ctx.bezierCurveTo(s*1.14,-s*.31,s*1.035,-s*.13,s*.94,-s*.12);
+  ctx.bezierCurveTo(s*.84,-s*.11,s*.88,-s*.23,s*.91,-s*.31);
+  ctx.bezierCurveTo(s*.99,-s*.50,s*.75,-s*.65,s*.57,-s*.57);
+  ctx.bezierCurveTo(s*.29,-s*.47,s*.26,-s*.16,s*.36,s*.00);
+  ctx.bezierCurveTo(s*.43,s*.16,s*.25,s*.26,thick*1.85,thick*1.80);
+  ctx.bezierCurveTo(thick*.43,thick*2.5,-thick*1.0,thick*2.45,-thick*2.8,thick*1.8);
+  ctx.closePath();ctx.fill();
+  // An asymmetrical splash fragment tears from the lip, stretched along
+  // the local tangent. Very sparse, no grid of identical drops.
+  if(seed>.38){rounded(ctx,s*1.18,-s*.31,thick*.46,thick*.91,-.53);
+    if(seed>.69)rounded(ctx,s*1.27,-s*.09,thick*.18,thick*.39,-.67);}
+  ctx.restore();
 }
 function splitJet(ctx:CanvasRenderingContext2D,x:number,y:number,dir:number,s:number,r:number,seed:number,tension:number){
-  // A coherent jet thins toward its neck. The final fragment travels along
-  // the tangent of that neck: no repeating, disconnected drop-template.
+  // A free liquid jet exits the glyph as a wide shoulder, bends, necks
+  // down and undergoes capillary breakup. Detached fragments follow a
+  // single trajectory and shrink irregularly, never stamp an emoji.
+  const lean=.75+.35*seed,flight=1.1+.25*(1-tension);
   ctx.save();ctx.translate(x,y);ctx.scale(dir,1);ctx.beginPath();
-  ctx.moveTo(-r*.9,r*.88);
-  ctx.bezierCurveTo(r*.20,-s*.12,s*.43,-s*.56,s*.84,-s*.59);
-  ctx.bezierCurveTo(s*.99,-s*.61,s*.86,-s*.47,s*.75,-s*.46);
-  ctx.bezierCurveTo(s*.42,-s*.40,r*.4,-r*.9,r*1.04,r*.73);
+  ctx.moveTo(-r*1.5,r*1.45);
+  ctx.bezierCurveTo(-r*1.2,-r*.49,s*.11,-s*.40,s*.49*lean,-s*.73);
+  ctx.bezierCurveTo(s*.76*lean,-s*.94,s*.99*lean,-s*.86,s*1.12*lean,-s*.74);
+  ctx.bezierCurveTo(s*1.17*lean,-s*.69,s*1.08*lean,-s*.66,s*.99*lean,-s*.72);
+  ctx.bezierCurveTo(s*.79*lean,-s*.82,s*.65*lean,-s*.56,s*.49*lean,-s*.38);
+  ctx.bezierCurveTo(s*.25*lean,-s*.11,r*.95,r*.64,r*1.2,r*1.41);
+  ctx.bezierCurveTo(r*.30,r*1.69,-r*.8,r*1.76,-r*1.5,r*1.45);
   ctx.closePath();ctx.fill();
-  const z=.82+.20*(1-tension),drop=r*(.28+seed*.20);
-  rounded(ctx,s*(z+.22),-s*(.66+seed*.09),drop*1.7,drop*.65,-.48);
-  if(seed>.6)rounded(ctx,s*(z+.39),-s*.73,drop*.54,drop*.37,-.42);
+  for(let i=0;i<4;i++){
+    const v=shapeHash(Math.round(seed*997)+i*19,43),t=(i+1)/4;
+    const dx=s*lean*(1.19+t*.38*flight),dy=-s*(.72+.12*t-.19*t*t);
+    const rr=r*(.40-.33*t)*(.70+.60*v);
+    if(rr>1)rounded(ctx,dx,dy,rr*(1.5+.7*v),rr*(.65+.3*t),(.21+.4*t));
+  }
   ctx.restore();
+}
+/** Tapered continuous free-surface spiral. Its wide entrance is the
+ * real glyph stroke; radius decreases as the water recirculates, so the
+ * inner eye is empty transparent space. Sampling only creates its shape,
+ * shading still follows the same dielectric interface. */
+function vortexTongue(ctx:CanvasRenderingContext2D,x:number,y:number,cx:number,cy:number,size:number,k:Controls,dir:number){
+  const radius=Math.hypot(x-cx,y-cy),start=Math.atan2(y-cy,x-cx);
+  if(radius<size*.055)return;
+  const turn=(1.58+.53*k.flow)*Math.PI,points:{x:number;y:number;half:number}[]=[];
+  // Logarithmic spiral: high angular velocity toward its core, but a
+  // smoothly tapering mass-conserving tongue rather than a drawn circle.
+  for(let i=0;i<=60;i++){
+    const t=i/60,r=radius*Math.exp(-1.12*t),a=start+dir*turn*t;
+    points.push({x:cx+r*Math.cos(a),y:cy+r*Math.sin(a),half:size*(.042+.046*k.volume)*(1-.82*t)*(.82+.18*Math.sin(Math.PI*t))});
+  }
+  const side=(i:number,d:number)=>{
+    const p=points[i],a=points[Math.max(0,i-1)],b=points[Math.min(points.length-1,i+1)],v=Math.hypot(b.x-a.x,b.y-a.y)||1;
+    return {x:p.x-d*(b.y-a.y)/v*p.half,y:p.y+d*(b.x-a.x)/v*p.half};
+  };
+  ctx.beginPath();let p=side(0,1);ctx.moveTo(p.x,p.y);
+  for(let i=1;i<points.length;i++){p=side(i,1);ctx.lineTo(p.x,p.y);}
+  for(let i=points.length-1;i>=0;i--){p=side(i,-1);ctx.lineTo(p.x,p.y);}
+  ctx.closePath();ctx.fill();
+  const tip=points[points.length-1];rounded(ctx,tip.x,tip.y,tip.half,tip.half,0);
 }
 function veil(ctx:CanvasRenderingContext2D,x:number,y:number,dir:number,s:number,r:number){
   // The thin, broad sheet has a single trailing free edge and a heavier
@@ -123,7 +164,7 @@ function flowingContour(source:HTMLCanvasElement,size:number,k:Controls){
   rounded.ctx.putImageData(out,0,0);return rounded.canvas;
 }
 function geometry(text:string,font:string,slot:VariantSlot,size:number,k:Controls){
-  const g=glyphMask(text,font,size,slot===1||slot===4?.34:.55,slot===4?.39:.33,.38),{width:w,height:h}=g;
+  const g=glyphMask(text,font,size,slot===1||slot===4?.34:slot===2||slot===3?.69:.58,slot===5?.77:slot===2?.48:slot===4?.39:.33,slot===2||slot===3?.61:slot===5?.45:.38),{width:w,height:h}=g;
   const c=g.canvas.getContext("2d")!;c.font=font;c.textBaseline="alphabetic";c.lineJoin="round";
   c.strokeStyle="#fff";c.lineWidth=size*(slot===4?.068:slot===1?.033:slot===5?.051:.050)*(.60+.80*k.volume);
   c.strokeText(text||"Texto",g.left,g.baseline);
@@ -143,13 +184,17 @@ function geometry(text:string,font:string,slot:VariantSlot,size:number,k:Control
       return [q.cx+(x-q.cx-lean)/swell,y+size*.058*Math.sin(localX*4+phase)];
     }
     if(slot===2){
-      const roll=.125*flow*Math.sin((x-g.left)/size*4.2+.24)+.056*flow*Math.sin(t*3);
-      return [x+size*dir*(.13*(t-.47)+.044*Math.sin(t*6+phase))*spread,y+size*roll];
+      // Phase-coherent travelling wave across the complete word. The
+      // water body rises and falls, with upright strokes curving into
+      // the crest rather than uniformly slanting as a font.
+      const wave=(x-g.left)/size*3.48+.70,roll=.18*flow*Math.sin(wave)+.082*flow*Math.sin(wave-t*2.5);
+      const surge=.17*flow*Math.cos(wave)*(t-.56)+.052*Math.sin(t*3.9+wave);
+      return [x+size*surge*spread,y+size*roll];
     }
     if(slot===3){
-      const skew=.21*flow*(t-.3)+.045*Math.sin(t*7+phase);
-      const pinch=1-.22/tension*Math.exp(-Math.pow((t-.18)/.16,2));
-      return [q.cx+(x-q.cx-size*dir*skew)/pinch,y+size*.066*Math.sin(localX*4+t*2.7+phase)];
+      const skew=.26*flow*(t-.55)+.064*Math.sin(t*5.8+phase);
+      const pinch=1-.28/tension*Math.exp(-Math.pow((t-.19)/.17,2))+.18*k.volume*Math.exp(-Math.pow((t-.72)/.25,2));
+      return [q.cx+(x-q.cx-size*dir*skew)/pinch,y+size*.081*Math.sin(localX*4+t*2.7+phase)];
     }
     if(slot===4){
       const sag=spread*(.058*Math.cos(localX*5+phase)+.14*Math.pow(Math.max(0,t),2));
@@ -158,11 +203,13 @@ function geometry(text:string,font:string,slot:VariantSlot,size:number,k:Control
     }
     // Differential rotation, strongest toward the eye, not a rigid rotation.
     const r=Math.hypot(localX,localY),a=Math.atan2(localY,localX);
-    const middle=Math.abs(q.cx-(g.left+(g.width-g.left-size*.38)/2))<size*.85;
-    const swirl=dir*flow*(middle?.59:.38)*Math.exp(-Math.pow(r/(.43+.13*spread),2));
-    const swell=1+.14*Math.exp(-Math.pow((r-.28)/.20,2))*(.55+k.volume*.9);
-    return [q.cx+size*r*Math.cos(a+swirl)/swell+noise*size*.015,
-      q.cy+size*r*Math.sin(a+swirl)/swell+size*.045*flow*Math.sin(a+swirl)];
+    const center=gs[Math.floor((gs.length-1)*.5)]?.cx??q.cx;
+    const middle=Math.abs(q.cx-center)<size*.68;
+    const swirl=flow*(middle?1.02:.54)*Math.exp(-Math.pow(r/(.48+.11*spread),2));
+    const swell=1+.15*Math.exp(-Math.pow((r-.26)/.21,2))*(.55+k.volume*.9);
+    const orbit=(q.cx-center)/Math.max(size,(g.width-size*.90)/2);
+    return [q.cx+size*r*Math.cos(a+swirl)/swell+noise*size*.010,
+      q.cy+size*r*Math.sin(a+swirl)/swell+size*.10*flow*Math.sin(orbit*2.65)];
   });
   const ctx=warped.getContext("2d")!;ctx.fillStyle="#fff";const p=pixelsOf(warped);
   gs.forEach((q,i)=>{
@@ -186,10 +233,10 @@ function geometry(text:string,font:string,slot:VariantSlot,size:number,k:Control
     let yy=bodyTop(xx);
     if(yy>=h){xx=Math.round(q.cx);yy=bodyTop(xx);}
     if(yy>=h)return;
-    const root=Math.min(yy+size*.022,h-3),room=Math.min(size*.46*spread,yy*.88,size*.54);
+    const root=Math.min(yy+size*.035,h-3),room=Math.min(size*.56*spread,yy*.90,size*.62);
     const r=size*(.036+.024*k.volume);
-    if(slot===2&&room>size*.09&&(i===Math.floor(gs.length*.54)||gs.length>3&&i===0))crown(ctx,xx,root,dir,room*(i===0?.69:1.0),r*1.55,shapeHash(i,61));
-    if(slot===3&&room>size*.08&&(i===0||i===gs.length-1||shapeHash(i,77)>.35))splitJet(ctx,xx,root,dir,room*(.77+.28*shapeHash(i,12)),r*1.32,shapeHash(i,41),k.tension);
+    if(slot===2&&room>size*.09&&(i===Math.floor(gs.length*.54)||gs.length>3&&i===0))crown(ctx,xx,root,1,room*(i===0?.76:1.0),r*1.30,shapeHash(i,61));
+    if(slot===3&&room>size*.08&&(i===0||i===gs.length-1||shapeHash(i,77)>.35))splitJet(ctx,xx,root,dir,room*(.70+.28*shapeHash(i,12)),r*1.38,shapeHash(i,41),k.tension);
     if(slot===4){
       const px=clamp(q.cx+(q.right-q.left)*.13*dir,2,w-3);
       let bottom=h-2;while(bottom>0&&p[(bottom*w+Math.round(px))*4+3]<150)bottom--;
@@ -211,8 +258,28 @@ function geometry(text:string,font:string,slot:VariantSlot,size:number,k:Control
       ctx.bezierCurveTo(ix+(jx-ix)*.32,y0+size*.10,jx-(jx-ix)*.22,y1+size*.13,jx,y1-size*.012);ctx.stroke();
     }
   }
+  if(slot===5&&gs.length){
+    // Draw one free-surface recirculation below the central letters.
+    // Find the actual wetted lowest stroke: no rigid emblem behind
+    // the word; the spiral is a tongue of that very same liquid.
+    const q=gs[Math.floor((gs.length-1)*.5)];
+    let rootX=Math.round(q.cx),rootY=-1;
+    for(let dx=-Math.round(size*.16);dx<=Math.round(size*.16);dx++){
+      const px=Math.round(q.cx+dx);if(px<=3||px>=w-4)continue;
+      let py=h-3;while(py>1&&p[(py*w+px)*4+3]<150)py--;
+      if(py>rootY){rootX=px;rootY=py;}
+    }
+    if(rootY>1){
+      rootY-=size*.014;
+      const radius=size*(.28+.13*k.spread),cx=clamp(rootX+radius*.32,radius+3,w-radius-3);
+      const cy=Math.min(h-radius*.91-3,rootY+radius*.96);
+      vortexTongue(ctx,rootX,rootY,cx,cy,size,k,1);
+    }
+  }
   if(slot===4)cutHoles(warped,size,k,19);
-  return {...g,canvas:slot===1?flowingContour(warped,size,k):warped};
+  // Real surface tension rounds tips, unions and necks; keep perforated
+  // sheet holes untouched. No change to the original or slot 12.
+  return {...g,canvas:slot===1||slot===2||slot===3||slot===5?flowingContour(warped,size,k):warped};
 }
 /** Weighted box filter only on the height field. The actual liquid geometry
  * and perforations remain intact and antialiased. */
@@ -291,7 +358,7 @@ export function renderWaterStudy(_base:FireRaster,_id:string,slot:VariantSlot,si
     const hU=height[Math.max(0,y-delta)*w+x],hD=height[Math.min(h-1,y+delta)*w+x];
     const n=norm((hL-hR)*inv*3.5,(hU-hD)*inv*3.5);
     const optical=lighting(n,k,slot,u,v),depth=clamp(raw[i]/(size*.10));
-    const film=slot===4?.34:slot===1?.58:.49;
+    const film=slot===4?.34:slot===1?.58:slot===2?.38:slot===3?.33:slot===5?.40:.49;
     const path=(film+.6*depth)/Math.max(.55,n[2]);
     const ripple=shapeNoise(u*6+n[0]*.27,v*5+n[1]*.25);
     const caustic=Math.exp(-Math.pow((ripple-.53)/.035,2))*.20*smooth(depth*1.6)*(.55+.90*k.detail);
@@ -306,7 +373,7 @@ export function renderWaterStudy(_base:FireRaster,_id:string,slot:VariantSlot,si
       outColor[ch]=(1-optical.f)*(transmitted*.82+blueBoost)+spec*(.58+.42*optical.sky);
     }
     const edge=smooth((raw[i]/size)/.025);
-    const opacity=clamp((slot===4?.48:.67)+depth*(slot===4?.18:.13)+(1-edge)*.12+spec*.44+(.5-k.clarity)*.22,.35,1);
+    const opacity=clamp((slot===4?.48:slot===1?.67:.56)+depth*(slot===4?.18:.13)+(1-edge)*(slot===1||slot===4?.12:.13)+spec*.44+(.5-k.clarity)*.22,.35,1);
     const o=i*4;out[o]=linearToSrgb(outColor[0]);out[o+1]=linearToSrgb(outColor[1]);out[o+2]=linearToSrgb(outColor[2]);out[o+3]=Math.round(a*opacity);
   }
   ctx.putImageData(im,0,0);
