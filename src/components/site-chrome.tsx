@@ -4,11 +4,12 @@ import {CursorPetGate} from "@/components/cursor-pet-gate";
 import {VisualPreferences} from "@/components/visual-preferences";
 import {SiteHeader,type HeaderVariant} from "@/components/site-header";
 import {RoforgeVoiceAgent} from "@/components/voice/roforge-voice-agent";
-import {type ReactNode} from "react";
+import {useCallback,useRef,useState,type ReactNode} from "react";
 import {ThemeCordProvider} from "@/components/ui/theme-cord-context";
 import {useVisualFeature} from "@/lib/use-visual-experience";
 import {ThemePullCord} from "@/components/ui/theme-pull-cord";
 import {SeasonalExperience} from "@/components/seasonal/seasonal-experience";
+import {AdminViradaPreview} from "@/components/seasonal/admin-virada-preview";
 
 
 
@@ -24,6 +25,10 @@ export function SiteChrome({children}:{children:ReactNode}) {
  const voiceEnabled=!utility;
  const variant:HeaderVariant=profile?"profile":pathname==="/"?"home":pathname==="/catalogo"?"catalog":isAdmin?"admin":"standard";
  const cordEnabled=!utility&&!studio;
+ const [previewRun,setPreviewRun]=useState(0);
+ const previewSequence=useRef(0);
+ const startPreview=useCallback(()=>setPreviewRun(++previewSequence.current),[]);
+ const endPreview=useCallback(()=>setPreviewRun(0),[]);
  return <ThemeCordProvider enabled={cordEnabled&&immersiveTheme}>
   <VisualPreferences/>
   {!utility&&!studio&&<CursorPetGate/>}
@@ -31,7 +36,8 @@ export function SiteChrome({children}:{children:ReactNode}) {
   {voiceEnabled&&<RoforgeVoiceAgent/>}
   {cordEnabled&&<ThemePullCord/>}
   {children}
-  <SeasonalExperience/>
+  <SeasonalExperience previewRun={previewRun} onPreviewEnd={endPreview}/>
+  {!utility&&<AdminViradaPreview onPreview={startPreview}/>}
  </ThemeCordProvider>;
 }
 

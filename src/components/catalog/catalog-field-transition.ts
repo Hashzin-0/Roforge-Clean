@@ -99,6 +99,11 @@ function reveal(node:HTMLElement,role:string,index:number):Animation {
 }
 
 export type CatalogFieldCapture={from:string;slots:Map<number,CardFieldSnapshot>;ids:Map<string,CardFieldSnapshot>};
+/** The card frame stays in place; compare against its former visual slot
+ * before falling back to an identity that moved to a different slot. */
+export function previousCatalogSlot(capture:CatalogFieldCapture,slot:number,id:string){
+ return capture.slots.get(slot)??capture.ids.get(id);
+}
 export function takeCatalogFieldSnapshot(root:HTMLElement,category:string):CatalogFieldCapture{
  const slots=new Map<number,CardFieldSnapshot>(),ids=new Map<string,CardFieldSnapshot>();
  for(const card of visibleCards(root)){
@@ -123,7 +128,10 @@ export function animateCatalogFieldChanges(container:HTMLElement,prior:CatalogFi
    if(!eligible&&visible.length)eligible=new Set(visible.map(card=>card.slot));
    for(const card of visible){
     if(!eligible?.has(card.slot))continue;
-    const before=prior.ids.get(card.id)??prior.slots.get(card.slot);
+    // The frame stays in its visual slot even when a resource moves between
+    // rails. Compare what was actually painted in that slot, not the same
+    // resource at a different position.
+    const before=previousCatalogSlot(prior,card.slot,card.id);
     if(!morphed.has(card.node)){
      morphed.add(card.node);
      if(before&&before.id!==card.id&&before.tagWidth!==undefined)

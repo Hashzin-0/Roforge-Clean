@@ -20,6 +20,19 @@
   pointer-events: none;
   z-index: -1;
 }
+.distortion,.fireworks {
+  position:absolute;
+  inset:0;
+  inline-size:100%;
+  block-size:100%;
+  pointer-events:none;
+}
+/* The GPU wave is composited directly, never read back into the 2D sky.
+   Live sparks sit above it. Both layers retain the scene's content mask. */
+.distortion { z-index:0; visibility:hidden; }
+.fireworks { z-index:1; mix-blend-mode:screen; }
+:global(html[data-theme="light"]) .fireworks { mix-blend-mode:normal; }
+.content { position:relative; z-index:2; }
 .content {
   display: grid;
   place-items: center;
@@ -162,16 +175,41 @@
   pointer-events: none;
   background: transparent;
   z-index: 1;
-  place-items: end;
+  display: block;
+  isolation: isolate;
 }
-.ambient .content {
+.ambient .sky { z-index: 0; }
+/* Keyboard-only action: no visible, pointer-intercepting reminder or dock.
+   Focus provides a small textual indication and the canvas clock's own halo;
+   all visual clock art is drawn behind the page through the content mask. */
+.skyAction {
+  position: absolute;
+  inline-size: 1px;
+  block-size: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  border: 0;
+  white-space: nowrap;
   pointer-events: none;
-  padding: 12px 18px 18px;
-  background: radial-gradient(ellipse at center, rgba(5,8,22,.92) 0%, rgba(5,8,22,.65) 54%, transparent 76%);
+  z-index: 3;
 }
-.ambient .dial { pointer-events: auto; inline-size: 100px; }
-.ambient .timer { font-size: .95rem; }
-.ambient .kicker, .ambient .caption { font-size: .58rem; }
+.skyAction:focus-visible {
+  clip-path: none;
+  inline-size: max-content;
+  block-size: auto;
+  margin: 0;
+  inset-inline-start: 10px;
+  inset-block-end: max(10px,env(safe-area-inset-bottom));
+  background: transparent;
+  color: #f6cd9b;
+  font: 600 12px/1.4 var(--font-ui, system-ui, sans-serif);
+  text-shadow: 0 1px 4px #111727;
+  outline: 1px dashed currentColor;
+  outline-offset: 3px;
+}
+:global(html[data-theme="light"]) .skyAction:focus-visible { color:#824515; text-shadow:0 1px 3px #fff; }
 .visuallyHidden {
   position: absolute;
   inline-size: 1px;
@@ -187,9 +225,6 @@
   .scene { min-block-size: 270px; }
   .compact { min-block-size: 220px; }
   .ambient { min-block-size: 0; }
-  .ambient .content { padding: 8px 10px 12px; }
-  .ambient .dial { inline-size: 76px; margin: 1px; }
-  .ambient .caption { max-inline-size: 110px; }
 }
 @media (prefers-reduced-motion: reduce) {
   .dial, .hour, .minute, .second { transition: none; }
@@ -198,72 +233,3 @@
 .noMotion .dial, .noMotion .hour, .noMotion .minute, .noMotion .second { transition: none; }
 .noMotion .dial:hover, .noMotion .dial:active { transform: none; }
 
-/* The page behind the sky stays interactive. Only the tiny, relocatable dock
-   and the intentional clock button can receive pointer input. The expanded
-   panel has an actual frame rather than a diffuse wash across page content. */
-.ambient { place-items: start; }
-.ambient .dock {
-  position: absolute;
-  inset-inline-start: var(--ny-dock-x, calc(100% - 54px));
-  inset-block-start: var(--ny-dock-y, calc(100% - 54px));
-  display: grid;
-  grid-template-columns: 1fr;
-  justify-items: end;
-  gap: 2px;
-  pointer-events: none;
-  max-inline-size: calc(100% - 16px);
-}
-.dockToggle {
-  inline-size: 44px;
-  block-size: 44px;
-  padding: 7px;
-  border: 1px solid #8ca6d0;
-  border-radius: 50%;
-  background: #10182b;
-  color: #e1ebff;
-  box-shadow: 0 2px 12px #060916a0, inset 0 0 9px #7baaf020;
-  cursor: pointer;
-  display: grid;
-  place-items: center;
-  pointer-events: auto;
-  -webkit-tap-highlight-color: transparent;
-}
-.dockToggle svg { inline-size: 100%; block-size: 100%; }
-.dockToggle:focus-visible { outline: 2px dashed #ffdaa9; outline-offset: 3px; }
-.dockToggle:hover { border-color: #e7be90; color: #ffe3c0; }
-.ambient .dock[data-expanded=true] {
-  inline-size: 150px;
-  padding: 4px;
-  border-radius: 17px;
-  background: #10182bf5;
-  border: 1px solid #7690bb;
-  box-shadow: 0 6px 25px rgba(4,7,15,.30);
-}
-.ambient .dock[data-expanded=true] .dockToggle { inline-size: 32px; block-size: 32px; padding: 6px; }
-.ambient .dock .content {
-  inline-size: 100%;
-  min-inline-size: 0;
-  max-inline-size: 100%;
-  background: transparent;
-  padding: 3px 5px 9px;
-  pointer-events: none;
-  overflow: hidden;
-}
-.ambient .dock .kicker { font-size: .55rem; letter-spacing: .10em; white-space: normal; }
-.ambient .dock .caption { font-size: .59rem; }
-.ambient .dock .timer { font-size: .87rem; letter-spacing: .025em; overflow-wrap: anywhere; }
-.ambient .dock .dial { inline-size: 81px; margin: 2px; }
-/* Clamp against the actual viewport too (mobile browser chrome and layout
-   viewport may differ by a few pixels), preserving a small focus margin. */
-.ambient .dock { inset-inline-start: clamp(8px, var(--ny-dock-x, calc(100vw - 52px)), calc(100vw - 52px)); }
-.ambient .dock[data-expanded=true] { inset-inline-start: clamp(8px, var(--ny-dock-x, calc(100vw - 158px)), calc(100vw - 158px)); }
-@media (max-width: 480px) {
-  .ambient .dock[data-expanded=true] {
-    inline-size: 128px;
-    inset-inline-start: clamp(8px, var(--ny-dock-x, calc(100vw - 136px)), calc(100vw - 136px));
-  }
-  .ambient .dock .content { padding: 0 3px 6px; gap: 3px; }
-  .ambient .dock .kicker, .ambient .dock .caption { display: none; }
-  .ambient .dock .dial { inline-size: 72px; }
-  .ambient .dock .timer { font-size: .79rem; }
-}

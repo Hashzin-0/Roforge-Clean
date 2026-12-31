@@ -65,3 +65,74 @@ fogo ou água. A malha é gerada sob demanda e liberada ao fechar a prévia.
 
 As referências orientam o desenho dos procedimentos; não foram copiados
 modelos, imagens ou texturas externos para o renderizador.
+
+### Novos estudos de água (somente Água 7–11)
+
+Os cinco estudos novos constroem contornos próprios — coluna contínua com
+dilatação suave, crista em ruptura, jato com pescoço afinado, película
+perfurada e recirculação em espiral — antes de calcular a superfície óptica.
+O render de Água original, os IDs legados 1–6, os Meniscos pendentes (12) e
+outras famílias não mudam. A incidência/reflexão usa o índice aproximado da
+água de 1,333 e o termo de Fresnel; absorção dependente da espessura e
+refração aproximada complementam a transparência do PNG. Não há simulação
+CFD ou refração do cenário desconhecido atrás de um PNG.
+
+- [Villermaux & Clanet, Life of a flapping liquid sheet, JFM (2002)](https://doi.org/10.1017/S0022112002008376):
+  instabilidade e fragmentação das lâminas de líquido nas bordas.
+- [Breakup of thin liquid sheets through hole–hole and hole–rim merging, JFM (2021)](https://www.cambridge.org/core/journals/journal-of-fluid-mechanics/article/breakup-of-thin-liquid-sheets-through-holehole-and-holerim-merging/235806F09E7C256A18E8DCA01DA0F2B4):
+  retração, perfurações e formação de bordas mais espessas.
+- [Role of surfactant-induced Marangoni stresses in retracting liquid sheets, JFM](https://www.cambridge.org/core/journals/journal-of-fluid-mechanics/article/role-of-surfactantinduced-marangoni-stresses-in-retracting-liquid-sheets/B5F9C3B574D9B90726B8BF31FB348F9F):
+  ondas capilares e desprendimento de gotas por instabilidade de Rayleigh–Plateau.
+- [PBRT, Specular Reflection and Transmission](https://pbr-book.org/4ed/Reflection_Models/Specular_Reflection_and_Transmission):
+  interface dielétrica, vetores de reflexão e transmissão, Fresnel.
+
+## Refinamento óptico dos cinco estudos de fogo `fire~7,9,10,11,12`
+
+Somente os cinco IDs acima usam o novo campo de combustível esculpido a
+partir dos glifos. A Fogueira turbulenta (`fire~8`), os IDs históricos e
+as outras famílias de fogo conservam seus renderizadores. Não há imagens
+externas, modelos prontos replicados, faixas periódicas de cor nem ícones
+sobrepostos às letras nos novos estudos.
+
+Referências primárias e aplicação:
+
+- [NASA — Candle Flame: 1g vs Microgravity](https://www.nasa.gov/image-article/candle-flame-1g-vs-microgravity/).
+  A convecção ascendente e o brilho da fuligem motivam a **Chama de vela**:
+  perfil laminar arredondado, base discreta mais fria, manto quente
+  contínuo e bordas difusas.
+- [Nguyen, Fedkiw e Jensen — Physically Based Modeling and Animation of Fire (SIGGRAPH 2002)](https://graphics.stanford.edu/papers/fire-sg02/).
+  O trabalho trata expansão, flutuabilidade, vorticidade e emissão de
+  gases quentes. A **Fita ao vento** usa um campo de transporte lateral
+  e mistura anisotrópica; o **Contorno de chama** restringe a fonte
+  térmica às bordas do glifo enquanto preserva o vazio em alfa.
+- [Damköhler — The Effect of Turbulence on the Flame Velocity in Gas Mixtures (NACA TM 1112)](https://ntrs.nasa.gov/api/citations/20050009802/downloads/20050009802.pdf).
+  As descrições experimentais de chamas laminares e turbulentas de
+  queimador Bunsen orientam o **Jato de maçarico**: fluxo convergente,
+  extremidade arredondada, núcleo emissivo quente e reação mais fria
+  na base, sem padrões de estrias artificiais.
+- [Bridson e Müller-Fischer — Fluid Simulation for Computer Animation (SIGGRAPH 2007)](https://www.cs.ubc.ca/~rbridson/fluidsimulation/).
+  Advecção e campos de velocidade coerentes motivam a **Chama em gancho**:
+  uma inversão de coordenadas vorticial localizada curva o calor e
+  mantém a base tipográfica ligada à fonte, em vez de colar uma forma
+  decorativa no topo.
+- [NVIDIA GPU Gems — Fire in the Vulcan Demo](https://developer.nvidia.com/gpugems/gpugems/part-i-natural-effects/chapter-6-fire-vulcan-demo).
+  A separação de deformação, composição e emissão informa a rasterização
+  em alfa com campo de calor, densidade, filamentos e halo limitado à
+  própria silhueta. O Canvas reutiliza o resultado já rasterizado durante
+  a animação.
+
+A implementação é uma aproximação visual 2D procedural determinística.
+Não é uma simulação de combustão reativa, ray marching volumétrico, CFD
+ou modelo químico validado. Os parâmetros de altura/fluxo/ramificação/
+calor/brilho/turbulência controlam geometria, transporte e emissão.
+Na comparação em Chromium sobre “FOGO” (116 px), os hashes RGBA e
+as métricas dos 43 estudos de fogo não selecionados ficaram idênticos;
+apenas os cinco IDs solicitados mudaram. A amostra estática nova levou
+aproximadamente 76–102 ms por estudo no Chromium de teste por software,
+não uma medição de FPS em aparelho físico.
+
+Na última inspeção visual da vela, sua altura e curvatura passaram a
+variar por glifo, com ombros mais arredondados, manto translúcido e zona
+azul basal estreita. Nova rodada dos mesmos hashes manteve 43/43 estudos
+não selecionados idênticos, com 81–120 ms nos cinco estudos novos desta
+amostra.

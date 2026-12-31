@@ -39,6 +39,8 @@ export function useReferencePluginShelf(
  const commit=useCallback((id:string,next:ShelfPage,args:PluginShelfQuery)=>{
   setPages(previous=>{
    const { [id]:current,...unrelated }=previous;
+   // A late Todos preview may not overwrite the fuller Plugins page.
+   if(args.preview===true&&current&&!current.preview)return previous;
    const older=Object.entries(unrelated).slice(-(PAGE_CACHE_LIMIT-1));
    return {...Object.fromEntries(older),[id]:{
     page:mergePluginShelfPage(current?.page,next,args.offset),preview:args.preview===true,
@@ -56,6 +58,18 @@ export function useReferencePluginShelf(
   return()=>{active=false;};
  },[query,order,offset,preview,key,failed,load,commit]);
 
+ function preparation(next:CatalogTab){
+  return enabled?nextPluginShelfQuery(next,query,order,page):null;
+ }
+ async function prepare(next:CatalogTab){
+  const args=preparation(next);
+  if(!args)return;
+  // Cache only under the query/order captured for this request; a superseded
+  // tab can warm its own cache, but cannot change the selected category.
+  const result=await load(args);
+  commit(key,result,args);
+  setFailed(current=>current?.key===key?undefined:current);
+ }
  async function more(request?:PluginShelfQuery){
   const from=page?.page.nextOffset;
   if(attempts.current.has(key)||!request&&(from==null||offset!==undefined))return;
@@ -68,7 +82,7 @@ export function useReferencePluginShelf(
  }
  const fallback=useMemo(()=>pluginShelfFallback(query),[query]);
  return {
-  page:page?.page??fallback,more,
+  page:page?.page??fallback,more,preparation,prepare,
   loading:(offset!==undefined&&failed?.key!==key)||pending===key,failed:failed?.key===key,
   retry:()=>{if(failed?.key===key)void more(failed.request);},
  };

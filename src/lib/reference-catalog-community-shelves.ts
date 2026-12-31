@@ -75,7 +75,7 @@ export async function getInitialCommunityThemeShelves(tab:CatalogTab):Promise<Pa
 
 /** A separate public community shelf; counts never include bundled resources. */
 export async function getCommunityThemeShelves(
- tab:CatalogTab,options:{id?:string;offset?:number;limit?:number;query?:string}={}
+ tab:CatalogTab,options:{id?:string;offset?:number;limit?:number;query?:string;strict?:boolean}={}
 ):Promise<CommunityThemeShelf[]>{
  if(!Object.hasOwn(tabKinds,tab))return [];
  const kind=tabKinds[tab as CommunityTab][0];
@@ -92,6 +92,7 @@ export async function getCommunityThemeShelves(
   return projectRows(kind,rows,offset);
  }catch(error){
   console.error("Community shelves unavailable",error instanceof Error?error.message:"unknown");
+  if(options.strict)throw new Error("Carrosséis da comunidade indisponíveis.");
   return [];
  }
 }

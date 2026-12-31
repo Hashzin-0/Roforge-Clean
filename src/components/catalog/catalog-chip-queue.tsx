@@ -12,7 +12,7 @@ type Item={key:string;label:string;description?:string;tone?:string;icon?:ReactN
 type Shift={x:number;y:number};
 type Move={key:string;before:Map<string,Shift>;focus:boolean;slot:number};
 
-export function CatalogChipQueue({kind,items,capacity}:{kind:ChipKind;items:readonly Item[];capacity:number}){
+export function CatalogChipQueue({kind,items,capacity,ownerKey}:{kind:ChipKind;items:readonly Item[];capacity:number;ownerKey?:string}){
  const seals=kind==="seal",root=useRef<HTMLDivElement>(null);
  const [order,setOrder]=useState<string[]>([]),[leaving,setLeaving]=useState<string>(),[disclosed,setDisclosed]=useState<string>();
  const [announcement,setAnnouncement]=useState("");
@@ -26,6 +26,17 @@ export function CatalogChipQueue({kind,items,capacity}:{kind:ChipKind;items:read
  const extras=useLazyVisualModule(useVisualFeature("cardFeedback"),loadChips);
  const lastExtras=useRef<typeof extras>(undefined),commit=useRef<(()=>void)|undefined>(undefined);
  const running=useRef(new Set<Animation>());
+ const previousOwner=useRef(ownerKey);
+ useLayoutEffect(()=>{
+  if(previousOwner.current===ownerKey)return;
+  previousOwner.current=ownerKey;
+  // The same visual rail can now represent another resource. Finish no
+  // pending click, tooltip, ghost or animation on that new resource.
+  window.clearTimeout(timer.current);locked.current=false;commit.current=undefined;move.current=null;
+  ghosts.current.forEach(remove=>remove());ghosts.current=[];
+  running.current.forEach(animation=>animation.cancel());running.current.clear();
+  setLeaving(undefined);setDisclosed(undefined);setAnnouncement("");
+ },[ownerKey]);
  function track(animation:Animation|undefined){
   if(!animation)return;
   running.current.add(animation);

@@ -1,7 +1,9 @@
 "use client";
 
-import { useCallback, useEffect, useRef, useState, type CSSProperties } from "react";
+import { useEffect, useRef, useState, type CSSProperties } from "react";
 import styles from "./new-year-scene.module.css";
+import {createNewYearDomDistortion} from "./new-year-distortion-dom";
+import {getNewYearAudio} from "./new-year-audio";
 
 const TAU=Math.PI*2;
 type Countdown={days:number;hours:number;minutes:number;seconds:number;remaining:number};
@@ -9,15 +11,16 @@ type Star={x:number;y:number;radius:number;phase:number;speed:number;warm:boolea
 type Pulse={x:number;y:number;started:number};
 type Spark={x:number;y:number;vx:number;vy:number;born:number;life:number;radius:number;hue:number};
 type Stage={w:number;h:number;dpr:number;cx:number;cy:number;radius:number};
-type ProtectedBox={x:number;y:number;w:number;h:number;weight:number;radius:number;clip?:string};
+type ProtectedText={value:string;font:string;letterSpacing:string};
+type ProtectedBox={x:number;y:number;w:number;h:number;weight:number;radius:number;clip?:string;text?:ProtectedText};
 const protectedSelector=[
   "header","nav","article","[role=dialog]","[role=menu]","[role=listbox]","[role=tablist]","[data-christmas-snow]",
-  "[class*=card i]","[class*=panel i]","[class*=modal i]","[class*=popover i]",
+  ".cd",".pnl","[class*=card i]","[class*=panel i]","[class*=modal i]","[class*=popover i]",
   "button","a","input","select","textarea","summary","[role=button]","[role=tab]","[role=switch]","[contenteditable=true]",
   "img","picture","video","canvas","svg","h1","h2","h3","h4","h5","h6","p","label","span","strong","small","em","li","pre","code","blockquote",
 ].join(",");
 const controlSelector="button,a,input,select,textarea,summary,[role=button],[role=tab],[role=switch],[role=menuitem],[contenteditable=true]";
-const opaqueSelector="header,nav,article,[role=dialog],[role=menu],[role=listbox],[role=tablist],[data-christmas-snow],img,picture,video,canvas,svg";
+const opaqueSelector="header,nav,article,.cd,.pnl,[role=dialog],[role=menu],[role=listbox],[role=tablist],[data-christmas-snow],img,picture,video,canvas,svg";
 function alphaBackground(color:string){
   if(color==="transparent")return 0;
   const a=color.match(/rgba\([^)]*,\s*([\d.]+)\s*\)$/)||color.match(/\/\s*([\d.]+)(%?)\s*\)$/);
@@ -40,13 +43,13 @@ function collectOcclusion(elements:Iterable<Element>,root:HTMLElement,rect:DOMRe
   const ordered=Array.from(elements); // DOM order already places parents first.
   for(const el of ordered){
     if(!el.isConnected||root.contains(el)||el.contains(root))continue;
-    // Controls are still recorded individually for safe dock placement even
-    // inside an already masked card; other descendants need no layout reads.
+    // Opaque cards, artwork and navigation already have a mask: do not
+    // duplicate every descendant's text ranges on scroll. Interactive
+    // controls are still measured independently for unusual clipped shapes.
     const control=el.matches(controlSelector);
     let ancestor=el.parentElement,underMask=false;
     while(ancestor){if(covered.has(ancestor)){underMask=true;break;}ancestor=ancestor.parentElement;}
-    const textCandidate=el.matches("h1,h2,h3,h4,h5,h6,p,label,span,strong,small,em,li,pre,code,blockquote");
-    if(underMask&&!control&&!textCandidate)continue;
+    if(underMask&&!control)continue;
     const r=el.getBoundingClientRect();
     if(!r.width||!r.height||r.right<=rect.left||r.bottom<=rect.top||r.left>=rect.right||r.top>=rect.bottom)continue;
     const style=getComputedStyle(el);
@@ -60,16 +63,50 @@ function collectOcclusion(elements:Iterable<Element>,root:HTMLElement,rect:DOMRe
       addBox(boxes,r,rect,mark,control?3:0,shapeRadius(style,r),style.clipPath.startsWith("polygon(")?style.clipPath:undefined);
       covered.add(el);continue;
     }
-    const hasDirectText=Array.from(el.childNodes).some(n=>n.nodeType===Node.TEXT_NODE&&n.textContent?.trim());
-    if(!hasDirectText&&!el.matches("h1,h2,h3,h4,h5,h6,p,label,pre,code,blockquote"))continue;
+    // Draw the real text glyph silhouettes rather than masking a rectangle
+    // behind every line. Ranges measure actual word placement, then Canvas
+    // recreates font, width and vertical alignment with a narrow 2px safety
+    // halo. Opaque ancestors were skipped above, bounding the layout work.
+    const direct=Array.from(el.childNodes).filter(n=>n.nodeType===Node.TEXT_NODE&&n.textContent?.trim());
+    if(!direct.length)continue;
+    const font=style.font||`${style.fontStyle} ${style.fontWeight} ${style.fontSize} ${style.fontFamily}`;
     const range=document.createRange();
-    try{range.selectNodeContents(el);for(const run of Array.from(range.getClientRects()))if(run.width&&run.height)addBox(boxes,run,rect,15,3,2);}finally{range.detach();}
+    try{
+      for(const node of direct){
+        const value=node.textContent??"";
+        for(const match of value.matchAll(/\S+/gu)){
+          const start=match.index??0,word=match[0],end=start+word.length;
+          range.setStart(node,start);range.setEnd(node,end);
+          const runs=Array.from(range.getClientRects()).filter(q=>q.width&&q.height);
+          if(runs.length!==1){for(const run of runs)addBox(boxes,run,rect,15,1,1);continue;}
+          const run=runs[0],x=run.left-rect.left,y=run.top-rect.top;
+          if(x+run.width<0||y+run.height<0||x>rect.width||y>rect.height)continue;
+          const display=style.textTransform==="uppercase"?word.toLocaleUpperCase():style.textTransform==="lowercase"?word.toLocaleLowerCase():
+            style.textTransform==="capitalize"?word[0].toLocaleUpperCase()+word.slice(1):word;
+          boxes.push({x,y,w:run.width,h:run.height,weight:15,radius:0,
+            text:{value:display,font,letterSpacing:style.letterSpacing}});
+        }
+      }
+    }finally{range.detach();}
   }
   return boxes;
 }
 function paintOcclusion(ctx:CanvasRenderingContext2D,boxes:ProtectedBox[],w:number,h:number){
   ctx.clearRect(0,0,w,h);ctx.fillStyle="#fff";
   for(const b of boxes){
+    if(b.text){
+      ctx.save();ctx.font=b.text.font;ctx.textAlign="left";ctx.textBaseline="alphabetic";
+      if("letterSpacing" in ctx)ctx.letterSpacing=b.text.letterSpacing==="normal"?"0px":b.text.letterSpacing;
+      const q=ctx.measureText(b.text.value),asc=q.fontBoundingBoxAscent??q.actualBoundingBoxAscent,des=q.fontBoundingBoxDescent??q.actualBoundingBoxDescent;
+      const scale=b.w/(q.width||b.w);
+      if(scale>=.4&&scale<=2.5){
+        const baseline=b.y+(b.h-asc-des)/2+asc;
+        ctx.translate(b.x,baseline);ctx.scale(scale,1);
+        ctx.strokeStyle="#fff";ctx.fillStyle="#fff";ctx.lineWidth=3.2;ctx.lineJoin="round";ctx.lineCap="round";
+        ctx.strokeText(b.text.value,0,0);ctx.fillText(b.text.value,0,0);ctx.restore();continue;
+      }
+      ctx.restore();
+    }
     if(b.clip){
       const match=/^polygon\((.*)\)$/.exec(b.clip),body=match?.[1].replace(/^(?:evenodd|nonzero)\s*,\s*/,"");
       const points=body?.split(",").map(point=>point.trim().split(/\s+/));
@@ -84,48 +121,30 @@ function paintOcclusion(ctx:CanvasRenderingContext2D,boxes:ProtectedBox[],w:numb
     ctx.fill();
   }
 }
-function overlap(a:{x:number;y:number;w:number;h:number},b:ProtectedBox){
-  return Math.max(0,Math.min(a.x+a.w,b.x+b.w)-Math.max(a.x,b.x))*Math.max(0,Math.min(a.y+a.h,b.y+b.h)-Math.max(a.y,b.y));
+/** The environmental clock is anchored to the sky, not repositioned around
+ * controls. The content mask reveals whichever parts of the same celestial
+ * instrument are behind gaps as the user moves through the page. */
+export function skyClockLayout(w:number,h:number,compact=false){
+  const mobile=w<600;
+  const radius=mobile?Math.min(w*.48,h*.31):Math.min(w*.30,h*.405,compact?410:460);
+  return {cx:w*(mobile?.50:.66),cy:h*(mobile?.39:.43),radius:Math.max(1,radius)};
 }
-/** Controls receive an overwhelming weight: the dock moves to an available
- * gap before it ever chooses to occupy a noninteractive card background. */
-export function chooseNewYearDock(boxes:ProtectedBox[],w:number,h:number,dw:number,dh:number,previous?:{x:number;y:number}){
-  const margin=8,maxX=Math.max(margin,w-dw-margin),maxY=Math.max(margin,h-dh-margin);
-  const clampPoint=(x:number,y:number)=>({x:Math.round(Math.max(margin,Math.min(maxX,x))),y:Math.round(Math.max(margin,Math.min(maxY,y)))});
-  const scoreAt=(pt:{x:number;y:number},limit=Infinity)=>{
-    const area={...pt,w:dw,h:dh};let score=0;
-    for(const box of boxes){score+=overlap(area,box)*box.weight;if(score>limit)break;}
-    return score;
-  };
-  const old=previous?clampPoint(previous.x,previous.y):undefined;
-  if(old&&scoreAt(old)===0)return old; // usual scroll path: no movement, one O(N) scan.
-  const points:{x:number;y:number}[]=[],seen=new Set<string>();
-  const add=(x:number,y:number)=>{
-    if(points.length>=160)return;
-    const pt=clampPoint(x,y),key=pt.x+":"+pt.y;
-    if(!seen.has(key)){seen.add(key);points.push(pt);}
-  };
-  if(old)add(old.x,old.y);
-  add(maxX,maxY);add(maxX,margin);add(margin,maxY);add(margin,margin);
-  // A fixed coarse grid (at most 48) finds page margins and large gaps. Then
-  // inspect boundaries of at most 18 nearby obstacles, never cross-product
-  // every x/y, so dense catalogs do not amplify the cost of scrolling.
-  for(let j=0;j<8;j++)for(let i=0;i<6;i++)add(margin+(maxX-margin)*i/5,margin+(maxY-margin)*j/7);
-  const origin=old??{x:maxX,y:maxY};
-  const nearest=boxes.map(b=>({b,d:Math.hypot(b.x+b.w*.5-(origin.x+dw*.5),b.y+b.h*.5-(origin.y+dh*.5))})).sort((a,b)=>a.d-b.d).slice(0,18);
-  for(const {b} of nearest){
-    add(b.x-dw-4,origin.y);add(b.x+b.w+4,origin.y);
-    add(origin.x,b.y-dh-4);add(origin.x,b.y+b.h+4);
-    add(b.x-dw-4,b.y-dh-4);add(b.x+b.w+4,b.y+b.h+4);
-  }
-  let best=origin,bestScore=Infinity;
-  const hard=boxes.filter(b=>b.weight>=110);
-  const safe=points.filter(pt=>!hard.some(b=>overlap({...pt,w:dw,h:dh},b)>0));
-  for(const pt of safe.length?safe:points){
-    const score=scoreAt(pt,bestScore)+Math.hypot(pt.x-origin.x,pt.y-origin.y)*.12;
-    if(score<bestScore){bestScore=score;best=pt;}
-  }
-  return best;
+export function isBackgroundTap(start:{x:number;y:number;at:number;travel:number},end:{x:number;y:number;at:number}){
+  return end.at-start.at<=750&&start.travel<=10&&Math.hypot(end.x-start.x,end.y-start.y)<=10;
+}
+/** Preserve the 30Hz phase instead of resetting the timebase to the last
+ * vsync. At 60Hz, 2×16.666... can be fractionally less than 33.333...; resetting
+ * the timestamp used to skip the third vsync and permanently lose a frame.
+ * The small tolerance absorbs clock rounding/jitter, and a stalled/hidden
+ * tab resumes once without replaying missed animation frames. */
+export const NEW_YEAR_FRAME_PERIOD=1000/30;
+export function newYearFrameDeadline(now:number,deadline:number|null){
+  const interval=NEW_YEAR_FRAME_PERIOD,tolerance=1.5;
+  if(deadline===null||!Number.isFinite(deadline)||now-deadline>interval*2)
+    return {draw:true,deadline:now+interval};
+  if(now<deadline-tolerance)return {draw:false,deadline};
+  const elapsed=Math.max(0,now-deadline);
+  return {draw:true,deadline:deadline+interval*(1+Math.floor(elapsed/interval))};
 }
 
 export type NewYearSceneProps={
@@ -138,6 +157,10 @@ export type NewYearSceneProps={
   /** An injectable local target, primarily useful for previews and tests. */
   target?:Date;
   onMidnight?:()=>void;
+  /** Authorized caller mounts a separate ephemeral preview. It has an
+   * independent five-second virtual countdown and never alters real time. */
+  preview?:boolean;
+  onPreviewEnd?:()=>void;
 };
 
 /** Local calendar midnight, not UTC; on New Year's Day the celebration stays
@@ -153,6 +176,11 @@ export function clockAngles(anchor:Date,nowMs:number){
   const elapsed=(nowMs-anchor.getTime())/1000,sec=anchor.getSeconds()+anchor.getMilliseconds()/1000+elapsed;
   const minute=anchor.getMinutes()+sec/60,hour=anchor.getHours()%12+minute/60;
   return {hour:hour*30,minute:minute*6,second:sec*6};
+}
+export function previewNewYearWindow(realStartMs:number){
+  // Two seconds of context followed by the complete ten-second sound build.
+  const targetMs=localNewYear(new Date(realStartMs)).getTime(),realTargetMs=realStartMs+12000;
+  return {targetMs,realTargetMs,offset:targetMs-realTargetMs,realEndMs:realTargetMs+6700};
 }
 const pad=(n:number)=>String(n).padStart(2,"0");
 function randomGenerator(seed:number){
@@ -174,12 +202,12 @@ function paintBackground(ctx:CanvasRenderingContext2D,w:number,h:number,mode:"in
     ctx.fillStyle="#070a15";ctx.fillRect(0,0,w,h);
   }
   const aurora=ctx.createRadialGradient(w*.13,h*.18,0,w*.25,h*.30,Math.max(w,h)*.63);
-  aurora.addColorStop(0,mode==="inline"?"rgba(50,72,158,.26)":"rgba(50,72,158,.025)");
-  aurora.addColorStop(.49,mode==="inline"?"rgba(47,29,110,.11)":"rgba(47,29,110,.01)");aurora.addColorStop(1,"rgba(22,14,44,0)");
+  aurora.addColorStop(0,mode==="inline"?"rgba(50,72,158,.26)":"rgba(50,72,158,.085)");
+  aurora.addColorStop(.49,mode==="inline"?"rgba(47,29,110,.11)":"rgba(47,29,110,.045)");aurora.addColorStop(1,"rgba(22,14,44,0)");
   ctx.fillStyle=aurora;ctx.fillRect(0,0,w,h);
   const bloom=ctx.createRadialGradient(w*.86,h*.68,0,w*.80,h*.65,Math.max(w,h)*.47);
-  bloom.addColorStop(0,mode==="inline"?"rgba(229,116,58,.14)":"rgba(229,116,58,.016)");
-  bloom.addColorStop(.52,mode==="inline"?"rgba(123,46,94,.08)":"rgba(123,46,94,.008)");bloom.addColorStop(1,"rgba(31,20,57,0)");
+  bloom.addColorStop(0,mode==="inline"?"rgba(229,116,58,.14)":"rgba(229,116,58,.065)");
+  bloom.addColorStop(.52,mode==="inline"?"rgba(123,46,94,.08)":"rgba(123,46,94,.029)");bloom.addColorStop(1,"rgba(31,20,57,0)");
   ctx.fillStyle=bloom;ctx.fillRect(0,0,w,h);
   // Low-frequency diffuse nebula strands; each stroke belongs to a smooth
   // continuous curve, not a field of repeated decorative icons.
@@ -193,115 +221,293 @@ function paintBackground(ctx:CanvasRenderingContext2D,w:number,h:number,mode:"in
   ctx.restore();
 }
 
-export function NewYearScene({className="",compact=false,animated=true,mode="inline",target,onMidnight}:NewYearSceneProps){
+
+type ClockState={count:Countdown;angles:ReturnType<typeof clockAngles>;year:number;anchor:Date;targetMs:number;offset:number;preview:boolean};
+type SkyColors={cold:string;warm:string;soft:string;hour:string;minute:string;second:string};
+const skyColors=(light:boolean):SkyColors=>light?
+  {cold:"91,105,157",warm:"163,87,36",soft:"109,93,148",hour:"#97521e",minute:"#384e83",second:"#be6c2e"}:
+  {cold:"145,179,239",warm:"241,179,105",soft:"126,108,210",hour:"#f8d9a6",minute:"#d0e3ff",second:"#ffbd72"};
+const rgba=(color:string,alpha:number)=>`rgba(${color},${alpha})`;
+function ring(ctx:CanvasRenderingContext2D,x:number,y:number,r:number,color:string,width=1){
+  ctx.strokeStyle=color;ctx.lineWidth=width;ctx.beginPath();ctx.arc(x,y,r,0,TAU);ctx.stroke();
+}
+function polar(r:number,a:number){return {x:Math.sin(a)*r,y:-Math.cos(a)*r};}
+/** Static astronomical engraving: no filled circle or card surface. The
+ * layered open rings and tick marks belong to the same background canvas
+ * as the nebula, including the portions extending beyond the viewport. */
+function paintClockPlate(ctx:CanvasRenderingContext2D,stage:Stage,colors:SkyColors,light:boolean){
+  const {cx,cy,radius:r}=stage;
+  ctx.save();ctx.translate(cx,cy);
+  const haze=ctx.createRadialGradient(0,0,r*.18,0,0,r*1.58);
+  haze.addColorStop(0,rgba(colors.cold,light?.032:.055));
+  haze.addColorStop(.58,rgba(colors.soft,light?.048:.092));
+  haze.addColorStop(.80,rgba(colors.warm,light?.016:.032));haze.addColorStop(1,rgba(colors.warm,0));
+  ctx.fillStyle=haze;ctx.beginPath();ctx.arc(0,0,r*1.58,0,TAU);ctx.fill();
+  ring(ctx,0,0,r*1.42,rgba(colors.cold,.15),.7);
+  ring(ctx,0,0,r*1.26,rgba(colors.soft,.30),.9);
+  ring(ctx,0,0,r*1.135,rgba(colors.warm,.42),1.15);
+  ring(ctx,0,0,r*1.10,rgba(colors.cold,.37),.9);
+  ring(ctx,0,0,r,rgba(colors.warm,.62),1.35);
+  ring(ctx,0,0,r*.962,rgba(colors.cold,.40),.9);
+  ring(ctx,0,0,r*.77,rgba(colors.cold,.22),.75);
+  ring(ctx,0,0,r*.63,rgba(colors.soft,.18),.65);
+  ctx.setLineDash([3,5]);ring(ctx,0,0,r*1.19,rgba(colors.cold,.30),.7);ctx.setLineDash([]);
+  // Deliberate interrupted arcs suggest separate mechanical rings and give
+  // the visual room to extend beyond the stage rather than an enclosing UI.
+  for(let j=0;j<4;j++){
+    const a=j*TAU/4+.11;
+    ctx.strokeStyle=rgba(j%2?colors.cold:colors.warm,.47);
+    ctx.lineWidth=Math.max(1.1,r*.008);
+    ctx.beginPath();ctx.arc(0,0,r*1.30,a,a+TAU*.105);ctx.stroke();
+    const p=polar(r*1.30,a+Math.PI*.5);
+    ctx.save();ctx.translate(p.x,p.y);ctx.rotate(a+Math.PI*.5);
+    ctx.fillStyle=rgba(colors.warm,.71);ctx.fillRect(-2,-2,4,4);ctx.restore();
+  }
+  for(let i=0;i<60;i++){
+    const a=i*TAU/60,major=i%5===0,p=polar(r*(major?.827:.916),a),q=polar(r*.95,a);
+    ctx.strokeStyle=rgba(major?colors.warm:colors.cold,major?.86:.48);
+    ctx.lineWidth=major?Math.max(1.4,r*.008):Math.max(.65,r*.0032);
+    ctx.beginPath();ctx.moveTo(p.x,p.y);ctx.lineTo(q.x,q.y);ctx.stroke();
+    if(i%5===0){
+      const point=polar(r*1.135,a);
+      ctx.fillStyle=rgba(colors.warm,.70);ctx.beginPath();ctx.arc(point.x,point.y,Math.max(1.1,r*.006),0,TAU);ctx.fill();
+    }
+  }
+  const numerals=["XII","I","II","III","IV","V","VI","VII","VIII","IX","X","XI"];
+  ctx.font=`500 ${Math.max(10,r*.075)}px Georgia,serif`;
+  ctx.textAlign="center";ctx.textBaseline="middle";
+  for(let i=0;i<12;i++){
+    const p=polar(r*.76,i*TAU/12);
+    ctx.fillStyle=rgba(i%3===0?colors.warm:colors.cold,i%3===0?.87:.52);
+    ctx.fillText(numerals[i],p.x,p.y);
+  }
+  for(let i=0;i<12;i++){
+    const angle=(i+.5)*TAU/12,p=polar(r*1.265,angle),q=polar(r*1.37,angle);
+    ctx.strokeStyle=rgba(colors.cold,.22);ctx.lineWidth=.75;
+    ctx.beginPath();ctx.moveTo(p.x,p.y);ctx.lineTo(q.x,q.y);ctx.stroke();
+  }
+  ctx.restore();
+}
+/** Real clockwork geometry, drawn as translucent mechanical silhouettes:
+ * gears mesh into the instrument's outer arcs, without a background box. */
+function gear(ctx:CanvasRenderingContext2D,x:number,y:number,r:number,teeth:number,angle:number,color:string){
+  if(r<1)return;
+  ctx.save();ctx.translate(x,y);ctx.rotate(angle);ctx.beginPath();
+  for(let i=0;i<teeth;i++)for(let j=0;j<4;j++){
+    const a=(i+j/4)*TAU/teeth,rad=r*(j===1||j===2?1:.84);
+    const px=Math.cos(a)*rad,py=Math.sin(a)*rad;
+    if(i===0&&j===0)ctx.moveTo(px,py);else ctx.lineTo(px,py);
+  }
+  ctx.closePath();ctx.strokeStyle=color;ctx.lineWidth=Math.max(.7,r*.018);ctx.stroke();
+  ring(ctx,0,0,r*.66,color,.75);ring(ctx,0,0,r*.24,color,1.1);
+  for(let i=0;i<5;i++){
+    const a=i*TAU/5,p=polar(r*.27,a),q=polar(r*.63,a);
+    ctx.beginPath();ctx.moveTo(p.x,p.y);ctx.lineTo(q.x,q.y);ctx.stroke();
+  }
+  ctx.restore();
+}
+function drawHand(ctx:CanvasRenderingContext2D,cx:number,cy:number,len:number,angle:number,color:string,width:number,tail:number){
+  const a=angle*Math.PI/180,tip=polar(len,a),back=polar(tail,a+Math.PI);
+  ctx.lineCap="round";ctx.strokeStyle=color;ctx.lineWidth=width;
+  ctx.beginPath();ctx.moveTo(cx+back.x,cy+back.y);ctx.lineTo(cx+tip.x,cy+tip.y);ctx.stroke();
+}
+/** Real wall-clock time and countdown are engraved onto the same instrument,
+ * not mounted as a floating button or a separate UI reminder. */
+function paintLivingClock(ctx:CanvasRenderingContext2D,stage:Stage,colors:SkyColors,clock:ClockState|null,wallMs:number,t:number,energy:number,focused:boolean,light:boolean){
+  const {cx,cy,radius:r}=stage;
+  const localNow=wallMs+(clock?.offset??0);
+  const angle=clock?clockAngles(clock.anchor,localNow):{hour:0,minute:0,second:0};
+  const count=clock?countdownParts(localNow,clock.targetMs):null,done=count?.remaining===0;
+  const gears=[
+    {x:cx-r*.98,y:cy+r*.62,r:r*.235,teeth:15,angle:t*.11},
+    {x:cx-r*.67,y:cy+r*.84,r:r*.18,teeth:12,angle:-t*.14+.26},
+    {x:cx+r*.94,y:cy-r*.49,r:r*.21,teeth:14,angle:-t*.12+.19},
+    {x:cx+r*1.20,y:cy-r*.19,r:r*.145,teeth:10,angle:t*.17+.41},
+  ];
+  for(const [i,g] of gears.entries())gear(ctx,g.x,g.y,g.r,g.teeth,g.angle,rgba(i%2?colors.cold:colors.warm,.38+energy*.22));
+  if(focused||energy>.02){
+    ring(ctx,cx,cy,r*1.045,rgba(colors.warm,(focused?.75:.25)+energy*.25),Math.max(1,r*.006));
+    ring(ctx,cx,cy,r*1.065,rgba(colors.cold,.20+energy*.36),1);
+  }
+  // Thin rotating gold sweep and constellations indicate active clockwork.
+  ctx.strokeStyle=rgba(colors.warm,.26+energy*.33);ctx.lineWidth=Math.max(.8,r*.0047);
+  ctx.beginPath();ctx.arc(cx,cy,r*1.165,t*.12,t*.12+Math.PI*.66);ctx.stroke();
+  const sweep=polar(r*1.165,t*.12+Math.PI*.66+Math.PI*.5);
+  ctx.fillStyle=rgba(colors.warm,.88);ctx.beginPath();ctx.arc(cx+sweep.x,cy+sweep.y,Math.max(1.7,r*.008),0,TAU);ctx.fill();
+  drawHand(ctx,cx,cy,r*.46,angle.hour,colors.hour,Math.max(2,r*.014),r*.075);
+  drawHand(ctx,cx,cy,r*.65,angle.minute,colors.minute,Math.max(1.4,r*.007),r*.09);
+  drawHand(ctx,cx,cy,r*.81,angle.second,colors.second,Math.max(.85,r*.0034),r*.15);
+  const tip=polar(r*.81,angle.second*Math.PI/180);
+  ctx.fillStyle=rgba(colors.warm,.86);ctx.beginPath();ctx.arc(cx+tip.x,cy+tip.y,Math.max(1.8,r*.008),0,TAU);ctx.fill();
+  ring(ctx,cx,cy,r*.064,rgba(colors.cold,.68),1);
+  ring(ctx,cx,cy,r*.04,rgba(colors.warm,.84),1.2);
+  ctx.fillStyle=colors.hour;ctx.beginPath();ctx.arc(cx,cy,Math.max(2,r*.015),0,TAU);ctx.fill();
+  if(clock&&count){
+    ctx.save();ctx.textAlign="center";ctx.textBaseline="middle";ctx.fillStyle=rgba(colors.warm,.91);
+    ctx.font=`500 ${Math.max(18,r*.15)}px Georgia,serif`;
+    ctx.shadowColor=rgba(colors.warm,light?.08:.21);ctx.shadowBlur=6;
+    ctx.fillText(String(clock.year),cx,cy-r*.29);
+    ctx.shadowBlur=0;
+    ctx.fillStyle=rgba(colors.cold,.89);ctx.font=`600 ${Math.max(10,r*.043)}px system-ui,sans-serif`;
+    ctx.fillText(clock.preview?"PRÉVIA DA VIRADA":done?"UMA NOVA ÓRBITA":"ATÉ MEIA-NOITE LOCAL",cx,cy+r*.29);
+    ctx.fillStyle=colors.hour;
+    const time=`${count.days?`${pad(count.days)}d `:""}${pad(count.hours)}:${pad(count.minutes)}:${pad(count.seconds)}`;
+    ctx.font=`600 ${Math.max(14,r*.088)}px ui-monospace,monospace`;
+    ctx.fillText(done?"FELIZ ANO NOVO":time,cx,cy+r*.42);
+    ctx.restore();
+  }
+}
+export function NewYearScene({className="",compact=false,animated=true,mode="inline",target,onMidnight,preview=false,onPreviewEnd}:NewYearSceneProps){
   const root=useRef<HTMLElement>(null),canvas=useRef<HTMLCanvasElement>(null);
-  const dock=useRef<HTMLDivElement>(null);
-  const [dockOpen,setDockOpen]=useState(false);
-  const [clock,setClock]=useState<{count:Countdown;angles:ReturnType<typeof clockAngles>;year:number}|null>(null);
-  const motionReduced=useRef(false),pulseRef=useRef<(x:number,y:number)=>void>(()=>{});
-  const midnightRef=useRef<(()=>void)|null>(null);
+  const waveCanvas=useRef<HTMLCanvasElement>(null),fireworksCanvas=useRef<HTMLCanvasElement>(null);
+  const [clock,setClock]=useState<ClockState|null>(null);
+  const clockRef=useRef<ClockState|null>(null),motionReduced=useRef(false);
+  const pulseRef=useRef<(x?:number,y?:number)=>void>(()=>{});
+  const redrawRef=useRef<(()=>void)|null>(null),midnightRef=useRef<(()=>void)|null>(null);
+  const prepareDistortionRef=useRef<(()=>boolean)|null>(null);
+  const audioRef=useRef<{controller:ReturnType<typeof getNewYearAudio>;lease:number;offset:number}|null>(null);
+  const keyboardFocused=useRef(false);
   const callback=useRef(onMidnight);callback.current=onMidnight;
+  const previewCallback=useRef(onPreviewEnd);previewCallback.current=onPreviewEnd;
   const targetTime=target?.getTime();
 
   useEffect(()=>{
-    const anchor=new Date(),chosen=typeof targetTime==="number"&&Number.isFinite(targetTime)?new Date(targetTime):localNewYear(anchor);
-    const at=chosen.getTime();
-    let delivered=false,previous=anchor.getTime();
+    const realStart=Date.now(),simulated=preview?previewNewYearWindow(realStart):null,offset=simulated?.offset??0;
+    const anchor=new Date(realStart+offset),chosen=simulated?new Date(simulated.targetMs):
+      typeof targetTime==="number"&&Number.isFinite(targetTime)?new Date(targetTime):localNewYear(anchor);
+    const at=chosen.getTime();let delivered=false,prepared=false,ended=false,previous=anchor.getTime(),timer=0,endTimer=0,dead=false;
+    const runId=preview?"preview:"+realStart:"live:"+at;
+    const controller=getNewYearAudio(),lease=controller.start(runId);
+    const audioSession={controller,lease,offset};audioRef.current=audioSession;
+    // Browsers require a trusted gesture before audio can play. Touch
+    // activation often occurs on pointerup, not pointerdown.
+    const unlock=(event:Event)=>{void controller.unlock(event);};
+    window.addEventListener("pointerdown",unlock,{capture:true,passive:true});
+    window.addEventListener("pointerup",unlock,{capture:true,passive:true});
+    window.addEventListener("keydown",unlock,true);
+    const finishPreview=()=>{if(!dead&&!ended){ended=true;previewCallback.current?.();}};
+    if(simulated)endTimer=window.setTimeout(finishPreview,Math.max(1,simulated.realEndMs-Date.now()));
     const tick=()=>{
-      const now=Date.now(),count=countdownParts(now,at);
-      setClock({count,angles:clockAngles(anchor,now),year:chosen.getFullYear()});
-      // Report once per mounted target. A late visit on January 1 may still
-      // display the result, but does not replay the entire midnight ceremony.
-      if(!delivered&&previous<at&&now>=at){delivered=true;midnightRef.current?.();callback.current?.();}
+      if(dead)return;
+      const realNow=Date.now(),now=realNow+offset,count=countdownParts(now,at),
+        value={count,angles:clockAngles(anchor,now),year:chosen.getFullYear(),anchor,targetMs:at,offset,preview};
+      clockRef.current=value;setClock(value);redrawRef.current?.();
+      controller.update({nowMs:now,targetMs:at,runId,lease,visible:!document.hidden});
+      // Warm the private shader before midnight, never on ordinary days.
+      if(!prepared&&at>now&&at-now<=12000)prepared=prepareDistortionRef.current?.()??false;
+      if(!delivered&&previous<at&&now>=at){
+        delivered=true;
+        if(now-at<=2500&&!document.hidden)midnightRef.current?.();
+        if(motionReduced.current&&!document.hidden)controller.firework(now,0,lease);
+        if(!preview)callback.current?.();
+      }
       previous=now;
+      if(simulated&&realNow>=simulated.realEndMs){finishPreview();return;}
+      const nextSecond=1000-now%1000,until=at>now?at-now:Infinity;
+      timer=window.setTimeout(tick,Math.max(1,Math.min(nextSecond,until)+1));
     };
     tick();
-    const timer=window.setInterval(tick,1000);
-    const visible=()=>{if(!document.hidden)tick();};
+    const visible=()=>{
+      controller.setVisible(!document.hidden,lease);
+      if(!document.hidden){window.clearTimeout(timer);tick();}
+    };
     document.addEventListener("visibilitychange",visible);
-    return ()=>{window.clearInterval(timer);document.removeEventListener("visibilitychange",visible);};
-  },[targetTime]);
+    return ()=>{
+      dead=true;window.clearTimeout(timer);if(endTimer)window.clearTimeout(endTimer);
+      document.removeEventListener("visibilitychange",visible);
+      window.removeEventListener("pointerdown",unlock,true);window.removeEventListener("pointerup",unlock,true);window.removeEventListener("keydown",unlock,true);
+      controller.stop(lease);if(audioRef.current===audioSession)audioRef.current=null;
+    };
+  },[targetTime,preview]);
 
   useEffect(()=>{
-    const element=root.current,c=canvas.current;
-    if(!element||!c)return;
+    const element=root.current,c=canvas.current,wave=waveCanvas.current,foreground=fireworksCanvas.current;
+    if(!element||!c||!wave||!foreground)return;
     const ctx=c.getContext("2d",{alpha:true,desynchronized:true});if(!ctx)return;
+    const fx=foreground.getContext("2d",{alpha:true,desynchronized:true});if(!fx)return;
+    const distortion=createNewYearDomDistortion(wave);
+    const ambient=mode==="ambient";
     const bg=document.createElement("canvas"),bgCtx=bg.getContext("2d",{alpha:true});if(!bgCtx)return;
     const mask=document.createElement("canvas"),maskCtx=mask.getContext("2d",{alpha:true});if(!maskCtx)return;
     const reducedQuery=window.matchMedia("(prefers-reduced-motion: reduce)");
     motionReduced.current=!animated||reducedQuery.matches;
     const rand=randomGenerator(3127007),stage:Stage={w:0,h:0,dpr:1,cx:0,cy:0,radius:0};
+    let light=ambient&&document.documentElement.dataset.theme==="light",colors=skyColors(light);
     const pulses:Pulse[]=[],sparks:Spark[]=[];
-    let stars:Star[]=[],raf=0,last=0,visible=true,dead=false,burstUntil=0,nextBurst=0;
-    let candidateObserver:IntersectionObserver|null=null,dirtyFrame=0,refreshCandidates=true;
+    let stars:Star[]=[],raf=0,visible=true,dead=false,burstUntil=0,nextBurst=0;
+    let deadline:number|null=null;
+    let candidateObserver:IntersectionObserver|null=null,dirtyFrame=0,refreshCandidates=true,occlusionPending=false;
     let candidates:Element[]=[],protectedBoxes:ProtectedBox[]=[];
-    const visibleCandidates=new Set<Element>();let maskSignature="",maskReady=mode!=="ambient";
-    let dockPosition:{x:number;y:number}|undefined;
-    const positionDock=()=>{
-      if(mode!=="ambient"||!dock.current)return;
-      const d=dock.current.getBoundingClientRect();
-      if(!d.width||!d.height)return;
-      dockPosition=chooseNewYearDock(protectedBoxes,stage.w,stage.h,d.width+3,d.height+3,dockPosition);
-      dock.current.style.setProperty("--ny-dock-x",`${dockPosition.x}px`);
-      dock.current.style.setProperty("--ny-dock-y",`${dockPosition.y}px`);
-      const r=dock.current.querySelector("[data-new-year-clock]")?.getBoundingClientRect()??dock.current.querySelector("button")?.getBoundingClientRect();
-      const rootRect=element.getBoundingClientRect();
-      if(r){stage.cx=r.left-rootRect.left+r.width/2;stage.cy=r.top-rootRect.top+r.height/2;stage.radius=r.width*.56;}
+    const visibleCandidates=new Set<Element>();let maskSignature="",maskReady=!ambient,maskRevision=0,fxVisible=false;
+    const cancel=()=>{if(raf){cancelAnimationFrame(raf);raf=0;}deadline=null;};
+    let reducedPulse:{x:number;y:number}|null=null;
+    const paintStatic=()=>{
+      paintBackground(bgCtx,stage.w,stage.h,mode);
+      if(ambient)paintClockPlate(bgCtx,stage,colors,light);
+    };
+    // A mask update and an animation tick share the same RAF/paint.
+    // This avoids two full Canvas submissions in one vsync while scrolling,
+    // but still redraws immediately on that refresh whenever the mask moved.
+    const flushOcclusion=()=>{
+      if(!ambient||dead||!stage.w||!stage.h||!occlusionPending)return false;
+      occlusionPending=false;
+      if(refreshCandidates){
+        refreshCandidates=false;candidateObserver?.disconnect();visibleCandidates.clear();
+        candidates=Array.from(document.querySelectorAll(protectedSelector)).filter(e=>!element.contains(e)&&!e.contains(element));
+        const rootRect=element.getBoundingClientRect();
+        for(const e of candidates){const r=e.getBoundingClientRect();if(r.right>rootRect.left&&r.bottom>rootRect.top&&r.left<rootRect.right&&r.top<rootRect.bottom)visibleCandidates.add(e);}
+        if(typeof IntersectionObserver!=="undefined"){
+          candidateObserver=new IntersectionObserver(entries=>{
+            for(const entry of entries){if(entry.isIntersecting)visibleCandidates.add(entry.target);else visibleCandidates.delete(entry.target);}
+            scheduleOcclusion();
+          },{rootMargin:"80px"});
+          for(const e of candidates)candidateObserver.observe(e);
+        }else candidateObserver=null;
+      }
+      const ordered=candidateObserver?candidates.filter(e=>visibleCandidates.has(e)):candidates;
+      const next=collectOcclusion(ordered,element,element.getBoundingClientRect());
+      const signature=next.map(b=>[Math.round(b.x),Math.round(b.y),Math.round(b.w),Math.round(b.h),b.weight,b.radius,b.clip,b.text?.value,b.text?.font,b.text?.letterSpacing].join(",")).join(";");
+      if(signature!==maskSignature||!maskReady){
+        protectedBoxes=next;maskSignature=signature;maskReady=true;
+        paintOcclusion(maskCtx,protectedBoxes,stage.w,stage.h);maskRevision++;return true;
+      }
+      return false;
     };
     const scheduleOcclusion=(refresh=false)=>{
-      if(mode!=="ambient"||dead)return;
-      refreshCandidates||=refresh;
+      if(!ambient||dead)return;
+      refreshCandidates||=refresh;occlusionPending=true;
+      if(document.hidden||!visible)return;
+      if(!motionReduced.current){
+        // The live frame flushes the mask before drawing, including the
+        // first frame on mount. Never schedule a second independent draw.
+        if(dirtyFrame){cancelAnimationFrame(dirtyFrame);dirtyFrame=0;}
+        wake();return;
+      }
       if(dirtyFrame)return;
       dirtyFrame=requestAnimationFrame(()=>{
-        dirtyFrame=0;if(dead||!stage.w||!stage.h)return;
-        if(refreshCandidates){
-          refreshCandidates=false;candidateObserver?.disconnect();
-          visibleCandidates.clear();
-          candidates=Array.from(document.querySelectorAll(protectedSelector)).filter(e=>!element.contains(e)&&!e.contains(element));
-          // Initial synchronous snapshot is needed before the first visible
-          // sky frame; IO keeps later scroll refreshes limited to nearby nodes.
-          const rootRect=element.getBoundingClientRect();
-          for(const e of candidates){const r=e.getBoundingClientRect();if(r.right>rootRect.left&&r.bottom>rootRect.top&&r.left<rootRect.right&&r.top<rootRect.bottom)visibleCandidates.add(e);}
-          if(typeof IntersectionObserver!=="undefined"){
-            candidateObserver=new IntersectionObserver(entries=>{
-              for(const entry of entries){if(entry.isIntersecting)visibleCandidates.add(entry.target);else visibleCandidates.delete(entry.target);}
-              scheduleOcclusion();
-            },{rootMargin:"80px"});
-            for(const e of candidates)candidateObserver.observe(e);
-          }else candidateObserver=null;
-        }
-        const ordered=candidateObserver?candidates.filter(e=>visibleCandidates.has(e)):candidates;
-        const next=collectOcclusion(ordered,element,element.getBoundingClientRect());
-        const signature=next.map(b=>[Math.round(b.x),Math.round(b.y),Math.round(b.w),Math.round(b.h),b.weight,b.radius,b.clip].join(",")).join(";");
-        if(signature!==maskSignature||!maskReady){
-          protectedBoxes=next;maskSignature=signature;maskReady=true;paintOcclusion(maskCtx,protectedBoxes,stage.w,stage.h);positionDock();render(performance.now());
-        }
+        dirtyFrame=0;
+        if(flushOcclusion()&&!document.hidden&&visible)render(performance.now());
       });
     };
-    let reducedPulse:PointLike|null=null;
-    type PointLike={x:number;y:number};
-    const cancel=()=>{if(raf){cancelAnimationFrame(raf);raf=0;}};
     const resize=()=>{
       const rect=element.getBoundingClientRect(),w=Math.max(1,Math.round(rect.width)),h=Math.max(1,Math.round(rect.height));
-      const dial=element.querySelector("[data-new-year-clock]")?.getBoundingClientRect();
-      stage.cx=dial?dial.left-rect.left+dial.width/2:w*.5;
-      stage.cy=dial?dial.top-rect.top+dial.height/2:h*.45;
-      stage.radius=dial?dial.width*.56:Math.min(w,h)*.26;
-      // Avoid a retina-sized texture for large ambient sections. Cap total
-      // rendered pixels and device density, without changing star geometry.
+      if(ambient)Object.assign(stage,skyClockLayout(w,h,compact));
+      else{
+        const dial=element.querySelector("[data-new-year-clock]")?.getBoundingClientRect();
+        stage.cx=dial?dial.left-rect.left+dial.width/2:w*.5;stage.cy=dial?dial.top-rect.top+dial.height/2:h*.45;
+        stage.radius=dial?dial.width*.56:Math.min(w,h)*.26;
+      }
       const dpr=Math.min(1.8,window.devicePixelRatio||1,Math.sqrt(1900000/(w*h)));
-      stage.w=w;stage.h=h;stage.dpr=dpr;
-      c.width=Math.max(1,Math.round(w*dpr));c.height=Math.max(1,Math.round(h*dpr));
+      stage.w=w;stage.h=h;stage.dpr=dpr;c.width=Math.max(1,Math.round(w*dpr));c.height=Math.max(1,Math.round(h*dpr));
+      foreground.width=c.width;foreground.height=c.height;fx.setTransform(dpr,0,0,dpr,0,0);fxVisible=false;
       bg.width=c.width;bg.height=c.height;mask.width=c.width;mask.height=c.height;
       ctx.setTransform(dpr,0,0,dpr,0,0);bgCtx.setTransform(dpr,0,0,dpr,0,0);maskCtx.setTransform(dpr,0,0,dpr,0,0);
-      paintBackground(bgCtx,w,h,mode);
-      stars=newStars(Math.max(30,Math.min(compact?72:150,Math.round(w*h/4300))));
-      if(mode==="ambient"){paintOcclusion(maskCtx,protectedBoxes,w,h);maskSignature="";scheduleOcclusion(true);}else render(performance.now());
+      paintStatic();stars=newStars(Math.max(30,Math.min(compact?100:150,Math.round(w*h/3400))));
+      if(ambient){maskReady=false;maskSignature="";paintOcclusion(maskCtx,protectedBoxes,w,h);scheduleOcclusion(true);}else render(performance.now());
     };
     const burst=(x:number,y:number,now:number)=>{
       if(motionReduced.current||document.hidden)return;
-      const hue=[43,190,268,16][Math.floor(rand()*4)];
-      const count=compact?35:56;
+      const hue=[43,190,268,16][Math.floor(rand()*4)],count=compact?35:56;
       for(let i=0;i<count;i++){
         const a=(i/count)*TAU+(rand()-.5)*.11,v=(46+rand()**.65*146)*(compact?.68:1);
         sparks.push({x,y,vx:Math.cos(a)*v,vy:Math.sin(a)*v,born:now,life:1.25+rand()*1.02,radius:.65+rand()*1.35,hue});
@@ -311,130 +517,172 @@ export function NewYearScene({className="",compact=false,animated=true,mode="inl
     const drawPulse=(p:Pulse,now:number)=>{
       const age=(now-p.started)/1000;if(age<0||age>1.35)return;
       const k=age/1.35,r=15+Math.min(stage.w,stage.h)*(.58*k+.12*k*k),fade=(1-k)**1.5;
-      ctx.strokeStyle=`rgba(255,204,132,${fade*.45})`;ctx.lineWidth=1.4+(1-k)*2;
+      ctx.strokeStyle=rgba(colors.warm,fade*.59);ctx.lineWidth=1.4+(1-k)*2;
       ctx.beginPath();ctx.ellipse(p.x,p.y,r,r*.79,-.13,0,TAU);ctx.stroke();
-      ctx.strokeStyle=`rgba(157,190,255,${fade*.21})`;ctx.lineWidth=.8;
+      ctx.strokeStyle=rgba(colors.cold,fade*.38);ctx.lineWidth=.8;
       ctx.beginPath();ctx.ellipse(p.x,p.y,r*.73,r*.62,.12,0,TAU);ctx.stroke();
+    };
+    const gravitationalPoint=(x:number,y:number,now:number)=>{
+      for(const p of pulses){
+        const age=(now-p.started)/1000;if(age<0||age>1.35)continue;
+        const dx=x-p.x,dy=y-p.y,dist=Math.hypot(dx,dy)||1,radius=15+Math.min(stage.w,stage.h)*(.58*age/1.35);
+        const strength=Math.exp(-Math.pow((dist-radius)/Math.max(14,Math.min(stage.w,stage.h)*.11),2))*13*(1-age/1.35);
+        x+=dx/dist*strength;y+=dy/dist*strength;
+      }
+      return {x,y};
     };
     const render=(now:number)=>{
       if(!stage.w||!stage.h||dead||!maskReady)return;
       const {w,h,dpr,cx,cy,radius:r}=stage;
-      // The bitmap has device pixels while all scene coordinates stay CSS px.
+      if(motionReduced.current&&fxVisible){fx.clearRect(0,0,w,h);fxVisible=false;}
       ctx.clearRect(0,0,w,h);ctx.drawImage(bg,0,0,bg.width,bg.height,0,0,w,h);
       const t=motionReduced.current?0:now/1000;
-      // The clock’s orbital system is oriented around its actual layout box,
-      // so the canvas follows responsive placement rather than covering controls.
-      for(let k=0;k<3;k++){
-        const tilt=-.36+k*.32,rx=r*(1.03+k*.20),ry=r*(.30+k*.12),a=t*(k===0?.31:k===1?-.19:.12)+k*2.1;
-        ctx.lineWidth=.72;ctx.strokeStyle=k===1?"rgba(222,155,101,.20)":"rgba(144,171,248,.20)";
+      // Orbit particles belong to the sky clock; a click bends their actual
+      // paths and the neighboring stars rather than opening a panel.
+      for(let k=0;k<4;k++){
+        const tilt=-.36+k*.32,rx=r*(1.11+k*.18),ry=r*(.29+k*.125),a=t*(k===0?.31:k===1?-.19:k===2?.12:-.08)+k*2.1;
+        ctx.lineWidth=.8;ctx.strokeStyle=rgba(k%2?colors.warm:colors.cold,.29);
         ctx.beginPath();ctx.ellipse(cx,cy,rx,ry,tilt,0,TAU);ctx.stroke();
-        const ox=Math.cos(a)*rx,oy=Math.sin(a)*ry,x=cx+ox*Math.cos(tilt)-oy*Math.sin(tilt),y=cy+ox*Math.sin(tilt)+oy*Math.cos(tilt);
-        ctx.fillStyle=k===1?"#ffd29a":"#b5d9ff";ctx.beginPath();ctx.arc(x,y,1.7+k*.4,0,TAU);ctx.fill();
+        const ox=Math.cos(a)*rx,oy=Math.sin(a)*ry;
+        const x=cx+ox*Math.cos(tilt)-oy*Math.sin(tilt),y=cy+ox*Math.sin(tilt)+oy*Math.cos(tilt),p=gravitationalPoint(x,y,now);
+        ctx.fillStyle=rgba(k%2?colors.warm:colors.cold,.95);ctx.beginPath();ctx.arc(p.x,p.y,1.7+k*.48,0,TAU);ctx.fill();
       }
       for(const star of stars){
-        let x=star.x*w+Math.sin(t*.1+star.phase)*3,y=star.y*h+Math.cos(t*.08+star.phase)*2;
-        for(const p of pulses){
-          const age=(now-p.started)/1000;if(age<0||age>1.35)continue;
-          const dx=x-p.x,dy=y-p.y,dist=Math.hypot(dx,dy)||1,radius=15+Math.min(w,h)*(.58*age/1.35);
-          const strength=Math.exp(-(((dist-radius)/Math.max(14,Math.min(w,h)*.11))**2))*13*(1-age/1.35);
-          // A travelling gravity pulse gently bends the star positions.
-          x+=dx/dist*strength;y+=dy/dist*strength;
-        }
-        const twinkle=motionReduced.current?.62:.42+.43*(.5+.5*Math.sin(t*star.speed+star.phase));
-        ctx.fillStyle=star.warm?`rgba(255,215,164,${twinkle})`:`rgba(196,217,255,${twinkle})`;
-        ctx.beginPath();ctx.arc(x,y,Math.max(.35/dpr,star.radius),0,TAU);ctx.fill();
+        const p=gravitationalPoint(star.x*w+Math.sin(t*.1+star.phase)*3,star.y*h+Math.cos(t*.08+star.phase)*2,now);
+        const twinkle=motionReduced.current?.63:.40+.44*(.5+.5*Math.sin(t*star.speed+star.phase));
+        ctx.fillStyle=rgba(star.warm?colors.warm:colors.cold,twinkle);
+        ctx.beginPath();ctx.arc(p.x,p.y,Math.max(.35/dpr,star.radius),0,TAU);ctx.fill();
         if(star.radius>1.65){
-          ctx.strokeStyle=star.warm?`rgba(255,214,158,${twinkle*.34})`:`rgba(193,220,255,${twinkle*.28})`;
-          ctx.lineWidth=.6;ctx.beginPath();ctx.moveTo(x-3,y);ctx.lineTo(x+3,y);ctx.moveTo(x,y-3);ctx.lineTo(x,y+3);ctx.stroke();
+          ctx.strokeStyle=rgba(star.warm?colors.warm:colors.cold,twinkle*.37);
+          ctx.lineWidth=.6;ctx.beginPath();ctx.moveTo(p.x-3,p.y);ctx.lineTo(p.x+3,p.y);ctx.moveTo(p.x,p.y-3);ctx.lineTo(p.x,p.y+3);ctx.stroke();
         }
       }
+      if(ambient){
+        let energy=0;
+        for(const p of pulses){const age=Math.max(0,(now-p.started)/1350);energy=Math.max(energy,Math.max(0,1-age)*Math.exp(-Math.hypot(cx-p.x,cy-p.y)/Math.max(1,r*1.9)));}
+        paintLivingClock(ctx,stage,colors,clockRef.current,Date.now(),t,energy,keyboardFocused.current,light);
+      }
       if(reducedPulse){
-        ctx.strokeStyle="rgba(240,201,145,.52)";ctx.lineWidth=1.5;ctx.beginPath();ctx.arc(reducedPulse.x,reducedPulse.y,19,0,TAU);ctx.stroke();
+        ctx.strokeStyle=rgba(colors.warm,.60);ctx.lineWidth=1.5;ctx.beginPath();ctx.arc(reducedPulse.x,reducedPulse.y,19,0,TAU);ctx.stroke();
       }
       if(!motionReduced.current){
         for(const p of pulses)drawPulse(p,now);
         for(let i=pulses.length-1;i>=0;i--)if(now-pulses[i].started>1350)pulses.splice(i,1);
-        ctx.save();ctx.globalCompositeOperation="lighter";
+        // Only midnight uses the official center wave. Pointer pulses, live
+        // fireworks and foreground masking remain separate.
+        distortion.setMask(ambient?mask:null,maskRevision);
+        const gpuVisible=distortion.draw(ctx,w,h,now,light);
+        // The WebGL layer is composited directly by the browser. Fireworks
+        // stay above it on a separate transparent 2D canvas while it is shown.
+        const sparksCtx=gpuVisible?fx:ctx;
+        if(gpuVisible||fxVisible)fx.clearRect(0,0,w,h);
+        fxVisible=gpuVisible;
+        sparksCtx.save();sparksCtx.globalCompositeOperation=light?"source-over":"lighter";
         for(let i=sparks.length-1;i>=0;i--){
           const s=sparks[i],age=(now-s.born)/1000;
           if(age>s.life){sparks.splice(i,1);continue;}
-          const drag=(1-Math.exp(-age*1.45))/1.45,x=s.x+s.vx*drag,y=s.y+s.vy*drag+39*age*age,fade=(1-age/s.life)**1.5;
-          const trail=.042+.075*fade;
-          ctx.strokeStyle=`hsla(${s.hue},88%,77%,${fade*.85})`;ctx.lineWidth=s.radius;
-          ctx.beginPath();ctx.moveTo(x-s.vx*trail,y-s.vy*trail);ctx.lineTo(x,y);ctx.stroke();
-          ctx.fillStyle=`hsla(${s.hue},92%,89%,${fade*.8})`;ctx.beginPath();ctx.arc(x,y,s.radius*.52,0,TAU);ctx.fill();
+          const drag=(1-Math.exp(-age*1.45))/1.45,x=s.x+s.vx*drag,y=s.y+s.vy*drag+39*age*age,fade=(1-age/s.life)**1.5,trail=.042+.075*fade;
+          sparksCtx.strokeStyle=`hsla(${s.hue},88%,${light?45:77}%,${fade*.85})`;sparksCtx.lineWidth=s.radius;
+          sparksCtx.beginPath();sparksCtx.moveTo(x-s.vx*trail,y-s.vy*trail);sparksCtx.lineTo(x,y);sparksCtx.stroke();
+          sparksCtx.fillStyle=`hsla(${s.hue},92%,${light?42:89}%,${fade*.8})`;sparksCtx.beginPath();sparksCtx.arc(x,y,s.radius*.52,0,TAU);sparksCtx.fill();
         }
-        ctx.restore();
+        sparksCtx.restore();
+        if(gpuVisible&&ambient){
+          fx.save();fx.globalCompositeOperation="destination-out";fx.drawImage(mask,0,0,mask.width,mask.height,0,0,w,h);fx.restore();
+        }
       }
-      // Destination-out uses a precomputed bitmap and never queries layout
-      // from the animation loop. The underlying page remains untouched.
-      if(mode==="ambient"){
-        ctx.save();ctx.globalCompositeOperation="destination-out";
-        ctx.drawImage(mask,0,0,mask.width,mask.height,0,0,w,h);ctx.restore();
+      // All atmospheric art, including the clock and countdown, is composited
+      // into the same masked viewport. No clock pixels obscure app controls.
+      if(ambient){
+        ctx.save();ctx.globalCompositeOperation="destination-out";ctx.drawImage(mask,0,0,mask.width,mask.height,0,0,w,h);ctx.restore();
       }
     };
     const frame=(now:number)=>{
       raf=0;if(dead||!visible||document.hidden||motionReduced.current)return;
-      if(now-last>=1000/30){
-        last=now;
+      const maskChanged=flushOcclusion();
+      const next=newYearFrameDeadline(now,deadline);deadline=next.deadline;
+      if(next.draw||maskChanged){
         if(now<burstUntil&&now>=nextBurst){
           const x=stage.w*(.16+rand()*.68),y=stage.h*(.18+rand()*.32);
-          burst(x,y,now);nextBurst=now+410+rand()*330;
+          burst(x,y,now);
+          const sound=audioRef.current;
+          if(sound)sound.controller.firework(Date.now()+sound.offset,2*x/Math.max(1,stage.w)-1,sound.lease);
+          nextBurst=now+410+rand()*330;
         }
         render(now);
       }
       raf=requestAnimationFrame(frame);
     };
     const wake=()=>{if(!raf&&!dead&&visible&&!document.hidden&&!motionReduced.current)raf=requestAnimationFrame(frame);};
-    pulseRef.current=(x,y)=>{
+    prepareDistortionRef.current=()=>{
+      if(motionReduced.current||dead||!visible||document.hidden)return true;
+      return distortion.prepare(ctx,stage.w,stage.h,light);
+    };
+    pulseRef.current=(x=stage.cx,y=stage.cy)=>{
       if(!stage.w||!stage.h)return;
       if(motionReduced.current){reducedPulse={x,y};render(performance.now());return;}
       const now=performance.now();pulses.push({x,y,started:now});if(pulses.length>5)pulses.shift();
-      // A small constellation bloom replies to each intentional touch.
-      if(sparks.length<112)burst(x,y,now);
-      wake();
+      if(sparks.length<112)burst(x,y,now);wake();
     };
+    redrawRef.current=()=>{if(motionReduced.current&&visible&&!document.hidden)render(performance.now());};
     midnightRef.current=()=>{
-      if(motionReduced.current)return;
-      const now=performance.now();
-      // The last orbit expands from the real dial into the surrounding sky.
-      // Staggered bursts and a single smooth wave avoid a full-page strobe.
-      pulses.push({x:stage.cx,y:stage.cy,started:now});if(pulses.length>5)pulses.shift();
+      if(motionReduced.current||document.hidden)return;
+      const now=performance.now();distortion.start({now,x:stage.cx,y:stage.cy,light});
       burst(stage.w*.22,stage.h*.26,now);burst(stage.w*.78,stage.h*.22,now);
+      const sound=audioRef.current;
+      if(sound){
+        const at=Date.now()+sound.offset;
+        sound.controller.firework(at,-.56,sound.lease);sound.controller.firework(at,.56,sound.lease);
+      }
       burstUntil=now+6400;nextBurst=now+560;wake();
     };
-    const pointer=(ev:PointerEvent)=>{
-      if(ev.button!==0||!visible||document.hidden)return;
-      if(mode==="ambient"&&ev.target instanceof Node&&!dock.current?.contains(ev.target))setDockOpen(false);
-      const rect=element.getBoundingClientRect();
-      if(ev.clientX<rect.left||ev.clientX>rect.right||ev.clientY<rect.top||ev.clientY>rect.bottom)return;
-      pulseRef.current(ev.clientX-rect.left,ev.clientY-rect.top);
+    let gesture:{id:number;x:number;y:number;at:number;travel:number}|null=null;
+    const pointerDown=(event:PointerEvent)=>{
+      if(event.button!==0||!event.isPrimary||!visible||document.hidden)return;
+      if(ambient&&event.target instanceof Element&&event.target.closest(controlSelector))return;
+      gesture={id:event.pointerId,x:event.clientX,y:event.clientY,at:performance.now(),travel:0};
     };
-    // No preventDefault, pointer capture, touch-action changes, or blocking
-    // transparent hitbox. Ambient mode listens passively to real underlying
-    // interactions; inline mode limits the listener to its own artwork.
-    const input:Window|HTMLElement=mode==="ambient"?window:element;
-    input.addEventListener("pointerdown",pointer as EventListener,{passive:true});
+    const pointerMove=(event:PointerEvent)=>{
+      if(gesture?.id===event.pointerId)gesture.travel=Math.max(gesture.travel,Math.hypot(event.clientX-gesture.x,event.clientY-gesture.y));
+    };
+    const pointerUp=(event:PointerEvent)=>{
+      if(gesture?.id!==event.pointerId)return;
+      const start=gesture;gesture=null;
+      if(!isBackgroundTap(start,{x:event.clientX,y:event.clientY,at:performance.now()}))return;
+      const rect=element.getBoundingClientRect();
+      if(event.clientX<rect.left||event.clientX>rect.right||event.clientY<rect.top||event.clientY>rect.bottom)return;
+      if(ambient&&event.target instanceof Element&&event.target.closest(controlSelector))return;
+      pulseRef.current(event.clientX-rect.left,event.clientY-rect.top);
+    };
+    const pointerCancel=()=>{gesture=null;};
+    const input:Window|HTMLElement=ambient?window:element;
+    // Passive gesture recognition: scrolling, selection, taps on application
+    // controls and all pointer events still belong to their original targets.
+    input.addEventListener("pointerdown",pointerDown as EventListener,{passive:true});
+    input.addEventListener("pointermove",pointerMove as EventListener,{passive:true});
+    input.addEventListener("pointerup",pointerUp as EventListener,{passive:true});
+    input.addEventListener("pointercancel",pointerCancel,{passive:true});
     const resizeObserver=typeof ResizeObserver!=="undefined"?new ResizeObserver(resize):null;
     resizeObserver?.observe(element);
     const dial=element.querySelector("[data-new-year-clock]");if(dial)resizeObserver?.observe(dial);
-    const dockObserver=mode==="ambient"&&typeof ResizeObserver!=="undefined"?new ResizeObserver(()=>{positionDock();scheduleOcclusion();render(performance.now());}):null;
-    if(dock.current)dockObserver?.observe(dock.current);
     const intersection=typeof IntersectionObserver!=="undefined"?new IntersectionObserver(([entry])=>{
-      visible=entry.isIntersecting;if(visible){render(performance.now());wake();}else cancel();
+      visible=entry.isIntersecting;if(visible){flushOcclusion();render(performance.now());wake();}else cancel();
     },{threshold:0}):null;
     intersection?.observe(element);
-    const onVisibility=()=>{if(document.hidden)cancel();else{render(performance.now());wake();}};
+    const onVisibility=()=>{
+      if(document.hidden){gesture=null;cancel();distortion.stop();if(dirtyFrame){cancelAnimationFrame(dirtyFrame);dirtyFrame=0;}}
+      else{flushOcclusion();render(performance.now());wake();}
+    };
     const onMotion=()=>{
       motionReduced.current=!animated||reducedQuery.matches;
-      if(motionReduced.current){cancel();sparks.length=0;pulses.length=0;burstUntil=0;render(performance.now());}
-      else {reducedPulse=null;wake();}
+      if(motionReduced.current){
+        cancel();distortion.stop();if(dirtyFrame){cancelAnimationFrame(dirtyFrame);dirtyFrame=0;}flushOcclusion();
+        sparks.length=0;pulses.length=0;burstUntil=0;render(performance.now());
+      }else{if(dirtyFrame){cancelAnimationFrame(dirtyFrame);dirtyFrame=0;}reducedPulse=null;wake();}
     };
-    document.addEventListener("visibilitychange",onVisibility);
-    reducedQuery.addEventListener("change",onMotion);
-    const onScroll=()=>scheduleOcclusion();
-    const onWindowResize=()=>scheduleOcclusion(true);
-    const observer=mode==="ambient"&&typeof MutationObserver!=="undefined"?new MutationObserver(records=>{
+    document.addEventListener("visibilitychange",onVisibility);reducedQuery.addEventListener("change",onMotion);
+    const onScroll=()=>scheduleOcclusion(),onWindowResize=()=>scheduleOcclusion(true);
+    const observer=ambient&&typeof MutationObserver!=="undefined"?new MutationObserver(records=>{
       const external=records.filter(record=>!element.contains(record.target)&&!element.contains(record.target.parentElement));
       if(external.length){
         const refresh=external.some(record=>record.type==="childList"&&[...Array.from(record.addedNodes),...Array.from(record.removedNodes)].some(n=>n.nodeType===Node.ELEMENT_NODE));
@@ -442,81 +690,56 @@ export function NewYearScene({className="",compact=false,animated=true,mode="inl
       }
     }):null;
     observer?.observe(document.body,{subtree:true,childList:true,characterData:true,attributes:true,attributeFilter:["class","hidden","open","aria-expanded"]});
-    if(mode==="ambient"){
-      window.addEventListener("scroll",onScroll,{passive:true,capture:true});
-      window.addEventListener("resize",onWindowResize,{passive:true});
-    }
+    const themeObserver=ambient&&typeof MutationObserver!=="undefined"?new MutationObserver(()=>{
+      const next=document.documentElement.dataset.theme==="light";
+      if(next!==light){light=next;colors=skyColors(light);paintStatic();render(performance.now());}
+    }):null;
+    themeObserver?.observe(document.documentElement,{attributes:true,attributeFilter:["data-theme"]});
+    if(ambient){window.addEventListener("scroll",onScroll,{passive:true,capture:true});window.addEventListener("resize",onWindowResize,{passive:true});}
     resize();wake();
     return ()=>{
       dead=true;cancel();if(dirtyFrame)cancelAnimationFrame(dirtyFrame);
-      resizeObserver?.disconnect();dockObserver?.disconnect();intersection?.disconnect();candidateObserver?.disconnect();observer?.disconnect();
+      resizeObserver?.disconnect();intersection?.disconnect();candidateObserver?.disconnect();observer?.disconnect();themeObserver?.disconnect();
       window.removeEventListener("scroll",onScroll,true);window.removeEventListener("resize",onWindowResize);
-      input.removeEventListener("pointerdown",pointer as EventListener);
+      input.removeEventListener("pointerdown",pointerDown as EventListener);input.removeEventListener("pointermove",pointerMove as EventListener);
+      input.removeEventListener("pointerup",pointerUp as EventListener);input.removeEventListener("pointercancel",pointerCancel);
       document.removeEventListener("visibilitychange",onVisibility);reducedQuery.removeEventListener("change",onMotion);
-      pulseRef.current=()=>{};midnightRef.current=null;
+      distortion.dispose();pulseRef.current=()=>{};redrawRef.current=null;midnightRef.current=null;prepareDistortionRef.current=null;
     };
   },[compact,mode,animated]);
 
-  const keyboardPulse=useCallback((e:React.MouseEvent<HTMLButtonElement>)=>{
-    if(e.detail!==0)return; // pointerdown already handled mouse/touch
-    const r=root.current?.getBoundingClientRect(),b=e.currentTarget.getBoundingClientRect();
-    if(r)pulseRef.current(b.left-r.left+b.width/2,b.top-r.top+b.height/2);
-  },[]);
   const count=clock?.count,done=count?.remaining===0;
   const time=count?`${count.days?pad(count.days)+"d ":""}${pad(count.hours)}:${pad(count.minutes)}:${pad(count.seconds)}`:"--:--:--";
-  const angleStyle=clock?{
-    "--ny-hour":`${clock.angles.hour}deg`,"--ny-minute":`${clock.angles.minute}deg`,"--ny-second":`${clock.angles.second}deg`,
-  } as CSSProperties:undefined;
-
-  const content=(
-      <div className={styles.content} id={mode==="ambient"?"rf-new-year-clock-panel":undefined}>
-        <p className={styles.kicker}><span aria-hidden="true"/> {done?"Uma nova órbita":"A última órbita do ano"}</p>
-        <button type="button" data-new-year-clock className={styles.dial} onClick={keyboardPulse} style={angleStyle} aria-label={mode==="ambient"?"Disparar outro pulso cósmico":"Acender o céu com um pulso cósmico"}>
-          <span className={styles.rim} aria-hidden="true"/>
-          <svg viewBox="0 0 160 160" className={styles.marks} aria-hidden="true">
-            {Array.from({length:60},(_,i)=>{
-              const angle=i*TAU/60,r=i%5===0?57:63;
-              return <line key={i} x1={80+Math.sin(angle)*r} y1={80-Math.cos(angle)*r} x2={80+Math.sin(angle)*68} y2={80-Math.cos(angle)*68}
-                stroke={i%5===0?"currentColor":"var(--ny-mark, #6f829f)"} strokeWidth={i%5===0?1.7:.7} strokeLinecap="round"/>;
-            })}
-            <path d="M80 13v12 M147 80h-12 M80 147v-12 M13 80h12" stroke="#efb775" strokeWidth="1.5" strokeLinecap="round"/>
-            <path d="M80 29 L83 35 L80 41 L77 35Z" fill="#efb775"/>
-          </svg>
-          <span className={styles.hour} aria-hidden="true"/>
-          <span className={styles.minute} aria-hidden="true"/>
-          <span className={styles.second} aria-hidden="true"/>
-          <span className={styles.pivot} aria-hidden="true"/>
-          <span className={styles.dialYear} aria-hidden="true">{clock?.year??""}</span>
-        </button>
-        <span className={styles.timer} role="timer" aria-live="off" aria-label={count?`${count.days} dias, ${count.hours} horas, ${count.minutes} minutos, ${count.seconds} segundos até o ano novo`:"Carregando relógio"}>
-          {done?"Feliz Ano Novo!":time}
-        </span>
-        <p className={styles.caption}>{done?`Bem-vindo, ${clock?.year??""}.`:"Toque no relógio para acender o céu."}</p>
-      </div>
-  );
-  return (
-    <section ref={root} className={`${styles.scene} ${mode==="ambient"?styles.ambient:""} ${compact?styles.compact:""} ${!animated?styles.noMotion:""} ${className}`} aria-label="Celebração de Ano Novo">
-      <canvas ref={canvas} className={styles.sky} data-new-year-sky aria-hidden="true"/>
-      {mode==="ambient"?(
-        <div ref={dock} data-new-year-dock className={styles.dock} data-expanded={dockOpen?"true":"false"} onKeyDown={e=>{
-          if(e.key==="Escape"&&dockOpen){setDockOpen(false);e.currentTarget.querySelector<HTMLButtonElement>("[data-ny-dock-toggle]")?.focus();}
-        }}>
-          <button type="button" data-ny-dock-toggle className={styles.dockToggle}
-            aria-label={dockOpen?"Recolher relógio de Ano Novo":"Acender o céu com um pulso cósmico"} aria-expanded={dockOpen} aria-controls={dockOpen?"rf-new-year-clock-panel":undefined}
-            title={dockOpen?"Recolher relógio":"Abrir relógio de Ano Novo"}
-            onClick={e=>{keyboardPulse(e);setDockOpen(v=>!v);}}>
-            {dockOpen?<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/></svg>:
-              <svg viewBox="0 0 40 40" aria-hidden="true">
-                <circle cx="20" cy="20" r="14" fill="none" stroke="currentColor" strokeWidth="1.2"/>
-                <path d="M20 4v3M36 20h-3M20 36v-3M4 20h3" stroke="#efb775" strokeWidth="1.25" strokeLinecap="round"/>
-                <path d="M20 20V11M20 20l7 4" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round"/>
-                <circle cx="20" cy="20" r="1.6" fill="#efb775"/>
-              </svg>}
-          </button>
-          {dockOpen?content:<span className={styles.visuallyHidden} role="timer" aria-live="off">{done?"Feliz Ano Novo!":time}</span>}
-        </div>
-      ):content}
-      <span className={styles.visuallyHidden} role="status">{done?`Feliz Ano Novo de ${clock?.year??""}!`:""}</span>
-    </section>
-  );
+  const readable=count?`${count.days} dias, ${count.hours} horas, ${count.minutes} minutos, ${count.seconds} segundos até o ano novo`:"Carregando relógio";
+  const angleStyle=clock?{"--ny-hour":`${clock.angles.hour}deg`,"--ny-minute":`${clock.angles.minute}deg`,"--ny-second":`${clock.angles.second}deg`} as CSSProperties:undefined;
+  return <section ref={root} className={`${styles.scene} ${mode==="ambient"?styles.ambient:""} ${compact?styles.compact:""} ${!animated?styles.noMotion:""} ${className}`} aria-label={preview?"Prévia da celebração de Ano Novo":"Celebração de Ano Novo"} data-new-year-preview={preview?"true":undefined}>
+    <canvas ref={canvas} className={styles.sky} data-new-year-sky aria-hidden="true"/>
+    <canvas ref={waveCanvas} className={styles.distortion} data-new-year-distortion aria-hidden="true"/>
+    <canvas ref={fireworksCanvas} className={styles.fireworks} aria-hidden="true"/>
+    {mode==="ambient"?<>
+      <span className={styles.visuallyHidden} role="timer" aria-live="off" aria-label={preview?"Prévia: "+readable:readable} data-new-year-clock>{done?"Feliz Ano Novo!":time}</span>
+      <button type="button" className={styles.skyAction} data-new-year-pulse aria-label="Disparar pulso gravitacional no relógio celeste"
+        onFocus={()=>{keyboardFocused.current=true;redrawRef.current?.();}}
+        onBlur={()=>{keyboardFocused.current=false;redrawRef.current?.();}}
+        onClick={()=>pulseRef.current()}>Pulso gravitacional · Enter</button>
+    </>:<div className={styles.content}>
+      <p className={styles.kicker}><span aria-hidden="true"/> {done?"Uma nova órbita":"A última órbita do ano"}</p>
+      <button type="button" data-new-year-clock className={styles.dial} onClick={event=>{if(event.detail===0)pulseRef.current();}} style={angleStyle} aria-label="Acender o céu com um pulso cósmico">
+        <span className={styles.rim} aria-hidden="true"/>
+        <svg viewBox="0 0 160 160" className={styles.marks} aria-hidden="true">
+          {Array.from({length:60},(_,i)=>{
+            const angle=i*TAU/60,r=i%5===0?57:63;
+            return <line key={i} x1={80+Math.sin(angle)*r} y1={80-Math.cos(angle)*r} x2={80+Math.sin(angle)*68} y2={80-Math.cos(angle)*68}
+              stroke={i%5===0?"currentColor":"var(--ny-mark, #6f829f)"} strokeWidth={i%5===0?1.7:.7} strokeLinecap="round"/>;
+          })}
+          <path d="M80 13v12 M147 80h-12 M80 147v-12 M13 80h12" stroke="#efb775" strokeWidth="1.5" strokeLinecap="round"/>
+        </svg>
+        <span className={styles.hour} aria-hidden="true"/><span className={styles.minute} aria-hidden="true"/><span className={styles.second} aria-hidden="true"/>
+        <span className={styles.pivot} aria-hidden="true"/><span className={styles.dialYear} aria-hidden="true">{clock?.year??""}</span>
+      </button>
+      <span className={styles.timer} role="timer" aria-live="off" aria-label={readable}>{done?"Feliz Ano Novo!":time}</span>
+      <p className={styles.caption}>{done?`Bem-vindo, ${clock?.year??""}.`:"Toque no relógio para acender o céu."}</p>
+    </div>}
+    <span className={styles.visuallyHidden} role="status">{done?`Feliz Ano Novo de ${clock?.year??""}!`:""}</span>
+  </section>;
 }

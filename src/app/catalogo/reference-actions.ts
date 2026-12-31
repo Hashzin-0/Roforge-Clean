@@ -48,7 +48,7 @@ import {catalogTabSlugs,type CatalogTab} from "@/lib/catalog-tabs";
 import {getCommunityThemeShelves} from "@/lib/reference-catalog-community-shelves";
 const communityCarouselInput=z.object({
  tab:z.string().refine(v=>Object.hasOwn(catalogTabSlugs,v)),
- query:z.string().max(80),offset:z.number().int().min(0).max(100000),id:z.string().max(100).optional(),
+ query:z.string().max(80),offset:z.number().int().min(0).max(100000),id:z.string().max(100).optional(),strict:z.boolean().optional(),
 }).strict();
 
 export async function searchReferenceCommunityCarousels(raw:unknown){

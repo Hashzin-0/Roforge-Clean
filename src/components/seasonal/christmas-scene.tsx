@@ -1,13 +1,18 @@
 "use client";
 
-import { useEffect, useRef, useState, type CSSProperties, type PointerEvent as ReactPointerEvent } from "react";
+import { lazy, Suspense, useCallback, useEffect, useRef, useState, type PointerEvent as ReactPointerEvent } from "react";
+import { SnowmanWorld } from "./snowman-world";
+import { createSnowmanFollow, type SnowFollow } from "./snowman-follow";
+import { anchorIndex, appendSnowball, hitBandSample, hitSnowman, makeSnowman, nextSnowStep, resolveFollowPoint, type SnowmanModel, type SnowSurfaceAPI, type SurfacePoint } from "./snowman-model";
+const ChristmasTree=lazy(()=>import("./christmas-tree-3d").then(m=>({default:m.ChristmasTree})));
 import styles from "./christmas-scene.module.css";
 
 type XY = { x:number; y:number };
-type SnowBand = { key:string; x:number; step:number; heights:Float32Array; tops:Float32Array; limit:number; text:boolean; collectable:boolean };
+type SnowBand = { key:string; label:string; x:number; step:number; heights:Float32Array; tops:Float32Array; limit:number; text:boolean; collectable:boolean };
 type Flake = { x:number; y:number; vx:number; vy:number; radius:number; turn:number; phase:number; alpha:number; near:boolean; active:boolean };
 type SnowHandle = { key:string; x:number; y:number; name:string; index:number };
-type Engine = { collect:(key:string,index:number)=>number; shake:(x:number,y:number)=>void; redraw:()=>void; handles:()=>void; setPaused:(value:boolean)=>void };
+type Engine = SnowSurfaceAPI & { collect:(key:string,index:number)=>number; shake:(x:number,y:number)=>void; redraw:()=>void; handles:()=>void; setPaused:(value:boolean)=>void };
+type SurfaceStore={values:WeakMap<Element,Map<string,Float32Array>>;ids:WeakMap<Element,number>;nextId:number};
 type Box = { left:number;right:number;top:number;bottom:number };
 const clamp=(v:number,min:number,max:number)=>Math.max(min,Math.min(max,v));
 const SUPPORT_SELECTOR = [
@@ -167,16 +172,16 @@ const average=(arr:Float32Array)=>arr.length?arr.reduce((s,x)=>s+x,0)/arr.length
 /** A single canvas, one fixed pool of flakes. Geometry is remeasured only
  * after scroll/resize/navigation/DOM changes, never inside the animation.
  * Stable per-element arrays make snow survive scrolling away and back. */
-function snowEngine(canvas:HTMLCanvasElement,host:HTMLElement,animated:boolean,interactive:boolean,onHandles:(list:SnowHandle[])=>void):{api:Engine;dispose:()=>void}|null{
+function snowEngine(canvas:HTMLCanvasElement,host:HTMLElement,animated:boolean,interactive:boolean,onHandles:(list:SnowHandle[])=>void,onGeometry:()=>void,store:SurfaceStore):{api:Engine;dispose:()=>void}|null{
   const ctx=canvas.getContext("2d");if(!ctx)return null;
   const layer=document.createElement("canvas"),capCtx=layer.getContext("2d");if(!capCtx)return null;
-  const sprite=flakeSprite(),storage=new WeakMap<Element,Map<string,Float32Array>>(),ids=new WeakMap<Element,number>(),cache=new Map<string,Float32Array>();
-  let nextId=0,bands:SnowBand[]=[],occluders:Box[]=[],bins:SnowBand[][]=[],pool:Flake[]=[];
+  const sprite=flakeSprite(),storage=store.values,ids=store.ids,cache=new Map<string,Float32Array>();
+  let bands:SnowBand[]=[],occluders:Box[]=[],bins:SnowBand[][]=[],pool:Flake[]=[];
   let w=0,h=0,dpr=1,frame=0,last=0,handleAt=0,measureTimer=0,indexTimer=0,disposed=false,paused=false,capDirty=true;
   const stepBin=38,tracked=new Set<Element>(),onScreen=new Set<Element>();
   const intersect=typeof IntersectionObserver!=="undefined"?new IntersectionObserver(entries=>{
     for(const entry of entries){if(entry.isIntersecting)onScreen.add(entry.target);else onScreen.delete(entry.target);}scheduleMeasure();
-  },{root:null,rootMargin:"0px",threshold:0}):undefined;
+  },{root:null,rootMargin:"0px 0px 110px 0px",threshold:0}):undefined;
   function reindex(){
     if(disposed)return;
     const next=new Set<Element>();for(const el of document.querySelectorAll(SUPPORT_SELECTOR+","+TEXT_SELECTOR))if(!host.contains(el))next.add(el);
@@ -186,13 +191,14 @@ function snowEngine(canvas:HTMLCanvasElement,host:HTMLElement,animated:boolean,i
   }
   function scheduleIndex(){if(disposed||indexTimer)return;indexTimer=window.setTimeout(()=>{indexTimer=0;reindex();},90);}
 
-  const keyOf=(el:Element)=>{let k=ids.get(el);if(k===undefined){k=++nextId;ids.set(el,k);}return k;};
+  const keyOf=(el:Element)=>{let k=ids.get(el);if(k===undefined){k=++store.nextId;ids.set(el,k);}return k;};
   function bandFor(el:Element,part:string,x:number,step:number,tops:Float32Array,limit:number,text:boolean,collectable:boolean) {
     let data=storage.get(el);if(!data){data=new Map();storage.set(el,data);}
     const old=data.get(part),id=keyOf(el),levels=old&&old.length===tops.length?old:resampleProfile(old,tops.length,id,limit);data.set(part,levels);
     if(!old&&text&&limit>=4)for(let i=0;i<levels.length;i++)levels[i]=Math.min(limit*.87,limit*.41+levels[i]*1.2);
     else if(!animated&&!old)for(let i=0;i<levels.length;i++)levels[i]*=1.55;
-    return {key:id+":"+part,x,step,tops,heights:levels,limit,text,collectable};
+    const label=(el.getAttribute("aria-label")||el.textContent||el.tagName).trim().replace(/\s+/g," ").slice(0,36);
+    return {key:id+":"+part,label,x,step,tops,heights:levels,limit,text,collectable};
   }
   function resize(){
     const nw=document.documentElement.clientWidth||window.innerWidth,nh=window.innerHeight;
@@ -214,7 +220,7 @@ function snowEngine(canvas:HTMLCanvasElement,host:HTMLElement,animated:boolean,i
     for(const el of candidates){
       if(supports>=MAX_SUPPORTS||host.contains(el))continue;
       const rect=el.getBoundingClientRect();
-      if(!visible(viewportBox(rect),w,h)||rect.width<33||rect.height<14||rect.height>h*1.45||rect.top<0||rect.top>h-12)continue;
+      if(!visible(viewportBox(rect),w,h+110)||rect.width<33||rect.height<14||rect.height>h*1.45||rect.top<0||rect.top>h+100)continue;
       const style=getComputedStyle(el);if(style.visibility==="hidden"||style.display==="none"||Number(style.opacity)<.3)continue;
       const step=w<640?5:6,cols=Math.max(2,Math.ceil(rect.width/step)),pts=clipPolygon(style.clipPath,rect)??svgSurface(el,rect,step);
       const tops=new Float32Array(cols);for(let i=0;i<cols;i++){
@@ -229,9 +235,9 @@ function snowEngine(canvas:HTMLCanvasElement,host:HTMLElement,animated:boolean,i
     for(const el of onScreen){
       if(!el.matches(TEXT_SELECTOR))continue;
       if(texts>=MAX_TEXT||words>=MAX_WORDS||host.contains(el)||el.closest("button,input,select,textarea,[contenteditable=true]"))continue;
-      const r=el.getBoundingClientRect();if(!visible(viewportBox(r),w,h)||r.height<8||r.height>h*.7)continue;texts++;
+      const r=el.getBoundingClientRect();if(!visible(viewportBox(r),w,h+110)||r.height<8||r.height>h*.7)continue;texts++;
       for(const [i,word] of textWords(el,Math.min(8,MAX_WORDS-words)).entries()){
-        if(word.rect.top<=5||!visible(viewportBox(word.rect),w,h))continue;
+        if(word.rect.top<=5||!visible(viewportBox(word.rect),w,h+110))continue;
         const g=glyphTops(word.value,word.rect,getComputedStyle(word.root),cache);if(!g)continue;
         const tops=new Float32Array(g.length);
         for(let j=0;j<g.length;j++)tops[j]=word.rect.top+g[j]!;
@@ -243,7 +249,7 @@ function snowEngine(canvas:HTMLCanvasElement,host:HTMLElement,animated:boolean,i
     for(const b of bands){
       const from=clamp(Math.floor(b.x/stepBin),0,bins.length-1),to=clamp(Math.floor((b.x+b.tops.length*b.step)/stepBin),0,bins.length-1);
       for(let i=from;i<=to;i++)bins[i].push(b);
-    }capDirty=true;redraw();updateHandles();
+    }capDirty=true;redraw();updateHandles();onGeometry();
   }
   function scheduleMeasure(){if(disposed||measureTimer)return;measureTimer=window.setTimeout(()=>{measureTimer=0;measure();},45);}
   function updateHandles(){
@@ -310,7 +316,23 @@ function snowEngine(canvas:HTMLCanvasElement,host:HTMLElement,animated:boolean,i
   }
   function start(){if(!frame&&animated&&!paused&&!document.hidden&&!disposed)frame=requestAnimationFrame(tick);}
   function visibility(){if(document.hidden){cancelAnimationFrame(frame);frame=0;last=0;}else{measure();start();}}
+  function point(b:SnowBand,index:number):SurfacePoint{
+    return {x:b.x+index*b.step,y:b.tops[index]-Math.min(b.heights[index],b.limit),anchor:{key:b.key,u:index/Math.max(1,b.tops.length-1)},label:b.label};
+  }
   const api:Engine={
+    hit(x,y,tolerance=16){
+      let best:SurfacePoint|null=null,d=Infinity;
+      for(const b of bands){const hit=hitBandSample(b.tops,b.x,b.step,x,y,tolerance);if(hit&&hit.distance<d){best=point(b,hit.index);d=hit.distance;}}
+      return best;
+    },
+    resolve(anchor){const b=bands.find(b=>b.key===anchor.key);if(!b)return null;const p=resolveFollowPoint(b,anchor);return p&&p.x>=-30&&p.x<=w+30&&p.y>=-30&&p.y<=h+100?p:null;},
+    next(anchor,target,radius,occupied){return nextSnowStep(bands,anchor,target,radius,occupied);},
+    step(anchor,direction){const b=bands.find(b=>b.key===anchor.key);if(!b)return null;const i=anchorIndex(b.tops,anchor.u);if(i===null)return null;
+      for(let j=i+Math.sign(direction);j>=0&&j<b.tops.length&&Math.abs(j-i)<=4;j+=Math.sign(direction)){if(Number.isFinite(b.tops[j]))return point(b,j);}return null;},
+    targets(){
+      return bands.flatMap(b=>{const i=anchorIndex(b.tops,.5);if(i===null||b.tops[i]<45||b.tops[i]>h-15)return [];return [point(b,i)];});
+    },
+    exists(anchor){const id=Number(anchor.key.split(":")[0]);return [...tracked].some(el=>ids.get(el)===id&&el.isConnected);},
     collect(key,index){
       const band=bands.find(b=>b.key===key);if(!band)return 0;
       const mass=gatherSnow(band.heights,index,Math.max(4,Math.round(34/band.step)));capDirty=true;redraw();updateHandles();return mass;
@@ -331,94 +353,29 @@ function snowEngine(canvas:HTMLCanvasElement,host:HTMLElement,animated:boolean,i
     pool=[];bands=[];bins=[];cache.clear();ctx.clearRect(0,0,w,h);}};
 }
 
-type OrnamentTool="light"|"ruby"|"gold"|"ice"|"star"|"bell"|"remove";
-type Decoration=Exclude<OrnamentTool,"light"|"remove">;
-const ornaments=[{x:50,y:24},{x:27,y:45},{x:73,y:46},{x:50,y:63},{x:23,y:82},{x:77,y:81}] as const;
-const decoration:Record<Decoration,{color:string;label:string}>={
-  ruby:{color:"#e8898a",label:"Enfeite carmim"},gold:{color:"#f6d48b",label:"Enfeite ouro"},
-  ice:{color:"#92d8cd",label:"Enfeite verde gelo"},star:{color:"#e9c777",label:"Estrela dourada"},
-  bell:{color:"#efc478",label:"Sino dourado"},
-};
-type Placed={kind:Decoration;lit:boolean}|null;
-const defaultOrnaments:readonly Placed[]=[{kind:"star",lit:true},{kind:"ruby",lit:true},{kind:"gold",lit:true},null,{kind:"ice",lit:true},null];
-const paletteTools:readonly {id:OrnamentTool;title:string}[]=[
-  {id:"light",title:"Acender/apagar"},{id:"ruby",title:"Bola carmim"},{id:"gold",title:"Bola dourada"},
-  {id:"ice",title:"Bola gelo"},{id:"star",title:"Estrela"},{id:"bell",title:"Sino"},{id:"remove",title:"Retirar"},
-];
-function OrnamentIcon({kind}:{kind:OrnamentTool}){
-  return <svg width="19" height="19" viewBox="0 0 20 20" aria-hidden="true" focusable="false">
-    {kind==="star"?<path d="M10 1.6L12.3 7.2L18.4 7.6L13.7 11.5L15.1 17.5L10 14.2L4.9 17.5L6.3 11.5L1.6 7.6L7.7 7.2Z" fill="currentColor" stroke="#fff3" strokeWidth=".6"/>:
-    kind==="bell"?<><path d="M7 4Q10 1 13 4L14.2 11L17 14H3L5.8 11Z" fill="currentColor" stroke="#fff3" strokeWidth=".7"/><circle cx="10" cy="16" r="1.7" fill="currentColor"/></>:
-    kind==="remove"?<path d="M5 5L15 15M15 5L5 15" stroke="currentColor" strokeWidth="2" strokeLinecap="round"/>:
-    kind==="light"?<><circle cx="10" cy="10" r="3.1" fill="currentColor"/><path d="M10 1V4M10 16V19M1 10H4M16 10H19M3.6 3.6L5.8 5.8M14.2 14.2L16.4 16.4M16.4 3.6L14.2 5.8M5.8 14.2L3.6 16.4" stroke="currentColor" strokeWidth="1.2" strokeLinecap="round"/></>:
-    <><path d="M8 3H12V6H8Z" fill="#dccb95"/><circle cx="10" cy="11.5" r="6.1" fill="currentColor"/><ellipse cx="7.6" cy="8.7" rx="1.7" ry="2.4" fill="#fff7" transform="rotate(25 7.6 8.7)"/></>}
-  </svg>;
-}
-function TreeArt(){
-  return <svg className={styles.treeArt} viewBox="0 0 152 218" aria-hidden="true" focusable="false">
-    <defs>
-      <linearGradient id="rf-xmas-trunk" x1="0" x2="1"><stop stopColor="#4b3020"/><stop offset=".48" stopColor="#9c6f3f"/><stop offset="1" stopColor="#33241c"/></linearGradient>
-      <linearGradient id="rf-xmas-pine1" x1=".05" y1=".07" x2=".83" y2=".92"><stop stopColor="#72a47b"/><stop offset=".38" stopColor="#376548"/><stop offset="1" stopColor="#123b2b"/></linearGradient>
-      <linearGradient id="rf-xmas-pine2" x1=".1" y1=".02" x2=".92" y2="1"><stop stopColor="#5a8661"/><stop offset=".42" stopColor="#2f6247"/><stop offset="1" stopColor="#0b2d23"/></linearGradient>
-      <linearGradient id="rf-xmas-snow" x1="0" y1="0" x2="0" y2="1"><stop stopColor="#fff"/><stop offset=".55" stopColor="#e2f0f1"/><stop offset="1" stopColor="#a5cbd2"/></linearGradient>
-      <radialGradient id="rf-xmas-star"><stop stopColor="#fff8bc"/><stop offset=".56" stopColor="#f0cb77"/><stop offset="1" stopColor="#a66929"/></radialGradient>
-    </defs>
-    <ellipse cx="76" cy="207" rx="63" ry="7" fill="#cde1e8" opacity=".14"/>
-    <path d="M67 165C69 182 65 198 62 207H90C84 193 84 176 85 165Z" fill="url(#rf-xmas-trunk)"/>
-    <g fill="url(#rf-xmas-pine2)">
-      <path d="M76 85C55 121 20 149 9 176Q23 175 19 183Q31 179 28 187Q45 182 43 189Q55 183 61 190Q76 183 92 191Q94 182 107 189Q112 180 125 184Q124 175 141 178C112 149 92 117 76 85Z"/>
-      <path d="M75 59C61 94 31 119 19 144Q30 140 29 150Q42 145 39 151Q51 149 49 155Q62 150 70 158Q84 154 92 158Q98 149 111 153Q112 144 130 148C110 123 83 94 75 59Z" fill="url(#rf-xmas-pine1)"/>
-      <path d="M76 31C61 67 40 90 28 117Q39 114 36 120Q47 116 49 122Q58 119 69 127Q78 121 87 127Q92 119 104 123Q105 115 118 117C97 91 84 56 76 31Z"/>
-      <path d="M77 14C66 41 49 62 42 82Q50 80 49 87Q61 83 62 91Q77 84 86 93Q92 85 108 86C93 66 84 38 77 14Z" fill="url(#rf-xmas-pine1)"/>
-    </g>
-    <g fill="none" stroke="#a4b998" strokeWidth="1.65" opacity=".57" strokeLinecap="round">
-      <path d="M76 29Q64 51 54 63M77 54Q61 82 43 89M79 64Q92 91 107 98M76 96Q57 121 39 130M79 93Q98 124 116 135M77 130Q44 162 24 163M79 145Q109 167 126 173"/>
-      {[0,1,2,3].map(i=><path key={i} d={`M${35+i*9} ${165-i*6}l-7 2m${11+i*8} ${-10-i*3}l-4 5`} strokeWidth=".8"/>)}
-    </g>
-    <g fill="url(#rf-xmas-snow)">
-      <path d="M41 80Q50 79 58 74Q65 72 63 77Q60 82 69 84Q60 89 50 86Q43 88 41 80Z"/>
-      <path d="M28 116Q39 112 45 106Q54 100 58 107Q49 113 57 116Q66 117 66 121Q57 125 48 120Q39 122 36 119Z"/>
-      <path d="M93 116Q100 113 106 116L118 117Q111 123 104 122Q99 119 93 120Z"/>
-      <path d="M19 144Q29 142 38 136Q47 131 45 140Q45 144 56 147Q44 151 35 147Q27 151 19 144Z"/>
-      <path d="M9 176Q23 175 30 169Q39 166 44 169Q47 173 58 175Q46 182 35 177Q28 182 18 180Z"/>
-      <path d="M96 180Q111 171 122 174Q131 172 141 178Q133 184 123 181Q114 186 105 182Z"/>
-    </g>
-    <g fill="none" stroke="#d6ab67" strokeWidth="1.5" opacity=".9"><path d="M49 75Q72 88 96 79M37 115Q72 136 111 118M22 155Q76 180 126 157"/></g>
-    <path d="M77 2L81 13L93 13L84 20L87 32L77 25L66 32L70 20L61 13L73 13Z" fill="url(#rf-xmas-star)" stroke="#efd897" strokeWidth="1.2"/>
-  </svg>;
-}
-function Snowman({progress}:{progress:number}){
-  const scale=[clamp(progress*3,0,1),clamp(progress*3-1,0,1),clamp(progress*3-2,0,1)];
-  const body=[{cx:54,cy:114,r:31,fill:scale[0]},{cx:54,cy:73,r:23,fill:scale[1]},{cx:54,cy:39,r:17,fill:scale[2]}];
-  return <svg viewBox="0 0 108 153" className={styles.snowmanArt} aria-hidden="true" focusable="false">
-    <defs><radialGradient id="rf-xmas-snowman" cx=".36" cy=".22" r=".83"><stop stopColor="#fff"/><stop offset=".56" stopColor="#f3fbff"/><stop offset=".86" stopColor="#a9c8de"/><stop offset="1" stopColor="#7d9cb6"/></radialGradient><linearGradient id="rf-xmas-scarf"><stop stopColor="#e58687"/><stop offset=".6" stopColor="#a73f4c"/><stop offset="1" stopColor="#702b37"/></linearGradient></defs>
-    <ellipse cx="54" cy="145" rx="38" ry="4" fill="#b2d7e6" opacity=".25"/>
-    {body.map(b=><g key={b.cy}><circle cx={b.cx} cy={b.cy} r={b.r} fill="none" stroke="#c3e3ec" strokeDasharray="3 5" opacity=".38"/><circle cx={b.cx} cy={b.cy+b.r*(1-b.fill)} r={b.r*b.fill} fill="url(#rf-xmas-snowman)" opacity={b.fill>0?1:0}/></g>)}
-    {scale[1]>.82&&<><g stroke="#775136" strokeWidth="2.5" strokeLinecap="round" fill="none"><path d="M35 73L16 58L7 56M16 58L16 48M73 72L95 59L102 48M95 59L104 59"/></g><circle cx="54" cy="82" r="2.1" fill="#42515b"/><circle cx="54" cy="95" r="2.1" fill="#42515b"/></>}
-    {scale[2]>.85&&<><path d="M37 56Q54 63 71 56L68 65Q54 70 40 64Z" fill="url(#rf-xmas-scarf)"/><path d="M62 63L71 82L78 79L69 62Z" fill="#a73f4c"/><circle cx="48" cy="37" r="1.8" fill="#26333c"/><circle cx="60" cy="37" r="1.8" fill="#26333c"/>
-    <path d="M54 41L68 43L55 46Z" fill="#ed9c45"/><path d="M48 49Q54 53 60 49" fill="none" stroke="#485057" strokeWidth="1.2" strokeLinecap="round"/><path d="M35 22H73L69 26H39Z" fill="#29373e"/><path d="M44 5H65L69 23H40Z" fill="#35464e"/><path d="M42 17H67L69 22H40Z" fill="#b14854"/></>}
-  </svg>;
-}
-
 export type ChristmasSceneProps={animated?:boolean;interactive?:boolean};
 /** Mounted once by the theme shell. All decorations are opt-in and scoped;
  * no listeners intercept scrolling or unrelated pointer/touch interactions. */
 export function ChristmasScene({animated=true,interactive=true}:ChristmasSceneProps){
   const host=useRef<HTMLDivElement>(null),canvas=useRef<HTMLCanvasElement>(null),engine=useRef<Engine|null>(null);
-  const carry=useRef<HTMLDivElement>(null),drop=useRef<HTMLDivElement>(null),tree=useRef<HTMLDivElement>(null);
+  const follower=useRef<SnowFollow|null>(null);
+  const store=useRef<SurfaceStore>({values:new WeakMap(),ids:new WeakMap(),nextId:0});
+  const carry=useRef<HTMLDivElement>(null),tree=useRef<HTMLDivElement>(null);
   const drag=useRef<{handle:SnowHandle;pointer:number;x:number;y:number;moved:boolean}|null>(null);
-  const suppressClick=useRef(0),handlesRef=useRef<SnowHandle[]>([]),lastTreeDrag=useRef<{x:number;pointer:number}|null>(null);
-  const [handles,setHandles]=useState<SnowHandle[]>([]),[open,setOpen]=useState(false),[mass,setMass]=useState(0);
-  const [placed,setPlaced]=useState<readonly Placed[]>(defaultOrnaments),[tool,setTool]=useState<OrnamentTool>("light"),[paused,setPaused]=useState(false),[reduced,setReduced]=useState(false);
-  const decorate=(i:number)=>{
-    const current=placed[i];
-    if(tool==="remove"){if(current){setPlaced(a=>a.map((o,j)=>j===i?null:o));setAnnouncement("Enfeite retirado da árvore.");}return;}
-    if(tool==="light"&&current){setPlaced(a=>a.map((o,j)=>j===i&&o?{...o,lit:!o.lit}:o));setAnnouncement(current.lit?"Enfeite apagado.":"Enfeite aceso.");return;}
-    const kind=tool==="light"?"gold":tool;
-    setPlaced(a=>a.map((o,j)=>j===i?{kind,lit:true}:o));setAnnouncement(decoration[kind].label+" colocado no ramo.");
-  };
-  const [shaking,setShaking]=useState(false),[announcement,setAnnouncement]=useState("");
-  const allowMotion=animated&&!reduced,progress=clamp(mass/145,0,1);
+  const suppressClick=useRef(0),handlesRef=useRef<SnowHandle[]>([]),serial=useRef(0),blockClick=useRef<{x:number;y:number;until:number}|null>(null);
+  const modelsRef=useRef<SnowmanModel[]>([]),armedRef=useRef(0);
+  const [models,setModels]=useState<SnowmanModel[]>([]),[armed,setArmedState]=useState(0),[geometry,setGeometry]=useState(0),[reserve,setReserve]=useState(0);
+  const [handles,setHandles]=useState<SnowHandle[]>([]),[open,setOpen]=useState(false);
+  const [paused,setPaused]=useState(false),[reduced,setReduced]=useState(false),[announcement,setAnnouncement]=useState("");
+  const allowMotion=animated&&!reduced;
+  const setArmed=useCallback((value:number)=>{armedRef.current=value;setArmedState(value);},[]);
+  const putAway=useCallback(()=>{
+    const amount=armedRef.current;
+    setReserve(r=>r+amount);setArmed(0);setAnnouncement("Neve guardada para usar depois.");
+  },[setArmed]);
+  const changeModels=useCallback((next:SnowmanModel[])=>{modelsRef.current=next;setModels(next);},[]);
+  const updateModel=useCallback((id:string,next:SnowmanModel)=>changeModels(modelsRef.current.map(m=>m.id===id?next:m)),[changeModels]);
+  const locate=(m:SnowmanModel)=>engine.current?.resolve(m.anchor)??null;
   useEffect(()=>{
     const media=window.matchMedia("(prefers-reduced-motion: reduce)"),sync=()=>setReduced(media.matches);
     sync();media.addEventListener("change",sync);return()=>media.removeEventListener("change",sync);
@@ -427,106 +384,151 @@ export function ChristmasScene({animated=true,interactive=true}:ChristmasScenePr
     if(!host.current||!canvas.current)return;
     if(window.matchMedia("(prefers-reduced-motion: reduce)").matches&&allowMotion)return;
     const runtime=snowEngine(canvas.current,host.current,allowMotion,interactive,list=>{
-      // No shifting captured hitboxes while a snowball is mid-drag.
       if(drag.current)return;
       const old=handlesRef.current;
       if(old.length===list.length&&old.every((p,i)=>p.key===list[i].key&&p.index===list[i].index&&Math.abs(p.x-list[i].x)<1&&Math.abs(p.y-list[i].y)<1))return;
       handlesRef.current=list;setHandles(list);
-    });
-    engine.current=runtime?.api??null;return()=>{runtime?.dispose();engine.current=null;};
-  },[allowMotion,interactive]);
+    },()=>{
+      follower.current?.geometryChanged();
+      if(modelsRef.current.length&&engine.current){
+        const still=modelsRef.current.filter(m=>engine.current!.exists(m.anchor));
+        if(still.length!==modelsRef.current.length)changeModels(still);
+      }
+      if(modelsRef.current.length||armedRef.current>0)setGeometry(v=>v+1);
+    },store.current);
+    engine.current=runtime?.api??null;
+    return()=>{runtime?.dispose();engine.current=null;};
+  },[allowMotion,interactive,changeModels]);
+  useEffect(()=>{
+    if(!host.current||!interactive||!allowMotion)return;
+    const follow=createSnowmanFollow({host:host.current,surface:()=>engine.current,models:()=>modelsRef.current,
+      blocked:()=>armedRef.current>0||drag.current!==null,commit:anchors=>{
+        changeModels(modelsRef.current.map(m=>{const a=anchors.get(m.id);return a?{...m,anchor:a}:m;}));
+      }});
+    follower.current=follow;return()=>{follow.dispose();follower.current=null;};
+  },[allowMotion,interactive,changeModels]);
   useEffect(()=>engine.current?.setPaused(paused),[paused]);
   useEffect(()=>{const id=requestAnimationFrame(()=>engine.current?.handles());return()=>cancelAnimationFrame(id);},[open]);
-  const addSnow=(h:SnowHandle)=>{
-    const collected=engine.current?.collect(h.key,h.index)??0;
-    if(collected>0){setMass(m=>Math.min(145,m+collected));setOpen(true);setAnnouncement("Neve recolhida para o boneco de neve.");}
+  const choose=useCallback((x:number,y:number):{model?:SnowmanModel;surface?:SurfacePoint}|null=>{
+    for(const model of [...modelsRef.current].reverse()){
+      const at=engine.current?.resolve(model.anchor);
+      if(at&&hitSnowman(model,x-at.x,y-at.y,12)){
+        return model.radii.length<3?{model}:null;
+      }
+    }
+    const surface=engine.current?.hit(x,y,18);return surface?{surface}:null;
+  },[]);
+  const install=useCallback((target:{model?:SnowmanModel;surface?:SurfacePoint},mass:number)=>{
+    if(mass<=0)return false;
+    if(target.model){
+      const next=appendSnowball(target.model,mass);if(next===target.model)return false;
+      updateModel(next.id,next);setAnnouncement(next.radii.length===2?"Duas bolas! Caíram dois galhos, dois olhos e uma cenoura.": "Três bolas! Chapéu e cachecol liberados.");return true;
+    }
+    if(target.surface){
+      if(modelsRef.current.length>=24){setAnnouncement("Há 24 bonecos; retire um para construir outro.");return false;}
+      const model=makeSnowman("man"+(++serial.current),target.surface.anchor,mass);changeModels([...modelsRef.current,model]);
+      setAnnouncement("Primeira bola na superfície. Recolha outra para construir o boneco.");return true;
+    }return false;
+  },[changeModels,updateModel]);
+  const placeOn=(id:string)=>{
+    const m=modelsRef.current.find(x=>x.id===id);
+    if(m&&armedRef.current>0&&install({model:m},armedRef.current))setArmed(0);
+  };
+  const collect=(h:SnowHandle)=>{
+    const amount=engine.current?.collect(h.key,h.index)??0;if(amount<=0)return;
+    setArmed(armedRef.current+amount);setAnnouncement("Bola de neve pronta. Toque no topo de uma letra, card ou no boneco; ou arraste outra bola.");
   };
   function beginDrag(e:ReactPointerEvent<HTMLButtonElement>,handle:SnowHandle){
     if(e.button!==0||drag.current)return;e.stopPropagation();
-    drag.current={handle,pointer:e.pointerId,x:e.clientX,y:e.clientY,moved:false};suppressClick.current=0;
-    e.currentTarget.setPointerCapture(e.pointerId);
+    drag.current={handle,pointer:e.pointerId,x:e.clientX,y:e.clientY,moved:false};suppressClick.current=0;e.currentTarget.setPointerCapture(e.pointerId);
   }
   function moveDrag(e:ReactPointerEvent<HTMLButtonElement>){
     const d=drag.current;if(!d||e.pointerId!==d.pointer)return;
     if(!d.moved&&Math.hypot(e.clientX-d.x,e.clientY-d.y)<7)return;
-    if(!d.moved){d.moved=true;setOpen(true);suppressClick.current=performance.now()+250;}
-    e.stopPropagation();
-    if(carry.current){carry.current.hidden=false;carry.current.style.transform=`translate3d(${e.clientX-19}px,${e.clientY-19}px,0)`;}
-    const box=drop.current?.getBoundingClientRect();
-    drop.current?.classList.toggle(styles.dropActive,!!box&&e.clientX>=box.left&&e.clientX<=box.right&&e.clientY>=box.top&&e.clientY<=box.bottom);
+    d.moved=true;suppressClick.current=performance.now()+250;e.stopPropagation();
+    if(carry.current){carry.current.hidden=false;carry.current.style.transform=`translate3d(${e.clientX-19}px,${e.clientY-19}px,0)`;carry.current.dataset.valid=choose(e.clientX,e.clientY)?"yes":"no";}
   }
   function endDrag(e:ReactPointerEvent<HTMLButtonElement>,cancel=false){
-    const d=drag.current;if(!d||e.pointerId!==d.pointer)return;drag.current=null;drop.current?.classList.remove(styles.dropActive);
-    if(carry.current)carry.current.hidden=true;
+    const d=drag.current;if(!d||e.pointerId!==d.pointer)return;drag.current=null;if(carry.current)carry.current.hidden=true;
     if(e.currentTarget.hasPointerCapture(e.pointerId))e.currentTarget.releasePointerCapture(e.pointerId);
-    if(d.moved){
-      const box=drop.current?.getBoundingClientRect(),inside=box&&e.clientX>=box.left&&e.clientX<=box.right&&e.clientY>=box.top&&e.clientY<=box.bottom;
-      if(!cancel&&inside)addSnow(d.handle);
-      else setAnnouncement("Neve permanece onde estava.");
-      suppressClick.current=performance.now()+250;
-    }else if(!cancel){
-      // Pointer up is the actual activation. The hitbox may move as the
-      // pile shrinks, so do not depend on a synthesized mobile click.
-      suppressClick.current=performance.now()+250;addSnow(d.handle);
-    }engine.current?.handles();
+    if(d.moved&&!cancel){
+      const target=choose(e.clientX,e.clientY);
+      if(target){const amount=engine.current?.collect(d.handle.key,d.handle.index)??0;const total=amount+armedRef.current;
+        if(!install(target,total))setArmed(total);else setArmed(0);}
+      else setAnnouncement("A neve permanece onde estava. Procure uma borda ou o topo de uma letra.");
+    }else if(!cancel)collect(d.handle);
+    suppressClick.current=performance.now()+250;engine.current?.handles();
   }
-  const shakeTree=()=>{
-    if(!tree.current)return;
-    const r=tree.current.getBoundingClientRect();engine.current?.shake(r.left+r.width*.5,r.top+r.height*.34);
-    if(allowMotion)setShaking(true);
-    setAnnouncement("Árvore balançada, neve solta dos ramos.");
-  };
+  // When the user has explicitly collected snow, only a completed tap on
+  // a real measured surface is intercepted; pan/scroll/cancel stay native.
+  useEffect(()=>{
+    if(!interactive||armed<=0)return;
+    let down:{x:number;y:number;pointer:number}|null=null;
+    const onDown=(e:PointerEvent)=>{
+      if(e.button!==0||host.current?.contains(e.target as Node))return;
+      down={x:e.clientX,y:e.clientY,pointer:e.pointerId};
+    };
+    const onMove=(e:PointerEvent)=>{if(down&&e.pointerId===down.pointer&&Math.hypot(e.clientX-down.x,e.clientY-down.y)>8)down=null;};
+    const onCancel=()=>{down=null;};
+    const onUp=(e:PointerEvent)=>{
+      if(!down||e.pointerId!==down.pointer)return;
+      const d=down;down=null;if(Math.hypot(e.clientX-d.x,e.clientY-d.y)>8)return;
+      const target=choose(e.clientX,e.clientY);if(!target||!install(target,armedRef.current))return;
+      blockClick.current={x:e.clientX,y:e.clientY,until:performance.now()+400};e.preventDefault();e.stopPropagation();setArmed(0);
+    };
+    const onKey=(e:KeyboardEvent)=>{if(e.key==="Escape"&&armedRef.current>0)putAway();};
+    window.addEventListener("pointerdown",onDown,{passive:true,capture:true});window.addEventListener("pointermove",onMove,{passive:true,capture:true});
+    window.addEventListener("pointerup",onUp,true);window.addEventListener("pointercancel",onCancel,true);window.addEventListener("keydown",onKey);
+    return()=>{window.removeEventListener("pointerdown",onDown,true);window.removeEventListener("pointermove",onMove,true);window.removeEventListener("pointerup",onUp,true);
+      window.removeEventListener("pointercancel",onCancel,true);window.removeEventListener("keydown",onKey);};
+  },[armed,interactive,choose,install,putAway,setArmed]);
+  useEffect(()=>{
+    const onClick=(e:MouseEvent)=>{const b=blockClick.current;if(!b)return;blockClick.current=null;
+      if(performance.now()<=b.until&&Math.hypot(e.clientX-b.x,e.clientY-b.y)<12){e.preventDefault();e.stopImmediatePropagation();}};
+    window.addEventListener("click",onClick,true);return()=>window.removeEventListener("click",onClick,true);
+  },[]);
+  const shakeTree=()=>{if(!tree.current)return;const r=tree.current.getBoundingClientRect();engine.current?.shake(r.left+r.width*.5,r.top+r.height*.34);setAnnouncement("Neve solta dos ramos.");};
+  // Geometry changes are tied to viewport motion, not every snowfall frame.
+  // Reading this state makes all visible anchors resolve again after resize.
+  void geometry;
+  const targets=armed?engine.current?.targets()??[]:[];
   return <div className={styles.scene} ref={host} data-christmas-scene="" data-christmas-motion={allowMotion?"on":"off"}>
     <canvas ref={canvas} className={styles.canvas} aria-hidden="true" />
     {interactive&&<>
       <div className={styles.gatherLayer}>
-        {handles.map(h=><button key={h.key} type="button" aria-label={h.name+"; toque para juntar ou arraste até o boneco"} title={h.name}
+        {handles.map(h=><button key={h.key} type="button" aria-label={h.name+"; toque para colher ou arraste a bola"} title={h.name}
           className={styles.gather} style={{left:h.x,top:h.y}} onPointerDown={e=>beginDrag(e,h)} onPointerMove={moveDrag}
           onPointerUp={e=>endDrag(e)} onPointerCancel={e=>endDrag(e,true)}
-          onClick={e=>{e.stopPropagation();if(suppressClick.current>performance.now()){suppressClick.current=0;return;}addSnow(h);}}>
+          onClick={e=>{e.stopPropagation();if(suppressClick.current>performance.now()){suppressClick.current=0;return;}collect(h);}}>
           <span className={styles.snowball} aria-hidden="true"/></button>)}
       </div>
       <div className={styles.carry} ref={carry} hidden aria-hidden="true"><span className={styles.snowball}/></div>
+      <SnowmanWorld models={models} locate={locate} surface={engine.current} update={updateModel}
+        remove={id=>changeModels(modelsRef.current.filter(m=>m.id!==id))} status={setAnnouncement} armed={armed>0} placeOn={placeOn} animated={allowMotion}/>
+      {armed>0&&<div className={styles.placement} aria-label="Bola de neve pronta">
+        <span className={styles.snowball} aria-hidden="true"/>
+        <span><strong>Neve pronta</strong><small>Toque numa borda, letra ou boneco.</small></span>
+        <label className={styles.placementPick}><span className={styles.srOnly}>Escolher superfície por teclado</span>
+          <select value="" aria-label="Colocar bola em superfície" onChange={e=>{const v=e.target.value;
+            if(v.startsWith("man:"))placeOn(v.slice(4));else{const p=targets[Number(v)];if(p&&install({surface:p},armedRef.current))setArmed(0);}}}>
+            <option value="">Escolher local</option>
+            {models.filter(m=>m.radii.length<3&&locate(m)).map(m=><option key={m.id} value={"man:"+m.id}>Adicionar ao boneco ({m.radii.length} bolas)</option>)}
+            {targets.map((p,i)=><option key={p.anchor.key+":"+i} value={i}>{p.label||"Superfície"} ({i+1})</option>)}
+          </select>
+        </label>
+        <button type="button" className={styles.cancelBuild} aria-label="Cancelar colocação de neve" onClick={putAway}>×</button>
+      </div>}
       <aside className={styles.station} aria-label="Interações de Natal">
         <button type="button" className={styles.stationToggle} aria-expanded={open} aria-controls="rf-xmas-station-panel"
-          onClick={()=>setOpen(v=>!v)} title={open?"Recolher painel de Natal":"Abrir árvore e boneco de neve"}>
+          onClick={()=>setOpen(v=>!v)} title={open?"Recolher painel de Natal":"Abrir árvore de Natal"}>
           <svg viewBox="0 0 32 32" className={styles.toggleTree} aria-hidden="true"><path d="M16 2L6 15H11L3 24H14V29H18V24H29L21 15H26Z" fill="#6da67c" stroke="#abd1a7" strokeWidth=".8"/><path d="M16 2L18 7H14Z" fill="#ffda8e"/><path d="M7 20L25 17" stroke="#e5c579" strokeWidth="1.2"/><circle cx="10" cy="19" r="1.7" fill="#ed8c91"/><circle cx="21" cy="18" r="1.7" fill="#ffe1a1"/></svg>
-          <span>Natal<small>{Math.round(progress*100)}% de neve</small></span><span className={styles.toggleChevron} aria-hidden="true">{open?"−":"+"}</span>
+          <span>Natal<small>{models.length} boneco{models.length!==1?"s":""}</small></span><span className={styles.toggleChevron} aria-hidden="true">{open?"−":"+"}</span>
         </button>
         {open&&<div id="rf-xmas-station-panel" className={styles.panel}>
           <div className={styles.panelHead}><strong>Pequeno Natal</strong>{allowMotion&&<button className={styles.pause} type="button" onClick={()=>setPaused(x=>!x)} aria-pressed={paused}>{paused?"Retomar neve":"Pausar neve"}</button>}</div>
-          <div className={styles.stationContent}>
-            <div className={styles.treeColumn}>
-              <div className={styles.tree + (shaking?" "+styles.shaking:"")} ref={tree} onAnimationEnd={()=>setShaking(false)}>
-                <TreeArt/>
-                {ornaments.map((o,i)=>{const item=placed[i],info=item?decoration[item.kind]:undefined;
-                  return <button type="button" key={i} aria-label={info?.label??"Ramo vazio "+(i+1)} aria-pressed={item?.lit??false}
-                    title={info?.label??"Colocar enfeite"} className={styles.ornament}
-                    style={{left:o.x+"%",top:o.y+"%","--bulb":info?.color??"#b8d2bd"} as CSSProperties}
-                    onClick={()=>decorate(i)}>
-                    {item?<span className={item.lit?styles.ornamentLit:styles.ornamentUnlit}><OrnamentIcon kind={item.kind}/></span>:
-                    <span className={styles.emptyAnchor} aria-hidden="true">+</span>}
-                  </button>;})}
-              </div>
-              <button type="button" className={styles.shake} onClick={shakeTree}
-                onPointerDown={e=>{lastTreeDrag.current={x:e.clientX,pointer:e.pointerId};e.currentTarget.setPointerCapture(e.pointerId);}}
-                onPointerMove={e=>{const d=lastTreeDrag.current;if(d&&d.pointer===e.pointerId&&Math.abs(e.clientX-d.x)>15){d.x=e.clientX;shakeTree();}}}
-                onPointerUp={()=>{lastTreeDrag.current=null;}} onPointerCancel={()=>{lastTreeDrag.current=null;}}>Balançar árvore</button>
-            </div>
-            <div className={styles.drop} ref={drop} aria-label="Solte aqui a neve para construir o boneco">
-              <Snowman progress={progress}/>
-              <span>{Math.round(progress*100)}%</span>
-              <progress max={100} value={Math.round(progress*100)} aria-label="Boneco de neve concluído"/>
-              {progress>=1&&<button className={styles.reset} type="button" onClick={()=>{setMass(0);setAnnouncement("Um novo boneco de neve pode ser criado.");}}>Novo boneco</button>}
-            </div>
-          </div>
-          <div className={styles.palette} role="group" aria-label="Enfeites da árvore">
-            {paletteTools.map(p=><button type="button" className={styles.paletteTool} key={p.id}
-              aria-label={p.title} title={p.title} aria-pressed={tool===p.id}
-              style={{"--tool-color":p.id in decoration?decoration[p.id as Decoration].color:"#e8c982"} as CSSProperties}
-              onClick={()=>{setTool(p.id);setAnnouncement(p.title+" selecionado. Escolha um ramo da árvore.");}}><OrnamentIcon kind={p.id}/></button>)}
-          </div>
-          <p className={styles.instructions}>Escolha um enfeite e toque num ramo. Recolha a neve dos cantos ou arraste-a até o boneco.</p>
+          <div className={styles.treeFull} ref={tree}><Suspense fallback={<p className={styles.instructions}>Carregando árvore...</p>}><ChristmasTree animated={allowMotion} onShake={shakeTree}/></Suspense></div>
+          {reserve>0&&<button type="button" className={styles.shake} onClick={()=>{setArmed(armedRef.current+reserve);setReserve(0);setOpen(false);}}>Usar neve guardada</button>}
+          <p className={styles.instructions}>Recolha neve e construa bonecos nas bordas e letras da página. Duas bolas liberam galhos, olhos e cenoura; a terceira, chapéu e cachecol.</p>
         </div>}
       </aside>
       <span className={styles.srOnly} role="status" aria-live="polite">{announcement}</span>

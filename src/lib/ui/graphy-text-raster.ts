@@ -13,6 +13,7 @@ import { applyGraphyVariantOptions, graphyVariantFont, type GraphyVariantOptions
 import { renderFireVariant } from "./graphy-variant-fire";
 import { renderWaxVariant } from "./graphy-variant-wax";
 import { renderLiquidVariant } from "./graphy-variant-liquid";
+import { renderWaterStudy } from "./graphy-water-studies";
 import { renderMineralVariant } from "./graphy-variant-mineral";
 import { renderNatureVariant } from "./graphy-variant-nature";
 import { renderOpticsVariant } from "./graphy-variant-optics";
@@ -93,7 +94,10 @@ export function renderGraphyFlatRaster(text:string,font:string,id:GraphyMaterial
     case "cosmic":result=renderCosmicVariant(source,base,slot,size,text,effectiveFont,options);break;
     case "fire":result=renderFireVariant(source,base,slot,size,text,effectiveFont,options);break;
     case "wax":result=renderWaxVariant(source,base,slot,size,text,effectiveFont,options);break;
-    case "water":case "bubble":case "smoke":result=renderLiquidVariant(source,base,slot,size,text,effectiveFont,options);break;
+    case "water":result=base==="water"&&slot<=5
+      ?renderWaterStudy(source,base,slot,size,text,effectiveFont,options)
+      :renderLiquidVariant(source,base,slot,size,text,effectiveFont,options);break;
+    case "bubble":case "smoke":result=renderLiquidVariant(source,base,slot,size,text,effectiveFont,options);break;
     case "metal":case "gem":result=renderMineralVariant(source,base,slot,size,text,effectiveFont,options);break;
     case "nature":case "botany":result=renderNatureVariant(source,base,slot,size,text,effectiveFont,options);break;
     case "optics":result=renderOpticsVariant(source,base,slot,size,text,effectiveFont,options);break;

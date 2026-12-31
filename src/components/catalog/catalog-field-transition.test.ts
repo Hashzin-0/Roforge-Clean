@@ -1,5 +1,5 @@
 import {describe,expect,it} from "vitest";
-import {catalogFieldMotion,changedCardFields} from "./catalog-field-transition";
+import {catalogFieldMotion,changedCardFields,previousCatalogSlot,type CardFieldSnapshot} from "./catalog-field-transition";
 const field=(role:string,value:string)=>({role,value});
 
 describe("catalog category change motion",()=>{
@@ -24,4 +24,12 @@ it("dá identidades diferentes aos seis materiais sem deixar transformação no 
   expect(effect.frames.length).toBeGreaterThan(3);
   expect(effect.frames.at(-1)).toMatchObject({clipPath:"none",filter:"none",scale:"1",rotate:"0deg"});
  }
+});
+
+it("compares the painted slot before an ID that moved to another position",()=>{
+ const a:CardFieldSnapshot={id:"a",fields:[]},b:CardFieldSnapshot={id:"b",fields:[]};
+ const capture={from:"skills",slots:new Map([[0,a],[1,b]]),ids:new Map([["a",a],["b",b]])};
+ expect(previousCatalogSlot(capture,0,"b")).toBe(a);
+ expect(previousCatalogSlot(capture,2,"b")).toBe(b);
+ expect(previousCatalogSlot(capture,2,"new")).toBeUndefined();
 });

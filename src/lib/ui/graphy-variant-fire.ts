@@ -1,4 +1,5 @@
 import type { FireRaster } from "./graphy-fire-renderer";
+import { renderReferenceFire } from "./graphy-fire-reference";
 import { sculptFlameGlyph } from "./graphy-flame-shape";
 import { clamp, deformMask, glyphMask, insideDistance, pixelsOf, shapeHash, shapeNoise, topAt, type GlyphMask } from "./graphy-shape";
 import { smooth, type VariantSlot } from "./graphy-variant-kernel";
@@ -452,6 +453,7 @@ function renderRock(g:GlyphMask,shape:HTMLCanvasElement,size:number,slot:Variant
  * The original renderer and its six original variants are untouched.
  */
 export function renderFireVariant(base:FireRaster,id:string,slot:VariantSlot,size:number,text:string,font:string,options?:GraphyVariantOptions):FireRaster {
+  if(id==="fire"&&slot!==2)return renderReferenceFire(base,slot,size,text,font,options);
   const cfg:FireControls={height:graphyParam(options,"height"),flow:graphyParam(options,"flow"),branching:graphyParam(options,"branching"),heat:graphyParam(options,"heat"),glow:graphyParam(options,"glow"),turbulence:graphyParam(options,"turbulence")};
   const isRock=id==="fireEmbers"||id==="fireLava"||id==="volcano";
   const rock=isRock;
