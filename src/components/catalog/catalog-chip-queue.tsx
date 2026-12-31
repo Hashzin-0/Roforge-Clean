@@ -52,6 +52,19 @@ export function CatalogChipQueue({kind,items,capacity,ownerKey}:{kind:ChipKind;i
   commit.current?.();
  },[extras]);
 
+ useEffect(()=>{
+  const node=root.current;
+  if(!extras||!node||!extras.catalogChipMotionAllowed())return;
+  // Only nearby, revealed queues warm the shared sprite. This does not
+  // schedule downloads for offscreen catalog cards.
+  if(typeof IntersectionObserver==="undefined"){extras.warmDimensionalCut(kind);return;}
+  const observer=new IntersectionObserver(entries=>{
+   if(entries.some(entry=>entry.isIntersecting)){extras.warmDimensionalCut(kind);observer.disconnect();}
+  },{rootMargin:"180px"});
+  observer.observe(node);
+  return()=>observer.disconnect();
+ },[extras,kind,items.length]);
+
  useEffect(()=>()=>{window.clearTimeout(timer.current);ghosts.current.forEach(remove=>remove());running.current.forEach(a=>a.cancel());},[]);
  useEffect(()=>{
   if(disclosed===undefined)return;
@@ -129,7 +142,7 @@ export function CatalogChipQueue({kind,items,capacity,ownerKey}:{kind:ChipKind;i
 
  if(!items.length)return null;
  const hiddenLabels=hidden.map(key=>byKey.get(key)?.label??key).join(", ");
- return <div ref={root} className={seals?"rf-seals rf-catalog-seal-queue":"rf-showcase-tags"} aria-label={seals?"Selos":"Tags"}>
+ return <div ref={root} onPointerDownCapture={()=>{if(extras?.catalogChipMotionAllowed())extras.warmDimensionalCut(kind);}} onFocusCapture={()=>{if(extras?.catalogChipMotionAllowed())extras.warmDimensionalCut(kind);}} className={seals?"rf-seals rf-catalog-seal-queue":"rf-showcase-tags"} aria-label={seals?"Selos":"Tags"}>
   {visible.map((key,index)=>{
    const entry=byKey.get(key)!;
    const tip=tooltipId+"-"+entry.key;
